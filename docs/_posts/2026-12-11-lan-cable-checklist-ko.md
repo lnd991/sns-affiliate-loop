@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-기기를 유선으로 연결하는 경우, LAN 케이블의 길이와 배선 경로가 사용 편의에 영향을 줍니다. 고르기 전에 연결할 기기와 놓는 장소 사이의 거리를 확인해 두는 것이 중요합니다. 회선 쪽 확인은 [재택근무의 회선 선정과 Wi-Fi](/sns-affiliate-loop/ko/2026/12/09/iteration-139-home-office-network/), 다른 케이블은 USB-C 케이블 도입 전 확인 글도 참고하세요.
+기기를 유선으로 연결하는 경우, LAN 케이블의 길이와 배선 경로가 사용 편의에 영향을 줍니다. 고르기 전에 연결할 기기와 놓는 장소 사이의 거리를 확인해 두는 것이 중요합니다. 회선 쪽 확인은 [재택근무의 회선 선정과 Wi-Fi](/sns-affiliate-loop/ko/2026/12/09/iteration-139-home-office-network/), 다른 케이블은 [USB-C 케이블 도입 전 확인](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

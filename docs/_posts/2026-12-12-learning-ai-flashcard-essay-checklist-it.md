@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Le domande a risposta aperta non hanno una sola risposta corretta come quelle a scelta multipla. Poiché il punteggio cambia in base a cosa e quanto si scrive, anche quando si fa creare all'IA una bozza o la si fa valutare, decidere prima ambito e criteri influenza la qualità della risposta. Le basi per usare l'IA nello studio sono in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), e come creare domanda-risposta in Verifiche quando si creano flashcard con l'IA. Qui ci si limita alle risposte aperte e si verificano dall'alto i seguenti 6 punti.
+Le domande a risposta aperta non hanno una sola risposta corretta come quelle a scelta multipla. Poiché il punteggio cambia in base a cosa e quanto si scrive, anche quando si fa creare all'IA una bozza o la si fa valutare, decidere prima ambito e criteri influenza la qualità della risposta. Le basi per usare l'IA nello studio sono in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), e come creare domanda-risposta in [Verifiche quando si creano flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-generation-checklist/). Qui ci si limita alle risposte aperte e si verificano dall'alto i seguenti 6 punti.
 
 | Voce da verificare | Cosa verificare |
 | --- | --- |
@@ -46,7 +46,7 @@ Le lacune trovate nel confronto e nella valutazione si colmano aggiungendo solo 
 
 ## Rivedere
 
-Alla fine si chiude l'IA e si rilegge la risposta senza guardare nulla. Dall'alto si verifica se risponde alla domanda, se la conclusione è all'inizio, se i motivi sono collegati alla conclusione, se i termini sono corretti, se non ci sono contraddizioni prima e dopo, se i caratteri rientrano nell'intervallo. Leggendola ad alta voce ci si accorge di collegamenti senza senso o di affermazioni deboli. Se si prevede anche la forma orale, leggere insieme Verifiche prima di iniziare la preparazione agli esami orali · in forma di colloquio collega direttamente all'esercizio di parlare aggiungendo le basi.
+Alla fine si chiude l'IA e si rilegge la risposta senza guardare nulla. Dall'alto si verifica se risponde alla domanda, se la conclusione è all'inizio, se i motivi sono collegati alla conclusione, se i termini sono corretti, se non ci sono contraddizioni prima e dopo, se i caratteri rientrano nell'intervallo. Leggendola ad alta voce ci si accorge di collegamenti senza senso o di affermazioni deboli. Se si prevede anche la forma orale, leggere insieme [Verifiche prima di iniziare la preparazione agli esami orali · in forma di colloquio](/sns-affiliate-loop/it/2026/12/12/learning-oral-exam-checklist/) collega direttamente all'esercizio di parlare aggiungendo le basi.
 
 ## Riepilogo
 

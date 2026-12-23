@@ -35,7 +35,7 @@ Wi-Fi birkaç dakikada bir kopup yeniden bağlanıyorsa web toplantısı ve onli
 
 ## «Yeniden bağlanma» ile «yeniden başlatma» ayırılır
 
-Önce olayın hangisi olduğunu kontrol edin. Yeniden başlatmada lamba bir kez söner, yeniden yanmasına onlarca saniyeden birkaç dakika gerekir. Yeniden bağlanmada lamba yandığı hâlde yalnızca Wi-Fi simgesi kopar ve birkaç saniye sonra tekrar bağlanır. Microsoft desteğinde, sinyal çubukları yukarı aşağı oynarken bağlanma işleminin sürdüğü açıklanır. Yeniden bağlanmaysa güç ve ısınmadan önce uç cihaz ile IP adresini kontrol edin. Yeniden başlatma tarafının kontrolü, Türkçe sürümü bulunmayan yönlendirici sık yeniden başlatma yazısında toplanmış.
+Önce olayın hangisi olduğunu kontrol edin. Yeniden başlatmada lamba bir kez söner, yeniden yanmasına onlarca saniyeden birkaç dakika gerekir. Yeniden bağlanmada lamba yandığı hâlde yalnızca Wi-Fi simgesi kopar ve birkaç saniye sonra tekrar bağlanır. Microsoft desteğinde, sinyal çubukları yukarı aşağı oynarken bağlanma işleminin sürdüğü açıklanır. Yeniden bağlanmaysa güç ve ısınmadan önce uç cihaz ile IP adresini kontrol edin. Yeniden başlatma tarafının kontrolü, yönlendirici sık yeniden başlatma yazısında toplanmış.
 
 ## Uç cihazın tasarruf ayarını kontrol edin
 

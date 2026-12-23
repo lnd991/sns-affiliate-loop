@@ -60,7 +60,7 @@ Jika sewa 100.000 yen dan luas untuk usaha 25%, biayanya 25.000 yen. Jika tagiha
 - Biaya yang dialokasikan rumah tangga tercampur dengan biaya yang dicatat penuh.
 - Nama dan alamat penerima di kuitansi masih untuk keperluan pribadi.
 
-Sebagai artikel terkait, Anda juga bisa melihat Daftar periksa sebelum memulai proyek freelance, Daftar periksa pensiun tambahan (iuran tambahan) untuk pekerja lepas, dan Daftar periksa ikut serta khusus asuransi kecelakaan kerja untuk pekerja lepas.
+Sebagai artikel terkait, Anda juga bisa melihat [Daftar periksa sebelum memulai proyek freelance](/sns-affiliate-loop/id/2026/12/12/freelance-project-kickoff-checklist/), [Daftar periksa pensiun tambahan (iuran tambahan) untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/home-office-fixed-sum-pension-addon-checklist/), dan [Daftar periksa ikut serta khusus asuransi kecelakaan kerja untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/home-office-workers-comp-freelance-checklist/).
 
 ## Ringkasan
 

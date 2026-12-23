@@ -28,7 +28,7 @@ affiliate_advertiser: "Amazon"
 | 백업 | 클라우드상의 파일과 단말 측 백업의 역할 분담이 정해져 있는가? |
 | 계약 종료 시 처리 | 계약을 종료할 때 데이터의 반출이나 삭제 절차를 알 수 있는가? |
 
-단말 측 백업에 대해서는 [재택 근무의 PC 백업과 복구](/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/) 글도 참고하세요.
+단말 측 백업에 대해서는 [재택 근무의 PC 백업과 복구](/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/), 데이터 전체의 관리는 [재택 근무의 데이터 관리](/sns-affiliate-loop/ko/2026/12/09/iteration-126-home-office-data/) 글도 참고하세요.
 
 ## 운용 중 확인
 
@@ -40,7 +40,7 @@ affiliate_advertiser: "Amazon"
 - 공유 상대나 담당자가 바뀔 때는 설정을 다시 점검하고 정보의 종류에 따라 공유 범위를 정한다
 - 클라우드상의 파일과 단말 측 백업을 병용해 복구 수단을 확보해 둔다
 
-함께 읽을 거리: 스마트폰과 PC 사이의 파일 전송 방법 — USB·클라우드·근거리 공유의 용도 구분
+함께 읽을 거리: [스마트폰과 PC 사이의 파일 전송 방법 — USB·클라우드·근거리 공유의 용도 구분](/sns-affiliate-loop/2026/12/15/iteration-153-device-smartphone-pc-transfer/)
 
 ## 출처
 

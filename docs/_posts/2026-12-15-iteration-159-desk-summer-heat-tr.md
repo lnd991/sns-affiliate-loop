@@ -66,6 +66,8 @@ Ağır işlem yapmadığınız hâlde ısınıyor veya fan uzun süre dönmeye d
 - PC'yi havalandırması iyi düz bir yere koyun, hava çıkışını ve alt yüzeyini kapatmayın
 - Sıcak günlerde ağır işlemleri bölün, anormal ısınma sürüyorsa üreticiye danışın
 
+İlgili yazılar: Kabloya takılıp düşürmeyen kablolama özeni — pay ve sabitleme sırasıyla düzenlemek, Havalandırma yetersizliğinde uyku geldiğinde alınacak önlemler — hava değişiminden başlayarak düzenlemek
+
 ## Kaynaklar
 
 - Apple «Mac dizüstü bilgisayarın çalışma sıcaklığını uygun aralıkta tutma»: [sayfa](https://support.apple.com/ja-jp/102336) (kontrol edildi: 2026-12-15)

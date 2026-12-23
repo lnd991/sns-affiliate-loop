@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Kartu flash untuk menghafal ejaan dibuat agar menjadi latihan mengingat ejaan sendiri dari arti atau bunyinya. Jika hanya memilih jawaban dari pilihan, kemampuan menulis ejaan yang benar sulit terbentuk, jadi tetapkan terlebih dahulu apa yang ditanyakan. Untuk cara dasar membuat kartu, rujuk Item pemeriksaan sebelum membuat kartu flash; untuk tempat penyimpanan, rujuk Cara memilih aplikasi kartu flash; dan untuk menghubungkan bunyi dengan ejaan, rujuk [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-pronunciation-checklist/).
+Kartu flash untuk menghafal ejaan dibuat agar menjadi latihan mengingat ejaan sendiri dari arti atau bunyinya. Jika hanya memilih jawaban dari pilihan, kemampuan menulis ejaan yang benar sulit terbentuk, jadi tetapkan terlebih dahulu apa yang ditanyakan. Untuk cara dasar membuat kartu, rujuk [Item pemeriksaan sebelum membuat kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/); untuk tempat penyimpanan, rujuk [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); dan untuk menghubungkan bunyi dengan ejaan, rujuk [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-pronunciation-checklist/).
 
 ## Item pemeriksaan sebelum memulai
 

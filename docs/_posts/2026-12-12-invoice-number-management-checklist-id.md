@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20number%20management&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Saat Anda mulai menerbitkan banyak faktur, nomornya bisa ganda atau bolong sehingga konfirmasi pembayaran merepotkan. Jika cara pemberian nomor ditentukan sejak awal, Anda akan lebih mudah menelusuri nanti "ini pembayaran untuk faktur yang mana". Untuk cara menulis faktur, lihat pemeriksaan faktur dan sistem invoice, dan untuk penyimpanan lihat pemeriksaan sebelum menyimpan kontrak. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat Anda mulai menerbitkan banyak faktur, nomornya bisa ganda atau bolong sehingga konfirmasi pembayaran merepotkan. Jika cara pemberian nomor ditentukan sejak awal, Anda akan lebih mudah menelusuri nanti "ini pembayaran untuk faktur yang mana". Untuk cara menulis faktur, lihat [pemeriksaan faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/), dan untuk penyimpanan lihat [pemeriksaan sebelum menyimpan kontrak](/sns-affiliate-loop/id/2026/12/11/contract-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum penerapan
 

@@ -29,7 +29,7 @@ Untuk menguasai keterampilan baru sambil menjalani kerja dari rumah atau kerja s
 
 ## Menyiapkan lingkungan belajar
 
-- **Tempat yang fokus**: siapkan ruang khusus belajar dan lingkungan yang bisa membuat fokus (lihat juga Desain menyeluruh lingkungan kerja dari rumah).
+- **Tempat yang fokus**: siapkan ruang khusus belajar dan lingkungan yang bisa membuat fokus (lihat juga [desain menyeluruh lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)).
 - **Perangkat dan alat**: siapkan perangkat dan perangkat lunak yang diperlukan untuk belajar (lihat juga [Pemilihan dan perawatan perangkat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-138-home-office-device-maintenance/)).
 - **Catatan dan tinjauan**: catat dan rapikan isi belajar agar bisa ditinjau kemudian (lihat juga [Pengelolaan informasi dan pengetahuan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-121-home-office-knowledge/) dan [Pengelolaan data kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/)).
 

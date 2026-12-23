@@ -59,7 +59,7 @@ Sınavlarda tarih de konu kapsamı da her yıl aynı olmayabilir. Bilgi işlem t
 
 ## İlk denemeyi 10 dakikaya kısaltın
 
-Yeniden başlamanın ilk gününü 10 dakikada bitirmek amacıyla kurun. Materyalin 1 sayfasını okumak, geçmiş sorulardan 1 tanesini çözmek, önceki defteri okumak — bunlardan biri yeter. Devam edecek gibi görünse de bitirin; ertesi gün açmak direnci küçülür. Kapanışta «sonraki başlangıç sayfası»nı tek satır bırakın. Defter tutma biçimi için çalışma defteri tutma yöntemi yazısı da yararlı olur.
+Yeniden başlamanın ilk gününü 10 dakikada bitirmek amacıyla kurun. Materyalin 1 sayfasını okumak, geçmiş sorulardan 1 tanesini çözmek, önceki defteri okumak — bunlardan biri yeter. Devam edecek gibi görünse de bitirin; ertesi gün açmak direnci küçülür. Kapanışta «sonraki başlangıç sayfası»nı tek satır bırakın. Defter tutma biçimi için [çalışma defteri tutma yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-study-note-method/) yazısı da yararlı olur.
 
 ## Haftalık sabit blok ve 3 satırlık kayıt oluşturun
 
@@ -71,7 +71,7 @@ Her oturumun sonunda yapılan iş, anlaşılan konu, sonraki iş diye 3 satır k
 
 Bir kez kaldıktan sonra aynı çalışmayı tekrarlamak her zaman ilerletmez. Sonuç belgesini ve sınav özetini gözden geçirme adımı sertifika sınavında yeniden sınava hazırlık yazısında toplanmıştır.
 
-Kendiniz mi devam edeceğiniz yoksa bir ders mi alacağınız kararsız kaldığınızda, masrafın yanı sıra katılım süresini ve bitirme koşulunu doğrulayın. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) ile IPA'nın yürüttüğü ManabiDX'te dijital becerilerle ilgili dersler aranabilir. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın eğitim ve öğretim yardımı (教育訓練給付), Bakan'ın belirlediği eğitim ve öğretimi tamamladığınızda masrafın bir kısmının karşılandığı sistemdir; başvuru Hello Work (Japonya'nın kamu iş bulma kurumu) üzerinden yapılır. Yarıda bırakırsanız kapsam dışı kalındığından, önce süreyi ve bitirme koşulunu görün. Çevrimiçi dersiniz yarıda kaldıysa çevrimiçi dersten tökezlemeden yeniden başlama yazısına da bakın.
+Kendiniz mi devam edeceğiniz yoksa bir ders mi alacağınız kararsız kaldığınızda, masrafın yanı sıra katılım süresini ve bitirme koşulunu doğrulayın. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) ile IPA'nın yürüttüğü ManabiDX'te dijital becerilerle ilgili dersler aranabilir. Japonya Sağlık, Çalışma ve Refah Bakanlığı'nın eğitim ve öğretim yardımı, Bakan'ın belirlediği eğitim ve öğretimi tamamladığınızda masrafın bir kısmının karşılandığı sistemdir; başvuru Hello Work (Japonya'nın kamu iş bulma kurumu) üzerinden yapılır. Yarıda bırakırsanız kapsam dışı kalındığından, önce süreyi ve bitirme koşulunu görün. Çevrimiçi dersiniz yarıda kaldıysa [çevrimiçi dersten tökezlemeden yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/online-course-restart/) yazısına da bakın.
 
 ## Özet
 

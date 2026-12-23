@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Görüşmeyi bitirdikten sonra kamerayı örtecekseniz web kamerası kapağı kullanmayı düşünebilirsiniz. Seçmeden önce takma şekli ile açma-kapama yöntemini kontrol etmek önemlidir. Kamera çevresinin kontrolü için evden çalışmada web kamerası, bilgilerin ele alınışı için evden çalışmada bilgi güvenliği önlemleri yazılarına da göz atabilirsiniz. 
+Görüşmeyi bitirdikten sonra kamerayı örtecekseniz web kamerası kapağı kullanmayı düşünebilirsiniz. Seçmeden önce takma şekli ile açma-kapama yöntemini kontrol etmek önemlidir. Kamera çevresinin kontrolü için [evden çalışmada web kamerası](/sns-affiliate-loop/tr/2026/12/09/iteration-092-home-office-webcam/), bilgilerin ele alınışı için [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

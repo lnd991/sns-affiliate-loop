@@ -30,12 +30,14 @@ Bekerja dari rumah, baik untuk pekerjaan utama maupun sampingan, bisa memiliki f
 ## Lingkungan dan kesejahteraan
 
 - **Kenyamanan lingkungan**: Sadari bahwa lingkungan kerja seperti pencahayaan, kebisingan, dan suhu memengaruhi kesejahteraan. Pastikan lingkungan yang nyaman.
-- **Memastikan ruang pribadi**: Saat bekerja dari rumah, ruang pribadi cenderung kurang. Pastikan ruang untuk beristirahat (lihat juga keseimbangan kerja dan kehidupan saat kerja dari rumah).
+- **Memastikan ruang pribadi**: Saat bekerja dari rumah, ruang pribadi cenderung kurang. Pastikan ruang untuk beristirahat (lihat juga [keseimbangan kerja dan kehidupan saat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Memadukan lingkungan kerja dari rumah dan manajemen stres
 
-- **Lingkungan dan stres**: Padukan lingkungan kerja dari rumah (lihat juga perancangan menyeluruh lingkungan kerja saat kerja dari rumah) dengan manajemen stres, dan pastikan lingkungan yang mengurangi stres.
-- **Pekerjaan dan kesejahteraan**: Padukan perancangan pekerjaan (lihat juga produktivitas dan kualitas saat kerja dari rumah) dengan kesejahteraan, dan seimbangkan produktivitas dan kesehatan.
+- **Lingkungan dan stres**: Padukan lingkungan kerja dari rumah (lihat juga [perancangan menyeluruh lingkungan kerja saat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan manajemen stres, dan pastikan lingkungan yang mengurangi stres.
+- **Pekerjaan dan kesejahteraan**: Padukan perancangan pekerjaan (lihat juga [produktivitas dan kualitas saat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-123-home-office-productivity/)) dengan kesejahteraan, dan seimbangkan produktivitas dan kesehatan.
+
+Sebagai artikel terkait, [menjaga motivasi saat bekerja dari rumah — sistem untuk mempertahankan semangat](/sns-affiliate-loop/id/2026/12/09/iteration-136-home-office-motivation/) dan [manajemen mutu kerja dari rumah — standar dan pemeriksaan untuk menjaga hasil kerja](/sns-affiliate-loop/id/2026/12/09/iteration-125-home-office-quality/) juga dapat Anda periksa.
 
 ## Ringkasan
 

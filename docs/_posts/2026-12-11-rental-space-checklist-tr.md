@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Küçük bir buluşma veya toplantı için mekân olarak kiralık alan kullanabilirsiniz. Rezervasyondan önce katılımcı sayısını, kullanılabilir süreyi ve olanakları kontrol etmek, güne hazırlanmayı kolaylaştırır. Toplantı odası kullanımı için «Kiralık ofis ve toplantı odasını kullanmadan önce kontrol listesi», adresle ilgili hazırlıklar için «Sanal ofisi kullanmadan önce kontrol listesi» yazılarına da bakabilirsiniz.
+Küçük bir buluşma veya toplantı için mekân olarak kiralık alan kullanabilirsiniz. Rezervasyondan önce katılımcı sayısını, kullanılabilir süreyi ve olanakları kontrol etmek, güne hazırlanmayı kolaylaştırır. Toplantı odası kullanımı için [Kiralık ofis ve toplantı odasını kullanmadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/rental-office-meeting-checklist/), adresle ilgili hazırlıklar için [Sanal ofisi kullanmadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/virtual-office-address-checklist/) yazılarına da bakabilirsiniz.
 
 ## Rezervasyondan önce: kontrol edilecekler
 

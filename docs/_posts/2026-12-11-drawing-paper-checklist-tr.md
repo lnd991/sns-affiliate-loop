@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-İhtiyacınız olan resim kâğıdının kalınlığı ne çizeceğinize ve hangi sanat malzemelerini kullanacağınıza göre değişir; bu yüzden önce ne çizeceğinize karar vermek seçimi kolaylaştırır. Kâğıt kalınlığı renk katmanlarını ve silgi kullanımını da etkilediğinden, ne kadar kâğıda ihtiyacınız olduğuna karar vermeden önce bir deneme çizimi yapmak güven verir. Kâğıdın ne kadar geçirgen olduğu veya kopyalama için aydınger kâğıdı satın alma rehberine, renk ayrımı ve işaretleme için [fosforlu kalem satın alma rehberine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
+İhtiyacınız olan resim kâğıdının kalınlığı ne çizeceğinize ve hangi sanat malzemelerini kullanacağınıza göre değişir; bu yüzden önce ne çizeceğinize karar vermek seçimi kolaylaştırır. Kâğıt kalınlığı renk katmanlarını ve silgi kullanımını da etkilediğinden, ne kadar kâğıda ihtiyacınız olduğuna karar vermeden önce bir deneme çizimi yapmak güven verir. Kâğıdın ne kadar geçirgen olduğu veya kopyalama için [aydınger kâğıdı satın alma rehberine](/sns-affiliate-loop/tr/2026/12/11/tracing-paper-checklist/), renk ayrımı ve işaretleme için [fosforlu kalem satın alma rehberine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri
 
@@ -37,8 +37,6 @@ Satın almadan önce aşağıdaki maddeleri sırayla yazın ve her birini doğru
 - Satın almadan önce ne çizeceğinizin kapsamını, kâğıt kalınlığını, kâğıt boyutunu, sanat malzemelerini, saklamayı ve fiyat koşullarını kontrol edin
 - Kullanmaya başladıktan sonra kâğıt kuruduğunda eğrilme veya geçirgenlik olup olmadığını kontrol edin
 - Dağılma veya dalgalanma varsa bir sonraki sefer için kâğıt kalınlığı ve sanat malzemesi kombinasyonunu yeniden gözden geçirin
-
-İlgili yazılar: [Eskiz defteri satın almadan önce — kullanacağınız malzeme ve kâğıt kalınlığını kontrol etme](/sns-affiliate-loop/tr/2026/12/12/sketchbook-checklist/), [Maskeleme bandı satın almadan önce — nereye yapıştıracağınızı ve boyutunu kontrol etme](/sns-affiliate-loop/tr/2026/12/11/masking-tape-checklist/), [Pergel satın almadan önce — çizeceğiniz daireleri ve nerede kullanacağınızı kontrol etme](/sns-affiliate-loop/tr/2026/12/11/compass-checklist/)
 
 ## Kaynaklar
 

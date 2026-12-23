@@ -38,7 +38,7 @@ Setelah dipasang, hubungkan perangkat dan periksa apakah tersambung serta apakah
 - Setelah dipasang, hubungkan perangkat dan periksa apakah tersambung serta apakah hub masuk ke tempat meletakkannya
 - Jika tidak tersambung, tinjau kembali cara menyambungnya
 
-Artikel terkait: [Pemeriksaan sebelum memakai repeater Wi-Fi — tempat menaruh dan perangkat yang tersambung](/sns-affiliate-loop/id/2026/12/11/wifi-repeater-checklist/), [Pemeriksaan sebelum memakai adaptor LAN nirkabel — standar yang didukung dan tempat memasang](/sns-affiliate-loop/id/2026/12/11/wireless-lan-adapter-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memasang LAN tester — kabel yang diperiksa dan cara menyambungkan](/sns-affiliate-loop/id/2026/12/11/lan-tester-checklist/), [Pemeriksaan sebelum memakai repeater Wi-Fi — tempat menaruh dan perangkat yang tersambung](/sns-affiliate-loop/id/2026/12/11/wifi-repeater-checklist/), [Pemeriksaan sebelum memakai adaptor LAN nirkabel — standar yang didukung dan tempat memasang](/sns-affiliate-loop/id/2026/12/11/wireless-lan-adapter-checklist/)
 
 ## Referensi
 

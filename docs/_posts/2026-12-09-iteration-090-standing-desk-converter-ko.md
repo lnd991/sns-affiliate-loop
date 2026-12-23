@@ -39,7 +39,7 @@ affiliate_advertiser: "Catchy"
 - 미끄러운 바닥에서는 기구가 움직이지 않도록 한다
 - 어지럼증이나 통증을 느꼈을 때는 바로 앉아 쉰다
 
-선 자세 작업의 효과에는 개인차가 있습니다. 몸 상태에 맞춰 앉는 시간을 많이 잡아도 문제없습니다. 관련하여 책상 높이와 자세, 스트레칭 글도 참고하세요.
+선 자세 작업의 효과에는 개인차가 있습니다. 몸 상태에 맞춰 앉는 시간을 많이 잡아도 문제없습니다. 관련하여 [책상 높이와 자세](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/)와 [스트레칭](/sns-affiliate-loop/ko/2026/12/09/iteration-102-home-office-stretch/)도 참고하세요.
 
 ## 도입 전 체크
 

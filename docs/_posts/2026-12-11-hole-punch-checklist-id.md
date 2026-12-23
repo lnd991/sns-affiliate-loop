@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Untuk menyimpan dokumen di map, kadang kita perlu melubangi kertas. Pada pembolong kertas, hasilnya bisa rapi atau tidak tergantung pada apakah posisi lubang dan jumlah lembar yang dilubangi cocok dengan dokumen. Untuk alat penjilid, lihat juga pemeriksaan sebelum membeli map cincin, dan untuk cara merangkum dokumen yang sudah dilubangi, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Untuk menyimpan dokumen di map, kadang kita perlu melubangi kertas. Pada pembolong kertas, hasilnya bisa rapi atau tidak tergantung pada apakah posisi lubang dan jumlah lembar yang dilubangi cocok dengan dokumen. Untuk alat penjilid, lihat juga [pemeriksaan sebelum membeli map cincin](/sns-affiliate-loop/id/2026/12/11/ring-file-checklist/), dan untuk cara merangkum dokumen yang sudah dilubangi, lihat juga [pemeriksaan sebelum memakai binder](/sns-affiliate-loop/id/2026/12/11/binder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

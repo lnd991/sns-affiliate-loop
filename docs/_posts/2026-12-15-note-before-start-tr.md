@@ -35,13 +35,13 @@ Not tutmaya karar verirsiniz, ilk dakikalarda eliniz durur. Ne yazacağınızı 
 
 ## Ne için yazıldığını bir satırda belirleyin
 
-Notun amacı kabaca üç gruba ayrılır: "o anda anlamak", "sonradan yeniden öğrenmek", "işte ya da sunumda kullanmak". Amaç değişince yazılacak miktar ve saklanacak bilgi de değişir. "Bugün bu bölümü kendi kelimelerimle açıklayabileceğim" biçiminde bir satır yazarsanız geri baktığınızda gereksiz kısımlar netleşir. Okumadan önceki hazırlığı okumaya başlamadan önce kontrol yazısında da düzenledik; notta önemli olan "okuduktan sonra neyi saklayacağınızı" önceden belirlemektir.
+Notun amacı kabaca üç gruba ayrılır: "o anda anlamak", "sonradan yeniden öğrenmek", "işte ya da sunumda kullanmak". Amaç değişince yazılacak miktar ve saklanacak bilgi de değişir. "Bugün bu bölümü kendi kelimelerimle açıklayabileceğim" biçiminde bir satır yazarsanız geri baktığınızda gereksiz kısımlar netleşir. Okumadan önceki hazırlığı [okumaya başlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/15/reading-before-start/) yazısında da düzenledik; notta önemli olan "okuduktan sonra neyi saklayacağınızı" önceden belirlemektir.
 
 ## Yazma kapsamını ve ayrıntı düzeyini belirleyin
 
 Dersin ya da videonun tümünü kopyalarsanız eliniz yetişmez, konuşmayı dinleyemez olursunuz. Kuzey Carolina Üniversitesi Öğrenme Merkezi, kavram öğrenirken tümünü kopyalamak yerine ana fikirlere odaklanıp anahtar kelimeleri ve soru işaretlerini bırakarak sonradan tamamlamayı öneriyor. Başlangıçta "ana fikirler, anahtar kelimeler, anlaşılmayan yerler" bırakılır diye karar verirseniz tereddüt etmezsiniz.
 
-Sayfanın başına tarih ve konu adını yazın; aynı konunun notlarını tek yerde zaman sırasına göre toplayın. Bu, aynı üniversitenin saydığı, bilgiyi sonradan bulmayı kolaylaştıran temel uygulamadır. Yazılan içeriğin düzenlenme biçimi için öğrenme notu tutma yöntemi yazısı da yol gösterir.
+Sayfanın başına tarih ve konu adını yazın; aynı konunun notlarını tek yerde zaman sırasına göre toplayın. Bu, aynı üniversitenin saydığı, bilgiyi sonradan bulmayı kolaylaştıran temel uygulamadır. Yazılan içeriğin düzenlenme biçimi için [öğrenme notu tutma yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-study-note-method/) yazısı da yol gösterir.
 
 ## Elle yazma ile dijital arasında karar verin
 
@@ -64,7 +64,7 @@ Kâğıtta bir not defteri ve iki renk kalem (metin ve soru işaretleri) ile sı
 
 ## Tekrar okuma gününü önceden belirleyin
 
-Not tekrar okunacağı varsayılarak yazılırsa doğal olarak kısa ve ana fikirlerde kalır. Aynı üniversitenin açıklamasında dersten sonraki bir gün içinde gözden geçirip eksikleri ve anlamı belirsiz deyimleri tamamlamak öneriliyor. "Ertesi sabah 5 dakika", "hafta sonu 10 dakika" gibi tekrar okuma süresini programa önceden koyun. Sürdürmenin yollarını gözden geçirme notu sürdürme yöntemi yazısında topladık.
+Not tekrar okunacağı varsayılarak yazılırsa doğal olarak kısa ve ana fikirlerde kalır. Aynı üniversitenin açıklamasında dersten sonraki bir gün içinde gözden geçirip eksikleri ve anlamı belirsiz deyimleri tamamlamak öneriliyor. "Ertesi sabah 5 dakika", "hafta sonu 10 dakika" gibi tekrar okuma süresini programa önceden koyun. Sürdürmenin yollarını [gözden geçirme notu sürdürme yöntemi](/sns-affiliate-loop/tr/2026/12/15/learn-review-notes-method/) yazısında topladık.
 
 ## Özet
 

@@ -38,7 +38,7 @@ Tempelkan lembar pada materi belajar Anda dan lihat apakah huruf yang ingin dise
 - Setelah memakai, tempelkan pada materi belajar dan lihat apakah huruf yang ingin disembunyikan tidak terbaca
 - Jika masih ada yang tersisa, geser posisinya atau tumpuk dua lapis lalu periksa lagi
 
-Bacaan terkait: pemeriksaan saat mencari materi belajar gratis — melihat cakupan «gratis» dan ketentuan penggunaannya.
+Bacaan terkait: [pemeriksaan saat mencari materi belajar gratis — melihat cakupan «gratis» dan ketentuan penggunaannya](/sns-affiliate-loop/2026/12/15/iteration-166-learn-free-materials/).
 
 Artikel terkait: [Pemeriksaan sebelum memakai kertas jiplak — cakupan yang dijiplak dan ukuran kertas](/sns-affiliate-loop/id/2026/12/11/tracing-paper-checklist/)
 

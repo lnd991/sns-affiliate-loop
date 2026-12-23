@@ -23,14 +23,14 @@ Nel lavoro da casa, compreso quello svolto per attività secondarie, l'autogesti
 
 ## Gestione di sé nel lavoro da casa
 
-- **Blocchi di tempo**: suddividere il tempo di lavoro in blocchi e separare chiaramente i periodi di concentrazione da quelli di pausa (vedi anche [Gestione del tempo nel lavoro da casa — organizzare la giornata e garantire la concentrazione](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/).
+- **Blocchi di tempo**: suddividere il tempo di lavoro in blocchi e separare chiaramente i periodi di concentrazione da quelli di pausa (vedi anche [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Visualizzazione delle attività**: rendere visibili le attività con liste ToDo o bacheche kanban e tenere sotto controllo i progressi (vedi anche la [gestione dei dati nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/)).
 - **Revisione e miglioramento**: fare periodicamente il punto e individuare gli aspetti da migliorare nella gestione di sé.
 
 ## Integrazione tra ambiente domestico e gestione di sé
 
-- **Ambiente domestico e autogestione**: integrare l'ambiente di lavoro da casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) con la gestione di sé, per sostenere l'autogestione.
-- **Gestione dello stress e gestione di sé**: integrare la gestione dello stress (vedi anche la gestione dello stress nel lavoro da casa) con la gestione di sé, conciliando salute psicofisica e produttività.
+- **Ambiente domestico e autogestione**: integrare l'ambiente di lavoro da casa (vedi anche [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) con la gestione di sé, per sostenere l'autogestione.
+- **Gestione dello stress e gestione di sé**: integrare la gestione dello stress (vedi anche [Gestione dello stress nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-124-home-office-stress/)) con la gestione di sé, conciliando salute psicofisica e produttività.
 
 ## Riepilogo
 

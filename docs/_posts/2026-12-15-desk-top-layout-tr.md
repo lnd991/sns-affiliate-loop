@@ -44,7 +44,7 @@ Sonra sık kullandığınız giriş araçlarını dirseği vücuda yakın tuttu�
 
 ## Derinliği güvenceye alın
 
-Monitör ile göz arasındaki uzaklığı korumak üst tablanın derinliğiyle, monitörün arkasındaki boşluğu ister. Derinlik yetmediğinde belgede masayı duvardan uzaklaştırıp monitörün arkasına boşluk bırakmak, ince monitör kullanmak, köşe konumunu değerlendirmek gibi yöntemler sayılır. Monitör koluyla ekranı havalandırırsanız ayağı payı kadar üst tabla boşalır. Kurulum yöntemi monitör kolu yazısında ele alınır.
+Monitör ile göz arasındaki uzaklığı korumak üst tablanın derinliğiyle, monitörün arkasındaki boşluğu ister. Derinlik yetmediğinde belgede masayı duvardan uzaklaştırıp monitörün arkasına boşluk bırakmak, ince monitör kullanmak, köşe konumunu değerlendirmek gibi yöntemler sayılır. Monitör koluyla ekranı havalandırırsanız ayağı payı kadar üst tabla boşalır. Kurulum yöntemi [monitör kolu](/sns-affiliate-loop/tr/2026/12/09/iteration-086-home-office-monitor-arm/) yazısında ele alınır.
 
 ## Üst tablanın kenarını ve yüksekliğini, altındaki alanı kontrol edin
 
@@ -52,7 +52,7 @@ Monitör ile göz arasındaki uzaklığı korumak üst tablanın derinliğiyle, 
 
 ## Kabloları ve ağırlığı üst tablanın altına aktarın
 
-Üst tablanın üstünün toplanamamasının nedenlerinin çoğu kablolar ve güç kaynağı çevresidir. Kabloyu üst tablanın arkasına veya kelepçeye izleyin, ayakta basılmayan rotaya alın. OSHA'nın belgesi PC gövdesi gibi eşyanın masanın altına fazla konmamasına da değinir. Ayak alanını korurken toplama biçiminde kablo düzeni yazısından yararlanın.
+Üst tablanın üstünün toplanamamasının nedenlerinin çoğu kablolar ve güç kaynağı çevresidir. Kabloyu üst tablanın arkasına veya kelepçeye izleyin, ayakta basılmayan rotaya alın. OSHA'nın belgesi PC gövdesi gibi eşyanın masanın altına fazla konmamasına da değinir. Ayak alanını korurken toplama biçiminde [kablo düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/) yazısından yararlanın.
 
 Gözden geçirme sırası, dikkat çeken belirtiden geriye doğru bulunabilir.
 
@@ -71,7 +71,7 @@ Gözden geçirme sırası, dikkat çeken belirtiden geriye doğru bulunabilir.
 - Derinlik yetmezse duvarla uzaklığı ve monitörü havalandırma biçimini inceltin
 - Üst tablanın kenarını ve alttaki alanı kontrol edin, kabloları arkaya aktarın
 
-Üst tablanın üstüne konan eşyayı azaltmak isterseniz masa düzeni yazısından da birlikte yararlanın.
+Üst tablanın üstüne konan eşyayı azaltmak isterseniz [masa düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısından da birlikte yararlanın.
 
 ## Kaynaklar
 

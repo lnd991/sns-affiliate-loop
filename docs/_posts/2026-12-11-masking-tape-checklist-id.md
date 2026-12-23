@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menempel sementara catatan atau dokumen, Anda mungkin mempertimbangkan selotip masking. Sebelum memilih, penting untuk memeriksa permukaan tempel dan ukurannya. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum memakai sticky note dan pemeriksaan sebelum memakai buku catatan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menempel sementara catatan atau dokumen, Anda mungkin mempertimbangkan selotip masking. Sebelum memilih, penting untuk memeriksa permukaan tempel dan ukurannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum memakai sticky note](/sns-affiliate-loop/id/2026/12/11/sticky-notes-checklist/) dan [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

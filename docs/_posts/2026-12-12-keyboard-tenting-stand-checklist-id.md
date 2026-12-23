@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-tenting-stand-checklist/
 ---
 
-Menaikkan bagian tengah keyboard atau memiringkan kiri-kanan ke luar dapat mengubah arah pergelangan tangan. Stand tenting adalah dudukan untuk membuat sudut itu, tetapi jika ukuran dan kestabilannya tidak cocok, keyboard bisa bergeser setiap kali mengetik atau justru sulit dipakai. Untuk penopang pergelangan, pemeriksaan sebelum memakai palm rest keyboard; untuk penyesuaian sudut kecil, [pemeriksaan sebelum memakai kaki keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-feet-checklist/); untuk dudukan pengubah ketinggian, [pemeriksaan sebelum memakai stand keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-stand-checklist/) juga bisa menjadi referensi.
+Menaikkan bagian tengah keyboard atau memiringkan kiri-kanan ke luar dapat mengubah arah pergelangan tangan. Stand tenting adalah dudukan untuk membuat sudut itu, tetapi jika ukuran dan kestabilannya tidak cocok, keyboard bisa bergeser setiap kali mengetik atau justru sulit dipakai. Untuk penopang pergelangan, [pemeriksaan sebelum memakai palm rest keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/); untuk penyesuaian sudut kecil, [pemeriksaan sebelum memakai kaki keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-feet-checklist/); untuk dudukan pengubah ketinggian, [pemeriksaan sebelum memakai stand keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-stand-checklist/) juga bisa menjadi referensi.
 
 Pertama, ukur lebar, kedalaman, ketebalan, dan berat keyboard yang akan diletakkan. Tergantung tipe split atau satu bagian, jumlah stand yang diperlukan bisa 2 atau 1. Ukur juga kedalaman meja dan tempat palm rest di depannya agar tidak kecewa saat tidak bisa meletakkannya setelah barang tiba.
 

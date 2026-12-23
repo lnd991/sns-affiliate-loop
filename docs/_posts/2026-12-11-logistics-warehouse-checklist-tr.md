@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Ürün satıyorsanız bunları evden depolamak ve göndermek bir yük haline gelebilir. Bir lojistik deposu kullanmayı düşünüyorsanız depolayacağınız ürünleri, giriş ve çıkış akışını ve sözleşme koşullarını önceden kontrol etmeniz önemlidir. Mağaza kurulumu için çevrimiçi mağaza kurulum prosedürlerine, adresle ilgili hazırlıklar için de sanal ofis kullanım öncesi kontrole göz atabilirsiniz.
+Ürün satıyorsanız bunları evden depolamak ve göndermek bir yük haline gelebilir. Bir lojistik deposu kullanmayı düşünüyorsanız depolayacağınız ürünleri, giriş ve çıkış akışını ve sözleşme koşullarını önceden kontrol etmeniz önemlidir. Mağaza kurulumu için [çevrimiçi mağaza kurulum prosedürlerine](/sns-affiliate-loop/tr/2026/12/11/online-shop-setup-checklist), adresle ilgili hazırlıklar için de [sanal ofis kullanım öncesi kontrole](/sns-affiliate-loop/tr/2026/12/11/virtual-office-address-checklist) göz atabilirsiniz.
 
 ## Kullanmadan önce: kontrol edilecekler
 
@@ -31,6 +31,8 @@ Kullanmadan önce aşağıdaki maddeleri kontrol edin.
 ## Kullanmaya başladıktan sonra
 
 Kullanım başladıktan sonra giriş ve çıkış akışının sipariş akışına uyduğunu kontrol edin. Depolanacak ürünlerin türü veya miktarı değişirse kullanımdan önce koşulları doğrulayın. Teslimat bilgilerini yalnızca iş operasyonları için gerekli olduğu ölçüde işleyin ve artık ihtiyaç duyulmayan bilgilerin nasıl işlendiğini gözden geçirin.
+
+İlgili yazılar: [Elektronik sözleşme kullanım öncesi kontrol — sözleşme işlerinin yürütülmesi ve kontrol maddeleri](/sns-affiliate-loop/tr/2026/12/11/electronic-contract-checklist/), [Kiralık alan kullanım öncesi kontrol — küçük toplantılar için yer seçimi](/sns-affiliate-loop/tr/2026/12/11/rental-space-checklist/), [Web toplantılarının kayıt, ses kaydı ve deşifresinin saklanması ve silinmesi](/sns-affiliate-loop/tr/2026/12/12/meeting-recording-retention-and-deletion/)
 
 ## Özet
 

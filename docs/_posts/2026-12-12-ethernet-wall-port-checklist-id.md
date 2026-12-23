@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Pada rumah sewa atau rumah bekas, meskipun ada soket LAN (soket informasi) di dinding, belum tentu bisa langsung dipakai begitu dicolok. Sebab, meskipun bentuk soketnya cocok, kabel di baliknya mungkin tidak tersambung atau digunakan sebagai saluran telepon. Pertama, baca pemeriksaan sebelum membuat diagram jaringan rumah dan daftar periksa sebelum mengganti router, lalu tuliskan di kertas gambaran keseluruhan perangkat dan jalur yang dipakai agar pemisahan masalah nanti lebih mudah. Untuk cara memilih kabel itu sendiri, lihat juga [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Pada rumah sewa atau rumah bekas, meskipun ada soket LAN (soket informasi) di dinding, belum tentu bisa langsung dipakai begitu dicolok. Sebab, meskipun bentuk soketnya cocok, kabel di baliknya mungkin tidak tersambung atau digunakan sebagai saluran telepon. Pertama, baca [pemeriksaan sebelum membuat diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/) dan daftar periksa sebelum mengganti router, lalu tuliskan di kertas gambaran keseluruhan perangkat dan jalur yang dipakai agar pemisahan masalah nanti lebih mudah. Untuk cara memilih kabel itu sendiri, lihat juga [pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemakaian
 

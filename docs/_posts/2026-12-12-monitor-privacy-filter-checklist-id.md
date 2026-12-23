@@ -36,7 +36,7 @@ Untuk ukuran, periksa bukan hanya inci diagonal, tetapi juga rasio. Meskipun inc
 
 Setelah filter dipasang, periksa apakah layar mudah dibaca dari depan dan teksnya tidak kabur. Kalau terasa gelap, sesuaikan kecerahan monitor. Pastikan juga orang di sebelah tidak bisa membaca isinya saat dilihat dari samping. Untuk tipe tempel, periksa apakah ada gelembung udara dan apakah tepinya terangkat. Saat melepas, pastikan tidak meninggalkan bekas di layar sesuai cara yang ada di panduan.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai pop filter dan [filter privasi monitor — cara memilih untuk mencegah intipan layar](/sns-affiliate-loop/id/2026/12/09/iteration-097-home-office-privacy-filter/).
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai pop filter](/sns-affiliate-loop/id/2026/12/12/pop-filter-checklist/) dan [filter privasi monitor — cara memilih untuk mencegah intipan layar](/sns-affiliate-loop/id/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Ringkasan
 

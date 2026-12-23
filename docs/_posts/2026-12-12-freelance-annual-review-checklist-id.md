@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Tinjauan tahunan akan lebih berguna untuk keputusan tahun berikutnya jika dimulai setelah angka-angkanya disiapkan, bukan sekadar menulis refleksi sesuai ingatan. Pada tahap merekap penjualan dan biaya, daftar periksa sebelum simulasi pajak wiraswasta membantu; untuk merapikan dokumen pelaporan, persiapan sebelum menyiapkan SPT wiraswasta. Jika ingin menentukan cara menerima pekerjaan tahun depan, baca juga persiapan sebelum menyusun rencana kapasitas kerja wiraswasta.
+Tinjauan tahunan akan lebih berguna untuk keputusan tahun berikutnya jika dimulai setelah angka-angkanya disiapkan, bukan sekadar menulis refleksi sesuai ingatan. Pada tahap merekap penjualan dan biaya, [daftar periksa sebelum simulasi pajak wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-tax-simulation-checklist/) membantu; untuk merapikan dokumen pelaporan, persiapan sebelum menyiapkan SPT wiraswasta. Jika ingin menentukan cara menerima pekerjaan tahun depan, baca juga [persiapan sebelum menyusun rencana kapasitas kerja wiraswasta](/sns-affiliate-loop/id/2026/12/12/freelance-capacity-planning-checklist/).
 
 Pertama, kumpulkan faktur, mutasi penerimaan, dan kuitansi setahun ke dalam satu tabel. Susun penjualan berdasarkan tanggal penerimaan, bukan jumlah yang ditagih, dan jika ada yang belum dibayar atau pengembalian dana, catat di baris terpisah. Untuk biaya, cocokkan mutasi rekening dengan kuitansi, dan pisahkan pada tahap ini yang tercampur antara keperluan usaha dan pribadi.
 

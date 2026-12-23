@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20clock%20selection&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah, hanya menatap layar PC membuat Anda sulit menyadari berlalunya waktu. Untuk mengetahui jeda pekerjaan atau waktu istirahat, tidak sedikit orang meletakkan jam di atas meja. Namun karena benda ini setiap hari masuk ke pandangan, ukuran atau tempat yang tidak cocok bisa mengganggu konsentrasi. Untuk memilih lampu meja, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk menyimpan barang kecil, Pemeriksaan sebelum memasang nampan penata meja; untuk dasar-dasar jam meja, [Pemeriksaan sebelum memasang jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/) merangkum pemikiran tentang tempat meletakkan dan tampilan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah, hanya menatap layar PC membuat Anda sulit menyadari berlalunya waktu. Untuk mengetahui jeda pekerjaan atau waktu istirahat, tidak sedikit orang meletakkan jam di atas meja. Namun karena benda ini setiap hari masuk ke pandangan, ukuran atau tempat yang tidak cocok bisa mengganggu konsentrasi. Untuk memilih lampu meja, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk menyimpan barang kecil, [Pemeriksaan sebelum memasang nampan penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); untuk dasar-dasar jam meja, [Pemeriksaan sebelum memasang jam meja](/sns-affiliate-loop/id/2026/12/11/desk-clock-checklist/) merangkum pemikiran tentang tempat meletakkan dan tampilan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

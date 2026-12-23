@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kumaş bant, karton kutuları kapatırken veya zemine serilen kabloları geçici olarak sabitlerken kullanılır. Yapıştıracağınız yüzeyin türünü ve elle mi aletle mi keseceğinizi önceden belirlemek yeniden yapıştırmayı azaltır. Kumaş tabanlı bant elle yırtılabilir, ancak kesim kenarı eğik kalma eğilimindedir; bu nedenle kesme yönünü ve hedef uzunluğu kullanmadan önce belirleyin. Eşyaları paketlemeden önce kraft kağıt almadan önce kontrol ve gönderirken kullanılan kap için zarf almadan önce kontrol yazılarına da göz atabilirsiniz.
+Kumaş bant, karton kutuları kapatırken veya zemine serilen kabloları geçici olarak sabitlerken kullanılır. Yapıştıracağınız yüzeyin türünü ve elle mi aletle mi keseceğinizi önceden belirlemek yeniden yapıştırmayı azaltır. Kumaş tabanlı bant elle yırtılabilir, ancak kesim kenarı eğik kalma eğilimindedir; bu nedenle kesme yönünü ve hedef uzunluğu kullanmadan önce belirleyin. Eşyaları paketlemeden önce [kraft kağıt almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/kraft-paper-checklist/) ve gönderirken kullanılan kap için [zarf almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Almadan önce: kontrol edilecekler
 
@@ -38,7 +38,7 @@ Yapıştırdıktan sonra kenarlara parmağınızla bastırıp kalkıp kalkmadı�
 - Yapıştırdıktan sonra kenarın kalkıp kalkmadığını ve kesim kenarının eğik olup olmadığını kontrol edin
 - Sökerken yüzeye zarar vermemek için yavaşça ve düşük açıyla çekin
 
-İlgili makaleler: [Şeffaf bant almadan önce kontrol — yapıştırılacak nesne ve yüzey](/sns-affiliate-loop/tr/2026/12/11/cellophane-tape-checklist/)
+İlgili makaleler: [Maskeleme bandı almadan önce kontrol — yapıştırılacak yüzey ve süre](/sns-affiliate-loop/tr/2026/12/11/masking-film-tape-checklist/), [Şeffaf bant almadan önce kontrol — yapıştırılacak nesne ve yüzey](/sns-affiliate-loop/tr/2026/12/11/cellophane-tape-checklist/), [Sıvı yapıştırıcı almadan önce kontrol — sürülecek alan ve kuruma şekli](/sns-affiliate-loop/tr/2026/12/11/liquid-glue-checklist/), [Biz almadan önce kontrol — kullanım durumları ve ucun kullanımı](/sns-affiliate-loop/tr/2026/12/11/awl-checklist/)
 
 ## Kaynaklar
 

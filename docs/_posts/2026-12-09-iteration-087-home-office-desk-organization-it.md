@@ -50,6 +50,8 @@ Anziché acquistare prima gli accessori, misurare le dimensioni degli oggetti da
 
 Anziché mirare a un ordine perfetto, dare priorità a mantenere una condizione che renda facile iniziare a lavorare.
 
+Come articolo correlato, puoi consultare anche [Sedia da scrivania per il lavoro da casa ed ergonomia](/sns-affiliate-loop/it/2026/12/09/iteration-091-home-office-chair/).
+
 ## Riepilogo
 
 - Suddividere ciò che è sulla scrivania in uso quotidiano, uso occasionale e uso raro

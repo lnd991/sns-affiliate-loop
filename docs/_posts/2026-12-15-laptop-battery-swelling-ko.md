@@ -66,7 +66,7 @@ affiliate_advertiser: "Catchy"
 - 제조사 또는 구입처의 지원에 빨리 연락한다
 - 폐기나 반송은 제조사나 지자체의 안내를 따른다
 
-PC 주변의 손질은 재택근무 PC 유지관리 글, 중고 PC의 보는 법은 중고 PC와 Windows 11 글도 참고하세요.
+PC 주변의 손질은 [재택근무 PC 유지관리](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/) 글, 중고 PC의 보는 법은 [중고 PC와 Windows 11](/sns-affiliate-loop/ko/2026/12/09/iteration-066-used-pc-windows11/) 글도 참고하세요.
 
 ## 출처
 

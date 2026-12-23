@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il contratto è un accordo che rende verificabili in seguito l'ambito del lavoro e le condizioni economiche. Se si inizia solo con un preventivo, una richiesta verbale o uno scambio in chat, dopo la consegna possono nascere divergenze su «questo era incluso o no?». Per la firma del contratto e il controllo della copia vedi [le verifiche prima di archiviare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per le richieste aggiuntive dopo l'avvio [le verifiche prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per il trattamento della ritenuta d'acconto sul compenso consulta anche la ritenuta d'acconto per liberi professionisti e lavori secondari. 
+Il contratto è un accordo che rende verificabili in seguito l'ambito del lavoro e le condizioni economiche. Se si inizia solo con un preventivo, una richiesta verbale o uno scambio in chat, dopo la consegna possono nascere divergenze su «questo era incluso o no?». Per la firma del contratto e il controllo della copia vedi [le verifiche prima di archiviare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per le richieste aggiuntive dopo l'avvio [le verifiche prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per il trattamento della ritenuta d'acconto sul compenso consulta anche [la ritenuta d'acconto per liberi professionisti e lavori secondari](/sns-affiliate-loop/it/2026/12/12/freelance-withholding-tax/).
 
 ## Voci da verificare prima del contratto
 

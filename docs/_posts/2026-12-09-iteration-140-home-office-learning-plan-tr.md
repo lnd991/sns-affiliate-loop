@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışmayı veya yan işi sürdürürken yeni bir beceri öğrenmek için hem zaman ayırmak hem de devam etme yöntemi gerekir. Pek çok kişi öğrenme hedefi koyar ama işler yoğunlaştığında planları dağılır. Burada, kendinizi aşırı zorlamadan sürdürülebilir bir öğrenme planının nasıl yapılacağını, nasıl kaydedileceğini ve gözden geçirileceğini düzenliyoruz. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Evden çalışmayı veya yan işi sürdürürken yeni bir beceri öğrenmek için hem zaman ayırmak hem de devam etme yöntemi gerekir. Pek çok kişi öğrenme hedefi koyar ama işler yoğunlaştığında planları dağılır. Burada, kendinizi aşırı zorlamadan sürdürülebilir bir öğrenme planının nasıl yapılacağını, nasıl kaydedileceğini ve gözden geçirileceğini düzenliyoruz.
 
 ## Öğrenme planı nasıl yapılır
 
@@ -29,13 +29,13 @@ Evden çalışmayı veya yan işi sürdürürken yeni bir beceri öğrenmek içi
 
 ## Öğrenme ortamının kurulumu
 
-- **Odaklanabileceğiniz bir yer**: Öğrenme için ayrı bir alan ayırın ve odaklanabileceğiniz bir ortam oluşturun (bkz. ayrıca Evden çalışma ortamı tasarımı).
+- **Odaklanabileceğiniz bir yer**: Öğrenme için ayrı bir alan ayırın ve odaklanabileceğiniz bir ortam oluşturun (bkz. ayrıca [Evden çalışma ortamının bütüncül tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/)).
 - **Cihazlar ve araçlar**: Öğrenme için ihtiyacınız olan cihaz ve yazılımları hazırlayın (bkz. ayrıca [Evden çalışma için cihaz seçimi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-138-home-office-device-maintenance/)).
 - **Kayıt ve gözden geçirme**: Öğrendiklerinizi daha sonra geri dönüp bakabilmek için kaydedin ve düzenleyin (bkz. ayrıca [Evden çalışma için bilgi ve bilgi birikimi yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-121-home-office-knowledge/), [Evden çalışma için veri yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/)).
 
 ## Öğrenme kaydını haftalık gözden geçirmek
 
-Bir planın sürüp sürmeyeceğini haftalık gözden geçirme belirler. Kaydınızda yalnızca aşağıdaki dört maddeyi tutun ve hafta sonu kısa bir oturumda bunları gözden geçirin.
+Bir planın sürüp sürmeyeceğini haftada 1 kez yapılan gözden geçirme belirler. Kaydınızda yalnızca aşağıdaki 4 maddeyi tutun ve hafta sonu kısa bir oturumda bunları gözden geçirin.
 
 | Kayıt maddesi | Neyin tutulacağı | Gözden geçirmede nasıl kullanılacağı |
 | --- | --- | --- |

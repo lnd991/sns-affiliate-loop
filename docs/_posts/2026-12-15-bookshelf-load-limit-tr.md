@@ -40,11 +40,11 @@ Kitaplık "kaç kitap sığar" ile seçilmeye eğilimlidir; ancak rafın taşıd
 
 ## Yük kapasitesi göstergesini arayın
 
-Önce kitaplığın model numarasını kontrol edin. Model numarası rafın veya arka panelin arkasındaki etikette ve satın alma belgelerinde kalır. Model biliniyorsa kılavuzdan veya özellik tablosundan o ürünün yük kapasitesi bulunabilir. Benzer biçimli başka bir ürünün sayısını uygulamamak önemlidir. Gösterge bulunamıyorsa malzemeden ve boyuttan kendi başınıza karar vermeyip üreticinin desteğine sorun. İkinci el veya devralınan kitaplıklarda belge sık eksik olur; özellikle dikkatli davranın. Satın alma öncesi karşılaştırma ölçütlerini kitaplık edinim öncesi kontrolü yazısında topladım.
+Önce kitaplığın model numarasını kontrol edin. Model numarası rafın veya arka panelin arkasındaki etikette ve satın alma belgelerinde kalır. Model biliniyorsa kılavuzdan veya özellik tablosundan o ürünün yük kapasitesi bulunabilir. Benzer biçimli başka bir ürünün sayısını uygulamamak önemlidir. Gösterge bulunamıyorsa malzemeden ve boyuttan kendi başınıza karar vermeyip üreticinin desteğine sorun. İkinci el veya devralınan kitaplıklarda belge sık eksik olur; özellikle dikkatli davranın. Satın alma öncesi karşılaştırma ölçütlerini [kitaplık edinim öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/bookshelf-checklist/) yazısında topladım.
 
 ## Toplam yük kapasitesini ve raf başına değeri ayrı okuyun
 
-Yük kapasitesi tek bir sayı olmak zorunda değildir. Sanwa Supply'in yüksek yük kapasiteli rafının ürün bilgisinde "raf başına 50 kg, toplam yük kapasitesi 200 kg (tekerlek ve ayar ayağı birlikte kullanıldığında)" yönlendirmesi yer alır. Bir rafın sınırı ile bütün kitaplığın sınırı ayrı sayılardır. "Bir rafın sınırı × raf sayısına kadar sorun olmaz" diye kesin hükme bağlamayıp toplam değeri de kontrol edin. Koşula göre sayı değişiyorsa o koşula kadar okuyun. Üst tabla ve çekmecede ayrı sınır bulunabilir. Depolama rafında okuma yöntemi depolama rafının yük kapasitesi kontrolü yazısında da işlenir.
+Yük kapasitesi tek bir sayı olmak zorunda değildir. Sanwa Supply'in yüksek yük kapasiteli rafının ürün bilgisinde "raf başına 50 kg, toplam yük kapasitesi 200 kg (tekerlek ve ayar ayağı birlikte kullanıldığında)" yönlendirmesi yer alır. Bir rafın sınırı ile bütün kitaplığın sınırı ayrı sayılardır. "Bir rafın sınırı × raf sayısına kadar sorun olmaz" diye kesin hükme bağlamayıp toplam değeri de kontrol edin. Koşula göre sayı değişiyorsa o koşula kadar okuyun. Üst tabla ve çekmecede ayrı sınır bulunabilir. Depolama rafında okuma yöntemi [depolama rafının yük kapasitesi kontrolü](/sns-affiliate-loop/tr/2026/12/15/storage-rack-load-limit/) yazısında da işlenir.
 
 ## Konacak kitapların ağırlığını raf raf tahmin edin
 

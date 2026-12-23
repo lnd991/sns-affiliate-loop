@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menata permukaan kerja meja, Anda mungkin mempertimbangkan untuk memakai matras meja. Sebelum meletakkannya, penting untuk memeriksa luas meja serta ukuran dan ketebalan matras. Untuk merapikan area sekitar meja, lihat juga panduan pelembap udara meja; untuk meninjau cara meletakkan, lihat juga panduan penopang laptop. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menata permukaan kerja meja, Anda mungkin mempertimbangkan untuk memakai matras meja. Sebelum meletakkannya, penting untuk memeriksa luas meja serta ukuran dan ketebalan matras. Untuk merapikan area sekitar meja, lihat juga [panduan pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/); untuk meninjau cara meletakkan, lihat juga [panduan penopang laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 
@@ -38,7 +38,7 @@ Setelah memakai, pastikan matras tidak bergeser dan pekerjaan menjadi lebih muda
 - Setelah memakai, pastikan matras tidak bergeser dan pekerjaan menjadi lebih mudah
 - Jika ukuran tidak cocok, tinjau kembali area peletakan
 
-Artikel terkait: [Pemeriksaan sebelum memakai kalender meja — tempat meletakkan dan keterbacaan tampilan](/sns-affiliate-loop/id/2026/12/11/desk-calendar-checklist/), [Pemeriksaan sebelum memakai partisi meja — cek tempat dan ukuran](/sns-affiliate-loop/id/2026/12/11/desk-partition-checklist/), [Pemeriksaan sebelum memakai baki meja desk tray](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai kalender meja — tempat meletakkan dan keterbacaan tampilan](/sns-affiliate-loop/id/2026/12/11/desk-calendar-checklist/), [Pemeriksaan sebelum memakai partisi meja — cek tempat dan ukuran](/sns-affiliate-loop/id/2026/12/11/desk-partition-checklist/), [Pemeriksaan sebelum memakai baki meja desk tray](/sns-affiliate-loop/id/2026/12/11/desk-tray-checklist/), [Pemeriksaan sebelum memakai mat pengurang kelelahan di bawah meja](/sns-affiliate-loop/id/2026/12/12/desk-anti-fatigue-mat-checklist/), [Pemeriksaan sebelum membeli amplas](/sns-affiliate-loop/id/2026/12/11/sandpaper-checklist/)
 
 ## Referensi
 

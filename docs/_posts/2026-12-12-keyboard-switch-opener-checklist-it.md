@@ -40,7 +40,7 @@ Per il prezzo guarda, oltre al costo del prodotto, spedizione, presenza di acces
 
 Alla consegna, apri prima uno switch che non usi. Dopo l'apertura controlla che gli artigli non siano scheggiati, che sul guscio superiore non ci siano graffi o segni bianchi e che, richiuso, non si sollevi. Se la tastiera è hot swap, inseriscilo nella scheda e digita, confrontando impuntamenti o sensazioni strane prima e dopo l'apertura. Se non è adatto, controlla i termini di reso o sostituzione prima di aprire tutti gli switch.
 
-Come articoli correlati puoi consultare anche il [detergente per scheda di tastiera: controlli prima dell'acquisto — ingredienti, effetto sulla scheda, switch e connettori, uso, ventilazione, prezzo](/sns-affiliate-loop/it/2026/12/12/keyboard-pcb-cleaner-checklist/) e «sostituzione dello switch del mouse: controlli prima».
+Come articoli correlati puoi consultare anche il [detergente per scheda di tastiera: controlli prima dell'acquisto — ingredienti, effetto sulla scheda, switch e connettori, uso, ventilazione, prezzo](/sns-affiliate-loop/it/2026/12/12/keyboard-pcb-cleaner-checklist/) e [sostituzione dello switch del mouse: controlli prima](/sns-affiliate-loop/it/2026/12/12/mouse-switch-replacement-checklist/).
 
 ## Riepilogo
 

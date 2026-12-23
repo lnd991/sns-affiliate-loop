@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Le flashcard per imparare l'ortografia si creano in modo che, vedendo il significato o il suono, si ricordi da soli la grafia. Se ci si limita a scegliere la risposta tra le opzioni, è difficile acquisire la capacità di scrivere l'ortografia corretta, perciò si decide prima cosa viene chiesto. Per la forma di base delle schede fai riferimento a punti da verificare prima di iniziare a creare flashcard, per dove conservarle a come scegliere l'app per flashcard, e per collegare suono e grafia a verifiche prima di iniziare a esercitarsi sulla pronuncia inglese.
+Le flashcard per imparare l'ortografia si creano in modo che, vedendo il significato o il suono, si ricordi da soli la grafia. Se ci si limita a scegliere la risposta tra le opzioni, è difficile acquisire la capacità di scrivere l'ortografia corretta, perciò si decide prima cosa viene chiesto. Per la forma di base delle schede fai riferimento a [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), per dove conservarle a [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), e per collegare suono e grafia a [verifiche prima di iniziare a esercitarsi sulla pronuncia inglese](/sns-affiliate-loop/it/2026/12/12/english-pronunciation-checklist/).
 
 ## Punti da verificare prima di iniziare
 

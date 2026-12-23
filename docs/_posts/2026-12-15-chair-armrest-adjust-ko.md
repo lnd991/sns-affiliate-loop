@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 앞뒤의 위치는 전완 전체가 받쳐지는 범위에서 고른다
 - 조정 후는 며칠 써 보고, 어깨나 팔의 피로의 변화를 본다
 
-자세 전체의 재점검은 재택근무의 자세 글, 작업 환경 전체는 재택근무의 작업 환경 글도 참고하세요.
+자세 전체의 재점검은 [재택근무의 자세](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/) 글, 작업 환경 전체는 [재택근무의 작업 환경](/sns-affiliate-loop/ko/2026/12/09/iteration-122-home-office-environment/) 글도 참고하세요.
 
 ## 출처
 

@@ -70,7 +70,7 @@ affiliate_advertiser: "Amazon"
 - 멈춘 곳과 이유를 기록하고, 주말에 계획을 조정한다
 - 마지막에 수료 조건과 진행률 표시를 공식 페이지에서 확인한다
 
-수강 전 고르기는 온라인 강좌 신청 전 확인 글, 멈춘 강좌의 재시작은 온라인 강좌 다시 시작하는 확인 글, 학습 시간의 기록은 [학습 시간을 기록할 때의 확인 글](/sns-affiliate-loop/ko/2026/12/15/learn-study-time-recording/)도 참고하세요.
+수강 전 고르기는 [온라인 강좌 신청 전 확인](/sns-affiliate-loop/2026/12/15/learn-course-enrollment-check/) 글, 멈춘 강좌의 재시작은 [온라인 강좌 다시 시작하는 확인](/sns-affiliate-loop/ko/2026/12/15/online-course-restart/) 글, 학습 시간의 기록은 [학습 시간을 기록할 때의 확인 글](/sns-affiliate-loop/ko/2026/12/15/learn-study-time-recording/)도 참고하세요.
 
 ## 출처
 

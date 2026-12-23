@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche [Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa, la pianificazione di riunioni con clienti e altre persone coinvolte può richiedere tempo. Se si stabiliscono in anticipo come proporre le date candidate e la procedura di verifica, è possibile ridurre il numero di scambi di messaggi. Per l'organizzazione della giornata consulta anche [Gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/) e [Gestione dei clienti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima di proporre le date candidate
 

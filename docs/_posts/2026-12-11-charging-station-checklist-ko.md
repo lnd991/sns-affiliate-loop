@@ -32,6 +32,8 @@ affiliate_advertiser: "Amazon"
 
 도입한 뒤에는 충전할 기기를 놓을 수 있는지, 충전이 시작되는지 확인합니다. 두는 장소가 맞지 않으면 위치를 조정합니다. 케이블이 방해가 되면 배선을 다시 점검합니다.
 
+관련 글로 [스위치 윤활 스테이션 도입 전 확인](/sns-affiliate-loop/2026/12/12/keyboard-switch-lube-station-checklist/), [워크스테이션 재검토 — 정기적으로 작업 환경을 점검하기](/sns-affiliate-loop/ko/2026/12/09/iteration-110-home-office-workstation-assessment/)도 함께 확인할 수 있습니다.
+
 ## 정리
 
 - 도입 전에 충전할 기기, 두는 장소, 전원 방식, 케이블 배선, 동시 충전, 가격 조건을 확인한다

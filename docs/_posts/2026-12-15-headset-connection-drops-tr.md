@@ -74,7 +74,7 @@ OS üzerinde bağlantı sürerken yalnızca toplantıda düşüyorsa uygulama ta
 - Aynı headset'i başka PC'de deneyin → kopmazsa PC tarafı
 - Hub üzerinden ile doğrudan bağlamayı karşılaştırın → fark varsa hub
 
-Hangi PC'de de kopuyorsa headset'in kendisini şüphelenip üreticiye danışın. Aynı PC'de diğer Bluetooth cihazlar da kopuyorsa adaptör veya sürücü tarafındadır. Algılanmadığında [headset algılanmadığında kontrol sırası](/sns-affiliate-loop/tr/2026/12/15/headset-not-detected/) yazısına, ses gecikiyorsa Bluetooth kulaklıkta ses geciktiğinde yazısına, cihaz seçimi için evden çalışma için headset seçimi yazısına da bakın.
+Hangi PC'de de kopuyorsa headset'in kendisini şüphelenip üreticiye danışın. Aynı PC'de diğer Bluetooth cihazlar da kopuyorsa adaptör veya sürücü tarafındadır. Algılanmadığında [headset algılanmadığında kontrol sırası](/sns-affiliate-loop/tr/2026/12/15/headset-not-detected/) yazısına, ses gecikiyorsa [Bluetooth kulaklıkta ses geciktiğinde](/sns-affiliate-loop/tr/2026/12/15/bluetooth-audio-delay/) yazısına, cihaz seçimi için [evden çalışma için headset seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/) yazısına da bakın.
 
 ## Özet
 

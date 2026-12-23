@@ -59,7 +59,7 @@ Il tethering è la funzione che condivide la linea dello smartphone con il PC e 
 - All'estero verificare in anticipo costi di roaming e disponibilità.
 - Per gli accessi importanti usare l'autenticazione a due fattori anche col tethering.
 
-Articolo correlato: Cosa verificare quando si lavora con il tethering dello smartphone.
+Articolo correlato: [Cosa verificare quando si lavora con il tethering dello smartphone](/sns-affiliate-loop/2026/12/12/tethering-work-checklist/).
 
 ## Sintesi
 

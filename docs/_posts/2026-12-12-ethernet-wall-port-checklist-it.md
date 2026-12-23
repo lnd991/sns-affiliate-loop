@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Negli immobili in affitto o nelle case usate, anche se c'è una presa LAN a muro (presa informatica), non è detto che si possa usare semplicemente inserendo il cavo. Anche se la forma della presa corrisponde, può capitare che il cablaggio sul retro non sia collegato o che sia stato usato come linea telefonica. Per prima cosa leggiamo le verifiche prima di creare lo schema della rete domestica e la checklist prima di sostituire il router, e scriviamo su carta il quadro d'insieme dei dispositivi e della linea che intendiamo usare: la successiva individuazione delle cause sarà più semplice. Per la scelta del cavo in sé consulta anche [le verifiche prima di introdurre un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/).
+Negli immobili in affitto o nelle case usate, anche se c'è una presa LAN a muro (presa informatica), non è detto che si possa usare semplicemente inserendo il cavo. Anche se la forma della presa corrisponde, può capitare che il cablaggio sul retro non sia collegato o che sia stato usato come linea telefonica. Per prima cosa leggiamo le [verifiche prima di creare lo schema della rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/) e la [checklist prima di sostituire il router](/sns-affiliate-loop/2026/12/12/router-selection-checklist/), e scriviamo su carta il quadro d'insieme dei dispositivi e della linea che intendiamo usare: la successiva individuazione delle cause sarà più semplice. Per la scelta del cavo in sé consulta anche [le verifiche prima di introdurre un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/).
 
 ## Voci da verificare prima dell'uso
 

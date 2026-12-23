@@ -66,9 +66,9 @@ Hangi çekmecede de aynı konumda ağırsa gövde tarafındaki sorundan kuşkula
 - Vidaları eşit dağıtarak azar azar sıkın, parça hasarını üreticinin parçasında arayın
 - Her rafta ortaya çıkıyorsa gövdenin yataylığını ve zeminin durumunu gözden geçirin
 
-Masanın çevresinin düzenlenmesinde evden çalışmada çalışma ortamı, duruşu gözden geçirmede evden çalışmada duruş yazıları da yararlı olur.
+Masanın çevresinin düzenlenmesinde [evden çalışmada çalışma ortamı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/), duruşu gözden geçirmede [evden çalışmada duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) yazıları da yararlı olur.
 
-Birlikte okunabilecekler: Masa çevresinin hava akımı durduğunda kontrol — çıkış, mobilya ve havalandırmayı sırayla görmek, Masa paspasının kayması göze battığında kontrol — üst tabla, alt yüz ve üstteki eşyayı sırayla gözden geçirmek, Pencere kenarındaki masada perde ve panjur ayarlarken kontrol — ışık, ekran ve zaman dilimini sırayla görmek
+Birlikte okunabilecekler: Masa çevresinin hava akımı durduğunda kontrol — çıkış, mobilya ve havalandırmayı sırayla görmek, [Masa paspasının kayması göze battığında kontrol — üst tabla, alt yüz ve üstteki eşyayı sırayla gözden geçirmek](/sns-affiliate-loop/tr/2026/12/15/desk-mat-sliding/), Pencere kenarındaki masada perde ve panjur ayarlarken kontrol — ışık, ekran ve zaman dilimini sırayla görmek
 
 ## Kaynaklar
 

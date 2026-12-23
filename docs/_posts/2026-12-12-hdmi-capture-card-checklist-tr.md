@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20capture%20card&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Oyun ekranını kaydetmek, kamera görüntüsünü almak veya yayın malzemesi hazırlamak gibi işlerde kullanılan HDMI yakalama kartı, aynı «HDMI girişi» olan ürünlerde bile alınabilen görüntü aralığı ve gecikmenin büyüklüğü açısından farklıdır. Yalnızca çözünürlüğe bakarak seçim yapılırsa yüksek kare hızının kullanılamaması, görüntünün çıkmaması veya sesin gelmemesi gibi uyumsuzluklar ortaya çıkar. Kablo tarafını [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/) yazısında, USB ucu düzenini satın almadan önce USB hub seçimi yazısında, alınan görüntüyü toplantıda kullanacaksanız satın almadan önce web kamerası seçimi yazısında inceleyebilirsiniz.
+Oyun ekranını kaydetmek, kamera görüntüsünü almak veya yayın malzemesi hazırlamak gibi işlerde kullanılan HDMI yakalama kartı, aynı «HDMI girişi» olan ürünlerde bile alınabilen görüntü aralığı ve gecikmenin büyüklüğü açısından farklıdır. Yalnızca çözünürlüğe bakarak seçim yapılırsa yüksek kare hızının kullanılamaması, görüntünün çıkmaması veya sesin gelmemesi gibi uyumsuzluklar ortaya çıkar. Kablo tarafını [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/) yazısında, USB ucu düzenini [satın almadan önce USB hub seçimi](/sns-affiliate-loop/tr/2026/12/12/usb-hub-selection-checklist/) yazısında, alınan görüntüyü toplantıda kullanacaksanız [satın almadan önce web kamerası seçimi](/sns-affiliate-loop/tr/2026/12/12/webcam-selection-checklist/) yazısında inceleyebilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri
 

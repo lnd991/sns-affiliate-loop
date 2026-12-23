@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Se si va avanti senza riflettere dopo aver studiato, si ripetono gli stessi inciampi. L'efficacia della riflessione dipende più dalla capacità di trasformare ciò che si è notato in azioni successive che dall'aumentare le registrazioni. Se prima di iniziare si decide con che frequenza, cosa lasciare e come rileggerlo, si continua più facilmente anche nei periodi pieni. Per come costruire il piano di studio fai riferimento a punti da verificare prima di impostare il programma di studio, per come conservare ciò che si è imparato a come prendere appunti nello studio online, e per un esempio di registrazione quotidiana a punti da verificare prima di registrare il diario di studio del montaggio video.
+Se si va avanti senza riflettere dopo aver studiato, si ripetono gli stessi inciampi. L'efficacia della riflessione dipende più dalla capacità di trasformare ciò che si è notato in azioni successive che dall'aumentare le registrazioni. Se prima di iniziare si decide con che frequenza, cosa lasciare e come rileggerlo, si continua più facilmente anche nei periodi pieni. Per come costruire il piano di studio fai riferimento a [punti da verificare prima di impostare il programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/), per come conservare ciò che si è imparato a [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), e per un esempio di registrazione quotidiana a [punti da verificare prima di registrare il diario di studio del montaggio video](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/).
 
 ## Punti da verificare prima di iniziare
 
@@ -37,6 +37,8 @@ Iniziato l'uso, prima si scrive una settimana e si verifica se, rileggendola, vi
 - Prima di iniziare si decidono frequenza, voci da registrare, come leggere le cause, traduzione in azioni, dove conservare e come continuare
 - Si rilegge la registrazione per verificare se viene in mente «cosa fare dopo», e si riducono le voci se sono troppe
 - Per le sessioni andate male si restringe a una causa e si decide una sola azione da cambiare, continuando
+
+Da leggere anche: [Come continuare il quaderno di riflessione sullo studio: scrivere breve, lasciare il prossimo passo](/sns-affiliate-loop/2026/12/15/learn-review-notes-method/)
 
 ## Fonti
 

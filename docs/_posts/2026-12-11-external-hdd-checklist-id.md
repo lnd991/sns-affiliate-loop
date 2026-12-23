@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyimpan data seperti foto atau dokumen, Anda mungkin mempertimbangkan memasang HDD eksternal. Sebelum memilih, penting untuk memeriksa cakupan data yang akan disimpan dan cara koneksi. Untuk perbandingan penyimpanan eksternal, lihat juga panduan sebelum memasang SSD eksternal, dan untuk penanganan data di dalam komputer, lihat juga panduan pencadangan PC kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyimpan data seperti foto atau dokumen, Anda mungkin mempertimbangkan memasang HDD eksternal. Sebelum memilih, penting untuk memeriksa cakupan data yang akan disimpan dan cara koneksi. Untuk perbandingan penyimpanan eksternal, lihat juga panduan [sebelum memasang SSD eksternal](/sns-affiliate-loop/id/2026/12/11/external-ssd-checklist/), dan untuk penanganan data di dalam komputer, lihat juga panduan [pencadangan PC kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Quando si memorizzano le definizioni dei termini, una spiegazione troppo lunga non fa capire cosa è essenziale anche girando la carta. Al contrario, troppo corta non distingue da termini simili e si finisce per memorizzare a pappagallo solo la risposta. La carta di definizione si usa nel ciclo «guardare il termine e richiamare la spiegazione», quindi prima di creare è importante decidere «cosa si vuole far rispondere con una carta».
 
-Prima di iniziare, fissando il principio «una domanda per carta» nei punti da verificare prima di iniziare a creare flashcard, verificando come conservare il contesto nei punti da verificare prima di iniziare a creare carte cloze, e decidendo gli intervalli di ripasso con i punti da verificare prima di iniziare il ripasso a quiz, si riduce il lavoro di rifacimento.
+Prima di iniziare, fissando il principio «una domanda per carta» nei [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), verificando come conservare il contesto nei [punti da verificare prima di iniziare a creare carte cloze](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-cloze-checklist/), e decidendo gli intervalli di ripasso con i [punti da verificare prima di iniziare il ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/), si riduce il lavoro di rifacimento.
 
 ## Punti da verificare prima dell'adozione
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Il Wi-Fi mesh è un sistema che diffonde il segnale in tutta la casa combinando un'unità principale con più unità secondarie. Se si pensa che basti «mettere le unità secondarie dove il segnale è debole», la comunicazione tra unità principale e secondarie può interrompersi e l'effetto peggiorare. Il quadro generale dell'introduzione è in [Controlli prima di introdurre il Wi-Fi mesh](/sns-affiliate-loop/it/2026/12/11/mesh-wifi-checklist/), il luogo dell'unità principale in [Checklist prima di decidere dove collocare il router Wi-Fi di casa](/sns-affiliate-loop/it/2026/12/12/home-wifi-router-placement-checklist/). Prima di decidere la posizione delle unità secondarie, leggere anche Cosa verificare per le interferenze Wi-Fi aiuta a distinguere il problema di posizione da quello di interferenza.
+Il Wi-Fi mesh è un sistema che diffonde il segnale in tutta la casa combinando un'unità principale con più unità secondarie. Se si pensa che basti «mettere le unità secondarie dove il segnale è debole», la comunicazione tra unità principale e secondarie può interrompersi e l'effetto peggiorare. Il quadro generale dell'introduzione è in [Controlli prima di introdurre il Wi-Fi mesh](/sns-affiliate-loop/it/2026/12/11/mesh-wifi-checklist/), il luogo dell'unità principale in [Checklist prima di decidere dove collocare il router Wi-Fi di casa](/sns-affiliate-loop/it/2026/12/12/home-wifi-router-placement-checklist/). Prima di decidere la posizione delle unità secondarie, leggere anche [Cosa verificare per le interferenze Wi-Fi](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/) aiuta a distinguere il problema di posizione da quello di interferenza.
 
 ## Punti da verificare prima di iniziare
 
@@ -56,7 +56,7 @@ Come base prima dell'installazione si misura lo stato attuale del segnale. In og
 
 Collocate le unità secondarie, si ripete la stessa misurazione in ogni stanza e si confronta con i dati di prima dell'installazione. Se non si vede miglioramento, si prova uno alla volta nell'ordine: avvicinare l'unità secondaria all'unità principale, cambiarne l'altezza, passare al cavo, rivedere il numero di unità; ogni volta si confronta prima e dopo. Se il modello consente di vedere dall'interfaccia lo stato di connessione delle unità secondarie, controllare anche se la connessione con l'unità principale è stabile.
 
-Articoli correlati: Checklist prima di combinare i dispositivi Wi-Fi mesh, Checklist prima di usare il Wi-Fi 6E come backhaul, Checklist prima di cambiare il SSID del Wi-Fi, Checklist per scegliere un adattatore Wi-Fi USB.
+Articoli correlati: [Checklist prima di combinare i dispositivi Wi-Fi mesh](/sns-affiliate-loop/it/2026/12/12/mesh-compatibility-checklist/), [Checklist prima di usare il Wi-Fi 6E come backhaul](/sns-affiliate-loop/2026/12/12/wifi-6e-backhaul-checklist/), [Checklist prima di cambiare il SSID del Wi-Fi](/sns-affiliate-loop/2026/12/12/wifi-ssid-naming-checklist/), [Checklist per scegliere un adattatore Wi-Fi USB](/sns-affiliate-loop/2026/12/13/usb-wifi-adapter-checklist/).
 
 ## Sintesi
 

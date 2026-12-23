@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
- Belge veri girişi işi arttığında, bu işi bir dış sağlayıcıya vermeyi düşünebilirsiniz. Sipariş vermeden önce iş kapsamını, giriş biçimini ve doğrulama yöntemini belirlemek önemlidir. Genel olarak dış kaynak kullanımına nasıl ilerleneceği için işi dışarıya verirken kontrol adımlarına, verileri düzenlemek için ise evden çalışmada veri yönetimine bakabilirsiniz.
+Belge veri girişi işi arttığında, bu işi bir dış sağlayıcıya vermeyi düşünebilirsiniz. Sipariş vermeden önce iş kapsamını, giriş biçimini ve doğrulama yöntemini belirlemek önemlidir. Genel olarak dış kaynak kullanımına nasıl ilerleneceği için [işi dışarıya verirken kontrol adımlarına](/sns-affiliate-loop/tr/2026/12/11/freelance-work-ordering-checklist/), verileri düzenlemek için ise [evden çalışmada veri yönetimine](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/) bakabilirsiniz.
 
 ## Sipariş vermeden önce: kontrol edilecekler
 
@@ -38,7 +38,7 @@ Sipariş vermeden önce aşağıdaki noktaları kontrol edin.
 - Teslim edilen verilerin belirtildiği gibi olup olmadığını kontrol edin ve düzeltmelerin nasıl yapılacağını kararlaştırın
 - Belgeleri yalnızca iş için gerekli olduğu ölçüde paylaşın ve artık gerekmeyen belgelerin nasıl ele alınacağını yeniden gözden geçirin
 
-İlgili yazılar: [Bordro hesaplamasında dış kaynak kullanımı — iş kapsamının ve ilerleme yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/11/payroll-outsourcing-checklist/), [Doğrudan posta gönderim acentesi sipariş süreci — gönderilerinizin ve ilerleme yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/11/direct-mail-shipping-checklist/), [Online baskı sipariş süreci — el yazması verilerinizin hazırlanması ve kontrol edilecek noktalar](/sns-affiliate-loop/tr/2026/12/11/online-printing-checklist/)
+İlgili yazılar: [Bordro hesaplamasında dış kaynak kullanımı — iş kapsamının ve ilerleme yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/11/payroll-outsourcing-checklist/), [Doğrudan posta gönderim acentesi sipariş süreci — gönderilerinizin ve ilerleme yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/11/direct-mail-shipping-checklist/), [Uygulama geliştirme siparişi — gerekli özellikleri ve kontrol maddelerini düzenleme](/sns-affiliate-loop/tr/2026/12/11/app-development-ordering-checklist/)
 
 ## Kaynaklar
 

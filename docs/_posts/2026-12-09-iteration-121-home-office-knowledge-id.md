@@ -23,14 +23,14 @@ Informasi dan pengetahuan yang ditangani dalam pekerjaan dari rumah atau pekerja
 
 ## Cara manajemen pengetahuan
 
-- **Catatan belajar**: Mencatat hasil belajar sebagai catatan atau dokumen dan mengakumulasikannya sebagai pengetahuan. Isi yang dibahas di artikel tentang kebiasaan belajar disimpan sebagai catatan.
+- **Catatan belajar**: Mencatat hasil belajar sebagai catatan atau dokumen dan mengakumulasikannya sebagai pengetahuan. Isi yang dibahas di [artikel tentang kebiasaan belajar](/sns-affiliate-loop/id/2026/12/09/iteration-114-home-office-learning/) disimpan sebagai catatan.
 - **Berbagi wawasan**: Membagikan pengetahuan yang dipelajari dan wawasan dari pekerjaan kepada tim atau komunitas dapat mendorong penggunaan ulang dan munculnya ide baru.
 - **Sistematisasi**: Menata pengetahuan secara sistematis ke dalam bentuk yang dapat digunakan ulang. Memanfaatkannya sebagai daftar periksa atau templat.
 
 ## Lingkungan kerja dari rumah dan manajemen pengetahuan
 
-- **Lingkungan fokus**: Manajemen pengetahuan yang dilakukan bersamaan dengan bekerja di lingkungan yang fokus (lihat juga artikel tentang konsentrasi saat bekerja dari rumah) memungkinkan pemrosesan yang mendalam.
-- **Manajemen waktu**: Mengamankan waktu untuk manajemen pengetahuan dan berupaya menyeimbangkannya dengan pekerjaan utama dan pekerjaan sampingan (lihat juga artikel tentang pengelolaan keuangan dan perencanaan dana pekerjaan sampingan).
+- **Lingkungan fokus**: Manajemen pengetahuan yang dilakukan bersamaan dengan bekerja di lingkungan yang fokus (lihat juga [konsentrasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/)) memungkinkan pemrosesan yang mendalam.
+- **Manajemen waktu**: Mengamankan waktu untuk manajemen pengetahuan dan berupaya menyeimbangkannya dengan pekerjaan utama dan pekerjaan sampingan (lihat juga [pengelolaan keuangan dan perencanaan dana pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Ringkasan
 

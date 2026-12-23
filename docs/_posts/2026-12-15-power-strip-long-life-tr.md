@@ -43,7 +43,7 @@ Bilgisayar ve monitör görece az güç harcar; saç kurutma makinesi, elektrikl
 
 Çokluya başka bir çoklu takmak "zincirleme" bağlama, soket sayısını artırsa da yükü tek noktada toplar. Hangi çoklunun değer sınırının geçerli olduğu anlaşılmaz hâle gelir ve aşırı ısınmanın gözden kaçmasına yol açar. Soket yetersizse zincirle artırmayın, duvar prizlerini ayırın ya da bağlanan cihazları gözden geçirin.
 
-Güç kablosu kalın olduğu için ısınmaya eğilimlidir; evden çalışmada kablo düzenleme yazısı gibi önce güzergâhı belirlerseniz gereksiz bağlantıları azaltırsınız.
+Güç kablosu kalın olduğu için ısınmaya eğilimlidir; [evden çalışmada kablo düzenleme](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/) yazısı gibi önce güzergâhı belirlerseniz gereksiz bağlantıları azaltırsınız.
 
 ## Toz ve nemden takma soketlerini koruyun
 
@@ -77,7 +77,7 @@ Duvar prizi tarafı yanmış ya da siyahlaşmışsa prizin kendisinin kontrolü 
 - Toz ile nemi kaldırın, kabloya basmayın ve sıkı yığmayın
 - Isınma, deformasyon, yanık kokusu ve oynama varsa değiştirin
 
-Seçim ve priz bütününe bakış için evden çalışmada güç ve priz yazısına, çevre birimlerinde gürültü önlemi için hoparlör gürültüsü ve vınlama sesi yazısına da bakabilirsiniz.
+Seçim ve priz bütününe bakış için [evden çalışmada güç ve priz](/sns-affiliate-loop/tr/2026/12/09/iteration-083-home-office-power/) yazısına, çevre birimlerinde gürültü önlemi için [hoparlör gürültüsü ve vınlama sesi](/sns-affiliate-loop/tr/2026/12/15/speaker-hum-noise/) yazısına da bakabilirsiniz.
 
 ## Kaynaklar
 

@@ -38,8 +38,6 @@ Aldıktan sonra gerçekten yapıştırın; nasıl çıktığını ve yapıştır
 - Aldıktan sonra gerçekten yapıştırıp nasıl çıktığını ve yüzeyin durumunu kontrol edin
 - Yapıştırmak zorsa yapıştırılacak yerin kapsamını yeniden değerlendirin
 
-İlgili makaleler: [Çizim şablonu satın almadan önce — kullanacağınız şekiller ve delik boyutlarının kontrolü](/sns-affiliate-loop/tr/2026/12/11/drawing-template-checklist/), [Çizim kâğıdı satın almadan önce — ne çizeceğiniz ve kâğıt kalınlığının kontrolü](/sns-affiliate-loop/tr/2026/12/11/drawing-paper-checklist/), [Kitap kapakları satın almadan önce — kaplanacak kitaplar ve takıp çıkarma kontrolü](/sns-affiliate-loop/tr/2026/12/11/book-cover-checklist/)
-
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı (Consumer Affairs Agency) «Adil Etiketleme Yasası ve ilgili kurallar»: [sayfa](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (kontrol edildi: 2026-12-11)

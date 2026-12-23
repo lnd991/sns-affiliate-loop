@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Il riassunto degli appunti è uno dei lavori che l'IA svolge più rapidamente. Tuttavia la trappola più grande è leggere il riassunto ottenuto e «credere di aver capito»: il riassunto non è un lavoro di copiare breve, ma studio in cui si scelgono i punti essenziali e li si ricompone con parole proprie. La procedura «delimitare l'ambito e scrivere con parole proprie» trattata in Verifica introduttiva dello studio scrivendo riassunti resta necessaria anche quando la si affida all'IA. Come usare l'assistente di studio IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), e come sistemare gli appunti consulta anche [Verifiche prima di uniformare il formato degli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-format-checklist/).
+Il riassunto degli appunti è uno dei lavori che l'IA svolge più rapidamente. Tuttavia la trappola più grande è leggere il riassunto ottenuto e «credere di aver capito»: il riassunto non è un lavoro di copiare breve, ma studio in cui si scelgono i punti essenziali e li si ricompone con parole proprie. La procedura «delimitare l'ambito e scrivere con parole proprie» trattata in [Verifica introduttiva dello studio scrivendo riassunti](/sns-affiliate-loop/it/2026/12/12/learning-summary-writing-checklist/) resta necessaria anche quando la si affida all'IA. Come usare l'assistente di studio IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), e come sistemare gli appunti consulta anche [Verifiche prima di uniformare il formato degli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-format-checklist/).
 
 L'IA integra plausibilmente le parti mancanti con frasi fluenti. Prima di affidarle qualcosa si decide cosa passare, con quale granularità far produrre e come verificare.
 
@@ -59,7 +59,7 @@ Salvando solo il riassunto, anche se ci si accorge di un errore non si può torn
 - Confrontare numeri · nomi propri · negazioni · condizioni e verificare le omissioni per titolo
 - Chiudere l'IA e rispiegare con parole proprie, conservando insieme appunti originali e riassunto
 
-Da leggere anche: Verifiche quando si prepara lo skill sheet - aggiungere basi all'esperienza senza esagerare nella riformulazione, Verifiche quando si tiene un quaderno degli errori e Verifiche quando si fa output scritto di ciò che si è imparato.
+Da leggere anche: [Verifiche quando si prepara lo skill sheet - aggiungere basi all'esperienza senza esagerare nella riformulazione](/sns-affiliate-loop/2026/12/15/learn-skill-sheet/), [Verifiche quando si tiene un quaderno degli errori](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/) e [Verifiche quando si fa output scritto di ciò che si è imparato](/sns-affiliate-loop/2026/12/15/learn-output-writing-method/).
 
 ## Fonti
 

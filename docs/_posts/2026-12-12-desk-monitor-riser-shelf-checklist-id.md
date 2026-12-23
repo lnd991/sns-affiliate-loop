@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-shelf-checklist/
 ---
 
-Stand monitor berakrak adalah stand yang sedikit mengangkat layar sekaligus menyediakan rak untuk speaker, barang kecil, atau laptop. Daya tampungnya lebih besar daripada stand satu tingkat, tetapi setiap rak memiliki dimensi dan daya dukung sendiri. Jika benda yang akan diletakkan tidak ditentukan sejak awal, bisa terjadi "tidak muat" atau "terlalu berat" setelah barang tiba. Jika hanya ingin mengatur tinggi layar, lihat [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk kabel di bawah meja, baki kabel monitor; untuk cara berpikir tinggi tempat meletakkan layar, stand monitor juga bisa menjadi referensi.
+Stand monitor berakrak adalah stand yang sedikit mengangkat layar sekaligus menyediakan rak untuk speaker, barang kecil, atau laptop. Daya tampungnya lebih besar daripada stand satu tingkat, tetapi setiap rak memiliki dimensi dan daya dukung sendiri. Jika benda yang akan diletakkan tidak ditentukan sejak awal, bisa terjadi "tidak muat" atau "terlalu berat" setelah barang tiba. Jika hanya ingin mengatur tinggi layar, lihat [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk kabel di bawah meja, [baki kabel monitor](/sns-affiliate-loop/id/2026/12/12/monitor-cable-tray-checklist/); untuk cara berpikir tinggi tempat meletakkan layar, [stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/) juga bisa menjadi referensi.
 
 ## Poin pemeriksaan sebelum pemakaian
 

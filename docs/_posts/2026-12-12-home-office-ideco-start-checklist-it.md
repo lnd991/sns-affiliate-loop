@@ -65,7 +65,7 @@ L'iDeCo (fondo pensione a contribuzione definita individuale) e un sistema in cu
 ## 7. Preparare la dichiarazione dei redditi
 
 - Il certificato di detrazione del contributo (certificato di versamento del contributo per il fondo mutualistico per le piccole imprese ecc.) si pue usare nella dichiarazione dei redditi
-- Conservare il certificato che arriva ogni anno insieme ai documenti della dichiarazione (preparazione della dichiarazione dei redditi)
+- Conservare il certificato che arriva ogni anno insieme ai documenti della dichiarazione ([preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/))
 - Inserirlo nel calendario annuale ([Calendario fiscale annuale per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/freelance-annual-tax-schedule/))
 - Con la carta My Number si pue ricevere il file elettronico del certificato di detrazione con l'e-iDeCo
 

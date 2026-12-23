@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evde veya işte ağ düzeninizi gözden geçirirken mesh Wi-Fi kurulumunu düşünebilirsiniz. Seçmeden önce kurulum yerini ve bağlayacağınız cihazları kontrol etmek önemlidir. Çevre birimlerinin nasıl bağlanacağı için anahtar hub satın alma öncesi kontrol listesine, ev veya ofis dışındaki bağlantı için de taşınabilir Wi-Fi yönlendirici satın alma öncesi kontrol listesine bakabilirsiniz.
+Evde veya işte ağ düzeninizi gözden geçirirken mesh Wi-Fi kurulumunu düşünebilirsiniz. Seçmeden önce kurulum yerini ve bağlayacağınız cihazları kontrol etmek önemlidir. Çevre birimlerinin nasıl bağlanacağı için [anahtar hub satın alma öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/switching-hub-checklist), ev veya ofis dışındaki bağlantı için de [taşınabilir Wi-Fi yönlendirici satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/mobile-wifi-router-checklist) bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -38,7 +38,7 @@ Kurulumdan sonra yerleşimi ve bağladığınız cihazları kontrol edin. Bağla
 - Kurulumdan sonra yerleşimi ve bağlanan cihazları kontrol edin
 - Bağlanmayan bir cihaz varsa yerleşimi ve ünite sayısını ayarlayın
 
-İlgili makaleler: [Anahtar hub satın almadan önce — bağlanacak cihazlar ve yerleşimin kontrolü](/sns-affiliate-loop/tr/2026/12/11/switching-hub-checklist/), [LAN test cihazı satın almadan önce — test edilecek kablolar ve bağlantı şeklinin kontrolü](/sns-affiliate-loop/tr/2026/12/11/lan-tester-checklist/), [Taşınabilir Wi-Fi yönlendirici satın almadan önce — sözleşme içeriği ve kullanım yerinin kontrolü](/sns-affiliate-loop/tr/2026/12/11/mobile-wifi-router-checklist/)
+İlgili yazı: [Wi-Fi'nin ulaşmadığı yerler oluştuğunda çözümler — kurulum yerinden sırayla kontrol etme](/sns-affiliate-loop/tr/2026/12/15/wifi-dead-zone/)
 
 ## Kaynaklar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20edge%20guard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika lengan atau pergelangan tangan sakit karena tersentuh sudut meja, menempelkan pelindung tepi adalah salah satu solusinya. Namun, ketebalan permukaan meja dan kelengkungan sudutnya berbeda menurut meja, sehingga jika menempelkan yang tidak cocok, pelindung bisa terangkat atau meninggalkan bekas saat dilepas. Ukur permukaan meja Anda sebelum menempel. Jika ingin merapikan bagian atas permukaan meja, lihat [Pemeriksaan sebelum memasang matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); untuk posisi pergelangan tangan, Pemeriksaan sebelum memasang sandaran pergelangan keyboard; untuk bagian bawah permukaan meja, Pemeriksaan sebelum memasang mount bawah meja juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
+Ketika lengan atau pergelangan tangan sakit karena tersentuh sudut meja, menempelkan pelindung tepi adalah salah satu solusinya. Namun, ketebalan permukaan meja dan kelengkungan sudutnya berbeda menurut meja, sehingga jika menempelkan yang tidak cocok, pelindung bisa terangkat atau meninggalkan bekas saat dilepas. Ukur permukaan meja Anda sebelum menempel. Jika ingin merapikan bagian atas permukaan meja, lihat [Pemeriksaan sebelum memasang matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); untuk posisi pergelangan tangan, [Pemeriksaan sebelum memasang sandaran pergelangan keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/); untuk bagian bawah permukaan meja, [Pemeriksaan sebelum memasang mount bawah meja](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/) juga bisa dijadikan referensi. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 
@@ -46,7 +46,7 @@ Setelah ditempel, coba tempelkan lengan dan pastikan nyeri berkurang dan ujungny
 - Sebelum menempel, lap dan keringkan permukaannya, tempel sementara, lalu tekan seluruhnya
 - Setelah ditempel, periksa ujung yang terangkat dan sisa lem, dan tarik perlahan saat melepas
 
-Bacaan terkait: Memperbaiki goresan dan cat terkelupas permukaan meja — bedakan jenisnya dan perbaiki dengan wajar
+Bacaan terkait: [Memperbaiki goresan dan cat terkelupas permukaan meja — bedakan jenisnya dan perbaiki dengan wajar](/sns-affiliate-loop/2026/12/15/iteration-154-desk-surface-repair/)
 
 ## Referensi
 

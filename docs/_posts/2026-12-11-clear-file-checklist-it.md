@@ -33,7 +33,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 Dopo l'acquisto, inserisci i documenti e controlla che sia facile metterli e toglierli e che le etichette aiutino a trovarli. Se è difficile inserirli, verifica che le dimensioni dei documenti siano adatte alle tasche. Se è difficile trovarli, regola il modo di mettere le etichette.
 
-Come articoli correlati, puoi consultare anche i controlli prima dell'acquisto di un raccoglitore a tasche: il numero di tasche e come estrarre i documenti, i controlli prima dell'acquisto di una cartella per lettere: i documenti da inserire e i divisori, e i controlli prima dell'acquisto di una cartella sospesa: la posizione delle linguette e la combinazione con il cassetto.
+Come articoli correlati, puoi consultare anche i [controlli prima di introdurre una cartella a tasche — numero di tasche e modo di estrarre i documenti](/sns-affiliate-loop/it/2026/12/11/pocket-file-checklist/), i [controlli prima di acquistare una cartella raccoglitore: documenti da inserire e divisori](/sns-affiliate-loop/it/2026/12/11/letter-file-checklist/), e i [controlli prima di acquistare cartelle sospese — posizione delle linguette e abbinamento con il cassetto](/sns-affiliate-loop/it/2026/12/11/hanging-file-checklist/).
 
 ## Riepilogo
 

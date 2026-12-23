@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 
 도입한 뒤에는 매트가 밀리지 않는지, 작업의 용이함을 확인합니다. 크기가 맞지 않으면 놓을 범위를 다시 점검합니다. 청소 빈도가 업무에 맞지 않으면 청소 방법을 조정합니다.
 
-관련 글로 [책상 아래 피로 완화 매트 도입 전 확인], [사포 도입 전 확인 — 입자 고르기와 먼지 처리](/sns-affiliate-loop/ko/2026/12/11/sandpaper-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [책상 아래 피로 완화 매트 도입 전 확인](/sns-affiliate-loop/2026/12/12/desk-anti-fatigue-mat-checklist/), [사포 도입 전 확인 — 입자 고르기와 먼지 처리](/sns-affiliate-loop/ko/2026/12/11/sandpaper-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

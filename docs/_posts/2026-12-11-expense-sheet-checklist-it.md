@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si rimborsano spese anticipate, il numero di volte in cui il documento viene respinto dipende dal fatto che i giustificativi degli importi siano completi. Una nota spese è più facile da compilare se si decidono prima come allegare le ricevute e come verificare il totale. Per la conservazione delle ricevute consulta anche i controlli prima dell'acquisto di un raccoglitore per ricevute, e per la registrazione delle trasferte [i controlli prima di redigere un rapporto di trasferta](/sns-affiliate-loop/it/2026/12/11/business-trip-report-checklist/). 
+Quando si rimborsano spese anticipate, il numero di volte in cui il documento viene respinto dipende dal fatto che i giustificativi degli importi siano completi. Una nota spese è più facile da compilare se si decidono prima come allegare le ricevute e come verificare il totale. Per la conservazione delle ricevute consulta anche i [controlli prima dell'acquisto di un raccoglitore per ricevute](/sns-affiliate-loop/it/2026/12/11/receipt-file-checklist/), e per la registrazione delle trasferte [i controlli prima di redigere un rapporto di trasferta](/sns-affiliate-loop/it/2026/12/11/business-trip-report-checklist/). 
 
 ## Punti da verificare prima della compilazione
 

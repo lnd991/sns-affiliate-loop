@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Riponendo la tastiera sotto il rialzo per monitor e appoggiando sopra il monitor esterno, ottieni due schermi sulla scrivania. Spazio e cablaggio necessari cambiano a seconda che usi il notebook chiuso o aperto come schermo secondario: è importante decidere misure e sistemazione prima dell'acquisto. Per le basi dell'appoggio dello schermo sopra il rialzo leggi le verifiche prima di installare un supporto per monitor; per come sistemare il notebook, le verifiche prima di acquistare uno stand per notebook; per posizionare lo schermo, le verifiche prima di regolare l'altezza del monitor. 
+Riponendo la tastiera sotto il rialzo per monitor e appoggiando sopra il monitor esterno, ottieni due schermi sulla scrivania. Spazio e cablaggio necessari cambiano a seconda che usi il notebook chiuso o aperto come schermo secondario: è importante decidere misure e sistemazione prima dell'acquisto. Per le basi dell'appoggio dello schermo sopra il rialzo leggi [le verifiche prima di installare un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per come sistemare il notebook, [le verifiche prima di acquistare uno stand per notebook](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/); per posizionare lo schermo, [le verifiche prima di regolare l'altezza del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-height-adjustment-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

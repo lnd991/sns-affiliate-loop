@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Surat ucapan adalah dokumen pendek yang berisi kata-kata musiman dan rasa hormat kepada penerima. Menentukan lebih dulu apa yang akan ditulis dan kapan dikirim sebelum mulai menulis membuat isi dan waktunya selaras. Untuk menyusun isi surat, lihat panduan surat terima kasih; untuk unsur pemberitahuan, lihat juga panduan surat pemberitahuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Surat ucapan adalah dokumen pendek yang berisi kata-kata musiman dan rasa hormat kepada penerima. Menentukan lebih dulu apa yang akan ditulis dan kapan dikirim sebelum mulai menulis membuat isi dan waktunya selaras. Untuk menyusun isi surat, lihat panduan [surat terima kasih](/sns-affiliate-loop/id/2026/12/11/thank-you-letter-checklist/); untuk unsur pemberitahuan, lihat juga panduan [surat pemberitahuan](/sns-affiliate-loop/id/2026/12/11/notice-letter-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum membuat
 

@@ -5,7 +5,7 @@ description: "Menjelaskan secara berurutan langkah warga asing mulai bekerja dar
 category: business
 translation_key: foreigner-freelance-remote-start
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60541.svg
+image: /assets/img/post-60549.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20freelance%20remote%20start&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

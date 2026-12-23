@@ -16,7 +16,7 @@ Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettere una pianta da interno sulla scrivania crea un punto su cui riposare lo sguardo tra un lavoro e l'altro e cambia anche l'impressione della stanza. Il supporto per piante è lo strumento che solleva il vaso dandogli altezza, ma se pensi al peso del vaso e all'acqua delle annaffiature, scegliendo solo per l'aspetto rischia di diventare instabile sulla scrivania. Prima di introdurlo, verifichiamo con i numeri la combinazione tra vaso e supporto che vuoi mettere.
 
-Oltre a sistemare il piano della scrivania, anche i [controlli prima di introdurre un vassoio organizza-scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/) e i controlli prima di introdurre un tappetino da scrivania sono utili per pensare dove collocare le cose. Per i contenitori che guadagnano altezza, se li valuti insieme ai [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/) diventa più facile decidere la disposizione sul tavolo.
+Oltre a sistemare il piano della scrivania, anche i [controlli prima di introdurre un vassoio organizza-scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/) e i [controlli prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/) sono utili per pensare dove collocare le cose. Per i contenitori che guadagnano altezza, se li valuti insieme ai [controlli prima di introdurre una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/) diventa più facile decidere la disposizione sul tavolo.
 
 ## Punti da verificare prima dell'acquisto
 
@@ -39,7 +39,7 @@ Per il sottovaso, la forma necessaria cambia a seconda che il vaso abbia o meno 
 
 Una volta arrivato, montalo prima a vuoto e verifica che non traballi. Poi appoggia il vaso pieno d'acqua e controlla che ci sia margine rispetto alla portata dichiarata. Anche il peso con cui puoi spostare il supporto con il vaso dalla scrivania è un criterio per le annaffiature. Quando l'acqua si accumula nel sottovaso, svuotalo spesso, e una volta al mese controlla che sui piedi non compaiano calcare o ruggine. Quando la pianta cresce, rivedi la combinazione tra vaso e supporto.
 
-Da leggere anche: Luce del sole su una scrivania vicino alla finestra e i suoi effetti sulle apparecchiature: calore, riflessi e come rivedere la disposizione.
+Da leggere anche: [Luce del sole su una scrivania vicino alla finestra e i suoi effetti sulle apparecchiature: calore, riflessi e come rivedere la disposizione](/sns-affiliate-loop/2026/12/15/iteration-158-desk-window-sunlight/).
 
 ## Riepilogo
 

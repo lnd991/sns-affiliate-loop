@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-L'IA è brava a rifinire in stile manoscritto caratteri e illustrazioni specificati. Tuttavia, proprio perché l'aspetto è naturale, ha il difetto che errori di scrittura o simboli deformati si notano poco. Prima di iniziare, se si fissano in Verifiche prima di creare flashcard a mano la distinzione tra manoscritto e digitale, si decide in Verifiche prima di creare flashcard manoscritte · con illustrazioni la divisione dei ruoli tra figure e testo e si acquista l'abitudine di verificare l'output con [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), ci si accorge degli errori prima di memorizzare contenuti sbagliati.
+L'IA è brava a rifinire in stile manoscritto caratteri e illustrazioni specificati. Tuttavia, proprio perché l'aspetto è naturale, ha il difetto che errori di scrittura o simboli deformati si notano poco. Prima di iniziare, se si fissano in [Verifiche prima di creare flashcard a mano](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-handwriting-checklist/) la distinzione tra manoscritto e digitale, si decide in [Verifiche prima di creare flashcard manoscritte · con illustrazioni](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-drawing-checklist/) la divisione dei ruoli tra figure e testo e si acquista l'abitudine di verificare l'output con [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), ci si accorge degli errori prima di memorizzare contenuti sbagliati.
 
 ## Voci da verificare prima e dopo la creazione
 
@@ -60,7 +60,7 @@ Anche usando i colori, si scrive in modo che si possa distinguere senza colore. 
 
 Dopo averne create alcune, si provano nel ripasso reale. Si dividono le schede che si sbagliano di continuo, quelle troppo facili, quelle in cui caratteri o figure suggeriscono la risposta, e si correggono. Se si annotano l'istruzione data all'IA e la data di generazione, quando in seguito si ricrea la stessa scheda si sa cosa correggere.
 
-Come articoli correlati si possono consultare anche Voci da verificare quando si creano flashcard in formato tabella con l'IA, Voci da verificare quando si creano flashcard con audio con l'IA e Voci da verificare quando si creano flashcard per memorizzare l'ordine con l'IA.
+Come articoli correlati si possono consultare anche [Voci da verificare quando si creano flashcard in formato tabella con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-table-checklist/), [Voci da verificare quando si creano flashcard con audio con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-audio-checklist/) e [Voci da verificare quando si creano flashcard per memorizzare l'ordine con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-ordering-checklist/).
 
 ## Riepilogo
 

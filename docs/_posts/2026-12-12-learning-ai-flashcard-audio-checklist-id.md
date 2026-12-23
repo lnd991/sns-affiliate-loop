@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/learning-ai-flashcard-audio-checklist/
 ---
 
-Sintesis suara membuat pembacaan yang terdengar alami hanya dengan memberikan teks. Namun jika teks tabel dibacakan apa adanya, simbol dan rumus bisa dibaca berbeda dari maksudnya, terlalu cepat untuk ditangkap, atau petunjuknya hilang saat didengar ulang. Sebelumnya, pahami dasar-dasar merekam dan memutar di pemeriksaan sebelum membuat flashcard bersuara, dan cara menyimpan dengan asumsi akan didengar ulang di pemeriksaan sebelum belajar dengan catatan suara; dengan begitu batas pekerjaan yang diserahkan ke AI menjadi jelas. Untuk penggunaan keseluruhan asisten belajar AI, hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar juga bisa menjadi referensi.
+Sintesis suara membuat pembacaan yang terdengar alami hanya dengan memberikan teks. Namun jika teks tabel dibacakan apa adanya, simbol dan rumus bisa dibaca berbeda dari maksudnya, terlalu cepat untuk ditangkap, atau petunjuknya hilang saat didengar ulang. Sebelumnya, pahami dasar-dasar merekam dan memutar di [pemeriksaan sebelum membuat flashcard bersuara](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-audio-checklist/), dan cara menyimpan dengan asumsi akan didengar ulang di [pemeriksaan sebelum belajar dengan catatan suara](/sns-affiliate-loop/id/2026/12/12/learning-audio-notes-checklist/); dengan begitu batas pekerjaan yang diserahkan ke AI menjadi jelas. Untuk penggunaan keseluruhan asisten belajar AI, [hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/) juga bisa menjadi referensi.
 
 ## Poin pemeriksaan
 

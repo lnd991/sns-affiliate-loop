@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20capture%20card&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Kartu capture HDMI yang dipakai untuk merekam layar game, mengambil gambar kamera, atau membuat materi siaran memiliki cakupan video yang dapat ditangkap dan besaran latensi yang berbeda, meskipun sama-sama produk «input HDMI». Jika memilih hanya dengan melihat resolusi, akan muncul ketidakcocokan seperti frame rate tinggi yang sebenarnya tidak dapat dipakai, atau gambar keluar tetapi suara tidak. Untuk cara berpikir di sisi kabel, lihat Pemeriksaan sebelum memilih kabel HDMI; untuk penataan port USB, lihat Pemeriksaan sebelum memilih hub USB; dan jika video hasil capture dipakai dalam rapat, lihat juga Pemeriksaan sebelum memilih webcam.
+Kartu capture HDMI yang dipakai untuk merekam layar game, mengambil gambar kamera, atau membuat materi siaran memiliki cakupan video yang dapat ditangkap dan besaran latensi yang berbeda, meskipun sama-sama produk «input HDMI». Jika memilih hanya dengan melihat resolusi, akan muncul ketidakcocokan seperti frame rate tinggi yang sebenarnya tidak dapat dipakai, atau gambar keluar tetapi suara tidak. Untuk cara berpikir di sisi kabel, lihat [Pemeriksaan sebelum memilih kabel HDMI](/sns-affiliate-loop/id/2026/12/12/hdmi-cable-selection-checklist/); untuk penataan port USB, lihat Pemeriksaan sebelum memilih hub USB; dan jika video hasil capture dipakai dalam rapat, lihat juga Pemeriksaan sebelum memilih webcam.
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 

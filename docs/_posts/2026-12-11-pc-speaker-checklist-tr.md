@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-PC sesini hoparlörden dinlemek istiyorsanız PC hoparlörü düşünebilirsiniz. Seçmeden önce bağlantı yöntemini ve yerleşimi kontrol edin. Ses kontrol prosedürleri için web toplantısı ses kontrolüne, kulaklık kullanımı için evden çalışma kulaklık seçimi rehberine de bakabilirsiniz.
+PC sesini hoparlörden dinlemek istiyorsanız PC hoparlörü düşünebilirsiniz. Seçmeden önce bağlantı yöntemini ve yerleşimi kontrol edin. Ses kontrol prosedürleri için [web toplantısı ses kontrolüne](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/), kulaklık kullanımı için [evden çalışma kulaklık seçimi rehberine](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/) de bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

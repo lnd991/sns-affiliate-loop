@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika meminta AI merapikan flashcard, Anda bisa menulis ulang pertanyaan dan jawaban dalam waktu singkat. Namun, membuat ulang juga berarti «menambah kartu baru». Jika kartu asli dihapus, catatan ulangan yang sudah menumpuk bisa ikut hilang. Untuk dasar pembuatannya, lihat [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/); untuk cara meminta ke AI, "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar"; untuk penanganan kartu yang sering gagal, "Pemeriksaan sebelum menangani leech (kartu sulit) flashcard".
+Jika meminta AI merapikan flashcard, Anda bisa menulis ulang pertanyaan dan jawaban dalam waktu singkat. Namun, membuat ulang juga berarti «menambah kartu baru». Jika kartu asli dihapus, catatan ulangan yang sudah menumpuk bisa ikut hilang. Untuk dasar pembuatannya, lihat [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/); untuk cara meminta ke AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/); untuk penanganan kartu yang sering gagal, [Pemeriksaan sebelum menangani leech (kartu sulit) flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-leech-checklist/).
 
 ## Tentukan dulu kriteria membuat ulang
 
@@ -65,7 +65,7 @@ Beberapa hari kemudian, periksa hal berikut.
 
 Tinjauan ulang dilakukan sebulan sekali dengan membuka statistik dan daftar kartu sulit. Meski angkanya terlihat membaik, jika riwayat terputus karena dibuat ulang dan diperlakukan sebagai kartu baru, itu belum tentu perubahan kemampuan.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Daftar periksa saat membuat flashcard untuk ulangan berjeda dengan AI" dan "Daftar periksa untuk mencatat alasan 'menghentikan sementara' flashcard buatan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Daftar periksa saat membuat flashcard untuk ulangan berjeda dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-spaced-checklist/) dan [Daftar periksa untuk mencatat alasan 'menghentikan sementara' flashcard buatan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Quando si insegna a qualcuno, emergono con chiarezza i punti in cui la propria comprensione è superficiale. Però la sensazione di «ah, non sono riuscito a spiegarlo bene» provata subito dopo si attenua in poche ore, e senza un registro si ricade più volte nello stesso errore. Innanzitutto immagina l'esercizio di spiegare presupponendo di dover insegnare, come in Cosa verificare prima di iniziare lo studio con il metodo Feynman; allinea le finalità di chi riceve la spiegazione con Cosa verificare prima di iniziare una revisione reciproca dell'apprendimento; e se conservi i contenuti insegnati insieme alle relazioni, secondo l'impostazione di Cosa verificare prima di iniziare a organizzare lo studio con una mappa concettuale, l'esperienza di insegnamento si collegherà allo studio successivo.
+Quando si insegna a qualcuno, emergono con chiarezza i punti in cui la propria comprensione è superficiale. Però la sensazione di «ah, non sono riuscito a spiegarlo bene» provata subito dopo si attenua in poche ore, e senza un registro si ricade più volte nello stesso errore. Innanzitutto immagina l'esercizio di spiegare presupponendo di dover insegnare, come in [Cosa verificare prima di iniziare lo studio con il metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/); allinea le finalità di chi riceve la spiegazione con [Cosa verificare prima di iniziare una revisione reciproca dell'apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-peer-review-checklist/); e se conservi i contenuti insegnati insieme alle relazioni, secondo l'impostazione di [Cosa verificare prima di iniziare a organizzare lo studio con una mappa concettuale](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/), l'esperienza di insegnamento si collegherà allo studio successivo.
 
 Il registro non deve essere un diario. Bastano poche righe per ogni spiegazione: a chi, cosa e fino a che punto si è insegnato, dove l'altra persona si è fermata, cosa ha chiesto, cosa va approfondito. La qualità del registro si misura da se, rileggendolo, si riesce a ricostruire la stessa situazione.
 
@@ -48,7 +48,7 @@ Se il formato del registro sembra troppo pesante, si riducono le colonne. Nei pe
 - Trasformare ciò a cui non si è saputo rispondere in domande di ricerca, approfondirle una alla volta e aggiungere il risultato sulla stessa riga
 - Rileggere una volta a settimana e, se la stessa domanda si ripete, rivedere ordine della spiegazione ed esempi
 
-Da leggere anche: Come conservare un registro di apprendimento — voci da compilare e come rileggerlo ogni settimana, Esercitarsi a spiegare agli altri per approfondire la comprensione
+Da leggere anche: [Come conservare un registro di apprendimento — voci da compilare e come rileggerlo ogni settimana](/sns-affiliate-loop/2026/12/15/iteration-168-learn-record-app/), [Esercitarsi a spiegare agli altri per approfondire la comprensione](/sns-affiliate-loop/2026/12/15/iteration-167-learn-explain-practice/)
 
 ## Fonti
 

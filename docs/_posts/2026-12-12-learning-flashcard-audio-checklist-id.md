@@ -38,7 +38,7 @@ Jika kartu yang tidak terdengar jelas terus berlanjut, jangan melanjutkan hafala
 
 Untuk penyimpanan, masukkan nomor kartu atau kata utama ke nama berkas, dan letakkan cadangan di tempat lain juga. Jika Anda menentukan apakah riwayat belajar dan audio disimpan di aplikasi yang sama atau juga disalin ke folder lokal, kartu lebih mudah dipindahkan ketika berganti aplikasi. Rekaman yang tidak diperlukan dihapus dan dirapikan setelah didengarkan ulang.
 
-Sebagai artikel terkait, pemeriksaan sebelum membuat flashcard yang menggabungkan gambar dan kata, serta pemeriksaan sebelum membuat flashcard yang memakai self-explanation juga dapat diperiksa bersama.
+Sebagai artikel terkait, [pemeriksaan sebelum membuat flashcard yang menggabungkan gambar dan kata](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-picture-word-checklist/), serta [pemeriksaan sebelum membuat flashcard yang memakai self-explanation](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-self-explanation-checklist/) juga dapat diperiksa bersama.
 
 ## Ringkasan
 

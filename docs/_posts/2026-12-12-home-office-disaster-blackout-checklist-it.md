@@ -66,7 +66,7 @@ La pagina di protezione civile dell'Ufficio del Primo Ministro indica acqua e ci
 
 Rimandare ciò che non si può fare e verificare omissioni di salvataggio dopo il ripristino.
 
-Come articolo correlato puoi consultare anche «Trasloco e lavoro da casa: organizzare la posta — periodi di inoltro e cambio di indirizzo».
+Come articolo correlato puoi consultare anche [«Trasloco e lavoro da casa: organizzare la posta — periodi di inoltro e cambio di indirizzo»](/sns-affiliate-loop/it/2026/12/12/mail-forwarding-checklist/).
 
 ## Riepilogo
 

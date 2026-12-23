@@ -24,7 +24,7 @@ Materyali ve kullanım senaryosunu göz önünde bulundurarak aşağıdaki madde
 | Gizlenecek kapsam | Materyalin satırlarının veya ifadelerinin ne kadarını gizleyeceğinize karar verip vermediğiniz |
 | Boyut | Gizlemek istediğiniz kapsamın, üzerine koyduğunuzda taşmadan katmanın içine sığıp sığmadığı |
 | Renklerin görünümü | Katman materyalin metin renginin üzerine konduğunda, gizlenen metinle kalan metnin ayırt edilip edilemediği |
-| Üst üste koyma şekli | Tek katmanla mı yoksa iki kat yaparak mı gizleyeceğiniz ve yöntemin belirlenip belirlenmediği |
+| Üst üste koyma şekli | 1 katmanla mı yoksa iki kat yaparak mı gizleyeceğiniz ve yöntemin belirlenip belirlenmediği |
 | Saklama yöntemi | Kullanılmadığında düz bir yere koyacak veya kaldıracak bir yer olup olmadığı |
 | Fiyat koşulları | Fiyat gösterim şeklinin ve gerçekte ödenecek toplam tutarın net olup olmadığı |
 
@@ -38,7 +38,7 @@ Katmanı elinizdeki materyalin üzerine koyun ve gizlemek istediğiniz metnin ok
 - Satın aldıktan sonra materyalin üzerine koyun ve gizlemek istediğiniz metnin okunamaz hale gelip gelmediğini görün
 - Görünür kalan bir şey varsa konumu kaydırın veya katmanı ikiye çıkarın
 
-İlgili yazılar: Ücretsiz öğrenme materyali ararken kontrol — «ücretsiz» kapsamına ve kullanım koşullarına bakmak
+İlgili yazılar: [Ücretsiz öğrenme materyali ararken kontrol — «ücretsiz» kapsamına ve kullanım koşullarına bakmak](/sns-affiliate-loop/tr/2026/12/15/iteration-166-learn-free-materials/)
 
 ## Kaynaklar
 

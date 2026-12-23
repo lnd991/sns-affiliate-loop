@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Belgeleri veya küçük eşyaları toplamak için lastik bant kullanımı düşünülebilir. Seçmeden önce toplanacak eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için ataç kutusu hazırlama öncesi kontrol listesine ve kalem kutusu hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Belgeleri veya küçük eşyaları toplamak için lastik bant kullanımı düşünülebilir. Seçmeden önce toplanacak eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için [ataç kutusu hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/clip-case-checklist/) ve [kalem kutusu hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/pen-case-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Aldıktan sonra gerçekten eşyaları toplayın ve konulan yerde kullanımın kolay olduğunu kontrol edin. Toplanan eşyalar kolay çözülüyorsa, toplanacak eşyaların kapsamını veya kullanım biçimini gözden geçirin.
 
-İlgili yazılar olarak, ataç hazırlama öncesi kontrol — toplanacak belgeler ve saklama yeri kontrolü ile kart halkası hazırlama öncesi kontrol — toplanacak kartlar ve çap kontrolü de birlikte incelenebilir.
+İlgili yazılar olarak, [ataç hazırlama öncesi kontrol — toplanacak belgeler ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-clip-checklist/) ile [kart halkası hazırlama öncesi kontrol — toplanacak kartlar ve çap kontrolü](/sns-affiliate-loop/tr/2026/12/11/card-ring-checklist/) de birlikte incelenebilir.
 
 ## Özet
 

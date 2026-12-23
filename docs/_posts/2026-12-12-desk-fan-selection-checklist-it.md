@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si lavora d'estate o in una stanza riscaldata, aumentano le occasioni in cui si vuole un po' d'aria sulle mani. Anche un ventilatore da scrivania piccolo cambia molto la praticità a seconda dell'intensità dell'aria, del rumore e di come si alimenta. Verificando prima dell'acquisto l'ampiezza della scrivania e la posizione della presa si riducono i casi di «non ci sta» o «il rumore dà fastidio». Per l'illuminazione consulta anche i [controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per il calore del notebook i controlli prima di introdurre un ventilatore per supporto notebook e, per proteggere la superficie, i [controlli prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/). 
+Quando si lavora d'estate o in una stanza riscaldata, aumentano le occasioni in cui si vuole un po' d'aria sulle mani. Anche un ventilatore da scrivania piccolo cambia molto la praticità a seconda dell'intensità dell'aria, del rumore e di come si alimenta. Verificando prima dell'acquisto l'ampiezza della scrivania e la posizione della presa si riducono i casi di «non ci sta» o «il rumore dà fastidio». Per l'illuminazione consulta anche i [controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per il calore del notebook [i controlli prima di introdurre un ventilatore per supporto notebook](/sns-affiliate-loop/it/2026/12/12/laptop-stand-fan-checklist/) e, per proteggere la superficie, i [controlli prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 
@@ -35,7 +35,7 @@ Ogni punto si giudica entro quanto scritto nella pagina del prodotto e nelle ist
 
 Quando arriva, inserisci prima la spina e passa da debole a medio e forte per verificare il cambiamento della potenza dell'aria. Nei modelli con base rotante, controlla l'ampiezza dell'oscillazione e che non urti documenti o tazze. Se il rumore dà fastidio, spostandolo dalla scrivania a terra o su un ripiano laterale cambia la distanza da te e il modo in cui lo senti. Per pulire le pale, spegni prima e segui le istruzioni, facendo attenzione a non perdere i pezzi rimossi. Se il cavo non basta, prima di prolungarlo verifica la potenza nominale e la forma della presa.
 
-Come articoli correlati, puoi consultare anche i controlli prima di introdurre una perforatrice da scrivania a 2 fori — diametro e distanza dei fori, fogli perforabili, dimensioni compatibili, guida, smaltimento della carta e costo, e i controlli prima di introdurre un temperino elettrico — diametro della mina, impostazioni di taglio, rumore, capacità del contenitore, alimentazione e costo.
+Come articoli correlati, puoi consultare anche [i controlli prima di introdurre una perforatrice da scrivania a 2 fori](/sns-affiliate-loop/it/2026/12/12/desk-hole-punch-checklist/) — diametro e distanza dei fori, fogli perforabili, dimensioni compatibili, guida, smaltimento della carta e costo, e [i controlli prima di introdurre un temperino elettrico](/sns-affiliate-loop/it/2026/12/12/desk-pencil-sharpener-checklist/) — diametro della mina, impostazioni di taglio, rumore, capacità del contenitore, alimentazione e costo.
 
 ## Riepilogo
 

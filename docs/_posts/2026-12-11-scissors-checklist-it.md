@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Per tagliare carta o nastro può capitare di valutare l'acquisto di forbici. Prima di scegliere è importante verificare l'ambito degli oggetti da tagliare e il luogo in cui riporle. Per il taglio in blocco consulta anche i [controlli prima di acquistare una taglierina](/sns-affiliate-loop/it/2026/12/11/paper-cutter-checklist/), e per come tagliare il nastro i controlli prima di acquistare un portanastro. 
+Per tagliare carta o nastro può capitare di valutare l'acquisto di forbici. Prima di scegliere è importante verificare l'ambito degli oggetti da tagliare e il luogo in cui riporle. Per il taglio in blocco consulta anche i [controlli prima di acquistare una taglierina](/sns-affiliate-loop/it/2026/12/11/paper-cutter-checklist/), e per come tagliare il nastro i [controlli prima di acquistare un portanastro](/sns-affiliate-loop/it/2026/12/11/tape-dispenser-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

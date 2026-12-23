@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-I rumori che danno fastidio durante il lavoro da casa cambiano a seconda della sorgente: voci, traffico esterno, ventole del PC, ventilatore, ronzio del frigorifero. Prima di acquistare materiali fonoassorbenti o tappi per le orecchie, distinguere da dove viene quale suono aiuta a ridurre spese inutili. Per i suoni vicino alle orecchie consulta anche [Controlli prima di introdurre un mouse bungee](/sns-affiliate-loop/it/2026/12/12/desk-mouse-bungee-checklist/).
+I rumori che danno fastidio durante il lavoro da casa cambiano a seconda della sorgente: voci, traffico esterno, ventole del PC, ventilatore, ronzio del frigorifero. Prima di acquistare materiali fonoassorbenti o tappi per le orecchie, distinguere da dove viene quale suono aiuta a ridurre spese inutili. Per i suoni vicino alle orecchie consulta anche [i controlli prima di introdurre tappi auricolari isolanti](/sns-affiliate-loop/it/2026/12/12/noise-cancelling-earplugs-checklist/), per le chiamate e la musica [i controlli prima di introdurre le cuffie](/sns-affiliate-loop/it/2026/12/11/headphone-checklist/), e per il rumore del vento [i controlli prima di introdurre un ventilatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-fan-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 
@@ -49,7 +49,7 @@ Dopo l'installazione misura di nuovo nello stesso punto e alla stessa altezza e 
 - Usare i materiali fonoassorbenti per la riverberazione interna, l'isolamento per i suoni esterni e le fessure, i tappi nelle situazioni senza conversazione
 - Quando si chiudono le fessure stabilire i momenti di arieggiamento e verificare le spese fino a unità di prezzo, spedizione e costo di sostituzione
 
-Da leggere anche: Misure contro muffa e condensa intorno alla scrivania — ridurre le fonti di umidità e asciugare nell'ordine giusto
+Da leggere anche: [Misure contro muffa e condensa intorno alla scrivania — ridurre le fonti di umidità e asciugare nell'ordine giusto](/sns-affiliate-loop/2026/12/15/iteration-155-desk-mold-condensation/)
 
 ## Fonti
 

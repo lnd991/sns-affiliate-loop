@@ -68,9 +68,9 @@ Chrome은 「설정」→「개인 정보 및 보안」→「사이트 설정」
 - 뮤트 스위치, Bluetooth 연결, 앱의 뮤트를 해제한다
 - 고쳐지지 않을 때는 증상에서 의심할 장소를 좁히고, 마지막은 제조사에 문의한다
 
-마이크 고르기는 재택근무의 헤드셋 고르기 글에서, 들리기 어려움의 가리기는 화상 회의의 음성 체크 글에서, PC 측의 확인은 PC 마이크의 도입 전 확인 글도 참고하세요.
+마이크 고르기는 [재택근무의 헤드셋 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-098-home-office-headset/) 글에서, 들리기 어려움의 가리기는 [화상 회의의 음성 체크](/sns-affiliate-loop/ko/2026/12/11/iteration-144-web-meeting-audio-check/) 글에서, PC 측의 확인은 [PC 마이크의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/pc-microphone-checklist/) 글도 참고하세요.
 
-함께 읽을거리: 스캐너가 읽어 들이지 않을 때 — 전원·연결·앱의 순서로 확인한다, 마우스가 끊긴다·커서가 튈 때 — 연결과 설정부터 순서대로 확인한다, [헤드폰의 한쪽 귀만 들릴 때 — 꽂기와 좌우 밸런스부터 확인한다](/sns-affiliate-loop/ko/2026/12/15/headset-one-ear/), 터치패드의 제스처가 듣지 않을 때 — 설정의 켜기·끄기부터 드라이버까지 순서대로 확인한다, 소리의 출력 대상이 멋대로 전환될 때 — 기본 디바이스와 앱 측의 선택에서 확인한다, PC의 기동이 느릴 때 — 스타트업 앱부터 클린 부트까지 순서대로 확인한다
+함께 읽을거리: [스캐너가 읽어 들이지 않을 때 — 전원·연결·앱의 순서로 확인한다](/sns-affiliate-loop/ko/2026/12/15/scanner-wont-scan/), [마우스가 끊긴다·커서가 튈 때 — 연결과 설정부터 순서대로 확인한다](/sns-affiliate-loop/ko/2026/12/15/mouse-disconnects/), [헤드폰의 한쪽 귀만 들릴 때 — 꽂기와 좌우 밸런스부터 확인한다](/sns-affiliate-loop/ko/2026/12/15/headset-one-ear/), [터치패드의 제스처가 듣지 않을 때 — 설정의 켜기·끄기부터 드라이버까지 순서대로 확인한다](/sns-affiliate-loop/2026/12/15/touchpad-gesture-not-working/), [소리의 출력 대상이 멋대로 전환될 때 — 기본 디바이스와 앱 측의 선택에서 확인한다](/sns-affiliate-loop/ko/2026/12/15/audio-output-device-switch/), [PC의 기동이 느릴 때 — 스타트업 앱부터 클린 부트까지 순서대로 확인한다](/sns-affiliate-loop/2026/12/15/pc-boot-slow/)
 
 ## 출처
 

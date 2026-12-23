@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Per spolverare la polvere che si accumula negli spazi tra i tasti si può valutare l'acquisto di un pennello. Poiché la comodità dipende dal fatto che le setole arrivino tra i tasti, prima di comprare si confrontano la forma della tastiera che si possiede e l'uso previsto del pennello. Si legge il manuale e, per i dubbi, si consultano le indicazioni del produttore. Per la pulizia in generale si veda anche il controllo prima di acquistare un kit di pulizia per tastiera, per la polvere negli spazi il [controllo prima di acquistare uno spray ad aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/).
+Per spolverare la polvere che si accumula negli spazi tra i tasti si può valutare l'acquisto di un pennello. Poiché la comodità dipende dal fatto che le setole arrivino tra i tasti, prima di comprare si confrontano la forma della tastiera che si possiede e l'uso previsto del pennello. Si legge il manuale e, per i dubbi, si consultano le indicazioni del produttore. Per la pulizia in generale si veda anche il [controllo prima di acquistare un kit di pulizia per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-cleaning-kit-checklist/), per la polvere negli spazi il [controllo prima di acquistare uno spray ad aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/).
 
 La durezza delle setole influisce sulla superficie e sulle serigrafie dei tasti. Le setole dure rimuovono più facilmente la polvere in fondo, ma se sfregano troppo il bordo dei copritasti o le scritte possono graffiarli. Per tasti sottili o con superficie liscia sono più adatte setole morbide.
 
@@ -37,7 +37,7 @@ Prima di comprare o usare il pennello si verificano le voci seguenti.
 
 All'arrivo si passano leggermente le setole con la mano per verificare che non perdano peli. Si spegne la tastiera prima dell'uso, si inseriscono le setole dritte tra i tasti e si spolvera con movimenti brevi senza spingere in fondo. Aspirare la polvere rimossa con aria compressa o un aspirapolvere evita che torni negli spazi. Il pennello lavabile si lava e si asciuga bene, e si usa solo quando è completamente asciutto: con setole umide possono restare tracce d'acqua sui tasti. Se le setole si aprono, non si forza e si consultano le indicazioni del produttore.
 
-Tra gli articoli correlati si possono vedere anche il controllo prima di acquistare un connettore aviazione per tastiera, la verifica di una scheda tastiera con hot-swap e «Cosa fare se si versa acqua sulla tastiera — procedura fino a spegnere e asciugare».
+Tra gli articoli correlati si possono vedere anche il [controllo prima di acquistare un connettore aviazione per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-cable-aviation-connector-checklist/), la [verifica di una scheda tastiera con hot-swap](/sns-affiliate-loop/it/2026/12/12/keyboard-pcb-hotswap-checklist/) e [Cosa fare se si versa acqua sulla tastiera — procedura fino a spegnere e asciugare](/sns-affiliate-loop/2026/12/15/iteration-152-device-keyboard-wet/).
 
 ## Riepilogo
 

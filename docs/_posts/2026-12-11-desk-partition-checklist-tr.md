@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Masanızın çevresindeki alanı bölmek istiyorsanız masa paravanı düşünebilirsiniz. Birini seçmeden önce yerleşimi ve boyutu kontrol etmek önemlidir. Çalışma alanınızı bölmek için evden çalışma odağı yazısına, masadaki düzen için evden çalışma masası düzeni yazısına da bakabilirsiniz.
+Masanızın çevresindeki alanı bölmek istiyorsanız masa paravanı düşünebilirsiniz. Birini seçmeden önce yerleşimi ve boyutu kontrol etmek önemlidir. Çalışma alanınızı bölmek için [evden çalışma odağı](/sns-affiliate-loop/tr/2026/12/09/iteration-117-home-office-focus/) yazısına, masadaki düzen için [evden çalışma masası düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kurduktan sonra yerleşime sığdığını ve kolayca devrilmediğini kontrol ed
 - Satın almadan önce yerleşimi, boyutu, dengesini, montaj yöntemini, saklamayı ve fiyat koşullarını kontrol edin
 - Kurduktan sonra yerleşime sığdığını ve kolayca devrilmediğini kontrol edin
 - Engel oluyorsa yerleşimini ayarlayın
-
-İlgili yazılar: [Kulaklık standı satın almadan önce — yerleşim ve boyut kontrolü](/sns-affiliate-loop/tr/2026/12/11/headphone-stand-checklist/), [Masa aynası satın almadan önce — yerleşim ve boyut kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-mirror-checklist/), [Masa çöp kutusu satın almadan önce — boyut ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-trash-bin-checklist/)
 
 ## Kaynaklar
 

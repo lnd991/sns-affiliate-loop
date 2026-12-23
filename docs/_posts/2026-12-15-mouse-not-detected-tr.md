@@ -66,7 +66,7 @@ Alıcıyı 10 saniye çıkarıp yeniden takın. Alt yüzde ya da alıcıda sıf�
 - Kod 43: Sorun bildirdi ve durdu → yeniden kurun
 - Kod 22: Devre dışı → etkinleştirin
 
-Sürücüyü "Sürücüyü güncelleştir" ya da Windows Update ile güncelleyin; düzelmezse kaldırıp "Donanım değişiklikleri için tara" çalıştırın. USB aygıtlarının tümünde aynı belirti varsa USB aygıtı algılanmıyor yazısına önce bakın.
+Sürücüyü "Sürücüyü güncelleştir" ya da Windows Update ile güncelleyin; düzelmezse kaldırıp "Donanım değişiklikleri için tara" çalıştırın. USB aygıtlarının tümünde aynı belirti varsa [USB aygıtı algılanmıyor](/sns-affiliate-loop/tr/2026/12/15/usb-device-not-recognized/) yazısına önce bakın.
 
 ## Başka bilgisayar ve başka fareyle ayırt edin
 

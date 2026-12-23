@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B5A6IA+428Q+62U36"
 affiliate_advertiser: "キャンブリー"
 ---
 
-Jika AI dijadikan lawan bicara bahasa, Anda bisa berbicara berkali-kali tanpa mengkhawatirkan kondisi lawan. Namun, jika instruksinya tetap ambigu, percakapan berakhir dengan «kira-kira bisa dimengerti», dan tidak jelas apa yang dipelajari. Untuk latihan membiasakan diri dengan bunyi bahasa Inggris, lihat "Pemeriksaan sebelum memulai cara memulai shadowing bahasa Inggris"; untuk latihan mendengar dan mengulang, "Pemeriksaan sebelum memulai belajar mendengar dan mengulang"; untuk keseluruhan belajar, gabungkan dengan "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka percakapan lebih mudah dihubungkan ke catatan dan ulangan.
+Jika AI dijadikan lawan bicara bahasa, Anda bisa berbicara berkali-kali tanpa mengkhawatirkan kondisi lawan. Namun, jika instruksinya tetap ambigu, percakapan berakhir dengan «kira-kira bisa dimengerti», dan tidak jelas apa yang dipelajari. Untuk latihan membiasakan diri dengan bunyi bahasa Inggris, lihat [Pemeriksaan sebelum memulai cara memulai shadowing bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-shadowing-checklist/); untuk latihan mendengar dan mengulang, [Pemeriksaan sebelum memulai belajar mendengar dan mengulang](/sns-affiliate-loop/id/2026/12/12/learning-listen-and-repeat-checklist/); untuk keseluruhan belajar, gabungkan dengan [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka percakapan lebih mudah dihubungkan ke catatan dan ulangan.
 
 Jika enam hal berikut ditentukan sebelum memulai percakapan, setiap kali bisa berlatih dengan prosedur yang sama, dan perubahan pun lebih mudah dibandingkan.
 
@@ -50,7 +50,7 @@ Catat di memo: ungkapan yang tidak bisa dipakai saat percakapan, kalimat yang di
 
 Sehari kemudian, ucapkan ulang dengan suara tanpa melihat memo. Jika tidak bisa, kembali ke percakapan asli dan pastikan. Seminggu kemudian ulangi situasi yang sama dari awal, dan bandingkan apakah bisa berbicara tanpa lebih banyak berhenti dari sebelumnya. Jika kesalahan yang sama terulang, ubah level atau pengaturan situasinya lalu ulangi.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Hal yang perlu dicek saat memakai AI sebagai lawan debat".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat memakai AI sebagai lawan debat](/sns-affiliate-loop/id/2026/12/12/learning-ai-debate-partner-checklist/).
 
 ## Ringkasan
 

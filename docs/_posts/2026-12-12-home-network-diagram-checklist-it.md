@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Con il lavoro da casa aumentano linea, router e ripetitori, e non si ricorda più «quale dispositivo è collegato a cosa e come». Preparare un solo schema rende più rapido isolare i problemi quando la connessione è lenta o quando si sostituisce un dispositivo. Prima di iniziare, leggere Verifica delle impostazioni di sicurezza della rete di casa, la Checklist prima di sostituire il router e la Verifica prima di aggiungere un ripetitore Wi-Fi aiuta ad allineare i punti di vista su dispositivi e impostazioni, così le informazioni da riportare nello schema non cambiano.
+Con il lavoro da casa aumentano linea, router e ripetitori, e non si ricorda più «quale dispositivo è collegato a cosa e come». Preparare un solo schema rende più rapido isolare i problemi quando la connessione è lenta o quando si sostituisce un dispositivo. Prima di iniziare, leggere [Verifica delle impostazioni di sicurezza della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-security-checklist/), la [Checklist prima di sostituire il router](/sns-affiliate-loop/2026/12/12/router-selection-checklist/) e la [Verifica prima di aggiungere un ripetitore Wi-Fi](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/) aiuta ad allineare i punti di vista su dispositivi e impostazioni, così le informazioni da riportare nello schema non cambiano.
 
 Per prima cosa si annotano i seguenti 6 punti.
 
@@ -37,7 +37,7 @@ Gli indirizzi IP possono cambiare con il riavvio o la sostituzione dei dispositi
 
 Quando si condivide, si tolgono dallo schema password Wi-Fi, credenziali di accesso, numero di contratto e indirizzi IP fissi, e si mettono in un memo separato. Se lo si consegna a un tecnico o alla famiglia è più sicuro creare una versione che sostituisce i nomi dei dispositivi con soprannomi semplici e nasconde quelli non necessari.
 
-Riguardo agli articoli correlati, si possono consultare anche Verifica prima di introdurre un rack per la rete di casa, Verifica prima della manutenzione periodica della rete di casa e [Verifica prima di etichettare i cavi di rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-cable-labeling-checklist/).
+Riguardo agli articoli correlati, si possono consultare anche [Verifica prima di introdurre un rack per la rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-rack-checklist/), [Verifica prima della manutenzione periodica della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-maintenance-checklist/) e [Verifica prima di etichettare i cavi di rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-cable-labeling-checklist/).
 
 ## Riepilogo
 

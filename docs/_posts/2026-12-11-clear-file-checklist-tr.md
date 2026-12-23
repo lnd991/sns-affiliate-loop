@@ -32,6 +32,8 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Kullanmaya başladıktan sonra belgeleri koyup kolay girip çıktıklarını ve başlıkla kolay bulunduklarını kontrol edin. Koymak zorsa belge boyutunun ceplere uyup uymadığını gözden geçirin. Bulmak zorsa başlık ekleme şeklinizi ayarlayın.
 
+İlgili yazılar: [Cep dosya satın almadan önce: cep sayısını ve belgeleri ne kadar kolay çıkaracağınızı kontrol edin](/sns-affiliate-loop/tr/2026/12/11/pocket-file-checklist/), [Mektup dosyası satın almadan önce — belgeler, bölmeler ve sırt genişliği kontrolü](/sns-affiliate-loop/tr/2026/12/11/letter-file-checklist/), [Askılı dosya satın almadan önce: sekme konumu ve çekmece uyumu](/sns-affiliate-loop/tr/2026/12/11/hanging-file-checklist/)
+
 ## Özet
 
 - Kullanmaya başlamadan önce belge boyutunu, cep sayısını, başlık ekleme yöntemini, çıkarma yöntemini, yerleşimi ve fiyat koşullarını kontrol edin

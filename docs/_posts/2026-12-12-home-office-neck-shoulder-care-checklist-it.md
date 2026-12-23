@@ -23,7 +23,7 @@ Nel lavoro da casa nessuno ispeziona il tuo ambiente di lavoro. La rigidità di 
 - [ ] Non ti sporgi in avanti con il mento abbassato per guardare verso il basso
 - [ ] Con il notebook usi tastiera esterna e supporto per alzare lo schermo
 
-Se lo schermo è basso, aumenta il tempo in cui tieni il collo inclinato in avanti. Anche le linee guida indicano almeno 40 cm e il bordo superiore all'altezza degli occhi. Se non basta, alza lo schermo secondo i punti di controllo per la regolazione dell'altezza del monitor.
+Se lo schermo è basso, aumenta il tempo in cui tieni il collo inclinato in avanti. Anche le linee guida indicano almeno 40 cm e il bordo superiore all'altezza degli occhi. Se non basta, alza lo schermo secondo i [punti di controllo per la regolazione dell'altezza del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-height-adjustment-checklist/).
 
 ## 2. Posizione di sedia, gomiti e spalle
 
@@ -33,7 +33,7 @@ Se lo schermo è basso, aumenta il tempo in cui tieni il collo inclinato in avan
 - [ ] Appoggi i gomiti ai braccioli senza sollevare le spalle
 - [ ] Se la scrivania è alta, alza la sedia e sostieni i piedi con un poggiapiedi
 
-Quando le spalle si sollevano, la forza rimane in tensione dal collo alle spalle. Scegli prima la sedia e colma la differenza con la scrivania usando un poggiapiedi. Per la zona lombare consulta i punti di controllo per il supporto lombare e per la postura complessiva vai a [altezza della scrivania e postura seduta](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
+Quando le spalle si sollevano, la forza rimane in tensione dal collo alle spalle. Scegli prima la sedia e colma la differenza con la scrivania usando un poggiapiedi. Per la zona lombare consulta i [punti di controllo per il supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/) e per la postura complessiva vai a [altezza della scrivania e postura seduta](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
 
 ## 3. Tastiera e mouse
 
@@ -42,7 +42,7 @@ Quando le spalle si sollevano, la forza rimane in tensione dal collo alle spalle
 - [ ] Usi tastiera e mouse regolabili in base alle tue esigenze
 - [ ] Non tieni i polsi sollevati per ore
 
-Le linee guida indicano che tastiere e mouse regolabili aiutano a prevenire la rigidità delle spalle. Se il mouse è lontano, le spalle restano aperte e fisse; se la tastiera è obliqua, si alza solo una spalla. Per i polsi fai riferimento ai punti di controllo per il poggiapolsi da tastiera.
+Le linee guida indicano che tastiere e mouse regolabili aiutano a prevenire la rigidità delle spalle. Se il mouse è lontano, le spalle restano aperte e fisse; se la tastiera è obliqua, si alza solo una spalla. Per i polsi fai riferimento ai [punti di controllo per il poggiapolsi da tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/).
 
 ## 4. Pause frequenti e movimento leggero
 

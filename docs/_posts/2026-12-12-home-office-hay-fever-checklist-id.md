@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=hay%20fever&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Saat bekerja dari rumah, Anda bisa mengatur lingkungan kerja sendiri, tetapi di musim serbuk sari, "membuka jendela untuk ventilasi" belum tentu baik begitu saja. Prioritaskan agar serbuk sari tidak masuk ke dalam ruangan, lalu atur pertukaran udara dan pelembapan dengan cermat. Memeriksa kondisi penyebaran di situs informasi serbuk sari Kementerian Lingkungan Jepang, dll. sebelum bekerja akan memudahkan pengambilan keputusan. Hidung tersumbat dan bersin juga dapat menurunkan konsentrasi, jadi sebaiknya sisipkan perawatan di sela pekerjaan. Untuk dasar ventilasi, lihat juga cara mengatur ventilasi dan suhu ruangan saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah, Anda bisa mengatur lingkungan kerja sendiri, tetapi di musim serbuk sari, "membuka jendela untuk ventilasi" belum tentu baik begitu saja. Prioritaskan agar serbuk sari tidak masuk ke dalam ruangan, lalu atur pertukaran udara dan pelembapan dengan cermat. Memeriksa kondisi penyebaran di situs informasi serbuk sari Kementerian Lingkungan Jepang, dll. sebelum bekerja akan memudahkan pengambilan keputusan. Hidung tersumbat dan bersin juga dapat menurunkan konsentrasi, jadi sebaiknya sisipkan perawatan di sela pekerjaan. Untuk dasar ventilasi, lihat juga [cara mengatur ventilasi dan suhu ruangan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/home-office-ventilation-temperature-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ### Pemeriksaan sebelum mulai bekerja
 
@@ -43,7 +43,7 @@ Saat bekerja dari rumah, Anda bisa mengatur lingkungan kerja sendiri, tetapi di 
 - Lap permukaan meja agar debu tidak menumpuk.
 - Untuk lantai dan karpet, gerakkan kepala penyedot debu pelan-pelan saat menyedot.
 - Ganti air humidifier setiap hari dan bersihkan ([Daftar periksa humidifier](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/)).
-- Periksa filter pembersih udara (Pemeriksaan sebelum memasang pembersih udara).
+- Periksa filter pembersih udara ([Pemeriksaan sebelum memasang pembersih udara](/sns-affiliate-loop/id/2026/12/12/desk-air-purifier-checklist/)).
 - Sisipkan istirahat singkat di setiap jeda pekerjaan.
 
 ### Saat gejala berat

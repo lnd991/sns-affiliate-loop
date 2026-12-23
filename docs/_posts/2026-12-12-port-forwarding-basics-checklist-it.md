@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, quando si vogliono usare da fuori il NAS, il desktop remoto, una VPN o la console di gioco, si considera l'apertura delle porte (port forwarding) del router. L'apertura delle porte è l'impostazione che inoltra le comunicazioni arrivate da Internet a una porta determinata di un solo dispositivo specificato. Prima leggere [Cosa verificare per rendere sicura la rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-security-checklist/) e la verifica delle impostazioni della schermata di amministrazione del router; confrontando con l'impostazione DMZ, che espone un ambito più ampio, decidere se questo è un metodo che apre solo la parte necessaria.
+Nel lavoro da casa, quando si vogliono usare da fuori il NAS, il desktop remoto, una VPN o la console di gioco, si considera l'apertura delle porte (port forwarding) del router. L'apertura delle porte è l'impostazione che inoltra le comunicazioni arrivate da Internet a una porta determinata di un solo dispositivo specificato. Prima leggere [Cosa verificare per rendere sicura la rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-security-checklist/) e [la verifica delle impostazioni della schermata di amministrazione del router](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/); confrontando con [l'impostazione DMZ](/sns-affiliate-loop/2026/12/12/router-dmz-checklist/), che espone un ambito più ampio, decidere se questo è un metodo che apre solo la parte necessaria.
 
 In questo articolo separiamo ciò che va deciso prima della configurazione e ciò che va verificato dopo. I nomi delle schermate variano da modello a modello: adattarli a quanto indicato nel manuale.
 
@@ -50,7 +50,7 @@ Per ripristinare, si esporta la configurazione precedente e si annotano le regol
 
 Se non si riesce più a connettersi, si entra nella schermata di amministrazione via cavo e si torna all'impostazione precedente. Modificare una cosa alla volta rende più facile isolare il problema.
 
-Come articoli correlati si possono vedere anche: Checklist prima di configurare il port triggering e [Checklist prima di usare l'hotspot dello smartphone](/sns-affiliate-loop/it/2026/12/12/mobile-tethering-checklist/).
+Come articoli correlati si possono vedere anche: [Checklist prima di configurare il port triggering](/sns-affiliate-loop/2026/12/12/router-port-triggering-checklist/) e [Checklist prima di usare l'hotspot dello smartphone](/sns-affiliate-loop/it/2026/12/12/mobile-tethering-checklist/).
 
 ## Riepilogo
 

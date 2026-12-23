@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Eşya ölçerken cetvel kullanımı düşünülebilir. Seçmeden önce ölçülecek eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için kâğıt kesme makinesi hazırlama öncesi kontrol listesine ve defter hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Eşya ölçerken cetvel kullanımı düşünülebilir. Seçmeden önce ölçülecek eşyaların kapsamını ve saklama yerini kontrol etmek önemlidir. İlgili kontroller için [kâğıt kesme makinesi hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/) ve [defter hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Aldıktan sonra gerçekten ölçün ve konulan yerde kullanımın kolay olduğunu kontrol edin. Ölçüm zorsa, ölçülecek eşyaların kapsamını gözden geçirin. Koyulması zorsa, kullanım biçimini ayarlayın.
 
-İlgili yazılar olarak, [Lastik bant almadan önce — toplanacak eşyalar ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/rubber-band-checklist/), emniyet pimi hazırlama öncesi kontrol — tutturulacak eşyalar ve saklama yeri kontrolü ile zarf açacağı hazırlama öncesi kontrol — açılacak posta eşyaları ve saklama yeri kontrolü de birlikte incelenebilir.
+İlgili yazılar olarak, [Lastik bant almadan önce — toplanacak eşyalar ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/rubber-band-checklist/), [emniyet pimi hazırlama öncesi kontrol — tutturulacak eşyalar ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/safety-pin-checklist/) ile [zarf açacağı hazırlama öncesi kontrol — açılacak posta eşyaları ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/letter-opener-checklist/) de birlikte incelenebilir.
 
 ## Özet
 

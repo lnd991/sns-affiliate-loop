@@ -38,7 +38,7 @@ Lingkungan kerja bukanlah sesuatu yang selesai sekali dirapikan. Ketika kenyaman
 - Apakah pergelangan tangan tidak melayang saat mengetik dalam waktu lama
 - Apakah kabel tidak kusut di bawah kaki
 
-Cara menggunakan sandaran pergelangan tangan dapat dilihat di artikel sandaran pergelangan tangan, dan posisi monitor di artikel lengan monitor.
+Cara menggunakan sandaran pergelangan tangan dapat dilihat di [artikel sandaran pergelangan tangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/), dan posisi monitor di [artikel lengan monitor](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Frekuensi pemeriksaan
 

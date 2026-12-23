@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Çizim şablonu, daire, üçgen, kare vb. şekillerdeki deliklerden bir yazı gereci geçirip kenar boyunca dış hattı çizmeye yarayan bir araçtır. Önce çizmek istediğiniz şekilleri yazmak ve kullanacağınız kalemin gövdesinin delikten geçip geçmediğini, deliğin çizginin titremesine yol açacak kadar büyük olup olmadığını kâğıt üzerinde denemek seçimi kolaylaştırır. Düz çizgileri ve açıları ölçen araçlar için gönye satın almadan önce ve açıölçer satın almadan önce yazılarına da bakabilirsiniz.
+Çizim şablonu, daire, üçgen, kare vb. şekillerdeki deliklerden bir yazı gereci geçirip kenar boyunca dış hattı çizmeye yarayan bir araçtır. Önce çizmek istediğiniz şekilleri yazmak ve kullanacağınız kalemin gövdesinin delikten geçip geçmediğini, deliğin çizginin titremesine yol açacak kadar büyük olup olmadığını kâğıt üzerinde denemek seçimi kolaylaştırır. Düz çizgileri ve açıları ölçen araçlar için [gönye satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/triangle-ruler-checklist/) ve [açıölçer satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/protractor-checklist/) yazılarına da bakabilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri
 

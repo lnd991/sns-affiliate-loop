@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Evden çalışırken ev adresinizi iş partnerinize bildirmekte tereddüt edebilirsiniz. Sanal ofis adres gösterimi ve postaların alınması için kullanılır; başvurmadan önce adresin hangi kapsamda kullanılabileceğini kontrol etmek önemlidir. Toplantı odası kullanımı için kiralık ofis ve toplantı odası kullanmadan önce kontrol, müşteri işlerinin kaydı için evden çalışmada müşteri karşılama yazılarına da göz atabilirsiniz. 
+Evden çalışırken ev adresinizi iş partnerinize bildirmekte tereddüt edebilirsiniz. Sanal ofis adres gösterimi ve postaların alınması için kullanılır; başvurmadan önce adresin hangi kapsamda kullanılabileceğini kontrol etmek önemlidir. Toplantı odası kullanımı için [kiralık ofis ve toplantı odası kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/rental-office-meeting-checklist/), müşteri işlerinin kaydı için [evden çalışmada müşteri karşılama](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

@@ -51,7 +51,7 @@ Gözden geçirme notunun sürmemesinin nedeni çoğu zaman «uzun yazmaya çalı
 | Takılma yineleniyor | Kayıt soyut | Sorunu ve adımı somutlaştırmak |
 | Geri bakma zamanı yok | Plana girmemiş | Haftalık sabit aralığa koymak |
 
-Geri bakma gününü takvime önceden girin. Öğrenme planıyla birleştirme için evden çalışmada öğrenme planı, öğrenmeye başlama için evden öğrenmeye başlama biçimi yazılarından da yararlanın.
+Geri bakma gününü takvime önceden girin. Öğrenme planıyla birleştirme için [evden çalışmada öğrenme planı](/sns-affiliate-loop/tr/2026/12/09/iteration-140-home-office-learning-plan/), öğrenmeye başlama için [evden öğrenmeye başlama biçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/) yazılarından da yararlanın.
 
 ## Özet
 

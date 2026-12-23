@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Avere porte USB sul retro del monitor evita di tenere un hub sulla scrivania. Però non tutte le porte si possono usare allo stesso modo: possono convivere porte solo per l'alimentazione e porte con velocità diverse. Elencare i dispositivi da collegare e confrontare manuale ed etichette delle porte. Per gli hub USB in generale consulta anche Cosa verificare prima di scegliere un hub USB, per le basi delle porte [Controlli prima di installare un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/), per il monitor stesso [Verifiche prima di acquistare un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).
+Avere porte USB sul retro del monitor evita di tenere un hub sulla scrivania. Però non tutte le porte si possono usare allo stesso modo: possono convivere porte solo per l'alimentazione e porte con velocità diverse. Elencare i dispositivi da collegare e confrontare manuale ed etichette delle porte. Per gli hub USB in generale consulta anche [Cosa verificare prima di scegliere un hub USB](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/), per le basi delle porte [Controlli prima di installare un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/), per il monitor stesso [Verifiche prima di acquistare un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).
 
 ## Punti da verificare prima di iniziare
 
@@ -34,7 +34,7 @@ Per il «supporto lato monitor»: anche avendo le porte, senza collegare il moni
 
 All'arrivo si collegano PC e monitor con il cavo USB e si connettono i dispositivi uno alla volta. Verificare nell'ordine dispositivi di input, trasferimento su storage e ricarica aiuta a isolare i problemi. Se non carica, controllare sull'etichetta se la porta è solo per l'alimentazione; se il trasferimento è lento, spostare il dispositivo veloce su un'altra porta. Provare anche il comportamento a monitor spento e, dopo un po' d'uso, toccare con la mano il retro per verificarne la temperatura e ridurre i dispositivi se è caldo. Per un dispositivo che non funziona, collegarlo direttamente al PC per separare la causa; se si sospetta un difetto iniziale, controllare le condizioni di reso e contattare presto l'assistenza.
 
-Articoli correlati: [Cosa verificare prima di sfruttare le porte USB del braccio per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-arm-usb-checklist/), [Cosa verificare prima di introdurre una luce posteriore per monitor (bias light)](/sns-affiliate-loop/it/2026/12/12/monitor-backlight-checklist/), Cosa verificare prima di introdurre un hub USB: punti da guardare prima di aggiungerlo al notebook.
+Articoli correlati: [Cosa verificare prima di sfruttare le porte USB del braccio per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-arm-usb-checklist/), [Cosa verificare prima di introdurre una luce posteriore per monitor (bias light)](/sns-affiliate-loop/it/2026/12/12/monitor-backlight-checklist/), [Cosa verificare prima di introdurre un hub USB: punti da guardare prima di aggiungerlo al notebook](/sns-affiliate-loop/2026/12/12/usb-hub-checklist/).
 
 ## Sintesi
 

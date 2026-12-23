@@ -13,7 +13,7 @@ affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2
 affiliate_advertiser: "DMMブックス"
 ---
 
-L'AI può riordinare in poco tempo le tendenze delle prove passate, ma non conosce le domande dell'esame reale. È più sicuro usare le previsioni che emergono non «per indovinare» ma come ipotesi «per individuare i propri punti deboli». Per l'impostazione complessiva della preparazione consulta anche «punti da verificare prima di iniziare la preparazione all'esame», per organizzare i tuoi punti forti e deboli «punti da verificare quando valuti da solo le tue competenze», e per l'uso generale degli strumenti AI per lo studio «cosa verificare prima di usare un assistente AI per lo studio».
+L'AI può riordinare in poco tempo le tendenze delle prove passate, ma non conosce le domande dell'esame reale. È più sicuro usare le previsioni che emergono non «per indovinare» ma come ipotesi «per individuare i propri punti deboli». Per l'impostazione complessiva della preparazione consulta anche [punti da verificare prima di iniziare la preparazione all'esame](/sns-affiliate-loop/it/2026/12/12/learning-exam-strategy-checklist/), per organizzare i tuoi punti forti e deboli [punti da verificare quando valuti da solo le tue competenze](/sns-affiliate-loop/it/2026/12/12/learning-skill-assessment-checklist/), e per l'uso generale degli strumenti AI per lo studio [cosa verificare prima di usare un assistente AI per lo studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Voci da verificare
 

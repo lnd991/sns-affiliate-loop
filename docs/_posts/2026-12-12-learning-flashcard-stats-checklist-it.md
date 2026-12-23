@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Continuando con le flashcard, sullo schermo dell'app si allineano percentuali di risposte corrette e numero di ripassi, e finisce che ci si esalta o ci si abbatte per quei numeri. Le statistiche sono materiale per decidere cosa correggere la volta dopo. Prima di guardarle si decide «cosa si vuole giudicare», per non fare dell'aumento dei numeri lo scopo. Per scegliere l'app fai riferimento a come scegliere l'app per flashcard, per gli intervalli di ripasso a [verifiche prima di iniziare il programma di ripasso delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-review-schedule-checklist/), per l'idea di distanziare a verifiche prima di iniziare il ripasso a intervalli.
+Continuando con le flashcard, sullo schermo dell'app si allineano percentuali di risposte corrette e numero di ripassi, e finisce che ci si esalta o ci si abbatte per quei numeri. Le statistiche sono materiale per decidere cosa correggere la volta dopo. Prima di guardarle si decide «cosa si vuole giudicare», per non fare dell'aumento dei numeri lo scopo. Per scegliere l'app fai riferimento a [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), per gli intervalli di ripasso a [verifiche prima di iniziare il programma di ripasso delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-review-schedule-checklist/), per l'idea di distanziare a [verifiche prima di iniziare il ripasso a intervalli](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/).
 
 ## Punti da verificare prima di iniziare
 
@@ -40,7 +40,7 @@ Per le registrazioni bastano quattro voci: data, percentuale di risposte corrett
 
 Dopo una settimana, si mettono a confronto il criterio deciso all'inizio e i numeri attuali. Anche con una percentuale alta, se ci sono schede che in realtà non si riescono a ricordare si dà priorità al contenuto rispetto alle statistiche e si corregge la domanda. Quando le schede difficili non diminuiscono, si divide una scheda in due o si accorcia la risposta. Se guardare i numeri demoralizza, si possono ridurre le voci da guardare: la percentuale una volta alla settimana soltanto, oppure solo il numero di schede difficili.
 
-Come articolo correlato, si può verificare anche cosa confermare quando si fa analizzare all'AI le statistiche di studio delle flashcard.
+Come articolo correlato, si può verificare anche [cosa confermare quando si fa analizzare all'AI le statistiche di studio delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-stats-checklist/).
 
 ## Riepilogo
 

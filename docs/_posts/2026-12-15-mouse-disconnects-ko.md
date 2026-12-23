@@ -66,9 +66,9 @@ affiliate_advertiser: "Catchy"
 - 수신기의 위치와 전파의 간섭을 바꿔 본다
 - 다른 PC나 다른 마우스로 비교하고, 고쳐지지 않으면 제조사에 문의한다
 
-주변기기 고르기는 재택근무의 주변기기 선택 글을, PC 자체의 손질은 재택근무 PC의 유지보수 글도 참고하세요.
+주변기기 고르기는 [재택근무의 주변기기 선택](/sns-affiliate-loop/ko/2026/12/09/iteration-105-home-office-peripherals/) 글을, PC 자체의 손질은 [재택근무 PC의 유지보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/) 글도 참고하세요.
 
-함께 읽을 거리: 마우스 커서가 멋대로 움직일 때 — 센서와 설정부터 순서대로 확인한다, 스피커의 노이즈·험 노이즈가 신경 쓰일 때 — 케이블과 전원부터 순서대로 확인한다, 키보드 입력이 반복될 때 — 반복 설정과 키의 뭉침부터 확인한다, 마우스의 스크롤이 튈 때 — 설정과 연결, 휠 주변부터 순서대로 확인한다, 마우스의 클릭이 이중으로 될 때 — 설정과 다른 마우스로 순서대로 확인한다, PC의 시계가 어긋날 때 — 자동 설정과 시간대부터 순서대로 확인한다
+함께 읽을 거리: [마우스 커서가 멋대로 움직일 때 — 센서와 설정부터 순서대로 확인한다](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/), [스피커의 노이즈·험 노이즈가 신경 쓰일 때 — 케이블과 전원부터 순서대로 확인한다](/sns-affiliate-loop/ko/2026/12/15/speaker-hum-noise/), [키보드 입력이 반복될 때 — 반복 설정과 키의 뭉침부터 확인한다](/sns-affiliate-loop/2026/12/15/keyboard-key-repeat/), [마우스의 스크롤이 튈 때 — 설정과 연결, 휠 주변부터 순서대로 확인한다](/sns-affiliate-loop/2026/12/15/mouse-scroll-jump/), [마우스의 클릭이 이중으로 될 때 — 설정과 다른 마우스로 순서대로 확인한다](/sns-affiliate-loop/2026/12/15/mouse-double-click/), [PC의 시계가 어긋날 때 — 자동 설정과 시간대부터 순서대로 확인한다](/sns-affiliate-loop/2026/12/15/pc-time-drift/)
 
 ## 출처
 

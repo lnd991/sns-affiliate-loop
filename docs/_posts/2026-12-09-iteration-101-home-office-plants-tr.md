@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masanızda yeşillik olması, ekrandan uzağa baktığınızda ruh hâlinizi değiştirmeyi kolaylaştırabilir. Öte yandan yanlış yer seçimi veya sulamanın yanlış yapılması yapraklara zarar verebilir ya da toprak ve suyla masanızı kirletebilir. Burada evden çalışma masanıza bitki yerleştirmeyi nasıl düşüneceğinizi düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Masanızda yeşillik olması, ekrandan uzağa baktığınızda ruh hâlinizi değiştirmeyi kolaylaştırabilir. Öte yandan yanlış yer seçimi veya sulamanın yanlış yapılması yapraklara zarar verebilir ya da toprak ve suyla masanızı kirletebilir. Burada evden çalışma masanıza bitki yerleştirmeyi nasıl düşüneceğinizi düzenliyoruz.
 
 ## Bitki yerleştirmeden önce
 
@@ -39,7 +39,7 @@ Masanızda yeşillik olması, ekrandan uzağa baktığınızda ruh hâlinizi de�
 
 ## Çok fazla şey beklemeyin
 
-Süs bitkilerinin havayı temizlediği bazen söylenir, ancak iç mekân hava kalitesi büyük ölçüde havalandırmadan etkilenir ve tek başına bir bitki bunu iyileştirmez. Düzenli havalandırma ile nem ve sıcaklık yönetimine öncelik verin. Genel masa ortamınızı gözden geçirmek için masa düzenleme makalesine, mola verme biçimi için [esneme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) de bakabilirsiniz.
+Süs bitkilerinin havayı temizlediği bazen söylenir, ancak iç mekân hava kalitesi büyük ölçüde havalandırmadan etkilenir ve tek başına bir bitki bunu iyileştirmez. Düzenli havalandırma ile nem ve sıcaklık yönetimine öncelik verin. Genel masa ortamınızı gözden geçirmek için [masa düzenleme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/), mola verme biçimi için [esneme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-102-home-office-stretch/) de bakabilirsiniz.
 
 ## Özet
 

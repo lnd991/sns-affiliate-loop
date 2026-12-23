@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-I biglietti da visita ricevuti dai partner commerciali conviene organizzarli per poterli ritrovare in seguito. Quando scegli un raccoglitore per biglietti da visita, oltre a verificare che i biglietti ci stiano e che le tasche siano sufficienti, decidere in anticipo l'ordine di inserimento aiuta a non perdersi. Per estrarre subito un biglietto consulta anche [Gancio da scrivania: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-hook-checklist/). 
+I biglietti da visita ricevuti dai partner commerciali conviene organizzarli per poterli ritrovare in seguito. Quando scegli un raccoglitore per biglietti da visita, oltre a verificare che i biglietti ci stiano e che le tasche siano sufficienti, decidere in anticipo l'ordine di inserimento aiuta a non perdersi. Per estrarre subito un biglietto consulta anche [Controlli prima di introdurre un portabiglietti da visita — verificare i biglietti da inserire e il luogo di conservazione](/sns-affiliate-loop/it/2026/12/11/business-card-case-checklist/), per conservarli insieme ai documenti [Controlli prima di acquistare una cartella trasparente: i documenti da inserire e come estrarli](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

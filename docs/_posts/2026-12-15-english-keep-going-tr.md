@@ -56,11 +56,11 @@ Aynı çalışmaya devam ederseniz gelişme duygusu soluklaşır. Dinlemeyi, kon
 
 ## 1 satırlık kayıtla «yapabilir hâle geldiğinizi» bırakın
 
-Her seferin sonunda tarih, yapılan şey, yapabilir hâle geldiğiniz 1 şeyi 1 satırla yazın. «Geçen hafta duyamadığım bir cümleyi duyabildim» gibi küçük değişim yeter. Kayıt varsa gelişmiyor gibi hissettiğinizde gerçekten yığılanlara geri bakabilirsiniz. Kaydın tutma biçimi öğrenme süresini kaydettiğinizdeki kontrolde toplanmıştır. Eiken Can-do listesi gibi yapabildiklerinizi listeyle kontrol edebileceğiniz belgeyi birkaç ayda bir bulunduğunuz yeri kontrolde kullanmak da bir fikirdir.
+Her seferin sonunda tarih, yapılan şey, yapabilir hâle geldiğiniz 1 şeyi 1 satırla yazın. «Geçen hafta duyamadığım bir cümleyi duyabildim» gibi küçük değişim yeter. Kayıt varsa gelişmiyor gibi hissettiğinizde gerçekten yığılanlara geri bakabilirsiniz. Kaydın tutma biçimi [öğrenme süresini kaydettiğinizdeki kontrol](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/)de toplanmıştır. Eiken Can-do listesi gibi yapabildiklerinizi listeyle kontrol edebileceğiniz belgeyi birkaç ayda bir bulunduğunuz yeri kontrolde kullanmak da bir fikirdir.
 
 ## Kesildiğinde sıfıra dönmeyin
 
-Yoğun dönemde veya keyifsiz günde öğrenme zorunlu olarak boş kalır. O zaman ilk bölümden baştan yaparsanız yine yarım kalmaya elverişli olur. Geri dönüş durduğunuz yerin hemen öncesindendir, yeniden başlama günü yalnızca 5 dakika diye belirlenir. 1 gün boşluksa sonraki gün yarıdan yarım yapın, 2 gün üst üste boş kalmayın. Durma nedeninin ayrılması ile yeniden başlama adımı İngilizce öğrenmenin yarıda kalmasından yeniden başlama yazısında ayrıntılı ele alınır.
+Yoğun dönemde veya keyifsiz günde öğrenme zorunlu olarak boş kalır. O zaman ilk bölümden baştan yaparsanız yine yarım kalmaya elverişli olur. Geri dönüş durduğunuz yerin hemen öncesindendir, yeniden başlama günü yalnızca 5 dakika diye belirlenir. 1 gün boşluksa sonraki gün yarıdan yarım yapın, 2 gün üst üste boş kalmayın. Durma nedeninin ayrılması ile yeniden başlama adımı [İngilizce öğrenmenin yarıda kalmasından yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/english-restart/) yazısında ayrıntılı ele alınır.
 
 ## Özet
 

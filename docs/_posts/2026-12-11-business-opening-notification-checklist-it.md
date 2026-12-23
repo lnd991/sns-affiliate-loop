@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&
 affiliate_advertiser: "Amazon"
 ---
 
-Se inizi a lavorare come lavoratore autonomo, devi preparare le comunicazioni legate all'apertura dell'attività. Prima di presentarle, verificare le voci da compilare, l'ufficio competente e come conservare le copie rende più semplice procedere. Per iniziare un'attività secondaria da casa consulta anche [Iniziare un'attività secondaria da casa — preparativi per l'avvio e primi passi](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se inizi a lavorare come lavoratore autonomo, devi preparare le comunicazioni legate all'apertura dell'attività. Prima di presentarle, verificare le voci da compilare, l'ufficio competente e come conservare le copie rende più semplice procedere. Per iniziare un'attività secondaria da casa consulta anche [Iniziare un'attività secondaria da casa — preparativi per l'avvio e primi passi](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/), per l'organizzazione di fatture e spese [Deduzione delle spese e fatturazione per i liberi professionisti: la pratica che protegge il reddito](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima della presentazione
 

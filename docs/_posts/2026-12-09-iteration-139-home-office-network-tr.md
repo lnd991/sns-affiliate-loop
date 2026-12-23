@@ -13,12 +13,12 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken bağlantı arızası işi doğrudan durdurabilir. Görüntülü toplantılar ve dosya paylaşımı merkezde olduğu için bağlantı seçerken en yüksek hızdan çok “kopmaması” ve “ayarları kendinizin kontrol edebilmesi” önemlidir. Bu makale, bağlantının nasıl seçileceğini ve belirtiler ortaya çıktığında sorunun nasıl yalıtılacağını ortaya koyar. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Evden çalışırken bağlantı arızası işi doğrudan durdurabilir. Görüntülü toplantılar ve dosya paylaşımı merkezde olduğu için bağlantı seçerken en yüksek hızdan çok “kopmaması” ve “ayarları kendinizin kontrol edebilmesi” önemlidir. Bu makale, bağlantının nasıl seçileceğini ve belirtiler ortaya çıktığında sorunun nasıl yalıtılacağını ortaya koyar.
 
 ## Hat seçimi kriterleri
 
 - **Hız ve istikrar**: Görüntülü toplantılar ve dosya aktarımları için gereken hızı sağlayın ve bağlantı istikrarına öncelik verin.
-- **Sağlayıcı değiştirme veya hat geçişi**: Mevcut bağlantınız istikrarsızsa sağlayıcı değiştirmeyi veya hat geçişini değerlendirin (bkz. ayrıca [Evdeki fiber hattı sipariş etmeden önce kontrol edilecek dört şey](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/) ve [Evden çalışma için evdeki fiber hat geçişi ve yapılması gereken işlemler](/sns-affiliate-loop/tr/2026/12/09/iteration-082-home-office-line-switch/)).
+- **Sağlayıcı değiştirme veya hat geçişi**: Mevcut bağlantınız istikrarsızsa sağlayıcı değiştirmeyi veya hat geçişini değerlendirin (bkz. ayrıca [Evdeki fiber hattı sipariş etmeden önce kontrol edilecek 4 nokta](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/) ve [Evden çalışma için evdeki fiber hat geçişi ve yapılması gereken işlemler](/sns-affiliate-loop/tr/2026/12/09/iteration-082-home-office-line-switch/)).
 - **Kablolu ve kablosuz bağlantıyı ayrı kullanmak**: Önemli işler için kablolu LAN, mobil cihazlar için Wi-Fi kullanın.
 
 ## Wi-Fi ortamının kurulumu

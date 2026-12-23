@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Monitör altındaki boşluğa küçük eşyaları toplarsanız masa üstünün ön kısmını geniş kullanabilirsiniz. Önce konulacak küçük eşyaların yüksekliğini ve monitörün alt kenarından masa üstüne kadar olan yüksekliği ölçün. Yükseklik düşüncesi için monitör yükseltici hazırlama öncesi kontrol listesine, ön tarafın düzeni için masa tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Monitör altındaki boşluğa küçük eşyaları toplarsanız masa üstünün ön kısmını geniş kullanabilirsiniz. Önce konulacak küçük eşyaların yüksekliğini ve monitörün alt kenarından masa üstüne kadar olan yüksekliği ölçün. Yükseklik düşüncesi için [monitör yükseltici hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/monitor-riser-checklist/), ön tarafın düzeni için [masa tepsisi hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/desk-tray-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

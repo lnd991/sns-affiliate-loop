@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "오디오북으로 배우는 고민 — 재택근무 틈의 듣는 방법과 메모"
+title: "오디오북으로 배우는 궁리 — 재택근무 틈의 듣는 방법과 메모"
 description: "오디오북으로 배울 때 듣는 시간의 정하는 방법, 메모 취하는 방법, 내용의 확인 절차를 정리하고, 독서 습관과 조합하는 방법을 정리합니다."
 category: learn
 translation_key: audiobook-learning-habit
@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-오디오북은 이동 시간이나 작업의 틈에 책의 내용을 듣는 방법입니다. 듣는 것만으로 끝내지 않기 위해 듣는 시간과 메모 취하는 방법을 정해 두면 내용을 일에 살리기 쉬워집니다. 종이나 전자책의 독서 습관은 [전자책으로 배움을 계속하는 고민](/sns-affiliate-loop/ko/2026/12/11/ebook-learning-habit/), 학습 계획은 [재택근무의 학습 플랜](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/)도 참고하세요.
+오디오북은 이동 시간이나 작업의 틈에 책의 내용을 듣는 방법입니다. 듣는 것만으로 끝내지 않기 위해 듣는 시간과 메모 취하는 방법을 정해 두면 내용을 일에 살리기 쉬워집니다. 종이나 전자책의 독서 습관은 [전자책으로 배움을 계속하는 궁리](/sns-affiliate-loop/ko/2026/12/11/ebook-learning-habit/), 학습 계획은 [재택근무의 학습 플랜](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/)도 참고하세요.
 
 ## 듣기 전의 확인 항목
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20invoice%20software&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Perangkat lunak faktur adalah alat yang mengurangi kerepotan membuat faktur satu per satu dan menyatukan nomor, pembayaran, serta penyimpanan di satu tempat. Faktur memang bisa dibuat dengan spreadsheet, tetapi semakin banyak jumlahnya, semakin banyak waktu untuk mencari "faktur itu disimpan di mana" atau "apakah sudah dibayar". Sebelum memutuskan berlangganan, tuliskan bentuk faktur Anda dan alur kerja bulanan, maka fitur yang diperlukan bisa dipersempit. Untuk pemeriksaan sebelum mengirim faktur, lihat daftar periksa sebelum menerbitkan faktur pekerja lepas; untuk cara menentukan nomor, lihat [daftar periksa sebelum memperkenalkan pengelolaan nomor faktur pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-invoice-numbering-checklist/); dan untuk dokumen sisi biaya, lihat pemeriksaan sebelum memperkenalkan pengelolaan kuitansi pekerja lepas. Artikel ini berisi iklan afiliasi (tautan produk).
+Perangkat lunak faktur adalah alat yang mengurangi kerepotan membuat faktur satu per satu dan menyatukan nomor, pembayaran, serta penyimpanan di satu tempat. Faktur memang bisa dibuat dengan spreadsheet, tetapi semakin banyak jumlahnya, semakin banyak waktu untuk mencari "faktur itu disimpan di mana" atau "apakah sudah dibayar". Sebelum memutuskan berlangganan, tuliskan bentuk faktur Anda dan alur kerja bulanan, maka fitur yang diperlukan bisa dipersempit. Untuk pemeriksaan sebelum mengirim faktur, lihat [daftar periksa sebelum menerbitkan faktur pekerja lepas](/sns-affiliate-loop/id/2026/12/12/invoice-issuance-checklist/); untuk cara menentukan nomor, lihat [daftar periksa sebelum memperkenalkan pengelolaan nomor faktur pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-invoice-numbering-checklist/); dan untuk dokumen sisi biaya, lihat pemeriksaan sebelum memperkenalkan pengelolaan kuitansi pekerja lepas. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum memulai
 
@@ -23,7 +23,7 @@ Sebelum mencoba versi gratis atau meminta materi, cocokkan keenam butir berikut 
 | --- | --- |
 | Fungsi penerbitan | Apakah bisa membuat penawaran, faktur, dan surat pengiriman; apakah nomor faktur bisa dibuat dengan aturan sendiri; bagaimana keluaran PDF dan cara pengirimannya |
 | Template | Apakah ada kolom tujuan, nomor registrasi, rekening tujuan, dan pemotongan pajak; apakah informasi perusahaan Anda cukup didaftarkan sekali lalu dipakai ulang |
-| Perhitungan otomatis | Apakah jumlah é・harga satuan, pajak konsumsi, pemotongan pajak, dan diskon dihitung ulang dengan benar saat dimasukkan, dan apakah pembulatan bisa dipilih |
+| Perhitungan otomatis | Apakah jumlah × harga satuan, pajak konsumsi, pemotongan pajak, dan diskon dihitung ulang dengan benar saat dimasukkan, dan apakah pembulatan bisa dipilih |
 | Penyimpanan dan pencarian | Apakah faktur lama bisa dicari berdasarkan nomor, tujuan, atau tahun-bulan; apakah status sudah dibayar bisa dicatat; apakah data bisa diekspor |
 | Integrasi | Dari perangkat lunak akuntansi, rekening bank, layanan pembayaran, atau penyimpanan cloud, apakah yang Anda gunakan didukung |
 | Biaya | Biaya bulanan atau tahunan, cakupan gratis, batas jumlah terbitan atau penyimpanan, dan penanganan data saat berhenti berlangganan |

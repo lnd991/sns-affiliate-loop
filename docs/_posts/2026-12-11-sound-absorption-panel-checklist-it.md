@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se l'audio delle riunioni online riecheggia nella stanza, può essere utile valutare un pannello fonoassorbente. Prima della scelta è importante controllare il punto di installazione e le dimensioni. Per la verifica complessiva dell'audio consulta anche [Lista di controllo per blackout e disastri nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-office-disaster-blackout-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se l'audio delle riunioni online riecheggia nella stanza, può essere utile valutare un pannello fonoassorbente. Prima della scelta è importante controllare il punto di installazione e le dimensioni. Per la verifica complessiva dell'audio consulta anche il [controllo audio delle riunioni web](/sns-affiliate-loop/it/2026/12/11/iteration-144-web-meeting-audio-check/) e, per separare gli spazi di lavoro, [la concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

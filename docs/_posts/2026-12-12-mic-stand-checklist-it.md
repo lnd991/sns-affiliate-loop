@@ -42,7 +42,7 @@ Il prezzo non va confrontato solo sul corpo: si guarda il totale comprensivo di 
 
 Una volta installato, si monta il microfono, si regolano altezza e angolazione e si verifica che la posizione resti anche lasciando la mano. Controllare anche che il cavo, muovendolo, non tocchi il microfono e che il morsetto non si sia allentato. Se oscilla, si regolano posizione di fissaggio e serraggio del morsetto.
 
-Articoli correlati: Cosa verificare prima di introdurre un treppiede o supporto per webcam, Cosa verificare prima di introdurre un supporto inclinato per tastiera, Cosa verificare prima di introdurre un antivento per microfono.
+Articoli correlati: [Cosa verificare prima di introdurre un treppiede o supporto per webcam](/sns-affiliate-loop/2026/12/12/webcam-tripod-checklist/), [Cosa verificare prima di introdurre un supporto inclinato per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-tenting-stand-checklist/), [Cosa verificare prima di introdurre un antivento per microfono](/sns-affiliate-loop/2026/12/12/webcam-mic-windscreen-checklist/).
 
 ## Sintesi
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Yan iş web sitelerinde ve iş tanıtım sayfalarında iletişim formu bir iletişim aracı olarak kullanılır. Formu kurmadan önce, hangi alanların toplanacağını, kişisel verilerin nasıl işleneceğini ve gönderim sonrası nasıl yanıt verileceğini önceden belirlemek önemlidir. Web sitesi açmadan önceki kontroller için «Yan iş için web sitesi açmadan önce kontrol edilecekler» sayfasına, müşteri iletişiminin kaydı için «Uzaktan çalışmada müşteri iletişimi» sayfasına da göz atabilirsiniz.
+Yan iş web sitelerinde ve iş tanıtım sayfalarında iletişim formu bir iletişim aracı olarak kullanılır. Formu kurmadan önce, hangi alanların toplanacağını, kişisel verilerin nasıl işleneceğini ve gönderim sonrası nasıl yanıt verileceğini önceden belirlemek önemlidir. Web sitesi açmadan önceki kontroller için [Yan iş için web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/) sayfasına, müşteri iletişiminin kaydı için [Uzaktan çalışmada müşteri iletişimi](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/) sayfasına da göz atabilirsiniz.
 
 ## Kurulumdan önce: kontrol maddeleri
 
@@ -38,7 +38,7 @@ Kurmadan önce aşağıdaki maddeleri kontrol edin.
 - Toplanan alanları yanıt için gerekli kapsamda tutun ve gönderilen bilginin saklama kapsamını belirleyin
 - Yanıt için hedef süre işe uygun değilse yanıt sürecini ayarlayın
 
-İlgili makaleler: [Yan iş web sitesi için alan adı kaydı – kayıt ve yenileme adımlarının kontrolü](/sns-affiliate-loop/tr/2026/12/11/domain-registration-checklist/), [Uygulama geliştirme siparişi – gerekli özelliklerin ve kontrol maddelerinin düzenlenmesi](/sns-affiliate-loop/tr/2026/12/11/app-development-ordering-checklist/), [Makaleye satış ortaklığı reklamı koymadan önce – etiket, içerik ve ortaklık kontrolü](/sns-affiliate-loop/tr/2026/12/10/iteration-142-affiliate-advertising-checklist/)
+Birlikte okunabilecekler: [E-posta imzasını hazırlama ve kontrolü — göndermeden önce yazılacak alanları ve görünümü kontrol etme](/sns-affiliate-loop/tr/2026/12/15/email-signature-setup/), [Vergi ödeme yöntemlerinin kontrolü — ödeme yöntemine göre hazırlığı resmî bilgilerden görme](/sns-affiliate-loop/tr/2026/12/15/tax-payment-method-check/)
 
 ## Kaynaklar
 

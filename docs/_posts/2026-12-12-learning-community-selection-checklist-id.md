@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Komunitas belajar adalah andalan ketika Anda tersendat saat belajar sendiri. Namun, suasana dan aturannya kadang baru jelas setelah ikut. Jika Anda menuliskan item yang ingin diperiksa sebelum masuk, Anda tidak mudah merasa «ternyata tidak seperti yang saya bayangkan» nanti. Jika belajar lewat aplikasi, [cara memilih aplikasi belajar](/sns-affiliate-loop/id/2026/12/12/learning-app-selection-checklist/); jika belajar lewat kursus, cara memilih kursus online; untuk melanjutkan belajar sertifikasi, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/) juga dapat dirujuk.
+Komunitas belajar adalah andalan ketika Anda tersendat saat belajar sendiri. Namun, suasana dan aturannya kadang baru jelas setelah ikut. Jika Anda menuliskan item yang ingin diperiksa sebelum masuk, Anda tidak mudah merasa «ternyata tidak seperti yang saya bayangkan» nanti. Jika belajar lewat aplikasi, [cara memilih aplikasi belajar](/sns-affiliate-loop/id/2026/12/12/learning-app-selection-checklist/); jika belajar lewat kursus, [cara memilih kursus online](/sns-affiliate-loop/id/2026/12/12/online-course-selection-checklist/); untuk melanjutkan belajar sertifikasi, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/) juga dapat dirujuk.
 
 ## Item pemeriksaan sebelum mulai
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Surat penawaran harga adalah dokumen yang menyampaikan rincian per item beserta jumlahnya, tujuan, dan masa berlakunya dalam satu lembar. Jika item yang ditulis ditentukan lebih dulu, Anda dapat mengurangi rincian yang terlewat atau lupa menulis tenggat. Untuk masa berlaku, tentukan apakah ditulis dalam jumlah hari dihitung dari tanggal terbit atau dengan tanggal tenggatnya sendiri. Untuk cara menyajikan jumlah, lihat juga panduan [faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/); untuk menata dokumen yang diterima, lihat panduan berkas tanda terima. Artikel ini berisi iklan afiliasi (tautan produk).
+Surat penawaran harga adalah dokumen yang menyampaikan rincian per item beserta jumlahnya, tujuan, dan masa berlakunya dalam satu lembar. Jika item yang ditulis ditentukan lebih dulu, Anda dapat mengurangi rincian yang terlewat atau lupa menulis tenggat. Untuk masa berlaku, tentukan apakah ditulis dalam jumlah hari dihitung dari tanggal terbit atau dengan tanggal tenggatnya sendiri. Untuk cara menyajikan jumlah, lihat juga panduan [faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/); untuk menata dokumen yang diterima, lihat panduan [berkas tanda terima](/sns-affiliate-loop/id/2026/12/11/receipt-file-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuat
 
@@ -38,7 +38,7 @@ Baca ulang nama perusahaan tujuan dan sapaannya, lalu periksa apakah tanggal dan
 - Sebelum mengirim, periksa lagi pengisian tujuan dan tenggat, pencocokan jumlah dan harga satuan, serta perhitungan total
 - Surat penawaran yang lewat tenggat tidak dipakai ulang; tentukan apakah akan diterbitkan kembali
 
-Bacaan terkait: cara menyampaikan masa berlaku surat penawaran harga — menyiapkan tenggat dan syarat secara tertulis
+Bacaan terkait: [cara menyampaikan masa berlaku surat penawaran harga — menyiapkan tenggat dan syarat secara tertulis](/sns-affiliate-loop/2026/12/15/estimate-validity-period/), [pemeriksaan komunikasi setelah mengirim surat penawaran harga — menentukan masa menunggu jawaban dan kontak berikutnya](/sns-affiliate-loop/2026/12/15/estimate-followup-check/)
 
 ## Referensi
 

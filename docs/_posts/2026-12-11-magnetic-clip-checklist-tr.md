@@ -17,7 +17,7 @@ Mıknatıs klipsi belgeleri veya küçük eşyaları tutar ve metal yüzeylere y
 
 ## Satın almadan önce: kontrol edilecekler
 
-Satın almadan önce aşağıdaki altı maddeyi gerçek nesne ve yüzey üzerinde kontrol edin.
+Satın almadan önce aşağıdaki 6 maddeyi gerçek nesne ve yüzey üzerinde kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |

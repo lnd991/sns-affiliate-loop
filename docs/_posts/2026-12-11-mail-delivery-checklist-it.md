@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nell'attività da casa o nel lavoro secondario può capitare di inviare comunicazioni a lettori e clienti via email. Prima di usare l'invio di email è importante verificare la provenienza della lista dei destinatari, come si raccoglie il consenso e la procedura di disiscrizione. Per la pianificazione delle comunicazioni consulta anche [Gestione dei clienti nel lavoro da casa — comunicazioni e registrazioni che mantengono la fiducia](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nell'attività da casa o nel lavoro secondario può capitare di inviare comunicazioni a lettori e clienti via email. Prima di usare l'invio di email è importante verificare la provenienza della lista dei destinatari, come si raccoglie il consenso e la procedura di disiscrizione. Per la pianificazione delle comunicazioni consulta anche [Content marketing per il lavoro secondario da casa](/sns-affiliate-loop/it/2026/12/09/iteration-132-home-office-content-marketing/) e [Gestione dei clienti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'uso
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengganti biaya yang Anda talangi, jumlah pengembalian karena kesalahan bergantung pada apakah dasar jumlahnya sudah lengkap. Formulir penggantian biaya lebih mudah diisi jika cara menempel tanda terima dan pengecekan total ditentukan lebih dulu. Untuk penyimpanan tanda terima, lihat panduan berkas tanda terima; untuk catatan perjalanan dinas, lihat panduan [laporan perjalanan dinas](/sns-affiliate-loop/id/2026/12/11/business-trip-report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengganti biaya yang Anda talangi, jumlah pengembalian karena kesalahan bergantung pada apakah dasar jumlahnya sudah lengkap. Formulir penggantian biaya lebih mudah diisi jika cara menempel tanda terima dan pengecekan total ditentukan lebih dulu. Untuk penyimpanan tanda terima, lihat panduan [berkas tanda terima](/sns-affiliate-loop/id/2026/12/11/receipt-file-checklist/); untuk catatan perjalanan dinas, lihat panduan [laporan perjalanan dinas](/sns-affiliate-loop/id/2026/12/11/business-trip-report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum mengisi
 

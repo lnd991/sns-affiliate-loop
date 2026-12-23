@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si ordinano stampe come volantini, a volte si usa la stampa online. Prima di ordinare è importante decidere come preparare i dati del manoscritto e come verificare il risultato finito. Per la stampa dei biglietti di auguri di fine anno consulta anche [Procedura per ordinare i biglietti da visita di lavoro — verificare le informazioni e i dati di stampa](/sns-affiliate-loop/it/2026/12/11/business-card-ordering-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si ordinano stampe come volantini, a volte si usa la stampa online. Prima di ordinare è importante decidere come preparare i dati del manoscritto e come verificare il risultato finito. Per la stampa dei biglietti di auguri di fine anno consulta anche [Procedura di verifica per la stampa dei biglietti di auguri di Capodanno per il lavoro](/sns-affiliate-loop/it/2026/12/11/business-new-year-card-printing/), e per l'ordine dei biglietti da visita [Procedura per ordinare i biglietti da visita di lavoro](/sns-affiliate-loop/it/2026/12/11/business-card-ordering-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'ordine
 

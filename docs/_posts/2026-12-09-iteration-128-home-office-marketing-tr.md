@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=marketing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evde çalışma ve yan işlerde evden çalışırken pazarlama ve müşteri kazanma, yan işin büyümesi için esastır. Bu makale, evde başlattığınız yan işi genişletmenin yollarını önerir. 
+Evde çalışma ve yan işlerde evden çalışırken pazarlama ve müşteri kazanma, yan işin büyümesi için esastır. Bu makale, evde başlattığınız yan işi genişletmenin yollarını önerir.
 
 ## Pazarlamanın temel ilkeleri
 
@@ -24,13 +24,13 @@ Evde çalışma ve yan işlerde evden çalışırken pazarlama ve müşteri kaza
 ## Müşteri kazanma yolları
 
 - **Çevrimiçi müşteri kazanma**: Web sitesi, blog, sosyal medya, reklam vb. aracılığıyla çevrimiçi müşteri kazanmayı düşünün. Çevrimiçi müşteri kazanma, evden çalışırken gerçekleştirilebilir.
-- **Yönlendirmeler ve ağlar**: Güvene dayalı olarak müşteri kazanmak için yönlendirmeleri ve ağları kullanın (evde çalışmada müşteri ilişkilerine de bakabilirsiniz).
-- **İçerik pazarlaması**: Yararlı bilgiler sunun ve marka bilinirliği ile güven oluşturun (yan iş için bilgi toplama ve pazar araştırmasına da bakabilirsiniz).
+- **Yönlendirmeler ve ağlar**: Güvene dayalı olarak müşteri kazanmak için yönlendirmeleri ve ağları kullanın (bkz. [evde çalışmada müşteri ilişkileri](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/)).
+- **İçerik pazarlaması**: Yararlı bilgiler sunun ve marka bilinirliği ile güven oluşturun (bkz. [yan iş için bilgi toplama ve pazar araştırması](/sns-affiliate-loop/tr/2026/12/09/iteration-119-home-office-research/)).
 
 ## Pazarlamayı ev ortamıyla bütünleştirme
 
-- **Ev ortamı ve pazarlama**: Pazarlama faaliyetlerinizi desteklemek için pazarlamayı ev ortamınızla (evde çalışma ortamının bütünsel tasarımına da bakabilirsiniz) bütünleştirin.
-- **Zaman yönetimi ve pazarlama**: Sürdürülebilir pazarlama faaliyetleri yürütmek için zaman yönetimini (evde çalışmada zaman yönetimine de bakabilirsiniz) pazarlamayla bütünleştirin.
+- **Ev ortamı ve pazarlama**: Pazarlama faaliyetlerinizi desteklemek için pazarlamayı ev ortamınızla (bkz. [evde çalışma ortamının bütünsel tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/)) bütünleştirin.
+- **Zaman yönetimi ve pazarlama**: Sürdürülebilir pazarlama faaliyetleri yürütmek için zaman yönetimini (bkz. [evde çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)) pazarlamayla bütünleştirin.
 
 ## Özet
 

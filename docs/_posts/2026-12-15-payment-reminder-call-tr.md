@@ -41,13 +41,13 @@ affiliate_advertiser: "Amazon"
 
 Geçmiş e-postalar ve fatura alıcısından faturanın muhasebe değil satış sorumlusuna ulaştığı durumlar da az değildir. Yalnızca telefon numarasını değil sorumlunun adını, bölümünü ve geçmiş iletişim kaydını (gönderim tarihi, hatırlatma geçmişi) açın. Karşı tarafın tatil günlerine ve kabul saatlerine dikkat edip ona uygun bir saatte arayın.
 
-## Teleonda söylenecekleri not edin
+## Telefonda söylenecekleri not edin
 
 Telefonun ana noktalarını tutar (fatura nüshasından kontrol edilen), fatura tarihi, fatura numarası ve ödeme yöntemi (faturada yazılı havale hesabı) olarak dört maddeye indirin. Önce "doğrulama aramasıdır" deyin ve yalnızca olguları sırayla okuyun; suçlayan bir tona düşmek zorlaşır. Karşı yanıt "işlemde", "gelecek hafta göndereceğim" gibi belirsizse yerinde bir sonraki doğrulama gününü somut belirleyin ve nota alın.
 
 ## Duruma göre sonraki hamle
 
-| Durum | Olası neden | Teleonda kontrol edilecek |
+| Durum | Olası neden | Telefonda kontrol edilecek |
 | --- | --- | --- |
 | Ödeme yok | Fatura sorumluya ulaşmadı | Yeniden gönderim olanağı ve teslim onayı |
 | Yalnızca kısmi ödeme | Farkın nedeni (masraf vb.) | Farkın dökümü ve kalanın planı |
@@ -60,12 +60,12 @@ Telefon bitince arama tarihi-saati, karşı tarafın adını, verilen sözleri v
 
 ## Özet
 
-- Teleondan önce fatura nüshası ile ödeme kaydını karşılaştırıp ödenmeme nedenini ayırt edin
+- Telefondan önce fatura nüshası ile ödeme kaydını karşılaştırıp ödenmeme nedenini ayırt edin
 - Sorumlu, bölüm ve geçmiş iletişim kaydını kontrol edip sonra arayın
 - Tutar, fatura tarihi, fatura numarası ve havale hesabı dört maddesini olgu olarak iletin
 - Aramadan sonra sözleri ve sonraki doğrulama gününü kaydedip e-postayla da paylaşın
 
-Fatura düzenleme adımları için fatura düzenleme kontrol listesi yazısına, talep çevresinin düzenlenmesi için evden çalışmada fatura işlemleri yazısına da bakabilirsiniz.
+Fatura düzenleme adımları için fatura düzenleme kontrol listesi yazısına, talep çevresinin düzenlenmesi için [evden çalışmada fatura işlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-134-home-office-invoicing/) yazısına da bakabilirsiniz.
 
 İlgili okumalar için, muhasebe yazılımı değiştirme öncesi kontrol yazısına da bakabilirsiniz.
 

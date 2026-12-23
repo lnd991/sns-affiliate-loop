@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan pembersih udara kecil di sekitar meja, penting untuk memeriksa lokasi penempatan dan cara perawatan sebelum memilih. Sebagai pemeriksaan terkait, lihat juga [pemeriksaan sebelum memasang pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/) dan penataan meja kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mempertimbangkan pembersih udara kecil di sekitar meja, penting untuk memeriksa lokasi penempatan dan cara perawatan sebelum memilih. Sebagai pemeriksaan terkait, lihat juga [pemeriksaan sebelum memasang pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/) dan [penataan meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

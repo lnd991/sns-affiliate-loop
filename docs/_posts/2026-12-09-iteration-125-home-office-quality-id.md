@@ -19,7 +19,7 @@ Untuk pekerjaan dari rumah dalam kerja dari rumah atau pekerjaan sampingan, mana
 
 - **Penetapan standar mutu**: Memperjelas standar mutu pekerjaan dan mendefinisikan ekspektasi hasil. Standar mutu berbeda-beda tergantung sifat pekerjaan atau layanan.
 - **Pemeriksaan mutu**: Menyiapkan daftar periksa atau proses untuk memverifikasi mutu pekerjaan. Pemeriksaan mutu dilakukan sesuai tahap pekerjaan.
-- **Siklus umpan balik**: Memberikan umpan balik hasil pemeriksaan mutu dan mencerminkannya dalam perbaikan (lihat juga produktivitas dan mutu kerja dari rumah).
+- **Siklus umpan balik**: Memberikan umpan balik hasil pemeriksaan mutu dan mencerminkannya dalam perbaikan (lihat juga [produktivitas dan mutu kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Manajemen mutu pekerjaan dari rumah
 
@@ -29,8 +29,8 @@ Untuk pekerjaan dari rumah dalam kerja dari rumah atau pekerjaan sampingan, mana
 
 ## Lingkungan kerja dari rumah dan manajemen mutu
 
-- **Lingkungan dan mutu**: Memadukan lingkungan kerja dari rumah (lihat juga desain menyeluruh lingkungan kerja dari rumah) dengan manajemen mutu, dan menyiapkan lingkungan yang menjamin mutu.
-- **Waktu dan mutu**: Memadukan manajemen waktu (lihat juga manajemen waktu kerja dari rumah) dengan manajemen mutu, dan menjamin mutu secara wajar.
+- **Lingkungan dan mutu**: Memadukan lingkungan kerja dari rumah (lihat juga [desain menyeluruh lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan manajemen mutu, dan menyiapkan lingkungan yang menjamin mutu.
+- **Waktu dan mutu**: Memadukan manajemen waktu (lihat juga [manajemen waktu kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan manajemen mutu, dan menjamin mutu secara wajar.
 
 ## Ringkasan
 

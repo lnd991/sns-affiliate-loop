@@ -65,7 +65,7 @@ Prima della consegna, apri davvero ogni link della bibliografia e verifica che t
 | Stile | Corrisponde al formato richiesto da chi riceve l'elaborato |
 | Link | Tutti si aprono e contenuto e data di consultazione coincidono |
 
-La sistemazione della bibliografia si può combinare con le regole di archiviazione per organizzare i documenti PDF di lavoro e con la verifica finale della procedura di revisione e correzione di un testo per ridurre le sviste prima della consegna.
+La sistemazione della bibliografia si può combinare con le regole di archiviazione per [organizzare i documenti PDF di lavoro](/sns-affiliate-loop/it/2026/12/12/pdf-file-organization/) e con la verifica finale della [procedura di revisione e correzione di un testo](/sns-affiliate-loop/it/2026/12/11/proofreading-writing-checklist/) per ridurre le sviste prima della consegna.
 
 ## Fonti
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Kartu ringkasan adalah kartu yang merangkum isi bab atau bagian menjadi satu kartu. Jika digunakan bersama kartu istilah per item, alur tinjauan ulang lebih mudah dipahami, tetapi jika poin utamanya terlalu padat, kartu menjadi «kartu yang hanya dibaca» dan tidak menjadi latihan mengingat. Sebelum membuat, jika Anda memeriksa dasar satu pertanyaan per kartu dengan Item pemeriksaan sebelum membuat kartu flash, cara memilih poin utama dengan Pemeriksaan sebelum menulis ringkasan, dan waktu tinjauan ulang dengan Pemeriksaan sebelum meninjau ulang buku catatan belajar, item dalam artikel ini akan saling terhubung.
+Kartu ringkasan adalah kartu yang merangkum isi bab atau bagian menjadi satu kartu. Jika digunakan bersama kartu istilah per item, alur tinjauan ulang lebih mudah dipahami, tetapi jika poin utamanya terlalu padat, kartu menjadi «kartu yang hanya dibaca» dan tidak menjadi latihan mengingat. Sebelum membuat, jika Anda memeriksa dasar satu pertanyaan per kartu dengan [Item pemeriksaan sebelum membuat kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), cara memilih poin utama dengan [Pemeriksaan sebelum menulis ringkasan](/sns-affiliate-loop/id/2026/12/12/learning-summary-writing-checklist/), dan waktu tinjauan ulang dengan [Pemeriksaan sebelum meninjau ulang buku catatan belajar](/sns-affiliate-loop/id/2026/12/12/learning-note-review-checklist/), item dalam artikel ini akan saling terhubung.
 
 ## Item pemeriksaan sebelum memulai
 

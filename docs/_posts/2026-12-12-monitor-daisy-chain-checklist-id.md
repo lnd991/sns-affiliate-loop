@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Koneksi daisy chain (berantai) adalah cara menyambungkan satu kabel dari komputer ke monitor pertama, lalu dari terminal output monitor itu ke monitor kedua, ketiga, dan seterusnya. Kabelnya bisa berkurang, tetapi kalau dukungan terminal dan model tidak seragam, layar di tengah rantai tidak akan menyala. Dasar-dasar terminal dijelaskan di cara memilih terminal monitor, kabelnya di [cara memilih kabel DisplayPort](/sns-affiliate-loop/id/2026/12/12/displayport-cable-selection-checklist/), dan monitor secara keseluruhan di [cara memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/).
+Koneksi daisy chain (berantai) adalah cara menyambungkan satu kabel dari komputer ke monitor pertama, lalu dari terminal output monitor itu ke monitor kedua, ketiga, dan seterusnya. Kabelnya bisa berkurang, tetapi kalau dukungan terminal dan model tidak seragam, layar di tengah rantai tidak akan menyala. Dasar-dasar terminal dijelaskan di [cara memilih terminal monitor](/sns-affiliate-loop/id/2026/12/12/monitor-port-selection-checklist/), kabelnya di [cara memilih kabel DisplayPort](/sns-affiliate-loop/id/2026/12/12/displayport-cable-selection-checklist/), dan monitor secara keseluruhan di [cara memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 

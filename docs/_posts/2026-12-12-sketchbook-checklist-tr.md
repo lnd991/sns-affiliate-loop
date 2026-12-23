@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Öğrendiklerinizi şemalarla özetlerken sıraya bakmadan tek bir deftere yazabilmek düzenlemeyi çok kolaylaştırır. Sketch defterinde kullandığınız boyama malzemesi ile kâğıt kalınlığı uyumlu olup olmamasına göre yazma deneyimi değişir; bu yüzden önce bunlara karar verin. Kâğıdın altına koyacak bir şey için yazma tahtası kullanımdan önce denetimi, gevşek sayfaları sabitlemek için panoya yapıştırma cihazı kullanımdan önce denetimi makalelerine bakabilirsiniz.
+Öğrendiklerinizi şemalarla özetlerken sıraya bakmadan tek bir deftere yazabilmek düzenlemeyi çok kolaylaştırır. Sketch defterinde kullandığınız boyama malzemesi ile kâğıt kalınlığı uyumlu olup olmamasına göre yazma deneyimi değişir; bu yüzden önce bunlara karar verin. Kâğıdın altına koyacak bir şey için [yazma tahtası kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/writing-board-checklist/), gevşek sayfaları sabitlemek için [panoya yapıştırma cihazı kullanmadan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/clipboard-checklist/) makalelerine bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -31,6 +31,8 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 ## Kullanmaya başladıktan sonra
 
 Yazmaya başlayınca aynı malzemeyi bir sayfanın her iki yüzünde deneyin ve ne kadar geçtiğine bakın. Su bazlı malzeme kullanınca kâğıt dalgalanıyorsa bastırıp kurumaya bırakın. Bitmiş sayfaları, köşeleri bükülmesin diye defteri düz bir yere koymadan önce kapatın.
+
+İlgili yazı olarak [Kitap kapağı satın almadan önce — sarılacak kitaplar ile takma ve çıkarma kontrolü](/sns-affiliate-loop/tr/2026/12/11/book-cover-checklist/), [Kronometre satın almadan önce — ölçü birimlerini ve kayıt tutma yöntemini kontrol etmek](/sns-affiliate-loop/tr/2026/12/12/stopwatch-checklist/) yazılarını da birlikte inceleyebilirsiniz.
 
 ## Özet
 

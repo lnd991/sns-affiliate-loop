@@ -45,7 +45,7 @@ Jika tahun dipecah dengan tahun masehi dan dipisah per klien, semuanya bisa diam
 
 Jika dokumen satu proyek digabung menjadi satu PDF (kontrak, lampiran, penawaran), lebih mudah ditangani. Setelah digabung, periksa urutan halaman, halaman yang hilang atau ganda, halaman terbalik, halaman kosong, dan jumlah halaman dibandingkan total aslinya.
 
-PDF berkata sandi mungkin perlu dimasukkan kata sandinya sebelum digabung atau dikompresi. PDF besar dipisah per proyek atau tahun, dan file asli disimpan dengan nama lain, jangan dihapus. Untuk daftar isi dan anotasi saat membaca, lihat daftar periksa membuat materi PDF lebih mudah dibaca.
+PDF berkata sandi mungkin perlu dimasukkan kata sandinya sebelum digabung atau dikompresi. PDF besar dipisah per proyek atau tahun, dan file asli disimpan dengan nama lain, jangan dihapus. Untuk daftar isi dan anotasi saat membaca, lihat [daftar periksa membuat materi PDF lebih mudah dibaca](/sns-affiliate-loop/id/2026/12/12/pdf-reading-workflow-checklist/).
 
 ## Buat PDF hasil pindai bisa dicari dengan OCR
 

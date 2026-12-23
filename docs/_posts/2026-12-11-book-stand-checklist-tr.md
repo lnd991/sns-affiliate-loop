@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kitap veya belgeler açıkken çalışırken kitap standı eklemeyi düşünebilirsiniz. Seçmeden önce koyacağınız belgelerin boyutunu ve masada nereye konacağını kontrol edin. Ekran çevresindeki yerleşim için akıllı telefon standı kontrol listesine, öğrenmeyi nasıl sürdüreceğiniz için evden çalışma ve yan işlerde öğrenme alışkanlıkları yazısına bakabilirsiniz.
+Kitap veya belgeler açıkken çalışırken kitap standı eklemeyi düşünebilirsiniz. Seçmeden önce koyacağınız belgelerin boyutunu ve masada nereye konacağını kontrol edin. Ekran çevresindeki yerleşim için [akıllı telefon standı satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/smartphone-stand-checklist/) yazısına, öğrenmeyi nasıl sürdüreceğiniz için [evden çalışma ve yan işlerde öğrenme alışkanlıkları](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

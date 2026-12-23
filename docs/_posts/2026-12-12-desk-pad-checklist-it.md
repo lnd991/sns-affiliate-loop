@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il desk pad è un articolo da considerare quando vuoi usare tastiera e mouse sulla stessa superficie. Stendere un unico grande tappetino migliora l'aspetto, ma cambia anche la praticità del piano e la facilità di pulizia. Prima dell'acquisto, verifica che sia adatto alla tua scrivania e al tuo modo di usarla. Per la differenza rispetto al tappetino consulta anche i controlli prima di introdurre un tappetino da scrivania, e per l'altezza della tastiera i [controlli prima di acquistare un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/).
+Il desk pad è un articolo da considerare quando vuoi usare tastiera e mouse sulla stessa superficie. Stendere un unico grande tappetino migliora l'aspetto, ma cambia anche la praticità del piano e la facilità di pulizia. Prima dell'acquisto, verifica che sia adatto alla tua scrivania e al tuo modo di usarla. Per la differenza rispetto al tappetino consulta anche [i controlli prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/), e per l'altezza della tastiera i [controlli prima di acquistare un vassoio per tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-tray-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 

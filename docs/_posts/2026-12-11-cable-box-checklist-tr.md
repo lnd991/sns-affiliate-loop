@@ -30,15 +30,13 @@ Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
 ## Satın aldıktan sonra
 
-Kullanmaya başladıktan sonra kabloları kutuya yerleştirin ve kolay çıkarılıp çıkarılmadığını, kutunun yere sığıp sığmadığını kontrol edin. Kablolar zor çıkıyorsa içine konulacak kablo kapsamını gözden geçirin. Geçiş konumları uygun değilse kablo güzergâhını ayarlayın.
+Kullanmaya başladıktan sonra kabloları kutuya yerleştirin ve kolay çıkarılıp çıkarılmadığını, kutunun yerleştirme yerine sığıp sığmadığını kontrol edin. Kablolar zor çıkıyorsa içine konulacak kablo kapsamını gözden geçirin. Geçiş konumları uygun değilse kablo güzergâhını ayarlayın.
 
 ## Özet
 
 - Kullanmaya başlamadan önce kablo kapsamını, yerleştirme yerini, boyutu, çıkarma yöntemini, kablo güzergâhını ve fiyat koşullarını kontrol edin
-- Kullanmaya başladıktan sonra kabloları kutuya yerleştirin ve kolay çıkarılıp çıkarılmadığını, kutunun yere sığıp sığmadığını kontrol edin
+- Kullanmaya başladıktan sonra kabloları kutuya yerleştirin ve kolay çıkarılıp çıkarılmadığını, kutunun yerleştirme yerine sığıp sığmadığını kontrol edin
 - Zor çıkarılıyorsa içine konulacak kablo kapsamını gözden geçirin
-
-İlgili yazılar: [Kitap Rafı Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/bookshelf-checklist/), [Kart Standı Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/card-stand-checklist/), [Kablo Tavası Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/cable-tray-checklist/)
 
 ## Kaynaklar
 

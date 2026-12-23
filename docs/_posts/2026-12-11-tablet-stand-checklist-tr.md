@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Tableti koyup çalışmak veya izlemek istediğinizde tablet standı kullanımı düşünülebilir. Seçmeden önce tabletin boyutunu ve yerleştirme yerini kontrol etmek önemlidir. Küçük cihazların konulması için akıllı telefon standı hazırlama öncesi kontrol listesine, belgelerin konulması için kitap standı hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Tableti koyup çalışmak veya izlemek istediğinizde tablet standı kullanımı düşünülebilir. Seçmeden önce tabletin boyutunu ve yerleştirme yerini kontrol etmek önemlidir. Küçük cihazların konulması için [akıllı telefon standı hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/smartphone-stand-checklist/), belgelerin konulması için [kitap standı hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Aldıktan sonra tableti koyun; açıyı ve kararlılığı kontrol edin. Devrilme eğilimi varsa yerleştirme yerini ayarlayın. Şarj kablosu yol kesiyorsa kablo düzenini gözden geçirin.
 
-İlgili yazılar olarak, not standı hazırlama öncesi kontrol — dikilecek notlar ve yerleştirme yeri kontrolü, masa için çöp kutusu hazırlama öncesi kontrol — boyut ve yerleştirme yeri kontrolü ile kulaklık standı hazırlama öncesi kontrol — asma konumu ve kablo kontrolü de birlikte incelenebilir.
+İlgili yazılar olarak, [not standı hazırlama öncesi kontrol — dikilecek notlar ve yerleştirme yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/memo-stand-checklist/), [masa için çöp kutusu hazırlama öncesi kontrol — boyut ve yerleştirme yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-trash-bin-checklist/) ile [kulaklık standı hazırlama öncesi kontrol — asma konumu ve kablo kontrolü](/sns-affiliate-loop/tr/2026/12/11/headset-stand-checklist/) de birlikte incelenebilir.
 
 ## Özet
 

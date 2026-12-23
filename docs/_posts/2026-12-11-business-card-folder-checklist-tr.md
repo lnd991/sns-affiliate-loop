@@ -30,7 +30,7 @@ Edinmeden önce aşağıdaki maddeleri kontrol edin.
 
 ## Edindikten sonra
 
-Edindikten sonra kartvizitleri tek tek koyun ve her katmanın kolay okunup okunmadığını ve kapandığında kartvizitlerin kayıp kaymadığını kontrol edin. Okumak zorsa katmanları kullanma şeklinizi değiştirmeyi deneyin. Kartvizitler kayıyorsa cep derinliğinin kartvizitlere uyup uymadığını gözden geçirin.
+Edindikten sonra kartvizitleri 1'er 1'er koyun ve her katmanın kolay okunup okunmadığını ve kapandığında kartvizitlerin kayıp kaymadığını kontrol edin. Okumak zorsa katmanları kullanma şeklinizi değiştirmeyi deneyin. Kartvizitler kayıyorsa cep derinliğinin kartvizitlere uyup uymadığını gözden geçirin.
 
 ## Özet
 

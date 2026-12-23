@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-카드를 세워 표시할 때 카드 스탠드 도입을 고려하는 경우가 있습니다. 고르기 전에 세울 카드의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 파일 스탠드 관련 확인은 [파일 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/) 글도 참고하세요.
+카드를 세워 표시할 때 카드 스탠드 도입을 고려하는 경우가 있습니다. 고르기 전에 세울 카드의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 관련 확인은 [북 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/book-stand-checklist/)이나 [파일 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

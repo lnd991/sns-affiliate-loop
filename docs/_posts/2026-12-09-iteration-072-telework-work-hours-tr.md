@@ -37,7 +37,7 @@ Uygulamaya geçmeden önce aşağıdaki sırayla karar vermek, işleyişin sapma
 3. Tatil günü, gece veya mesai dışı çalışmanın devam ettiği durumda uyarı yöntemini belirleyin
 4. Vardiyalar arası dinlenme arası ve fazla mesai sınırı gibi uzun çalışmayı önleyecek mekanizmaları birlikte düzenleyin
 
-Ayrıca evden çalışma giderleri ve [yan iş için web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/) yazılarına da bakabilirsiniz.
+Ayrıca [evden çalışma giderleri](/sns-affiliate-loop/tr/2026/12/09/iteration-070-home-office-expenses/) ve [yan iş için web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/) yazılarına da bakabilirsiniz.
 
 ## Özet
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Tulisan kerja dapat terhindar dari kesalahan dan bagian yang sulit dibaca dengan menyunting dan mengoreksinya setelah selesai ditulis. Alur pemeriksaan yang sama dapat digunakan untuk tulisan dalam pekerjaan publikasi maupun untuk komunikasi dengan pelanggan. Untuk perencanaan isi yang dipublikasikan, lihat cara menjalankan pemasaran konten; untuk penanganan pelanggan, lihat juga pelayanan pelanggan saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Tulisan kerja dapat terhindar dari kesalahan dan bagian yang sulit dibaca dengan menyunting dan mengoreksinya setelah selesai ditulis. Alur pemeriksaan yang sama dapat digunakan untuk tulisan dalam pekerjaan publikasi maupun untuk komunikasi dengan pelanggan. Untuk perencanaan isi yang dipublikasikan, lihat [cara menjalankan pemasaran konten](/sns-affiliate-loop/id/2026/12/09/iteration-132-home-office-content-marketing/); untuk penanganan pelanggan, lihat juga [pelayanan pelanggan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan koreksi
 

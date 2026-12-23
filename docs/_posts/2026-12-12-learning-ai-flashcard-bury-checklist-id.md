@@ -22,7 +22,7 @@ Di Anki, dengan Bury Card / Note, kartu atau semua kartu dalam catatan disembuny
 | Operasi | Apa yang terjadi | Cocok untuk |
 | --- | --- | --- |
 | Tunda (Bury) | Tersembunyi sampai besok, lalu kembali otomatis | Hari ini tidak sempat, kartu serupa muncul beruntun |
-| Tunda jadwal (Set Due Date・Reset) | Mengubah tanggal jatuh tempo, memindahkan ke akhir antrean | Menyusun ulang rencana |
+| Tunda jadwal (Set Due Date / Reset) | Mengubah tanggal jatuh tempo, memindahkan ke akhir antrean | Menyusun ulang rencana |
 | Hentikan sementara (Suspend) | Tersembunyi sampai dibatalkan | Isinya sudah usang, dikeluarkan untuk lama |
 
 Menunda jadwal menggeser rencana, menunda hanya mengirim satu ulangan hari ini ke besok, sedangkan menghentikan sementara mengeluarkan kartu sampai Anda sendiri yang mengembalikannya. Jika kartu yang ditunda kemudian dihentikan sementara, status tundanya dibatalkan.
@@ -34,7 +34,7 @@ Menunda jadwal menggeser rencana, menunda hanya mengirim satu ulangan hari ini k
 - Jawabannya belum meyakinkan, jadi ingin memastikan di materi dulu sebelum dihafal
 - Karena kondisi fisik atau waktu, saat ini tidak ingin mengambil keputusan
 
-Sebaliknya, untuk kartu yang sering gagal, jangan lari dengan menunda; pertimbangkan memperbaiki pertanyaannya, memecahnya, atau menghentikannya sementara. Menunda hanya menunda masalah satu hari. Untuk kartu yang sulit, lihat juga "Pemeriksaan kartu leech (kartu sulit)", dan untuk penghentian sementara, "Pemeriksaan saat menilai apakah perlu menghentikan sementara".
+Sebaliknya, untuk kartu yang sering gagal, jangan lari dengan menunda; pertimbangkan memperbaiki pertanyaannya, memecahnya, atau menghentikannya sementara. Menunda hanya menunda masalah satu hari. Untuk kartu yang sulit, lihat juga [Pemeriksaan kartu leech (kartu sulit)](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-leech-checklist/), dan untuk penghentian sementara, [Pemeriksaan saat menilai apakah perlu menghentikan sementara](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-suspend-checklist/).
 
 ## Mengapa tidak menyerahkan keputusan ke AI
 
@@ -45,23 +45,23 @@ Jika riwayat kartu diberikan ke AI, AI bisa menyusun calon kartu yang perlu ditu
 - Jika ditunda sekaligus, kartu sulit hanya kembali bersamaan besok, bebannya tidak berkurang
 - Menunda adalah operasi di dalam aplikasi, jadi AI tidak bisa menjalankannya; pada akhirnya orang yang menekan tombol
 
-Pembagian yang realistis: mintalah AI mengelompokkan calon kartu atau merangkum alasan penundaan, lalu Anda sendiri yang memastikan sebelum menekan tombol. Pembagian peran dengan AI dirangkum di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Pembagian yang realistis: mintalah AI mengelompokkan calon kartu atau merangkum alasan penundaan, lalu Anda sendiri yang memastikan sebelum menekan tombol. Pembagian peran dengan AI dirangkum di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Waktu mengembalikan dan meninjau ulang
 
 - Besok kartu kembali otomatis. Periksa jumlah yang kembali di ringkasan dek
 - Jika ingin mengembalikan di hari yang sama, gunakan Unbury. Namun jika terlalu sering, arti menunda jadi tipis
 - Kartu yang terus ditunda selama beberapa hari adalah tanda pertanyaannya ambigu atau satu kartunya terlalu besar. Pertimbangkan memecah atau memperbaikinya
-- Sebulan sekali, kelompokkan daftar kartu yang ditunda menjadi kembalikan・hentikan sementara・hapus, dan tinjau juga tanggal serta alasannya
+- Sebulan sekali, kelompokkan daftar kartu yang ditunda menjadi kembalikan, hentikan sementara, atau hapus, dan tinjau juga tanggal serta alasannya
 
 Karena menunda itu ringan, jika dibiarkan kartu yang tersembunyi akan menumpuk. Tentukan tanggal untuk mengembalikan dan meninjau, maka tumpukan kartu pun bisa ditangani dengan ritme Anda sendiri.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Hal yang perlu dicek saat menyinkronkan flashcard buatan AI" dan "Daftar periksa untuk mencatat alasan 'menghentikan sementara' flashcard buatan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat menyinkronkan flashcard buatan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-sync-checklist/) dan [Daftar periksa untuk mencatat alasan 'menghentikan sementara' flashcard buatan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/).
 
 ## Ringkasan
 
 - Menunda hanya menyembunyikan sampai besok. Menunda jadwal menggeser tanggal, menghentikan sementara mengeluarkan sampai dikembalikan manual
-- Tentukan dulu kriteria menunda; untuk kartu yang tidak bisa dihafal, prioritaskan memperbaiki・memecah・menghentikan sementara
+- Tentukan dulu kriteria menunda; untuk kartu yang tidak bisa dihafal, prioritaskan memperbaiki, memecah, atau menghentikan sementara
 - Mintalah AI merapikan calon kartu, tetapi keputusan akhir dan operasinya dilakukan sendiri
 - Periksa kartu yang kembali besok, dan sebulan sekali lakukan inventaris kartu yang ditunda
 

@@ -48,7 +48,7 @@ Patokan panduan adalah aktivitas fisik 3 METs atau lebih selama 60 menit atau le
 
 ## 5. Memecah waktu duduk
 
-Duduk lama dikaitkan dengan risiko kesehatan, dan dianjurkan menyela dengan berdiri atau bergerak setiap 30 menit (pomodoro dan pembagian waktu blok).
+Duduk lama dikaitkan dengan risiko kesehatan, dan dianjurkan menyela dengan berdiri atau bergerak setiap 30 menit ([pomodoro dan pembagian waktu blok](/sns-affiliate-loop/id/2026/12/12/pomodoro-time-blocking-checklist/)).
 
 - Setel timer 30 menit, lalu berdiri sekali
 - Lakukan sebagian panggilan telepon atau rapat daring sambil berdiri
@@ -58,7 +58,7 @@ Duduk lama dikaitkan dengan risiko kesehatan, dan dianjurkan menyela dengan berd
 
 ## 6. Mengombinasikan dengan peregangan
 
-- Longgarkan leher, bahu, dan pinggang yang kaku karena postur sama dalam waktu lama ([Peregangan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/), perawatan leher dan bahu)
+- Longgarkan leher, bahu, dan pinggang yang kaku karena postur sama dalam waktu lama ([Peregangan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/), [perawatan leher dan bahu](/sns-affiliate-loop/id/2026/12/12/home-office-neck-shoulder-care-checklist/))
 - Sisipkan peregangan ringan sekitar 5 menit sebelum dan sesudah olahraga
 - Jangan menggunakan gerakan memantul; regangkan perlahan
 - Jika ada kesemutan atau nyeri hebat, hentikan olahraga dan berkonsultasi
@@ -67,11 +67,11 @@ Duduk lama dikaitkan dengan risiko kesehatan, dan dianjurkan menyela dengan berd
 
 - Buat target per minggu, dan catat hari yang tercapai
 - Saat hujan atau sibuk, beralih ke menu yang bisa dilakukan di dalam ruangan
-- Pada hari berolahraga, perhatikan juga tidur dan asupan air (penanganan panas dan asupan air)
+- Pada hari berolahraga, perhatikan juga tidur dan asupan air ([penanganan panas dan asupan air](/sns-affiliate-loop/id/2026/12/12/home-office-heat-hydration-checklist/))
 - Saat kondisi tidak enak, istirahat dan sesuaikan minggu berikutnya
 - Jika nyeri atau sesak napas berlanjut, jangan menilai sendiri; konsultasikan ke fasilitas kesehatan
 
-Sebagai artikel terkait, Anda juga dapat memeriksa Daftar periksa tidur siang saat bekerja dari rumah, Daftar periksa mandiri untuk mencegah nyeri pinggang saat bekerja dari rumah, dan Daftar periksa penanganan tangan dingin saat bekerja dari rumah.
+Sebagai artikel terkait, Anda juga dapat memeriksa Daftar periksa tidur siang saat bekerja dari rumah, [Daftar periksa mandiri untuk mencegah nyeri pinggang saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/home-office-lower-back-care-checklist/), dan Daftar periksa penanganan tangan dingin saat bekerja dari rumah.
 
 ## Ringkasan
 

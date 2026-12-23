@@ -17,7 +17,7 @@ Quando si esternalizzano la realizzazione di un sito web, il design, la scrittur
 
 ## Verificare i presupposti dell'esternalizzazione
 
-Innanzitutto, chiarire lo scopo del lavoro da commissionare e il risultato da consegnare. Per la creazione o il miglioramento di un sito web consulta anche i [controlli prima di creare un sito per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-141-home-office-hp/), mentre per la pianificazione dei contenuti da pubblicare vedi anche come procedere nel content marketing. Il modo di procedere di chi riceve incarichi come lavoro secondario è trattato in come iniziare un lavoro secondario.
+Innanzitutto, chiarire lo scopo del lavoro da commissionare e il risultato da consegnare. Per la creazione o il miglioramento di un sito web consulta anche i [controlli prima di creare un sito per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-141-home-office-hp/), mentre per la pianificazione dei contenuti da pubblicare vedi anche [Content marketing per il lavoro secondario da casa: impostare la pubblicazione dei contenuti](/sns-affiliate-loop/it/2026/12/09/iteration-132-home-office-content-marketing/). Il modo di procedere di chi riceve incarichi come lavoro secondario è trattato in [Iniziare un'attività secondaria da casa](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/).
 
 ## Elementi da definire prima dell'ordine
 
@@ -38,7 +38,7 @@ Nella richiesta scrivi in modo sintetico lo scopo, il risultato da consegnare, i
 
 ## Verifiche durante lo svolgimento
 
-Una volta iniziata la produzione, verifica il risultato a ogni passaggio intermedio e comunica entro i termini se serve una revisione. Se si rende necessario lavoro aggiuntivo, richiedilo dopo aver verificato l'impatto su costi e scadenza. Per l'organizzazione delle transazioni e dei registri consulta anche la contabilizzazione delle spese e le procedure di fatturazione per i liberi professionisti.
+Una volta iniziata la produzione, verifica il risultato a ogni passaggio intermedio e comunica entro i termini se serve una revisione. Se si rende necessario lavoro aggiuntivo, richiedilo dopo aver verificato l'impatto su costi e scadenza. Per l'organizzazione delle transazioni e dei registri consulta anche [Deduzione delle spese e fatturazione per i liberi professionisti](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Riepilogo
 

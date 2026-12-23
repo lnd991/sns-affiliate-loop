@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Belgeleri masanızın yanında dik tutarak saklarken dosya kutusu almayı düşünebilirsiniz. Seçmeden önce, dik konulacak belgelerin kapsamını ve kutunun derinliğini kontrol etmek önemlidir. Belgeleri bölümlere ayırma yöntemi için şeffaf dosya satın alma öncesi kontrol listesine, belgeleri dik tutup okuma yöntemi için [dosya standı satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) de bakabilirsiniz.
+Belgeleri masanızın yanında dik tutarak saklarken dosya kutusu almayı düşünebilirsiniz. Seçmeden önce, dik konulacak belgelerin kapsamını ve kutunun derinliğini kontrol etmek önemlidir. Belgeleri bölümlere ayırma yöntemi için [şeffaf dosya satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/clear-file-checklist/), belgeleri dik tutup okuma yöntemi için [dosya standı satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -32,13 +32,13 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 
 Dosya kutusunu aldıktan sonra belgeleri içine dik olarak yerleştirin; devrilmeden durup durmadıklarını ve kolayca çıkarılıp çıkarılamadıklarını kontrol edin. Devrilme eğilimi varsa koyduğunuz belge miktarını ayarlayın. Çıkarmak zorsa bölmeleri nasıl kullandığınızı yeniden değerlendirin.
 
+İlgili yazılar: [Kutu dosyası satın almadan önce kontrol — montaj ve yerleşim](/sns-affiliate-loop/tr/2026/12/11/box-file-checklist/), [Boru dosya satın almadan önce kontrol — borunun açılıp kapanması ve yerleşim](/sns-affiliate-loop/tr/2026/12/11/pipe-file-checklist/), [Tak dizin satın almadan önce kontrol — takma sırası ve yapıştırma yüksekliği](/sns-affiliate-loop/tr/2026/12/11/tack-index-checklist/)
+
 ## Özet
 
 - Almadan önce belgelerin kapsamını, derinliği, bölmeleri olup olmadığını, saklama yerini, çıkarma yöntemini ve fiyat koşullarını kontrol edin
 - Aldıktan sonra belgeleri dik konumda yerleştirip devrilmeden durup durmadıklarını ve kolayca çıkarılıp çıkarılamadıklarını kontrol edin
 - Devrilme eğilimi varsa koyduğunuz belge miktarını ayarlayın
-
-İlgili makaleler: [Kutu dosyaları satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/box-file-checklist/), [Düz dosya satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/flat-file-checklist/), [Delgeç satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/hole-punch-checklist/)
 
 ## Kaynaklar
 

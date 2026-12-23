@@ -40,7 +40,7 @@ affiliate_advertiser: "Catchy"
 3. 어느 쪽이든 OS의 지원 상황과 동작 요건을 충족하는지 확인한다
 4. 보증과 반품의 조건을 확인한 뒤 구입을 결정한다
 
-관련하여 [재택근무 PC의 업데이트와 유지 보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/)와 재택근무의 마우스와 키보드도 참고하세요.
+관련하여 [재택근무 PC의 업데이트와 유지 보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/)와 [재택근무의 마우스와 키보드](/sns-affiliate-loop/ko/2026/12/09/iteration-088-home-office-input-devices/)도 참고하세요.
 
 ## 정리
 

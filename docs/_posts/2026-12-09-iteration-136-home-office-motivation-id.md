@@ -24,13 +24,13 @@ Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun pekerjaan samping
 ## Menjaga motivasi dalam bekerja dari rumah
 
 - **Refleksi berkala**: Melakukan refleksi secara berkala dan merasakan pertumbuhan (lihat juga [manajemen diri bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-130-home-office-self-management/)).
-- **Koneksi dengan rekan**: Terhubung dengan komunitas online atau rekan untuk mengurangi rasa kesepian (lihat juga kolaborasi tim jarak jauh).
-- **Belajar dan berkembang**: Mempelajari keterampilan baru dan merasakan pertumbuhan (lihat juga kebiasaan belajar bekerja dari rumah dan pekerjaan sampingan).
+- **Koneksi dengan rekan**: Terhubung dengan komunitas online atau rekan untuk mengurangi rasa kesepian (lihat juga [kolaborasi tim jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Belajar dan berkembang**: Mempelajari keterampilan baru dan merasakan pertumbuhan (lihat juga [kebiasaan belajar bekerja dari rumah dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-114-home-office-learning/)).
 
 ## Lingkungan rumah dan menjaga motivasi
 
-- **Lingkungan rumah dan motivasi**: Mengintegrasikan lingkungan rumah (lihat juga desain menyeluruh lingkungan kerja dari rumah) dengan upaya menjaga motivasi untuk memastikan lingkungan yang nyaman untuk bekerja.
-- **Manajemen stres dan motivasi**: Mengintegrasikan manajemen stres (lihat juga manajemen stres bekerja dari rumah) dengan upaya menjaga motivasi untuk menyeimbangkan kesehatan mental dan fisik dengan produktivitas.
+- **Lingkungan rumah dan motivasi**: Mengintegrasikan lingkungan rumah (lihat juga [desain menyeluruh lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan upaya menjaga motivasi untuk memastikan lingkungan yang nyaman untuk bekerja.
+- **Manajemen stres dan motivasi**: Mengintegrasikan manajemen stres (lihat juga [manajemen stres bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-124-home-office-stress/)) dengan upaya menjaga motivasi untuk menyeimbangkan kesehatan mental dan fisik dengan produktivitas.
 
 ## Ringkasan
 

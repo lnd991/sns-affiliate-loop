@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il piano di carico di lavoro non parte dalla «voglia», ma dalla stima del tempo disponibile. Se prima di fissare la tariffa calcoli le ore fatturabili nei controlli prima del calcolo della tariffa da libero professionista, non si crea un disallineamento con il tetto che decidi qui. Per le comunicazioni dopo aver inviato un preventivo vedi la [checklist prima del seguito di un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/), per le condizioni con nuovi clienti i [controlli prima della prima gestione di un cliente](/sns-affiliate-loop/it/2026/12/12/client-onboarding-checklist/).
+Il piano di carico di lavoro non parte dalla «voglia», ma dalla stima del tempo disponibile. Se prima di fissare la tariffa calcoli le ore fatturabili nei [controlli prima del calcolo della tariffa da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-rate-calculation-checklist/), non si crea un disallineamento con il tetto che decidi qui. Per le comunicazioni dopo aver inviato un preventivo vedi la [checklist prima del seguito di un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/), per le condizioni con nuovi clienti i [controlli prima della prima gestione di un cliente](/sns-affiliate-loop/it/2026/12/12/client-onboarding-checklist/).
 
 Per prima cosa scrivi quante ore alla settimana riesci davvero a lavorare. Dal tempo che resta togliendo sonno, pasti, faccende, visite mediche, spostamenti e comunicazioni amministrative, sottrai i tempi di attesa delle conferme e le correzioni necessarie per commessa. Dividendo questo per la durata media di una commessa ottieni un'indicazione di quante riesci a gestirne contemporaneamente.
 
@@ -41,7 +41,7 @@ La revisione tende a slittare per la fretta. Se fissi un giorno, anche breve, a 
 
 Per le commesse concluse confronta il tempo stimato con quello reale e annota in una frase il motivo di una differenza ampia. Se i mesi impegnati continuano, riprenditi prima le pause e decidi se alzare i criteri di rifiuto o rivedere la tariffa.
 
-Tra gli articoli correlati puoi consultare anche i controlli prima di negoziare il prezzo da libero professionista, i [controlli prima del bilancio annuale da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-annual-review-checklist/), i controlli prima di organizzare le detrazioni da libero professionista, i controlli prima del testo di sollecito di pagamento da libero professionista e la verifica contrattuale per modifiche alle specifiche e richieste aggiuntive da libero professionista.
+Tra gli articoli correlati puoi consultare anche [i controlli prima di negoziare il prezzo da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-price-negotiation-checklist/), i [controlli prima del bilancio annuale da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-annual-review-checklist/), [i controlli prima di organizzare le detrazioni da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-tax-deduction-checklist/), [i controlli prima del testo di sollecito di pagamento da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-invoice-reminder-template-checklist/) e [la verifica contrattuale per modifiche alle specifiche e richieste aggiuntive da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-scope-change-checklist/).
 
 ## Riepilogo
 

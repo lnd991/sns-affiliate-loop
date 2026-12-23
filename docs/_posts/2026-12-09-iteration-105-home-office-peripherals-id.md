@@ -39,7 +39,7 @@ Pindahkan perangkat yang tidak dipakai ke laci atau tempat penyimpanan lain. Di 
 - Jauhkan kabel daya dari kabel data sebanyak mungkin
 - Ikat kabel berlebih dengan longgar lalu kencangkan
 
-Untuk rincian penataan kabel, lihat panduan merapikan kabel; untuk pemeriksaan seputar daya, lihat panduan daya dan stopkontak.
+Untuk rincian penataan kabel, lihat [panduan merapikan kabel](/sns-affiliate-loop/id/2026/12/09/iteration-085-home-office-cable-management/); untuk pemeriksaan seputar daya, lihat [panduan daya dan stopkontak](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/).
 
 ## Ringkasan
 

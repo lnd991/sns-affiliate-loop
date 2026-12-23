@@ -28,7 +28,7 @@ Jika PC dipakai setiap hari untuk kerja dari rumah, debu menumpuk, pembuangan pa
 - **Ruang penyimpanan kosong**: Rapikan berkas sementara dan aplikasi yang tidak dipakai. Jika ruang kosong sangat sedikit, pembaruan dan pekerjaan bisa terganggu.
 - **Aplikasi saat startup**: Periksa aplikasi yang berjalan otomatis di Task Manager, lalu nonaktifkan yang tidak perlu.
 - **Antivirus**: Perbarui definisi dan lakukan pemindaian secara berkala. Selama pemindaian, kinerja bisa menjadi lambat.
-- **Cadangan**: Simpan berkas penting di drive eksternal atau cloud. Untuk cadangan, lihat juga artikel cadangan.
+- **Cadangan**: Simpan berkas penting di drive eksternal atau cloud. Untuk cadangan, lihat juga [artikel cadangan](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/).
 
 ## Perhatian terhadap panas dan catu daya
 

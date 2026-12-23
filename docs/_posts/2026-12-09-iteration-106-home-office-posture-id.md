@@ -36,7 +36,7 @@ Saat duduk di kursi, patokannya adalah ketinggian di mana siku hampir membentuk 
 - Ambil jarak yang mudah dilihat dari mata ke layar. Dalam pedoman Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, 40 cm atau lebih dijadikan patokan.
 - Atur agar bagian atas layar sejajar dengan garis pandang atau sedikit di bawahnya.
 - Letakkan layar di depan dan jangan melihat dari samping dalam waktu lama.
-- Menggunakan lengan monitor memudahkan penyesuaian tinggi dan jarak. Silakan lihat juga artikel tentang lengan monitor sebagai referensi.
+- Menggunakan lengan monitor memudahkan penyesuaian tinggi dan jarak. Silakan lihat juga [artikel tentang lengan monitor](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/) sebagai referensi.
 
 ## Pergelangan tangan dan bahu
 
@@ -45,7 +45,7 @@ Saat duduk di kursi, patokannya adalah ketinggian di mana siku hampir membentuk 
 - Jangan menekan pergelangan tangan terlalu kuat ke sandaran pergelangan
 - Letakkan mouse tepat di samping keyboard dan operasikan dengan bahu tetap terbuka
 
-Cara memilih sandaran pergelangan dibahas di [artikel sandaran pergelangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/), sedangkan perangkat input dibahas di artikel mouse dan keyboard.
+Cara memilih sandaran pergelangan dibahas di [artikel sandaran pergelangan](/sns-affiliate-loop/id/2026/12/09/iteration-093-home-office-wrist-rest/), sedangkan perangkat input dibahas di [artikel mouse dan keyboard](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Kebiasaan mengubah postur
 

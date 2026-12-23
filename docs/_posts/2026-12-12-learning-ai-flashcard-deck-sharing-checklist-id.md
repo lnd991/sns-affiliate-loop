@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika materi diserahkan ke AI dan dek dibuat, dalam waktu singkat tersusun puluhan kartu. Namun, jika langsung dibagikan kepada orang lain, bisa ada informasi diri sendiri atau pihak ketiga yang tercampur, sumber kutipan yang hilang, atau format yang tidak terbaca di aplikasi penerima. Dasar-dasar berbagi ada di "Enam hal yang perlu dicek sebelum membagikan flashcard", dan cara membagi dek bisa dipahami di "Hal yang perlu dicek sebelum mulai merapikan dek flashcard". Untuk sikap memastikan keluaran AI, lihat juga "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar". Di sini kami membatasi pembahasan pada situasi menyerahkan dek buatan AI.
+Jika materi diserahkan ke AI dan dek dibuat, dalam waktu singkat tersusun puluhan kartu. Namun, jika langsung dibagikan kepada orang lain, bisa ada informasi diri sendiri atau pihak ketiga yang tercampur, sumber kutipan yang hilang, atau format yang tidak terbaca di aplikasi penerima. Dasar-dasar berbagi ada di [Enam hal yang perlu dicek sebelum membagikan flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-sharing-checklist/), dan cara membagi dek bisa dipahami di [Hal yang perlu dicek sebelum mulai merapikan dek flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-deck-organization-checklist/). Untuk sikap memastikan keluaran AI, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/). Di sini kami membatasi pembahasan pada situasi menyerahkan dek buatan AI.
 
 ## Hal yang dicek
 

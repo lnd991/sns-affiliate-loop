@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-İş sırasında işaretçinin bağlantısının kopması veya şarjın bitmesi işi durdurmaya yatkındır. Seçmeden önce bağlantı yöntemi ile şarjın nasıl alınacağını kontrol etmek önemlidir. Web toplantısı çevresinin kontrolü için web toplantısında ses kontrolü, kamera ayarı için evden çalışmada web kamerası yazılarına da göz atabilirsiniz. 
+İş sırasında işaretçinin bağlantısının kopması veya şarjın bitmesi işi durdurmaya yatkındır. Seçmeden önce bağlantı yöntemi ile şarjın nasıl alınacağını kontrol etmek önemlidir. Web toplantısı çevresinin kontrolü için [web toplantısında ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/), kamera ayarı için [evden çalışmada web kamerası](/sns-affiliate-loop/tr/2026/12/09/iteration-092-home-office-webcam/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Kullanmaya başladıktan sonra kullanılacak cihaza bağlanabildiğini ve şarj yöntemini kontrol edin. Kullanımı zorlaşıyorsa konumu veya tutuş şeklini ayarlayın. Düğmeler zor basılıyorsa dizilimi yeniden kontrol edin.
 
-İlgili yazı olarak kablosuz presenter kullanmadan önce kontrol — uyumlu OS, bağlantı yöntemi, düğmeler, batarya ve fiyat yazısını birlikte inceleyebilirsiniz.
+İlgili yazı olarak [kablosuz presenter kullanmadan önce kontrol — uyumlu OS, bağlantı yöntemi, düğmeler, batarya ve fiyat](/sns-affiliate-loop/tr/2026/12/12/wireless-presenter-checklist/) yazısını birlikte inceleyebilirsiniz.
 
 ## Özet
 

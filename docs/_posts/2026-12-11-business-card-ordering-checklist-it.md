@@ -28,7 +28,7 @@ Prima di ordinare, verificare le seguenti voci.
 | Quantità e tempi di consegna | La quantità necessaria e i tempi di consegna calcolati a ritroso dall'inizio dell'utilizzo sono adeguati? |
 | Formato di consegna | Sono stati verificati il formato dei dati e il metodo di invio richiesti dalla tipografia? |
 
-Se le diciture di dominio e recapiti sono coerenti con quanto trattato in Registrazione del dominio per il sito HP del lavoro secondario, si ottiene una maggiore uniformità delle informazioni.
+Se le diciture di dominio e recapiti sono coerenti con quanto trattato in [Dominio per il sito web dell'attività secondaria: procedura di verifica di registrazione e rinnovo](/sns-affiliate-loop/it/2026/12/11/domain-registration-checklist/), si ottiene una maggiore uniformità delle informazioni.
 
 ## Verifica dei dati di stampa
 
@@ -44,7 +44,7 @@ Se viene mostrata una bozza di stampa, verificare carattere per carattere nome, 
 - Per i dati di stampa, ingrandire per controllare che non vi siano errori di lettura di lettere e simboli, e seguire le indicazioni della tipografia
 - In bozza verificare carattere per carattere i recapiti, e dopo la ricezione controllare informazioni e risultato finale
 
-Articoli simili: [Procedura di ordine per la stampa online — preparazione e controlli dei dati del manoscritto](/sns-affiliate-loop/it/2026/12/11/online-printing-checklist/)
+Articoli simili: [Procedura di ordine per la stampa online — preparazione e controlli dei dati del manoscritto](/sns-affiliate-loop/it/2026/12/11/online-printing-checklist/), [Procedura per affidare l'inserimento dati a un fornitore esterno — verificare l'ambito del lavoro e come procedere](/sns-affiliate-loop/it/2026/12/11/data-entry-outsourcing-checklist/)
 
 ## Fonti
 

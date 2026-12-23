@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si collegano un computer o delle periferiche, può capitare di valutare l'acquisto di un adattatore di conversione. Prima di scegliere è importante verificare il tipo di terminale da collegare e i dispositivi compatibili. Per i controlli sui collegamenti consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Quando si collegano un computer o delle periferiche, può capitare di valutare l'acquisto di un adattatore di conversione. Prima di scegliere è importante verificare il tipo di terminale da collegare e i dispositivi compatibili. Per i controlli sui collegamenti consulta anche [Controlli prima di installare un hub USB-C — verificare dispositivi e connettori](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/), per i collegamenti video [Controlli prima di introdurre un cavo HDMI — verificare tipo di connettore e lunghezza](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

@@ -63,7 +63,7 @@ Zaman damgası, verinin bir zaman noktasında var olduğunu ve ondan sonra deği
 
 ## Kâğıt sözleşmeyi tararken
 
-Kâğıt sözleşmeyi veriye çevirirken de örneği hemen atmayın. Taranan dosyanın çözünürlüğünü, yönünü, sayfa eksikliğini kontrol edin; yazıyı aramak istiyorsanız OCR uygulanmış PDF yapın. Fişin veriye çevrilmesinde olduğu gibi kâğıt ile veriden hangisinin örnek tutulacağını önceden belirlemek önemlidir. Adımlar fişin dijitalleştirilmesi yazısında da işlenir.
+Kâğıt sözleşmeyi veriye çevirirken de örneği hemen atmayın. Taranan dosyanın çözünürlüğünü, yönünü, sayfa eksikliğini kontrol edin; yazıyı aramak istiyorsanız OCR uygulanmış PDF yapın. Fişin veriye çevrilmesinde olduğu gibi kâğıt ile veriden hangisinin örnek tutulacağını önceden belirlemek önemlidir. Adımlar [fişin dijitalleştirilmesi](/sns-affiliate-loop/tr/2026/12/15/receipt-digitization/) yazısında da işlenir.
 
 Vergi saklama koşullarında Ulusal Vergi İdaresi'nin soru-cevap bölümü elektronik işlem verisini "gerçekliğin sağlanması" ve "görünürlüğün sağlanması" yönlerinden açıklar. Gerçeklik zaman damgası, düzeltme ve silme geçmişi; görünürlük ekranın ve yazıcının hazır bulundurulması, arama işlevi vb.'dir. Kendi beyan türünüz için gerekli koşulları resmî bilgiden kontrol edin.
 
@@ -71,7 +71,7 @@ Vergi saklama koşullarında Ulusal Vergi İdaresi'nin soru-cevap bölümü elek
 
 Dijitalleştirmede bulunması güçleşmenin nedeni saklama koşullarından çok adlandırmanın dağınıklığıdır. "2026-12-15_işletmeAdı_işSözleşmesi_akitVersiyonu.pdf" gibi tarih, karşı taraf, sözleşme adı ve durumu sıralayan bir kural belirleyin. Versiyonun üstüne yazmayın, revizyon ayrı dosya olarak kalsın. Saklama yeri hem bulutta hem elinizdeki sürücüde olsun ve düzenli açılıp açılamadığını kontrol edin.
 
-Kâğıt sözleşmeyi koruma konusundaki kontrol sözleşmenin koruma öncesi kontrolü yazısında toplanmıştır.
+Kâğıt sözleşmeyi koruma konusundaki kontrol [sözleşmenin koruma öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/contract-checklist/) yazısında toplanmıştır.
 
 ## Listelemeyle yenilemeyi ve süreleri yönetin
 

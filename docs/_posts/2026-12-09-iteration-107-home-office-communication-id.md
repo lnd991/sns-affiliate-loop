@@ -36,7 +36,7 @@ Dalam rapat online, ekspresi wajah dan cara memberi jeda berbeda dari pertemuan 
 - **Bagikan**: kirim bahan kepada peserta, dan bila perlu letakkan di drive bersama.
 - **Tentukan jadwal berikutnya**: bila perlu, tentukan tanggal saat itu juga dan masukkan ke kalender.
 
-Untuk lingkungan suara rapat, lihat juga artikel tentang headset; untuk memilih alat yang dipakai, lihat juga artikel tentang alat komunikasi.
+Untuk lingkungan suara rapat, lihat juga [artikel tentang headset](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/); untuk memilih alat yang dipakai, lihat juga [artikel tentang alat komunikasi](/sns-affiliate-loop/id/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Ringkasan
 

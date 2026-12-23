@@ -42,7 +42,7 @@ Il fondo di mutuo soccorso per piccole imprese è un regime di liquidazione a co
 - L'intero importo dei contributi è deducibile dal reddito come «deduzione per contributi a fondi di mutuo soccorso per piccole imprese»
 - Anche i contributi anticipati entro un anno sono deducibili allo stesso modo
 - I contributi non possono essere conteggiati come perdite o spese necessarie dell'attività ([Checklist della ripartizione delle spese personali e aziendali](/sns-affiliate-loop/it/2026/12/12/freelance-expense-allocation-checklist/))
-- Conserva le registrazioni delle deduzioni insieme ai documenti per la dichiarazione dei redditi (Preparazione della dichiarazione dei redditi, [Contabilità per la dichiarazione blu](/sns-affiliate-loop/it/2026/12/12/blue-return-bookkeeping-checklist/))
+- Conserva le registrazioni delle deduzioni insieme ai documenti per la dichiarazione dei redditi ([Preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/), [Contabilità per la dichiarazione blu](/sns-affiliate-loop/it/2026/12/12/blue-return-bookkeeping-checklist/))
 
 ## 5. Come si riceve l'indennità
 

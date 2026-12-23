@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat memberi tanda pada dokumen atau catatan, Anda mungkin mempertimbangkan pena sorot. Sebelum memilih, penting untuk memastikan rentang penandaan dan tempat menyimpannya. Untuk pemeriksaan terkait, lihat juga panduan buku catatan dan panduan catatan tempel. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat memberi tanda pada dokumen atau catatan, Anda mungkin mempertimbangkan pena sorot. Sebelum memilih, penting untuk memastikan rentang penandaan dan tempat menyimpannya. Untuk pemeriksaan terkait, lihat juga panduan [buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/) dan panduan [catatan tempel](/sns-affiliate-loop/id/2026/12/11/sticky-notes-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masanızda kablolar dağılıyorsa kablo tutucu kullanmayı düşünebilirsiniz. Bir tane seçmeden önce, sabitlenecek kablo kapsamını ve yeri kontrol etmek önemlidir. Şarjla ilgili yerleşim için [Şarj İstasyonu Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/charging-station-checklist/), kablo seçimi için USB-C Kablo Satın Almadan Önce Kontrol yazılarına bakabilirsiniz.
+Masanızda kablolar dağılıyorsa kablo tutucu kullanmayı düşünebilirsiniz. Bir tane seçmeden önce, sabitlenecek kablo kapsamını ve yeri kontrol etmek önemlidir. Şarjla ilgili yerleşim için [Şarj İstasyonu Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/charging-station-checklist/), kablo seçimi için [USB-C Kablo Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/usb-c-cable-checklist/) yazılarına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -31,6 +31,8 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 ## Kurulumdan sonra
 
 Kullanmaya başladıktan sonra kabloları sabitleyin ve kaymadıklarını ve çıkarılabildiklerini kontrol edin. Kayıyorsa sabitlemenin yerini ayarlayın. Sayı sığmıyorsa sabitlenecek kablo kapsamını yeniden değerlendirin.
+
+İlgili yazılar: [Fare bungee'si satın almadan önce — sabitlenecek kablo ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/mouse-bungee-checklist/), [Priz kapağı satın almadan önce — kapatılacak girişler ve açma-kapama kontrolü](/sns-affiliate-loop/tr/2026/12/11/outlet-cover-checklist/)
 
 ## Özet
 

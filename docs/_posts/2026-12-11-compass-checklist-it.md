@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si tracciano cerchi, si può considerare l'acquisto di un compasso. Prima di scegliere, è importante verificare la dimensione dei cerchi che si vogliono tracciare e dove lo si userà. Per verifiche correlate, consulta anche [Controlli prima di acquistare un portamina (matita meccanica) — spessore della mina e fuoriuscita](/sns-affiliate-loop/it/2026/12/11/mechanical-pencil-checklist/). 
+Quando si tracciano cerchi, si può considerare l'acquisto di un compasso. Prima di scegliere, è importante verificare la dimensione dei cerchi che si vogliono tracciare e dove lo si userà. Per verifiche correlate, consulta anche [Controlli prima di acquistare un righello — cosa misurare e dove riporlo](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/) e [Controlli prima di acquistare un portamina (matita meccanica) — spessore della mina e fuoriuscita](/sns-affiliate-loop/it/2026/12/11/mechanical-pencil-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 

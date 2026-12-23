@@ -13,24 +13,24 @@ affiliate_link: "https://www.amazon.co.jp/s?k=device%20maintenance&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Uzaktan çalışma veya yan iş için evden çalışırken bilgisayar ve çevre birimleri gibi cihazlar işin temelini oluşturur. Bu makale, cihaz seçimi ve bakımına nasıl yaklaşılacağını ve uzun süre kullanabileceğiniz bir araç seti oluşturmayı önerir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Uzaktan çalışma veya yan iş için evden çalışırken bilgisayar ve çevre birimleri gibi cihazlar işin temelini oluşturur. Bu makale, cihaz seçimi ve bakımına nasıl yaklaşılacağını ve uzun süre kullanabileceğiniz bir araç seti oluşturmayı önerir.
 
 ## Cihaz seçimi kriterleri
 
 - **Amaca göre seçim**: Evdeki işinize (ofis işleri, video düzenleme, programlama vb.) uygun olarak ihtiyaç duyduğunuz özellikleri belirleyin.
-- **İkinci el ve yeniden kullanılmış ürünlerden yararlanmak**: Kaliteden ödün vermeden maliyeti düşürmek için ikinci el bilgisayarları ve yeniden kullanılmış ürünleri de değerlendirin (bkz. ayrıca «İş için ikinci el bilgisayar kullanmadan önce»).
+- **İkinci el ve yeniden kullanılmış ürünlerden yararlanmak**: Kaliteden ödün vermeden maliyeti düşürmek için ikinci el bilgisayarları ve yeniden kullanılmış ürünleri de değerlendirin (bkz. ayrıca [İş için ikinci el bilgisayar kullanmadan önce](/sns-affiliate-loop/tr/2026/12/09/iteration-066-used-pc-windows11/)).
 - **Genişletilebilirlik ve onarılabilirlik**: Bellek ve depolamanın genişletilip genişletilemeyeceğini, yedek parçaların kolay bulunup bulunmadığını kontrol edin.
 
 ## Bakım ve kullanım ömrünü uzatma
 
 - **Düzenli temizlik**: Klavye, fare, monitör ve bilgisayarın içindeki tozu düzenli olarak temizleyin.
 - **Yazılım güncellemeleri**: Güvenlik ve performansı korumak için işletim sistemini ve uygulamaları güncel tutun.
-- **Yedekleme**: Önemli verileri düzenli olarak yedekleyerek bir arıza olduğunda riski azaltın (bkz. ayrıca «Evden çalışmada bilgisayar yedekleme ve geri yükleme»).
+- **Yedekleme**: Önemli verileri düzenli olarak yedekleyerek bir arıza olduğunda riski azaltın (bkz. ayrıca [Evden çalışmada bilgisayar yedekleme ve geri yükleme](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/)).
 
 ## Çevre birimleriyle çalışmak
 
-- **Monitörler ve çevre birimleri**: Monitör kolu, klavye ve fare gibi çalışma verimliliğinizi doğrudan etkileyen çevre birimlerini kurun (bkz. ayrıca «Evden çalışmada monitör kolu ve masa ergonomisi», [«Çevre birimlerini düzenleme ve USB hub seçimi»](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/)).
-- **Kablo yönetimi**: Kabloların kazara çekilmemesi veya zarar görmemesi için düzenleyin (bkz. ayrıca «Evden çalışmada kablo düzeni»).
+- **Monitörler ve çevre birimleri**: Monitör kolu, klavye ve fare gibi çalışma verimliliğinizi doğrudan etkileyen çevre birimlerini kurun (bkz. ayrıca [Evden çalışmada monitör kolu ve masa ergonomisi](/sns-affiliate-loop/tr/2026/12/09/iteration-086-home-office-monitor-arm/), [Çevre birimlerini düzenleme ve USB hub seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Kablo yönetimi**: Kabloların kazara çekilmemesi veya zarar görmemesi için düzenleyin (bkz. ayrıca [Evden çalışmada kablo düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-085-home-office-cable-management/)).
 - **Güç yönetimi**: İhtiyaç duymadığınız cihazları kapatmak gibi güç yönetimini titizlikle uygulayın.
 
 ## Özet

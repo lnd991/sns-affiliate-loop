@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Quando si lavora con i clienti da casa, nascono incombenze legate all'invio e allo scambio dei contratti. Anche quando si utilizzano contratti elettronici è importante verificare, prima della stipula, quanto concordato con la controparte, il metodo di verifica dell'identità e le modalità di conservazione successive. Per come gestire il rapporto con i clienti puoi consultare anche l'articolo sulla gestione dei clienti nel lavoro da casa, e per l'organizzazione di fatture e pagamenti l'articolo su registrazione delle spese e procedure di fatturazione per i liberi professionisti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora con i clienti da casa, nascono incombenze legate all'invio e allo scambio dei contratti. Anche quando si utilizzano contratti elettronici è importante verificare, prima della stipula, quanto concordato con la controparte, il metodo di verifica dell'identità e le modalità di conservazione successive. Per come gestire il rapporto con i clienti puoi consultare anche l'articolo sulla [gestione dei clienti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/), e per l'organizzazione di fatture e pagamenti l'articolo su [registrazione delle spese e procedure di fatturazione per i liberi professionisti](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'uso
 

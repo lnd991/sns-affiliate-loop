@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Pada kertas berpetak, jarak garis kotak langsung menjadi acuan dimensi gambar dan tabel, jadi menentukan lebih dulu apa yang ditulis dan seberapa presisi tulisannya akan mengurangi pekerjaan menulis ulang nanti. Sebaiknya ukur dulu jarak kotaknya, lalu buktikan lewat draf apakah isi tulisan muat dalam satu kotak dan berapa kotak yang dipakai sebelum memilih. Untuk membedakan penggunaan kertas berpetak, lihat panduan buku catatan; untuk membaca dimensi, lihat panduan penggaris. Artikel ini berisi iklan afiliasi (tautan produk).
+Pada kertas berpetak, jarak garis kotak langsung menjadi acuan dimensi gambar dan tabel, jadi menentukan lebih dulu apa yang ditulis dan seberapa presisi tulisannya akan mengurangi pekerjaan menulis ulang nanti. Sebaiknya ukur dulu jarak kotaknya, lalu buktikan lewat draf apakah isi tulisan muat dalam satu kotak dan berapa kotak yang dipakai sebelum memilih. Untuk membedakan penggunaan kertas berpetak, lihat panduan [buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk membaca dimensi, lihat panduan [penggaris](/sns-affiliate-loop/id/2026/12/11/ruler-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

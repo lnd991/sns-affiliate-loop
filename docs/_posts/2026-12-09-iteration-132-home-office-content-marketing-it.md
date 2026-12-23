@@ -29,8 +29,8 @@ Nella pubblicazione di contenuti per il lavoro secondario, più della quantità 
 
 ## Integrazione tra ambiente domestico e content marketing
 
-- **Ambiente domestico e pubblicazione**: integrare l'ambiente domestico (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) con il content marketing per supportare la pubblicazione dei contenuti.
-- **Gestione del tempo e pubblicazione**: integrare la gestione del tempo (vedi anche la gestione del tempo nel lavoro da casa) con la pubblicazione per realizzare un'attività sostenibile.
+- **Ambiente domestico e pubblicazione**: integrare l'ambiente domestico (vedi anche la [progettazione complessiva dell'ambiente di lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) con il content marketing per supportare la pubblicazione dei contenuti.
+- **Gestione del tempo e pubblicazione**: integrare la gestione del tempo (vedi anche la [gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)) con la pubblicazione per realizzare un'attività sostenibile.
 
 ## Costruire temi e aggiornamenti
 

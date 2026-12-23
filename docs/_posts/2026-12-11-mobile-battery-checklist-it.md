@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa uno smartphone o un tablet fuori casa, può capitare di valutare l'introduzione di un power bank. Prima di scegliere è importante verificare come si legge la capacità, le porte usate per la ricarica e la facilità di trasporto. Per la verifica dell'ambiente di connessione consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si usa uno smartphone o un tablet fuori casa, può capitare di valutare l'introduzione di un power bank. Prima di scegliere è importante verificare come si legge la capacità, le porte usate per la ricarica e la facilità di trasporto. Per la verifica dell'ambiente di connessione consulta anche [Controlli prima di installare un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/); per rivedere la disposizione, [Controlli prima di introdurre un supporto per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-stand-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

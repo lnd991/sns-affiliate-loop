@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Dengan lengan monitor, bagian bawah layar menjadi lebih lapang, tetapi kabel daya dan kabel video yang mengikuti bagian bergerak lengan menjadi terbuka dan bisa tersangkut setiap kali digerakkan. Penutup kabel adalah komponen yang merapikan kabel mengikuti lengan sekaligus menjaga tampilan dan mencegah kabel tertarik. Namun, kalau ukuran bagian dalamnya tidak cocok, kabel tidak bisa masuk atau tutupnya tidak bisa ditutup. Cara memilih lengan itu sendiri ada di pemeriksaan sebelum memakai lengan monitor, cara memilih kabelnya di pemeriksaan sebelum memakai kabel monitor, dan untuk merapikan kabel meja, lihat juga pemeriksaan sebelum memakai kit pengelolaan kabel meja.
+Dengan lengan monitor, bagian bawah layar menjadi lebih lapang, tetapi kabel daya dan kabel video yang mengikuti bagian bergerak lengan menjadi terbuka dan bisa tersangkut setiap kali digerakkan. Penutup kabel adalah komponen yang merapikan kabel mengikuti lengan sekaligus menjaga tampilan dan mencegah kabel tertarik. Namun, kalau ukuran bagian dalamnya tidak cocok, kabel tidak bisa masuk atau tutupnya tidak bisa ditutup. Cara memilih lengan itu sendiri ada di [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/), cara memilih kabelnya di [pemeriksaan sebelum memakai kabel monitor](/sns-affiliate-loop/id/2026/12/12/monitor-cable-checklist/), dan untuk merapikan kabel meja, lihat juga [pemeriksaan sebelum memakai kit pengelolaan kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 

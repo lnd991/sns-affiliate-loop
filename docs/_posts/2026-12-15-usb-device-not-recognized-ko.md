@@ -65,9 +65,9 @@ USB 허브를 쓰고 있다면 허브를 빼고, PC 본체의 포트에 직접 �
 - 장치 관리자에서 경고 표시나 오류 코드를 확인한다
 - 다른 PC에서도 인식되지 않으면 기기 쪽의 고장을 생각하고, 제조사에 문의한다
 
-PC 주변 손질은 재택근무 PC의 유지보수, 중고 PC의 보는 방법은 중고 PC와 Windows 11 글도 참고하세요.
+PC 주변 손질은 [재택근무 PC의 유지보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/), 중고 PC의 보는 방법은 [중고 PC와 Windows 11](/sns-affiliate-loop/ko/2026/12/09/iteration-066-used-pc-windows11/) 글도 참고하세요.
 
-함께 읽을 거리: USB 허브 경유로 기기가 끊길 때의 확인 — 허브를 빼고 직접 연결하는 분리
+함께 읽을 거리: [USB 허브 경유로 기기가 끊길 때의 확인 — 허브를 빼고 직접 연결하는 분리](/sns-affiliate-loop/2026/12/15/usb-hub-device-drop/), [스마트폰 충전이 느릴 때의 확인 — 케이블·충전기와 온도부터 순서대로 나누기](/sns-affiliate-loop/ko/2026/12/15/smartphone-charging-slow/)
 
 ## 출처
 

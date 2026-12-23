@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-책을 모아 두려는 경우 책장 도입을 고려할 수 있습니다. 고르기 전에 꽂을 책의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 책을 세워 두는 도구는 [북엔드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/bookend-checklist/) 글도 참고하세요.
+책을 모아 두려는 경우 책장 도입을 고려할 수 있습니다. 고르기 전에 꽂을 책의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 책을 세워 두는 도구는 [북엔드의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/bookend-checklist/), 서류를 세우는 수납은 [파일 스탠드의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/)도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 도입한 뒤에는 책을 꽂아서 두는 장소에 들어가는지, 꺼내기 쉬운지 확인합니다. 들어가지 않으면 꽂을 책의 범위를 다시 점검합니다. 두는 장소가 맞지 않으면 둘 위치를 조정합니다.
 
-함께 읽을 거리: [책장 전도·낙하 방지 전 확인 — 두는 장소·쌓는 방법·고정 순서로 살펴보기](/sns-affiliate-loop/ko/2026/12/15/bookshelf-tip-prevention/)
-
 ## 정리
 
 - 도입 전에 책의 범위, 두는 장소, 크기, 선반 수, 조립 방법, 가격 조건을 확인한다
 - 도입 후에는 책을 꽂아서 두는 장소에 들어가는지, 꺼내기 쉬운지 확인한다
 - 들어가지 않으면 꽂을 책의 범위를 다시 점검한다
+
+함께 읽을 거리: [책장 전도·낙하 방지 전 확인 — 두는 장소·쌓는 방법·고정 순서로 살펴보기](/sns-affiliate-loop/ko/2026/12/15/bookshelf-tip-prevention/)
 
 ## 출처
 

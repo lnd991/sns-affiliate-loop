@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando, continuando a scrivere, l'inchiostro diventa più chiaro, c'è il modo di sostituire solo la ricarica senza cambiare il corpo della penna. Per le ricariche, la corrispondenza tra il modello del corpo e la lunghezza della ricarica determina se si inserisce correttamente. Per la scelta del corpo consulta anche [Controlli prima di acquistare inchiostro per penna stilografica — metodo di rabbocco e conservazione](/sns-affiliate-loop/it/2026/12/11/fountain-pen-ink-checklist/). 
+Quando, continuando a scrivere, l'inchiostro diventa più chiaro, c'è il modo di sostituire solo la ricarica senza cambiare il corpo della penna. Per le ricariche, la corrispondenza tra il modello del corpo e la lunghezza della ricarica determina se si inserisce correttamente. Per la scelta del corpo consulta anche [Controlli prima di acquistare una penna a sfera — verificare cosa scrivere e dove riporla](/sns-affiliate-loop/it/2026/12/11/ballpoint-pen-checklist/), per il rabbocco dell'inchiostro [Controlli prima di acquistare inchiostro per penna stilografica — metodo di rabbocco e conservazione](/sns-affiliate-loop/it/2026/12/11/fountain-pen-ink-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

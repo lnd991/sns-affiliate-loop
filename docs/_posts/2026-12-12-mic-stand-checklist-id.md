@@ -42,7 +42,7 @@ Untuk harga, jangan membandingkan hanya harga unit; lihat total termasuk ongkir 
 
 Setelah dipasang, pasang mikrofon, sesuaikan ketinggian dan sudut, lalu pastikan posisinya tetap terjaga saat tangan dilepas. Periksa juga apakah kabel menyentuh mikrofon saat digerakkan dan apakah penjepit longgar. Kalau goyah, sesuaikan posisi pemasangan atau cara mengencangkan penjepit.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai tripod atau stand untuk webcam, pemeriksaan sebelum memakai stand miring keyboard, dan pemeriksaan sebelum memakai wind screen untuk mikrofon.
+Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai tripod atau stand untuk webcam, [pemeriksaan sebelum memakai stand miring keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-tenting-stand-checklist/), dan pemeriksaan sebelum memakai wind screen untuk mikrofon.
 
 ## Ringkasan
 

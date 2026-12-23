@@ -57,7 +57,7 @@ Google'nin Gemini'sinde ücretsiz plan da "görsel üretme ve düzenleme" içeri
 - Beğendiğiniz görseli hemen kaydedin; aynı şeyi yeniden üretmeyin
 - Küçük düzeltmeler için baştan üretmek yerine değişiklik noktalarını bildirin
 
-Limite ulaşmadan önce tüketimi azaltın bölümündeki yöntemler limite ulaşmadan önce işe yarar. Üst sınırın sayılışı hizmete göre değiştiğinden bunlarla mutlaka tasarruf edilemez. Yine de gereksiz üretimi azaltmak her hizmette ortak fayda sağlar. Hafif işleri başka bir hizmete aktarma düşüncesi yapay zekâ sohbetinin ücretsiz kotasını anlamak yazısında toplanmıştır.
+Limite ulaşmadan önce tüketimi azaltın bölümündeki yöntemler limite ulaşmadan önce işe yarar. Üst sınırın sayılışı hizmete göre değiştiğinden bunlarla mutlaka tasarruf edilemez. Yine de gereksiz üretimi azaltmak her hizmette ortak fayda sağlar. Hafif işleri başka bir hizmete aktarma düşüncesi [yapay zekâ sohbetinin ücretsiz kotasını anlamak](/sns-affiliate-loop/tr/2026/12/15/ai-chat-free-tier/) yazısında toplanmıştır.
 
 ## Çıktının ele alınışını da ücretsiz kotanın parçası olarak kontrol edin
 

@@ -41,7 +41,7 @@ Gejala seperti tidak bisa terhubung, menjadi lambat, atau terputus dipisahkan de
 3. Periksa apakah gejala berubah saat jalur diganti (misalnya jalur rumah dan jalur seluler)
 4. Untuk pekerjaan penting seperti rapat, utamakan kestabilan koneksi, dan jika perlu beralih ke koneksi kabel atau bekerja dari rumah
 
-Untuk tindakan menyeluruh pada jaringan, silakan lihat juga panduan keamanan jaringan saat bekerja dari rumah, dan untuk tindakan minimal, silakan lihat juga panduan tindakan keamanan informasi saat bekerja dari rumah.
+Untuk tindakan menyeluruh pada jaringan, silakan lihat juga [Keamanan jaringan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-116-home-office-network-security/), dan untuk tindakan minimal, silakan lihat juga [Tindakan keamanan informasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/).
 
 ## Ringkasan
 

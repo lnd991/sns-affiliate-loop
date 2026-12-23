@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La newsletter è un mezzo per avere contatti periodici con potenziali clienti e clienti esistenti. Una volta iniziato l'invio è difficile smettere, e si prendono in custodia anche gli indirizzi di chi si è iscritto; per questo prima di iniziare decidiamo «per quale scopo, a chi e con quale frequenza inviare». Per le basi del testo vedi i [controlli prima di introdurre modelli di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), per capire i lettori i [controlli prima di introdurre un questionario ai clienti da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-client-questionnaire-checklist/), e per l'ingresso delle pubblicazioni anche i controlli prima di preparare il portfolio.
+La newsletter è un mezzo per avere contatti periodici con potenziali clienti e clienti esistenti. Una volta iniziato l'invio è difficile smettere, e si prendono in custodia anche gli indirizzi di chi si è iscritto; per questo prima di iniziare decidiamo «per quale scopo, a chi e con quale frequenza inviare». Per le basi del testo vedi i [controlli prima di introdurre modelli di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), per capire i lettori i [controlli prima di introdurre un questionario ai clienti da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-client-questionnaire-checklist/), e per l'ingresso delle pubblicazioni anche i [controlli prima di preparare il portfolio](/sns-affiliate-loop/it/2026/12/12/portfolio-preparation-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 

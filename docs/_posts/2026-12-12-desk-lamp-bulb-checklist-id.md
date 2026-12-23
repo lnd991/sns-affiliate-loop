@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=LED%E9%9B%BB%E7%90%83&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengganti bohlam lampu meja, hal pertama yang perlu dipastikan adalah bentuk soket dan apakah lampu yang digunakan sekarang mendukung peredupan. Meskipun bentuknya cocok, memasang bohlam yang tidak mendukung pada lampu dengan fitur peredupan dapat menyebabkan kelipan atau nyala yang terlalu redup. Untuk cara memilih unit lampunya, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk cahaya di bawah monitor, lihat Pemeriksaan sebelum memasang lampu bawah monitor; dan untuk tampilan dalam rapat web, lihat juga Cara menata pencahayaan rapat web. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengganti bohlam lampu meja, hal pertama yang perlu dipastikan adalah bentuk soket dan apakah lampu yang digunakan sekarang mendukung peredupan. Meskipun bentuknya cocok, memasang bohlam yang tidak mendukung pada lampu dengan fitur peredupan dapat menyebabkan kelipan atau nyala yang terlalu redup. Untuk cara memilih unit lampunya, lihat [Pemeriksaan sebelum memasang lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk cahaya di bawah monitor, lihat [Pemeriksaan sebelum memasang lampu bawah monitor](/sns-affiliate-loop/id/2026/12/12/monitor-riser-light-checklist/); dan untuk tampilan dalam rapat web, lihat juga [Cara menata pencahayaan rapat web](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum pembelian
 
@@ -38,7 +38,7 @@ Setelah diganti, pertama pastikan bohlam menyala dan tidak berkelip. Pada lampu 
 - Pada lampu bertipe peredupan, pastikan melalui keterangan bahwa lampu dan bohlam keduanya mendukung
 - Setelah penggantian, periksa nyala, kelipan, kecerahan minimum, dan warna; jika ada masalah, tinjau soket dan rentang produk yang didukung
 
-Artikel terkait: [Persiapan sebelum memilih footrest](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/), [Persiapan sebelum memilih footrest](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)
+Artikel terkait: [Persiapan sebelum memilih footrest](/sns-affiliate-loop/id/2026/12/12/footrest-selection-checklist/)
 
 ## Referensi
 

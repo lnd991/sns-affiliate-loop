@@ -19,18 +19,18 @@ Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad
 
 - **Classificazione dei dati**: si classificano tipo e uso dei dati, come dati di lavoro, dati di apprendimento e dati creativi.
 - **Salvataggio e organizzazione**: si salvano i dati nel posto adeguato e li si mantiene in uno stato ricercabile. Si uniformano le regole di nomi dei file e tag.
-- **Backup**: si esegue regolarmente il backup dei dati importanti per proteggerli (vedi anche [La sedia per il lavoro da casa: misure di sicurezza per l'ambiente della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/).
+- **Backup**: si esegue regolarmente il backup dei dati importanti per proteggerli (vedi anche [Sicurezza di rete per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Gestione dei dati nel lavoro da casa
 
 - **Registrazione dei dati di lavoro**: si registrano conoscenze e risultati ottenuti nel lavoro e li si accumula come conoscenza (vedi anche la [gestione delle informazioni e della conoscenza nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Gestione dei dati di clienti e commesse**: si gestiscono sistematicamente le informazioni su clienti e commesse, assicurando conformità normativa ed efficienza lavorativa.
-- **Gestione dei dati finanziari**: si gestisce l'aspetto finanziario dei dati di lavoro, integrando la contabilizzazione delle spese (vedi anche la registrazione delle spese e le procedure di fatturazione per i freelance) e la gestione delle risorse (vedi anche la gestione di entrate e uscite e il piano finanziario per il lavoro secondario).
+- **Gestione dei dati finanziari**: si gestisce l'aspetto finanziario dei dati di lavoro, integrando la contabilizzazione delle spese (vedi anche [Deduzione delle spese e fatturazione per i liberi professionisti](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/)) e la gestione delle risorse (vedi anche [Gestione delle entrate e delle uscite del lavoro secondario e pianificazione finanziaria](/sns-affiliate-loop/it/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Integrazione di dati e lavoro
 
-- **Dati e progettazione del lavoro**: si integrano gestione dei dati e progettazione del lavoro (vedi anche produttività e qualità nel lavoro da casa), massimizzando l'uso dei dati.
-- **Ambiente e dati**: si integrano ambiente di lavoro da casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) e gestione dei dati, aumentando l'efficienza delle operazioni sui dati.
+- **Dati e progettazione del lavoro**: si integrano gestione dei dati e progettazione del lavoro (vedi anche [Produttività e qualità nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-123-home-office-productivity/)), massimizzando l'uso dei dati.
+- **Ambiente e dati**: si integrano ambiente di lavoro da casa (vedi anche [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) e gestione dei dati, aumentando l'efficienza delle operazioni sui dati.
 
 ## Riepilogo
 

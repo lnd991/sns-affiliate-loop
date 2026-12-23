@@ -53,8 +53,8 @@ Anche la checklist per i lavoratori delle linee guida sul telelavoro del Ministe
 - Compra di più di cibi a lunga conservazione come scatolette e alimenti secchi, e meno di cibi freschi.
 - Scrivi la scadenza dopo l'apertura.
 - Punta a completare «taglia, scalda, impiatta» entro 5 minuti e taglia le verdure il giorno prima.
-- Con un timer da cucina puoi delimitare il tempo di preparazione e del pasto, evitando di mangiare senza controllo.
-- Per l'aerazione fai riferimento a come regolare aerazione e temperatura ambiente.
+- Con un [timer da cucina](/sns-affiliate-loop/it/2026/12/12/kitchen-timer-checklist/) puoi delimitare il tempo di preparazione e del pasto, evitando di mangiare senza controllo.
+- Per l'aerazione fai riferimento a [come regolare aerazione e temperatura ambiente](/sns-affiliate-loop/it/2026/12/12/home-office-ventilation-temperature-checklist/).
 
 ## Riepilogo
 

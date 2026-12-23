@@ -25,12 +25,12 @@ Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituisc
 
 - **Pulizia periodica**: pulire regolarmente la polvere da tastiera, mouse, monitor e interno del PC.
 - **Aggiornamento del software**: mantenere sistema operativo e applicazioni aggiornati per preservare sicurezza e prestazioni.
-- **Backup**: eseguire regolarmente il backup dei dati importanti per ridurre il rischio in caso di guasti (vedi anche Backup e ripristino del PC per il lavoro da casa).
+- **Backup**: eseguire regolarmente il backup dei dati importanti per ridurre il rischio in caso di guasti (vedi anche [Backup e ripristino del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-081-home-office-backup/)).
 
 ## Integrazione con le periferiche
 
-- **Monitor e periferiche**: predisporre periferiche che incidono direttamente sull'efficienza, come braccio per monitor, tastiera e mouse (vedi anche Braccio per monitor ed ergonomia della scrivania per il lavoro da casa, Organizzazione delle periferiche e come scegliere un hub USB).
-- **Gestione dei cavi**: organizzare i cavi per evitare di staccarli o danneggiarli accidentalmente (vedi anche Organizzazione dei cavi per il lavoro da casa).
+- **Monitor e periferiche**: predisporre periferiche che incidono direttamente sull'efficienza, come braccio per monitor, tastiera e mouse (vedi anche [Braccio per monitor ed ergonomia della scrivania per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-086-home-office-monitor-arm/), [Organizzazione delle periferiche e come scegliere un hub USB](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Gestione dei cavi**: organizzare i cavi per evitare di staccarli o danneggiarli accidentalmente (vedi anche [Organizzazione dei cavi per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-085-home-office-cable-management/)).
 - **Gestione dell'alimentazione**: spegnere i dispositivi non necessari e curare la gestione dell'alimentazione.
 
 ## Riepilogo

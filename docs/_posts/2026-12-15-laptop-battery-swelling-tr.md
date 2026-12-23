@@ -44,7 +44,7 @@ Dizüstü bilgisayarın tabanı kalkıyor, dokunmatik yüzeyin çevresi kabarıy
 
 ## Üreticinin desteğine iletişim kurun
 
-Cihazın üreticisi ya da satın alınen mağazanın desteğine iletişim kurup şişmenin belirtisini aktarın. Garanti süresi içinde olup olmadığını, onarım ya da değişimin adımını, paketleyip gönderme yöntemini kontrol edin. Microsoft'un «Caring for your Surface battery» bilgisinde de şişme görüldüğünde desteğe iletişim yönlendirilir. İletişim kurarken ürünün adı ile seri numarasını, belirtiyi ne zaman fark ettiğinizi aktarmak yazışmayı kolaylaştırır. Operatörden satın alınan akıllı telefon operatörün destek kanalıyla da görüşülebilir.
+Cihazın üreticisi ya da satın alınan mağazanın desteğine iletişim kurup şişmenin belirtisini aktarın. Garanti süresi içinde olup olmadığını, onarım ya da değişimin adımını, paketleyip gönderme yöntemini kontrol edin. Microsoft'un «Caring for your Surface battery» bilgisinde de şişme görüldüğünde desteğe iletişim yönlendirilir. İletişim kurarken ürünün adı ile seri numarasını, belirtiyi ne zaman fark ettiğinizi aktarmak yazışmayı kolaylaştırır. Operatörden satın alınan akıllı telefon operatörün destek kanalıyla da görüşülebilir.
 
 ## Belirtiden karar verilir
 
@@ -63,10 +63,10 @@ Değişen ya da onarılan cihaz üreticinin bilgisine uygun şarj edilir. Eski p
 
 - Şişmeden şüphelenilince kullanmayı ve şarjı bırakın
 - Bastırmayın, zorla sökmeyin · çıkarmayın
-- Üretici ya da satın alınen mağazanın desteğine erken iletişim kurun
+- Üretici ya da satın alınan mağazanın desteğine erken iletişim kurun
 - Atma ve geri gönderme üreticiyle belediyenin bilgisine göre yapılır
 
-PC çevresinin bakımı evden çalışma PC bakımı yazısına, ikinci el PC'nin bakış biçimi ikinci el PC ile Windows 11 yazısına da bakılır.
+PC çevresinin bakımı [evden çalışma PC bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) yazısına, ikinci el PC'nin bakış biçimi [ikinci el PC ile Windows 11](/sns-affiliate-loop/tr/2026/12/09/iteration-066-used-pc-windows11/) yazısına da bakılır.
 
 ## Kaynaklar
 

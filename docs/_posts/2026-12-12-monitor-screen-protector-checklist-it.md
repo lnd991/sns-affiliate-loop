@@ -32,7 +32,7 @@ Prima dell'acquisto si verificano in ordine i seguenti punti.
 
 All'arrivo, prima di aprire la confezione, verificare modello, numero di pezzi e accessori. Controllare che ci siano detergente, panno antipolvere, scheda per spingere le bolle: così l'applicazione si fa in una volta. Prima di applicare togliere la polvere dallo schermo e spingere le bolle dal bordo verso il centro. Se restano bolle non strofinare con forza: staccare una volta e verificare sul manuale se si può riapplicare. Dopo l'applicazione verificare scostamenti di misura e sollevamento dei bordi e, per i dubbi, confrontarsi con le condizioni di reso del negozio.
 
-Articoli correlati: Cosa verificare prima di introdurre un filtro pop, [Filtro privacy per monitor](/sns-affiliate-loop/it/2026/12/09/iteration-097-home-office-privacy-filter/).
+Articoli correlati: [Cosa verificare prima di introdurre un filtro pop](/sns-affiliate-loop/it/2026/12/12/pop-filter-checklist/), [Filtro privacy per monitor](/sns-affiliate-loop/it/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Sintesi
 

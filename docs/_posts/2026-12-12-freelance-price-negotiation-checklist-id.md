@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Negosiasi harga tampak dimulai saat menyebutkan nominal, padahal persiapan sebenarnya sudah ditentukan sebelumnya. Jika Anda mengabulkan potongan sementara batas bawah Anda masih kabur, Anda akan kesulitan karena volume kerja di kemudian hari; jika Anda tidak menyiapkan alasan, Anda mudah dipatahkan hanya dengan satu kalimat "tolong lebih murah sedikit". Untuk cara menentukan tarif, lihat [Pemeriksaan sebelum menghitung tarif](/sns-affiliate-loop/id/2026/12/12/freelance-rate-calculation-checklist/); untuk cara menulis nominal yang diajukan, lihat [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/); untuk meninjau syarat, lihat juga Daftar periksa sebelum kontrak.
+Negosiasi harga tampak dimulai saat menyebutkan nominal, padahal persiapan sebenarnya sudah ditentukan sebelumnya. Jika Anda mengabulkan potongan sementara batas bawah Anda masih kabur, Anda akan kesulitan karena volume kerja di kemudian hari; jika Anda tidak menyiapkan alasan, Anda mudah dipatahkan hanya dengan satu kalimat "tolong lebih murah sedikit". Untuk cara menentukan tarif, lihat [Pemeriksaan sebelum menghitung tarif](/sns-affiliate-loop/id/2026/12/12/freelance-rate-calculation-checklist/); untuk cara menulis nominal yang diajukan, lihat [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/); untuk meninjau syarat, lihat juga [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/).
 
 Pertama, tentukan batas bawah untuk menerima proyek ini. Akumulasikan jam kerja, biaya, pajak, dan perkiraan revisi, lalu tuliskan satu nominal yang ke bawahnya Anda akan menolak. Batas bawah tidak perlu ditunjukkan kepada pihak lain, tetapi kalau tidak dijadikan angka, Anda mudah melewatinya tanpa sadar karena arus pembicaraan.
 
@@ -46,7 +46,7 @@ Sebelum negosiasi, periksa keenam item berikut satu per satu dan tuliskan dalam 
 
 Setelah sepakat, cocokkan apakah nominal dan syarat yang sama tercermin di surat penawaran, kontrak, dan faktur. Jika Anda membuat faktur dengan nominal lama, Anda harus menjelaskan selisihnya di kemudian hari. Jika pada pesanan berikutnya muncul nominal sebelumnya, periksa tanggal mulai berlaku yang disepakati lalu koreksi. Untuk proyek yang ditolak, mencatat alasan dan kapan akan menawarkan lagi akan menghindarkan Anda dari mengulang penjelasan yang sama.
 
-Sebagai artikel terkait, Anda juga dapat melihat [Pemeriksaan sebelum menulis pengingat pembayaran untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-invoice-reminder-template-checklist/) dan Konfirmasi kontrak saat perubahan spesifikasi atau permintaan tambahan.
+Sebagai artikel terkait, Anda juga dapat melihat [Pemeriksaan sebelum menulis pengingat pembayaran untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-invoice-reminder-template-checklist/) dan [Konfirmasi kontrak saat perubahan spesifikasi atau permintaan tambahan](/sns-affiliate-loop/id/2026/12/12/freelance-scope-change-checklist/).
 
 ## Ringkasan
 

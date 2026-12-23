@@ -30,7 +30,9 @@ Bekerja dalam waktu lama dari rumah cenderung menimbulkan beban visual dan postu
 
 ## Kolaborasi dengan pengelolaan kabel
 
-- Saat memasang lengan monitor, kabel menjadi lebih mudah tergelincir, jadi kencangkan kabel dengan cable tray atau klip. Jika dikombinasikan dengan cara yang dibahas di artikel penataan kabel, Anda dapat menjaga lingkungan meja tetap rapi.
+- Saat memasang lengan monitor, kabel menjadi lebih mudah tergelincir, jadi kencangkan kabel dengan cable tray atau klip. Jika dikombinasikan dengan cara yang dibahas di [artikel penataan kabel](/sns-affiliate-loop/id/2026/12/09/iteration-085-home-office-cable-management/), Anda dapat menjaga lingkungan meja tetap rapi.
+
+Sebagai artikel terkait, Anda juga dapat memeriksa [kursi kerja untuk kerja dari rumah dan ergonomi](/sns-affiliate-loop/id/2026/12/09/iteration-091-home-office-chair/).
 
 ## Ringkasan
 

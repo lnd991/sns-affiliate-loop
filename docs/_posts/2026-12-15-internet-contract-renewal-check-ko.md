@@ -66,9 +66,9 @@ affiliate_advertiser: "Comu"
 - 갱신하지 않는 경우의 연락 수단과 기한을 메모하고, 캘린더에 넣는다
 - 조건이 애매한 점은 사업자에 확인하고, 회답을 기록에 남긴다
 
-회선 고르기의 기본은 자택의 인터넷 회선 글에서, 택내 네트워크 전체의 재검토는 자택 오피스의 네트워크 글도 참고하세요.
+회선 고르기의 기본은 [자택의 인터넷 회선](/sns-affiliate-loop/ko/2026/12/09/iteration-068-home-internet-line/) 글에서, 택내 네트워크 전체의 재검토는 [자택 오피스의 네트워크](/sns-affiliate-loop/ko/2026/12/09/iteration-139-home-office-network/) 글도 참고하세요.
 
-함께 읽을거리: 스마트폰의 데이터 통신량을 확인할 때 — 단말의 표시와 앱별 내역에서 본다
+함께 읽을거리: [스마트폰의 데이터 통신량을 확인할 때 — 단말의 표시와 앱별 내역에서 본다](/sns-affiliate-loop/ko/2026/12/15/mobile-data-usage-check/)
 
 ## 출처
 

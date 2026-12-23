@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Flashcard yang menggabungkan gambar dan kata cocok untuk memantapkan kosakata sambil mengingat bentuk atau situasinya. Namun, bukan berarti gambar yang mencolok lebih mudah dihafal; kemudahan pengulangan berubah tergantung apakah gambar menunjukkan makna secara tunggal. Sebelum mulai membuat, pastikan pembagian peran gambar dan teks dalam [item pemeriksaan sebelum membuat flashcard dengan gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-checklist/), perkiraan usaha menggambar dalam [item pemeriksaan sebelum membuat flashcard tulisan tangan atau bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-drawing-checklist/), dan tips menjaga diagram tetap sederhana dalam pemeriksaan sebelum memakai ilustrasi belajar.
+Flashcard yang menggabungkan gambar dan kata cocok untuk memantapkan kosakata sambil mengingat bentuk atau situasinya. Namun, bukan berarti gambar yang mencolok lebih mudah dihafal; kemudahan pengulangan berubah tergantung apakah gambar menunjukkan makna secara tunggal. Sebelum mulai membuat, pastikan pembagian peran gambar dan teks dalam [item pemeriksaan sebelum membuat flashcard dengan gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-checklist/), perkiraan usaha menggambar dalam [item pemeriksaan sebelum membuat flashcard tulisan tangan atau bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-drawing-checklist/), dan tips menjaga diagram tetap sederhana dalam [pemeriksaan sebelum memakai ilustrasi belajar](/sns-affiliate-loop/id/2026/12/12/learning-visual-aids-checklist/).
 
 ## Item pemeriksaan sebelum mulai
 

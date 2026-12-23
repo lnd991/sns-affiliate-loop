@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-데이터를 주고받거나 저장할 때 USB 메모리를 쓰는 경우, 연결할 단자의 종류와 저장할 데이터의 범위를 확인해 두는 것이 중요합니다. 보관처의 확인은 외장 SSD 도입 전 확인 글을, 백업 절차는 PC 백업과 복구 글도 참고할 수 있습니다.
+데이터를 주고받거나 저장할 때 USB 메모리를 쓰는 경우, 연결할 단자의 종류와 저장할 데이터의 범위를 확인해 두는 것이 중요합니다. 보관처의 확인은 [외장 SSD 도입 전 확인](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/) 글을, 백업 절차는 [PC 백업과 복구](/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/) 글도 참고할 수 있습니다.
 
 ## 도입 전 확인 항목
 

@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20brush&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Untuk membersihkan debu yang menumpuk di celah tombol keyboard, orang kadang mempertimbangkan membeli sikat. Karena kemudahan pemakaian bergantung pada apakah ujung bulu dapat menjangkau sela tombol, bandingkan bentuk keyboard yang Anda miliki dengan kegunaan sikat sebelum membeli. Baca petunjuknya, dan untuk hal yang belum jelas, periksa panduan produsen. Untuk pembersihan secara umum, lihat pemeriksaan sebelum memakai kit pembersih keyboard; untuk debu di celah, lihat juga pemeriksaan sebelum memakai air duster. Artikel ini berisi iklan afiliasi (tautan produk).
+Untuk membersihkan debu yang menumpuk di celah tombol keyboard, orang kadang mempertimbangkan membeli sikat. Karena kemudahan pemakaian bergantung pada apakah ujung bulu dapat menjangkau sela tombol, bandingkan bentuk keyboard yang Anda miliki dengan kegunaan sikat sebelum membeli. Baca petunjuknya, dan untuk hal yang belum jelas, periksa panduan produsen. Untuk pembersihan secara umum, lihat [pemeriksaan sebelum memakai kit pembersih keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cleaning-kit-checklist/); untuk debu di celah, lihat juga [pemeriksaan sebelum memakai air duster](/sns-affiliate-loop/id/2026/12/11/air-duster-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 Kekerasan bulu memengaruhi dampaknya pada permukaan dan cetakan tombol. Bulu keras lebih mudah mengeluarkan debu di bagian dalam, tetapi jika terlalu menggosok tepi tutup tombol atau cetakannya bisa menyebabkan goresan. Untuk tombol tipis atau tombol dengan permukaan licin, bulu lembut lebih cocok.
 
@@ -35,7 +35,7 @@ Sebelum membeli atau memakai, periksa item berikut.
 
 Setelah tiba, sapukan ujung bulu dengan ringan di tangan untuk memastikan bulunya tidak rontok. Matikan keyboard sebelum dipakai, masukkan ujung bulu lurus ke sela tombol, dan sapukan debu keluar dengan gerakan pendek tanpa mendorongnya ke dalam. Debu yang tersapu lebih sulit kembali ke celah jika disedot dengan air duster atau penyedot debu. Untuk sikat yang bisa dicuci, keringkan benar-benar setelah dicuci dan pakai hanya setelah sepenuhnya kering. Ujung bulu yang lembap dapat meninggalkan air pada tombol. Jika ujung bulu mulai mekar, jangan memaksakan tenaga; periksa panduan produsen.
 
-Artikel terkait yang dapat Anda periksa: pemeriksaan sebelum memakai konektor aviation untuk keyboard, pemeriksaan papan sirkuit keyboard yang mendukung hot-swap, serta penanganan saat air tumpah di keyboard — langkah mematikan daya lalu mengeringkannya.
+Artikel terkait yang dapat Anda periksa: [pemeriksaan sebelum memakai konektor aviation untuk keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-aviation-connector-checklist/), [pemeriksaan papan sirkuit keyboard yang mendukung hot-swap](/sns-affiliate-loop/id/2026/12/12/keyboard-pcb-hotswap-checklist/), serta penanganan saat air tumpah di keyboard — langkah mematikan daya lalu mengeringkannya.
 
 ## Ringkasan
 

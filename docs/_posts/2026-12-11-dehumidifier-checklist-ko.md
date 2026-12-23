@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G1TD8CTB/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-실내 습도를 낮추려는 경우 제습기 도입을 고려할 수 있습니다. 고르기 전에 두는 장소와 탱크 취급을 확인해 두는 것이 중요합니다. 습도를 올리는 가전은 [책상 가습기 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-humidifier-checklist/) 글도 참고하세요.
+실내 습도를 낮추려는 경우 제습기 도입을 고려할 수 있습니다. 고르기 전에 두는 장소와 탱크 취급을 확인해 두는 것이 중요합니다. 습도를 올리는 가전은 [책상 가습기 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-humidifier-checklist/), 공기 관련 가전은 [소형 공기청정기의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/air-purifier-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -31,6 +31,8 @@ affiliate_advertiser: "Amazon"
 ## 도입 후 확인
 
 도입한 뒤에는 두는 장소에 놓고 운전할 수 있는지, 탱크를 다룰 수 있는지 확인합니다. 다루기 어려우면 두는 장소를 조정합니다. 운전할 수 없으면 운전 방법을 다시 점검합니다.
+
+관련 글로 [송곳의 도입 전 확인 — 쓰는 상황과 끝의 취급 확인](/sns-affiliate-loop/ko/2026/12/11/awl-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

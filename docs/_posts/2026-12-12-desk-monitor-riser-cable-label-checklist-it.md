@@ -53,6 +53,8 @@ Misura se larghezza e profondità del rialzo sbordano dal piano della scrivania.
 
 Le etichette sono spesso vendute a numero di pezzi e il rialzo può avere accessori venduti a parte. Confronta il totale comprensivo di etichette e rialzo, spedizione, imposta, fascette o luce aggiuntive, e controlla anche le condizioni di reso. Calcolando in anticipo il numero necessario (numero di cavi per le due estremità) eviti acquisti successivi.
 
+Come articoli correlati puoi consultare anche [le verifiche prima di introdurre un rialzo per monitor con ancoraggi per cavi sotto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-cable-anchor-checklist/), [le verifiche prima di introdurre un rialzo per monitor con scatola organizza-cavi sotto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-cable-organizer-checklist/) e [le verifiche prima di introdurre un rialzo per monitor con avvolgicavo sotto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-cable-winder-checklist/).
+
 ## Riepilogo
 
 - Per le etichette scegli larghezza e altezza in modo che il testo stia su una riga e adattale allo spessore del cavo

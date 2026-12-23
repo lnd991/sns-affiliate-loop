@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-I dispositivi per la smart home possono essere integrati anche nell'ambiente di lavoro da casa come mezzo per automatizzare il funzionamento di illuminazione ed elettrodomestici. Decidere in anticipo utilizzo e criteri di configurazione aiuta a prevenire malfunzionamenti e difficoltà d'uso. Per la scelta dell'illuminazione puoi consultare anche l'articolo sull'illuminazione per il lavoro da casa, e per l'organizzazione dell'alimentazione l'articolo sulla gestione dell'alimentazione per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+I dispositivi per la smart home possono essere integrati anche nell'ambiente di lavoro da casa come mezzo per automatizzare il funzionamento di illuminazione ed elettrodomestici. Decidere in anticipo utilizzo e criteri di configurazione aiuta a prevenire malfunzionamenti e difficoltà d'uso. Per la scelta dell'illuminazione puoi consultare anche l'articolo sull'[illuminazione per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-089-home-office-lighting/), e per l'organizzazione dell'alimentazione l'articolo sulla [gestione dell'alimentazione per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

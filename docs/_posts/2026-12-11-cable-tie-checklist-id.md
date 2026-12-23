@@ -32,7 +32,7 @@ Sebelum digunakan, periksa item berikut.
 
 Setelah digunakan, ikat kabel dan periksa apakah bisa diikat tanpa terlalu kencang serta apakah muat di tempat penempatan. Jika terlalu kencang, tinjau kembali kekuatan mengencangkan. Jika panjangnya berlebih, sesuaikan posisi pemotongan.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai bungee mouse — kabel yang dipasang dan tempat penempatannya, serta [pemeriksaan sebelum memakai cincin kartu — kartu yang diikat dan diameternya](/sns-affiliate-loop/id/2026/12/11/card-ring-checklist/).
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai bungee mouse — periksa kabel yang difiksasi dan tempat meletakkannya](/sns-affiliate-loop/id/2026/12/11/mouse-bungee-checklist/) serta [pemeriksaan sebelum memakai cincin kartu — kartu yang diikat dan diameternya](/sns-affiliate-loop/id/2026/12/11/card-ring-checklist/).
 
 ## Ringkasan
 

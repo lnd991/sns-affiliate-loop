@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Menjadikan celah di bawah dudukan monitor sebagai tempat tanaman hias akan membuat meja lebih rapi sekaligus menaikkan ketinggian layar. Namun, area di bawah dudukan juga dekat dengan monitor dan kabel, sehingga air siraman bisa mengenainya. Selain kecocokan tampilan, pastikan lebih dahulu apakah pot muat dan apakah tetap aman meski air tumpah. Artikel ini berisi iklan afiliasi (tautan produk).
 
-Dasar penyesuaian ketinggian ada di Pemeriksaan sebelum memasang dudukan monitor; untuk tempat tanaman, lihat Pemeriksaan sebelum memasang dudukan tanaman untuk meja; untuk alas antislip di bawah pot, [Pemeriksaan sebelum memasang alas antislip untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-anti-slip-pad-checklist/) juga dapat menjadi acuan.
+Dasar penyesuaian ketinggian ada di [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk tempat tanaman, lihat [Pemeriksaan sebelum memasang dudukan tanaman untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-plant-stand-checklist/); untuk alas antislip di bawah pot, [Pemeriksaan sebelum memasang alas antislip untuk meja](/sns-affiliate-loop/id/2026/12/12/desk-anti-slip-pad-checklist/) juga dapat menjadi acuan.
 
 ## Poin pemeriksaan sebelum pemasangan
 

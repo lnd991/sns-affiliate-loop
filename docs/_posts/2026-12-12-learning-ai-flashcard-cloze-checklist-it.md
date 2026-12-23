@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-L'IA svolge subito il lavoro di nascondere una parte di una frase data e trasformarla in una scheda cloze. Tuttavia, se si memorizzano gli spazi vuoti così come sono, si mescolano facilmente schede in cui il contesto è stato cancellato troppo e non si riesce a rispondere, o schede ambigue in cui entrano più parole. Prima di iniziare, se si fissano le basi degli spazi vuoti in Verifiche prima di iniziare a creare schede cloze e le si confronta con Verifiche prima di creare flashcard con spazi da riempire (fill-in-the-blank), si separa la parte da lasciare all'IA e quella da correggere da soli. È importante anche usarle con la premessa di non accettare ciecamente le risposte, come in Verifiche prima di usare un assistente di studio IA nello studio.
+L'IA svolge subito il lavoro di nascondere una parte di una frase data e trasformarla in una scheda cloze. Tuttavia, se si memorizzano gli spazi vuoti così come sono, si mescolano facilmente schede in cui il contesto è stato cancellato troppo e non si riesce a rispondere, o schede ambigue in cui entrano più parole. Prima di iniziare, se si fissano le basi degli spazi vuoti in [Verifiche prima di iniziare a creare schede cloze](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-cloze-checklist/) e le si confronta con [Verifiche prima di creare flashcard con spazi da riempire (fill-in-the-blank)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-fill-in-blank-checklist/), si separa la parte da lasciare all'IA e quella da correggere da soli. È importante anche usarle con la premessa di non accettare ciecamente le risposte, come in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Voci da verificare prima della creazione
 
@@ -44,7 +44,7 @@ Creare molte schede dalla stessa frase cambiando solo il punto nascosto aumenta 
 
 Dopo qualche giorno d'uso si registra se si riusciva a rispondere solo vedendo lo spazio vuoto o se ci si fermava perché mancava il contesto. Per le schede troppo facili si cambia la parola nascosta o si accorcia la frase; per quelle troppo difficili si toglie uno spazio vuoto o si aggiungono indizi. Se si sente che le risposte sono multiple, non si aggiungono soluzioni alternative sul retro: si riscrive la frase per avere una sola risposta. Anche rileggere una volta con parole proprie, senza memorizzare così com'è la frase creata dall'IA, fa parte della revisione.
 
-Come articoli correlati si possono consultare anche Voci da verificare quando si creano schede concettuali con l'IA, Voci da verificare quando si creano schede di definizione con l'IA e Voci da verificare quando si creano schede con spazio da riempire.
+Come articoli correlati si possono consultare anche [Voci da verificare quando si creano schede concettuali con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-concept-checklist/), [Voci da verificare quando si creano schede di definizione con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-definition-checklist/) e [Voci da verificare quando si creano schede con spazio da riempire](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-fill-blank-checklist/).
 
 ## Riepilogo
 

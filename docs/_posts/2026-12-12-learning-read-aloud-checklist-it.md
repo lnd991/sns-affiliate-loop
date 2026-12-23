@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-La lettura ad alta voce è uno studio che verifica a voce la pronuncia delle parole e le pause delle frasi, che la lettura silenziosa tende a saltare. Iniziando senza decidere lo scopo, l'unico obiettivo diventa leggere veloce, e non si capisce più dove correggere. Come esercizi simili, fai riferimento anche allo [shadowing in inglese: come iniziare](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/) per seguire i suoni dell'inglese, e a verifiche prima di imparare con note audio per usare la registrazione nello studio.
+La lettura ad alta voce è uno studio che verifica a voce la pronuncia delle parole e le pause delle frasi, che la lettura silenziosa tende a saltare. Iniziando senza decidere lo scopo, l'unico obiettivo diventa leggere veloce, e non si capisce più dove correggere. Come esercizi simili, fai riferimento anche allo [shadowing in inglese: come iniziare](/sns-affiliate-loop/it/2026/12/12/english-shadowing-checklist/) per seguire i suoni dell'inglese, e a [verifiche prima di imparare con note audio](/sns-affiliate-loop/it/2026/12/12/learning-audio-notes-checklist/) per usare la registrazione nello studio.
 
 La lettura ad alta voce ha la comodità di poter iniziare subito aprendo il materiale, ma è anche uno studio che, saltando i preparativi, tende a finire in «ho solo letto». Se prima di iniziare si decide per cosa leggere, quale testo leggere e dove fermarsi, anche una pratica breve per volta si accumula.
 

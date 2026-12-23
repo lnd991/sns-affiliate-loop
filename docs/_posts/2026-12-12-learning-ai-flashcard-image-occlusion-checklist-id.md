@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Kartu penutup gambar (image occlusion) adalah kartu yang menyembunyikan sebagian diagram atau foto dan meminta Anda menjawab nama atau posisi bagian yang tersembunyi. Dengan AI, pembuatan diagram asal, draf label, dan penyaringan calon bagian yang disembunyikan menjadi lebih cepat. Namun, gambar atau huruf keluaran AI bisa terlihat meyakinkan padahal jumlah atau arahnya berbeda. Jika langsung dihafal, Anda menghafal bentuk yang salah. Sebelum mulai membuat, kuasai dasar penyembunyian di "Hal yang perlu dicek sebelum membuat kartu isian gambar", tentukan informasi yang ditinggalkan di "Pemeriksaan sebelum membuat diagram flashcard", dan biasakan memverifikasi keluaran di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka jumlah kartu yang harus dibuat ulang berkurang.
+Kartu penutup gambar (image occlusion) adalah kartu yang menyembunyikan sebagian diagram atau foto dan meminta Anda menjawab nama atau posisi bagian yang tersembunyi. Dengan AI, pembuatan diagram asal, draf label, dan penyaringan calon bagian yang disembunyikan menjadi lebih cepat. Namun, gambar atau huruf keluaran AI bisa terlihat meyakinkan padahal jumlah atau arahnya berbeda. Jika langsung dihafal, Anda menghafal bentuk yang salah. Sebelum mulai membuat, kuasai dasar penyembunyian di [Hal yang perlu dicek sebelum membuat kartu isian gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-occlusion-checklist/), tentukan informasi yang ditinggalkan di [Pemeriksaan sebelum membuat diagram flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-diagram-checklist/), dan biasakan memverifikasi keluaran di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka jumlah kartu yang harus dibuat ulang berkurang.
 
 ## Hal yang dicek sebelum dan sesudah dibuat
 
@@ -56,7 +56,7 @@ Setelah beberapa kartu selesai, coba pakai dalam ulangan yang sebenarnya. Untuk 
 
 Setelah dipakai sekitar satu minggu, pisahkan kartu yang terus salah, kartu yang terlalu mudah, dan kartu yang gambar dan jawabannya tidak bersesuaian, lalu perbaiki. Periksa juga apakah catatan sumber gambar masih ada, dan tentukan tanggal ulangan berikutnya agar tidak terlupakan setelah dibuat.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Hal yang perlu dicek saat membuat kartu occlusion（penutup gambar）dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat membuat kartu occlusion（penutup gambar）dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-occlusion-checklist/).
 
 ## Ringkasan
 

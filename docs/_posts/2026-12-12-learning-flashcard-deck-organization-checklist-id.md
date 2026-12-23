@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika kartu bertambah, Anda bisa tidak tahu apa yang ada di dek mana, atau isi yang sama menjadi duplikat. Sebelum merapikan, jika Anda memastikan cara ekspor dan sinkronisasi dalam [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), dan prinsip «satu kartu satu pertanyaan» dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), keputusan untuk membagi atau tidak tidak goyah. Urutan pengulangan ditentukan bersama daftar periksa pengulangan berjeda.
+Ketika kartu bertambah, Anda bisa tidak tahu apa yang ada di dek mana, atau isi yang sama menjadi duplikat. Sebelum merapikan, jika Anda memastikan cara ekspor dan sinkronisasi dalam [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), dan prinsip «satu kartu satu pertanyaan» dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), keputusan untuk membagi atau tidak tidak goyah. Urutan pengulangan ditentukan bersama [daftar periksa pengulangan berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/).
 
 ## Item pemeriksaan sebelum mulai
 

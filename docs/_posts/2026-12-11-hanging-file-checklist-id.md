@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-File gantung adalah penyimpanan untuk menggantung dokumen di laci dengan tab sebagai pemisah. Sebelum membeli, memastikan di mana tab terpasang dan apakah rel cocok dengan laci yang Anda miliki akan menyelamatkan Anda dari penggantian nanti. Untuk menegakkan dokumen, lihat panduan kotak file; untuk membagi isi laci, lihat juga panduan organisir laci. Artikel ini berisi iklan afiliasi (tautan produk).
+File gantung adalah penyimpanan untuk menggantung dokumen di laci dengan tab sebagai pemisah. Sebelum membeli, memastikan di mana tab terpasang dan apakah rel cocok dengan laci yang Anda miliki akan menyelamatkan Anda dari penggantian nanti. Untuk menegakkan dokumen, lihat panduan [kotak file](/sns-affiliate-loop/id/2026/12/11/file-box-checklist/); untuk membagi isi laci, lihat juga panduan [organisir laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

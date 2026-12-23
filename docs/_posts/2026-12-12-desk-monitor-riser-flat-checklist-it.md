@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il rialzo per monitor di tipo piatto è un piano su cui si alza un po' lo schermo e sotto cui si possono mettere tastiera e piccoli oggetti. Molti modelli hanno gambe basse e si limitano a poggiare sul piano della scrivania; d'altro canto, se il piano è sottile, si flette quando il peso grava al centro e diventa instabile se lo si sposta verso il bordo. Confrontando prima dell'acquisto con misure reali l'ampiezza della scrivania, il peso di ciò che si appoggia, la linea dello sguardo da seduti e la tendenza a scivolare del supporto, si riducono i rifacimenti dopo l'installazione. Per il criterio di alzare lo schermo si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per peso e alimentazione intorno alla scrivania, [Checklist per portata e alimentazione intorno alla scrivania](/sns-affiliate-loop/it/2026/12/12/desk-load-capacity-checklist/); per la scelta del supporto su cui appoggiare lo schermo, Verifiche prima di introdurre un supporto per monitor. 
+Il rialzo per monitor di tipo piatto è un piano su cui si alza un po' lo schermo e sotto cui si possono mettere tastiera e piccoli oggetti. Molti modelli hanno gambe basse e si limitano a poggiare sul piano della scrivania; d'altro canto, se il piano è sottile, si flette quando il peso grava al centro e diventa instabile se lo si sposta verso il bordo. Confrontando prima dell'acquisto con misure reali l'ampiezza della scrivania, il peso di ciò che si appoggia, la linea dello sguardo da seduti e la tendenza a scivolare del supporto, si riducono i rifacimenti dopo l'installazione. Per il criterio di alzare lo schermo si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per peso e alimentazione intorno alla scrivania, [Checklist per portata e alimentazione intorno alla scrivania](/sns-affiliate-loop/it/2026/12/12/desk-load-capacity-checklist/); per la scelta del supporto su cui appoggiare lo schermo, [Verifiche prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -35,7 +35,7 @@ Per la superficie di appoggio si controlla, oltre al fatto che il supporto non s
 
 All'arrivo, prima di appoggiare il monitor, si mette il supporto sul piano e si premono i quattro angoli per verificare che non oscilli. Poi si mette il monitor al centro e si vede se la stabilità cambia rispetto a quando è spostato verso il bordo. Dopo qualche giorno d'uso si controlla che il centro del piano non si sia incurvato, che l'antiscivolo non si sia spostato e che le viti non si siano allentate. Se compaiono inflessioni o danni, si spostano gli oggetti pesanti verso il bordo o si aggiungono spessori per distribuire il carico.
 
-Come articolo correlato si può consultare anche: Verifiche prima di introdurre un rialzo per monitor di tipo spesso.
+Come articolo correlato si può consultare anche: [Verifiche prima di introdurre un rialzo per monitor di tipo spesso](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-thick-checklist/).
 
 ## In sintesi
 

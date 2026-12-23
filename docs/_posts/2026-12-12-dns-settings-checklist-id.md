@@ -23,7 +23,7 @@ Saat situs web tidak terbuka atau lambat, langsung mengubah DNS bukan langkah ya
 - Semua tidak terbuka: DNS perangkat, router, atau jalur internet.
 - Hanya tepat setelah mengganti Wi-Fi: pengaturan DNS per jaringan atau pengaruh VPN.
 - Hanya tampilan pertama yang lambat: kemungkinan resolusi nama atau cache.
-- Isinya berat: curigai juga jalur internet atau server. Cara mengukurnya ada di daftar periksa sebelum tes kecepatan jaringan rumah.
+- Isinya berat: curigai juga jalur internet atau server. Cara mengukurnya ada di [daftar periksa sebelum tes kecepatan jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-speed-test-checklist/).
 
 ## Memeriksa pengaturan DNS saat ini
 

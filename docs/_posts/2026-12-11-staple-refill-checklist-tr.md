@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Zımba teli, gövdeye uygun boyut simgesi ile telin bacak uzunluğu bir arada değilse düzgün çalışmayabilir. Takmadan önce biten tel kutusundan veya gövde üzerindeki yazıdan boyutu kontrol edin ve artan telleri nereye koyacağınızı da belirleyin; bir sonraki takışta kararsız kalmazsınız. Gövde tarafının kontrolü için zımba hazırlama öncesi kontrol listesine, çıkarılan tellerin idaresi için [zımba çıkarıcı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/staple-remover-checklist/) yazısına da bakabilirsiniz. 
+Zımba teli, gövdeye uygun boyut simgesi ile telin bacak uzunluğu bir arada değilse düzgün çalışmayabilir. Takmadan önce biten tel kutusundan veya gövde üzerindeki yazıdan boyutu kontrol edin ve artan telleri nereye koyacağınızı da belirleyin; bir sonraki takışta kararsız kalmazsınız. Gövde tarafının kontrolü için [zımba hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/), çıkarılan tellerin idaresi için [zımba çıkarıcı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/staple-remover-checklist/) yazısına da bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

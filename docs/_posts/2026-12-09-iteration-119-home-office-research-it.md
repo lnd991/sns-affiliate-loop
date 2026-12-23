@@ -29,14 +29,14 @@ Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di inform
 
 ## Integrazione tra ricerca e apprendimento
 
-- **Ciclo tra apprendimento e ricerca**: riflettere i temi e i bisogni emersi dalla ricerca nei temi di studio e apprendere le competenze necessarie (vedi anche [Abitudini di apprendimento per il lavoro da casa e le attività secondarie — come ritagliare il tempo per continuare a imparare](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/).
-- **Pratica e feedback**: sulla base della ricerca e del piano, fare piccole pratiche (test), ottenere feedback e aggiornare il piano (vedi anche iniziare un lavoro secondario da casa).
+- **Ciclo tra apprendimento e ricerca**: riflettere i temi e i bisogni emersi dalla ricerca nei temi di studio e apprendere le competenze necessarie (vedi anche [Abitudini di apprendimento per il lavoro da casa e le attività secondarie](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/)).
+- **Pratica e feedback**: sulla base della ricerca e del piano, fare piccole pratiche (test), ottenere feedback e aggiornare il piano (vedi anche [Iniziare un'attività secondaria da casa](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/)).
 - **Ricerca continua**: svolgere raccolta di informazioni e ricerca in modo continuo in base ai cambiamenti del mercato e dei bisogni.
 
 ## Rapporto tra ambiente domestico e ricerca
 
-- **Ambiente per la ricerca**: preparare un ambiente di concentrazione (vedi anche la concentrazione nel lavoro da casa) e assicurare un ambiente in cui concentrarsi su ricerca e apprendimento.
-- **Gestione del tempo**: assicurare in modo pianificato il tempo per ricerca e apprendimento e puntare alla conciliazione con il lavoro principale e il lavoro secondario (vedi anche l'equilibrio tra lavoro e vita privata nel lavoro da casa).
+- **Ambiente per la ricerca**: preparare un ambiente di concentrazione (vedi anche [Concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/)) e assicurare un ambiente in cui concentrarsi su ricerca e apprendimento.
+- **Gestione del tempo**: assicurare in modo pianificato il tempo per ricerca e apprendimento e puntare alla conciliazione con il lavoro principale e il lavoro secondario (vedi anche [Equilibrio tra lavoro e vita privata nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Riepilogo
 
@@ -44,7 +44,7 @@ Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di inform
 - Definire lo scopo della ricerca, individuare le fonti e organizzare i dati
 - Riflettere i risultati della ricerca nei temi di studio e aggiornare il piano con pratica e feedback
 - Rispondere ai cambiamenti del mercato con ricerca e apprendimento continui
-- Eseguire combinando ambiente domestico (vedi anche accessori ergonomici, concentrazione nel lavoro da casa) e gestione del tempo (vedi anche equilibrio tra lavoro e vita privata nel lavoro da casa, iniziare un lavoro secondario da casa)
+- Eseguire combinando ambiente domestico (vedi anche [Accessori ergonomici](/sns-affiliate-loop/it/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/)) e gestione del tempo (vedi anche [Equilibrio tra lavoro e vita privata nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-113-home-office-work-life-balance/), [Iniziare un'attività secondaria da casa](/sns-affiliate-loop/it/2026/12/09/iteration-118-home-office-side-business/))
 
 ## Fonti
 

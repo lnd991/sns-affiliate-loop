@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-NAS rumah dipertimbangkan sebagai tujuan penyimpanan data cadangan di jaringan yang sama. Jika Anda menentukan cakupan data yang disimpan dan pembagian peran dengan tujuan penyimpanan lain sebelum memperkenalkannya, Anda akan lebih mudah memastikan sarana pemulihan. Dasar pencadangan ada di panduan pencadangan dan pemulihan PC untuk kerja dari rumah, dan untuk penyimpanan di sisi cloud silakan merujuk juga ke panduan berbagi file untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+NAS rumah dipertimbangkan sebagai tujuan penyimpanan data cadangan di jaringan yang sama. Jika Anda menentukan cakupan data yang disimpan dan pembagian peran dengan tujuan penyimpanan lain sebelum memperkenalkannya, Anda akan lebih mudah memastikan sarana pemulihan. Dasar pencadangan ada di panduan [pencadangan dan pemulihan PC untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/), dan untuk penyimpanan di sisi cloud silakan merujuk juga ke panduan [berbagi file untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/11/cloud-storage-sharing-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum memperkenalkan
 

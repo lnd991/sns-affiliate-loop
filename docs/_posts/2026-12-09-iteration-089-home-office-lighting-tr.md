@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken uzun süre monitöre baktığınızda, aydınlatmanın parlaklığı ve yönü göz yorgunluğunu değiştirir. Çok parlak veya çok karanlık ortamlar gözlerinize yük bindirir; bu nedenle aydınlatmayı yaptığınız işe ve günün saatine göre ayarlayın. Bu yazı, masa aydınlatmasının temel mantığını düzenler. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken uzun süre monitöre baktığınızda, aydınlatmanın parlaklığı ve yönü göz yorgunluğunu değiştirir. Çok parlak veya çok karanlık ortamlar gözlerinize yük bindirir; bu nedenle aydınlatmayı yaptığınız işe ve günün saatine göre ayarlayın. Bu yazı, masa aydınlatmasının temel mantığını düzenler.
 
 ## Parlaklık ve renk sıcaklığı
 
@@ -44,7 +44,9 @@ Gündüzleri pencereden gelen doğal ışığı kullanabilirsiniz, ancak ekrana 
 
 Aydınlatmayı iyi düzenleseniz bile uzun süre kesintisiz çalışmak yorgunluğa yol açar. Her 20 dakikada bir 20 saniye kadar uzağa bakmak için mola vermek göz gerginliğini azaltmayı kolaylaştırır. Göz kırpmanın azalmamasına da dikkat etmek önemlidir. Göz yorgunluğu veya ağrı devam ederse yalnızca aydınlatmaya bakmayın; bir sağlık kuruluşuna başvurun.
 
-İlgili okuma olarak Mavi ışık ve göz bakımı ile Masa yüksekliği ve duruş yazılarına da bakabilirsiniz.
+İlgili okuma olarak [Mavi ışık ve göz bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-099-home-office-blue-light/) ile [Masa yüksekliği ve duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) yazılarına da bakabilirsiniz.
+
+İlgili makale olarak, [Evden çalışma için masa sandalyesi ve ergonomi — konfor ve bedeninize özen](/sns-affiliate-loop/tr/2026/12/09/iteration-091-home-office-chair/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

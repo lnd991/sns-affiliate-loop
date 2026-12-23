@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Raccogliendo in un unico fascio i cavi dietro la scrivania, la polvere si accumula meno ed è più facile spostarli quando pulisci. Però, una volta infilata, la guaina rende difficile aggiungere o togliere cavi: prima di comprarla decidi contenuto e lunghezza del fascio. Per fissare i cavi consulta le verifiche prima di introdurre un portacavi; per l'ordine sotto la scrivania vedi le verifiche prima di introdurre una scatola per cavi da scrivania; per fermare un fascio corto può esserti utile anche la verifica prima di introdurre delle fascette per cavi. 
+Raccogliendo in un unico fascio i cavi dietro la scrivania, la polvere si accumula meno ed è più facile spostarli quando pulisci. Però, una volta infilata, la guaina rende difficile aggiungere o togliere cavi: prima di comprarla decidi contenuto e lunghezza del fascio. Per fissare i cavi consulta le [verifiche prima di introdurre un portacavi](/sns-affiliate-loop/it/2026/12/11/cable-holder-checklist/); per l'ordine sotto la scrivania vedi le [verifiche prima di introdurre una scatola per cavi da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-box-checklist/); per fermare un fascio corto può esserti utile anche la [verifica prima di introdurre delle fascette per cavi](/sns-affiliate-loop/it/2026/12/12/cable-ties-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 

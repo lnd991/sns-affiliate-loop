@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Bilgisayarı kullanırken trackball kullanmayı düşünüyorsanız seçmeden önce yerleştirme yerini ve bağlantı yöntemini kontrol etmek önemlidir. İlgili olarak kablosuz işaretçi hazırlama öncesi kontrol listesine ve PC mikrofonu hazırlama öncesi kontrol listesine de bakabilirsiniz. Masa üzerindeki boşluğa ve bağlantı ortamına göre kontrol maddelerini sırayla inceleyin. 
+Bilgisayarı kullanırken trackball kullanmayı düşünüyorsanız seçmeden önce yerleştirme yerini ve bağlantı yöntemini kontrol etmek önemlidir. İlgili olarak [kablosuz işaretçi hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/wireless-pointer-checklist/) ve [PC mikrofonu hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) de bakabilirsiniz. Masa üzerindeki boşluğa ve bağlantı ortamına göre kontrol maddelerini sırayla inceleyin.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Aldıktan sonra yerleştirme yerine sığdığını kontrol edin. Bağlanma biçimi kılavuzda anlatılan adımlarla yeniden bağlayın. Yerleştirme yeri uymuyorsa masa üzerindeki dizilimi ayarlayın.
 
-İlgili yazılar olarak, akıllı telefon için gimbal hazırlama öncesi kontrol — takılacak akıllı telefon ve bağlantı yöntemi kontrolü de birlikte incelenebilir.
+İlgili yazılar olarak, [akıllı telefon için gimbal hazırlama öncesi kontrol — takılacak akıllı telefon ve bağlantı yöntemi kontrolü](/sns-affiliate-loop/tr/2026/12/11/smartphone-gimbal-checklist/) de birlikte incelenebilir.
 
 ## Özet
 

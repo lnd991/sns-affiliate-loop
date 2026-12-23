@@ -32,7 +32,7 @@ Sebelum membeli, periksa hal-hal berikut.
 
 Setelah alat penjilid ditutup, pastikan dokumen tidak melorot saat punggungnya diangkat. Jika sampul melengkung, pisahkan jumlah lembar yang dijilid dan tinjau apakah lebar punggung masih memadai. Memastikan label punggung terbaca saat ditegakkan di rak juga akan memudahkan pencarian nanti.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum membeli berkas surat — memastikan dokumen yang dimasukkan dan sekatnya, pemeriksaan sebelum membeli berkas jilid ikat — memastikan tali penjilid dan keluar-masuknya dokumen, dan pemeriksaan sebelum membeli map saku — memastikan jumlah saku dan cara mengeluarkannya.
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum membeli berkas surat — memastikan dokumen yang dimasukkan dan sekatnya](/sns-affiliate-loop/id/2026/12/11/letter-file-checklist/), [pemeriksaan sebelum membeli berkas jilid ikat — memastikan tali penjilid dan keluar-masuknya dokumen](/sns-affiliate-loop/id/2026/12/11/string-file-checklist/), dan [pemeriksaan sebelum membeli map saku — memastikan jumlah saku dan cara mengeluarkannya](/sns-affiliate-loop/id/2026/12/11/pocket-file-checklist/).
 
 ## Ringkasan
 

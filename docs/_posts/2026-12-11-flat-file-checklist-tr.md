@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Belgeleri kalın bir demet olarak saklıyorsanız, önce bağlama mekanizmasına ve kapak sertliğine bakarsanız düz dosya seçimi kolaylaşır. Düz bağlama mekanizması, üst üste konmuş sayfaları aralarına sıkıştırarak tutar; bu nedenle bağlanacak belgelerin kalınlığına ve aralığına karar verip uygun olanı arayın. İlgili kontroller [halkalı klasör satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve [şeffaf kitap satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/) toplanmıştır.
+Belgeleri kalın bir demet olarak saklıyorsanız, önce bağlama mekanizmasına ve kapak sertliğine bakarsanız düz dosya seçimi kolaylaşır. Düz bağlama mekanizması, üst üste konmuş sayfaları aralarına sıkıştırarak tutar; bu nedenle bağlanacak belgelerin kalınlığına ve aralığına karar verip uygun olanı arayın. İlgili kontroller [halkalı klasör satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) ve [şeffaf kitap satın alma kılavuzunda](/sns-affiliate-loop/tr/2026/12/11/clear-book-checklist/) toplanmıştır.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -31,6 +31,8 @@ Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 ## Aldıktan sonra
 
 Bağlama mekanizmasını kapattıktan sonra dosyayı sırtından kaldırdığınızda belgelerin kayıp kaymadığını kontrol edin. Kapak eğiliyorsa bağladığınız sayfa sayısını bölerek sırt genişliğinin yeterli olup olmadığını yeniden değerlendirin. Dosya rafta dururken sırt etiketinin okunabilir olup olmadığını da kontrol ederseniz sonra bulmanız kolaylaşır.
+
+İlgili yazılar: [Mektup dosyası satın almadan önce kontrol — konulacak belgeler ve ayırıcılar](/sns-affiliate-loop/tr/2026/12/11/letter-file-checklist/), [Ciltleme tipi dosya satın almadan önce kontrol — cilt ipi ve çıkarıp takma](/sns-affiliate-loop/tr/2026/12/11/string-file-checklist/), [Cep dosya satın almadan önce kontrol — cep sayısı ve çıkarma yöntemi](/sns-affiliate-loop/tr/2026/12/11/pocket-file-checklist/) da incelenebilir.
 
 ## Özet
 

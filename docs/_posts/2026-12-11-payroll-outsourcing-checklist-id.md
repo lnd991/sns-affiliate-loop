@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mempekerjakan karyawan, volume pekerjaan penggajian bisa meningkat. Jika meminta bantuan pihak luar, penting untuk memastikan lebih dulu cakupan pekerjaan dan cara berbagi informasinya. Untuk persiapan membuka usaha, lihat juga [prosedur pengajuan pemberitahuan pembukaan usaha](/sns-affiliate-loop/id/2026/12/11/business-opening-notification-checklist/); untuk merapikan urusan biaya, lihat juga catatan biaya dan prosedur penagihan bagi pekerja lepas. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mempekerjakan karyawan, volume pekerjaan penggajian bisa meningkat. Jika meminta bantuan pihak luar, penting untuk memastikan lebih dulu cakupan pekerjaan dan cara berbagi informasinya. Untuk persiapan membuka usaha, lihat juga [prosedur pengajuan pemberitahuan pembukaan usaha](/sns-affiliate-loop/id/2026/12/11/business-opening-notification-checklist/); untuk merapikan urusan biaya, lihat juga [catatan biaya dan prosedur penagihan bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/09/iteration-115-home-office-freelance-business/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memesan
 

@@ -36,7 +36,7 @@ Per l'alimentazione, fai attenzione quando condividi le porte USB con altri disp
 
 Alla consegna, fai girare prima la ventola senza il notebook e controlla che non ci siano rumori anomali o vibrazioni. Poi metti il notebook e verifica che lo scarico non sia ostruito e, passando la mano, che l'aria arrivi davvero. Alza e abbassa i giri per verificare i cambiamenti di suono e flusso; se non è stabile, prova a cambiare porta USB o punto di alimentazione. Per le variazioni di temperatura è più facile giudicare dopo aver continuato lo stesso lavoro per un certo tempo, confrontando con l'indicazione della temperatura del notebook o con la percezione. Se non noti cambiamenti, sposta la ventola o valuta altri metodi, come una base di raffreddamento.
 
-Da leggere insieme: «quando la ventola del PC fa rumore anomalo — verificare in ordine carico e aspirazione/scarico».
+Da leggere insieme: [Quando la ventola del PC fa rumore anomalo: verificare in ordine carico e aspirazione/scarico](/sns-affiliate-loop/2026/12/15/pc-fan-noise/).
 
 ## Riepilogo
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Daire çizmek istediğinizde bir pergel edinmeyi düşünebilirsiniz. Birini seçmeden önce, çizmek istediğiniz dairelerin büyüklüğünü ve nerede kullanacağınızı kontrol etmek önemlidir. İlgili kontroller için cetvel satın almadan önceki kontrol ve [kurşun kalem satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/mechanical-pencil-checklist/) yazılarına da göz atabilirsiniz.
+Daire çizmek istediğinizde bir pergel edinmeyi düşünebilirsiniz. Birini seçmeden önce, çizmek istediğiniz dairelerin büyüklüğünü ve nerede kullanacağınızı kontrol etmek önemlidir. İlgili kontroller için [cetvel satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/) ve [uçlu kalem satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/mechanical-pencil-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

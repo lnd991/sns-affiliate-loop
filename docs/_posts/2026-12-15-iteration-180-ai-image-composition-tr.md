@@ -79,7 +79,7 @@ OpenAI'ın kılavuzu model sınırı olarak yerleşime duyarlı kompozisyonda ö
 - Konum sözcüğü belirsiz mi («sağa yakın» yerine «görüntünün sağ 3'te 1'i» yapın)
 - Yazı ve logo, üretimden sonra düzenlemeyle üstüne konulamayacak mı
 
-Günlük komut yazmanın temeli AI'ya komut yazmadan önce kontrol edilecek 6 madde yazısıdır. İşte görsel üretimin kontrol maddeleri AI görsel üretiminin işte kullanım kontrol listesi, hak ve güvenlik tarafı AI ile görsel hazırlamadan önce güvenlik kontrol listesi yazısına da bakılır.
+Günlük komut yazmanın temeli [AI'ya komut yazmadan önce kontrol edilecek 6 madde](/sns-affiliate-loop/tr/2026/12/12/ai-prompt-basics-checklist/) yazısıdır. İşte görsel üretimin kontrol maddeleri AI görsel üretiminin işte kullanım kontrol listesi, hak ve güvenlik tarafı [AI ile görsel hazırlamadan önce güvenlik kontrol listesi](/sns-affiliate-loop/tr/2026/12/12/ai-image-generation-safety-checklist/) yazısına da bakılır.
 
 ## Özet
 

@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/external-hdd-checklist/"
 ---
 
-사진이나 문서 등의 데이터를 저장할 때 외장 HDD 도입을 검토하는 경우가 있습니다. 고르기 전에 저장할 데이터의 범위와 연결 방법을 확인해 두는 것이 중요합니다. 외장 스토리지 비교는 [외장 SSD 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/external-ssd-checklist/), PC 내 데이터 처리는 재택근무의 PC 백업 글도 참고하세요.
+사진이나 문서 등의 데이터를 저장할 때 외장 HDD 도입을 검토하는 경우가 있습니다. 고르기 전에 저장할 데이터의 범위와 연결 방법을 확인해 두는 것이 중요합니다. 외장 스토리지 비교는 [외장 SSD 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/external-ssd-checklist/), PC 내 데이터 처리는 [재택근무의 PC 백업](/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

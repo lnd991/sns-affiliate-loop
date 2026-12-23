@@ -36,7 +36,7 @@ Per le dimensioni non guardare solo se la tastiera ci sta: verifica anche che la
 
 Alla consegna, monta prima il supporto senza tastiera e verifica che non oscilli. Poi appoggia la tastiera e controlla che non scivoli premendo leggermente e che non si muova digitando. Se cambi l'inclinazione, guarda anche che il polso non si estenda troppo e che le spalle non si sollevino. Se non è adatto, regola nei limiti del manuale; se compaiono dolore o intorpidimento, smetti e rivedi anche l'altezza della sedia.
 
-Come articoli correlati puoi consultare anche il [supporto per tastiera in posizione inclinata (tenting): controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-tenting-stand-checklist/), la [piastra di montaggio per tastiera: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-mounting-plate-checklist/) e «schermo antivento per microfono da webcam: controlli prima dell'acquisto».
+Come articoli correlati puoi consultare anche il [supporto per tastiera in posizione inclinata (tenting): controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-tenting-stand-checklist/), la [piastra di montaggio per tastiera: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-mounting-plate-checklist/) e [schermo antivento per microfono da webcam: controlli prima dell'acquisto](/sns-affiliate-loop/2026/12/12/webcam-mic-windscreen-checklist/).
 
 ## Riepilogo
 

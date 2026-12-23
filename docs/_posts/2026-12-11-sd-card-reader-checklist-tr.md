@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-SD karttan fotoğraf veya veri bir cihaza aktarıyorsanız SD kart okuyucu edinmeyi düşünebilirsiniz. Seçmeden önce okunacak kartın türünü ve bağlantı yöntemini kontrol etmek önemlidir. Saklama hedefi hazırlamak için «Harici SSD almadan önce kontrol», bağlanacak cihazı kontrol etmek için Tablet almadan önce kontrol yazısına da bakabilirsiniz.
+SD karttan fotoğraf veya veri bir cihaza aktarıyorsanız SD kart okuyucu edinmeyi düşünebilirsiniz. Seçmeden önce okunacak kartın türünü ve bağlantı yöntemini kontrol etmek önemlidir. Saklama hedefi hazırlamak için [Harici SSD almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/external-ssd-checklist/), bağlanacak cihazı kontrol etmek için [Tablet almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/tablet-checklist/) yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

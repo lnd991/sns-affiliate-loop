@@ -53,7 +53,7 @@ Pencere arkanızda olursa ekran karanlık görünür, pencere önünüzde olursa
 
 Göz ağrısı, bulanıklık, kızarıklık, ışığa hassasiyet veya baş ağrısı devam ediyorsa göz doktoruna; boyun, omuz, bel ağrısı veya elde uyuşma sürüyorsa ortopedi uzmanına ya da işyeri hekimine başvurun. Birkaç gün ayar denemenize rağmen iyileşmiyorsa, belirtiler şiddetleniyorsa, uyuşma veya güç kaybı varsa kendi kendinize karar vermeyin, vakit kaybetmeden muayene olun.
 
-İlgili konular olarak masa üstünü silme ve dezenfekte etme kontrol listesi, masa-sandalye-monitör yüksekliğini ölçüp ayarlama kontrol listesi ve masaüstündeki belgeleri kâğıtsızlaştırma kontrol listesi konularına da göz atabilirsiniz.
+İlgili konular olarak [masa üstünü silme ve dezenfekte etme kontrol listesi](/sns-affiliate-loop/tr/2026/12/13/desk-surface-cleaning-checklist/), [masa-sandalye-monitör yüksekliğini ölçüp ayarlama kontrol listesi](/sns-affiliate-loop/tr/2026/12/12/desk-chair-monitor-height-measurement-checklist/) ve [masaüstündeki belgeleri kâğıtsızlaştırma kontrol listesi](/sns-affiliate-loop/tr/2026/12/13/desk-paperless-files-checklist/) konularına da göz atabilirsiniz.
 
 ## Özet
 

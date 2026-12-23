@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Man mano che la quantità di appunti aumenta, rileggendoli non si capisce più dove leggere. La revisione non è «riscrivere in bella copia», ma un lavoro per riordinarli in una forma utilizzabile per lo studio e il ripasso successivi. Se prima fissi le regole di come prendere appunti in come prendere appunti nello studio online, la scelta di dove conservarli in come scegliere un'app per appunti, e il metodo per registrare gli errori in punti da verificare prima di iniziare il registro degli errori di studio, i presupposti della revisione sono pronti.
+Man mano che la quantità di appunti aumenta, rileggendoli non si capisce più dove leggere. La revisione non è «riscrivere in bella copia», ma un lavoro per riordinarli in una forma utilizzabile per lo studio e il ripasso successivi. Se prima fissi le regole di come prendere appunti in [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), la scelta di dove conservarli in [come scegliere un'app per appunti](/sns-affiliate-loop/it/2026/12/12/note-app-selection-checklist/), e il metodo per registrare gli errori in [punti da verificare prima di iniziare il registro degli errori di studio](/sns-affiliate-loop/it/2026/12/12/learning-error-log-checklist/), i presupposti della revisione sono pronti.
 
 Prima di iniziare la revisione, si scrivono i punti seguenti e si decide un proprio criterio. Senza criteri, ogni volta ci si chiede «fino a dove devo mettere mano» e non si continua.
 

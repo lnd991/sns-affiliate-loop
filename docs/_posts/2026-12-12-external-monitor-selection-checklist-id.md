@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Menambahkan monitor eksternal ke laptop memungkinkan Anda menata dokumen dan layar kerja berdampingan, sehingga frekuensi berpindah jendela berkurang. Namun, jika ukuran atau port tidak cocok, setelah membeli Anda harus menambah adaptor konversi atau menata ulang tempat penempatan. Untuk pemeriksaan dasar, lihat pemeriksaan sebelum memasang monitor; untuk cara memilih tinggi dan dudukan, lihat juga pemeriksaan sebelum memakai dudukan monitor dan pemeriksaan sebelum menyesuaikan tinggi monitor. Artikel ini berisi iklan afiliasi (tautan produk).
+Menambahkan monitor eksternal ke laptop memungkinkan Anda menata dokumen dan layar kerja berdampingan, sehingga frekuensi berpindah jendela berkurang. Namun, jika ukuran atau port tidak cocok, setelah membeli Anda harus menambah adaptor konversi atau menata ulang tempat penempatan. Untuk pemeriksaan dasar, lihat [pemeriksaan sebelum memasang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-checklist/); untuk cara memilih tinggi dan dudukan, lihat juga [pemeriksaan sebelum memakai dudukan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/) dan [pemeriksaan sebelum menyesuaikan tinggi monitor](/sns-affiliate-loop/id/2026/12/12/monitor-height-adjustment-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemakaian
 

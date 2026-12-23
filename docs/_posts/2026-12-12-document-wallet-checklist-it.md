@@ -35,7 +35,7 @@ Inserire i documenti piegati può creare problemi in seguito a copia o scansione
 
 Una volta iniziato a usarlo, verificare che i fermagli si chiudano con i documenti inseriti e che non si apra dentro la borsa. Per evitare pioggia e acqua, decidere il materiale esterno e la posizione nella borsa. Per i documenti importanti, applicare un'etichetta sul davanti che ne indichi il contenuto per evitare scambi. Togliere i documenti non usati e ridurre periodicamente la quantità trasportata.
 
-Come articolo correlato si può consultare anche la verifica preliminare del modello di contratto di consulenza.
+Come articolo correlato si può consultare anche la [verifica preliminare del modello di contratto di consulenza](/sns-affiliate-loop/it/2026/12/12/freelance-contract-template-checklist/).
 
 ## Riepilogo
 

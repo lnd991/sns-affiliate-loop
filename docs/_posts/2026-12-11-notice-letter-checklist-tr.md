@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Bir toplantı veya işlem hakkında duyuru gönderdiğinizde tarih, saat ve yanıt adresinin ne kadar net yazıldığı, alıcının davranışını değiştirir. Duyuru mektubunda yazacaklarınızın sırasını belirlemek eksiklikleri azaltır. Teşekkür notları için teşekkür mektubu yazmadan önce kontrol yazısına, ön yazılar için de [ön yazı göndermeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/cover-letter-checklist/) sayfasına göz atabilirsiniz.
+ Bir toplantı veya işlem hakkında duyuru gönderdiğinizde tarih, saat ve yanıt adresinin ne kadar net yazıldığı, alıcının davranışını değiştirir. Duyuru mektubunda yazacaklarınızın sırasını belirlemek eksiklikleri azaltır. Teşekkür notları için [teşekkür mektubu yazmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/thank-you-letter-checklist/) yazısına, ön yazılar için de [ön yazı göndermeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/cover-letter-checklist/) sayfasına göz atabilirsiniz.
 
 ## Yazmadan önce nelere bakmalı
 

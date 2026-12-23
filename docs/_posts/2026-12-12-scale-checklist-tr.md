@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Göndereceğiniz belgelerin veya paketlerin ağırlığını önceden ölçmek, sonradan pul veya kargo ücreti ekleme zahmetini azaltır. Terazide kullanım kolaylığı, tartılacak nesnenin ağırlığı ile gösterim biriminin uygun olup olmamasına göre değişir; bu yüzden teraziyi yerleştirmeden önce ne tartacağınızı yazılı olarak belirlemek gerekir. Belgeleri bir arada tutma yöntemi için satın almadan önce zarf kontrolü ve kırılgan eşya gönderme için satın almadan önce balonlu zarf kontrolü yazılarına da bakabilirsiniz.
+Göndereceğiniz belgelerin veya paketlerin ağırlığını önceden ölçmek, sonradan pul veya kargo ücreti ekleme zahmetini azaltır. Terazide kullanım kolaylığı, tartılacak nesnenin ağırlığı ile gösterim biriminin uygun olup olmamasına göre değişir; bu yüzden teraziyi yerleştirmeden önce ne tartacağınızı yazılı olarak belirlemek gerekir. Belgeleri bir arada tutma yöntemi için [satın almadan önce zarf kontrolü](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/) ve kırılgan eşya gönderme için [satın almadan önce balonlu zarf kontrolü](/sns-affiliate-loop/tr/2026/12/11/cushion-envelope-checklist/) yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

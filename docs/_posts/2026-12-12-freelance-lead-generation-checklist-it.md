@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La raccolta di potenziali clienti non dura a lungo se si parte dall'aumentare il numero di pubblicazioni. Decidendo prima «dove pubblicare, da dove arrivano le richieste e come conservare le risposte» si può rispondere senza panico quando arriva un contatto. Se vuoi preparare l'ingresso delle pubblicazioni, vedi i controlli prima di preparare il portfolio; se vuoi decidere prima cosa offrire, la verifica del menu dei servizi; se vuoi creare contatti periodici, anche i [controlli prima di introdurre una newsletter](/sns-affiliate-loop/it/2026/12/12/freelance-newsletter-checklist/).
+La raccolta di potenziali clienti non dura a lungo se si parte dall'aumentare il numero di pubblicazioni. Decidendo prima «dove pubblicare, da dove arrivano le richieste e come conservare le risposte» si può rispondere senza panico quando arriva un contatto. Se vuoi preparare l'ingresso delle pubblicazioni, vedi [i controlli prima di preparare il portfolio](/sns-affiliate-loop/it/2026/12/12/portfolio-preparation-checklist/); se vuoi decidere prima cosa offrire, [la verifica del menu dei servizi](/sns-affiliate-loop/it/2026/12/12/freelance-service-menu-checklist/); se vuoi creare contatti periodici, anche i [controlli prima di introdurre una newsletter](/sns-affiliate-loop/it/2026/12/12/freelance-newsletter-checklist/).
 
 I luoghi da cui pubblicare non vanno elencati tutti quelli che ci vengono in mente: si restringono a uno o due che si possono continuare senza sforzo. L'ingresso delle richieste si decide tra email, modulo di contatto e messaggi sui social, e negli altri luoghi si mette un avviso «per contattarmi, qui». Se prepariamo il testo delle risposte e il luogo in cui registrarle prima che arrivi il primo contatto, si riducono le occasioni perse.
 
@@ -43,7 +43,7 @@ Dopo la pubblicazione inviamo una volta noi stessi il modulo di contatto, per co
 - Calcolare la frequenza a ritroso dal tempo disponibile e, nella prima risposta, comunicare con un testo breve i tempi di risposta
 - Registrare i contatti una riga alla volta e una volta al mese rivedere gli squilibri nei numeri e i ritardi nelle risposte
 
-Da leggere anche: verifiche prima di separare il conto bancario commerciale: come non mescolare entrate e uscite con quelle personali
+Da leggere anche: [verifiche prima di separare il conto bancario commerciale: come non mescolare entrate e uscite con quelle personali](/sns-affiliate-loop/2026/12/15/business-bank-account-separation/)
 
 ## Fonti
 

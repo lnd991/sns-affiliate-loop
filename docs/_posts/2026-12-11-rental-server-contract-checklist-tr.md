@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Yan iş web sitesi açarken, alan adı alımıyla birlikte sitenin barındırılacağı kiralık sunucunun sözleşme koşullarını da kontrol edin. Sitenin kendisine dair kontrol noktaları için «Yan iş web sitesi açmadan önce kontrol edilecekler», alan adı alma adımları için «Yan iş web sitesi için alan adı alma» yazılarına bakın.
+Yan iş web sitesi açarken, alan adı alımıyla birlikte sitenin barındırılacağı kiralık sunucunun sözleşme koşullarını da kontrol edin. Sitenin kendisine dair kontrol noktaları için [Yan iş web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/), alan adı alma adımları için [Yan iş web sitesi için alan adı alma](/sns-affiliate-loop/tr/2026/12/11/domain-registration-checklist/) yazılarına bakın.
 
 ## Kaydolmadan önce: kontrol edilecekler
 
@@ -31,6 +31,8 @@ Kaydolmadan önce sağlayıcının bilgilerinde aşağıdaki noktaları kontrol 
 ## Yayınlandıktan sonra
 
 Kaydolduktan sonra web sitesinin görüntülendiğini ve kendi alan adınız üzerinden erişilebildiğini kontrol edin. İletişim formu veya e-posta adresleri kurduysanız gönderme ve almayı gerçekten test edin. Yenileme son tarihini unutmamak için kaydedin.
+
+İlgili makaleler: [İnternet faksı kullanım adımları — gönderme ve almadan önce kontrol edilecek maddeler](/sns-affiliate-loop/tr/2026/12/11/internet-fax-usage-checklist/), [İki adımlı doğrulamanın kurtarma yöntemlerini hazırlamak — telefon kaybı ve cihaz değişikliğine hazırlık adımları](/sns-affiliate-loop/tr/2026/12/12/two-factor-recovery/) yazılarına da göz atabilirsiniz.
 
 ## Özet
 

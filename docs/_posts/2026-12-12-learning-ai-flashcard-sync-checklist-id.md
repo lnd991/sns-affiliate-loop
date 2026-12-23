@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika AI diminta membuat flashcard, pertanyaan yang sama bisa muncul beberapa kali dengan ungkapan sedikit berbeda, atau kartu lama tertinggal saat dibuat ulang. Jika dalam keadaan itu mulai dipakai dari beberapa perangkat, bukan hanya duplikasi bertambah, tetapi jawaban yang diperbaiki atau kartu yang dihapus di salah satu perangkat bisa kembali setiap kali sinkronisasi. Pertama, kuasai dasar di "Daftar periksa sebelum memulai sinkronisasi flashcard", dan pahami cara sinkronisasi serta ekspor di "Cara memilih aplikasi flashcard", maka hal yang perlu diputuskan di sini bisa dipersempit.
+Jika AI diminta membuat flashcard, pertanyaan yang sama bisa muncul beberapa kali dengan ungkapan sedikit berbeda, atau kartu lama tertinggal saat dibuat ulang. Jika dalam keadaan itu mulai dipakai dari beberapa perangkat, bukan hanya duplikasi bertambah, tetapi jawaban yang diperbaiki atau kartu yang dihapus di salah satu perangkat bisa kembali setiap kali sinkronisasi. Pertama, kuasai dasar di [Daftar periksa sebelum memulai sinkronisasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-sync-checklist/), dan pahami cara sinkronisasi serta ekspor di [Cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), maka hal yang perlu diputuskan di sini bisa dipersempit.
 
 ## Tentukan satu tujuan sinkronisasi
 

@@ -59,6 +59,8 @@ Untuk menjaga dan meningkatkan kualitas komunikasi saat bekerja dari rumah, kami
 
 Terkait hal ini, silakan lihat juga [Sumber daya listrik dan stopkontak saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-083-home-office-power/) dan [Langkah keamanan informasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/).
 
+Sebagai artikel terkait, Anda juga dapat memeriksa [daftar periksa denda dan biaya pembatalan saat berganti jalur](/sns-affiliate-loop/2026/12/13/internet-contract-penalty-checklist/).
+
 ## Ringkasan
 
 - Sebelum berpindah, periksa isi kontrak dan prosedur pembatalan secara tertulis

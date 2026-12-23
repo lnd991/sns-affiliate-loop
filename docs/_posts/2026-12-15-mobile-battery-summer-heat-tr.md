@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Yazın dışarıda ve pencere kenarında taşınabilir pil ısınmaya yatkındır. Isı birikirse yıpranma ve kaza riski yükseldiğinden koyma yeri, şarj, kullanım sırası ve anormallik belirtisi sırasıyla kontrol edeceğiz. Ürün seçimi taşınabilir pilin kurulum öncesi kontrolü yazısında değinilir. 
+Yazın dışarıda ve pencere kenarında taşınabilir pil ısınmaya yatkındır. Isı birikirse yıpranma ve kaza riski yükseldiğinden koyma yeri, şarj, kullanım sırası ve anormallik belirtisi sırasıyla kontrol edeceğiz. Ürün seçimi [taşınabilir pilin kurulum öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/) yazısında değinilir. 
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Taşınabilir pilin yaz ısısı önlemleri koyma yeri, şarj, kullanım sırası ve anormallik belirtisi sırasıyla kontrol edilir">
@@ -46,7 +46,7 @@ Arabanın torpidosu, koltuğu, pencere kenarı, balkon gibi ısının biriktiği
 
 Şarjı ürünün durumunu görebileceğiniz zamanda, ısı atışını engellemeyen yerde yapın. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI) uyanıkken durumunu görerek şarj etmeyi yönlendirir. Yorganın ve çantanın üstünden, güneş alan pencere kenarından kaçının; ısı birikiyorsa kılıfı çıkarın. Şarj sırasında ya da kullanım sırasında anormal ısı hissederseniz hemen kapatıp şarjı durdurun.
 
-Şarj edilen taraftaki donanımda da sıcaklık koruması vardır. Apple, gövde çok ısınınca şarjın yavaşlayabildiğini ya da durabildiğini ve «Şarj bekletiliyor» görüntüsünün çıkabildiğini açıklar. Arıza değildir, sıcaklık düşünce yeniden başlar. Günlük şarj kararı telefonun pil şarj kontrol listesi yazısından da yararlanır.
+Şarj edilen taraftaki donanımda da sıcaklık koruması vardır. Apple, gövde çok ısınınca şarjın yavaşlayabildiğini ya da durabildiğini ve «Şarj bekletiliyor» görüntüsünün çıkabildiğini açıklar. Arıza değildir, sıcaklık düşünce yeniden başlar. Günlük şarj kararı [telefonun pil şarj kontrol listesi](/sns-affiliate-loop/tr/2026/12/12/smartphone-battery-charging-checklist/) yazısından da yararlanır.
 
 ## Kullanım sırasında: şarjla yüksek yükü üst üste bindirmeyin
 
@@ -54,7 +54,7 @@ Arabanın torpidosu, koltuğu, pencere kenarı, balkon gibi ısının biriktiği
 
 ## Anormallik belirtisi: şişme, yabancı koku, deforme
 
-Şişme, deforme, yabancı koku, renk değişimi, anormal ısı varsa kullanımı ve şarjı durdurun. Şişen yere baskı yapmamak ve sökmemek de önemlidir. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), güçlü darbeyle ve basınçla zarar görüp zaman geçtikten sonra ısınıp tutuşabildiğini bildirerek düşen ürünün kullanımının durdurulmasına dikkat çeker. Şişen donanımın karşılığı pil şiştiğinde alınan karşılık yazısında toplandı.
+Şişme, deforme, yabancı koku, renk değişimi, anormal ısı varsa kullanımı ve şarjı durdurun. Şişen yere baskı yapmamak ve sökmemek de önemlidir. Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), güçlü darbeyle ve basınçla zarar görüp zaman geçtikten sonra ısınıp tutuşabildiğini bildirerek düşen ürünün kullanımının durdurulmasına dikkat çeker. Şişen donanımın karşılığı [pil şiştiğinde alınan karşılık](/sns-affiliate-loop/tr/2026/12/15/laptop-battery-swelling/) yazısında toplandı.
 
 Alev alırsa Ürün Değerlendirme Teknoloji Temel Kuruluşu (NITE) bol suyla söndürüp olanaklı olduğunca su altında bırakarak 119'ya (Japonya'nın acil çağrı numarası) haber verilmesini yönlendirir.
 

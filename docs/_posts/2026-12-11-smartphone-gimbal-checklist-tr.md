@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Çekim veya yayın için akıllı telefon kullanıyorsanız akıllı telefon gimbalı almayı düşünebilirsiniz. Seçmeden önce, monte edeceğiniz telefonun boyutunu ve nasıl bağlandığını kontrol etmek önemlidir. Sabit bir çekim düzeni için [Akıllı telefon tripodunu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/smartphone-tripod-checklist/); bilgisayar kullanan bir çekim düzeni için evden çalışırken web kamerası kullanımına bakın.
+Çekim veya yayın için akıllı telefon kullanıyorsanız akıllı telefon gimbalı almayı düşünebilirsiniz. Seçmeden önce, monte edeceğiniz telefonun boyutunu ve nasıl bağlandığını kontrol etmek önemlidir. Sabit bir çekim düzeni için [Akıllı telefon tripodunu satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/smartphone-tripod-checklist/); bilgisayar kullanan bir çekim düzeni için [evden çalışırken web kamerası kullanımına](/sns-affiliate-loop/tr/2026/12/09/iteration-092-home-office-webcam/) bakın.
 
 ## Satın almadan önce: kontrol edilecekler
 

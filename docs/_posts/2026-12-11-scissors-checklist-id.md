@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat memotong kertas atau selotip, Anda mungkin mempertimbangkan membeli gunting. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan dipotong dan tempat penyimpanannya. Untuk cara memotong banyak sekaligus, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/); untuk cara memotong selotip, lihat juga pemeriksaan sebelum membeli pemotong selotip. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat memotong kertas atau selotip, Anda mungkin mempertimbangkan membeli gunting. Sebelum memilih, penting untuk memeriksa cakupan benda yang akan dipotong dan tempat penyimpanannya. Untuk cara memotong banyak sekaligus, lihat juga [pemeriksaan sebelum membeli pemotong kertas](/sns-affiliate-loop/id/2026/12/11/paper-cutter-checklist/); untuk cara memotong selotip, lihat juga [pemeriksaan sebelum membeli pemotong selotip](/sns-affiliate-loop/id/2026/12/11/tape-dispenser-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

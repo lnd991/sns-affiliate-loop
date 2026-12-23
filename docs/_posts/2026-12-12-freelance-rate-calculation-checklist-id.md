@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Tarif ditentukan dari angka Anda sendiri lebih dulu, sebelum melihat harga pasar. Tanpa jam kerja, biaya dan pajak, hari kerja, serta dana cadangan yang jelas, Anda tidak bisa menilai tinggi atau rendahnya nominal yang diajukan. Untuk kenaikan harga, lihat Pemeriksaan sebelum menaikkan harga; untuk penawaran, lihat Pemeriksaan sebelum menggunakan templat surat penawaran; untuk pajak, lihat juga Pemeriksaan sebelum menyiapkan pelaporan pajak tahunan.
+Tarif ditentukan dari angka Anda sendiri lebih dulu, sebelum melihat harga pasar. Tanpa jam kerja, biaya dan pajak, hari kerja, serta dana cadangan yang jelas, Anda tidak bisa menilai tinggi atau rendahnya nominal yang diajukan. Untuk kenaikan harga, lihat [Pemeriksaan sebelum menaikkan harga](/sns-affiliate-loop/id/2026/12/12/freelance-price-increase-checklist/); untuk penawaran, lihat [Pemeriksaan sebelum menggunakan templat surat penawaran](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/); untuk pajak, lihat juga Pemeriksaan sebelum menyiapkan pelaporan pajak tahunan.
 
 Ukur jam kerja secara nyata, bukan perkiraan, termasuk balasan email, revisi, menunggu konfirmasi, dan persiapan, lalu catat per proyek.
 

@@ -45,7 +45,7 @@ Yönlendiricinin ayar ekranında aşağıdaki sırayla kontrol edin.
 
 Ortak Wi-Fi kullanıldığında, erişim noktası ve HTTPS iletişiminin kontrolü önceliklidir; dosya paylaşım işlevinin kapatılması da gözden geçirilir.
 
-Ayrıca evden çalışmada bilgi güvenliği önlemleri ve evden çalışmada oltalama önlemleri yazılarına da bakabilirsiniz.
+Ayrıca [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) ve [evden çalışmada oltalama önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-076-home-office-fraud/) yazılarına da bakabilirsiniz.
 
 ## Özet
 

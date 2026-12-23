@@ -66,9 +66,9 @@ IP adresinin alınması otomatik ayar ise DNS sunucusu da normalde yönlendirici
 - `nslookup` ile DNS sunucusunun yanıtını kontrol edin
 - Bütün cihazlarda oluyorsa yönlendirici tarafındaki ayarı ve yeniden başlatmayı kontrol edin
 
-Hattın kendisinin kontrolünü ev internet hattı seçiminde, evin bütünüyle ağ ortamını evden çalışmada ev ofis ağı yazısında da görebilirsiniz.
+Hattın kendisinin kontrolünü [ev internet hattı seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/)nde, evin bütünüyle ağ ortamını [evden çalışmada ev ofis ağı](/sns-affiliate-loop/tr/2026/12/09/iteration-139-home-office-network/) yazısında da görebilirsiniz.
 
-Birlikte okunabilecekler: VPN'e bağlanılamadığında kontrol — hat, giriş bilgisi, uygulama ayarı ve şirket içi bağlantı sırayla ayırt etmek, LAN kablosunun lambası yanmadığında kontrol — fiş, port, kablo ve ayar sırayla görmek, Uzak masaüstünün gecikmesinin ayırt edilmesi — hat, karşı bilgisayar, görüntü yükü ve zaman dilimi sırayla görmek, IPv6 ile bağlanılamadığında — hat, yönlendirici ve cihazı ayırt etmek, 5GHz SSID'si görünmediğinde — cihaz ve yönlendiricinin ikisini birden kontrol etmek
+Birlikte okunabilecekler: VPN'e bağlanılamadığında kontrol — hat, giriş bilgisi, uygulama ayarı ve şirket içi bağlantı sırayla ayırt etmek, LAN kablosunun lambası yanmadığında kontrol — fiş, port, kablo ve ayar sırayla görmek, Uzak masaüstünün gecikmesinin ayırt edilmesi — hat, karşı bilgisayar, görüntü yükü ve zaman dilimi sırayla görmek, IPv6 ile bağlanılamadığında — hat, yönlendirici ve cihazı ayırt etmek, [5GHz SSID'si görünmediğinde — cihaz ve yönlendiricinin ikisini birden kontrol etmek](/sns-affiliate-loop/tr/2026/12/15/wifi-5ghz-invisible/)
 
 ## Kaynaklar
 

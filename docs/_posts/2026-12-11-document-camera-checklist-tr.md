@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri veya nesneleri ekranda göstermek isterseniz belge kamerası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve nasıl bağlayacağınızı kontrol etmek önemlidir. Bağlanacak cihaz seçimi için evden çalışma web kamerası rehberine, belge okumaya hazırlık için de [Tarayıcı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/scanner-checklist/) yazısına göz atabilirsiniz. 
+Belgeleri veya nesneleri ekranda göstermek isterseniz belge kamerası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve nasıl bağlayacağınızı kontrol etmek önemlidir. Bağlanacak cihaz seçimi için [evden çalışma web kamerası](/sns-affiliate-loop/tr/2026/12/09/iteration-092-home-office-webcam/) rehberine, belge okumaya hazırlık için de [Tarayıcı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/scanner-checklist/) yazısına göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecekler
 
@@ -37,8 +37,6 @@ Elinize geçtiğinde, yerleştirdiğiniz yerdeki kurulumu ve bağlı cihazla ça
 - Kullanmadan önce yeri, bağlanacak cihazları, bağlantı yöntemini, kullanımı, kablo düzenini ve fiyat koşullarını kontrol edin
 - Satın aldıktan sonra yerleştirdiğiniz yerdeki kurulumu ve bağlı cihazla çalışmasını kontrol edin
 - Engel oluyorsa kablo düzenini ayarlayın
-
-İlgili makaleler: [Sayısal tuş takımı kullanmadan önce kontrol – tuş düzeni ve bağlantı](/sns-affiliate-loop/tr/2026/12/11/numeric-keypad-checklist/)
 
 ## Kaynaklar
 

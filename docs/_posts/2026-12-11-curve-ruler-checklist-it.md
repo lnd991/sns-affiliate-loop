@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Ci sono casi in cui si disegna a mano una curva che non si può tracciare con una linea retta, come per mappe o grafici. Con un righello curvo, decidendo la posizione di appoggio prima di tirare la linea, i raccordi risultano più morbidi. Per gli strumenti per tracciare linee rette, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
+Ci sono casi in cui si disegna a mano una curva che non si può tracciare con una linea retta, come per mappe o grafici. Con un righello curvo, decidendo la posizione di appoggio prima di tirare la linea, i raccordi risultano più morbidi. Per gli strumenti per tracciare linee rette, consulta anche [Controlli prima di acquistare un righello — cosa misurare e dove riporlo](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/), per gli strumenti con cui verificare gli angoli [Controlli prima di acquistare una squadra triangolare — come applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

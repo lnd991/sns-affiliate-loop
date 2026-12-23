@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-작은 모임이나 미팅의 장소로, 렌탈 스페이스를 이용하는 경우가 있습니다. 예약하기 전에 인원이나 이용 시간, 설비를 확인해 두면, 당일의 준비가 진행하기 쉬워집니다. 회의실의 이용은 [렌탈 오피스와 대여 회의실 이용 전 확인](/sns-affiliate-loop/ko/2026/12/11/rental-office-meeting-checklist/) 글에서, 주소 관련의 준비는 가상 오피스 이용 전 확인 글도 참고하세요.
+작은 모임이나 미팅의 장소로, 렌탈 스페이스를 이용하는 경우가 있습니다. 예약하기 전에 인원이나 이용 시간, 설비를 확인해 두면, 당일의 준비가 진행하기 쉬워집니다. 회의실의 이용은 [렌탈 오피스와 대여 회의실 이용 전 확인](/sns-affiliate-loop/ko/2026/12/11/rental-office-meeting-checklist/) 글에서, 주소 관련의 준비는 [가상 오피스 이용 전 확인](/sns-affiliate-loop/ko/2026/12/11/virtual-office-address-checklist/) 글도 참고하세요.
 
 ## 이용 전 확인 항목
 

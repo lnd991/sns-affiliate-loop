@@ -47,7 +47,7 @@ Saat bekerja dari rumah, komunikasi, rapat, berbagi file, dan pengelolaan kemaju
 - Jika menangani informasi rahasia, periksa tempat penyimpanan dan hak akses.
 - Jika alat terlalu banyak, tempat yang perlu diperiksa bertambah dan menjadi beban.
 
-Cara menjalankan rapat dibahas di [artikel rapat online](/sns-affiliate-loop/id/2026/12/09/iteration-107-home-office-communication/), sedangkan lingkungan suara dibahas di artikel headset.
+Cara menjalankan rapat dibahas di [artikel rapat online](/sns-affiliate-loop/id/2026/12/09/iteration-107-home-office-communication/), sedangkan lingkungan suara dibahas di [artikel headset](/sns-affiliate-loop/id/2026/12/09/iteration-098-home-office-headset/).
 
 ## Ringkasan
 
@@ -56,7 +56,7 @@ Cara menjalankan rapat dibahas di [artikel rapat online](/sns-affiliate-loop/id/
 - Tentukan proses yang bermasalah lebih dulu, lalu uji dalam skala kecil
 - Tentukan aturan sarana komunikasi dan tinjau dalam setengah sampai satu tahun
 
-Artikel terkait: [Cara memilih BGM dan white noise untuk fokus saat bekerja dari rumah](/sns-affiliate-loop/2026/12/12/focus-bgm-white-noise/), [Cara memilih BGM dan white noise untuk fokus saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/focus-bgm-white-noise/)
+Artikel terkait: [Pemanfaatan alat kerja jarak jauh saat bekerja dari rumah — cara memilih sesuai tujuan dan membiasakannya](/sns-affiliate-loop/id/2026/12/09/iteration-129-home-office-tool/), [Cara memilih BGM dan white noise untuk fokus saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/focus-bgm-white-noise/)
 
 ## Referensi
 

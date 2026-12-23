@@ -44,7 +44,7 @@ Allineare la frequenza di campionamento di sistema operativo, applicazione e int
 
 ### 5. Distanza, angolazione e fissaggio
 
-RØDE spiega di collocare il microfono a 5-10 cm dalla bocca e di ridurre il guadagno in proporzione. I microfoni direzionali si orientano verso la bocca. Il cardioide è più resistente ai suoni circostanti dell'omnidirezionale e, avvicinandosi, presenta l'effetto di prossimità che aumenta i bassi. Poiché capta le vibrazioni della scrivania, usare braccio e shock mount e fissarlo su un piano diverso da quello della tastiera. Per il microfono in sé consulta anche Cosa verificare prima di introdurre un microfono per il lavoro da casa, per il braccio [Cosa verificare prima di scegliere un braccio per microfono](/sns-affiliate-loop/it/2026/12/12/microphone-arm-selection-checklist/).
+RØDE spiega di collocare il microfono a 5-10 cm dalla bocca e di ridurre il guadagno in proporzione. I microfoni direzionali si orientano verso la bocca. Il cardioide è più resistente ai suoni circostanti dell'omnidirezionale e, avvicinandosi, presenta l'effetto di prossimità che aumenta i bassi. Poiché capta le vibrazioni della scrivania, usare braccio e shock mount e fissarlo su un piano diverso da quello della tastiera. Per il microfono in sé consulta anche [Cosa verificare prima di introdurre un microfono per il lavoro da casa](/sns-affiliate-loop/it/2026/12/12/microphone-selection-checklist/), per il braccio [Cosa verificare prima di scegliere un braccio per microfono](/sns-affiliate-loop/it/2026/12/12/microphone-arm-selection-checklist/).
 
 ### 6. L'elaborazione software per ultima
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Teşekkür mektubu, size ne yapıldığını somut biçimde hatırlayıp o olaya duyulan teşekkürü geciktirmeden iletmek için yazılan bir yazıdır. Yazmaya başlamadan önce teşekkür konusu olayı, alıcı adının yazılışını ve gönderme zamanını yazarsanız metin ile gönderme hazırlığı birbirine uyar. Selam yazısının kurulması için hitap mektubu yazmadan önce kontrol listesine, eklenen belgelerin ele alınması için kapak yazısı kontrol listesine de bakabilirsiniz. 
+Teşekkür mektubu, size ne yapıldığını somut biçimde hatırlayıp o olaya duyulan teşekkürü geciktirmeden iletmek için yazılan bir yazıdır. Yazmaya başlamadan önce teşekkür konusu olayı, alıcı adının yazılışını ve gönderme zamanını yazarsanız metin ile gönderme hazırlığı birbirine uyar. Selam yazısının kurulması için [hitap mektubu yazmadan önce kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/greeting-letter-checklist/), eklenen belgelerin ele alınması için [kapak yazısı kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/cover-letter-checklist/) de bakabilirsiniz.
 
 ## Yazmaya başlamadan önce kontrol edilecekler
 

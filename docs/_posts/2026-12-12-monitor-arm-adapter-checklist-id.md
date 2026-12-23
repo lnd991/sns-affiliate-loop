@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Saat jarak antara pelat lengan monitor dan lubang sekrup di belakang layar tidak cocok, adaptor VESA dipasang di antaranya. Adaptor tampak hanya mengubah jarak lubang, tetapi ketebalan dan bentuk pelatnya juga berpengaruh pada arah memutar layar, jalur kabel, dan cara sekrup masuk. Tentukan dulu beban maksimum dan cara pemasangan lengan di pemeriksaan sebelum memakai lengan monitor; jika memasang laptop, baca juga pemeriksaan sebelum memakai baki laptop untuk lengan monitor; dan jika ingin melindungi permukaan meja dari goresan, baca juga pemeriksaan sebelum memakai bantalan penjepit. Dengan begitu, urutan barang yang perlu dibeli lebih mudah dirapikan.
+Saat jarak antara pelat lengan monitor dan lubang sekrup di belakang layar tidak cocok, adaptor VESA dipasang di antaranya. Adaptor tampak hanya mengubah jarak lubang, tetapi ketebalan dan bentuk pelatnya juga berpengaruh pada arah memutar layar, jalur kabel, dan cara sekrup masuk. Tentukan dulu beban maksimum dan cara pemasangan lengan di [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/); jika memasang laptop, baca juga [pemeriksaan sebelum memakai baki laptop untuk lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-laptop-tray-checklist/); dan jika ingin melindungi permukaan meja dari goresan, baca juga [pemeriksaan sebelum memakai bantalan penjepit](/sns-affiliate-loop/id/2026/12/12/monitor-arm-clamp-pad-checklist/). Dengan begitu, urutan barang yang perlu dibeli lebih mudah dirapikan.
 
 ## Hal yang perlu diperiksa sebelum memulai
 

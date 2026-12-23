@@ -66,7 +66,7 @@ Windows Update veya grafik sürücüsünün güncellenmesinin hemen ardından de
 - Kabloyu yeniden takmayı ve monitörün giriş seçimini kontrol edin
 - Güncellemenin hemen ardından ise sürücüden kuşkulanın, en sonunda üreticiye danışın
 
-Monitör seçiminin bütünsel görünümü monitörün alma öncesi kontrol listesinde, ekranın karanlık kalıp geri dönmeyen durumundaki kontrol monitörün ekranı karanlık kaldığında kontrol yazısında da yararlı olur.
+Monitör seçiminin bütünsel görünümü [monitörün alma öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/monitor-checklist/)nde, ekranın karanlık kalıp geri dönmeyen durumundaki kontrol [monitörün ekranı karanlık kaldığında kontrol](/sns-affiliate-loop/tr/2026/12/15/monitor-too-dark/) yazısında da yararlı olur.
 
 ## Kaynaklar
 

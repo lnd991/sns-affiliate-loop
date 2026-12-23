@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si mettono matite temperate nell'astuccio, la punta può rompersi o sporcarsi. La tenuta di un cappuccio per matita cambia a seconda che si adatti o meno allo spessore della matita. Per scegliere le matite consulta anche [Controlli prima di acquistare un temperamatite — matite da temperare e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/pencil-sharpener-checklist/). 
+Quando si mettono matite temperate nell'astuccio, la punta può rompersi o sporcarsi. La tenuta di un cappuccio per matita cambia a seconda che si adatti o meno allo spessore della matita. Per scegliere le matite consulta anche [Controlli prima di acquistare matite](/sns-affiliate-loop/it/2026/12/11/pencil-checklist/), e per lo strumento che le tempera [Controlli prima di acquistare un temperamatite](/sns-affiliate-loop/it/2026/12/11/pencil-sharpener-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

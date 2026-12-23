@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-L'IA, solo passandole termini e significati, produce molti giochi di parole e scenari, quindi è adatta alla bozza di schede di mnemotecnica. Tuttavia, anche se fluenti e apparentemente facili da ricordare, possono non essere collegati alle informazioni originali, o restare solo i giochi di parole senza che emerga la risposta. Prima si fissano le basi del lavoro manuale in Checklist di verifica prima di creare flashcard che usano la mnemotecnica, e se si accorciano le unità da memorizzare in [Checklist di verifica prima di iniziare la mnemotecnica (mnemonica)](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/) le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'uso generale dell'assistente di studio IA.
+L'IA, solo passandole termini e significati, produce molti giochi di parole e scenari, quindi è adatta alla bozza di schede di mnemotecnica. Tuttavia, anche se fluenti e apparentemente facili da ricordare, possono non essere collegati alle informazioni originali, o restare solo i giochi di parole senza che emerga la risposta. Prima si fissano le basi del lavoro manuale in [Checklist di verifica prima di creare flashcard che usano la mnemotecnica](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-mnemonic-checklist/), e se si accorciano le unità da memorizzare in [Checklist di verifica prima di iniziare la mnemotecnica (mnemonica)](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/) le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'uso generale dell'assistente di studio IA.
 
 ## Voci da verificare prima della creazione
 
@@ -58,7 +58,7 @@ Su una scheda si mettono una sola domanda e un solo gioco di parole. Se sul retr
 
 Le schede create si verificano dopo qualche giorno: si riesce a dire la risposta dal gioco di parole senza guardare nulla? Per quelle in cui non si riesce, invece di rileggerle si registra dove ci si è bloccati: «non esce il gioco di parole», «esce il gioco di parole ma non la risposta», «si confonde con un'altra scheda». Far rifare all'IA solo i giochi di parole su cui ci si è bloccati, senza continuare a produrne molti in una volta, è il trucco per rendere leggera la revisione.
 
-Come articoli correlati si possono consultare anche [Checklist di verifica quando si creano flashcard per l'apprendimento intervallato con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-interleave-checklist/), Checklist di verifica quando si ricreano flashcard con l'IA e Checklist di verifica quando si crea il modello (template) delle schede con l'IA.
+Come articoli correlati si possono consultare anche [Checklist di verifica quando si creano flashcard per l'apprendimento intervallato con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-interleave-checklist/), [Checklist di verifica quando si ricreano flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-rebuild-checklist/) e [Checklist di verifica quando si crea il modello (template) delle schede con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-template-checklist/).
 
 ## Riepilogo
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Templat surat penawaran bukan sekadar memilih contoh lalu selesai; Anda perlu memastikan lebih dulu apakah item dan penulisannya cocok untuk pekerjaan Anda. Khususnya tampilan pajak konsumsi dan cara menulis potongan berkaitan langsung dengan pembacaan total, jadi cocokkan perhitungannya sekali sebelum mulai digunakan. Dasar item yang ditulis ada di [Pemeriksaan sebelum surat penawaran](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/), perlakuan pajak di Faktur dan sistem invoice, dan peninjauan syarat di Pemeriksaan sebelum menyimpan kontrak.
+Templat surat penawaran bukan sekadar memilih contoh lalu selesai; Anda perlu memastikan lebih dulu apakah item dan penulisannya cocok untuk pekerjaan Anda. Khususnya tampilan pajak konsumsi dan cara menulis potongan berkaitan langsung dengan pembacaan total, jadi cocokkan perhitungannya sekali sebelum mulai digunakan. Dasar item yang ditulis ada di [Pemeriksaan sebelum surat penawaran](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/), perlakuan pajak di [Faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/), dan peninjauan syarat di [Pemeriksaan sebelum menyimpan kontrak](/sns-affiliate-loop/id/2026/12/11/contract-checklist/).
 
 Saat memilih templat, tentukan "apa yang ingin disampaikan dengan satu halaman ini" sebelum memikirkan tampilan. Rincian per item, rincian pajak, posisi potongan, masa berlaku, serta penerima dan cara pengiriman. Jika isi yang ditentukan dicatat, Anda lebih mudah kembali ke bentuk semula ketika nanti menambah atau menghapus item.
 

@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=work%20life%20balance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Evden çalışma yerleştikçe iş ile özel hayat arasındaki sınır bulanıklaşma eğilimindedir. Masanızı yalnızca çalışma yeriniz olarak sabitlemekle kalmayıp ailenizle zamanı nasıl geçireceğinizi ve zamanınızı nasıl kullanacağınızı da düzenleyerek, işteki konsantrasyonunuzu korurken ailenizle iyi ilişkiler sürdürebilirsiniz. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Evden çalışma yerleştikçe iş ile özel hayat arasındaki sınır bulanıklaşma eğilimindedir. Masanızı yalnızca çalışma yeriniz olarak sabitlemekle kalmayıp ailenizle zamanı nasıl geçireceğinizi ve zamanınızı nasıl kullanacağınızı da düzenleyerek, işteki konsantrasyonunuzu korurken ailenizle iyi ilişkiler sürdürebilirsiniz.
 
 ## İş ile özel hayat arasındaki sınır
 

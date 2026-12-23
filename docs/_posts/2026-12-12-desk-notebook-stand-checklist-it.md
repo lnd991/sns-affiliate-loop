@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si lavora scrivendo su un quaderno alla scrivania, se resta appoggiato in piano lo sguardo si abbassa e serve una mano per tenere le pagine. Un supporto per quaderno è un accessorio che riduce questo sforzo, ma se dimensioni o angolazione non sono adatte il quaderno sporge o diventa difficile da sfogliare. Prima di acquistare, annota dimensioni e spessore del quaderno che usi di solito e dove vuoi metterlo. Per le basi dei supporti per libri consulta i controlli prima di introdurre un supporto per libri; per leggere documenti cartacei, i controlli prima di introdurre un supporto per documenti; per il principio di tenere verticale lo schermo, i controlli prima di introdurre un porta-tablet.
+Quando si lavora scrivendo su un quaderno alla scrivania, se resta appoggiato in piano lo sguardo si abbassa e serve una mano per tenere le pagine. Un supporto per quaderno è un accessorio che riduce questo sforzo, ma se dimensioni o angolazione non sono adatte il quaderno sporge o diventa difficile da sfogliare. Prima di acquistare, annota dimensioni e spessore del quaderno che usi di solito e dove vuoi metterlo. Per le basi dei supporti per libri consulta [i controlli prima di introdurre un supporto per libri](/sns-affiliate-loop/it/2026/12/12/desk-bookstand-checklist/); per leggere documenti cartacei, [i controlli prima di introdurre un supporto per documenti](/sns-affiliate-loop/it/2026/12/12/desk-document-stand-checklist/); per il principio di tenere verticale lo schermo, [i controlli prima di introdurre un porta-tablet](/sns-affiliate-loop/it/2026/12/12/desk-tablet-holder-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 
@@ -45,7 +45,7 @@ Per il prezzo confronta non solo il prodotto ma anche spedizione, commissioni e 
 
 All'arrivo, mettilo su un tavolo piano e controlla che non ondeggi a vuoto. Poi appoggia il quaderno che userai e cerca la posizione comoda cambiando l'angolazione. Verifica anche che i fermagli tengano la pagina aperta, che non torni indietro quando sfogli e che l'antiscivolo non si sollevi. Se durante la scrittura si sposta, pulisci di nuovo la posizione dell'antiscivolo o cambia il punto di appoggio. Decidere anche dove riporlo quando non lo usi aiuta a mantenere ordinata la scrivania.
 
-Come articoli correlati, puoi consultare anche i controlli prima di introdurre un supporto per tablet da disegno, i controlli prima di introdurre un supporto magnetico per smartphone e Disporre le finestre senza disordine anche con un solo schermo — modelli per uso e come alternarli.
+Come articoli correlati, puoi consultare anche [i controlli prima di introdurre un supporto per tablet da disegno](/sns-affiliate-loop/it/2026/12/12/desk-drawing-tablet-stand-checklist/), [i controlli prima di introdurre un supporto magnetico per smartphone](/sns-affiliate-loop/it/2026/12/12/desk-phone-stand-magnetic-checklist/) e [Disporre le finestre senza disordine anche con un solo schermo — modelli per uso e come alternarli](/sns-affiliate-loop/2026/12/12/window-management/).
 
 ## Riepilogo
 

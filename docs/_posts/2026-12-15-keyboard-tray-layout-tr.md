@@ -48,11 +48,11 @@ Klavyenin arka ayaklarını kaldırdığınızda bilek yukarı bükülmüş hâl
 
 ## Klavye ile farenin aynı yüzeye sığdığı genişliği sağlayın
 
-Tepsi küçükse fare tablada uzak konuma konur, dirsek bedenden uzaklaşıp kol havada kalır. OSHA, tepsinin birden çok giriş cihazının konabileceği genişliği ister; klavye ile farenin ikisinin de konup konmadığına, en azından farenin yerinin belirlenebilip belirlenemeyeceğine bakın. Kol dayama tablayla çarpışıp duruş oturamadığında da tepsisiyle konumu uydurmak kolaylaşır. Kol dayamanın yüksekliği sandalyenin kol dayamasının ayarı yazısında kontrol edilir.
+Tepsi küçükse fare tablada uzak konuma konur, dirsek bedenden uzaklaşıp kol havada kalır. OSHA, tepsinin birden çok giriş cihazının konabileceği genişliği ister; klavye ile farenin ikisinin de konup konmadığına, en azından farenin yerinin belirlenebilip belirlenemeyeceğine bakın. Kol dayama tablayla çarpışıp duruş oturamadığında da tepsisiyle konumu uydurmak kolaylaşır. Kol dayamanın yüksekliği [sandalyenin kol dayamasının ayarı](/sns-affiliate-loop/tr/2026/12/15/chair-armrest-adjust/) yazısında kontrol edilir.
 
 ## Çarpışma ile ayak altının boşluğunu kontrol edin
 
-Tepsi takıldığında tablanın altı daralır. OSHA'nın masa belgesinde ayak çevresindeki alanın genellikle 50–72 cm yükseklik sağlaması ve saklanan eşyanın fazla konmaması gösterilir. Kalça ya da dizin tepsisiyle bağlantı parçalarına değip değmediği, oturmuşken bacağın değiştirilip değiştirilemediği görülür. Ayrıca tepsinin yukarı aşağı hareket alanına kablonun sıkışmaması sağlanır. Tablanın üstündeki eşyaların yerleşimi masanın tablasının yerleşiminin gözden geçirilmesi yazısıyla birlikte düşünülünce düzenlenmesi kolaylaşır.
+Tepsi takıldığında tablanın altı daralır. OSHA'nın masa belgesinde ayak çevresindeki alanın genellikle 50–72 cm yükseklik sağlaması ve saklanan eşyanın fazla konmaması gösterilir. Kalça ya da dizin tepsisiyle bağlantı parçalarına değip değmediği, oturmuşken bacağın değiştirilip değiştirilemediği görülür. Ayrıca tepsinin yukarı aşağı hareket alanına kablonun sıkışmaması sağlanır. Tablanın üstündeki eşyaların yerleşimi [masanın tablasının yerleşiminin gözden geçirilmesi](/sns-affiliate-loop/tr/2026/12/15/desk-top-layout/) yazısıyla birlikte düşünülünce düzenlenmesi kolaylaşır.
 
 | Şüphelenilen | Bakılan yer | Kontrol edilecek şey |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Tepsi takıldığında tablanın altı daralır. OSHA'nın masa belgesinde ayak 
 - Klavye ile farenin aynı yüzeye sığdığı genişliği sağlayın
 - Taktıktan sonra diz çevresi ile kablo çarpışmasını oturmuşken kontrol edin
 
-Çalışma ortamının kontrol maddelerinin tümü evden çalışma masa ortamı kontrol listesi yazısında toplanmıştır. Ağrı sürerse kendi başınıza karar vermeyin, sağlık kuruluşuna danışın.
+Çalışma ortamının kontrol maddelerinin tümü [evden çalışma masa ortamı kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/) yazısında toplanmıştır. Ağrı sürerse kendi başınıza karar vermeyin, sağlık kuruluşuna danışın.
 
 Birlikte okunabilecekler: Klavye tepsisinin temizliği ve bakımı — toz · ray · yüksekliği sırayla kontrol etmek, [Klavye tepsisini uzun süre kullanmak — sabitleme · hareketli kısım · temizlik sırayla kontrol etmek](/sns-affiliate-loop/tr/2026/12/15/keyboard-tray-long-life/)
 

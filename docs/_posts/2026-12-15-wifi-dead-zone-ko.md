@@ -61,7 +61,7 @@ affiliate_advertiser: "Amazon"
 - 그래도 닿지 않는 장소가 있으면 중계기나 메시 Wi-Fi를 검토한다
 - 설정을 바꾸기 전에 먼저 두는 장소와 주변의 물건을 다시 본다
 
-여러 대로 커버하는 생각은 메시 Wi-Fi의 체크리스트, 집 전체의 회선 환경은 재택근무의 홈 오피스 네트워크 글도 참고하세요.
+여러 대로 커버하는 생각은 [메시 Wi-Fi의 체크리스트](/sns-affiliate-loop/ko/2026/12/11/mesh-wifi-checklist/), 집 전체의 회선 환경은 [재택근무의 홈 오피스 네트워크](/sns-affiliate-loop/ko/2026/12/09/iteration-139-home-office-network/) 글도 참고하세요.
 
 ## 출처
 

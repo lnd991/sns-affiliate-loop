@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si vogliono controllare la temperatura e l'umidità della stanza, può essere utile valutare un termoigrometro. Prima della scelta è importante verificare il luogo di collocazione e come leggere il display. Per gli elettrodomestici legati all'umidità consulta anche [Gancio da scrivania: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-hook-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si vogliono controllare la temperatura e l'umidità della stanza, può essere utile valutare un termoigrometro. Prima della scelta è importante verificare il luogo di collocazione e come leggere il display. Per gli elettrodomestici legati all'umidità consulta anche i [controlli prima di introdurre un umidificatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-humidifier-checklist/) e i [controlli prima di introdurre un purificatore d'aria](/sns-affiliate-loop/it/2026/12/11/air-purifier-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

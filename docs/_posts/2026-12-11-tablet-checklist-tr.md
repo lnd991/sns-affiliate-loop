@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Göz atma ve giriş işlemlerini tablette yapmak istediğinizde tablet kullanımı düşünülebilir. Seçmeden önce boyutu ve bağlantı yöntemini kontrol etmek önemlidir. Konulma biçimi için [tablet standı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-stand-checklist/) yazısına, küçük cihazların konulması için akıllı telefon standı hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Göz atma ve giriş işlemlerini tablette yapmak istediğinizde tablet kullanımı düşünülebilir. Seçmeden önce boyutu ve bağlantı yöntemini kontrol etmek önemlidir. Konulma biçimi için [tablet standı hazırlama öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/tablet-stand-checklist/) yazısına, küçük cihazların konulması için [akıllı telefon standı hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/smartphone-stand-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

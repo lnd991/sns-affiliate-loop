@@ -23,14 +23,14 @@ Nel lavoro da casa e nel lavoro a distanza per il telelavoro e le attività seco
 
 ## Pratiche per la collaborazione da remoto
 
-- **Riunioni periodiche**: tenere riunioni online periodiche e condividere progressi e problemi (vedi anche [Come gestire una riunione online — preparazione, intervento e follow-up](/sns-affiliate-loop/it/2026/12/09/iteration-107-home-office-communication/).
+- **Riunioni periodiche**: tenere riunioni online periodiche e condividere progressi e problemi (vedi anche [Come gestire una riunione online — preparazione, intervento e follow-up](/sns-affiliate-loop/it/2026/12/09/iteration-107-home-office-communication/)).
 - **Condivisione di file e documenti**: unificare l'archiviazione cloud e la gestione dei documenti per rendere fluida la condivisione dei file (vedi anche [La gestione dei dati nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/)).
-- **Gestione delle attività**: usare strumenti di gestione dei progetti e delle attività per rendere visibili compiti e scadenze (vedi anche La gestione del tempo nel lavoro da casa).
+- **Gestione delle attività**: usare strumenti di gestione dei progetti e delle attività per rendere visibili compiti e scadenze (vedi anche [La gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integrazione tra ambiente domestico e collaborazione in team
 
-- **Ambiente di lavoro e collaborazione**: integrare l'ambiente di lavoro da casa (vedi anche La progettazione complessiva dell'ambiente di lavoro da casa) con la collaborazione in team per sostenerla.
-- **Gestione del tempo e collaborazione**: integrare la gestione del tempo (vedi anche La gestione del tempo nel lavoro da casa) con la collaborazione per realizzare una collaborazione efficiente.
+- **Ambiente di lavoro e collaborazione**: integrare l'ambiente di lavoro da casa (vedi anche la [progettazione complessiva dell'ambiente di lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) con la collaborazione in team per sostenerla.
+- **Gestione del tempo e collaborazione**: integrare la gestione del tempo (vedi anche [La gestione del tempo nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-108-home-office-scheduling/)) con la collaborazione per realizzare una collaborazione efficiente.
 
 ## Riepilogo
 

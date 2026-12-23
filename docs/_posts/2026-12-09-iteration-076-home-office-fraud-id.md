@@ -46,7 +46,7 @@ Poin pemeriksaan untuk setiap modus adalah sebagai berikut.
 | Penipuan dukungan teknis | Kontak yang menyamar sebagai layanan dukungan | Apakah sarana kontaknya resmi; jangan langsung percaya nomor yang tampil di layar |
 | Penipuan satu klik | Tagihan yang menyamar sebagai biaya penggunaan, dsb. | Apakah isi tagihan sesuai dengan status kontrak; periksa di halaman anggota resmi |
 
-Terkait hal ini, silakan lihat juga keamanan informasi saat bekerja dari rumah dan [mengatur keamanan Wi-Fi rumah](/sns-affiliate-loop/id/2026/12/09/iteration-073-home-wifi-security/).
+Terkait hal ini, silakan lihat juga [keamanan informasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/) dan [mengatur keamanan Wi-Fi rumah](/sns-affiliate-loop/id/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Ringkasan
 

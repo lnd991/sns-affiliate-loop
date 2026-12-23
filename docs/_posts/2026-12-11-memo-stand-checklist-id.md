@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mempertimbangkan stand memo, sebelum memilih, periksa rentang memo yang dapat ditegakkan dan tempat meletakkannya. Untuk pemeriksaan terkait, lihat juga pemeriksaan sebelum memakai sticky note dan [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mempertimbangkan stand memo, sebelum memilih, periksa rentang memo yang dapat ditegakkan dan tempat meletakkannya. Untuk pemeriksaan terkait, lihat juga [pemeriksaan sebelum memakai sticky note](/sns-affiliate-loop/id/2026/12/11/sticky-notes-checklist/) dan [pemeriksaan sebelum memakai papan tulis putih untuk meja](/sns-affiliate-loop/id/2026/12/11/desk-whiteboard-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

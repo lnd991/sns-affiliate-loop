@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wrist%20rest&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken uzun süre yazı yazmak bileklerinizi ve ön kollarınızı zorlar. Masa matı ve bilek desteği, bileklerinizi destekleyen ve masa yüzeyinde çizilmeyi ve kaymayı önlemeye yardımcı olan araçlardır. Ancak yanlış kullanıldıklarında yükü artırabilirler. Burada nasıl seçileceklerini ve kullanılacaklarını düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken uzun süre yazı yazmak bileklerinizi ve ön kollarınızı zorlar. Masa matı ve bilek desteği, bileklerinizi destekleyen ve masa yüzeyinde çizilmeyi ve kaymayı önlemeye yardımcı olan araçlardır. Ancak yanlış kullanıldıklarında yükü artırabilirler. Burada nasıl seçileceklerini ve kullanılacaklarını düzenliyoruz.
 
 ## Masa matı nasıl seçilir
 
@@ -47,7 +47,7 @@ Masa matı ve bilek desteğini birlikte kullanmak yüksekliği fazla artırabili
 - Fare masa matı üzerinde çok kayıyorsa ayrıca fare altlığı kullanın
 - Kılıfı düzenli olarak yıkayın ve tozunu silin
 
-Ayrıca fare ve klavye seçimi ile masa yüksekliği ve duruş makalelerine de bakabilirsiniz.
+Ayrıca [fare ve klavye seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-088-home-office-input-devices/) ile [masa yüksekliği ve duruş](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) makalelerine de bakabilirsiniz.
 
 ## Özet
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Con l'uso prolungato di tastiera e mouse si tende a tenere i polsi sollevati dal piano. Il poggiapolsi in gel è un piccolo cuscino che sostiene morbidosamente il polso, ma se altezza e durezza non sono adatte il polso si inarca o, al contrario, il braccio si solleva. Prima dell'acquisto, per il supporto lato tastiera leggi anche i controlli prima di introdurre un poggiapolsi per tastiera, per il lato mouse i controlli prima di introdurre un poggiapolsi per mouse, e per la base intorno alla scrivania i controlli prima di introdurre un tappetino da scrivania: ti sarà più facile capire cosa serve al tuo ambiente di lavoro.
+Con l'uso prolungato di tastiera e mouse si tende a tenere i polsi sollevati dal piano. Il poggiapolsi in gel è un piccolo cuscino che sostiene morbidosamente il polso, ma se altezza e durezza non sono adatte il polso si inarca o, al contrario, il braccio si solleva. Prima dell'acquisto, per il supporto lato tastiera leggi anche i [controlli prima di introdurre un poggiapolsi per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/), per il lato mouse i [controlli prima di introdurre un poggiapolsi per mouse](/sns-affiliate-loop/2026/12/12/wrist-rest-mouse-checklist/), e per la base intorno alla scrivania i [controlli prima di introdurre un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/): ti sarà più facile capire cosa serve al tuo ambiente di lavoro.
 
 ## Voci da verificare prima dell'introduzione
 

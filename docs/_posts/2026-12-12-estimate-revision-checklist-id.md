@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Penawaran harga tidak selesai sekali kirim; nominal dan tenggat bisa berubah karena penambahan lingkup pekerjaan atau perubahan bahan. Jika saat itu hanya nominal baru yang dikirim, pihak lain harus membandingkan sendiri "apa yang berubah dan mengapa". Untuk butir dasar sebelum revisi, lihat [Pemeriksaan sebelum membuat penawaran harga](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/); untuk memilih format, Daftar periksa sebelum memakai templat penawaran harga; dan untuk pemeriksaan syarat, Daftar periksa sebelum kontrak juga bisa dijadikan rujukan.
+Penawaran harga tidak selesai sekali kirim; nominal dan tenggat bisa berubah karena penambahan lingkup pekerjaan atau perubahan bahan. Jika saat itu hanya nominal baru yang dikirim, pihak lain harus membandingkan sendiri "apa yang berubah dan mengapa". Untuk butir dasar sebelum revisi, lihat [Pemeriksaan sebelum membuat penawaran harga](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/); untuk memilih format, [Daftar periksa sebelum memakai templat penawaran harga](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/); dan untuk pemeriksaan syarat, [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/) juga bisa dijadikan rujukan.
 
 Revisi bukan pekerjaan menimpa penawaran asli, melainkan "pekerjaan menjelaskan perbedaannya dengan versi sebelumnya". Jika sebelum bekerja pemicu revisi, butir yang berubah, dan batas waktu balasan yang diharapkan dirangkum dalam satu catatan, teksnya akan lebih mudah disusun.
 

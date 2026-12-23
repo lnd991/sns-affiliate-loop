@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-switch-puller-checklist/
 ---
 
-Saat mengganti key switch atau melepasnya sekali untuk pelumasan, alat untuk mencabut switch dari PCB adalah switch puller. Alat ini sering dipakai setelah [pemeriksaan sebelum memakai keycap puller](/sns-affiliate-loop/id/2026/12/12/keyboard-keycap-puller-checklist/) melepas keycap; untuk pekerjaan membuka switch, [pemeriksaan sebelum memakai switch opener](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-opener-checklist/); untuk memilih switch pengganti, pemeriksaan cara memilih switch keyboard. Membacanya bersama akan menyambungkan alur pekerjaan.
+Saat mengganti key switch atau melepasnya sekali untuk pelumasan, alat untuk mencabut switch dari PCB adalah switch puller. Alat ini sering dipakai setelah [pemeriksaan sebelum memakai keycap puller](/sns-affiliate-loop/id/2026/12/12/keyboard-keycap-puller-checklist/) melepas keycap; untuk pekerjaan membuka switch, [pemeriksaan sebelum memakai switch opener](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-opener-checklist/); untuk memilih switch pengganti, [pemeriksaan cara memilih switch keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-selection-checklist/). Membacanya bersama akan menyambungkan alur pekerjaan.
 
 Switch puller umumnya berbentuk pengait yang menjepit sisi atas-bawah switch lalu menarik lurus ke atas. Namun switch yang disolder langsung ke PCB tidak bisa dilepas, jadi periksa dulu apakah keyboard Anda mendukung penggantian switch. Di sini kami bahas poin yang sebaiknya dituliskan sebelum membeli.
 
@@ -42,7 +42,7 @@ Alat yang diperlukan kadang tidak cukup hanya puller. Siapkan nampan untuk switc
 
 Setelah tiba, coba dulu pada tombol yang tidak dipakai atau switch di tepi. Letakkan pengait di sisi switch, tarik perlahan lurus ke atas, dan setelah dilepas periksa apakah pin bengkok. Di tempat terang, periksa juga apakah soket tergores atau melebar. Pasang kembali dan ketik, pastikan tidak tersangkut atau input hilang, baru lanjutkan ke seluruh switch yang akan diganti. Jika tidak cocok, periksa tenggat pengembalian atau penukaran sebelum melepas semuanya.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memakai pembersih PCB keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-pcb-cleaner-checklist/) dan pemeriksaan sebelum mengganti switch mouse.
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memakai pembersih PCB keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-pcb-cleaner-checklist/) dan [pemeriksaan sebelum mengganti switch mouse](/sns-affiliate-loop/id/2026/12/12/mouse-switch-replacement-checklist/).
 
 ## Ringkasan
 

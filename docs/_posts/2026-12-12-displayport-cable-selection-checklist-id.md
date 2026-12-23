@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=displayport%20cable%20selection&ta
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan monitor eksternal, DisplayPort adalah terminal yang sering terlihat baik di sisi PC maupun monitor. Meskipun bentuknya sama, isinya belum tentu sama; standar lama terkadang tidak dapat memilih resolusi atau refresh rate yang diinginkan. Untuk terminal, lihat Pemeriksaan sebelum memilih terminal koneksi monitor; untuk monitor itu sendiri, lihat Pemeriksaan sebelum memilih monitor eksternal; untuk HDMI, lihat juga [Pemeriksaan sebelum menggunakan kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/).
+Saat menghubungkan monitor eksternal, DisplayPort adalah terminal yang sering terlihat baik di sisi PC maupun monitor. Meskipun bentuknya sama, isinya belum tentu sama; standar lama terkadang tidak dapat memilih resolusi atau refresh rate yang diinginkan. Untuk terminal, lihat [Pemeriksaan sebelum memilih terminal koneksi monitor](/sns-affiliate-loop/id/2026/12/12/monitor-port-selection-checklist/); untuk monitor itu sendiri, lihat [Pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/); untuk HDMI, lihat juga [Pemeriksaan sebelum menggunakan kabel HDMI](/sns-affiliate-loop/id/2026/12/11/hdmi-cable-checklist/).
 
 Standar dan bandwidth tidak ditentukan hanya oleh angka generasi. Ada generasi seperti 1.2, 1.4, 2.0, dan 2.1; semakin baru semakin besar bandwidth, tetapi yang benar-benar dapat digunakan dibatasi oleh yang terendah di antara PC, monitor, dan kabel. Tuliskan resolusi dan refresh rate secara konkret, misalnya "4K pada 60Hz, dengan HDR", lalu periksa apakah muat dalam bandwidth yang diperlukan.
 
@@ -38,7 +38,7 @@ Sebelum membeli, bandingkan spesifikasi PC dan monitor dengan kabel yang sudah A
 
 Setelah tiba, sesuaikan pemilihan input monitor ke DisplayPort, pastikan kedua perangkat menyala, lalu sambungkan. Jika layar muncul, buka pengaturan resolusi dan refresh rate di OS dan lihat apakah nilai yang diinginkan dapat dipilih. Jika tidak dapat dipilih, ganti kabel atau terminal untuk mempersempit penyebabnya. Untuk terminal dengan kait pengunci, tekan kait sebelum mencabut, dan gerakkan kabel untuk memastikan gambar tidak berkedip.
 
-Artikel terkait: Pemeriksaan sebelum memilih kabel USB-C ke DisplayPort dan Pemeriksaan sebelum memilih kabel USB-C ke Mini DisplayPort juga dapat Anda periksa., [Pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/), [Pemeriksaan sebelum memilih adaptor LAN kabel USB](/sns-affiliate-loop/2026/12/12/ethernet-adapter-selection-checklist/), [Pemeriksaan sebelum memilih kabel HDMI](/sns-affiliate-loop/id/2026/12/12/hdmi-cable-selection-checklist/), [Pemeriksaan sebelum memilih adaptor LAN kabel USB](/sns-affiliate-loop/id/2026/12/12/ethernet-adapter-selection-checklist/)
+Artikel terkait: Pemeriksaan sebelum memilih kabel USB-C ke DisplayPort dan Pemeriksaan sebelum memilih kabel USB-C ke Mini DisplayPort juga dapat Anda periksa. [Pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/), [Pemeriksaan sebelum memilih adaptor LAN kabel USB](/sns-affiliate-loop/id/2026/12/12/ethernet-adapter-selection-checklist/), [Pemeriksaan sebelum memilih kabel HDMI](/sns-affiliate-loop/id/2026/12/12/hdmi-cable-selection-checklist/).
 
 ## Ringkasan
 

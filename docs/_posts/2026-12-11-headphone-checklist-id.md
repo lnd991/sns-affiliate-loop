@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mendengarkan suara untuk rapat daring atau memutar musik, Anda mungkin mempertimbangkan membeli headphone. Sebelum memilih, penting untuk memeriksa cara memakai dan perangkat yang didukung. Untuk tempat meletakkannya, lihat juga pemeriksaan sebelum membeli stand headphone; untuk cara mengeluarkan suara, lihat juga pemeriksaan sebelum membeli speaker PC. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mendengarkan suara untuk rapat daring atau memutar musik, Anda mungkin mempertimbangkan membeli headphone. Sebelum memilih, penting untuk memeriksa cara memakai dan perangkat yang didukung. Untuk tempat meletakkannya, lihat juga [pemeriksaan sebelum membeli stand headphone](/sns-affiliate-loop/id/2026/12/11/headphone-stand-checklist/); untuk cara mengeluarkan suara, lihat juga [pemeriksaan sebelum membeli speaker PC](/sns-affiliate-loop/id/2026/12/11/pc-speaker-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 
@@ -37,6 +37,8 @@ Setelah membeli, hubungkan ke perangkat dan periksa apakah suara keluar dan apak
 - Sebelum membeli, periksa cara memakai, perangkat yang didukung, cara menghubungkan, penataan kabel, cara menyimpan, dan ketentuan harga
 - Setelah membeli, hubungkan ke perangkat dan periksa apakah suara keluar dan apakah dapat dipakai
 - Jika tidak dapat terhubung, tinjau kembali perangkat yang didukung dan cara menghubungkan
+
+Bacaan terkait: [Pemeriksaan sebelum memakai adaptor konverter — memastikan konektor yang dihubungkan dan perangkat yang didukung](/sns-affiliate-loop/id/2026/12/11/adapter-checklist/), [Pemeriksaan sebelum memperkenalkan tablet grafis — memeriksa perangkat yang didukung dan cara menghubungkan](/sns-affiliate-loop/id/2026/12/11/graphics-tablet-checklist/), [Pemeriksaan sebelum memasang splitter HDMI — periksa perangkat yang terhubung dan tujuan keluaran](/sns-affiliate-loop/id/2026/12/11/hdmi-splitter-checklist/)
 
 Artikel terkait: [Pemeriksaan sebelum memakai earphone — memeriksa kemudahan pemakaian dan penyimpanan](/sns-affiliate-loop/id/2026/12/11/earphone-checklist/), [Daftar periksa latihan pemulihan cadangan](/sns-affiliate-loop/id/2026/12/12/backup-restore-drill-checklist/)
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20lumbar%20support&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja sambil duduk di kursi dan merasa pinggang mudah membungkuk, Anda mungkin mempertimbangkan penyangga pinggang. Namun, jika tinggi atau kekerasannya tidak cocok dengan kursi dan postur Anda, duduk justru menjadi tidak nyaman. Sebelum membeli, ukur dan periksa bentuk sandaran punggung serta posisi pinggang saat duduk. Untuk memilih kursi itu sendiri, lihat juga [kursi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/); untuk beban pergelangan tangan, lihat juga pemeriksaan sebelum memakai sandaran pergelangan tangan untuk keyboard; untuk ketinggian kaki, lihat juga [pemeriksaan sebelum memakai sandaran kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja sambil duduk di kursi dan merasa pinggang mudah membungkuk, Anda mungkin mempertimbangkan penyangga pinggang. Namun, jika tinggi atau kekerasannya tidak cocok dengan kursi dan postur Anda, duduk justru menjadi tidak nyaman. Sebelum membeli, ukur dan periksa bentuk sandaran punggung serta posisi pinggang saat duduk. Untuk memilih kursi itu sendiri, lihat juga [kursi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/); untuk beban pergelangan tangan, lihat juga [pemeriksaan sebelum memakai sandaran pergelangan tangan untuk keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/); untuk ketinggian kaki, lihat juga [pemeriksaan sebelum memakai sandaran kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 
@@ -38,7 +38,7 @@ Harga dibandingkan bukan hanya dari harga produk, tetapi dari total termasuk ong
 
 Setelah dipasang, periksa apakah posisinya tidak bergeser setiap kali duduk kembali dan apakah bagian yang menyentuh pinggang selalu sama. Kencangkan sabuk dari yang lemah, dan jangan terlalu kencang agar sandaran punggung tidak berubah bentuk. Jika bergeser, ubah posisi sabuk atau beralih ke jenis yang memiliki lapisan anti-selip. Saat memakainya lama, berdirilah setiap jam dan periksa posisi sentuh serta kekerasannya. Jika rasa tidak nyaman berlanjut, turunkan tinggi atau kurangi ketebalannya; jika nyeri pinggang berlanjut, jangan dipaksakan dan konsultasikan ke ahli.
 
-Artikel terkait: [pemeriksaan sebelum memasang sandaran kepala kursi](/sns-affiliate-loop/id/2026/12/12/chair-headrest-checklist/) dan pemeriksaan sebelum memakai bantal kursi juga dapat dilihat.
+Artikel terkait: [pemeriksaan sebelum memasang sandaran kepala kursi](/sns-affiliate-loop/id/2026/12/12/chair-headrest-checklist/) dan [pemeriksaan sebelum memakai bantal kursi](/sns-affiliate-loop/id/2026/12/12/desk-chair-cushion-checklist/) juga dapat dilihat.
 
 ## Ringkasan
 

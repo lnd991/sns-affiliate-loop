@@ -22,7 +22,7 @@ Quando un sito web non si apre o è lento, non è saggio cambiare subito il DNS.
 - Non si apre nulla: il DNS del dispositivo, il router o la connessione.
 - Solo subito dopo aver cambiato Wi-Fi: impostazioni DNS per rete o effetto della VPN.
 - Solo la prima visualizzazione è lenta: possibile risoluzione del nome o cache.
-- Il contenuto è pesante: sospettare anche connessione o server. Per come misurarla, vedi la checklist preliminare alla misurazione della velocità della rete domestica.
+- Il contenuto è pesante: sospettare anche connessione o server. Per come misurarla, vedi la [checklist preliminare alla misurazione della velocità della rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-speed-test-checklist/).
 
 ## Verificare le impostazioni DNS attuali
 
@@ -34,7 +34,7 @@ Annotare i valori insieme a uno screenshot. Se restano impostazioni manuali, VPN
 
 ## Chi ha la precedenza tra router e sistema operativo
 
-Il DNS impostato manualmente sul dispositivo di solito ha la precedenza su quello distribuito dal router. Le impostazioni del router influenzano tutti i dispositivi, e VPN o DoH (DNS over HTTPS) del browser possono sovrascrivere ulteriormente. Cambiare un punto alla volta e annotare. Per il lato router, vedere anche la checklist da verificare prima di cambiare le impostazioni DNS del router.
+Il DNS impostato manualmente sul dispositivo di solito ha la precedenza su quello distribuito dal router. Le impostazioni del router influenzano tutti i dispositivi, e VPN o DoH (DNS over HTTPS) del browser possono sovrascrivere ulteriormente. Cambiare un punto alla volta e annotare. Per il lato router, vedere anche la [checklist da verificare prima di cambiare le impostazioni DNS del router](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/).
 
 ## Confrontare con nslookup
 

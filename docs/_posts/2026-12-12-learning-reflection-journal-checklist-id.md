@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Meskipun Anda menulis isi belajar ke jurnal, jika tidak dibaca ulang dan diubah menjadi tindakan berikutnya, catatan hanya akan bertambah. Refleksi tujuannya bukan «menulis», melainkan «memanfaatkan kesadaran untuk hal berikutnya», jadi jika sebelum memulai Anda menetapkan apa yang disimpan dan bagaimana meninjaunya, jurnal akan bertahan lama. Untuk cara menjadikan refleksi sebagai kebiasaan, lihat item pemeriksaan sebelum memulai refleksi belajar; untuk cara merangkum isi yang dipelajari, cara mencatat dalam belajar daring; dan untuk contoh catatan harian, item pemeriksaan sebelum mencatat log belajar penyuntingan video.
+Meskipun Anda menulis isi belajar ke jurnal, jika tidak dibaca ulang dan diubah menjadi tindakan berikutnya, catatan hanya akan bertambah. Refleksi tujuannya bukan «menulis», melainkan «memanfaatkan kesadaran untuk hal berikutnya», jadi jika sebelum memulai Anda menetapkan apa yang disimpan dan bagaimana meninjaunya, jurnal akan bertahan lama. Untuk cara menjadikan refleksi sebagai kebiasaan, lihat [item pemeriksaan sebelum memulai refleksi belajar](/sns-affiliate-loop/id/2026/12/12/learning-mindset-checklist/); untuk cara merangkum isi yang dipelajari, [cara mencatat dalam belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); dan untuk contoh catatan harian, item pemeriksaan sebelum mencatat log belajar penyuntingan video.
 
 ## Item pemeriksaan sebelum memulai
 

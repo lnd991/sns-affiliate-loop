@@ -5,7 +5,7 @@ description: "Pengenalan bagi warga asing untuk membuat dan menjual produk atau 
 category: business
 translation_key: foreigner-own-product-business
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60605.svg
+image: /assets/img/post-60613.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20own%20product%20business&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

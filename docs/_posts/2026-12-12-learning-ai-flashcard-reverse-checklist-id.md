@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika AI diminta «buat juga kartu sebaliknya», ia langsung memproduksi banyak kartu yang hanya menukar depan dan belakang kartu yang ada. Namun, meski hasil penukarannya membuat jawaban menjadi beberapa atau pertanyaannya terlalu panjang untuk diingat, AI tetap mengeluarkannya apa adanya. Sebelum mulai membuat, kuasai alur dasar di [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/), dan pastikan bentuk pertanyaan di "Hal yang perlu dicek sebelum membuat kartu satu pertanyaan satu jawaban", maka jumlah kartu yang harus diperbaiki nanti berkurang.
+Jika AI diminta «buat juga kartu sebaliknya», ia langsung memproduksi banyak kartu yang hanya menukar depan dan belakang kartu yang ada. Namun, meski hasil penukarannya membuat jawaban menjadi beberapa atau pertanyaannya terlalu panjang untuk diingat, AI tetap mengeluarkannya apa adanya. Sebelum mulai membuat, kuasai alur dasar di [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/), dan pastikan bentuk pertanyaan di [Hal yang perlu dicek sebelum membuat kartu satu pertanyaan satu jawaban](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-question-checklist/), maka jumlah kartu yang harus diperbaiki nanti berkurang.
 
 ## Hal yang dicek
 
@@ -36,7 +36,7 @@ Sebaliknya, isi berikut mudah rusak jika dibalik, jadi tetap satu arah.
 - Kartu yang menanyakan sebab ke akibat (arah sebaliknya menjadi kartu lain yang menanyakan «mengapa»)
 - Kartu tipe penjelasan yang jawabannya satu kalimat atau lebih
 
-Kartu dengan depan pendek dan belakang panjang, jika dibalik, menjadi pertanyaan «mengingat jawaban panjang kata demi kata». Bandingkan dulu dengan "Hal yang perlu dicek untuk kartu definisi", lalu putuskan apakah arah sebaliknya benar-benar diperlukan.
+Kartu dengan depan pendek dan belakang panjang, jika dibalik, menjadi pertanyaan «mengingat jawaban panjang kata demi kata». Bandingkan dulu dengan [Hal yang perlu dicek untuk kartu definisi](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-definition-checklist/), lalu putuskan apakah arah sebaliknya benar-benar diperlukan.
 
 ## Tentukan apakah dijadikan dua arah
 
@@ -70,7 +70,7 @@ Kelola kartu dua arah sebagai satu pasangan; jika salah satu dihapus, rapikan ju
 
 Setelah dibuat, pastikan terpisah: apakah bisa dijawab hanya dari sisi depan, dan apakah bisa dijawab hanya dari sisi belakang. Kartu yang salah berkali-kali hanya pada arah sebaliknya adalah tanda depan-belakang tidak simetris. Tambahkan petunjuk, kembalikan ke satu arah, atau hapus kartunya.
 
-Sikap tidak menelan jawaban buatan AI mentah-mentah juga sejalan dengan "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar". Jika waktu tinjauan berkala ditentukan di "Hal yang perlu dicek untuk jadwal ulangan", kartu arah sebaliknya yang bertambah terlalu banyak tidak akan dibiarkan.
+Sikap tidak menelan jawaban buatan AI mentah-mentah juga sejalan dengan [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/). Jika waktu tinjauan berkala ditentukan di [Hal yang perlu dicek untuk jadwal ulangan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/), kartu arah sebaliknya yang bertambah terlalu banyak tidak akan dibiarkan.
 
 ## Ringkasan
 

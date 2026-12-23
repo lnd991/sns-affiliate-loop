@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mencatat isi rapat daring, menentukan lebih dulu cara mencatat dan cara menangani rekaman akan memudahkan pemeriksaan isi nanti. Untuk prosedur pemeriksaan audio, lihat juga "Pemeriksaan audio rapat daring". Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mencatat isi rapat daring, menentukan lebih dulu cara mencatat dan cara menangani rekaman akan memudahkan pemeriksaan isi nanti. Untuk prosedur pemeriksaan audio, lihat juga [Pemeriksaan audio rapat daring](/sns-affiliate-loop/id/2026/12/11/iteration-144-web-meeting-audio-check/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 
@@ -30,7 +30,7 @@ Sebelum dipakai, periksa hal-hal berikut.
 
 ## Pemeriksaan setelah rapat
 
-Setelah rapat selesai, ekstrak keputusan, penanggung jawab, dan tenggat dari catatan lalu bagikan. Hasil transkripsi digunakan setelah memeriksa apakah ada kesalahan pada nama diri atau angka. Untuk cara bekerja dalam tim, lihat juga "Kolaborasi tim saat bekerja dari rumah".
+Setelah rapat selesai, ekstrak keputusan, penanggung jawab, dan tenggat dari catatan lalu bagikan. Hasil transkripsi digunakan setelah memeriksa apakah ada kesalahan pada nama diri atau angka. Untuk cara bekerja dalam tim, lihat juga [Kolaborasi tim saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-131-home-office-collaboration/).
 
 ## Ringkasan
 

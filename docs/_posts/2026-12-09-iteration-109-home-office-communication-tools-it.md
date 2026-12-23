@@ -49,6 +49,8 @@ Nel lavoro da casa, contatti, riunioni, condivisione dei file e gestione dei pro
 
 Per lo svolgimento delle riunioni consulta anche l'[articolo sulla riunione online](/sns-affiliate-loop/it/2026/12/09/iteration-107-home-office-communication/), e per l'ambiente audio l'[articolo sull'headset](/sns-affiliate-loop/it/2026/12/09/iteration-098-home-office-headset/).
 
+Come articoli correlati, puoi consultare anche [Uso degli strumenti remoti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-129-home-office-tool/) e [Come scegliere BGM e rumore bianco per la concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/focus-bgm-white-noise/).
+
 ## Riepilogo
 
 - Scegliere riunioni, chat e gestione dei progressi separatamente per scopo

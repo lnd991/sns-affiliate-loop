@@ -33,7 +33,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 Dopo l'acquisto, raccogli i cavi e controlla che si possano fissare senza stringere troppo e che entrino nello spazio previsto. Se stringono troppo, rivedi la forza di serraggio. Se avanza lunghezza, regola il punto in cui tagliare.
 
-Come articoli correlati, puoi consultare anche i controlli prima dell'acquisto di un passa-cavi per mouse: i cavi da fissare e la posizione, e [i controlli prima dell'acquisto di un anello per schede: le schede da raccogliere e il diametro](/sns-affiliate-loop/it/2026/12/11/card-ring-checklist/).
+Come articoli correlati, puoi consultare anche i [controlli prima dell'acquisto di un fermacavo per mouse (mouse bungee) — cavo da fissare e posizione](/sns-affiliate-loop/it/2026/12/11/mouse-bungee-checklist/), e [i controlli prima dell'acquisto di un anello per schede: le schede da raccogliere e il diametro](/sns-affiliate-loop/it/2026/12/11/card-ring-checklist/).
 
 ## Riepilogo
 

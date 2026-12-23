@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-책을 읽는 위치를 알 수 있게 하려는 경우 북마크 도입을 고려할 수 있습니다. 고르기 전에 끼울 책의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 쓰는 장소의 준비는 [노트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/notebook-checklist/) 글도 참고하세요.
+책을 읽는 위치를 알 수 있게 하려는 경우 북마크 도입을 고려할 수 있습니다. 고르기 전에 끼울 책의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 쓰는 장소의 준비는 [노트의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/notebook-checklist/), 책을 세워 읽는 방법은 [북 스탠드의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/book-stand-checklist/)도 참고하세요.
 
 ## 도입 전 확인 항목
 

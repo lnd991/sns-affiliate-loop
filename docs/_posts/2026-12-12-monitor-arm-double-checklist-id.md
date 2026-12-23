@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Dengan dua lengan monitor, tata letak menjadi bebas: layar bisa disejajarkan mendatar atau salah satunya diputar tegak. Namun, kalau memilih dengan perasaan seperti untuk satu unit, akan muncul masalah seperti turun karena berat dua unit, jangkauan gerak yang saling bertabrakan, atau permukaan meja yang melengkung. Cara memilih satu unit ada di [pemeriksaan satu lengan](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/), cara pemasangan di pemeriksaan pemasangan grommet, dan untuk layarnya, lihat juga [cara memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/).
+Dengan dua lengan monitor, tata letak menjadi bebas: layar bisa disejajarkan mendatar atau salah satunya diputar tegak. Namun, kalau memilih dengan perasaan seperti untuk satu unit, akan muncul masalah seperti turun karena berat dua unit, jangkauan gerak yang saling bertabrakan, atau permukaan meja yang melengkung. Cara memilih satu unit ada di [pemeriksaan satu lengan](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/), cara pemasangan di [pemeriksaan pemasangan grommet](/sns-affiliate-loop/id/2026/12/12/monitor-arm-grommet-checklist/), dan untuk layarnya, lihat juga [cara memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 

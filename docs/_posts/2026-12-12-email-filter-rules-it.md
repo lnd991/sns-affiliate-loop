@@ -82,7 +82,7 @@ Per le ricerche in giapponese, attenzione alle varianti grafiche dei nomi aziend
 - Per le email importanti fare solo lo spostamento e lasciarle non lette
 - Partire da condizioni ristrette e testare per una settimana
 
-Vuoi leggere anche: Idee per la ricerca e l'organizzazione delle email in cartelle — usare etichette e criteri di ricerca
+Vuoi leggere anche: [Idee per la ricerca e l'organizzazione delle email in cartelle — usare etichette e criteri di ricerca](/sns-affiliate-loop/2026/12/15/email-folder-organization/)
 
 ## Fonti
 

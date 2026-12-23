@@ -23,14 +23,14 @@ Le informazioni e le conoscenze trattate nel lavoro da casa e nel lavoro seconda
 
 ## Metodi di gestione della conoscenza
 
-- **Appunti di studio**: si registrano i contenuti appresi in note o documenti, accumulandoli come conoscenza. Si conservano come appunti i contenuti trattati nell'articolo sulle abitudini di studio.
+- **Appunti di studio**: si registrano i contenuti appresi in note o documenti, accumulandoli come conoscenza. Si conservano come appunti i contenuti trattati nell'[articolo sulle abitudini di studio](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/).
 - **Condivisione delle conoscenze**: condividere con il team o la community ciò che si è imparato e le esperienze maturate nel lavoro favorisce il riutilizzo e lo sviluppo di nuove idee.
 - **Sistematizzazione**: si organizzano le conoscenze in modo sistematico e riutilizzabile, ad esempio come checklist o modelli.
 
 ## Ambiente domestico e gestione della conoscenza
 
-- **Ambiente di concentrazione**: la gestione della conoscenza, se svolta insieme al lavoro in un ambiente di concentrazione (v[Come scegliere BGM e rumore bianco per la concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/focus-bgm-white-noise/).
-- **Gestione del tempo**: si riserva del tempo alla gestione della conoscenza cercando di conciliarla con l'attività principale e con il lavoro secondario (vedi anche l'articolo sulla gestione delle entrate e delle spese e sulla pianificazione finanziaria del lavoro secondario).
+- **Ambiente di concentrazione**: la gestione della conoscenza, se svolta insieme al lavoro in un ambiente di concentrazione (vedi anche [Concentrazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-117-home-office-focus/)), consente un'elaborazione più profonda.
+- **Gestione del tempo**: si riserva del tempo alla gestione della conoscenza cercando di conciliarla con l'attività principale e con il lavoro secondario (vedi anche [Gestione delle entrate e delle uscite del lavoro secondario e pianificazione finanziaria](/sns-affiliate-loop/it/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Riepilogo
 

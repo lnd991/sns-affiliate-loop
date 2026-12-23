@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kâğıt keserken bir kesme yüzeyinin olması, masanızın çizilmeyeceği konusunda güven verir. Kesim matında kullanım kolaylığı, ölçek konumlarının işinizin boyutuna uyup uymamasına göre değişir. Kesme araçları için maket bıçağı satın almadan önceki kontrol listesine, çizgi çizmek için cetvel satın almadan önceki kontrol listesine bakın.
+Kâğıt keserken bir kesme yüzeyinin olması, masanızın çizilmeyeceği konusunda güven verir. Kesim matında kullanım kolaylığı, ölçek konumlarının işinizin boyutuna uyup uymamasına göre değişir. Kesme araçları için [maket bıçağı satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/utility-knife-checklist/), çizgi çizmek için [cetvel satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/) bakın.
 
 ## Satın almadan önce: kontrol edilecekler
 

@@ -55,7 +55,7 @@ DNS의 지정은 한 곳만이 아닙니다. 라우터가 DHCP로 전 단말에 
 - VPN, 브라우저, 단말의 설정이 DNS를 덮어쓰지 않는지
 - 가족의 단말도 포함하여, 같은 증상이 나오는지
 
-라우터 쪽의 점검 항목은 라우터의 설정을 다시 보는 글, Wi-Fi 쪽의 설정은 Wi-Fi의 설정을 다시 보는 글에서 다룹니다.
+라우터 쪽의 점검 항목은 [라우터의 설정을 다시 보는 글](/sns-affiliate-loop/ko/2026/12/15/router-settings-review/), Wi-Fi 쪽의 설정은 [Wi-Fi의 설정을 다시 보는 글](/sns-affiliate-loop/2026/12/15/wifi-settings-review/)에서 다룹니다.
 
 ## 증상에서 볼 장소를 정한다
 

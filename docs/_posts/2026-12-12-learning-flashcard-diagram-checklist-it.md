@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Le flashcard con diagrammi hanno il vantaggio di far ricordare a colpo d'occhio relazioni tra termini o il flusso di una procedura. D'altra parte, un diagramma troppo pieno di elementi consuma il tempo del ripasso solo per decifrarlo. Prima di iniziare, bilanciando fatica di disegno ed efficacia con i punti da verificare prima di creare flashcard scritte a mano o con illustrazioni, verificando la leggibilità del diagramma stesso con [i controlli introduttivi su come usare i diagrammi nello studio](/sns-affiliate-loop/it/2026/12/12/learning-visual-aids-checklist/), e decidendo la divisione dei ruoli tra immagine e testo con i punti da verificare prima di creare flashcard con immagini, si riduce il lavoro di rifacimento.
+Le flashcard con diagrammi hanno il vantaggio di far ricordare a colpo d'occhio relazioni tra termini o il flusso di una procedura. D'altra parte, un diagramma troppo pieno di elementi consuma il tempo del ripasso solo per decifrarlo. Prima di iniziare, bilanciando fatica di disegno ed efficacia con [i punti da verificare prima di creare flashcard scritte a mano o con illustrazioni](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-drawing-checklist/), verificando la leggibilità del diagramma stesso con [i controlli introduttivi su come usare i diagrammi nello studio](/sns-affiliate-loop/it/2026/12/12/learning-visual-aids-checklist/), e decidendo la divisione dei ruoli tra immagine e testo con [i punti da verificare prima di creare flashcard con immagini](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-image-checklist/), si riduce il lavoro di rifacimento.
 
 ## Punti da verificare prima dell'adozione
 

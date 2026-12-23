@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Se si chiede all'IA «crea schede da questo materiale», in poco tempo si ottiene un mazzo. Tuttavia, se l'ambito è troppo ampio o si mescolano schede con lo stesso contenuto, l'efficienza della ripetizione cala. Se si verificano insieme come dividere i mazzi in Verifiche prima di iniziare a organizzare i mazzi di flashcard, come creare scheda per scheda in Verifiche prima di iniziare a creare flashcard e come rapportarsi all'IA in Verifiche prima di usare un assistente di studio IA nello studio, diminuiscono le schede da correggere dopo.
+Se si chiede all'IA «crea schede da questo materiale», in poco tempo si ottiene un mazzo. Tuttavia, se l'ambito è troppo ampio o si mescolano schede con lo stesso contenuto, l'efficienza della ripetizione cala. Se si verificano insieme come dividere i mazzi in [Verifiche prima di iniziare a organizzare i mazzi di flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-deck-organization-checklist/), come creare scheda per scheda in [Verifiche prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) e come rapportarsi all'IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), diminuiscono le schede da correggere dopo.
 
 ## Voci da verificare prima di creare il mazzo
 
@@ -44,7 +44,7 @@ Per la difficoltà si guardano separatamente le schede troppo facili e quelle tr
 
 I tag sono segni per cercare trasversalmente nei mazzi. Si aggiungono con la stessa grafia ambito, fonte (nome del materiale · capitolo · pagina), segni delle parti difficili o frequenti. Se si lasciano fonte e data di verifica, quando in seguito la risposta sembra dubbia si può risalire alla spiegazione originale.
 
-Alla fine si rivede tutto il mazzo creato. Si confrontano le risposte con il materiale originale e si controllano uno per uno numeri, date, nomi propri e ordine delle procedure. Le schede non verificabili si marcano «non verificato» e si mettono da parte, senza mescolarle a ciò che va memorizzato. Se non si lasciano così come sono le frasi dell'IA ma si riscrivono una volta con parole proprie, quel percorso diventa la prima ripetizione. Anche dopo aver iniziato a usarle, si rivedono regolarmente le schede sbagliate, i duplicati e quelle troppo facili, dando priorità alla qualità di ogni singola scheda più che al numero. La procedura dettagliata della revisione è riassunta in Voci da verificare quando si chiede all'IA di rivedere le flashcard.
+Alla fine si rivede tutto il mazzo creato. Si confrontano le risposte con il materiale originale e si controllano uno per uno numeri, date, nomi propri e ordine delle procedure. Le schede non verificabili si marcano «non verificato» e si mettono da parte, senza mescolarle a ciò che va memorizzato. Se non si lasciano così come sono le frasi dell'IA ma si riscrivono una volta con parole proprie, quel percorso diventa la prima ripetizione. Anche dopo aver iniziato a usarle, si rivedono regolarmente le schede sbagliate, i duplicati e quelle troppo facili, dando priorità alla qualità di ogni singola scheda più che al numero. La procedura dettagliata della revisione è riassunta in [Voci da verificare quando si chiede all'IA di rivedere le flashcard](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-review-checklist/).
 
 ## Riepilogo
 

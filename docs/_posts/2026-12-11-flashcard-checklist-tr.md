@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Hatırlamak istediğiniz içeriği küçük kartlara ayırmak onları taşımayı ve gözden geçirmeyi kolaylaştırır. Kelime kartlarında kullanım kolaylığı, her karta yazılacak miktara ve kartların nasıl bağlanacağına karar verilip verilmemesine göre değişir. Defterde düzenlemek için defter satın alma öncesi kontrol listesine, işaretleyip gözden geçirmek için [fosforlu kalem satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
+Hatırlamak istediğiniz içeriği küçük kartlara ayırmak onları taşımayı ve gözden geçirmeyi kolaylaştırır. Kelime kartlarında kullanım kolaylığı, 1 karta yazılacak miktara ve kartların nasıl bağlanacağına karar verilip verilmemesine göre değişir. Defterde düzenlemek için [defter satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/), işaretleyip gözden geçirmek için [fosforlu kalem satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/highlighter-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -30,7 +30,9 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 
 ## Aldıktan sonra
 
-Kartları çevirin ve bağlandıkları sıraya geri döndürüp döndüremediğinizi görün. Geri döndürmek zorsa bağlamadan önce sıraya dizip kontrol edin. Yazmak dar geliyorsa her karta yazdığınız miktarı azaltın.
+Kartları çevirin ve bağlandıkları sıraya geri döndürüp döndüremediğinizi görün. Geri döndürmek zorsa bağlamadan önce sıraya dizip kontrol edin. Yazmak dar geliyorsa 1 karta yazdığınız miktarı azaltın.
+
+İlgili yazılar: [Bilgi kartları satın almadan önce kontrol — ezberlenecek kapsam ve saklama şekli](/sns-affiliate-loop/tr/2026/12/11/flash-card-checklist/), [Japonca sözlük satın almadan önce kontrol — aranacak kelimeler ve arama yöntemi](/sns-affiliate-loop/tr/2026/12/11/japanese-dictionary-checklist/) da incelenebilir.
 
 ## Özet
 

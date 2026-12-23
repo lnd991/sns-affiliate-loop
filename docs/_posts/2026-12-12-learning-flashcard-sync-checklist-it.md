@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si vogliono ripassare sul PC o sul tablet le flashcard create sullo smartphone, la sincronizzazione è un meccanismo comodo. Però, se si modifica la stessa scheda su due dispositivi o si studia senza connessione, i dati possono non restare come ci si aspetta. Prima di iniziare, se verifichi le funzioni di sincronizzazione ed esportazione in come scegliere l'app per flashcard, e il modo di dividere i mazzi nei punti da verificare prima di iniziare a ordinare il mazzo di flashcard, l'ambito da sincronizzare diventa chiaro. Se le schede si passano a più persone, leggendo anche i [6 punti da verificare prima di condividere le flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-sharing-checklist/) non ci si confonde nella gestione degli aggiornamenti.
+Quando si vogliono ripassare sul PC o sul tablet le flashcard create sullo smartphone, la sincronizzazione è un meccanismo comodo. Però, se si modifica la stessa scheda su due dispositivi o si studia senza connessione, i dati possono non restare come ci si aspetta. Prima di iniziare, se verifichi le funzioni di sincronizzazione ed esportazione in [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), e il modo di dividere i mazzi nei [punti da verificare prima di iniziare a ordinare il mazzo di flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-deck-organization-checklist/), l'ambito da sincronizzare diventa chiaro. Se le schede si passano a più persone, leggendo anche i [6 punti da verificare prima di condividere le flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-sharing-checklist/) non ci si confonde nella gestione degli aggiornamenti.
 
 ## Punti da verificare prima di iniziare
 
@@ -40,7 +40,7 @@ La privacy riguarda anche cosa si scrive sulle schede. Se si mettono appunti di 
 
 Dopo averla impostata, sul mazzo di prova si corregge una sola scheda e si apre l'altro dispositivo aspettando che si rifletta. Poi si ripassa su un dispositivo senza connessione e si verifica se dopo la riconnessione i dati aumentano. Si corregge la stessa scheda separatamente sui due dispositivi e si guarda una volta come appare il conflitto: così non ci si agita in situazione reale. Infine si verifica anche che il backup esportato si possa leggere con un foglio di calcolo.
 
-Come articolo correlato, si può verificare anche la lista di controllo da verificare prima di iniziare a etichettare le flashcard.
+Come articolo correlato, si può verificare anche la [lista di controllo da verificare prima di iniziare a etichettare le flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-tagging-checklist/).
 
 ## Riepilogo
 

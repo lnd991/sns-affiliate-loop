@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/desk-tray-checklist/"
 ---
 
-소물건을 책상 위에 정리할 때 책상용 트레이 도입을 검토하는 경우가 있습니다. 고르기 전에 올릴 물건의 범위와 놓는 장소를 확인해 두는 것이 중요합니다. 책상 위 배치는 재택근무용 책상 정리 글, 필기구 수납은 [펜꽂이 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/pen-holder-checklist/) 글도 참고하세요.
+소물건을 책상 위에 정리할 때 책상용 트레이 도입을 검토하는 경우가 있습니다. 고르기 전에 올릴 물건의 범위와 놓는 장소를 확인해 두는 것이 중요합니다. 책상 위 배치는 [재택 근무의 책상 정리](/sns-affiliate-loop/ko/2026/12/09/iteration-087-home-office-desk-organization/), 필기구 수납은 [펜꽂이 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/pen-holder-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

@@ -50,7 +50,7 @@ Lo schermo che si spegne durante il lavoro, i dispositivi esterni che si disconn
 - Disattivare tutto il risparmio energetico peggiorando la durata della batteria.
 - Non annotare i valori prima della modifica.
 
-Come articoli correlati si possono vedere anche [Checklist delle impostazioni di temperatura del colore e visualizzazione del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-color-temperature-checklist/) e [Checklist dell'esercitazione di ripristino del backup](/sns-affiliate-loop/it/2026/12/12/backup-restore-drill-checklist/), oltre a: Checklist per liberare spazio su PC, Checklist per verificare l'indicatore di batteria del portatile, Checklist delle impostazioni di frequenza di aggiornamento del monitor, Checklist per rimuovere in sicurezza un disco esterno.
+Come articoli correlati si possono vedere anche [Checklist per liberare spazio su PC](/sns-affiliate-loop/2026/12/13/pc-disk-space-cleanup-checklist/), [Checklist per verificare l'indicatore di batteria del portatile](/sns-affiliate-loop/2026/12/13/laptop-battery-gauge-checklist/), [Checklist per temperatura colore e impostazioni di visualizzazione del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-color-temperature-checklist/), [Checklist delle impostazioni di frequenza di aggiornamento del monitor](/sns-affiliate-loop/2026/12/13/monitor-refresh-rate-checklist/), [Checklist per le prove di ripristino dei backup](/sns-affiliate-loop/it/2026/12/12/backup-restore-drill-checklist/) e [Checklist per rimuovere in sicurezza un disco esterno](/sns-affiliate-loop/2026/12/13/external-drive-safe-removal-checklist/).
 
 ## Riepilogo
 

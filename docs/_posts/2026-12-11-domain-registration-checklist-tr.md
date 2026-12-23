@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Yan iş veya bireysel işletme için bir web siteniz olduğunda, alan adına erken bir aşamada karar vermeniz gerekir. Edinmek kendi başına basittir, ancak yayımlanan kayıt bilgilerinin kapsamını veya yenileme süresini yanlış yönetmek sonraki işlerde ek yüke neden olabilir. Burada, kayıt sırasında ve sonraki yönetimde kontrol edilecek adımları düzenliyoruz. 
+Yan iş veya bireysel işletme için bir web siteniz olduğunda, alan adına erken bir aşamada karar vermeniz gerekir. Edinmek kendi başına basittir, ancak yayımlanan kayıt bilgilerinin kapsamını veya yenileme süresini yanlış yönetmek sonraki işlerde ek yüke neden olabilir. Burada, kayıt sırasında ve sonraki yönetimde kontrol edilecek adımları düzenliyoruz.
 
 ## Alan adı seçimi
 

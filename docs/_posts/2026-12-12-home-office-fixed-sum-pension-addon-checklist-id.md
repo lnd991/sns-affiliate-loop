@@ -39,7 +39,7 @@ Dalam kasus berikut, Anda tidak dapat ikut pensiun tambahan ([Organisasi Pensiun
 - Untuk pembebasan sebelum/sesudah melahirkan dan pembebasan pengasuhan anak, iuran tambahan tetap dapat dibayar
 - Dapat digunakan bersamaan dengan iDeCo (dana pensiun iuran pasti perorangan), tetapi karena batas iuran, kadang tidak bisa digunakan bersamaan
 
-Jika berencana ikut iDeCo, konfirmasikan kepada lembaga pengelola apakah iuran dan pensiun tambahan dapat digunakan bersamaan (Pemeriksaan sebelum ikut iDeCo). Selama periode pembebasan atau penundaan pembayaran, lihat juga daftar periksa pembebasan dan penundaan pembayaran.
+Jika berencana ikut iDeCo, konfirmasikan kepada lembaga pengelola apakah iuran dan pensiun tambahan dapat digunakan bersamaan ([Pemeriksaan sebelum ikut iDeCo](/sns-affiliate-loop/id/2026/12/12/home-office-ideco-start-checklist/)). Selama periode pembebasan atau penundaan pembayaran, lihat juga [daftar periksa pembebasan dan penundaan pembayaran](/sns-affiliate-loop/id/2026/12/12/home-office-pension-exemption-checklist/).
 
 ## 4. Iuran dan tenggat pembayaran
 
@@ -66,7 +66,7 @@ Jika berencana ikut iDeCo, konfirmasikan kepada lembaga pengelola apakah iuran d
 
 ## 7. Mengetahui besaran pensiun tambahan yang diterima
 
-- Pensiun tambahan (per tahun) = 200 yen é・jumlah bulan membayar iuran tambahan
+- Pensiun tambahan (per tahun) = 200 yen × jumlah bulan membayar iuran tambahan
 - Jika diterima selama 2 tahun atau lebih, pensiun yang diterima melebihi total iuran tambahan yang telah dibayar
 - Jika dibayar selama 40 tahun dari usia 20 hingga 60 tahun, ditambah 96.000 yen per tahun
 - Pensiun dasar hari tua penuh tahun fiskal Reiwa 8 sebesar 847.300 yen ditambah 96.000 yen menjadi 943.300 yen (untuk mereka yang lahir pada 2 April 1956 atau setelahnya)
@@ -86,7 +86,7 @@ Meski hanya tambahan beberapa puluh ribu yen, semakin lama Anda menerimanya, sem
 - Selama pembebasan atau sebagai anggota Dana Pensiun Nasional, tidak dapat membayar
 - Dengan iDeCo, kadang tidak dapat digunakan bersamaan tergantung batas iuran
 - Dimulai dari bulan pengajuan, tidak dapat membayar mundur
-- 200 yen é・jumlah bulan pembayaran adalah perkiraan jumlah tambahan
+- 200 yen × jumlah bulan pembayaran adalah perkiraan jumlah tambahan
 
 ## Referensi
 

@@ -23,14 +23,14 @@ Dalam pekerjaan dari rumah, baik untuk kerja jarak jauh maupun pekerjaan samping
 
 ## Manajemen diri dalam bekerja dari rumah
 
-- **Blok waktu**: Membagi waktu kerja menjadi blok dan memisahkan waktu fokus dan waktu istirahat secara jelas (lihat juga manajemen waktu bekerja dari rumah).
-- **Visualisasi tugas**: Memvisualisasikan tugas dengan daftar ToDo atau papan kanban untuk memahami kemajuan (lihat juga pengelolaan data bekerja dari rumah).
+- **Blok waktu**: Membagi waktu kerja menjadi blok dan memisahkan waktu fokus dan waktu istirahat secara jelas (lihat juga [manajemen waktu bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Visualisasi tugas**: Memvisualisasikan tugas dengan daftar ToDo atau papan kanban untuk memahami kemajuan (lihat juga [pengelolaan data bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/)).
 - **Refleksi dan perbaikan**: Melakukan refleksi secara berkala dan mengidentifikasi hal yang perlu diperbaiki dalam manajemen diri.
 
 ## Integrasi lingkungan rumah dan manajemen diri
 
-- **Lingkungan rumah dan manajemen diri**: Mengintegrasikan lingkungan rumah (lihat juga desain menyeluruh lingkungan kerja dari rumah) dengan manajemen diri untuk mendukung pengelolaan diri.
-- **Manajemen stres dan manajemen diri**: Mengintegrasikan manajemen stres (lihat juga manajemen stres bekerja dari rumah) dengan manajemen diri untuk menyeimbangkan kesehatan mental dan fisik dengan produktivitas.
+- **Lingkungan rumah dan manajemen diri**: Mengintegrasikan lingkungan rumah (lihat juga [desain menyeluruh lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan manajemen diri untuk mendukung pengelolaan diri.
+- **Manajemen stres dan manajemen diri**: Mengintegrasikan manajemen stres (lihat juga [manajemen stres bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-124-home-office-stress/)) dengan manajemen diri untuk menyeimbangkan kesehatan mental dan fisik dengan produktivitas.
 
 ## Ringkasan
 

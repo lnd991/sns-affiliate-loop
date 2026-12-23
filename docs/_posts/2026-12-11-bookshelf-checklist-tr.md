@@ -30,13 +30,15 @@ Edinmeden önce aşağıdaki maddeleri kontrol edin.
 
 ## Edindikten sonra
 
-Edindikten sonra kitapları koyun ve rafın yere uyup uymadığını ve kitapların kolayca çıkarılıp çıkarılamadığını kontrol edin. Uymuyorsa koyulacak kitapların kapsamını gözden geçirin. Yer uygun değilse koyduğunuz yeri ayarlayın.
+Edindikten sonra kitapları koyun ve kitaplığın yerleştirme yerine uyup uymadığını ve kitapların kolayca çıkarılıp çıkarılamadığını kontrol edin. Uymuyorsa koyulacak kitapların kapsamını gözden geçirin. Yer uygun değilse koyduğunuz yeri ayarlayın.
 
 ## Özet
 
 - Edinmeden önce kitapların kapsamını, yerleştirme yerini, boyutu, raf sayısını, kurulum yöntemini ve fiyat koşullarını kontrol edin
-- Edindikten sonra kitapları koyun ve yere uyup uymadığını ve kitapların kolayca çıkarılıp çıkarılamadığını kontrol edin
+- Edindikten sonra kitapları koyun ve yerleştirme yerine uyup uymadığını ve kitapların kolayca çıkarılıp çıkarılamadığını kontrol edin
 - Uymuyorsa koyulacak kitapların kapsamını gözden geçirin
+
+İlgili yazı: [Kitap rafının devrilmesini ve düşmesini önlemeden önce kontrol — yerleşim, istifleme ve sabitleme sırasıyla](/sns-affiliate-loop/tr/2026/12/15/bookshelf-tip-prevention/)
 
 ## Kaynaklar
 

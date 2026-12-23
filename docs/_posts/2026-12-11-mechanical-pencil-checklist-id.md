@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menulis huruf atau gambar yang kecil, Anda mungkin mempertimbangkan pensil mekanik. Sebelum memilih, penting untuk memeriksa ketebalan isi yang cocok dan jumlah isi yang keluar saat ditekan. Untuk pensil biasa, lihat pemeriksaan sebelum memakai pensil; untuk persiapan tempat menulis, lihat juga pemeriksaan sebelum memakai buku catatan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menulis huruf atau gambar yang kecil, Anda mungkin mempertimbangkan pensil mekanik. Sebelum memilih, penting untuk memeriksa ketebalan isi yang cocok dan jumlah isi yang keluar saat ditekan. Untuk pensil biasa, lihat [pemeriksaan sebelum memakai pensil](/sns-affiliate-loop/id/2026/12/11/pencil-checklist/); untuk persiapan tempat menulis, lihat juga [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum dipakai
 

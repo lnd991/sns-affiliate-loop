@@ -13,7 +13,7 @@ lang: "ko"
 permalink: "/ko/2026/12/11/desk-whiteboard-checklist/"
 ---
 
-책상 위에서 메모나 일정을 정리할 때 책상용 화이트보드 도입을 검토하는 경우가 있습니다. 고르기 전에 놓는 장소와 필기 도구를 확인해 두는 것이 중요합니다. 책상 위 배치는 재택근무용 책상 정리 글, 필기 환경 정리는 [북스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/book-stand-checklist/) 글도 참고하세요.
+책상 위에서 메모나 일정을 정리할 때 책상용 화이트보드 도입을 검토하는 경우가 있습니다. 고르기 전에 놓는 장소와 필기 도구를 확인해 두는 것이 중요합니다. 책상 위 배치는 [재택 근무의 책상 정리](/sns-affiliate-loop/ko/2026/12/09/iteration-087-home-office-desk-organization/), 필기 환경 정리는 [북스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/book-stand-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

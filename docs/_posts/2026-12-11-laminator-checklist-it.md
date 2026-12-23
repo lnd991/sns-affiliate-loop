@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si desidera rivestire i documenti con una pellicola, può capitare di valutare l'introduzione di una plastificatrice. Prima della scelta è importante verificare l'ambito dei documenti da plastificare e il luogo di collocazione. Per la conservazione dei documenti consulta anche i [controlli prima di introdurre una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/), e per la preparazione dei biglietti da visita di lavoro la procedura per ordinare biglietti da visita di lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si desidera rivestire i documenti con una pellicola, può capitare di valutare l'introduzione di una plastificatrice. Prima della scelta è importante verificare l'ambito dei documenti da plastificare e il luogo di collocazione. Per la conservazione dei documenti consulta anche i [controlli prima di introdurre una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/), e per la preparazione dei biglietti da visita di lavoro [Procedura per ordinare i biglietti da visita di lavoro](/sns-affiliate-loop/it/2026/12/11/business-card-ordering-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

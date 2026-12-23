@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Kartu flash untuk menghafal dengan contoh kalimat adalah cara menghafal bagaimana sebuah kata digunakan dalam kalimat. Sebelum mulai membuat, jika Anda menguasai dasar-dasar bagian rumpang dengan Item pemeriksaan kartu isian rumpang dan prinsip satu pertanyaan per kartu dengan Item pemeriksaan kartu flash, usaha membuat ulang akan berkurang. Jika menggabungkannya dengan membaca nyaring, [Item pemeriksaan shadowing bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-shadowing-checklist/) juga dapat menjadi acuan.
+Kartu flash untuk menghafal dengan contoh kalimat adalah cara menghafal bagaimana sebuah kata digunakan dalam kalimat. Sebelum mulai membuat, jika Anda menguasai dasar-dasar bagian rumpang dengan [Item pemeriksaan kartu isian rumpang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/) dan prinsip satu pertanyaan per kartu dengan [Item pemeriksaan kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), usaha membuat ulang akan berkurang. Jika menggabungkannya dengan membaca nyaring, [Item pemeriksaan shadowing bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-shadowing-checklist/) juga dapat menjadi acuan.
 
 ## Item pemeriksaan sebelum memulai
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa lo smartphone per riprese o dirette, può capitare di valutare l'introduzione di un gimbal per smartphone. Prima della scelta è importante verificare le dimensioni dello smartphone da montare e il metodo di connessione. Per i metodi di ripresa con dispositivo fisso consulta anche i [controlli prima di introdurre un treppiede per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-tripod-checklist/), e per l'ambiente di ripresa con il PC anche la webcam per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si usa lo smartphone per riprese o dirette, può capitare di valutare l'introduzione di un gimbal per smartphone. Prima della scelta è importante verificare le dimensioni dello smartphone da montare e il metodo di connessione. Per i metodi di ripresa con dispositivo fisso consulta anche i [controlli prima di introdurre un treppiede per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-tripod-checklist/), e per l'ambiente di ripresa con il PC anche la [webcam per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

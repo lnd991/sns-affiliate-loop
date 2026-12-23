@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nel goniometro si allinea il centro con il vertice dell'angolo da misurare, e il modo di leggere cambia a seconda di quale lato coincide con la scala dello 0. Anzitutto si decide l'intervallo di angoli da misurare e si annotano sulla figura se è un semicerchio o un cerchio intero e se si usa la scala interna o quella esterna, così non ci si confonde. Per lo strumento con cui tracciare linee rette consulta anche i controlli prima di introdurre un righello, e per la carta su cui disegnare le figure i [controlli prima di introdurre la carta millimetrata](/sns-affiliate-loop/it/2026/12/11/graph-paper-checklist/). 
+Nel goniometro si allinea il centro con il vertice dell'angolo da misurare, e il modo di leggere cambia a seconda di quale lato coincide con la scala dello 0. Anzitutto si decide l'intervallo di angoli da misurare e si annotano sulla figura se è un semicerchio o un cerchio intero e se si usa la scala interna o quella esterna, così non ci si confonde. Per lo strumento con cui tracciare linee rette consulta anche i [controlli prima di introdurre un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/), e per la carta su cui disegnare le figure i [controlli prima di introdurre la carta millimetrata](/sns-affiliate-loop/it/2026/12/11/graph-paper-checklist/). 
 
 ## Punti da verificare prima dell'introduzione
 

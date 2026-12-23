@@ -43,7 +43,7 @@ Günlük miktar "10 dakika" ya da "5 sayfa" gibi yorgun günde bile tutulabilir 
 
 ## Okuyacak kitabı daraltın, yığını ayırın
 
-Aynı anda okunan kitap en fazla iki olsun. Biri derinden çalışılacak kitap, diğeri kafayı dağıtmak için okunacak hafif kitap diye rol ayırırsanız tereddüt etmezsiniz. Yığını okunacak nesne yapmayın; "şimdi okunacak", "sonra okunacak", "bırakılacak" diye ayırın ve "sonra okunacak" rafın bir köşesinde toplayın. Yalnızca şu an okunan kitabı masa ya da yastık yanında bırakın. Okumaya dönmede tereddüt ederseniz okumaya yeniden başlama yazısında tek kitap, 10 dakikadan yeniden okuma adımlarını düzenledik.
+Aynı anda okunan kitap en fazla iki olsun. Biri derinden çalışılacak kitap, diğeri kafayı dağıtmak için okunacak hafif kitap diye rol ayırırsanız tereddüt etmezsiniz. Yığını okunacak nesne yapmayın; "şimdi okunacak", "sonra okunacak", "bırakılacak" diye ayırın ve "sonra okunacak" rafın bir köşesinde toplayın. Yalnızca şu an okunan kitabı masa ya da yastık yanında bırakın. Okumaya dönmede tereddüt ederseniz [okumaya yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/reading-restart/) yazısında tek kitap, 10 dakikadan yeniden okuma adımlarını düzenledik.
 
 ## Yavaşlayınca "yarıya" dönün
 
@@ -53,7 +53,7 @@ Bir hafta okunamayan gün sürse bile bırakıldığına karar vermeyin; ertesi 
 - Uymuyorsa bölüm atlayın ya da başka kitaba geçin
 - Yazı ağırsa sesli kitaba geçin
 
-Yolda dinlenebilecek sesli kitapla öğrenme yazısı yazıyı izleyemediğiniz günlerin yerini tutar.
+Yolda dinlenebilecek [sesli kitapla öğrenme](/sns-affiliate-loop/tr/2026/12/11/audiobook-learning-habit/) yazısı yazıyı izleyemediğiniz günlerin yerini tutar.
 
 ## Kayıt tek satır yeterli
 
@@ -65,7 +65,7 @@ Kaydı sürdürmenin girişi olarak yalnızca kullanın. Özet yerine bir dahaki
 | İşe yarayacak nokta | "Teklifi önce çıkar" | İçeriği işe bağlayabilir |
 | Sonraki okuma miktarı | "Yarın yalnızca 5 dakika" | Başlama eşiği düşer |
 
-Öğrenme süresinde de doğruluktan önce sürdürülebilir biçim önceliklidir. Öğrenme süresini kaydetme yazısında başlangıç ile bitişi saklayan en küçük kayıt öneriliyor.
+Öğrenme süresinde de doğruluktan önce sürdürülebilir biçim önceliklidir. [Öğrenme süresini kaydetme](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) yazısında başlangıç ile bitişi saklayan en küçük kayıt öneriliyor.
 
 ## Özet
 
@@ -76,7 +76,7 @@ Kaydı sürdürmenin girişi olarak yalnızca kullanın. Özet yerine bir dahaki
 
 Aralıklı tekrar ve hatırlayıp kullanma alıştırması da bilginin yerleşmesine yarar. Kendinize uyan hızda sürdürün.
 
-İlgili okumalar için, [e-kitabı sürdürme ipuçları](/sns-affiliate-loop/tr/2026/12/15/ebook-keep-going/) yazısına da bakabilirsiniz; video kursunu sürdürme konusu bu sürümde Türkçe olarak yer almamaktadır.
+İlgili okumalar için, [e-kitabı sürdürme ipuçları](/sns-affiliate-loop/tr/2026/12/15/ebook-keep-going/) yazısına da bakabilirsiniz.
 
 ## Kaynaklar
 

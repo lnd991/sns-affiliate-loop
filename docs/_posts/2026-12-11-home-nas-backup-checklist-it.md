@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Un NAS domestico viene considerato come destinazione per collocare i dati di backup sulla stessa rete. Se prima dell'introduzione si decidono l'ambito dei dati da salvare e la suddivisione dei ruoli con un'altra destinazione, diventa più facile assicurarsi un mezzo di ripristino. Per le basi del backup fai riferimento anche a Backup e ripristino del PC per il lavoro da casa, e per la conservazione lato cloud a Condivisione dei file per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Un NAS domestico viene considerato come destinazione per collocare i dati di backup sulla stessa rete. Se prima dell'introduzione si decidono l'ambito dei dati da salvare e la suddivisione dei ruoli con un'altra destinazione, diventa più facile assicurarsi un mezzo di ripristino. Per le basi del backup fai riferimento anche a [Backup e ripristino del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-081-home-office-backup/), e per la conservazione lato cloud a [Condivisione di file per il lavoro da casa](/sns-affiliate-loop/it/2026/12/11/cloud-storage-sharing-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'introduzione
 

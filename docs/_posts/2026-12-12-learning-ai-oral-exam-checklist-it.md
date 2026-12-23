@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-L'esame orale non valuta se si conosce la risposta, ma se si riesce a parlare in modo coerente in poco tempo su ciò che viene chiesto. Se è l'AI a porre le domande, si può ripetere anche da soli; ma se non si dà un programma, le domande restano superficiali su tutto il materiale, e se non si misura il tempo non si acquisisce il ritmo dell'esame reale. Conviene verificare la progettazione della pratica insieme ai punti da controllare prima di iniziare la preparazione a un esame orale o a un colloquio, alle basi per usare l'AI come assistente di studio e agli elementi da verificare prima di iniziare il self-testing (ripasso attivo): così l'interazione non resta valida solo per quella volta.
+L'esame orale non valuta se si conosce la risposta, ma se si riesce a parlare in modo coerente in poco tempo su ciò che viene chiesto. Se è l'AI a porre le domande, si può ripetere anche da soli; ma se non si dà un programma, le domande restano superficiali su tutto il materiale, e se non si misura il tempo non si acquisisce il ritmo dell'esame reale. Conviene verificare la progettazione della pratica insieme ai [punti da controllare prima di iniziare la preparazione a un esame orale o a un colloquio](/sns-affiliate-loop/it/2026/12/12/learning-oral-exam-checklist/), alle [basi per usare l'AI come assistente di studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) e agli [elementi da verificare prima di iniziare il self-testing (ripasso attivo)](/sns-affiliate-loop/it/2026/12/12/learning-self-testing-checklist/): così l'interazione non resta valida solo per quella volta.
 
 ## Punti da verificare
 
@@ -53,7 +53,7 @@ Riascoltando la registrazione accanto ai commenti, si sceglie una domanda in cui
 - Conservare la risposta come registrazione o trascrizione, e chiedere commenti con criteri specificati
 - Restringere a una domanda da correggere partendo dai commenti, rispondere di nuovo e confrontare con la volta prima
 
-Da leggere anche: i controlli per risolvere gli esami passati con la distribuzione del tempo
+Da leggere anche: [i controlli per risolvere gli esami passati con la distribuzione del tempo](/sns-affiliate-loop/2026/12/15/past-exam-timing-practice/)
 
 ## Fonti
 

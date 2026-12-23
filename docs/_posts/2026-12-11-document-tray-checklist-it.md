@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Poiché il vassoio per documenti permette di separare i fogli per scomparto, se scrivi prima il tipo e la quantità di documenti da appoggiare è più facile decidere il numero di scomparti. Dopo aver deciso cosa mettere in ciascuno scomparto, scegli confrontando la profondità e la presenza del fondo antiscivolo. Come candidati per il luogo di conservazione consulta anche i controlli prima di acquistare un organisatore per cassetti, e se lo metti sulla scrivania anche i [controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
+Poiché il vassoio per documenti permette di separare i fogli per scomparto, se scrivi prima il tipo e la quantità di documenti da appoggiare è più facile decidere il numero di scomparti. Dopo aver deciso cosa mettere in ciascuno scomparto, scegli confrontando la profondità e la presenza del fondo antiscivolo. Come candidati per il luogo di conservazione consulta anche i [controlli prima di acquistare un organizzatore da cassetto — verificare i piccoli oggetti e il luogo di appoggio](/sns-affiliate-loop/it/2026/12/11/drawer-organizer-checklist/), e se lo metti sulla scrivania anche i [controlli prima di acquistare un vassoio da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-tray-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

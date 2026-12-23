@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menghubungkan perangkat dengan kabel, panjang kabel LAN dan jalur kabel memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk pemeriksaan seputar koneksi internet, lihat panduan pemilihan koneksi dan Wi-Fi untuk kerja dari rumah; untuk kabel lain, lihat juga [pemeriksaan sebelum memasang kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menghubungkan perangkat dengan kabel, panjang kabel LAN dan jalur kabel memengaruhi kemudahan penggunaan. Sebelum memilih, penting untuk memeriksa jarak antara perangkat yang akan dihubungkan dan tempat meletakkannya. Untuk pemeriksaan seputar koneksi internet, lihat [pemilihan koneksi dan Wi-Fi untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-139-home-office-network/); untuk kabel lain, lihat juga [pemeriksaan sebelum memasang kabel USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-cable-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

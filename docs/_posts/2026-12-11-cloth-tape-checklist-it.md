@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Con il nastro telato, che si usa per chiudere scatole di cartone o per fissare provvisoriamente i cavi stesi sul pavimento, se si decide in anticipo il tipo di superficie da incollare e se tagliarlo a mano o con un attrezzo, si riduce il numero di riapplicazioni. Il nastro con base in tessuto si può strappare a mano, ma il bordo tagliato tende a venire obliquo; per questo si usa dopo aver deciso la direzione di taglio e la lunghezza approssimativa. Prima di raccogliere i pacchi, consulta anche [Verifica prima di acquistare carta per copie: uso e spessore della carta](/sns-affiliate-loop/it/2026/12/11/copy-paper-checklist/). 
+Con il nastro telato, che si usa per chiudere scatole di cartone o per fissare provvisoriamente i cavi stesi sul pavimento, se si decide in anticipo il tipo di superficie da incollare e se tagliarlo a mano o con un attrezzo, si riduce il numero di riapplicazioni. Il nastro con base in tessuto si può strappare a mano, ma il bordo tagliato tende a venire obliquo; per questo si usa dopo aver deciso la direzione di taglio e la lunghezza approssimativa. Prima di raccogliere i pacchi, consulta anche [Controlli prima di acquistare carta kraft — verificare cosa avvolgere e come tagliare](/sns-affiliate-loop/it/2026/12/11/kraft-paper-checklist/), per la busta in cui spedire [Controlli prima di acquistare buste da lettera — verificare i documenti da inserire e le dimensioni](/sns-affiliate-loop/it/2026/12/11/envelope-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima di comprare, decidi in ordine i seguenti elementi.
 
 Dopo averlo applicato, premi i bordi con le dita e controlla che non si sollevino. Quando lo tagli a mano, verifica che il bordo non sia obliquo; se lo è, la volta successiva cambia la direzione in cui strappi. Quando lo rimuovi, tira lentamente e con un angolo basso per non rovinare la superficie.
 
-Come articoli correlati, puoi consultare anche Verifica prima di acquistare nastro da mascheratura: superficie e durata di applicazione, [Verifica prima di acquistare nastro adesivo trasparente: oggetto e superficie da incollare](/sns-affiliate-loop/it/2026/12/11/cellophane-tape-checklist/), Verifica prima di acquistare la colla: area di applicazione e come asciugarla, e [Verifica prima di acquistare un punteruolo: situazioni d'uso e gestione della punta](/sns-affiliate-loop/it/2026/12/11/awl-checklist/).
+Come articoli correlati, puoi consultare anche [Controlli prima di usare nastro da mascheratura: superficie e durata di applicazione](/sns-affiliate-loop/it/2026/12/11/masking-film-tape-checklist/), [Verifica prima di acquistare nastro adesivo trasparente: oggetto e superficie da incollare](/sns-affiliate-loop/it/2026/12/11/cellophane-tape-checklist/), [Controlli prima di acquistare una colla liquida: superficie da incollare e asciugatura](/sns-affiliate-loop/it/2026/12/11/liquid-glue-checklist/), e [Verifica prima di acquistare un punteruolo: situazioni d'uso e gestione della punta](/sns-affiliate-loop/it/2026/12/11/awl-checklist/).
 
 ## Riepilogo
 

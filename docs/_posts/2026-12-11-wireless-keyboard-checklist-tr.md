@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Klavye kablosunu taşımak istemiyorsanız kablosuz klavye kullanmayı düşünebilirsiniz. Seçmeden önce bağlantı yöntemi ile konumu kontrol etmek önemlidir. Yerleşimin ayarı için klavye tepsisi kullanmadan önce kontrol, klavyenin korunması için klavye kapağı kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Klavye kablosunu taşımak istemiyorsanız kablosuz klavye kullanmayı düşünebilirsiniz. Seçmeden önce bağlantı yöntemi ile konumu kontrol etmek önemlidir. Yerleşimin ayarı için [klavye tepsisi kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/keyboard-tray-checklist/), klavyenin korunması için [klavye kapağı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/keyboard-cover-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

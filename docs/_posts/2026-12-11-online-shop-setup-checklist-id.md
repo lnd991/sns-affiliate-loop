@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menjual produk sebagai pekerjaan sampingan, membuka toko online tidak hanya memerlukan pendaftaran produk, tetapi juga persiapan pembayaran, pengiriman, dan penanganan pertanyaan pelanggan. Dengan merangkum hal yang perlu diperiksa sebelum membuka toko, Anda dapat mencegah masalah setelah mulai berjualan. Untuk pendaftaran domain, lihat juga prosedur pendaftaran domain HP pekerjaan sampingan; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum kontrak server sewa HP pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menjual produk sebagai pekerjaan sampingan, membuka toko online tidak hanya memerlukan pendaftaran produk, tetapi juga persiapan pembayaran, pengiriman, dan penanganan pertanyaan pelanggan. Dengan merangkum hal yang perlu diperiksa sebelum membuka toko, Anda dapat mencegah masalah setelah mulai berjualan. Untuk pendaftaran domain, lihat juga [prosedur pendaftaran domain HP pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/11/domain-registration-checklist/); untuk kontrak server, lihat juga [prosedur pemeriksaan sebelum kontrak server sewa HP pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/11/rental-server-contract-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuka toko
 

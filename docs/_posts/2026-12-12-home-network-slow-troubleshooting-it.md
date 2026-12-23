@@ -78,7 +78,7 @@ Più che dire solo «è lento», comunicare se è lento via cavo, solo in una ce
 
 Se è lento anche via cavo e non migliora nemmeno consultando il provider, anche rivedere il contratto della linea è un'opzione. Le linee di tipo home router, che non richiedono lavori, sono adatte anche ai traslochi o all'uso temporaneo.
 
-Vuoi leggere anche: procedura di isolamento quando non si ottiene un indirizzo IP.
+Vuoi leggere anche: [procedura di isolamento quando non si ottiene un indirizzo IP](/sns-affiliate-loop/2026/12/15/iteration-162-network-ip-not-assigned/).
 
 ## Fonti
 

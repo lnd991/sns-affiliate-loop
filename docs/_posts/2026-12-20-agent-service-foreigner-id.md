@@ -5,7 +5,7 @@ description: "Merangkum alur dari pendaftaran, wawancara, perkenalan, hingga kep
 category: business
 translation_key: foreigner-agent-service
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60109.svg
+image: /assets/img/post-60117.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20agent%20service&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda memakai buku catatan sambil mengganti-ganti isinya, menukar urutan dan menulis ulang menjadi lebih mudah. Pada lembar lepas, kenyamanan saat membalik halaman bergantung pada apakah jarak lubang cocok dengan penjilidnya. Untuk memilih buku catatan secara keseluruhan, lihat panduan sebelum memakai buku catatan; untuk pena untuk menulis, [Sebelum memakai pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika Anda memakai buku catatan sambil mengganti-ganti isinya, menukar urutan dan menulis ulang menjadi lebih mudah. Pada lembar lepas, kenyamanan saat membalik halaman bergantung pada apakah jarak lubang cocok dengan penjilidnya. Untuk memilih buku catatan secara keseluruhan, lihat [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk pena untuk menulis, [Sebelum memakai pulpen](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 - **데이터와 작업 설계**: 데이터 관리와 작업 설계([재택근무의 생산성과 품질](/sns-affiliate-loop/ko/2026/12/09/iteration-123-home-office-productivity/)도 참조)를 통합해 데이터의 활용을 극대화합니다.
 - **환경과 데이터**: 재택 환경([재택근무의 작업 환경 총합 설계](/sns-affiliate-loop/ko/2026/12/09/iteration-122-home-office-environment/)도 참조)과 데이터 관리를 통합해 데이터 조작의 효율을 높입니다.
 
-관련 글로서 [재택근무의 품질 관리 — 성과물을 지키는 기준과 확인](/sns-affiliate-loop/ko/2026/12/09/iteration-125-home-office-quality/), 집중 시간을 지키는 알림 정리도 함께 확인할 수 있습니다.
+관련 글로서 [재택근무의 품질 관리 — 성과물을 지키는 기준과 확인](/sns-affiliate-loop/ko/2026/12/09/iteration-125-home-office-quality/), [집중 시간을 지키는 알림 정리](/sns-affiliate-loop/2026/12/12/focus-notifications/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

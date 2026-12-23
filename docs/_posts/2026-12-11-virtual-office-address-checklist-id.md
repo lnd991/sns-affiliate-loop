@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah, Anda mungkin ragu untuk memberikan alamat rumah kepada pihak tempat Anda bekerja. Kantor virtual digunakan untuk penulisan alamat atau penerimaan surat, tetapi sebelum mendaftar penting untuk memeriksa cakupan penggunaannya. Untuk penggunaan ruang rapat, lihat juga [Pemeriksaan sebelum menggunakan kantor sewa dan ruang rapat sewa](/sns-affiliate-loop/id/2026/12/11/rental-office-meeting-checklist/), dan untuk catatan penanganan pelanggan, lihat juga penanganan klien saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah, Anda mungkin ragu untuk memberikan alamat rumah kepada pihak tempat Anda bekerja. Kantor virtual digunakan untuk penulisan alamat atau penerimaan surat, tetapi sebelum mendaftar penting untuk memeriksa cakupan penggunaannya. Untuk penggunaan ruang rapat, lihat juga [Pemeriksaan sebelum menggunakan kantor sewa dan ruang rapat sewa](/sns-affiliate-loop/id/2026/12/11/rental-office-meeting-checklist/), dan untuk catatan penanganan pelanggan, lihat juga [penanganan klien saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

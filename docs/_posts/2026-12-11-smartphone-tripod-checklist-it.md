@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Per fotografare o registrare video può capitare di valutare l'introduzione di un treppiede per smartphone. Prima della scelta è importante verificare il posizionamento e la regolazione dell'altezza. Per l'appoggio sulla scrivania consulta anche i [controlli prima di introdurre un supporto per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-stand-checklist/), e per l'ambiente di ripresa la webcam per il lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per fotografare o registrare video può capitare di valutare l'introduzione di un treppiede per smartphone. Prima della scelta è importante verificare il posizionamento e la regolazione dell'altezza. Per l'appoggio sulla scrivania consulta anche i [controlli prima di introdurre un supporto per smartphone](/sns-affiliate-loop/it/2026/12/11/smartphone-stand-checklist/), e per l'ambiente di ripresa la [webcam per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-092-home-office-webcam/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

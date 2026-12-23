@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Per fermare il bordo di un foglio o attaccare provvisoriamente qualcosa, può capitare di valutare l'acquisto di nastro adesivo trasparente. Prima di scegliere è importante controllare la larghezza del nastro e l'ambito della superficie su cui incollare. Per lo strumento con cui tagliare consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
+Per fermare il bordo di un foglio o attaccare provvisoriamente qualcosa, può capitare di valutare l'acquisto di nastro adesivo trasparente. Prima di scegliere è importante controllare la larghezza del nastro e l'ambito della superficie su cui incollare. Per lo strumento con cui tagliare consulta anche [Controlli prima di introdurre un dispenser per nastro adesivo — nastro da usare e collocazione](/sns-affiliate-loop/it/2026/12/11/tape-dispenser-checklist/), per il metodo con cui incollare [Controlli prima di acquistare nastro biadesivo — verificare gli oggetti da incollare e il luogo di utilizzo](/sns-affiliate-loop/it/2026/12/11/double-sided-tape-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

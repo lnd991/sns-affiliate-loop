@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In caso di interruzione di corrente o quando ci si trova fuori casa e bisogna caricare dei dispositivi, può capitare di valutare l'acquisto di una stazione di alimentazione portatile. Prima della scelta è importante verificare i dispositivi da caricare e il luogo in cui collocarla. Per sistemare l'area intorno all'alimentazione puoi consultare anche Alimentazione e prese per il lavoro da casa, e per le opzioni portatili anche Controlli prima di acquistare un power bank. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+In caso di interruzione di corrente o quando ci si trova fuori casa e bisogna caricare dei dispositivi, può capitare di valutare l'acquisto di una stazione di alimentazione portatile. Prima della scelta è importante verificare i dispositivi da caricare e il luogo in cui collocarla. Per sistemare l'area intorno all'alimentazione puoi consultare anche [Alimentazione e prese elettriche per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/), e per le opzioni portatili anche [Controlli prima di introdurre un power bank](/sns-affiliate-loop/it/2026/12/11/mobile-battery-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

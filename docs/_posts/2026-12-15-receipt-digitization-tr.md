@@ -66,7 +66,7 @@ Makbuzlar tek başına değil, defter kayıtlarıyla eşleştirilir. Muhasebe ka
 | Defterle eşleşme | Kayıt ile dosya adı bağlanabiliyor mu |
 | Yedekleme | Ayrı bir yerde de bir kopya saklanıyor mu |
 
-Saklama süresi belge türüne ve beyan kategorisine göre değişir; bunu Türkçe sürümü bulunmayan makbuz saklama süresi yazısında doğrulayın ve erken silmeyin. Gider olarak yazılabilecek kapsam, [evden çalışma giderleri](/sns-affiliate-loop/tr/2026/12/09/iteration-070-home-office-expenses/) yazısına yararlıdır.
+Saklama süresi belge türüne ve beyan kategorisine göre değişir; bunu makbuz saklama süresi yazısında doğrulayın ve erken silmeyin. Gider olarak yazılabilecek kapsam, [evden çalışma giderleri](/sns-affiliate-loop/tr/2026/12/09/iteration-070-home-office-expenses/) yazısına yararlıdır.
 
 ## Özet
 
@@ -75,7 +75,7 @@ Saklama süresi belge türüne ve beyan kategorisine göre değişir; bunu Türk
 - Dosya adı ve klasörler sığ ve tek biçimli tutulup defterle eşleştirilir
 - Saklama süresi ve yedekleme kontrol edilir
 
-Birlikte okunabilecekler: Sözleşmelerin dijitalleştirilmesi — elektronik sözleşme, tarama saklaması ve elektronik işlemin saklanması ayrılarak düzenlenir
+Birlikte okunabilecekler: [Sözleşmelerin dijitalleştirilmesi — elektronik sözleşme, tarama saklaması ve elektronik işlemin saklanması ayrılarak düzenlenir](/sns-affiliate-loop/tr/2026/12/15/contract-digitization/)
 
 ## Kaynaklar
 

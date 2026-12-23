@@ -21,7 +21,7 @@ Askılı dosyayı seçmeden önce aşağıdaki noktaları sırayla kontrol edin.
 
 | Kontrol öğesi | Neyin doğrulanacağı |
 | --- | --- |
-| Saklanacak belgelerin kapsamı | Asılacak belge türleri ve sekme başına hedef yaprak sayısının belirlenip belirlenmediği |
+| Saklanacak belgelerin kapsamı | Asılacak belge türleri ve 1 sekme başına hedef yaprak sayısının belirlenip belirlenmediği |
 | Sekme konumu | Sekmelerin üst kenarda mı yan kenarda mı olduğu ve yan yana dizildiğinde çakışıp çakışmadığı |
 | Çekmecenin iç ölçüleri | Dosyanın genişliği ve yüksekliğinin çekmecenin içine sığıp sığmadığı |
 | Raylar | Çekmecede asmak için ray veya oluk olup olmadığı |

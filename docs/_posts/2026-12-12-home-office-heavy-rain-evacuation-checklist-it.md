@@ -29,7 +29,7 @@ Il livello 5 è una situazione in cui è difficile evacuare in sicurezza. Ai liv
 ## 2. Conoscere le fonti delle informazioni
 
 - I livelli 1 e 2 sono emessi dall'Agenzia meteorologica giapponese ecc.
-- I livelli 3〜5 sono emessi dai comuni
+- I livelli da 3 a 5 sono emessi dai comuni
 - Sono trasmessi da TV, radio, internet, radio amministrativa di protezione civile, veicoli con megafono ecc.
 - I livelli non arrivano sempre in ordine da 1 a 5 e la situazione può cambiare improvvisamente
 - Anche senza informazioni di evacuazione, decidere da soli guardando le informazioni meteorologiche
@@ -75,7 +75,7 @@ Se l'evacuazione è pericolosa, spostarsi al piano superiore di casa o in una st
 - Farmaci abituali, kit di primo soccorso
 - Contanti, documento d'identità, tessera assicurativa
 - Torcia elettrica, pantofole
-- Se ci sono animali domestici: cibo, acqua, gabbia, farmaci (animali domestici e lavoro da casa)
+- Se ci sono animali domestici: cibo, acqua, gabbia, farmaci ([animali domestici e lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-office-pet-desk-environment-checklist/))
 
 ## 8. Comunicazioni dopo l'evacuazione
 

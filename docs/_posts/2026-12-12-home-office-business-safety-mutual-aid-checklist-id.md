@@ -77,7 +77,7 @@ Ada juga kebangkrutan yang tidak menjadi sasaran, seperti melarikan diri, jadi p
 
 ## 8. Mengetahui perbedaan dengan Asuransi Usaha Skala Kecil
 
-- Asuransi Usaha Skala Kecil berpusat pada dana asuransi saat pensiun atau berhenti usaha (Daftar periksa Asuransi Usaha Skala Kecil)
+- Asuransi Usaha Skala Kecil berpusat pada dana asuransi saat pensiun atau berhenti usaha ([Daftar periksa Asuransi Usaha Skala Kecil](/sns-affiliate-loop/id/2026/12/12/home-office-small-business-mutual-aid-checklist/))
 - Asuransi Keamanan Usaha berpusat pada pinjaman untuk menghadapi kebangkrutan mitra usaha
 - Periksa bagaimana perbedaan perlakuan iuran keduanya sebagai biaya atau pengurangan penghasilan
 - Kombinasikan dalam kisaran total iuran yang tidak menekan keuangan rumah tangga

@@ -51,7 +51,7 @@ affiliate_advertiser: "Amazon"
 | 모르는 점이 남는다 | 의문을 쓴 채로 둔다 | 다음 복습 날에 표시를 붙인다 |
 | 복습이 이어지지 않는다 | 계획이 없다 | 다시 볼 날을 먼저 정한다 |
 
-복습 예정은 노트 마지막에 다음 날짜를 적어둡니다. 재택 학습의 구성은 재택근무 학습 계획 글, 환경 정비는 재택 학습의 시작 방법 글도 참고하세요.
+복습 예정은 노트 마지막에 다음 날짜를 적어둡니다. 재택 학습의 구성은 [재택근무 학습 계획](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/) 글, 환경 정비는 [재택 학습의 시작 방법](/sns-affiliate-loop/ko/2026/12/09/iteration-114-home-office-learning/) 글도 참고하세요.
 
 ## 정리
 
@@ -60,7 +60,7 @@ affiliate_advertiser: "Amazon"
 - 모르는 점에는 표시를 붙이고 자료나 질문으로 나중에 확인한다
 - 다시 볼 날을 노트에 먼저 적어 복습의 입구를 만든다
 
-함께 읽을 거리: 단어 노트를 다시 쓸 때의 확인 — 의미·예문·출처 순으로 갖추는 글, 학습 메모를 사진으로 남길 때의 확인 — 읽히고·찾히고·다시 볼 수 있는 형태로 만드는 글
+함께 읽을 거리: [단어 노트를 다시 쓸 때의 확인 — 의미·예문·출처 순으로 갖추는 글](/sns-affiliate-loop/2026/12/15/learn-vocabulary-notebook-method/), [학습 메모를 사진으로 남길 때의 확인 — 읽히고·찾히고·다시 볼 수 있는 형태로 만드는 글](/sns-affiliate-loop/2026/12/15/learn-note-photo-organizing/)
 
 ## 출처
 

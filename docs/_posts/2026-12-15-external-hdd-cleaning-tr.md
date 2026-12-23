@@ -40,7 +40,7 @@ IODATA'nın kullanım kılavuzu, cihazı taşımadan ve bakım yapmadan önce g�
 
 ## Toz için yumuşak bezle kuru silmeden başlayın
 
-Kiri alırken yumuşak bezle kuru silme yapın. Yüzeydeki tozu hafifçe silkelemiş gibi alın, bastırarak ovalamayın. Hava giriş-çıkış açıklıklarının çevresi tozun kolay biriktiği yerdir. Buffalo, hava giriş-çıkış açıklıkları kapatıldığında iç kısmın soğutulamayacağını ve bunun arızaya ile ömrün kısalmasına yol açtığını açıklar. Üstüne eşya koymayın, çevrede boşluk bırakarak yalnızca dıştaki tozu alın. Masa çevresinin toz önlemi masanın altının temizliği ve bakımı yazısında, PC kasasının bakımı PC bakımı yazısında toplanmıştır.
+Kiri alırken yumuşak bezle kuru silme yapın. Yüzeydeki tozu hafifçe silkelemiş gibi alın, bastırarak ovalamayın. Hava giriş-çıkış açıklıklarının çevresi tozun kolay biriktiği yerdir. Buffalo, hava giriş-çıkış açıklıkları kapatıldığında iç kısmın soğutulamayacağını ve bunun arızaya ile ömrün kısalmasına yol açtığını açıklar. Üstüne eşya koymayın, çevrede boşluk bırakarak yalnızca dıştaki tozu alın. Masa çevresinin toz önlemi [masanın altının temizliği ve bakımı](/sns-affiliate-loop/tr/2026/12/15/under-desk-cleaning/) yazısında, PC kasasının bakımı [PC bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-100-home-office-pc-maintenance/) yazısında toplanmıştır.
 
 ## Kir fazlaysa seyreltilmiş nötr deterjan
 
@@ -61,7 +61,7 @@ Buffalo, doğrudan güneş alan yerlerden ve ısının biriktiği yerlerden kaç
 
 ## Anormal ses veya düzensizlikte temizlikten önce yedekleme
 
-Gıcırtı, tıkırtı gibi anormal sesler, tozdan değil iç kısmın arızasının işareti olabilir. Buffalo da anormal ses olduğunda teşhis yazılımıyla durumu inceleyip yeni bir harici HDD hazırlamak gibi önlemleri önerir. Temizlikle düzeltmeye çalışmayın; önce yedekleme yazısını temel alarak verileri başka bir yere taşıyın.
+Gıcırtı, tıkırtı gibi anormal sesler, tozdan değil iç kısmın arızasının işareti olabilir. Buffalo da anormal ses olduğunda teşhis yazılımıyla durumu inceleyip yeni bir harici HDD hazırlamak gibi önlemleri önerir. Temizlikle düzeltmeye çalışmayın; önce [yedekleme](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/) yazısını temel alarak verileri başka bir yere taşıyın.
 
 ## Özet
 

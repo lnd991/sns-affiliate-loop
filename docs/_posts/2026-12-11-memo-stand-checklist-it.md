@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si valuta l'acquisto di un porta-memo, prima di sceglierlo è bene verificare il formato dei fogli da esporre e lo spazio in cui metterlo. Per i controlli correlati puoi consultare anche i controlli prima di acquistare post-it e i controlli prima di acquistare una lavagna bianca da scrivania. 
+Quando si valuta l'acquisto di un porta-memo, prima di sceglierlo è bene verificare il formato dei fogli da esporre e lo spazio in cui metterlo. Per i controlli correlati puoi consultare anche [Controlli prima di introdurre le note adesive](/sns-affiliate-loop/it/2026/12/11/sticky-notes-checklist/) e [Controlli prima di introdurre una lavagna bianca da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-whiteboard-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

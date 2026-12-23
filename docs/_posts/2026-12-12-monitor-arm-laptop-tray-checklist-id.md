@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-Saat ingin menyesuaikan laptop dengan ketinggian lengan monitor, ada cara memasang baki laptop pada lengan untuk monitor. Namun, banyak lengan pada dasarnya dirancang untuk berat monitor; kalau berat baki ditambah laptop dan pergeseran pusat gravitasi ke depan layar terlewat, bisa terjadi kelengkungan atau jatuh. Cara memikirkan ketinggian layar bisa dilihat di [pemeriksaan sebelum memakai stand laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/), dan cara memilih lengan itu sendiri di [artikel lengan monitor](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/). Kalau khawatir panas laptop, baca juga perawatan dan panas laptop agar pemeriksaan pembuangan panasnya lebih konkret.
+Saat ingin menyesuaikan laptop dengan ketinggian lengan monitor, ada cara memasang baki laptop pada lengan untuk monitor. Namun, banyak lengan pada dasarnya dirancang untuk berat monitor; kalau berat baki ditambah laptop dan pergeseran pusat gravitasi ke depan layar terlewat, bisa terjadi kelengkungan atau jatuh. Cara memikirkan ketinggian layar bisa dilihat di [pemeriksaan sebelum memakai stand laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/), dan cara memilih lengan itu sendiri di [artikel lengan monitor](/sns-affiliate-loop/id/2026/12/09/iteration-086-home-office-monitor-arm/). Kalau khawatir panas laptop, baca juga [perawatan dan panas laptop](/sns-affiliate-loop/id/2026/12/12/laptop-overheating-maintenance/) agar pemeriksaan pembuangan panasnya lebih konkret.
 
 ## Hal yang perlu diperiksa sebelum memulai
 

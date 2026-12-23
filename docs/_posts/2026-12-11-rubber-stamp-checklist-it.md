@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si appone più volte lo stesso timbro su dei documenti, un timbro in gomma riduce la fatica. La facilità di timbratura cambia a seconda di come si impugna la base e di quanto è semplice rabboccare l'inchiostro. Per la base su cui timbrare consulta anche [Controlli prima di acquistare un cuscinetto da timbro (inchiostro) — facilità di ricarica e conservazione](/sns-affiliate-loop/it/2026/12/11/seal-ink-checklist/). 
+Quando si appone più volte lo stesso timbro su dei documenti, un timbro in gomma riduce la fatica. La facilità di timbratura cambia a seconda di come si impugna la base e di quanto è semplice rabboccare l'inchiostro. Per la base su cui timbrare consulta anche i [controlli prima di acquistare un tappetino per sigilli](/sns-affiliate-loop/it/2026/12/11/seal-mat-checklist/); per la gestione dell'inchiostro, [Controlli prima di acquistare un cuscinetto da timbro (inchiostro) — facilità di ricarica e conservazione](/sns-affiliate-loop/it/2026/12/11/seal-ink-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

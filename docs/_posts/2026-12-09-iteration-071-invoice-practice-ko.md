@@ -48,7 +48,7 @@ affiliate_advertiser: "Amazon"
 4. 발행한 청구서의 사본을 보존하고, 받은 청구서도 함께 보관한다
 5. 공제의 가능 여부나 특례의 적용은 거래의 형태별로 일본 국세청의 정보로 확인한다
 
-관련하여 [부업으로 HP를 개설하기 전에 확인할 것](/sns-affiliate-loop/ko/2026/12/09/iteration-080-home-office-website-checklist/)과 프리랜서의 경비 계상과 청구 절차도 참고하세요.
+관련하여 [부업으로 HP를 개설하기 전에 확인할 것](/sns-affiliate-loop/ko/2026/12/09/iteration-080-home-office-website-checklist/)과 [프리랜서의 경비 계상과 청구 절차](/sns-affiliate-loop/ko/2026/12/09/iteration-115-home-office-freelance-business/)도 참고하세요.
 
 ## 정리
 

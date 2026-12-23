@@ -25,7 +25,7 @@ All'inizio della riunione, comunicare brevemente:
 - che, se c'è qualcosa che non si vuole dire, si può fermare la registrazione o escludere quella parte
 - a chi verranno condivise le note finali
 
-Se partecipano clienti o partner commerciali, verificare prima anche le regole operative interne e i limiti contrattuali. Per un'idea sul periodo di conservazione delle registrazioni audio e video, consultare la verifica preliminare sul periodo di conservazione delle registrazioni delle riunioni. Nelle riunioni in cui non si ottiene il consenso, esiste anche la possibilità di non registrare e prendere nota a mano o solo dai commenti sulla schermata condivisa.
+Se partecipano clienti o partner commerciali, verificare prima anche le regole operative interne e i limiti contrattuali. Per un'idea sul periodo di conservazione delle registrazioni audio e video, consultare la [verifica preliminare sul periodo di conservazione delle registrazioni delle riunioni](/sns-affiliate-loop/it/2026/12/12/meeting-recording-retention-checklist/). Nelle riunioni in cui non si ottiene il consenso, esiste anche la possibilità di non registrare e prendere nota a mano o solo dai commenti sulla schermata condivisa.
 
 ## 2. Distinguere i parlanti
 
@@ -47,7 +47,7 @@ Senza usare la sintesi così com'è, si riordinano separando questi tre elementi
 | Cose da fare | Chi fa cosa entro quando |
 | In sospeso | I punti non ancora decisi e a chi o quando vanno verificati |
 
-Verbi vaghi come «valutare» o «condividere» non sono sicuri come cose da fare finché non hanno un responsabile e una scadenza. Ciò che è stato deciso a voce va riportato nella sezione delle decisioni prima di condividere le note. Per un modello di note destinate ai partner commerciali è utile anche la verifica preliminare sulle note delle riunioni con i clienti.
+Verbi vaghi come «valutare» o «condividere» non sono sicuri come cose da fare finché non hanno un responsabile e una scadenza. Ciò che è stato deciso a voce va riportato nella sezione delle decisioni prima di condividere le note. Per un modello di note destinate ai partner commerciali è utile anche la [verifica preliminare sulle note delle riunioni con i clienti](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/).
 
 ## 4. Riscontrare nomi e numeri
 

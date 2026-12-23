@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/laptop-stand-pad-checklist/
 ---
 
-Stand laptop bisa sedikit bergeser seiring pemakaian meski tetap di meja, atau bagian bawahnya menggesek meja atau stand dan menimbulkan goresan. Pad adalah komponen kecil untuk mengatasinya, tetapi jika bentuk atau ketebalannya tidak cocok, stand justru bisa goyang. Untuk memilih stand itu sendiri, [pemeriksaan sebelum memakai stand laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/); untuk komponen penambah tinggi, pemeriksaan sebelum memakai komponen penyesuai tinggi; untuk melindungi meja, [pemeriksaan sebelum memakai matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga bisa menjadi referensi. Menuliskan 6 poin sebelum membeli mengurangi ketidakcocokan seperti tidak bisa menempel setelah barang tiba.
+Stand laptop bisa sedikit bergeser seiring pemakaian meski tetap di meja, atau bagian bawahnya menggesek meja atau stand dan menimbulkan goresan. Pad adalah komponen kecil untuk mengatasinya, tetapi jika bentuk atau ketebalannya tidak cocok, stand justru bisa goyang. Untuk memilih stand itu sendiri, [pemeriksaan sebelum memakai stand laptop](/sns-affiliate-loop/id/2026/12/11/laptop-stand-checklist/); untuk komponen penambah tinggi, [pemeriksaan sebelum memakai komponen penyesuai tinggi](/sns-affiliate-loop/id/2026/12/12/laptop-stand-riser-checklist/); untuk melindungi meja, [pemeriksaan sebelum memakai matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/) juga bisa menjadi referensi. Menuliskan 6 poin sebelum membeli mengurangi ketidakcocokan seperti tidak bisa menempel setelah barang tiba.
 
 ## Poin pemeriksaan sebelum pemakaian
 

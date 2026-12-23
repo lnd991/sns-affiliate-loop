@@ -38,7 +38,7 @@ Aldıktan sonra kabloları bir araya toplayın ve aşırı sıkmadan sabitleyip 
 - Kullanmaya başladıktan sonra kabloları bir araya toplayın ve aşırı sıkmadan sabitleyip sabitleyemediğinizi ve belirlediğiniz yere sığıp sığmadığını kontrol edin
 - Çok sıkıyorsanız sıkma kuvvetini gözden geçirin
 
-İlgili yazılar: [Kablo Klipsi Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/cable-clip-checklist/), [Kablo Kanalı Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/cable-cover-checklist/), [Kart Halkası Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/card-ring-checklist/)
+İlgili yazılar: [Fare bungee'si satın almadan önce — sabitlenecek kablo ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/mouse-bungee-checklist/), [Kart halkası satın almadan önce — toplanacak kartlar ve çap kontrolü](/sns-affiliate-loop/tr/2026/12/11/card-ring-checklist/)
 
 ## Kaynaklar
 

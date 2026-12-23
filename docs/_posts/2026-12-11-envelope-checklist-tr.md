@@ -32,6 +32,8 @@ Bir zarfı elinize almadan önce aşağıdaki maddeleri sırayla kontrol edin.
 
 Kapatmadan önce belgelerin köşelerinin bükülmediğini ve yapıştırma payının taşmadığını kontrol edin. Kapattıktan sonra zarf pencereliyse alıcının pencere konumundan kaymadığını kontrol edin. Yazarken hata yaparsanız bir sonraki için önce alıcı konumuna karar verip sonra yazın.
 
+İlgili yazılar: [Lastik kaşe kullanmadan önce kontrol — tabanın tutuşu ve bakımı](/sns-affiliate-loop/tr/2026/12/11/rubber-stamp-checklist/), [Belge cüzdanı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/12/document-wallet-checklist/), [Bulut santral kullanmadan önce kontrol — numara ve dahili hatların doğrulanması](/sns-affiliate-loop/tr/2026/12/11/cloud-pbx-checklist/) da incelenebilir.
+
 ## Özet
 
 - Kullanmadan önce içine konacak belgelerin kapsamını, boyutu, yapıştırma payını, pencere olup olmadığını, nasıl yazılacağını ve fiyat koşullarını kontrol edin

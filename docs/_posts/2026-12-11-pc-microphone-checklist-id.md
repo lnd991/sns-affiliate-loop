@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menggunakannya untuk rapat daring atau panggilan, Anda mungkin mempertimbangkan memasang mikrofon PC. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyambungkan. Untuk cara menguji suara, lihat juga panduan pemeriksaan audio rapat daring; untuk perangkat yang digunakan bersamaan, lihat juga panduan headphone. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menggunakannya untuk rapat daring atau panggilan, Anda mungkin mempertimbangkan memasang mikrofon PC. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara menyambungkan. Untuk cara menguji suara, lihat juga [panduan pemeriksaan audio rapat daring](/sns-affiliate-loop/id/2026/12/11/iteration-144-web-meeting-audio-check/); untuk perangkat yang digunakan bersamaan, lihat juga [panduan headphone](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 
@@ -31,6 +31,8 @@ Sebelum memasang, periksa hal-hal berikut.
 ## Pemeriksaan setelah dipasang
 
 Setelah dipasang, letakkan di tempat yang sudah ditentukan dan pastikan tersambung dengan perangkat yang disambungkan. Jika kabel mengganggu, sesuaikan tempat meletakkan kabel. Setelah selesai digunakan, kembalikan ke tempat penyimpanan.
+
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum membeli kamera pengawas — tempat pemasangan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/security-camera-checklist/), [Pemeriksaan sebelum memasang kamera dokumen — lokasi penempatan dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/document-camera-checklist/), [Pemeriksaan sebelum memasang proyektor — memeriksa tempat meletakkan dan cara menyambung](/sns-affiliate-loop/id/2026/12/11/projector-checklist/), [Sebelum memakai trackball — periksa tempat meletakkan dan cara menghubungkan](/sns-affiliate-loop/id/2026/12/11/trackball-checklist/), [Pemeriksaan sebelum memakai ring light — tempat meletakkan dan cara menyesuaikan kecerahan](/sns-affiliate-loop/id/2026/12/11/ring-light-checklist/), [Pemeriksaan sebelum membeli drive DVD eksternal — memastikan disk yang dibaca dan cara koneksi](/sns-affiliate-loop/id/2026/12/11/external-dvd-drive-checklist/).
 
 ## Ringkasan
 

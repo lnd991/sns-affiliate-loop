@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-물건을 잴 때, 자의 도입을 검토하는 일이 있습니다. 고르기 전에, 잴 물건의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 관련 확인은 재단기 도입 전 확인 글이나 노트 도입 전 확인 글도 참고하세요.
+물건을 잴 때, 자의 도입을 검토하는 일이 있습니다. 고르기 전에, 잴 물건의 범위와 두는 장소를 확인해 두는 것이 중요합니다. 관련 확인은 [재단기 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/paper-cutter-checklist/) 글이나 [노트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/notebook-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 도입했으면, 실제로 재어 보아, 둔 장소에서 쓰기 편한지 확인합니다. 재기 어려운 경우는, 잴 물건의 범위를 다시 봅니다. 두기 어려운 경우는, 사용 방법을 조정합니다.
 
-관련 글로 [고무줄 도입 전 확인 — 묶을 물건과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/rubber-band-checklist/), [안전핀 도입 전 확인 — 고정할 물건과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/safety-pin-checklist/), 봉투 개봉기 도입 전 확인 — 개봉할 우편물과 두는 장소의 확인도 함께 확인할 수 있습니다.
+관련 글로 [고무줄 도입 전 확인 — 묶을 물건과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/rubber-band-checklist/), [안전핀 도입 전 확인 — 고정할 물건과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/safety-pin-checklist/), [봉투 개봉기 도입 전 확인 — 개봉할 우편물과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/letter-opener-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

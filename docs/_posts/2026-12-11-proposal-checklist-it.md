@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La proposta è un documento che comunica, nello spazio limitato di carta, come si comprende il problema dell'altro e con quale soluzione lo si affronta. Prima di iniziare a scrivere, decidere cosa inserire e in quale ordine disporlo permette di far combaciare tesi e basi. Per come procedere a verificare le voci mancanti consulta anche i [controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per la rilettura dopo aver scritto i controlli prima di introdurre un rapporto. 
+La proposta è un documento che comunica, nello spazio limitato di carta, come si comprende il problema dell'altro e con quale soluzione lo si affronta. Prima di iniziare a scrivere, decidere cosa inserire e in quale ordine disporlo permette di far combaciare tesi e basi. Per come procedere a verificare le voci mancanti consulta anche i [controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), e per la rilettura dopo aver scritto i [controlli prima di introdurre un rapporto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). 
 
 ## Punti da verificare prima della redazione
 

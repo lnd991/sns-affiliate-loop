@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-speaker-checklist/
 ---
 
-Papan atas stand monitor adalah tempat untuk meninggikan layar, tetapi meletakkan speaker di ujungnya yang kosong membuat meja lebih rapi. Namun stand menerima berat dan getaran speaker; jika dipilih hanya dengan perkiraan monitor, suara bisa menjadi keruh atau stand bisa bergetar. Untuk dasar-dasar stand yang mengangkat layar, lihat pemeriksaan sebelum memakai stand monitor; untuk memilih speaker sendiri, pemeriksaan sebelum membeli speaker desktop; untuk contoh pemeriksaan stand kayu, [pemeriksaan sebelum memakai stand monitor kayu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wood-checklist/).
+Papan atas stand monitor adalah tempat untuk meninggikan layar, tetapi meletakkan speaker di ujungnya yang kosong membuat meja lebih rapi. Namun stand menerima berat dan getaran speaker; jika dipilih hanya dengan perkiraan monitor, suara bisa menjadi keruh atau stand bisa bergetar. Untuk dasar-dasar stand yang mengangkat layar, lihat [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk memilih speaker sendiri, [pemeriksaan sebelum membeli speaker desktop](/sns-affiliate-loop/id/2026/12/12/monitor-speaker-selection-checklist/); untuk contoh pemeriksaan stand kayu, [pemeriksaan sebelum memakai stand monitor kayu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wood-checklist/).
 
 Sebelum membeli, ukur berat dan dimensi speaker yang akan diletakkan, lalu cocokkan dengan spesifikasi stand. Tuliskan 6 poin berikut di catatan dan periksa berurutan agar pengaturan ulang setelah barang tiba berkurang.
 

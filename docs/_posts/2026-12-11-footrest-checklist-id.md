@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja lama di meja, Anda mungkin mempertimbangkan menggunakan pijakan kaki untuk menata tempat meletakkan kaki. Sebelum meletakkannya, penting untuk memeriksa tinggi kursi, cara meletakkan kaki, dan cara menyesuaikan sudut. Untuk memilih kursi, lihat juga kursi kerja dari rumah; untuk meninjau postur, lihat juga postur saat bekerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja lama di meja, Anda mungkin mempertimbangkan menggunakan pijakan kaki untuk menata tempat meletakkan kaki. Sebelum meletakkannya, penting untuk memeriksa tinggi kursi, cara meletakkan kaki, dan cara menyesuaikan sudut. Untuk memilih kursi, lihat juga [kursi kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/); untuk meninjau postur, lihat juga [postur saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum menggunakan
 
@@ -37,6 +37,8 @@ Setelah menggunakan, periksa kemudahan bekerja dalam keadaan kaki diletakkan. Ji
 - Sebelum menggunakan, periksa tinggi kursi, cara meletakkan kaki, penyesuaian sudut, bahan lantai, tempat meletakkan, dan ketentuan biaya
 - Setelah menggunakan, periksa kemudahan bekerja dalam keadaan kaki diletakkan
 - Jika tinggi atau sudutnya tidak cocok, tinjau kembali tinggi kursi sekaligus
+
+Bacaan terkait: [Pemeriksaan saat sudut pijakan kaki tidak cocok — memeriksa berurutan: cara meletakkan kaki, tinggi kursi, lalu selip](/sns-affiliate-loop/2026/12/15/footrest-angle-adjust/)
 
 ## Referensi
 

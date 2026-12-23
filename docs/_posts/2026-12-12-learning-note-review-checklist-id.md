@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Semakin banyak catatan yang dibuat, semakin sulit mengetahui bagian mana yang harus dibaca saat meninjaunya. Meninjau ulang bukan «menulis ulang dengan rapi», melainkan pekerjaan menata menjadi bentuk yang bisa dipakai untuk belajar dan tinjauan ulang berikutnya. Jika lebih dulu Anda menguasai aturan cara mencatat di Pemeriksaan sebelum mencatat untuk belajar daring, cara memilih tempat penyimpanan di Pemeriksaan sebelum memilih aplikasi buku catatan, dan cara mencatat kesalahan di Hal yang perlu diperiksa sebelum memulai log kesalahan belajar, maka prasyarat untuk meninjau ulang sudah siap.
+Semakin banyak catatan yang dibuat, semakin sulit mengetahui bagian mana yang harus dibaca saat meninjaunya. Meninjau ulang bukan «menulis ulang dengan rapi», melainkan pekerjaan menata menjadi bentuk yang bisa dipakai untuk belajar dan tinjauan ulang berikutnya. Jika lebih dulu Anda menguasai aturan cara mencatat di [Pemeriksaan sebelum mencatat untuk belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/), cara memilih tempat penyimpanan di [Pemeriksaan sebelum memilih aplikasi buku catatan](/sns-affiliate-loop/id/2026/12/12/note-app-selection-checklist/), dan cara mencatat kesalahan di [Hal yang perlu diperiksa sebelum memulai log kesalahan belajar](/sns-affiliate-loop/id/2026/12/12/learning-error-log-checklist/), maka prasyarat untuk meninjau ulang sudah siap.
 
 Sebelum mulai meninjau ulang, tuliskan item berikut dan tentukan kriteria versi Anda sendiri. Jika bekerja tanpa kriteria, setiap kali Anda akan bingung «sejauh mana harus disentuh», dan akhirnya tidak berlanjut.
 

@@ -32,6 +32,8 @@ Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
 Ürünü edindikten sonra küçük eşyaları yerleştirin ve kolayca çıkarılıp çıkarılmadığını, çekmeceye sığıp sığmadığını kontrol edin. Zor çıkarılıyorsa sakladığınız eşyaların kapsamını gözden geçirin. Boyut uygun değilse yerleşimi ayarlayın.
 
+İlgili makaleler olarak [posta dosya kutusu satın almadan önce — alacağı posta ve konulacağı yer kontrolü](/sns-affiliate-loop/tr/2026/12/11/letter-case-checklist/), [monitör altı depolama almadan önce — konulacak küçük eşyalar ve yükseklik kontrolü](/sns-affiliate-loop/tr/2026/12/11/under-monitor-storage-checklist/), [masa altı depolama almadan önce — masa bacaklarıyla çakışma ve çekme kontrolü](/sns-affiliate-loop/tr/2026/12/11/under-desk-storage-checklist/) yazılarına da göz atabilirsiniz.
+
 ## Özet
 
 - Satın almadan önce küçük eşyaların kapsamını, yerleşimini, boyutunu, bölme sayısını, eşyaların nasıl çıkarılacağını ve fiyat koşullarını kontrol edin

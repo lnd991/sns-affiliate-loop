@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Kartu yang memakai gambar sebagai jawaban mudah diingat, tetapi jika gambarnya ambigu akan muncul jawaban benar lain. Sebelum mulai membuat, pahami penanganan sumber dan ukuran di "Hal yang perlu dicek sebelum membuat flashcard bergambar", pastikan cakupan yang disembunyikan di "Hal yang perlu dicek sebelum membuat kartu isian gambar", dan biasakan mencurigai keluaran di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka Anda bisa lebih tenang.
+Kartu yang memakai gambar sebagai jawaban mudah diingat, tetapi jika gambarnya ambigu akan muncul jawaban benar lain. Sebelum mulai membuat, pahami penanganan sumber dan ukuran di [Hal yang perlu dicek sebelum membuat flashcard bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-checklist/), pastikan cakupan yang disembunyikan di [Hal yang perlu dicek sebelum membuat kartu isian gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-occlusion-checklist/), dan biasakan mencurigai keluaran di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka Anda bisa lebih tenang.
 
 ## Hal yang dicek
 

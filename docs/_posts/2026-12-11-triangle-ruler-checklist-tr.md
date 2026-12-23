@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Şekil çizerken dik açıyı ve paralel çizgileri düzgün çekebilmeniz aracın nasıl tutturulduğuna bağlıdır. Üçgen cetvelde kullanım kolaylığı, ölçeğin okunabilmesine ve iki cetvel birlikte kullanıldığında açıların uyuşup uyuşmamasına göre değişir. Düz ölçüm aracı için cetvel hazırlama öncesi kontrol listesine, açı ölçme aracı için iletki hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Şekil çizerken dik açıyı ve paralel çizgileri düzgün çekebilmeniz aracın nasıl tutturulduğuna bağlıdır. Üçgen cetvelde kullanım kolaylığı, ölçeğin okunabilmesine ve 2 cetvel birlikte kullanıldığında açıların uyuşup uyuşmamasına göre değişir. Düz ölçüm aracı için [cetvel hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/), açı ölçme aracı için [iletki hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/protractor-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -25,7 +25,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 | Çekilecek çizginin açısı | 30 derece, 45 derece, 60 derece gibi kullanılacak açı belli mi? |
 | Dik açının yerleştirilmesi | Köşelerin hizalanacağı konum belli mi? |
 | Ölçeğin okunması | Ölçeğin birimi ve yönü belli mi? |
-| İki cetvelin birlikte kullanımı | Paralel çizgi çekmek için bir araya getirme biçimi var mı? |
+| 2 cetvelin birlikte kullanımı | Paralel çizgi çekmek için bir araya getirme biçimi var mı? |
 | Saklama yöntemi | Köşeleri kırılmayacak bir konma biçimi var mı? |
 | Ücret koşulları | Ücretin gösterim biçimi ile ödenecek toplam tutar belli mi? |
 
@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Çizgiyi çektikten sonra dik açının kaymadığını cetvel tutturarak kontrol edin. Paralel çizgiler bükülüyorsa iki cetvelin tutturulma biçimini değiştirin. Ölçek zor görülüyorsa ışığın geliş biçimini değiştirip okuyun.
 
-İlgili yazılar olarak, eğri cetvel hazırlama öncesi kontrol — tutturma biçimi ve bakım kontrolü de birlikte incelenebilir.
+İlgili yazılar olarak, [eğri cetvel hazırlama öncesi kontrol — tutturma biçimi ve bakım kontrolü](/sns-affiliate-loop/tr/2026/12/11/curve-ruler-checklist/) de birlikte incelenebilir.
 
 ## Özet
 

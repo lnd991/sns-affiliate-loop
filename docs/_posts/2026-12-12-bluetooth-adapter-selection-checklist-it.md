@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Sulla scrivania del lavoro da casa capita sempre più spesso di collegare via Bluetooth più dispositivi, come tastiera, mouse e cuffie. Quando si aggiunge un adattatore perché il Bluetooth integrato del portatile si interrompe facilmente o ha una portata breve, scegliendolo solo in base alla versione supportata e al numero di connessioni può capitare che i dispositivi collegati non vengano riconosciuti, che non si senta l'audio o che la connessione cada all'improvviso. Per i connettori e la velocità è utile anche la verifica preliminare per gli hub USB, e per i dispositivi audio usati nelle riunioni la verifica preliminare per le cuffie. Anche quando si usano insieme altri dispositivi wireless, come un telecomando per le presentazioni, conviene considerare separatamente il tipo di connessione. 
+Sulla scrivania del lavoro da casa capita sempre più spesso di collegare via Bluetooth più dispositivi, come tastiera, mouse e cuffie. Quando si aggiunge un adattatore perché il Bluetooth integrato del portatile si interrompe facilmente o ha una portata breve, scegliendolo solo in base alla versione supportata e al numero di connessioni può capitare che i dispositivi collegati non vengano riconosciuti, che non si senta l'audio o che la connessione cada all'improvviso. Per i connettori e la velocità è utile anche la verifica preliminare per gli hub USB, e per i dispositivi audio usati nelle riunioni la [verifica preliminare per le cuffie](/sns-affiliate-loop/it/2026/12/12/headset-selection-checklist/). Anche quando si usano insieme altri dispositivi wireless, come un telecomando per le presentazioni, conviene considerare separatamente il tipo di connessione. 
 
 ## Voci da verificare prima dell'introduzione
 
@@ -37,7 +37,7 @@ Le «interferenze» sono una voce che, più delle prestazioni dell'adattatore, d
 
 All'arrivo, lo si inserisce nel PC senza collegare nulla e si verifica se nelle impostazioni del sistema compare la voce Bluetooth. Se non viene riconosciuto, si prova un'altra porta USB e si reinstalla seguendo le indicazioni del driver. Poi si registrano i dispositivi uno alla volta: per la tastiera si prova la digitazione, per le cuffie si provano separatamente la riproduzione audio e il microfono. Verificare che ciascuno funzioni prima di collegarli tutti insieme rende più facile individuare la causa. Se la connessione cade durante l'uso, si allontana l'adattatore dal router Wi-Fi e dalle porte USB 3.0 e si prova a cambiare posizione con un cavo di prolunga. Si verifica anche se si riconnette dopo il risveglio dallo standby e, se non funziona, si elimina una volta la registrazione e si riprova. Se si sospetta un difetto iniziale, si verificano le condizioni di reso e l'assistenza e si contatta il prima possibile.
 
-Come articoli correlati si possono consultare anche la verifica preliminare per scegliere un ricevitore Bluetooth e la verifica preliminare per scegliere un voltapagina Bluetooth.
+Come articoli correlati si possono consultare anche la [verifica preliminare per scegliere un ricevitore Bluetooth](/sns-affiliate-loop/it/2026/12/12/bluetooth-receiver-selection-checklist/) e la [verifica preliminare per scegliere un voltapagina Bluetooth](/sns-affiliate-loop/it/2026/12/12/bluetooth-page-turner-checklist/).
 
 ## Sintesi
 

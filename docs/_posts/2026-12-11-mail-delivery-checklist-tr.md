@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Uzaktan çalışma veya yan iş için yayın yaparken okuyuculara veya müşterilere duyuruları e-posta ile iletebilirsiniz. E-posta gönderimini kullanmadan önce alıcı listenizi nasıl elde ettiğinizi ve onayı nasıl aldığınızı, abonelikten çıkma prosedürünü kontrol etmek önemlidir. Yayın planlamanız için İçerik pazarlaması nasıl yürütülür, müşteri yazışmalarını kaydetmek için de Uzaktan çalışmada müşteri iletişimi yazılarına göz atabilirsiniz.
+Uzaktan çalışma veya yan iş için yayın yaparken okuyuculara veya müşterilere duyuruları e-posta ile iletebilirsiniz. E-posta gönderimini kullanmadan önce alıcı listenizi nasıl elde ettiğinizi ve onayı nasıl aldığınızı, abonelikten çıkma prosedürünü kontrol etmek önemlidir. Yayın planlamanız için [İçerik pazarlaması nasıl yürütülür](/sns-affiliate-loop/tr/2026/12/09/iteration-132-home-office-content-marketing), müşteri yazışmalarını kaydetmek için de [Uzaktan çalışmada müşteri iletişimi](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client) yazılarına göz atabilirsiniz.
 
 ## Kullanmaya başlamadan önce kontrol edilecekler
 

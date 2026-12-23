@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Memasang lengan mikrofon pada riser monitor memungkinkan Anda mendekatkan mikrofon ke mulut tanpa merusak pelat meja. Namun, lengan adalah «batang tuas» yang ujungnya menampung mikrofon, sehingga gaya yang bekerja pada klem dan pelat atas berbeda dari sekadar meletakkan barang di atas riser. Untuk riser, lihat panduan sebelum membeli stand monitor; untuk lengan, pemeriksaan sebelum membeli cara memilih lengan mikrofon; dan untuk tipe alas, panduan sebelum membeli stand mikrofon. Artikel ini berisi iklan afiliasi (tautan produk).
+Memasang lengan mikrofon pada riser monitor memungkinkan Anda mendekatkan mikrofon ke mulut tanpa merusak pelat meja. Namun, lengan adalah «batang tuas» yang ujungnya menampung mikrofon, sehingga gaya yang bekerja pada klem dan pelat atas berbeda dari sekadar meletakkan barang di atas riser. Untuk riser, lihat [panduan sebelum membeli stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk lengan, [pemeriksaan sebelum membeli cara memilih lengan mikrofon](/sns-affiliate-loop/id/2026/12/12/microphone-arm-selection-checklist/); dan untuk tipe alas, [panduan sebelum membeli stand mikrofon](/sns-affiliate-loop/id/2026/12/12/mic-stand-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 Sebelum membeli, catat spesifikasi riser dan lengan serta hasil pengukuran mikrofon, lalu cocokkan enam item berikut.
 

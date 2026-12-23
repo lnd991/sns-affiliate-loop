@@ -77,7 +77,7 @@ Aynı cümleyi kaynak dile geri çeviren ters çeviri, anlam kaymasını yüzeye
 - Hataları "ters anlam, eksik, fazla, terim, düzen" diye ayırıp kaydedin
 - Ters çeviriyi bulma yardımcısı yapın; son kararı özgün metinde verin
 
-Özgün metni vermeden önceki hazırlık için yapay zekâ çevirisini kullanmadan önce kontrol listesine bakın.
+Özgün metni vermeden önceki hazırlık için [yapay zekâ çevirisini kullanmadan önce kontrol listesi](/sns-affiliate-loop/tr/2026/12/12/ai-translation-review-checklist/)ne bakın.
 
 İlgili yazılar: yapay zekâ toplantı tutanağında hataları bulmak — karar, rakam, ad ve yadsımayı özgün metinle karşılaştırma adımları
 

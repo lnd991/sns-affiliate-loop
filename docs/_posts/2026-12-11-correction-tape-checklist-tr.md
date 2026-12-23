@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Yanlış yazılmış bir karakteri silerken düzeltme bandı, kurumasını beklemeden düzeltme yapmanızı sağlar. Bant genişliğinin düzeltilecek alana uyup uymaması, çizgilerin içinde ne kadar temiz kaldığını değiştirir. Mürekkeple düzeltmek için düzeltme sıvısı satın almadan önceki kontrol listesine, yazı araçları için [tükenmez kalem satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) de bakın.
+Yanlış yazılmış bir karakteri silerken düzeltme bandı, kurumasını beklemeden düzeltme yapmanızı sağlar. Bant genişliğinin düzeltilecek alana uyup uymaması, çizgilerin içinde ne kadar temiz kaldığını değiştirir. Mürekkeple düzeltmek için [düzeltme sıvısı satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/correction-fluid-checklist/), yazı araçları için [tükenmez kalem satın almadan önceki kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/ballpoint-pen-checklist/) de bakın.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Biraz bant çekip kalkıp kalkmadığını ve karakterleri örtüp örtmediğini
 - Satın almadan önce düzeltilecek alanı, bant genişliğini, başın kullanımını, basma yöntemini, saklamayı ve fiyat koşullarını kontrol edin
 - Biraz bant çekip kalkıp kalkmadığını ve karakterleri örtüp örtmediğini kontrol edin
 - Kalkıyorsa başı düz tutturup yeniden çekin
-
-İlgili makaleler: [Teknik kalem satın almadan önce kontrol: çizgi kalınlıkları ve mürekkep doldurma](/sns-affiliate-loop/tr/2026/12/11/drafting-pen-checklist/)
 
 ## Kaynaklar
 

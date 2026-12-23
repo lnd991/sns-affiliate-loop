@@ -32,7 +32,7 @@ Sebelum digunakan, periksa item berikut.
 
 Setelah dipakai, masukkan dokumen dan periksa apakah mudah dikeluarkan-masukkan dan mudah dicari lewat judul. Jika sulit dimasukkan, tinjau apakah ukuran dokumen cocok dengan kantong. Jika sulit dicari, sesuaikan cara memberi judul.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai map kantong — jumlah kantong dan cara mengeluarkannya, pemeriksaan sebelum memakai map surat — dokumen yang dimasukkan dan sekatnya, serta pemeriksaan sebelum memakai map gantung — posisi tab dan kombinasi laci.
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai map kantong — jumlah kantong dan cara mengeluarkannya](/sns-affiliate-loop/id/2026/12/11/pocket-file-checklist/), [pemeriksaan sebelum memakai map surat — dokumen yang dimasukkan dan sekatnya](/sns-affiliate-loop/id/2026/12/11/letter-file-checklist/), serta [pemeriksaan sebelum memakai map gantung — posisi tab dan kombinasi laci](/sns-affiliate-loop/id/2026/12/11/hanging-file-checklist/).
 
 ## Ringkasan
 

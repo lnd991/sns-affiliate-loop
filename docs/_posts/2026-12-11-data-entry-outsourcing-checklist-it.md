@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Quando il lavoro di inserimento dei documenti aumenta, può capitare di valutare di affidarlo a un fornitore esterno. Prima di ordinare è importante decidere l'ambito delle attività, il formato di inserimento e il metodo di controllo. Per come procedere in generale con l'esternalizzazione consulta anche [Procedura di isolamento quando la linea è lenta nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-network-slow-troubleshooting/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando il lavoro di inserimento dei documenti aumenta, può capitare di valutare di affidarlo a un fornitore esterno. Prima di ordinare è importante decidere l'ambito delle attività, il formato di inserimento e il metodo di controllo. Per come procedere in generale con l'esternalizzazione consulta anche [Procedura di verifica prima di esternalizzare un lavoro: definire requisiti, scadenze e condizioni di revisione](/sns-affiliate-loop/it/2026/12/11/freelance-work-ordering-checklist/), per l'organizzazione dei dati [La gestione dei dati nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-126-home-office-data/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'ordine
 
@@ -31,6 +31,8 @@ Prima di ordinare verifica i seguenti punti.
 ## Verifica dopo l'ordine
 
 Una volta iniziato l'incarico, controlla che i dati siano consegnati secondo il formato di inserimento specificato. Se l'ambito delle attività cambia, verifica ambito e condizioni di prezzo prima di ordinarle. Condividi i documenti solo nella misura necessaria al lavoro e rivedi come trattare i documenti non più necessari.
+
+Come articoli correlati, puoi consultare anche [Procedura per affidare il calcolo delle buste paga — verifica dell'ambito di attività e come procedere](/sns-affiliate-loop/it/2026/12/11/payroll-outsourcing-checklist/), [Procedura per ordinare un servizio di spedizione di direct mail — verifica dei materiali e come procedere](/sns-affiliate-loop/it/2026/12/11/direct-mail-shipping-checklist/), [Procedura per ordinare lo sviluppo di un'app — organizzare le funzioni necessarie e i punti da verificare](/sns-affiliate-loop/it/2026/12/11/app-development-ordering-checklist/).
 
 ## Riepilogo
 

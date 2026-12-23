@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-촬영이나 스트리밍에서 스마트폰을 쓸 때 스마트폰 짐벌 도입을 검토하는 경우가 있습니다. 선택하기 전에 장착할 스마트폰의 크기와 연결 방법을 확인해 두는 것이 중요합니다. 고정해 촬영하는 방법은 [스마트폰 삼각대 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/smartphone-tripod-checklist/) 글을, 컴퓨터를 쓰는 촬영 환경은 재택근무의 웹캠 글도 참고하세요.
+촬영이나 스트리밍에서 스마트폰을 쓸 때 스마트폰 짐벌 도입을 검토하는 경우가 있습니다. 선택하기 전에 장착할 스마트폰의 크기와 연결 방법을 확인해 두는 것이 중요합니다. 고정해 촬영하는 방법은 [스마트폰 삼각대 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/smartphone-tripod-checklist/) 글을, 컴퓨터를 쓰는 촬영 환경은 [재택근무의 웹캠](/sns-affiliate-loop/ko/2026/12/09/iteration-092-home-office-webcam/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-잘못 쓴 글자를 칠해서 지울 때 수정액은 좁은 범위에도 적합합니다. 바르는 방법과 말리는 방법을 먼저 정해 두면 위에 다시 쓸 때 번지기 어렵습니다. 테이프로 고치는 방법은 [수정 테이프 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/correction-tape-checklist/) 글도 참고하세요.
+잘못 쓴 글자를 칠해서 지울 때 수정액은 좁은 범위에도 적합합니다. 바르는 방법과 말리는 방법을 먼저 정해 두면 위에 다시 쓸 때 번지기 어렵습니다. 테이프로 고치는 방법은 [수정 테이프 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/correction-tape-checklist/), 쓰는 도구는 [볼펜 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/ballpoint-pen-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

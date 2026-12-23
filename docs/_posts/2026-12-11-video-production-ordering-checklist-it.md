@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa un video per presentare o spiegare l'attività, può capitare di affidare la produzione all'esterno. Prima di ordinarla è importante decidere l'obiettivo, i materiali necessari, la durata e la scadenza. Per come procedere in generale con l'esternalizzazione consulta la procedura di verifica quando si esternalizza un lavoro, e per la pianificazione della comunicazione anche come procedere con il content marketing. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si usa un video per presentare o spiegare l'attività, può capitare di affidare la produzione all'esterno. Prima di ordinarla è importante decidere l'obiettivo, i materiali necessari, la durata e la scadenza. Per come procedere in generale con l'esternalizzazione consulta la [procedura di verifica quando si esternalizza un lavoro](/sns-affiliate-loop/it/2026/12/11/freelance-work-ordering-checklist/), e per la pianificazione della comunicazione anche [come procedere con il content marketing](/sns-affiliate-loop/it/2026/12/09/iteration-132-home-office-content-marketing/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'ordine
 

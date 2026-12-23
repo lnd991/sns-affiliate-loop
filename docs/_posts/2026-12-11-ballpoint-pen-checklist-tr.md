@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Defterlere veya belgelere yazarken tükenmez kalem edinmeyi düşünebilirsiniz. Bir tane seçmeden önce ne yazacağınızın kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Yazı alanı hazırlamak için defter satın almadan önceki kontrole; yazı araçlarını saklamak için kalem kutusu satın almadan önceki kontrole bakabilirsiniz.
+Defterlere veya belgelere yazarken tükenmez kalem edinmeyi düşünebilirsiniz. Bir tane seçmeden önce ne yazacağınızın kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Yazı alanı hazırlamak için [defter satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/) yazısına; yazı araçlarını saklamak için [kalem kutusu satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/pen-case-checklist/) yazısına bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
@@ -31,6 +31,8 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 ## Kullanımdan sonraki kontrol
 
 Kalemi edindikten sonra onunla yazın ve yazması rahat mı, saklama yerinize uyuyor mu kontrol edin. Yazması zorsa yazacağınız şeylerin kapsamını gözden geçirin. Saklama yerine uymuyorsa yeri ayarlayın.
+
+İlgili yazı olarak [Teknik çizim kalemi satın almadan önce: uç kalınlığı ve mürekkep takviyesi](/sns-affiliate-loop/tr/2026/12/11/drafting-pen-checklist/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

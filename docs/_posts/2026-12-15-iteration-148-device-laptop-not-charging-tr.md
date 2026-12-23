@@ -50,7 +50,7 @@ Aynı prize başka bir cihaz takıp elektrik olup olmadığını kontrol edin; u
 
 ## Kabloyu ve bağlantı noktasını değiştirip deneyin
 
-USB Type-C yön gözetmeden takılabilir, ancak aynı şekilde olsa da güç sağlama yeteneği aynı değildir. Ürünle gelen kabloyu, güç desteği yazılı olan kabloyu, başka bir cihazın kablosunu sırayla deneyin. Bağlantı noktasındaki tozu metal pimle kurcalamayın; kuru bir bez veya hava ile temizleyin. Güç destekli bağlantı noktası belirli olan modeller de vardır; birden fazlaysa hepsini deneyin. Şarj cihazı seçimi için USB-C şarj cihazının kullanım öncesi denetimi de faydalı olur.
+USB Type-C yön gözetmeden takılabilir, ancak aynı şekilde olsa da güç sağlama yeteneği aynı değildir. Ürünle gelen kabloyu, güç desteği yazılı olan kabloyu, başka bir cihazın kablosunu sırayla deneyin. Bağlantı noktasındaki tozu metal pimle kurcalamayın; kuru bir bez veya hava ile temizleyin. Güç destekli bağlantı noktası belirli olan modeller de vardır; birden fazlaysa hepsini deneyin. Şarj cihazı seçimi için [USB-C şarj cihazının kullanım öncesi denetimi](/sns-affiliate-loop/tr/2026/12/11/usb-charger-checklist/) de faydalı olur.
 
 ## Sıcaklıktan şüphelenin
 

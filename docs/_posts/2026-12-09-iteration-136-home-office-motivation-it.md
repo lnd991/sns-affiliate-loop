@@ -24,13 +24,13 @@ Nel lavoro da casa, compreso quello svolto per attività secondarie, il mantenim
 ## Mantenere la motivazione nel lavoro da casa
 
 - **Revisione periodica**: fare periodicamente il punto e percepire la propria crescita (vedi anche la [gestione di sé nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-130-home-office-self-management/)).
-- **Legame con i colleghi**: connettersi con comunità online e con altri colleghi per ridurre il senso di solitudine (vedi anche la collaborazione nei team remoti).
-- **Apprendimento e crescita**: imparare nuove competenze e percepire la propria crescita (vedi anche l'abitudine di studio nel lavoro da casa e nelle attività secondarie).
+- **Legame con i colleghi**: connettersi con comunità online e con altri colleghi per ridurre il senso di solitudine (vedi anche la [collaborazione nei team remoti](/sns-affiliate-loop/it/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Apprendimento e crescita**: imparare nuove competenze e percepire la propria crescita (vedi anche l'[abitudine di studio nel lavoro da casa e nelle attività secondarie](/sns-affiliate-loop/it/2026/12/09/iteration-114-home-office-learning/)).
 
 ## Ambiente domestico e mantenimento della motivazione
 
-- **Ambiente domestico e motivazione**: integrare l'ambiente di lavoro da casa (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) con il mantenimento della motivazione, assicurando un ambiente agevole in cui lavorare.
-- **Gestione dello stress e motivazione**: integrare la gestione dello stress (vedi anche la gestione dello stress nel lavoro da casa) con il mantenimento della motivazione, conciliando salute psicofisica e produttività.
+- **Ambiente domestico e motivazione**: integrare l'ambiente di lavoro da casa (vedi anche la [progettazione complessiva dell'ambiente di lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) con il mantenimento della motivazione, assicurando un ambiente agevole in cui lavorare.
+- **Gestione dello stress e motivazione**: integrare la gestione dello stress (vedi anche la [gestione dello stress nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-124-home-office-stress/)) con il mantenimento della motivazione, conciliando salute psicofisica e produttività.
 
 ## Riepilogo
 

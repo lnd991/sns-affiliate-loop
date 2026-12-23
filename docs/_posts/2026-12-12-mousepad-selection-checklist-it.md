@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se si sposta a lungo il mouse durante il lavoro da casa, non conta solo il mouse ma anche il tappetino su cui scorre, che influenza la comodità. Per ragionare insieme sull'ambiente della scrivania e delle mani, leggere anche [Cosa verificare prima di scegliere un mouse](/sns-affiliate-loop/it/2026/12/12/mouse-selection-checklist/), Cosa verificare prima di scegliere un poggiapolso per mouse e [Cosa verificare prima di scegliere un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/): aiuta a decidere lo spazio in cui si usano le mani sulla scrivania.
+Se si sposta a lungo il mouse durante il lavoro da casa, non conta solo il mouse ma anche il tappetino su cui scorre, che influenza la comodità. Per ragionare insieme sull'ambiente della scrivania e delle mani, leggere anche [Cosa verificare prima di scegliere un mouse](/sns-affiliate-loop/it/2026/12/12/mouse-selection-checklist/), [Cosa verificare prima di scegliere un poggiapolso per mouse](/sns-affiliate-loop/2026/12/12/wrist-rest-mouse-checklist/) e [Cosa verificare prima di scegliere un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/): aiuta a decidere lo spazio in cui si usano le mani sulla scrivania.
 
 Se si sceglie il tappetino per l'aspetto o perché costa poco, può capitare di notare solo dopo la consegna inconvenienti come «è troppo piccolo e il mouse esce» o «il bordo dà fastidio al polso». Prima dell'acquisto si annotano i sei punti seguenti e si confrontano con le specifiche della pagina del prodotto, la propria scrivania e il proprio mouse.
 

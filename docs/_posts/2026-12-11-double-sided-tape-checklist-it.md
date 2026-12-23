@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si incollano due oggetti, può capitare di valutare l'acquisto di nastro biadesivo. Prima di scegliere è importante verificare l'ampiezza degli oggetti da incollare e il luogo di utilizzo. Per il metodo di applicare e segnare consulta anche [Controlli prima di acquistare la colla per legno — come stendere e come asciugare](/sns-affiliate-loop/it/2026/12/11/wood-glue-checklist/). 
+Quando si incollano due oggetti, può capitare di valutare l'acquisto di nastro biadesivo. Prima di scegliere è importante verificare l'ampiezza degli oggetti da incollare e il luogo di utilizzo. Per il metodo di applicare e segnare consulta anche [Controlli prima di acquistare un nastro adesivo di carta (masking tape) — superfici da incollare e dimensioni](/sns-affiliate-loop/it/2026/12/11/masking-tape-checklist/), per incollare con la colla [Controlli prima di acquistare una colla stick — materiali da incollare e luogo di appoggio](/sns-affiliate-loop/it/2026/12/11/glue-stick-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima dell'acquisto verifica le seguenti voci.
 
 Dopo averlo acquistato, incolla davvero qualcosa e verifica se è facile da applicare e se entra nel luogo di appoggio. Se è difficile da applicare, rivedi l'ampiezza degli oggetti da incollare. Se il luogo di appoggio non è adatto, regola il posto in cui lo tieni.
 
-Come articoli correlati, puoi consultare anche [i controlli prima di acquistare nastro adesivo trasparente — verificare gli oggetti e la superficie da incollare](/sns-affiliate-loop/it/2026/12/11/cellophane-tape-checklist/), [i controlli prima di acquistare una stampante per etichette — verificare ciò che si stampa e il nastro](/sns-affiliate-loop/it/2026/12/11/label-printer-checklist/) e i controlli prima di acquistare nastro per protezione — verificare la superficie e il periodo di applicazione.
+Come articoli correlati, puoi consultare anche [i controlli prima di acquistare nastro adesivo trasparente — verificare gli oggetti e la superficie da incollare](/sns-affiliate-loop/it/2026/12/11/cellophane-tape-checklist/), [i controlli prima di acquistare una stampante per etichette — verificare ciò che si stampa e il nastro](/sns-affiliate-loop/it/2026/12/11/label-printer-checklist/) e i [controlli prima di acquistare nastro per protezione — verificare la superficie e il periodo di applicazione](/sns-affiliate-loop/it/2026/12/11/masking-film-tape-checklist/).
 
 ## Riepilogo
 

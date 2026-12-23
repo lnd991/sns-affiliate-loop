@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AI pandai menyelesaikan huruf atau ilustrasi yang ditentukan dalam gaya tulisan tangan. Namun, karena tampilannya terlihat alami, ada kelemahan: salah ketik atau simbol yang rusak sulit disadari. Sebelum mulai membuat, pahami pembagian penggunaan tulisan tangan dan digital di "Hal yang perlu dicek sebelum membuat flashcard dengan tulisan tangan", tentukan pembagian peran gambar dan huruf di "Hal yang perlu dicek sebelum membuat flashcard tulisan tangan・bergambar", dan biasakan memverifikasi keluaran di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka Anda bisa menyadari kesalahan sebelum menghafal isi yang salah.
+AI pandai menyelesaikan huruf atau ilustrasi yang ditentukan dalam gaya tulisan tangan. Namun, karena tampilannya terlihat alami, ada kelemahan: salah ketik atau simbol yang rusak sulit disadari. Sebelum mulai membuat, pahami pembagian penggunaan tulisan tangan dan digital di [Hal yang perlu dicek sebelum membuat flashcard dengan tulisan tangan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-handwriting-checklist/), tentukan pembagian peran gambar dan huruf di [Hal yang perlu dicek sebelum membuat flashcard tulisan tangan/bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-drawing-checklist/), dan biasakan memverifikasi keluaran di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka Anda bisa menyadari kesalahan sebelum menghafal isi yang salah.
 
 ## Hal yang dicek sebelum dan sesudah dibuat
 
@@ -60,7 +60,7 @@ Jika memakai warna, buat penulisan yang tetap bisa dibedakan tanpa warna. Kartu 
 
 Setelah beberapa kartu selesai, coba pakai dalam ulangan yang sebenarnya. Pisahkan kartu yang terus salah, kartu yang terlalu mudah, dan kartu yang huruf atau gambarnya menjadi petunjuk jawaban, lalu perbaiki. Jika instruksi yang diminta ke AI dan tanggal pembuatan dicatat, nanti saat membuat ulang kartu yang sama Anda tahu bagian mana yang perlu diperbaiki.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Hal yang perlu dicek saat membuat flashcard format tabel dengan AI", "Hal yang perlu dicek saat membuat flashcard dengan audio dengan AI", dan "Hal yang perlu dicek saat membuat flashcard untuk menghafal urutan dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat membuat flashcard format tabel dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-table-checklist/), [Hal yang perlu dicek saat membuat flashcard dengan audio dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-audio-checklist/), dan [Hal yang perlu dicek saat membuat flashcard untuk menghafal urutan dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-ordering-checklist/).
 
 ## Ringkasan
 

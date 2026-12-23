@@ -28,8 +28,8 @@ Pendapatan freelancer mudah berubah setiap bulan, sehingga mungkin ada masa keti
 
 Kriteria persetujuan pembebasan dan penangguhan adalah penghasilan tahun sebelumnya berada dalam jumlah rumus berikut ([Lembaga Pensiun Jepang](https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html)).
 
-- Pembebasan penuh: (jumlah tanggungan keluarga + 1) é・350 ribu yen + 320 ribu yen
-- Penangguhan pembayaran: (jumlah tanggungan keluarga + 1) é・350 ribu yen + 320 ribu yen
+- Pembebasan penuh: (jumlah tanggungan keluarga + 1) × 350 ribu yen + 320 ribu yen
+- Penangguhan pembayaran: (jumlah tanggungan keluarga + 1) × 350 ribu yen + 320 ribu yen
 - Pembebasan 3/4: 880 ribu yen + potongan tanggungan keluarga + potongan iuran jaminan sosial dan sebagainya
 - Pembebasan setengah: 1,28 juta yen + potongan tanggungan keluarga + potongan iuran jaminan sosial dan sebagainya
 - Pembebasan 1/4: 1,68 juta yen + potongan tanggungan keluarga + potongan iuran jaminan sosial dan sebagainya

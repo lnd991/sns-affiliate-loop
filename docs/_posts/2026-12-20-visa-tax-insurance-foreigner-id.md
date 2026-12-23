@@ -5,7 +5,7 @@ description: "Merangkum poin yang pertama harus dipahami warga asing yang bekerj
 category: business
 translation_key: foreigner-visa-tax-insurance
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60765.svg
+image: /assets/img/post-60773.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20visa%20tax%20insurance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

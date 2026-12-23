@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Riunendo i documenti in un solo raccoglitore e allineandoli sullo scaffale, è più facile trovarli quando servono. Con un raccoglitore per documenti, la facilità di inserire ed estrarre i fogli ogni giorno cambia a seconda che il tipo di fermo e il modo di estrarre i documenti siano adeguati. Una volta decisa la quantità di documenti da inserire, verifica in anticipo il procedimento per aprire e chiudere il fermo e l'orientamento con cui inserire e togliere i fogli. Controlli correlati sono riassunti anche nei controlli prima di acquistare una cartella semplice (flat file) e nei [controlli prima di acquistare una cartella con custodia](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/). 
+Riunendo i documenti in un solo raccoglitore e allineandoli sullo scaffale, è più facile trovarli quando servono. Con un raccoglitore per documenti, la facilità di inserire ed estrarre i fogli ogni giorno cambia a seconda che il tipo di fermo e il modo di estrarre i documenti siano adeguati. Una volta decisa la quantità di documenti da inserire, verifica in anticipo il procedimento per aprire e chiudere il fermo e l'orientamento con cui inserire e togliere i fogli. Controlli correlati sono riassunti anche nei [controlli prima di acquistare una cartella semplice (flat file)](/sns-affiliate-loop/it/2026/12/11/flat-file-checklist/) e nei [controlli prima di acquistare una cartella con custodia](/sns-affiliate-loop/it/2026/12/11/case-file-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

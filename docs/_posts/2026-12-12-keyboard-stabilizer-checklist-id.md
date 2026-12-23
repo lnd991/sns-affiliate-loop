@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-stabilizer-checklist/
 ---
 
-Goyangan atau kemiringan saat menekan tombol spasi atau Shift kadang membuat orang mempertimbangkan mengganti stabilizer. Stabilizer adalah komponen yang menopang kedua ujung keycap panjang, dan tidak bisa dipasang jika jenis atau cara pemasangannya tidak cocok dengan keyboard. Untuk persiapan melepas keycap, lihat [pemeriksaan keycap puller](/sns-affiliate-loop/id/2026/12/12/keyboard-keycap-puller-checklist/); untuk kombinasi dengan switch, cara memilih switch keyboard; untuk pelumasan setelah pekerjaan, [pemeriksaan sebelum memakai kit pelumas keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-lubricant-kit-checklist/).
+Goyangan atau kemiringan saat menekan tombol spasi atau Shift kadang membuat orang mempertimbangkan mengganti stabilizer. Stabilizer adalah komponen yang menopang kedua ujung keycap panjang, dan tidak bisa dipasang jika jenis atau cara pemasangannya tidak cocok dengan keyboard. Untuk persiapan melepas keycap, lihat [pemeriksaan keycap puller](/sns-affiliate-loop/id/2026/12/12/keyboard-keycap-puller-checklist/); untuk kombinasi dengan switch, [cara memilih switch keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-selection-checklist/); untuk pelumasan setelah pekerjaan, [pemeriksaan sebelum memakai kit pelumas keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-lubricant-kit-checklist/).
 
 Stabilizer ada yang ditancapkan ke plate dan ada yang dipasang dengan sekrup ke PCB. Bedanya bisa dilihat saat keycap dan switch dilepas: apakah komponen terjepit di pelat logam atau disekrup ke PCB. Bentuk kawat dan housing juga berbeda per produk, dan meski namanya sama bisa tidak kompatibel, jadi cocokkan nomor model dengan tabel kompatibilitas.
 

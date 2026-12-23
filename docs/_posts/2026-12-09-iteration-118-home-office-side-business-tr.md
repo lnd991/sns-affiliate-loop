@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Pek çok kişi evden çalışma veya yan iş yoluyla gelir elde eder, ancak yan işe sıfırdan başlıyorsanız hazırlık ve ortam kurulumu önemlidir. Bu makale, evden yan iş başlatmaya yönelik ilk adımı ve başlangıç hazırlığının temellerini önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Pek çok kişi evden çalışma veya yan iş yoluyla gelir elde eder, ancak yan işe sıfırdan başlıyorsanız hazırlık ve ortam kurulumu önemlidir. Bu makale, evden yan iş başlatmaya yönelik ilk adımı ve başlangıç hazırlığının temellerini önerir.
 
 ## Yan işe başlamadan önce hazırlık
 

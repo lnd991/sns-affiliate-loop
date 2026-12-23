@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Teklif belgesi, kalem başına dökümü ve tutarı, alıcıyı ve geçerlilik süresini tek sayfada ileten bir belgedir. Yazılacak maddeleri önceden belirlemek, eksik döküm ve unutulan geçerlilik tarihi riskini azaltır. Geçerlilik süresinin, düzenleme tarihinden itibaren gün sayısı olarak mı yoksa son tarih olarak mı yazılacağına önceden karar verin. Tutarların nasıl ifade edileceği için fatura ve fatura sistemi kontrolüne, alınan belgelerin düzenlenmesi için makbuz dosyası gönderim öncesi kontrol listesine de bakabilirsiniz.
+Teklif belgesi, kalem başına dökümü ve tutarı, alıcıyı ve geçerlilik süresini tek sayfada ileten bir belgedir. Yazılacak maddeleri önceden belirlemek, eksik döküm ve unutulan geçerlilik tarihi riskini azaltır. Geçerlilik süresinin, düzenleme tarihinden itibaren gün sayısı olarak mı yoksa son tarih olarak mı yazılacağına önceden karar verin. Tutarların nasıl ifade edileceği için [fatura ve fatura sistemi kontrolüne](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/), alınan belgelerin düzenlenmesi için [makbuz dosyası gönderim öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/receipt-file-checklist/) de bakabilirsiniz.
 
 ## Yazmadan önce: neleri kontrol etmeli
 
@@ -37,6 +37,8 @@ Alıcının şirket adını ve hitap unvanını yeniden okuyun, tarih ve geçerl
 - Yazmadan önce madde kapsamını, tutar dökümünü, geçerlilik süresini, alıcıyı, gönderim yöntemini ve fiyat koşullarını tek bir listede kontrol edin
 - Göndermeden önce alıcı ve son tarih girdilerini, miktar ve birim fiyatların uyuşmasını ve toplam hesabını gözden geçirin
 - Süresi geçmiş teklif belgesini yeniden kullanmayın; yeniden düzenlenip düzenlenmeyeceğine karar verin
+
+Birlikte okunabilecekler: [Teklif belgesinin geçerlilik süresini nasıl ileteceğiniz — süre ve koşulları yazılı olarak netleştirme](/sns-affiliate-loop/tr/2026/12/15/estimate-validity-period/), [Teklif belgesi gönderdikten sonra iletişimin kontrolü — yanıtı ne kadar bekleyeceğiniz ve sonraki iletişimi belirleme](/sns-affiliate-loop/tr/2026/12/15/estimate-followup-check/)
 
 ## Kaynaklar
 

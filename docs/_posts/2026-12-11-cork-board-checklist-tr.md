@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Notları ve programları duvara asmak, gözünüze çarpma sıklığını artırır. Mantar panoda asılan şeylerin ağırlığının raptiye türüne uyup uymaması, kullanım rahatlığını değiştirir. Raptiye seçimi için raptiye satın almadan önceki kontrol, asacağınız notlar için fikir olarak da [yapışkan not satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) yazısına göz atabilirsiniz.
+Notları ve programları duvara asmak, gözünüze çarpma sıklığını artırır. Mantar panoda asılan şeylerin ağırlığının raptiye türüne uyup uymaması, kullanım rahatlığını değiştirir. Raptiye seçimi için [raptiye satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/push-pin-checklist/), asacağınız notlar için fikir olarak da [yapışkan not satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/sticky-notes-checklist/) yazısına göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

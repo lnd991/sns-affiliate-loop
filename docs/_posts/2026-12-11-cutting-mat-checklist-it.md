@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si taglia la carta, avere un substrato che protegga la scrivania dai graffi dà tranquillità. Con un tappetino da taglio la facilità d'uso cambia a seconda della corrispondenza tra posizione della scala graduata e dimensioni del proprio lavoro. Per gli strumenti da taglio, consulta anche [Guaina per cavi: verifiche prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/). 
+Quando si taglia la carta, avere un substrato che protegga la scrivania dai graffi dà tranquillità. Con un tappetino da taglio la facilità d'uso cambia a seconda della corrispondenza tra posizione della scala graduata e dimensioni del proprio lavoro. Per gli strumenti da taglio, consulta anche [Controlli prima di acquistare un taglierino — verificare come si estrae la lama e come gestire le lame di ricambio](/sns-affiliate-loop/it/2026/12/11/utility-knife-checklist/), per gli strumenti con cui tracciare le linee [Controlli prima di acquistare un righello — cosa misurare e dove riporlo](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Elektrik kesintisinde de cihazları durdurmak istemiyorsanız UPS (kesintisiz güç kaynağı) kullanımı düşünülebilir. Seçmeden önce bağlanacak cihazları ve yerleştirme yerini kontrol etmek önemlidir. Güç tarafındaki genel kontrol için evden çalışmada güç ve priz yazısına, başka bir güç kaynağının konulması için taşınabilir güç kaynağı hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Elektrik kesintisinde de cihazları durdurmak istemiyorsanız UPS (kesintisiz güç kaynağı) kullanımı düşünülebilir. Seçmeden önce bağlanacak cihazları ve yerleştirme yerini kontrol etmek önemlidir. Güç tarafındaki genel kontrol için [evden çalışmada güç ve priz](/sns-affiliate-loop/tr/2026/12/09/iteration-083-home-office-power/) yazısına, başka bir güç kaynağının konulması için [taşınabilir güç kaynağı hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/portable-power-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

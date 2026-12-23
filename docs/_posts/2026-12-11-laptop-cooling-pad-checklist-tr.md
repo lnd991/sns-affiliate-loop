@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Dizüstü bilgisayarı uzun süre kullanıyorsanız soğutma tabanı düşünebilirsiniz. Seçmeden önce dizüstü bilgisayarın havalandırma deliklerinin konumunu ve nereye yerleştireceğinizi kontrol edin. Yükseklik ve yerleşimi kontrol etmek için dizüstü bilgisayar standı seçmeden önce kontrol, yerleştirmenin altındaki zemin için [masa matı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-mat-checklist/) yazılarına da göz atabilirsiniz.
+ Dizüstü bilgisayarı uzun süre kullanıyorsanız soğutma tabanı düşünebilirsiniz. Seçmeden önce dizüstü bilgisayarın havalandırma deliklerinin konumunu ve nereye yerleştireceğinizi kontrol edin. Yükseklik ve yerleşimi kontrol etmek için [dizüstü bilgisayar standı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist), yerleştirmenin altındaki zemin için [masa matı seçmeden önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-mat-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 

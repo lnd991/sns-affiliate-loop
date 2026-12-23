@@ -44,7 +44,7 @@ affiliate_advertiser: "Amazon"
 
 가이드라인에서는 디스플레이나 키보드를 상시 사용하는 작업을 하루 4시간 이상 행하는 경우 등에 사업자에 의한 정보기기 작업의 건강진단이 요구되고 있습니다. 해당하는 일하는 방식이라면 고용주나 계약처에 확인합니다. 눈이나 어깨의 통증이 계속되면 스스로 판단하지 말고 의료기관에 상담합니다.
 
-관련하여 [재택근무의 의자](/sns-affiliate-loop/ko/2026/12/09/iteration-077-home-office-chair/)와 재택근무의 집중력도 참고하세요.
+관련하여 [재택근무의 의자](/sns-affiliate-loop/ko/2026/12/09/iteration-077-home-office-chair/)와 [재택근무의 집중력](/sns-affiliate-loop/ko/2026/12/09/iteration-117-home-office-focus/)도 참고하세요.
 
 ## 정리
 

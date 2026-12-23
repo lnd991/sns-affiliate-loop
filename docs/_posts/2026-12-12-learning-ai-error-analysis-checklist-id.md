@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/learning-ai-error-analysis-checklist/
 ---
 
-AI merapikan penyebab kesalahan dengan terdengar masuk akal. Namun jika informasi yang diberikan kurang, jawabannya cenderung aman seperti "kurang teliti". Sebelum meminta analisis, rapikan bentuk catatan di hal yang perlu diperiksa sebelum memulai log kesalahan belajar, dan ingat sikap "jangan menyerahkan semuanya" dari hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar. Karena kadang penyebabnya adalah anggapan yang keliru, curigai juga pemahaman sendiri seperti pada hal yang perlu diperiksa sebelum merapikan kesalahpahaman umum belajar flashcard.
+AI merapikan penyebab kesalahan dengan terdengar masuk akal. Namun jika informasi yang diberikan kurang, jawabannya cenderung aman seperti "kurang teliti". Sebelum meminta analisis, rapikan bentuk catatan di [hal yang perlu diperiksa sebelum memulai log kesalahan belajar](/sns-affiliate-loop/id/2026/12/12/learning-error-log-checklist/), dan ingat sikap "jangan menyerahkan semuanya" dari [hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/). Karena kadang penyebabnya adalah anggapan yang keliru, curigai juga pemahaman sendiri seperti pada [hal yang perlu diperiksa sebelum merapikan kesalahpahaman umum belajar flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-misconception-checklist/).
 
 ## Poin pemeriksaan
 

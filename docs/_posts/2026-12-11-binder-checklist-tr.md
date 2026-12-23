@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evrakları bir arada bağlayıp saklamak istediğinizde dosya klasörü kullanmayı düşünebilirsiniz. Bir tane seçmeden önce ne kadar evrak tutacağını ve boyutunu kontrol edin. Evrak saklama için evrak kutusu satın almadan önceki kontrole; evrakları dik tutmak için dosya tutucu satın almadan önceki kontrole bakabilirsiniz.
+Evrakları bir arada bağlayıp saklamak istediğinizde dosya klasörü kullanmayı düşünebilirsiniz. Bir tane seçmeden önce ne kadar evrak tutacağını ve boyutunu kontrol edin. Evrak saklama için [evrak kutusu satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/document-case-checklist/) yazısına; evrakları dik tutmak için [dosya tutucu satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) yazısına bakabilirsiniz.
 
 ## Kullanmadan önceki kontrol maddeleri
 
@@ -31,6 +31,8 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 ## Kurulumdan sonraki kontrol
 
 Klasörü edindikten sonra evrakları içine bağlayın; düzgün açılıp kapandığını ve saklama yerine sığdığını kontrol edin. Sığmıyorsa bağlanacak evrak kapsamını yeniden gözden geçirin. Açıp kapatmak zorsa bağlama yöntemini tekrar kontrol edin.
+
+İlgili yazı olarak [Aile ve ekiple takvimi paylaşma ayarları](/sns-affiliate-loop/tr/2026/12/12/shared-calendar-checklist/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

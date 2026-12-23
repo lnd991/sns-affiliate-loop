@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/desk-monitor-riser-slim-checklist/
 ---
 
-Stand monitor tipe ramping bercirikan papan atas tipis dan kaki yang hemat ruang. Karena itu, struktur penopang beban dan permukaan dudukannya terbatas; jika dipilih hanya dari tampilan, bisa muncul goyangan atau lentur. Mengukur meja dan monitor sebelum membeli akan mengurangi pengerjaan ulang setelah barang tiba. Untuk cara menaikkan tinggi dengan meletakkan layar di atas stand, lihat pemeriksaan sebelum memakai stand monitor; untuk stand kayu, [pemeriksaan sebelum memakai stand monitor kayu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wood-checklist/); untuk cara menentukan tinggi layar, pemeriksaan penyesuaian tinggi monitor juga bisa menjadi referensi.
+Stand monitor tipe ramping bercirikan papan atas tipis dan kaki yang hemat ruang. Karena itu, struktur penopang beban dan permukaan dudukannya terbatas; jika dipilih hanya dari tampilan, bisa muncul goyangan atau lentur. Mengukur meja dan monitor sebelum membeli akan mengurangi pengerjaan ulang setelah barang tiba. Untuk cara menaikkan tinggi dengan meletakkan layar di atas stand, lihat [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk stand kayu, [pemeriksaan sebelum memakai stand monitor kayu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wood-checklist/); untuk cara menentukan tinggi layar, [pemeriksaan penyesuaian tinggi monitor](/sns-affiliate-loop/id/2026/12/12/monitor-height-adjustment-checklist/) juga bisa menjadi referensi.
 
 ## Poin pemeriksaan sebelum pemakaian
 

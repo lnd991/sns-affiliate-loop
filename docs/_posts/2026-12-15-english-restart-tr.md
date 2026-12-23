@@ -70,13 +70,13 @@ Yalnızca girişe değil, sesle söylemek ve yazmak gibi çıkışı 1 tane ekle
 
 Süreyi yüreğin yüksek olduğu günde toplamak yerine her gün 10 dakikayı aynı zaman dilimine koyun. Zaten olan alışkanlığın hemen ardına eklerseniz unutması zorlaşır.
 
-Yoğun gün için «asgari buraya kadar» diye bir geri dönüş yeri de belirleyin. Tek soru çözmek, sesi 1 dakika dinlemek, 3 sözcüğü kontrol etmekten biri. 1 gün boşluksa sonraki gün yarıdan yarım yapın, 2 gün üst üste boş kalmayın. Dinlemeyi alışkanlık yapmak istediğinizde İngilizce dinleme alışkanlığının başlangıç öncesi kontrol, uygulamayla konuşma çalışmasını sürdürmek istediğinizde İngilizce konuşma uygulamasıyla konuşma çalışması yazısından da yararlanın.
+Yoğun gün için «asgari buraya kadar» diye bir geri dönüş yeri de belirleyin. Tek soru çözmek, sesi 1 dakika dinlemek, 3 sözcüğü kontrol etmekten biri. 1 gün boşluksa sonraki gün yarıdan yarım yapın, 2 gün üst üste boş kalmayın. Dinlemeyi alışkanlık yapmak istediğinizde İngilizce dinleme alışkanlığının başlangıç öncesi kontrol, uygulamayla konuşma çalışmasını sürdürmek istediğinizde [İngilizce konuşma uygulamasıyla konuşma çalışması](/sns-affiliate-loop/tr/2026/12/11/english-app-practice-habit/) yazısından da yararlanın.
 
 ## Kayıt kısa tutulur, haftada yalnızca bir kez ayarlanır
 
 Kaydedilecek olan tarih, yapılan şey, yapabilir hâle geldiğiniz 1 şey, takıldığınız yer 1 tane, sırada yapılacak 1 tanedir. Uzun yazmaya kalkarsanız sürmez, 1 satır yeter.
 
-Haftada bir kez geri bakıp şu 1 tanesini değiştirin. Miktarı artırmak, materyali değiştirmek, zaman dilimini değiştirmek. 1 taneyle sınırlarsanız neyin işe yaradığını sonradan karar verebilirsiniz. Çevrimiçi derste öğreniyorsanız çevrimiçi dersin yarıda kalmasından yeniden başlama adımı da aynı biçimde kullanılabilir.
+Haftada bir kez geri bakıp şu 1 tanesini değiştirin. Miktarı artırmak, materyali değiştirmek, zaman dilimini değiştirmek. 1 taneyle sınırlarsanız neyin işe yaradığını sonradan karar verebilirsiniz. Çevrimiçi derste öğreniyorsanız [çevrimiçi dersin yarıda kalmasından yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/online-course-restart/) adımı da aynı biçimde kullanılabilir.
 
 ## Sınav ve belgelik geçiş noktası olarak kullanılır
 
@@ -92,7 +92,7 @@ Japonya İngilizce Yeterlilik Derneği Eiken'in dışında da birkaç yeterlilik
 - Kayıt 1 satırla bırakılır, haftada yalnızca bir kez miktar, materyal, zaman diliminden 1 tanesi ayarlanır
 - Sınav geçiş noktası olarak kullanılır, süre belirlendikten sonra başvurulur
 
-Birlikte okunabilecekler: Okumanın yarıda kalmasından yeniden başlama — 1 kitap ve 10 dakikadan yeniden okumak
+Birlikte okunabilecekler: [Okumanın yarıda kalmasından yeniden başlama — 1 kitap ve 10 dakikadan yeniden okumak](/sns-affiliate-loop/tr/2026/12/15/reading-restart/)
 
 ## Kaynaklar
 

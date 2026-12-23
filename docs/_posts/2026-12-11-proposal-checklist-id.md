@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Proposal adalah dokumen untuk menyampaikan pemahaman atas masalah pihak lain dan solusi mana yang dipilih dalam ruang yang terbatas. Sebelum mulai menulis, jika Anda memutuskan apa yang akan dimasukkan dan dalam urutan apa disusun, klaim dan dasar akan saling sejalan. Untuk cara memastikan tidak ada butir yang terlewat, lihat juga [pemeriksaan sebelum membeli surat penawaran harga](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/); untuk membaca ulang setelah menulis, lihat juga pemeriksaan sebelum membeli laporan. Artikel ini berisi iklan afiliasi (tautan produk).
+Proposal adalah dokumen untuk menyampaikan pemahaman atas masalah pihak lain dan solusi mana yang dipilih dalam ruang yang terbatas. Sebelum mulai menulis, jika Anda memutuskan apa yang akan dimasukkan dan dalam urutan apa disusun, klaim dan dasar akan saling sejalan. Untuk cara memastikan tidak ada butir yang terlewat, lihat juga [pemeriksaan sebelum membeli surat penawaran harga](/sns-affiliate-loop/id/2026/12/11/estimate-sheet-checklist/); untuk membaca ulang setelah menulis, lihat juga [pemeriksaan sebelum membuat laporan](/sns-affiliate-loop/id/2026/12/11/report-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membuat
 

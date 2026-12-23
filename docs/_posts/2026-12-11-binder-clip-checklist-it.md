@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si devono raccogliere e ordinare dei documenti, può capitare di valutare l'acquisto di clip a molla. Prima di scegliere è importante verificare l'ambito dei documenti da raccogliere e il luogo in cui riporle. Per conservare le clip consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Quando si devono raccogliere e ordinare dei documenti, può capitare di valutare l'acquisto di clip a molla. Prima di scegliere è importante verificare l'ambito dei documenti da raccogliere e il luogo in cui riporle. Per conservare le clip consulta anche [Verifica prima di acquistare un portamolle: molle da inserire e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/clip-case-checklist/), per il metodo con cui fermare i documenti [Controlli prima di acquistare una cucitrice — documenti da spillare e luogo di appoggio](/sns-affiliate-loop/it/2026/12/11/stapler-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima dell'acquisto verifica le seguenti voci.
 
 Dopo l'acquisto stringi i documenti e verifica se è facile raccoglierli e se le clip entrano nel luogo in cui le riponga. Se è difficile raccoglierli, rivedi l'ambito dei documenti da raccogliere. Se è difficile toglierle, rivedi il metodo di rimozione.
 
-Come articoli correlati puoi consultare anche i controlli prima di acquistare delle graffette — documenti da raccogliere e luogo in cui riporle, e i controlli prima di acquistare un fermacarte — documenti da tenere fermi e luogo in cui riporlo.
+Come articoli correlati puoi consultare anche i [controlli prima di acquistare graffette per carta — documenti da raccogliere e luogo di riposizione](/sns-affiliate-loop/it/2026/12/11/paper-clip-checklist/), e i [controlli prima di acquistare un fermacarte — documenti da fermare e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/paperweight-checklist/).
 
 ## Riepilogo
 

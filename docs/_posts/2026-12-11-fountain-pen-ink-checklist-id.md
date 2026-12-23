@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat memilih tinta untuk pulpen fountain, sebaiknya Anda lebih dulu memastikan rentang tinta yang akan dipakai dan cara mengisinya dari botol. Tentukan juga prosedur mencuci ujung pena dan cara penyimpanannya. Untuk konsep isi ulang, lihat [panduan isi ulang pulpen ballpoint](/sns-affiliate-loop/id/2026/12/11/ballpoint-refill-checklist/); untuk cara mengisi tinta, panduan tinta stempel juga bisa dijadikan acuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat memilih tinta untuk pulpen fountain, sebaiknya Anda lebih dulu memastikan rentang tinta yang akan dipakai dan cara mengisinya dari botol. Tentukan juga prosedur mencuci ujung pena dan cara penyimpanannya. Untuk konsep isi ulang, lihat [panduan isi ulang pulpen ballpoint](/sns-affiliate-loop/id/2026/12/11/ballpoint-refill-checklist/); untuk cara mengisi tinta, [panduan tinta stempel](/sns-affiliate-loop/id/2026/12/11/seal-ink-checklist/) juga bisa dijadikan acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum memakai
 

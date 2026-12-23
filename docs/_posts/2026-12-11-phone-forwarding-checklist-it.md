@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando ci si concentra sul lavoro da remoto, può capitare di rimandare la risposta alle telefonate di lavoro. Se si usa la deviazione di chiamata, decidere in anticipo la destinazione, gli orari di ricezione e il metodo di registrazione dei messaggi aiuta a evitare risposte mancate. Per come procedere nella gestione dei clienti consulta anche la gestione dei clienti nel lavoro da remoto, e per l'organizzazione degli appuntamenti i [passaggi per l'organizzazione degli appuntamenti](/sns-affiliate-loop/it/2026/12/11/meeting-scheduling-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando ci si concentra sul lavoro da remoto, può capitare di rimandare la risposta alle telefonate di lavoro. Se si usa la deviazione di chiamata, decidere in anticipo la destinazione, gli orari di ricezione e il metodo di registrazione dei messaggi aiuta a evitare risposte mancate. Per come procedere nella gestione dei clienti consulta anche [Gestione dei clienti nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-127-home-office-client/), e per l'organizzazione degli appuntamenti i [passaggi per l'organizzazione degli appuntamenti](/sns-affiliate-loop/it/2026/12/11/meeting-scheduling-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'uso
 

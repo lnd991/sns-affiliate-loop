@@ -56,6 +56,8 @@ Se anche dopo la scadenza l'incasso non risulta, contatta includendo i seguenti 
 - Prima di inviare, verifica anche tu che le coordinate bancarie per l'incasso siano corrette
 - Registra nella tabella la data del contatto e decidi quando fare il prossimo controllo
 
+Come articolo correlato, puoi consultare anche [Il sistema delle fatture (invoice) per il lavoro secondario e le spese — punti da verificare ai fini fiscali](/sns-affiliate-loop/it/2026/12/09/iteration-133-home-office-invoice/).
+
 ## Riepilogo
 
 - Prepara formato e contenuto della fattura

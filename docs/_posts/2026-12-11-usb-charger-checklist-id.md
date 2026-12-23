@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&t
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengisi daya ponsel atau tablet, Anda mungkin mempertimbangkan pengisi daya USB-C. Sebelum memilih, penting untuk memeriksa perangkat yang akan diisi, kabel yang diperlukan, dan posisi stopkontak. Untuk pengisian daya saat bepergian, lihat juga pemeriksaan sebelum memperkenalkan baterai portabel; untuk pemeriksaan lingkungan koneksi, lihat juga pemeriksaan sebelum memperkenalkan hub USB-C. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengisi daya ponsel atau tablet, Anda mungkin mempertimbangkan pengisi daya USB-C. Sebelum memilih, penting untuk memeriksa perangkat yang akan diisi, kabel yang diperlukan, dan posisi stopkontak. Untuk pengisian daya saat bepergian, lihat juga [pemeriksaan sebelum memperkenalkan baterai portabel](/sns-affiliate-loop/id/2026/12/11/mobile-battery-checklist/); untuk pemeriksaan lingkungan koneksi, lihat juga [pemeriksaan sebelum memperkenalkan hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memperkenalkan
 

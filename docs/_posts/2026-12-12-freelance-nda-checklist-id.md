@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20nda&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-NDA (perjanjian kerahasiaan) adalah kesepakatan yang menentukan sampai batas apa, sampai kapan, dan dalam keadaan apa informasi yang diterima saat rapat atau purwarupa boleh digunakan. Pekerja lepas sering baru membaca seluruh isinya ketika diminta "silakan tanda tangan NDA dulu" oleh mitra, sehingga cenderung ditekan untuk memutuskan saat itu. Untuk pemeriksaan keseluruhan kontrak, lihat daftar periksa sebelum kontrak untuk pekerja lepas; untuk penanganan salinan setelah tanda tangan, lihat pemeriksaan sebelum menyimpan dokumen kontrak. Di sini kami susun berurutan apa yang dibaca dan di mana bertanya sebelum menandatangani. Artikel ini berisi iklan afiliasi (tautan produk).
+NDA (perjanjian kerahasiaan) adalah kesepakatan yang menentukan sampai batas apa, sampai kapan, dan dalam keadaan apa informasi yang diterima saat rapat atau purwarupa boleh digunakan. Pekerja lepas sering baru membaca seluruh isinya ketika diminta "silakan tanda tangan NDA dulu" oleh mitra, sehingga cenderung ditekan untuk memutuskan saat itu. Untuk pemeriksaan keseluruhan kontrak, lihat [daftar periksa sebelum kontrak untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/); untuk penanganan salinan setelah tanda tangan, lihat [pemeriksaan sebelum menyimpan dokumen kontrak](/sns-affiliate-loop/id/2026/12/11/contract-checklist/). Di sini kami susun berurutan apa yang dibaca dan di mana bertanya sebelum menandatangani. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum memulai
 

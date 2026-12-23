@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membuka buku atau bahan bacaan untuk bekerja, Anda mungkin mempertimbangkan untuk memakai book stand. Sebelum memilih, penting untuk memeriksa ukuran bahan yang akan diletakkan dan tempatnya di atas meja. Untuk penempatan di sekitar layar, Anda bisa merujuk ke panduan penyangga ponsel; untuk cara belajar, ke kebiasaan belajar untuk kerja jarak jauh dan pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membuka buku atau bahan bacaan untuk bekerja, Anda mungkin mempertimbangkan untuk memakai book stand. Sebelum memilih, penting untuk memeriksa ukuran bahan yang akan diletakkan dan tempatnya di atas meja. Untuk penempatan di sekitar layar, Anda bisa merujuk ke [panduan penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/); untuk cara belajar, ke [kebiasaan belajar untuk kerja jarak jauh dan pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-114-home-office-learning/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-업무 전화의 번호를 장소를 가리지 않고 사용할 수 있는 체계로 클라우드 PBX가 활용됩니다. 도입하기 전에 사용할 번호와 내선의 범위, 착발신 흐름을 확인해 두는 것이 중요합니다. 전화 수신 방법은 [착신 전환 이용 절차](/sns-affiliate-loop/ko/2026/12/11/phone-forwarding-checklist/) 글도 참고하세요.
+업무 전화의 번호를 장소를 가리지 않고 사용할 수 있는 체계로 클라우드 PBX가 활용됩니다. 도입하기 전에 사용할 번호와 내선의 범위, 착발신 흐름을 확인해 두는 것이 중요합니다. 전화 수신 방법은 [착신 전환 이용 절차](/sns-affiliate-loop/ko/2026/12/11/phone-forwarding-checklist/), 고객 대응 기록은 [재택 근무의 고객 대응](/sns-affiliate-loop/ko/2026/12/09/iteration-127-home-office-client/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

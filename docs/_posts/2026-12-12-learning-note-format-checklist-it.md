@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Se si decide prima il formato degli appunti di studio, non ci si chiede ogni volta «come li dispongo» mentre si scrive, e anche rileggendoli in seguito si trova subito la parte che serve. Al contrario, se il formato cambia di volta in volta, gli appunti tendono a diventare qualcosa che conserva il contenuto ma non si riesce più a trovare. Se fissi le basi di come prendere appunti in come prendere appunti nello studio online, dove conservarli in come scegliere un'app per appunti, e come prepararli in vista della rilettura in verifiche prima di rivedere gli appunti di studio, è più facile giudicare il formato.
+Se si decide prima il formato degli appunti di studio, non ci si chiede ogni volta «come li dispongo» mentre si scrive, e anche rileggendoli in seguito si trova subito la parte che serve. Al contrario, se il formato cambia di volta in volta, gli appunti tendono a diventare qualcosa che conserva il contenuto ma non si riesce più a trovare. Se fissi le basi di come prendere appunti in [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), dove conservarli in [come scegliere un'app per appunti](/sns-affiliate-loop/it/2026/12/12/note-app-selection-checklist/), e come prepararli in vista della rilettura in [verifiche prima di rivedere gli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-review-checklist/), è più facile giudicare il formato.
 
 Il formato si sceglie non «per fare bella figura» ma «per poterlo usare io stesso in seguito». Prima scrivi i sei punti seguenti e verifica uno per uno se si adattano al tuo contenuto di studio.
 
@@ -51,6 +51,8 @@ Quando si cambia il formato, si annota la differenza con le pagine vecchie e, do
 - Si decidono i sei punti (titoli, elenchi puntati, schemi, margini, colori, facilità di consultazione) dopo averli verificati con una pagina di prova
 - Per colori e diagrammi si decide prima il significato, si resta su 3 colori e si aggiunge una frase esplicativa; meglio correggere riducendo che aumentando
 - Si scrivono data, tema e prossima indagine nella stessa posizione, e si verifica il giorno dopo se si trova in 10 secondi
+
+Da leggere anche: [Come prendere appunti di studio: più che copiare, lasciare una forma riutilizzabile in seguito](/sns-affiliate-loop/2026/12/15/learn-study-note-method/)
 
 ## Fonti
 

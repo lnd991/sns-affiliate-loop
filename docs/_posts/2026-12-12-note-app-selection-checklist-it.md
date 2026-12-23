@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Molte app per gli appunti si possono provare gratuitamente, e a volte ci si accorge solo dopo aver iniziato che «non si aprono su un altro dispositivo» o «non si riesce a esportare». Se si decide prima cosa conservare (appunti di lezioni, note di lettura, verbali di lavoro), il criterio di scelta non vacilla. Per le regole su come prendere appunti nello studio online vedi anche Cosa verificare prima di prendere appunti nello studio online, per la distinzione dai quaderni di carta [Cosa verificare prima di scegliere un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), per i trucchi per ricordare [Cosa verificare prima di scegliere delle flashcard](/sns-affiliate-loop/it/2026/12/11/flashcard-checklist/).
+Molte app per gli appunti si possono provare gratuitamente, e a volte ci si accorge solo dopo aver iniziato che «non si aprono su un altro dispositivo» o «non si riesce a esportare». Se si decide prima cosa conservare (appunti di lezioni, note di lettura, verbali di lavoro), il criterio di scelta non vacilla. Per le regole su come prendere appunti nello studio online vedi anche [Cosa verificare prima di prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), per la distinzione dai quaderni di carta [Cosa verificare prima di scegliere un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), per i trucchi per ricordare [Cosa verificare prima di scegliere delle flashcard](/sns-affiliate-loop/it/2026/12/11/flashcard-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

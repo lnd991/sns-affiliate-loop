@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Saat router, switch, NAS, dan perangkat di sekitar meja bertambah, kabel LAN yang tampak mirip akan terikat bersama dan Anda tidak lagi tahu mana yang terhubung ke mana. Label bukan sekadar ditempel lalu selesai; yang penting adalah meninggalkannya dalam bentuk yang dapat dibaca lagi nanti. Sebelum bekerja, membaca Pemeriksaan sebelum menyusun diagram jaringan rumah, Daftar periksa sebelum inventarisasi perangkat jaringan rumah, dan [Pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/) akan membantu menyelaraskan nama perangkat dan gambaran keseluruhan kabel dengan istilah yang sama.
+Saat router, switch, NAS, dan perangkat di sekitar meja bertambah, kabel LAN yang tampak mirip akan terikat bersama dan Anda tidak lagi tahu mana yang terhubung ke mana. Label bukan sekadar ditempel lalu selesai; yang penting adalah meninggalkannya dalam bentuk yang dapat dibaca lagi nanti. Sebelum bekerja, membaca [Pemeriksaan sebelum menyusun diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/), [Daftar periksa sebelum inventarisasi perangkat jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-device-inventory-checklist/), dan [Pemeriksaan sebelum memasang kabel LAN](/sns-affiliate-loop/id/2026/12/11/lan-cable-checklist/) akan membantu menyelaraskan nama perangkat dan gambaran keseluruhan kabel dengan istilah yang sama.
 
 Jika mulai berpikir sambil menempel label, cara penamaan bisa berubah di tengah jalan, atau hanya satu ujung yang ditempel dan ujung lain terlupa. Tulis dulu isi berikut di kertas atau spreadsheet, lalu sentuh kabel setelah memutuskan.
 

@@ -47,7 +47,7 @@ Se sovrapponi tappetino e poggiapolsi, l'altezza può diventare eccessiva. Prima
 - Se il mouse scivola troppo sul tappetino, usa anche un tappetino per mouse
 - Lava regolarmente la fodera e rimuovi la polvere
 
-Per approfondire, consulta anche [Verifiche prima dell'acquisto: come scegliere la forma del connettore del cavo per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-cable-connector-checklist/) e [Altezza della scrivania e postura da seduti — regolazioni per ridurre il carico su spalle, schiena e polsi](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
+Per approfondire, consulta anche [Mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/) e [Altezza della scrivania e postura da seduti](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/).
 
 ## Riepilogo
 

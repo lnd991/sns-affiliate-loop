@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "재택근무의 동기 유지 — 의욕을 지키는 구조"
-description: "재택근무에서 의욕을 지키기 위해 목표 설정과 기록, 휴식 취하는 방법을 정리합니다. 계속하기 쉬운 작은 고민을 정리합니다."
+description: "재택근무에서 의욕을 지키기 위해 목표 설정과 기록, 휴식 취하는 방법을 정리합니다. 계속하기 쉬운 작은 궁리를 정리합니다."
 category: desk
 translation_key: iteration-136-home-office-motivation
 lang: "ko"

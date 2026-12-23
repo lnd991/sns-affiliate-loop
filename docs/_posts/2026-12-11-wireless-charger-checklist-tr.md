@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Akıllı telefonu sadece koyarak şarj edebilen bir ortam kurarken uyumlu cihazların ve konumun kontrolü önemlidir. Kullanmaya başlamadan önce şarj edilecek cihazı ve güç kaynağının nasıl alınacağını kontrol edin. Kablo ile şarj için USB-C şarj cihazı kullanmadan önce kontrol, dışarı çıkarken şarj için taşınabilir batarya kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Akıllı telefonu sadece koyarak şarj edebilen bir ortam kurarken uyumlu cihazların ve konumun kontrolü önemlidir. Kullanmaya başlamadan önce şarj edilecek cihazı ve güç kaynağının nasıl alınacağını kontrol edin. Kablo ile şarj için [USB-C şarj cihazı kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/usb-charger-checklist/), dışarı çıkarken şarj için [taşınabilir batarya kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/mobile-battery-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

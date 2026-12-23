@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kitap ışığı almayı düşünüyorsanız, seçmeden önce montaj yerini ve parlaklık ayarını kontrol etmek önemlidir. Kitabı koyduğunuz yere göre [kitap standı kontrol yazısına](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) da bakabilirsiniz. Masa genelinde aydınlatma için evden çalışma masa aydınlatması yazısına da göz atabilirsiniz.
+Kitap ışığı almayı düşünüyorsanız, seçmeden önce montaj yerini ve parlaklık ayarını kontrol etmek önemlidir. Kitabı koyduğunuz yere göre [kitap standı kontrol yazısına](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) da bakabilirsiniz. Masa genelinde aydınlatma için [evden çalışma masa aydınlatması](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/) yazısına da göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -38,7 +38,7 @@ Kurulumdan sonra montaj yerinin sağlam olduğunu kontrol edin. Parlaklığın n
 - Kurulumdan sonra montaj yerinin sağlam olduğunu kontrol edin
 - Sayfa zor görünüyorsa veya kablo takılıyorsa yerleşimi ya da kablo güzergâhını ayarlayın
 
-İlgili yazılar: [Klavye tepsisi satın almadan önce — montaj yeri ve yükseklik](/sns-affiliate-loop/tr/2026/12/11/keyboard-tray-checklist/), [Klipsli ışık satın almadan önce — nereye takılacağı ve neyi aydınlatacağı](/sns-affiliate-loop/tr/2026/12/11/clip-light-checklist/)
+İlgili yazı olarak [Klipsli ışık satın almadan önce — nereye takılacağı ve neyi aydınlatacağı](/sns-affiliate-loop/tr/2026/12/11/clip-light-checklist/) yazısına da göz atabilirsiniz.
 
 ## Kaynaklar
 

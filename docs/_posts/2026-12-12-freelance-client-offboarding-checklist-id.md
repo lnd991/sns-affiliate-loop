@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Akhir kerja sama bukan sekadar mengirim hasil kerja. Jika hasil akhir, sisa tagihan, akun yang dipinjam, dan komunikasi berikutnya dibereskan sekaligus, usaha mencari lagi nanti akan berkurang. Lakukan sambil mencocokkan syarat saat kontrak dengan daftar periksa sebelum kontrak wiraswasta, butir sebelum menagih dengan daftar periksa sebelum menerbitkan faktur, dan catatan interaksi dengan [catatan rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/).
+Akhir kerja sama bukan sekadar mengirim hasil kerja. Jika hasil akhir, sisa tagihan, akun yang dipinjam, dan komunikasi berikutnya dibereskan sekaligus, usaha mencari lagi nanti akan berkurang. Lakukan sambil mencocokkan syarat saat kontrak dengan [daftar periksa sebelum kontrak wiraswasta](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/), butir sebelum menagih dengan [daftar periksa sebelum menerbitkan faktur](/sns-affiliate-loop/id/2026/12/12/invoice-issuance-checklist/), dan catatan interaksi dengan [catatan rapat dengan klien](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/).
 
 ## Hal yang perlu diperiksa sebelum mengakhiri kerja sama
 

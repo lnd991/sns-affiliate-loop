@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lakban yang dipakai saat menutup kardus atau menempel sementara kabel di lantai akan lebih jarang ditempel ulang jika jenis permukaannya dan apakah dipotong dengan tangan atau alat sudah diputuskan lebih dulu. Lakban berbahan dasar kain mudah disobek dengan tangan, tetapi ujung potongannya cenderung miring, jadi tentukan arah dan perkiraan panjang sebelum dipakai. Sebelum mengemas barang, lihat juga pemeriksaan sebelum membeli kertas kraft; untuk wadah saat mengirim, lihat juga pemeriksaan sebelum membeli amplop. Artikel ini berisi iklan afiliasi (tautan produk).
+Lakban yang dipakai saat menutup kardus atau menempel sementara kabel di lantai akan lebih jarang ditempel ulang jika jenis permukaannya dan apakah dipotong dengan tangan atau alat sudah diputuskan lebih dulu. Lakban berbahan dasar kain mudah disobek dengan tangan, tetapi ujung potongannya cenderung miring, jadi tentukan arah dan perkiraan panjang sebelum dipakai. Sebelum mengemas barang, lihat juga [pemeriksaan sebelum membeli kertas kraft](/sns-affiliate-loop/id/2026/12/11/kraft-paper-checklist/); untuk wadah saat mengirim, lihat juga [pemeriksaan sebelum membeli amplop](/sns-affiliate-loop/id/2026/12/11/envelope-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 
@@ -32,7 +32,7 @@ Sebelum membeli, tentukan hal-hal berikut satu per satu.
 
 Setelah ditempel, tekan ujungnya dengan jari dan periksa apakah tidak terangkat. Jika dipotong dengan tangan, pastikan ujungnya tidak miring; jika miring, ubah arah sobek berikutnya. Saat mengelupas, tarik pelan-pelan dengan sudut rendah agar permukaannya tidak rusak.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum membeli selotip pernis (masking tape) — permukaan dan lama penempelan, [pemeriksaan sebelum membeli selotip bening — benda dan permukaan yang ditempel](/sns-affiliate-loop/id/2026/12/11/cellophane-tape-checklist/), pemeriksaan sebelum membeli lem cair — area pengolesan dan cara mengeringkan, serta [pemeriksaan sebelum membeli penusuk (awl) — kapan dipakai dan cara menangani ujungnya](/sns-affiliate-loop/id/2026/12/11/awl-checklist/).
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum membeli selotip pernis (masking tape) — permukaan dan lama penempelan](/sns-affiliate-loop/id/2026/12/11/masking-film-tape-checklist/), [pemeriksaan sebelum membeli selotip bening — benda dan permukaan yang ditempel](/sns-affiliate-loop/id/2026/12/11/cellophane-tape-checklist/), [pemeriksaan sebelum membeli lem cair — area pengolesan dan cara mengeringkan](/sns-affiliate-loop/id/2026/12/11/liquid-glue-checklist/), serta [pemeriksaan sebelum membeli penusuk (awl) — kapan dipakai dan cara menangani ujungnya](/sns-affiliate-loop/id/2026/12/11/awl-checklist/).
 
 ## Ringkasan
 

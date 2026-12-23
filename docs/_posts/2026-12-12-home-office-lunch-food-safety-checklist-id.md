@@ -81,7 +81,7 @@ Dengan berpegang pada ketiga hal ini, kami memeriksa item berikut.
 
 - Buang makanan di kulkas atau freezer yang mati saat listrik padam jika ragu apakah masih layak dimakan
 - Jika air atau pemanasan tidak tersedia, utamakan pangan simpanan yang sudah dimasak
-- Untuk persiapan yang lebih rinci, lihat Persiapan bencana dan pemadaman listrik
+- Untuk persiapan yang lebih rinci, lihat [Persiapan bencana dan pemadaman listrik](/sns-affiliate-loop/id/2026/12/12/home-office-disaster-blackout-checklist/)
 
 ## 10. Saat badan kurang sehat
 

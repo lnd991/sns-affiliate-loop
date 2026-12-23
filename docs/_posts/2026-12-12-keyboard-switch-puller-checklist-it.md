@@ -42,7 +42,7 @@ Gli strumenti necessari: a volte il solo estrattore non basta. Servono un vassoi
 
 Alla consegna, prova prima su un tasto che non usi o su uno switch al bordo. Appoggia gli artigli ai lati dello switch, tira lentamente dritto verso l'alto e, dopo l'estrazione, controlla che i pin non siano piegati. Osserva in un luogo illuminato anche che il socket non abbia graffi o allargamenti. Reinserisci e digita, verifica che non ci siano impuntamenti o input mancanti, poi estendi il lavoro agli altri switch da sostituire. Se non è adatto, controlla i termini di reso o sostituzione prima di rimuoverli tutti.
 
-Come articoli correlati puoi consultare anche il [detergente per scheda di tastiera: controlli prima dell'acquisto — ingredienti, effetto sulla scheda, switch e connettori, uso, ventilazione, prezzo](/sns-affiliate-loop/it/2026/12/12/keyboard-pcb-cleaner-checklist/) e «sostituzione dello switch del mouse: controlli prima».
+Come articoli correlati puoi consultare anche il [detergente per scheda di tastiera: controlli prima dell'acquisto — ingredienti, effetto sulla scheda, switch e connettori, uso, ventilazione, prezzo](/sns-affiliate-loop/it/2026/12/12/keyboard-pcb-cleaner-checklist/) e [sostituzione dello switch del mouse: controlli prima](/sns-affiliate-loop/it/2026/12/12/mouse-switch-replacement-checklist/).
 
 ## Riepilogo
 

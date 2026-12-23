@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si vogliono illuminare solo i libri o le mani, una lampada a clip si può usare senza occupare spazio. Se si verifica in anticipo che lo spessore del punto in cui fissarla e l'area da illuminare siano adatti, diventa più facile da usare. Per l'illuminazione dell'intera scrivania, consulta anche Verifica prima di acquistare una lampada da scrivania, e per l'illuminazione attorno allo schermo, [Verifica prima di acquistare una barra luminosa per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/). 
+Quando si vogliono illuminare solo i libri o le mani, una lampada a clip si può usare senza occupare spazio. Se si verifica in anticipo che lo spessore del punto in cui fissarla e l'area da illuminare siano adatti, diventa più facile da usare. Per l'illuminazione dell'intera scrivania, consulta anche [Controlli prima di acquistare una lampada da scrivania — verificare l'area illuminata e il luogo di installazione](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), e per l'illuminazione attorno allo schermo, [Verifica prima di acquistare una barra luminosa per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/). 
 
 ## Elementi da verificare prima dell'acquisto
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika AI diberi daftar istilah dan definisi, ia langsung membuat pasangan format mencocokkan. Namun, jika pasangan yang keluar dipakai apa adanya, kiri-kanan tidak satu lawan satu, ada dua jawaban yang sama, atau tercampur penjelasan yang tidak ada di materi asli. Sebelumnya, kuasai dasar penyusunan pasangan di "Hal yang perlu dicek sebelum mulai membuat flashcard format mencocokkan", lihat cara mempersempit calon di "Hal yang perlu dicek sebelum mulai membuat flashcard pilihan ganda", dan gunakan dengan asumsi Anda sendiri yang memastikan keluaran seperti di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka pembuatan ulang berkurang.
+Jika AI diberi daftar istilah dan definisi, ia langsung membuat pasangan format mencocokkan. Namun, jika pasangan yang keluar dipakai apa adanya, kiri-kanan tidak satu lawan satu, ada dua jawaban yang sama, atau tercampur penjelasan yang tidak ada di materi asli. Sebelumnya, kuasai dasar penyusunan pasangan di [Hal yang perlu dicek sebelum mulai membuat flashcard format mencocokkan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-matching-checklist/), lihat cara mempersempit calon di [Hal yang perlu dicek sebelum mulai membuat flashcard pilihan ganda](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-multiple-choice-checklist/), dan gunakan dengan asumsi Anda sendiri yang memastikan keluaran seperti di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka pembuatan ulang berkurang.
 
 ## Hal yang diputuskan sebelum membuat
 

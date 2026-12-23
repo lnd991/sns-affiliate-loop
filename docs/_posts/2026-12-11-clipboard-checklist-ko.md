@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-서류를 고정해서 다루려는 경우 클립보드 도입을 고려할 수 있습니다. 고르기 전에 고정할 서류의 범위와 크기를 확인해 두는 것이 중요합니다. 서류 보관은 [서류 케이스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/document-case-checklist/) 글도 참고하세요.
+서류를 고정해서 다루려는 경우 클립보드 도입을 고려할 수 있습니다. 고르기 전에 고정할 서류의 범위와 크기를 확인해 두는 것이 중요합니다. 서류 보관은 [서류 케이스 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/document-case-checklist/), 서류를 철하는 방법은 [바인더 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/binder-checklist/) 글도 참고하세요.
 
 ## 도입 전 확인 항목
 

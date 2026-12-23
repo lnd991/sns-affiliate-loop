@@ -51,7 +51,7 @@ Gas silinder adalah komponen yang menopang ketinggian kursi. Jika kursi tenggela
 
 Pertama, periksa tuas, baut, standar, dan garansi; penggantian silinder dilakukan dengan aman memakai komponen berstandar sama. Jangan membongkarnya, dan jika ragu, serahkan perbaikan kepada produsen.
 
-Baca juga: pemeriksaan ketika suara derit kursi mengganggu — melihat dari pengencangan dan bagian kaki
+Baca juga: [pemeriksaan ketika suara derit kursi mengganggu — melihat dari pengencangan dan bagian kaki](/sns-affiliate-loop/2026/12/15/chair-squeak/)
 
 ## Referensi
 

@@ -5,7 +5,7 @@ description: "Menyusun pilihan menghasilkan dari rumah tanpa bergabung dengan or
 category: learn
 translation_key: foreigner-remote-work-guide-overview
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60206.svg
+image: /assets/img/post-60214.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20remote%20work%20guide%20overview&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

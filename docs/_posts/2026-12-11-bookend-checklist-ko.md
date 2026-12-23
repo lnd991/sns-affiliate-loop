@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-책장이나 책상 위에서 책을 다시 정리할 때 북엔드 도입을 고려하는 경우가 있습니다. 고르기 전에 꽂을 책의 크기와 두는 장소를 확인해 두는 것이 중요합니다. 북 스탠드와 파일 스탠드에 관해서는 아래 관련 글도 참고하세요.
+책장이나 책상 위에서 책을 다시 정리할 때 북엔드 도입을 고려하는 경우가 있습니다. 고르기 전에 꽂을 책의 크기와 두는 장소를 확인해 두는 것이 중요합니다. 함께 [북 스탠드의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/book-stand-checklist/)과 [파일 스탠드의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/file-stand-checklist/)도 참고하세요.
 
 ## 도입 전 확인 항목
 
@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 
 도입한 뒤에는 책을 꽂았을 때 기울기가 없는지 확인합니다. 기우는 경우 꽂을 책의 배열과 설치 위치를 다시 점검합니다.
 
-관련 글로 [책장 도입 전 확인 — 꽂을 책과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/bookshelf-checklist/)도 함께 살펴볼 수 있습니다.
+관련 글로 [책장의 도입 전 확인 — 꽂을 책과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/bookshelf-checklist/), [책상용 쓰레기통의 도입 전 확인 — 크기와 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/desk-trash-bin-checklist/), [책상 북엔드의 도입 전 확인 — 책의 양과 두는 장소에 맞춘 고르는 방법](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

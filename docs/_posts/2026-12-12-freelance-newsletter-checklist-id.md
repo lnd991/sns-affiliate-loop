@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Newsletter adalah sarana untuk menjaga titik sentuh berkala dengan calon pelanggan atau pelanggan yang sudah ada. Setelah dimulai, pengiriman sulit dihentikan, dan Anda juga memegang alamat orang yang mendaftar, jadi sebelum mulai tentukan "untuk apa, kepada siapa, dengan jeda berapa". Untuk dasar penulisan pesan, lihat pemeriksaan sebelum memperkenalkan template email bisnis; untuk cara mengenal pembaca, lihat pemeriksaan sebelum memperkenalkan survei pelanggan untuk pekerja lepas; dan untuk pintu masuk publikasi, lihat pemeriksaan sebelum memperkenalkan portofolio.
+Newsletter adalah sarana untuk menjaga titik sentuh berkala dengan calon pelanggan atau pelanggan yang sudah ada. Setelah dimulai, pengiriman sulit dihentikan, dan Anda juga memegang alamat orang yang mendaftar, jadi sebelum mulai tentukan "untuk apa, kepada siapa, dengan jeda berapa". Untuk dasar penulisan pesan, lihat [pemeriksaan sebelum memperkenalkan template email bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/); untuk cara mengenal pembaca, lihat [pemeriksaan sebelum memperkenalkan survei pelanggan untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-client-questionnaire-checklist/); dan untuk pintu masuk publikasi, lihat [pemeriksaan sebelum memperkenalkan portofolio](/sns-affiliate-loop/id/2026/12/12/portfolio-preparation-checklist/).
 
 ## Butir pemeriksaan sebelum memulai
 

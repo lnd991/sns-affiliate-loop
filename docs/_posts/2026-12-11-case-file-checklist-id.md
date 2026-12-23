@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membawa dokumen, ada situasi ketika Anda ingin memilih sesuatu yang bisa ditutup agar isinya tidak berantakan. Pada berkas kotak, kemudahan penggunaan ditentukan oleh apakah jenis pengait dan ada tidaknya sekat sudah sesuai. Untuk cara merapikan dokumen tipis, lihat pemeriksaan sebelum memakai holder bening; untuk menyimpan banyak dokumen, [pemeriksaan sebelum memakai kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membawa dokumen, ada situasi ketika Anda ingin memilih sesuatu yang bisa ditutup agar isinya tidak berantakan. Pada berkas kotak, kemudahan penggunaan ditentukan oleh apakah jenis pengait dan ada tidaknya sekat sudah sesuai. Untuk cara merapikan dokumen tipis, lihat [pemeriksaan sebelum memakai holder bening](/sns-affiliate-loop/id/2026/12/11/clear-holder-checklist/); untuk menyimpan banyak dokumen, [pemeriksaan sebelum memakai kotak dokumen](/sns-affiliate-loop/id/2026/12/11/document-case-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 
@@ -37,8 +37,6 @@ Masukkan dokumen dan tutup pengait, lalu lihat apakah isi tidak melorot ke bawah
 - Sebelum digunakan, periksa jenis pengait, sekat, transparansi sampul, perlindungan sudut, tempat penempatan, dan ketentuan harga
 - Setelah digunakan, lihat apakah isi melorot saat ditegakkan
 - Jika melorot, pisahkan dengan sekat
-
-Artikel terkait: [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/), [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/), [Memeriksa enkripsi berkas kerja dan perangkat](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
 
 ## Referensi
 

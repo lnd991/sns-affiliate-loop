@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Menaruh proyektor di ruang bawah dudukan monitor membuat meja lebih luas, tetapi masalah seperti badan tidak muat, panas terperangkap, dan gambar bergoyang karena getaran kipas mudah terjadi. Sebelum membeli, cocokkan dimensi dalam dudukan dengan hasil pengukuran proyektor serta jalur udara di tempat penempatannya, untuk mengurangi pengerjaan ulang setelah pemasangan. Artikel ini berisi iklan afiliasi (tautan produk).
 
-Untuk penyesuaian tinggi layar, lihat Pemeriksaan sebelum memasang dudukan monitor; untuk konsep pembuangan panas, lihat Pemeriksaan sebelum membeli dudukan monitor berlubang ventilasi; untuk cara mengukur lebar, lihat Pemeriksaan sebelum membeli dudukan monitor lebar.
+Untuk penyesuaian tinggi layar, lihat [Pemeriksaan sebelum memasang dudukan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk konsep pembuangan panas, lihat [Pemeriksaan sebelum membeli dudukan monitor berlubang ventilasi](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-ventilated-checklist/); untuk cara mengukur lebar, lihat [Pemeriksaan sebelum membeli dudukan monitor lebar](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wide-checklist/).
 
 ## Poin pemeriksaan sebelum pemasangan
 

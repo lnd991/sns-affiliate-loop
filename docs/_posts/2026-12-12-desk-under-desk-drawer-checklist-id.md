@@ -40,7 +40,7 @@ Untuk kelancaran laci, jika memungkinkan, buka-tutup di toko. Perhatikan apakah 
 
 Setelah dipasang, buka-tutup laci kosong beberapa kali dan periksa apakah rel tersangkut atau miring. Setelah diisi, periksa apakah permukaan meja melengkung dan apakah laci membentur lutut atau paha saat kursi ditarik. Kencangkan kembali sekrup setelah beberapa hari pemakaian; jika laci tidak menutup dengan wajar, tinjau kemiringan rel dan kerataan permukaan meja.
 
-Artikel terkait: [Pemeriksaan sebelum menggunakan laci dengan penopang monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-drawer-checklist/), [Pemeriksaan sebelum menggunakan organizer bawah meja](/sns-affiliate-loop/id/2026/12/12/desk-under-desk-organizer-checklist/), dan [Pemeriksaan sebelum menggunakan lapisan laci meja](/sns-affiliate-loop/id/2026/12/12/desk-drawer-liner-checklist/) juga dapat Anda periksa.
+Artikel terkait: [Pemeriksaan sebelum menggunakan laci dengan penopang monitor](/sns-affiliate-loop/id/2026/12/12/monitor-riser-drawer-checklist/), [Pemeriksaan sebelum menggunakan organizer bawah meja](/sns-affiliate-loop/id/2026/12/12/desk-under-desk-organizer-checklist/), dan [Pemeriksaan sebelum menggunakan lapisan laci meja](/sns-affiliate-loop/id/2026/12/12/desk-drawer-liner-checklist/) juga dapat Anda periksa.
 
 ## Ringkasan
 

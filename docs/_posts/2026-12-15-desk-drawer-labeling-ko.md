@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 앞면 가운데에 맞춰 붙이고, 닳는 가장자리나 손가락이 걸리는 곳을 피한다
 - 칸막이의 구획과 라벨의 범위를 일치시키고, 내용물이 늘었을 때의 놓는 방법을 정한다
 
-서랍이 잘 움직이지 않을 때는 서랍이 걸릴 때의 확인 글, 서랍 전체의 정리는 재택근무의 서랍 정리 글도 참고하세요.
+서랍이 잘 움직이지 않을 때는 [서랍이 걸릴 때의 확인](/sns-affiliate-loop/ko/2026/12/15/desk-drawer-stuck/) 글, 서랍 전체의 정리는 [재택근무의 서랍 정리](/sns-affiliate-loop/ko/2026/12/09/iteration-103-home-office-drawer-organization/) 글도 참고하세요.
 
 ## 출처
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il supporto monitor in bambù è adatto ad alzare un po' lo schermo e a creare sotto uno spazio per tastiera e oggetti. Il bambù ha venature dritte e molti prodotti sono realizzati sovrapponendo pannelli, ma spessore e lavorazione della superficie variano da prodotto a prodotto: scegliendo solo in base all'aspetto potrebbero emergere oscillazioni una volta appoggiato il monitor o difficoltà di manutenzione. Per la scelta del supporto che sostiene lo schermo consultate «Controlli prima di introdurre un supporto monitor», per le differenze con un supporto in legno «Controlli prima di introdurre un supporto monitor in legno», e per il criterio sull'altezza «Controlli prima di introdurre un supporto monitor». 
+Il supporto monitor in bambù è adatto ad alzare un po' lo schermo e a creare sotto uno spazio per tastiera e oggetti. Il bambù ha venature dritte e molti prodotti sono realizzati sovrapponendo pannelli, ma spessore e lavorazione della superficie variano da prodotto a prodotto: scegliendo solo in base all'aspetto potrebbero emergere oscillazioni una volta appoggiato il monitor o difficoltà di manutenzione. Per la scelta del supporto che sostiene lo schermo consultate [«Controlli prima di introdurre un supporto monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), per le differenze con un supporto in legno [«Controlli prima di introdurre un supporto monitor in legno»](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wood-checklist/), e per il criterio sull'altezza [«Controlli prima di introdurre un supporto monitor»](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -35,7 +35,7 @@ Per le dimensioni, misurate larghezza e profondità dei piedi del monitor e veri
 
 Una volta ricevuto il prodotto, controllate innanzitutto che piano e gambe non siano deformati, scheggiati o danneggiati. Prima di appoggiare il monitor, verificate su una scrivania piana che le gambe non oscillino e che l'antiscivolo aderisca alla superficie. Dopo averlo appoggiato, controllate che il supporto non si muova o si inclini cambiando l'angolazione dello schermo. Il bambù è sensibile all'umidità: evitate i luoghi soggetti a condensa e la luce solare diretta e, se si bagna, asciugatelo subito. Non appoggiate oggetti che superano la portata indicata e conservate manuale e garanzia.
 
-Articoli correlati: potete consultare anche «Controlli prima di introdurre un supporto monitor effetto pelle», «Controlli prima di introdurre un supporto monitor in silicone» e «Controlli prima di introdurre un supporto monitor in plastica».
+Articoli correlati: potete consultare anche [«Controlli prima di introdurre un supporto monitor effetto pelle»](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-leather-checklist/), [«Controlli prima di introdurre un supporto monitor in silicone»](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-silicone-checklist/) e [«Controlli prima di introdurre un supporto monitor in plastica»](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-plastic-checklist/).
 
 ## Riepilogo
 

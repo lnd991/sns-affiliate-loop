@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-İş kılavuzu hazırlanmakla bitmez; kullanan kişinin elinde güncellendiğinde işe yarar. Yazmaya başlamadan önce hangi adımlara kadar alınacağını ve değişiklikleri kimin nasıl yansıtacağını belirlemek sonradan yapılan düzeltmeleri azaltır. Adımların çıkarılması için iş prosedürü hazırlamadan önce kontrol, ilgili kişilerle paylaşım için toplantı tutanağı hazırlamadan önce kontrol yazılarına da bakabilirsiniz. 
+İş kılavuzu hazırlanmakla bitmez; kullanan kişinin elinde güncellendiğinde işe yarar. Yazmaya başlamadan önce hangi adımlara kadar alınacağını ve değişiklikleri kimin nasıl yansıtacağını belirlemek sonradan yapılan düzeltmeleri azaltır. Adımların çıkarılması için [iş prosedürü hazırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/procedure-checklist/), ilgili kişilerle paylaşım için [toplantı tutanağı hazırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/minutes-checklist/) yazılarına da bakabilirsiniz.
 
 ## Hazırlamadan önce kontrol edilecek maddeler
 

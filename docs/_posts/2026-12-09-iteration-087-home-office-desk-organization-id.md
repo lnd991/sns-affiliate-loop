@@ -50,6 +50,8 @@ Daripada membeli alat penyimpanan lebih dulu, ukur dulu ukuran barang yang akan 
 
 Utamakan menjaga kondisi yang memudahkan memulai pekerjaan, bukan merapikan dengan sempurna.
 
+Sebagai artikel terkait, Anda juga dapat memeriksa [kursi kerja untuk kerja dari rumah dan ergonomi](/sns-affiliate-loop/id/2026/12/09/iteration-091-home-office-chair/).
+
 ## Ringkasan
 
 - Membagi barang di atas meja menjadi dipakai setiap hari, kadang dipakai, dan hampir tidak dipakai

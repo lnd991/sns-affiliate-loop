@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Tutar kontrolü işlerinde hesap makinesi kullanabilirsiniz. Bir tane seçmeden önce tuş düzenini ve ekranın ne kadar kolay okunduğunu kontrol etmek önemlidir. Belgelerle ilgili kontroller için Faturalar ve Fatura Sistemi, masa üzerindeki yerleşim için Ev Ofisi Masa Düzeni yazılarına da bakabilirsiniz.
+Tutar kontrolü işlerinde hesap makinesi kullanabilirsiniz. Bir tane seçmeden önce tuş düzenini ve ekranın ne kadar kolay okunduğunu kontrol etmek önemlidir. Belgelerle ilgili kontroller için [Faturalar ve Fatura Sistemi](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/), masa üzerindeki yerleşim için [Ev Ofisi Masa Düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazılarına da bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kullanmaya başladıktan sonra tutarları gerçekten hesaplayın ve tuşları ve
 - Kullanmaya başlamadan önce tuş düzenini, ekranın görünürlüğünü, güç kaynağını, yerleştirmeyi, basamak sayısını ve fiyat koşullarını kontrol edin
 - Kullanmaya başladıktan sonra tutarları gerçekten hesaplayın ve tuşları ve ekranı kontrol edin
 - Ekran zor görünüyorsa durduğu açıyı gözden geçirin
-
-İlgili yazılar: [Terazi Satın Almadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/12/scale-checklist/)
 
 ## Kaynaklar
 

@@ -24,7 +24,7 @@ Di awal rapat, sampaikan secara singkat hal berikut.
 - Bahwa jika ada isi yang tidak ingin dibicarakan, perekaman bisa dihentikan atau bagian itu dikecualikan
 - Kepada siapa catatan yang sudah jadi akan dibagikan
 
-Jika pelanggan atau mitra usaha ikut serta, periksa dulu aturan operasional perusahaan Anda dan pembatasan dalam kontrak. Untuk cara memikirkan masa simpan rekaman, lihat pemeriksaan sebelum menetapkan masa simpan rekaman rapat. Pada rapat yang tidak bisa memperoleh persetujuan, ada pilihan mencatat tanpa merekam, hanya dengan catatan tulisan tangan atau komentar di layar berbagi.
+Jika pelanggan atau mitra usaha ikut serta, periksa dulu aturan operasional perusahaan Anda dan pembatasan dalam kontrak. Untuk cara memikirkan masa simpan rekaman, lihat [pemeriksaan sebelum menetapkan masa simpan rekaman rapat](/sns-affiliate-loop/id/2026/12/12/meeting-recording-retention-checklist/). Pada rapat yang tidak bisa memperoleh persetujuan, ada pilihan mencatat tanpa merekam, hanya dengan catatan tulisan tangan atau komentar di layar berbagi.
 
 ## 2. Pisahkan pembicara
 
@@ -46,7 +46,7 @@ Jangan langsung memakai ringkasan, tetapi susun ulang tiga hal berikut secara te
 | ToDo | Siapa, melakukan apa, sampai kapan |
 | Tertunda | Pokok masalah yang belum diputuskan, serta tujuan pemeriksaan dan tanggal pemeriksaan berikutnya |
 
-Kata kerja ambigu seperti «akan mempertimbangkan» atau «akan membagikan» lebih aman tidak dijadikan ToDo sampai ada penanggung jawab dan tenggat. Hal yang diputuskan secara lisan dipindahkan ke kolom keputusan sebelum catatan dibagikan. Untuk format catatan bagi mitra usaha, pemeriksaan sebelum menetapkan catatan pertemuan dengan mitra usaha juga bisa menjadi rujukan.
+Kata kerja ambigu seperti «akan mempertimbangkan» atau «akan membagikan» lebih aman tidak dijadikan ToDo sampai ada penanggung jawab dan tenggat. Hal yang diputuskan secara lisan dipindahkan ke kolom keputusan sebelum catatan dibagikan. Untuk format catatan bagi mitra usaha, [pemeriksaan sebelum menetapkan catatan pertemuan dengan mitra usaha](/sns-affiliate-loop/id/2026/12/12/client-meeting-notes-checklist/) juga bisa menjadi rujukan.
 
 ## 4. Cocokkan nama orang dan angka
 
@@ -67,7 +67,7 @@ Sebelum catatan dibagikan secara luas, hapus informasi yang tidak perlu dibaca.
 - Informasi autentikasi dan pembayaran seperti kata sandi, kunci API, nomor rekening
 - Syarat kontrak yang tidak boleh keluar perusahaan dan rencana yang belum diumumkan
 
-Hal yang sama berlaku saat menempelkan transkripsi ke AI chat. Pengaturan dan prosedur agar tidak memasukkan informasi pelanggan atau informasi rahasia dirangkum dalam daftar periksa penggunaan AI chat secara aman di rumah. Cakupan yang disimpan berbeda tergantung apakah tujuan berbagi bersifat internal atau eksternal.
+Hal yang sama berlaku saat menempelkan transkripsi ke AI chat. Pengaturan dan prosedur agar tidak memasukkan informasi pelanggan atau informasi rahasia dirangkum dalam [daftar periksa penggunaan AI chat secara aman di rumah](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/). Cakupan yang disimpan berbeda tergantung apakah tujuan berbagi bersifat internal atau eksternal.
 
 ## 6. Tinjau ulang
 
@@ -86,7 +86,7 @@ Bagian yang diperbaiki ditambahkan tanpa menghapus kalimat asli, dengan tanggal 
 - Cocokkan nama orang dan angka dengan sumber asli, dan hapus informasi pribadi serta kredensial sebelum berbagi
 - Jadikan peninjauan sebelum berbagi sebagai item, dan simpan koreksi dengan tanggal dan versi
 
-Bacaan terkait: Prosedur pemeriksaan terjemahan AI — menyelaraskan istilah, angka, dan akhiran kalimat dengan teks asli, Pemeriksaan saat membuat teks alternatif gambar dengan AI
+Bacaan terkait: [Prosedur pemeriksaan terjemahan AI — menyelaraskan istilah, angka, dan akhiran kalimat dengan teks asli](/sns-affiliate-loop/2026/12/15/ai-translation-review-check/), [Pemeriksaan saat membuat teks alternatif gambar dengan AI](/sns-affiliate-loop/2026/12/15/ai-image-alt-text-check/)
 
 Artikel terkait: [Daftar periksa keamanan sebelum membuat gambar dengan AI](/sns-affiliate-loop/id/2026/12/12/ai-image-generation-safety-checklist/), [Daftar periksa sebelum memakai terjemahan AI](/sns-affiliate-loop/id/2026/12/12/ai-translation-review-checklist/), [Enam hal yang perlu diperiksa sebelum menulis prompt untuk AI](/sns-affiliate-loop/id/2026/12/12/ai-prompt-basics-checklist/)
 

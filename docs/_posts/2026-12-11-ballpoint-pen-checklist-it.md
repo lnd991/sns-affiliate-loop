@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si scrive su quaderni o documenti, può capitare di valutare l'acquisto di una penna a sfera. Prima di scegliere è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporla. Per preparare lo spazio in cui scrivere consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Quando si scrive su quaderni o documenti, può capitare di valutare l'acquisto di una penna a sfera. Prima di scegliere è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporla. Per preparare lo spazio in cui scrivere consulta anche [Controlli prima di acquistare un quaderno: cosa scrivere e dimensioni](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), per riporre gli strumenti di scrittura [Controlli prima di acquistare un astuccio per penne — strumenti da inserire e luogo di riposizione](/sns-affiliate-loop/it/2026/12/11/pen-case-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima dell'acquisto verifica le seguenti voci.
 
 Dopo l'acquisto scrivi effettivamente e verifica se è facile da usare e se entra nel luogo in cui la riponga. Se è difficile scrivere, rivedi l'ambito di ciò che scrivi. Se il luogo non è adatto, regola la posizione in cui la metti.
 
-Come articolo correlato puoi consultare anche i controlli prima di acquistare una penna tecnica — spessore del tratto e ricarica dell'inchiostro.
+Come articolo correlato puoi consultare anche i [controlli prima di acquistare penne da disegno tecnico — spessore del tratto e ricarica dell'inchiostro](/sns-affiliate-loop/it/2026/12/11/drafting-pen-checklist/).
 
 ## Riepilogo
 

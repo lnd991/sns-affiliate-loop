@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde küçük eşyaları bir arada tutmak isterseniz, masa tepsisi kullanmayı düşünebilirsiniz. Seçmeden önce, üzerine koyacağınız eşyaların kapsamını ve nereye yerleştireceğinizi kontrol etmek önemlidir. Masa yerleşimi için Evden Çalışma Masa Düzeni yazısına, yazı gereçlerini saklamak için de [Kalem Tutucu Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/pen-holder-checklist/) yazısına göz atabilirsiniz. 
+Masa üzerinde küçük eşyaları bir arada tutmak isterseniz, masa tepsisi kullanmayı düşünebilirsiniz. Seçmeden önce, üzerine koyacağınız eşyaların kapsamını ve nereye yerleştireceğinizi kontrol etmek önemlidir. Masa yerleşimi için [Evden Çalışma Masa Düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına, yazı gereçlerini saklamak için de [Kalem Tutucu Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/pen-holder-checklist/) yazısına göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kurduktan sonra küçük eşyaları üzerine koyun ve çıkarıp takmanın kolay
 - Kullanmadan önce konulacak eşyaların kapsamını, yerini, boyutunu, sağlamlığını, saklama yöntemini ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra küçük eşyaları koyun ve çıkarıp takmanın kolay olup olmadığını kontrol edin
 - Kayıyorsa yerini ayarlayın
-
-İlgili makaleler: [Masa rafı kullanmadan önce kontrol – üzerine konulacaklar ve kurulum şekli](/sns-affiliate-loop/tr/2026/12/11/desk-shelf-checklist/), [Ses yalıtım paneli kullanmadan önce kontrol – kurulum yeri ve boyut](/sns-affiliate-loop/tr/2026/12/11/sound-absorption-panel-checklist/), [Uzaktan çalışmada verimlilik ve kalite – sonuç almak için iş tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-123-home-office-productivity/)
 
 ## Kaynaklar
 

@@ -43,7 +43,7 @@ Yapay zekâ görsel üretimi kolaydır; buna karşılık girilen malzeme, verile
 
 ## Girmeden önce malzemenin kaynağını ve haklarını sağlayın
 
-Referans görselleri, yüz fotoğrafları, müşteri belgeleri ve logolu fotoğraflar girildiği anda dış hizmete gönderilir. Malzemenin sizin üretiminiz olup olmadığını, kişinin onayının bulunup bulunmadığını, iş verisinin dışarı gönderilip gönderilemeyeceğini önce kontrol edin. Yüz fotoğrafı, çocuk görünen fotoğraf veya çalışan kartı görünen görseller özellikle dikkatli ele alınır. OpenAI'nin kullanım politikası da başkalarının mahremiyetini ihlal eden kullanımı ve onsuz benzer kişi görünümünün kullanılmasını yasaklar. Vermeden önceki düzenleme yapay zekâ görsel üretimine verilecek verilerin düzenlenmesi yazısında toplanmıştır.
+Referans görselleri, yüz fotoğrafları, müşteri belgeleri ve logolu fotoğraflar girildiği anda dış hizmete gönderilir. Malzemenin sizin üretiminiz olup olmadığını, kişinin onayının bulunup bulunmadığını, iş verisinin dışarı gönderilip gönderilemeyeceğini önce kontrol edin. Yüz fotoğrafı, çocuk görünen fotoğraf veya çalışan kartı görünen görseller özellikle dikkatli ele alınır. OpenAI'nin kullanım politikası da başkalarının mahremiyetini ihlal eden kullanımı ve onsuz benzer kişi görünümünün kullanılmasını yasaklar. Vermeden önceki düzenleme [yapay zekâ görsel üretimine verilecek verilerin düzenlenmesi](/sns-affiliate-loop/tr/2026/12/15/ai-image-data-prep/) yazısında toplanmıştır.
 
 ## İstem, "üretilebilecekler"den belirlenir
 
@@ -59,7 +59,7 @@ Güvenlik filtresi üretimi durdurabilir. Sözleri farklı söyleyip boşluk ara
 
 ## Kökeni ve kaydı bırakıp yayımlamadan önce gözden geçirin
 
-C2PA, dijital içeriğin kaynağı ile düzenlemeleri kaydetmek için Content Credentials teknik standardını sunar. Destekleyen hizmetlerde üretimin köken bilgisi eklenir; ancak sosyal medyaya paylaşınca üst veri kaybolabilir. Hizmet adı, model, tarih, istem, referans malzemeler, düzeltme geçmişi ve kontrol eden kişiyi tabloya bırakın; görselin değiştirilip silinebilir durumunu koruyun. Telif hakkıyla ilişkisi için Kültür İşleri Ajansı'nın "Yapay zekâ ve telif hakkı hakkında" görüşü ile kontrol listesi ve kılavuzu da faydalıdır. Yayımlama ve teslim öncesi hak kontrolü yapay zekâ ile görsel üretmeden önce güvenlik kontrol listesi doğrultusunda yürütülür.
+C2PA, dijital içeriğin kaynağı ile düzenlemeleri kaydetmek için Content Credentials teknik standardını sunar. Destekleyen hizmetlerde üretimin köken bilgisi eklenir; ancak sosyal medyaya paylaşınca üst veri kaybolabilir. Hizmet adı, model, tarih, istem, referans malzemeler, düzeltme geçmişi ve kontrol eden kişiyi tabloya bırakın; görselin değiştirilip silinebilir durumunu koruyun. Telif hakkıyla ilişkisi için Kültür İşleri Ajansı'nın "Yapay zekâ ve telif hakkı hakkında" görüşü ile kontrol listesi ve kılavuzu da faydalıdır. Yayımlama ve teslim öncesi hak kontrolü [yapay zekâ ile görsel üretmeden önce güvenlik kontrol listesi](/sns-affiliate-loop/tr/2026/12/12/ai-image-generation-safety-checklist/) doğrultusunda yürütülür.
 
 ## Özet
 

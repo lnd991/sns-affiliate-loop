@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel ortam kısıtlarını ortadan kaldırdı. Bunun yerine kendi konsantrasyonunuzu yönetmek daha önemli hale geldi. Bu makale, konsantrasyonu artıran ve çoklu işlemi önleyen bir ortam ve alışkanlıklar oluşturma yollarını önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel ortam kısıtlarını ortadan kaldırdı. Bunun yerine kendi konsantrasyonunuzu yönetmek daha önemli hale geldi. Bu makale, konsantrasyonu artıran ve çoklu işlemi önleyen bir ortam ve alışkanlıklar oluşturma yollarını önerir.
 
 ## Odaklanma ortamının oluşturulması
 
@@ -23,7 +23,7 @@ Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel o
 ## Odaklanma alışkanlıkları
 
 - **Pomodoro Tekniği**: 25 dakika çalışma + 5 dakika dinlenme döngüsüyle odaklanmayı artırın (bkz. [Evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/)). Odağı kısa birimlerle değiştirebilirsiniz.
-- **Tek bir göreve dalmak**: Çoklu işlemi bırakın ve tek bir göreve odaklanmak için zaman ayırın. Bu, görevler arasında geçişin yol açtığı dikkat düşüşünü önler.
+- **1 göreve dalmak**: Çoklu işlemi bırakın ve tek bir göreve odaklanmak için zaman ayırın. Bu, görevler arasında geçişin yol açtığı dikkat düşüşünü önler.
 - **Düzenli odaklanma zamanı belirlemek**: Her gün odaklanma için zaman bloğu ayırın ve bunu takviminizde bir taahhüt olarak rezerve edin. Başarı hissi veren sürekli odaklanma zamanı önemlidir.
 - **Odaklanma ortamını kontrol etmek**: Odaklanmadan önce ortamınızı (aydınlatma, gürültü, bildirimler) kontrol edin ve odağınıza engel olmayacak şekilde düzenleyin.
 
@@ -46,7 +46,7 @@ Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel o
 - Çoklu işlemden kaçının ve aşamaları ayırarak odaklanmayı destekleyin
 - Odaklanma sonrası dinlenme ve yansıma ile konsantrasyonu sürekli iyileştirin
 
-İlgili makaleler: [Evden çalışmada motivasyonu koruma — isteği yüksek tutacak sistemler](/sns-affiliate-loop/tr/2026/12/09/iteration-136-home-office-motivation/)
+Zamanlayıcı ve engelleyici uygulamaların seçim adımlarını [odağı koruyan uygulamaları seçme](/sns-affiliate-loop/tr/2026/12/16/focus-apps-checklist/) sayfasından da kontrol edebilirsiniz.
 
 ## Kaynaklar
 

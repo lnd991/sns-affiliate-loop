@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken işe başlama ve bitirme sınırları kolayca belirsizleşebilir. İşe nasıl başlayıp nasıl bitireceğinize karar vermek, odağa geçişi kolaylaştırır ve net bir mola vermeden sürüklenerek geçen zamanı azaltır. Aşağıda kendinizi zorlamadan sürdürebileceğiniz alışkanlıklar yer alıyor. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken işe başlama ve bitirme sınırları kolayca belirsizleşebilir. İşe nasıl başlayıp nasıl bitireceğinize karar vermek, odağa geçişi kolaylaştırır ve net bir mola vermeden sürüklenerek geçen zamanı azaltır. Aşağıda kendinizi zorlamadan sürdürebileceğiniz alışkanlıklar yer alıyor.
 
 ## İşe başlamadan önce
 
@@ -46,8 +46,6 @@ Evden çalışırken işe başlama ve bitirme sınırları kolayca belirsizleşe
 - İş sırasında tek seferde tek şeye odaklanın ve zamanınızı zamanlayıcıyla bölün
 - Bitirdikten sonra yaptıklarınızı gözden geçirin, masanızı düzene sokun ve yarın için ilk işinizi belirleyin
 - Kayıtlarınızı haftalık gözden geçirin ve sizi zorlamayan bir düzene uyarlayın
-
-İlgili makaleler: [Evden çalışma için bilgisayar bakımı — toz, ısı ve boş alan yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-100-home-office-pc-maintenance/), [Evden çalışırken dosya paylaşımı — bulut depolama kullanmadan önce kontrol adımları](/sns-affiliate-loop/tr/2026/12/11/cloud-storage-sharing-checklist/), [Evden çalışırken göz yorgunluğu — mavi ışık filtreli gözlükler ve ekrana bakma alışkanlığı](/sns-affiliate-loop/tr/2026/12/09/iteration-099-home-office-blue-light/)
 
 ## Kaynaklar
 

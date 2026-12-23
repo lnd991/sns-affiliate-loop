@@ -32,6 +32,8 @@ Satın almadan önce aşağıdaki noktaları kontrol edin.
 
 Sürüp kuruttuktan sonra karakterlerin alttan görünüp görünmediğine ve üzerine yazınca dağılıp dağılmadığına bakın. Görünüyorsa ince katlar halinde sürün. Dağılıyorsa yazmadan önce kurumasını bekleyin.
 
+İlgili makale olarak [eğri cetvel satın almadan önceki kontrol — yerleştirme ve bakım kontrolü](/sns-affiliate-loop/tr/2026/12/11/curve-ruler-checklist/) yazısına da göz atabilirsiniz.
+
 ## Özet
 
 - Satın almadan önce düzeltilecek alanı, sürme yöntemini, kurutmayı, fırça bakımını, saklamayı ve fiyat koşullarını kontrol edin

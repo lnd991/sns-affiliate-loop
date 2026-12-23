@@ -34,7 +34,7 @@ Untuk "dukungan di sisi monitor", meskipun ada terminal, komunikasi data kadang 
 
 Setelah tiba, sambungkan PC dan monitor dengan kabel USB, lalu sambungkan perangkat satu per satu. Memeriksa berurutan perangkat input, transfer penyimpanan, lalu pengisian daya memudahkan pemisahan masalah. Kalau tidak bisa mengisi daya, periksa label apakah terminalnya khusus daya; kalau transfer lambat, pindahkan perangkat cepat ke terminal lain. Coba juga perilaku saat monitor dimatikan, dan setelah dipakai beberapa saat sentuh bagian belakang untuk memeriksa suhu; kalau panas, kurangi perangkatnya. Untuk perangkat yang tidak berfungsi, sambungkan langsung ke PC untuk memisahkan penyebabnya, dan kalau mencurigai cacat awal, periksa syarat pengembalian dan segera hubungi dukungan pelanggan.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memanfaatkan port USB di lengan monitor, pemeriksaan sebelum memakai lampu latar di belakang monitor (bias light), dan pemeriksaan sebelum memakai hub USB — poin yang perlu dilihat sebelum menambahnya ke laptop.
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memanfaatkan port USB di lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-usb-checklist/), [pemeriksaan sebelum memakai lampu latar di belakang monitor (bias light)](/sns-affiliate-loop/id/2026/12/12/monitor-backlight-checklist/), dan pemeriksaan sebelum memakai hub USB — poin yang perlu dilihat sebelum menambahnya ke laptop.
 
 ## Ringkasan
 

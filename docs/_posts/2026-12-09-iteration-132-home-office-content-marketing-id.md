@@ -29,7 +29,7 @@ Penyampaian informasi untuk pekerjaan sampingan lebih mudah dilanjutkan jika And
 
 ## Memadukan lingkungan kerja di rumah dengan pemasaran konten
 
-- **Lingkungan kerja di rumah dan penyampaian informasi**: Memadukan lingkungan kerja di rumah (lihat juga perancangan menyeluruh lingkungan kerja jarak jauh) dengan pemasaran konten untuk mendukung penyampaian informasi.
+- **Lingkungan kerja di rumah dan penyampaian informasi**: Memadukan lingkungan kerja di rumah (lihat juga [perancangan menyeluruh lingkungan kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan pemasaran konten untuk mendukung penyampaian informasi.
 - **Manajemen waktu dan penyampaian informasi**: Memadukan manajemen waktu (lihat juga [manajemen waktu kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan penyampaian informasi untuk mewujudkan kegiatan penyampaian yang berkelanjutan.
 
 ## Menyusun tema dan pembaruan

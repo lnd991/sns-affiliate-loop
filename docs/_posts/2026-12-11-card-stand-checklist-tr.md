@@ -30,12 +30,12 @@ Kullanmaya başlamadan önce aşağıdaki noktaları kontrol edin.
 
 ## Satın aldıktan sonra
 
-Kullanmaya başladıktan sonra gerçekten bir kartı dikin ve koyduğunuz yerde kolay görünüp görünmediğini kontrol edin. Zor görünüyorsa açıyı ayarlayın. Kartı dikmek zorsa sergilenecek kart kapsamını ve montaj yöntemini gözden geçirin.
+Kullanmaya başladıktan sonra gerçekten bir kartı dik konuma getirin ve koyduğunuz yerde kolay görünüp görünmediğini kontrol edin. Zor görünüyorsa açıyı ayarlayın. Kartı dik tutmak zorsa sergilenecek kart kapsamını ve montaj yöntemini gözden geçirin.
 
 ## Özet
 
 - Kullanmaya başlamadan önce sergilenecek kart kapsamını, yerleştirme yerini, açıyı, boyutu, montaj yöntemini ve fiyat koşullarını kontrol edin
-- Kullanmaya başladıktan sonra gerçekten bir kartı dikin ve koyduğunuz yerde kolay görünüp görünmediğini kontrol edin
+- Kullanmaya başladıktan sonra gerçekten bir kartı dik konuma getirin ve koyduğunuz yerde kolay görünüp görünmediğini kontrol edin
 - Zor görünüyorsa açıyı ayarlayın
 
 ## Kaynaklar

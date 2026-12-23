@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika flashcard dilengkapi gambar, isi yang sulit diingat hanya dengan kata-kata, seperti bentuk atau tata letak, bisa dibedakan sekilas. Namun, bukan berarti menambahkan gambar membuatnya lebih mudah dihafal. Jika teks dan gambar menunjukkan hal yang sama dua kali, atau gambar terlalu besar sehingga butuh waktu memuat, alur pengulangan justru terhenti. Sebelum mulai membuat, jika Anda menguasai prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), memastikan cara menggabungkan diagram dan kata dalam pemeriksaan sebelum memakai ilustrasi belajar, dan menentukan tempat penyimpanan dengan merujuk [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), usaha membuat ulang nanti berkurang.
+Jika flashcard dilengkapi gambar, isi yang sulit diingat hanya dengan kata-kata, seperti bentuk atau tata letak, bisa dibedakan sekilas. Namun, bukan berarti menambahkan gambar membuatnya lebih mudah dihafal. Jika teks dan gambar menunjukkan hal yang sama dua kali, atau gambar terlalu besar sehingga butuh waktu memuat, alur pengulangan justru terhenti. Sebelum mulai membuat, jika Anda menguasai prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), memastikan cara menggabungkan diagram dan kata dalam [pemeriksaan sebelum memakai ilustrasi belajar](/sns-affiliate-loop/id/2026/12/12/learning-visual-aids-checklist/), dan menentukan tempat penyimpanan dengan merujuk [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), usaha membuat ulang nanti berkurang.
 
 ## Item pemeriksaan sebelum mulai
 
@@ -40,7 +40,7 @@ Setelah menyelesaikan beberapa kartu, tampilkan satu per satu di ponsel, dan pas
 
 Tinjau juga apakah memo sumber tersimpan, dan apakah kredit sudah tercantum pada kartu yang memerlukannya. Terakhir, ekspor gambar asli dan kartunya, lalu tentukan hari peninjauan berikutnya, agar hanya gambarnya yang hilang tidak terjadi.
 
-Sebagai artikel terkait, item pemeriksaan sebelum membuat flashcard dengan petunjuk juga dapat diperiksa bersama.
+Sebagai artikel terkait, [item pemeriksaan sebelum membuat flashcard dengan petunjuk](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-hint-checklist/) juga dapat diperiksa bersama.
 
 ## Ringkasan
 

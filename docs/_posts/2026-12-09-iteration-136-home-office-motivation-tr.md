@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken, yan iş dahil, motivasyonu korumak ve devam etmek sonuçlarınızı büyük ölçüde etkiler. Ofisten farklı olarak kendi yönetiminizin tamamı sizin sorumluluğunuzdadır; bu nedenle motivasyonu sürdürecek düzenler kurmak önemlidir. Bu makale satış ortaklığı reklamı (ürün bağlantıları) içermektedir.
+Evden çalışırken, yan iş dahil, motivasyonu korumak ve devam etmek sonuçlarınızı büyük ölçüde etkiler. Ofisten farklı olarak kendi yönetiminizin tamamı sizin sorumluluğunuzdadır; bu nedenle motivasyonu sürdürecek düzenler kurmak önemlidir.
 
 ## Motivasyonu korumanın temel ilkeleri
 
@@ -25,11 +25,11 @@ Evden çalışırken, yan iş dahil, motivasyonu korumak ve devam etmek sonuçla
 
 - **Düzenli değerlendirme**: Kendi gelişiminizi hissetmek için düzenli olarak değerlendirme yapın (bkz. ayrıca [Evden çalışmada öz yönetim](/sns-affiliate-loop/tr/2026/12/09/iteration-130-home-office-self-management/)).
 - **Başkalarıyla bağlantı**: İzolasyon hissini azaltmak için çevrimiçi topluluklar ve akranlarınızla bağlantı kurun (bkz. ayrıca [Uzaktan ekip iş birliği](/sns-affiliate-loop/tr/2026/12/09/iteration-131-home-office-collaboration/)).
-- **Öğrenme ve gelişme**: Yeni beceriler öğrenin ve kendi gelişiminizi hissedin (bkz. ayrıca Evden çalışma ve yan iş için öğrenme alışkanlıkları).
+- **Öğrenme ve gelişme**: Yeni beceriler öğrenin ve kendi gelişiminizi hissedin (bkz. ayrıca [Evden çalışma ve yan iş için öğrenme alışkanlıkları](/sns-affiliate-loop/tr/2026/12/09/iteration-114-home-office-learning/)).
 
 ## Ev ortamı ve motivasyon
 
-- **Ev ortamı ve motivasyon**: Ev ortamınızı (bkz. ayrıca Evde çalışma ortamının bütüncül tasarımı) motivasyonu korumayla bütünleştirerek rahat bir çalışma ortamı sağlayın.
+- **Ev ortamı ve motivasyon**: Ev ortamınızı (bkz. ayrıca [Evde çalışma ortamının bütüncül tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/)) motivasyonu korumayla bütünleştirerek rahat bir çalışma ortamı sağlayın.
 - **Stres yönetimi ve motivasyon**: Stres yönetimini (bkz. ayrıca [Evden çalışmada stres yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-124-home-office-stress/)) motivasyonu korumayla bütünleştirerek beden ve ruh sağlığını verimlilikle dengeleyin.
 
 ## Özet

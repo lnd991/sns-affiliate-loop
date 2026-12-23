@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Saat bekerja dari rumah, jaringan rumah menjadi jalur komunikasi untuk pekerjaan. Jika Anda memutuskan lebih dahulu bagaimana pengaturan keamanan sebelum mengganti router atau memperbarui perangkat dari penyedia, pekerjaan setelah pemasangan berkurang. Pada tahap memilih perangkat, silakan lihat Daftar periksa sebelum mengganti router; untuk tempat penempatan, Pemeriksaan tempat penempatan router Wi-Fi; dan untuk pengelolaan kata sandi, Pemeriksaan sebelum menggunakan aplikasi pengelola kata sandi.
+Saat bekerja dari rumah, jaringan rumah menjadi jalur komunikasi untuk pekerjaan. Jika Anda memutuskan lebih dahulu bagaimana pengaturan keamanan sebelum mengganti router atau memperbarui perangkat dari penyedia, pekerjaan setelah pemasangan berkurang. Pada tahap memilih perangkat, silakan lihat Daftar periksa sebelum mengganti router; untuk tempat penempatan, [Pemeriksaan tempat penempatan router Wi-Fi](/sns-affiliate-loop/id/2026/12/12/home-wifi-router-placement-checklist/); dan untuk pengelolaan kata sandi, [Pemeriksaan sebelum menggunakan aplikasi pengelola kata sandi](/sns-affiliate-loop/id/2026/12/12/password-manager-checklist/).
 
 Artikel ini memisahkan «apa yang perlu diputuskan» sebelum pembelian atau kontrak dan «apa yang diperiksa» setelah pemasangan. Nama di layar berbeda menurut model, jadi bacalah nama item konkret sesuai tampilan layar administrasi yang sebenarnya.
 

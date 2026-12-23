@@ -38,7 +38,7 @@ Nei seguenti casi non e possibile aderire alla pensione aggiuntiva ([Agenzia naz
 - In caso di esenzione per maternite prima e dopo il parto o esenzione per cura dei figli, e possibile versare il contributo aggiuntivo
 - Con l'iDeCo (fondo pensione a contribuzione definita individuale) e possibile l'uso congiunto, ma a causa del limite di contribuzione potrebbe non essere possibile
 
-Se prevedi di aderire all'iDeCo, chiedi all'ente di gestione se e possibile l'uso congiunto con l'importo del contributo e la pensione aggiuntiva ([Verifiche prima di aderire all'iDeCo](/sns-affiliate-loop/it/2026/12/12/home-office-ideco-start-checklist/)). Durante i periodi di esenzione o dilazione del versamento, c[Lista di controllo per il ricevimento dell'iDeCo dei liberi professionisti](/sns-affiliate-loop/it/2026/12/12/home-office-ideco-receiving-checklist/).
+Se prevedi di aderire all'iDeCo, chiedi all'ente di gestione se e possibile l'uso congiunto con l'importo del contributo e la pensione aggiuntiva ([Verifiche prima di aderire all'iDeCo](/sns-affiliate-loop/it/2026/12/12/home-office-ideco-start-checklist/)). Durante i periodi di esenzione o dilazione del versamento, consulta anche la [lista di controllo per l'esenzione e la dilazione del versamento](/sns-affiliate-loop/it/2026/12/12/home-office-pension-exemption-checklist/).
 
 ## 4. Contributo e scadenza del versamento
 
@@ -75,7 +75,7 @@ Anche un'aggiunta di qualche decina di migliaia di yen fa una differenza tanto m
 ## 8. Registrazioni e dichiarazione dei redditi
 
 - Conservare il certificato di detrazione del contributo aggiuntivo
-- Verificare che sia riflesso nei documenti della dichiarazione dei redditi come oggetto di detrazione dei contributi sociali (preparazione della dichiarazione dei redditi)
+- Verificare che sia riflesso nei documenti della dichiarazione dei redditi come oggetto di detrazione dei contributi sociali ([preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/))
 - Annotare in un promemoria i mesi versati e la previsione della pensione aggiuntiva
 - Se cambia la situazione, come esenzioni o adesione all'iDeCo, rivedere la possibilite di uso congiunto
 

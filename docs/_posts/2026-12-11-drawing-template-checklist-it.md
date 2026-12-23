@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Le dime per figure geometriche sono strumenti in cui si infila la penna nei fori di cerchio, triangolo, quadrato ecc. e si traccia il contorno lungo il bordo. Se annoti in anticipo le figure che vuoi disegnare e provi su carta se l'asta della penna che usi passa nel foro e se il foro è troppo grande e la linea non trema, la scelta diventa più facile. Per gli strumenti che tracciano linee dritte e misurano angoli consulta anche [Controlli prima di acquistare una squadra triangolare — come applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/). 
+Le dime per figure geometriche sono strumenti in cui si infila la penna nei fori di cerchio, triangolo, quadrato ecc. e si traccia il contorno lungo il bordo. Se annoti in anticipo le figure che vuoi disegnare e provi su carta se l'asta della penna che usi passa nel foro e se il foro è troppo grande e la linea non trema, la scelta diventa più facile. Per gli strumenti che tracciano linee dritte e misurano angoli consulta anche [Controlli prima di acquistare una squadra triangolare — come applicare l'angolo retto e leggere le graduazioni](/sns-affiliate-loop/it/2026/12/11/triangle-ruler-checklist/) e [Controlli prima di introdurre un goniometro — come leggere la scala e come allineare il centro](/sns-affiliate-loop/it/2026/12/11/protractor-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

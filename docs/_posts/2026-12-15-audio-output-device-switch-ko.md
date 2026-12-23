@@ -66,7 +66,7 @@ Bluetooth 헤드셋에서는, 전원을 껐다 켜거나 절전 모드 복귀로
 - 연결의 순서를 정돈하고, 쓰지 않는 출력은 비활성화해 둔다
 - Bluetooth는 연결 해제와 재연결로 기본값을 다시 고정한다
 
-헤드셋 고르기는 재택근무의 헤드셋 고르기 글, 마이크 쪽은 PC 마이크의 도입 전 확인 글, 전체의 점검은 웹 회의의 음성 체크 글도 참고하세요.
+헤드셋 고르기는 [재택근무의 헤드셋 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-098-home-office-headset/) 글, 마이크 쪽은 [PC 마이크의 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/pc-microphone-checklist/) 글, 전체의 점검은 [웹 회의의 음성 체크](/sns-affiliate-loop/ko/2026/12/11/iteration-144-web-meeting-audio-check/) 글도 참고하세요.
 
 ## 출처
 

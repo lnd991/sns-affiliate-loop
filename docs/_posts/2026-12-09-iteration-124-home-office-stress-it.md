@@ -30,11 +30,11 @@ Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress p
 ## Ambiente e benessere
 
 - **Comfort dell'ambiente**: riconoscere che l'ambiente di lavoro (illuminazione, rumore, temperatura e così via) influisce sul benessere. Assicurarsi un ambiente confortevole.
-- **Garantire uno spazio privato**: nel lavoro da casa lo spazio privato tende a mancare. Assicurarsi uno spazio per il riposo (vedi anche l'equilibrio tra vita privata e lavoro nel lavoro da casa).
+- **Garantire uno spazio privato**: nel lavoro da casa lo spazio privato tende a mancare. Assicurarsi uno spazio per il riposo (vedi anche [Equilibrio tra lavoro e vita privata nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Integrare ambiente domestico e gestione dello stress
 
-- **Ambiente e stress**: integrare l'ambiente domestico (vedi anche la progettazione complessiva dell'ambiente di lavoro da casa) e la gestione dello stress, garantendo un ambiente che riduca lo stress.
+- **Ambiente e stress**: integrare l'ambiente domestico (vedi anche [Progettare l'ambiente di lavoro per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-122-home-office-environment/)) e la gestione dello stress, garantendo un ambiente che riduca lo stress.
 - **Lavoro e benessere**: integrare l'organizzazione del lavoro (vedi anche [produttività e qualità nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-123-home-office-productivity/)) e il benessere, bilanciando produttività e salute.
 
 ## Riepilogo
@@ -44,6 +44,8 @@ Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress p
 - Garantire un ambiente di lavoro e uno spazio privato
 - Integrare ambiente e organizzazione del lavoro
 - Mantenere l'equilibrio tra produttività, qualità e benessere
+
+Come articoli correlati, puoi consultare anche [Mantenere la motivazione nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-136-home-office-motivation/) e [Gestione della qualità nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-125-home-office-quality/).
 
 Articoli simili: [Uso degli strumenti remoti nel lavoro da casa — come sceglierli in base allo scopo e consolidarne l'uso](/sns-affiliate-loop/it/2026/12/09/iteration-129-home-office-tool/)
 

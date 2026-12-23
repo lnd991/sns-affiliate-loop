@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membutuhkan koneksi internet di luar ruangan atau saat bepergian, Anda mungkin mempertimbangkan pemasangan router Wi-Fi seluler. Sebelum memilih, penting untuk memeriksa isi kontrak dan tempat penggunaan. Untuk mengisi daya perangkat yang dibawa, lihat juga panduan power bank; untuk memeriksa perangkat berlayar, lihat juga [panduan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membutuhkan koneksi internet di luar ruangan atau saat bepergian, Anda mungkin mempertimbangkan pemasangan router Wi-Fi seluler. Sebelum memilih, penting untuk memeriksa isi kontrak dan tempat penggunaan. Untuk mengisi daya perangkat yang dibawa, lihat juga [panduan power bank](/sns-affiliate-loop/id/2026/12/11/mobile-battery-checklist/); untuk memeriksa perangkat berlayar, lihat juga [panduan tablet](/sns-affiliate-loop/id/2026/12/11/tablet-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum pemasangan
 

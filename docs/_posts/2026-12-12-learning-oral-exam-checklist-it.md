@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Negli esami orali o in forma di colloquio il risultato cambia non solo per la quantità di conoscenza, ma per come si costruisce la risposta dopo aver ascoltato la domanda. Se prima di prepararsi si decide l'ambito da coprire, i punti da rivedere durante l'esercizio si restringono. Per la struttura del discorso fai riferimento a verifiche prima di preparare una presentazione, per l'esercizio di spiegazione a punti da verificare prima di iniziare lo studio con il metodo Feynman, e se è online anche alla preparazione dell'ambiente per un colloquio online.
+Negli esami orali o in forma di colloquio il risultato cambia non solo per la quantità di conoscenza, ma per come si costruisce la risposta dopo aver ascoltato la domanda. Se prima di prepararsi si decide l'ambito da coprire, i punti da rivedere durante l'esercizio si restringono. Per la struttura del discorso fai riferimento a [verifiche prima di preparare una presentazione](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/), per l'esercizio di spiegazione a [punti da verificare prima di iniziare lo studio con il metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/), e se è online anche alla [preparazione dell'ambiente per un colloquio online](/sns-affiliate-loop/it/2026/12/12/online-interview-preparation/).
 
 Il centro della preparazione non è recitare fino in fondo risposte memorizzate, ma mostrare in modo ordinato la propria comprensione alla domanda. Se si decidono prima i punti seguenti, è più facile registrare i punti deboli.
 
@@ -52,3 +52,4 @@ Se online, si provano il giorno prima connessione, microfono, telecamera, sfondo
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sulle rappresentazioni dei premi e sull'etichettatura corretta»: [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
 - Ministero della Salute, del Lavoro e del Welfare «Linee guida per la promozione dell'introduzione e dell'attuazione corretta del telelavoro»: [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+2)

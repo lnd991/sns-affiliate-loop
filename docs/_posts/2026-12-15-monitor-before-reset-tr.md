@@ -75,10 +75,10 @@ Sıfırlamadan sonra belirti değişmiyorsa ya da aynı belirti başka bir bilgi
 - Ekran gelmiyor, karanlık, iz kalıyor gibi belirtilerde giriş, kablo ve işletim sistemi ayarı gibi başka nedenleri önce ayırt edin
 - Sıfırlamadan sonra giriş noktasını ve görüntü ayarlarını geri yükleyin, değişme yoksa üreticinin onarım kanalını kontrol edin
 
-İlgili okumalar için, [mikrofonun ayarlarını sıfırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/15/microphone-before-reset/) yazısına da bakabilirsiniz; klavye ve fare ayarlarını sıfırlama konuları bu sürümde Türkçe olarak yer almamaktadır.
+İlgili okumalar için, [mikrofonun ayarlarını sıfırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/15/microphone-before-reset/) yazısına da bakabilirsiniz.
 
 ## Kaynaklar
 
 - Microsoft «Change your screen resolution and layout in Windows»: [sayfa](https://support.microsoft.com/en-us/windows/change-screen-resolution-in-windows-5effefe3-2eac-e306-0b5d-2073b765876b) (kontrol edildi: 2026-12-15)
-- BenQ «画面が表示されないのですが？»: [sayfa](https://www.benq.com/ja-jp/support/faq/0117012r.html) (kontrol edildi: 2026-12-15)
-- BenQ «焼き付きとは何ですか？それを回避または解消する方法を教えてください。»: [sayfa](https://www.benq.com/ja-jp/support/faq/0122011.html) (kontrol edildi: 2026-12-15)
+- BenQ «Görüntü görünmüyor mu?»: [sayfa](https://www.benq.com/ja-jp/support/faq/0117012r.html) (kontrol edildi: 2026-12-15)
+- BenQ «Yanma (kalıcı iz) nedir, nasıl önlenir veya giderilir?»: [sayfa](https://www.benq.com/ja-jp/support/faq/0122011.html) (kontrol edildi: 2026-12-15)

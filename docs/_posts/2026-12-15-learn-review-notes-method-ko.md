@@ -51,7 +51,7 @@ affiliate_advertiser: "Amazon"
 | 막힘이 반복된다 | 기록이 추상적이다 | 문제와 절차를 구체화한다 |
 | 다시 볼 시간이 없다 | 일정에 들어 있지 않다 | 주 1회 고정 시간에 넣는다 |
 
-다시 보는 날은 캘린더에 먼저 넣어둡니다. 학습 계획과의 조합은 재택근무 학습 계획 글, 학습의 시작은 재택 학습의 시작 방법 글도 참고하세요.
+다시 보는 날은 캘린더에 먼저 넣어둡니다. 학습 계획과의 조합은 [재택근무 학습 계획](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/) 글, 학습의 시작은 [재택 학습의 시작 방법](/sns-affiliate-loop/ko/2026/12/09/iteration-114-home-office-learning/) 글도 참고하세요.
 
 ## 정리
 

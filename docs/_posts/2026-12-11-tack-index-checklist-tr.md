@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kalın belgeleri çevirirken hangi bölümün nerede olduğu bilinirse arama süresi kısalır. Yapışkanlı indeks sekmelerinde, ekleme sırası ile yüksekliğin düzenli olması çevirme kolaylığını değiştirir. Belgeleri ayırma yöntemi için indeks hazırlama öncesi kontrol listesine, bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Kalın belgeleri çevirirken hangi bölümün nerede olduğu bilinirse arama süresi kısalır. Yapışkanlı indeks sekmelerinde, ekleme sırası ile yüksekliğin düzenli olması çevirme kolaylığını değiştirir. Belgeleri ayırma yöntemi için [indeks hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/index-tab-checklist/), bağlama yöntemi için [binder hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

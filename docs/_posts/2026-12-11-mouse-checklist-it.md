@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Per un mouse che si usa ogni giorno, il livello di stanchezza cambia a seconda di quanto si adatta alla dimensione della mano. Al momento della scelta, verificare anche il suono dei clic e il metodo di connessione aiuta a immaginare meglio la comodità d'uso dopo l'acquisto. Per un quadro generale dei dispositivi di input puoi consultare anche [mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/), e per regolare lo scorrimento i controlli prima di acquistare un tappetino per mouse. 
+Per un mouse che si usa ogni giorno, il livello di stanchezza cambia a seconda di quanto si adatta alla dimensione della mano. Al momento della scelta, verificare anche il suono dei clic e il metodo di connessione aiuta a immaginare meglio la comodità d'uso dopo l'acquisto. Per un quadro generale dei dispositivi di input puoi consultare anche [mouse e tastiera per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-088-home-office-input-devices/), e per regolare lo scorrimento i [controlli prima di acquistare un tappetino per mouse](/sns-affiliate-loop/it/2026/12/11/mouse-pad-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Raggruppare due monitor su un unico supporto libera spazio sulla scrivania e rende più facile allineare l'altezza degli schermi. Tuttavia, se si sceglie con l'idea di un solo monitor, può succedere che il piano si fletta sotto il peso di due, che la larghezza non basti e gli schermi sporgano, o che la tastiera sotto sia scomoda da estrarre. Per le basi del supporto su cui appoggiare gli schermi si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per il criterio sull'altezza, Verifiche prima di introdurre un supporto per monitor; se si fissa con bracci, Verifiche prima di introdurre l'uso di due bracci per monitor. 
+Raggruppare due monitor su un unico supporto libera spazio sulla scrivania e rende più facile allineare l'altezza degli schermi. Tuttavia, se si sceglie con l'idea di un solo monitor, può succedere che il piano si fletta sotto il peso di due, che la larghezza non basti e gli schermi sporgano, o che la tastiera sotto sia scomoda da estrarre. Per le basi del supporto su cui appoggiare gli schermi si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per il criterio sull'altezza, [Verifiche prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); se si fissa con bracci, [Verifiche prima di introdurre l'uso di due bracci per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-arm-double-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -39,7 +39,7 @@ Per l'antiscivolo si controlla che sia presente sia sulla superficie del piano s
 
 All'arrivo si controllano prima curvatura, scheggiature e finitura degli angoli del piano. Lo si appoggia su una scrivania piana, si verifica che le gambe non oscillino e poi si mettono i monitor uno alla volta. Dopo averli messi entrambi, si appoggia un righello al piano per vedere l'abbassamento al centro e si controlla che il supporto non si sposti cambiando l'angolo degli schermi. Se ci sono scricchiolii o inclinazioni, non si carica oltre e si consultano manuale e assistenza. Non si appoggiano oggetti oltre la portata indicata e si conservano il contenuto della garanzia e la documentazione del montaggio.
 
-Come articoli correlati si possono consultare anche: Verifiche prima di introdurre un supporto per tre monitor, [Verifiche prima di introdurre un supporto per due monitor curvi](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-curved-dual-checklist/), [Verifiche prima di introdurre un supporto per due monitor nell'angolo](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-corner-dual-checklist/).
+Come articoli correlati si possono consultare anche: [Verifiche prima di introdurre un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/), [Verifiche prima di introdurre un supporto per due monitor curvi](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-curved-dual-checklist/), [Verifiche prima di introdurre un supporto per due monitor nell'angolo](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-corner-dual-checklist/).
 
 ## In sintesi
 

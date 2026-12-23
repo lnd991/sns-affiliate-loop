@@ -65,9 +65,9 @@ Cihazın gösterimi ile operatörün gösterimi her zaman örtüşmeyebilir. Goo
 - Cihaz ile operatör gösterimi farklı ölçüldüğü için operatörün gösterimiyle karşılaştırın
 - Tasarruf yöntemlerini denerken uygulama öncesini ve sonrasını aynı dönemde karşılaştırın
 
-Gece yavaşlama durumunda ayrım için gece Wi-Fi yavaşlığıyla ilgili yazı, bant genişliği görünmüyorsa 5 GHz ağın görünmemesiyle ilgili yazı, hat seçiminin temelleri için ev internet hattı yazısına da bakabilirsiniz.
+Gece yavaşlama durumunda ayrım için [gece Wi-Fi yavaşlığıyla ilgili yazı](/sns-affiliate-loop/tr/2026/12/15/wifi-slow-at-night/), bant genişliği görünmüyorsa [5 GHz ağın görünmemesiyle ilgili yazı](/sns-affiliate-loop/tr/2026/12/15/wifi-5ghz-invisible/), hat seçiminin temelleri için [ev internet hattı](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/) yazısına da bakabilirsiniz.
 
-İlgili okumalar için, [hat sözleşmesinin yenileme dönemini kontrol etme](/sns-affiliate-loop/tr/2026/12/15/internet-contract-renewal-check/) yazısına da bakabilirsiniz; telefonun Wi-Fi otomatik bağlantısını kapatma konusu bu sürümde Türkçe olarak yer almamaktadır.
+İlgili okumalar için, [hat sözleşmesinin yenileme dönemini kontrol etme](/sns-affiliate-loop/tr/2026/12/15/internet-contract-renewal-check/) yazısına da bakabilirsiniz.
 
 ## Kaynaklar
 

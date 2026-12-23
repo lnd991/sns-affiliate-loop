@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si correggono scritte o tratti, può capitare di valutare l'acquisto di una gomma da cancellare. Prima di sceglierla è importante verificare l'ambito di ciò che si corregge e il posto in cui tenerla. Per i controlli correlati consulta anche [Controlli prima di acquistare un quaderno: cosa scrivere e dimensioni](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/). 
+Quando si correggono scritte o tratti, può capitare di valutare l'acquisto di una gomma da cancellare. Prima di sceglierla è importante verificare l'ambito di ciò che si corregge e il posto in cui tenerla. Per i controlli correlati consulta anche [Controlli prima di acquistare un quaderno: cosa scrivere e dimensioni](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/) e [Controlli prima di acquistare un evidenziatore — ambito delle marcature e luogo di appoggio](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

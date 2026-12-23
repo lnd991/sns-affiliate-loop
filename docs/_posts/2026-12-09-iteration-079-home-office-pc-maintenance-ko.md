@@ -39,7 +39,7 @@ Microsoft는 Windows 10의 지원을 2025년 10월 14일에 종료하고, 통상
 
 관련하여 [재택근무의 PC 백업과 복구](/sns-affiliate-loop/ko/2026/12/09/iteration-081-home-office-backup/)와 [영상 편집에 쓰는 PC의 요건 확인](/sns-affiliate-loop/ko/2026/12/09/iteration-074-video-edit-pc/)도 참고하세요.
 
-관련 기사로서 [재택근무의 노트북 PC와 데스크톱 PC — 용도별의 고르는 법](/sns-affiliate-loop/ko/2026/12/09/iteration-078-home-office-pc-choice/), 재택근무의 PC 유지 관리 — 먼지·열·여유 용량의 관리도 함께 확인할 수 있습니다.
+관련 기사로서 [재택근무의 노트북 PC와 데스크톱 PC — 용도별의 고르는 법](/sns-affiliate-loop/ko/2026/12/09/iteration-078-home-office-pc-choice/), [재택근무의 PC 유지 관리 — 먼지·열·여유 용량의 관리](/sns-affiliate-loop/ko/2026/12/09/iteration-100-home-office-pc-maintenance/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

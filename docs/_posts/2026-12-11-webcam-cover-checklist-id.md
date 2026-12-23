@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menutup kamera setelah panggilan selesai, Anda mungkin mempertimbangkan memasang penutup webcam. Sebelum memilih, penting untuk memeriksa cara memasang dan cara membuka-tutupnya. Untuk pemeriksaan di sekitar kamera, lihat juga panduan webcam untuk kerja dari rumah; untuk penanganan informasi, lihat juga panduan keamanan informasi untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menutup kamera setelah panggilan selesai, Anda mungkin mempertimbangkan memasang penutup webcam. Sebelum memilih, penting untuk memeriksa cara memasang dan cara membuka-tutupnya. Untuk pemeriksaan di sekitar kamera, lihat juga [Webcam untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/); untuk penanganan informasi, lihat juga [Tindakan keamanan informasi untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

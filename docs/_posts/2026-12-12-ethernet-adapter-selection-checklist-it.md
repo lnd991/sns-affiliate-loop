@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Durante il lavoro da casa, quando il Wi-Fi cade o lo schermo si blocca, viene voglia di passare al LAN cablato. Se il notebook non ha una porta LAN, un adattatore USB Ethernet cablato è un candidato. Tuttavia, se lo si sceglie solo perché «supporta il cablato», possono sorgere disallineamenti come velocità che non arriva, dispositivo non riconosciuto o surriscaldamento. Annotiamo le porte USB del PC e la velocità della linea prima di restringere la scelta. Per il cavo LAN consulta anche [le verifiche prima di introdurre un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/); per come misurare, la checklist preliminare per la misura della velocità; per i connettori, le verifiche prima di acquistare un hub USB.
+Durante il lavoro da casa, quando il Wi-Fi cade o lo schermo si blocca, viene voglia di passare al LAN cablato. Se il notebook non ha una porta LAN, un adattatore USB Ethernet cablato è un candidato. Tuttavia, se lo si sceglie solo perché «supporta il cablato», possono sorgere disallineamenti come velocità che non arriva, dispositivo non riconosciuto o surriscaldamento. Annotiamo le porte USB del PC e la velocità della linea prima di restringere la scelta. Per il cavo LAN consulta anche [le verifiche prima di introdurre un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/); per come misurare, la [checklist preliminare per la misura della velocità](/sns-affiliate-loop/it/2026/12/12/home-network-speed-test-checklist/); per i connettori, le [verifiche prima di acquistare un hub USB](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

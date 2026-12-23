@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Nella carta millimetrata la spaziatura della griglia diventa il riferimento per le dimensioni di figure e tabelle: se decidi prima cosa scrivere e con quale precisione, riduci il lavoro di riscrittura successivo. È rassicurante misurare prima la spaziatura, verificare con una bozza se il contenuto entra in una casella e quante caselle usare, e poi scegliere. Per i diversi usi della griglia consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+Nella carta millimetrata la spaziatura della griglia diventa il riferimento per le dimensioni di figure e tabelle: se decidi prima cosa scrivere e con quale precisione, riduci il lavoro di riscrittura successivo. È rassicurante misurare prima la spaziatura, verificare con una bozza se il contenuto entra in una casella e quante caselle usare, e poi scegliere. Per i diversi usi della griglia consulta anche [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per la lettura delle misure [Controlli prima di acquistare un righello](/sns-affiliate-loop/it/2026/12/11/ruler-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 

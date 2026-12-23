@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/keyboard-pcb-hotswap-checklist/
 ---
 
-PCB hot-swap yang memungkinkan penggantian switch tanpa solder cocok untuk orang yang ingin mengubah rasa ketik sesuai selera sambil mencoba berbagai switch. Namun tidak semua switch bisa langsung dipasang; kombinasi soket di PCB dan pin switch perlu diperiksa. Setelah memahami cara memilih switch pengganti di pemeriksaan cara memilih switch keyboard dan alat untuk mencabut-memasang di pemeriksaan sebelum memakai switch puller, memilih PCB akan lebih mudah diputuskan.
+PCB hot-swap yang memungkinkan penggantian switch tanpa solder cocok untuk orang yang ingin mengubah rasa ketik sesuai selera sambil mencoba berbagai switch. Namun tidak semua switch bisa langsung dipasang; kombinasi soket di PCB dan pin switch perlu diperiksa. Setelah memahami cara memilih switch pengganti di [pemeriksaan cara memilih switch keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-selection-checklist/) dan alat untuk mencabut-memasang di [pemeriksaan sebelum memakai switch puller](/sns-affiliate-loop/id/2026/12/12/keyboard-switch-puller-checklist/), memilih PCB akan lebih mudah diputuskan.
 
 Di sini kami rangkum poin-poin yang sebaiknya dituliskan sebelum membeli PCB.
 

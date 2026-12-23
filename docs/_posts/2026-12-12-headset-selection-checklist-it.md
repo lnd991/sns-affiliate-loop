@@ -47,7 +47,7 @@ Una volta arrivato, per prima cosa si confrontano gli accessori con la scatola p
 
 Nel caso dei wireless si verifica quella che dovrebbe essere l'autonomia con una carica completa, e se si può usare mentre è in carica. Per la cancellazione del rumore si confronta acceso e spento davanti a un condizionatore o a un ventilatore, controllando la differenza percepita e se compare una sensazione di pressione all'orecchio. Per il muto del microfono si prova davvero se è in una posizione raggiungibile subito durante una riunione. Le perplessità vanno segnalate entro il termine di reso, confrontandole con le condizioni indicate.
 
-Da leggere insieme: Il microfono dell'headset non viene usato — controllare in ordine a partire dal dispositivo di input
+Da leggere insieme: [Il microfono dell'headset non viene usato — controllare in ordine a partire dal dispositivo di input](/sns-affiliate-loop/2026/12/15/iteration-149-device-headset-mic-not-used/)
 
 ## Riepilogo
 

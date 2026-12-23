@@ -45,7 +45,7 @@ Prima della trattativa, verifica una per una le sei voci seguenti e annotale in 
 
 Dopo l'accordo, verifica che preventivo, contratto e fattura riportino la stessa cifra e le stesse condizioni. Se emetti una fattura con la vecchia cifra, dovrai spiegare la differenza. Se in una richiesta successiva riappare l'importo precedente, controlla la decorrenza concordata prima di correggere. Per gli incarichi rifiutati, annota il motivo e quando riproporre, così non ripeterai la stessa spiegazione.
 
-Come articoli correlati, puoi consultare anche [Verifiche preliminari sul testo dei solleciti di pagamento da freelance](/sns-affiliate-loop/it/2026/12/12/freelance-invoice-reminder-template-checklist/) e «Conferma contrattuale per modifiche alle specifiche e richieste aggiuntive da freelance».
+Come articoli correlati, puoi consultare anche [Verifiche preliminari sul testo dei solleciti di pagamento da freelance](/sns-affiliate-loop/it/2026/12/12/freelance-invoice-reminder-template-checklist/) e [Conferma contrattuale per modifiche alle specifiche e richieste aggiuntive da freelance](/sns-affiliate-loop/it/2026/12/12/freelance-scope-change-checklist/).
 
 ## Riepilogo
 

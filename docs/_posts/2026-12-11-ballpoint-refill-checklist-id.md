@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat tinta menjadi tipis karena terus dipakai, ada cara mengganti hanya isinya tanpa mengganti badan pena. Pada isi ulang, kecocokan tipe badan pena dengan panjang isi menentukan apakah isi dapat terpasang dengan baik. Untuk memilih badan pena, lihat juga [pemeriksaan sebelum membeli bolpoin](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/); untuk pengisian tinta, lihat juga pemeriksaan sebelum membeli tinta pena fountain. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat tinta menjadi tipis karena terus dipakai, ada cara mengganti hanya isinya tanpa mengganti badan pena. Pada isi ulang, kecocokan tipe badan pena dengan panjang isi menentukan apakah isi dapat terpasang dengan baik. Untuk memilih badan pena, lihat juga [pemeriksaan sebelum membeli bolpoin](/sns-affiliate-loop/id/2026/12/11/ballpoint-pen-checklist/); untuk pengisian tinta, lihat juga [pemeriksaan sebelum membeli tinta pena fountain](/sns-affiliate-loop/id/2026/12/11/fountain-pen-ink-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

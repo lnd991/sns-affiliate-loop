@@ -32,7 +32,7 @@ Sebelum mengambil amplop, periksa item berikut secara berurutan.
 
 Sebelum menyegel, pastikan sudut dokumen tidak terlipat dan bagian perekat tidak meluber. Setelah menyegel, jika berjendela, periksa apakah alamat tidak bergeser dari posisi jendela. Jika salah menulis, untuk berikutnya tentukan dulu posisi alamat sebelum menulis.
 
-Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai stempel karet — memeriksa cara memegang alas dan perawatan, dompet dokumen sebelum digunakan, dan [pemeriksaan sebelum memakai cloud PBX — langkah memeriksa nomor dan ekstensi](/sns-affiliate-loop/id/2026/12/11/cloud-pbx-checklist/).
+Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum memakai stempel karet](/sns-affiliate-loop/id/2026/12/11/rubber-stamp-checklist/) — memeriksa cara memegang alas dan perawatan, [dompet dokumen sebelum digunakan](/sns-affiliate-loop/id/2026/12/12/document-wallet-checklist/), dan [pemeriksaan sebelum memakai cloud PBX — langkah memeriksa nomor dan ekstensi](/sns-affiliate-loop/id/2026/12/11/cloud-pbx-checklist/).
 
 ## Ringkasan
 
@@ -40,7 +40,7 @@ Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum memakai ste
 - Sebelum menyegel, periksa apakah dokumen tidak terlipat dan bagian perekat mencukupi
 - Untuk amplop berjendela, periksa posisi alamat; jika salah menulis, tentukan dulu posisinya untuk berikutnya
 
-Artikel terkait: [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/), [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/)
+Artikel terkait: [Pemeriksaan sebelum memakai templat kontrak kerja sama](/sns-affiliate-loop/2026/12/12/freelance-contract-template-checklist/), [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/)
 
 ## Referensi
 

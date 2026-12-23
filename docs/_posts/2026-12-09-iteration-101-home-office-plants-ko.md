@@ -11,7 +11,6 @@ image: "/assets/img/post-101.svg"
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
-
 ---
 
 책상에 초록이 있으면 화면에서 시선을 뗐을 때 기분을 전환하기 쉬워집니다. 한편 두는 장소나 물주기의 관리를 잘못하면 잎이 상하거나 흙과 물로 책상을 더럽히기도 합니다. 여기서는 재택근무의 책상에 식물을 둘 때의 사고방식을 정리합니다.
@@ -40,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 ## 지나친 기대를 하지 않는다
 
-화분 식물에 공기 정화 효과가 있다고 이야기되는 경우가 있지만, 실내의 공기질은 환기의 영향이 크고 식물만으로 개선되는 것이 아닙니다. 정기적인 환기와 습도·온도의 관리를 우선합니다. 책상 환경 전체의 재검토는 [데스크 정리 글](/sns-affiliate-loop/ko/2026/12/09/iteration-087-home-office-desk-organization/)에서, 휴식을 취하는 방법은 스트레칭 글도 참고하세요.
+화분 식물에 공기 정화 효과가 있다고 이야기되는 경우가 있지만, 실내의 공기질은 환기의 영향이 크고 식물만으로 개선되는 것이 아닙니다. 정기적인 환기와 습도·온도의 관리를 우선합니다. 책상 환경 전체의 재검토는 [데스크 정리 글](/sns-affiliate-loop/ko/2026/12/09/iteration-087-home-office-desk-organization/)에서, 휴식을 취하는 방법은 [스트레칭 글](/sns-affiliate-loop/ko/2026/12/09/iteration-102-home-office-stretch/)도 참고하세요.
 
 ## 정리
 

@@ -64,7 +64,7 @@ Jika evakuasi keluar rumah berbahaya, pindah ke lantai atas rumah atau ruangan y
 - Periksa sarana komunikasi (ponsel pintar, Wi-Fi portabel)
 - Sampaikan lebih awal kepada klien kemungkinan keterlambatan pekerjaan atau tidak bisa dihubungi
 - Jauhkan monitor dan PC dari jendela, dan siapkan agar dapat dipindahkan ke tempat tinggi saat banjir
-- Prioritas pekerjaan saat pemadaman listrik dapat diperiksa di persiapan bencana dan pemadaman listrik
+- Prioritas pekerjaan saat pemadaman listrik dapat diperiksa di [persiapan bencana dan pemadaman listrik](/sns-affiliate-loop/id/2026/12/12/home-office-disaster-blackout-checklist/)
 
 ## 7. Barang bawaan evakuasi
 
@@ -73,7 +73,7 @@ Jika evakuasi keluar rumah berbahaya, pindah ke lantai atas rumah atau ruangan y
 - Obat rutin, perlengkapan P3K
 - Uang tunai, kartu identitas, kartu asuransi
 - Senter, sandal
-- Jika memiliki hewan peliharaan: makanan, air, kandang, obat (lihat juga cara merawat hewan peliharaan saat bekerja dari rumah)
+- Jika memiliki hewan peliharaan: makanan, air, kandang, obat (lihat juga [cara merawat hewan peliharaan saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/home-office-pet-desk-environment-checklist/))
 
 ## 8. Komunikasi setelah evakuasi
 

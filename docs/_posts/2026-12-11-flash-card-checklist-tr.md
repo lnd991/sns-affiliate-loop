@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Ders çalışırken bilgi kartları kullanmayı düşünüyorsanız, seçmeden önce ezberleyeceğiniz kapsamı ve kartları nasıl saklayacağınızı kontrol etmek önemlidir. Boyutu ve nasıl taşıyacağınızı ezberlemek istediğiniz kapsama göre belirleyin. Bir şeylere nasıl bakacağınız için [elektronik sözlük satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/electronic-dictionary-checklist/) ve [masa üstü beyaz tahta satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) de bakabilirsiniz.
+Ders çalışırken bilgi kartları kullanmayı düşünüyorsanız, seçmeden önce ezberleyeceğiniz kapsamı ve kartları nasıl saklayacağınızı kontrol etmek önemlidir. Boyutu ve nasıl taşıyacağınızı ezberlemek istediğiniz kapsama göre belirleyin. Bir şeylere nasıl bakacağınız için [elektronik sözlük satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/electronic-dictionary-checklist/) ve [masa üstü beyaz tahta satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) de bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -37,6 +37,8 @@ Aldıktan sonra, ezberlemek istediğiniz kapsama göre kullanabildiğinizi ve sa
 - Almadan önce ezberlenecek kapsamı, boyutu, kullanım şeklini, saklamayı, taşınabilirliği ve fiyat koşullarını kontrol edin
 - Aldıktan sonra ezberlenecek kapsama göre kullanabildiğinizi ve saklama yerine sığdığını kontrol edin
 - Kullanımı zorsa kullanım ve saklama şeklinizi gözden geçirin
+
+Birlikte okunabilecekler: [Sınav günü yanınıza alacaklarınız ve akışın kontrolü — sınav kılavuzuna göre bir gün önceden hazırlama](/sns-affiliate-loop/tr/2026/12/15/learn-qualification-exam-day/)
 
 ## Kaynaklar
 

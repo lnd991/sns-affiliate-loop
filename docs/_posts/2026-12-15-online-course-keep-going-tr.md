@@ -51,11 +51,11 @@ Bir oturumluk öğrenmeyi, sonunun göründüğü büyüklükte bölün. Ölçü
 
 ## Sonda yalnızca bir satır kayıt bırakın
 
-Her oturumun sonunda kurs adını, izlenen aralığı, sonraki başlangıç konumunu ve takıldığınız terimleri tek satırda saklayın. Bir dahaki açılışta nereden izleyeceğinizi aramak zorunda kalmazsınız, 10 dakikalık öğrenmede bile kaldığınız yerden devam edersiniz. Öğrenme süresini kaydederseniz planın çok mu az mı olduğunu hafta sonunda gözden geçirebilirsiniz. Kayıt tutma biçimini öğrenme süresini kaydetme yazısında topladık.
+Her oturumun sonunda kurs adını, izlenen aralığı, sonraki başlangıç konumunu ve takıldığınız terimleri tek satırda saklayın. Bir dahaki açılışta nereden izleyeceğinizi aramak zorunda kalmazsınız, 10 dakikalık öğrenmede bile kaldığınız yerden devam edersiniz. Öğrenme süresini kaydederseniz planın çok mu az mı olduğunu hafta sonunda gözden geçirebilirsiniz. Kayıt tutma biçimini [öğrenme süresini kaydetme](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) yazısında topladık.
 
 ## Aksayan haftada "sıfıra dönmeyin"
 
-Bir hafta açamadıysanız bile ilk bölümden başlamak gerekmez. Geri dönüş, kaldığınız bölümün hemen öncesindendir ve anlaşılmayan terim çıktığında yalnızca önceki bölüme bakılır. Yeniden başlama gününü yalnızca 10 dakika diye belirleyin; bir bölüm izlemek ya da bir alıştırma çözmek yeterli. Kaldığınız yeri bulma ve yeniden başlama adımlarını çevrim içi kursa yeniden başlama yazısında ayrıntılı ele aldık.
+Bir hafta açamadıysanız bile ilk bölümden başlamak gerekmez. Geri dönüş, kaldığınız bölümün hemen öncesindendir ve anlaşılmayan terim çıktığında yalnızca önceki bölüme bakılır. Yeniden başlama gününü yalnızca 10 dakika diye belirleyin; bir bölüm izlemek ya da bir alıştırma çözmek yeterli. Kaldığınız yeri bulma ve yeniden başlama adımlarını [çevrim içi kursa yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/online-course-restart/) yazısında ayrıntılı ele aldık.
 
 ## Hızı ve ortamı kendinize göre ayarlayın
 

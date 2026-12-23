@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 저녁에는 화면의 밝기도 낮추어, 눈부심을 억제한다
 - 조명기구를 바꾸기 전에, 위치와 그림자의 들어오는 방식을 다시 본다
 
-방 전체의 환경은 재택근무의 환경 만들기 글에서, 자세와의 관계는 재택근무의 자세 글도 참고하세요.
+방 전체의 환경은 [재택근무의 환경 만들기](/sns-affiliate-loop/ko/2026/12/09/iteration-122-home-office-environment/) 글에서, 자세와의 관계는 [재택근무의 자세](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/) 글도 참고하세요.
 
 ## 출처
 

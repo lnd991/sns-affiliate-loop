@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si ricaricano più dispositivi insieme, può essere utile valutare l'introduzione di una stazione di ricarica. Prima della scelta è importante verificare i dispositivi da ricaricare e il luogo di collocazione. Per la ricarica tramite cavo consulta anche [Controlli prima di introdurre un mouse bungee](/sns-affiliate-loop/it/2026/12/12/desk-mouse-bungee-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si ricaricano più dispositivi insieme, può essere utile valutare l'introduzione di una stazione di ricarica. Prima della scelta è importante verificare i dispositivi da ricaricare e il luogo di collocazione. Per la ricarica tramite cavo consulta anche [Verifiche prima di introdurre un caricabatterie USB-C — device da caricare e cavi](/sns-affiliate-loop/it/2026/12/11/usb-charger-checklist/), per la ricarica senza fili [Verifiche prima di introdurre la ricarica a induzione — controllare la posizione e i dispositivi compatibili](/sns-affiliate-loop/it/2026/12/11/wireless-charger-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 
@@ -31,6 +31,8 @@ Prima di introdurre la stazione di ricarica verifica i seguenti punti.
 ## Verifica dopo l'introduzione
 
 Una volta introdotta, verifica che i dispositivi da ricaricare possano essere appoggiati e che la ricarica inizi. Se il luogo di collocazione non è adatto, regola la posizione. Se i cavi sono d'intralcio, rivedi la loro gestione.
+
+Come articoli correlati, puoi consultare anche [Stazione di lubrificazione per switch: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-switch-lube-station-checklist/), [Rivedere la postazione di lavoro — controllare periodicamente l'ambiente di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-110-home-office-workstation-assessment/).
 
 ## Riepilogo
 

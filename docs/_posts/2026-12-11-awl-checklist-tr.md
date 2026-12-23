@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bız, kâğıtta küçük delikler açmak veya katlama çizgileri eklemek istediğinizde işe yarar. Ucun inceliği ile tutuşunuzun dengeli olması, hedeflediğiniz noktaya ne kadar kolay isabet edeceğinizi değiştirir. Delik açan aletler için matkaplı delme aracı satın almadan önceki kontrol; kesme aletleri için de maket bıçağı satın almadan önceki kontrol işinize yarar.
+Bız, kâğıtta küçük delikler açmak veya katlama çizgileri eklemek istediğinizde işe yarar. Ucun inceliği ile tutuşunuzun dengeli olması, hedeflediğiniz noktaya ne kadar kolay isabet edeceğinizi değiştirir. Delik açan aletler için [matkaplı delme aracı satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/hole-punch-checklist/); kesme aletleri için de [maket bıçağı satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/utility-knife-checklist/) işinize yarar.
 
 ## Kullanmadan önceki kontrol maddeleri
 
@@ -37,8 +37,6 @@ Kullandıktan sonra ucunu masaya doğru bırakmadığınızı kontrol edin. Deli
 - Satın almadan önce kullanacağınız yeri, tutuşu, uç kullanımını, delik konumunu, saklamayı ve fiyat koşullarını kontrol edin
 - Kullandıktan sonra ucun yönünü kontrol edin
 - Delik açmak zorsa altına koyduğunuz şeyi sert bir yüzeyle değiştirin
-
-İlgili makaleler: [Basınçlı hava spreyi satın almadan önce: nereye sıkacağınızı ve nozulu nasıl tutacağınızı kontrol etme](/sns-affiliate-loop/tr/2026/12/11/air-duster-checklist/)
 
 ## Kaynaklar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%96%E3%82%A6%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ruang di bawah penyangga monitor sering dianggap sebagai tempat menyimpan keyboard atau dokumen, tetapi jika subwoofer dapat ditampung di sana, area kaki menjadi lebih rapi dan kabel speaker lebih mudah ditata. Namun subwoofer memiliki berat dan getaran bass yang besar, dan bagian bawah penyangga juga merupakan tempat yang sulit membuang panas, sehingga penyangga yang dirancang hanya untuk monitor mudah mengalami goyangan dan panas yang terperangkap. Dasar penyangga untuk mengangkat layar ada di pemeriksaan sebelum memasang penyangga monitor, cara memilih speaker ada di pemeriksaan sebelum memilih speaker desktop, dan jika speaker diletakkan di atas penyangga, lihat pemeriksaan sebelum memasang speaker di penyangga monitor.
+Ruang di bawah penyangga monitor sering dianggap sebagai tempat menyimpan keyboard atau dokumen, tetapi jika subwoofer dapat ditampung di sana, area kaki menjadi lebih rapi dan kabel speaker lebih mudah ditata. Namun subwoofer memiliki berat dan getaran bass yang besar, dan bagian bawah penyangga juga merupakan tempat yang sulit membuang panas, sehingga penyangga yang dirancang hanya untuk monitor mudah mengalami goyangan dan panas yang terperangkap. Dasar penyangga untuk mengangkat layar ada di [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/), cara memilih speaker ada di [pemeriksaan sebelum memilih speaker desktop](/sns-affiliate-loop/id/2026/12/12/monitor-speaker-selection-checklist/), dan jika speaker diletakkan di atas penyangga, lihat [pemeriksaan sebelum memasang speaker di penyangga monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-speaker-checklist/).
 
 Sebelum membeli, ukur dimensi luar dan berat subwoofer, lalu cocokkan dengan ukuran dalam dan kapasitas beban pada tabel spesifikasi penyangga. Dengan memeriksa enam item berikut secara berurutan, Anda dapat mengurangi penataan ulang setelah barang tiba serta goyangan dan panas yang terperangkap. Artikel ini berisi iklan afiliasi (tautan produk).
 
@@ -47,12 +47,6 @@ Setelah tiba, pertama periksa goyangan penyangga dan bahan anti-selip pada kaki 
 - Sebelum membeli, periksa enam hal dengan hasil pengukuran: dimensi subwoofer, kapasitas beban, penanganan getaran, pembuangan panas, ukuran pemasangan, dan biaya
 - Jika diletakkan di rak bawah, periksa kapasitas beban dan stabilitas rak; jika di lantai, periksa lebar kaki dan kemudahan terjatuh
 - Setelah dipasang, perhatikan goyangan akibat bass dan panas pelat pembuang panas; jika ada masalah, sesuaikan posisi bahan anti-getaran atau celah
-
-## Artikel terkait
-
-- AC di musim dingin
-- Membersihkan baki kabel
-- Batas beban keset kursi
 
 ## Referensi
 

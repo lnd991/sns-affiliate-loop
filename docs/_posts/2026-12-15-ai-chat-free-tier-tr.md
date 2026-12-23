@@ -60,7 +60,7 @@ Yine de bekleyemiyorsanız ücretsiz kotası olan başka bir hizmeti birlikte ku
 
 ## Ücretli plana geçme kararı
 
-Ücretli plana geçiş limitte işin durma sıklığına ve ücretsiz kotada bulunmayan özelliklerin gerekip gerekmediğine göre belirlenir. Ayda birkaç beklemeyi isteklerin bölünüşünü yeniden düzenleyerek aşmak çoğunlukla yeter. Her gün duruyorsa tutar ile kullanılabilir süreyi karşılaştırıp karar verin. Fiyat güncellendiğinde gözden geçirme adımları yapay zekâ aracının fiyat güncellemesi geldiğinde gözden geçirme adımları yazısında düzenlenmiştir.
+Ücretli plana geçiş limitte işin durma sıklığına ve ücretsiz kotada bulunmayan özelliklerin gerekip gerekmediğine göre belirlenir. Ayda birkaç beklemeyi isteklerin bölünüşünü yeniden düzenleyerek aşmak çoğunlukla yeter. Her gün duruyorsa tutar ile kullanılabilir süreyi karşılaştırıp karar verin. Fiyat güncellendiğinde gözden geçirme adımları [yapay zekâ aracının fiyat güncellemesi geldiğinde gözden geçirme adımları](/sns-affiliate-loop/tr/2026/12/15/iteration-182-ai-price-review/) yazısında düzenlenmiştir.
 
 ## Özet
 
@@ -69,7 +69,7 @@ Yine de bekleyemiyorsanız ücretsiz kotası olan başka bir hizmeti birlikte ku
 - Uzun sohbet ve büyük ekler fazla tüketir; yeni sohbet, kısa istek ve birlikte kullanımla baş edin
 - Ücretsiz kotada da öğrenim ayarı ile girilecek bilgileri kontrol edin
 
-İlgili yazılar: yapay zekâ kodlamanın ücretsiz kotasını anlamak — ne yapılabiliyor, ne eksik; yapay zekâ görsel üretiminin ücretsiz kotasını anlamak — özellik, sayı ve koşulun üç katmanıyla okumak; yapay zekâ toplantı tutanağının ücretsiz kotasını anlamak — dakika, sayı ve koşulu ayırarak okumak.
+İlgili yazılar: yapay zekâ kodlamanın ücretsiz kotasını anlamak — ne yapılabiliyor, ne eksik; [yapay zekâ görsel üretiminin ücretsiz kotasını anlamak — özellik, sayı ve koşulun üç katmanıyla okumak](/sns-affiliate-loop/tr/2026/12/15/ai-image-free-tier/); [yapay zekâ toplantı tutanağının ücretsiz kotasını anlamak — dakika, sayı ve koşulu ayırarak okumak](/sns-affiliate-loop/tr/2026/12/15/ai-minutes-free-tier/).
 
 ## Kaynaklar
 

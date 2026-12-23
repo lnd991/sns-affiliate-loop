@@ -32,6 +32,8 @@ Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 Zımbalayıcıyı aldıktan sonra belgeleri zımbayıp zımbama konumunun doğru olup olmadığını ve saklama yerine sığıp sığmadığını kontrol edin. Konum hatalıysa kullanım şeklinizi gözden geçirin. Saklama yerine sığmıyorsa koyacağınız yeri ayarlayın.
 
+İlgili makaleler olarak [kâğıt ağırlığı hazırlama öncesi kontrolü — bastırılacak belgeler ve yerleşim yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/paperweight-checklist/), [ataş hazırlama öncesi kontrolü — birleştirilecek belgeler ve yerleşim yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-clip-checklist/) da birlikte incelenebilir.
+
 ## Özet
 
 - Satın almadan önce belgelerin kapsamını, saklama yerini, zımbanın takılmasını, boyutunu, kullanımını ve fiyat koşullarını kontrol edin

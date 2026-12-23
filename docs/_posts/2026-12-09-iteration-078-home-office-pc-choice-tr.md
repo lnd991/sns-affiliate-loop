@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evde çalışırken dizüstü bilgisayar mı yoksa masaüstü bilgisayar mı seçeceğiniz, yaptığınız işe bağlıdır. Hareketliliğe ihtiyacınız varsa dizüstü bilgisayar size uygundur; genişletilebilirlik veya performans gerekiyorsa masaüstü bilgisayar uygundur. Bu yazı, işletim sistemi gereksinimlerine ve yaptığınız işe göre karar verme noktalarını düzenler. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evde çalışırken dizüstü bilgisayar mı yoksa masaüstü bilgisayar mı seçeceğiniz, yaptığınız işe bağlıdır. Hareketliliğe ihtiyacınız varsa dizüstü bilgisayar size uygundur; genişletilebilirlik veya performans gerekiyorsa masaüstü bilgisayar uygundur. Bu yazı, işletim sistemi gereksinimlerine ve yaptığınız işe göre karar verme noktalarını düzenler.
 
 ## İşletim sistemi gereksinimleri
 
@@ -39,7 +39,7 @@ Model seçmeden önce yaptığınız işi yazıya dökün.
 3. Her iki durumda da işletim sistemi destek durumunun ve çalışma gereksinimlerinin karşılandığını kontrol edin
 4. Garanti ve iade koşullarını kontrol ettikten sonra satın alma kararını verin
 
-İlgili okuma: [Evden çalışma için bilgisayar güncellemesi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) ve evden çalışma için fare ve klavye.
+İlgili okuma: [Evden çalışma için bilgisayar güncellemesi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) ve [evden çalışma için fare ve klavye](/sns-affiliate-loop/tr/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Özet
 

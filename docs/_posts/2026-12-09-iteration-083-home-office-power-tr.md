@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bu yazı, evden çalışmada kullanılan bilgisayar, monitör, yazıcı ve diğer çevre birimleri için elektrik ve priz seçimini ve güvenli kablolamanın önemli noktalarını düzenler. Ev prizinin kapasitesini aşan cihaz bağlamak, aşırı ısınma ve yangın riski oluşturur. İşte elektrik güvenliğinin temelleri ve ev ofisine uygun kablolama cihazı seçimi. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Bu yazı, evden çalışmada kullanılan bilgisayar, monitör, yazıcı ve diğer çevre birimleri için elektrik ve priz seçimini ve güvenli kablolamanın önemli noktalarını düzenler. Ev prizinin kapasitesini aşan cihaz bağlamak, aşırı ısınma ve yangın riski oluşturur. Burada elektrik güvenliğinin temelleri ve ev ofisine uygun kablolama cihazı seçimi ele alınır.
 
 ## Prizin temelleri ve yük hesabı
 

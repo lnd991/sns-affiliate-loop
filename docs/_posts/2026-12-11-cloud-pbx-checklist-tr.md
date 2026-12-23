@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bulut PBX, iş telefonu numarasını konumdan bağımsız kullanmanın bir yolu olarak kullanılabilir. Kullanmaya başlamadan önce kullanacağınız numarayı, dahili numara kapsamını ve çağrı yapma ve alma akışını doğrulamak önemlidir. Çağrı yönlendirme adımları ve müşteri görüşmelerini evden yürütme konularına da bakabilirsiniz.
+Bulut PBX, iş telefonu numarasını konumdan bağımsız kullanmanın bir yolu olarak kullanılabilir. Kullanmaya başlamadan önce kullanacağınız numarayı, dahili numara kapsamını ve çağrı yapma ve alma akışını doğrulamak önemlidir. Çağrı yönlendirme adımları için [telefon yönlendirme kullanım adımları](/sns-affiliate-loop/tr/2026/12/11/phone-forwarding-checklist/), müşteri görüşmelerini evden yürütme için [evden çalışma müşteri iletişimi](/sns-affiliate-loop/tr/2026/12/09/iteration-127-home-office-client/) yazılarına da bakabilirsiniz.
 
 ## Kullanmaya başlamadan önceki kontroller
 

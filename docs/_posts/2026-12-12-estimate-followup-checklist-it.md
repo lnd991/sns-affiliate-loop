@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Un preventivo non finisce nel momento in cui lo invii: il modo in cui ti tieni in contatto mentre l'interlocutore valuta e come registri le risposte cambia la decisione su un prossimo ordine o una revisione. Prima di pensare al testo del follow-up (il contatto dopo l'invio), se sistemi le basi di oggetto e destinatario con [Controlli prima di introdurre un modello di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), riduci la fatica di riscrivere ogni volta. Se le condizioni stanno per cambiare, [Checklist prima di rivedere e reinviare un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-revision-checklist/); per gli elementi da inserire nel preventivo originale, consulta anche Controlli prima di introdurre un modello di preventivo.
+Un preventivo non finisce nel momento in cui lo invii: il modo in cui ti tieni in contatto mentre l'interlocutore valuta e come registri le risposte cambia la decisione su un prossimo ordine o una revisione. Prima di pensare al testo del follow-up (il contatto dopo l'invio), se sistemi le basi di oggetto e destinatario con [Controlli prima di introdurre un modello di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), riduci la fatica di riscrivere ogni volta. Se le condizioni stanno per cambiare, [Checklist prima di rivedere e reinviare un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-revision-checklist/); per gli elementi da inserire nel preventivo originale, consulta anche [Controlli prima di introdurre un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/).
 
 Il follow-up non è un sollecito, ma un contatto che aggiunge materiale per aiutare l'interlocutore a decidere. Dopo aver riunito in un unico posto data di invio, data in cui vuoi la risposta e referente, decidi tempistiche e testo.
 
@@ -37,7 +37,7 @@ Per il registro delle risposte non basta leggere email e chat: scrivi per ogni p
 
 Dopo aver inviato il follow-up, verifica aprendo la mail se stai rispondendo nello stesso thread e se il preventivo allegato è l'ultima versione. Quando arriva la risposta, leggine il contenuto e, se cambiano importo o termini, decidi se preparare una revisione. Se la scadenza è passata senza risposta, non ignorarla: comunica all'interlocutore se intendi riemettere o chiudere temporaneamente la pratica. Conserva nella copia la versione approvata e la data e confrontala con gli importi di contratto o ordine: così è più difficile avere discrepanze nella fatturazione successiva.
 
-Tra gli articoli correlati puoi consultare anche Checklist per creare un preventivo, Checklist prima di presentare la dichiarazione di apertura dell'attività.
+Tra gli articoli correlati puoi consultare anche [Checklist per creare un preventivo](/sns-affiliate-loop/2026/12/13/freelance-estimate-sheet-checklist/), [Checklist prima di presentare la dichiarazione di apertura dell'attività](/sns-affiliate-loop/it/2026/12/12/opening-notification-checklist/).
 
 ## Riepilogo
 

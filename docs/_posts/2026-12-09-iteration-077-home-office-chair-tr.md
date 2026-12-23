@@ -47,7 +47,7 @@ Değiştirmeden önce, mevcut sandalyenizin uzun süreli iş için uygun olup ol
 
 Ayarlamayla çözülebiliyorsa önce ayarları gözden geçirin. Buna rağmen bel veya omuz rahatsızlığı devam ediyorsa, mola ve duruş değişikliğiyle yükü dağıtın ve sandalyeyi değiştirme adayı olarak değerlendirin.
 
-Ayrıca evden çalışma masa ortamını düzenleme kontrol listesi ve [evden çalışma masasında bitki](/sns-affiliate-loop/tr/2026/12/09/iteration-101-home-office-plants/) yazılarına da bakabilirsiniz.
+Ayrıca [evden çalışma masa ortamını düzenleme kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/) ve [evden çalışma masasında bitki](/sns-affiliate-loop/tr/2026/12/09/iteration-101-home-office-plants/) yazılarına da bakabilirsiniz.
 
 ## Özet
 

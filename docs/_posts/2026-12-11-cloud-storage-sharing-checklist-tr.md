@@ -28,7 +28,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 | Yedekleme | Buluttaki dosyalar ile cihazdaki yedeklemenin rolleri ayrı ayrı belirlendi mi? |
 | Sözleşme sonu | Sözleşme bittiğinde verilerin dışa aktarılması veya silinmesi prosedürünü biliyor musunuz? |
 
-Cihaz tarafındaki yedekleme için evden çalışmada bilgisayar yedekleme ve geri yükleme, genel veri yönetimi için evden çalışmada veri yönetimi yazılarına da bakabilirsiniz.
+Cihaz tarafındaki yedekleme için [evden çalışmada bilgisayar yedekleme ve geri yükleme](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/), genel veri yönetimi için [evden çalışmada veri yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-126-home-office-data/) yazılarına da bakabilirsiniz.
 
 ## Kullanım sırasındaki kontrol
 
@@ -39,6 +39,8 @@ Kullanım başladıktan sonra, paylaştığınız kişiler veya sorumlu kişi de
 - Kullanmadan önce paylaşım kapsamını, izinleri, ifşa ayarlarını, saklama yerini, yedekleme ile rol dağılımını ve sözleşme sonundaki durumu kontrol edin
 - Paylaştığınız kişiler veya sorumlu kişi değiştiğinde ayarları gözden geçirin ve bilgi türüne göre paylaşım kapsamını belirleyin
 - Buluttaki dosyaları cihazınızdaki yedeklemeyle birlikte kullanın ve geri yükleme imkânını hazır tutun
+
+İlgili yazı: [Telefon ve bilgisayar arasında dosya aktarma yöntemi — USB, bulut ve yakın paylaşımın kullanımı](/sns-affiliate-loop/tr/2026/12/15/iteration-153-device-smartphone-pc-transfer/)
 
 ## Kaynaklar
 

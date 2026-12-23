@@ -23,14 +23,14 @@ Dalam bekerja dari rumah, baik pekerjaan utama maupun sampingan, memanfaatkan al
 
 ## Cara memanfaatkan alat untuk kerja jarak jauh
 
-- **Kolaborasi**: Manfaatkan alat yang sesuai untuk kolaborasi dengan tim (lihat juga alat komunikasi saat bekerja dari rumah).
+- **Kolaborasi**: Manfaatkan alat yang sesuai untuk kolaborasi dengan tim (lihat juga [alat komunikasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-109-home-office-communication-tools/)).
 - **Berbagi berkas**: Integrasikan berbagi berkas dan pengelolaan dokumen agar arus informasi lancar.
-- **Manajemen proyek**: Manfaatkan alat manajemen proyek untuk memvisualisasikan tugas dan kemajuan (lihat juga manajemen waktu saat bekerja dari rumah).
+- **Manajemen proyek**: Manfaatkan alat manajemen proyek untuk memvisualisasikan tugas dan kemajuan (lihat juga [manajemen waktu saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integrasi lingkungan rumah dan alat
 
-- **Lingkungan rumah dan alat**: Integrasikan lingkungan rumah (lihat juga perancangan menyeluruh lingkungan kerja saat bekerja dari rumah) dengan pemanfaatan alat untuk meningkatkan produktivitas.
-- **Manajemen waktu dan alat**: Integrasikan manajemen waktu (lihat juga manajemen waktu saat bekerja dari rumah) dengan pemanfaatan alat untuk meningkatkan produktivitas.
+- **Lingkungan rumah dan alat**: Integrasikan lingkungan rumah (lihat juga [perancangan menyeluruh lingkungan kerja saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan pemanfaatan alat untuk meningkatkan produktivitas.
+- **Manajemen waktu dan alat**: Integrasikan manajemen waktu (lihat juga [manajemen waktu saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan pemanfaatan alat untuk meningkatkan produktivitas.
 
 ## Ringkasan
 

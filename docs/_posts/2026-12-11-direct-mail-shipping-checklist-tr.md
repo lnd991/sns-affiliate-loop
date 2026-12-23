@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Davet mektupları ve benzeri öğeleri toplu halde göndermek isterseniz, gönderim işini dışarıdan hizmet alarak yapmayı düşünebilirsiniz. Sipariş vermeden önce, gönderi nesnesi türünü, adres verilerinin nasıl işleneceğini ve gönderim zamanlamasını belirlemek önemlidir. E-posta ile davet için posta dağıtımını kullanmadan önceki kontrollere, ürünleri depolama ve gönderme için de [lojistik deposu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/logistics-warehouse-checklist/) yazısına göz atabilirsiniz. 
+Davet mektupları ve benzeri öğeleri toplu halde göndermek isterseniz, gönderim işini dışarıdan hizmet alarak yapmayı düşünebilirsiniz. Sipariş vermeden önce, gönderi nesnesi türünü, adres verilerinin nasıl işleneceğini ve gönderim zamanlamasını belirlemek önemlidir. E-posta ile davet için [posta dağıtımını kullanmadan önceki kontroller](/sns-affiliate-loop/tr/2026/12/11/mail-delivery-checklist/), ürünleri depolama ve gönderme için de [lojistik deposu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/logistics-warehouse-checklist/) yazısına göz atabilirsiniz.
 
 ## Sipariş vermeden önce kontrol edilecekler
 

@@ -38,7 +38,7 @@ L'indicazione del livello di inchiostro residuo è solo un riferimento e non cor
 
 ## Registrare i costi
 
-Per rendere visibili i costi dell'inchiostro si registrano il mese e l'importo degli acquisti. Tenendoli insieme al numero di pagine stampate, si riesce ad avere un'idea del costo di stampa mensile. Per l'organizzazione complessiva delle periferiche può essere utile anche l'articolo sull'organizzazione delle periferiche e la scelta dell'hub USB.
+Per rendere visibili i costi dell'inchiostro si registrano il mese e l'importo degli acquisti. Tenendoli insieme al numero di pagine stampate, si riesce ad avere un'idea del costo di stampa mensile. Per l'organizzazione complessiva delle periferiche può essere utile anche [Organizzare le periferiche e come scegliere un hub USB](/sns-affiliate-loop/it/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Riepilogo
 
@@ -46,7 +46,7 @@ Per rendere visibili i costi dell'inchiostro si registrano il mese e l'importo d
 - Nella scelta dell'inchiostro verificare modelli compatibili, indicazione del prezzo, condizioni di spedizione e condizioni di garanzia e reso
 - Trattare l'indicazione del residuo come riferimento e, prima delle stampe importanti, controllare e preparare un ricambio
 
-Articoli simili: [Affaticamento degli occhi nel lavoro da casa — filtro per la luce blu e come guardare lo schermo](/sns-affiliate-loop/it/2026/12/09/iteration-099-home-office-blue-light/), [Rivedere la postazione di lavoro — controllare periodicamente l'ambiente di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-110-home-office-workstation-assessment/), [PC portatile o desktop per il lavoro da casa — come scegliere in base all'uso](/sns-affiliate-loop/it/2026/12/09/iteration-078-home-office-pc-choice/)
+Articoli simili: [Affaticamento degli occhi nel lavoro da casa — filtro per la luce blu e come guardare lo schermo](/sns-affiliate-loop/it/2026/12/09/iteration-099-home-office-blue-light/), [Rivedere la postazione di lavoro — controllare periodicamente l'ambiente di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-110-home-office-workstation-assessment/), [PC portatile o desktop per il lavoro da casa — come scegliere in base all'uso](/sns-affiliate-loop/it/2026/12/09/iteration-078-home-office-pc-choice/), [Manutenzione del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-100-home-office-pc-maintenance/), [Abitudini di lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-104-home-office-productivity/)
 
 ## Fonti
 

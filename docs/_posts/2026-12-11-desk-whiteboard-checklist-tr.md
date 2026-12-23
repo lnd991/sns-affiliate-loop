@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masa üzerinde notları ve takvimi düzenlemek isterseniz, masa beyaz tahtası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve neyle yazacağınızı kontrol edin. Evde masa düzenlemesi için «Evden Çalışma Masa Düzeni» yazısına, yazma ortamını düzenlemek için de «Kitap Standı Kullanmadan Önce Kontrol» yazısına göz atabilirsiniz. 
+Masa üzerinde notları ve takvimi düzenlemek isterseniz, masa beyaz tahtası kullanmayı düşünebilirsiniz. Seçmeden önce, nereye yerleştireceğinizi ve neyle yazacağınızı kontrol edin. Evde masa düzenlemesi için [Evden Çalışma Masa Düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına, yazma ortamını düzenlemek için de [Kitap Standı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/book-stand-checklist/) yazısına göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecekler
 
@@ -31,6 +31,8 @@ Kullanmadan önce aşağıdaki noktaları kontrol edin.
 ## Kurulumdan sonra
 
 Kurduktan sonra yerleştirdiğiniz yere sığıp sığmadığını ve yazmak için kolay bir konumda olup olmadığını kontrol edin. Engel oluyorsa yerini ayarlayın. Yazmak zorsa, tahtayı yerleştirdiğiniz açıyı yeniden gözden geçirin.
+
+İlgili makale olarak [beyaz tahta silgisi satın almadan önceki kontrol — silinecek yüzey ve bakımın kontrolü](/sns-affiliate-loop/tr/2026/12/11/whiteboard-eraser-checklist/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

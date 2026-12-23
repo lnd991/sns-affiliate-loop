@@ -34,7 +34,7 @@ Su Windows Alt+Tab cambia finestra tra quelle aperte, mentre su Mac Command-Tab 
 
 Provando cinque insieme non si capisce più quale si è imparata. Decidi una a settimana e usala con consapevolezza solo per quella. Ripetendo una breve operazione una decina di volte, le dita memorizzano meglio il movimento.
 
-Anche se sbagli, con il tasto di annulla (Ctrl+Z / Command-Z) puoi ripartire. Durante l'esercizio è rassicurante imparare questi due in coppia. Per i consigli su come continuare a imparare puoi consultare anche «come continuare grazie alla riflessione sull'apprendimento».
+Anche se sbagli, con il tasto di annulla (Ctrl+Z / Command-Z) puoi ripartire. Durante l'esercizio è rassicurante imparare questi due in coppia. Per i consigli su come continuare a imparare puoi consultare anche [come continuare grazie alla riflessione sull'apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-mindset-checklist/).
 
 ## Creare un piccolo prontuario
 
@@ -52,7 +52,7 @@ Se cambi i tasti a tuo gusto fin dall'inizio, non capirai più le operazioni sta
 
 Anche sullo stesso sistema operativo un'applicazione può assegnare i tasti in modo proprio. Anche la pagina ufficiale di Apple dice che ogni applicazione ha le sue scorciatoie e che quelle valide in una possono non funzionare in un'altra. Collegando a Mac una tastiera per Windows, Alt corrisponde a Option e Ctrl o il tasto Windows corrispondono a Command (Apple). Con le tastiere giapponesi la stampa dei tasti e la posizione dei simboli differiscono dal layout inglese: ricorda i nomi mostrati nei menu invece dei caratteri, e non avrai dubbi.
 
-Se vuoi memorizzare le scorciatoie di un'applicazione specifica come il montaggio video, consulta i «punti di controllo per le scorciatoie del montaggio video».
+Se vuoi memorizzare le scorciatoie di un'applicazione specifica come il montaggio video, consulta i [punti di controllo per le scorciatoie del montaggio video](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/).
 
 ## Situazioni in cui è meglio non usarle
 

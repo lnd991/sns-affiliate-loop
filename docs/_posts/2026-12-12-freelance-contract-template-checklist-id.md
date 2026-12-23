@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20contract%20template&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Templat kontrak kerja sama adalah titik awal untuk merapikan kerangka kontrak. Namun, formulir yang beredar disusun secara umum, dan belum tentu cocok untuk pekerjaan Anda bila dipakai apa adanya. Untuk poin-poin kontrak secara keseluruhan, lihat Daftar periksa sebelum kontrak untuk pekerja lepas, untuk penanganan informasi rahasia lihat Pemeriksaan sebelum menerapkan perjanjian kerahasiaan (NDA) untuk pekerja lepas, dan untuk salinan setelah penandatanganan lihat Pemeriksaan sebelum menyimpan kontrak. Di sini dirangkum urutan pemeriksaan sejak mengambil templat sampai menandatanganinya. Artikel ini berisi iklan afiliasi (tautan produk).
+Templat kontrak kerja sama adalah titik awal untuk merapikan kerangka kontrak. Namun, formulir yang beredar disusun secara umum, dan belum tentu cocok untuk pekerjaan Anda bila dipakai apa adanya. Untuk poin-poin kontrak secara keseluruhan, lihat [Daftar periksa sebelum kontrak untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/), untuk penanganan informasi rahasia lihat [Pemeriksaan sebelum menerapkan perjanjian kerahasiaan (NDA) untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-nda-checklist/), dan untuk salinan setelah penandatanganan lihat [Pemeriksaan sebelum menyimpan kontrak](/sns-affiliate-loop/id/2026/12/11/contract-checklist/). Di sini dirangkum urutan pemeriksaan sejak mengambil templat sampai menandatanganinya. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum penerapan
 

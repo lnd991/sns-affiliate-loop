@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Gambar pelengkap flashcard bisa keluar dalam beberapa detik jika diminta ke AI dengan teks. Namun, gambar yang dihasilkan sering terlihat meyakinkan padahal jumlah atau arah bagiannya berbeda. Jika langsung dihafal, Anda menghafal bentuk yang salah. Sebelum mulai membuat, pahami situasi pemakaian gambar dan pencatatan sumber di "Hal yang perlu dicek sebelum membuat flashcard bergambar", tentukan informasi yang ditinggalkan di gambar di "Pemeriksaan sebelum membuat diagram flashcard", dan biasakan memverifikasi keluaran di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar", maka jumlah gambar yang harus dibuat ulang nanti berkurang.
+Gambar pelengkap flashcard bisa keluar dalam beberapa detik jika diminta ke AI dengan teks. Namun, gambar yang dihasilkan sering terlihat meyakinkan padahal jumlah atau arah bagiannya berbeda. Jika langsung dihafal, Anda menghafal bentuk yang salah. Sebelum mulai membuat, pahami situasi pemakaian gambar dan pencatatan sumber di [Hal yang perlu dicek sebelum membuat flashcard bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-checklist/), tentukan informasi yang ditinggalkan di gambar di [Pemeriksaan sebelum membuat diagram flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-diagram-checklist/), dan biasakan memverifikasi keluaran di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka jumlah gambar yang harus dibuat ulang nanti berkurang.
 
 ## Hal yang dicek sebelum dan sesudah dibuat
 

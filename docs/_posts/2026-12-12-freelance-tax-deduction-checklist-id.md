@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Freelancer tidak memiliki penyesuaian akhir tahun dari pemberi kerja, sehingga deduksi penghasilan pun harus dikumpulkan sendiri dan dimasukkan ke SPT tahunan. Jenis deduksi banyak, dan bila baru diingat belakangan, bukti dokumennya bisa sulit ditemukan, jadi buatlah daftar sebelum mulai menulis SPT. Untuk tahapan keseluruhan SPT tahunan, lihat pemeriksaan awal persiapan SPT tahunan freelancer; untuk perkiraan jumlah pajak, lihat daftar periksa sebelum simulasi pajak freelancer; dan untuk kuitansi sebagai dasar biaya, lihat juga pemeriksaan awal pengelolaan kuitansi freelancer.
+Freelancer tidak memiliki penyesuaian akhir tahun dari pemberi kerja, sehingga deduksi penghasilan pun harus dikumpulkan sendiri dan dimasukkan ke SPT tahunan. Jenis deduksi banyak, dan bila baru diingat belakangan, bukti dokumennya bisa sulit ditemukan, jadi buatlah daftar sebelum mulai menulis SPT. Untuk tahapan keseluruhan SPT tahunan, lihat pemeriksaan awal persiapan SPT tahunan freelancer; untuk perkiraan jumlah pajak, lihat [daftar periksa sebelum simulasi pajak freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-tax-simulation-checklist/); dan untuk kuitansi sebagai dasar biaya, lihat juga pemeriksaan awal pengelolaan kuitansi freelancer.
 
 ## Item pemeriksaan sebelum publikasi
 

@@ -28,7 +28,7 @@ Sebelum mulai digunakan, periksa hal-hal berikut.
 | Cadangan | Apakah pembagian peran antara file di cloud dan cadangan di perangkat sudah ditentukan |
 | Penanganan saat kontrak berakhir | Apakah prosedur membawa keluar atau menghapus data saat kontrak berakhir sudah dipahami |
 
-Untuk cadangan di sisi perangkat, lihat juga panduan cadangan dan pemulihan PC saat bekerja dari rumah, dan untuk pengelolaan seluruh data, lihat juga [Pengelolaan data saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/).
+Untuk cadangan di sisi perangkat, lihat juga [Backup dan pemulihan PC untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/), dan untuk pengelolaan seluruh data, lihat juga [Pengelolaan data saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-126-home-office-data/).
 
 ## Pemeriksaan saat operasional
 
@@ -39,6 +39,8 @@ Setelah operasional dimulai, tinjau kembali pengaturan berbagi ketika terjadi pe
 - Sebelum digunakan, periksa cakupan berbagi, izin, pengaturan publikasi, lokasi penyimpanan, pembagian peran dengan cadangan, dan penanganan saat kontrak berakhir
 - Ketika pihak yang diajak berbagi atau penanggung jawab berubah, tinjau pengaturan dan tentukan cakupan berbagi sesuai jenis informasi
 - Gunakan bersama file di cloud dan cadangan di perangkat, serta pastikan tersedia cara pemulihan
+
+Bacaan terkait: [Cara memindahkan file antara ponsel dan PC — membedakan penggunaan USB, cloud, dan berbagi jarak dekat](/sns-affiliate-loop/2026/12/15/iteration-153-device-smartphone-pc-transfer/)
 
 ## Referensi
 

@@ -5,7 +5,7 @@ description: "Membandingkan 4 jalur mengambil proyek kerja dari rumah dari sudut
 category: business
 translation_key: foreigner-job-acquisition-routes
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60589.svg
+image: /assets/img/post-60597.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20job%20acquisition%20routes&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
@@ -56,7 +56,7 @@ Butuh dokumen dan wawancara, tetapi Anda dapat bertemu proyek berharga tinggi da
 
 ## Penjualan langsung
 
-Se dunia yang mudah menaikkan harga tanpa biaya layanan, tetapi balasannya sedikit. Untuk detail, lihat [email penawaran penjualan langsung](/sns-affiliate-loop/id/2026/12/20/direct-sales-foreigner/).
+Dunia yang mudah menaikkan harga tanpa biaya layanan, tetapi balasannya sedikit. Untuk detail, lihat [email penawaran penjualan langsung](/sns-affiliate-loop/id/2026/12/20/direct-sales-foreigner/).
 
 ## Perkenalan
 

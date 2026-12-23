@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Harita veya grafiklerde olduğu gibi, düz bir çizgiyle çizilemeyen eğrileri elle çizmeniz gereken durumlar olur. Eğri cetvel kullanırken çizgiden önce nereye yerleştireceğinize karar vermek, birleşim yerlerini pürüzsüz yapar. Düz çizgi çizmek için cetvel satın almadan önceki kontrol; açıları kontrol etmek için gönye satın almadan önceki kontrol yazılarına bakın.
+Harita veya grafiklerde olduğu gibi, düz bir çizgiyle çizilemeyen eğrileri elle çizmeniz gereken durumlar olur. Eğri cetvel kullanırken çizgiden önce nereye yerleştireceğinize karar vermek, birleşim yerlerini pürüzsüz yapar. Düz çizgi çizmek için [cetvel satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/ruler-checklist/); açıları kontrol etmek için [gönye satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/triangle-ruler-checklist/) yazılarına bakın.
 
 ## Satın almadan önce: kontrol edilecekler
 

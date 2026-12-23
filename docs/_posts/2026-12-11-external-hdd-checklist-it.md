@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si salvano foto, documenti e altri dati, può capitare di valutare l'introduzione di un HDD esterno. Prima della scelta è importante verificare l'ambito dei dati da salvare e il metodo di connessione. Per il confronto tra supporti di archiviazione esterni consulta anche [Gancio da scrivania: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-hook-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si salvano foto, documenti e altri dati, può capitare di valutare l'introduzione di un HDD esterno. Prima della scelta è importante verificare l'ambito dei dati da salvare e il metodo di connessione. Per il confronto tra supporti di archiviazione esterni consulta anche [Controlli prima di introdurre un SSD esterno](/sns-affiliate-loop/it/2026/12/11/external-ssd-checklist/); per la gestione dei dati sul PC, [Backup e ripristino del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-081-home-office-backup/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Elementi da verificare prima dell'introduzione
 

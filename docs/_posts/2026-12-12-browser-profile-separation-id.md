@@ -47,7 +47,7 @@ Pisahkan folder akar, misalnya "Pelanggan", "Tagihan", dan "Alat kerja" untuk pe
 
 ## Kebiasaan beralih
 
-Mulai dengan membuka jendela pekerjaan, lalu tutup setelah selesai. Sebelum memasukkan informasi rahasia, periksa ikon di kanan atas, dan jangan mencampur tab dalam jendela yang sama. Di PC bersama, keluar dari akun setelah selesai. Saat berbagi layar, tab dari profil lain juga ikut terlihat, jadi ikuti juga langkah pemeriksaan keamanan berbagi layar.
+Mulai dengan membuka jendela pekerjaan, lalu tutup setelah selesai. Sebelum memasukkan informasi rahasia, periksa ikon di kanan atas, dan jangan mencampur tab dalam jendela yang sama. Di PC bersama, keluar dari akun setelah selesai. Saat berbagi layar, tab dari profil lain juga ikut terlihat, jadi ikuti juga langkah [pemeriksaan keamanan berbagi layar](/sns-affiliate-loop/2026/12/12/screen-sharing-safety-checklist/).
 
 ## Yang tidak boleh dilakukan
 
@@ -55,7 +55,7 @@ Berbagi satu akun OS lalu merasa sudah memisahkan hanya lewat profil browser. Ba
 
 ## Persiapan sebelum menghapus
 
-Menghapus profil Chrome akan menghapus bookmark, riwayat, dan kata sandi dari PC. Ekspor dulu bookmark ke HTML dan kata sandi sesuai prosedur resmi, lalu periksa juga tujuan sinkronisasi. Di Firefox, "hapus hanya pendaftaran" akan menyisakan data, sedangkan "hapus semua berkas" tidak bisa dibatalkan. Saat mengembalikan perangkat, lihat juga pembuangan aman dan pencabutan berbagi informasi untuk kerja dari rumah.
+Menghapus profil Chrome akan menghapus bookmark, riwayat, dan kata sandi dari PC. Ekspor dulu bookmark ke HTML dan kata sandi sesuai prosedur resmi, lalu periksa juga tujuan sinkronisasi. Di Firefox, "hapus hanya pendaftaran" akan menyisakan data, sedangkan "hapus semua berkas" tidak bisa dibatalkan. Saat mengembalikan perangkat, lihat juga [pembuangan aman dan pencabutan berbagi informasi untuk kerja dari rumah](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/).
 
 Sebagai artikel terkait, Anda juga dapat memeriksa [Memisahkan nomor telepon untuk pekerjaan — memilih saluran kedua, nomor 050, dan perangkat khusus](/sns-affiliate-loop/id/2026/12/12/business-phone-number/).
 

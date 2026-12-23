@@ -66,6 +66,8 @@ Toplantıdan hemen önce yalnızca şu üç noktayı kontrol edin: mikrofonunuzu
 - Kendi sesinizi test kaydıyla kontrol edin, önce mikrofon konumunu ve bağlantısını düzeltin
 - Kesilme belirtileri için videoyu durdurmanın veya kablolu bağlantının neyi değiştirdiğine bakın ve bağlantı tarafında sorun olup olmadığını değerlendirin
 
+İlgili yazılar: [Yazıcıda mürekkep tıkanıklığı ve soluk baskıyı ayırma adımları](/sns-affiliate-loop/tr/2026/12/15/iteration-150-device-printer-ink-clog/), [Web kamerası tanınmadığında kontrol adımları — bağlantı, izinler, uygulama ve sürücüyü sırayla ayırma](/sns-affiliate-loop/tr/2026/12/15/iteration-146-device-webcam-not-detected/), [Monitörde «sinyal yok» göründüğünde sorunu ayırma adımları](/sns-affiliate-loop/tr/2026/12/15/iteration-145-device-monitor-no-signal/)
+
 ## Kaynaklar
 
 - Sağlık, Çalışma ve Refah Bakanlığı «Uzaktan Çalışmanın Uygun Şekilde Başlatılması ve Yürütülmesi İçin Kılavuz»: [sayfa](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (kontrol edildi: 2026-12-11)

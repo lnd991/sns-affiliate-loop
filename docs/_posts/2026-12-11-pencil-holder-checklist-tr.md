@@ -17,7 +17,7 @@ Kalem tutucu, kısalmış bir kurşun kalemi içine takarak uzunluğunu kullanı
 
 ## Satın almadan önce kontrol edilecekler
 
-Takıktan sonra sıkıntı yaşamamak için önceden aşağıdaki maddeleri kontrol edin.
+Taktıktan sonra sıkıntı yaşamamak için önceden aşağıdaki maddeleri kontrol edin.
 
 | Kontrol maddesi | Kontrol edilecekler |
 | --- | --- |

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Se c'è spazio sotto il rialzo per monitor, puoi sistemare una lampada da tavolo davanti alla tastiera e usare più liberamente il piano. Tuttavia, se scegli solo in base all'impressione che «ci stia», possono nascere problemi: la testa della lampada urta, il cavo non esce, il calore si accumula. Per scegliere il rialzo in sé leggi le verifiche prima di acquistare un rialzo per monitor; per la lampada da sola, le verifiche prima di acquistare una lampada da scrivania con braccio e le verifiche prima di acquistare una luce da sottoscrivania. 
+Se c'è spazio sotto il rialzo per monitor, puoi sistemare una lampada da tavolo davanti alla tastiera e usare più liberamente il piano. Tuttavia, se scegli solo in base all'impressione che «ci stia», possono nascere problemi: la testa della lampada urta, il cavo non esce, il calore si accumula. Per scegliere il rialzo in sé leggi [le verifiche prima di acquistare un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per la lampada da sola, [le verifiche prima di acquistare una lampada da scrivania con braccio](/sns-affiliate-loop/it/2026/12/12/desk-lamp-arm-checklist/) e [le verifiche prima di acquistare una luce da sottoscrivania](/sns-affiliate-loop/it/2026/12/12/desk-under-desk-light-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -47,7 +47,7 @@ Lo spazio sotto il rialzo è stretto e l'aria tende a ristagnare. Le lampadine a
 
 ## Dimensioni e prezzo
 
-La larghezza del rialzo va valutata in base allo spazio che resta dopo aver messo tastiera e mouse. La profondità si ottiene sommando lampada davanti, piedini del monitor e spazio per i cavi dietro. Se alzi lo schermo con un supporto invece che con il rialzo, consulta anche [Verifiche prima di installare un rialzo per monitor con passacavi sotto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-cable-tray-checklist/). Confronta il prezzo come un unico totale di rialzo, lampada, alimentatore e prolunga e, se gli accessori non sono elencati, controlla nel manuale o dal rivenditore.
+La larghezza del rialzo va valutata in base allo spazio che resta dopo aver messo tastiera e mouse. La profondità si ottiene sommando lampada davanti, piedini del monitor e spazio per i cavi dietro. Se alzi lo schermo con un supporto invece che con il rialzo, consulta anche [Verifiche prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/). Confronta il prezzo come un unico totale di rialzo, lampada, alimentatore e prolunga e, se gli accessori non sono elencati, controlla nel manuale o dal rivenditore.
 
 ## Verifiche dopo l'installazione
 

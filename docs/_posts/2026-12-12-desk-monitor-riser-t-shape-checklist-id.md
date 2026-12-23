@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20t%20shape
 affiliate_advertiser: "Amazon"
 ---
 
-Penyangga monitor berbentuk T memiliki tiang atau kaki di tengah, dengan permukaan atas menjulur ke kiri dan kanan. Karena ujung kiri dan kanan tidak ditopang, permukaan atas mudah melengkung jika monitor atau barang kecil diletakkan di tepi, dan tiang tengah dapat menyempitkan tempat meletakkan keyboard. Membeli tanpa mengukur dimensi dapat menimbulkan masalah seperti melewati batas, kelengkungan, atau barang yang ingin diletakkan tidak muat. Pertama, tuliskan di kertas lebar dan kedalaman permukaan atas, dimensi kaki atau alas monitor, dan berat barang yang ingin diletakkan. Dasar penyangga untuk meletakkan layar ada di pemeriksaan sebelum memasang penyangga monitor; cara mengukur penyangga lebar ada di pemeriksaan sebelum memasang penyangga monitor lebar; gambaran umum memilih penyangga ada di [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Penyangga monitor berbentuk T memiliki tiang atau kaki di tengah, dengan permukaan atas menjulur ke kiri dan kanan. Karena ujung kiri dan kanan tidak ditopang, permukaan atas mudah melengkung jika monitor atau barang kecil diletakkan di tepi, dan tiang tengah dapat menyempitkan tempat meletakkan keyboard. Membeli tanpa mengukur dimensi dapat menimbulkan masalah seperti melewati batas, kelengkungan, atau barang yang ingin diletakkan tidak muat. Pertama, tuliskan di kertas lebar dan kedalaman permukaan atas, dimensi kaki atau alas monitor, dan berat barang yang ingin diletakkan. Dasar penyangga untuk meletakkan layar ada di [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); cara mengukur penyangga lebar ada di [pemeriksaan sebelum memasang penyangga monitor lebar](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wide-checklist/); gambaran umum memilih penyangga ada di [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 
@@ -41,14 +41,6 @@ Setelah tiba, cocokkan jumlah dan jenis komponen dengan daftar di petunjuk, peri
 - Sebelum pemasangan, tuliskan hasil pengukuran permukaan meja, monitor, dan barang yang akan diletakkan, lalu periksa enam item: lebar pemasangan, kapasitas beban, kelengkungan, kecocokan bagian tengah, anti-selip, dan biaya
 - Bentuk T tidak ditopang di ujung kiri-kanan, jadi baca struktur tiang dan ketebalan permukaan atas, serta sisakan cadangan untuk kapasitas beban dengan total berat
 - Setelah pemasangan, periksa goyangan dalam keadaan kosong, lalu muat monitor dan barang kecil sedikit demi sedikit sambil memeriksa kelengkungan, pergeseran, dan posisi keyboard secara berkala
-
-## Artikel terkait
-
-- AC di musim dingin
-- Membersihkan baki kabel
-- Batas beban keset kursi
-
-Artikel terkait: [Pemeriksaan sebelum memasang penyangga monitor bambu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-bamboo-checklist/), [Pemeriksaan sebelum memasang penopang monitor berbentuk L](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-l-shape-checklist/), [Pemeriksaan sebelum memakai penyangga untuk dua monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-dual-checklist/), [Pemeriksaan sebelum memasang penyangga untuk tiga monitor](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-trio-checklist/)
 
 ## Referensi
 

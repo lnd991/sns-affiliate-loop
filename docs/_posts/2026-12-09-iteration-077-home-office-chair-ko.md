@@ -48,7 +48,7 @@ affiliate_advertiser: "Amazon"
 
 조정으로 대응할 수 있는 경우는 먼저 설정을 다시 봅니다. 그래도 허리나 어깨의 부담이 계속되는 경우는 휴식과 자세의 변경으로 부담을 분산하고, 바꾸기의 검토 대상으로 합니다.
 
-관련하여 [재택근무 책상 환경을 정비하는 체크리스트](/sns-affiliate-loop/ko/2026/12/09/iteration-067-home-desk-checklist/)와 재택근무의 책상에 화분 두기도 참고하세요.
+관련하여 [재택근무 책상 환경을 정비하는 체크리스트](/sns-affiliate-loop/ko/2026/12/09/iteration-067-home-desk-checklist/)와 [재택근무의 책상에 화분 두기](/sns-affiliate-loop/ko/2026/12/09/iteration-101-home-office-plants/)도 참고하세요.
 
 ## 정리
 

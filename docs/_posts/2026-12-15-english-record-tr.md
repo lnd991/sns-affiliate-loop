@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 ## Kaydedilecek maddeyi 5'e daraltın
 
-1 satıra koyulacak olan tarih, öğrenme süresi, beceri, materyal ve alan, elden gelen yanıt olmak 5'tir. Yalnızca «İngilizce 30 dakika» yazarsanız ertesi gün ne yapacağınızı karar veremezsiniz. «15.12 20 dakika dinleme radyo dersi 3. bölüm 2. tur 8 katını duyabildim» gibi yazarsanız aynı materyalle devam mı edeceğinizi yoksa başka beceriye mi geçeceğinizi karar verebilirsiniz. Maddeyi çoğaltmak isterseniz önce bu 5'e dönersiniz. Öğrenmenin durduğu dönemde İngilizce öğrenmenin yarıda kalmasından yeniden başlama yazısında olduğu gibi önce yeniden başlama birimini küçük belirlemek önceliklidir.
+1 satıra koyulacak olan tarih, öğrenme süresi, beceri, materyal ve alan, elden gelen yanıt olmak 5'tir. Yalnızca «İngilizce 30 dakika» yazarsanız ertesi gün ne yapacağınızı karar veremezsiniz. «15.12 20 dakika dinleme radyo dersi 3. bölüm 2. tur 8 katını duyabildim» gibi yazarsanız aynı materyalle devam mı edeceğinizi yoksa başka beceriye mi geçeceğinizi karar verebilirsiniz. Maddeyi çoğaltmak isterseniz önce bu 5'e dönersiniz. Öğrenmenin durduğu dönemde [İngilizce öğrenmenin yarıda kalmasından yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/english-restart/) yazısında olduğu gibi önce yeniden başlama birimini küçük belirlemek önceliklidir.
 
 ## Beceriye göre ayırarak bırakın
 
@@ -55,7 +55,7 @@ Kaydın yeri birden çok olursa nereye yazdığınızı arama süresi çoğalır
 
 ## Haftada bir kez kayıttan sonraki eylemi belirleyin
 
-Hafta sonunda yalnızca 15 dakika o haftanın kaydını geri okuyun. Görülecek olan toplam süreden çok yapılamayanlar, aynı yerde duran materyal, becerinin yanlışlığıdır. Japonya İngilizce Yeterlilik Derneği'nin Eiken Can-do listesi CEFR ile öğretim programının düşünce temel alınıp her yeterlilik düzeyinde beceriye göre hedefleri gösterir. CEFR'in can-do tanımlarıyla birlikte kendi hedefinizi koyacağınız yerin ölçüsüne dönüşebilir. Ancak bunlar erişim düzeyinin ölçüsüdür, kendi kaydınızın yerine geçmez. Kayıtla karşılaştırıp sonraki haftanın planını yalnızca 1 tanesini değiştirin. Sürdürmenin düzeninde İngilizce öğrenmeyi sürdürmenin inceliği yazısından da yararlanın.
+Hafta sonunda yalnızca 15 dakika o haftanın kaydını geri okuyun. Görülecek olan toplam süreden çok yapılamayanlar, aynı yerde duran materyal, becerinin yanlışlığıdır. Japonya İngilizce Yeterlilik Derneği'nin Eiken Can-do listesi CEFR ile öğretim programının düşünce temel alınıp her yeterlilik düzeyinde beceriye göre hedefleri gösterir. CEFR'in can-do tanımlarıyla birlikte kendi hedefinizi koyacağınız yerin ölçüsüne dönüşebilir. Ancak bunlar erişim düzeyinin ölçüsüdür, kendi kaydınızın yerine geçmez. Kayıtla karşılaştırıp sonraki haftanın planını yalnızca 1 tanesini değiştirin. Sürdürmenin düzeninde [İngilizce öğrenmeyi sürdürmenin inceliği](/sns-affiliate-loop/tr/2026/12/15/english-keep-going/) yazısından da yararlanın.
 
 ## Kayıt sürmediğindeki ayarlama
 
@@ -74,7 +74,7 @@ Hafta sonunda yalnızca 15 dakika o haftanın kaydını geri okuyun. Görülecek
 - Biçim ve yer tek birine sabitlenir, ayda bir kez yedeklenir
 - Gözden geçirme haftada 1 kez 15 dakika, toplamdan çok «sırada değiştirilecek olan» kararlaştırılır
 
-Birlikte okunabilecekler: Çevrimiçi dersin kaydını bırakma biçimi — bitirme belgesi, makbuz ve öğrenme notunu tek yere toplamak, Video kurgunun kaydını bırakma biçimi — sonradan yeniden üretilebilir ve düzeltilebilir iş notunun hazırlanma biçimi
+Birlikte okunabilecekler: [Çevrimiçi dersin kaydını bırakma biçimi — bitirme belgesi, makbuz ve öğrenme notunu tek yere toplamak](/sns-affiliate-loop/tr/2026/12/15/online-course-record/), Video kurgunun kaydını bırakma biçimi — sonradan yeniden üretilebilir ve düzeltilebilir iş notunun hazırlanma biçimi
 
 ## Kaynaklar
 

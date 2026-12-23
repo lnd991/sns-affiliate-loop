@@ -49,7 +49,7 @@ Kendi durumunuzu şu tabloyla ayırın.
 
 Önce mikrofonun doğru bağlı olup olmadığına bakın. USB hub kullanıyorsanız hub'ı çıkarıp PC gövdesindeki başka bir USB bağlantı noktasına doğrudan takın. 3.5mm sokette Microsoft'un yönergesindeki gibi pembe mikrofon girişi, yeşil ses çıkışıdır. USB-C dönüştürücü adaptörün sese uygun olup olmadığını da doğrulayın. Bluetooth mikrofonda eşleştirmeyi ve bağlantıyı gözden geçirin.
 
-Sonra Windows'un giriş yerini doğrulayın. «Ayarlar» → «Sistem» → «Ses» → «Giriş» yolundan aygıtı seçip mikrofon testinde sesinizin göstergeye yansıyıp yansımadığına bakın. Yalnızca başka bir mikrofon seçilmiş olduğu için çözülen durumlar da olur. Bağlantı biçimi başına ayırt etme kulaklık tanınmadığında kontrol sırası yazısından da yararlanır.
+Sonra Windows'un giriş yerini doğrulayın. «Ayarlar» → «Sistem» → «Ses» → «Giriş» yolundan aygıtı seçip mikrofon testinde sesinizin göstergeye yansıyıp yansımadığına bakın. Yalnızca başka bir mikrofon seçilmiş olduğu için çözülen durumlar da olur. Bağlantı biçimi başına ayırt etme [kulaklık tanınmadığında kontrol sırası](/sns-affiliate-loop/tr/2026/12/15/headset-not-detected/) yazısından da yararlanır.
 
 ## Windows'un mikrofon iznini doğrulayın
 
@@ -65,13 +65,13 @@ Masaüstü uygulamaları listede görünmediğinden «Masaüstü uygulamaların�
 
 Windows tarafında izin verilmiş olsa da uygulama tarafında yetki yoksa kullanılamaz. Toplantı uygulamasının ayarında giriş hedefinin istediğiniz mikrofon olup olmadığına, sessize alınmış olup olmadığına bakın. Kulaklığın sessize alma düğmesini ve hizmet tarafındaki sessizi de kaldırın.
 
-Toplantı hizmetini tarayıcıda kullanıyorsanız site başına izin de gerekir. Chrome'da «Ayarlar» → «Gizlilik ve güvenlik» → «Site ayarları» → «Mikrofon» yolundan ilgili sitenin iznini ve varsayılan mikrofonu doğrulayın. Microsoft Edge'de de Windows iznine ek olarak site başına izin gerekir. Yansımıyorsa tarayıcıyı ya da PC'yi yeniden başlatın. Uygulama tarafındaki giriş yerinin düşünce biçimi kulaklığın mikrofonunun kullanılmaması yazısında da değinilir.
+Toplantı hizmetini tarayıcıda kullanıyorsanız site başına izin de gerekir. Chrome'da «Ayarlar» → «Gizlilik ve güvenlik» → «Site ayarları» → «Mikrofon» yolundan ilgili sitenin iznini ve varsayılan mikrofonu doğrulayın. Microsoft Edge'de de Windows iznine ek olarak site başına izin gerekir. Yansımıyorsa tarayıcıyı ya da PC'yi yeniden başlatın. Uygulama tarafındaki giriş yerinin düşünce biçimi [kulaklığın mikrofonunun kullanılmaması](/sns-affiliate-loop/tr/2026/12/15/iteration-149-device-headset-mic-not-used/) yazısında da değinilir.
 
 ## Sürücüyle ve başka PC ile ayırt edin
 
 Buraya kadar düzelmediyse sürücüyü yeniden kurun. Aygıt Yöneticisi'nde «Ses, görüntü ve oyun denetleyicileri»ni genişletip ses aygıtına sağ tıklayarak «Aygıtı kaldır»ı seçin. «Bu aygıt için sürücü yazılımını sil» kutusunu işaretleyip çalıştırın ve PC'yi yeniden başlatın. Yeniden kurulmazsa «Eylem» → «Donanım değişikliklerini tara» işlemini çalıştırıp «Sürücüyü güncelleştir»le güncel tutun.
 
-Hâlâ olmuyorsa aynı mikrofonu başka bir PC'de deneyin. Başka PC'de tanınıyorsa sorun PC tarafındadır, hiçbir PC'de tanınmıyorsa sorun mikrofon tarafındadır. Denediğiniz adımları ve hata gösterimini üreticinin desteğine bildirip danışın. Yenileme öncesi kontrol PC mikrofonunun kurulum öncesi kontrolü yazısından da yararlanır.
+Hâlâ olmuyorsa aynı mikrofonu başka bir PC'de deneyin. Başka PC'de tanınıyorsa sorun PC tarafındadır, hiçbir PC'de tanınmıyorsa sorun mikrofon tarafındadır. Denediğiniz adımları ve hata gösterimini üreticinin desteğine bildirip danışın. Yenileme öncesi kontrol [PC mikrofonunun kurulum öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/) yazısından da yararlanır.
 
 ## Özet
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Masa altı, sandalyenin oturma yüzeyi ve diz hareketleriyle çekmecelerin açılıp kapanmasının üst üste geldiği bir yerdir. Depolamayı koymadan önce bacakların iç tarafında ne kadar boşluk olduğunu ve çekmece çekildiğinde ne kadar öne çıktığını ölçerseniz yerleştirme yerinde kararsız kalmazsınız. Çekmecenin iç düzeni için çekmece düzenleyici hazırlama öncesi kontrol listesine, kabloların toplanması için kablo tepsisi hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Masa altı, sandalyenin oturma yüzeyi ve diz hareketleriyle çekmecelerin açılıp kapanmasının üst üste geldiği bir yerdir. Depolamayı koymadan önce bacakların iç tarafında ne kadar boşluk olduğunu ve çekmece çekildiğinde ne kadar öne çıktığını ölçerseniz yerleştirme yerinde kararsız kalmazsınız. Çekmecenin iç düzeni için [çekmece düzenleyici hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/drawer-organizer-checklist/), kabloların toplanması için [kablo tepsisi hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/cable-tray-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 
@@ -33,7 +33,7 @@ Yerleştirme yerini belirlemeden önce aşağıdaki maddeleri kontrol edin.
 
 Yerleştirdikten sonra sandalyede otururken çekmeceyi açıp kapatın; dize veya ayak parmaklarına çarpıp çarpmadığına bakın. Çarpıyorsa depolamayı sağa sola kaydırın ya da yüksekliğini değiştirip bacakların dışına alın. Kablolar sıkışıyorsa kabloyu depolamanın arka tarafına doğru yeniden geçirin.
 
-İlgili yazılar: Masanın sallanmasını düzeltmeden önceki kontrol — bacak ile zeminin temas noktalarını sırayla incelemek
+İlgili yazılar: [Masanın sallanmasını düzeltmeden önceki kontrol — bacak ile zeminin temas noktalarını sırayla incelemek](/sns-affiliate-loop/tr/2026/12/15/desk-wobble-fix/)
 
 ## Özet
 

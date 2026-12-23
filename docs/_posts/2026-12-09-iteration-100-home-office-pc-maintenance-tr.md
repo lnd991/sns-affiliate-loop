@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışma için bilgisayarı her gün kullanıyorsanız toz birikir, egzoz hava akışı kötüleşir ve boş alan azalır. Büyük bir sorun çıkana kadar beklemek yerine durumunu düzenli kontrol etmek, işinizin kesintiye uğramasını azaltabilir. Burada rutin olarak yapabileceğiniz bakımı düzenliyoruz. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışma için bilgisayarı her gün kullanıyorsanız toz birikir, egzoz hava akışı kötüleşir ve boş alan azalır. Büyük bir sorun çıkana kadar beklemek yerine durumunu düzenli kontrol etmek, işinizin kesintiye uğramasını azaltabilir. Burada rutin olarak yapabileceğiniz bakımı düzenliyoruz.
 
 ## Donanım temizliği
 
@@ -28,7 +28,7 @@ Evden çalışma için bilgisayarı her gün kullanıyorsanız toz birikir, egzo
 - **Boş alan**: Geçici dosyaları ve kullanılmayan uygulamaları düzenleyin. Boş alan aşırı azsa güncellemeler ve işiniz aksayabilir.
 - **Başlangıç uygulamaları**: Görev Yöneticisi'nden otomatik başlayan uygulamaları kontrol edin ve gereksiz olanları devre dışı bırakın.
 - **Antivirüs**: Tanımları güncel tutun ve düzenli tarama yapın. Tarama bilgisayarı yavaşlatabilir.
-- **Yedekleme**: Önemli dosyaları harici diske veya buluta kaydedin. Yedekleme için yedekleme makalesine de bakabilirsiniz.
+- **Yedekleme**: Önemli dosyaları harici diske veya buluta kaydedin. Yedekleme için [yedekleme makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/) de bakabilirsiniz.
 
 ## Isı ve güç ile ilgili notlar
 
@@ -46,8 +46,6 @@ Dizüstü bilgisayar yatak veya minderde kullanılırsa egzoz delikleri kapanır
 - İşletim sistemini ve uygulamaları güncelleyin, boş alanı ve başlangıç uygulamalarını kontrol edin
 - Egzoz deliklerini kapatmayın; anormal ses veya güç kaybı varsa kullanmayı bırakın
 - Haftalık, aylık ve yıllık sıklık belirleyin, yedekleme ve kontrolleri sürdürün
-
-İlgili makaleler: [Evden çalışırken çalışma alışkanlıkları — işe başlama ve bitirme rutinleri](/sns-affiliate-loop/tr/2026/12/09/iteration-104-home-office-productivity/), [Evden çalışırken yazdırma maliyetlerinin yönetimi — mürekkep seçimi ve kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/11/printer-ink-cost-management/), [Evden çalışma için dizüstü veya masaüstü bilgisayar — kullanım amacına göre seçim](/sns-affiliate-loop/tr/2026/12/09/iteration-078-home-office-pc-choice/)
 
 ## Kaynaklar
 

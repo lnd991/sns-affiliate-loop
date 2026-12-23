@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si vendono prodotti come seconda attività, l'apertura di un negozio online richiede non solo la registrazione dei prodotti, ma anche la preparazione di pagamenti, spedizioni e gestione delle richieste. Organizzare in anticipo i punti da verificare permette di prevenire problemi dopo l'inizio delle vendite. Per l'acquisizione del dominio consulta anche la procedura per ottenere il dominio del sito web per il lavoro da casa, e per il contratto del server la [procedura di verifica prima del contratto di server in affitto](/sns-affiliate-loop/it/2026/12/11/rental-server-contract-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si vendono prodotti come seconda attività, l'apertura di un negozio online richiede non solo la registrazione dei prodotti, ma anche la preparazione di pagamenti, spedizioni e gestione delle richieste. Organizzare in anticipo i punti da verificare permette di prevenire problemi dopo l'inizio delle vendite. Per l'acquisizione del dominio consulta anche [Dominio per il sito web dell'attività secondaria: procedura di verifica di registrazione e rinnovo](/sns-affiliate-loop/it/2026/12/11/domain-registration-checklist/), e per il contratto del server la [procedura di verifica prima del contratto di server in affitto](/sns-affiliate-loop/it/2026/12/11/rental-server-contract-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'apertura
 

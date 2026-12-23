@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/laptop-battery-care-checklist/
 ---
 
-Laptop sering dipakai terus-menerus dengan adaptor terpasang, sehingga kondisi baterai mudah terabaikan. Baterai lithium-ion lebih mudah menurun karena panas dan karena terus-menerus berada pada kondisi terisi sangat tinggi atau sangat rendah. Karena itu, sebelum meninjau cara penanganan, periksa kebiasaan pengisian, tempat pemakaian, dan pengaturan daya. Untuk dasar-dasar pengisian, pemeriksaan kebiasaan pengisian smartphone; untuk cara berpikir pembuangan panas, pemeriksaan sebelum memakai kipas stand laptop; untuk pemeriksaan adaptor, [pemeriksaan sebelum memakai adaptor USB-C](/sns-affiliate-loop/id/2026/12/11/usb-charger-checklist/) juga bisa menjadi referensi.
+Laptop sering dipakai terus-menerus dengan adaptor terpasang, sehingga kondisi baterai mudah terabaikan. Baterai lithium-ion lebih mudah menurun karena panas dan karena terus-menerus berada pada kondisi terisi sangat tinggi atau sangat rendah. Karena itu, sebelum meninjau cara penanganan, periksa kebiasaan pengisian, tempat pemakaian, dan pengaturan daya. Untuk dasar-dasar pengisian, pemeriksaan kebiasaan pengisian smartphone; untuk cara berpikir pembuangan panas, [pemeriksaan sebelum memakai kipas stand laptop](/sns-affiliate-loop/id/2026/12/12/laptop-stand-fan-checklist/); untuk pemeriksaan adaptor, [pemeriksaan sebelum memakai adaptor USB-C](/sns-affiliate-loop/id/2026/12/11/usb-charger-checklist/) juga bisa menjadi referensi.
 
 ## Poin pemeriksaan sebelum pemakaian
 

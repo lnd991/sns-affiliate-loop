@@ -43,7 +43,7 @@ Sebelum mulai bekerja, periksa kecerahan permukaan kerja dan layar, serta perala
 
 Dalam panduan, jika pekerjaan menggunakan layar dan keyboard terus-menerus dilakukan 4 jam atau lebih per hari, pengusaha diminta menyelenggarakan pemeriksaan kesehatan untuk pekerjaan dengan peralatan informasi. Jika pola kerja Anda termasuk, konfirmasikan kepada pemberi kerja atau pihak pemesan kontrak. Jika nyeri mata atau bahu berlanjut, konsultasikan ke fasilitas kesehatan, jangan memutuskan sendiri.
 
-Sebagai referensi terkait, lihat juga kursi untuk bekerja dari rumah dan konsentrasi saat bekerja dari rumah.
+Sebagai referensi terkait, lihat juga [kursi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/) dan [konsentrasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/).
 
 ## Ringkasan
 

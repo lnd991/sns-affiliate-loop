@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Günün sonunda kısa bir kayıt bırakmak, ertesi sabahı planlamayı kolaylaştırır. Günlük rapor, ne zaman neyi yazacağınıza ve neyi devredeceğinize karar verdiğinizde daha uzun ömürlü olur. Haftalık özet için haftalık rapor satın almadan önceki kontrol; toplantı notları için tutanak satın almadan önceki kontrol yazılarına da bakın.
+Günün sonunda kısa bir kayıt bırakmak, ertesi sabahı planlamayı kolaylaştırır. Günlük rapor, ne zaman neyi yazacağınıza ve neyi devredeceğinize karar verdiğinizde daha uzun ömürlü olur. Haftalık özet için [haftalık rapor satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/weekly-report-checklist/); toplantı notları için [tutanak satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/11/minutes-checklist/) yazılarına da bakın.
 
 ## Gün bitmeden önce kontrol edilecekler
 
@@ -28,7 +28,7 @@ Günün sonunda kısa bir kayıt bırakmak, ertesi sabahı planlamayı kolaylaş
 
 ## Ertesi sabahki kontrol
 
-Gönderilen kaydı ertesi sabah okuyup devredilen maddelerin güncel planlarınızla uyuşup uyuşmadığına bakın. Sayıların birimleri tutarsızsa kullanmadan önce tek bir birime hizalayın. Atlanan bir şey varsa ekleyip aynı gün yeniden gönderin.
+Gönderilen kaydı ertesi sabah okuyup devredilen maddelerin güncel planlarınızla uyuşup uyuşmadığına bakın. Sayıların birimleri tutarsızsa kullanmadan önce 1 birime hizalayın. Atlanan bir şey varsa ekleyip aynı gün yeniden gönderin.
 
 ## Özet
 

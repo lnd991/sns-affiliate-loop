@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Nelle attività che vendono prodotti, la conservazione e la spedizione da casa possono diventare un peso. Quando si valuta l'uso di un magazzino logistico, è importante verificare in anticipo le merci da stoccare, il flusso di entrata e uscita e le condizioni del contratto. Per l'apertura di un negozio consulta anche [Procedure di verifica per l'apertura di un negozio online — controlli prima di iniziare a vendere prodotti](/sns-affiliate-loop/it/2026/12/11/online-shop-setup-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nelle attività che vendono prodotti, la conservazione e la spedizione da casa possono diventare un peso. Quando si valuta l'uso di un magazzino logistico, è importante verificare in anticipo le merci da stoccare, il flusso di entrata e uscita e le condizioni del contratto. Per l'apertura di un negozio consulta anche [Procedure di verifica per l'apertura di un negozio online — controlli prima di iniziare a vendere prodotti](/sns-affiliate-loop/it/2026/12/11/online-shop-setup-checklist/); per la preparazione dell'indirizzo, [Controlli prima di usare un ufficio virtuale](/sns-affiliate-loop/it/2026/12/11/virtual-office-address-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Voci da verificare prima dell'utilizzo
 
@@ -31,6 +31,8 @@ Prima di usare il servizio, verifica le seguenti voci.
 ## Verifiche dopo l'inizio dell'utilizzo
 
 Una volta iniziato l'utilizzo, verifica che il flusso di entrata e uscita corrisponda al flusso degli ordini. Se il tipo o la quantità delle merci da stoccare cambia, verifica le condizioni prima dell'utilizzo. Tratta i dati dei destinatari nell'ambito necessario all'attività e rivedi il trattamento delle informazioni quando non servono più.
+
+Articoli correlati: [Controlli prima di utilizzare i contratti elettronici](/sns-affiliate-loop/it/2026/12/11/electronic-contract-checklist/), [Verifiche prima di usare uno spazio in affitto](/sns-affiliate-loop/it/2026/12/11/rental-space-checklist/), [Conservazione ed eliminazione di registrazioni video, audio e trascrizioni delle riunioni online](/sns-affiliate-loop/it/2026/12/12/meeting-recording-retention-and-deletion/).
 
 ## Riepilogo
 

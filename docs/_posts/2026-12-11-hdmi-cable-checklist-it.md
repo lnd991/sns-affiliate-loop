@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando colleghi un dispositivo a un display, il tipo di connettore e la lunghezza del cavo HDMI influiscono sull'usabilità. Prima della scelta è importante verificare la distanza tra il dispositivo da collegare e la posizione. Per gli altri cavi consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando colleghi un dispositivo a un display, il tipo di connettore e la lunghezza del cavo HDMI influiscono sull'usabilità. Prima della scelta è importante verificare la distanza tra il dispositivo da collegare e la posizione. Per gli altri cavi consulta anche [Controlli prima di acquistare un cavo USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-cable-checklist/), e per l'ambiente di connessione [Controlli prima di installare un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

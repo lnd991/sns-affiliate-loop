@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Eski bir monitörü veya projektörü bağlarken VGA konektörü gerekebilir. Konektörün vida ile sabitlenebilmesi, kablonun çıkmasını veya görüntünün kesilmesini önlemeye yardımcı olur. Başka konektörler için DisplayPort kablosu kullanmadan önce kontrol, HDMI için HDMI kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Eski bir monitörü veya projektörü bağlarken VGA konektörü gerekebilir. Konektörün vida ile sabitlenebilmesi, kablonun çıkmasını veya görüntünün kesilmesini önlemeye yardımcı olur. Başka konektörler için [DisplayPort kablosu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/displayport-cable-checklist/), HDMI için [HDMI kablosu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/hdmi-cable-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Bağladıktan sonra vidaları hafifçe sıkın; ekranın görüntü verip vermediğine ve renklerin kayıp kaymadığına bakın. Görüntü gelmiyorsa konektörü yeniden takın. Renkler yayılıyorsa kablo uzunluğunun uygun olup olmadığını gözden geçirin.
 
-İlgili yazı olarak «USB uzatma kablosu kullanmadan önce kontrol — konektörün şekli ve uzunluğun kontrolü» yazısını birlikte inceleyebilirsiniz.
+İlgili yazı olarak [«USB uzatma kablosu kullanmadan önce kontrol — konektörün şekli ve uzunluğun kontrolü»](/sns-affiliate-loop/tr/2026/12/11/usb-extension-checklist/) yazısını birlikte inceleyebilirsiniz.
 
 ## Özet
 

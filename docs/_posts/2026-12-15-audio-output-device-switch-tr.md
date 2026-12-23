@@ -66,7 +66,7 @@ Bluetooth kulaklıklar güç kapatılıp açıldığında veya uyku modundan dö
 - Bağlantı sırasını düzenleyin, kullanılmayan çıkışları devre dışı bırakın
 - Bluetooth'da kesip yeniden bağlanarak varsayılanı yeniden sabitleyin
 
-Kulaklık seçiminde evden çalışmada kulaklık seçimi, mikrofon tarafında bilgisayar mikrofonu edinim öncesi kontrolü, bütün ses kontrolünde web toplantısının ses kontrolü yazıları da yararlı olur.
+Kulaklık seçiminde [evden çalışmada kulaklık seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/), mikrofon tarafında [bilgisayar mikrofonu edinim öncesi kontrolü](/sns-affiliate-loop/tr/2026/12/11/pc-microphone-checklist/), bütün ses kontrolünde [web toplantısının ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazıları da yararlı olur.
 
 ## Kaynaklar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja di meja pada musim dingin, Anda mungkin mempertimbangkan menggunakan penghangat kaki. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara mengambil sumber daya. Untuk cara meletakkan kaki, lihat juga panduan pijakan kaki; untuk perangkat di sekitar meja, lihat juga panduan pelembap udara meja. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja di meja pada musim dingin, Anda mungkin mempertimbangkan menggunakan penghangat kaki. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara mengambil sumber daya. Untuk cara meletakkan kaki, lihat juga panduan [pijakan kaki](/sns-affiliate-loop/id/2026/12/11/footrest-checklist/); untuk perangkat di sekitar meja, lihat juga panduan [pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 
@@ -38,7 +38,7 @@ Setelah digunakan, periksa apakah bisa diletakkan di dekat kaki dan apakah kabel
 - Setelah digunakan, periksa apakah bisa diletakkan di dekat kaki dan apakah kabel tidak mengganggu
 - Jika tempat meletakkannya tidak cocok, sesuaikan posisinya
 
-Artikel terkait: [Memeriksa sebelum memasang penghangat cangkir — tempat meletakkan dan sumber daya](/sns-affiliate-loop/id/2026/12/11/cup-warmer-checklist/)
+Artikel terkait: [Memeriksa sebelum memasang penghangat cangkir — tempat meletakkan dan sumber daya](/sns-affiliate-loop/id/2026/12/11/cup-warmer-checklist/), [Pemeriksaan sebelum menggunakan penghangat meja — memastikan tempat meletakkan dan sumber daya](/sns-affiliate-loop/id/2026/12/11/desk-heater-checklist/), [Pemeriksaan sebelum menggunakan perangkat rumah pintar — cara memasukkannya ke lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/11/smart-home-device-checklist/)
 
 ## Referensi
 

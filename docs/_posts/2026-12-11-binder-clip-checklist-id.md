@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menyatukan dan merapikan dokumen, Anda mungkin mempertimbangkan untuk memakai klip penjepit ganda. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dijepit dan tempat penempatannya. Untuk penyimpanan klip, lihat juga pemeriksaan sebelum membeli kotak klip; untuk cara menyatukan dokumen, lihat juga pemeriksaan sebelum membeli stapler. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menyatukan dan merapikan dokumen, Anda mungkin mempertimbangkan untuk memakai klip penjepit ganda. Sebelum memilih, penting untuk memeriksa cakupan dokumen yang akan dijepit dan tempat penempatannya. Untuk penyimpanan klip, lihat juga [pemeriksaan sebelum membeli kotak klip](/sns-affiliate-loop/id/2026/12/11/clip-case-checklist/); untuk cara menyatukan dokumen, lihat juga [pemeriksaan sebelum membeli stapler](/sns-affiliate-loop/id/2026/12/11/stapler-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 
@@ -32,7 +32,7 @@ Sebelum membeli, periksa hal-hal berikut.
 
 Setelah klip dipakai, jepit dokumen lalu pastikan dokumen mudah dirapikan dan klip muat di tempat penempatan. Jika dokumen sulit dirapikan, tinjau kembali cakupan dokumen yang dijepit. Jika klip sulit dilepas, tinjau kembali cara melepasnya.
 
-Sebagai artikel terkait, Anda juga dapat melihat pemeriksaan sebelum membeli klip kertas — dokumen yang dirapikan dan tempat penempatan, serta pemeriksaan sebelum membeli pemberat kertas — dokumen yang ditahan dan tempat penempatan.
+Sebagai artikel terkait, Anda juga dapat melihat [pemeriksaan sebelum membeli klip kertas — dokumen yang dirapikan dan tempat penempatan](/sns-affiliate-loop/id/2026/12/11/paper-clip-checklist/), serta [pemeriksaan sebelum membeli pemberat kertas — dokumen yang ditahan dan tempat penempatan](/sns-affiliate-loop/id/2026/12/11/paperweight-checklist/).
 
 ## Ringkasan
 

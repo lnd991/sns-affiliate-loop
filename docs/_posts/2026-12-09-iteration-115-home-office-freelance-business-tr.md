@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Evden çalışma veya yan işten gelir elde eden serbest çalışanlar için gider kaydı ve fatura işlemleri, işletmeyi koruyan önemli pratik görevlerdir. Uygun gider kaydı ve akıcı bir fatura akışı, vergi sorunlarını ve işletmenin yürütülmesindeki karışıklığı önler. Bu makale, evden çalışırken gider yönetimi ve fatura işlemleri için pratik adımlar önerir. Bu makale iş ortağı reklamı (ürün bağlantıları) içerir.
+Evden çalışma veya yan işten gelir elde eden serbest çalışanlar için gider kaydı ve fatura işlemleri, işletmeyi koruyan önemli pratik görevlerdir. Uygun gider kaydı ve akıcı bir fatura akışı, vergi sorunlarını ve işletmenin yürütülmesindeki karışıklığı önler. Bu makale, evden çalışırken gider yönetimi ve fatura işlemleri için pratik adımlar önerir.
 
 ## Gider kaydının temelleri
 
@@ -24,7 +24,7 @@ Evden çalışma veya yan işten gelir elde eden serbest çalışanlar için gid
 
 - **Masa ortamı harcamaları**: Evden çalışmak için alınan bilgisayar, monitör, sandalye, masa ve aksesuarların (bkz. [Ergonomik aksesuarlar](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) iş amaçlı olup olmadığını kontrol edin ve iş gideri olarak kaydedilip kaydedilemeyeceğine karar verin.
 - **Cihaz ve mobilya alımı**: Çalışma şeklinizi iyileştirmek için yapılan harcamaların iş gideri sayılıp sayılmayacağı, kişisel ve iş kullanımı arasındaki orana göre değerlendirilir. Oransal hesaplama gerekebilir.
-- **İletişim giderleri**: Pahalı iletişim kurulumları (bkz. [Ev fiber hattı siparişi vermeden önce kontrol edilecek dört şey](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/)), internet hatları ve mobil iletişimin iş kullanım payını kaydedin.
+- **İletişim giderleri**: Pahalı iletişim kurulumları (bkz. [Ev fiber hattı siparişi vermeden önce kontrol edilecek 4 nokta](/sns-affiliate-loop/tr/2026/12/09/iteration-068-home-internet-line/)), internet hatları ve mobil iletişimin iş kullanım payını kaydedin.
 
 ## Pratik fatura işlemleri
 

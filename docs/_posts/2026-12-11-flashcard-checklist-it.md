@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Se si divide ciò che si vuole imparare in piccole carte, diventa più facile portarle con sé e rileggerle. La comodità delle carte per vocaboli cambia a seconda che siano decisi la quantità da scrivere su ciascuna carta e il modo di rilegarle. Per come riassumere in un quaderno consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
+Se si divide ciò che si vuole imparare in piccole carte, diventa più facile portarle con sé e rileggerle. La comodità delle carte per vocaboli cambia a seconda che siano decisi la quantità da scrivere su ciascuna carta e il modo di rilegarle. Per come riassumere in un quaderno consulta anche [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per marcare e rileggere [Controlli prima di acquistare un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 Sfoglia le carte e controlla se riesci a rimetterle nell'ordine in cui le hai rilegate. Se è difficile rimetterle in ordine, prima di rilegare disponile e verifica la sequenza. Se scrivere è scomodo, riduci la quantità per carta.
 
-Come articoli correlati puoi consultare anche [i controlli prima dell'acquisto di schede mnemoniche: ambito da memorizzare e conservazione](/sns-affiliate-loop/it/2026/12/11/flash-card-checklist/) e i controlli prima dell'acquisto di un dizionario di giapponese: parole da cercare e come consultarlo.
+Come articoli correlati puoi consultare anche [i controlli prima dell'acquisto di schede mnemoniche: ambito da memorizzare e conservazione](/sns-affiliate-loop/it/2026/12/11/flash-card-checklist/) e i [controlli prima dell'acquisto di un dizionario monolingue giapponese](/sns-affiliate-loop/it/2026/12/11/japanese-dictionary-checklist/): parole da cercare e come consultarlo.
 
 ## Riepilogo
 

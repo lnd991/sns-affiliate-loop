@@ -62,7 +62,7 @@ Letakkan di posisi yang dapat dijangkau bahkan saat bekerja.
 - Jika tercium bau gas, jangan menggunakan api
 - Periksa kondisi listrik, gas, dan air
 - Tetap di tempat aman untuk bersiap menghadapi gempa susulan
-- Persiapkan air, makanan, penerangan, dan alat komunikasi untuk menghadapi pemadaman listrik (Persiapan bencana dan pemadaman listrik)
+- Persiapkan air, makanan, penerangan, dan alat komunikasi untuk menghadapi pemadaman listrik ([Persiapan bencana dan pemadaman listrik](/sns-affiliate-loop/id/2026/12/12/home-office-disaster-blackout-checklist/))
 - Perkirakan bahwa telepon dan internet akan sulit tersambung
 - Periksa informasi dari sumber resmi seperti pemerintah daerah dan Badan Meteorologi Jepang
 - Di lantai tinggi, furnitur dan perabot bisa bergerak besar akibat getaran gempa periode panjang

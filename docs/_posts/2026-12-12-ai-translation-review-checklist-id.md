@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Terjemahan AI bisa membuat draf materi atau email dalam waktu singkat, tetapi di sisi lain masih meninggalkan makna yang hilang, istilah yang tidak konsisten, dan ungkapan yang tidak wajar. Untuk dokumen yang dikirim ke mitra usaha atau tulisan yang dipublikasikan, menetapkan urutan pemeriksaan sebelum pemakaian akan mengurangi kelalaian. Untuk pemilihan alat, cara memilih alat penulisan artikel AI juga bisa menjadi rujukan; untuk penanganan informasi rahasia, daftar periksa penggunaan AI chat secara aman juga bisa menjadi rujukan.
+Terjemahan AI bisa membuat draf materi atau email dalam waktu singkat, tetapi di sisi lain masih meninggalkan makna yang hilang, istilah yang tidak konsisten, dan ungkapan yang tidak wajar. Untuk dokumen yang dikirim ke mitra usaha atau tulisan yang dipublikasikan, menetapkan urutan pemeriksaan sebelum pemakaian akan mengurangi kelalaian. Untuk pemilihan alat, [cara memilih alat penulisan artikel AI](/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/) juga bisa menjadi rujukan; untuk penanganan informasi rahasia, [daftar periksa penggunaan AI chat secara aman](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/) juga bisa menjadi rujukan.
 
 ## 1. Tentukan tujuan dan pembaca
 

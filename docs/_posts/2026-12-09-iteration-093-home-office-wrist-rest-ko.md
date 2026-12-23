@@ -48,7 +48,7 @@ affiliate_advertiser: "Catchy"
 - 데스크 매트 위에서 마우스가 너무 미끄러울 때는 마우스패드를 병용한다
 - 정기적으로 커버를 빨고 먼지를 닦아낸다
 
-관련하여 [마우스와 키보드의 선택 방법](/sns-affiliate-loop/ko/2026/12/09/iteration-088-home-office-input-devices/)과 책상 높이와 자세도 참고하세요.
+관련하여 [마우스와 키보드의 선택 방법](/sns-affiliate-loop/ko/2026/12/09/iteration-088-home-office-input-devices/)과 [책상 높이와 자세](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/)도 참고하세요.
 
 ## 정리
 

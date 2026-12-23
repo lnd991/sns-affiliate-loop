@@ -46,7 +46,7 @@ Nella schermata di impostazione del router, verificare nell'ordine seguente.
 
 Quando si usa il Wi-Fi pubblico, dare priorità alla verifica dell'access point e della comunicazione HTTPS, e rivedere anche la disattivazione della condivisione file.
 
-In relazione a questo, si possono consultare anche le misure di sicurezza informatica per il lavoro da casa e le misure contro il phishing nel lavoro da casa.
+In relazione a questo, si possono consultare anche le [misure di sicurezza informatica per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-075-home-office-security/) e le [misure contro il phishing nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-076-home-office-fraud/).
 
 ## Riepilogo
 

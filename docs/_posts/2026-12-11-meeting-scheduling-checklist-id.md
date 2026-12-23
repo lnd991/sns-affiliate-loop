@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Saat bekerja dari rumah, mengatur jadwal rapat dengan klien dan pihak terkait bisa memakan waktu. Dengan menetapkan cara mengusulkan tanggal dan waktu serta prosedur pemeriksaan, Anda dapat mengurangi jumlah bolak-balik pesan. Untuk menyusun hari kerja, lihat juga manajemen waktu kerja dari rumah; untuk mencatat penanganan klien, lihat juga respons klien saat kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat bekerja dari rumah, mengatur jadwal rapat dengan klien dan pihak terkait bisa memakan waktu. Dengan menetapkan cara mengusulkan tanggal dan waktu serta prosedur pemeriksaan, Anda dapat mengurangi jumlah bolak-balik pesan. Untuk menyusun hari kerja, lihat juga [manajemen waktu kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/); untuk mencatat penanganan klien, lihat juga [respons klien saat kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum mengusulkan jadwal
 

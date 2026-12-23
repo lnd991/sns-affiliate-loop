@@ -43,7 +43,7 @@ Aynı üreticide bile model numarasına göre sayılar değişir. Aynı şirketi
 
 Taşıma kapasitesiyle karşılaştırmadan önce koymak istediğiniz şeylerin ağırlığını toplayın. Monitör, yazıcı, NAS, dış sabit disk, kesintisiz güç kaynağı, kitap ve belgeler tek tek hafif olsa da toplandığında büyür. Cihazların kılavuzundaki ya da özelliklerindeki kütleleri toplayıp not ederseniz sonra şey eklerken karar kolaylaşır.
 
-Toplam sınıra yakınsa konacak şeyleri azaltın ya da yerleşimi değiştirip pay bırakın. Masa üstüne cihaz koymadaki düşünce, Türkçe sürümü bulunmayan masa üstü taşıma kapasitesi kontrol listesine yararlıdır.
+Toplam sınıra yakınsa konacak şeyleri azaltın ya da yerleşimi değiştirip pay bırakın. Masa üstüne cihaz koymadaki düşünce, masa üstü taşıma kapasitesi kontrol listesine yararlıdır.
 
 ## Yükün dengesizliği ve yerleşim yeri kontrol edilir
 

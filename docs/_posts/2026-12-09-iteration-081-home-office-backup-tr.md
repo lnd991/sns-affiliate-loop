@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışmada kullanılan bilgisayarın verilerini korumak için yedekleme ve sistem geri yükleme adımları düzenlenir. Windows 11'de ilk kurulumdan hemen sonra kullanıma hazır yedekleme özellikleri bulunur. Bu yazı, Microsoft'un kılavuzlarına dayanarak önceden yapılan yedekleme ayarlarını ve sistem sorunlarında geri yükleme prosedürlerini kapsar. Bu yazı satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışmada kullanılan bilgisayarın verilerini korumak için yedekleme ve sistem geri yükleme adımları düzenlenir. Windows 11'de ilk kurulumdan hemen sonra kullanıma hazır yedekleme özellikleri bulunur. Bu yazı, Microsoft'un kılavuzlarına dayanarak önceden yapılan yedekleme ayarlarını ve sistem sorunlarında geri yükleme prosedürlerini kapsar.
 
 ## Yedekleme türleri ve amaçları
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Monitor juga mengumpulkan debu saat tidak dipakai. Penutup debu adalah alat untuk menutupi layar dan bodinya, tetapi kalau dimensinya tidak cocok, penutup tersangkut di dudukan; kalau menutup ventilasi, panas terperangkap. Mengukur bentuk dan cara penempatan sebelum menutupnya akan mengurangi kemungkinan harus memilih ulang. Kalau ingin mengubah ketinggian layar, lihat [pemeriksaan sebelum memakai penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); tergantung cara pemasangan, lihat juga pemeriksaan sebelum memakai stand monitor; dan untuk merapikan tempat penempatan, lihat juga [pemeriksaan sebelum memakai baki pengatur meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/).
+Monitor juga mengumpulkan debu saat tidak dipakai. Penutup debu adalah alat untuk menutupi layar dan bodinya, tetapi kalau dimensinya tidak cocok, penutup tersangkut di dudukan; kalau menutup ventilasi, panas terperangkap. Mengukur bentuk dan cara penempatan sebelum menutupnya akan mengurangi kemungkinan harus memilih ulang. Kalau ingin mengubah ketinggian layar, lihat [pemeriksaan sebelum memakai penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); tergantung cara pemasangan, lihat juga [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); dan untuk merapikan tempat penempatan, lihat juga [pemeriksaan sebelum memakai baki pengatur meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 

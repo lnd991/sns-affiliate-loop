@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Masaüstü bilgisayarı veya eski bir dizüstü bilgisayarı kablosuz bağlamak istediğinizde kablosuz LAN adaptörü, kabloları artırmadan bağlanmayı sağlar. Adaptörün kullanılabilmesi, desteklenen standartların ve takılacağı yerin cihazla uyumuna bağlıdır. Yönlendirici tarafının ayarı için mobil Wi-Fi yönlendirici kullanmadan önce kontrol, kablolamanın düzenlenmesi için LAN kablosu kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Masaüstü bilgisayarı veya eski bir dizüstü bilgisayarı kablosuz bağlamak istediğinizde kablosuz LAN adaptörü, kabloları artırmadan bağlanmayı sağlar. Adaptörün kullanılabilmesi, desteklenen standartların ve takılacağı yerin cihazla uyumuna bağlıdır. Yönlendirici tarafının ayarı için [mobil Wi-Fi yönlendirici kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/mobile-wifi-router-checklist/), kablolamanın düzenlenmesi için [LAN kablosu kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/lan-cable-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

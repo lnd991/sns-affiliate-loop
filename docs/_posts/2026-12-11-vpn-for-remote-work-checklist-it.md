@@ -41,7 +41,7 @@ Sintomi come impossibilità di connettersi, rallentamento o disconnessioni si is
 3. Cambiare linea (linea di casa, linea mobile, ecc.) e verificare se il sintomo cambia
 4. Per lavori importanti come le riunioni, dare priorità alla stabilità della connessione e, se necessario, passare a una connessione via cavo o al lavoro dall'abitazione
 
-Per le misure sull'intera rete consulta anche la sicurezza di rete per il lavoro da casa, e per le misure minime consulta anche le misure di sicurezza informatica per il lavoro da casa.
+Per le misure sull'intera rete consulta anche la [sicurezza di rete per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-116-home-office-network-security/), e per le misure minime consulta anche le [misure di sicurezza informatica per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-075-home-office-security/).
 
 ## Riepilogo
 

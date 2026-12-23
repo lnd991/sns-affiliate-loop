@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat membersihkan debu dan kotoran halus yang jatuh di sekitar meja kerja, Anda mungkin mempertimbangkan menggunakan pembersih genggam. Sebelum memilih, penting untuk memeriksa area yang disedot dan tempat meletakkannya. Untuk merapikan area meja kerja, lihat juga panduan merapikan meja kerja untuk kerja jarak jauh; untuk mengelola kertas, lihat juga panduan sebelum menggunakan mesin penghancur kertas. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat membersihkan debu dan kotoran halus yang jatuh di sekitar meja kerja, Anda mungkin mempertimbangkan menggunakan pembersih genggam. Sebelum memilih, penting untuk memeriksa area yang disedot dan tempat meletakkannya. Untuk merapikan area meja kerja, lihat juga panduan [merapikan meja kerja untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/); untuk mengelola kertas, lihat juga panduan [sebelum menggunakan mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum digunakan
 

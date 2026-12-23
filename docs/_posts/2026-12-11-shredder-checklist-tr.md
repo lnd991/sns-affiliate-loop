@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evde artık ihtiyaç duymadığınız belgeleri işliyorsanız kağıt imha makinesi edinmeyi düşünebilirsiniz. Seçmeden önce, imha edeceğiniz belgelerin kapsamını ve makineyi nereye koyacağınızı kontrol etmek önemlidir. Bilgilerin işlenmesi için evden çalışmada bilgi güvenliği yazısına, masadaki yerleşim için de evden çalışma masası düzeni yazısına bakabilirsiniz.
+Evde artık ihtiyaç duymadığınız belgeleri işliyorsanız kağıt imha makinesi edinmeyi düşünebilirsiniz. Seçmeden önce, imha edeceğiniz belgelerin kapsamını ve makineyi nereye koyacağınızı kontrol etmek önemlidir. Bilgilerin işlenmesi için [evden çalışmada bilgi güvenliği](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazısına, masadaki yerleşim için de [evden çalışma masası düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 

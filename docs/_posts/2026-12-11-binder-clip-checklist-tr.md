@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri bir arada tutmak istediğinizde bağlayıcı klips kullanmayı düşünebilirsiniz. Seçmeden önce birleştirilecek belgelerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Klipsleri saklamak için klips kutusu satın almadan önce kontrol yazısına, belgeleri sabitlemek için zımba makinesi satın almadan önce kontrol yazısına bakabilirsiniz.
+Belgeleri bir arada tutmak istediğinizde bağlayıcı klips kullanmayı düşünebilirsiniz. Seçmeden önce birleştirilecek belgelerin kapsamını ve nerede saklayacağınızı kontrol etmek önemlidir. Klipsleri saklamak için [klips kutusu satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/clip-case-checklist/) yazısına, belgeleri sabitlemek için [zımba makinesi satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -38,7 +38,7 @@ Bağlayıcı klipsleri aldıktan sonra belgeleri klipsleyin ve kolayca birleşti
 - Kurulumdan sonra belgeleri klipsleyip kolayca birleştirilip birleştirilmediğini ve saklama yerine sığıp sığmadığını kontrol edin
 - Birleştirmek zorsa birleştirilecek belgelerin kapsamını gözden geçirin
 
-İlgili yazılar: [Zımba makinesi satın almadan önce — sabitlenecek belgeler ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/stapler-checklist/), [Ataş satın almadan önce — birleştirilecek belgeler ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-clip-checklist/)
+İlgili yazılar: [Ataş satın almadan önce — birleştirilecek belgeler ve saklama yeri kontrolü](/sns-affiliate-loop/tr/2026/12/11/paper-clip-checklist/), [Kâğıt ağırlığı satın almadan önce: bastırdığı belgeler ve konacağı yer](/sns-affiliate-loop/tr/2026/12/11/paperweight-checklist/)
 
 ## Kaynaklar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Bahkan jika kesalahan dicatat, jika saat dibaca nanti tidak jelas «mengapa salah», kesalahan yang sama akan terulang. Log kesalahan bukan untuk menyalahkan kesalahan, tetapi catatan untuk menemukan penyebab dan mengubahnya menjadi latihan berikutnya. Jika sebelum mulai Anda menentukan apa yang disimpan, bagaimana diklasifikasi, dan kapan ditinjau, catatan akan terhubung ke tindakan. Untuk interval pengulangan, hal yang perlu diperiksa sebelum memulai latihan mengingat; untuk kebiasaan refleksi, item pemeriksaan sebelum memulai jurnal refleksi belajar; untuk peninjauan pada titik tertentu, hal yang perlu diperiksa sebelum merefleksikan pencapaian belajar juga dapat dirujuk.
+Bahkan jika kesalahan dicatat, jika saat dibaca nanti tidak jelas «mengapa salah», kesalahan yang sama akan terulang. Log kesalahan bukan untuk menyalahkan kesalahan, tetapi catatan untuk menemukan penyebab dan mengubahnya menjadi latihan berikutnya. Jika sebelum mulai Anda menentukan apa yang disimpan, bagaimana diklasifikasi, dan kapan ditinjau, catatan akan terhubung ke tindakan. Untuk interval pengulangan, [hal yang perlu diperiksa sebelum memulai latihan mengingat](/sns-affiliate-loop/id/2026/12/12/learning-retrieval-practice-checklist/); untuk kebiasaan refleksi, [item pemeriksaan sebelum memulai jurnal refleksi belajar](/sns-affiliate-loop/id/2026/12/12/learning-reflection-journal-checklist/); untuk peninjauan pada titik tertentu, [hal yang perlu diperiksa sebelum merefleksikan pencapaian belajar](/sns-affiliate-loop/id/2026/12/12/learning-milestone-review-checklist/) juga dapat dirujuk.
 
 Log kesalahan boleh berupa buku catatan atau spreadsheet. Yang penting adalah bentuknya memungkinkan Anda memutuskan apa yang harus dilakukan berikutnya ketika meninjau catatan yang ditulis. Mulailah dari jumlah item yang cukup untuk menyimpan sekitar 1 minggu.
 
@@ -38,7 +38,7 @@ Perbaikan dilihat dari jumlah kasus, bukan dari perasaan. Misalnya, jika «salah
 
 Tentukan hari meninjau seperti sekali seminggu, dan pada saat itu pilih hanya satu hal yang akan dicoba berikutnya. Saat sibuk, kurangi item yang dicatat tetapi jangan berhenti; cukup simpan tanggal dan bagian yang salah, maka klasifikasi bisa ditambahkan nanti.
 
-Sebagai artikel terkait, item pemeriksaan sebelum memulai belajar kelompok, item pemeriksaan sebelum memulai metode belajar dengan menyimpan catatan mengajar orang lain, dan [pemeriksaan sebelum memulai brainstorming tema belajar](/sns-affiliate-loop/id/2026/12/12/learning-brainstorming-checklist/) juga dapat diperiksa bersama.
+Sebagai artikel terkait, [item pemeriksaan sebelum memulai belajar kelompok](/sns-affiliate-loop/id/2026/12/12/learning-group-study-checklist/), [item pemeriksaan sebelum memulai metode belajar dengan menyimpan catatan mengajar orang lain](/sns-affiliate-loop/id/2026/12/12/learning-teaching-log-checklist/), dan [pemeriksaan sebelum memulai brainstorming tema belajar](/sns-affiliate-loop/id/2026/12/12/learning-brainstorming-checklist/) juga dapat diperiksa bersama.
 
 ## Ringkasan
 

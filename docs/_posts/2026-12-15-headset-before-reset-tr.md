@@ -40,7 +40,7 @@ Headset bağlanmıyor, tek taraftan ses çıkmıyor, toplantıda mikrofon tanın
 
 ## Belirtileri ve oluşum koşullarını not edin
 
-Sıfırlamadan önce ne zamandan beri, hangi uygulamada, neyin olduğuna not alın. Yalnızca mikrofon mu, yalnızca çalma mı, tek taraf mı olduğuna göre şüphelenecek yer değişir. Yalnızca web toplantısındaysa uygulama tarafını, her uygulamada da OS veya headset tarafını şüphelenin. Not bulunursa sıfırlamadan sonra aynı koşullarda düzelip düzelmediği karşılaştırılır. Sesin ayırt edilme biçimi web toplantısının ses kontrolü yazısından da yararlı olur.
+Sıfırlamadan önce ne zamandan beri, hangi uygulamada, neyin olduğuna not alın. Yalnızca mikrofon mu, yalnızca çalma mı, tek taraf mı olduğuna göre şüphelenecek yer değişir. Yalnızca web toplantısındaysa uygulama tarafını, her uygulamada da OS veya headset tarafını şüphelenin. Not bulunursa sıfırlamadan sonra aynı koşullarda düzelip düzelmediği karşılaştırılır. Sesin ayırt edilme biçimi [web toplantısının ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazısından da yararlı olur.
 
 ## Başka cihaz · başka kabloyla ayırt edin
 
@@ -63,7 +63,7 @@ Apple'ın AirPods bilgisinde de bağlanamadığında önce OS güncellemesi, şa
 
 ## Buna rağmen düzelmediğinde
 
-Sıfırlamadan sonra şarjlı durumda uca yakın yeniden eşleştirin. Kayıt silindiği için kullandığınız tüm cihazlarda yeniden yapmak gerekir. Uygulamanın mikrofon · hoparlör seçimini ve gürültü bastırmayı da yeniden ayarlayın. Bluetooth sesi gecikiyorsa Bluetooth ses gecikmesi yazısında bağlantı modu ile ayarların gözden geçirilme biçimini görürsünüz. Buna rağmen aynı belirti varsa headset'in arızası ya da yıpranması da düşünülür. Sökmeyin; üreticinin desteği veya garanti kanalına belirti notu, model numarası ve denediklerinizi aktarıp görüşün. Değişimi düşünüyorsanız evden çalışma için headset seçimi yazısına da bakın.
+Sıfırlamadan sonra şarjlı durumda uca yakın yeniden eşleştirin. Kayıt silindiği için kullandığınız tüm cihazlarda yeniden yapmak gerekir. Uygulamanın mikrofon · hoparlör seçimini ve gürültü bastırmayı da yeniden ayarlayın. Bluetooth sesi gecikiyorsa [Bluetooth ses gecikmesi](/sns-affiliate-loop/tr/2026/12/15/bluetooth-audio-delay/) yazısında bağlantı modu ile ayarların gözden geçirilme biçimini görürsünüz. Buna rağmen aynı belirti varsa headset'in arızası ya da yıpranması da düşünülür. Sökmeyin; üreticinin desteği veya garanti kanalına belirti notu, model numarası ve denediklerinizi aktarıp görüşün. Değişimi düşünüyorsanız [evden çalışma için headset seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/) yazısına da bakın.
 
 ## Özet
 

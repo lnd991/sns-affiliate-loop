@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Jika terus maju belajar tanpa refleksi, kesalahan yang sama akan terulang. Efek refleksi ditentukan bukan oleh banyaknya catatan, tetapi oleh apakah hal yang disadari bisa diubah menjadi tindakan berikutnya. Jika sebelum memulai Anda menentukan seberapa sering, apa yang dicatat, dan bagaimana meninjau kembali, maka akan lebih mudah melanjutkannya bahkan di masa sibuk. Untuk cara menyusun rencana belajar, lihat Hal yang perlu diperiksa sebelum menyusun jadwal belajar; untuk cara menyimpan isi yang dipelajari, lihat Cara mencatat untuk belajar daring; untuk contoh catatan harian, lihat Item pemeriksaan sebelum mencatat log belajar penyuntingan video.
+Jika terus maju belajar tanpa refleksi, kesalahan yang sama akan terulang. Efek refleksi ditentukan bukan oleh banyaknya catatan, tetapi oleh apakah hal yang disadari bisa diubah menjadi tindakan berikutnya. Jika sebelum memulai Anda menentukan seberapa sering, apa yang dicatat, dan bagaimana meninjau kembali, maka akan lebih mudah melanjutkannya bahkan di masa sibuk. Untuk cara menyusun rencana belajar, lihat [Hal yang perlu diperiksa sebelum menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/); untuk cara menyimpan isi yang dipelajari, lihat [Cara mencatat untuk belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); untuk contoh catatan harian, lihat Item pemeriksaan sebelum mencatat log belajar penyuntingan video.
 
 ## Item pemeriksaan sebelum memulai
 

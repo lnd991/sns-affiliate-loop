@@ -24,13 +24,13 @@ Pemasaran dan akuisisi pelanggan dalam pekerjaan dari rumah atau pekerjaan sampi
 ## Cara menarik pelanggan
 
 - **Akuisisi pelanggan secara daring**: Pertimbangkan akuisisi pelanggan secara daring melalui situs web, blog, media sosial, iklan, dan sebagainya. Akuisisi pelanggan secara daring dapat dilakukan sambil bekerja dari rumah.
-- **Rekomendasi dan jaringan**: Manfaatkan rekomendasi dan jaringan untuk menarik pelanggan berbasis kepercayaan (lihat juga cara menangani klien saat bekerja dari rumah).
-- **Pemasaran konten**: Sediakan informasi yang bermanfaat untuk membangun kesadaran merek dan kepercayaan (lihat juga cara mengumpulkan informasi dan riset pasar untuk usaha sampingan).
+- **Rekomendasi dan jaringan**: Manfaatkan rekomendasi dan jaringan untuk menarik pelanggan berbasis kepercayaan (lihat juga [cara menangani klien saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-127-home-office-client/)).
+- **Pemasaran konten**: Sediakan informasi yang bermanfaat untuk membangun kesadaran merek dan kepercayaan (lihat juga [cara mengumpulkan informasi dan riset pasar untuk usaha sampingan](/sns-affiliate-loop/id/2026/12/09/iteration-119-home-office-research/)).
 
 ## Integrasi pemasaran dengan lingkungan kerja dari rumah
 
-- **Lingkungan kerja dari rumah dan pemasaran**: Padukan lingkungan kerja dari rumah (lihat juga desain menyeluruh lingkungan kerja dari rumah) dengan pemasaran untuk mendukung kegiatan pemasaran.
-- **Manajemen waktu dan pemasaran**: Padukan manajemen waktu (lihat juga manajemen waktu saat bekerja dari rumah) dengan pemasaran untuk mewujudkan kegiatan pemasaran yang berkelanjutan.
+- **Lingkungan kerja dari rumah dan pemasaran**: Padukan lingkungan kerja dari rumah (lihat juga [desain menyeluruh lingkungan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-122-home-office-environment/)) dengan pemasaran untuk mendukung kegiatan pemasaran.
+- **Manajemen waktu dan pemasaran**: Padukan manajemen waktu (lihat juga [manajemen waktu saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-108-home-office-scheduling/)) dengan pemasaran untuk mewujudkan kegiatan pemasaran yang berkelanjutan.
 
 ## Ringkasan
 

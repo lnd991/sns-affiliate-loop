@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Görüşmeden önce görünüşünüzü kontrol ediyorsanız masa aynası edinmeyi düşünebilirsiniz. Birini seçmeden önce yerleşimi ve boyutu kontrol etmek önemlidir. Kamera çevresindeki kontroller için Evden çalışma web kamerası yazısına, masadaki düzen için Evden çalışma masası düzeni yazısına da bakabilirsiniz.
+Görüşmeden önce görünüşünüzü kontrol ediyorsanız masa aynası edinmeyi düşünebilirsiniz. Birini seçmeden önce yerleşimi ve boyutu kontrol etmek önemlidir. Kamera çevresindeki kontroller için [Evden çalışma web kamerası](/sns-affiliate-loop/tr/2026/12/09/iteration-092-home-office-webcam/) yazısına, masadaki düzen için [Evden çalışma masası düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına da bakabilirsiniz.
 
 ## Satın almadan önce kontrol edilecek maddeler
 
@@ -31,6 +31,8 @@ Satın almadan önce aşağıdaki maddeleri kontrol edin.
 ## Kurduktan sonra
 
 Kurduktan sonra oturduğunuz yerden görülüp görülmediğini ve açının ayarlanabildiğini kontrol edin. Görmek zorsa yerleşimini ayarlayın. Devrilmeye meyilliyse yerleşim biçimini yeniden gözden geçirin.
+
+İlgili makaleler olarak [yer minderi kullanmadan önce kontrol — oturma yüzeyinin sertliği ve boyutunun kontrolü](/sns-affiliate-loop/tr/2026/12/12/floor-cushion-checklist/), [trackpad almadan önce — yerleştirme yeri ve kullanım alanı kontrolü](/sns-affiliate-loop/tr/2026/12/11/trackpad-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Özet
 

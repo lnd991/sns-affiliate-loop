@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Kartu flash, semakin banyak jumlah yang dibuat, semakin sulit memutuskan «hari ini mana yang akan ditinjau ulang». Pada tahap memilih aplikasi, periksa Cara memilih aplikasi kartu flash, dan cara berpikir tinjauan ulang dirangkum dalam Daftar periksa sebelum memulai tinjauan ulang berjeda. Jika ingin menggabungkannya dengan format bertanya kepada diri sendiri seperti kuis, silakan merujuk juga ke Item pemeriksaan sebelum memulai tinjauan ulang ala kuis.
+Kartu flash, semakin banyak jumlah yang dibuat, semakin sulit memutuskan «hari ini mana yang akan ditinjau ulang». Pada tahap memilih aplikasi, periksa [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), dan cara berpikir tinjauan ulang dirangkum dalam [Daftar periksa sebelum memulai tinjauan ulang berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/). Jika ingin menggabungkannya dengan format bertanya kepada diri sendiri seperti kuis, silakan merujuk juga ke [Item pemeriksaan sebelum memulai tinjauan ulang ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/).
 
 Dalam artikel ini, kami memeriksa secara berurutan dari atas 6 item yang ingin ditetapkan sebelum mulai menjalankan tinjauan ulang. Anda tidak perlu menetapkan semuanya sejak awal. Menetapkan jeda, jumlah kartu, dan waktu pelaksanaan untuk sementara, lalu mengembangkannya setelah melanjutkan selama 1 minggu pun sudah cukup. Yang penting adalah mencatat pengaturan awal agar nantinya Anda dapat merefleksikan «mengapa tidak berjalan lancar».
 

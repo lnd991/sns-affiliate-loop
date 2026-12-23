@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si mettono i documenti in verticale accanto alla scrivania, può capitare di valutare l'acquisto di una scatola per documenti. Prima di sceglierla è importante verificare l'ambito dei documenti da mettere in verticale e la profondità della scatola. Per come separare i documenti consulta anche i controlli prima dell'acquisto di una cartella trasparente, e per come leggere i documenti in verticale i controlli prima dell'acquisto di un porta-documenti. 
+Quando si mettono i documenti in verticale accanto alla scrivania, può capitare di valutare l'acquisto di una scatola per documenti. Prima di sceglierla è importante verificare l'ambito dei documenti da mettere in verticale e la profondità della scatola. Per come separare i documenti consulta anche [Controlli prima di acquistare una cartella trasparente: i documenti da inserire e come estrarli](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/), e per come leggere i documenti in verticale [Controlli prima di introdurre un porta-documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima dell'acquisto verifica i seguenti punti.
 
 Dopo l'acquisto, metti i documenti in verticale e verifica che non cadano e che siano facili da estrarre. Se tendono a cadere, regola la quantità di documenti inseriti. Se è difficile estrarli, rivedi come usare i divisori.
 
-Come articoli correlati puoi consultare anche [i controlli prima dell'acquisto di una scatola portadocumenti: come montarla e dove metterla](/sns-affiliate-loop/it/2026/12/11/box-file-checklist/), i controlli prima dell'acquisto di un raccoglitore a tubo: apertura del tubo e posizione, e i controlli prima dell'acquisto di un indice adesivo: ordine di applicazione e altezza di incollaggio.
+Come articoli correlati puoi consultare anche [i controlli prima dell'acquisto di una scatola portadocumenti: come montarla e dove metterla](/sns-affiliate-loop/it/2026/12/11/box-file-checklist/), [Controlli prima di introdurre un classificatore a tubi: apertura dei tubi e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/pipe-file-checklist/), e [Controlli prima di introdurre le linguette adesive: ordine di applicazione e altezza](/sns-affiliate-loop/it/2026/12/11/tack-index-checklist/).
 
 ## Riepilogo
 

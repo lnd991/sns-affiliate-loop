@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat menempelkan ujung kertas atau merekatkan benda sementara, Anda mungkin mempertimbangkan penggunaan selotip bening. Sebelum memilih, penting untuk memeriksa lebar selotip dan cakupan permukaan yang direkatkan. Untuk alat pemotong, lihat pemeriksaan sebelum memakai pemotong selotip; untuk cara merekatkan, pemeriksaan sebelum memakai selotip dua sisi juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat menempelkan ujung kertas atau merekatkan benda sementara, Anda mungkin mempertimbangkan penggunaan selotip bening. Sebelum memilih, penting untuk memeriksa lebar selotip dan cakupan permukaan yang direkatkan. Untuk alat pemotong, lihat [pemeriksaan sebelum memakai pemotong selotip](/sns-affiliate-loop/id/2026/12/11/tape-dispenser-checklist/); untuk cara merekatkan, [pemeriksaan sebelum memakai selotip dua sisi](/sns-affiliate-loop/id/2026/12/11/double-sided-tape-checklist/) juga bisa menjadi acuan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum digunakan
 

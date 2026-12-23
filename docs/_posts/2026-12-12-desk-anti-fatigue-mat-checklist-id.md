@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti%20fatigue%20mat&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika kaki terasa tidak nyaman saat bekerja berdiri atau duduk lama di meja, kita kadang meletakkan mat berlapis empuk di bawah meja. Namun, mat yang terlalu tebal dapat merusak keseimbangan tinggi dengan meja, dan yang mudah selip akan bergeser saat digunakan. Sebelum membeli, tuliskan dulu postur kerja dan kondisi area kaki Anda. Untuk tips melanjutkan pekerjaan berdiri, lihat Pemeriksaan sebelum memulai kebiasaan meja berdiri; untuk permukaan kerja meja, [Pemeriksaan sebelum memakai mat meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); dan untuk penopang kaki, Pemeriksaan sebelum memilih penopang kaki. Artikel ini berisi iklan afiliasi (tautan produk).
+Ketika kaki terasa tidak nyaman saat bekerja berdiri atau duduk lama di meja, kita kadang meletakkan mat berlapis empuk di bawah meja. Namun, mat yang terlalu tebal dapat merusak keseimbangan tinggi dengan meja, dan yang mudah selip akan bergeser saat digunakan. Sebelum membeli, tuliskan dulu postur kerja dan kondisi area kaki Anda. Untuk tips melanjutkan pekerjaan berdiri, lihat [Pemeriksaan sebelum memulai kebiasaan meja berdiri](/sns-affiliate-loop/2026/12/12/standing-desk-habit-checklist/); untuk permukaan kerja meja, [Pemeriksaan sebelum memakai mat meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); dan untuk penopang kaki, [Persiapan sebelum memilih footrest](/sns-affiliate-loop/id/2026/12/12/footrest-selection-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 
@@ -28,7 +28,7 @@ Sebelum membeli, letakkan meteran pada posisi berdiri dan duduk yang sebenarnya,
 | Perawatan | Apakah boleh dilap atau dicuci air, cara mengeringkannya, serta mudah tidaknya menempel bau dan kotoran tercantum di penjelasan |
 | Harga | Apakah total harga termasuk ongkos kirim, serta syarat pengembalian dan garansi jelas |
 
-Ketebalan dinilai dari apakah lutut atau pergelangan kaki terasa sempit saat kaki diletakkan di bawah meja. Untuk kekerasan, hindari yang terlalu ambles maupun yang terlalu lembut saat berdiri lama, dan jadikan kolom spesifikasi, bukan ulasan, sebagai acuan. Untuk ukuran, karena menarik kursi sampai area di bawahnya bisa membuat mat menabrak kaki kursi, ukurlah dengan berpusat pada posisi berdiri. Anti-selip bekerja berbeda tergantung bahan lantai, jadi periksa dulu lantai ruangan yang akan dipakai. Untuk perawatan dan harga, dengan asumsi dipakai setiap hari, lihat apakah kerumitan dan total biayanya sesuai dengan Anda.
+Ketebalan dinilai dari apakah lutut atau pergelangan kaki terasa sempit saat kaki diletakkan di bawah meja. Untuk kekerasan, hindari yang terlalu sedikit ambles maupun yang terlalu lembut saat berdiri lama, dan jadikan kolom spesifikasi sebagai acuan, bukan deskripsi produk atau ulasan. Untuk ukuran, karena menarik kursi sampai area di bawahnya bisa membuat mat menabrak kaki kursi, ukurlah dengan berpusat pada posisi berdiri. Anti-selip bekerja berbeda tergantung bahan lantai, jadi periksa dulu lantai ruangan yang akan dipakai. Untuk perawatan dan harga, dengan asumsi dipakai setiap hari, lihat apakah kerumitan dan total biayanya sesuai dengan Anda.
 
 ## Hal yang diperiksa setelah pembelian
 

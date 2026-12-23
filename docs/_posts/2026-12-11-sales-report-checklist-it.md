@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Un rapporto sulle vendite si legge in modo diverso a seconda di quali numeri si sommano e di come e a chi si condivide. Prima di aggregare, se si allineano l'ambito di riferimento e la suddivisione del periodo, è meno probabile che in seguito i numeri non coincidano. Per i numeri settimanali consulta anche i controlli prima di preparare un rapporto settimanale, e per come comunicare i contenuti aggregati i [controlli prima di preparare un rapporto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). 
+Un rapporto sulle vendite si legge in modo diverso a seconda di quali numeri si sommano e di come e a chi si condivide. Prima di aggregare, se si allineano l'ambito di riferimento e la suddivisione del periodo, è meno probabile che in seguito i numeri non coincidano. Per i numeri settimanali consulta anche i [controlli prima di preparare un rapporto settimanale](/sns-affiliate-loop/it/2026/12/11/weekly-report-checklist/), e per come comunicare i contenuti aggregati i [controlli prima di preparare un rapporto](/sns-affiliate-loop/it/2026/12/11/report-checklist/). 
 
 ## Voci da verificare prima dell'aggregazione
 

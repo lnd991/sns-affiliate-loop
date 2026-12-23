@@ -63,7 +63,7 @@ Dalam pedoman, untuk telework pun dijelaskan bahwa pengusaha berupaya menjaga ke
 
 - Kelelahan mata, pandangan kabur, atau nyeri berlanjut ([kelelahan mata saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/12/home-office-eye-strain-checklist/))
 - Kaku atau nyeri leher dan bahu yang kuat ([perawatan leher dan bahu](/sns-affiliate-loop/id/2026/12/12/home-office-neck-shoulder-care-checklist/))
-- Nyeri atau kesemutan di jari tangan atau pergelangan tangan (beban pergelangan tangan saat mengetik)
+- Nyeri atau kesemutan di jari tangan atau pergelangan tangan ([beban pergelangan tangan saat mengetik](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/))
 - Sakit kepala, insomnia, atau suasana hati yang menurun
 
 Jika gejala berlanjut, kurangi waktu kerja dan konsultasikan ke fasilitas kesehatan.
@@ -73,7 +73,7 @@ Jika gejala berlanjut, kurangi waktu kerja dan konsultasikan ke fasilitas keseha
 - Jadikan maksimal 1 jam sebagai satu siklus dan sisipkan jeda kerja 10–15 menit
 - Sisipkan 1–2 istirahat pendek di antara siklus
 - Jauhkan layar minimal 40 cm dari mata dan sejajarkan tepi atas layar dengan ketinggian mata (pemeriksaan jarak layar)
-- Duduklah jauh di kursi dan letakkan seluruh telapak kaki di lantai (pemeriksaan postur kerja)
+- Duduklah jauh di kursi dan letakkan seluruh telapak kaki di lantai ([pemeriksaan postur kerja](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/))
 - Jadikan tingkat pencahayaan di meja minimal 300 lux sebagai patokan dan cegah silau
 - Jangan berada dalam postur yang sama terlalu lama; sesekali berdirilah ([lingkungan meja kerja saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-067-home-desk-checklist/))
 

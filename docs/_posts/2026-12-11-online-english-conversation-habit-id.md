@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20
 affiliate_advertiser: "Amazon"
 ---
 
-Saat melanjutkan percakapan bahasa Inggris daring di sela-sela kerja dari rumah, jika Anda menentukan waktu belajar dan prosedur persiapannya, Anda akan lebih mudah melanjutkan belajar tanpa mengganggu alur pekerjaan. Di sini, kami merangkum item yang perlu diperiksa sebelum, selama, dan setelah belajar. Untuk menyusun waktu belajar, silakan merujuk juga ke rencana belajar untuk kerja dari rumah, dan untuk kebiasaan membaca dan mencatat, silakan lihat juga cara melanjutkan belajar dengan buku elektronik. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat melanjutkan percakapan bahasa Inggris daring di sela-sela kerja dari rumah, jika Anda menentukan waktu belajar dan prosedur persiapannya, Anda akan lebih mudah melanjutkan belajar tanpa mengganggu alur pekerjaan. Di sini, kami merangkum item yang perlu diperiksa sebelum, selama, dan setelah belajar. Untuk menyusun waktu belajar, silakan merujuk juga ke [rencana belajar untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-140-home-office-learning-plan/), dan untuk kebiasaan membaca dan mencatat, silakan lihat juga [cara melanjutkan belajar dengan buku elektronik](/sns-affiliate-loop/id/2026/12/11/ebook-learning-habit/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Yang ditentukan sebelum belajar
 
@@ -26,7 +26,7 @@ Pertama, tentukan item berikut.
 | Lingkungan | Apakah tempat yang tenang dan lingkungan komunikasi yang stabil dapat dipastikan |
 | Perangkat | Apakah mikrofon dan speaker (atau headset) sudah diperiksa berfungsi |
 
-Untuk prosedur pemeriksaan audio, silakan merujuk juga ke pemeriksaan audio rapat web.
+Untuk prosedur pemeriksaan audio, silakan merujuk juga ke [pemeriksaan audio rapat web](/sns-affiliate-loop/id/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Pemeriksaan selama belajar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika template kartu ditentukan sekali, setelah itu bisa dibuat dengan bentuk yang sama, dan tag atau sumber yang terlewat berkurang. Bahkan saat meminta AI membuatnya, penting untuk menentukan lebih dulu informasi yang diserahkan dan aturan yang harus dipatuhi. Untuk cara membuatnya, lihat [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/); untuk dasar cara meminta, "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Jika template kartu ditentukan sekali, setelah itu bisa dibuat dengan bentuk yang sama, dan tag atau sumber yang terlewat berkurang. Bahkan saat meminta AI membuatnya, penting untuk menentukan lebih dulu informasi yang diserahkan dan aturan yang harus dipatuhi. Untuk cara membuatnya, lihat [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/); untuk dasar cara meminta, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Item yang dimasukkan ke template
 

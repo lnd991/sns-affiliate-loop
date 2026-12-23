@@ -34,7 +34,7 @@ La portata si considera non solo del corpo dello schermo ma anche del supporto i
 
 Dopo il montaggio, per prima cosa vedere l'oscillazione del supporto senza lo schermo. Poi appoggiare lo schermo e verificare la stabilità nella posizione più alta e in quella più bassa. Controllare anche che inclinando lo schermo non cada e che i cavi non vengano tirati. I cavi si raccolgono a una lunghezza che lasci margine quando si muove lo schermo, senza farli penzolare ai piedi. Prima dell'uso quotidiano è rassicurante controllare una volta l'allentamento delle viti e lo scivolamento della base.
 
-Articolo correlato: Cosa verificare prima di introdurre un pannello laterale per monitor.
+Articolo correlato: [Cosa verificare prima di introdurre un pannello laterale per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-side-panel-checklist/).
 
 ## Sintesi
 

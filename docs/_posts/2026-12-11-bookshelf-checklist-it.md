@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Se vuoi riporre i libri tutti insieme, può essere utile valutare l'acquisto di una libreria. Prima della scelta è importante controllare quali libri metterai e dove la collocherai. Per reggere i libri in verticale consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). 
+Se vuoi riporre i libri tutti insieme, può essere utile valutare l'acquisto di una libreria. Prima della scelta è importante controllare quali libri metterai e dove la collocherai. Per reggere i libri in verticale consulta anche [Controlli prima di acquistare un reggilibri — verificare dimensioni dei libri e posizione](/sns-affiliate-loop/it/2026/12/11/bookend-checklist/), per la conservazione in verticale [Controlli prima di introdurre un porta-documenti — verificare i documenti da riporre e le dimensioni](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 

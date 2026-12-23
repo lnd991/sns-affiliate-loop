@@ -79,7 +79,7 @@ Ekran silme adımları için monitör ve dizüstü bilgisayar ekranını temizle
 
 ## Kaynaklar
 
-- EIZO «モニターの清掃はどうしたらいいですか？»: [sayfa](https://www.eizo.co.jp/support/db/faq/1780) (kontrol edildi: 2026-12-15)
-- EIZO «製品のクリーニング・消毒について（COVID-19関連）»: [sayfa](https://www.eizo.co.jp/support/db/faq/1856) (kontrol edildi: 2026-12-15)
+- EIZO «Monitör nasıl temizlenir?»: [sayfa](https://www.eizo.co.jp/support/db/faq/1780) (kontrol edildi: 2026-12-15)
+- EIZO «Ürün temizliği ve dezenfeksiyonu (COVID-19 ile ilgili)»: [sayfa](https://www.eizo.co.jp/support/db/faq/1856) (kontrol edildi: 2026-12-15)
 - Dell «Damage to Monitor Through Incorrect Cleaning Methods»: [sayfa](https://www.dell.com/support/kbdoc/en-us/000188802/damage-to-monitor-through-incorrect-cleaning-methods) (kontrol edildi: 2026-12-15)
 - Dell «Guidance for Keeping Your Dell Technologies Equipment Clean»: [sayfa](https://www.dell.com/support/kbdoc/en-us/000133659/guidance-for-keeping-your-dell-technologies-equipment-clean) (kontrol edildi: 2026-12-15)

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando serve spazio per appoggiare la stampante, può essere utile valutare un supporto per stampante. Prima della scelta è importante controllare le dimensioni della stampante e la posizione in cui collocarla. Per la gestione dei documenti non necessari consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando serve spazio per appoggiare la stampante, può essere utile valutare un supporto per stampante. Prima della scelta è importante controllare le dimensioni della stampante e la posizione in cui collocarla. Per la gestione dei documenti non necessari consulta anche [Controlli prima di introdurre un distruggidocumenti](/sns-affiliate-loop/it/2026/12/11/shredder-checklist/); per la conservazione dei documenti, [Verifiche prima di introdurre una custodia portadocumenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'acquisto
 

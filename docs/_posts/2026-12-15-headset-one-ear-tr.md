@@ -66,7 +66,7 @@ Aynı kulaklığı akıllı telefonda veya başka bir PC'de denerseniz cihaz tar
 - Bluetooth'ta yeniden eşleştirip sol-sağın bağlantı durumunu kontrol edin
 - Başka cihazda da yinelenirse koptuğunu ya da gövde arızasını düşünün, üreticiye sorun
 
-Kulaklık seçimi evden çalışma için headset seçimi yazısına, toplantı sesinin kontrolü web toplantısının ses kontrolü yazısına da bakılır.
+Kulaklık seçimi [evden çalışma için headset seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/) yazısına, toplantı sesinin kontrolü [web toplantısının ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazısına da bakılır.
 
 ## Kaynaklar
 

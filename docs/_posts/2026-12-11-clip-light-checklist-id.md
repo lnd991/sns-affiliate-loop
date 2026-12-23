@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat hanya ingin menyinari buku atau tangan, lampu klip dapat dipakai tanpa memakan tempat. Akan lebih nyaman jika terlebih dahulu memastikan ketebalan bagian yang dijepit dan area yang disinari sudah cocok. Untuk penerangan seluruh meja, lihat juga pemeriksaan sebelum membeli lampu meja; untuk penerangan di sekitar layar, [pemeriksaan sebelum membeli light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat hanya ingin menyinari buku atau tangan, lampu klip dapat dipakai tanpa memakan tempat. Akan lebih nyaman jika terlebih dahulu memastikan ketebalan bagian yang dijepit dan area yang disinari sudah cocok. Untuk penerangan seluruh meja, lihat juga [pemeriksaan sebelum membeli lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk penerangan di sekitar layar, [pemeriksaan sebelum membeli light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/) juga bisa dijadikan rujukan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum membeli
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Belgeleri bir arada saklamak isterseniz belge kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, saklanacak belgelerin kapsamını ve boyutunu kontrol etmek önemlidir. Belgeleri dik olarak saklamak için Dosya Standı Kullanmadan Önce Kontrol yazısına, artık ihtiyaç duymadığınız belgeler için de Kağıt Öğütücü Kullanmadan Önce Kontrol yazısına göz atabilirsiniz. 
+Belgeleri bir arada saklamak isterseniz belge kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, saklanacak belgelerin kapsamını ve boyutunu kontrol etmek önemlidir. Belgeleri dik olarak saklamak için [Dosya Standı Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/file-stand-checklist/) yazısına, artık ihtiyaç duymadığınız belgeler için de [Kağıt Öğütücü Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/) yazısına göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kutuyu kullanmaya başladıktan sonra belgeleri içine koyun ve açılıp kapana
 - Kullanmadan önce saklanacak belgelerin kapsamını, boyutunu, saklama yerini, ayırıcı sayısını, açılıp kapanma şeklini ve fiyat koşullarını kontrol edin
 - Kullanmaya başladıktan sonra belgeleri içine koyun ve açılıp kapanabildiğini ve saklama yerine sığdığını kontrol edin
 - Sığmıyorsa saklanacak belgelerin kapsamını yeniden gözden geçirin
-
-İlgili makaleler: [Pano kullanmadan önce kontrol – tutturulacak belgeler ve boyut](/sns-affiliate-loop/tr/2026/12/11/clipboard-checklist/), [Zarfları kullanmadan önce kontrol – içindeki belgeler ve boyut](/sns-affiliate-loop/tr/2026/12/11/envelope-checklist/), [Belge dosyası kullanmadan önce kontrol – bağlayıcı ve belge çıkarma şekli](/sns-affiliate-loop/tr/2026/12/11/document-file-checklist/)
 
 ## Kaynaklar
 

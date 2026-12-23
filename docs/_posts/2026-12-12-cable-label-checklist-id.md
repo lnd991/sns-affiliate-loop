@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20label&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat kabel kusut di belakang meja, setiap kali menukar perangkat Anda tidak tahu mana yang mana dan bisa mencabut yang salah. Dengan menempelkan label, Anda bisa membedakan sekilas mana pengisi daya dan mana monitor. Namun, bila ditempel tanpa memikirkan posisi dan bahannya, label cepat lepas atau hurufnya terlalu kecil untuk dibaca. Sebelum merapikan kabel, lihat [pemeriksaan sebelum memakai penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); untuk menyembunyikan kabel di atas meja, lihat pemeriksaan sebelum memakai kotak kabel meja; dan untuk seputar sumber listrik, lihat [pemeriksaan sebelum memakai stopkontak cabang](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Saat kabel kusut di belakang meja, setiap kali menukar perangkat Anda tidak tahu mana yang mana dan bisa mencabut yang salah. Dengan menempelkan label, Anda bisa membedakan sekilas mana pengisi daya dan mana monitor. Namun, bila ditempel tanpa memikirkan posisi dan bahannya, label cepat lepas atau hurufnya terlalu kecil untuk dibaca. Sebelum merapikan kabel, lihat [pemeriksaan sebelum memakai penahan kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/); untuk menyembunyikan kabel di atas meja, lihat [pemeriksaan sebelum memakai kotak kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-box-checklist/); dan untuk seputar sumber listrik, lihat [pemeriksaan sebelum memakai stopkontak cabang](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang perlu diperiksa sebelum dipakai
 

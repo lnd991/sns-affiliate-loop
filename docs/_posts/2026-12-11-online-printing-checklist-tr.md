@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Broşür gibi basılı ürünler sipariş ederken online baskı kullanabilirsiniz. Sipariş vermeden önce orijinal verileri nasıl hazırlayacağınızı ve bitmiş ürünü nasıl kontrol edeceğinizi belirlemek önemlidir. Yeni yıl kartı baskısı için iş amaçlı yeni yıl kartı baskısı kontrol adımlarına, kartvizit için kartvizit sipariş adımlarına bakabilirsiniz.
+Broşür gibi basılı ürünler sipariş ederken online baskı kullanabilirsiniz. Sipariş vermeden önce orijinal verileri nasıl hazırlayacağınızı ve bitmiş ürünü nasıl kontrol edeceğinizi belirlemek önemlidir. Yeni yıl kartı baskısı için [iş amaçlı yeni yıl kartı baskısı kontrol adımlarına](/sns-affiliate-loop/tr/2026/12/11/business-new-year-card-printing/), kartvizit için [kartvizit sipariş adımlarına](/sns-affiliate-loop/tr/2026/12/11/business-card-ordering-checklist/) bakabilirsiniz.
 
 ## Sipariş öncesi: kontrol edilecekler
 
@@ -37,8 +37,6 @@ Basılı ürünler geldiğinde bitmiş boyutun ve içeriğin belirtilen şekilde
 - Sipariş vermeden önce orijinal verileri, bitmiş ürünü, adedi, teslim tarihini, prova kontrolünü ve fiyat koşullarını kontrol edin
 - Teslimattan sonra bitmiş boyutun ve içeriğin belirtilen şekilde olduğunu kontrol edin
 - Orijinal verileri ve sipariş ayrıntılarını bir sonraki sipariş için saklayın
-
-İlgili makaleler: [İş için kartvizit siparişi — basılı bilgilerin ve baskıya hazır verilerin kontrolü](/sns-affiliate-loop/tr/2026/12/11/business-card-ordering-checklist/), [Veri girişi dış kaynağı sipariş adımları — iş kapsamının ve ilerleyişin kontrolü](/sns-affiliate-loop/tr/2026/12/11/data-entry-outsourcing-checklist/), Video prodüksiyon siparişi — amaç, hazırlanacak materyaller ve kontrol edilecek noktalar, [Talep formu hazırlama — maddelerin ve kişisel bilgilerin kontrolü](/sns-affiliate-loop/tr/2026/12/11/inquiry-form-checklist/), [Evden yan işe başlama — başlangıç hazırlığı ve ilk adımlar](/sns-affiliate-loop/tr/2026/12/09/iteration-118-home-office-side-business/)
 
 ## Kaynaklar
 

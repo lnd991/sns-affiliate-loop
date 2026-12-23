@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda membiarkan minuman di atas meja, Anda mungkin mempertimbangkan memasang penghangat cangkir. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara penyambungan daya. Untuk perangkat di sekitar meja, lihat juga pemeriksaan sebelum memasang pelembap udara meja; untuk penataan di atas meja, lihat juga penataan meja kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika Anda membiarkan minuman di atas meja, Anda mungkin mempertimbangkan memasang penghangat cangkir. Sebelum memilih, penting untuk memeriksa tempat meletakkan dan cara penyambungan daya. Untuk perangkat di sekitar meja, lihat juga [pemeriksaan sebelum memasang pelembap udara meja](/sns-affiliate-loop/id/2026/12/11/desk-humidifier-checklist/); untuk penataan di atas meja, lihat juga [penataan meja kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

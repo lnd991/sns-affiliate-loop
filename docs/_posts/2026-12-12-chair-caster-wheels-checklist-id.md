@@ -46,7 +46,7 @@ Setelah dipasang, goyangkan seluruh kursi pelan untuk melihat apakah ada goyanga
 - Ukur dimensi dengan melepas roda yang terpasang sekarang, lalu cocokkan dengan tabel kecocokan produk
 - Setelah dipasang, periksa goyangan, putaran, goresan lantai, dan fungsi pengunci
 
-Baca juga: memilah penyebab roda kursi yang keras atau tidak berputar
+Baca juga: [memilah penyebab roda kursi yang keras atau tidak berputar](/sns-affiliate-loop/2026/12/15/iteration-157-desk-caster-stuck/)
 
 Artikel terkait: [Daftar periksa ketika gas silinder kursi turun](/sns-affiliate-loop/id/2026/12/12/chair-gas-cylinder-checklist/)
 

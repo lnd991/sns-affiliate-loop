@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando nel lavoro da casa le riunioni web si interrompono o si ha l'impressione che invio e ricezione dei file richiedano troppo tempo, viene subito voglia di misurare la velocità. Tuttavia, se si misura senza uno scopo, escono solo numeri e non si capisce cosa correggere. La misurazione va usata come materiale per stabilire se il problema riguarda l'intera linea, il Wi-Fi o una particolare fascia oraria. Per il criterio di isolamento leggi la [Procedura di isolamento quando la linea è lenta](/sns-affiliate-loop/it/2026/12/12/home-network-slow-troubleshooting/), se sospetti il lato Wi-Fi la verifica delle interferenze Wi-Fi, e quando valuti la sostituzione del dispositivo anche la checklist preliminare alla sostituzione del router.
+Quando nel lavoro da casa le riunioni web si interrompono o si ha l'impressione che invio e ricezione dei file richiedano troppo tempo, viene subito voglia di misurare la velocità. Tuttavia, se si misura senza uno scopo, escono solo numeri e non si capisce cosa correggere. La misurazione va usata come materiale per stabilire se il problema riguarda l'intera linea, il Wi-Fi o una particolare fascia oraria. Per il criterio di isolamento leggi la [Procedura di isolamento quando la linea è lenta](/sns-affiliate-loop/it/2026/12/12/home-network-slow-troubleshooting/), se sospetti il lato Wi-Fi la [verifica delle interferenze Wi-Fi](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/), e quando valuti la sostituzione del dispositivo anche la [checklist preliminare alla sostituzione del router](/sns-affiliate-loop/2026/12/12/router-selection-checklist/).
 
 ## Elementi da verificare prima dell'introduzione
 

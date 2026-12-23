@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=footrest%20selection&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Dalam pekerjaan meja, kadang kaki tidak mencapai lantai sehingga menggantung, atau sebaliknya lutut tertekan; saat itulah footrest dipertimbangkan. Namun, jika tinggi atau sudutnya tidak cocok, beban pada pinggang dan kaki justru bisa bertambah. Pertama, rapikan tinggi kursi dan cara duduk, lalu tinjau juga lingkungan meja jika perlu. Untuk memilih kursi, lihat [kursi kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/); untuk lingkungan meja, [pemeriksaan sebelum memakai matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); untuk tinggi tangan, penyangga pergelangan tangan untuk keyboard juga bisa menjadi rujukan.
+Dalam pekerjaan meja, kadang kaki tidak mencapai lantai sehingga menggantung, atau sebaliknya lutut tertekan; saat itulah footrest dipertimbangkan. Namun, jika tinggi atau sudutnya tidak cocok, beban pada pinggang dan kaki justru bisa bertambah. Pertama, rapikan tinggi kursi dan cara duduk, lalu tinjau juga lingkungan meja jika perlu. Untuk memilih kursi, lihat [kursi kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-077-home-office-chair/); untuk lingkungan meja, [pemeriksaan sebelum memakai matras meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); untuk tinggi tangan, [penyangga pergelangan tangan untuk keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/) juga bisa menjadi rujukan.
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 

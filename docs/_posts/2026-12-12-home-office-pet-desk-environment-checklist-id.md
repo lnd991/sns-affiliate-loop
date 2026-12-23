@@ -67,7 +67,7 @@ Semakin lama waktu bekerja dari rumah bersama hewan peliharaan, bukan hanya hal 
 - Kumpulkan makanan, air, obat, dan keperluan toilet hewan bersama persediaan manusia
 - Biasakan tas pembawa dan kandang sejak hari biasa
 - Periksa informasi pemerintah daerah apakah tempat evakuasi menerima hewan
-- Siapkan pendingin dan selimut untuk menghadapi panas atau dingin saat listrik padam (Persiapan bencana dan pemadaman listrik)
+- Siapkan pendingin dan selimut untuk menghadapi panas atau dingin saat listrik padam ([Persiapan bencana dan pemadaman listrik](/sns-affiliate-loop/id/2026/12/12/home-office-disaster-blackout-checklist/))
 
 Kementerian Lingkungan Hidup Jepang mempublikasikan panduan penanggulangan bencana untuk manusia dan hewan peliharaan serta materi penyuluhan pencegahan serangan panas pada hewan peliharaan ([Kementerian Lingkungan Hidup Jepang: Perlindungan dan pengelolaan hewan yang tepat](https://www.env.go.jp/nature/dobutsu/aigo/)).
 

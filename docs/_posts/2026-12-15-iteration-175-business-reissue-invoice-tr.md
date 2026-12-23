@@ -57,7 +57,7 @@ Kendi kopyanızı, düzenleme defterini, ödeme kaydını açıp şu maddeleri t
 - Fatura numarası, düzenleme günü, ödeme sınırı
 - Adres yazımı, yüz değeri, vergi oranına göre vergi tutarı
 - Uygun fatura düzenleyen işletmenin kayıt numarası
-- Ödemenin varlığı ile tutarı, kaynakta stopajın (源泉徴収) varlığı
+- Ödemenin varlığı ile tutarı, kaynakta stopajın varlığı
 - Gönderilen yöntem (kâğıt, e-posta, bulut)
 
 Ödendiyse yeniden düzenlemenin kopya için mi hesap için mi gerektiği açık gösterilir. Ödeme gelmeden yeniden düzenlenirse ödeme iki kez olabilir; isteyen kişiye ödeme durumunu aktarıp kontrol edin.
@@ -92,7 +92,7 @@ Faturanın yazılı maddeleri Japonya Ulusal Vergi Ajansı'nın gösterdiği alt
 - Numara ilk numaranın yanına yazılmak ya da alt numara ile yönetilir, deftere eski numarayla bağ bırakılır
 - «Yeniden düzenlendi» ile ilk numarayı açık yazın, üstüne yazmayın, gönderim e-postasını da saklayın
 
-Fatura ile uygun fatura (invoice) sisteminin temeli fatura ile uygun fatura sistemi yazısına da bakılır.
+Fatura ile uygun fatura (invoice) sisteminin temeli [fatura ile uygun fatura sistemi](/sns-affiliate-loop/tr/2026/12/09/iteration-071-invoice-practice/) yazısına da bakılır.
 
 ## Kaynaklar
 

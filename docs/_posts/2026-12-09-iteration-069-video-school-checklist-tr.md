@@ -52,8 +52,6 @@ Ayrıca [yan iş için bilgi toplama ve pazar araştırması](/sns-affiliate-loo
 
 Kurs seçimi yalnızca içeriği beğenmekle ilgili değildir; sözleşme koşullarını teyit etmek işin yarısını oluşturur. Bilgilendirmelerde bulamadığınız her madde için kaydolmadan önce soru sorun ve yanıtı e-posta veya benzeri bir yolla saklayın. Bir sorunla karşılaşırsanız, Ulusal Tüketici Yaşam Merkezi'ne veya yerel tüketici işleri merkezinize danışabilirsiniz.
 
-İlgili yazılar: [Sertifika öğrenimine nasıl devam edilir — neyi öğreneceğinizi seçme ve kontrol edilecek maddeler](/sns-affiliate-loop/tr/2026/12/11/qualification-learning-habit/)
-
 ## Kaynaklar
 
 - Japonya Tüketici İşleri Ajansı «Belirli Ticari İşlemler Kanunu»: [sayfa](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (kontrol edildi: 2026-12-09)

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika soal yang salah langsung dijadikan kartu, Anda hanya menghafal «jawaban benar itu ini», dan nanti akan tersandung di bagian yang sama. Saat meminta AI membuat kartu dari log jawaban salah, titik awalnya adalah menyerahkan bukan hanya apa yang salah, tetapi juga mengapa salah. Untuk bentuk pencatatannya, lihat "Hal yang perlu dicek sebelum memulai log kesalahan belajar"; untuk cara menjalankan ulangan, "Daftar periksa sebelum memulai jadwal ulangan flashcard"; untuk cara meminta ke AI, "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Jika soal yang salah langsung dijadikan kartu, Anda hanya menghafal «jawaban benar itu ini», dan nanti akan tersandung di bagian yang sama. Saat meminta AI membuat kartu dari log jawaban salah, titik awalnya adalah menyerahkan bukan hanya apa yang salah, tetapi juga mengapa salah. Untuk bentuk pencatatannya, lihat [Hal yang perlu dicek sebelum memulai log kesalahan belajar](/sns-affiliate-loop/id/2026/12/12/learning-error-log-checklist/); untuk cara menjalankan ulangan, [Daftar periksa sebelum memulai jadwal ulangan flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/); untuk cara meminta ke AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang dicek
 
@@ -40,7 +40,7 @@ Kartu buatan AI dipakai setelah jawabannya dicocokkan dengan materi atau situs r
 
 ## Jangan bias ke kelemahan
 
-Jika terus-menerus hanya mengeluarkan kartu yang lemah, skor jangka pendek mungkin naik, tetapi cakupan yang sudah bisa malah terlewat. Bagi satu sesi belajar menjadi tiga tingkat: lemah・biasa・kuat, jaga bagian lemah sekitar 3〜5割, dan campurkan juga soal yang sudah bisa. Selain itu, jangan mengelompokkan sebagai lemah hanya karena satu kali kebetulan salah; prioritaskan penyebab yang sama terjadi dua kali atau lebih.
+Jika terus-menerus hanya mengeluarkan kartu yang lemah, skor jangka pendek mungkin naik, tetapi cakupan yang sudah bisa malah terlewat. Bagi satu sesi belajar menjadi tiga tingkat: lemah・biasa・kuat, jaga bagian lemah sekitar 30〜50%, dan campurkan juga soal yang sudah bisa. Selain itu, jangan mengelompokkan sebagai lemah hanya karena satu kali kebetulan salah; prioritaskan penyebab yang sama terjadi dua kali atau lebih.
 
 ## Tinjauan ulang
 

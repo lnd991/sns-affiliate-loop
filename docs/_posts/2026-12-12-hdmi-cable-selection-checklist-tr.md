@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20cable%20selection&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Monitör veya televizyona bağlanan HDMI kablosu, görünümü aynı olsa da iletebileceği görüntü aralığı farklıdır. Ucuz bir kabloya geçince ekranın görünmemesi ya da ayarlanan yenileme hızının seçilememesi gibi aksaklıklar, uçta değil kablo tarafındaki özellikten kaynaklanır. Önce bağlanacak cihazın ucunu satın almadan önce monitör bağlantı ucunun seçimi yazısında kontrol edin; monitörün tamamının seçimi için satın almadan önce harici monitör seçimi yazısına göz atın. USB-C üzerinden görüntü çıkıyorsa satın almadan önce USB-C hub yazısını da birlikte okursanız dönüştürme gerekip gerekmediğini netleştirebilirsiniz.
+Monitör veya televizyona bağlanan HDMI kablosu, görünümü aynı olsa da iletebileceği görüntü aralığı farklıdır. Ucuz bir kabloya geçince ekranın görünmemesi ya da ayarlanan yenileme hızının seçilememesi gibi aksaklıklar, uçta değil kablo tarafındaki özellikten kaynaklanır. Önce bağlanacak cihazın ucunu [satın almadan önce monitör bağlantı ucunun seçimi](/sns-affiliate-loop/tr/2026/12/12/monitor-port-selection-checklist/) yazısında kontrol edin; monitörün tamamının seçimi için [satın almadan önce harici monitör seçimi](/sns-affiliate-loop/tr/2026/12/12/external-monitor-selection-checklist/) yazısına göz atın. USB-C üzerinden görüntü çıkıyorsa [satın almadan önce USB-C hub](/sns-affiliate-loop/tr/2026/12/11/usb-c-hub-checklist/) yazısını da birlikte okursanız dönüştürme gerekip gerekmediğini netleştirebilirsiniz.
 
 ## Satın almadan önceki kontrol maddeleri
 

@@ -51,7 +51,7 @@ Kapağı ve ışığı yayan dağıtıcı levhayı suya batırıp iyice sıkmı�
 
 ## Hareketli bölümü, kelepçeyi ve kabloyu birlikte denetleyin
 
-Temizlik fırsatıyla her gün bakılmayan bölümleri de kontrol edin. Kolun eklemi ile kelepçenin vidasının gevşeyip gevşemediğine, sabitken sallanıp sallanmadığına, kablonun yıpranıp kırılma izi taşıyıp taşımadığına, fişin biçim bozup bozmadığına bakın. Anormallik varsa kullanmayı bırakıp üreticiye danışın. Masanın yerleşimini değiştirirken aydınlık ile kamaştırıcılığın düşünce biçimini evden çalışmada aydınlatma yazısında da doğrulayın.
+Temizlik fırsatıyla her gün bakılmayan bölümleri de kontrol edin. Kolun eklemi ile kelepçenin vidasının gevşeyip gevşemediğine, sabitken sallanıp sallanmadığına, kablonun yıpranıp kırılma izi taşıyıp taşımadığına, fişin biçim bozup bozmadığına bakın. Anormallik varsa kullanmayı bırakıp üreticiye danışın. Masanın yerleşimini değiştirirken aydınlık ile kamaştırıcılığın düşünce biçimini [evden çalışmada aydınlatma](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/) yazısında da doğrulayın.
 
 ## Yapılmaması gereken bakım
 
@@ -71,7 +71,7 @@ Ampul tipinde lambayı değiştirebilen tipte cihaza uygun lambayı kullanın. �
 - Su ve deterjanı doğrudan sıkmayın, çözücüyü yalnızca kılavuzda yazıyorsa kullanın
 - Kablo ve kelepçenin anormalliğini temizlik fırsatıyla kontrol edin, varsa kullanmayı durdurun
 
-Kullanım kılavuzunda her cihaza ait bakım yöntemi ve yasaklar yazılıdır. Burada gösterilen adımlar genel düşünce olduğu için önce elinizdeki kılavuzu önceliklendirin. Masa çevresini ev masası kontrol listesinde, aydınlatma dışındaki çevre araçlarını ergonomi aksesuarları yazısında doğrulayabilirsiniz.
+Kullanım kılavuzunda her cihaza ait bakım yöntemi ve yasaklar yazılıdır. Burada gösterilen adımlar genel düşünce olduğu için önce elinizdeki kılavuzu önceliklendirin. Masa çevresini [ev masası kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist/)nde, aydınlatma dışındaki çevre araçlarını [ergonomi aksesuarları](/sns-affiliate-loop/tr/2026/12/09/iteration-112-home-office-ergonomics-accessories/) yazısında doğrulayabilirsiniz.
 
 ## Kaynaklar
 

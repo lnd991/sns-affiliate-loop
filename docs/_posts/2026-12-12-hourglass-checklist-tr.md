@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Odaklanma aralığını kaç dakika yapacağınıza karar verirken kum saatinde kumun bitme süresini ölçü almak, kalan süreyi rakamla değil kumun azalışıyla görmenizi sağlar. Kum saati pilsiz ve sessiz çalışır, ters çevirince aynı süreyi yineler; masada bir tane durduğu sürece bölüm işareti olur. Çalışma ortamını düzenleme için evden çalışmada dijital detoks, günün zaman kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. 
+Odaklanma aralığını kaç dakika yapacağınıza karar verirken kum saatinde kumun bitme süresini ölçü almak, kalan süreyi rakamla değil kumun azalışıyla görmenizi sağlar. Kum saati pilsiz ve sessiz çalışır, ters çevirince aynı süreyi yineler; masada bir tane durduğu sürece bölüm işareti olur. Çalışma ortamını düzenleme için [evden çalışmada dijital detoks](/sns-affiliate-loop/tr/2026/12/09/iteration-137-home-office-digital-detox/), günün zaman kurulumu için [evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

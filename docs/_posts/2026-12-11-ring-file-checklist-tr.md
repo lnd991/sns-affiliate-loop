@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Belgeleri açık hâlde sık sık incelemek gerekiyorsa, ringle bağlama biçimi uygundur. Ringli dosyada sayfaların kolay çevrilebilmesi, ring çapının ve delme konumlarının belgelere uygunluğuna bağlıdır. Delik açmadan önce belgelerin saklanması için belge dosyası hazırlama öncesi kontrol listesine, bağlama yöntemi için binder hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Belgeleri açık hâlde sık sık incelemek gerekiyorsa, ringle bağlama biçimi uygundur. Ringli dosyada sayfaların kolay çevrilebilmesi, ring çapının ve delme konumlarının belgelere uygunluğuna bağlıdır. Delik açmadan önce belgelerin saklanması için [belge dosyası hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/document-file-checklist/), bağlama yöntemi için [binder hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/binder-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Dalam persiapan ujian, jika Anda mulai memikirkan «bagaimana melanjutkan» setelah materi terkumpul, Anda cenderung kewalahan oleh luasnya cakupan dan tangan berhenti. Jika Anda menentukan lebih dahulu apa yang dikerjakan sampai mana dan bagaimana menangani kesalahan, waktu yang bingung di setiap sesi belajar berkurang. Untuk memilih sertifikasi itu sendiri, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/); untuk cara mengambil slot waktu belajar, hal yang perlu diperiksa sebelum menyusun jadwal belajar; untuk cara memastikan isi yang dihafal, hal yang perlu diperiksa sebelum memulai pengulangan ala kuis juga dapat dirujuk.
+Dalam persiapan ujian, jika Anda mulai memikirkan «bagaimana melanjutkan» setelah materi terkumpul, Anda cenderung kewalahan oleh luasnya cakupan dan tangan berhenti. Jika Anda menentukan lebih dahulu apa yang dikerjakan sampai mana dan bagaimana menangani kesalahan, waktu yang bingung di setiap sesi belajar berkurang. Untuk memilih sertifikasi itu sendiri, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/); untuk cara mengambil slot waktu belajar, [hal yang perlu diperiksa sebelum menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/); untuk cara memastikan isi yang dihafal, [hal yang perlu diperiksa sebelum memulai pengulangan ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/) juga dapat dirujuk.
 
 ## Item pemeriksaan sebelum mulai
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=privacy%20filter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken ekranınızda görünen müşteri bilgileri ve sohbet içerikleri aile üyelerinin veya ziyaretçilerin görüş alanına girebilir. Gizlilik filtresi, ekranı tam karşıdan görünür kılar ama yandan bakıldığında görülmesini zorlaştırır. Ancak tek başına filtre bilgi sızıntısını önleyemez. Bu makale, filtre seçimini diğer önlemlerle birlikte ele alır. Bu makale, satış ortaklığı reklamı (ürün bağlantıları) içerir.
+Evden çalışırken ekranınızda görünen müşteri bilgileri ve sohbet içerikleri aile üyelerinin veya ziyaretçilerin görüş alanına girebilir. Gizlilik filtresi, ekranı tam karşıdan görünür kılar ama yandan bakıldığında görülmesini zorlaştırır. Ancak tek başına filtre bilgi sızıntısını önleyemez. Bu makale, filtre seçimini diğer önlemlerle birlikte ele alır.
 
 ## Filtre nasıl seçilir
 

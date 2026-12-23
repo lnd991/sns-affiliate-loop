@@ -39,7 +39,7 @@ Sebelum memilih model, tuliskan dulu jenis pekerjaan Anda.
 3. Untuk keduanya, pastikan OS memenuhi status dukungan dan persyaratan operasional
 4. Periksa kondisi garansi dan pengembalian sebelum memutuskan pembelian
 
-Sebagai tambahan, lihat juga pembaruan dan perawatan PC untuk kerja jarak jauh serta mouse dan keyboard untuk kerja jarak jauh.
+Sebagai tambahan, lihat juga [pembaruan dan perawatan PC untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-079-home-office-pc-maintenance/) serta [mouse dan keyboard untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Ringkasan
 

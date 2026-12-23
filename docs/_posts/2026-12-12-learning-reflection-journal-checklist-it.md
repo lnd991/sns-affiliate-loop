@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Anche scrivendo su un diario ciò che si è studiato, se non lo si rilegge e non lo si trasforma in azioni successive, le registrazioni aumentano soltanto. La riflessione non ha come scopo «scrivere» ma «usare la prossima volta ciò che si è notato», perciò se prima di iniziare si decide cosa conservare e come rileggerlo, dura a lungo. L'idea di rendere la riflessione un'abitudine è in [punti da verificare prima di iniziare la riflessione sullo studio](/sns-affiliate-loop/it/2026/12/12/learning-mindset-checklist/), come riassumere ciò che si è imparato in come prendere appunti nello studio online, e un esempio di registrazione quotidiana in punti da verificare prima di registrare il diario di studio del montaggio video.
+Anche scrivendo su un diario ciò che si è studiato, se non lo si rilegge e non lo si trasforma in azioni successive, le registrazioni aumentano soltanto. La riflessione non ha come scopo «scrivere» ma «usare la prossima volta ciò che si è notato», perciò se prima di iniziare si decide cosa conservare e come rileggerlo, dura a lungo. L'idea di rendere la riflessione un'abitudine è in [punti da verificare prima di iniziare la riflessione sullo studio](/sns-affiliate-loop/it/2026/12/12/learning-mindset-checklist/), come riassumere ciò che si è imparato in [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), e un esempio di registrazione quotidiana in [punti da verificare prima di registrare il diario di studio del montaggio video](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/).
 
 ## Punti da verificare prima di iniziare
 
@@ -44,3 +44,4 @@ Dove salvare: si verifica che il posto in cui lo apri durante lo studio sia lo s
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Legge sulle rappresentazioni dei premi e sull'etichettatura corretta»: [pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificato il: 2026-12-12)
 - Ministero della Salute, del Lavoro e del Welfare «Linee guida per la promozione dell'introduzione e dell'attuazione corretta del telelavoro»: [pagina](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificato il: 2026-12-12)
+2)

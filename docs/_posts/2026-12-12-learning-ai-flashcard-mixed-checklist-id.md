@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika meminta AI «buat cakupan ini dalam bentuk isian, pilihan ganda, dan tabel», ia akan membuat kartu dengan beberapa format sekaligus. Mencampur format memang membuat ulangan tidak monoton, tetapi jika dicampur tanpa tujuan, kartu dengan isi sama muncul berkali-kali dengan format berbeda, atau waktu habis untuk membaca ulang formatnya. Prosedur membuat seluruh dek dengan AI ada di [Hal yang perlu dicek saat membuat dek flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-deck-checklist/); saat mencampur lintas mata pelajaran, lihat "Daftar periksa sebelum mulai memakai dek campuran"; untuk sikap memastikan jawaban AI, "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+Jika meminta AI «buat cakupan ini dalam bentuk isian, pilihan ganda, dan tabel», ia akan membuat kartu dengan beberapa format sekaligus. Mencampur format memang membuat ulangan tidak monoton, tetapi jika dicampur tanpa tujuan, kartu dengan isi sama muncul berkali-kali dengan format berbeda, atau waktu habis untuk membaca ulang formatnya. Prosedur membuat seluruh dek dengan AI ada di [Hal yang perlu dicek saat membuat dek flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-deck-checklist/); saat mencampur lintas mata pelajaran, lihat [Daftar periksa sebelum mulai memakai dek campuran](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-mixed-deck-checklist/); untuk sikap memastikan jawaban AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang dicek
 

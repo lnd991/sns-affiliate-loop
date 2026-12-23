@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Untuk mengambil foto atau merekam video, Anda mungkin mempertimbangkan untuk memasang tripod ponsel. Sebelum memilih, penting untuk memeriksa cara meletakkan dan penyesuaian ketinggian. Untuk meletakkan di atas meja, lihat juga panduan [pemeriksaan sebelum memasang penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/); untuk lingkungan pengambilan gambar, lihat juga panduan kamera web untuk kerja dari rumah. Artikel ini berisi iklan afiliasi (tautan produk).
+Untuk mengambil foto atau merekam video, Anda mungkin mempertimbangkan untuk memasang tripod ponsel. Sebelum memilih, penting untuk memeriksa cara meletakkan dan penyesuaian ketinggian. Untuk meletakkan di atas meja, lihat juga [pemeriksaan sebelum memasang penyangga ponsel](/sns-affiliate-loop/id/2026/12/11/smartphone-stand-checklist/); untuk lingkungan pengambilan gambar, lihat juga [webcam untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-092-home-office-webcam/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

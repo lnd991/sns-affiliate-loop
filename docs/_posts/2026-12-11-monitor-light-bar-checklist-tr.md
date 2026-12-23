@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Monitörünüzün üzerine monte edilen bir ışık çubuğu düşünüyorsanız, montaj konumunu ve parlaklık ayarını önceden kontrol etmek önemlidir. Takmadan önce monitörünüzle uyumluluğu ve elektriğin nasıl sağlanacağını kontrol edin. Genel aydınlatma düzeni için evden çalışma aydınlatması yazısına, ayaklarınızın çevresindeki ortam için de [ayak desteği satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/footrest-checklist/) sayfasına göz atabilirsiniz.
+ Monitörünüzün üzerine monte edilen bir ışık çubuğu düşünüyorsanız, montaj konumunu ve parlaklık ayarını önceden kontrol etmek önemlidir. Takmadan önce monitörünüzle uyumluluğu ve elektriğin nasıl sağlanacağını kontrol edin. Genel aydınlatma düzeni için [evden çalışma aydınlatması](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting) yazısına, ayaklarınızın çevresindeki ortam için de [ayak desteği satın almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/footrest-checklist/) sayfasına göz atabilirsiniz.
 
 ## Satın almadan önce: nelere bakmalı
 

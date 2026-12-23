@@ -47,7 +47,7 @@ Jika matras meja dan sandaran pergelangan tangan ditumpuk, ketinggiannya bisa me
 - Jika mouse terlalu licin di atas matras meja, gunakan juga mouse pad
 - Cuci sarung secara berkala dan bersihkan debu
 
-Sebagai tambahan, silakan jadikan juga cara memilih mouse dan keyboard serta ketinggian meja dan postur tubuh sebagai referensi.
+Sebagai tambahan, silakan jadikan juga [cara memilih mouse dan keyboard](/sns-affiliate-loop/id/2026/12/09/iteration-088-home-office-input-devices/) serta [ketinggian meja dan postur tubuh](/sns-affiliate-loop/id/2026/12/09/iteration-106-home-office-posture/) sebagai referensi.
 
 ## Ringkasan
 

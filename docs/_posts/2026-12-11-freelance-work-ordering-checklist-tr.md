@@ -17,7 +17,7 @@ Web sitesi yapımı, tasarım, yazarlık, video prodüksiyonu ve benzeri işleri
 
 ## Dışarıya vermenin ön koşullarını doğrulama
 
-Önce sipariş edeceğiniz işin amacını ve teslim edilecekleri netleştirin. Web sitesi yapımı ve iyileştirmesi için [yan iş olarak web sitesi yapmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-141-home-office-hp/) yazısına, yayınlayacağınız içeriğin planlaması için [içerik pazarlamasının yürütülme şekli](/sns-affiliate-loop/tr/2026/12/09/iteration-132-home-office-content-marketing/) yazısına da bakabilirsiniz. Yan iş olarak iş alan tarafın nasıl ilerleyeceği, yan işe başlama şekli yazısında ele alınmıştır.
+Önce sipariş edeceğiniz işin amacını ve teslim edilecekleri netleştirin. Web sitesi yapımı ve iyileştirmesi için [yan iş olarak web sitesi yapmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-141-home-office-hp/) yazısına, yayınlayacağınız içeriğin planlaması için [içerik pazarlamasının yürütülme şekli](/sns-affiliate-loop/tr/2026/12/09/iteration-132-home-office-content-marketing/) yazısına da bakabilirsiniz. Yan iş olarak iş alan tarafın nasıl ilerleyeceği, [yan işe başlama şekli](/sns-affiliate-loop/tr/2026/12/09/iteration-118-home-office-side-business/) yazısında ele alınmıştır.
 
 ## Sipariş vermeden önce düzenlenecek maddeler
 
@@ -38,13 +38,15 @@ Talebinize amacı, teslim edilecekleri, ihtiyaçları, yaklaşık teslim tarihin
 
 ## İş sürerken kontrol
 
-Üretim başladığında, her aşamada teslim edilecekleri kontrol edin ve değişiklik gerekip gerekmediğini süresi içinde iletin. Ek iş doğarsa, maliyet ve teslim tarihi üzerindeki etkisini doğruladıktan sonra talep edin. İşlemleri ve kayıtları düzenlemek için serbest çalışan giderlerinin kaydı ve fatura işlemleri yazısına da bakabilirsiniz.
+Üretim başladığında, her aşamada teslim edilecekleri kontrol edin ve değişiklik gerekip gerekmediğini süresi içinde iletin. Ek iş doğarsa, maliyet ve teslim tarihi üzerindeki etkisini doğruladıktan sonra talep edin. İşlemleri ve kayıtları düzenlemek için [serbest çalışan giderlerinin kaydı ve fatura işlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/) yazısına da bakabilirsiniz.
 
 ## Özet
 
 - Sipariş vermeden önce amacı ve teslim edilecekleri netleştirin; ihtiyaçları, teslim tarihini, değişiklik koşullarını, iletişim yöntemini ve maliyet koşullarını düzenleyin
 - Talebinizde koşulları kısaca belirtin ve göstergenin gerçek koşullarla çelişmediğini kontrol edin
 - İş sürerken her aşamada kontrol edin ve ek iş talep etmeden önce maliyet ile teslim tarihi üzerindeki etkisini doğrulayın
+
+Birlikte okunabilecekler: [Teslim tarihi gecikecek gibi olduğunda iletişim — erken haber verip seçenekler sunma adımları](/sns-affiliate-loop/tr/2026/12/15/iteration-176-business-delay-contact/), [KDV faturalandırırken gösterim — vergi oranına göre ayrım ve yuvarlama düzenlemesi](/sns-affiliate-loop/tr/2026/12/15/iteration-174-business-consumption-tax-billing/), [İşi reddederken nasıl anlatılır — sonuç, gerekçe, alternatif ve teşekkür sırasıyla yazmak](/sns-affiliate-loop/tr/2026/12/15/iteration-170-business-decline-work/)
 
 ## Kaynaklar
 

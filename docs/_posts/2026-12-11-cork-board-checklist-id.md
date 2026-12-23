@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Menempelkan catatan atau jadwal di dinding membuatnya lebih sering terlihat. Kegunaan papan gabus bergantung pada apakah berat benda yang ditempel cocok dengan jenis paku payungnya. Untuk cara memilih paku payung, lihat juga pemeriksaan sebelum membeli paku payung; untuk ide menempel catatan, lihat juga pemeriksaan sebelum membeli kertas tempel. Artikel ini berisi iklan afiliasi (tautan produk).
+Menempelkan catatan atau jadwal di dinding membuatnya lebih sering terlihat. Kegunaan papan gabus bergantung pada apakah berat benda yang ditempel cocok dengan jenis paku payungnya. Untuk cara memilih paku payung, lihat juga [pemeriksaan sebelum membeli paku payung](/sns-affiliate-loop/id/2026/12/11/push-pin-checklist/); untuk ide menempel catatan, lihat juga [pemeriksaan sebelum membeli kertas tempel](/sns-affiliate-loop/id/2026/12/11/sticky-notes-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir yang perlu diperiksa sebelum membeli
 

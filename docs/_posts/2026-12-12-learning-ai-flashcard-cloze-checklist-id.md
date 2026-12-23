@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AI langsung mengerjakan tugas mengubah sebagian kalimat yang Anda berikan menjadi kartu isian. Namun, jika rumpang yang dihasilkan langsung dihafal, mudah tercampur kartu yang konteksnya terlalu banyak dihapus sehingga tidak bisa dijawab, atau kartu ambigu yang bisa diisi beberapa kata. Sebelum mulai membuat, kuasai dasar-dasar rumpang di "Hal yang perlu dicek sebelum mulai membuat kartu isian", dan bandingkan dengan "Hal yang perlu dicek sebelum membuat flashcard isian (fill-in-the-blank)", maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda perbaiki sendiri menjadi jelas. Penting juga menggunakannya dengan prinsip tidak menelan jawaban AI mentah-mentah, seperti di "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+AI langsung mengerjakan tugas mengubah sebagian kalimat yang Anda berikan menjadi kartu isian. Namun, jika rumpang yang dihasilkan langsung dihafal, mudah tercampur kartu yang konteksnya terlalu banyak dihapus sehingga tidak bisa dijawab, atau kartu ambigu yang bisa diisi beberapa kata. Sebelum mulai membuat, kuasai dasar-dasar rumpang di [Hal yang perlu dicek sebelum mulai membuat kartu isian](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/), dan bandingkan dengan [Hal yang perlu dicek sebelum membuat flashcard isian (fill-in-the-blank)](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-fill-in-blank-checklist/), maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda perbaiki sendiri menjadi jelas. Penting juga menggunakannya dengan prinsip tidak menelan jawaban AI mentah-mentah, seperti di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Hal yang dicek sebelum membuat
 
@@ -44,7 +44,7 @@ Jika dari kalimat yang sama dibuat banyak kartu dengan lokasi yang disembunyikan
 
 Setelah dipakai beberapa hari, catat apakah kartu bisa dijawab hanya dengan melihat rumpang, atau macet karena konteksnya kurang. Untuk kartu yang terlalu mudah, ubah kata yang disembunyikan atau perpendek kalimatnya; untuk kartu yang terlalu sulit, kurangi satu rumpang atau tambahkan petunjuk. Jika merasa jawabannya lebih dari satu, jangan menambahkan jawaban alternatif di sisi belakang, tetapi tulis ulang kalimatnya agar jawabannya satu. Tidak langsung menghafal kalimat buatan AI dan membacanya ulang sekali dengan kata-kata sendiri juga bagian dari tinjauan ulang.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Hal yang perlu dicek saat membuat kartu konsep dengan AI", "Hal yang perlu dicek saat membuat kartu definisi dengan AI", dan "Hal yang perlu dicek saat membuat kartu pengisian rumpang kalimat pendek dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat membuat kartu konsep dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-concept-checklist/), [Hal yang perlu dicek saat membuat kartu definisi dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-definition-checklist/), dan [Hal yang perlu dicek saat membuat kartu pengisian rumpang kalimat pendek dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-fill-blank-checklist/).
 
 ## Ringkasan
 

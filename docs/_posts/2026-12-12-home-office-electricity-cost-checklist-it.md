@@ -37,11 +37,11 @@ Il piano vantaggioso cambia con gli orari di vita: chi usa molto di giorno da ca
 - Spegnere insieme gli apparecchi non usati dalla ciabatta
 - Riunire sulla stessa ciabatta PC, monitor, diffusori, stampante e le periferiche facili da dimenticare
 - Verificare la capacità nominale della ciabatta e la somma dei consumi collegati ([capacità della ciabatta](/sns-affiliate-loop/it/2026/12/12/desk-power-strip-capacity-checklist/))
-- Non usare ciabatte in luoghi polverosi o umidi ([sicurezza della ciabatta](/sns-affiliate-loop/it/2026/12/11/power-tap-checklist/), copertura della ciabatta)
+- Non usare ciabatte in luoghi polverosi o umidi ([sicurezza della ciabatta](/sns-affiliate-loop/it/2026/12/11/power-tap-checklist/), [copertura della ciabatta](/sns-affiliate-loop/it/2026/12/12/power-strip-cover-checklist/))
 
 ## 4. PC e monitor
 
-- Nei periodi di inattività usare la sospensione e non lasciare solo lo schermo acceso (impostazioni di sospensione del PC)
+- Nei periodi di inattività usare la sospensione e non lasciare solo lo schermo acceso ([impostazioni di sospensione del PC](/sns-affiliate-loop/it/2026/12/12/pc-sleep-settings-checklist/))
 - Ridurre la luminosità del monitor in base alla luce della stanza
 - Scollegare drive esterni e caricabatterie inutilizzati
 - Non ostacolare la dissipazione del notebook e controllare di tanto in tanto la carica
@@ -60,7 +60,7 @@ Se vuoi dare priorità alla protezione elettrica del PC, consulta anche l'artico
 - Pulire i filtri e non mettere oggetti intorno all'unità esterna
 - Usare insieme ventilatore o circolatore e regolare in base alla sensazione
 - Per il riscaldamento pensare non solo alla stanza intera ma anche a soluzioni locali come i piedi ([scegliere un riscaldatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-heater-selection-checklist/))
-- Non ammalarsi sopportando caldo o freddo (caldo e idratazione)
+- Non ammalarsi sopportando caldo o freddo ([caldo e idratazione](/sns-affiliate-loop/it/2026/12/12/home-office-heat-hydration-checklist/))
 
 Il consumo elettrico domestico cresce di stagione in stagione per climatizzatore, frigorifero e illuminazione. Si può dire che l'effetto del risparmio si veda facilmente iniziando da questi tre ([portale del risparmio energetico dell'Agenzia giapponese per le risorse naturali e l'energia](https://www.enecho.meti.go.jp/category/saving_and_new/saving/)).
 

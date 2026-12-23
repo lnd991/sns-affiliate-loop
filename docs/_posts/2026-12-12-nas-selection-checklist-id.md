@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Saat data untuk bekerja dari rumah bertambah, menyimpannya hanya di satu PC terasa tidak aman. NAS (network attached storage) bisa dipakai sebagai tujuan penyimpanan bersama oleh beberapa perangkat di rumah, sehingga menjadi wadah untuk cadangan dan berbagi. Tulis dulu apa yang disimpan dan siapa yang mengaksesnya dari mana, baru persempit pilihan. Untuk cara berpikir tujuan cadangan, lihat [pemeriksaan sebelum memasang NAS di rumah](/sns-affiliate-loop/id/2026/12/11/home-nas-backup-checklist/); untuk hubungan antarperangkat, [pemeriksaan sebelum membuat diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/); untuk drive tunggal, lihat juga pemeriksaan sebelum memakai drive untuk cadangan PC.
+Saat data untuk bekerja dari rumah bertambah, menyimpannya hanya di satu PC terasa tidak aman. NAS (network attached storage) bisa dipakai sebagai tujuan penyimpanan bersama oleh beberapa perangkat di rumah, sehingga menjadi wadah untuk cadangan dan berbagi. Tulis dulu apa yang disimpan dan siapa yang mengaksesnya dari mana, baru persempit pilihan. Untuk cara berpikir tujuan cadangan, lihat [pemeriksaan sebelum memasang NAS di rumah](/sns-affiliate-loop/id/2026/12/11/home-nas-backup-checklist/); untuk hubungan antarperangkat, [pemeriksaan sebelum membuat diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/); untuk drive tunggal, lihat juga [pemeriksaan sebelum memakai drive untuk cadangan PC](/sns-affiliate-loop/id/2026/12/12/pc-backup-drive-checklist/).
 
 ## Item yang diperiksa sebelum membeli
 

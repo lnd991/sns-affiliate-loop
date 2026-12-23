@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Masanızın çevresinde evden çalışırken masa üstü nemlendirici edinmeyi düşünebilirsiniz. Birini yerleştirmeden önce yerleşimi, su doldurma yöntemini ve bakım sıklığını kontrol etmek önemlidir. Aydınlatma düzeni için evden çalışma aydınlatması yazısına, tüm çalışma ortamınızı kurmak için evden çalışma ortamı kapsamlı tasarımı yazısına bakabilirsiniz.
+Masanızın çevresinde evden çalışırken masa üstü nemlendirici edinmeyi düşünebilirsiniz. Birini yerleştirmeden önce yerleşimi, su doldurma yöntemini ve bakım sıklığını kontrol etmek önemlidir. Aydınlatma düzeni için [evden çalışma aydınlatması](/sns-affiliate-loop/tr/2026/12/09/iteration-089-home-office-lighting/) yazısına, tüm çalışma ortamınızı kurmak için [evden çalışma ortamı kapsamlı tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/) yazısına bakabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -37,6 +37,8 @@ Kurduktan sonra yerleştirilen alanın çevresinde su damlaları oluşmadığın
 - Satın almadan önce yerleşimi, su doldurma yöntemini, bakımı, çalışma sesini, boyutunu ve fiyat koşullarını kontrol edin
 - Kurduktan sonra yerleştirilen alanın çevresinde su damlaları oluşmadığını kontrol edin
 - Bakım sıklığı çalışmanıza uymuyorsa yerleşimi ve kullanım biçimini yeniden gözden geçirin
+
+İlgili yazı: [Masa üstündeki belgeleri yerleştirme düzeni — nereye konulacağına, hangi sırayla çıkarılacağına ve neyin saklanacağına karar verme](/sns-affiliate-loop/tr/2026/12/15/desk-paperwork-tray/)
 
 ## Kaynaklar
 

@@ -71,7 +71,7 @@ Buraya kadar düzelmediyse başka bir USB portu ya da başka bir bilgisayarda de
 
 Bilgisayar çevresinin bakımı için [evden çalışmada PC bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) yazısı, çevre aygıtı seçimi için [evden çalışmada çevre aygıtı seçimi](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) yazısına da bakın.
 
-Birlikte okunabilecekler: Türkçe sürümü bulunmayan tarayıcı taraması koyu kalıyor yazısı, Türkçe sürümü bulunmayan yazıcı yavaş baskı yazısı
+Birlikte okunabilecekler: tarayıcı taraması koyu kalıyor yazısı, yazıcı yavaş baskı yazısı, [monitörün ekranı karanlık kaldığında kontrol](/sns-affiliate-loop/tr/2026/12/15/monitor-too-dark/) yazısı
 
 ## Kaynaklar
 

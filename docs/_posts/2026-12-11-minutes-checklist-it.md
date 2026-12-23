@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Dopo la riunione, mettere per iscritto ciò che è stato deciso rende più facile ricontrollare in seguito. Un verbale è utile o meno a seconda che se ne possano ricavare le decisioni e ciò che va fatto dopo. Per la preparazione della riunione puoi consultare anche i controlli prima di acquistare un quaderno, e per l'organizzazione degli appunti scritti i controlli prima di acquistare le linguette indice. 
+Dopo la riunione, mettere per iscritto ciò che è stato deciso rende più facile ricontrollare in seguito. Un verbale è utile o meno a seconda che se ne possano ricavare le decisioni e ciò che va fatto dopo. Per la preparazione della riunione puoi consultare anche [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per l'organizzazione degli appunti scritti [Controlli prima di acquistare le linguette indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/).
 
 ## Voci da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima di scrivere verifica le seguenti voci.
 
 Quando hai finito di scrivere, rileggi tutto per accertarti che le decisioni si possano ritrovare a colpo d'occhio. Controlla anche che nomi dei partecipanti e date non abbiano errori. Se è troppo lungo, metti prima i punti principali e poi aggiungi i dettagli.
 
-Come articolo correlato puoi consultare anche i controlli prima di redigere un rapporto delle vendite — voci da aggregare e verifica prima della condivisione.
+Come articolo correlato puoi consultare anche [Controlli prima di preparare un rapporto sulle vendite](/sns-affiliate-loop/it/2026/12/11/sales-report-checklist/) — voci da aggregare e verifica prima della condivisione.
 
 ## Riepilogo
 

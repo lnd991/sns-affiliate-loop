@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Klavyeyi masanın altına yerleştirmek için klavye tepsisi almayı düşünebilirsiniz. Bir tane seçmeden önce montaj konumunu ve yüksekliğini kontrol etmek önemlidir. Girdi cihazlarının nasıl seçileceği için uzaktan çalışma için fare ve klavye, masa düzeninizi kontrol etmek için evde çalışma masası ortamını kurma kontrol listesi yazılarına da göz atabilirsiniz.
+ Klavyeyi masanın altına yerleştirmek için klavye tepsisi almayı düşünebilirsiniz. Bir tane seçmeden önce montaj konumunu ve yüksekliğini kontrol etmek önemlidir. Girdi cihazlarının nasıl seçileceği için [uzaktan çalışma için fare ve klavye](/sns-affiliate-loop/tr/2026/12/09/iteration-088-home-office-input-devices), masa düzeninizi kontrol etmek için [evde çalışma masası ortamını kurma kontrol listesi](/sns-affiliate-loop/tr/2026/12/09/iteration-067-home-desk-checklist) yazılarına da göz atabilirsiniz.
 
 ## Almadan önceki kontrol maddeleri
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-La polvere accumulata nelle fessure della tastiera o nelle prese d'aria può essere difficile da togliere solo strofinando. Con una bomboletta di aria compressa, se si decide prima dove soffiare e in quale direzione orientare l'ugello, la polvere tende a disperdersi meno intorno. Per la gestione della tastiera consulta anche [Controlli prima di acquistare un pennello per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/). 
+La polvere accumulata nelle fessure della tastiera o nelle prese d'aria può essere difficile da togliere solo strofinando. Con una bomboletta di aria compressa, se si decide prima dove soffiare e in quale direzione orientare l'ugello, la polvere tende a disperdersi meno intorno. Per la gestione della tastiera consulta anche [Controlli prima di introdurre una copertura per tastiera — dimensioni e metodo di applicazione](/sns-affiliate-loop/it/2026/12/11/keyboard-cover-checklist/), per la pulizia della scrivania [Controlli prima di acquistare un detergente per monitor — superfici da pulire e spazio](/sns-affiliate-loop/it/2026/12/11/monitor-cleaner-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

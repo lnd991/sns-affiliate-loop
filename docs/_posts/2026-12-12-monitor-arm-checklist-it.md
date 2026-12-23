@@ -40,7 +40,7 @@ Dopo il montaggio si sposta lo schermo in basso e in alto per verificare che non
 - Misurare anche il lato posteriore per spessore del piano e presenza di rinforzi
 - Dopo l'installazione verificare la caduta per il proprio peso, l'allentamento dell'inclinazione e la tensione dei cavi
 
-Da leggere anche: Controllare la portata di un braccio per monitor — leggere non solo il limite massimo ma anche il minimo e le condizioni di installazione, Prima di trasportare un braccio per monitor in un trasloco — procedura di smontaggio, imballaggio e reinstallazione
+Da leggere anche: [Controllare la portata di un braccio per monitor — leggere non solo il limite massimo ma anche il minimo e le condizioni di installazione](/sns-affiliate-loop/2026/12/15/monitor-arm-load-limit/), [Prima di trasportare un braccio per monitor in un trasloco — procedura di smontaggio, imballaggio e reinstallazione](/sns-affiliate-loop/2026/12/15/monitor-arm-moving/)
 
 ## Fonti
 

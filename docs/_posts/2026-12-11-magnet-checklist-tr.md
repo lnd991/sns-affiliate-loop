@@ -13,11 +13,11 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kağıt veya küçük eşyaları mıknatıslarla tuttururken hem tutturacağınız nesneyi hem de yapıştıracağınız yüzeyi önceden kontrol etmek seçimi kolaylaştırır. Tutturmak istediğiniz nesnenin mıknatısın çektiği bir malzeme olup olmadığını ve yüzeyin metal olup olmadığını görmek önemlidir. İlgili kontroller için Raptiye satın almadan önce ve [Masaüstü beyaz tahta satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazılarına da göz atabilirsiniz.
+Kağıt veya küçük eşyaları mıknatıslarla tuttururken hem tutturacağınız nesneyi hem de yapıştıracağınız yüzeyi önceden kontrol etmek seçimi kolaylaştırır. Tutturmak istediğiniz nesnenin mıknatısın çektiği bir malzeme olup olmadığını ve yüzeyin metal olup olmadığını görmek önemlidir. İlgili kontroller için [Raptiye satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/push-pin-checklist) ve [Masaüstü beyaz tahta satın almadan önce](/sns-affiliate-loop/tr/2026/12/11/desk-whiteboard-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Satın almadan önce: kontrol edilecekler
 
-Satın almadan önce masanızın çevresindeki aşağıdaki altı maddeyi gerçek ortamda kontrol edin.
+Satın almadan önce masanızın çevresindeki aşağıdaki 6 maddeyi gerçek ortamda kontrol edin.
 
 | Kontrol maddesi | Ne kontrol edilecek |
 | --- | --- |

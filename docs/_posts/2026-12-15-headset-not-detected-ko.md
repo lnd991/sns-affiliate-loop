@@ -69,7 +69,7 @@ Bluetooth의 헤드셋은, 전원이 들어오고, 충전되고, PC 가까이 �
 - Bluetooth는 다시 페어링하고, 앱의 마이크 권한과 입력 대상을 확인한다
 - 어느 PC에서도 인식하지 않는 경우는 기기 측을 의심하고, 제조사에 문의한다
 
-헤드셋의 고르는 방법은 재택근무의 헤드셋 고르기 글에서, USB 연결의 가리기는 USB 기기가 인식하지 않을 때 글에서, 회의 전의 음성 확인은 화상 회의의 음성 체크 글도 참고하세요.
+헤드셋의 고르는 방법은 [재택근무의 헤드셋 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-098-home-office-headset/) 글에서, USB 연결의 가리기는 [USB 기기가 인식하지 않을 때](/sns-affiliate-loop/ko/2026/12/15/usb-device-not-recognized/) 글에서, 회의 전의 음성 확인은 [화상 회의의 음성 체크](/sns-affiliate-loop/ko/2026/12/11/iteration-144-web-meeting-audio-check/) 글도 참고하세요.
 
 ## 출처
 

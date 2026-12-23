@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si collega un monitor a un PC, la compatibilità della forma dei terminali determina se l'immagine appare o no. Con un cavo DisplayPort è più tranquillo verificare in anticipo se la forma dei terminali e la lunghezza del cavo sono adatte al luogo di installazione. Per i cavi con altri terminali consulta anche i [controlli prima di acquistare un cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/), e per i monitor più vecchi anche i controlli prima di acquistare un cavo VGA. 
+Quando si collega un monitor a un PC, la compatibilità della forma dei terminali determina se l'immagine appare o no. Con un cavo DisplayPort è più tranquillo verificare in anticipo se la forma dei terminali e la lunghezza del cavo sono adatte al luogo di installazione. Per i cavi con altri terminali consulta anche i [controlli prima di acquistare un cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/), e per i monitor più vecchi anche i [controlli prima di acquistare un cavo VGA — verificare il fissaggio dei connettori e la lunghezza](/sns-affiliate-loop/it/2026/12/11/vga-cable-checklist/). 
 
 ## Voci da verificare prima dell'acquisto
 

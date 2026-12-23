@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Artikel ini berisi iklan afiliasi (tautan produk).
 
-Proyek yang datang lewat rujukan cenderung berjalan dengan syarat yang masih kabur. Pertama, tuliskan isi pesanan dalam dokumen, lalu cocokkan dengan item Daftar periksa sebelum kontrak yang memeriksa cakupan pekerjaan, imbalan, dan hak cipta. Sebelum membahas nominal, tentukan tenggat jawaban dalam [Pemeriksaan sebelum menindaklanjuti surat penawaran](/sns-affiliate-loop/id/2026/12/12/estimate-followup-checklist/), dan rapikan surat penawaran dengan [Pemeriksaan sebelum menggunakan templat surat penawaran untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/). Perlakuan imbalan terima kasih pun sebaiknya ditetapkan lebih dulu.
+Proyek yang datang lewat rujukan cenderung berjalan dengan syarat yang masih kabur. Pertama, tuliskan isi pesanan dalam dokumen, lalu cocokkan dengan item [Daftar periksa sebelum kontrak](/sns-affiliate-loop/id/2026/12/12/client-contract-checklist/) yang memeriksa cakupan pekerjaan, imbalan, dan hak cipta. Sebelum membahas nominal, tentukan tenggat jawaban dalam [Pemeriksaan sebelum menindaklanjuti surat penawaran](/sns-affiliate-loop/id/2026/12/12/estimate-followup-checklist/), dan rapikan surat penawaran dengan [Pemeriksaan sebelum menggunakan templat surat penawaran untuk pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-quote-template-checklist/). Perlakuan imbalan terima kasih pun sebaiknya ditetapkan lebih dulu.
 
 ## Item pemeriksaan sebelum penerapan
 

@@ -71,7 +71,7 @@ Yazılan not geri bakılmazsa yalnızca bir defter olarak kalır. Haftada bir, y
 
 ## Taşıyıcıyı belirleyin, sürmüyorsa hafifletin
 
-Kâğıt defter mi uygulama mı sürdürülebilene bakılarak seçilir. Arama istiyorsanız dijital, elle yazarak hatırlamak istiyorsanız kâğıt, amaca göre belirlenir. Kütüphaneden alınan kitapların iade süresini de nota yazarsanız unutmazsınız. Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı'nın kütüphane geliştirme sayfasında kütüphaneyle ilgili mevzuat ve araştırma bilgileri toplanmıştır. Her kitap bitiminde yazmayı deneyip yetişmiyorsanız okunan aralık ile tek satıra indirin. Okumanın kendisini sürdürmek için okumayı sürdürme ipuçları, durduktan sonra dönüş için okumaya yeniden başlama, harcanan sürenin kaydı için öğrenme süresini kaydetme yazısına da bakın.
+Kâğıt defter mi uygulama mı sürdürülebilene bakılarak seçilir. Arama istiyorsanız dijital, elle yazarak hatırlamak istiyorsanız kâğıt, amaca göre belirlenir. Kütüphaneden alınan kitapların iade süresini de nota yazarsanız unutmazsınız. Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı'nın kütüphane geliştirme sayfasında kütüphaneyle ilgili mevzuat ve araştırma bilgileri toplanmıştır. Her kitap bitiminde yazmayı deneyip yetişmiyorsanız okunan aralık ile tek satıra indirin. Okumanın kendisini sürdürmek için [okumayı sürdürme ipuçları](/sns-affiliate-loop/tr/2026/12/15/reading-keep-going/), durduktan sonra dönüş için [okumaya yeniden başlama](/sns-affiliate-loop/tr/2026/12/15/reading-restart/), harcanan sürenin kaydı için [öğrenme süresini kaydetme](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) yazısına da bakın.
 
 ## Özet
 

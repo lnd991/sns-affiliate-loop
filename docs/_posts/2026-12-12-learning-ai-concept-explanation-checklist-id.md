@@ -13,7 +13,7 @@ lang: id
 permalink: /id/2026/12/12/learning-ai-concept-explanation-checklist/
 ---
 
-AI menjelaskan konsep dengan bentuk yang sama baik untuk kelebihan maupun kekurangan. Meski penjelasannya mudah dibaca dan masuk akal, detailnya bisa berbeda, atau istilahnya hanya diganti dengan ungkapan lain. Sebelum menerima penjelasan, pahami dasar-dasar berinteraksi dengan AI di hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar, lalu gabungkan dengan prosedur "menjelaskan ulang" dari hal yang perlu diperiksa sebelum memulai elaborative rehearsal (mengulang dengan menjelaskan memakai kata sendiri) dan hal yang perlu diperiksa sebelum memulai teknik belajar Feynman; dengan begitu tidak berhenti hanya dengan membaca.
+AI menjelaskan konsep dengan bentuk yang sama baik untuk kelebihan maupun kekurangan. Meski penjelasannya mudah dibaca dan masuk akal, detailnya bisa berbeda, atau istilahnya hanya diganti dengan ungkapan lain. Sebelum menerima penjelasan, pahami dasar-dasar berinteraksi dengan AI di [hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), lalu gabungkan dengan prosedur "menjelaskan ulang" dari [hal yang perlu diperiksa sebelum memulai elaborative rehearsal](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/) (mengulang dengan menjelaskan memakai kata sendiri) dan [hal yang perlu diperiksa sebelum memulai teknik belajar Feynman](/sns-affiliate-loop/id/2026/12/12/learning-feynman-technique-checklist/); dengan begitu tidak berhenti hanya dengan membaca.
 
 Artikel ini membagi proses dari meminta AI menjelaskan satu konsep hingga memastikan sendiri apakah sudah paham, menjadi enam poin pemeriksaan.
 

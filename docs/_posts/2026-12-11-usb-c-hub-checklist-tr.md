@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Dizüstü bilgisayarın girişleri azsa USB-C hub ile bağlanacak yerleri artırmayı düşünürsünüz. Kullanmaya başlamadan önce bağlanacak cihazları, gereken konektörleri ve güç kaynağının alınma biçimini kontrol etmek önemlidir. Konulma biçiminin gözden geçirilmesi için dizüstü bilgisayar standı hazırlama öncesi kontrol listesine, çevre birimlerinin bütün kontrolü için evden çalışmada çevre birimleri yazısına da bakabilirsiniz. 
+Dizüstü bilgisayarın girişleri azsa USB-C hub ile bağlanacak yerleri artırmayı düşünürsünüz. Kullanmaya başlamadan önce bağlanacak cihazları, gereken konektörleri ve güç kaynağının alınma biçimini kontrol etmek önemlidir. Konulma biçiminin gözden geçirilmesi için [dizüstü bilgisayar standı hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/laptop-stand-checklist/), çevre birimlerinin bütün kontrolü için [evden çalışmada çevre birimleri](/sns-affiliate-loop/tr/2026/12/09/iteration-105-home-office-peripherals/) yazısına da bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

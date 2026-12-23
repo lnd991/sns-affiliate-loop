@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Jika Anda terus memakai flashcard, akan tersisa kartu yang tetap salah meskipun diulang berkali-kali. Kartu lemah seperti ini disebut «leech», dan jika dibiarkan akan menyita waktu pengulangan serta memberatkan tempo belajar secara keseluruhan. Untuk fitur dasar aplikasi, [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); untuk cara membaca angka, pemeriksaan sebelum mulai melihat statistik belajar flashcard juga dapat dirujuk. «Penangguhan sementara» yang mengistirahatkan kartu untuk sementara memiliki tujuan berbeda dari pekerjaan memperbaiki leech.
+Jika Anda terus memakai flashcard, akan tersisa kartu yang tetap salah meskipun diulang berkali-kali. Kartu lemah seperti ini disebut «leech», dan jika dibiarkan akan menyita waktu pengulangan serta memberatkan tempo belajar secara keseluruhan. Untuk fitur dasar aplikasi, [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); untuk cara membaca angka, [pemeriksaan sebelum mulai melihat statistik belajar flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-stats-checklist/) juga dapat dirujuk. «Penangguhan sementara» yang mengistirahatkan kartu untuk sementara memiliki tujuan berbeda dari pekerjaan memperbaiki leech.
 
 ## Item pemeriksaan sebelum mulai
 

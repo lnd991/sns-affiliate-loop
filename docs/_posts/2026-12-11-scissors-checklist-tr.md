@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Kâğıt veya bant keserken makas almayı düşünebilirsiniz. Bir makas seçmeden önce, neyi keseceğinizin kapsamını ve nerede saklayacağınızı kontrol etmek faydalı olur. Toplu kesim için [Kâğıt kesici almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/); bant kesimi için «Bant dağıtıcısı almadan önce kontrol» yazısı da yardımcı olur.
+Kâğıt veya bant keserken makas almayı düşünebilirsiniz. Bir makas seçmeden önce, neyi keseceğinizin kapsamını ve nerede saklayacağınızı kontrol etmek faydalı olur. Toplu kesim için [Kâğıt kesici almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/paper-cutter-checklist/); bant kesimi için [Bant dağıtıcısı almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/tape-dispenser-checklist/) yazısı da yardımcı olur.
 
 ## Satın almadan önce: kontrol edilecekler
 
@@ -31,6 +31,8 @@ Makas almadan önce aşağıdaki noktaları kontrol edin.
 ## Aldıktan sonra
 
 Aldıktan sonra gerçekten bir şeyler kesin ve kesmenin kolay olup olmadığını ve sakladığınız yere uyup uymadığını kontrol edin. Kesmek zorsa kesileceklerin kapsamını yeniden değerlendirin. Yerleşim uymuyorsa sakladığınız yeri ayarlayın.
+
+İlgili makaleler: [Şövale almadan önce kontrol — üzerine konulacak eşyalar ve kurulum yeri](/sns-affiliate-loop/tr/2026/12/11/easel-checklist/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

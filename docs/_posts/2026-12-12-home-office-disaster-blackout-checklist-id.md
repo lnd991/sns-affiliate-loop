@@ -30,7 +30,7 @@ Saat pemadaman listrik atau bencana, yang penting bagi pekerja rumahan bukanlah 
 
 ## 3. Jalur internet
 
-- Periksa SIM, APN, dan kata sandi router mobile pada saat normal, dan sambungkan. Untuk isi kontrak, Router Wi-Fi mobile.
+- Periksa SIM, APN, dan kata sandi router mobile pada saat normal, dan sambungkan. Untuk isi kontrak, [Router Wi-Fi mobile](/sns-affiliate-loop/id/2026/12/11/mobile-wifi-router-checklist/).
 - Panggilan telepon sulit tersambung saat semua orang menggunakannya. Siapkan beberapa sarana: chat, SMS, telepon umum, dll.
 
 ## 4. Data
@@ -64,7 +64,7 @@ Halaman penanggulangan bencana Kantor Perdana Menteri menganjurkan air dan makan
 
 Tunda pekerjaan yang tidak bisa dilakukan, dan periksa hal yang belum tersimpan setelah pemulihan.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa Penataan surat saat pindah rumah dan bekerja dari rumah — daftar periksa masa penerusan dan perubahan alamat.
+Sebagai artikel terkait, Anda juga dapat memeriksa [Penataan surat saat pindah rumah dan bekerja dari rumah — daftar periksa masa penerusan dan perubahan alamat](/sns-affiliate-loop/id/2026/12/12/mail-forwarding-checklist/).
 
 ## Ringkasan
 

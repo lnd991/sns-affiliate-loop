@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Masa çevrenizdeki çöpü toplamak isterseniz, masa çöp kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, boyutunu ve yerini kontrol etmek önemlidir. Masa düzeni için Evden Çalışma Masa Düzeni yazısına, kağıt yönetimi için de Kağıt Öğütücü Kullanmadan Önce Kontrol yazısına göz atabilirsiniz. 
+Masa çevrenizdeki çöpü toplamak isterseniz, masa çöp kutusu kullanmayı düşünebilirsiniz. Seçmeden önce, boyutunu ve yerini kontrol etmek önemlidir. Masa düzeni için [Evden Çalışma Masa Düzeni](/sns-affiliate-loop/tr/2026/12/09/iteration-087-home-office-desk-organization/) yazısına, kağıt yönetimi için de [Kağıt Öğütücü Kullanmadan Önce Kontrol](/sns-affiliate-loop/tr/2026/12/11/shredder-checklist/) yazısına göz atabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecekler
 
@@ -37,8 +37,6 @@ Kurduktan sonra, yerleştirme alanına sığıp sığmadığını ve çöpü atm
 - Kullanmadan önce boyutu, yeri, çöp torbasını, kapağı, boşaltma sıklığını ve fiyat koşullarını kontrol edin
 - Kurulumdan sonra yerleştirme alanına sığıp sığmadığını ve çöpü atmak için uygun bir konumda olup olmadığını kontrol edin
 - Engel oluyorsa yerini ayarlayın
-
-İlgili makaleler: [Masa bölücü kullanmadan önce kontrol – yerleşim ve boyut](/sns-affiliate-loop/tr/2026/12/11/desk-partition-checklist/)
 
 ## Kaynaklar
 

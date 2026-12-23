@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Informazioni con pochi legami di significato, come termini e nomi propri, si memorizzano più facilmente collegandole a mnemotecniche o scene. Tuttavia, le carte che usano la mnemotecnica, quanto più la mnemotecnica è divertente tanto più facile è che il contenuto sfugga, e se non si usano dopo averle create non danno effetto. Prima fissiamo le basi della mnemotecnica con [la checklist da verificare prima di iniziare la mnemotecnica](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/), e insieme al «una domanda per carta» di [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) decidiamo il ruolo di una carta. Per il ripasso, come nella checklist di verifica dell'esercizio di richiamo, si parte dal presupposto di prendersi un tempo per ricordare prima di guardare la risposta.
+Informazioni con pochi legami di significato, come termini e nomi propri, si memorizzano più facilmente collegandole a mnemotecniche o scene. Tuttavia, le carte che usano la mnemotecnica, quanto più la mnemotecnica è divertente tanto più facile è che il contenuto sfugga, e se non si usano dopo averle create non danno effetto. Prima fissiamo le basi della mnemotecnica con [la checklist da verificare prima di iniziare la mnemotecnica](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/), e insieme al «una domanda per carta» di [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) decidiamo il ruolo di una carta. Per il ripasso, come nella [checklist di verifica dell'esercizio di richiamo](/sns-affiliate-loop/it/2026/12/12/learning-retrieval-practice-checklist/), si parte dal presupposto di prendersi un tempo per ricordare prima di guardare la risposta.
 
 Un errore frequente nelle carte di mnemotecnica è memorizzare solo la mnemotecnica e non saper più dire a cosa si riferisce. Prima di creare, si scrivono e verificano i punti seguenti.
 
@@ -36,7 +36,7 @@ Per le carte che non si ricordano, prima di guardarle ripetutamente si registra 
 
 Per la quantità da scrivere sulla carta è più sicuro togliere che aggiungere. Mettendo tutto sul retro - mnemotecnica, risposta e supplemento - lo si legge prima di ricordare, quindi il supplemento si sposta su un'altra carta o nel quaderno. Ogni settimana si contano le carte ricordate e quelle dimenticate, e rifacendo solo le mnemotecniche dimenticate si rivede senza aumentare la fatica di creazione.
 
-Tra gli articoli correlati si può consultare anche la checklist da verificare prima di creare carte con più spazi vuoti.
+Tra gli articoli correlati si può consultare anche la [checklist da verificare prima di creare carte con più spazi vuoti](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-multiple-blank-checklist/).
 
 ## Riepilogo
 

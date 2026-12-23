@@ -17,7 +17,7 @@ Artikel ini berisi iklan afiliasi (tautan produk).
 
 Ketika alat tulis, kabel, sticky note, kalkulator, dan sebagainya berserakan di atas meja, waktu untuk mencari dan tenaga untuk merapikan bertambah. Caddy organizer adalah tempat penyimpanan berupa kotak berpegangan atau bersekat untuk mengumpulkan barang kecil, yang bisa dibawa sesuai kebutuhan. Namun, jika ukuran atau pembagian ruangnya tidak cocok, hasilnya cenderung "tidak muat", "terlalu berat untuk dibawa", atau "sulit cari tempat". Sebelum membeli, tuliskan barang yang akan disimpan dan tempat penempatannya agar mengurangi kesalahan setelah barang tiba.
 
-Untuk perapian meja secara umum, lihat Pemeriksaan sebelum membeli baki organizer meja; untuk dokumen kertas, lihat [Pemeriksaan sebelum membeli holder dokumen](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan untuk tempat tetap kunci serta dompet, lihat juga Pemeriksaan sebelum membeli baki barang kecil. Caddy berbeda dari baki karena bisa dipindahkan sekaligus dengan memegang pegangannya, sehingga kemudahan dipindahkan juga menjadi salah satu poin pemeriksaan.
+Untuk perapian meja secara umum, lihat [Pemeriksaan sebelum membeli baki organizer meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); untuk dokumen kertas, lihat [Pemeriksaan sebelum membeli holder dokumen](/sns-affiliate-loop/id/2026/12/12/desk-file-holder-checklist/); dan untuk tempat tetap kunci serta dompet, lihat juga [Pemeriksaan sebelum membeli baki barang kecil](/sns-affiliate-loop/id/2026/12/12/desk-wallet-key-tray-checklist/). Caddy berbeda dari baki karena bisa dipindahkan sekaligus dengan memegang pegangannya, sehingga kemudahan dipindahkan juga menjadi salah satu poin pemeriksaan.
 
 ## Hal yang diperiksa sebelum membeli
 

@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 자신의 목소리는 테스트 녹음으로 확인하고 마이크 위치와 연결을 먼저 고친다
 - 끊기는 증상은 영상 정지나 유선 연결로 변화를 보고 회선 쪽 가능성을 판단한다
 
-함께 읽을 거리: 프린터 잉크 막힘·번짐을 분리하는 절차, 웹캠이 인식되지 않을 때의 확인 절차, 모니터에 "신호 없음"이 뜰 때의 원인 분리 절차
+함께 읽을 거리: [프린터 잉크 막힘·번짐을 분리하는 절차](/sns-affiliate-loop/2026/12/15/iteration-150-device-printer-ink-clog/), [웹캠이 인식되지 않을 때의 확인 절차 — 연결·권한·앱·드라이버를 순서대로 분리하기](/sns-affiliate-loop/2026/12/15/iteration-146-device-webcam-not-detected/), [모니터에 "신호 없음"이 뜰 때의 원인 분리 절차](/sns-affiliate-loop/2026/12/15/iteration-145-device-monitor-no-signal/)
 
 ## 출처
 

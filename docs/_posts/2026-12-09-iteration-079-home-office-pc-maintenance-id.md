@@ -36,7 +36,9 @@ Agar dampak terhadap pekerjaan kecil, ikuti urutan berikut.
 3. Siapkan cara pemulihan seperti drive pemulihan untuk berjaga-jaga jika terjadi masalah
 4. Jika memakai OS yang mendekati akhir dukungan, periksa dulu persyaratan tujuan migrasi
 
-Terkait hal ini, lihat juga panduan cadangan dan pemulihan PC saat bekerja dari rumah serta pemeriksaan persyaratan PC untuk penyuntingan video.
+Terkait hal ini, lihat juga [panduan cadangan dan pemulihan PC saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/) serta [pemeriksaan persyaratan PC untuk penyuntingan video](/sns-affiliate-loop/id/2026/12/09/iteration-074-video-edit-pc/).
+
+Sebagai artikel terkait, Anda juga dapat memeriksa [laptop atau PC desktop untuk kerja jarak jauh](/sns-affiliate-loop/id/2026/12/09/iteration-078-home-office-pc-choice/) dan [pemeliharaan PC untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Ringkasan
 

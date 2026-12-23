@@ -47,7 +47,7 @@ Prima di emettere e conservare, verificare nel seguente ordine.
 4. Conservare una copia della fattura emessa e anche le fatture ricevute
 5. Per l'ammissibilità della detrazione e l'applicazione delle deroghe, verificare le informazioni dell'Agenzia nazionale giapponese delle entrate (National Tax Agency) per ciascuna forma di operazione
 
-Per approfondire, consulta anche [cosa verificare prima di aprire un sito web per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/) e la contabilizzazione delle spese e le procedure di fatturazione per i liberi professionisti.
+Per approfondire, consulta anche [cosa verificare prima di aprire un sito web per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/) e [Deduzione delle spese e fatturazione per i liberi professionisti](/sns-affiliate-loop/it/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Riepilogo
 

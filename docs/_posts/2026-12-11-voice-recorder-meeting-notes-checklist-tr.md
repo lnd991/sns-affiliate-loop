@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Web toplantılarının içeriğini kaydederken not alma şeklini ve kayıtların nasıl ele alınacağını önceden belirlemek, içeriği sonradan kontrol etmeyi kolaylaştırır. Sesin kontrol adımları için web toplantısında ses kontrolü yazısına da göz atabilirsiniz. 
+Web toplantılarının içeriğini kaydederken not alma şeklini ve kayıtların nasıl ele alınacağını önceden belirlemek, içeriği sonradan kontrol etmeyi kolaylaştırır. Sesin kontrol adımları için [web toplantısında ses kontrolü](/sns-affiliate-loop/tr/2026/12/11/iteration-144-web-meeting-audio-check/) yazısına da göz atabilirsiniz. 
 
 ## Kullanmadan önce kontrol edilecek maddeler
 
@@ -31,7 +31,7 @@ Kullanmadan önce aşağıdaki maddeleri kontrol edin.
 
 ## Toplantıdan sonra kontrol
 
-Toplantı bittikten sonra kayıttan kararları, sorumluları ve terminleri çıkarıp paylaşın. Yazıya dökme sonucunu özel isimler ve sayısal değerler açısından hatasız olduğunu kontrol ettikten sonra kullanın. Takım olarak yürütme için evden çalışmada takım işbirliği yazısına da göz atabilirsiniz.
+Toplantı bittikten sonra kayıttan kararları, sorumluları ve terminleri çıkarıp paylaşın. Yazıya dökme sonucunu özel isimler ve sayısal değerler açısından hatasız olduğunu kontrol ettikten sonra kullanın. Takım olarak yürütme için [evden çalışmada takım işbirliği](/sns-affiliate-loop/tr/2026/12/09/iteration-131-home-office-collaboration/) yazısına da göz atabilirsiniz.
 
 ## Özet
 

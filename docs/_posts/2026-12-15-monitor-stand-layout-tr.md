@@ -38,7 +38,7 @@ Monitör standı ekranı bir kademe yükselten bir araç gibi görünür ama bir
 
 ## Önce oturma konumunu ve masa derinliğini sağlayın
 
-Sandalyeye derin oturun, ayak tabanlarını yere bastırın ve dirsekleriniz neredeyse dik açı olacak konuma klavyeyi koyun. Bu duruşu belirlemeden yalnızca ekranı ayarlarsanız yeniden oturduğunuzda aynı ayarları tekrarlamak zorunda kalırsınız. Oturma biçimini evden çalışma duruşu yazısında da düzenledik.
+Sandalyeye derin oturun, ayak tabanlarını yere bastırın ve dirsekleriniz neredeyse dik açı olacak konuma klavyeyi koyun. Bu duruşu belirlemeden yalnızca ekranı ayarlarsanız yeniden oturduğunuzda aynı ayarları tekrarlamak zorunda kalırsınız. Oturma biçimini [evden çalışma duruşu](/sns-affiliate-loop/tr/2026/12/09/iteration-106-home-office-posture/) yazısında da düzenledik.
 
 Standı koyduktan sonra ekran ile göz arasında derinlik kalıyor mu ona da bakın. OSHA, çalışma yüzeyinin en az 20 inç (yaklaşık 50 cm) görüş mesafesi bırakacak derinlikte olması ve monitörün karşınıza konabilmesi gerektiğini belirtir. Masa sığsa köşe kısmını kullanarak derinlik kazanılabileceği belirtiliyor.
 
@@ -76,7 +76,7 @@ Kabloları standın oynatıldığı aralıkta fazlalık bırakarak toplayın. S�
 | Çoğunlukla yandan bakıyorsunuz | Yön | Ana ekranı karşıya döndürün, pencereye dik yapın |
 | Standın altı tozlu | Havalandırma ve kablolama | Havalandırma deliklerini açın, kablolara fazlalık bırakın |
 
-Yenileme öncesi kontrol için monitör standı kurulum öncesi kontrol listesi, kol ile ayarlama için monitör kolunun yerleşimini gözden geçirme yazısına bakabilirsiniz.
+Yenileme öncesi kontrol için [monitör standı kurulum öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/monitor-riser-checklist/), kol ile ayarlama için [monitör kolunun yerleşimini gözden geçirme](/sns-affiliate-loop/tr/2026/12/15/monitor-arm-layout/) yazısına bakabilirsiniz.
 
 ## Özet
 

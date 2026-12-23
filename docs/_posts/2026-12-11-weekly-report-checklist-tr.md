@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Bir haftalık işinize geriye dönüp baktığınızda gelecek hafta neye öncelik vereceğiniz görünür hale gelir. Haftalık raporda yazma süresinin uzunluğu, sayıların toplama şeklinin belirlenip belirlenmemiş olmasına göre değişir. Günlük kayıtlar için günlük rapor kullanmadan önce kontrol, derlenen kayıtların paylaşımı için rapor kullanmadan önce kontrol yazılarına da göz atabilirsiniz. 
+Bir haftalık işinize geriye dönüp baktığınızda gelecek hafta neye öncelik vereceğiniz görünür hale gelir. Haftalık raporda yazma süresinin uzunluğu, sayıların toplama şeklinin belirlenip belirlenmemiş olmasına göre değişir. Günlük kayıtlar için [günlük rapor kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/daily-report-checklist/), derlenen kayıtların paylaşımı için [rapor kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/report-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Yazmadan önce kontrol edilecek maddeler
 
@@ -31,13 +31,13 @@ Yazmadan önce aşağıdaki maddeleri kontrol edin.
 
 ## Paylaşmadan önce kontrol
 
-Paylaşmadan önce sayıların kaynağını tek tek kontrol edin. Geçen haftanın sorunlarının bu hafta ne olduğunu da not edin. Rapor uzunsa en başa üç satırlık bir özet koyup detaylarla devam ettirin.
+Paylaşmadan önce sayıların kaynağını tek tek kontrol edin. Geçen haftanın sorunlarının bu hafta ne olduğunu da not edin. Rapor uzunsa en başa 3 satırlık bir özet koyup detaylarla devam ettirin.
 
 ## Özet
 
 - Yazmadan önce maddelerin kapsamını, sayıların toplama şeklini, ilerlemeyi, sorunları, paylaşım yöntemini ve maliyeti kontrol edin
 - Paylaşmadan önce sayıların kaynağını ve geçen haftanın sorunlarının sonucunu kontrol edin
-- Rapor uzunsa en başa üç satırlık bir özet koyun
+- Rapor uzunsa en başa 3 satırlık bir özet koyun
 
 ## Kaynaklar
 

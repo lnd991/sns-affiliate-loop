@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Jika tagihan kertas, kontrak, dan materi yang sedang dikerjakan menumpuk di atas meja, waktu mencari dan tenaga merapikan bertambah. Pemegang dokumen adalah alat untuk mengumpulkan dokumen di satu tempat dengan cara menegakkan dan merangkum atau membagi ke sekat, tetapi setelah dibeli kita cenderung menemui "tidak muat", "sulit keluar-masuk", atau "tidak ada tempat meletakkannya". Menuliskan jumlah dan bentuk dokumen yang akan disimpan sebelum membeli mengurangi kesalahan memilih.
 
-Pertama, keluarkan semua dokumen yang ingin dimasukkan ke pemegang ke atas meja, pisahkan menurut jenis, lalu hitung jumlah lembar dan ukuran kertas masing-masing. Bahkan untuk penyimpanan di atas meja yang sama, untuk merangkum barang kecil secara datar, Pemeriksaan sebelum memasang nampan penata meja; untuk menyimpan secara tiga dimensi, [Pemeriksaan sebelum memasang rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/) bisa dijadikan referensi. Untuk pemegang dokumen, pertimbangkan pemakaiannya untuk menegakkan dan mengeluarkan-memasukkan dokumen, dengan sumbu jumlah lembar dan frekuensi pengambilan. Artikel ini berisi iklan afiliasi (tautan produk).
+Pertama, keluarkan semua dokumen yang ingin dimasukkan ke pemegang ke atas meja, pisahkan menurut jenis, lalu hitung jumlah lembar dan ukuran kertas masing-masing. Bahkan untuk penyimpanan di atas meja yang sama, untuk merangkum barang kecil secara datar, [Pemeriksaan sebelum memasang nampan penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); untuk menyimpan secara tiga dimensi, [Pemeriksaan sebelum memasang rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/) bisa dijadikan referensi. Untuk pemegang dokumen, pertimbangkan pemakaiannya untuk menegakkan dan mengeluarkan-memasukkan dokumen, dengan sumbu jumlah lembar dan frekuensi pengambilan. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 
@@ -36,7 +36,7 @@ Untuk ukuran, nilai bukan hanya dokumen yang disimpan tetapi apakah muat meskipu
 
 Setelah tiba, masukkan dokumen yang benar-benar dipakai untuk sementara, dan pastikan tiga hal berikut: apakah dokumen yang paling sering dipakai berada di posisi yang mudah diambil, apakah pemegang berdiri tegak tanpa roboh saat dokumen dimasukkan, dan apakah tidak perlu mengeluarkan semuanya saat mencari dokumen di belakang. Karena pemegang bisa miring ke depan jika dokumen berat dimasukkan sekaligus, letakkan yang berat di tingkat bawah atau di belakang. Setelah mulai dipakai, tempelkan label per sekat dan tentukan tempat mengembalikannya agar merapikan keesokan harinya lebih singkat.
 
-Sebagai artikel terkait, [Pemeriksaan sebelum memasang pemegang cangkir meja](/sns-affiliate-loop/id/2026/12/12/desk-cup-holder-checklist/), Pemeriksaan sebelum memasang pemegang ponsel — poin yang dilihat sebelum meletakkannya di meja juga bisa diperiksa.
+Sebagai artikel terkait, [Pemeriksaan sebelum memasang pemegang cangkir meja](/sns-affiliate-loop/id/2026/12/12/desk-cup-holder-checklist/), [Pemeriksaan sebelum memakai pemegang ponsel — poin yang dilihat sebelum dipasang di meja](/sns-affiliate-loop/id/2026/12/12/phone-holder-checklist/) juga bisa diperiksa.
 
 ## Ringkasan
 

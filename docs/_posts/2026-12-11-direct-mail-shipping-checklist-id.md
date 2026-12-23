@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Saat mengirim pemberitahuan atau surat serupa secara massal, pekerjaan pengiriman terkadang diserahkan ke pihak eksternal. Sebelum memesan, penting untuk menentukan jenis kiriman, penanganan data tujuan, dan waktu pengiriman. Untuk pemberitahuan melalui email, lihat juga pemeriksaan sebelum menggunakan pengiriman email; untuk penyimpanan dan pengiriman barang, lihat juga pemeriksaan sebelum menggunakan gudang logistik. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat mengirim pemberitahuan atau surat serupa secara massal, pekerjaan pengiriman terkadang diserahkan ke pihak eksternal. Sebelum memesan, penting untuk menentukan jenis kiriman, penanganan data tujuan, dan waktu pengiriman. Untuk pemberitahuan melalui email, lihat juga [pemeriksaan sebelum menggunakan pengiriman email](/sns-affiliate-loop/id/2026/12/11/mail-delivery-checklist/); untuk penyimpanan dan pengiriman barang, lihat juga [pemeriksaan sebelum menggunakan gudang logistik](/sns-affiliate-loop/id/2026/12/11/logistics-warehouse-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item yang diperiksa sebelum memesan
 

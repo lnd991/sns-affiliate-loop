@@ -54,7 +54,7 @@ Gözden geçirmede düşünülenler şu 3'le sınırlıdır. Hepsi 1 dakika içi
 
 `tarih / yapılan şey / yapabildiğiniz 1 şey / takıldığınız yer 1 tane`
 
-Örnek: «15.12 sesli okuma 10 dakika / şimdiki mükemmel zamanın örnek cümlesini okuyabildim / kendi cümlemi kurunca geçmiş zamana çevirdim». Uzun yazmak gerekmez; materyalin sayfa numarası veya soru numarasını eklerseniz sonraki seferde aynı yere dönebilirsiniz. Konuşmada kaydın dışında aynı yazıyı kısa kaydedip geri dinlerseniz telaffuz ile aranın tutulma biçiminin değişimini sonradan kıyaslayabilirsiniz. Kaydın tutma biçimini ayrıntılı bilmek isterseniz öğrenme süresini kaydettiğinizdeki kontrol de yararlı olur.
+Örnek: «15.12 sesli okuma 10 dakika / şimdiki mükemmel zamanın örnek cümlesini okuyabildim / kendi cümlemi kurunca geçmiş zamana çevirdim». Uzun yazmak gerekmez; materyalin sayfa numarası veya soru numarasını eklerseniz sonraki seferde aynı yere dönebilirsiniz. Konuşmada kaydın dışında aynı yazıyı kısa kaydedip geri dinlerseniz telaffuz ile aranın tutulma biçiminin değişimini sonradan kıyaslayabilirsiniz. Kaydın tutma biçimini ayrıntılı bilmek isterseniz [öğrenme süresini kaydettiğinizdeki kontrol](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) de yararlı olur.
 
 ## Durma nedenini 3'e ayırın
 
@@ -75,7 +75,7 @@ Gözden geçirmenin sonunda sonraki 1 haftada denenecek şeyi yalnızca 1 tane b
 - «10 sözcük ezberlemek» yerine «pazartesi, çarşamba, cuma sabahı önceki turda yanlış yaptığınız 5 cümleyi sesli okuyup kaydetmek»
 - «Dinlemeyi güçlendirmek» yerine «işe giderken aynı sesi 3 kez dinleyip duyabildiğiniz sözcükleri kaydetmek»
 
-Bitmiş mi bitmediğini kendinizin karar verebileceği biçime almak inceliktir. 1 hafta sürdürüp yük çok ağır geldiyse sonraki hafta yarıya indirin. Sürdürme biçiminin kendisini düzenlemek isterseniz İngilizce öğrenmeyi sürdürmenin inceliği yazısından da yararlanın.
+Bitmiş mi bitmediğini kendinizin karar verebileceği biçime almak inceliktir. 1 hafta sürdürüp yük çok ağır geldiyse sonraki hafta yarıya indirin. Sürdürme biçiminin kendisini düzenlemek isterseniz [İngilizce öğrenmeyi sürdürmenin inceliği](/sns-affiliate-loop/tr/2026/12/15/english-keep-going/) yazısından da yararlanın.
 
 ## Ayda 1 kez Can-do ile bulunduğunuz yeri görün
 
@@ -91,7 +91,7 @@ Türkçe ölçü olarak Eiken'in «Eiken Can-do listesi» kullanılabilir. Bu CE
 - Sonraki hamle 1 tane, bitmiş mi karar verilebilir eylem olarak belirlenir
 - Bulunduğunuz yerin kontrolü ayda 1 kez. Can-do sonucu puan değil, yanlışlığın ipucu olarak kullanılır
 
-Birlikte okunabilecekler: Belgelik sınavın gözden geçirilme biçimi — dereceyi ve elden gelen yanıtı sonraki öğrenmeye çevirme adımı, İngilizce öğrenmenin kaydını bırakma biçimi — 5 maddeyi 1 satırla yazıp haftada bir gözden geçirmek
+Birlikte okunabilecekler: Belgelik sınavın gözden geçirilme biçimi — dereceyi ve elden gelen yanıtı sonraki öğrenmeye çevirme adımı, [İngilizce öğrenmenin kaydını bırakma biçimi — 5 maddeyi 1 satırla yazıp haftada bir gözden geçirmek](/sns-affiliate-loop/tr/2026/12/15/english-record/)
 
 ## Kaynaklar
 

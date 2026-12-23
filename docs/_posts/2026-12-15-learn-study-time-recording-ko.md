@@ -62,7 +62,7 @@ affiliate_advertiser: "Amazon"
 - 집계와 점검은 주에 1회, 다음 주 일정 조정에 쓴다
 - 이어지지 않으면 기록을 줄이고 정확함보다 지속을 우선한다
 
-학습의 시작은 재택근무로 배움을 시작하는 글, 계획 세우기는 재택근무 학습 계획 글도 참고하세요.
+학습의 시작은 [재택근무로 배움을 시작하는](/sns-affiliate-loop/ko/2026/12/09/iteration-114-home-office-learning/) 글, 계획 세우기는 [재택근무 학습 계획](/sns-affiliate-loop/ko/2026/12/09/iteration-140-home-office-learning-plan/) 글도 참고하세요.
 
 ## 출처
 

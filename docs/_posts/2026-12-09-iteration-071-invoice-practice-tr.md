@@ -47,7 +47,7 @@ Düzenlemeden ve saklamadan önce aşağıdaki sırayla kontrol edin.
 4. Düzenlediğiniz her faturanın bir kopyasını saklayın, aldığınız faturaları da birlikte muhafaza edin
 5. İndirimin uygunluğu veya özel kuralın uygulanması için, işlem şekline göre Ulusal Vergi İdaresi'nin bilgilerini kontrol edin
 
-İlgili okumalar için ayrıca [yan iş için web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/) ve serbest çalışanların gider kaydı ile fatura işlemleri yazısına da bakabilirsiniz.
+İlgili okumalar için ayrıca [yan iş için web sitesi açmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/09/iteration-080-home-office-website-checklist/) ve [serbest çalışanların gider kaydı ile fatura işlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-115-home-office-freelance-business/) yazısına da bakabilirsiniz.
 
 ## Özet
 

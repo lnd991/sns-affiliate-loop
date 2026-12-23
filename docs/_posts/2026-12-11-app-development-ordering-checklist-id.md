@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Sebagai sarana promosi untuk pekerjaan sampingan atau usaha, pengembangan aplikasi terkadang dipesan ke pihak luar. Sebelum memesan, penting untuk merapikan fitur yang diperlukan, lingkungan penggunaan, dan cakupan pemeliharaan. Untuk prosedur umum pengerjaan outsourcing, lihat prosedur pemeriksaan saat memesan pekerjaan ke luar; untuk kontrak server, lihat juga prosedur pemeriksaan sebelum mengontrak server sewaan untuk situs pekerjaan sampingan. Artikel ini berisi iklan afiliasi (tautan produk).
+Sebagai sarana promosi untuk pekerjaan sampingan atau usaha, pengembangan aplikasi terkadang dipesan ke pihak luar. Sebelum memesan, penting untuk merapikan fitur yang diperlukan, lingkungan penggunaan, dan cakupan pemeliharaan. Untuk prosedur umum pengerjaan outsourcing, lihat [prosedur pemeriksaan saat memesan pekerjaan ke luar](/sns-affiliate-loop/id/2026/12/11/freelance-work-ordering-checklist/); untuk kontrak server, lihat juga [prosedur pemeriksaan sebelum mengontrak server sewaan untuk situs pekerjaan sampingan](/sns-affiliate-loop/id/2026/12/11/rental-server-contract-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memesan
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-İş veya dinlenme aralığı belirlerken süreyi ölçen bir aracı el altında bulundurmak geçişi kolaylaştırır. Mutfak zamanlayıcısında ölçülebilen sürenin uzunluğu ile çaldığında çıkardığı sesin büyüklüğünü önce kontrol etmek kullanım yeri seçmemesini sağlar. Saati sürekli gören araç için masa saati kullanmadan önce kontrol, aralık kurulumu için evden çalışmada zaman yönetimi yazılarına da bakabilirsiniz. 
+İş veya dinlenme aralığı belirlerken süreyi ölçen bir aracı el altında bulundurmak geçişi kolaylaştırır. Mutfak zamanlayıcısında ölçülebilen sürenin uzunluğu ile çaldığında çıkardığı sesin büyüklüğünü önce kontrol etmek kullanım yeri seçmemesini sağlar. Saati sürekli gören araç için [masa saati kullanmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/desk-clock-checklist/), aralık kurulumu için [evden çalışmada zaman yönetimi](/sns-affiliate-loop/tr/2026/12/09/iteration-108-home-office-scheduling/) yazılarına da bakabilirsiniz.
 
 ## Kullanmadan önce kontrol edilecek maddeler
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Il collegamento a margherita (daisy chain) è il metodo di portare un solo cavo dal computer al primo monitor e poi collegare dalla sua porta di uscita il secondo, il terzo e così via. Riduce i cavi, ma se porte e modelli non sono compatibili tra loro lo schermo intermedio non mostra nulla. Per le basi delle porte consulta anche Come scegliere le porte del monitor, per i cavi [Controlli prima di scegliere un cavo DisplayPort](/sns-affiliate-loop/it/2026/12/12/displayport-cable-selection-checklist/), per il monitor in generale [Verifiche prima di acquistare un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).
+Il collegamento a margherita (daisy chain) è il metodo di portare un solo cavo dal computer al primo monitor e poi collegare dalla sua porta di uscita il secondo, il terzo e così via. Riduce i cavi, ma se porte e modelli non sono compatibili tra loro lo schermo intermedio non mostra nulla. Per le basi delle porte consulta anche [Come scegliere le porte del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-port-selection-checklist/), per i cavi [Controlli prima di scegliere un cavo DisplayPort](/sns-affiliate-loop/it/2026/12/12/displayport-cable-selection-checklist/), per il monitor in generale [Verifiche prima di acquistare un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).
 
 ## Punti da verificare prima di iniziare
 

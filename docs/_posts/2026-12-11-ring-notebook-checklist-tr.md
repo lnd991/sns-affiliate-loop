@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sayfaları düz açarak yazmak istediğinizde ringli defter kullanımı kolaylaşır. Ringin konumu ile kâğıdın boyutunun uyumu, yazım konforunu değiştirir. Defter seçimi için defter hazırlama öncesi kontrol listesine, yaprakları değiştirilebilen defter için loose-leaf defter hazırlama öncesi kontrol listesine de bakabilirsiniz. 
+Sayfaları düz açarak yazmak istediğinizde ringli defter kullanımı kolaylaşır. Ringin konumu ile kâğıdın boyutunun uyumu, yazım konforunu değiştirir. Defter seçimi için [defter hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/notebook-checklist/), yaprakları değiştirilebilen defter için [loose-leaf defter hazırlama öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/loose-leaf-checklist/) de bakabilirsiniz.
 
 ## Kullanıma başlamadan önce kontrol edilecekler
 

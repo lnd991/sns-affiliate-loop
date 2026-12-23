@@ -41,7 +41,7 @@ affiliate_advertiser: "Catchy"
 
 도입 후 2주 동안 읽어 들인 PDF를 검색해 봅니다. 검색할 수 없다면 파일명 붙이는 방법을 "날짜_종류"로 고정합니다.
 
-OCR·문서 스캔 앱 고르는 방법, 무료 클라우드 스토리지 고르는 방법, 스마트폰으로 업무를 돌리는 앱 조합 글도 참고하세요.
+[OCR·문서 스캔 앱 고르는 방법](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/), [무료 클라우드 스토리지 고르는 방법](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/), [스마트폰으로 업무를 돌리는 앱 조합](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) 글도 참고하세요.
 
 ## 정리
 
@@ -49,7 +49,7 @@ OCR·문서 스캔 앱 고르는 방법, 무료 클라우드 스토리지 고르
 - 읽어 들인 뒤의 파일명 규칙을 고정한다
 - 2주 동안 검색성을 확인한다
 
-함께 읽으면 좋은 글: 멀티 모니터 구성
+함께 읽으면 좋은 글: [멀티 모니터 구성](/sns-affiliate-loop/2026/12/18/multi-monitor-setup-checklist/)
 
 ## 출처
 

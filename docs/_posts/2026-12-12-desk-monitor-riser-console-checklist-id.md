@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Mengumpulkan konsol game, speaker, pengisi daya, dan perangkat lain di atas meja membuat kabel tidak mudah kusut dan meja lebih mudah dibersihkan. Namun, jika dudukan dibeli dengan anggapan "pasti muat", bisa jadi perangkat terlalu berat atau kedalamannya kurang. Untuk penyesuaian tinggi di sekitar monitor, lihat pemeriksaan sebelum memasang stand monitor; untuk dudukan kayu, lihat pemeriksaan sebelum memasang penyangga monitor kayu; untuk merapikan barang kecil, lihat pemeriksaan sebelum memasang baki perapian meja juga. Artikel ini berisi iklan afiliasi (tautan produk).
+Mengumpulkan konsol game, speaker, pengisi daya, dan perangkat lain di atas meja membuat kabel tidak mudah kusut dan meja lebih mudah dibersihkan. Namun, jika dudukan dibeli dengan anggapan "pasti muat", bisa jadi perangkat terlalu berat atau kedalamannya kurang. Untuk penyesuaian tinggi di sekitar monitor, lihat [pemeriksaan sebelum memasang stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk dudukan kayu, lihat [pemeriksaan sebelum memasang penyangga monitor kayu](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-wood-checklist/); untuk merapikan barang kecil, lihat [pemeriksaan sebelum memasang baki perapian meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/) juga. Artikel ini berisi iklan afiliasi (tautan produk).
 
 Pertama, keluarkan semua perangkat yang ingin diletakkan di atas dudukan, lalu ukur dan catat berat serta dimensinya satu per satu. Bukan hanya konsol game, tetapi juga adaptor AC, pengendali, HDD eksternal, dan speaker jika ikut diletakkan, jadi hitung totalnya.
 

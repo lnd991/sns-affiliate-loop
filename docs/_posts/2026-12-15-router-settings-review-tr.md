@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-Yönlendirici, kurulduğu andaki ayarıyla yıllarca kullanılmaya bırakılabilir. Taşınma, hat değişikliği, uç cihazların yenilenmesi, misafir Wi-Fi eklenmesi üst üste gelince yönetim ekranında «bugün hâlâ gerekli ayarlar» ile «eski kalıntılar» karışır. Gözden geçirme, tüm ayarları değiştirmek değil; mevcut durumu kaydedip önceliği yüksek kalemden birer birer kontrol etmektir. Yönetim ekranının temelleri, Türkçe sürümü bulunmayan yönlendirici yönetim ekranı kontrol listesi; değişiklik öncesi kayıt, Türkçe sürümü bulunmayan yönlendirici ayar yedekleme kontrol listesi; denetim görüşleri için Türkçe sürümü bulunmayan ev Wi-Fi güvenlik denetimi kontrol listesine bakın.
+Yönlendirici, kurulduğu andaki ayarıyla yıllarca kullanılmaya bırakılabilir. Taşınma, hat değişikliği, uç cihazların yenilenmesi, misafir Wi-Fi eklenmesi üst üste gelince yönetim ekranında «bugün hâlâ gerekli ayarlar» ile «eski kalıntılar» karışır. Gözden geçirme, tüm ayarları değiştirmek değil; mevcut durumu kaydedip önceliği yüksek kalemden birer birer kontrol etmektir. Yönetim ekranının temelleri, yönlendirici yönetim ekranı kontrol listesi; değişiklik öncesi kayıt, yönlendirici ayar yedekleme kontrol listesi; denetim görüşleri için ev Wi-Fi güvenlik denetimi kontrol listesine bakın.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Yönlendirici ayarının gözden geçirilmesi kayıt, öncelikli kalemler, Wi-Fi, bütün ayarlar ve kayıt güncellemesi sırayla ilerler">
@@ -77,7 +77,7 @@ Eski oyun konsolları ve eski uygulamalar için açılan portlar, o cihaz elden 
 - Port açma ve UPnP gibi açıklanamayan ayarlar düzenlenir, dokunulmayacaklar kalır
 - Değişiklik bir seferde tek, bağlantı kontrolü ve kaydın güncellenmesine kadar yapılır
 
-Birlikte okunabilecekler: Tekrarlayıcının ayarını gözden geçirmek — bağlantı durumu, SSID ve birlikte kullanım dikkatlerini sırayla kontrol etmek
+Birlikte okunabilecekler: [DNS ayarını gözden geçirme — evdeki ad çözümlemesini denetleme maddeleri ve geri alma yöntemi](/sns-affiliate-loop/tr/2026/12/15/dns-settings-review/), VPN ayarını gözden geçirme — bağlantı hedefi, kimlik doğrulama, iletişim kapsamı ve ad çözümlemesini sırayla denetlemek
 
 ## Kaynaklar
 

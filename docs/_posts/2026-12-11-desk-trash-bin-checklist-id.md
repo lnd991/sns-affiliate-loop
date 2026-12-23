@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Saat merapikan sampah di sekitar meja, Anda mungkin mempertimbangkan memakai tempat sampah meja. Sebelum memilih, penting untuk memeriksa ukuran dan tempat meletakkannya. Untuk penataan di atas meja, lihat juga panduan merapikan meja kerja di rumah; untuk penanganan kertas, lihat juga panduan sebelum memakai mesin penghancur kertas. Artikel ini berisi iklan afiliasi (tautan produk).
+Saat merapikan sampah di sekitar meja, Anda mungkin mempertimbangkan memakai tempat sampah meja. Sebelum memilih, penting untuk memeriksa ukuran dan tempat meletakkannya. Untuk penataan di atas meja, lihat juga [panduan merapikan meja kerja di rumah](/sns-affiliate-loop/id/2026/12/09/iteration-087-home-office-desk-organization/); untuk penanganan kertas, lihat juga [panduan sebelum memakai mesin penghancur kertas](/sns-affiliate-loop/id/2026/12/11/shredder-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memakai
 

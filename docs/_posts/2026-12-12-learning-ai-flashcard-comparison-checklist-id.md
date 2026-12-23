@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika meminta AI «jadikan perbedaan A dan B sebagai kartu», perbandingan yang tampak masuk akal langsung keluar. Namun, jika sudut pandangnya tercampur, perbedaannya panjang berderet, atau perbedaan yang tidak ada di materi asli ditambahkan, Anda akan menghafalnya dalam bentuk yang salah. Pertama kuasai dasar sumbu perbandingan di "Pemeriksaan sebelum memakai flashcard untuk belajar lewat perbandingan", cara menyelaraskan baris dan kolom di "Pemeriksaan flashcard format tabel", dan urutan memastikan jawaban AI di "Pemeriksaan sebelum memakai asisten belajar AI", maka kartu yang keluar tidak langsung dihafal mentah-mentah.
+Jika meminta AI «jadikan perbedaan A dan B sebagai kartu», perbandingan yang tampak masuk akal langsung keluar. Namun, jika sudut pandangnya tercampur, perbedaannya panjang berderet, atau perbedaan yang tidak ada di materi asli ditambahkan, Anda akan menghafalnya dalam bentuk yang salah. Pertama kuasai dasar sumbu perbandingan di [Pemeriksaan sebelum memakai flashcard untuk belajar lewat perbandingan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-comparison-checklist/), cara menyelaraskan baris dan kolom di [Pemeriksaan flashcard format tabel](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-table-checklist/), dan urutan memastikan jawaban AI di [Pemeriksaan sebelum memakai asisten belajar AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka kartu yang keluar tidak langsung dihafal mentah-mentah.
 
 ## Hal yang dicek sebelum membuat
 
@@ -46,7 +46,7 @@ Perbedaan yang ditulis AI harus selalu dicocokkan dengan materi asli. Pastikan a
 
 Setelah selesai, lihat tabel saja dan ucapkan dengan suara keras; coba apakah Anda bisa menyebutkan perbedaan dan persamaan keduanya dengan kata-kata sendiri. Jika hanya penjelasan salah satu yang keluar, jika ada dua perbedaan atau lebih, atau jika persamaannya tidak bisa disebutkan, pisahkan kartunya atau persempit lagi sudut pandangnya. Periksa juga duplikasi kombinasi yang sama dan kartu yang masih berisi informasi lama, lalu tentukan tanggal untuk meninjaunya lagi.
 
-Sebagai artikel terkait, Anda juga bisa melihat "Hal yang perlu dicek saat membuat kartu untuk log jawaban salah dengan AI", "Hal yang perlu dicek saat membuat kartu soal pilihan ganda dengan AI", dan "Hal yang perlu dicek saat membuat kartu arah sebaliknya (dari belakang ke depan) dengan AI".
+Sebagai artikel terkait, Anda juga bisa melihat [Hal yang perlu dicek saat membuat kartu untuk log jawaban salah dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-error-log-checklist/), [Hal yang perlu dicek saat membuat kartu soal pilihan ganda dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-mcq-checklist/), dan [Hal yang perlu dicek saat membuat kartu arah sebaliknya (dari belakang ke depan) dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-reverse-checklist/).
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evden çalışırken şirket bilgisayarı, kişisel bilgisayar ve oyun cihazı gibi birden fazla cihazı tek bir monitörde toplamak istediğinizde kablo takıp çıkarma işi ortadan kalkar. HDMI anahtarı birden fazla cihazın görüntüsünü tek bir ekranda toplayan bir cihazdır; ancak yalnızca uç sayısına göre seçim yapılırsa 4K ekranın çıkmaması, HDR olmaması, gücün yetersiz gelmesi veya otomatik geçişin beklenmedik şekilde çalışması gibi uyumsuzluklar ortaya çıkar. Önce monitör tarafının ucunu satın almadan önce monitör bağlantı ucunun seçimi yazısında, kabloyu [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/) yazısında kontrol edin; klavye ve fareyi de paylaşmak istiyorsanız satın almadan önce USB anahtarı seçimi yazısına göz atın.
+Evden çalışırken şirket bilgisayarı, kişisel bilgisayar ve oyun cihazı gibi birden fazla cihazı tek bir monitörde toplamak istediğinizde kablo takıp çıkarma işi ortadan kalkar. HDMI anahtarı birden fazla cihazın görüntüsünü tek bir ekranda toplayan bir cihazdır; ancak yalnızca uç sayısına göre seçim yapılırsa 4K ekranın çıkmaması, HDR olmaması, gücün yetersiz gelmesi veya otomatik geçişin beklenmedik şekilde çalışması gibi uyumsuzluklar ortaya çıkar. Önce monitör tarafının ucunu [satın almadan önce monitör bağlantı ucunun seçimi](/sns-affiliate-loop/tr/2026/12/12/monitor-port-selection-checklist/) yazısında, kabloyu [satın almadan önce HDMI kablosu seçimi](/sns-affiliate-loop/tr/2026/12/12/hdmi-cable-selection-checklist/) yazısında kontrol edin; klavye ve fareyi de paylaşmak istiyorsanız [satın almadan önce USB anahtarı seçimi](/sns-affiliate-loop/tr/2026/12/12/usb-switch-selection-checklist/) yazısına göz atın.
 
 ## Satın almadan önceki kontrol maddeleri
 
@@ -33,6 +33,8 @@ Giriş uçları sayısı, şu anda kullandığınız cihaza ileride eklenebilece
 ## Satın aldıktan sonraki kontrol
 
 Kutu geldiğinde bütün cihazları aynı anda bağlamayın; tek tek bağlayıp görüntünün çıkıp çıkmadığını doğrulayın. Önce monitörün çözünürlüğünü ve yenileme hızını ayarlayın, sonra HDR'yi açıp kapatarak ekrandaki değişimi izleyin. Geçiş düğmesiyle her girişe geçin; otomatik geçişi olan modellerde cihazın gücü yeniden verildiğinde gösterdiği davranışı da kontrol edin. Görüntü çıkmıyorsa kabloyu değiştirin, anahtardan geçmeden monitöre doğrudan bağlayıp nedeni belirleyin. Güç yetersiz olduğunda dahil güç adaptörünü kullanın ve bağlanan cihaz sayısını azaltarak kararlılığa bakın. İlk kez arıza olduğundan şüphelenirseniz garanti ve destek hattını kontrol edip erken başvurun.
+
+İlgili yazı olarak [HDMI matris seçiminde satın almadan önce kontrol — giriş ve çıkış sayısı, desteklenen çözünürlük, HDCP, ses ayrımı, güç ve fiyat](/sns-affiliate-loop/tr/2026/12/12/hdmi-matrix-selection-checklist/) yazısını da birlikte inceleyebilirsiniz.
 
 ## Özet
 

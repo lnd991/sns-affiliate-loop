@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Il contratto è un documento che serve a controllare in seguito il contenuto concordato, quindi prima di riporlo verifichiamo «cosa abbiamo firmato» e «come lo conserviamo». Ricontrolla il campo firma e la data, e verifica di avere in mano una tua copia separata da quella consegnata alla controparte. Prima di decidere la scatola o il luogo in cui conservarlo, consulta [Verifica prima di acquistare una scatola per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/) per come disporre e riporre i documenti. 
+Il contratto è un documento che serve a controllare in seguito il contenuto concordato, quindi prima di riporlo verifichiamo «cosa abbiamo firmato» e «come lo conserviamo». Ricontrolla il campo firma e la data, e verifica di avere in mano una tua copia separata da quella consegnata alla controparte. Prima di decidere la scatola o il luogo in cui conservarlo, consulta [Controlli prima dell'acquisto di una scatola per documenti: fascicoli in verticale e posto](/sns-affiliate-loop/it/2026/12/11/file-box-checklist/) e [Verifica prima di introdurre una custodia portadocumenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/) per come disporre e riporre i documenti. 
 
 ## Elementi da verificare prima della conservazione
 

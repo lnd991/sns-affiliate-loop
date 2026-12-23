@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Yapay zekâya toplantı kaydını veya yazıya dökülmüş halini verdiğinizde notun taslağını kısa sürede hazırlayabilirsiniz. Öte yandan onay almadan kayıt yapmak veya yazıya dökme hatalarını olduğu gibi paylaşmak sonradan düzeltme zahmetine ve bilgi sızıntısına yol açar. Yapay zekâyı taslak hazırlama görevlisi olarak belirleyin ve aşağıdaki altı maddeyi insan tarafında kontrol edin. 
+Yapay zekâya toplantı kaydını veya yazıya dökülmüş halini verdiğinizde notun taslağını kısa sürede hazırlayabilirsiniz. Öte yandan onay almadan kayıt yapmak veya yazıya dökme hatalarını olduğu gibi paylaşmak sonradan düzeltme zahmetine ve bilgi sızıntısına yol açar. Yapay zekâyı taslak hazırlama görevlisi olarak belirleyin ve aşağıdaki altı maddeyi insan tarafında kontrol edin.
 
 ## 1. Kayıt ve yazıya dökme onayını alın
 
@@ -25,7 +25,7 @@ Toplantının başında aşağıdakileri kısaca iletin.
 - Konuşmak istemediği bir konu olduğunda kaydı durdurabilme veya o kısmı dışarıda bırakabilme imkânı
 - Hazırlanan notun kime paylaşılacağı
 
-Müşteriler veya iş ortakları katılıyorsa şirketinizin işleyiş kuralları ile sözleşmedeki sınırları da önce kontrol edin. Toplantı kaydının saklama süresi anlayışı için toplantı kaydının saklama süresi hazırlamadan önce kontrol yazısına bakın. Onay alınamayan toplantılarda kayıt yapmadan el yazısı not veya paylaşılan ekran yorumlarıyla kayıt tutmayı da seçebilirsiniz.
+Müşteriler veya iş ortakları katılıyorsa şirketinizin işleyiş kuralları ile sözleşmedeki sınırları da önce kontrol edin. Toplantı kaydının saklama süresi anlayışı için [toplantı kaydının saklama süresi hazırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/12/meeting-recording-retention-checklist/) yazısına bakın. Onay alınamayan toplantılarda kayıt yapmadan el yazısı not veya paylaşılan ekran yorumlarıyla kayıt tutmayı da seçebilirsiniz.
 
 ## 2. Konuşmacıları ayırın
 
@@ -47,7 +47,7 @@ Yazıya dökmeden sonra konuşmacı etiketlerinin doğru olup olmadığını en 
 | Yapılacaklar (ToDo) | Kim, neyi, ne zamana kadar yapacak |
 | Bekletilenler | Karara bağlanmayan konular ile sonraki kontrol yeri ve tarihi |
 
-"Düşünülecek" veya "paylaşılacak" gibi belirsiz fiiller sorumlu ve süre girilene kadar yapılacaklar listesine konmamalıdır. Sözlü kararlaştırılanlar karar bölümüne alındıktan sonra not paylaşılır. İş ortaklarına yönelik notun kalıbı için müşteri toplantısı notu hazırlamadan önce kontrol yazısı da faydalı olur.
+"Düşünülecek" veya "paylaşılacak" gibi belirsiz fiiller sorumlu ve süre girilene kadar yapılacaklar listesine konmamalıdır. Sözlü kararlaştırılanlar karar bölümüne alındıktan sonra not paylaşılır. İş ortaklarına yönelik notun kalıbı için [müşteri toplantısı notu hazırlamadan önce kontrol](/sns-affiliate-loop/tr/2026/12/12/client-meeting-notes-checklist/) yazısı da faydalı olur.
 
 ## 4. Kişi adlarını ve rakamları karşılaştırın
 
@@ -68,7 +68,7 @@ Notu geniş kitleye paylaşmadan önce okuması gerekmeyen bilgileri silin.
 - Parola, API anahtarı, hesap numarası gibi kimlik ve ödeme bilgileri
 - Dışarı verilemeyecek sözleşme koşulları veya yayımlanmamış planlar
 
-Yapay zekâ sohbetine yazıya dökümü yapıştırdığınızda da aynı geçerlidir. Müşteri bilgisi ve gizli bilgi girilmemesi için ayar ve adımlar evden çalışmada yapay zekâ sohbetini güvenli kullanma kontrol listesinde toplanmıştır. Paylaşım yeri şirket içi mi dışı mı olduğuna göre tutulacak kapsam değişir.
+Yapay zekâ sohbetine yazıya dökümü yapıştırdığınızda da aynı geçerlidir. Müşteri bilgisi ve gizli bilgi girilmemesi için ayar ve adımlar [evden çalışmada yapay zekâ sohbetini güvenli kullanma kontrol listesinde](/sns-affiliate-loop/tr/2026/12/13/ai-chat-work-safety-checklist/) toplanmıştır. Paylaşım yeri şirket içi mi dışı mı olduğuna göre tutulacak kapsam değişir.
 
 ## 6. Gözden geçirin
 
@@ -87,7 +87,7 @@ Düzeltilen kısımlar özgün cümle silinmeden, tarih ve sürüm eklenerek not
 - Kişi adları ile rakamları özgün metinle karşılaştırın, paylaşmadan önce kişisel ve kimlik bilgilerini silin
 - Paylaşım öncesi gözden geçirmeyi maddelere bağlayın, düzeltmeleri tarih ve sürümle bırakın
 
-İlgili yazılar: yapay zekâ çeviri metninin kontrol adımları — terimleri, rakamları ve hitap ekini özgün metinle yan yana düzeltmek; yapay zekâ ile görsel açıklama metni oluştururken kontrol.
+İlgili yazılar: [yapay zekâ çeviri metninin kontrol adımları — terimleri, rakamları ve hitap ekini özgün metinle yan yana düzeltmek](/sns-affiliate-loop/tr/2026/12/15/ai-translation-review-check/); [yapay zekâ ile görsel açıklama metni oluştururken kontrol](/sns-affiliate-loop/tr/2026/12/15/ai-image-alt-text-check/).
 
 ## Kaynaklar
 

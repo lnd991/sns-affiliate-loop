@@ -70,7 +70,7 @@ Son üniteye ulaştığınızda bitirme belgesinin ya da bitirme göstergesinin 
 - Durakladığınız yeri ve nedeni kaydedin, hafta sonu planı ayarlayın
 - En son bitirme koşulunu ve ilerleme gösterimini resmî sayfada doğrulayın
 
-Kayıt öncesi seçim için çevrimiçi dersin kayıt öncesi kontrolü, duraklayan dersi yeniden başlatmak için çevrimiçi dersi yeniden başlatma kontrolü, öğrenme süresinin kaydı için [öğrenme süresini kaydetmenin kontrolü](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) yazılarından da yararlanın.
+Kayıt öncesi seçim için çevrimiçi dersin kayıt öncesi kontrolü, duraklayan dersi yeniden başlatmak için [çevrimiçi dersi yeniden başlatma kontrolü](/sns-affiliate-loop/tr/2026/12/15/online-course-restart/), öğrenme süresinin kaydı için [öğrenme süresini kaydetmenin kontrolü](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/) yazılarından da yararlanın.
 
 ## Kaynaklar
 

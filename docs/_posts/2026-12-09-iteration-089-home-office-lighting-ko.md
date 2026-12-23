@@ -45,7 +45,7 @@ affiliate_advertiser: "Catchy"
 
 조명을 다듬어도 장시간의 연속 작업은 피로로 이어집니다. 20분마다 20초 정도 멀리 보는 휴식을 넣으면 눈의 긴장을 전환하기 쉬워집니다. 눈깜빡임이 줄지 않도록 의식하는 것도 중요합니다. 눈의 피로나 통증이 계속되면 조명만으로 판단하지 말고 의료기관에 상담합니다.
 
-관련하여 [블루라이트와 눈 케어](/sns-affiliate-loop/ko/2026/12/09/iteration-099-home-office-blue-light/)와 책상 높이와 자세도 참고하세요.
+관련하여 [블루라이트와 눈 케어](/sns-affiliate-loop/ko/2026/12/09/iteration-099-home-office-blue-light/)와 [책상 높이와 자세](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/)도 참고하세요.
 
 관련 글로 [재택근무의 데스크 체어와 인체공학 — 앉는 편안함과 몸에 대한 배려](/sns-affiliate-loop/ko/2026/12/09/iteration-091-home-office-chair/)도 함께 확인할 수 있습니다.
 

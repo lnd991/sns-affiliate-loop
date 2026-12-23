@@ -32,7 +32,7 @@ Sebelum membeli, periksa butir-butir berikut.
 
 Setelah dioles, keringkan dan periksa apakah tulisan masih tembus dan apakah tulisan di atasnya menyebar. Jika tembus, oleskan tipis-tipis secara berlapis. Jika menyebar, tunggu sampai kering baru menulis.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum membeli penggaris lengkung — cara menempelkan dan perawatannya.
+Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum membeli penggaris lengkung — cara menempelkan dan perawatannya](/sns-affiliate-loop/id/2026/12/11/curve-ruler-checklist/).
 
 ## Ringkasan
 

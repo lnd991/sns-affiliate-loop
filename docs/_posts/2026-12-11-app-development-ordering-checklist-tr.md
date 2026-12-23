@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Yan işinizi veya işletmenizi ilerletmek için uygulama geliştirmeyi dışarıya yaptırabilirsiniz. Sipariş vermeden önce gerekli özellikleri, kullanım ortamını ve bakım kapsamını önceden düzenlemek önemlidir. Genel dış kaynak kullanımının işleyişi için dışarıya iş verme kontrol listesine, sunucu sözleşmeleri için yan iş web sitesi kiralık sunucu sözleşmesi öncesi kontrol listesine de bakabilirsiniz.
+Yan işinizi veya işletmenizi ilerletmek için uygulama geliştirmeyi dışarıya yaptırabilirsiniz. Sipariş vermeden önce gerekli özellikleri, kullanım ortamını ve bakım kapsamını önceden düzenlemek önemlidir. Genel dış kaynak kullanımının işleyişi için [dışarıya iş verme kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/freelance-work-ordering-checklist/), sunucu sözleşmeleri için [yan iş web sitesi kiralık sunucu sözleşmesi öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/rental-server-contract-checklist/) de bakabilirsiniz.
 
 ## Sipariş vermeden önceki kontrol maddeleri
 

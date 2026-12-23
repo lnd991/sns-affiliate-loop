@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Quando si inviano documenti, una lettera di accompagnamento permette di capire a colpo d'occhio cosa si sta spedendo. Verificare in anticipo che destinatario e allegati coincidano riduce gli errori dopo l'invio. Per come avvolgere i documenti, consulta anche le verifiche prima dell'acquisto sulle buste; per organizzare i documenti prima dell'invio, le verifiche prima dell'acquisto sulle [cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 
+Quando si inviano documenti, una lettera di accompagnamento permette di capire a colpo d'occhio cosa si sta spedendo. Verificare in anticipo che destinatario e allegati coincidano riduce gli errori dopo l'invio. Per come avvolgere i documenti, consulta anche [Controlli prima di acquistare buste da lettera — verificare i documenti da inserire e le dimensioni](/sns-affiliate-loop/it/2026/12/11/envelope-checklist/); per organizzare i documenti prima dell'invio, le verifiche prima dell'acquisto sulle [cartelle trasparenti](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/). 
 
 ## Punti da verificare prima dell'acquisto
 
@@ -33,7 +33,7 @@ Prima di scriverla, verifica i punti seguenti.
 
 Finito di scrivere, conta gli allegati e confrontali con l'elenco. Rileggi insieme alla busta l'indirizzo e il nome del destinatario. Se c'è urgenza, aggiungi una breve frase con l'oggetto prima di inviare.
 
-Come articolo correlato, puoi consultare anche le verifiche prima dell'acquisto sul documento di approvazione interno (ringi) — approvatore e documenti allegati.
+Come articolo correlato, puoi consultare anche le [verifiche prima dell'acquisto sul documento di approvazione interno (ringi) — approvatore e documenti allegati](/sns-affiliate-loop/it/2026/12/11/ringi-checklist/).
 
 ## In sintesi
 

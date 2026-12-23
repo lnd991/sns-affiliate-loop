@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Keunggulan flashcard dengan diagram adalah hubungan antar istilah atau alur langkah bisa diingat sekilas. Di sisi lain, diagram yang terlalu padat elemen hanya menghabiskan waktu pengulangan untuk membacanya. Sebelum mulai membuat, jika Anda menguasai keseimbangan usaha menggambar dan efeknya dalam item pemeriksaan sebelum membuat flashcard tulisan tangan atau bergambar, memastikan keterbacaan diagram itu sendiri dalam pemeriksaan sebelum memakai ilustrasi belajar, dan menentukan pembagian peran gambar dan teks dalam item pemeriksaan sebelum membuat flashcard dengan gambar, usaha membuat ulang nanti berkurang.
+Keunggulan flashcard dengan diagram adalah hubungan antar istilah atau alur langkah bisa diingat sekilas. Di sisi lain, diagram yang terlalu padat elemen hanya menghabiskan waktu pengulangan untuk membacanya. Sebelum mulai membuat, jika Anda menguasai keseimbangan usaha menggambar dan efeknya dalam [item pemeriksaan sebelum membuat flashcard tulisan tangan atau bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-drawing-checklist/), memastikan keterbacaan diagram itu sendiri dalam [pemeriksaan sebelum memakai ilustrasi belajar](/sns-affiliate-loop/id/2026/12/12/learning-visual-aids-checklist/), dan menentukan pembagian peran gambar dan teks dalam [item pemeriksaan sebelum membuat flashcard dengan gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-checklist/), usaha membuat ulang nanti berkurang.
 
 ## Item pemeriksaan sebelum mulai
 

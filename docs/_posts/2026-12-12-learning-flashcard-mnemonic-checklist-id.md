@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Informasi yang hubungan maknanya tipis seperti istilah atau nama orang lebih mudah dihafal jika dikaitkan dengan jembatan keledai atau adegan. Namun, kartu yang memakai mnemonic semakin lucu jembatan keledainya, semakin mudah isinya terlewat, dan tidak akan berefek jika hanya dibuat sekali. Pertama, kuasai dasar jembatan keledai dalam daftar periksa sebelum memulai mnemonic, lalu tentukan peran satu kartu bersama prinsip «satu kartu satu pertanyaan» dari [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/). Untuk pengulangan, seperti pada daftar periksa latihan mengingat, prasyaratnya adalah mengambil waktu mengingat sebelum melihat jawaban.
+Informasi yang hubungan maknanya tipis seperti istilah atau nama orang lebih mudah dihafal jika dikaitkan dengan jembatan keledai atau adegan. Namun, kartu yang memakai mnemonic semakin lucu jembatan keledainya, semakin mudah isinya terlewat, dan tidak akan berefek jika hanya dibuat sekali. Pertama, kuasai dasar jembatan keledai dalam [daftar periksa sebelum memulai mnemonic](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), lalu tentukan peran satu kartu bersama prinsip «satu kartu satu pertanyaan» dari [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/). Untuk pengulangan, seperti pada [daftar periksa latihan mengingat](/sns-affiliate-loop/id/2026/12/12/learning-retrieval-practice-checklist/), prasyaratnya adalah mengambil waktu mengingat sebelum melihat jawaban.
 
 Kegagalan yang sering terjadi pada kartu mnemonic adalah hanya menghafal jembatan keledainya, lalu tidak bisa mengatakan apa yang ditunjuknya. Sebelum membuat, tuliskan dan periksa item berikut.
 
@@ -36,7 +36,7 @@ Kartu yang tidak bisa diingat dicatat di mana tersendatnya sebelum diulang melih
 
 Jumlah yang ditulis pada kartu lebih aman dikurangi daripada ditambah. Jika jembatan keledai, jawaban, dan tambahan semuanya dimasukkan ke belakang, Anda akan membacanya sebelum mengingat; pindahkan tambahan ke kartu lain atau catatan. Setiap minggu hitung kartu yang berhasil diingat dan yang terlupa, lalu buat ulang hanya jembatan keledai yang terlupa, maka Anda bisa meninjau tanpa menambah usaha membuatnya.
 
-Sebagai artikel terkait, daftar periksa sebelum membuat kartu dengan beberapa rumpang juga dapat diperiksa bersama.
+Sebagai artikel terkait, [daftar periksa sebelum membuat kartu dengan beberapa rumpang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-multiple-blank-checklist/) juga dapat diperiksa bersama.
 
 ## Ringkasan
 

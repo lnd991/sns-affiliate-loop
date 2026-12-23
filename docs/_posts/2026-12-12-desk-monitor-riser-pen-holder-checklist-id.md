@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20pen%20hol
 affiliate_advertiser: "Amazon"
 ---
 
-Dudukan monitor adalah alat untuk mengangkat layar dan menciptakan ruang di bawahnya untuk keyboard atau barang kecil. Jika tempat pena disimpan di bawahnya, permukaan meja bisa digunakan lebih luas, tetapi tinggi yang kurang bisa membuat pena terbentur, atau tangan sulit menjangkau setiap kali mengambil. Mengukur tempat pena dan dimensi dalam dudukan sebelum membeli bisa mengurangi ketidakcocokan setelah tiba. Untuk dasar dudukan tempat meletakkan layar, lihat pemeriksaan sebelum memakai stand monitor; untuk memilih tempat pena itu sendiri, lihat pemeriksaan sebelum memakai tempat pena; dan untuk wadah penyimpan alat tulis, lihat pemeriksaan sebelum memakai cangkir pena. Artikel ini berisi iklan afiliasi (tautan produk).
+Dudukan monitor adalah alat untuk mengangkat layar dan menciptakan ruang di bawahnya untuk keyboard atau barang kecil. Jika tempat pena disimpan di bawahnya, permukaan meja bisa digunakan lebih luas, tetapi tinggi yang kurang bisa membuat pena terbentur, atau tangan sulit menjangkau setiap kali mengambil. Mengukur tempat pena dan dimensi dalam dudukan sebelum membeli bisa mengurangi ketidakcocokan setelah tiba. Untuk dasar dudukan tempat meletakkan layar, lihat [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/); untuk memilih tempat pena itu sendiri, lihat [pemeriksaan sebelum memakai tempat pena](/sns-affiliate-loop/id/2026/12/12/desk-pen-holder-checklist/); dan untuk wadah penyimpan alat tulis, lihat [pemeriksaan sebelum memakai cangkir pena](/sns-affiliate-loop/id/2026/12/12/desk-pencil-cup-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Item pemeriksaan sebelum pemasangan
 
@@ -38,7 +38,7 @@ Untuk pembuangan panas, pikirkan tata letak yang tidak menutup ventilasi di tepi
 
 Setelah tiba, pertama periksa apakah permukaan meja dan kaki melengkung atau rusak. Sebelum meletakkan monitor, pastikan tidak goyah di atas meja yang rata. Masukkan tempat pena di bawah, lalu coba apakah pena terpanjang tidak membentur bagian bawah permukaan meja dan bisa diambil dengan tangan. Setelah monitor diletakkan, periksa apakah dudukan tidak bergerak meskipun sudut diubah, dan kabel tidak tertarik. Jika ruang bawah terasa panas saat digunakan, kurangi tempat pena atau barang kecil, atau ubah posisinya untuk memastikan sirkulasi udara. Jangan menaruh benda yang melebihi beban maksimum, dan simpan manual serta isi garansi.
 
-Sebagai artikel terkait, Anda juga bisa memeriksa pemeriksaan sebelum memakai dudukan monitor yang bisa menampung tempat gunting di bawahnya, pemeriksaan sebelum memakai dudukan monitor yang bisa menampung stiker di bawahnya, dan [pemeriksaan sebelum memakai dudukan monitor yang bisa menampung penyimpan pensil di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-pencil-holder-checklist/).
+Sebagai artikel terkait, Anda juga bisa memeriksa [pemeriksaan sebelum memakai dudukan monitor yang bisa menampung tempat gunting di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-scissors-holder-checklist/), [pemeriksaan sebelum memakai dudukan monitor yang bisa menampung stiker di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-sticky-note-checklist/), dan [pemeriksaan sebelum memakai dudukan monitor yang bisa menampung penyimpan pensil di bawahnya](/sns-affiliate-loop/id/2026/12/12/desk-monitor-riser-pencil-holder-checklist/).
 
 ## Ringkasan
 

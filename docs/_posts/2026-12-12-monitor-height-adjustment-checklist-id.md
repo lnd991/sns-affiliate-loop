@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Kalau bekerja lama sambil duduk di depan monitor, hanya sedikit pergeseran ketinggian mata atau jarak ke layar bisa membuat leher dan bahu mudah lelah. Ada beberapa cara mengubah ketinggian: mengganti stand, memasang lengan, atau menambah penopang. Jalan pintasnya adalah menuliskan dulu postur Anda dan dimensi meja. Cara memilih stand bisa dilihat di pemeriksaan sebelum memakai stand monitor, dan untuk lengan yang dipasang di meja, lihat juga [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/).
+Kalau bekerja lama sambil duduk di depan monitor, hanya sedikit pergeseran ketinggian mata atau jarak ke layar bisa membuat leher dan bahu mudah lelah. Ada beberapa cara mengubah ketinggian: mengganti stand, memasang lengan, atau menambah penopang. Jalan pintasnya adalah menuliskan dulu postur Anda dan dimensi meja. Cara memilih stand bisa dilihat di [pemeriksaan sebelum memakai stand monitor](/sns-affiliate-loop/id/2026/12/12/monitor-stand-checklist/), dan untuk lengan yang dipasang di meja, lihat juga [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/).
 
 ## Hal yang perlu diperiksa sebelum memulai
 

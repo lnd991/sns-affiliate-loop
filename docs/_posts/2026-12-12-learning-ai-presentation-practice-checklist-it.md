@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-L'AI è un interlocutore comodo a cui chiedere di fare da pubblico o da intervistatore per una presentazione. Tuttavia, chiedendo solo «correggi la presentazione», si ricevono impressioni valide per qualsiasi situazione e i propri problemi restano. Fissando prima obiettivo e pubblico con la checklist per preparare una presentazione, e sistemando i materiali con la checklist per creare slide di presentazione con l'AI, si restringono i punti da osservare durante la pratica. Se preoccupano la velocità di parlata o le parole difficili da pronunciare, anche l'idea di registrare e riascoltare dei [controlli introduttivi per iniziare la pratica della pronuncia inglese](/sns-affiliate-loop/it/2026/12/12/english-pronunciation-checklist/) può essere d'aiuto.
+L'AI è un interlocutore comodo a cui chiedere di fare da pubblico o da intervistatore per una presentazione. Tuttavia, chiedendo solo «correggi la presentazione», si ricevono impressioni valide per qualsiasi situazione e i propri problemi restano. Fissando prima obiettivo e pubblico con la [checklist per preparare una presentazione](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/), e sistemando i materiali con la [checklist per creare slide di presentazione con l'AI](/sns-affiliate-loop/2026/12/13/ai-presentation-slides-checklist/), si restringono i punti da osservare durante la pratica. Se preoccupano la velocità di parlata o le parole difficili da pronunciare, anche l'idea di registrare e riascoltare dei [controlli introduttivi per iniziare la pratica della pronuncia inglese](/sns-affiliate-loop/it/2026/12/12/english-pronunciation-checklist/) può essere d'aiuto.
 
 Qui dividiamo in sei punti cosa chiedere all'AI e come trattare i commenti ricevuti, durante una prova completa.
 
@@ -73,7 +73,7 @@ Quando i miglioramenti si fermano, non si aumentano i commenti ma si pratica su 
 - Correggere il parlato senza cambiare il significato, e ripristinare ciò che risulta innaturale dopo il confronto
 - Ripetere con il testo corretto e collegare i problemi rimasti alla pratica successiva
 
-Da leggere anche: come prepararsi quando si fanno domande al lavoro — organizzare ciò che si chiede
+Da leggere anche: [come prepararsi quando si fanno domande al lavoro — organizzare ciò che si chiede](/sns-affiliate-loop/2026/12/15/learn-question-asking-method/)
 
 ## Fonti
 

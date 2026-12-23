@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Yapay zekâ çevirisi belge ve e-postaların taslağını kısa sürede hazırlar; ama anlam eksikleri, terim tutarsızlıkları ve doğal olmayan ifadeler bırakır. İş ortaklarına gönderilecek veya yayımlanacak metinlerde kullanım öncesi kontrol sırasını belirlemek gözden kaçanları azaltır. Araç seçimi için yapay zekâ yazım aracı seçme kontrol listesi, gizli bilginin ele alınışı için yapay zekâ sohbetini güvenli kullanma kontrol listesi yazılarına da bakabilirsiniz. 
+Yapay zekâ çevirisi belge ve e-postaların taslağını kısa sürede hazırlar; ama anlam eksikleri, terim tutarsızlıkları ve doğal olmayan ifadeler bırakır. İş ortaklarına gönderilecek veya yayımlanacak metinlerde kullanım öncesi kontrol sırasını belirlemek gözden kaçanları azaltır. Araç seçimi için [yapay zekâ yazım aracı seçme kontrol listesi](/sns-affiliate-loop/tr/2026/12/13/ai-writing-tool-selection-checklist/), gizli bilginin ele alınışı için [yapay zekâ sohbetini güvenli kullanma kontrol listesi](/sns-affiliate-loop/tr/2026/12/13/ai-chat-work-safety-checklist/) yazılarına da bakabilirsiniz.
 
 ## 1. Amacı ve okuyucuyu belirleyin
 

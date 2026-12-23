@@ -31,7 +31,7 @@ Bağlanmadan önce aşağıdaki maddeleri kontrol edin.
 | Otomatik bağlantı | Wi-Fi'ye bağlandığında VPN'in otomatik etkinleşmesi ayarlı mı |
 | İletişim hızı | VPN bağlıyken ve bağlı değilken toplantılar ve dosya aktarımı sorunsuz mu |
 
-Halka açık Wi-Fi kullanırken bağlandığınız erişim noktasının doğru olduğunu kontrol edin ve HTTPS iletişimini birlikte kullanın. Wi-Fi'nin kendi ayarları için ev Wi-Fi'sinin güvenliğini ayarlama yazısına da göz atabilirsiniz.
+Halka açık Wi-Fi kullanırken bağlandığınız erişim noktasının doğru olduğunu kontrol edin ve HTTPS iletişimini birlikte kullanın. Wi-Fi'nin kendi ayarları için [ev Wi-Fi'sinin güvenliğini ayarlama](/sns-affiliate-loop/tr/2026/12/09/iteration-073-home-wifi-security/) yazısına da göz atabilirsiniz.
 
 ## Sorun anında ayırt etme adımları
 
@@ -42,7 +42,7 @@ Bağlanamama, yavaşlama, bağlantının kopması gibi belirtileri şu sıra ile
 3. Hattı değiştirerek (ev hattı ile mobil hat gibi) belirtilerin değişip değişmediğini kontrol edin
 4. Toplantı gibi önemli işlerde bağlantının kararlılığını önceliklendirin; gerekiyorsa kablolu bağlantıya veya evden çalışmaya geçin
 
-Ağın bütününde alınan önlemler için evden çalışmada ağ güvenliği, asgari önlemler için evden çalışmada bilgi güvenliği önlemleri yazılarına da göz atabilirsiniz.
+Ağın bütününde alınan önlemler için [evden çalışmada ağ güvenliği](/sns-affiliate-loop/tr/2026/12/09/iteration-116-home-office-network-security/), asgari önlemler için [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazılarına da göz atabilirsiniz.
 
 ## Özet
 

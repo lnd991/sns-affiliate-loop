@@ -65,7 +65,7 @@ Bitirdikten sonra uygulamayı açık tutup şu 3 şeyi nota geçirin.
 - En işe yarayacak tek vurgu
 - Sonra denenecek olan veya araştırılacak olan
 
-Bütününü geçirmek gerekmez. Elinizdeki 1 satır başka uygulamanın veya kâğıt notun yanı sıra geri bakılabilir. Biçimde kararsızsanız okumanın kaydını bırakma biçimi, maddeyi çoğaltmak isterseniz AI ile okuma notu hazırlama kontrol listesi yararlı olur.
+Bütününü geçirmek gerekmez. Elinizdeki 1 satır başka uygulamanın veya kâğıt notun yanı sıra geri bakılabilir. Biçimde kararsızsanız [okumanın kaydını bırakma biçimi](/sns-affiliate-loop/tr/2026/12/15/reading-record/), maddeyi çoğaltmak isterseniz AI ile okuma notu hazırlama kontrol listesi yararlı olur.
 
 ## Satın alma ve ödünç kaydını ayrı not edin
 
@@ -73,7 +73,7 @@ Vurgudan ayrı olarak alınan ve ödünç alınan kitabın kaydını da bırakı
 
 ## Ayda bir kez kararı açın
 
-Dışa aktardığınız kayıt açılmazsa yalnızca dosyadır. Ayda bir kez, yalnızca 5 dakika notu açıp işe yarayacak birini seçin. Aynı not bile 1 ay sonra tuttuğu yer değişir. Dikkat çeken satıra işaret koyarsanız sonraki geri bakma kapısı olur. Öğrenme biçiminin kendisinde e-kitapta öğrenmeyi sürdürme inceliği yazısından da yararlanın.
+Dışa aktardığınız kayıt açılmazsa yalnızca dosyadır. Ayda bir kez, yalnızca 5 dakika notu açıp işe yarayacak birini seçin. Aynı not bile 1 ay sonra tuttuğu yer değişir. Dikkat çeken satıra işaret koyarsanız sonraki geri bakma kapısı olur. Öğrenme biçiminin kendisinde [e-kitapta öğrenmeyi sürdürme inceliği](/sns-affiliate-loop/tr/2026/12/11/ebook-learning-habit/) yazısından da yararlanın.
 
 ## Özet
 

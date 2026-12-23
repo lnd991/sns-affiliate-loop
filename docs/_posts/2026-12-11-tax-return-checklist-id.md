@@ -38,7 +38,7 @@ Sebelum menyerahkan, cocokkan lagi dokumen yang dikumpulkan dengan angka pembuku
 - Cocokkan dokumen yang dikumpulkan dengan angka buku tabungan atau pembukuan setiap bulan
 - Sebelum menyerahkan, pastikan kolom kosong dan jumlah lampiran, lalu simpan salinan dengan urutan yang sama
 
-Terkait: pemeriksaan apakah pelaporan pajak diperlukan untuk kerja sampingan — cara menelusuri dari pendapatan dan kategori, pemeriksaan prosedur beralih ke asuransi kesehatan nasional — tempat lapor dan persiapan dokumen, inventarisasi usaha di akhir tahun dan persiapan tahun depan — meninjau dokumen, kontrak, dan catatan, pemeriksaan persiapan konsultasi ke kantor pensiun — mencari tahu loket dan barang bawaan lebih dulu
+Terkait: [pemeriksaan apakah pelaporan pajak diperlukan untuk kerja sampingan — cara menelusuri dari pendapatan dan kategori](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/), [pemeriksaan prosedur beralih ke asuransi kesehatan nasional — tempat lapor dan persiapan dokumen](/sns-affiliate-loop/2026/12/15/health-insurance-switching/), [inventarisasi usaha di akhir tahun dan persiapan tahun depan — meninjau dokumen, kontrak, dan catatan](/sns-affiliate-loop/2026/12/15/year-end-business-review/), [pemeriksaan persiapan konsultasi ke kantor pensiun — mencari tahu loket dan barang bawaan lebih dulu](/sns-affiliate-loop/2026/12/15/pension-consultation-prep/)
 
 ## Referensi
 

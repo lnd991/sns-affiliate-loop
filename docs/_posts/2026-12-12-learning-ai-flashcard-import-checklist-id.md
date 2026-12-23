@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Jika meminta AI membuat flashcard, daftar pertanyaan dan jawaban kembali sebagai teks percakapan atau tabel Markdown. Jika langsung ditempel ke aplikasi, judul dan teks penjelasan pun menjadi satu kartu, atau kolom bergeser di tengah jawaban. Jika Anda memahami catatan umum di "Hal yang perlu dicek sebelum memulai impor flashcard", dan cara impor serta ekspor di "Cara memilih aplikasi flashcard", maka hal yang perlu diputuskan bisa dipersempit.
+Jika meminta AI membuat flashcard, daftar pertanyaan dan jawaban kembali sebagai teks percakapan atau tabel Markdown. Jika langsung ditempel ke aplikasi, judul dan teks penjelasan pun menjadi satu kartu, atau kolom bergeser di tengah jawaban. Jika Anda memahami catatan umum di [Hal yang perlu dicek sebelum memulai impor flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-import-checklist/), dan cara impor serta ekspor di [Cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), maka hal yang perlu diputuskan bisa dipersempit.
 
 ## Tentukan format ekspor
 
@@ -25,7 +25,7 @@ Seragamkan pemisah pada salah satu: koma, tab, atau titik koma. Tanda baca Jepan
 
 ## Pastikan tidak ada teks rusak
 
-Seragamkan pengodean karakter ke UTF-8. Jika disimpan dengan perangkat lunak spreadsheet, bisa menjadi Shift_JIS (CP932) dan muncul teks rusak seperti 「縺」. Angka lingkaran (①), wave dash (〜), emoji, kanji lama, dan karakter khusus mesin mudah rusak, jadi buka beberapa baris di awal・tengah・akhir dan periksa dengan mata. Jika BOM UTF-8 ditambahkan, kadang ada karakter tak terlihat sebelum nama kolom di baris pertama; jika aplikasi tidak menyukainya, simpan ulang tanpa BOM.
+Seragamkan pengodean karakter ke UTF-8. Jika disimpan dengan perangkat lunak spreadsheet, bisa menjadi Shift_JIS (CP932) dan muncul teks rusak seperti 「縺」 (mojibake). Angka lingkaran (①), wave dash (〜), emoji, kanji lama, dan karakter khusus mesin mudah rusak, jadi buka beberapa baris di awal・tengah・akhir dan periksa dengan mata. Jika BOM UTF-8 ditambahkan, kadang ada karakter tak terlihat sebelum nama kolom di baris pertama; jika aplikasi tidak menyukainya, simpan ulang tanpa BOM.
 
 ## Beri tag dan nama dek
 

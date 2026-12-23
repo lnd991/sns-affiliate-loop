@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Le schede con immagine a buco (image occlusion) nascondono una parte di figure o foto e chiedono il nome o la posizione della parte nascosta. Con l'IA diventano più veloci anche la creazione della figura di partenza, la bozza delle etichette e l'individuazione delle candidate da nascondere. Tuttavia, le immagini e i caratteri prodotti dall'IA spesso sembrano giusti ma hanno numero o orientamento diversi. Se li si memorizza così come sono, si memorizza la forma sbagliata. Prima di iniziare, se si fissano in Voci da verificare prima di creare schede con immagine a buco le basi del modo di nascondere, si decide in Verifiche prima di creare diagrammi per flashcard quali informazioni lasciare nella figura e si acquista l'abitudine di verificare l'output con [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), diminuiscono le schede da rifare.
+Le schede con immagine a buco (image occlusion) nascondono una parte di figure o foto e chiedono il nome o la posizione della parte nascosta. Con l'IA diventano più veloci anche la creazione della figura di partenza, la bozza delle etichette e l'individuazione delle candidate da nascondere. Tuttavia, le immagini e i caratteri prodotti dall'IA spesso sembrano giusti ma hanno numero o orientamento diversi. Se li si memorizza così come sono, si memorizza la forma sbagliata. Prima di iniziare, se si fissano in [Voci da verificare prima di creare schede con immagine a buco](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-image-occlusion-checklist/) le basi del modo di nascondere, si decide in [Verifiche prima di creare diagrammi per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-diagram-checklist/) quali informazioni lasciare nella figura e si acquista l'abitudine di verificare l'output con [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), diminuiscono le schede da rifare.
 
 ## Voci da verificare prima e dopo la creazione
 
@@ -56,7 +56,7 @@ Dopo averne create alcune, si provano nel ripasso reale. Le schede in cui si ris
 
 Dopo circa una settimana d'uso, si separano e si correggono le schede che si sbagliano di continuo, quelle troppo facili e quelle in cui immagine e risposta non coincidono. Si rivede anche se resta la nota delle fonti dell'immagine, e se si decide il giorno del prossimo ripasso non si dimenticano una volta create.
 
-Come articolo correlato si può consultare anche Voci da verificare quando si creano schede con oscuramento (occlusion) delle immagini con l'IA.
+Come articolo correlato si può consultare anche [Voci da verificare quando si creano schede con oscuramento (occlusion) delle immagini con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-occlusion-checklist/).
 
 ## Riepilogo
 

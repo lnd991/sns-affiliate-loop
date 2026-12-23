@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AI bisa membuat puluhan kartu dalam waktu singkat, tetapi sebanding dengan itu, variasi penulisan dan kesalahan yang tampak meyakinkan ikut tercampur. Pada input ketik, karena jawaban diketik sendiri, perbedaan penulisan langsung menjadi salah. Untuk dasar input ketik, lihat "Pemeriksaan sebelum memakai flashcard input ketik"; untuk soal ejaan, "Pemeriksaan sebelum memakai flashcard untuk menghafal ejaan"; untuk cara memastikan jawaban AI, "Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar".
+AI bisa membuat puluhan kartu dalam waktu singkat, tetapi sebanding dengan itu, variasi penulisan dan kesalahan yang tampak meyakinkan ikut tercampur. Pada input ketik, karena jawaban diketik sendiri, perbedaan penulisan langsung menjadi salah. Untuk dasar input ketik, lihat [Pemeriksaan sebelum memakai flashcard input ketik](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-typing-checklist/); untuk soal ejaan, [Pemeriksaan sebelum memakai flashcard untuk menghafal ejaan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-spelling-checklist/); untuk cara memastikan jawaban AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).
 
 Kartu yang dihasilkan jangan langsung dihafal; lewati item berikut satu per satu sebelum dipakai.
 

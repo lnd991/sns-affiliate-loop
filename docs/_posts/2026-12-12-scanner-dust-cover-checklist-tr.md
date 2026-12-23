@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=scanner%20dust%20cover&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Tarayıcı kullanılmadığı zamanlarda da toz toplar. Özellikle cam yüzeyde ve kâğıt besleme tepsisinin oluğunda toz birikirse okuma çizgilerine ve kâğıt sıkışmasına yol açabilir. Toz kapağı gövdeyi örten bir araçtır, ancak tepsilerin şeklini veya havalandırma deliklerini kapatırsa kullanımı zorlaştırır. Takmadan önce kendi modelinizin şeklini ve yerleşimini yazılı olarak belirleyin. Tarayıcı gövdesinin seçimi için [tarayıcı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/scanner-checklist/), toz temizliği için [hava fırlatıcısı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/air-duster-checklist/) ve diğer cihazların örtülmesi için monitör toz kapağı kullanımdan önce denetimi makalelerine de bakabilirsiniz. 
+Tarayıcı kullanılmadığı zamanlarda da toz toplar. Özellikle cam yüzeyde ve kâğıt besleme tepsisinin oluğunda toz birikirse okuma çizgilerine ve kâğıt sıkışmasına yol açabilir. Toz kapağı gövdeyi örten bir araçtır, ancak tepsilerin şeklini veya havalandırma deliklerini kapatırsa kullanımı zorlaştırır. Takmadan önce kendi modelinizin şeklini ve yerleşimini yazılı olarak belirleyin. Tarayıcı gövdesinin seçimi için [tarayıcı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/scanner-checklist/), toz temizliği için [hava fırlatıcısı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/11/air-duster-checklist/) ve diğer cihazların örtülmesi için [monitör toz kapağı kullanımdan önce denetimi](/sns-affiliate-loop/tr/2026/12/12/monitor-dust-cover-checklist/) makalelerine de bakabilirsiniz.
 
 ## Sipariş vermeden önceki kontrol maddeleri
 

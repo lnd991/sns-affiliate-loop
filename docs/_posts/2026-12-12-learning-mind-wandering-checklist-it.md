@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Perdere la concentrazione durante lo studio succede quasi sempre. Il problema non è la perdita in sé, ma che non è deciso cosa fare dopo. Se la procedura per tornare non è chiara, si continua il flusso in cui si chiude il libro e si prende in mano lo smartphone. Se prima si sistemano le pause tra lavoro e riposo in punti da verificare prima di iniziare lo studio con la tecnica del pomodoro, e come trascorrere le pause in verifiche prima della gestione delle pause durante lo studio, è più facile giudicare. Se il rinvio continua, fai riferimento anche a punti da verificare prima di iniziare a contrastare il rinvio nello studio.
+Perdere la concentrazione durante lo studio succede quasi sempre. Il problema non è la perdita in sé, ma che non è deciso cosa fare dopo. Se la procedura per tornare non è chiara, si continua il flusso in cui si chiude il libro e si prende in mano lo smartphone. Se prima si sistemano le pause tra lavoro e riposo in [punti da verificare prima di iniziare lo studio con la tecnica del pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/), e come trascorrere le pause in [verifiche prima della gestione delle pause durante lo studio](/sns-affiliate-loop/it/2026/12/12/learning-study-break-checklist/), è più facile giudicare. Se il rinvio continua, fai riferimento anche a [punti da verificare prima di iniziare a contrastare il rinvio nello studio](/sns-affiliate-loop/it/2026/12/12/learning-procrastination-checklist/).
 
 La gestione si organizza in sei parti: accorgersi, tornare, conservare, ridurre, distinguere, registrare. Prima si scrivono in una forma portabile per una settimana.
 

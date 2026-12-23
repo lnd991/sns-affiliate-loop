@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika barang di atas meja semakin banyak, Anda ingin menambah rak untuk menyimpannya secara vertikal. Untuk rak meja, kemudahan penggunaan meja bergantung pada apakah berat barang yang diletakkan dan cara pemasangannya sudah cocok. Untuk penyimpanan di atas meja, lihat juga pemeriksaan sebelum memasang tempat pensil, dan untuk tinggi layar, [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Ketika barang di atas meja semakin banyak, Anda ingin menambah rak untuk menyimpannya secara vertikal. Untuk rak meja, kemudahan penggunaan meja bergantung pada apakah berat barang yang diletakkan dan cara pemasangannya sudah cocok. Untuk penyimpanan di atas meja, lihat juga [pemeriksaan sebelum memasang tempat pensil](/sns-affiliate-loop/id/2026/12/11/pen-pot-checklist/), dan untuk tinggi layar, [pemeriksaan sebelum memasang penyangga monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang perlu diperiksa sebelum memasang
 

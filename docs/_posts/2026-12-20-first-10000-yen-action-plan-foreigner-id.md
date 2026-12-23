@@ -5,7 +5,7 @@ description: "Rencana aksi konkret untuk warga asing agar dalam 2 hari Sabtu-Min
 category: learn
 translation_key: foreigner-first-10000-yen-plan
 date: 2026-12-20 00:00:00 +0900
-image: /assets/img/post-60173.svg
+image: /assets/img/post-60181.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20first%2010000%20yen%20plan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

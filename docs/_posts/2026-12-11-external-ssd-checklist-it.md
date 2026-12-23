@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se si prepara una destinazione per salvare i dati di lavoro, può capitare di valutare l'introduzione di un SSD esterno. Prima della scelta è importante verificare il connettore da usare e l'ambito dei dati da salvare. Per la procedura di backup consulta anche [Controlli prima di introdurre un NAS domestico: procedura per valutarlo come destinazione di backup](/sns-affiliate-loop/it/2026/12/11/home-nas-backup-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se si prepara una destinazione per salvare i dati di lavoro, può capitare di valutare l'introduzione di un SSD esterno. Prima della scelta è importante verificare il connettore da usare e l'ambito dei dati da salvare. Per la procedura di backup consulta anche [Backup e ripristino del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-081-home-office-backup/); per la destinazione di salvataggio in rete, [Controlli prima di introdurre un NAS domestico: procedura per valutarlo come destinazione di backup](/sns-affiliate-loop/it/2026/12/11/home-nas-backup-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 ## Punti da verificare prima dell'introduzione
 

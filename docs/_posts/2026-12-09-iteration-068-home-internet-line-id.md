@@ -46,7 +46,7 @@ Jangan memutus jalur saat ini sampai jalur baru aktif dan koneksinya terverifika
 - Syarat pemutusan jalur saat ini
 - Standar LAN komputer yang digunakan
 
-Terkait hal ini, silakan lihat juga «Peralihan internet serat optik dan prosedur administrasi untuk bekerja dari rumah» dan «Langkah keamanan informasi untuk bekerja dari rumah».
+Terkait hal ini, silakan lihat juga [Peralihan internet serat optik dan prosedur administrasi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-082-home-office-line-switch/) dan [Langkah keamanan informasi untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-075-home-office-security/).
 
 ## Ringkasan
 

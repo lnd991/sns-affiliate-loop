@@ -13,7 +13,7 @@ affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2
 affiliate_advertiser: "DMMブックス"
 ---
 
-L'AI restituisce spiegazioni dei concetti con la stessa forma per pregi e difetti. Anche una spiegazione scorrevole e coerente può avere dettagli sbagliati, o essere solo un termine riscritto in un altro modo. Prima di ricevere la spiegazione, riprendi le basi del rapporto con l'AI da «cosa verificare prima di usare un assistente AI per lo studio» e combina la procedura di «rispiegare» di «punti da verificare prima di iniziare la ripetizione elaborativa (ripassare spiegando con parole proprie)» e «punti da verificare prima di iniziare lo studio con il metodo Feynman»: è più difficile fermarsi alla sola lettura.
+L'AI restituisce spiegazioni dei concetti con la stessa forma per pregi e difetti. Anche una spiegazione scorrevole e coerente può avere dettagli sbagliati, o essere solo un termine riscritto in un altro modo. Prima di ricevere la spiegazione, riprendi le basi del rapporto con l'AI da [cosa verificare prima di usare un assistente AI per lo studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) e combina la procedura di «rispiegare» di [punti da verificare prima di iniziare la ripetizione elaborativa (ripassare spiegando con parole proprie)](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/) e [punti da verificare prima di iniziare lo studio con il metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/): è più difficile fermarsi alla sola lettura.
 
 In questo articolo dividiamo in sei voci il percorso che va dal farti spiegare un concetto dall'AI alla verifica da solo se l'hai capito.
 

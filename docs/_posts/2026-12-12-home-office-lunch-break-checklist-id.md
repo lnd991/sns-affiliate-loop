@@ -57,7 +57,7 @@ Pemisahan kerja dan istirahat juga dirangkum di [keseimbangan kerja-hidup saat b
 4. Sempitkan menjadi 3 hal yang akan dilakukan sore.
 5. Atur timer 25 menit dan mulai satu saja.
 
-Saat konsentrasi tidak kembali, pemisahan dalam konsentrasi saat bekerja dari rumah bisa menjadi rujukan. Jika ingin mengubah postur, coba juga [peregangan di sela pekerjaan meja](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
+Saat konsentrasi tidak kembali, [pemisahan dalam konsentrasi saat bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-117-home-office-focus/) bisa menjadi rujukan. Jika ingin mengubah postur, coba juga [peregangan di sela pekerjaan meja](/sns-affiliate-loop/id/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Jalan sore di musim panas: periksa indeks panas
 

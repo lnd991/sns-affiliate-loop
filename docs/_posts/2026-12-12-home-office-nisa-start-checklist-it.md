@@ -75,12 +75,12 @@ Il NISA e un sistema che rende esenti da imposte i guadagni degli investimenti. 
 - I guadagni del conto NISA sono esenti, ma per il metodo di ricezione dei dividendi e la gestione dei documenti rivolgiti all'istituto finanziario
 - Conserva i rapporti annuali sulle operazioni e i documenti del conto
 - Separa il conto aziendale da quello per gli investimenti, per non confonderli con le spese dell'attivite ([preparazione del conto aziendale](/sns-affiliate-loop/it/2026/12/12/freelance-business-bank-account/))
-- Raccogli insieme ai documenti della dichiarazione anche i materiali annuali degli investimenti (preparazione della dichiarazione dei redditi)
+- Raccogli insieme ai documenti della dichiarazione anche i materiali annuali degli investimenti ([preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/))
 
 ## 9. Confrontare con iDeCo e la mutua assistenza per le piccole imprese
 
 - L'iDeCo di norma non consente prelievi fino a 60 anni, ma il certificato di deduzione dei contributi e utilizzabile nella dichiarazione dei redditi ([verifica prima di aderire all'iDeCo](/sns-affiliate-loop/it/2026/12/12/home-office-ideco-start-checklist/))
-- La mutua assistenza per le piccole imprese e incentrata sull'indennite in caso di licenziamento o chiusura dell'attivite (checklist per la mutua assistenza per le piccole imprese)
+- La mutua assistenza per le piccole imprese e incentrata sull'indennite in caso di licenziamento o chiusura dell'attivite ([checklist per la mutua assistenza per le piccole imprese](/sns-affiliate-loop/it/2026/12/12/home-office-small-business-mutual-aid-checklist/))
 - Il NISA pue essere venduto in qualsiasi momento, ma non ha forza coercitiva come fondo pensione
 - Distingui tra fondi per la pensione, riserva per le emergenze e utilizzi in un futuro prossimo
 - Controlla anche la situazione della pensione nazionale ([checklist per la pensione nazionale](/sns-affiliate-loop/it/2026/12/12/freelance-national-pension-checklist/))

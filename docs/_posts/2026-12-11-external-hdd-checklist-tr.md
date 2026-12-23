@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
- Fotoğraf ve belge gibi verileri saklarken harici HDD almayı düşünebilirsiniz. Birini seçmeden önce, saklanacak verinin kapsamını ve nasıl bağlanacağını kontrol etmek önemlidir. Harici depolama karşılaştırması için [harici SSD satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/external-ssd-checklist/), bilgisayarınızdaki verilerin işlenmesi için evden çalışma PC yedekleme yazısına da bakabilirsiniz.
+Fotoğraf ve belge gibi verileri saklarken harici HDD almayı düşünebilirsiniz. Birini seçmeden önce, saklanacak verinin kapsamını ve nasıl bağlanacağını kontrol etmek önemlidir. Harici depolama karşılaştırması için [harici SSD satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/external-ssd-checklist/), bilgisayarınızdaki verilerin işlenmesi için [evden çalışma PC yedekleme](/sns-affiliate-loop/tr/2026/12/09/iteration-081-home-office-backup/) yazısına da bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 
@@ -37,8 +37,6 @@ Kurduktan sonra bağlantı yöntemine göre doğru bağlanabildiğini kontrol ed
 - Almadan önce saklanacak verinin kapsamını, bağlantı yöntemini, yerleşimi, kablo düzenini, saklamayı ve fiyat koşullarını kontrol edin
 - Kurduktan sonra doğru şekilde bağlanabildiğini kontrol edin
 - Sığmıyorsa veya kablo düzeni zorsa yerleşimi ve kablolamayı ayarlayın
-
-İlgili makaleler: [Harici SSD'yi almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/external-ssd-checklist/), [KVM switch satın alma öncesi kontrol](/sns-affiliate-loop/tr/2026/12/11/kvm-switch-checklist/), [Harici DVD sürücüsünü almadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/external-dvd-drive-checklist/)
 
 ## Kaynaklar
 
