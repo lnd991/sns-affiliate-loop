@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-选择钢笔墨水时，先确认所用墨水的范围以及如何从瓶中补充，会更安心。清洗笔尖的步骤和保管方式也一并确定下来。替芯的思路可参考[圆珠笔替芯导入前确认](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)，补充墨水的方法可参考印泥的导入前确认。本文章包含联盟广告（产品链接）。
+选择钢笔墨水时，先确认所用墨水的范围以及如何从瓶中补充，会更安心。清洗笔尖的步骤和保管方式也一并确定下来。替芯的思路可参考[圆珠笔替芯导入前确认](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)，补充墨水的方法可参考[印泥的导入前确认](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

@@ -51,7 +51,7 @@ Chụp đèn và tấm khuếch tán lau bằng vải thấm nước vắt kiệ
 
 ## Cùng kiểm tra bộ phận chuyển động, kẹp, dây
 
-Nhân lúc vệ sinh, xác nhận cả phần ít nhìn thấy hằng ngày. Xem khớp của cần và ốc của kẹp có lỏng không, có lắc khi cố định không, dây có vết thương hay gãy lụy, phích có biến dạng không. Nếu có bất thường, ngừng dùng và hỏi nhà sản xuất. Khi đổi bố trí bàn làm việc, cũng xác nhận cách nghĩ về độ sáng và chói trong bài về đèn bàn làm việc.
+Nhân lúc vệ sinh, xác nhận cả phần ít nhìn thấy hằng ngày. Xem khớp của cần và ốc của kẹp có lỏng không, có lắc khi cố định không, dây có vết thương hay gãy lụy, phích có biến dạng không. Nếu có bất thường, ngừng dùng và hỏi nhà sản xuất. Khi đổi bố trí bàn làm việc, cũng xác nhận cách nghĩ về độ sáng và chói trong bài về [đèn bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Bảo dưỡng không nên làm
 
@@ -71,7 +71,7 @@ Với loại thay được bóng dạng bóng đèn, dùng bóng phù hợp vớ
 - Không đổ trực tiếp nước hay chất tẩy, dung môi chỉ dùng khi ghi trong hướng dẫn
 - Bất thường của dây và kẹp xác nhận nhân lúc vệ sinh, có thì ngừng dùng
 
-Hướng dẫn sử dụng ghi phương pháp bảo dưỡng và điều cấm theo từng thiết bị. Thủ tục giới thiệu ở đây là cách nghĩ chung, nên ưu tiên hướng dẫn sử dụng trong tay trước. Quanh bàn làm việc có thể xác nhận trong bài danh mục kiểm tra bàn làm việc tại nhà, thiết bị ngoại vi ngoài chiếu sáng thì trong bài phụ kiện công thái học.
+Hướng dẫn sử dụng ghi phương pháp bảo dưỡng và điều cấm theo từng thiết bị. Thủ tục giới thiệu ở đây là cách nghĩ chung, nên ưu tiên hướng dẫn sử dụng trong tay trước. Quanh bàn làm việc có thể xác nhận trong bài [danh mục kiểm tra bàn làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/), thiết bị ngoại vi ngoài chiếu sáng thì trong bài [phụ kiện công thái học](/sns-affiliate-loop/vi/2026/12/09/iteration-112-home-office-ergonomics-accessories/).
 
 ## Tài liệu tham khảo
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 本文包含联盟广告（产品链接）。
 
-鼠标移动不稳定时，精细操作容易偏离目标。鼠标垫的使用感受会因表面材质和背面防滑是否适合桌面而不同。桌面上的布置可参考[桌垫的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mat-checklist/)，输入设备的选择可参考[居家办公的鼠标与键盘](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)。本中文版不包含日文版的联盟广告链接。
+鼠标移动不稳定时，精细操作容易偏离目标。鼠标垫的使用感受会因表面材质和背面防滑是否适合桌面而不同。桌面上的布置可参考[桌垫的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mat-checklist/)，输入设备的选择可参考[居家办公的鼠标与键盘](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)。
 
 ## 引入前的确认事项
 

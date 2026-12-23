@@ -39,7 +39,7 @@ affiliate_advertiser: "京东 (JD.com)"
 
 ## 不要抱过高期望
 
-观叶植物有时被认为具有净化空气的作用，但室内空气质量受通风的影响很大，仅靠植物无法改善。请优先定期通风和湿度、温度管理。桌面环境整体的重新审视请参考桌面整理文章，休息方法请参考[伸展运动文章](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)。
+观叶植物有时被认为具有净化空气的作用，但室内空气质量受通风的影响很大，仅靠植物无法改善。请优先定期通风和湿度、温度管理。桌面环境整体的重新审视请参考[桌面整理文章](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)，休息方法请参考[伸展运动文章](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)。
 
 ## 总结
 
@@ -48,7 +48,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 以无负担的频率持续浇水和叶片养护
 - 空气质量优先考虑通风，不要过信植物的效果
 
-相关文章: [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/), [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/)
+相关文章: [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/)
 
 ## 参考资料
 

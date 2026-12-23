@@ -56,14 +56,14 @@ affiliate_advertiser: "京东 (JD.com)"
 - 发送前先由我方核对收款账户信息是否有误
 - 在管理表中记录联系日期，并确定下次确认时间
 
+相关文章：[副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/) 也可一并查看。
+
 ## 总结
 
 - 规范发票的格式与记载事项
 - 管理付款到期日与收款，防止未收款
 - 将付款计划与资金计划整合起来
 - 通过监控未收款项并及早处理，稳定回款周期
-
-相关文章: [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/), [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-133-home-office-invoice/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-130-home-office-self-management/), [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-125-home-office-quality/)
 
 ## 参考资料
 

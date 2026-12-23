@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-在文件或笔记本上做标记时，可能会考虑导入荧光笔。选择之前，先确认标记范围和放置位置很重要。相关的确认也可以参考笔记本的导入前确认和便签的导入前确认。本文章包含联盟广告（产品链接）。
+在文件或笔记本上做标记时，可能会考虑导入荧光笔。选择之前，先确认标记范围和放置位置很重要。相关的确认也可以参考[笔记本的导入前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)和[便签的导入前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

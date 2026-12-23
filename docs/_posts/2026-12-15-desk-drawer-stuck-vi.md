@@ -66,9 +66,9 @@ Nếu mọi ngăn kéo đều nặng ở cùng vị trí, nghi vấn vấn đề
 - Ốc siết đều từng chút, bộ phận hỏng tìm bằng phụ tùng nhà sản xuất
 - Nếu xảy ra ở mọi tầng, xem lại độ ngang của thân và trạng thái sàn
 
-Cách chỉnh trang quanh bàn làm việc có thể tham khảo thêm bài về môi trường làm việc khi làm việc tại nhà, khi xem lại tư thế thì tham khảo bài về tư thế khi làm việc tại nhà.
+Cách chỉnh trang quanh bàn làm việc có thể tham khảo thêm bài [Môi trường làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/), khi xem lại tư thế thì tham khảo bài [Tư thế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
-Đọc thêm: Xác nhận khi luồng không khí quanh bàn làm việc bị ngừng — xem theo thứ tự cửa gió, nội thất, thông gió; Xác nhận khi thảm bàn làm việc bị lệch — xem lại lần lượt mặt bàn, mặt sau, đồ đặt; Xác nhận khi điều chỉnh rèm cửa・màn che ở bàn cạnh cửa sổ — xem theo thứ tự ánh sáng, màn hình, thời điểm trong ngày.
+Đọc thêm: Xác nhận khi luồng không khí quanh bàn làm việc bị ngừng — xem theo thứ tự cửa gió, nội thất, thông gió; [Xác nhận khi thảm bàn làm việc bị lệch — xem lại lần lượt mặt bàn, mặt sau, đồ đặt](/sns-affiliate-loop/vi/2026/12/15/desk-mat-sliding/); Xác nhận khi điều chỉnh rèm cửa・màn che ở bàn cạnh cửa sổ — xem theo thứ tự ánh sáng, màn hình, thời điểm trong ngày.
 
 ## Tài liệu tham khảo
 

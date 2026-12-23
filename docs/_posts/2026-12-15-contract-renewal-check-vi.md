@@ -64,9 +64,9 @@ Khi không gia hạn hay muốn xem lại điều kiện, hãy truyền đạt l
 - Liên hệ gửi bằng phương thức chỉ định, lưu ngày gửi và thư trả lời
 - Nếu không gia hạn, truyền đạt sớm, kèm cả bàn giao và thanh toán
 
-Là bài liên quan, có thể tham khảo thêm bài về danh mục kiểm tra trước khi phát hành hóa đơn, và bài xác nhận thực tế xuất hóa đơn khi làm việc tại nhà.
+Là bài liên quan, có thể tham khảo thêm bài về danh mục kiểm tra trước khi phát hành hóa đơn, và bài [Xác nhận thực tế xuất hóa đơn khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-134-home-office-invoicing/).
 
-Đọc thêm: Những điều cần xác nhận trước khi đóng dấu hợp đồng — xem lần lượt nội dung, tem thuế, nơi lưu trữ; Những điều cần xác nhận trước khi gọi điện đòi tiền — xem lần lượt từ hóa đơn và tình trạng thanh toán.
+Đọc thêm: Những điều cần xác nhận trước khi đóng dấu hợp đồng — xem lần lượt nội dung, tem thuế, nơi lưu trữ; [Những điều cần xác nhận trước khi gọi điện đòi tiền — xem lần lượt từ hóa đơn và tình trạng thanh toán](/sns-affiliate-loop/vi/2026/12/15/payment-reminder-call/).
 
 ## Tài liệu tham khảo
 

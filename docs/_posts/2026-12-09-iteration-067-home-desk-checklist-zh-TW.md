@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/home-desk-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-067.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -43,7 +44,7 @@ affiliate_advertiser: "Amazon"
 
 指引規定，若每天使用顯示器與鍵盤超過 4 小時等情況，雇主應實施資訊設備作業的健康檢查。若符合這種工作型態，請向雇主或委託方確認。若眼睛或肩膀疼痛持續，請不要自行判斷，應就醫。
 
-相關內容請參考[居家工作的椅子](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-chair/)與居家工作的專注力。
+相關內容請參考[居家工作的椅子](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-chair/)與[居家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)。
 
 ## 總結
 

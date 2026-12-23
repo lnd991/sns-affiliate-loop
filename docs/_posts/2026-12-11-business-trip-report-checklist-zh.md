@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-出差回来后，把行程表和手头的经费并排放好，使自己去过的地方、日期、花费的金额都处于可以说明的状态。报告书中，如果移动的记录和支出的记录能按同样的顺序追踪，阅读的人就更容易确认。旅费的汇总可参考经费报销单的导入前确认，收据的整理可参考收据文件的导入前确认。本文章包含联盟广告（产品链接）。
+出差回来后，把行程表和手头的经费并排放好，使自己去过的地方、日期、花费的金额都处于可以说明的状态。报告书中，如果移动的记录和支出的记录能按同样的顺序追踪，阅读的人就更容易确认。旅费的汇总可参考[经费报销单的导入前确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)，收据的整理可参考[收据文件的导入前确认](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 制作前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 提交前，重读每天的移动和支出是否对应，以及没有收据部分的说明
 - 确认提交对象的格式和审批顺序后再发送
 
-相关文章: [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/zh-cn/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/zh-cn/2026/12/11/estimate-sheet-checklist/)
+相关文章: [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/zh-cn/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/zh-cn/2026/12/11/estimate-sheet-checklist/), [报价不一致时的再次提案 — 比降价更应先统一条件](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
 
 ## 参考资料
 

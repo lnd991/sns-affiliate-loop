@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=sales%20report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cách đọc báo cáo doanh thu thay đổi tùy vào việc cộng những số nào và chia sẻ cho ai theo cách nào. Nếu thống nhất trước phạm vi đối tượng và cách chia kỳ trước khi tổng hợp, số liệu sẽ khó bị lệch về sau. Số liệu theo tuần có thể xem bài kiểm tra trước khi làm báo cáo tuần; cách truyền đạt nội dung đã tổng hợp có thể tham khảo bài kiểm tra trước khi làm báo cáo.
+Cách đọc báo cáo doanh thu thay đổi tùy vào việc cộng những số nào và chia sẻ cho ai theo cách nào. Nếu thống nhất trước phạm vi đối tượng và cách chia kỳ trước khi tổng hợp, số liệu sẽ khó bị lệch về sau. Số liệu theo tuần có thể xem bài [kiểm tra trước khi viết báo cáo tuần](/sns-affiliate-loop/vi/2026/12/11/weekly-report-checklist/); cách truyền đạt nội dung đã tổng hợp có thể tham khảo bài [kiểm tra trước khi viết báo cáo](/sns-affiliate-loop/vi/2026/12/11/report-checklist/).
 
 ## Các mục cần kiểm tra trước khi tổng hợp
 

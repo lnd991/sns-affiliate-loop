@@ -70,7 +70,7 @@ Thảm quá nhỏ so với mặt bàn thì khi đồ dồn về mép dễ xoay. 
 - Thiết bị đổi thành chuyển động nhấc lên đặt chứ không kéo lê
 - Kích thước không khớp thì xem lại từ bố trí, cố định bằng keo dính chọn sau khi xác nhận chất liệu
 
-Cùng với đó, có thể tham khảo bài [Xem lại bố trí trên mặt bàn làm việc](/sns-affiliate-loop/vi/2026/12/15/desk-top-layout/), bài kiểm tra bố trí thảm lót ghế, và bài thiết kế tổng hợp môi trường làm việc khi làm việc tại nhà.
+Cùng với đó, có thể tham khảo bài [Xem lại bố trí trên mặt bàn làm việc](/sns-affiliate-loop/vi/2026/12/15/desk-top-layout/), bài kiểm tra bố trí thảm lót ghế, và bài [thiết kế tổng hợp môi trường làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/).
 
 ## Tài liệu tham khảo
 

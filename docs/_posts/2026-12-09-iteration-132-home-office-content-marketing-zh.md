@@ -23,14 +23,14 @@ affiliate_advertiser: "京东 (JD.com)"
 
 ## 内容发布的方法
 
-- **博客与文章**：将有用信息以博客或文章形式发布，获得读者（也可参阅居家副业的营销）。
+- **博客与文章**：将有用信息以博客或文章形式发布，获得读者（也可参阅[居家副业的营销](/sns-affiliate-loop/2026/12/09/iteration-128-home-office-marketing/)）。
 - **社交媒体发布**：利用社交媒体扩散信息，获得粉丝或顾客。
 - **电子邮件杂志**：通过邮件杂志维系与现有顾客和潜在顾客的关系。
 
 ## 将居家环境与内容营销整合
 
-- **居家环境与信息发布**：将居家环境（也可参阅居家工作的作业环境综合设计）与内容营销整合，支持信息发布。
-- **时间管理与信息发布**：将时间管理（也可参阅居家工作的时间管理）与信息发布整合，实现可持续的发布活动。
+- **居家环境与信息发布**：将居家环境（也可参阅[居家工作的作业环境综合设计](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)）与内容营销整合，支持信息发布。
+- **时间管理与信息发布**：将时间管理（也可参阅[居家工作的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)）与信息发布整合，实现可持续的发布活动。
 
 ## 主题与更新的构思
 
@@ -51,8 +51,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 通过博客、社交媒体和邮件杂志进行信息发布
 - 与居家环境和时间管理相整合
 - 借助信息发布，扩大在家开始的副业
-
-相关文章: [居家副业的营销 — 如何传递价值以吸引客户](/sns-affiliate-loop/2026/12/09/iteration-128-home-office-marketing/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/2026/12/09/iteration-135-home-office-security-policy/), [居家副业的营销 — 如何传递价值以吸引客户](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-128-home-office-marketing/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-134-home-office-invoicing/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-135-home-office-security-policy/)
 
 ## 参考资料
 

@@ -63,8 +63,6 @@ Microsoft公布的Windows 11最低要求如下。
 - 二手PC要成套确认型号、OS、保修、退货条件
 - 最低要求是“能够运行的下限”。要根据用途另行考虑余量
 
-相关文章: [用于视频编辑的 PC 的要求确认 — 从官方系统要求判断](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)
-
 ## 参考资料
 
 - Microsoft“Windows 11的规格与系统要求”: [页面](https://www.microsoft.com/ja-jp/windows/windows-11-specifications) (确认日期: 2026-12-09)

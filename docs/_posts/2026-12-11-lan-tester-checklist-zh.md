@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-在检查LAN线缆是否连通时，可以考虑引入LAN测试仪。选购之前，确认要检查的线缆范围和连接方法很重要。线缆的准备请参考LAN线缆引入前确认，连接周边的整理也请参考交换机引入前确认。本文章包含联盟广告（产品链接）。
+在检查LAN线缆是否连通时，可以考虑引入LAN测试仪。选购之前，确认要检查的线缆范围和连接方法很重要。线缆的准备请参考[LAN线缆引入前确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)，连接周边的整理也请参考[引入交换机前确认](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

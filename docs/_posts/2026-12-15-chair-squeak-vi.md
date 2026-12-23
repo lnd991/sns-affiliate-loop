@@ -66,9 +66,9 @@ Nếu siết lại mà còn kêu, hãy tìm chỗ gỗ cọ gỗ hay kim loại 
 - Gỡ phần quấn ở bánh xe, sửa chỗ lỏng ở gốc
 - Nếu không hết, nghi cọ giữa các bộ phận và liên hệ nhà sản xuất
 
-Quan hệ giữa ghế và tư thế có thể tham khảo thêm bài về tư thế khi làm việc tại nhà, môi trường toàn phòng thì tham khảo bài về xây dựng môi trường làm việc khi làm việc tại nhà.
+Quan hệ giữa ghế và tư thế có thể tham khảo thêm bài [Tư thế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/), môi trường toàn phòng thì tham khảo bài [Xây dựng môi trường làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/).
 
-Đọc thêm: Kiểm tra khi máy tạo ẩm để bàn không phun sương — xem lần lượt nguồn điện, phần nước, bộ lọc; Xác nhận khi dán nhãn cho đồ trong ngăn kéo — nhìn từ phân loại đồ và vị trí dán; Kiểm tra khi thay chậu cây cảnh — nhìn từ rễ chật, thời điểm, chậu và đất.
+Đọc thêm: [Kiểm tra khi máy tạo ẩm để bàn không phun sương — xem lần lượt nguồn điện, phần nước, bộ lọc](/sns-affiliate-loop/vi/2026/12/15/desk-humidifier-no-mist/); [Xác nhận khi dán nhãn cho đồ trong ngăn kéo — nhìn từ phân loại đồ và vị trí dán](/sns-affiliate-loop/vi/2026/12/15/desk-drawer-labeling/); Kiểm tra khi thay chậu cây cảnh — nhìn từ rễ chật, thời điểm, chậu và đất.
 
 ## Tài liệu tham khảo
 

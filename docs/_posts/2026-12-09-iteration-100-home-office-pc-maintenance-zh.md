@@ -28,7 +28,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - **可用容量**: 整理临时文件和未使用的应用。可用容量极少时，会影响更新和作业。
 - **启动应用**: 在任务管理器中确认自动启动的应用，并禁用不必要的应用。
 - **病毒防护**: 将病毒定义更新到最新，并定期扫描。扫描过程中，运行速度可能会变慢。
-- **备份**: 重要文件保存到外置驱动器或云端。关于备份，请参考备份相关文章。
+- **备份**: 重要文件保存到外置驱动器或云端。备份也请参考[备份的文章](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)。
 
 ## 发热与电源注意事项
 
@@ -47,7 +47,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 不要堵住排气口，如果出现异响或断电，请停止使用
 - 确定每周、每月和每年的参考标准，持续进行备份和检修
 
-相关文章: [在家办公 PC 的更新与维护 — 操作系统与软件的定期更新](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/), [在家办公 PC 的更新与维护 — 操作系统与软件的定期更新](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)
+相关文章: [在家办公 PC 的更新与维护 — 操作系统与软件的定期更新](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)
 
 ## 参考资料
 

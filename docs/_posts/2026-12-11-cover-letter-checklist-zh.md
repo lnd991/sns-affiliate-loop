@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-寄送文件时，如果有附函，就能一眼看出寄了什么。先确认收件人和随附物是否一致，可以减少寄出后的差错。包裹文件的方法可参考信封的导入前确认，寄送前文件的整理可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)。本文章包含联盟广告（产品链接）。
+寄送文件时，如果有附函，就能一眼看出寄了什么。先确认收件人和随附物是否一致，可以减少寄出后的差错。包裹文件的方法可参考[信封的导入前确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/)，寄送前文件的整理可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 寄送前，将随附物的数量和收件人与信封对照
 - 如果紧急，用简短的一句话补充事由
 
-相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/), [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/)
+相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/)
 
 ## 参考资料
 

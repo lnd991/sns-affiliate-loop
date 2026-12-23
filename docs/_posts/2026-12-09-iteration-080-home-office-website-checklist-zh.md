@@ -39,7 +39,7 @@ affiliate_advertiser: "京东 (JD.com)"
 
 公开前，请确认联系方式、失效链接、显示错乱和智能手机显示；公开后，请决定信息的更新与维护。自己制作时，也请确认权利标示和使用权限，不要转载无权使用的文章、图片和素材。
 
-另外，也请参考发票与发票制度，以及[副业的主页制作与集客页面](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)。
+另外，也请参考[发票与发票制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)和[副业的主页制作与集客页面](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)。
 
 ## 总结
 

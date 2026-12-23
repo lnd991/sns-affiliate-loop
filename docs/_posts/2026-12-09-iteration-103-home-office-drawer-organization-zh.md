@@ -46,7 +46,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 每三个月检查一次里面的东西，处理不需要的物品
 - 购买新东西之前，先决定收纳的位置
 
-桌面整体的整理请参考桌面整理的文章，文件的处理请参考文件管理的文章。
+桌面整体的整理请参考[桌面整理的文章](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)，文件的处理请参考[文件管理的文章](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)。
 
 ## 总结
 
