@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%81%8E%E5%8E%BB%E5%95%8F&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-AI can sort through the patterns in past papers quickly, but it does not know the actual exam questions. It is safer to use its predictions not to "hit the mark" but as hypotheses for finding your own weak spots. For the overall approach to exam preparation, see the checklist before starting exam prep; for sorting out your strengths and weaknesses, the checklist for self-assessing skills; and for using AI study tools in general, the AI study assistant checklist. This article contains affiliate advertising (product links).
+AI can sort through the patterns in past papers quickly, but it does not know the actual exam questions. It is safer to use its predictions not to "hit the mark" but as hypotheses for finding your own weak spots. For the overall approach to exam preparation, see the [checklist before starting exam prep](/sns-affiliate-loop/en/2026/12/12/learning-exam-strategy-checklist/); for sorting out your strengths and weaknesses, the [checklist for self-assessing skills](/sns-affiliate-loop/en/2026/12/12/learning-skill-assessment-checklist/); and for using AI study tools in general, the [AI study assistant checklist](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Check items
 

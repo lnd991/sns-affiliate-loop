@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20cloze&
 affiliate_advertiser: "Amazon"
 ---
 
-AI readily turns a sentence you give it into a cloze card by hiding part of it. But if you memorize the resulting blanks as they are, you easily end up with cards that erased too much context to answer, or ambiguous cards that accept several words. Before you start, get the basics of blanks from the checklist before making cloze cards, and compare with the checklist before making fill-in-the-blank flashcards, so you can divide what to leave to AI from what to fix yourself. As with the AI study assistant checklist, it is also important to use it without swallowing the answers whole. This article contains affiliate advertising (product links).
+AI readily turns a sentence you give it into a cloze card by hiding part of it. But if you memorize the resulting blanks as they are, you easily end up with cards that erased too much context to answer, or ambiguous cards that accept several words. Before you start, get the basics of blanks from [Before you start making cloze cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/), and compare with [What to check before making fill-in-the-blank flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-fill-in-blank-checklist/), so you can divide what to leave to AI from what to fix yourself. As with [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), it is also important to use it on the premise that you do not swallow the answers whole. This article contains affiliate advertising (product links).
 
 ## Check items before making
 
@@ -44,7 +44,7 @@ Making many cards from the same sentence with only the hidden spot changed gives
 
 After using them for a few days, record whether you could answer just by seeing the blank, or whether you stalled because the context was insufficient. For cards that are too easy, change the hidden word or shorten the sentence; for cards that are too hard, remove one blank or add a clue. If you feel there are several answers, do not add alternate answers to the back; rewrite the sentence so there is one answer. It is also part of review not to memorize AI's sentences as they are, but to read them over once in your own words.
 
-Related articles: the check items for making concept cards with AI, the check items for making definition cards with AI, and the check items for making short-sentence fill-in-the-blank cards with AI are also worth a look.
+Related articles: [Check items for making concept cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-concept-checklist/), [Check items for making definition cards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-definition-checklist/), and [What to check when AI makes short-sentence fill-in-the-blank cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-fill-blank-checklist/) are also worth a look.
 
 ## Summary
 

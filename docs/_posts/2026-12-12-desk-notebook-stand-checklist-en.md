@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20notebook%20stand&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-When you work at your desk writing in a notebook, leaving it flat lowers your gaze and requires a hand to hold the page. A notebook stand reduces that burden, but if the supported size or angle doesn't match, the notebook overhangs or becomes hard to turn pages. Before buying, write down the size and thickness of the notebooks you use often and where you want to place it. For the basics of a tool that holds a book upright, see the guide for book stands; for reading paper documents, see the guide for document stands; for the idea of propping up a screen, see the guide for tablet holders as well. This article contains affiliate advertising (product links).
+When you work at your desk writing in a notebook, leaving it flat lowers your gaze and requires a hand to hold the page. A notebook stand reduces that burden, but if the supported size or angle doesn't match, the notebook overhangs or becomes hard to turn pages. Before buying, write down the size and thickness of the notebooks you use often and where you want to place it. For the basics of a tool that holds a book upright, see [the guide for book stands](/sns-affiliate-loop/en/2026/12/12/desk-bookstand-checklist/); for reading paper documents, see [the guide for document stands](/sns-affiliate-loop/en/2026/12/12/desk-document-stand-checklist/); for the idea of propping up a screen, see [the guide for tablet holders](/sns-affiliate-loop/en/2026/12/12/desk-tablet-holder-checklist/) as well. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -44,7 +44,7 @@ For price, compare including not just the listed product price but shipping, fee
 
 When it arrives, put it on a flat desk and check it doesn't wobble with nothing on it. Then put your notebook on and change the angle to find a comfortable writing position. Open a page and check that the holder works, that the page doesn't turn back, and that the non-slip isn't lifting. If it shifts while you write, wipe the non-slip area or try a different location. Deciding where to store it when not in use also keeps the desk tidier.
 
-Related articles: a drawing tablet stand before you buy, a magnetic phone stand before you buy, and window arrangement that stays tidy even with a single screen — patterns by purpose and how to switch between them are also worth checking.
+Related articles: [a drawing tablet stand before you buy](/sns-affiliate-loop/en/2026/12/12/desk-drawing-tablet-stand-checklist/), [a magnetic phone stand before you buy](/sns-affiliate-loop/en/2026/12/12/desk-phone-stand-magnetic-checklist/), and [window arrangement that stays tidy even with a single screen — patterns by purpose and how to switch between them](/sns-affiliate-loop/en/2026/12/12/window-management/) are also worth checking.
 
 ## Summary
 

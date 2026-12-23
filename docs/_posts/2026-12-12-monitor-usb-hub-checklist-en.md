@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-USB ports on the back of a monitor save you from putting a hub on the desk. But not all ports work the same - power-only ports and ports of different speeds can be mixed. Write out the devices you want to connect and compare them with the manual and port labels. For USB hubs in general see the USB hub selection checklist, for the basics of ports the [USB-C hub checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/), and for the monitor itself the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
+USB ports on the back of a monitor save you from putting a hub on the desk. But not all ports work the same - power-only ports and ports of different speeds can be mixed. Write out the devices you want to connect and compare them with the manual and port labels. For USB hubs in general see the [USB hub selection checklist](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/), for the basics of ports the [USB-C hub checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/), and for the monitor itself the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
 
 ## What to check before adoption
 
@@ -34,7 +34,7 @@ For "what the monitor supports": even with ports present, data communication may
 
 When it arrives, connect the PC and monitor with the USB cable and connect devices one at a time. Checking in the order input devices, storage transfer, then charging makes isolation easier. If something will not charge, check the label to see whether the port is power-only; if transfer is slow, move fast devices to another port. Also test behavior when the monitor is switched off, and after some use feel the temperature at the back with your hand - if hot, connect fewer devices. For devices that do not work, connect them directly to the PC to separate the cause, and if you suspect a defect, check the return conditions and contact support early.
 
-Related articles: the [monitor arm USB port checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-usb-checklist/), the [monitor backlight (bias light) checklist](/sns-affiliate-loop/en/2026/12/12/monitor-backlight-checklist/), and the USB hub checklist - points to see before adding one to a laptop.
+Related articles: the [monitor arm USB port checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-usb-checklist/), the [monitor backlight (bias light) checklist](/sns-affiliate-loop/en/2026/12/12/monitor-backlight-checklist/), and the [USB hub checklist - points to see before adding one to a laptop](/sns-affiliate-loop/en/2026/12/12/usb-hub-checklist/).
 
 ## Summary
 

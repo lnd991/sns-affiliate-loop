@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Adding an image to a flashcard lets you distinguish at a glance content that is hard to recall from words alone, like shapes and layouts. But images don't automatically make things easier to remember. If the text and image show the same thing twice, or the image is so large that loading takes time, the review flow actually stops. Before you start, get the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), check how to combine diagrams and words with the visual aids checklist, and decide where to store them with the flashcard app selection guide; you will save rework later. This article contains affiliate advertising (product links).
+Adding an image to a flashcard lets you distinguish at a glance content that is hard to recall from words alone, like shapes and layouts. But images don't automatically make things easier to remember. If the text and image show the same thing twice, or the image is so large that loading takes time, the review flow actually stops. Before you start, get the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), check how to combine diagrams and words with [the visual aids checklist](/sns-affiliate-loop/en/2026/12/12/learning-visual-aids-checklist/), and decide where to store them with [the flashcard app selection guide](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); you will save rework later. This article contains affiliate advertising (product links).
 
 ## What to check before you start
 

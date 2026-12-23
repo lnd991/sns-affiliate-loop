@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you hold a mouse for hours while working from home, sweat or the surface material can make it slip. Grip tape is a small accessory you stick on the sides and around the buttons, but if the shape or thickness does not fit, the click feel changes, and strong adhesive can leave marks. Before buying, note your model number and grip, and decide what you want to improve. For the mouse itself see the mouse selection checklist, for slipping the [notes before replacing mouse skates](/sns-affiliate-loop/en/2026/12/12/mouse-skates-checklist/), and for the surface underneath the mousepad selection checklist.
+When you hold a mouse for hours while working from home, sweat or the surface material can make it slip. Grip tape is a small accessory you stick on the sides and around the buttons, but if the shape or thickness does not fit, the click feel changes, and strong adhesive can leave marks. Before buying, note your model number and grip, and decide what you want to improve. For the mouse itself see the [mouse selection checklist](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/), for slipping the [notes before replacing mouse skates](/sns-affiliate-loop/en/2026/12/12/mouse-skates-checklist/), and for the surface underneath the [mousepad selection checklist](/sns-affiliate-loop/en/2026/12/12/mousepad-selection-checklist/).
 
 ## What to check before adoption
 

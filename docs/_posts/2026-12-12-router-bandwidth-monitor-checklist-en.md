@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home and feeling that "the connection is slow" or "there is too much traffic", looking at the bandwidth monitor (traffic display) in your router's admin screen gives clues about which devices use how much. But the numbers on screen don't all mean the same thing, and comparing them directly with your plan's speed invites misunderstanding. Reading [Home network speed test checklist](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/) for how to measure the whole line, the router log review checklist if you want to keep history, and the Wi-Fi QoS (priority settings) checks if you want to prioritize specific traffic helps you organize your purpose.
+When working from home and feeling that "the connection is slow" or "there is too much traffic", looking at the bandwidth monitor (traffic display) in your router's admin screen gives clues about which devices use how much. But the numbers on screen don't all mean the same thing, and comparing them directly with your plan's speed invites misunderstanding. Reading [Home network speed test checklist](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/) for how to measure the whole line, the [router log review checklist](/sns-affiliate-loop/en/2026/12/12/router-log-review-checklist/) if you want to keep history, and the [Wi-Fi QoS (priority settings) checks](/sns-affiliate-loop/en/2026/12/12/wifi-qos-setting-checklist/) if you want to prioritize specific traffic helps you organize your purpose.
 
 ## Checks before you start
 

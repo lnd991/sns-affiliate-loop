@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-For home network monitoring, deciding "what counts as normal" first matters more than gathering expensive equipment. Without a baseline, your judgment wobbles every time a notification arrives, and eventually you stop looking. First write out the devices currently connected with [the home network device inventory checklist](/sns-affiliate-loop/en/2026/12/12/home-network-device-inventory-checklist/), and record the current state of your settings with the Wi-Fi security audit checklist, and you have a foundation to compare against. For keeping logs, also see the router log review checklist. This article contains affiliate advertising (product links).
+For home network monitoring, deciding "what counts as normal" first matters more than gathering expensive equipment. Without a baseline, your judgment wobbles every time a notification arrives, and eventually you stop looking. First write out the devices currently connected with [the home network device inventory checklist](/sns-affiliate-loop/en/2026/12/12/home-network-device-inventory-checklist/), and record the current state of your settings with [the Wi-Fi security audit checklist](/sns-affiliate-loop/en/2026/12/12/wifi-security-audit-checklist/), and you have a foundation to compare against. For keeping logs, also see [the router log review checklist](/sns-affiliate-loop/en/2026/12/12/router-log-review-checklist/). This article contains affiliate advertising (product links).
 
 ## Checks before you start
 
@@ -56,7 +56,7 @@ Because logs can disappear on reset or restart, always take records first.
 
 Logs contain device names, MAC addresses, destinations, and sometimes your family's usage times. Protect the storage with a password, agree with your family not to paste logs into shared links or social media, and to set a retention period and delete old data. If work and personal devices mix, decide the scope you look at in advance.
 
-As a related article, you can also check the checklist for separating IoT devices onto a separate network.
+As a related article, you can also check [the checklist for separating IoT devices onto a separate network](/sns-affiliate-loop/en/2026/12/12/wifi-iot-device-separation-checklist/).
 
 ## Summary
 

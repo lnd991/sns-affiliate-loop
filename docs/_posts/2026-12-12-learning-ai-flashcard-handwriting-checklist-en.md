@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20handwr
 affiliate_advertiser: "Amazon"
 ---
 
-AI is good at finishing specified text or illustrations in a handwritten style. But because the look is natural, it is weak at making you notice typos and distorted symbols. Before you start, get the split between handwritten and digital from the checklist before making handwritten flashcards, decide the division of roles between figures and text in the checklist before making handwritten or illustrated flashcards, and build the habit of verifying output from what to check before using an AI study assistant for learning, so you catch wrong content before memorizing it. This article contains affiliate advertising (product links).
+AI is good at finishing specified text or illustrations in a handwritten style. But because the look is natural, it is weak at making you notice typos and distorted symbols. Before you start, get the split between handwritten and digital from [the checklist before making handwritten flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-handwriting-checklist/), decide the division of roles between figures and text in [the checklist before making handwritten or illustrated flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-drawing-checklist/), and build the habit of verifying output from [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), so you catch wrong content before memorizing it. This article contains affiliate advertising (product links).
 
 ## Checklist before and after making
 
@@ -60,7 +60,7 @@ If you use color, also write so things can be told apart without color. For card
 
 Once you have a few, actually use them in review. Separate cards you keep missing, cards that are too easy, and cards where the text or figure hints at the answer, and fix them. If you note the prompt you gave AI and the generation date, you will know what to fix when remaking the same card later.
 
-Related articles you can also check: the checklist for AI table-format flashcards, the checklist for AI flashcards with audio, and the checklist for AI ordering flashcards.
+Related articles you can also check: [the checklist for AI table-format flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-table-checklist/), [the checklist for AI flashcards with audio](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-audio-checklist/), and [the checklist for AI ordering flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-ordering-checklist/).
 
 ## Summary
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "楽天市場"
 
 A small storage panel beside the monitor adds a place for pens, sticky notes, earphones and so on, and lets you use more of the desk. But if it is large enough to cover the screen, or the mounting does not fit, it becomes an obstacle instead. Writing out what you want to attach and the shape of your monitor before buying makes the decision easier.
 
-For deciding positions around the screen see the [monitor light bar checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/), for monitor height and placement the monitor stand checklist, and for sharing out desktop storage the [desk organizer checklist](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/).
+For deciding positions around the screen see the [monitor light bar checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/), for monitor height and placement the [monitor stand checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and for sharing out desktop storage the [desk organizer checklist](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/).
 
 ## What to check before adoption
 

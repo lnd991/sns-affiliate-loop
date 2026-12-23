@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%82%A4%E3%83%AB%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-A coiled cable is one candidate when you want cleaner wiring around the keyboard. It is tempting to choose by looks, but if the coil's stiffness or length doesn't match, the keyboard moves easily or force reaches the connector. First check the connector and length of your current cable. For tidying wiring, see Before buying a desk cable management kit; for fixing the cable, [Before buying a clip for your keyboard cable](/sns-affiliate-loop/en/2026/12/12/keyboard-cable-clip-checklist/); and for the cable basics, [Before buying a keyboard cable](/sns-affiliate-loop/en/2026/12/12/keyboard-cable-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A coiled cable is one candidate when you want cleaner wiring around the keyboard. It is tempting to choose by looks, but if the coil's stiffness or length doesn't match, the keyboard moves easily or force reaches the connector. First check the connector and length of your current cable. For tidying wiring, see [Before buying a desk cable management kit](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/); for fixing the cable, [Before buying a clip for your keyboard cable](/sns-affiliate-loop/en/2026/12/12/keyboard-cable-clip-checklist/); and for the cable basics, [Before buying a keyboard cable](/sns-affiliate-loop/en/2026/12/12/keyboard-cable-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

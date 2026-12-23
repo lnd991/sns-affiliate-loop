@@ -48,7 +48,7 @@ The guide's target is 60 minutes or more a day (about 8,000 steps or more) of ph
 
 ## 5. Break up your sitting time
 
-Long periods of sitting are said to be linked to health risks, and breaking them up by standing or moving every 30 minutes is recommended (Pomodoro and time blocking).
+Long periods of sitting are said to be linked to health risks, and breaking them up by standing or moving every 30 minutes is recommended ([Pomodoro and time blocking](/sns-affiliate-loop/en/2026/12/12/pomodoro-time-blocking-checklist/)).
 
 - Set a timer for 30 minutes and stand up once
 - Take some calls or online meetings standing
@@ -71,7 +71,7 @@ Long periods of sitting are said to be linked to health risks, and breaking them
 - Rest when you feel unwell and adjust the following week
 - If pain or shortness of breath continues, consult a medical institution instead of judging for yourself
 
-Related articles you can also check: the home-office power-nap checklist, the [self-check for preventing lower back pain](/sns-affiliate-loop/en/2026/12/12/home-office-lower-back-care-checklist/), and the checklist for cold hands while working from home.
+Related articles you can also check: [the home-office power-nap checklist](/sns-affiliate-loop/en/2026/12/13/home-office-power-nap-checklist/), the [self-check for preventing lower back pain](/sns-affiliate-loop/en/2026/12/12/home-office-lower-back-care-checklist/), and [the checklist for cold hands while working from home](/sns-affiliate-loop/en/2026/12/13/home-office-cold-hands-checklist/).
 
 ## Summary
 

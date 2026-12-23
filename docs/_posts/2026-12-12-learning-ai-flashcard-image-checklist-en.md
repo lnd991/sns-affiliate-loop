@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-AI can produce a figure for a flashcard in seconds if you ask in words. But finished images often look right while the number or direction of parts is wrong. If you memorize them as they are, you memorize the wrong shape. Before you start, get the situations for using images and how to record sources from the checklist before making flashcards with images, decide what information the figure should carry in the checklist before making flashcard diagrams, and build the habit of verifying output from what to check before using an AI study assistant for learning, so you have fewer images to remake later. This article contains affiliate advertising (product links).
+AI can produce a figure for a flashcard in seconds if you ask in words. But finished images often look right while the number or direction of parts is wrong. If you memorize them as they are, you memorize the wrong shape. Before you start, get the situations for using images and how to record sources from [the checklist before making flashcards with images](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), decide what information the figure should carry in [the checklist before making flashcard diagrams](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-diagram-checklist/), and build the habit of verifying output from [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), so you have fewer images to remake later. This article contains affiliate advertising (product links).
 
 ## Checklist before and after making
 

@@ -77,7 +77,7 @@ Rather than just "it's slow", if you can say whether it is slow wired, only at c
 
 If it is slow even wired and doesn't improve after consulting your provider, reviewing the line contract itself is also an option. Home-router-type connections that need no installation work are also suited to moving or temporary use.
 
-Also worth reading: troubleshooting steps when you can't get an IP address
+Also worth reading: [troubleshooting steps when you can't get an IP address](/sns-affiliate-loop/en/2026/12/15/iteration-162-network-ip-not-assigned/)
 
 ## References
 

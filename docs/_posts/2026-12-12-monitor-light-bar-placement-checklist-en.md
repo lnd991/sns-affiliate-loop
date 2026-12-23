@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-A monitor light bar is a light that sits on top of the screen. How to choose brightness and color temperature is summarized in the [monitor light bar checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/), so here we go in order through the monitor's thickness, camera interference, light direction, reflection, clamp stability and price. For how things look in web meetings see the web meeting lighting checklist, and for lighting at hand the [desk lamp bulb checklist](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/).
+A monitor light bar is a light that sits on top of the screen. How to choose brightness and color temperature is summarized in the [monitor light bar checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/), so here we go in order through the monitor's thickness, camera interference, light direction, reflection, clamp stability and price. For how things look in web meetings see the [web meeting lighting checklist](/sns-affiliate-loop/en/2026/12/12/web-meeting-lighting-checklist/), and for lighting at hand the [desk lamp bulb checklist](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/).
 
 ## What to check before adoption
 

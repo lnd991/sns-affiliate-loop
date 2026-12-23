@@ -55,7 +55,7 @@ Tethering shares your smartphone's connection with a PC or other device. The set
 - Abroad, check roaming charges and availability in advance.
 - For important logins, use two-factor authentication just as you normally would, even on tethering.
 
-Related article: the checklist for working over smartphone tethering.
+Related article: the [checklist for working over smartphone tethering](/sns-affiliate-loop/en/2026/12/12/tethering-work-checklist/).
 
 ## Summary
 

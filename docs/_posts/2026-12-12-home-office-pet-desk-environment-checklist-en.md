@@ -39,9 +39,9 @@ When you spend long hours working from home with a pet, it is not only cute: sma
 ## 4. Air conditioning and air
 
 - Check the room temperature for your pet's sake, both while you are home and while you are out; do not judge only by how you feel
-- Take heat measures and hydrate with both people and pets in mind (heat measures and hydration)
-- Place fans and circulators where the blades cannot be touched (choosing a desk fan)
-- If you use an air purifier, keep the filter and intake out of your pet's reach (choosing an air purifier)
+- Take heat measures and hydrate with both people and pets in mind ([heat measures and hydration](/sns-affiliate-loop/en/2026/12/12/home-office-heat-hydration-checklist/))
+- Place fans and circulators where the blades cannot be touched ([choosing a desk fan](/sns-affiliate-loop/en/2026/12/12/desk-fan-selection-checklist/))
+- If you use an air purifier, keep the filter and intake out of your pet's reach ([choosing an air purifier](/sns-affiliate-loop/en/2026/12/12/desk-air-purifier-checklist/))
 
 ## 5. Plants
 
@@ -68,7 +68,7 @@ When you spend long hours working from home with a pet, it is not only cute: sma
 - Keep your pet's food, water, medicine, and toilet supplies together with the family's supplies
 - Get your pet used to a carrier or cage by using them normally
 - Check your local government's information on whether shelters accept pets
-- Prepare ice packs and blankets for heat or cold during power outages (disaster and power outage preparation)
+- Prepare ice packs and blankets for heat or cold during power outages ([disaster and power outage preparation](/sns-affiliate-loop/en/2026/12/12/home-office-disaster-blackout-checklist/))
 
 The Ministry of the Environment publishes guidelines on disaster measures for people and pets, and awareness material on preventing heatstroke in pets ([Ministry of the Environment: Animal welfare and proper management](https://www.env.go.jp/nature/dobutsu/aigo/)).
 

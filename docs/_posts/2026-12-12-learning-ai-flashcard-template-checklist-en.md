@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Once you decide a card template, you can keep making cards in the same shape, and fewer tags or sources get left out. When you have AI build it too, it matters to decide the information you hand over and the rules it must follow beforehand. For how to build cards, the check items for making flashcards with AI, and for the basics of asking, [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) are also worth reading. This article contains affiliate advertising (product links).
+Once you decide a card template, you can keep making cards in the same shape, and fewer tags or sources get left out. When you have AI build it too, it matters to decide the information you hand over and the rules it must follow beforehand. For how to build cards, [the check items for making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/), and for the basics of asking, [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) are also worth reading. This article contains affiliate advertising (product links).
 
 ## Fields to include in the template
 

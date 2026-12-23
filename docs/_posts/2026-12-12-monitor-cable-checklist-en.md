@@ -38,7 +38,7 @@ If you also want to power over USB-C, check that it supports charging and power 
 
 Once connected, check that the picture appears. If it does not, review in order whether the connector is inserted fully and whether the monitor's input selection is correct. Even when the picture appears, check that the resolution is what you want, that text is not blurry, and that there is no flicker or noise. If it wobbles, support the cable so no strain is put on the connector. If the cable or connector gets unusually hot, stop using it and follow the seller's or device documentation's guidance.
 
-Related articles: the [monitor arm cable cover checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-cable-cover-checklist/), the [monitor bezel sticker checklist](/sns-affiliate-loop/en/2026/12/12/monitor-bezel-sticker-checklist/), and the mouse cable holder checklist.
+Related articles: the [monitor arm cable cover checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-cable-cover-checklist/), the [monitor bezel sticker checklist](/sns-affiliate-loop/en/2026/12/12/monitor-bezel-sticker-checklist/), and the [mouse cable holder checklist](/sns-affiliate-loop/en/2026/12/12/mouse-cable-holder-checklist/).
 
 ## Summary
 

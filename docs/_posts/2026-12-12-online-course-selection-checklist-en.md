@@ -34,7 +34,7 @@ Judge an instructor's background not by titles alone but by whether the profile 
 
 Right after signing up, save the receipt and a copy of the terms, and put the refund deadline in your calendar. Once the course starts, watch the first one or two sessions early, and if the content doesn't match the description or the difficulty is wrong for you, contact the support desk before the deadline. Review the viewing deadline and your study log once a week too.
 
-Related articles: Screen recording preparation and checks; Online course playback speed checklist; Course enrollment checks; Choosing online course materials; and [Tips for keeping up with an online course](/sns-affiliate-loop/en/2026/12/15/online-course-keep-going/) are also worth reviewing.
+Related articles: [Screen recording preparation and checks](/sns-affiliate-loop/en/2026/12/12/screen-recording-checklist/), [Online course playback speed checklist](/sns-affiliate-loop/en/2026/12/13/online-course-playback-speed-checklist/), [Course enrollment checks](/sns-affiliate-loop/en/2026/12/15/learn-course-enrollment-check/), [Choosing online course materials](/sns-affiliate-loop/en/2026/12/15/online-course-materials/), and [Tips for keeping up with an online course](/sns-affiliate-loop/en/2026/12/15/online-course-keep-going/).
 
 ## Summary
 

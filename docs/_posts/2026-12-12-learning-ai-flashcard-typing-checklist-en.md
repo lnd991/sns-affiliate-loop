@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20typing
 affiliate_advertiser: "Amazon"
 ---
 
-AI can make dozens of cards in a short time, but that also means inconsistent notation and plausible-looking mistakes get mixed in. With typed answers you type the answer yourself, so a different spelling counts as wrong. For the basics of typed answers, the pre-start check for typed-answer flashcards; for spelling quizzes, the pre-start check for flashcards for memorizing spelling; and for how to verify AI answers, [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) are also worth reading. This article contains affiliate advertising (product links).
+AI can make dozens of cards in a short time, but that also means inconsistent notation and plausible-looking mistakes get mixed in. With typed answers you type the answer yourself, so a different spelling counts as wrong. For the basics of typed answers, [the pre-start check for typed-answer flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-typing-checklist/); for spelling quizzes, [the pre-start check for flashcards for memorizing spelling](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-spelling-checklist/); and for how to verify AI answers, [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) are also worth reading. This article contains affiliate advertising (product links).
 
 Don't memorize generated cards as they are; run each card through the following items first.
 

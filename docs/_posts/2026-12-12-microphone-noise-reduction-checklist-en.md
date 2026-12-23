@@ -28,7 +28,7 @@ Shure's "Noise Identifier" lets you actually listen to examples of hum, clipping
 | Echo/muddiness | Reflections from walls and windows | Distance and absorption |
 | Crackle/distortion | Too much input (clipping) | Gain |
 
-For power-related hum: in Japan the commercial power is 50 Hz in eastern Japan and 60 Hz in western Japan, so for a low rumble suspect the power chain first (the boundary is near the Fuji River and the Itoigawa).
+For power-related hum: in Japan the commercial power is 50 Hz in eastern Japan and 60 Hz in western Japan, so for a low rumble suspect the power chain first (the boundary is near the Fuji River and Itoigawa).
 
 ### 2. Swap the cable and connectors
 
@@ -44,7 +44,7 @@ Match the sample rate across the OS, app and interface. At 48 kHz you can record
 
 ### 5. Distance, angle, mounting
 
-RØDE describes placing the mic 5-10 cm from your mouth and lowering the gain to match. Point a directional microphone at your mouth. A cardioid pattern rejects surrounding sound better than omni, and has a proximity effect that boosts bass as you get closer. Since the mic picks up desk vibration, use an arm and a shock mount, and fix it to a different surface from the keyboard. For the microphone itself, see the home-office microphone checklist; for the arm, see the [microphone arm selection checklist](/sns-affiliate-loop/en/2026/12/12/microphone-arm-selection-checklist/).
+RØDE describes placing the mic 5-10 cm from your mouth and lowering the gain to match. Point a directional microphone at your mouth. A cardioid pattern rejects surrounding sound better than omni, and has a proximity effect that boosts bass as you get closer. Since the mic picks up desk vibration, use an arm and a shock mount, and fix it to a different surface from the keyboard. For the microphone itself, see the [home-office microphone checklist](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/); for the arm, see the [microphone arm selection checklist](/sns-affiliate-loop/en/2026/12/12/microphone-arm-selection-checklist/).
 
 ### 6. Software processing comes last
 

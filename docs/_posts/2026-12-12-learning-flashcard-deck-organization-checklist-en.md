@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-As cards pile up, you lose track of what is in which deck, or the same content gets duplicated. Before organizing, confirm how to export and sync with the flashcard app selection guide, and check the one-question-per-card principle with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), so your decisions about what to split stay consistent. Decide review order together with the spaced repetition checklist. This article contains affiliate advertising (product links).
+As cards pile up, you lose track of what is in which deck, or the same content gets duplicated. Before organizing, confirm how to export and sync with [the flashcard app selection guide](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/), and check the one-question-per-card principle with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), so your decisions about what to split stay consistent. Decide review order together with [the spaced repetition checklist](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you start
 

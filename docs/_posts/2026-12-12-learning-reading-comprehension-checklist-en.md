@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Reading comprehension is study that does not improve much just by reading many books. Deciding in advance why you read, where you read accurately, and what you keep removes the same hesitation from every session. When you want to read faster, see what to check before starting speed-reading study; how to keep what you read is organized in [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); and organizing accumulated notes is in [what to check before reviewing study notes](/sns-affiliate-loop/en/2026/12/12/learning-note-review-checklist/). This article covers six items to confirm before starting practice.
+Reading comprehension is study that does not improve much just by reading many books. Deciding in advance why you read, where you read accurately, and what you keep removes the same hesitation from every session. When you want to read faster, see [what to check before starting speed-reading study](/sns-affiliate-loop/en/2026/12/12/learning-speed-reading-checklist/); how to keep what you read is organized in [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); and organizing accumulated notes is in [what to check before reviewing study notes](/sns-affiliate-loop/en/2026/12/12/learning-note-review-checklist/). This article covers six items to confirm before starting practice.
 
 ## What to check before you start
 

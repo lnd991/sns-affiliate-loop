@@ -38,7 +38,7 @@ When it arrives, first attach the empty tray to the arm and check that the screw
 - Check VESA standard, supported size and vent openings against the product page and manual before mounting
 - After mounting, check stability in three stages - empty, highest and farthest forward, and with cables connected - and stop using it if there is flexing or abnormal noise
 
-Also worth reading: When your monitor arm tilts or wobbles - checking load, adjustment and fixing parts in order, and Summer room temperature and PC heat measures - a procedure to tune cooling, airflow and load in order.
+Also worth reading: [When your monitor arm tilts or wobbles - checking load, adjustment and fixing parts in order](/sns-affiliate-loop/en/2026/12/15/iteration-156-desk-monitor-arm-loose/), and [Summer room temperature and PC heat measures - a procedure to tune cooling, airflow and load in order](/sns-affiliate-loop/en/2026/12/15/iteration-159-desk-summer-heat/).
 
 ## References
 

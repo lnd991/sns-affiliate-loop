@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under%20desk%20organizer&ta
 affiliate_advertiser: "Amazon"
 ---
 
-An under-desk organizer is a way to attach trays or dividers under the desktop to store small items such as pens, notebooks, and cables. If you install one and then find that the desktop is too thin to fix it or that it hits your knees when you pull the chair in, you'll end up changing its position with the drill marks still there. Before buying, write down where you'll install it and what you want to store. For mounting under the desk in general, see the pre-purchase check for under-desk mounts; for storage on the desktop, see the pre-purchase check for a desk organizer tray; and for drawer-type storage, see [the under-desk drawer checklist](/sns-affiliate-loop/en/2026/12/12/desk-under-desk-drawer-checklist/). This article contains affiliate advertising (product links).
+An under-desk organizer is a way to attach trays or dividers under the desktop to store small items such as pens, notebooks, and cables. If you install one and then find that the desktop is too thin to fix it or that it hits your knees when you pull the chair in, you'll end up changing its position with the drill marks still there. Before buying, write down where you'll install it and what you want to store. For mounting under the desk in general, see [the pre-purchase check for under-desk mounts](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/); for storage on the desktop, see [the pre-purchase check for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); and for drawer-type storage, see [the under-desk drawer checklist](/sns-affiliate-loop/en/2026/12/12/desk-under-desk-drawer-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 
@@ -34,7 +34,7 @@ The mounting method depends on the desktop's material and thickness. Thin deskto
 
 Once installed, first check that the fixing doesn't wobble when empty. Next, load what you'll store and see whether the desktop flexes or the tray tilts. Open and close drawers or doors several times to see whether they open fully and don't catch on the desktop or cables. Putting heavy things at the back and frequently used things at the front reduces the effort of taking them in and out. With screws, check periodically that they haven't loosened. With adhesive tape, check now and then that it isn't peeling.
 
-Related articles: you can also check the pre-purchase check for a shelf-top storage organizer and the pre-purchase check for a desk organizer caddy.
+Related articles: you can also check [the pre-purchase check for a shelf-top storage organizer](/sns-affiliate-loop/en/2026/12/12/desk-shelf-organizer-checklist/) and [the pre-purchase check for a desk organizer caddy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-caddy-checklist/).
 
 ## Summary
 

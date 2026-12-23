@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A bias light behind the monitor is used to soften the contrast between the screen and its surroundings. In a dark room where only the screen is bright, your eyes tire easily; adding faint light behind the screen makes the glare feel relatively calmer. But if the mounting spot or brightness does not fit, light reflects on the screen or the wiring gets messy. Before buying, check whether it will work with your monitor and desk. For lighting the area in front of the screen see the [monitor light bar checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/), for lighting the whole desk the [desk light checklist](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/), and for the monitor's environment the monitor stand checklist.
+A bias light behind the monitor is used to soften the contrast between the screen and its surroundings. In a dark room where only the screen is bright, your eyes tire easily; adding faint light behind the screen makes the glare feel relatively calmer. But if the mounting spot or brightness does not fit, light reflects on the screen or the wiring gets messy. Before buying, check whether it will work with your monitor and desk. For lighting the area in front of the screen see the [monitor light bar checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/), for lighting the whole desk the [desk light checklist](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/), and for the monitor's environment the [monitor stand checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 
 ## What to check before adoption
 

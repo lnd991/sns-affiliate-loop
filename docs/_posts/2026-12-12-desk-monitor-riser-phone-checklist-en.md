@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a smartphone under a monitor riser frees up desktop space and lets you check notifications and your calendar near eye level. But if the height underneath is too low, or heat builds up while charging, it becomes an awkward place to keep it. Before buying, measure your phone, monitor, and desk and compare them with the product's stated figures. For how to think about screen height, see the pre-purchase checks for a monitor stand; if you want to use the phone upright, the pre-purchase checks for a desk phone stand; and if you want to place it while charging, see also the pre-purchase checks for a phone charging stand. This article contains affiliate advertising (product links).
+Putting a smartphone under a monitor riser frees up desktop space and lets you check notifications and your calendar near eye level. But if the height underneath is too low, or heat builds up while charging, it becomes an awkward place to keep it. Before buying, measure your phone, monitor, and desk and compare them with the product's stated figures. For how to think about screen height, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); if you want to use the phone upright, [the pre-purchase checks for a desk phone stand](/sns-affiliate-loop/en/2026/12/12/desk-phone-stand-checklist/); and if you want to place it while charging, see also [the pre-purchase checks for a phone charging stand](/sns-affiliate-loop/en/2026/12/12/desk-phone-charger-stand-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Daisy-chaining connects a single cable from the computer to the first monitor, then from that monitor's output port to the second, the third, and so on. It reduces cables, but if the ports and models do not all support it, one of the screens in the chain will not display. For the basics of ports see the monitor port selection checklist, for cables the [DisplayPort cable selection checklist](/sns-affiliate-loop/en/2026/12/12/displayport-cable-selection-checklist/), and for the monitors overall the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
+Daisy-chaining connects a single cable from the computer to the first monitor, then from that monitor's output port to the second, the third, and so on. It reduces cables, but if the ports and models do not all support it, one of the screens in the chain will not display. For the basics of ports see the [monitor port selection checklist](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/), for cables the [DisplayPort cable selection checklist](/sns-affiliate-loop/en/2026/12/12/displayport-cable-selection-checklist/), and for the monitors overall the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
 
 ## What to check before adoption
 

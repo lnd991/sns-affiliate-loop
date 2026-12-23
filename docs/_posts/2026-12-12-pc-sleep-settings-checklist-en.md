@@ -50,7 +50,7 @@ The screen goes dark while you work, an external device disconnects, the PC won'
 - Disabling all power-saving settings and shortening battery life.
 - Not noting the values before changing.
 
-Related articles: PC disk space cleanup checklist; laptop battery gauge checklist; monitor color temperature and display settings checklist; monitor refresh rate settings checklist; [Backup restore drill checklist](/sns-affiliate-loop/en/2026/12/12/backup-restore-drill-checklist/); and external drive safe removal checklist.
+Related articles: [PC disk space cleanup checklist](/sns-affiliate-loop/en/2026/12/13/pc-disk-space-cleanup-checklist/); [laptop battery gauge checklist](/sns-affiliate-loop/en/2026/12/13/laptop-battery-gauge-checklist/); [monitor color temperature and display settings checklist](/sns-affiliate-loop/en/2026/12/12/monitor-color-temperature-checklist/); [monitor refresh rate settings checklist](/sns-affiliate-loop/en/2026/12/13/monitor-refresh-rate-checklist/); [Backup restore drill checklist](/sns-affiliate-loop/en/2026/12/12/backup-restore-drill-checklist/); and [external drive safe removal checklist](/sns-affiliate-loop/en/2026/12/13/external-drive-safe-removal-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you move a mouse for long hours while working from home, the mousepad underneath matters as much as the mouse itself. To think about the desk and your hand environment together, reading the [mouse selection checklist](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/), the wrist rest for mouse checklist, and the [desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) as well makes it easier to decide the area your hands use on the desk.
+If you move a mouse for long hours while working from home, the mousepad underneath matters as much as the mouse itself. To think about the desk and your hand environment together, reading the [mouse selection checklist](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/), the [wrist rest for mouse checklist](/sns-affiliate-loop/en/2026/12/12/wrist-rest-mouse-checklist/), and the [desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) as well makes it easier to decide the area your hands use on the desk.
 
 Choose a mousepad by looks or cheapness and you may discover after it arrives that it is "too small and the mouse runs off" or "the edge hits your wrist." Before buying, write the following six items on a note and compare the product page's specs with your desk and mouse.
 

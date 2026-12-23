@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20drawing&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Flashcards with hand-drawn pictures or illustrations have the advantage that you can draw the shapes or flows you want to remember yourself, without spending time searching for photos. But if you spend too long drawing, you have no energy left for the review that actually matters. Before you start, get the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), check the division of roles between images and text with the [image flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), and refer to the visual aids checklist for how to draw diagrams; you will save redrawing later. This article contains affiliate advertising (product links).
+Flashcards with hand-drawn pictures or illustrations have the advantage that you can draw the shapes or flows you want to remember yourself, without spending time searching for photos. But if you spend too long drawing, you have no energy left for the review that actually matters. Before you start, get the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), check the division of roles between images and text with the [image flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), and refer to [the visual aids checklist](/sns-affiliate-loop/en/2026/12/12/learning-visual-aids-checklist/) for how to draw diagrams; you will save redrawing later. This article contains affiliate advertising (product links).
 
 ## What to check before you start
 

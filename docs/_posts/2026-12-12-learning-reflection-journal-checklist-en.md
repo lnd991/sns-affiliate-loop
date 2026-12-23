@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Even if you write what you studied in a journal, it only adds records unless you read it back and turn it into the next action. Reflection aims not at "writing" but at "using what you noticed next time", so deciding before you start what to keep and how to look back makes it last. For the thinking behind making reflection a habit, see [what to check before starting study reflection](/sns-affiliate-loop/en/2026/12/12/learning-mindset-checklist/); for how to summarize what you learned, see [how to take notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); and for examples of daily records, see what to check before keeping a video editing study log.
+Even if you write what you studied in a journal, it only adds records unless you read it back and turn it into the next action. Reflection aims not at "writing" but at "using what you noticed next time", so deciding before you start what to keep and how to look back makes it last. For the thinking behind making reflection a habit, see [what to check before starting study reflection](/sns-affiliate-loop/en/2026/12/12/learning-mindset-checklist/); for how to summarize what you learned, see [how to take notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); and for examples of daily records, see [what to check before keeping a video editing study log](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-log-checklist/).
 
 ## What to check before you start
 

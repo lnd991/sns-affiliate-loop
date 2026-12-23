@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20lead%20generation&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Lead generation doesn't last if you start by increasing how often you publish. Decide first where you publish, where inquiries come from, and how you keep replies, and you can respond calmly when one arrives. For preparing your entry point, see the pre-start check for portfolio preparation; for deciding what you offer first, see the service menu check; for staying in regular contact, see the pre-start check for newsletters. This article contains affiliate advertising (product links).
+Lead generation doesn't last if you start by increasing how often you publish. Decide first where you publish, where inquiries come from, and how you keep replies, and you can respond calmly when one arrives. For preparing your entry point, see [the pre-start check for portfolio preparation](/sns-affiliate-loop/en/2026/12/12/portfolio-preparation-checklist/); for deciding what you offer first, see [the service menu check](/sns-affiliate-loop/en/2026/12/12/freelance-service-menu-checklist/); for staying in regular contact, see [the pre-start check for newsletters](/sns-affiliate-loop/en/2026/12/12/freelance-newsletter-checklist/). This article contains affiliate advertising (product links).
 
 Rather than listing every channel you can think of, narrow publishing to one or two places you can keep up without strain. Choose one inquiry channel (email, a contact form, or social media messages) and put "contact here" guidance elsewhere. Preparing the reply text and where you record it before the first inquiry arrives reduces things slipping through.
 
@@ -42,7 +42,7 @@ After you publish, send one inquiry through your own form and check that it arri
 - Work out frequency backward from your available time, and keep the first reply short with an expected answer date
 - Record inquiries one line at a time, and once a month review the imbalance in numbers and any reply delays
 
-Also worth reading: Separating a business bank account: how to keep deposits and withdrawals apart from personal money.
+Also worth reading: [Separating a business bank account: how to keep deposits and withdrawals apart from personal money](/sns-affiliate-loop/en/2026/12/15/business-bank-account-separation/).
 
 ## References
 

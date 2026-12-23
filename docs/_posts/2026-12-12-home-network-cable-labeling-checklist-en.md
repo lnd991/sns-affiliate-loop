@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-As routers, switches, NAS, and desk devices multiply, LAN cables get bundled up looking alike, and you lose track of what connects to what. Labels are not the end of the job; what matters is leaving them in a form you can decipher later. Before you start, reading the pre-check for creating a home network diagram, the checklist before taking inventory of home network devices, and [the pre-introduction check for LAN cables](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/) helps you use the same names for devices and the whole wiring picture. This article contains affiliate advertising (product links).
+As routers, switches, NAS, and desk devices multiply, LAN cables get bundled up looking alike, and you lose track of what connects to what. Labels are not the end of the job; what matters is leaving them in a form you can decipher later. Before you start, reading [the pre-check for creating a home network diagram](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), [the checklist before taking inventory of home network devices](/sns-affiliate-loop/en/2026/12/12/home-network-device-inventory-checklist/), and [the pre-introduction check for LAN cables](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/) helps you use the same names for devices and the whole wiring picture. This article contains affiliate advertising (product links).
 
 If you start thinking while applying labels, naming changes halfway and you may label one end but forget the other. First write the following contents on paper or in a spreadsheet, decide, and only then touch the cables.
 

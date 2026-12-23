@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-The advantage of group study is that members can explain to each other the parts they get stuck on alone. But if you start without clarifying the purpose or how the sessions will run, time passes just with small talk and scheduling, or the group splits into people who talk and people who only listen. Writing out the items to confirm beforehand makes it less likely that you later think "this is not what I expected". If you are still looking for a group, see [how to choose a learning community](/sns-affiliate-loop/en/2026/12/12/learning-community-selection-checklist/); if you plan to show each other your work or assignments, see what to check before starting peer review of learning; and for building a structure to keep going, see [what to check before building a system to keep learning](/sns-affiliate-loop/en/2026/12/12/learning-accountability-checklist/).
+The advantage of group study is that members can explain to each other the parts they get stuck on alone. But if you start without clarifying the purpose or how the sessions will run, time passes just with small talk and scheduling, or the group splits into people who talk and people who only listen. Writing out the items to confirm beforehand makes it less likely that you later think "this is not what I expected". If you are still looking for a group, see [how to choose a learning community](/sns-affiliate-loop/en/2026/12/12/learning-community-selection-checklist/); if you plan to show each other your work or assignments, see [what to check before starting peer review of learning](/sns-affiliate-loop/en/2026/12/12/learning-peer-review-checklist/); and for building a structure to keep going, see [what to check before building a system to keep learning](/sns-affiliate-loop/en/2026/12/12/learning-accountability-checklist/).
 
 ## What to check before you start
 
@@ -46,7 +46,7 @@ At the end of the first session, spend just 5 minutes reflecting. Check whether 
 - Make the purpose verifiable, rotate roles, and limit records to decisions, homework, and who is responsible
 - Treat the first few sessions as a trial, change how it runs if it does not fit, and hand over before leaving
 
-Also worth reading: What to check before starting a study plan — aligning the purpose, current level, materials, and time
+Also worth reading: [What to check before starting a study plan — aligning the purpose, current level, materials, and time](/sns-affiliate-loop/en/2026/12/15/study-plan-before-start/)
 
 ## References
 

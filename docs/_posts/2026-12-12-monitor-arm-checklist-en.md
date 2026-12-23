@@ -40,7 +40,7 @@ Once mounted, move the screen to its lowest and highest positions and check that
 - Measure the desktop thickness and whether there is reinforcement, including the underside
 - After installation, check for sagging under its own weight, tilt looseness, and cable tension
 
-Also worth reading: Understanding monitor arm load limits - read not just the upper limit but the lower limit and installation conditions, and Before moving a monitor arm - removal, packing and reinstallation procedure.
+Also worth reading: [Understanding monitor arm load limits - read not just the upper limit but the lower limit and installation conditions](/sns-affiliate-loop/en/2026/12/15/monitor-arm-load-limit/), and [Before moving a monitor arm - removal, packing and reinstallation procedure](/sns-affiliate-loop/en/2026/12/15/monitor-arm-moving/).
 
 ## References
 

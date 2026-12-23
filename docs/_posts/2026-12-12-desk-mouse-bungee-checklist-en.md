@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mouse%20bungee&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When a mouse cable catches on the desk, extra force goes into your hand every time you move the mouse. A mouse bungee is a tool that lifts and holds the cable so the mouse moves more freely. But if the cable thickness or pull strength doesn't match, it can actually make moving harder. Before buying, check the mouse's cable and connection method in the guide for choosing a mouse, and look at the size of the movement area in the guide for choosing a mousepad; that makes it easier to decide where to put the bungee. If you want to tidy the wiring at your desk, [cable clips before you buy](/sns-affiliate-loop/en/2026/12/11/cable-clip-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+When a mouse cable catches on the desk, extra force goes into your hand every time you move the mouse. A mouse bungee is a tool that lifts and holds the cable so the mouse moves more freely. But if the cable thickness or pull strength doesn't match, it can actually make moving harder. Before buying, check the mouse's cable and connection method in [the guide for choosing a mouse](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/), and look at the size of the movement area in [the guide for choosing a mousepad](/sns-affiliate-loop/en/2026/12/12/mousepad-selection-checklist/); that makes it easier to decide where to put the bungee. If you want to tidy the wiring at your desk, [cable clips before you buy](/sns-affiliate-loop/en/2026/12/11/cable-clip-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

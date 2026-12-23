@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20sync&t
 affiliate_advertiser: "Amazon"
 ---
 
-When you have AI make flashcards, the same question can appear several times with slightly different wording, or old cards remain after you rebuild. Start using several devices in that state, and not only do duplicates multiply, but answers you fixed on one device and cards you deleted can come back with every sync. Getting the basics from the checklist before starting flashcard sync, and the options for syncing and exporting from how to choose a flashcard app, will narrow down what you need to decide here. This article contains affiliate advertising (product links).
+When you have AI make flashcards, the same question can appear several times with slightly different wording, or old cards remain after you rebuild. Start using several devices in that state, and not only do duplicates multiply, but answers you fixed on one device and cards you deleted can come back with every sync. Getting the basics from [the checklist before starting flashcard sync](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-sync-checklist/), and the options for syncing and exporting from [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/), will narrow down what you need to decide here. This article contains affiliate advertising (product links).
 
 ## Choose a single sync target
 
@@ -54,7 +54,7 @@ Right after syncing, check that the counts match, that the same question hasn't 
 
 To finish, on a test deck, fix just one card and see whether it reaches another device, and review offline and see whether the record increases once you're connected. Leaving one line on what you fixed and why keeps you from repeating the same conflict.
 
-Related articles: what to check when burying AI-made flashcards, what to check when importing AI-made flashcards into an app, what to check before sharing an AI-made flashcard deck, [the checklist for recording why you suspend AI-made flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/), and proofreading text with text-to-speech are also worth a look.
+Related articles: [what to check when burying AI-made flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-bury-checklist/), [what to check when importing AI-made flashcards into an app](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-import-checklist/), [what to check before sharing an AI-made flashcard deck](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-deck-sharing-checklist/), [the checklist for recording why you suspend AI-made flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/), and [proofreading text with text-to-speech](/sns-affiliate-loop/en/2026/12/12/voice-proofreading/) are also worth a look.
 
 ## Summary
 

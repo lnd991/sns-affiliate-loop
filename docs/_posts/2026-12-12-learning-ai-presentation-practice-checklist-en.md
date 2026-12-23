@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20presentation%20pra
 affiliate_advertiser: "Amazon"
 ---
 
-AI is an easy partner to ask to play listener or questioner for a presentation. But asking only "Give me feedback on my presentation" gets you generic comments that apply to any talk, and your own issues remain. If you first nail down the purpose and audience with the presentation-prep checklist, and organize the slides with the checklist for making presentation slides with AI, the points to watch in practice get narrower. If speaking speed or hard-to-say words bother you, the idea of recording and listening back in the pre-start check for starting English pronunciation practice is also useful. This article contains affiliate advertising (product links).
+AI is an easy partner to ask to play listener or questioner for a presentation. But asking only "Give me feedback on my presentation" gets you generic comments that apply to any talk, and your own issues remain. If you first nail down the purpose and audience with [the presentation-prep checklist](/sns-affiliate-loop/en/2026/12/12/presentation-preparation-checklist/), and organize the slides with [the checklist for making presentation slides with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-slides-checklist/), the points to watch in practice get narrower. If speaking speed or hard-to-say words bother you, the idea of recording and listening back in [the pre-start check for starting English pronunciation practice](/sns-affiliate-loop/en/2026/12/12/english-pronunciation-checklist/) is also useful. This article contains affiliate advertising (product links).
 
 Here we split into six items what to ask AI and how, and how to handle the feedback, in one run-through of practice.
 
@@ -72,7 +72,7 @@ When improvement stalls, narrow practice to one scene rather than increasing the
 - Fix spoken wording without changing the meaning, and put back what reads unnaturally
 - Run through again with the fixed script, and connect remaining issues to the next practice
 
-Also worth reading: how to prepare when asking questions at work — organizing what you want to ask.
+Also worth reading: [how to prepare when asking questions at work — organizing what you want to ask](/sns-affiliate-loop/en/2026/12/15/learn-question-asking-method/).
 
 ## References
 

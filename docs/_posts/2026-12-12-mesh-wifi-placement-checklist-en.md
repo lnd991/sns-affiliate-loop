@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Mesh Wi-Fi spreads signal through your home by combining a main unit with several satellites. If you think a satellite can simply go wherever the signal is weak, communication between the main unit and the satellite can break down and make things worse. The overall setup is covered in the [mesh Wi-Fi setup checklist](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/), and where to put the main unit in the [home Wi-Fi router placement checklist](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/). Reading the Wi-Fi interference checklist as well before deciding satellite positions makes it easier to separate placement problems from interference problems.
+Mesh Wi-Fi spreads signal through your home by combining a main unit with several satellites. If you think a satellite can simply go wherever the signal is weak, communication between the main unit and the satellite can break down and make things worse. The overall setup is covered in the [mesh Wi-Fi setup checklist](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/), and where to put the main unit in the [home Wi-Fi router placement checklist](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/). Reading the [Wi-Fi interference checklist](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/) as well before deciding satellite positions makes it easier to separate placement problems from interference problems.
 
 ## What to check before adoption
 
@@ -56,7 +56,7 @@ Measure the current signal state as a baseline before installation. In each room
 
 Once the satellites are placed, repeat the same measurements in each room and compare with the notes from before. If there is no improvement, try one change at a time in this order: move the satellite closer to the main unit, change its height, switch to wired, reconsider the number of units - comparing before and after each time. If your model shows the satellite's connection status in the admin screen, check whether the connection to the main unit is stable as well.
 
-Related articles: the checklist before combining mesh Wi-Fi devices, the checklist before using Wi-Fi 6E as a backhaul, the checklist before changing your Wi-Fi SSID, and the USB Wi-Fi adapter selection checklist.
+Related articles: the [checklist before combining mesh Wi-Fi devices](/sns-affiliate-loop/en/2026/12/12/mesh-compatibility-checklist/), the [checklist before using Wi-Fi 6E as a backhaul](/sns-affiliate-loop/en/2026/12/12/wifi-6e-backhaul-checklist/), the [checklist before changing your Wi-Fi SSID](/sns-affiliate-loop/en/2026/12/12/wifi-ssid-naming-checklist/), and the [USB Wi-Fi adapter selection checklist](/sns-affiliate-loop/en/2026/12/13/usb-wifi-adapter-checklist/).
 
 ## Summary
 

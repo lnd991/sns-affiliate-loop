@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Once you keep up with flashcards, the app screen fills with accuracy rates and review counts, and it is easy to get elated or discouraged by those numbers. Statistics are material for deciding what to fix next. So that raising the numbers does not become the goal itself, decide "what you want to judge" before you look. For choosing an app, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); for review intervals, see [what to check before starting a review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/); and for the idea of spacing, see the article on what to check before starting spaced review.
+Once you keep up with flashcards, the app screen fills with accuracy rates and review counts, and it is easy to get elated or discouraged by those numbers. Statistics are material for deciding what to fix next. So that raising the numbers does not become the goal itself, decide "what you want to judge" before you look. For choosing an app, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); for review intervals, see [what to check before starting a review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/); and for the idea of spacing, see [what to check before starting spaced review](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/).
 
 ## What to check before you start
 

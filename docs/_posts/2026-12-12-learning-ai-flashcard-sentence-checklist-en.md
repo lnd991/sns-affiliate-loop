@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20senten
 affiliate_advertiser: "Amazon"
 ---
 
-Example-sentence cards are a way to learn not a word and its meaning one-to-one, but how the word is used in a sentence. AI is handy because it produces many example sentences quickly, but unnatural phrasing and sentences where the target word can't be guessed from context slip in easily. Before making them, getting the basics of blanks and translations from what to check before making flashcards for learning from example sentences, and the correspondence between examples and definitions from what to check before introducing example-based flashcards, will show you where to doubt AI's output. Not memorizing AI's answers as-is is also covered in what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+Example-sentence cards are a way to learn not a word and its meaning one-to-one, but how the word is used in a sentence. AI is handy because it produces many example sentences quickly, but unnatural phrasing and sentences where the target word can't be guessed from context slip in easily. Before making them, getting the basics of blanks and translations from [what to check before making flashcards for learning from example sentences](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-sentence-checklist/), and the correspondence between examples and definitions from [what to check before introducing example-based flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-example-checklist/), will show you where to doubt AI's output. Not memorizing AI's answers as-is is also covered in [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## What to decide before making the cards
 
@@ -51,7 +51,7 @@ A few days after starting to use them, sort the cards into ones you got wrong, o
 
 AI mass-produces similar sentences for the same word, so sort the cards and check whether you have several for the same word. Prioritize a single sentence being natural, having context, matching its translation, and having a unique answer over having more cards.
 
-Related articles: what to check when AI makes error-log cards, [what to check when AI makes reverse (back-to-front) cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-reverse-checklist/), and what to check when AI makes multiple-choice cards are also worth a look.
+Related articles: [what to check when AI makes error-log cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-error-log-checklist/), [what to check when AI makes reverse (back-to-front) cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-reverse-checklist/), and [what to check when AI makes multiple-choice cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-mcq-checklist/) are also worth a look.
 
 ## Summary
 

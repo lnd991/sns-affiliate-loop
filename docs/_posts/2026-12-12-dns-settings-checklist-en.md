@@ -21,7 +21,7 @@ When a website won't open or is slow, changing DNS right away is not a good idea
 - Nothing opens: one of your device's DNS, the router, or the connection.
 - Only right after switching Wi-Fi: DNS settings per connection, or VPN effects.
 - Only the first load is slow: possibly name resolution or cache.
-- Content is heavy: also suspect the connection or the server. For how to measure, see the pre-purchase checklist for home network speed testing.
+- Content is heavy: also suspect the connection or the server. For how to measure, see [the pre-purchase checklist for home network speed testing](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/).
 
 ## Checking your current DNS settings
 
@@ -33,7 +33,7 @@ Write the values down along with a screenshot. Manual settings, VPNs, or the bro
 
 ## Which takes priority: router or OS
 
-DNS you set manually on the device usually takes priority over the DNS the router hands out. Router settings affect all devices, and a VPN or the browser's DoH (DNS over HTTPS) may override even that. Change one place at a time and record it. For the router side, also see the pre-purchase check for changing router DNS settings.
+DNS you set manually on the device usually takes priority over the DNS the router hands out. Router settings affect all devices, and a VPN or the browser's DoH (DNS over HTTPS) may override even that. Change one place at a time and record it. For the router side, also see [the pre-purchase check for changing router DNS settings](/sns-affiliate-loop/en/2026/12/12/router-dns-settings-checklist/).
 
 ## Comparing with nslookup
 

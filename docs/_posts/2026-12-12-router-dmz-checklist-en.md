@@ -28,7 +28,7 @@ This article separates what to decide before turning the setting on from what to
 | Logs | Have you decided where to view the admin connection log and the target device log, where to keep them, and how often to check? |
 | How to revert | Have you exported and saved the settings before changes, and prepared steps to turn the DMZ off? |
 
-Fix the target device's IP address before turning the DMZ on. If the IP changes, an unintended device gets exposed. Also set a hard-to-guess admin password on the exposed device and stop services you don't use. For update steps, see also the router firmware update checks.
+Fix the target device's IP address before turning the DMZ on. If the IP changes, an unintended device gets exposed. Also set a hard-to-guess admin password on the exposed device and stop services you don't use. For update steps, see also the [router firmware update checks](/sns-affiliate-loop/en/2026/12/12/router-firmware-update-checklist/).
 
 ## Checks after setup
 

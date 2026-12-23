@@ -83,7 +83,7 @@ If your income is close to the threshold, it's reassuring to check at the counte
 - Periods left unpaid without applying for exemption or deferment count toward neither the qualifying period nor the pension amount
 - Don't leave payments unpaid, to prepare for unforeseen disability or death
 - When paying is hard, first consider exemption or deferment
-- Systems and amounts change yearly, so check the latest official information (National Pension checklist)
+- Systems and amounts change yearly, so check the latest official information ([National Pension checklist](/sns-affiliate-loop/en/2026/12/12/freelance-national-pension-checklist/))
 
 ## Summary
 

@@ -17,7 +17,7 @@ A pen cup keeps pens, pencils, rulers, scissors and other writing tools together
 
 Start by taking out every writing tool on your desk and in your drawers, lining them up by length, and counting them.
 
-For upright storage, [the pen pot pre-purchase check](/sns-affiliate-loop/en/2026/12/11/pen-pot-checklist/) covers depth and stability, and [the pencil holder pre-purchase check](/sns-affiliate-loop/en/2026/12/11/pencil-holder-checklist/) covers dividers and taking things in and out. If you prefer to group things flat, the desk organizer tray pre-purchase check is also worth a look. A pen cup is for keeping frequently used writing tools upright within reach while you're seated, so judge it mainly on length and stability.
+For upright storage, [the pen pot pre-purchase check](/sns-affiliate-loop/en/2026/12/11/pen-pot-checklist/) covers depth and stability, and [the pencil holder pre-purchase check](/sns-affiliate-loop/en/2026/12/11/pencil-holder-checklist/) covers dividers and taking things in and out. If you prefer to group things flat, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) is also worth a look. A pen cup is for keeping frequently used writing tools upright within reach while you're seated, so judge it mainly on length and stability.
 
 ## What to check before you buy
 

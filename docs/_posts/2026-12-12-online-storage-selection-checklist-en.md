@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
 affiliate_advertiser: "XServerドライブ"
 ---
 
-When working from home, online storage comes up more often for passing materials back and forth and moving files between devices. If you sign up looking only at capacity and price, you may find the sharing permissions don't fit or that you can't open files outside coverage, and end up changing how you work later. Start by writing out what you will store, who you will share with and which devices you will open it on, then narrow the candidates. For sharing settings, see [Cloud storage sharing checks](/sns-affiliate-loop/en/2026/12/11/cloud-storage-sharing-checklist/); for thinking about backup destinations, see the PC backup drive checklist; and for where to keep photos, see the smartphone photo organizing checklist.
+When working from home, online storage comes up more often for passing materials back and forth and moving files between devices. If you sign up looking only at capacity and price, you may find the sharing permissions don't fit or that you can't open files outside coverage, and end up changing how you work later. Start by writing out what you will store, who you will share with and which devices you will open it on, then narrow the candidates. For sharing settings, see [Cloud storage sharing checks](/sns-affiliate-loop/en/2026/12/11/cloud-storage-sharing-checklist/); for thinking about backup destinations, see the [PC backup drive checklist](/sns-affiliate-loop/en/2026/12/12/pc-backup-drive-checklist/); and for where to keep photos, see the [smartphone photo organizing checklist](/sns-affiliate-loop/en/2026/12/12/photo-organizing-checklist/).
 
 ## Checks before you sign up
 

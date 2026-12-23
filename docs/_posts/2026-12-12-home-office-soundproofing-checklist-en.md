@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20soundproofing&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-If you work from home and worry that "my voice is leaking outside" or that "the neighbours' noise bothers me," think about where sound comes in and out, and what kind, before buying soundproofing products. The Tokyo Metropolitan Government's Bureau of Environment material on "daily life noise" also explains that sound reflects, is absorbed, and passes through walls, and that there is "flanking transmission" through gaps and above ceilings. The basics of countermeasures are the source, distance, and shielding. An order of measures that includes calls and recording is summarized in the noise control guide for working from home. This article contains affiliate advertising (product links).
+If you work from home and worry that "my voice is leaking outside" or that "the neighbours' noise bothers me," think about where sound comes in and out, and what kind, before buying soundproofing products. The Tokyo Metropolitan Government's Bureau of Environment material on "daily life noise" also explains that sound reflects, is absorbed, and passes through walls, and that there is "flanking transmission" through gaps and above ceilings. The basics of countermeasures are the source, distance, and shielding. An order of measures that includes calls and recording is summarized in [the noise control guide for working from home](/sns-affiliate-loop/en/2026/12/12/home-office-noise-control/). This article contains affiliate advertising (product links).
 
 ## 1. Insulation, absorption, and vibration control have different purposes
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Capacity planning starts not from "motivation" but from estimating the time you actually have. If you work out billable hours beforehand in the rate calculation pre-check, they won't conflict with the ceiling you set here. For following up after sending a quote, see the checklist before following up on an estimate; for confirming terms with a new client, the pre-check for a first response to a client is also useful. This article contains affiliate advertising (product links).
+Capacity planning starts not from "motivation" but from estimating the time you actually have. If you work out billable hours beforehand in [the rate calculation pre-check](/sns-affiliate-loop/en/2026/12/12/freelance-rate-calculation-checklist/), they won't conflict with the ceiling you set here. For following up after sending a quote, see [the checklist before following up on an estimate](/sns-affiliate-loop/en/2026/12/12/estimate-followup-checklist/); for confirming terms with a new client, [the pre-check for a first response to a client](/sns-affiliate-loop/en/2026/12/12/client-onboarding-checklist/) is also useful. This article contains affiliate advertising (product links).
 
 First, write down how much time you can actually work in a week. From the hours left after sleep, meals, housework, appointments, commuting, and admin, subtract the time each project needs for waiting on confirmations and revisions. Divide that by the average time per project and you have a rough idea of how many you can carry at once.
 
@@ -40,7 +40,7 @@ Reviews tend to get postponed because you are busy. If you set a day, even brief
 
 For each finished project, compare the estimated time with the actual time and leave a one-line note on why the gap was large. If busy months continue, take days off first, then decide whether to raise your criteria for declining work or revisit your rates.
 
-Related articles you can also check: the freelancer's pre-check for price negotiation, [A freelancer's year-end review: what to check first](/sns-affiliate-loop/en/2026/12/12/freelance-annual-review-checklist/), the freelancer's pre-check for organizing tax deductions, the freelancer's pre-check for payment reminder wording, and the freelancer's contract check for scope changes and additional requests.
+Related articles you can also check: [the freelancer's pre-check for price negotiation](/sns-affiliate-loop/en/2026/12/12/freelance-price-negotiation-checklist/), [A freelancer's year-end review: what to check first](/sns-affiliate-loop/en/2026/12/12/freelance-annual-review-checklist/), [the freelancer's pre-check for organizing tax deductions](/sns-affiliate-loop/en/2026/12/12/freelance-tax-deduction-checklist/), [the freelancer's pre-check for payment reminder wording](/sns-affiliate-loop/en/2026/12/12/freelance-invoice-reminder-template-checklist/), and [the freelancer's contract check for scope changes and additional requests](/sns-affiliate-loop/en/2026/12/12/freelance-scope-change-checklist/).
 
 ## Summary
 

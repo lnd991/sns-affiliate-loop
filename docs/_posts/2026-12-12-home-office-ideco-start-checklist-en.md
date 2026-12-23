@@ -35,7 +35,7 @@ iDeCo (the individual defined contribution pension) is a system where you build 
 - Start with an amount you can keep paying every month
 - You can change the amount once a year (December to November), up or down
 - You can stop contributing at any time, but learn the procedure for restarting or changing
-- Manage it in a separate account from living expenses to prepare for income swings (business account preparation)
+- Manage it in a separate account from living expenses to prepare for income swings ([business account preparation](/sns-affiliate-loop/en/2026/12/12/freelance-business-bank-account/))
 
 ## 4. Choose investment products
 
@@ -64,13 +64,13 @@ iDeCo (the individual defined contribution pension) is a system where you build 
 ## 7. Prepare for your tax return
 
 - The contribution deduction certificate (small business mutual aid contribution certificate) can be used in your tax return
-- Keep the annual deduction certificate with your tax return documents (tax filing preparation)
-- Put it in your yearly schedule (freelance annual tax schedule)
+- Keep the annual deduction certificate with your tax return documents ([tax filing preparation](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/))
+- Put it in your yearly schedule ([freelance annual tax schedule](/sns-affiliate-loop/en/2026/12/12/freelance-annual-tax-schedule/))
 - With a My Number card, you can get the electronic deduction certificate through e-iDeCo
 
 ## 8. Compare with other systems
 
-- Check your National Pension payment status (National Pension checklist)
+- Check your National Pension payment status ([National Pension checklist](/sns-affiliate-loop/en/2026/12/12/freelance-national-pension-checklist/))
 - Compare purpose and withdrawal conditions with other retirement savings systems like small business mutual aid
 - Think of savings, insurance and investing as separate roles, and secure living-expense reserves first
 - If unsure, consult a tax accountant or financial planner

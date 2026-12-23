@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20debate%20partner&t
 affiliate_advertiser: "Amazon"
 ---
 
-Using AI as a debate partner trains your thinking, because it offers objections and other viewpoints you would not come up with alone. But if you only ask vaguely "what do you think?", you tend to get plausible agreement and that is the end of it. Practice how to frame questions with the Socratic questioning checklist, handle the points it raises according to the peer review checklist, and keep a record and summary of the exchange with the steps in the AI study assistant checklist, and the debate will not be just a one-off. This article contains affiliate advertising (product links).
+Using AI as a debate partner trains your thinking, because it offers objections and other viewpoints you would not come up with alone. But if you only ask vaguely "what do you think?", you tend to get plausible agreement and that is the end of it. Practice framing questions with the [Socratic questioning checklist](/sns-affiliate-loop/en/2026/12/12/learning-socratic-questioning-checklist/), handle the points it raises according to the [peer review checklist](/sns-affiliate-loop/en/2026/12/12/learning-peer-review-checklist/), and keep a record and summary of the exchange with the steps in the [AI study assistant checklist](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), and the debate will not be just a one-off. This article contains affiliate advertising (product links).
 
 A debate is the work of breaking your own idea once and rebuilding it. Instead of leaving AI's replies unexamined, checking the following items in the same order each time shows what changed and what still has no grounds.
 

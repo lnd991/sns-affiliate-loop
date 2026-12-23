@@ -34,7 +34,7 @@ Folding documents to fit can cause trouble later when copying or scanning. Prior
 
 Once you start using it, check that the fastener closes with documents inside and doesn't open inside your bag. To keep it from rain and water, decide on the outer material and where it goes in your bag. For important documents, put a label on the front so you can tell what's inside and avoid mix-ups. Take out documents you don't use, and regularly reduce how much you carry.
 
-Related articles: you can also check the pre-purchase check for a freelance contract template.
+Related articles: you can also check [the pre-purchase check for a freelance contract template](/sns-affiliate-loop/en/2026/12/12/freelance-contract-template-checklist/).
 
 ## Summary
 

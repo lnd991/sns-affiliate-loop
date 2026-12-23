@@ -44,7 +44,7 @@ When it arrives, check that the part number and color match your order. Install 
 - For refills, confirm support and procedure in the manual, and decide storage for unopened and opened ink
 - Treat the level indicator as an estimate, compare prices as totals including shipping and subscriptions, and test print after replacement
 
-Also worth reading: When the printer doesn't recognize the ink — checking in order from cartridge installation to the printer display
+Also worth reading: [When the printer doesn't recognize the ink — checking in order from cartridge installation to the printer display](/sns-affiliate-loop/en/2026/12/15/printer-ink-not-detected/)
 
 ## References
 

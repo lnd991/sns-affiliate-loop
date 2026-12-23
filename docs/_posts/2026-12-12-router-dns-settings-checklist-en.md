@@ -42,14 +42,14 @@ For restoring, note the original values before working, and check whether your p
 
 1. Check in the admin screen that the new DNS is in effect.
 2. Open web pages on a PC and smartphone, over wire and Wi-Fi.
-3. Check that sites whose names fail to resolve, internal systems and email work.
+3. Check which sites fail to resolve, and that internal systems and email work.
 4. Measure speed several times at different times of day, and compare with records from before the change.
 5. See whether filtering or ad blocking works as intended.
 6. If there are problems, return to the original values and confirm every device can communicate.
 
 When troubleshooting, change only one item at a time. If only one device misbehaves, suspect the device settings; if everything does, suspect the router.
 
-Related articles: [Checklist before setting up DNS filtering on your router](/sns-affiliate-loop/en/2026/12/12/router-dns-blocking-checklist/), [Checklist before using your router's bandwidth monitor](/sns-affiliate-loop/en/2026/12/12/router-bandwidth-monitor-checklist/), Checklist before setting up DNS over HTTPS (DoH), Checklist before reviewing your router's time (NTP) settings, and [Steps for checking DNS settings when a site won't open or is slow](/sns-affiliate-loop/en/2026/12/12/dns-settings-checklist/) are also worth reviewing.
+Related articles: [Checklist before setting up DNS filtering on your router](/sns-affiliate-loop/en/2026/12/12/router-dns-blocking-checklist/), [Checklist before using your router's bandwidth monitor](/sns-affiliate-loop/en/2026/12/12/router-bandwidth-monitor-checklist/), [Checklist before setting up DNS over HTTPS (DoH)](/sns-affiliate-loop/en/2026/12/12/router-dns-over-https-checklist/), [Checklist before reviewing your router's time (NTP) settings](/sns-affiliate-loop/en/2026/12/12/router-ntp-settings-checklist/), and [Steps for checking DNS settings when a site won't open or is slow](/sns-affiliate-loop/en/2026/12/12/dns-settings-checklist/).
 
 ## Summary
 

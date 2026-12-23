@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20followup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-An estimate isn't finished when you send it. How you keep in touch while the client is considering, and how you record their reply, changes the next order or revision decision. Before writing the follow-up message, getting the basics of subject lines and addressees in order with the business email template pre-purchase check reduces rewriting each time you reach out. If terms look likely to change, see [the checklist before revising and resending an estimate](/sns-affiliate-loop/en/2026/12/12/estimate-revision-checklist/); for the items that go into the original estimate, the freelance quote template pre-purchase check is also worth a look. This article contains affiliate advertising (product links).
+An estimate isn't finished when you send it. How you keep in touch while the client is considering, and how you record their reply, changes the next order or revision decision. Before writing the follow-up message, getting the basics of subject lines and addressees in order with [the business email template pre-purchase check](/sns-affiliate-loop/en/2026/12/12/business-email-template-checklist/) reduces rewriting each time you reach out. If terms look likely to change, see [the checklist before revising and resending an estimate](/sns-affiliate-loop/en/2026/12/12/estimate-revision-checklist/); for the items that go into the original estimate, [the freelance quote template pre-purchase check](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 A follow-up isn't a reminder; it's a message that adds material the client can decide with. Gather the date sent, the date you want a reply, and the contact person in one place before deciding when to write and what to say.
 
@@ -36,7 +36,7 @@ Don't record replies by just reading email or chat. For each project, write out 
 
 After sending a follow-up, open it and check that you replied in the same thread and that the attached estimate is the latest version. When a reply comes, read it and decide whether to make a revision if the amount or delivery date changes. If there is no reply after the deadline, don't leave it silently: tell the client whether you will reissue or close the project for now. Keep the finally approved version and date in your records, and reconcile them with the amounts in the contract or purchase order; that makes discrepancies less likely when you invoice.
 
-As related articles, the checklist for creating an estimate and the pre-submission checklist for the opening notification are also worth a look.
+As related articles, [the checklist for creating an estimate](/sns-affiliate-loop/en/2026/12/13/freelance-estimate-sheet-checklist/) and [the pre-submission checklist for the opening notification](/sns-affiliate-loop/en/2026/12/12/opening-notification-checklist/) are also worth a look.
 
 ## Summary
 

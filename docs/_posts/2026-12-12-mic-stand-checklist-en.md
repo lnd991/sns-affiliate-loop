@@ -42,7 +42,7 @@ For price, do not compare only the unit price; look at the total including shipp
 
 Once installed, attach the microphone, adjust height and angle, and check that the position holds when you let go. Also check that the cable does not hit the microphone when moved, and that the clamp has not come loose. If it wobbles, adjust the mounting position or how the clamp is tightened.
 
-Related articles: the webcam tripod and stand checklist, the [keyboard tenting stand checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-tenting-stand-checklist/), and the microphone windscreen checklist.
+Related articles: the [webcam tripod and stand checklist](/sns-affiliate-loop/en/2026/12/12/webcam-tripod-checklist/), the [keyboard tenting stand checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-tenting-stand-checklist/), and the [microphone windscreen checklist](/sns-affiliate-loop/en/2026/12/12/webcam-mic-windscreen-checklist/).
 
 ## Summary
 

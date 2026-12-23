@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%88%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-A hot-swap board lets you change switches without soldering, and suits people who want to try different switch feels and tune the keyboard to their taste. But not every switch fits as-is; you need to check the combination of the board's socket and the switch pins. For choosing replacement switches, see Before choosing keyboard switches; for the tools to actually pull switches, Before buying a switch puller. Covering those first makes the board decision easier. This article contains affiliate advertising (product links).
+A hot-swap board lets you change switches without soldering, and suits people who want to try different switch feels and tune the keyboard to their taste. But not every switch fits as-is; you need to check the combination of the board's socket and the switch pins. For choosing replacement switches, see [Before choosing keyboard switches](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/); for the tools to actually pull switches, [Before buying a switch puller](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-puller-checklist/). Covering those first makes the board decision easier. This article contains affiliate advertising (product links).
 
 Here we organise the checkpoints to write down before buying a board.
 

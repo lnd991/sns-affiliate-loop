@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-A monitor arm clears the space under the screen, but power and video cables routed along its moving parts stay exposed and can snag every time you move it. A cable cover is a part that bundles the wiring along the arm, aiming at both looks and strain relief. If the inner dimensions do not fit, though, the cables will not go in or the lid will not close. For choosing the arm itself see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for the cables themselves the monitor cable checklist, and for tidying wiring on the desk the [desk cable management kit checklist](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/).
+A monitor arm clears the space under the screen, but power and video cables routed along its moving parts stay exposed and can snag every time you move it. A cable cover is a part that bundles the wiring along the arm, aiming at both looks and strain relief. If the inner dimensions do not fit, though, the cables will not go in or the lid will not close. For choosing the arm itself see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for the cables themselves the [monitor cable checklist](/sns-affiliate-loop/en/2026/12/12/monitor-cable-checklist/), and for tidying wiring on the desk the [desk cable management kit checklist](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/).
 
 ## What to check before adoption
 

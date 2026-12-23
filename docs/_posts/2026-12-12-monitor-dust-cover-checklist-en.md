@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Monitors collect dust even when not in use. A dust cover is a tool to cover the screen and body, but if the dimensions do not fit it catches on the stand, and if it blocks ventilation heat builds up. Measuring the shape and placement before covering reduces the need to choose again. If you will change screen height see the [monitor riser checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), depending on the mounting method the monitor stand checklist, and for organizing the place it sits the [desk organizer checklist](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/).
+Monitors collect dust even when not in use. A dust cover is a tool to cover the screen and body, but if the dimensions do not fit it catches on the stand, and if it blocks ventilation heat builds up. Measuring the shape and placement before covering reduces the need to choose again. If you will change screen height see the [monitor riser checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), depending on the mounting method the [monitor stand checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and for organizing the place it sits the [desk organizer checklist](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/).
 
 ## What to check before adoption
 

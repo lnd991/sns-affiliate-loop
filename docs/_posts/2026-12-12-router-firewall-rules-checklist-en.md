@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-A router's firewall decides whether incoming traffic from outside is passed or stopped. Before changing settings, checking what is currently allowed and why that permission exists helps you avoid opening unnecessary holes. For basic admin screen operation, see [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for letting traffic through to a specific device, see [Port forwarding checks](/sns-affiliate-loop/en/2026/12/12/port-forwarding-basics-checklist/); and for automatic opening via UPnP, see the UPnP security checks.
+A router's firewall decides whether incoming traffic from outside is passed or stopped. Before changing settings, checking what is currently allowed and why that permission exists helps you avoid opening unnecessary holes. For basic admin screen operation, see [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for letting traffic through to a specific device, see [Port forwarding checks](/sns-affiliate-loop/en/2026/12/12/port-forwarding-basics-checklist/); and for automatic opening via UPnP, see the [UPnP security checks](/sns-affiliate-loop/en/2026/12/12/upnp-security-checklist/).
 
 Screen names and item order differ by model. The following is a general procedure, so read it as it appears in your manual and screens.
 

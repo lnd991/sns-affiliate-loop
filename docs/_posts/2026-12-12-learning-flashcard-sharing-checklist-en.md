@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20sharing&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Sharing flashcards you made with study-group friends or family saves everyone from remaking them. But how sharing works differs by app, and if you hand over a deck without deciding scope and updates, the other person's deck may change on its own or the original data may be lost. Before handing it over, checking sharing and export features with how to choose a flashcard app, and how to separate decks with the flashcard deck organization checklist, makes the unit you share clear. Below, the checks are grouped by before and after sharing. This article contains affiliate advertising (product links).
+Sharing flashcards you made with study-group friends or family saves everyone from remaking them. But how sharing works differs by app, and if you hand over a deck without deciding scope and updates, the other person's deck may change on its own or the original data may be lost. Before handing it over, checking sharing and export features with [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/), and how to separate decks with the [flashcard deck organization checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/), makes the unit you share clear. Below, the checks are grouped by before and after sharing. This article contains affiliate advertising (product links).
 
 ## Checks before you share
 

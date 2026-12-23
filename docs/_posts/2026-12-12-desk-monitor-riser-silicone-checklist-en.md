@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20silicone&
 affiliate_advertiser: "Amazon"
 ---
 
-A silicone monitor riser is soft with rounded corners and is characterised by being less likely to scratch the desk or the monitor's base. On the other hand, it attracts dust easily, and a heavy monitor left on it for a long time can sink in. Don't choose on looks alone; start by measuring dimensions and weight. For how to think about screen height, see the pre-purchase checks for a monitor stand; for differences between materials, see also the pre-purchase checks for a fabric monitor riser and the pre-purchase checks for a wooden monitor riser. This article contains affiliate advertising (product links).
+A silicone monitor riser is soft with rounded corners and is characterised by being less likely to scratch the desk or the monitor's base. On the other hand, it attracts dust easily, and a heavy monitor left on it for a long time can sink in. Don't choose on looks alone; start by measuring dimensions and weight. For how to think about screen height, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for differences between materials, see also [the pre-purchase checks for a fabric monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-fabric-checklist/) and [the pre-purchase checks for a wooden monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

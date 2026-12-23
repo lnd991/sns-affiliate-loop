@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When working from home, the number of places you log in grows: work email, cloud storage, billing systems and more. Reusing the same password means a leak at one site spreads to other services, so a password manager is often considered as a way to reduce the effort of storing and entering passwords. Before deciding to introduce one, reading [Security key checks](/sns-affiliate-loop/en/2026/12/11/security-key-checklist/) and the smartphone security settings checklist gives you the overall picture of authentication and makes the decision easier. For how to take copies of stored data, the thinking in [Home NAS backup](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/) is also useful.
+When working from home, the number of places you log in grows: work email, cloud storage, billing systems and more. Reusing the same password means a leak at one site spreads to other services, so a password manager is often considered as a way to reduce the effort of storing and entering passwords. Before deciding to introduce one, reading [Security key checks](/sns-affiliate-loop/en/2026/12/11/security-key-checklist/) and the [smartphone security settings checklist](/sns-affiliate-loop/en/2026/12/12/smartphone-security-settings-checklist/) gives you the overall picture of authentication and makes the decision easier. For how to take copies of stored data, the thinking in [Home NAS backup](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/) is also useful.
 
 ## Checks before you start
 

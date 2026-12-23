@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A portable monitor riser is a tool you can fold away when not in use and take to another room or on the go to raise a screen. But if you prioritise lightness, you may lose load capacity or the folding mechanism may be loose. Before buying, comparing the screen's weight, the riser's load capacity, and the dimensions when opened reduces the risk that it won't fit after delivery. For a fixed riser, see the pre-purchase checks for a monitor riser; for a stand type, the pre-purchase checks for a monitor stand; and for choosing a screen to carry, see also the pre-purchase checks for choosing a portable monitor. This article contains affiliate advertising (product links).
+A portable monitor riser is a tool you can fold away when not in use and take to another room or on the go to raise a screen. But if you prioritise lightness, you may lose load capacity or the folding mechanism may be loose. Before buying, comparing the screen's weight, the riser's load capacity, and the dimensions when opened reduces the risk that it won't fit after delivery. For a fixed riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a stand type, [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); and for choosing a screen to carry, see also [the pre-purchase checks for choosing a portable monitor](/sns-affiliate-loop/en/2026/12/12/portable-monitor-selection-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

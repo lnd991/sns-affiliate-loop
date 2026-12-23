@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20audio&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Audio flashcards let you check the pronunciation of words and example sentences by ear as you repeat, which makes them stick better than text-only cards. But just pasting audio in can leave you moving on without understanding what you heard, or piling up duplicate recordings. Deciding before you make them where you'll use audio and what to do when you can't make something out reduces fixing later. For basic app features, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); if you want to combine it with pronunciation practice, the pre-start check for English pronunciation practice; and for handling voice memos, the pre-start check for learning with audio notes. This article contains affiliate advertising (product links).
+Audio flashcards let you check the pronunciation of words and example sentences by ear as you repeat, which makes them stick better than text-only cards. But just pasting audio in can leave you moving on without understanding what you heard, or piling up duplicate recordings. Deciding before you make them where you'll use audio and what to do when you can't make something out reduces fixing later. For basic app features, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); if you want to combine it with pronunciation practice, see [the pre-start checklist for English pronunciation practice](/sns-affiliate-loop/en/2026/12/12/english-pronunciation-checklist/); and for handling voice memos, [the pre-start checklist for learning with audio notes](/sns-affiliate-loop/en/2026/12/12/learning-audio-notes-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you start: what to check
 
@@ -38,7 +38,7 @@ When cards you can't make out keep coming, don't push on with memorizing: check 
 
 For storage, include the card number or headword in the file name, and keep a backup in another location too. Deciding whether history and audio live in the app or are copied to a local folder makes it easier to move cards when you change apps. Delete recordings you no longer need after listening back, to keep things tidy.
 
-As related articles, you can also check the pre-start check for flashcards combining pictures and words, and the pre-start check for flashcards using self-explanation.
+As related articles, you can also check [the pre-start checklist for flashcards combining pictures and words](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-picture-word-checklist/) and [the pre-start checklist for flashcards using self-explanation](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-self-explanation-checklist/).
 
 ## Summary
 

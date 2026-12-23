@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A keyboard collects dust even when it isn't in use. A dust cover sits over the keys, but if the shape doesn't fit, the edges lift or the keys get harder to press. Before putting one on, write down your keyboard's model name and layout. For a cloth type used when not typing, see [Before buying a keyboard cover](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for a silicone type that sits close on the keys, Before buying a silicone keyboard skin; and for blowing dust out of the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A keyboard collects dust even when it isn't in use. A dust cover sits over the keys, but if the shape doesn't fit, the edges lift or the keys get harder to press. Before putting one on, write down your keyboard's model name and layout. For a cloth type used when not typing, see [Before buying a keyboard cover](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for a silicone type that sits close on the keys, [Before buying a silicone keyboard skin](/sns-affiliate-loop/en/2026/12/12/keyboard-skin-checklist/); and for blowing dust out of the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -38,7 +38,7 @@ When it arrives, first lay it on the keyboard and check that it matches the moul
 
 Type on it: if your fingers catch or the press feels shallow, the thickness may not suit your typing. Type for a while before judging whether you can use it for long sessions. If dust collects easily on the surface, take it off and wash it often, and let it dry completely before putting it back. On a laptop, always remove it before closing so no pressure reaches the screen.
 
-Related article: a scanner dust cover checklist covering supported models, ventilation, whether to remove it during use, material, size, and price is also worth a look.
+Related article: [Scanner dust cover checklist: supported models, ventilation, whether to remove it during use, material, size, and price](/sns-affiliate-loop/en/2026/12/12/scanner-dust-cover-checklist/) is also worth a look.
 
 ## Summary
 

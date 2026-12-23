@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Many note apps can be tried for free, and it is only after you start using one that you notice you cannot open it on another device or export your notes. Deciding in advance what you want to keep — lecture notes, reading records, meeting minutes for work, and so on — keeps your selection criteria steady. For rules on how to take notes, see the online learning note-taking checklist; for choosing between digital and paper notes, see the [notebook checklist](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/); and for review techniques, see the [flashcard checklist](/sns-affiliate-loop/en/2026/12/11/flashcard-checklist/).
+Many note apps can be tried for free, and it is only after you start using one that you notice you cannot open it on another device or export your notes. Deciding in advance what you want to keep — lecture notes, reading records, meeting minutes for work, and so on — keeps your selection criteria steady. For rules on how to take notes, see the [online learning note-taking checklist](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); for choosing between digital and paper notes, see the [notebook checklist](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/); and for review techniques, see the [flashcard checklist](/sns-affiliate-loop/en/2026/12/11/flashcard-checklist/).
 
 ## Checks before you start
 

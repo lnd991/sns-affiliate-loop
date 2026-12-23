@@ -48,7 +48,7 @@ If the format feels heavy, reduce the fields. When days of not writing continue,
 - Rewrite unanswerable items as questions to research, look them up one at a time, and add the results to the same line
 - Reread once a week, and if the same question repeats, revisit the order of explanation and the examples and continue
 
-Also worth reading: How to keep study records — the fields to fill in and how to look back weekly; Deepen understanding by practicing explaining to others
+Also worth reading: [How to keep study records — the fields to fill in and how to look back weekly](/sns-affiliate-loop/en/2026/12/15/iteration-168-learn-record-app/), [Deepen understanding by practicing explaining to others](/sns-affiliate-loop/en/2026/12/15/iteration-167-learn-explain-practice/)
 
 ## References
 

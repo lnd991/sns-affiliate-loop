@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20example&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Example-based flashcards help you remember abstract terms by tying them to familiar situations. But if you remember only the example, you are left with a single impression of "this is how it is in this situation", and you can't apply it when the conditions change. Deciding before you make the card what the example supports and what it doesn't will save you fixing it later. The basics of making examples are in the analogy flashcard checklist; when you want to combine them with explanation practice, the elaboration rehearsal checklist is helpful. For the roles of the front and back, keeping the basic flashcard structure in mind makes things easier to organize. This article contains affiliate advertising (product links).
+Example-based flashcards help you remember abstract terms by tying them to familiar situations. But if you remember only the example, you are left with a single impression of "this is how it is in this situation", and you can't apply it when the conditions change. Deciding before you make the card what the example supports and what it doesn't will save you fixing it later. The basics of making examples are in [the analogy flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-analogy-checklist/); when you want to combine them with explanation practice, [the elaboration rehearsal checklist](/sns-affiliate-loop/en/2026/12/12/learning-elaboration-checklist/) is helpful. For the roles of the front and back, keeping the basic flashcard structure in mind makes things easier to organize. This article contains affiliate advertising (product links).
 
 To make an example, first pick one term you want to remember and put into words "what it does" and "where it is used". Next, find one concrete situation where that function is clearly visible and write it briefly. Finally, add one situation where the example does not apply. With these three, the example supports the definition.
 
@@ -45,7 +45,7 @@ Before starting, check the following items in order.
 - For cards you couldn't solve, did you go back to the definition and check before adding examples?
 - Is the number you made within the range you can review?
 
-Related articles: the self-explanation flashcard checklist and the picture-word flashcard checklist are also worth checking.
+Related articles: [the self-explanation flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-self-explanation-checklist/) and [the picture-word flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-picture-word-checklist/) are also worth checking.
 
 ## Summary
 

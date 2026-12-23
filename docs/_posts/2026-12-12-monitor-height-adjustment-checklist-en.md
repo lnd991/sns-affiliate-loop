@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you sit in front of a monitor for long stretches, even a slight mismatch in eye level or distance to the screen makes fatigue build up in your neck and shoulders. There are several ways to change the height - replacing the stand, attaching an arm, adding a riser - so writing out your posture and desk dimensions first is the shortcut. For choosing a stand see the monitor stand checklist, and for an arm fixed to the desk the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/).
+When you sit in front of a monitor for long stretches, even a slight mismatch in eye level or distance to the screen makes fatigue build up in your neck and shoulders. There are several ways to change the height - replacing the stand, attaching an arm, adding a riser - so writing out your posture and desk dimensions first is the shortcut. For choosing a stand see the [monitor stand checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and for an arm fixed to the desk the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/).
 
 ## What to check before adoption
 

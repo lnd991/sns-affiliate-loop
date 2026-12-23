@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-The mounting plate supports the switches and defines the keyboard's internal structure. Even on the same keyboard, swapping the plate can change the typing feel and how the sound comes out. But if you skip compatibility checks, the hole positions won't match and you can't assemble it, or the case won't close. First cover the keyboard basics in [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/). For foam between plate and PCB, see Before buying keyboard plate foam; for switch differences, Before choosing keyboard switches. Together they help you sort out the role of the part you're swapping. This article contains affiliate advertising (product links).
+The mounting plate supports the switches and defines the keyboard's internal structure. Even on the same keyboard, swapping the plate can change the typing feel and how the sound comes out. But if you skip compatibility checks, the hole positions won't match and you can't assemble it, or the case won't close. First cover the keyboard basics in [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/). For foam between plate and PCB, see [Before buying keyboard plate foam](/sns-affiliate-loop/en/2026/12/12/keyboard-plate-foam-checklist/); for switch differences, [Before choosing keyboard switches](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/). Together they help you sort out the role of the part you're swapping. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

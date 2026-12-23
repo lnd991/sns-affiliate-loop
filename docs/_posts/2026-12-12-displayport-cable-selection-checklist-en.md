@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=displayport%20cable%20selection&ta
 affiliate_advertiser: "Amazon"
 ---
 
-When connecting an external monitor, DisplayPort is a connector you often see on both the PC and the monitor. Even with the same shape, the inside isn't necessarily the same, and older standards may not let you choose the resolution or refresh rate you want. For connectors, see the pre-purchase check for choosing a monitor's connection ports; for the monitor itself, see the pre-purchase check for choosing an external monitor; and for HDMI, see [the HDMI cable checklist](/sns-affiliate-loop/en/2026/12/11/hdmi-cable-checklist/). This article contains affiliate advertising (product links).
+When connecting an external monitor, DisplayPort is a connector you often see on both the PC and the monitor. Even with the same shape, the inside isn't necessarily the same, and older standards may not let you choose the resolution or refresh rate you want. For connectors, see [the pre-purchase check for choosing a monitor's connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the monitor itself, see [the pre-purchase check for choosing an external monitor](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/); and for HDMI, see [the HDMI cable checklist](/sns-affiliate-loop/en/2026/12/11/hdmi-cable-checklist/). This article contains affiliate advertising (product links).
 
 Standard and bandwidth aren't determined by generation numbers alone. There are generations such as 1.2, 1.4, 2.0, and 2.1, and newer ones have more bandwidth, but what you can actually use is limited by the lowest of the PC, monitor, and cable. Write out resolution and refresh rate concretely, like "4K at 60Hz with HDR", and check whether they fit within the required bandwidth.
 
@@ -38,7 +38,7 @@ Before buying, line up your PC's and monitor's specs with the cables you have.
 
 When it arrives, set the monitor's input to DisplayPort, check that both are powered, and then plug it in. If the screen appears, open the OS settings for resolution and refresh rate and see whether you can choose the values you want. If not, isolate the issue by changing the cable or port. For connectors with a locking latch, press the latch before unplugging, and check that the cable doesn't flicker when moved.
 
-Related articles: you can also check the pre-purchase check for choosing a USB-C to DisplayPort cable and the pre-purchase check for choosing a USB-C to Mini DisplayPort cable.
+Related articles: you can also check [the pre-purchase check for choosing a USB-C to DisplayPort cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-displayport-cable-checklist/) and [the pre-purchase check for choosing a USB-C to Mini DisplayPort cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-mini-dp-cable-checklist/).
 
 ## Summary
 

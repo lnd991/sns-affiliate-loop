@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20bookkeeping%20routine&
 affiliate_advertiser: "Amazon"
 ---
 
-The reason bookkeeping doesn't last is often not motivation but things you haven't decided. Where to put receipts, when to do what, what to look at when unsure about a category. Deciding these in advance cuts the time you spend stopping to think each time. For handling receipts and documents, see the freelancer's pre-check for receipt management; for deciding categories, the freelancer's pre-check for categorizing expenses; and for storing data, the checklist for electronic storage under the Electronic Bookkeeping Act. This article contains affiliate advertising (product links).
+The reason bookkeeping doesn't last is often not motivation but things you haven't decided. Where to put receipts, when to do what, what to look at when unsure about a category. Deciding these in advance cuts the time you spend stopping to think each time. For handling receipts and documents, see [the freelancer's pre-check for receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/); for deciding categories, [the freelancer's pre-check for categorizing expenses](/sns-affiliate-loop/en/2026/12/12/freelance-expense-categorization-checklist/); and for storing data, [the checklist for electronic storage under the Electronic Bookkeeping Act](/sns-affiliate-loop/en/2026/12/12/electronic-bookkeeping-storage-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you start
 
@@ -38,7 +38,7 @@ You will always hit expenses that are hard to categorize. Start by listing the o
 
 At month end, reconcile the count and total of what you recorded against your bank and card statements, and look for missing or double entries. When the same payee and amount repeat, distinguish whether it is a subscription or a duplicate. After closing, count how many unprocessed documents carried over to the next month, and if there are many, revisit your frequency or the time per session. Back up once a month, and go as far as opening one file from the backup to confirm you can restore it. When you change how you keep records, note the date and the reason in a memo.
 
-Related articles you can also check: the freelancer's checklist before sending a proposal, and the freelancer's pre-check before gathering leads.
+Related articles you can also check: [the freelancer's checklist before sending a proposal](/sns-affiliate-loop/en/2026/12/12/freelance-proposal-writing-checklist/), and [the freelancer's pre-check before gathering leads](/sns-affiliate-loop/en/2026/12/12/freelance-lead-generation-checklist/).
 
 ## Summary
 

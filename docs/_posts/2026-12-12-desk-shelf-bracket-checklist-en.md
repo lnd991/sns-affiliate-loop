@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf%20bracket&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-When you add a shelf above your desk, the choice of bracket (metal fitting) that supports the shelf board changes how stable it is once mounted. Brackets come in forms that clamp onto the edge of the desktop, that support from underneath the desktop, and that fix to a wall or post to carry the shelf board, and for all of them the first fork in the road is how they attach to the desktop. For choosing the shelf itself, see [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); if you want to change the shelf height, [the desk shelf riser pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-shelf-riser-checklist/); and if you're mounting under the desktop, the under-desk mount pre-purchase check. This article contains affiliate advertising (product links).
+When you add a shelf above your desk, the choice of bracket (metal fitting) that supports the shelf board changes how stable it is once mounted. Brackets come in forms that clamp onto the edge of the desktop, that support from underneath the desktop, and that fix to a wall or post to carry the shelf board, and for all of them the first fork in the road is how they attach to the desktop. For choosing the shelf itself, see [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); if you want to change the shelf height, [the desk shelf riser pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-shelf-riser-checklist/); and if you're mounting under the desktop, [the under-desk mount pre-purchase check](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/). This article contains affiliate advertising (product links).
 
 Brackets are the kind of part where you discover problems after buying: "the screws went through the desktop" or "the desktop is too thin to fix to." Measure before mounting, and compare against the supported range in the product page or manual.
 
@@ -42,7 +42,7 @@ For tools, list the types and sizes named in the manual and compare them with wh
 
 Once mounted, first shake the empty shelf board by hand and check for wobble or flex in the desktop. Don't load everything at once: place heavy items first, a little at a time, and check whether the shelf board leans. Retighten the screws after a few days of use and check for loosening. Look from underneath for screws that went through and for damage to the desktop.
 
-As related reading, you can also check "Before you buy a fatigue-reduction mat for under the desk" and "Before you buy a desk cable grommet".
+As related reading, you can also check ["Before you buy a fatigue-reduction mat for under the desk"](/sns-affiliate-loop/en/2026/12/12/desk-anti-fatigue-mat-checklist/) and ["Before you buy a desk cable grommet"](/sns-affiliate-loop/en/2026/12/12/desk-cable-grommet-checklist/).
 
 ## Summary
 

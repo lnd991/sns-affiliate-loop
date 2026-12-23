@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20printer%2
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a printer under a monitor riser frees up your desktop. But a printer grows front and back when the paper tray is open, vibrates while printing, and gives off heat while running. Measuring both the weight of the monitor that goes on top and the dimensions and movements of the printer below before buying helps you avoid the failure of not being able to fit it after delivery. For adjusting screen height, see the pre-purchase checks for a monitor stand; for wiring below, the pre-purchase checks for a monitor cable tray; and for comparing printers, see also the pre-purchase checks for choosing a printer for working from home. This article contains affiliate advertising (product links).
+Putting a printer under a monitor riser frees up your desktop. But a printer grows front and back when the paper tray is open, vibrates while printing, and gives off heat while running. Measuring both the weight of the monitor that goes on top and the dimensions and movements of the printer below before buying helps you avoid the failure of not being able to fit it after delivery. For adjusting screen height, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for wiring below, [the pre-purchase checks for a monitor cable tray](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); and for comparing printers, see also [the pre-purchase checks for choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

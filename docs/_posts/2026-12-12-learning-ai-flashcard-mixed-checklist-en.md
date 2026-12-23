@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20mixed&
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI to "make this range as fill-in-the-blank, multiple choice, and tables" and it makes cards in several formats at once. Mixing formats keeps review from getting monotonous, but mixing without deciding the purpose brings the same content back in different formats over and over, or costs you time re-reading the format. For making a whole deck with AI, see the checklist for making a flashcard deck with AI; for mixing across subjects, see the checklist before starting to use a mixed deck; and for verifying AI's answers, see what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+Ask AI to "make this range as fill-in-the-blank, multiple choice, and tables" and it makes cards in several formats at once. Mixing formats keeps review from getting monotonous, but mixing without deciding the purpose brings the same content back in different formats over and over, or costs you time re-reading the format. For making a whole deck with AI, see the [checklist for making a flashcard deck with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-deck-checklist/); for mixing across subjects, see the [checklist before starting to use a mixed deck](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-mixed-deck-checklist/); and for verifying AI's answers, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Checklist
 

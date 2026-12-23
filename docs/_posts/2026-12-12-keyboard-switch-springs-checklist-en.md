@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to change the typing feel of your keyboard, there is a way to swap only the springs before replacing the whole switch. But even if springs look similar, thickness, length, and how the weight label reads differ by product. First pin down your current switch type in [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/), and decide the work plan together with the keyboard lubricant kit checklist so you don't get lost during reassembly. If wobble on long keys bothers you, [the keyboard stabilizer checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-stabilizer-checklist/) is also useful. This article contains affiliate advertising (product links).
+When you want to change the typing feel of your keyboard, there is a way to swap only the springs before replacing the whole switch. But even if springs look similar, thickness, length, and how the weight label reads differ by product. First pin down your current switch type in [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/), and decide the work plan together with [the keyboard lubricant kit checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-lubricant-kit-checklist/) so you don't get lost during reassembly. If wobble on long keys bothers you, [the keyboard stabilizer checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-stabilizer-checklist/) is also useful. This article contains affiliate advertising (product links).
 
 Here we organize the items to write down before starting a spring swap.
 

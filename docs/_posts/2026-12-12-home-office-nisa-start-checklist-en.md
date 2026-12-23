@@ -73,16 +73,16 @@ NISA is a system that makes investment gains tax-free. Normally, capital gains a
 
 - Gains in NISA are tax-free, but check with your institution about how dividends are received and how documents are handled
 - Keep the annual transaction reports and account documents
-- Separate business and investment accounts so they don't mix with business expenses (business account preparation)
-- Keep investment annual statements with your tax return documents (tax filing preparation)
+- Separate business and investment accounts so they don't mix with business expenses ([business account preparation](/sns-affiliate-loop/en/2026/12/12/freelance-business-bank-account/))
+- Keep investment annual statements with your tax return documents ([tax filing preparation](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/))
 
 ## 9. Compare with iDeCo and small business mutual aid
 
 - iDeCo can't be withdrawn until 60 in principle, but its contribution deduction certificate can be used in your tax return ([iDeCo pre-join check](/sns-affiliate-loop/en/2026/12/12/home-office-ideco-start-checklist/))
-- Small business mutual aid centers on payouts at retirement or closure (small business mutual aid checklist)
+- Small business mutual aid centers on payouts at retirement or closure ([small business mutual aid checklist](/sns-affiliate-loop/en/2026/12/12/home-office-small-business-mutual-aid-checklist/))
 - NISA can be sold anytime, but has no lock-in as retirement savings
 - Think in terms of retirement money, emergency reserves, and near-term spending
-- Check your National Pension status too (National Pension checklist)
+- Check your National Pension status too ([National Pension checklist](/sns-affiliate-loop/en/2026/12/12/freelance-national-pension-checklist/))
 
 ## 10. When to review
 

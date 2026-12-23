@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-If you keep moving forward without reflecting, you repeat the same stumbling points. The effect of reflection depends less on adding records than on whether you can turn what you noticed into the next action. If you decide before starting how often, what to keep, and how to look back, it becomes easier to continue even in busy periods. For making a study plan, see what to check before building a study schedule; for keeping what you learned, see [how to take notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); and for examples of daily records, see what to check before keeping a video editing study log.
+If you keep moving forward without reflecting, you repeat the same stumbling points. The effect of reflection depends less on adding records than on whether you can turn what you noticed into the next action. If you decide before starting how often, what to keep, and how to look back, it becomes easier to continue even in busy periods. For making a study plan, see [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/); for keeping what you learned, see [how to take notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); and for examples of daily records, see [what to check before keeping a video editing study log](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-log-checklist/).
 
 ## What to check before you start
 
@@ -38,7 +38,7 @@ Once you start, write a week's worth first, and check whether "what to do next" 
 - Read the records back, check whether "what to do next" comes to mind, and cut items that are too many
 - For sessions that did not go well, narrow the cause to one, decide one action to change, and continue
 
-Also worth reading: How to keep a study reflection notebook going — write briefly, leave the next step
+Also worth reading: [How to keep a study review notebook going — write short, leave the next step](/sns-affiliate-loop/en/2026/12/15/learn-review-notes-method/)
 
 ## References
 

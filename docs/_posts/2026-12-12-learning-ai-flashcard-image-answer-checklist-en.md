@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Cards that use an image as the answer stick in memory, but ambiguous images create other correct answers. Before you start, get the handling of sources and size from the checklist before making flashcards with images, confirm the range to hide in the checklist before making image-occlusion cards, and build the habit of doubting output from what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+Cards that use an image as the answer stick in memory, but ambiguous images create other correct answers. Before you start, get the handling of sources and size from [the checklist before making flashcards with images](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), confirm the range to hide in [the checklist before making image-occlusion cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-occlusion-checklist/), and build the habit of doubting output from [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Checklist
 

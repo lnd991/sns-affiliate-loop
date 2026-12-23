@@ -32,7 +32,7 @@ Before buying, check the following items in order.
 
 When it arrives, check the model number, number of sheets and accessories before opening the bag. Having the cleaner, dust remover and bubble-smoothing card ready makes the application easier to do in one go. Before applying, remove dust from the screen, and push bubbles from the edge toward the center. If bubbles remain, do not scrub: check the manual for whether you can peel it off and reapply. After applying, check for size misalignment or lifting edges, and compare anything that bothers you with the shop's return conditions.
 
-Related articles: the pop filter checklist and [Monitor privacy filter - how to choose one to prevent prying eyes](/sns-affiliate-loop/en/2026/12/09/iteration-097-home-office-privacy-filter/).
+Related articles: the [pop filter checklist](/sns-affiliate-loop/en/2026/12/12/pop-filter-checklist/) and [Monitor privacy filter - how to choose one to prevent prying eyes](/sns-affiliate-loop/en/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Summary
 

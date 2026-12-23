@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20keycap%20puller&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-When removing keycaps to clean or change the colour scheme, the first thing you need is a keycap puller. A puller grips a keycap and pulls it off, but depending on the switch shape it supports and how it grips, the keys you can use it on and how easily it scratches differ. Before buying, check the manual for whether you may remove a key from your keyboard and what to watch out for. For cleaning, see [Before buying a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/); for dust in the gaps, [Before buying a keyboard brush](/sns-affiliate-loop/en/2026/12/12/keyboard-brush-checklist/); and for choosing switches, Before choosing keyboard switches. This article contains affiliate advertising (product links).
+When removing keycaps to clean or change the colour scheme, the first thing you need is a keycap puller. A puller grips a keycap and pulls it off, but depending on the switch shape it supports and how it grips, the keys you can use it on and how easily it scratches differ. Before buying, check the manual for whether you may remove a key from your keyboard and what to watch out for. For cleaning, see [Before buying a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/); for dust in the gaps, [Before buying a keyboard brush](/sns-affiliate-loop/en/2026/12/12/keyboard-brush-checklist/); and for choosing switches, [Before choosing keyboard switches](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/). This article contains affiliate advertising (product links).
 
 Pullers include wire types that hook under both sides of a key and lift, and ring or resin-claw types that grip the key. A wire type spreads the force over two points, but the wire ends can hit the keycap sides. Built-in laptop keyboards and scissor-switch keys can be impossible to restore once removed, so consider choosing on the assumption you won't remove them.
 
@@ -34,7 +34,7 @@ Before buying, check the following points in order.
 
 When it arrives, read the manual first and try it once on an edge key or a rarely used key. Pull straight up; if the key tilts, stop and fix the grip position. If it won't come off even with force, avoid pulling the switch itself: take the puller off and check the manufacturer's guidance. Line up removed keycaps so you know where they go, and check the legends and material notes for whether they can be washed. Touching something metal before the work to discharge static is reassuring.
 
-Related articles: Before buying a foot massager and a guide to remapping keys one at a time so the keyboard is easier to work with are also worth a look.
+Related articles: [Before buying a foot massager](/sns-affiliate-loop/en/2026/12/12/foot-massager-checklist/) and [a guide to remapping keys one at a time so the keyboard is easier to work with](/sns-affiliate-loop/en/2026/12/12/keyboard-remap-checklist/) are also worth a look.
 
 ## Summary
 

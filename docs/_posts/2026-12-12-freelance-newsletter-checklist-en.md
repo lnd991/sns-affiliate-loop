@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20newsletter&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-A newsletter is a way to stay in regular touch with leads and existing clients. Once you start sending, it is hard to stop, and you also hold the addresses of people who subscribed, so before starting decide "for what, to whom, and how often". For the basics of wording, see the pre-start check for business email templates; for getting to know readers, see the pre-start check for freelance client questionnaires; for the entry point of publishing, see the pre-start check for portfolio preparation. This article contains affiliate advertising (product links).
+A newsletter is a way to stay in regular touch with leads and existing clients. Once you start sending, it is hard to stop, and you also hold the addresses of people who subscribed, so before starting decide "for what, to whom, and how often". For the basics of wording, see [the pre-start check for business email templates](/sns-affiliate-loop/en/2026/12/12/business-email-template-checklist/); for getting to know readers, see [the pre-start check for freelance client questionnaires](/sns-affiliate-loop/en/2026/12/12/freelance-client-questionnaire-checklist/); for the entry point of publishing, see [the pre-start check for portfolio preparation](/sns-affiliate-loop/en/2026/12/12/portfolio-preparation-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before starting
 

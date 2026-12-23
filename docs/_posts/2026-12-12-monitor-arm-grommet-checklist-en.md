@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Monitor arms can be fixed in two ways: a clamp that grips the edge of the desktop, or a grommet mount that passes through a hole in the desktop. A grommet mount can be attached away from the desk edge and may work on thick desktops where the clamp jaw cannot reach. On the other hand, if the hole dimensions do not match it cannot be installed, and once a hole is drilled it cannot be undone. For choosing the arm see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for reinforcement on the clamp side the [clamp reinforcement plate checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-clamp-plate-checklist/), and for comparing with a freestanding style the monitor stand checklist.
+Monitor arms can be fixed in two ways: a clamp that grips the edge of the desktop, or a grommet mount that passes through a hole in the desktop. A grommet mount can be attached away from the desk edge and may work on thick desktops where the clamp jaw cannot reach. On the other hand, if the hole dimensions do not match it cannot be installed, and once a hole is drilled it cannot be undone. For choosing the arm see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for reinforcement on the clamp side the [clamp reinforcement plate checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-clamp-plate-checklist/), and for comparing with a freestanding style the [monitor stand checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 
 ## What to check before adoption
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A portable monitor is handy when you want more screen space away from your usual desk — on a business trip, at a cafe, or in another room at home. In exchange for being thin and light, if the ports and power supply don't match, you end up carrying several cables. For the basics of a stationary screen, see [External monitor selection checks](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/); for consolidating ports, see [USB-C hub checks](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); and for placement height, see the monitor stand checks.
+A portable monitor is handy when you want more screen space away from your usual desk — on a business trip, at a cafe, or in another room at home. In exchange for being thin and light, if the ports and power supply don't match, you end up carrying several cables. For the basics of a stationary screen, see [External monitor selection checks](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/); for consolidating ports, see [USB-C hub checks](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); and for placement height, see the [monitor stand checks](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 
 ## Checks before you buy
 

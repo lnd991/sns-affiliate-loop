@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-With speakers on your work-from-home desk, you can hear meeting audio and work music without wearing a headset. But if the size and placement, the way they connect to the PC, or the power arrangement do not fit, you end up redoing your desk layout after they arrive. For devices that capture meeting audio for one person see the [headset selection checklist](/sns-affiliate-loop/en/2026/12/12/headset-selection-checklist/), for devices when several people talk the webcam speakerphone checklist, and for desktop layout the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
+With speakers on your work-from-home desk, you can hear meeting audio and work music without wearing a headset. But if the size and placement, the way they connect to the PC, or the power arrangement do not fit, you end up redoing your desk layout after they arrive. For devices that capture meeting audio for one person see the [headset selection checklist](/sns-affiliate-loop/en/2026/12/12/headset-selection-checklist/), for devices when several people talk the [webcam speakerphone checklist](/sns-affiliate-loop/en/2026/12/12/webcam-speakerphone-checklist/), and for desktop layout the [external monitor selection checklist](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/).
 
 ## What to check before adoption
 
@@ -36,7 +36,7 @@ Decide how to check sound quality both before and after buying. If you can audit
 
 For power, what you need to prepare differs between wall outlet and USB power. For wall outlet, check the adapter's size and how many outlets you need, and count spare capacity on your power strip. USB power is simpler to wire but may not supply enough depending on volume and the device, so check the PC port and the power rating in the specs. Also check standby power when not in use and the power switch position.
 
-For placement, the basics are to point the left and right speakers at your ears at the same height and keep them a little away from the wall. If you want to avoid desk vibration, consider using stands or isolators. How to adjust height and angle is summarized in the speaker stand checklist. Decide the cable route so you will not step on the wires.
+For placement, the basics are to point the left and right speakers at your ears at the same height and keep them a little away from the wall. If you want to avoid desk vibration, consider using stands or isolators. How to adjust height and angle is summarized in the [speaker stand checklist](/sns-affiliate-loop/en/2026/12/12/speaker-stand-checklist/). Decide the cable route so you will not step on the wires.
 
 For price, do not compare only the unit price; look at the total including shipping, needed cables, amplifier, stands and warranty, and verify it on the checkout screen's total.
 

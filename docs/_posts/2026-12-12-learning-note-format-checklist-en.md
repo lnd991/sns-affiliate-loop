@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-If you decide the format of your study notes first, you don't hesitate each time over "how should I arrange this", and you can find the part you want quickly when reading them back later. Conversely, if the format changes from page to page, the notes tend to become unsearchable even though the content is there. If you get the basics of taking notes from [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/), where to save them from [what to check before choosing a note app](/sns-affiliate-loop/en/2026/12/12/note-app-selection-checklist/), and how to prepare them for rereading from what to check before reviewing study notes, it becomes easier to judge the format.
+If you decide the format of your study notes first, you don't hesitate each time over "how should I arrange this", and you can find the part you want quickly when reading them back later. Conversely, if the format changes from page to page, the notes tend to become unsearchable even though the content is there. If you get the basics of taking notes from [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/), where to save them from [what to check before choosing a note app](/sns-affiliate-loop/en/2026/12/12/note-app-selection-checklist/), and how to prepare them for rereading from [what to check before reviewing study notes](/sns-affiliate-loop/en/2026/12/12/learning-note-review-checklist/), it becomes easier to judge the format.
 
 Choose the format not "to make it look neat" but "so that you can use it later". First write out the following six items and check one by one whether they fit what you study.
 
@@ -52,7 +52,7 @@ When you change the format, note the difference from old pages, use it for a whi
 - Decide meanings first for colors and diagrams, keep to three colors, add one-sentence explanations, and fix by reducing rather than adding
 - Write the date, theme, and what to look into next in the same positions, and check the next day that you can find them in 10 seconds
 
-Also worth reading: What to check for how you keep study notes — rather than copying, leave them in a form you can use later
+Also worth reading: [Checking how you take study notes — keeping them in a usable form instead of copying](/sns-affiliate-loop/en/2026/12/15/learn-study-note-method/)
 
 ## References
 

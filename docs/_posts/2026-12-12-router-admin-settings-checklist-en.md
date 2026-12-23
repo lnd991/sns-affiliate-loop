@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you install a new router or replace your provider's equipment, the initial settings in the admin screen are decided in the first few minutes. Leaving the default password or changing settings without recording them makes it hard to revert later. For everyday security settings, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); for firmware update steps, see the router firmware update checklist; and for a guest network, see the guest Wi-Fi setup checklist.
+When you install a new router or replace your provider's equipment, the initial settings in the admin screen are decided in the first few minutes. Leaving the default password or changing settings without recording them makes it hard to revert later. For everyday security settings, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); for firmware update steps, see the [router firmware update checklist](/sns-affiliate-loop/en/2026/12/12/router-firmware-update-checklist/); and for a guest network, see the [guest Wi-Fi setup checklist](/sns-affiliate-loop/en/2026/12/12/wifi-guest-network-checklist/).
 
 This article organizes six items to check right after logging in to the admin screen. Names and locations differ by model, so read them as they appear in your manual and screens.
 
@@ -56,7 +56,7 @@ If you lose the connection, get into the admin screen over a wired connection an
 - Check firmware, Wi-Fi settings and unnecessary features, and turn off what you don't use
 - Export the settings to another location and note the restore steps as well
 
-Also worth reading: Changing the router admin password — steps to change it from the default and what to check; What to check when your router speed is slow
+Also worth reading: [Changing the router admin password — steps to change it from the default and what to check](/sns-affiliate-loop/en/2026/12/15/iteration-163-network-router-password/); [What to check when your router speed is slow](/sns-affiliate-loop/en/2026/12/15/router-slow-speed/)
 
 ## References
 

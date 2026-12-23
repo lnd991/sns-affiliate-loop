@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Speech synthesis turns text into natural narration with almost nothing else. But if you feed it the text on the card as is, symbols and formulas may be read in ways you did not intend, the speed may be too fast to follow, or the clues may be gone when you want to listen again. Getting the basics of recording and playback from the pre-start check for making audio flashcards, and how to leave things in a form you can revisit from the pre-start check for learning with audio notes, clarifies what to leave to AI. For using AI study assistants in general, see the AI study assistant checklist. This article contains affiliate advertising (product links).
+Speech synthesis turns text into natural narration with almost nothing else. But if you feed it the text on the card as is, symbols and formulas may be read in ways you did not intend, the speed may be too fast to follow, or the clues may be gone when you want to listen again. Getting the basics of recording and playback from the [pre-start check for making audio flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-audio-checklist/), and how to leave things in a form you can revisit from the [pre-start check for learning with audio notes](/sns-affiliate-loop/en/2026/12/12/learning-audio-notes-checklist/), clarifies what to leave to AI. For using AI study assistants in general, see the [AI study assistant checklist](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Check items
 

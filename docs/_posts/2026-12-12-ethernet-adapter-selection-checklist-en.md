@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ethernet%20adapter%20selection&tag
 affiliate_advertiser: "Amazon"
 ---
 
-When Wi-Fi drops or the screen freezes while working from home, you want to switch to wired LAN. If your laptop has no LAN port, a USB Ethernet adapter is a candidate. But choosing on "supports wired" alone leads to mismatches like no speed, no recognition, or heat. Write out your PC's USB ports and your line's speed before narrowing down. For the cable itself, see [the LAN cable pre-purchase check](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/); for measuring, the home network speed test checklist; and for ports, the USB hub selection pre-purchase check is also worth a look. This article contains affiliate advertising (product links).
+When Wi-Fi drops or the screen freezes while working from home, you want to switch to wired LAN. If your laptop has no LAN port, a USB Ethernet adapter is a candidate. But choosing on "supports wired" alone leads to mismatches like no speed, no recognition, or heat. Write out your PC's USB ports and your line's speed before narrowing down. For the cable itself, see [the LAN cable pre-purchase check](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/); for measuring, [the home network speed test checklist](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/); and for ports, [the USB hub selection pre-purchase check](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

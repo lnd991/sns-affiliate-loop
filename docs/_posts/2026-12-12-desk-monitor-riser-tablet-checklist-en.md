@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20tablet&ta
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a tablet under a monitor riser lets you keep manuals or chat within reach and use your desk more widely. But the space under the top is lower than you expect, and it is a place where heat easily builds up while charging. Matching measured values for the tablet and monitor you will put underneath before buying helps reduce rework after delivery. For screen height, see the pre-purchase check for monitor stands; for mounting methods, see the pre-purchase check for tablet holders and the pre-purchase check for desk tablet holders as well. This article contains affiliate advertising (product links).
+Putting a tablet under a monitor riser lets you keep manuals or chat within reach and use your desk more widely. But the space under the top is lower than you expect, and it is a place where heat easily builds up while charging. Matching measured values for the tablet and monitor you will put underneath before buying helps reduce rework after delivery. For screen height, see [the pre-purchase check for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for mounting methods, see [the pre-purchase check for tablet holders](/sns-affiliate-loop/en/2026/12/12/tablet-holder-checklist/) and [the pre-purchase check for desk tablet holders](/sns-affiliate-loop/en/2026/12/12/desk-tablet-holder-checklist/) as well. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 
@@ -52,7 +52,7 @@ Compare prices not just by the listed price but by the total including shipping,
 
 When it arrives, check the top and legs for warping and chips. Before placing the monitor, confirm on a flat desk that it does not wobble and that the non-slip sits tight. Put the tablet in, and check with your hand whether the cable is bent too sharply or blocking an exhaust vent. If it feels too hot during use, stop charging or remove the case and change where it sits. Do not place anything that exceeds the stated load capacity, and keep the manual and warranty information.
 
-A related article you can also check is the pre-check for using a tablet as a second screen.
+A related article you can also check is [the pre-check for using a tablet as a second screen](/sns-affiliate-loop/en/2026/12/12/tablet-second-screen/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20waste%20bin&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a waste bin beside your desk lets you throw away paper scraps and wrappers on the spot, keeping the desk top less cluttered. However, if capacity or lid type doesn't fit, it quickly overflows and opening and closing becomes a chore. For the desktop, see the pre-purchase check for a desk organizer tray; for storage, see [the desk shelf checklist](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); and for the work surface, see [the desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
+Putting a waste bin beside your desk lets you throw away paper scraps and wrappers on the spot, keeping the desk top less cluttered. However, if capacity or lid type doesn't fit, it quickly overflows and opening and closing becomes a chore. For the desktop, see [the pre-purchase check for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); for storage, see [the desk shelf checklist](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); and for the work surface, see [the desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
 
 Writing out what you throw away and how much before choosing reduces mistakes.
 
@@ -40,7 +40,7 @@ Once set up, check that the bag doesn't ride up, that you can open and close the
 
 After about a week, review whether you're emptying it before it overflows and whether opening the lid has become a chore. If capacity is short, empty more often or switch to a larger one; if it's surplus, switch to a smaller one. If smell bothers you, change the bag each time and set a day for wiping the inside.
 
-Related articles: you can also check the pre-purchase check for an electric pencil sharpener (lead diameter, sharpening settings, noise, shavings capacity, power, price) and the pre-purchase check for a 2-hole desk punch (hole diameter and spacing, sheets per punch, supported sizes, guide, paper scrap handling, price).
+Related articles: you can also check [the pre-purchase check for an electric pencil sharpener](/sns-affiliate-loop/en/2026/12/12/desk-pencil-sharpener-checklist/) (lead diameter, sharpening settings, noise, shavings capacity, power, price) and [the pre-purchase check for a 2-hole desk punch](/sns-affiliate-loop/en/2026/12/12/desk-hole-punch-checklist/) (hole diameter and spacing, sheets per punch, supported sizes, guide, paper scrap handling, price).
 
 ## Summary
 

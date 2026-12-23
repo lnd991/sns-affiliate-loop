@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20leech&
 affiliate_advertiser: "Amazon"
 ---
 
-Cards you keep getting wrong no matter how often you review are called "leeches": they drain review time and slow the whole study rhythm. AI can quickly draft rewritten or split questions, but it can also return polished sentences that misread the meaning. Before handing things to AI, get the handling of leeches from the checklist before dealing with leech cards, the review cycle from the checklist before starting a flashcard review schedule, and how to phrase requests from what to check before using an AI study assistant for learning, so you know what to fix yourself and what to delegate. This article contains affiliate advertising (product links).
+Cards you keep getting wrong no matter how often you review are called "leeches": they drain review time and slow the whole study rhythm. AI can quickly draft rewritten or split questions, but it can also return polished sentences that misread the meaning. Before handing things to AI, get the handling of leeches from the [checklist before dealing with leech cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-leech-checklist/), the review cycle from the [checklist before starting a flashcard review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/), and how to phrase requests from [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), so you know what to fix yourself and what to delegate. This article contains affiliate advertising (product links).
 
 ## Checklist before fixing
 

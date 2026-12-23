@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-The DHCP lease time is the deadline by which the router lends an IP address to a device. When it expires, the address is reclaimed and may be assigned to another device. Before changing it, check the address design in [Home network IP address planning checks](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/), the difference from reservations in the DHCP reservation checks, and where the settings screen is in [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
+The DHCP lease time is the deadline by which the router lends an IP address to a device. When it expires, the address is reclaimed and may be assigned to another device. Before changing it, check the address design in [Home network IP address planning checks](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/), the difference from reservations in the [DHCP reservation checks](/sns-affiliate-loop/en/2026/12/12/router-dhcp-reservation-checklist/), and where the settings screen is in [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 The lease time is not a "usable forever" setting but the interval for renewing the loan. Devices try to renew partway through the term; if that fails, they get a new one from another server. If a device is powered off or asleep for a long time, the address can be reclaimed after expiry and it may get a different one next time it starts.
 

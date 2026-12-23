@@ -51,7 +51,7 @@ Also, combinations reserved by the OS, such as Windows+L or Ctrl+Alt+Del, and Fn
 
 The Japanese layout has keys that the English layout does not, such as Hankaku/Zenkaku, Muhenkan, Henkan, Katakana-Hiragana, and Eisuu. IME on/off and conversion depend on these keys and the IME settings, so changing them to another role can make Japanese input impossible.
 
-First check the current assignments in the Microsoft IME settings, and if you change anything, start with keys unrelated to the IME. Even on an English layout, Japanese IME operations are not always on the same keys. The classic "Caps Lock to Ctrl" does not apply as-is to the Japanese layout either, since on some models the Caps Lock key is where the Eisuu key is. Compare the actual key legends with the key names the OS recognizes. If you are reviewing before replacing your layout, the keyboard layout selection checklist has items to check.
+First check the current assignments in the Microsoft IME settings, and if you change anything, start with keys unrelated to the IME. Even on an English layout, Japanese IME operations are not always on the same keys. The classic "Caps Lock to Ctrl" does not apply as-is to the Japanese layout either, since on some models the Caps Lock key is where the Eisuu key is. Compare the actual key legends with the key names the OS recognizes. If you are reviewing before replacing your layout, [the keyboard layout selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/) has items to check.
 
 ## 8. Order for testing and how to revert
 

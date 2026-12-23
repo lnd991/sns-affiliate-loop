@@ -22,7 +22,7 @@ No one inspects your work setup when you work from home. Neck and shoulder stiff
 - [ ] I'm not hunching with my chin tucked to look down
 - [ ] For a laptop, I use an external keyboard and stand to raise the screen
 
-A low screen means more time with your neck bent forward. The guidelines also say at least 40 cm, with the top edge at eye level. If that's not enough, raise it using the monitor height adjustment checklist.
+A low screen means more time with your neck bent forward. The guidelines also say at least 40 cm, with the top edge at eye level. If that's not enough, raise it using [the monitor height adjustment checklist](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/).
 
 ## 2. Chair, elbows and shoulders
 
@@ -32,7 +32,7 @@ A low screen means more time with your neck bent forward. The guidelines also sa
 - [ ] Resting elbows on the armrests doesn't raise my shoulders
 - [ ] When the desk is high, I raise the chair and support my feet with a footrest
 
-Shrugged shoulders keep tension running from neck to shoulder. Set the chair first, then fill the gap with the desk using a footrest. For your lower back, see the lumbar support checklist; for overall posture, see [desk height and sitting posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
+Shrugged shoulders keep tension running from neck to shoulder. Set the chair first, then fill the gap with the desk using a footrest. For your lower back, see [the lumbar support checklist](/sns-affiliate-loop/en/2026/12/12/chair-lumbar-support-checklist/); for overall posture, see [desk height and sitting posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## 3. Keyboard and mouse
 
@@ -41,7 +41,7 @@ Shrugged shoulders keep tension running from neck to shoulder. Set the chair fir
 - [ ] Using a keyboard and mouse that I can position to suit me
 - [ ] Not operating for hours with wrists floating
 
-The guidelines say a keyboard and mouse you can reposition help prevent stiff shoulders. A distant mouse leaves your shoulder open and fixed; a slanted keyboard lifts one shoulder. For wrists, see the keyboard wrist rest checklist.
+The guidelines say a keyboard and mouse you can reposition help prevent stiff shoulders. A distant mouse leaves your shoulder open and fixed; a slanted keyboard lifts one shoulder. For wrists, see [the keyboard wrist rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/).
 
 ## 4. Frequent breaks and light exercise
 

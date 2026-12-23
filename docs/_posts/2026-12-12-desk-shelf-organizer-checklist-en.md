@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 The top of a shelf can hold documents and small items together, but once things get pushed to the back they're hard to take out, and clutter builds before you know it. A shelf organizer is a tool you place on the shelf board to divide it into compartments, but if the shelf dimensions and load capacity don't match, the whole thing leans or spills over. Before buying, measuring your shelf and deciding what goes in which compartment reduces the chance of choosing wrong.
 
-For the basics of choosing a shelf, see [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for organizing small items on the desktop, the desk organizer tray pre-purchase check; and for writing tools stored upright, [the pen holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-pen-holder-checklist/). This article contains affiliate advertising (product links).
+For the basics of choosing a shelf, see [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for organizing small items on the desktop, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); and for writing tools stored upright, [the pen holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-pen-holder-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20stats&
 affiliate_advertiser: "Amazon"
 ---
 
-The statistics screen of a flashcard app lines up accuracy and review counts, but if you hand the numbers to AI while misreading what they mean, you get an analysis that is well written but built on the wrong basis. AI explains fluently, which makes it look confident even when its premises are wrong, so checking before you hand data over matters. For the basics of statistics, see what to check before you start looking at flashcard study statistics; for problem cards, what to check before dealing with leeches; and for working with AI, what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+The statistics screen of a flashcard app lines up accuracy and review counts, but if you hand the numbers to AI while misreading what they mean, you get an analysis that is well written but built on the wrong basis. AI explains fluently, which makes it look confident even when its premises are wrong, so checking before you hand data over matters. For the basics of statistics, see [what to check before you start looking at flashcard study statistics](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-stats-checklist/); for problem cards, [what to check before dealing with leeches](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-leech-checklist/); and for working with AI, [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## Checks before asking for analysis
 

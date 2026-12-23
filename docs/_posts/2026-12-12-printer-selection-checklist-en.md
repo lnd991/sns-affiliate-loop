@@ -36,7 +36,7 @@ For connection, check your home Wi-Fi environment and the devices supported by t
 
 For scanning, usability differs depending on whether you place originals one at a time or can feed several at once. If you plan to keep tax returns or contracts, check whether it can save as PDF and whether it supports searchable text formats.
 
-For placement, compare the manufacturer's outer dimensions with the measured inside dimensions of your desk or stand. Also check the depth with output and input trays open, and the clearance above needed for ink changes. Windowsides are affected by direct sunlight and condensation, so also consider whether you can secure another spot.
+For placement, compare the manufacturer's outer dimensions with the measured inside dimensions of your desk or stand. Also check the depth with output and input trays open, and the clearance above needed for ink changes. A spot by the window is affected by direct sunlight and condensation, so also consider whether you can secure another spot.
 
 For pricing, compare the total including shipping on the cart screen, not the price shown on the product page. For models with an ink subscription, check the monthly fee, cancellation terms and what happens to unused pages before signing up.
 

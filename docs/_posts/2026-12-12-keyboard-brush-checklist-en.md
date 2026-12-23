@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20brush&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-You may consider buying a brush to clear the dust that collects between keyboard keys. How well the bristle tips reach between the keys changes how usable it is, so before buying, compare your keyboard's shape with what you want the brush to do. Read the instructions, and check the manufacturer's guidance for anything unclear. For general cleaning, see also Before buying a keyboard cleaning kit; for dust in the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also helpful. This article contains affiliate advertising (product links).
+You may consider buying a brush to clear the dust that collects between keyboard keys. How well the bristle tips reach between the keys changes how usable it is, so before buying, compare your keyboard's shape with what you want the brush to do. Read the instructions, and check the manufacturer's guidance for anything unclear. For general cleaning, see also [Before buying a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/); for dust in the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also helpful. This article contains affiliate advertising (product links).
 
 Bristle stiffness affects the key surfaces and the legends. Stiff bristles are good at digging out dust deep inside, but rubbing too hard on keycap edges or legends can cause scratches. Soft bristles suit low-profile keys and keys with glossy surfaces.
 
@@ -36,7 +36,7 @@ Before buying or using, check the following points.
 
 Once it arrives, brush the bristle tips lightly with your hand and check that no bristles shed. Turn the keyboard off before use, put the bristles straight into the key gaps, and brush dust out with short strokes without pushing it deeper. Vacuuming up the brushed dust with an air duster or a vacuum makes it less likely to return to the gaps. For a washable brush, dry it well after washing and use it only when completely dry. Using it with damp bristles can leave moisture on the keys. If the bristles start to spread, don't force it; check the manufacturer's guidance.
 
-Related articles: [Before buying an aviation connector for your keyboard cable](/sns-affiliate-loop/en/2026/12/12/keyboard-cable-aviation-connector-checklist/), [Checking a hot-swap keyboard PCB](/sns-affiliate-loop/en/2026/12/12/keyboard-pcb-hotswap-checklist/), and what to do when you spill water on a keyboard — from switching off to drying are also worth a look.
+Related articles: [Before buying an aviation connector for your keyboard cable](/sns-affiliate-loop/en/2026/12/12/keyboard-cable-aviation-connector-checklist/), [Checking a hot-swap keyboard PCB](/sns-affiliate-loop/en/2026/12/12/keyboard-pcb-hotswap-checklist/), and [what to do when you spill water on a keyboard — from switching off to drying](/sns-affiliate-loop/en/2026/12/15/iteration-152-device-keyboard-wet/) are also worth a look.
 
 ## Summary
 

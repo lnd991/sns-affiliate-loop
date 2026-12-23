@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-With typed-answer flashcards, because you type the answer yourself, it is harder to tell whether you did not remember it or just mistyped. Deciding before you make them what counts as correct keeps your study records steady. For the basics of making cards, see [what to check before creating flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/); for the spelling-focused form, see [what to check before starting spelling flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-spelling-checklist/); and for typing speed and accuracy, see what to check before practicing touch typing.
+With typed-answer flashcards, because you type the answer yourself, it is harder to tell whether you did not remember it or just mistyped. Deciding before you make them what counts as correct keeps your study records steady. For the basics of making cards, see [what to check before creating flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/); for the spelling-focused form, see [what to check before starting spelling flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-spelling-checklist/); and for typing speed and accuracy, see [what to check before practicing touch typing](/sns-affiliate-loop/en/2026/12/12/typing-practice-checklist/).
 
 With typed answers, even when you know the answer, a different notation easily makes it wrong, so write out the following items and decide in advance where to be strict and where to be lenient.
 

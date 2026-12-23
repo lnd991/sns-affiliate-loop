@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20invoice%20reminder%20t
 affiliate_advertiser: "Amazon"
 ---
 
-When sending a reminder to someone whose payment is late, starting with strong words can make the rest of the exchange harder. First keep a copy of the invoice and the contract terms at hand, organize the facts you need to convey, and then draft the message. For how to proceed with payment follow-ups, see the pre-start check for payment reminders; for handling delays, see checking late payment charges; for email formats, see the pre-start check for business email templates. This article contains affiliate advertising (product links).
+When sending a reminder to someone whose payment is late, starting with strong words can make the rest of the exchange harder. First keep a copy of the invoice and the contract terms at hand, organize the facts you need to convey, and then draft the message. For how to proceed with payment follow-ups, see [the pre-start check for payment reminders](/sns-affiliate-loop/en/2026/12/12/payment-reminder-checklist/); for handling delays, see [checking late payment charges](/sns-affiliate-loop/en/2026/12/12/invoice-late-fee-checklist/); for email formats, see [the pre-start check for business email templates](/sns-affiliate-loop/en/2026/12/12/business-email-template-checklist/). This article contains affiliate advertising (product links).
 
 A reminder is judged less by how hard it pushes than by how accurate the information is. Whether the other party simply forgot because they are busy or is stuck in a payment procedure changes what the reply will say. If you can state in one sentence "what I am telling you and what I want you to do" before sending, the message will also be shorter.
 

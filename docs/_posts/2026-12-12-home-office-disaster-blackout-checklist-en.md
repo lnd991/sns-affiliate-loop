@@ -65,7 +65,7 @@ The Prime Minister's Office disaster prevention page advises 3 days of water and
 
 Put off what you can't do and check for unsaved work after recovery.
 
-As a related article, you can also check "moving and organizing mail for remote work — forwarding period and address change checklist".
+As a related article, you can also check [moving and organizing mail for remote work — forwarding period and address change checklist](/sns-affiliate-loop/en/2026/12/12/mail-forwarding-checklist/).
 
 ## Summary
 

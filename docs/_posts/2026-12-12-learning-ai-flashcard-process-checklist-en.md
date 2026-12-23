@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20proces
 affiliate_advertiser: "Amazon"
 ---
 
-There are procedures close at hand that you want to memorize: setting up a device, creating an invoice, exporting a video. Hand the procedure document to AI and it quickly makes cards that ask about order, but memorizing the result as-is gives you knowledge you can't use in the actual work. Getting how to split steps from what to check before making flashcards for memorizing steps and processes, and order clues from what to check before making flashcards for memorizing order, will make your instructions to AI more specific. For the order in which to verify AI's answers, see also what to check before using an AI study assistant for learning. This article contains affiliate advertising (product links).
+There are procedures close at hand that you want to memorize: setting up a device, creating an invoice, exporting a video. Hand the procedure document to AI and it quickly makes cards that ask about order, but memorizing the result as-is gives you knowledge you can't use in the actual work. Getting how to split steps from [what to check before making flashcards for memorizing steps and processes](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-process-sequence-checklist/), and order clues from [what to check before making flashcards for memorizing order](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-ordering-checklist/), will make your instructions to AI more specific. For the order in which to verify AI's answers, see also [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
 
 ## What to decide before making the cards
 
@@ -44,7 +44,7 @@ Procedures have paths that don't go straight: steps to skip depending on conditi
 
 Review two ways: with the cards face down, write the whole procedure on blank paper; and reorder the cards. For reordering, deliberately swap two cards and test whether you notice the mistake, which checks your grasp of the order. Note missing steps or places you got stuck and feed them into your next round of card making. A few days later, reproduce it without looking and fix only what you couldn't say, and you won't forget it after making it.
 
-Related articles: [what to check when AI makes flashcards for memorizing order](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-ordering-checklist/), what to check when AI makes handwriting-style flashcards, and what to check when AI makes table-format flashcards are also worth a look.
+Related articles: [what to check when AI makes flashcards for memorizing order](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-ordering-checklist/), [what to check when AI makes handwriting-style flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-handwriting-checklist/), and [what to check when AI makes table-format flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-table-checklist/) are also worth a look.
 
 ## Summary
 

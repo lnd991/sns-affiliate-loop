@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A microphone arm is a tool that keeps your voice steady and frees up desk space. But if the weight of the microphone and accessories, the desktop thickness, or the range you want to move it through do not fit, the arm sag or the clamp fail to hold. For the microphone itself see the microphone checklist, for conditions on the screen side the monitor arm checklist, and for mounting the camera the webcam mount and stand checklist.
+A microphone arm is a tool that keeps your voice steady and frees up desk space. But if the weight of the microphone and accessories, the desktop thickness, or the range you want to move it through do not fit, the arm sag or the clamp fail to hold. For the microphone itself see the [microphone checklist](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/), for conditions on the screen side the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), and for mounting the camera the [webcam mount and stand checklist](/sns-affiliate-loop/en/2026/12/12/webcam-mount-checklist/).
 
 ## What to check before adoption
 

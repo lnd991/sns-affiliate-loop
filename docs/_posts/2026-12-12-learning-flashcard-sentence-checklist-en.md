@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Example-sentence flashcards are a way to learn how a word is used in a sentence. Before you start, getting the basics of blanks from the cloze card checklist and the one-question-per-card principle from the flashcard checklist saves you rework. If you combine it with reading aloud, the English shadowing checklist is also worth a look. This article contains affiliate advertising (product links).
+Example-sentence flashcards are a way to learn how a word is used in a sentence. Before you start, getting the basics of blanks from the [cloze card checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/) and the one-question-per-card principle from the [flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/) saves you rework. If you combine it with reading aloud, the [English shadowing checklist](/sns-affiliate-loop/en/2026/12/12/english-shadowing-checklist/) is also worth a look. This article contains affiliate advertising (product links).
 
 ## Checks before you start
 

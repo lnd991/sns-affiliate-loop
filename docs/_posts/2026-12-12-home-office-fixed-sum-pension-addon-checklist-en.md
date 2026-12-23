@@ -74,7 +74,7 @@ Even a few tens of thousands of yen a year adds up the longer you receive it. On
 ## 8. Records and tax returns
 
 - Keep the deduction certificate for the additional premium
-- Check that it is reflected in your tax return documents as a social insurance deduction (tax filing preparation)
+- Check that it is reflected in your tax return documents as a social insurance deduction ([tax filing preparation](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/))
 - Note the number of months paid and the estimated added pension
 - If your situation changes (exemption, joining iDeCo), review whether they can be combined
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Adding an external monitor to a laptop lets you put reference material and your working screen side by side and switch windows less. But if the size or ports don't match, you end up buying a conversion adapter or rearranging your space after the fact. For the basics, see [the monitor pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-checklist/); for height and stand choices, the monitor stand pre-purchase check and the monitor height adjustment pre-purchase check are also worth a look. This article contains affiliate advertising (product links).
+Adding an external monitor to a laptop lets you put reference material and your working screen side by side and switch windows less. But if the size or ports don't match, you end up buying a conversion adapter or rearranging your space after the fact. For the basics, see [the monitor pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-checklist/); for height and stand choices, [the monitor stand pre-purchase check](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/) and [the monitor height adjustment pre-purchase check](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/) are also worth a look. This article contains affiliate advertising (product links).
 
 ## What to check before buying
 

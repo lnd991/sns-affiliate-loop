@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-Recording meetings is useful for sharing with people who could not attend and for checking the minutes later. On the other hand, if you keep recordings without deciding how long to retain them or who can view them, unneeded recordings pile up and sharing mistakes become more likely. Decide up front why you are keeping a recording and when it will be deleted. For handling customer information, see the checklist on handling customer data, and for responding to a leak, the checklist for first response to a security incident.
+Recording meetings is useful for sharing with people who could not attend and for checking the minutes later. On the other hand, if you keep recordings without deciding how long to retain them or who can view them, unneeded recordings pile up and sharing mistakes become more likely. Decide up front why you are keeping a recording and when it will be deleted. For handling customer information, see the [checklist on handling customer data](/sns-affiliate-loop/en/2026/12/12/private-customer-data-handling-checklist/), and for responding to a leak, the [checklist for first response to a security incident](/sns-affiliate-loop/en/2026/12/12/security-incident-first-response-checklist/).
 
 ## What to check before adoption
 

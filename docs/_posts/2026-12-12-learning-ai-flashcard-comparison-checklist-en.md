@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20compar
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI to "make a card of the difference between A and B" and a plausible comparison comes out right away. But if the viewpoints are mixed, if only differences are lined up at length, or if differences not in the source are added, you learn it in the wrong shape. First get the basics of comparison axes from the pre-start check for comparison flashcards, how to align rows and columns from the check for table-format flashcards, and the order for verifying AI answers from the check before using an AI study assistant, and you will not memorize the cards as they come. This article contains affiliate advertising (product links).
+Ask AI to "make a card of the difference between A and B" and a plausible comparison comes out right away. But if the viewpoints are mixed, if only differences are lined up at length, or if differences not in the source are added, you learn it in the wrong shape. First, getting the basics of comparison axes from [Before you make comparison flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-comparison-checklist/), how to align rows and columns from [What to check before making table-style flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-table-checklist/), and the order for verifying AI answers from [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) will keep you from memorizing the cards as they come out. This article contains affiliate advertising (product links).
 
 ## Check items before making
 
@@ -46,7 +46,7 @@ Always check AI's differences against the source. Verify numbers, conditions, ex
 
 When you have finished, look at the table alone and say it aloud, trying whether you can state the two differences and the commonality in your own words. If only one side comes out, if there are two or more differences, or if you cannot state the commonality, split the card or narrow the viewpoint again. Also check for duplicates of the same pair and cards left with old information, and decide the day you will look at them again.
 
-Related articles: the check items for making error-log cards with AI, the check items for making multiple-choice cards with AI, and the check items for making reverse (back-to-front) cards with AI are also worth a look.
+Related articles: [What to check when AI builds flashcards from an error log](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-error-log-checklist/), [What to check when AI makes multiple-choice cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-mcq-checklist/), and [What to check when AI makes reverse (back-to-front) cards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-reverse-checklist/) are also worth a look.
 
 ## Summary
 

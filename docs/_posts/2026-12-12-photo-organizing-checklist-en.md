@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-As photos multiply, free space on the phone shrinks and it takes longer to find the one you need. Deciding where to keep them and what to delete before installing an organizing app or cloud service helps you avoid deletions you can't undo. On a device used for work, photos may capture documents or contact details, so handle them carefully. For protecting the device and photos, see the smartphone security settings checklist; for storing work files, see [Cloud storage sharing checks](/sns-affiliate-loop/en/2026/12/11/cloud-storage-sharing-checklist/); and for thinking about backup destinations, see [Home NAS checks](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/).
+As photos multiply, free space on the phone shrinks and it takes longer to find the one you need. Deciding where to keep them and what to delete before installing an organizing app or cloud service helps you avoid deletions you can't undo. On a device used for work, photos may capture documents or contact details, so handle them carefully. For protecting the device and photos, see the [smartphone security settings checklist](/sns-affiliate-loop/en/2026/12/12/smartphone-security-settings-checklist/); for storing work files, see [Cloud storage sharing checks](/sns-affiliate-loop/en/2026/12/11/cloud-storage-sharing-checklist/); and for thinking about backup destinations, see [Home NAS checks](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/).
 
 ## Checks before you start
 

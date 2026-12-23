@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a projector in the space under a monitor riser frees up your desktop, but problems are common: the body doesn't fit, heat builds up, or fan vibration shakes the image. Comparing the riser's inside dimensions with the projector's actual measurements and the airflow around the spot before buying reduces rework after installation. For adjusting screen height, see the pre-purchase checks for a monitor stand; for thinking about exhaust heat, the pre-purchase checks for a ventilated monitor riser; and for how to measure width, see also the pre-purchase checks for a wide monitor riser. This article contains affiliate advertising (product links).
+Putting a projector in the space under a monitor riser frees up your desktop, but problems are common: the body doesn't fit, heat builds up, or fan vibration shakes the image. Comparing the riser's inside dimensions with the projector's actual measurements and the airflow around the spot before buying reduces rework after installation. For adjusting screen height, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for thinking about exhaust heat, [the pre-purchase checks for a ventilated monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-ventilated-checklist/); and for how to measure width, see also [the pre-purchase checks for a wide monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wide-checklist/). This article contains affiliate advertising (product links).
 
 ## What to check before you buy
 

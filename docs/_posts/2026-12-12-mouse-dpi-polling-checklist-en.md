@@ -38,7 +38,7 @@ Higher DPI does not mean higher precision - the cursor simply moves faster. Star
 4. Change only one item at a time, and compare before and after on the same task (dragging a window, drawing a slow circle, a 180-degree turn in game).
 5. Record the combination you like as a set of three - DPI + pointer speed + in-game sensitivity - so you can revert it.
 
-For the mouse's size and grip, the [mouse checklist](/sns-affiliate-loop/en/2026/12/11/mouse-checklist/) is also useful, and for comparing before replacing, the mouse selection for working from home.
+For the mouse's size and grip, the [mouse checklist](/sns-affiliate-loop/en/2026/12/11/mouse-checklist/) is also useful, and for comparing before replacing, the [mouse selection for working from home](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/).
 
 ## Easy-to-miss pitfalls
 

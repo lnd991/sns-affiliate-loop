@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Ask AI to "make a card for this term" and you may get a card with the term on the front and both the definition and an example on the back. It has a lot of information, but when you flip it you do not know what to answer, and you are left with only the feeling that you learned something. Definition and example play different roles, so agreeing how to separate them before having AI make cards reduces fixing later. This article contains affiliate advertising (product links).
 
-Before you start, get how to write definitions from the pre-start check for definition flashcards, and look at how to use examples in the pre-start check for flashcards using examples and the pre-start check for flashcards using non-examples, and you will see where to separate them. As with the AI study assistant check, the premise of not memorizing AI's answers as they are is also important.
+Before you start, getting how to write definitions from [Before you make definition flashcards: what to check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-definition-checklist/), and looking at how to use examples in [Before you make example-based flashcards: what to check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-example-checklist/) and [Before using non-examples in flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-non-example-checklist/), will show you where to separate them. As with [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), the premise of not memorizing AI's answers as they are is also important.
 
 ## Check items
 

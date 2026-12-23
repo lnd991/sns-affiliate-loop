@@ -53,7 +53,7 @@ If you are unsure about your microphone, check the PC microphone input and volum
 
 In your record, write the date, the sound practiced, whether it worked, and what you want to fix next. Look back after a week: if you stumble on the same sound repeatedly, switch to short material that covers only that sound; if it is stable, use longer sentences or move to another sound. After a month, compare with your first recording and separate what changed from what didn't.
 
-As a related article, the pre-start check for read-aloud study is also worth a look.
+As a related article, [the pre-start check for read-aloud study](/sns-affiliate-loop/en/2026/12/12/learning-read-aloud-checklist/) is also worth a look.
 
 ## Summary
 

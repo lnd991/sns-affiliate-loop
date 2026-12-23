@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20deck&t
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI to "make cards from this material" and you have a deck in no time. But if the subject area is too broad or cards with the same content are mixed in, review efficiency drops. Check how to divide decks with the pre-start check for organizing flashcard decks, how to make each card with the pre-start check for making flashcards, and how to work with AI with the AI study assistant check, and you will have fewer cards to fix later. This article contains affiliate advertising (product links).
+Ask AI to "make cards from this material" and you have a deck in no time. But if the subject area is too broad or cards with the same content are mixed in, review efficiency drops. Checking how to divide decks with [What to check before you start organizing your flashcard decks](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/), how to make each card with [What to check before you start making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and how to work with AI with [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) beforehand will leave you fewer cards to fix later. This article contains affiliate advertising (product links).
 
 ## Check items before building the deck
 
@@ -44,7 +44,7 @@ For difficulty, look separately at cards that are too easy and cards that are so
 
 Tags are markers for searching across decks. Tag subject, source (material name, chapter, page), and weak or frequent markers in the same format. Leaving the source and the date you checked it lets you trace back the original explanation when an answer looks doubtful later.
 
-Finally, review the whole deck. Check answers against the source, and verify numbers, dates, proper nouns, and the order of steps one by one. Mark cards you could not verify as "unconfirmed" and set them aside; do not mix them into what you learn. If you do not leave AI's sentences as they are but rewrite them once in your own words, that round trip becomes your first review. After you start using it, regularly review cards you get wrong, duplicates, and cards that are too easy, and prioritize the quality of each card over the count. The detailed review procedure is gathered in the check items for asking AI to review your flashcards.
+Finally, review the whole deck. Check answers against the source, and verify numbers, dates, proper nouns, and the order of steps one by one. Mark cards you could not verify as "unconfirmed" and set them aside; do not mix them into what you learn. If you do not leave AI's sentences as they are but rewrite them once in your own words, that round trip becomes your first review. After you start using it, regularly review cards you get wrong, duplicates, and cards that are too easy, and prioritize the quality of each card over the count. The detailed review procedure is gathered in [What to check when asking AI to review your flashcards](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-review-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to use your home NAS, remote desktop, VPN, game console or similar from outside while working from home, you consider port forwarding on your router. Port forwarding is a setting that sends traffic arriving from the internet to a fixed port on one specified device. First read [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) and the router admin settings checklist, and compare with the wider-exposure DMZ settings checklist to decide whether this method opens only the range you need.
+When you want to use your home NAS, remote desktop, VPN, game console or similar from outside while working from home, you consider port forwarding on your router. Port forwarding is a setting that sends traffic arriving from the internet to a fixed port on one specified device. First read [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) and the [router admin settings checklist](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/), and compare with the wider-exposure [DMZ settings checklist](/sns-affiliate-loop/en/2026/12/12/router-dmz-checklist/) to decide whether this method opens only the range you need.
 
 This article separates what to decide before configuring from what to check afterward. Screen labels differ by model, so read them as they appear in your manual.
 
@@ -50,7 +50,7 @@ For undoing, export the settings before changes and note the rule you add, scree
 
 If you lose the connection, get into the admin UI over a wired connection and revert to the previous settings. Changing one thing at a time makes troubleshooting easier.
 
-Related articles: Checklist before setting up port triggering; and Checklist before using smartphone tethering are also worth reviewing.
+Related articles: [Checklist before setting up port triggering](/sns-affiliate-loop/en/2026/12/12/router-port-triggering-checklist/), and [Checklist before using smartphone tethering](/sns-affiliate-loop/en/2026/12/12/mobile-tethering-checklist/).
 
 ## Summary
 
