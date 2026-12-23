@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-IPv6 passthrough is a setting where the router does not terminate IPv6 itself but passes IPv6 traffic from the ONU or upstream device through to LAN hosts as-is. When enabled, PCs and smartphones may receive the provider's global IPv6 address directly, and the router's firewall may not apply. Decide the purpose and how to revert before changing it. The router IPv6 settings checklist covers IPv6 settings overall, the IPv6 firewall checklist covers firewall settings, and the home network security checklist covers overall safety settings.
+IPv6 passthrough is a setting where the router does not terminate IPv6 itself but passes IPv6 traffic from the ONU or upstream device through to LAN hosts as-is. When enabled, PCs and smartphones may receive the provider's global IPv6 address directly, and the router's firewall may not apply. Decide the purpose and how to revert before changing it. [The router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers IPv6 settings overall, [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/) covers firewall settings, and [the home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) covers overall safety settings.
 
 ## Check items before starting
 
@@ -49,7 +49,7 @@ Take screenshots before working, export the settings, and note the PPPoE ID and 
 
 If it does not connect, check in the order: router restart, firmware, provider's recommended settings. Changing one thing at a time makes the cause easier to isolate.
 
-Related articles you can also check: the checklist before using 6to4, the checklist before using Teredo, and the checklist before using IPv6 anycast at home.
+Related articles you can also check: [the checklist before using 6to4](/sns-affiliate-loop/en/2026/12/12/router-ipv6-6to4-checklist/), [the checklist before using Teredo](/sns-affiliate-loop/en/2026/12/12/router-ipv6-teredo-checklist/), and [the checklist before using IPv6 anycast at home](/sns-affiliate-loop/en/2026/12/12/router-ipv6-anycast-checklist/).
 
 ## Summary
 

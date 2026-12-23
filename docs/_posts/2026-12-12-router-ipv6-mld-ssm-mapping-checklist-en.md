@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSM (Source-Specific Multicast) is a scheme for receiving not just a multicast group G but the pair with source S, (S,G), as a channel. In IPv6, MLDv2 carries the source list, and what actually gets stuck is checking "is the address suitable for SSM?" and "is the S-to-G mapping as intended?" For SSM basic terms, see [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/); for MLD overall, [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); and for router-to-router forwarding, IPv6 multicast routing checks; reading them together makes the connections clear.
+SSM (Source-Specific Multicast) is a scheme for receiving not just a multicast group G but the pair with source S, (S,G), as a channel. In IPv6, MLDv2 carries the source list, and what actually gets stuck is checking "is the address suitable for SSM?" and "is the S-to-G mapping as intended?" For SSM basic terms, see [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/); for MLD overall, [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); and for router-to-router forwarding, [IPv6 multicast routing checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/); reading them together makes the connections clear.
 
 ## SSM address range and structure
 

@@ -28,14 +28,14 @@ AI can shorten side-business work from taking orders to delivery and bookkeeping
 - Whether the contract restricts AI use
 - Whether you need to indicate that you used AI
 - Be able to explain how much a person revised it
-- For details, see the delivery check for AI deliverables
+- For details, see [the delivery check for AI deliverables](/sns-affiliate-loop/en/2026/12/13/ai-deliverable-disclosure-checklist/)
 
 ## 3. Check the contract and rights
 
 - Who owns the rights to generated material
 - Whether commercial use is allowed
 - The licenses for the material
-- For details, see the copyright checklist for work using AI
+- For details, see the [copyright checklist for work using AI](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/))
 
@@ -44,7 +44,7 @@ AI can shorten side-business work from taking orders to delivery and bookkeeping
 - Don't enter customer or confidential information
 - Use settings that don't train on your data
 - Separate accounts for work
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -54,15 +54,15 @@ AI can shorten side-business work from taking orders to delivery and bookkeeping
 - The difference between free tiers and paid plans
 - Cancel tools you don't use
 - Keep receipts
-- Review it regularly with the subscription audit
+- Review it regularly with the [subscription audit](/sns-affiliate-loop/en/2026/12/12/subscription-audit/)
 
 ## 6. Get invoicing and payment in order
 
 - Records of working time and deliverables
 - Creating estimates and invoices
-- Whether withholding tax applies (checking withholding tax)
-- Managing the business bank account (a business bank account)
-- Planning for the annual tax return (a freelancer's annual tax schedule)
+- Whether withholding tax applies ([checking withholding tax](/sns-affiliate-loop/en/2026/12/12/freelance-withholding-tax/))
+- Managing the business bank account ([a business bank account](/sns-affiliate-loop/en/2026/12/12/freelance-business-bank-account/))
+- Planning for the annual tax return ([a freelancer's annual tax schedule](/sns-affiliate-loop/en/2026/12/12/freelance-annual-tax-schedule/))
 
 ## 7. Manage your time
 
@@ -80,7 +80,7 @@ AI can shorten side-business work from taking orders to delivery and bookkeeping
 
 ## 9. Get documents in order for health insurance and pensions
 
-- National Health Insurance procedures (a freelancer's National Health Insurance)
+- National Health Insurance procedures ([a freelancer's National Health Insurance](/sns-affiliate-loop/en/2026/12/12/freelance-national-health-insurance/))
 - Documents for the annual tax return
 - Receipts for AI tool expenses
 
@@ -89,7 +89,7 @@ AI can shorten side-business work from taking orders to delivery and bookkeeping
 - Don't depend on one AI tool
 - Check changes to terms and prices regularly
 - Keep a way to do it by hand
-- Prepare for security incidents (first response)
+- Prepare for security incidents ([first response](/sns-affiliate-loop/en/2026/12/12/security-incident-first-response-checklist/))
 
 ## Summary
 

@@ -63,7 +63,7 @@ Before changing, record the target interface, S, G, app used, MLD version, SSM r
 
 Revert changes one at a time and note the date and setting values. First quit every tab and background process using the same group, and confirm the report is back to INCLUDE(S). Then restore the MLD version, SSM range and PIM mode to the recorded values, save, and if needed reboot the devices and reconnect devices. Recheck IPv6 address acquisition, joined groups and video playback, and capturing reports again to see whether record type and source are as intended helps prevent recurrence.
 
-A related article you can check as well: the checklist for checking Router Alert in MLDv2 SSM, the checklist for how MLDv2 report suppression works in SSM, and [the checklist for checking MLDv2 message checksums](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checksum-checklist/).
+A related article you can check as well: [the checklist for checking Router Alert in MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-router-alert-checklist/), [the checklist for how MLDv2 report suppression works in SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-suppress-checklist/), and [the checklist for checking MLDv2 message checksums](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checksum-checklist/).
 
 ## Summary
 

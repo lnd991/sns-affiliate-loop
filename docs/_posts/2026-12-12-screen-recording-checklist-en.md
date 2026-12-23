@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%97%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Screen recording starts with one button, but realizing after you finish that "there is no audio", "the text is unreadable", or "a notification was captured" means recording again. Lessons and online courses involve many short videos, so fixing your decisions up front makes things easier later. For how things look when sharing, see [Screen sharing safety check](/sns-affiliate-loop/en/2026/12/12/screen-sharing-safety-checklist/), and for editing the captured material [How to choose video editing software](not available yet) is also a useful reference.
+Screen recording starts with one button, but realizing after you finish that "there is no audio", "the text is unreadable", or "a notification was captured" means recording again. Lessons and online courses involve many short videos, so fixing your decisions up front makes things easier later. For how things look when sharing, see [Screen sharing safety check](/sns-affiliate-loop/en/2026/12/12/screen-sharing-safety-checklist/), and for editing the captured material [How to choose video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/) is also a useful reference.
 
 ## Decide the purpose and output format first
 

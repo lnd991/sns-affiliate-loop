@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-IPv6 communication relies on Neighbor Discovery (NDP), which resolves the actual MAC address from a destination IPv6 address, and on a cache that remembers the results temporarily. When something cannot connect, or only a particular device is unreachable, looking at the cache gives clues about whether the cause is on the host or the router side. The router IPv6 settings checklist covers IPv6 settings overall, the IPv6 router advertisement (RA) checklist covers RA handling, and the checklist before isolating home network trouble covers troubleshooting.
+IPv6 communication relies on Neighbor Discovery (NDP), which resolves the actual MAC address from a destination IPv6 address, and on a cache that remembers the results temporarily. When something cannot connect, or only a particular device is unreachable, looking at the cache gives clues about whether the cause is on the host or the router side. [The router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers IPv6 settings overall, [the IPv6 router advertisement (RA) checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/) covers RA handling, and [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/) covers troubleshooting.
 
 NDP combines what IPv4 splits into ARP and router discovery. It performs router discovery (RS/RA), address resolution (NS/NA), duplicate address detection and route redirection via ICMPv6. The cache (neighbor table) lists IPv6 addresses, the corresponding MAC addresses, the interface in use, and the state since the last confirmed response.
 
@@ -49,7 +49,7 @@ Deleting entries does not change the IPv6 addresses or settings themselves. The 
 5. After deleting, send `ping -6` to the gateway (Windows `ping -6 <address>`, macOS/Linux `ping6`) and let re-registration happen by reconnecting Wi-Fi or restarting.
 6. Check communication; if it does not improve, record the original state before changing settings and go back to isolating.
 
-Related articles you can also check: the checklist for investigating IPv6 "Neighbor Unreachable".
+Related articles you can also check: [the checklist for investigating IPv6 "Neighbor Unreachable"](/sns-affiliate-loop/en/2026/12/12/router-ipv6-neighbor-unreachable-checklist/).
 
 ## Summary
 

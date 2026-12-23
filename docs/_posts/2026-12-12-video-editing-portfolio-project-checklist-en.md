@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-When making a video work, deciding what to make before gathering material and opening the editing software reduces hesitation. For the order of learning, see the video editing learning plan check; for gathering material, choosing video editing practice material; and for finishing settings, video editing export settings.
+When making a video work, deciding what to make before gathering material and opening the editing software reduces hesitation. For the order of learning, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for gathering material, [choosing video editing practice material](/sns-affiliate-loop/en/2026/12/12/video-editing-practice-material-checklist/); and for finishing settings, [video editing export settings](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).
 
 The first thing to decide is the purpose. "Complete one piece as practice," "put it in a portfolio," and "show it to a client" change the time to spend and the standard for the finish. Once the purpose is decided, write out the length and subject. A three-minute travel video and a 30-second product introduction need different material and different operations. Starting with a short subject and going through the whole flow to completion makes it harder to stall midway.
 

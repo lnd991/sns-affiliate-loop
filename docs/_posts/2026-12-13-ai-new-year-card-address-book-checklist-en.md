@@ -69,7 +69,7 @@ An address book goes a little out of date every year. Reviewing it once before s
 - Who updates it
 - Who may view it
 - Who prints it
-- For details, see the checklist for putting family schedules into one calendar with AI
+- For details, see the [checklist for putting family schedules into one calendar with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-calendar-sharing-checklist/)
 
 ## 7. Prepare printing and design
 
@@ -105,7 +105,7 @@ An address book goes a little out of date every year. Reviewing it once before s
 - Don't upload the address book file as is
 - Generalize: "mostly relatives, about 100 cards"
 - Make sure training on your data is disabled
-- For storage, see also the checklist for deciding how a family manages passwords with AI
+- For storage, see also the [checklist for deciding how a family manages passwords with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-password-management-checklist/)
 
 ## 11. Review for next year
 

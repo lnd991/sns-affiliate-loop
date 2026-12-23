@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-With video editing, the more operations you learn, the harder it becomes to remember "how I did that before." Keeping a learning log helps you avoid repeating the same stumbling blocks and makes your practice progress visible. For the overall structure of learning, see the video editing learning plan check; for how to summarize notes, see [Taking notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/).
+With video editing, the more operations you learn, the harder it becomes to remember "how I did that before." Keeping a learning log helps you avoid repeating the same stumbling blocks and makes your practice progress visible. For the overall structure of learning, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for how to summarize notes, see [Taking notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/).
 
 A learning log does not need to be long diary-like prose. A few lines per practice session are enough: the date, the material used, the operation you learned, where you got stuck, and what to try next. Whether you can read it back later and reproduce the same situation decides whether the record is good or bad.
 
@@ -42,7 +42,7 @@ For the save location, in case of device failure or accidental deletion, check w
 
 If the format feels too heavy, reduce the fields. If you have days when you cannot write, go back to one line and resume; a record that continues beats a perfect record.
 
-Related articles you can also check: items to decide before splitting video editing work.
+Related articles you can also check: [items to decide before splitting video editing work](/sns-affiliate-loop/en/2026/12/12/video-editing-teamwork-checklist/).
 
 ## Summary
 

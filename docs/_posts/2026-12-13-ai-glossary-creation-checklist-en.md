@@ -99,7 +99,7 @@ A glossary is for reducing "what does this word mean in our company?" AI helps d
 - Why it changed
 - Retired terms
 - Review twice a year
-- For manuals, see the checklist for making work manuals with AI; for handovers, the checklist for making handover documents with AI; for training, the checklist for designing internal training with AI
+- For manuals, see [the checklist for making work manuals with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-manual-checklist/); for handovers, [the checklist for making handover documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-handover-documentation-checklist/); for training, [the checklist for designing internal training with AI](/sns-affiliate-loop/en/2026/12/13/ai-training-design-checklist/)
 
 ## Summary
 

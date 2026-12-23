@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C3TBLE+1UTA+25EKCY"
 affiliate_advertiser: "GOM Mix"
 ---
 
-It is safer to decide export settings at the stage when you decide how the video will be used, rather than choosing in a hurry after editing. For the overall picture when starting to learn, see the video editing learning plan; for the finished color, video editing color adjustment. If you check the audio format and how to think about loudness in the software's official help before exporting, you reduce failures where "only the audio is too quiet" after export.
+It is safer to decide export settings at the stage when you decide how the video will be used, rather than choosing in a hurry after editing. For the overall picture when starting to learn, see [the video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for the finished color, see [video editing color adjustment](/sns-affiliate-loop/en/2026/12/12/video-editing-color-grading-checklist/) as well. If you check the audio format and how to think about loudness in the software's official help before exporting, you reduce failures where "only the audio is too quiet" after export.
 
 The first thing to decide is where the video will be played. Posting to social media, embedding on a website, delivering to a client, and saving for yourself each require different numbers. The destination's official help often lists recommended values, so check once instead of guessing.
 
@@ -30,7 +30,7 @@ Before pressing the export button, note the following items.
 | File format | Is it a format the destination accepts, such as MP4? Have you confused it with the editing software's project format? |
 | File name and save location | Does the name show the date, purpose and version number? Is it saved somewhere other than the original project? |
 
-Match the resolution to the screen where it will finally be seen. Putting a widescreen video on a vertical platform creates big margins at the top and bottom. Exporting larger than the source resolution not only blurs the edges but also makes the file heavier. If you are making vertical video, setting the composition vertically early in editing makes it easier to judge what will be cut off right before export.
+Match the resolution to the screen where it will finally be seen. Putting a widescreen video on a vertical platform creates big margins at the top and bottom. Exporting larger than the source resolution not only blurs the edges but also makes the file heavier. If you are making vertical video, setting the composition vertically early in editing makes it easier to judge what will not be cut off right before export.
 
 Decide the frame rate by looking at both the source and the destination. Exporting 60fps material at 30fps makes motion less smooth, and padding the frame rate does not make it smoother either. Except for game footage or fast motion, matching the destination's recommendation is safe. If clips with different frame rates are mixed in the same project, unify them before export.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20Modbus%20%E3%82%A2%E3%83%8
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to handle Modbus devices (meters, PLCs, power meters, sensors and so on) from your laptop's USB-C port, you need a conversion adapter. Modbus includes Modbus RTU over serial lines and Modbus TCP over Ethernet, and most USB-C to Modbus adapters convert USB-C to serial such as RS485. Choosing by connector shape alone leads to mismatches: cannot connect to TCP devices, wiring does not match, communication drops. Before buying, line up the manuals for the device and adapter. For RS485 basics, see USB-C to RS485 adapter; for serial conversion in general, USB-C serial adapter; for adding ports, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/).
+When you want to handle Modbus devices (meters, PLCs, power meters, sensors and so on) from your laptop's USB-C port, you need a conversion adapter. Modbus includes Modbus RTU over serial lines and Modbus TCP over Ethernet, and most USB-C to Modbus adapters convert USB-C to serial such as RS485. Choosing by connector shape alone leads to mismatches: cannot connect to TCP devices, wiring does not match, communication drops. Before buying, line up the manuals for the device and adapter. For RS485 basics, see [USB-C to RS485 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs485-adapter-checklist/); for serial conversion in general, [USB-C serial adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for adding ports, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/).
 
 ## What to check before you buy
 

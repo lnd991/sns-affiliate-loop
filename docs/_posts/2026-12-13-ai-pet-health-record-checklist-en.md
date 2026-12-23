@@ -100,7 +100,7 @@ Remembering "when was the last visit and what did they say" every time is hard. 
 - Registration documents
 - Photos
 - Keep them in one folder
-- For details, see the checklist for organizing files with AI
+- For details, see the [checklist for organizing files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 ## 10. Share within the family
 

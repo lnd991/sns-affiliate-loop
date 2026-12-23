@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-IPv6 has "link-local addresses" that work only within the same line, without going out to the internet. Rows starting with `fe80::` fill the router admin screen and device address lists, which can be confusing when checking or configuring. Overall IPv6 settings are organized in the checklist before changing IPv6 settings on your router, address autogeneration in the checklist to confirm before enabling SLAAC, and reading the neighbor cache in the checklist for checking the IPv6 NDP cache.
+IPv6 has "link-local addresses" that work only within the same line, without going out to the internet. Rows starting with `fe80::` fill the router admin screen and device address lists, which can be confusing when checking or configuring. Overall IPv6 settings are organized in [the checklist before changing IPv6 settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), address autogeneration in [the checklist to confirm before enabling SLAAC](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/), and reading the neighbor cache in [the checklist for checking the IPv6 NDP cache](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ndp-cache-checklist/).
 
 ## Items to check
 

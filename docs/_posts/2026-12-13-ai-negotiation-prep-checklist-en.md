@@ -95,7 +95,7 @@ Negotiations are often decided by preparation more than by speaking style. Havin
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/), [METI Study Group on AI Business Operator Guidelines](https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/index.html))
 
-As related articles, you can also check [the checklist for preparing a one-on-one meeting with AI](/sns-affiliate-loop/en/2026/12/13/ai-one-on-one-meeting-prep-checklist/), the checklist for preparing to move out of a rental, and [the checklist for streamlining onboarding of new clients with AI](/sns-affiliate-loop/en/2026/12/13/ai-client-onboarding-checklist/).
+As related articles, you can also check [the checklist for preparing a one-on-one meeting with AI](/sns-affiliate-loop/en/2026/12/13/ai-one-on-one-meeting-prep-checklist/), [the checklist for preparing to move out of a rental](/sns-affiliate-loop/en/2026/12/13/ai-rental-move-out-checklist/), and [the checklist for streamlining onboarding of new clients with AI](/sns-affiliate-loop/en/2026/12/13/ai-client-onboarding-checklist/).
 
 ## Summary
 

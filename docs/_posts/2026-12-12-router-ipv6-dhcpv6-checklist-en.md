@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you hand out IPv6 addresses and DNS to devices, DHCPv6 is what works alongside router advertisements (RA). If you change settings without deciding which one hands out what, results will differ by device: some can't get an address, while on others only DNS fails to arrive. To sort out what to change, it also helps to read about IPv6 router advertisement (RA) checks, IPv6 DNS configuration checks, and [home network IP address planning checks](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/).
+When you hand out IPv6 addresses and DNS to devices, DHCPv6 is what works alongside router advertisements (RA). If you change settings without deciding which one hands out what, results will differ by device: some can't get an address, while on others only DNS fails to arrive. To sort out what to change, it also helps to read about [IPv6 router advertisement (RA) checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/), [IPv6 DNS configuration checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/), and [home network IP address planning checks](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/).
 
 ## Checks before you start
 
@@ -46,7 +46,7 @@ How to roll back is decided before the change. Record the original values, provi
 4. For a device that can't connect, isolate whether it is IPv6 only or IPv4 fails too, and whether it can't get an address or only DNS fails.
 5. If there is a problem, roll back and check connectivity after rebooting.
 
-Related articles you can check as well: the checklist before configuring stateless DHCPv6, the checklist before configuring a DHCPv6 relay, and the checklist before configuring static routes on the router.
+Related articles you can check as well: [the checklist before configuring stateless DHCPv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-stateless-checklist/), [the checklist before configuring a DHCPv6 relay](/sns-affiliate-loop/en/2026/12/12/router-ipv6-relay-checklist/), and [the checklist before configuring static routes on the router](/sns-affiliate-loop/en/2026/12/12/router-static-route-checklist/).
 
 ## Summary
 

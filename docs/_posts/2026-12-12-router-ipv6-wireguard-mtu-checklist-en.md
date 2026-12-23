@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-WireGuard is a UDP VPN that encrypts and wraps packets, so the usable size inside the tunnel shrinks. When the wrapped packet exceeds the path MTU, the handshake and small pings may work while only web page loading or file transfers stall. Also see the WireGuard over IPv6 checklist, the IPv6 MTU and MSS checklist, and the WireGuard split tunnel checks.
+WireGuard is a UDP VPN that encrypts and wraps packets, so the usable size inside the tunnel shrinks. When the wrapped packet exceeds the path MTU, the handshake and small pings may work while only web page loading or file transfers stall. Also see the [WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), the [IPv6 MTU and MSS checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-checklist/), and the [WireGuard split tunnel checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/).
 
 Overhead is the sum of the outer IP header, the 8 UDP bytes and the 32 WireGuard bytes. With an IPv6 outer header it is about 80 (40 + 8 + 32); with IPv4 about 60 (20 + 8 + 32). If the outer MTU is 1500, the inside is about 1420 for IPv6 and 1440 for IPv4. The wg-quick default of 1420 assumes an outer MTU of 1500, so it can be too large on PPPoE (1492) or mobile lines where the outer MTU is smaller. Set the upper limit as the outer MTU minus the overhead.
 
@@ -40,7 +40,7 @@ Change only one place at a time, and do not lower it too much. Too small reduces
 
 To revert, restore the recorded original MTU, restart, and check both small and large traffic and handshake refresh. When working remotely you might lose the connection, so prepare a local entry point or a setting that reverts on restart before changing.
 
-Related articles you can also check: the checklist before configuring WireGuard PersistentKeepalive, and the checklist for checking DNS leaks when connected via WireGuard.
+Related articles you can also check: [the checklist before configuring WireGuard PersistentKeepalive](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-keepalive-checklist/), and [the checklist for checking DNS leaks when connected via WireGuard](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-dns-leak-checklist/).
 
 ## Summary
 

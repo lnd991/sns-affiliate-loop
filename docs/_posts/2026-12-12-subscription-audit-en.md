@@ -39,7 +39,7 @@ If you delete or cancel the card first, billing may appear stopped while the con
 
 Save the cancellation date and time, service name, completion screen or receipt email, inquiry number, and the final amount to be billed in one folder. If no completion screen remains, note the operator's name and time. Put calendar notifications at "one week before renewal" and "two days before the free trial ends", and review the table quarterly. Totaling work and personal separately also gives freelancers an expense record as is. The bookkeeping flow is summarized in [Checklist before making freelance bookkeeping a habit](/sns-affiliate-loop/en/2026/12/12/freelance-bookkeeping-routine-checklist/), and expense categories in [What to check before categorizing freelance expenses](/sns-affiliate-loop/en/2026/12/12/freelance-expense-categorization-checklist/).
 
-Also worth reading: How to list tasks and prioritize them — from a list to the order to start
+Also worth reading: [How to list tasks and prioritize them — from a list to the order to start](/sns-affiliate-loop/en/2026/12/15/task-prioritization-method/)
 
 ## References
 

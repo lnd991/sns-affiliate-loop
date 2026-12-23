@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-MLD, which manages IPv6 multicast reception, has two versions: MLDv1 (RFC 2710) and MLDv2 (RFC 3810). Home devices often choose automatically and you rarely think about it, but if a router or switch admin screen has an "MLD Version" item, switching it can change video delivery or device discovery. Here we organize the differences, behavior in mixed environments, how to check, and how to revert. For basic terms see the IPv6 MLD checklist, for querier settings the IPv6 MLD querier checklist, and for the switch side the checklist before enabling IPv6 MLD snooping.
+MLD, which manages IPv6 multicast reception, has two versions: MLDv1 (RFC 2710) and MLDv2 (RFC 3810). Home devices often choose automatically and you rarely think about it, but if a router or switch admin screen has an "MLD Version" item, switching it can change video delivery or device discovery. Here we organize the differences, behavior in mixed environments, how to check, and how to revert. For basic terms see [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), for querier settings [the IPv6 MLD querier checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-querier-checklist/), and for the switch side [the checklist before enabling IPv6 MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/).
 
 ## Differences between MLDv1 and MLDv2
 

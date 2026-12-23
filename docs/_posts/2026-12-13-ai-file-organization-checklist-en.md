@@ -93,9 +93,9 @@ As files multiply, the time spent searching grows. AI helps with naming suggesti
 - At month end
 - When a project ends
 - Together with backups
-- For organizing notes, see the checklist for organizing notes with AI, and for digitizing documents, [the checklist for digitizing documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-document-digitization-checklist/)
+- For organizing notes, see [the checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/), and for digitizing documents, [the checklist for digitizing documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-document-digitization-checklist/)
 
-Related articles: the checklist for organizing requirements definitions with AI, the checklist for switching work tools with AI, the checklist for practicing work phone calls with AI, the checklist for retouching work photos with AI, and the checklist for red-teaming a work plan with AI are also worth checking.
+Related articles: [the checklist for organizing requirements definitions with AI](/sns-affiliate-loop/en/2026/12/13/ai-requirements-definition-checklist/), [the checklist for switching work tools with AI](/sns-affiliate-loop/en/2026/12/13/ai-tool-migration-checklist/), [the checklist for practicing work phone calls with AI](/sns-affiliate-loop/en/2026/12/13/ai-phone-call-practice-checklist/), [the checklist for retouching work photos with AI](/sns-affiliate-loop/en/2026/12/13/ai-photo-editing-checklist/), and [the checklist for red-teaming a work plan with AI](/sns-affiliate-loop/en/2026/12/13/ai-red-teaming-plan-checklist/) are also worth checking.
 
 ## Summary
 

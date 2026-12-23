@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20CAN%20FD%20%E3%82%A2%E3%83
 affiliate_advertiser: "Amazon"
 ---
 
-When you check automotive equipment, industrial machines, robots or microcontroller boards from a laptop, you use a USB-C to CAN adapter. But a "CAN compatible" label alone does not tell you whether it can handle CAN FD high-speed communication, whether it has a termination resistor, or whether there is a driver for your OS. With CAN FD, small differences in wiring or termination easily show up as communication errors, so checking before purchase is important. For CAN in general, see [CAN bus adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-can-bus-adapter-checklist/); for serial, USB-C serial adapter; for differential signals, [USB-C to RS485 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs485-adapter-checklist/).
+When you check automotive equipment, industrial machines, robots or microcontroller boards from a laptop, you use a USB-C to CAN adapter. But a "CAN compatible" label alone does not tell you whether it can handle CAN FD high-speed communication, whether it has a termination resistor, or whether there is a driver for your OS. With CAN FD, small differences in wiring or termination easily show up as communication errors, so checking before purchase is important. For CAN in general, see [CAN bus adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-can-bus-adapter-checklist/); for serial, [USB-C serial adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for differential signals, [USB-C to RS485 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs485-adapter-checklist/).
 
 ## The difference between CAN and CAN FD
 

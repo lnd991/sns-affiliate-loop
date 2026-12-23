@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When video does not play with SSM (Source-Specific Multicast), the join to the group itself may be working while only the "specified source" is out of sync with the actual source. Here we focus on how to read the source specification and on checks for when the source address changes. Reading this together with the MLDv2 SSM checklist, the checklist for managing MLDv2 SSM channel (S,G) state, and the IPv6 multicast routing check will help connect the pieces.
+When video does not play with SSM (Source-Specific Multicast), the join to the group itself may be working while only the "specified source" is out of sync with the actual source. Here we focus on how to read the source specification and on checks for when the source address changes. Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [the checklist for managing MLDv2 SSM channel (S,G) state](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-channel-checklist/), and [the IPv6 multicast routing check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/) will help connect the pieces.
 
 ## Check items
 
@@ -66,7 +66,7 @@ Revert changes one at a time, and note the date/time and setting values. If the 
 
 After saving, restart the device and recheck IPv6 address acquisition, joined groups and video playback. Capturing reports again and checking that the source list contains only the intended S helps prevent the same symptom from recurring.
 
-Related articles you can also check: the MLDv2 SSM and MTU checklist, the MLDv2 source-specific query and SSM response conditions checklist, the MLDv2 listener report under SSM checklist, and the MLDv2 report source address selection checklist.
+Related articles you can also check: [the MLDv2 SSM and MTU checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-mtu-checklist/), [the MLDv2 source-specific query and SSM response conditions checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-source-specific-checklist/), [the MLDv2 listener report under SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-listener-checklist/), and [the MLDv2 report source address selection checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-address-selection-checklist/).
 
 ## Summary
 

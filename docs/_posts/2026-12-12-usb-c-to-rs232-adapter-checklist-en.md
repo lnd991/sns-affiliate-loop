@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232C devices are still active in work-from-home environments too: router console connections, logging from instruments, controlling label printers and old machine tools. USB-C to RS-232C adapters look very similar but differ in supported signals, connector shape and whether they are isolated, so once you decide the device to connect, checking against its manual is the reliable approach. For serial connections in general, see USB-C serial adapter; if you want more ports, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); if the field device is RS-485, reading [USB-C to RS485 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs485-adapter-checklist/) together makes the differences between standards easier to grasp.
+RS-232C devices are still active in work-from-home environments too: router console connections, logging from instruments, controlling label printers and old machine tools. USB-C to RS-232C adapters look very similar but differ in supported signals, connector shape and whether they are isolated, so once you decide the device to connect, checking against its manual is the reliable approach. For serial connections in general, see [USB-C serial adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); if you want more ports, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); if the field device is RS-485, reading [USB-C to RS485 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs485-adapter-checklist/) together makes the differences between standards easier to grasp.
 
 ## What to check before you buy
 
@@ -36,7 +36,7 @@ For "drivers", since some models are not recognized just by plugging in, check t
 
 When it arrives, first plug only the adapter into the PC without the device, and check whether it is recognized as a device. If not, check whether the driver is installed and whether the USB-C port supports data communication. Next, open your communication software and short TX and RX to see whether the characters you send come back as they are, isolating whether the adapter alone can send and receive. When connecting to the device, wire with the power off and set baud rate, data bits, parity, stop bits and flow control to the same values as the device. For garbled text, check baud rate and parity; for send-only failures, check swapped TX/RX and common GND. If it does not work, use the chip model number to narrow the cause with the official driver and diagnostic tools.
 
-Related articles: [USB-C to RS-423 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs423-adapter-checklist/), USB-C to RS-530 adapter, [USB-C to Profibus adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-profibus-adapter-checklist/).
+Related articles: [USB-C to RS-423 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs423-adapter-checklist/), [USB-C to RS-530 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs530-adapter-checklist/), [USB-C to Profibus adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-profibus-adapter-checklist/).
 
 ## Summary
 

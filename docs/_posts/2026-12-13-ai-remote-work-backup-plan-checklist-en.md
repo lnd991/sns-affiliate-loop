@@ -89,6 +89,7 @@ A backup is useless if you only make it. What matters is confirming that you can
 - Things you would mind being seen
 - Retention period
 - Rules for deleting
+- For details, see the [checklist for deciding how a family manages passwords with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-password-management-checklist/)
 
 ## 9. What to ask AI
 
@@ -106,7 +107,7 @@ A backup is useless if you only make it. What matters is confirming that you can
 - Don't include passwords or recovery codes
 - Generalize it, like "work documents, weekly, cloud and external drive"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review every six months
 

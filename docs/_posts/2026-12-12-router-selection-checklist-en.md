@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When home Wi-Fi feels slow or old, you consider replacing it, but choosing by model number and price alone tends to end in "it won't connect" or "I have to redo the settings from scratch". First check the current router's admin screen and your contract, write out the features you need, and then narrow the candidates. If you want to rethink placement, see [What to check for your home Wi-Fi router's placement](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/); to cover multiple rooms, the mesh Wi-Fi pre-installation checklist; if connections drop, the Wi-Fi interference checklist.
+When home Wi-Fi feels slow or old, you consider replacing it, but choosing by model number and price alone tends to end in "it won't connect" or "I have to redo the settings from scratch". First check the current router's admin screen and your contract, write out the features you need, and then narrow the candidates. If you want to rethink placement, see [What to check for your home Wi-Fi router's placement](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/); to cover multiple rooms, the [mesh Wi-Fi pre-installation checklist](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/); if connections drop, the [Wi-Fi interference checklist](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/).
 
 Deciding up front whether the current settings can be moved to the new device reduces rework after purchase.
 
@@ -56,7 +56,7 @@ Compare not just the body price but whether it is purchased or rented, the contr
 
 When it arrives, first check that settings migrated and that each device connects to the intended band. Compare speed at the same place and time of day, wired versus wireless. If an old device cannot connect, check whether 2.4 GHz is enabled. Using it for a few days and noting whether it drops at switchover times such as the evening helps you review placement and settings.
 
-Related articles: the checklist for choosing between a pocket Wi-Fi and a home router is also available.
+Related articles: [the checklist for choosing between a pocket Wi-Fi and a home router](/sns-affiliate-loop/en/2026/12/13/pocket-wifi-vs-home-router-checklist/) is also available.
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-Symptoms like only some SSM sources being received or router (S,G) entries missing can be caused by MLDv2 messages not fitting the link MTU. Related: [MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [MLDv2 queries and SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-max-response-checklist/) and IPv6 MTU/MSS.
+Symptoms like only some SSM sources being received or router (S,G) entries missing can be caused by MLDv2 messages not fitting the link MTU. Related: [MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [MLDv2 queries and SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-query-checklist/) and [IPv6 MTU/MSS](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-checklist/).
 
 ## What is MTU (the range that affects MLD)
 
@@ -61,7 +61,7 @@ Before changing, record the MTU, MLD version, S and G, app used, MRC and QRV.
 
 If you changed MTU or MLD settings, restore the recorded values one at a time, save, and reboot the devices. After reconnecting, recheck IPv6 address acquisition, `ping -6 ff02::1%<interface>`, joined groups and video playback, and capture again to check for omissions.
 
-A related article you can check as well: [the checklist for checking querier election and SSM in MLDv2](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-querier-checklist/), [the checklist for checking the maximum response code and SSM responses in MLDv2](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-max-response-checklist/), [the checklist for checking MLDv2 listener reports in SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-listener-checklist/), [the checklist for checking the interface number (zone ID) in MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-interface-index-checklist/), the SSM check checklist when MLDv1 and MLDv2 coexist, and [the checklist for when ASM and SSM are mixed in MLDv2](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-asm-checklist/).
+A related article you can check as well: [the checklist for checking querier election and SSM in MLDv2](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-querier-checklist/), [the checklist for checking the maximum response code and SSM responses in MLDv2](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-max-response-checklist/), [the checklist for checking MLDv2 listener reports in SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-listener-checklist/), [the checklist for checking the interface number (zone ID) in MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-interface-index-checklist/), [the SSM check checklist when MLDv1 and MLDv2 coexist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-query-version-checklist/), and [the checklist for when ASM and SSM are mixed in MLDv2](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-asm-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you specify the part after `%` in `fe80::1%12` or `fe80::1%eth0` for an SSM join or a ping check, you may wonder "what does this number point to?" and "why is it different on another device?" MLDv2 basics are in [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/); ping cautions in the notes on using ping for reachability checks with MLDv2 SSM; and link-local basics in [the checklist for checking IPv6 link-local addresses](/sns-affiliate-loop/en/2026/12/12/router-ipv6-link-local-checklist/); reading them together makes the connections clear.
+When you specify the part after `%` in `fe80::1%12` or `fe80::1%eth0` for an SSM join or a ping check, you may wonder "what does this number point to?" and "why is it different on another device?" MLDv2 basics are in [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/); ping cautions in [the notes on using ping for reachability checks with MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-ssm-ping-checklist/); and link-local basics in [the checklist for checking IPv6 link-local addresses](/sns-affiliate-loop/en/2026/12/12/router-ipv6-link-local-checklist/); reading them together makes the connections clear.
 
 ## Specification and checking by OS
 
@@ -26,7 +26,7 @@ When you specify the part after `%` in `fe80::1%12` or `fe80::1%eth0` for an SSM
 
 A link-local address starting with `fe80::` can exist on multiple interfaces with the same address. The zone ID (scope ID) supplements "which interface's fe80::1." RFC 4007 specifies that scoped addresses such as link-local addresses need a zone. In sockets this is `sin6_scope_id`, and implementations put the interface number or name in it.
 
-The zone ID is different from the multicast address scope value (the "2" in `ff32::`). What the value means is organized in the checklist for checking multicast address scope in MLDv2 SSM.
+The zone ID is different from the multicast address scope value (the "2" in `ff32::`). What the value means is organized in [the checklist for checking multicast address scope in MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-scope-checklist/).
 
 ## Windows' % number
 

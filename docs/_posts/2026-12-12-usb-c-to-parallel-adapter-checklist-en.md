@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%91%E3%83%A9%E3%83%A
 affiliate_advertiser: "Amazon"
 ---
 
-There are times when you want to use a device connected through a parallel port (IEEE 1284) — an old printer, a measuring instrument and so on — on a USB-C-only laptop. USB-C to parallel adapters look similar but differ in supported standards and driver availability, so after buying you get mismatches: "not recognized" or "printout is garbled". If you want more peripheral ports, see [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for choosing the printer itself, [printer selection for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/); for serial connections, USB-C serial adapter.
+There are times when you want to use a device connected through a parallel port (IEEE 1284) — an old printer, a measuring instrument and so on — on a USB-C-only laptop. USB-C to parallel adapters look similar but differ in supported standards and driver availability, so after buying you get mismatches: "not recognized" or "printout is garbled". If you want more peripheral ports, see [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for choosing the printer itself, [printer selection for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/); for serial connections, [USB-C serial adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## What to check before you buy
 

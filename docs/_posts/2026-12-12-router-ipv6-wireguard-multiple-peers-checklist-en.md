@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Connecting a single device takes little configuration, but as peers multiply (laptop, phone, office router), it becomes easy to lose track of what was written where. The WireGuard over IPv6 checklist covers the basics, the AllowedIPs checks cover route ranges, and the site-to-site checks cover connecting sites.
+Connecting a single device takes little configuration, but as peers multiply (laptop, phone, office router), it becomes easy to lose track of what was written where. The [WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/) covers the basics, the [AllowedIPs checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-allowedips-checklist/) cover route ranges, and the [site-to-site checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-site-to-site-checklist/) cover connecting sites.
 
 The first decision in multi-peer management is how to hold keys. WireGuard identifies peers by public key, so copying one private key to several devices means a single loss forces you to redo everything. Create a key pair per device and keep a mapping of public key, device name, role and tunnel address. A peer you no longer need can be detached simply by removing its public key entry from the hub's configuration.
 
@@ -40,7 +40,7 @@ Add only one device at a time. Before adding, note the handshake times and trans
 
 To revert, keep the pre-change config file and `wg showconf` output. `wg-quick down` stops the routes along with the tunnel, so during isolation the reliable approach is to restore the original file and reapply it. When configuring remotely, decide in advance on a contact person and a recovery entry point so you cannot get locked out.
 
-Related articles you can also check: the WireGuard client configuration checks, the whole-LAN access checks, and the WireGuard peer configuration checklist.
+Related articles you can also check: [the WireGuard client configuration checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-client-checklist/), [the whole-LAN access checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-lan-access-checklist/), and [the WireGuard peer configuration checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-peer-config-checklist/).
 
 ## Summary
 

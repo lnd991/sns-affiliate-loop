@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you use multicast for IPv6 video delivery or device discovery, the router admin screen may show items like "MLD proxy" or "IGMP/MLD proxy." An MLD proxy aggregates downstream devices' joins to wanted groups and passes them upstream, and duplicates multicast arriving from upstream to the downstream interfaces that need it. We organize what to look at before and after configuring it together with [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), [the checklist before configuring an IGMP/MLD proxy for IPv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-igmp-proxy-checklist/), and the checklist before enabling MLD snooping.
+When you use multicast for IPv6 video delivery or device discovery, the router admin screen may show items like "MLD proxy" or "IGMP/MLD proxy." An MLD proxy aggregates downstream devices' joins to wanted groups and passes them upstream, and duplicates multicast arriving from upstream to the downstream interfaces that need it. We organize what to look at before and after configuring it together with [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), [the checklist before configuring an IGMP/MLD proxy for IPv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-igmp-proxy-checklist/), and [the checklist before enabling MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/).
 
 ## What is an MLD proxy
 

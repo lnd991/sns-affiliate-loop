@@ -94,7 +94,7 @@ An inquiry form is the first point of contact for the other person. If there are
 - The share of people who abandon mid-entry
 - Types of inquiries
 - Time taken to reply
-- Frequent questions go to the checklist for creating an FAQ page with AI
+- Frequent questions go to the [checklist for creating an FAQ page with AI](/sns-affiliate-loop/en/2026/12/13/ai-faq-page-checklist/)
 - Review the fields and wording regularly
 
 ## Summary

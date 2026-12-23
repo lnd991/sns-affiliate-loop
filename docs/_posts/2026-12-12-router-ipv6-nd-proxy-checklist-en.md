@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-The IPv6 ND proxy (Neighbor Discovery proxy) is a feature to consider when you want home devices to use the address assigned from upstream as-is. When the ONT hands out only one prefix and prefix delegation (PD) is unavailable, it is an option for passing IPv6 without NAT. Because it is tightly coupled with RA and PD, first sort out what you are changing. For router advertisements see the IPv6 RA checks, for address distribution the prefix delegation (PD) checks, and for double routers the bridge mode checks.
+The IPv6 ND proxy (Neighbor Discovery proxy) is a feature to consider when you want home devices to use the address assigned from upstream as-is. When the ONT hands out only one prefix and prefix delegation (PD) is unavailable, it is an option for passing IPv6 without NAT. Because it is tightly coupled with RA and PD, first sort out what you are changing. For router advertisements see [the IPv6 RA checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/), for address distribution [the prefix delegation (PD) checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-prefix-delegation-checklist/), and for double routers [the bridge mode checks](/sns-affiliate-loop/en/2026/12/12/router-bridge-mode-checklist/).
 
 The ND proxy bridges Neighbor Discovery (NS/NA) between interfaces so that LAN hosts can hold the upstream prefix and still resolve the gateway. Unlike a bridge, which passes whole frames, it relays only Neighbor Discovery. Because devices are directly visible on the upstream line, also check the upstream firewall and the terms of your contract.
 

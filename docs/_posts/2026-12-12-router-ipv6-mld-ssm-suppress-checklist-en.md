@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When two hosts receive the same (S,G) but you only see one report, suspect report suppression. However, MLDv2 and SSM handle this differently from MLDv1. For the basics, see the IPv6 MLD checklist; for an overview of suppression, see the IPv6 MLD report suppression checklist.
+When two hosts receive the same (S,G) but you only see one report, suspect report suppression. However, MLDv2 and SSM handle this differently from MLDv1. For the basics, see [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for an overview of suppression, see [the IPv6 MLD report suppression checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-report-suppression-checklist/).
 
 ## What is report suppression
 

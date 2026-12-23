@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B9%E3%82%AD
 affiliate_advertiser: "Amazon"
 ---
 
-Many field devices communicate over RS-232 (serial): handheld scanners, fixed readers, scanners built into label printers, and more. When connecting one to a laptop with only USB-C ports, it doesn't necessarily work just by inserting an adapter; you need to check the scanner's communication settings and the PC's port first. For the general idea of USB-C to RS-232 conversion, see the guide to choosing a USB-C to RS-232 cable; for digitizing scanned documents, see the checklist for [document scanner apps](/sns-affiliate-loop/en/2026/12/12/document-scanner-app-checklist/); for printing the output, see the guide to [choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/).
+Many field devices communicate over RS-232 (serial): handheld scanners, fixed readers, scanners built into label printers, and more. When connecting one to a laptop with only USB-C ports, it doesn't necessarily work just by inserting an adapter; you need to check the scanner's communication settings and the PC's port first. For the general idea of USB-C to RS-232 conversion, see the [guide to choosing a USB-C to RS-232 cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for digitizing scanned documents, see the checklist for [document scanner apps](/sns-affiliate-loop/en/2026/12/12/document-scanner-app-checklist/); for printing the output, see the guide to [choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/).
 
 ## What to check before buying
 

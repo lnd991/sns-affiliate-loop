@@ -84,7 +84,7 @@ Internal links are a mechanism that makes it easier for readers to move to the n
 - Duplicate links
 - The content of the link targets
 - Readability on a smartphone
-- For fact-checking, see the Checklist for fact-checking AI output
+- For fact-checking, see the [Checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 - For writing articles in general, see the [Checklist for writing blog articles with AI](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/)
 
 ## 10. Review regularly

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=kitchen%20scale&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Weighing documents or parcels before you send them saves the trouble of adding extra stamps or postage later. With a scale, usability changes depending on whether what you weigh matches its range and display units, so before setting it down, write out what you plan to weigh. For organizing documents, see envelopes before you buy; for sending fragile items, see cushion envelopes before you buy. This article contains affiliate advertising (product links).
+Weighing documents or parcels before you send them saves the trouble of adding extra stamps or postage later. With a scale, usability changes depending on whether what you weigh matches its range and display units, so before setting it down, write out what you plan to weigh. For organizing documents, see [envelopes before you buy](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/); for sending fragile items, see [cushion envelopes before you buy](/sns-affiliate-loop/en/2026/12/11/cushion-envelope-checklist/). This article contains affiliate advertising (product links).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-For practice material, the shortcut is to judge first whether it will be usable for editing practice later, rather than collecting a lot of it. Decide the order of learning in the video editing learning plan check, and for combining it with teaching material, see choosing video editing learning resources. When gathering footage to insert into the main edit, the B-roll check also helps.
+For practice material, the shortcut is to judge first whether it will be usable for editing practice later, rather than collecting a lot of it. Decide the order of learning in [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/), and for combining it with teaching material, see [choosing video editing learning resources](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-resources-checklist/). When gathering footage to insert into the main edit, [the B-roll check](/sns-affiliate-loop/en/2026/12/12/video-editing-broll-checklist/) also helps.
 
 Once you start looking for material, you want to save every file labeled free. But if you later wonder "can I use this footage" or "which material was for which practice," you have no time left for the editing itself. Before downloading, decide what it is for and how far you will use it.
 

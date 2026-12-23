@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20Mini%20DIN8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-8-pin mini-DIN looks the same, but the signal assignments differ by device. Don't choose a USB-C to RS-232 adapter by shape alone; check the signal standard and pinout in the device manual. For the checkpoints for 8-pin mini-DIN, see the pre-purchase checklist for mini-DIN (8-pin) adapters; for the basics of serial conversion, see the pre-purchase checklist for serial conversion adapters; for keeping a record of router settings, see the router admin screen checklist.
+8-pin mini-DIN looks the same, but the signal assignments differ by device. Don't choose a USB-C to RS-232 adapter by shape alone; check the signal standard and pinout in the device manual. For the checkpoints for 8-pin mini-DIN, see the [pre-purchase checklist for mini-DIN (8-pin) adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-mini-checklist/); for the basics of serial conversion, see the [pre-purchase checklist for serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for keeping a record of router settings, see the [router admin screen checklist](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 ## The six items to write out before buying
 

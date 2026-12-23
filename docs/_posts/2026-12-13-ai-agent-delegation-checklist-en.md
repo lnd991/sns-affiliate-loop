@@ -42,7 +42,7 @@ An AI agent can carry out several steps at once, such as researching, drafting a
 - Do not put in customer information
 - Settings that opt out of training
 - Retention period
-- For details, see the checklist for using AI chat safely at work and data anonymization
+- For details, see [the checklist for using AI chat safely at work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and [data anonymization](/sns-affiliate-loop/en/2026/12/13/ai-data-anonymization-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -74,7 +74,7 @@ An AI agent can carry out several steps at once, such as researching, drafting a
 - Numbers
 - File contents
 - Compare with the original data
-- For details, see the checklist for fact-checking AI output
+- For details, see [the checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 9. Review regularly
 
@@ -88,7 +88,7 @@ An AI agent can carry out several steps at once, such as researching, drafting a
 - Tools that may be used
 - How to record
 - Contact in case of an incident
-- For details, see the checklist for deciding AI usage rules for remote work
+- For details, see [the checklist for deciding AI usage rules for remote work](/sns-affiliate-loop/en/2026/12/13/ai-workplace-rules-checklist/)
 - Users are responsible for operations that happen under their own account ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/))
 
 ## Summary
@@ -99,7 +99,7 @@ An AI agent can carry out several steps at once, such as researching, drafting a
 - Decide how to stop and recover
 - Verify output and review permissions regularly
 
-Also worth reading: How to ask when an AI answer is too long, How to split work you delegate to AI and work you do not, Judgment on work you must not delegate to AI: criteria for deciding the scope to delegate
+Also worth reading: [How to ask when an AI answer is too long](/sns-affiliate-loop/en/2026/12/15/iteration-177-ai-answer-too-long/), [How to split work you delegate to AI and work you do not](/sns-affiliate-loop/en/2026/12/15/iteration-185-ai-good-bad-tasks/), [Judgment on work you must not delegate to AI: criteria for deciding the scope to delegate](/sns-affiliate-loop/en/2026/12/15/iteration-181-ai-not-delegate/)
 
 ## References
 

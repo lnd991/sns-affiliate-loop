@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 For e-Tax tax filing, Mynaportal, and various electronic applications, you sometimes need to read the electronic certificate stored on a My Number Card. Not just any IC card reader with USB-C will do; checking supported cards, reading method, OS and driver, uses, security, and price before purchase helps avoid the disappointment of "it doesn't work" after it arrives.
 
-First, write out the card and service you will use. What you need differs depending on whether it is a My Number Card, an old Basic Resident Register card, or a different IC card such as a transit IC card. To use it with the Public Personal Authentication Service (JPKI), the reader must support JPKI. For tax filing preparation, see the pre-purchase checklist for tax filing preparation; for PIN management, see the pre-purchase checklist for password manager apps. Since the purpose differs from reading SD cards, sorting out how to use it alongside the USB-C card reader guide avoids confusion.
+First, write out the card and service you will use. What you need differs depending on whether it is a My Number Card, an old Basic Resident Register card, or a different IC card such as a transit IC card. To use it with the Public Personal Authentication Service (JPKI), the reader must support JPKI. For tax filing preparation, see the [pre-purchase checklist for tax filing preparation](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/); for PIN management, see the [pre-purchase checklist for password manager apps](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/). Since the purpose differs from reading SD cards, sorting out how to use it alongside the [USB-C card reader guide](/sns-affiliate-loop/en/2026/12/12/usb-c-card-reader-checklist/) avoids confusion.
 
 ## What to check before buying
 
@@ -38,7 +38,7 @@ For "supported cards," check the manufacturer and model number in the "list of I
 
 When it arrives, before the actual procedure, try reading in a situation where failure wouldn't matter, such as logging in to Mynaportal. Confirm up to card orientation, driver recognition, and PIN entry, and if it doesn't work, isolate with another USB port or cable. USB-C plugs either way, but it may not be recognized through a hub, so first connect directly to the PC's own port.
 
-As a related article, you can also check the guide to choosing a USB-C NFC reader (supported standards, read/write capability, supported OS and driver, uses, security, price).
+As a related article, you can also check the [guide to choosing a USB-C NFC reader (supported standards, read/write capability, supported OS and driver, uses, security, price)](/sns-affiliate-loop/en/2026/12/12/usb-c-to-nfc-reader-checklist/).
 
 ## Summary
 

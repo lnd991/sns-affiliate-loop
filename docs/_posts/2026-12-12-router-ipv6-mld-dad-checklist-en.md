@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-In IPv6, duplicate address detection (DAD) runs before an address is used, checking "is the same address already in use elsewhere?" If DAD stops, addresses aren't assigned, or communication stays unstable because of duplicates, so it is worth checking whenever you change multicast settings. MLD basics are in [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), the neighbor table in the checklist for checking the IPv6 NDP cache, and address autogeneration in the checklist to confirm before enabling SLAAC.
+In IPv6, duplicate address detection (DAD) runs before an address is used, checking "is the same address already in use elsewhere?" If DAD stops, addresses aren't assigned, or communication stays unstable because of duplicates, so it is worth checking whenever you change multicast settings. MLD basics are in [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), the neighbor table in [the checklist for checking the IPv6 NDP cache](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ndp-cache-checklist/), and address autogeneration in [the checklist to confirm before enabling SLAAC](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/).
 
 ## What is DAD
 
@@ -23,13 +23,13 @@ DAD is performed before assignment for any unicast address obtained via SLAAC, D
 
 DAD's NS is sent not to a broadcast but to the solicited-node multicast address (`ff02::1:ff00:0/104` with the target address's low 24 bits loaded into the low 24 bits, RFC 4291). Devices join this group and send MLD reports, and switches doing MLD snooping use those reports to forward to the target port (RFC 4862).
 
-In other words, when MLD reports don't arrive, are suppressed, or group information expires, the switch can't forward NS or NA, and DAD may wrongly conclude "no duplicate." Conversely, if only the NA from the destination device arrives, it is judged a "duplicate." On wireless, even a single lost packet can cause a misjudgment, so enhancements such as Enhanced DAD (RFC 7527) have been proposed. Switch-side settings are organized in the checklist before enabling IPv6 MLD snooping, and the querier role in the checklist for checking the IPv6 MLD querier.
+In other words, when MLD reports don't arrive, are suppressed, or group information expires, the switch can't forward NS or NA, and DAD may wrongly conclude "no duplicate." Conversely, if only the NA from the destination device arrives, it is judged a "duplicate." On wireless, even a single lost packet can cause a misjudgment, so enhancements such as Enhanced DAD (RFC 7527) have been proposed. Switch-side settings are organized in [the checklist before enabling IPv6 MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/), and the querier role in [the checklist for checking the IPv6 MLD querier](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-querier-checklist/).
 
 ## When DAD fails
 
 When "Duplicate" is displayed, first suspect that it really is duplicated. Typical examples: the same fixed address configured twice, cloned virtual machines, overlapping DHCPv6 reservations, USB-LAN adapters or used devices sharing the same MAC address, or a clash with the router's own address.
 
-On the other hand, if it fails when there is no duplicate, or succeeds when there is one (communication breaks later), suspect the multicast path. This includes MLD snooping dropping unknown groups, expiry due to a missing querier, report suppression, fast leave, firewalls or ACLs dropping ICMPv6 NS/NA (types 135/136), Wi-Fi client isolation, and multicast-to-unicast conversion. For how to let ICMPv6 through, also see the checklist for checking the IPv6 ICMP filter.
+On the other hand, if it fails when there is no duplicate, or succeeds when there is one (communication breaks later), suspect the multicast path. This includes MLD snooping dropping unknown groups, expiry due to a missing querier, report suppression, fast leave, firewalls or ACLs dropping ICMPv6 NS/NA (types 135/136), Wi-Fi client isolation, and multicast-to-unicast conversion. For how to let ICMPv6 through, also see [the checklist for checking the IPv6 ICMP filter](/sns-affiliate-loop/en/2026/12/12/router-ipv6-icmp-filter-checklist/).
 
 ## Isolation guide
 

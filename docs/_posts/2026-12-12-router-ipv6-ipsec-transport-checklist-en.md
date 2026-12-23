@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-Transport mode is a scheme that protects communication between two devices (host to host): the original IPv6 header remains, and an AH or ESP header is inserted before upper-layer protocols such as TCP, UDP and ICMPv6. Tunnel mode, which wraps the whole packet in a new header, is what site-to-site VPNs use. For general preparation before configuring, see checks before using IPsec over IPv6; for narrowing ICMPv6, [checks before changing the IPv6 ICMP filter](/sns-affiliate-loop/en/2026/12/12/router-ipv6-icmp-filter-checklist/); and for whole-home policy, [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
+Transport mode is a scheme that protects communication between two devices (host to host): the original IPv6 header remains, and an AH or ESP header is inserted before upper-layer protocols such as TCP, UDP and ICMPv6. Tunnel mode, which wraps the whole packet in a new header, is what site-to-site VPNs use. For general preparation before configuring, see [checks before using IPsec over IPv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ipsec-checklist/); for narrowing ICMPv6, [checks before changing the IPv6 ICMP filter](/sns-affiliate-loop/en/2026/12/12/router-ipv6-icmp-filter-checklist/); and for whole-home policy, [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
 
 ## The difference between AH and ESP
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%9F%E3%83%8B
 affiliate_advertiser: "Amazon"
 ---
 
-8-pin mini-DIN connectors look the same but have different signal assignments depending on the device. In particular, the round serial port on old Macs is RS-422, not RS-232, so an adapter that only matches the connector shape won't connect. The basics of RS-232 conversion are organized in the guide to choosing a USB-C to RS-232 conversion adapter, and serial connections in general in the guide to choosing a USB-C serial conversion adapter. If you want to keep a record before connecting to a router and changing settings, the checklist for checking initial settings in a router's admin screen is also useful.
+8-pin mini-DIN connectors look the same but have different signal assignments depending on the device. In particular, the round serial port on old Macs is RS-422, not RS-232, so an adapter that only matches the connector shape won't connect. The basics of RS-232 conversion are organized in the [guide to choosing a USB-C to RS-232 conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/), and serial connections in general in the [guide to choosing a USB-C serial conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/). If you want to keep a record before connecting to a router and changing settings, the [checklist for checking initial settings in a router's admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/) is also useful.
 
 ## What to check before buying
 

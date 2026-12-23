@@ -27,7 +27,7 @@ Replies to reviews are read not only by the person who wrote them but also by pe
 - Don't include the buyer's name, order number or address
 - Remove anything from the review text that identifies an individual
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 3. Verify the facts
 
@@ -64,7 +64,7 @@ Replies to reviews are read not only by the person who wrote them but also by pe
 - Don't reply; record it and consult your manager or a lawyer
 - If you feel in danger, report it to the police
 - Use the platform's reporting feature too
-- For details, see the checklist for drafting complaint responses with AI
+- For details, see the [checklist for drafting complaint responses with AI](/sns-affiliate-loop/en/2026/12/13/ai-complaint-response-checklist/)
 
 ## 7. Don't reveal personal information
 
@@ -93,9 +93,9 @@ Replies to reviews are read not only by the person who wrote them but also by pe
 
 ## 10. Use it for improvement
 
-- Fix the product description (checklist for creating product descriptions with AI)
+- Fix the product description ([checklist for creating product descriptions with AI](/sns-affiliate-loop/en/2026/12/13/ai-product-description-checklist/))
 - Change the packaging or shipping
-- Add to the FAQ (checklist for creating a FAQ page with AI)
+- Add to the FAQ ([checklist for creating a FAQ page with AI](/sns-affiliate-loop/en/2026/12/13/ai-faq-page-checklist/))
 - Share the replies with the person in charge
 - Mention the improvement in your next reply
 

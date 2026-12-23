@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-With a video editing request, how much you can ask before giving a quote changes how many revisions come later. If you move the client's words straight into the work, you may have to redo it because of a length or format mismatch, or the deadline may slip because the material is not all there. If the script is already decided, see the checks before writing a video script; for contract terms, the pre-contract checklist for freelancers; and if you are about to learn editing, the video editing learning plan is also worth reading.
+With a video editing request, how much you can ask before giving a quote changes how many revisions come later. If you move the client's words straight into the work, you may have to redo it because of a length or format mismatch, or the deadline may slip because the material is not all there. If the script is already decided, see the [checks before writing a video script](/sns-affiliate-loop/en/2026/12/12/video-editing-script-writing-checklist/); for contract terms, the [pre-contract checklist for freelancers](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); and if you are about to learn editing, the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/) is also worth reading.
 
 ## Items to check before starting
 

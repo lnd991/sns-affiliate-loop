@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%
 affiliate_advertiser: "Amazon"
 ---
 
-The LEDs on a USB-C to RS-232 adapter help you isolate problems when working on a router console or logging from measuring instruments, but they are not proof that communication is working. For cable-type products, see the pre-purchase checklist for USB-C to RS-232 cables; for loopback, see the loopback test checklist for USB-C to RS-232 adapters.
+The LEDs on a USB-C to RS-232 adapter help you isolate problems when working on a router console or logging from measuring instruments, but they are not proof that communication is working. For cable-type products, see the pre-purchase checklist for [USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for loopback, see the loopback test checklist for [USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-loopback-checklist/).
 
 ## LED types
 

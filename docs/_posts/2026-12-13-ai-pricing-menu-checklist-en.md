@@ -100,7 +100,7 @@ A price list is material that helps a prospective client judge what they can ask
 - Keep a record of why you raised or lowered prices
 - For planning the whole business, see also the [checklist for drafting a business plan with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-plan-drafting-checklist/); for negotiating prices, the [checklist for preparing a negotiation with AI](/sns-affiliate-loop/en/2026/12/13/ai-negotiation-prep-checklist/)
 
-Related articles: the checklist for building a freelance sales lead list with AI and the [checklist for reviewing a freelance proposal with AI](/sns-affiliate-loop/en/2026/12/13/ai-proposal-review-checklist/) are worth a look too.
+Related articles: [the checklist for building a freelance sales lead list with AI](/sns-affiliate-loop/en/2026/12/13/ai-freelance-sales-lead-list-checklist/) and the [checklist for reviewing a freelance proposal with AI](/sns-affiliate-loop/en/2026/12/13/ai-proposal-review-checklist/) are worth a look too.
 
 ## Summary
 

@@ -79,7 +79,7 @@ Transcription is used to read, search and share later. AI accuracy varies with t
 - Settings that don't use it
 - Deletion
 - Read the terms
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 8. Compare the pricing
 
@@ -107,7 +107,7 @@ Transcription is used to read, search and share later. AI accuracy varies with t
 - Don't include unreleased audio
 - Generalize it, like "20-minute meeting, two people, technical terms"
 - Check that your data isn't used for training
-- For details, see the checklist for anonymizing data before giving it to AI
+- For details, see the [checklist for anonymizing data before giving it to AI](/sns-affiliate-loop/en/2026/12/13/ai-data-anonymization-checklist/)
 
 ## 11. Review after a month
 
@@ -115,7 +115,7 @@ Transcription is used to read, search and share later. AI accuracy varies with t
 - Speaker separation
 - Time saved
 - Price
-- For how to make minutes, also refer to the checklist for using AI minutes at work
+- For how to make minutes, also refer to the [checklist for using AI minutes at work](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/)
 - Official: [Personal Information Protection Commission](https://www.ppc.go.jp/)
 
 ## Summary

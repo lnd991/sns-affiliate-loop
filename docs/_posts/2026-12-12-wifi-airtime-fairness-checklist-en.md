@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you are on a web meeting at home while a family member watches video, the audio may suddenly cut out. If things feel slow even though the line has capacity to spare, the cause may be that the Wi-Fi airwaves are shared among several devices. This article organizes the idea of airtime, the time a device uses the airwaves, and the items to check before changing settings. For narrowing down the cause, see Wi-Fi interference check; for how to take measurements, see [Pre-measurement checklist for home network speed tests](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/); and for how this differs from prioritization settings, see Wi-Fi QoS (prioritization) pre-installation check. Reading them together makes it easier to narrow down which settings to change.
+When you are on a web meeting at home while a family member watches video, the audio may suddenly cut out. If things feel slow even though the line has capacity to spare, the cause may be that the Wi-Fi airwaves are shared among several devices. This article organizes the idea of airtime, the time a device uses the airwaves, and the items to check before changing settings. For narrowing down the cause, see [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); for how to take measurements, see [Pre-measurement checklist for home network speed tests](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/); and for how this differs from prioritization settings, see [Wi-Fi QoS (prioritization) pre-installation check](/sns-affiliate-loop/en/2026/12/12/wifi-qos-setting-checklist/). Reading them together makes it easier to narrow down which settings to change.
 
 In wireless LAN, the router and client devices share the airwaves on the same channel and take turns transmitting while waiting for free time. That is why overall speed is determined not only by data volume but by the time the airwaves are occupied, that is, airtime. Weak-signal devices and devices with older standards take longer to send the same data, which increases waiting time for other devices. Airtime fairness is the idea of allocating airtime, rather than data volume, fairly among devices, and some models that support it have an item for it on the settings screen. The name and availability differ by model.
 
@@ -40,7 +40,7 @@ Once you switch airtime fairness, measure under the same conditions as before an
 
 Note the date and contents of the settings, and revert if things do not go well. Initializing also resets the SSID and password to their defaults, so prepare the reconfiguration steps beforehand. After adding devices or moving, repeat the same measurements and review.
 
-As a related article, you can also check Wi-Fi and device power-saving settings: what to check before reviewing them.
+As a related article, you can also check [Wi-Fi and device power-saving settings: what to check before reviewing them](/sns-affiliate-loop/en/2026/12/12/wifi-power-saving-checklist/).
 
 ## Summary
 

@@ -102,7 +102,7 @@ Childcare support differs in name and conditions depending on the municipality y
 - The person in charge and the answer
 - What you applied for
 - Deadlines for anything left to do
-- Organize documents using the methods in the checklist for organizing children's school documents with AI and the checklist for organizing notes with AI
+- Organize documents using the methods in [the checklist for organizing children's school documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-school-paperwork-checklist/) and [the checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ## Summary
 

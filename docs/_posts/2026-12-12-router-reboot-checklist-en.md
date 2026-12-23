@@ -57,7 +57,7 @@ Many routers are built to run continuously, and there is no need to reboot them 
 - Prefer the admin screen's reboot; if cutting power, wait a few dozen seconds before reconnecting and wait for the lamps to settle
 - After rebooting, check settings and each device's connection, and if the same symptoms return, investigate the cause instead of rebooting regularly
 
-Also worth reading: Router reboots happening frequently? What to check in power and the installation environment
+Also worth reading: [Router reboots happening frequently? What to check in power and the installation environment](/sns-affiliate-loop/en/2026/12/15/router-reboot-frequent/)
 
 ## References
 

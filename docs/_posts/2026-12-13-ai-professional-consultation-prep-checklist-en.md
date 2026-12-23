@@ -40,7 +40,7 @@ Time with an expert is limited. Organizing things in advance with AI lets you co
 ## 4. Identify the issues
 
 - For legal claims or document drafting, see the [checklist for reviewing contracts with AI](/sns-affiliate-loop/en/2026/12/13/ai-contract-review-work-checklist/)
-- For health or medical visit preparation, the checklist for asking AI about health information
+- For health or medical visit preparation, the [checklist for asking AI about health information](/sns-affiliate-loop/en/2026/12/13/ai-health-information-checklist/)
 - Issues around tax, social insurance and labor
 - Ask AI "What issues should I check in this situation?"
 - Have the expert verify the issues it raises

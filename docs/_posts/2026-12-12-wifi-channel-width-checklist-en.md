@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-If your home Wi-Fi feels slow or drops during meetings, channel width (bandwidth) is the next thing to look at. Before changing it, narrow down the cause with Wi-Fi interference check; if you have several devices, see [Wi-Fi band steering: what to check before enabling it](/sns-affiliate-loop/en/2026/12/12/wifi-band-steering-checklist/); and if you are unsure where to find the settings screen, read [Checklist for reviewing initial router settings in the admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/) as well.
+If your home Wi-Fi feels slow or drops during meetings, channel width (bandwidth) is the next thing to look at. Before changing it, narrow down the cause with [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); if you have several devices, see [Wi-Fi band steering: what to check before enabling it](/sns-affiliate-loop/en/2026/12/12/wifi-band-steering-checklist/); and if you are unsure where to find the settings screen, read [Checklist for reviewing initial router settings in the admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/) as well.
 
 Channel width is the width of the frequency you use at one time. Taking 20MHz as the base, widening to 40, 80 or 160MHz increases the theoretical simultaneous throughput. On the other hand, the wider you make it, the wider the occupied range of the band, and the more easily it collides with nearby access points and appliances. Keep in mind that a setting that raises the speed ceiling and a setting that gives a stable connection often do not go together as the same change.
 
@@ -44,7 +44,7 @@ For reverting, assume you can log in with the administrator password, and that i
 
 Once you change the settings, test speed and video meetings in the same place, and record the times and rooms where it drops or slows. If widening made it worse, go back one step narrower and compare. If it does not improve, or a particular device cannot connect, revert to the settings you noted, or split the SSIDs and choose per device. When initialization is needed, reconfigure the SSID, password and connected devices all at once. Change only one thing at a time, and note the date and contents to make it easier to narrow down causes.
 
-As related articles, you can also check Wi-Fi region settings: what to check before changing them, [How to check home Wi-Fi congestion and channels](/sns-affiliate-loop/en/2026/12/12/wifi-channel-congestion/), and DFS channels: what to check before using them.
+As related articles, you can also check [Wi-Fi region settings: what to check before changing them](/sns-affiliate-loop/en/2026/12/12/wifi-regulatory-domain-checklist/), [How to check home Wi-Fi congestion and channels](/sns-affiliate-loop/en/2026/12/12/wifi-channel-congestion/), and [DFS channels: what to check before using them](/sns-affiliate-loop/en/2026/12/12/wifi-dfs-channel-checklist/).
 
 ## Summary
 

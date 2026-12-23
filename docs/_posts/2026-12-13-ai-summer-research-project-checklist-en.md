@@ -37,7 +37,7 @@ For a summer research project, "thinking and trying things yourself" matters mor
 - Don't include addresses or phone numbers
 - Keep it general, like age or grade
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely and the checklist for when families and children use AI
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and the [checklist for when families and children use AI](/sns-affiliate-loop/en/2026/12/13/ai-family-kids-use-checklist/)
 
 ## 4. Decide the question
 
@@ -70,7 +70,7 @@ For a summer research project, "thinking and trying things yourself" matters mor
 - Numbers
 - Things you noticed
 - Write down failures too
-- For organizing photos, the checklist for organizing photos with AI; for notes, the checklist for organizing notes with AI
+- For organizing photos, the [checklist for organizing photos with AI](/sns-affiliate-loop/en/2026/12/13/ai-photo-organizing-checklist/); for notes, the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ## 8. Organize the results
 
@@ -100,7 +100,7 @@ For a summer research project, "thinking and trying things yourself" matters mor
 - Whether the numbers and photos match
 - Whether it is in the child's words
 - Whether there are sources
-- For details, see the checklist for fact-checking AI output
+- For details, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 - Official: [Ministry of Education, Culture, Sports, Science and Technology](https://www.mext.go.jp/)
 
 ## Summary

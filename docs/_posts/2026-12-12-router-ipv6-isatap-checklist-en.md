@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-ISATAP (Intra-Site Automatic Tunnel Addressing Protocol) is a mechanism for carrying IPv6 over a corporate IPv4 network. It is not for internet access; it treats the IPv4 network as an IPv6 link and connects devices to a router. For tunnels in general, see the checklist before using an IPv6 tunnel connection; for network safety settings, [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
+ISATAP (Intra-Site Automatic Tunnel Addressing Protocol) is a mechanism for carrying IPv6 over a corporate IPv4 network. It is not for internet access; it treats the IPv4 network as an IPv6 link and connects devices to a router. For tunnels in general, see [the checklist before using an IPv6 tunnel connection](/sns-affiliate-loop/en/2026/12/12/router-ipv6-tunnel-checklist/); for network safety settings, [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
 
 ## What is ISATAP
 
@@ -27,7 +27,7 @@ A device learns the ISATAP router's IPv4 address from the potential router list 
 
 ## How router advertisements are handled
 
-Ordinary RAs are multicast within the link, but an ISATAP link is an NBMA (non-broadcast multiple access) network spread across the whole IPv4 network, so multicast can't be used (RFC 5214). RAs are therefore sent directly (unicast) to the soliciting device, and the device checks whether the source is a link-local ISATAP address embedding the IPv4 address from the PRL. The PRL is "the list of routers you trust," and if it is rewritten, devices accept a fake router. RA items are organized in the checklist for checking IPv6 router advertisements (RA), and reception restrictions on the switch side in the checklist for checking the router's IPv6 RA Guard settings.
+Ordinary RAs are multicast within the link, but an ISATAP link is an NBMA (non-broadcast multiple access) network spread across the whole IPv4 network, so multicast can't be used (RFC 5214). RAs are therefore sent directly (unicast) to the soliciting device, and the device checks whether the source is a link-local ISATAP address embedding the IPv4 address from the PRL. The PRL is "the list of routers you trust," and if it is rewritten, devices accept a fake router. RA items are organized in [the checklist for checking IPv6 router advertisements (RA)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/), and reception restrictions on the switch side in [the checklist for checking the router's IPv6 RA Guard settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ra-guard-checklist/).
 
 ## When to use it and precautions
 

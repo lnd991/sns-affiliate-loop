@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20LIN%20%E3%82%A2%E3%83%80%E
 affiliate_advertiser: "Amazon"
 ---
 
-LIN, which connects automotive switches, sensors and actuators, is a low-speed automotive bus that communicates over a single signal wire. An adapter converting a PC's USB-C port to LIN is used to check the operation of an ECU under development or to log data, but products with the same name differ in supported standard, software and connector design. For USB-C connector basics, see USB-C extension cable; for consolidating peripherals, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for serial communication settings, USB-C serial adapter.
+LIN, which connects automotive switches, sensors and actuators, is a low-speed automotive bus that communicates over a single signal wire. An adapter converting a PC's USB-C port to LIN is used to check the operation of an ECU under development or to log data, but products with the same name differ in supported standard, software and connector design. For USB-C connector basics, see [USB-C extension cable](/sns-affiliate-loop/en/2026/12/12/usb-c-extension-cable-checklist/); for consolidating peripherals, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for serial communication settings, [USB-C serial adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## What to check before you buy
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%AA%E3%83%BC%E3%83%8
 affiliate_advertiser: "Amazon"
 ---
 
-When you record a mic or instrument into a PC, a USB-C audio interface is the device that brings the audio inputs and outputs together. Even with the same connector shape, how many sources you can record at once, how it gets power, and which sampling rates it supports differ by product. For the basics of input connectors, see USB audio interface; for choosing a mic, [microphone selection for working from home](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/); for USB-C audio conversion, [USB-C audio adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-audio-adapter-checklist/).
+When you record a mic or instrument into a PC, a USB-C audio interface is the device that brings the audio inputs and outputs together. Even with the same connector shape, how many sources you can record at once, how it gets power, and which sampling rates it supports differ by product. For the basics of input connectors, see [USB audio interface](/sns-affiliate-loop/en/2026/12/12/usb-audio-interface-checklist/); for choosing a mic, [microphone selection for working from home](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/); for USB-C audio conversion, [USB-C audio adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-audio-adapter-checklist/).
 
 ## What to check before you buy
 

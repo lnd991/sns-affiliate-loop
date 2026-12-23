@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag
 affiliate_advertiser: "Amazon"
 ---
 
-When using a webcam for web meetings or video recording, choosing by image-quality numbers alone can leave you stuck after it arrives, over placement or the combination with software. Before buying, write out what you will use it for, where you will place it, and in which app, and match that against the product information. For audio, see the pre-purchase check for a PC microphone; for height and angle, the pre-purchase check for a webcam stand; and for cables and ports, the pre-purchase check for USB-C hubs.
+When using a webcam for web meetings or video recording, choosing by image-quality numbers alone can leave you stuck after it arrives, over placement or the combination with software. Before buying, write out what you will use it for, where you will place it, and in which app, and match that against the product information. For audio, see [the pre-purchase check for a PC microphone](/sns-affiliate-loop/en/2026/12/11/pc-microphone-checklist/); for height and angle, [the pre-purchase check for a webcam stand](/sns-affiliate-loop/en/2026/12/12/webcam-stand-checklist/); and for cables and ports, [the pre-purchase check for USB-C hubs](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/).
 
 ## Items to check before buying
 
@@ -42,7 +42,7 @@ When it arrives, compare the box contents against the listed accessories. Then c
 
 For the microphone, record and check the volume and how noise gets in. If your voice is quiet, change the distance to the camera or review the input settings. If direct lighting blows out your face, change the direction or adjust the settings. Leave slack in the cable within its range of movement, and create a path behind the desk. Contact the seller within the return window about any concerns, referring to the conditions in the information.
 
-Related articles you can also check: the pre-purchase check for a webcam privacy shutter and the pre-purchase check for a wide-angle lens for a webcam.
+Related articles you can also check: [the pre-purchase check for a webcam privacy shutter](/sns-affiliate-loop/en/2026/12/12/webcam-privacy-shutter-checklist/) and [the pre-purchase check for a wide-angle lens for a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-wide-angle-lens-checklist/).
 
 ## Summary
 

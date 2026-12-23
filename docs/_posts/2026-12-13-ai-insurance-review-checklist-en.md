@@ -103,7 +103,7 @@ With insurance, whether you are buying or reviewing, clarifying your reasons mak
 - The next date to check
 - Where the policies are kept
 - Organize it so the family can understand it too
-- For organizing documents, see the checklist for organizing files with AI
+- For organizing documents, see the [checklist for organizing files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 As related articles, you can also check the [checklist for fixing code and web pages with AI](/sns-affiliate-loop/en/2026/12/13/ai-coding-assistant-checklist/).
 

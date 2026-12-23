@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20Mini%20DisplayPort%20%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to send video from a laptop's USB-C port to a monitor with a Mini DisplayPort input, a conversion adapter is an easy option. But even if the connector shape matches, there will be no picture if the PC port cannot send video. For identifying ports, see [monitor port selection](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the cable side, [DisplayPort cable selection](/sns-affiliate-loop/en/2026/12/12/displayport-cable-selection-checklist/); for USB-C to DisplayPort conversion, USB-C to DisplayPort adapter.
+When you want to send video from a laptop's USB-C port to a monitor with a Mini DisplayPort input, a conversion adapter is an easy option. But even if the connector shape matches, there will be no picture if the PC port cannot send video. For identifying ports, see [monitor port selection](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the cable side, [DisplayPort cable selection](/sns-affiliate-loop/en/2026/12/12/displayport-cable-selection-checklist/); for USB-C to DisplayPort conversion, [USB-C to DisplayPort adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-dp-adapter-checklist/).
 
 USB-C ports share one shape but not one capability. Sending video requires support such as DisplayPort Alternate Mode (DP Alt Mode) or Thunderbolt, so check whether the symbol next to the port, the PC spec sheet or the manual mentions "video output support". On a Mac too, whether the USB-C/Thunderbolt port supports video output differs by model and port, so check your model's specs before buying.
 

@@ -60,7 +60,7 @@ AI is good at turning notes about your work history into readable sentences. On 
 - Personal information such as addresses and phone numbers
 - Confidential numbers
 - Replace them before putting them into AI
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 

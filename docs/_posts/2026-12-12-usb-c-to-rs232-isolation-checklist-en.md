@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB%20%E3%82%A2%E3%82%A4%E3%82%BD%
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. RS-232 is a signal referenced to GND (signal ground), so when the grounds of the PC and device differ, communication becomes unstable. Isolated adapters are chosen to cut this path. For the overall picture, see the guide to choosing a USB-C serial conversion adapter; for the cable type, see the guide to choosing a USB-C to RS-232 cable; for reading the wiring, see the guide to reading the pinout on USB-C to RS-232 adapters.
+RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. RS-232 is a signal referenced to GND (signal ground), so when the grounds of the PC and device differ, communication becomes unstable. Isolated adapters are chosen to cut this path. For the overall picture, see the [guide to choosing a USB-C serial conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for the cable type, see the [guide to choosing a USB-C to RS-232 cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for reading the wiring, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/).
 
 ## What isolated means
 

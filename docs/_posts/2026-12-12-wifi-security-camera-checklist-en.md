@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A security camera is a device where, even if you notice after installation that "it can't see at night", "there are too many notifications" or "the recordings are not kept", replacing it is a lot of work. With the Wi-Fi type, decide how you will use it, including not only the camera itself but your home line and the phone app. You can check the signal at the installation spot in the [home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/), separating a line for visitors in [Checklist before setting up a guest Wi-Fi at home](/sns-affiliate-loop/en/2026/12/12/wifi-guest-network-checklist/), and reviewing your line in the router replacement checklist.
+A security camera is a device where, even if you notice after installation that "it can't see at night", "there are too many notifications" or "the recordings are not kept", replacing it is a lot of work. With the Wi-Fi type, decide how you will use it, including not only the camera itself but your home line and the phone app. You can check the signal at the installation spot in the [home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/), separating a line for visitors in [Checklist before setting up a guest Wi-Fi at home](/sns-affiliate-loop/en/2026/12/12/wifi-guest-network-checklist/), and reviewing your line in [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/).
 
 Model numbers and app screens differ by product, so read item names as they actually appear.
 

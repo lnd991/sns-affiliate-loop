@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-With two lines, IPv4 can be handled relatively simply for load balancing or standby, but IPv6 is a bit different because a block of addresses (a prefix) is assigned per line. Before touching settings, read the checklist before changing router IPv6 settings, the checklist before configuring IPv6 prefix delegation (PD), and the checks before creating a home network diagram, so that terms and the current setup are aligned.
+With two lines, IPv4 can be handled relatively simply for load balancing or standby, but IPv6 is a bit different because a block of addresses (a prefix) is assigned per line. Before touching settings, read [the checklist before changing router IPv6 settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), [the checklist before configuring IPv6 prefix delegation (PD)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-prefix-delegation-checklist/), and [the checks before creating a home network diagram](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), so that terms and the current setup are aligned.
 
 In IPv6 multi-WAN, each line may deliver a different prefix. Hosts can receive addresses from both, so a mismatch such as "uplink on line A, downlink on line B" can cause stateful firewalls or VPNs to drop traffic. Drawing a single diagram before configuring, showing which prefix the router advertises to which LAN and which source address it uses to go out, makes decisions easier.
 
@@ -49,7 +49,7 @@ How to revert is the most important thing before starting. Save the current valu
 
 Changing one thing at a time rather than several makes isolation easier.
 
-Related articles you can also check: the checklist before configuring IPv6 load balancing across multiple lines, the checklist before configuring IPv6 multicast DNS (mDNS), and the checklist before introducing IPv6 NPTv6.
+Related articles you can also check: [the checklist before configuring IPv6 load balancing across multiple lines](/sns-affiliate-loop/en/2026/12/12/router-ipv6-load-balancing-checklist/), [the checklist before configuring IPv6 multicast DNS (mDNS)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-dns-checklist/), and [the checklist before introducing IPv6 NPTv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-nptv6-checklist/).
 
 ## Summary
 

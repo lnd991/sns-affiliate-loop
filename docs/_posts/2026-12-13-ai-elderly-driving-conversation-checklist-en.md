@@ -105,7 +105,7 @@ Whether to stop driving involves both the person's freedom and their safety. AI 
 - How often they drive
 - New means of transport
 - Review after three months
-- Related: [the checklist for organizing a parent's eldercare procedures and records with AI](/sns-affiliate-loop/en/2026/12/13/ai-eldercare-procedures-checklist/) and the checklist for helping with an elderly parent's smartphone settings with AI are also useful
+- Related: [the checklist for organizing a parent's eldercare procedures and records with AI](/sns-affiliate-loop/en/2026/12/13/ai-eldercare-procedures-checklist/) and [the checklist for helping with an elderly parent's smartphone settings with AI](/sns-affiliate-loop/en/2026/12/13/ai-parent-smartphone-support-checklist/) are also useful
 
 ## Summary
 

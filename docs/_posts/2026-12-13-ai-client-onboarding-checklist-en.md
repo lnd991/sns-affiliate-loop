@@ -72,7 +72,7 @@ Trust in new client onboarding is decided in the first exchange. AI can be used 
 - Expected reply time
 - Emergency contact
 - Frequency of regular meetings
-- How to share minutes (AI meeting minutes)
+- How to share minutes ([AI meeting minutes](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/))
 
 ## 8. Make a schedule
 

@@ -77,7 +77,7 @@ Room temperature and air quality affect concentration and how you feel. AI can h
 - Also think about electricity costs
 - Talk with your family about the set temperature
 - Handle power cords safely
-- For details, see the checklist for organizing desk wiring and power with AI
+- For details, see the [checklist for organizing desk wiring and power with AI](/sns-affiliate-loop/en/2026/12/13/ai-desk-cable-power-organization-checklist/)
 
 ## 8. What to ask AI
 
@@ -95,7 +95,7 @@ Room temperature and air quality affect concentration and how you feel. AI can h
 - Don't include detailed floor plans or security information
 - Generalize it, like "working from home, apartment, summer"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 10. Review after a week
 

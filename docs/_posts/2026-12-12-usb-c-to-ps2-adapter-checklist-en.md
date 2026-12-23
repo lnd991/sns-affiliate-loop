@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20PS%2F2%20%E3%82%A2%E3%83%8
 affiliate_advertiser: "Amazon"
 ---
 
-Connecting a PS/2 keyboard or mouse to a USB-C-only laptop. Or the reverse: connecting USB-C input devices to an old PC with only PS/2 ports. A USB-C to PS/2 adapter bridges the connector difference, but matching shapes alone does not make it work. Write out first the conversion direction, devices, OS, power and compatibility with the old PC. For USB connection basics, see USB-C to USB-A adapter; for keyboards, [keyboard layout selection](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/); for mice, [mouse selection for working from home](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/).
+Connecting a PS/2 keyboard or mouse to a USB-C-only laptop. Or the reverse: connecting USB-C input devices to an old PC with only PS/2 ports. A USB-C to PS/2 adapter bridges the connector difference, but matching shapes alone does not make it work. Write out first the conversion direction, devices, OS, power and compatibility with the old PC. For USB connection basics, see [USB-C to USB-A adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-adapter-checklist/); for keyboards, [keyboard layout selection](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/); for mice, [mouse selection for working from home](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/).
 
 ## What to check before you buy
 

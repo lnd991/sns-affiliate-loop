@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you handle multicast for video delivery or device discovery over IPv6, the router admin screen may have items such as "IGMP proxy," "MLD proxy" or "multicast proxy." This function aggregates downstream receivers' join information and passes it upstream, and duplicates data arriving from upstream only to the downstream ports that need it. We organize what to look at before and after configuring it together with [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), the checklist before enabling IGMP snooping, and [home network troubleshooting](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
+When you handle multicast for video delivery or device discovery over IPv6, the router admin screen may have items such as "IGMP proxy," "MLD proxy" or "multicast proxy." This function aggregates downstream receivers' join information and passes it upstream, and duplicates data arriving from upstream only to the downstream ports that need it. We organize what to look at before and after configuring it together with [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), [the checklist before enabling IGMP snooping](/sns-affiliate-loop/en/2026/12/12/router-igmp-snooping-checklist/), and [home network troubleshooting](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
 
 ## What is multicast
 

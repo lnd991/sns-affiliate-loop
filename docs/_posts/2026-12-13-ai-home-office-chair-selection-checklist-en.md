@@ -117,7 +117,7 @@ You use a chair for hours every day, so fitting your body matters more than look
 - Consult a doctor if pain continues
 - Official: [Ministry of Health, Labour and Welfare "Guidelines for promoting the proper introduction and implementation of telework"](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
 
-Related articles: the checklist for choosing lighting for working from home, the checklist for choosing a standing desk for working from home, the checklist for choosing a printer for working from home, the checklist for choosing a USB-C dock for working from home, the checklist for choosing a laptop stand for working from home, and the checklist for choosing an online meeting tool for working from home are also worth checking.
+Related articles: [the checklist for choosing lighting for working from home](/sns-affiliate-loop/en/2026/12/13/ai-home-office-lighting-selection-checklist/), [the checklist for choosing a standing desk for working from home](/sns-affiliate-loop/en/2026/12/13/ai-standing-desk-selection-checklist/), [the checklist for choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/13/ai-home-office-printer-selection-checklist/), [the checklist for choosing a USB-C dock for working from home](/sns-affiliate-loop/en/2026/12/13/ai-home-office-usb-c-dock-checklist/), [the checklist for choosing a laptop stand for working from home](/sns-affiliate-loop/en/2026/12/13/ai-laptop-stand-selection-checklist/), and [the checklist for choosing an online meeting tool for working from home](/sns-affiliate-loop/en/2026/12/13/ai-online-meeting-tool-selection-checklist/) are also worth checking.
 
 ## Summary
 

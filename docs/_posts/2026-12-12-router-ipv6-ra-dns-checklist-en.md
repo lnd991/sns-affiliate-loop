@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-In IPv6, DNS server information can also be carried and distributed in router advertisements (RA). Putting DNS in the same advertisement as the address and gateway aligns name resolution settings without per-host configuration, but unintended values spreading make isolation harder. For RA basics see the RA checklist, for DNS overall the IPv6 DNS checklist, for address autoconfiguration the SLAAC checklist, and for DHCPv6-side settings the DHCPv6 checklist.
+In IPv6, DNS server information can also be carried and distributed in router advertisements (RA). Putting DNS in the same advertisement as the address and gateway aligns name resolution settings without per-host configuration, but unintended values spreading make isolation harder. For RA basics see [the RA checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/), for DNS overall [the IPv6 DNS checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/), for address autoconfiguration [the SLAAC checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/), and for DHCPv6-side settings [the DHCPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/).
 
 ## Check items before starting
 

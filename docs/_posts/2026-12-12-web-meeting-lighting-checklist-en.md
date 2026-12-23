@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-In a web meeting, how your face looks matters as much as what you say. Before adding lighting, check the window position and the room lights, and write out what is bright and what is dark within the camera's view, and you can narrow down what you need. For color temperature around the desk, see the pre-purchase check for desk lights; for where to put the camera, the pre-purchase check for choosing a webcam; and for presentations with screen sharing, the pre-purchase check for presentation preparation.
+In a web meeting, how your face looks matters as much as what you say. Before adding lighting, check the window position and the room lights, and write out what is bright and what is dark within the camera's view, and you can narrow down what you need. For color temperature around the desk, see [the pre-purchase check for desk lights](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for where to put the camera, [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); and for presentations with screen sharing, [the pre-purchase check for presentation preparation](/sns-affiliate-loop/en/2026/12/12/presentation-preparation-checklist/).
 
 ## Items to check before starting
 
@@ -46,7 +46,7 @@ Once set up, open the meeting app's preview and look at the brightness of face, 
 - Do not shine the light into the eyes, and do not sit with a window at your back
 - After setup, compare face and background brightness in the preview, and check at different times of day
 
-Also worth reading: Organizing when the background shows in web meetings — using framing and background effects, [The darkness of an evening room and lighting tips — start with the brightness at hand](/sns-affiliate-loop/en/2026/12/15/evening-room-lighting/)
+Also worth reading: [Organizing when the background shows in web meetings — using framing and background effects](/sns-affiliate-loop/en/2026/12/15/webcam-background-tidy/), [The darkness of an evening room and lighting tips — start with the brightness at hand](/sns-affiliate-loop/en/2026/12/15/evening-room-lighting/)
 
 ## References
 

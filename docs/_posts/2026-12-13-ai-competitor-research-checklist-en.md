@@ -76,7 +76,7 @@ In competitor research, AI helps organize information and make comparison tables
 - The range of the quote
 - Source and date
 - The original material for the numbers
-- For details, see the checklist for fact-checking AI output
+- For details, see [the checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 9. Record
 
@@ -93,10 +93,10 @@ In competitor research, AI helps organize information and make comparison tables
 - Your strengths and weaknesses
 - Where you can differentiate
 - Whether to review pricing or service
-- Also see the checklist for organizing decisions with AI
+- Also see [the checklist for organizing decisions with AI](/sns-affiliate-loop/en/2026/12/13/ai-decision-support-checklist/)
 - Update the research regularly
 
-As related articles, you can also check Checklist for comparing answers from multiple models with AI and Checklist for improving inquiry forms with AI.
+As related articles, you can also check [Checklist for comparing answers from multiple models with AI](/sns-affiliate-loop/en/2026/12/13/ai-model-comparison-checklist/) and [Checklist for improving inquiry forms with AI](/sns-affiliate-loop/en/2026/12/13/ai-inquiry-form-improvement-checklist/).
 
 ## Summary
 

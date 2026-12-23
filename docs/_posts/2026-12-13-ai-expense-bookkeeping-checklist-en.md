@@ -72,7 +72,7 @@ When tax filing season comes, you face a mountain of receipts. AI is handy for c
 - Whether the same payee is classified inconsistently
 - Look especially at large amounts
 - Go back to the receipt for anything unclear
-- For the whole picture, see the checklist for preparing a tax return with AI too
+- For the whole picture, see [the checklist for preparing a tax return with AI](/sns-affiliate-loop/en/2026/12/13/ai-tax-filing-prep-checklist/) too
 
 ## 8. Reconcile the calculations
 
@@ -99,7 +99,7 @@ When tax filing season comes, you face a mountain of receipts. AI is handy for c
 - Tax categories
 - Distinguishing from household use
 - If unsure, consult with the evidence and your notes
-- On the relationship with invoices, see the confirmation checklist for creating invoices with AI too
+- On the relationship with invoices, see [the confirmation checklist for creating invoices with AI](/sns-affiliate-loop/en/2026/12/13/ai-invoice-creation-checklist/) too
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Symptoms such as SSM (Source-Specific Multicast) video suddenly stopping, or router forwarding continuing for a while after you stop watching, are easier to isolate once you know "at which layer (S,G) state is created and when it disappears." Reading this together with the MLDv2 SSM checklist for basic terms, the MLDv2 SSM source specification checklist, and the IPv6 multicast routing check will help connect the pieces.
+Symptoms such as SSM (Source-Specific Multicast) video suddenly stopping, or router forwarding continuing for a while after you stop watching, are easier to isolate once you know "at which layer (S,G) state is created and when it disappears." Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/) for basic terms, [the MLDv2 SSM source specification checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-source-checklist/), and [the IPv6 multicast routing check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/) will help connect the pieces.
 
 ## What is "state"
 

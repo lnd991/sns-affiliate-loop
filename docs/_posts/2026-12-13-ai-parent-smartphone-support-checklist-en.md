@@ -103,7 +103,7 @@ For a parent's smartphone, what matters is that they can use it comfortably and 
 - Look at it together once every three months
 - For official information, the [Digital Agency](https://www.digital.go.jp/) is also helpful
 
-Related articles: the checklist for discussing an elderly parent's driving as a family with AI and the checklist for comparing monitoring services for an elderly parent with AI are also worth a look.
+Related articles: [the checklist for discussing an elderly parent's driving as a family with AI](/sns-affiliate-loop/en/2026/12/13/ai-elderly-driving-conversation-checklist/) and [the checklist for comparing monitoring services for an elderly parent with AI](/sns-affiliate-loop/en/2026/12/13/ai-elderly-parent-monitoring-service-checklist/) are also worth a look.
 
 ## Summary
 

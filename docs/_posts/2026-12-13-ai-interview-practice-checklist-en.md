@@ -100,7 +100,7 @@ Public support is also available. Hello Work offers job-search support programs 
 - Connection and audio for an online interview ([Preparing for an online interview](/sns-affiliate-loop/en/2026/12/12/online-interview-preparation/))
 - A quiet place and background
 - Materials and notes
-- Copies of your application documents (Checklist for creating a resume and application documents with AI)
+- Copies of your application documents ([Checklist for creating a resume and application documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-resume-application-checklist/))
 - The date, time and contact details of the interview
 
 ## Summary

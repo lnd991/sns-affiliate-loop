@@ -90,7 +90,7 @@ Reading paper documents with AI and storing them as data makes searching and tal
 - Places where errors were corrected
 - Where the originals are stored
 
-Related articles: the checklist for managing business cards and contacts with AI, the checklist for streamlining new client onboarding with AI, and the checklist for streamlining seminar and event operations with AI are also worth checking.
+Related articles: [the checklist for managing business cards and contacts with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-card-management-checklist/), [the checklist for streamlining new client onboarding with AI](/sns-affiliate-loop/en/2026/12/13/ai-client-onboarding-checklist/), and [the checklist for streamlining seminar and event operations with AI](/sns-affiliate-loop/en/2026/12/13/ai-event-operations-checklist/) are also worth checking.
 
 ## Summary
 

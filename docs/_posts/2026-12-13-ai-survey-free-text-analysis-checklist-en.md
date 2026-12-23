@@ -28,7 +28,7 @@ Free-text answers contain reasons and complaints that multiple-choice questions 
 - Mask specific order numbers
 - Blur events that could identify an individual
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely and the checklist for anonymizing data with AI
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and the [checklist for anonymizing data with AI](/sns-affiliate-loop/en/2026/12/13/ai-data-anonymization-checklist/)
 
 ## 3. Preprocess
 
@@ -44,7 +44,7 @@ Free-text answers contain reasons and complaints that multiple-choice questions 
 - Decide whether one answer can have multiple categories
 - Provide an "Other" category
 - Decide the examples that are ambiguous in advance
-- For survey design, also refer to the checklist for creating a survey with AI
+- For survey design, also refer to the [checklist for creating a survey with AI](/sns-affiliate-loop/en/2026/12/13/ai-survey-design-checklist/)
 
 ## 5. Ask AI
 
@@ -85,7 +85,7 @@ Free-text answers contain reasons and complaints that multiple-choice questions 
 - Few but important opinions
 - Limitations (sample bias, possible misclassification)
 - Improvement proposals
-- For analysis in general, also refer to the checklist for analyzing data with AI
+- For analysis in general, also refer to the [checklist for analyzing data with AI](/sns-affiliate-loop/en/2026/12/13/ai-data-analysis-checklist/)
 
 ## 10. Decide storage and deletion
 

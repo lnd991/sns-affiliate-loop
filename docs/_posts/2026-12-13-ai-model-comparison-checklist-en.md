@@ -55,7 +55,7 @@ Even for the same question, AI models differ in how they answer and in the mista
 - Dates
 - Laws and systems
 - Check against official information
-- For details, see the checklist for fact-checking AI output
+- For details, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 6. Record the output
 
@@ -73,7 +73,7 @@ Even for the same question, AI models differ in how they answer and in the mista
 - Customer names, contact details, contract information
 - Documents marked confidential
 - Whether training on your data is disabled
-- For details, see the checklist for using AI chat safely and the local AI privacy checklist
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and the [local AI privacy checklist](/sns-affiliate-loop/en/2026/12/13/ai-local-ai-privacy-checklist/)
 
 ## 8. Compare cost and speed
 
@@ -92,7 +92,7 @@ Even for the same question, AI models differ in how they answer and in the mista
 - Coding
 - Spreadsheets
 - Decide which model to use for what and record it
-- For choosing tools, see also the checklist for choosing an AI writing tool
+- For choosing tools, see also the [checklist for choosing an AI writing tool](/sns-affiliate-loop/en/2026/12/13/ai-writing-tool-selection-checklist/)
 
 ## 10. Review regularly
 

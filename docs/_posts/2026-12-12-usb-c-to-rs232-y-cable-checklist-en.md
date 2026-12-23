@@ -13,9 +13,11 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20Y%E3%82%B1%E3%83%B
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used in work from home too: router consoles, measuring instrument logs, PLC maintenance, and more. A USB-C to RS-232 Y cable splits one connector into two, but internally they divide into "one that puts one conversion chip's signal in parallel onto two connectors" and "one with two independent serial ports." First decide what you will use at the same time. For cables in general, see the pre-purchase checklist for USB-C to RS-232 cables; for crossover wiring, see the pre-purchase checklist for USB-C to RS-232 null modem cables; for conversion adapters, see the pre-purchase checklist for USB-C serial conversion adapters.
+RS-232 equipment is used in work from home too: router consoles, measuring instrument logs, PLC maintenance, and more. A USB-C to RS-232 Y cable splits one connector into two, but internally they divide into "one that puts one conversion chip's signal in parallel onto two connectors" and "one with two independent serial ports." First decide what you will use at the same time. For cables in general, see the pre-purchase checklist for [USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for crossover wiring, see the pre-purchase checklist for [USB-C to RS-232 null modem cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-null-modem-checklist/); for conversion adapters, see the pre-purchase checklist for [USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## What to check before buying
+
+Once you have narrowed down the candidates, note the following six items and check them against the device manuals and product spec sheets. For items you cannot fill in, do not guess; ask the retailer or manufacturer.
 
 | Check | What to confirm |
 | --- | --- |

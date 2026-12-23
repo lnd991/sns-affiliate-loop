@@ -53,7 +53,7 @@ With a window behind you, the screen looks dark; with a window in front, it refl
 
 If eye pain, blurriness, redness, glare, or headaches persist, see an ophthalmologist; if neck, shoulder, or back pain or numbness in the hands persists, see an orthopedic clinic or your company's occupational physician. If several days of adjustment do not help, symptoms get worse, or you have numbness or weakness, do not judge it yourself; see a doctor promptly.
 
-Related articles: the checklist for wiping and disinfecting your desk surface, [Checklist for measuring and matching desk, chair, and monitor heights](/sns-affiliate-loop/en/2026/12/12/desk-chair-monitor-height-measurement-checklist/), and the checklist for going paperless with documents on your desk.
+Related articles: [the checklist for wiping and disinfecting your desk surface](/sns-affiliate-loop/en/2026/12/13/desk-surface-cleaning-checklist/), [Checklist for measuring and matching desk, chair, and monitor heights](/sns-affiliate-loop/en/2026/12/12/desk-chair-monitor-height-measurement-checklist/), and [the checklist for going paperless with documents on your desk](/sns-affiliate-loop/en/2026/12/13/desk-paperless-files-checklist/).
 
 ## Summary
 

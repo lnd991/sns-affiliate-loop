@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20MIDI%20%E3%82%B1%E3%83%BC%
 affiliate_advertiser: "Amazon"
 ---
 
-When you connect a MIDI keyboard or synthesizer to your laptop at your work-from-home desk, a USB-C to MIDI cable bridges the two. They look alike, but if the IN/OUT direction, connector shape or cable length does not match, you get mismatches: no sound after connecting, or communication in only one direction. First organize the difference from an adapter with [USB-C to MIDI adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-midi-adapter-checklist/); for audio, USB audio interface; for adding USB ports, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/).
+When you connect a MIDI keyboard or synthesizer to your laptop at your work-from-home desk, a USB-C to MIDI cable bridges the two. They look alike, but if the IN/OUT direction, connector shape or cable length does not match, you get mismatches: no sound after connecting, or communication in only one direction. First organize the difference from an adapter with [USB-C to MIDI adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-midi-adapter-checklist/); for audio, [USB audio interface](/sns-affiliate-loop/en/2026/12/12/usb-audio-interface-checklist/); for adding USB ports, [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/).
 
 ## What to check before you buy
 

@@ -96,7 +96,7 @@ Working from home removes the commute, which tends to blur the line between work
 - Don't include detailed health numbers
 - Generalize it, like "working from home, in my thirties, trouble falling asleep"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 10. Review after two weeks
 
@@ -108,7 +108,7 @@ Working from home removes the commute, which tends to blur the line between work
 - If it doesn't improve, consult a doctor
 - Official: [Ministry of Health, Labour and Welfare, Guidelines for the Appropriate Introduction and Implementation of Telework](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
 
-As related articles, you can also check the checklist for preparing for power outages while working from home with AI, the checklist for making short videos about remote work with AI, the checklist for reducing noise while working from home with AI, the checklist for organizing parcel deliveries while working from home with AI, the checklist for deciding the order of room cleaning while working from home with AI, and the checklist for reviewing remote-work goals each quarter with AI.
+As related articles, you can also check the [checklist for preparing for power outages while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-power-outage-preparation-checklist/), the [checklist for making short videos about remote work with AI](/sns-affiliate-loop/en/2026/12/13/ai-short-video-production-checklist/), the [checklist for reducing noise while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-noise-reduction-checklist/), the [checklist for organizing parcel deliveries while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-parcel-delivery-management-checklist/), the [checklist for deciding the order of room cleaning while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-room-cleaning-routine-checklist/), and the [checklist for reviewing remote-work goals each quarter with AI](/sns-affiliate-loop/en/2026/12/14/ai-quarterly-goal-review-checklist/).
 
 ## Summary
 

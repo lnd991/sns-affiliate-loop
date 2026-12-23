@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When your home IPv6 address changes on every restart, or conversely stays the same forever, it becomes hard to tell "which is normal." Here we go through how addresses are assigned, why they change, how to think about pinning them, and how to check and revert, in order. The IPv6 prefix delegation (PD) checklist covers configuring PD, the IPv6 RA lifetime checklist covers RA lifetimes, and the router IPv6 settings checklist covers IPv6 settings overall.
+When your home IPv6 address changes on every restart, or conversely stays the same forever, it becomes hard to tell "which is normal." Here we go through how addresses are assigned, why they change, how to think about pinning them, and how to check and revert, in order. [The IPv6 prefix delegation (PD) checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-prefix-delegation-checklist/) covers configuring PD, [the IPv6 RA lifetime checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ra-lifetime-checklist/) covers RA lifetimes, and [the router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers IPv6 settings overall.
 
 ## Where the prefix comes from
 

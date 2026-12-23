@@ -27,7 +27,7 @@ A business plan is used for subsidy applications, loans, preparing to start a bu
 - Do not include customer names, contact details, bank accounts or My Number
 - Replace specific clients with "Company A" and the like
 - Check whether it is set not to be used for training
-- For details, see the checklist for using AI chat safely
+- For details, see [the checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 3. Organize the value you provide
 
@@ -63,7 +63,7 @@ A business plan is used for subsidy applications, loans, preparing to start a bu
 - Living costs
 - When you turn profitable
 - What to do when funds run short
-- For household organization, also see the checklist for organizing household budgets and expenses with AI
+- For household organization, also see [the checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 
 ## 7. Make a schedule
 
@@ -89,7 +89,7 @@ A business plan is used for subsidy applications, loans, preparing to start a bu
 - Monthly totals
 - Calculate separately in a spreadsheet
 - Unify units (yen, thousand yen, ten thousand yen)
-- For fact-checking, see the checklist for fact-checking AI output
+- For fact-checking, see [the checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 10. Explain and check before submission
 
@@ -98,8 +98,8 @@ A business plan is used for subsidy applications, loans, preparing to start a bu
 - Use figures and tables
 - Typos and garbled characters
 - Consistency between numbers and materials
-- For the presentation materials, see the checklist for making presentation slides with AI
-- If researching subsidies, see the checklist for researching subsidy candidates with AI
+- For the presentation materials, see [the checklist for making presentation slides with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-slides-checklist/)
+- If researching subsidies, see [the checklist for researching subsidy candidates with AI](/sns-affiliate-loop/en/2026/12/13/ai-subsidy-research-checklist/)
 
 ## Summary
 

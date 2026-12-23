@@ -98,10 +98,10 @@ Household medicines quietly expire and the same kinds pile up. AI can organize l
 - Record medicines used
 - Explain it to the children
 - Consult a pharmacist if unsure
-- For organizing notes, see the checklist for organizing notes with AI too
+- For organizing notes, see [the checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/) too
 - Official: [Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/)
 
-Related articles: the checklist for managing car running costs with AI, the checklist for managing garbage sorting and collection days with AI, and the checklist for managing and reusing prompts with AI are also worth checking.
+Related articles: [the checklist for managing car running costs with AI](/sns-affiliate-loop/en/2026/12/13/ai-car-cost-management-checklist/), [the checklist for managing garbage sorting and collection days with AI](/sns-affiliate-loop/en/2026/12/13/ai-waste-sorting-schedule-checklist/), and [the checklist for managing and reusing prompts with AI](/sns-affiliate-loop/en/2026/12/13/ai-prompt-library-checklist/) are also worth checking.
 
 ## Summary
 

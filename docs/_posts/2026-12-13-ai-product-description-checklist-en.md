@@ -94,7 +94,7 @@ AI can quickly draft product descriptions. However, it may mix in claims that ar
 - Typos and garbled characters
 - Wording when translated into another language
 - Review regularly after publishing
-- For fact-checking, see also the checklist for fact-checking AI output
+- For fact-checking, see also the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 Related articles: the [checklist for researching legal provisions with AI](/sns-affiliate-loop/en/2026/12/13/ai-legal-research-checklist/) and the [checklist for requesting a recommendation letter or introduction with AI](/sns-affiliate-loop/en/2026/12/13/ai-recommendation-letter-request-checklist/) are worth a look too.
 

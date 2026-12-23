@@ -52,7 +52,7 @@ When the schedule is split across each family member's smartphone and paper, it 
 - How much children can see on their devices
 - Sharing with elderly family members
 - How work events are handled
-- For details, see the checklist for separating your work-from-home workspace from the family's with AI
+- For details, see [the checklist for separating your work-from-home workspace from the family's with AI](/sns-affiliate-loop/en/2026/12/13/ai-workspace-sharing-family-checklist/)
 
 ## 5. Decide notifications
 

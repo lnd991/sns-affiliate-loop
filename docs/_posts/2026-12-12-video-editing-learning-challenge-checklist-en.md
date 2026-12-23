@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Video editing has so many features that it is easy to get lost in "what to start with." Trying to make a big piece all at once tends to stall halfway, so finishing one small task at a time moves you forward. For the overall structure of learning, see the video editing learning plan check; for practice records, the video editing learning log check; and for choosing material, the video editing learning resources check.
+Video editing has so many features that it is easy to get lost in "what to start with." Trying to make a big piece all at once tends to stall halfway, so finishing one small task at a time moves you forward. For the overall structure of learning, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for practice records, [the video editing learning log check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-log-checklist/); and for choosing material, [the video editing learning resources check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-resources-checklist/).
 
 Cut tasks to "a size that finishes in one practice session." A good measure is a unit where the work and the finished item can be explained in one sentence, like "join three 10-second clips and export" or "add just five lines of subtitles." If a task is too big, split it midway or narrow it down to one operation to learn.
 

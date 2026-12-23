@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-In IPv6 multicast, losing just one join or leave message can stop video midway or, conversely, keep unneeded delivery going. The "robustness variable" decides how many times such messages are retransmitted. Here we organize its meaning and default, how to think about it on lossy lines, its relationship with the query interval, the effects of changing it, how to check, and how to roll back. For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for the querying role, [the checklist for checking the IPv6 MLD querier](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-querier-checklist/); and for isolating loss causes, Wi-Fi interference checks.
+In IPv6 multicast, losing just one join or leave message can stop video midway or, conversely, keep unneeded delivery going. The "robustness variable" decides how many times such messages are retransmitted. Here we organize its meaning and default, how to think about it on lossy lines, its relationship with the query interval, the effects of changing it, how to check, and how to roll back. For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for the querying role, [the checklist for checking the IPv6 MLD querier](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-querier-checklist/); and for isolating loss causes, [Wi-Fi interference checks](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/).
 
 ## Items to check
 

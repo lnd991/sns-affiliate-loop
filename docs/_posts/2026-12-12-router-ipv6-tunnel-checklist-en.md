@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-An IPv6 tunnel is a mechanism for carrying IPv6 traffic over an IPv4 line even when IPv6 is not provided directly. Since IPoE IPv6 is now available on many lines in Japan, first check whether native IPv6 is available and consider a tunnel only if needed. See also the IPv6 settings checklist, the home network security checklist, and the IPv6 firewall checklist.
+An IPv6 tunnel is a mechanism for carrying IPv6 traffic over an IPv4 line even when IPv6 is not provided directly. Since IPoE IPv6 is now available on many lines in Japan, first check whether native IPv6 is available and consider a tunnel only if needed. See also [the IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), [the home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/), and [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/).
 
 There are three representative methods. 6to4 embeds the IPv4 address in an IPv6 address (2002::/16) and goes through a relay. Teredo wraps IPv6 in UDP so it works from behind NAT, and Windows includes a feature for it. A tunnel broker sets up a fixed tunnel (6in4 etc.) to the operator's server and receives an IPv6 address range.
 

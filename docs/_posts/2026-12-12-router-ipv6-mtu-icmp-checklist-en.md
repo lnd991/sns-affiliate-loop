@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-In IPv6, routers along the path do not fragment packets. A router that drops an oversized packet is supposed to notify the sender with ICMPv6 "Packet Too Big" (type 2). If this notification does not arrive, the sender keeps sending the same size and communication stalls. The IPv6 MTU and MSS checklist covers the basics of MTU and MSS, the MTU black hole checks cover stalled traffic, and the checklist before changing the IPv6 ICMPv6 filter covers which ICMPv6 to allow overall.
+In IPv6, routers along the path do not fragment packets. A router that drops an oversized packet is supposed to notify the sender with ICMPv6 "Packet Too Big" (type 2). If this notification does not arrive, the sender keeps sending the same size and communication stalls. [The IPv6 MTU and MSS checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-checklist/) covers the basics of MTU and MSS, [the MTU black hole checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-blackhole-checklist/) cover stalled traffic, and [the checklist before changing the IPv6 ICMPv6 filter](/sns-affiliate-loop/en/2026/12/12/router-ipv6-icmp-filter-checklist/) covers which ICMPv6 to allow overall.
 
 ## Relationship between MTU and ICMPv6
 

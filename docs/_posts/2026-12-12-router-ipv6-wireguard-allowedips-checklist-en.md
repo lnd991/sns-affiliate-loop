@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When connecting to your home from outside or another site, AllowedIPs is the WireGuard setting that trips people up. It holds not just "the peer you want to reach" but "which traffic goes through the tunnel," so a mistake means either no connection, or unintended traffic entering the tunnel. Split tunnel covers the approach, connecting from outside is covered in the road warrior setup, and the home-side addresses in IP address planning.
+When connecting to your home from outside or another site, AllowedIPs is the WireGuard setting that trips people up. It holds not just "the peer you want to reach" but "which traffic goes through the tunnel," so a mistake means either no connection, or unintended traffic entering the tunnel. [Split tunnel](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/) covers the approach, connecting from outside is covered in [the road warrior setup](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/), and the home-side addresses in [IP address planning](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/).
 
 AllowedIPs is a per-peer list of IP ranges with two roles. On send, it routes traffic whose destination falls in the range to that peer; on receive, it checks that the source of traffic from that peer is within the range. It acts as both routing table and admission gate. With `wg-quick`, the OS routes are generated from it too.
 

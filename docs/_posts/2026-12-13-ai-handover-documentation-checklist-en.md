@@ -85,7 +85,7 @@ A handover is not only about the substance of the work but also about telling ho
 - Have them actually do it
 - Record the questions
 - Add what was unclear to the document
-- Use related minutes and note organization too
+- Use related [minutes](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/) and [note organization](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/) too
 
 ## 10. Check how confidential information is handled
 
@@ -93,7 +93,7 @@ A handover is not only about the substance of the work but also about telling ho
 - Review access rights later
 - What to return or delete
 - Where the handover document is stored
-- For details, see the checklist for making work manuals with AI
+- For details, see [the checklist for making work manuals with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-manual-checklist/)
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20GPIB%20%E3%82%A2%E3%83%80%
 affiliate_advertiser: "Amazon"
 ---
 
-Instruments with GPIB (also called IEEE 488, IEC 625 or HP-IB) connectors — oscilloscopes, digital multimeters, power supplies, frequency counters and so on — are still used in labs and repair work. USB-C to GPIB adapters look similar, but whether they are "dedicated chip + dedicated driver" or "microcontroller + virtual serial port" inside changes the software you can use and the effort involved. Line up the manual of the device you connect with the product's compatibility table. For serial conversion in general, see USB-C serial adapter; for RS-232C devices, [USB-C to RS-232 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for GPIO control, [USB-C to GPIO adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-gpio-adapter-checklist/).
+Instruments with GPIB (also called IEEE 488, IEC 625 or HP-IB) connectors — oscilloscopes, digital multimeters, power supplies, frequency counters and so on — are still used in labs and repair work. USB-C to GPIB adapters look similar, but whether they are "dedicated chip + dedicated driver" or "microcontroller + virtual serial port" inside changes the software you can use and the effort involved. Line up the manual of the device you connect with the product's compatibility table. For serial conversion in general, see [USB-C serial adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for RS-232C devices, [USB-C to RS-232 adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for GPIO control, [USB-C to GPIO adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-gpio-adapter-checklist/).
 
 ## What to check before you buy
 

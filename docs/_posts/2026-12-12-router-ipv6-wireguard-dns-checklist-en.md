@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-When connecting to a home or office network with WireGuard, DNS settings affect not only "whether it connects" but "where name resolution happens." Even with the tunnel up, DNS queries escaping outside mean you cannot resolve internal or home device names, or you use a resolver other than intended. Connection checks are covered by the WireGuard over IPv6 checklist, and the purpose and revert steps for switching DNS by the router DNS settings checklist. Here we focus on how to verify DNS before and after connecting.
+When connecting to a home or office network with WireGuard, DNS settings affect not only "whether it connects" but "where name resolution happens." Even with the tunnel up, DNS queries escaping outside mean you cannot resolve internal or home device names, or you use a resolver other than intended. Connection checks are covered by [the WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), and the purpose and revert steps for switching DNS by [the router DNS settings checklist](/sns-affiliate-loop/en/2026/12/12/router-dns-settings-checklist/). Here we focus on how to verify DNS before and after connecting.
 
 ## Check items before starting
 

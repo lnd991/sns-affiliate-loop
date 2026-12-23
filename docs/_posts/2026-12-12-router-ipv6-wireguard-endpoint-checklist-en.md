@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-The Endpoint determines what WireGuard connects to. In IPv6 the address contains colons, so when adding a port, enclose it in brackets as in `[2001:db8::1]:51820`. Basic check items are in the WireGuard over IPv6 checklist, allowances on the listening side in the IPv6 firewall checklist, and connection relationships in the home network diagram checks.
+The Endpoint determines what WireGuard connects to. In IPv6 the address contains colons, so when adding a port, enclose it in brackets as in `[2001:db8::1]:51820`. Basic check items are in [the WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), allowances on the listening side in [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/), and connection relationships in [the home network diagram checks](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/).
 
 ## Check items before starting
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20JTAG%20%E3%82%A2%E3%83%80%
 affiliate_advertiser: "Amazon"
 ---
 
-There are times when you handle a JTAG port from the PC — debugging a board, flashing a microcontroller, configuring an FPGA. A USB-C to JTAG adapter is a small board that converts USB signals to JTAG lines such as TCK, TMS, TDI and TDO. They look similar but differ in supported voltage, pin order and usable software. If you want more USB ports, see [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); if you connect by another method, USB-C to SPI adapter.
+There are times when you handle a JTAG port from the PC — debugging a board, flashing a microcontroller, configuring an FPGA. A USB-C to JTAG adapter is a small board that converts USB signals to JTAG lines such as TCK, TMS, TDI and TDO. They look similar but differ in supported voltage, pin order and usable software. If you want more USB ports, see [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); if you connect by another method, [USB-C to SPI adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-spi-adapter-checklist/).
 
 Write out the JTAG connector names, operating voltage, connector pin count and pin-1 position from the device manual or the board silkscreen. Line them up with the candidate's spec sheet and mark the items that do not match. Do not fill in unclear items by guessing; check with the manufacturer's support.
 

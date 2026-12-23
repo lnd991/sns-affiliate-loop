@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is still used in work from home: router console operation, logging from measuring instruments, PLC maintenance, and more. USB-C to RS-232 products come in an "adapter type" with an integrated connector and a "cable type" with the conversion part in the middle of a cable, and though they look the same, the internal configuration differs. For details on the cable type, see the pre-purchase checklist for USB-C to RS-232 cables; for reading pinouts, see the guide to reading the pinout on USB-C to RS-232 adapters; for serial connections in general, see the pre-purchase checklist for USB-C serial conversion adapters.
+RS-232 equipment is still used in work from home: router console operation, logging from measuring instruments, PLC maintenance, and more. USB-C to RS-232 products come in an "adapter type" with an integrated connector and a "cable type" with the conversion part in the middle of a cable, and though they look the same, the internal configuration differs. For details on the cable type, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for reading pinouts, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/); for serial connections in general, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## Comparing adapter type and cable type
 

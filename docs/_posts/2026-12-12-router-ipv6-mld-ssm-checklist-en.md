@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSM (Source-Specific Multicast) is a way of receiving not just "this group" but "this group from this source." As with IGMPv3 in IPv4, in IPv6 it is MLDv2 that carries the source specification. It is often used for video and internal delivery on home networks, and a misconfiguration produces the confusing state "can't play, but ping works." For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for query details, [the checklist for checking IPv6 MLDv2 queries](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-listener-query-checklist/); and for router-to-router forwarding, read alongside IPv6 multicast routing checks.
+SSM (Source-Specific Multicast) is a way of receiving not just "this group" but "this group from this source." As with IGMPv3 in IPv4, in IPv6 it is MLDv2 that carries the source specification. It is often used for video and internal delivery on home networks, and a misconfiguration produces the confusing state "can't play, but ping works." For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for query details, [the checklist for checking IPv6 MLDv2 queries](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-listener-query-checklist/); and for router-to-router forwarding, read alongside [IPv6 multicast routing checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/).
 
 ## What is SSM
 

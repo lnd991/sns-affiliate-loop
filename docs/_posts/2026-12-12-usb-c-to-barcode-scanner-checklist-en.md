@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%90%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you use a barcode scanner on a laptop or tablet's USB-C port, matching connector shapes is not enough to decide. First check whether the scanner side is USB-A or USB-C, whether the receiving USB-C port supports data communication, and which input method will pass the scanned text to the app. USB-C is a common connector you can insert either way, but its data and power capabilities differ by device. For adapter direction and the idea of OTG, see USB-C to USB-A adapter; for organizing scanned receipts, [receipt management for freelancers](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/).
+When you use a barcode scanner on a laptop or tablet's USB-C port, matching connector shapes is not enough to decide. First check whether the scanner side is USB-A or USB-C, whether the receiving USB-C port supports data communication, and which input method will pass the scanned text to the app. USB-C is a common connector you can insert either way, but its data and power capabilities differ by device. For adapter direction and the idea of OTG, see [USB-C to USB-A adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-adapter-checklist/); for organizing scanned receipts, [receipt management for freelancers](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/).
 
 ## What to check before you buy
 

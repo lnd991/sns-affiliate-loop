@@ -101,3 +101,4 @@ After reverting, capture again and check Router Alert, hop limit 1, the join lis
 - IETF "RFC 8200: Internet Protocol, Version 6 (IPv6) Specification": [Page](https://www.rfc-editor.org/rfc/rfc8200.txt) (checked: 2026-12-14)
 - IETF "RFC 4604: Using IGMPv3 and MLDv2 for Source-Specific Multicast": [Page](https://www.rfc-editor.org/rfc/rfc4604.txt) (checked: 2026-12-14)
 - IETF "RFC 4541: Considerations for IGMP and MLD Snooping Switches": [Page](https://www.rfc-editor.org/rfc/rfc4541.txt) (checked: 2026-12-14)
+- IETF "RFC 9098: Operational Implications of IPv6 Packets with Extension Headers": [Page](https://www.rfc-editor.org/rfc/rfc9098.txt) (checked: 2026-12-14)

@@ -90,7 +90,7 @@ KPIs are not numbers for showing off effort; they are markers for deciding what 
 - Change one action
 - Whether the target is too strict
 - Whether you are forcing yourself for the sake of the numbers
-- For regular reflection, see also the Checklist for a weekly review with AI
+- For regular reflection, see also the [Checklist for a weekly review with AI](/sns-affiliate-loop/en/2026/12/13/ai-weekly-review-checklist/)
 
 ## 10. Share
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%AF%E3%83%AD
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used in work from home too: router console operation, logging from measuring instruments, PLC maintenance, and more. USB-C to RS-232 null modem cables differ by product even with the same DB9: how TX and RX are swapped, the handshake lines, and the conversion chip. For cables in general, see the pre-purchase checklist for USB-C to RS-232 cables; for console connections, see the pre-purchase checklist for USB-C serial cables; for the router side, see the checklist for checking initial settings in a router's admin screen.
+RS-232 equipment is used in work from home too: router console operation, logging from measuring instruments, PLC maintenance, and more. USB-C to RS-232 null modem cables differ by product even with the same DB9: how TX and RX are swapped, the handshake lines, and the conversion chip. For cables in general, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for console connections, see the [pre-purchase checklist for USB-C serial cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-cable-checklist/); for the router side, see the [checklist for checking initial settings in a router's admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 ## Check items
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E5%90%8C%E8%BB%B8%E3%82%A
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to send sound from USB-C to a speaker or AV amplifier with a coaxial digital input, even the same "USB-C to coaxial" shape can handle different audio formats and sampling rates depending on the product. Differences tend to show up after it arrives, such as TV sound coming out of only one side or movie audio drifting out of sync. So first organize the PC's audio output with the USB-C audio adapter check, and compare the destination device against [desktop speaker selection](/sns-affiliate-loop/en/2026/12/12/monitor-speaker-selection-checklist/), and the items you need become clearer.
+When you want to send sound from USB-C to a speaker or AV amplifier with a coaxial digital input, even the same "USB-C to coaxial" shape can handle different audio formats and sampling rates depending on the product. Differences tend to show up after it arrives, such as TV sound coming out of only one side or movie audio drifting out of sync. So first organize the PC's audio output with the [USB-C audio adapter check](/sns-affiliate-loop/en/2026/12/12/usb-c-audio-adapter-checklist/), and compare the destination device against [desktop speaker selection](/sns-affiliate-loop/en/2026/12/12/monitor-speaker-selection-checklist/), and the items you need become clearer.
 
 Coaxial digital output passes sound along digitally, without converting it to analog. So if you connect it to headphones or a speaker with analog input, the receiving side needs a DAC. Decide first whether the adapter also has analog output, or only coaxial.
 

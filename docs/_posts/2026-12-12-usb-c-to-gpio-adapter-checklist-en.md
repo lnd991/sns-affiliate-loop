@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20GPIO%20%E3%82%A2%E3%83%80%
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to send and receive a few signals from the PC — reading sensors, driving relays, resetting a board — a USB-C to GPIO adapter is useful. GPIO is a general-purpose input/output, and the number of lines, voltage and software handling differ by adapter. Even if the connector shape matches, a mismatch in circuit voltage or pin roles can not only keep it from working after it arrives but damage the board on the other side. As related articles, see [USB-C to I2C adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-i2c-adapter-checklist/), USB-C to SPI adapter and USB-C to UART adapter. First write out the number of lines and the voltage you need from the circuit's manual.
+When you want to send and receive a few signals from the PC — reading sensors, driving relays, resetting a board — a USB-C to GPIO adapter is useful. GPIO is a general-purpose input/output, and the number of lines, voltage and software handling differ by adapter. Even if the connector shape matches, a mismatch in circuit voltage or pin roles can not only keep it from working after it arrives but damage the board on the other side. As related articles, see [USB-C to I2C adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-i2c-adapter-checklist/), [USB-C to SPI adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-spi-adapter-checklist/) and [USB-C to UART adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-uart-adapter-checklist/). First write out the number of lines and the voltage you need from the circuit's manual.
 
 ## What to check before you buy
 

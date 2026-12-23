@@ -44,7 +44,7 @@ For price, do not compare the listed price alone; look at the total including RC
 
 When it arrives, connect power first, then plug in the USB-C and RCA. Switch the TV or amplifier input, and once the picture appears, set resolution and aspect ratio and watch for flicker or missing color for a few minutes. For audio, check that it sounds correct from the left and right speakers. If there is no picture or sound, isolate in this order: try another RCA cable, remove the USB hub and connect directly, lower the resolution one step.
 
-Related articles: USB-C to SCART adapter, USB-C to TRRS adapter, [USB-C to optical digital audio adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-optical-audio-adapter-checklist/).
+Related articles: [USB-C to SCART adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-scart-adapter-checklist/), [USB-C to TRRS adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-trrs-adapter-checklist/), [USB-C to optical digital audio adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-optical-audio-adapter-checklist/).
 
 ## Summary
 

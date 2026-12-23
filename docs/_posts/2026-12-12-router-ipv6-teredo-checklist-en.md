@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Teredo is a tunneling method for passing IPv6 communication from behind IPv4 NAT (address translation). It works even on lines that do not provide IPv6 directly, but native IPv6 such as IPoE is now available, so check that first. The IPv6 tunnel checklist covers tunnels in general, the IPv6 passthrough checklist covers delegating to upstream devices, and the home network security checklist covers defending the home.
+Teredo is a tunneling method for passing IPv6 communication from behind IPv4 NAT (address translation). It works even on lines that do not provide IPv6 directly, but native IPv6 such as IPoE is now available, so check that first. [The IPv6 tunnel checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-tunnel-checklist/) covers tunnels in general, [the IPv6 passthrough checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-passthrough-checklist/) covers delegating to upstream devices, and [the home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) covers defending the home.
 
 ## What is Teredo
 
@@ -43,7 +43,7 @@ On Windows you can check the state with `netsh interface teredo show state`. If 
 
 Before changes, note the output of `netsh interface teredo show state`. Disable with `netsh interface teredo set state type=disabled`; to restore, run `netsh interface teredo set state type=client` as administrator, specifying the type you noted (client, etc.). Note that `type=default` restores the system default (client). If the router has settings too, disable them in the admin screen, and after restarting check IPv4 web browsing and email.
 
-Related articles you can also check: the checklist before using or disabling ISATAP, and the checklist before using Wake-on-LAN.
+Related articles you can also check: [the checklist before using or disabling ISATAP](/sns-affiliate-loop/en/2026/12/12/router-ipv6-isatap-checklist/), and [the checklist before using Wake-on-LAN](/sns-affiliate-loop/en/2026/12/12/router-wake-on-lan-checklist/).
 
 ## Summary
 

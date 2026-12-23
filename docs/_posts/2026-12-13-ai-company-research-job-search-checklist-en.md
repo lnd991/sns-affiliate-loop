@@ -78,7 +78,7 @@ Company research is done to decide whether to apply and what to ask in the inter
 - Lawsuits or regulation
 - Hiring increases or decreases
 - Ask AI "what stands out in this company's public information?"
-- Separate fact from guess (checklist for fact-checking AI output)
+- Separate fact from guess ([checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/))
 
 ## 9. Prepare what to ask in the interview
 
@@ -97,7 +97,7 @@ Company research is done to decide whether to apply and what to ask in the inter
 - Points of concern
 - Your priorities
 - Whether to apply
-- For job searching, also see the checklist for finding jobs suited to remote work with AI, and for interview practice, the checklist for practicing interviews with AI
+- For job searching, also see [the checklist for finding jobs suited to remote work with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-job-search-checklist/), and for interview practice, [the checklist for practicing interviews with AI](/sns-affiliate-loop/en/2026/12/13/ai-interview-practice-checklist/)
 
 ## Summary
 

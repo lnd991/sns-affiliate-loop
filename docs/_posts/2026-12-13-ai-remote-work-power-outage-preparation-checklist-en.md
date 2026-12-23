@@ -59,7 +59,7 @@ Power outages can be short or long. Think separately about preparing to keep wor
 - Both cloud and external drive
 - Verify restoring
 - Finish before the power runs out
-- For details, see the checklist for deciding on remote-work data backups with AI
+- For details, see the [checklist for deciding on remote-work data backups with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-backup-plan-checklist/)
 
 ## 6. Separate medical, refrigeration and household concerns
 
@@ -78,7 +78,7 @@ Power outages can be short or long. Think separately about preparing to keep wor
 - Hand-cranked devices
 - Don't use candles, for fire safety
 - Clear things from the floor
-- For securing around the desk, also see the checklist for earthquake preparation around your desk while working from home with AI
+- For securing around the desk, also see the [checklist for earthquake preparation around your desk while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-desk-earthquake-preparation-checklist/)
 
 ## 8. Decide how to contact your family
 
@@ -87,7 +87,7 @@ Power outages can be short or long. Think separately about preparing to keep wor
 - Elderly family members
 - Children's schools
 - Pets
-- For details, see the checklist for holding a family disaster meeting with AI
+- For details, see the [checklist for holding a family disaster meeting with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-disaster-meeting-checklist/)
 
 ## 9. What to ask AI
 
@@ -105,7 +105,7 @@ Power outages can be short or long. Think separately about preparing to keep wor
 - Don't include contract information
 - Generalize it, like "working from home, laptop, family of four"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Inspect every six months
 
@@ -116,7 +116,7 @@ Power outages can be short or long. Think separately about preparing to keep wor
 - Family contact details
 - Official: [Japan Disaster Management Agency](https://www.bousai.go.jp/)
 
-As related articles, you can also check the checklist for improving sleep while working from home with AI, the checklist for making short videos about remote work with AI, and the checklist for reducing noise while working from home with AI.
+As related articles, you can also check the [checklist for improving sleep while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-sleep-routine-checklist/), the [checklist for making short videos about remote work with AI](/sns-affiliate-loop/en/2026/12/13/ai-short-video-production-checklist/), and the [checklist for reducing noise while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-noise-reduction-checklist/).
 
 ## Summary
 

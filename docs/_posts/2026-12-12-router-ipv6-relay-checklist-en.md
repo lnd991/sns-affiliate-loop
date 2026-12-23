@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When hosts and the DHCPv6 server are on different networks, a relay forwards between them. Misconfiguration can mean hosts get no address, or get an address from another subnet. The basics are covered in the DHCPv6 checklist.
+When hosts and the DHCPv6 server are on different networks, a relay forwards between them. Misconfiguration can mean hosts get no address, or get an address from another subnet. The basics are covered in [the DHCPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/).
 
 ## Role of the relay
 
@@ -46,7 +46,7 @@ With two relays, both forward and Relay-forward gets duplicated. If one link-add
 
 Before changes, note the link-address, interface names, options, pool and Preference, and change one thing at a time. Hosts keep old information for the rest of its lifetime, so reconnect or restart, and on Windows also try `ipconfig /release6` and `/renew6`. Restart in the order server, relay, host. If it is not fixed, inspect Relay-forward and Relay-reply, hop-count and link-address in a packet capture.
 
-Related articles you can also check: the checklist before enabling DHCPv6 Rapid Commit, and the pre-check checklist when DHCPv6 responses are slow.
+Related articles you can also check: [the checklist before enabling DHCPv6 Rapid Commit](/sns-affiliate-loop/en/2026/12/12/router-ipv6-rapid-commit-checklist/), and [the pre-check checklist when DHCPv6 responses are slow](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-rapid-checklist/).
 
 ## Summary
 

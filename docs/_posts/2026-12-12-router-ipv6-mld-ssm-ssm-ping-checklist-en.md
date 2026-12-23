@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you use `ping` to verify SSM (Source-Specific Multicast), it is easy to jump to "a reply means it arrives" and "no reply means it is broken." But ping does not create the receiving application's (S,G) join, and ICMPv6 errors are rarely returned for multicast destinations, so ping is only a supplementary connectivity check. Reading this together with the MLDv2 SSM checklist, the IPv6 multicast routing check, and the IPv6 MLD checklist will help connect the pieces.
+When you use `ping` to verify SSM (Source-Specific Multicast), it is easy to jump to "a reply means it arrives" and "no reply means it is broken." But ping does not create the receiving application's (S,G) join, and ICMPv6 errors are rarely returned for multicast destinations, so ping is only a supplementary connectivity check. Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [the IPv6 multicast routing check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/), and [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/) will help connect the pieces.
 
 ## ping is not an SSM reception check
 

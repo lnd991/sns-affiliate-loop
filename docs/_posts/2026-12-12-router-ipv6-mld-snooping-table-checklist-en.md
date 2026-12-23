@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When MLD snooping is enabled, the switch manages "which ports to forward to" per group in a table. Symptoms like video stopping midway or devices not being found can be isolated by looking at what is in this table. For the underlying mechanism, see [the checklist before enabling IPv6 MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/); for querier checks, [the checklist for checking the IPv6 MLD querier](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-querier-checklist/); and for the IPv4 side, the checklist before enabling IGMP snooping.
+When MLD snooping is enabled, the switch manages "which ports to forward to" per group in a table. Symptoms like video stopping midway or devices not being found can be isolated by looking at what is in this table. For the underlying mechanism, see [the checklist before enabling IPv6 MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/); for querier checks, [the checklist for checking the IPv6 MLD querier](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-querier-checklist/); and for the IPv4 side, [the checklist before enabling IGMP snooping](/sns-affiliate-loop/en/2026/12/12/router-igmp-snooping-checklist/).
 
 ## What is the forwarding table
 

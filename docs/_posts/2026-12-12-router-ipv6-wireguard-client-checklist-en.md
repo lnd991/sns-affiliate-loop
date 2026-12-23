@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-When connecting a device on the go or at home to WireGuard, the client configuration is only a few lines. A single wrong line leads directly to "cannot connect" or "cannot resolve names," so get the overall picture from the WireGuard basics check, the outside setup from the road warrior configuration check, and the entry allowances from the IPv6 firewall checklist.
+When connecting a device on the go or at home to WireGuard, the client configuration is only a few lines. A single wrong line leads directly to "cannot connect" or "cannot resolve names," so get the overall picture from [the WireGuard basics check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), the outside setup from [the road warrior configuration check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/), and the entry allowances from [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/).
 
 ## Check items before starting
 

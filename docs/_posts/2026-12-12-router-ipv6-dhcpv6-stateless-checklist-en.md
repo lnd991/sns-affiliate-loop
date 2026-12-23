@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to keep IPv6 addresses on autoconfiguration and hand out only DNS and search domains, stateless DHCPv6 is a candidate. Addresses come from SLAAC and the rest from DHCPv6, but if the RA M/O flags and the server-side settings don't mesh, some devices accept the information and others don't. Overall DHCPv6 items are covered in [the checklist before configuring DHCPv6 on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/); for handing out DNS via RA see the checklist before handing out DNS with IPv6 RA, and for address autoconfiguration the checklist to confirm before enabling SLAAC.
+When you want to keep IPv6 addresses on autoconfiguration and hand out only DNS and search domains, stateless DHCPv6 is a candidate. Addresses come from SLAAC and the rest from DHCPv6, but if the RA M/O flags and the server-side settings don't mesh, some devices accept the information and others don't. Overall DHCPv6 items are covered in [the checklist before configuring DHCPv6 on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/); for handing out DNS via RA see [the checklist before handing out DNS with IPv6 RA](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ra-dns-checklist/), and for address autoconfiguration [the checklist to confirm before enabling SLAAC](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/).
 
 ## The difference between stateless and stateful
 

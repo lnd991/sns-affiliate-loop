@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20CAN%E3%83%90%E3%82%B9%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-CAN bus is a communication method used in automotive equipment, industrial machines, robots, microcontroller boards and the like. USB-C to CAN adapters look similar but differ in the standards they support, whether they are isolated, and how they handle termination resistors. If conditions do not match the device you connect, problems arise: the connection drops, errors appear, or it is not recognized at all. The reliable flow is to write out the communication conditions from the device's manual first, then compare them with the adapter's specifications. If you want to check serial connection before CAN, see USB-C serial adapter; if you want more USB ports, see [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/).
+CAN bus is a communication method used in automotive equipment, industrial machines, robots, microcontroller boards and the like. USB-C to CAN adapters look similar but differ in the standards they support, whether they are isolated, and how they handle termination resistors. If conditions do not match the device you connect, problems arise: the connection drops, errors appear, or it is not recognized at all. The reliable flow is to write out the communication conditions from the device's manual first, then compare them with the adapter's specifications. If you want to check serial connection before CAN, see [USB-C serial adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); if you want more USB ports, see [USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/).
 
 ## What to check before you buy
 

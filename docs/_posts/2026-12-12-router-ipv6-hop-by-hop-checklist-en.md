@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Even on a home LAN, firewalls sometimes "block all at once" IPv6 extension headers. The one that comes first is the Hop-by-Hop option. It rarely appears in ordinary web browsing, but some mechanisms such as multicast depend on it. Before changing settings, also see the checklist for checking the IPv6 hop limit for path considerations, the checklist for checking IPv6 ICMP filtering for ICMPv6 handling, and [the checklist for checking the IPv6 flow label](/sns-affiliate-loop/en/2026/12/12/router-ipv6-flow-label-checklist/) for another header field.
+Even on a home LAN, firewalls sometimes "block all at once" IPv6 extension headers. The one that comes first is the Hop-by-Hop option. It rarely appears in ordinary web browsing, but some mechanisms such as multicast depend on it. Before changing settings, also see [the checklist for checking the IPv6 hop limit](/sns-affiliate-loop/en/2026/12/12/router-ipv6-hop-limit-checklist/) for path considerations, [the checklist for checking IPv6 ICMP filtering](/sns-affiliate-loop/en/2026/12/12/router-ipv6-icmp-filter-checklist/) for ICMPv6 handling, and [the checklist for checking the IPv6 flow label](/sns-affiliate-loop/en/2026/12/12/router-ipv6-flow-label-checklist/) for another header field.
 
 ## Items to check
 
@@ -32,7 +32,7 @@ IPv6 can place extension headers after the base header. Hop-by-Hop is indicated 
 
 ### When Router Alert (RA) is required
 
-Router Alert is a Hop-by-Hop option with type number 5 and length 2 that tells routers along the way to "look closely at the contents." Only one can be placed in a single Hop-by-Hop header (RFC 2711). Its best-known user is MLD (managing multicast reception). MLDv2 messages are sent with Hop Limit 1 and a Router Alert in the Hop-by-Hop header, and the receiver discards messages without Router Alert (RFC 3810). In other words, blocking Hop-by-Hop stops MLD. Checking MLD itself is covered in the IPv6 MLD check checklist.
+Router Alert is a Hop-by-Hop option with type number 5 and length 2 that tells routers along the way to "look closely at the contents." Only one can be placed in a single Hop-by-Hop header (RFC 2711). Its best-known user is MLD (managing multicast reception). MLDv2 messages are sent with Hop Limit 1 and a Router Alert in the Hop-by-Hop header, and the receiver discards messages without Router Alert (RFC 3810). In other words, blocking Hop-by-Hop stops MLD. Checking MLD itself is covered in [the IPv6 MLD check checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/).
 
 Note that Router Advertisement is a different mechanism using Hop Limit 255 and has nothing to do with the Hop-by-Hop header (RFC 4861). Check the context to see which one the abbreviation "RA" refers to.
 

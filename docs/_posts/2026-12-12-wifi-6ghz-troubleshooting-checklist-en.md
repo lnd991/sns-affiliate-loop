@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-The 6GHz band has little Wi-Fi or appliance traffic nearby and makes it easy to use wide channels. On the other hand, it requires both the router and the device to support it, and it is weak against walls and distance, so people often stumble in the form of "I only replaced the router" or "it will not connect in the next room." For checking before replacing, see the checklist before switching to Wi-Fi 6E/7; for per-band settings, the pre-configuration check for Wi-Fi channel width; and when using several access points, the pre-configuration check for Wi-Fi roaming.
+The 6GHz band has little Wi-Fi or appliance traffic nearby and makes it easy to use wide channels. On the other hand, it requires both the router and the device to support it, and it is weak against walls and distance, so people often stumble in the form of "I only replaced the router" or "it will not connect in the next room." For checking before replacing, see [the checklist before switching to Wi-Fi 6E/7](/sns-affiliate-loop/en/2026/12/12/wifi-6e-compatibility-checklist/); for per-band settings, [the pre-configuration check for Wi-Fi channel width](/sns-affiliate-loop/en/2026/12/12/wifi-channel-width-checklist/); and when using several access points, [the pre-configuration check for Wi-Fi roaming](/sns-affiliate-loop/en/2026/12/12/wifi-roaming-checklist/).
 
 For isolation, check one thing at a time in the order of device, router, settings, and radio environment. Resetting the router right away means redoing the settings of other devices too, so following the order involves less rework.
 

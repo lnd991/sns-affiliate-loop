@@ -38,7 +38,7 @@ Devices without a screen, such as printers and smart appliances, may not connect
 
 Finally, add the new name, password and date/time to your records. Paper notes are easily lost, and leaving a password written down invites leaks. Keeping it somewhere only the family knows, or in a password manager, makes the next change quicker to check.
 
-As related articles, you can also check [Wi-Fi password change checklist: before and after](/sns-affiliate-loop/en/2026/12/12/wifi-password-change-checklist/), [Checklist before separating Wi-Fi client traffic](/sns-affiliate-loop/en/2026/12/12/wifi-client-isolation-checklist/), Wi-Fi 2.4GHz vs 5GHz: a checklist for using them properly, and Using free Wi-Fi away from home: check the official SSID and HTTPS before connecting.
+As related articles, you can also check [Wi-Fi password change checklist: before and after](/sns-affiliate-loop/en/2026/12/12/wifi-password-change-checklist/), [Checklist before separating Wi-Fi client traffic](/sns-affiliate-loop/en/2026/12/12/wifi-client-isolation-checklist/), [Wi-Fi 2.4GHz vs 5GHz: a checklist for using them properly](/sns-affiliate-loop/en/2026/12/13/wifi-24ghz-5ghz-checklist/), and [Using free Wi-Fi away from home: check the official SSID and HTTPS before connecting](/sns-affiliate-loop/en/2026/12/15/public-wifi-caution-check/).
 
 ## Summary
 

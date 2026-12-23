@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-6to4 is an early transition method for carrying IPv6 over an IPv4 line. These days native IPv6 is available on many lines, so check whether you have it first and use 6to4 only if you have a reason. For tunnels in general, see the IPv6 tunnel connection checks; for leaving it to the upstream device, see [IPv6 passthrough checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-passthrough-checklist/); and for defending your home, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
+6to4 is an early transition method for carrying IPv6 over an IPv4 line. These days native IPv6 is available on many lines, so check whether you have it first and use 6to4 only if you have a reason. For tunnels in general, see the [IPv6 tunnel connection checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-tunnel-checklist/); for leaving it to the upstream device, see [IPv6 passthrough checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-passthrough-checklist/); and for defending your home, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
 
 ## What 6to4 is
 

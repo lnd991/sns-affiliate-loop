@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Revision requests often arrive as a short line. Even a note like "fix this" can mean different things to different people: which cut, which time position, which part of the picture or audio. If you start working right away, you may think you fixed it but end up off the intent, or deliver an old version. Pause for a moment when you receive it, and line up the checks before starting work. For rules on storing the whole project, see the pre-purchase check for video editing project management; for meeting records, the check items for online meeting notes; and for exporting before delivery, video editing export settings.
+Revision requests often arrive as a short line. Even a note like "fix this" can mean different things to different people: which cut, which time position, which part of the picture or audio. If you start working right away, you may think you fixed it but end up off the intent, or deliver an old version. Pause for a moment when you receive it, and line up the checks before starting work. For rules on storing the whole project, see [the pre-purchase check for video editing project management](/sns-affiliate-loop/en/2026/12/12/video-editing-project-management-checklist/); for meeting records, [the check items for online meeting notes](/sns-affiliate-loop/en/2026/12/12/client-meeting-notes-checklist/); and for exporting before delivery, [video editing export settings](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).
 
 ## Items to check before starting
 

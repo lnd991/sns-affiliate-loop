@@ -61,7 +61,7 @@ Consumer troubles move forward the more records you keep. AI can organize notes 
 - Cancellation and return deadlines
 - Whether cooling-off applies
 - Official: [Consumer Affairs Agency](https://www.caa.go.jp/)
-- For details, also see the checklist for reviewing contracts with AI
+- For details, also see [the checklist for reviewing contracts with AI](/sns-affiliate-loop/en/2026/12/13/ai-contract-review-work-checklist/)
 
 ## 6. Choose where to consult
 
@@ -108,7 +108,7 @@ Consumer troubles move forward the more records you keep. AI can organize notes 
 - Share with family
 - Leave it in a form useful to others with the same trouble
 
-As a related article, you can also check Checklist for organizing family tree and relatives records with AI.
+As a related article, you can also check [Checklist for organizing family tree and relatives records with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-tree-records-checklist/).
 
 ## Summary
 

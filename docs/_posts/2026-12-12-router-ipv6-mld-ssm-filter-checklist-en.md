@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When SSM video won't play but a join is shown, check the filter mode and the source list together. Related: [MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [source specification](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/) and how EXCLUDE is handled.
+When SSM video won't play but a join is shown, check the filter mode and the source list together. Related: [MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [source specification](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-source-checklist/) and [how EXCLUDE is handled](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/).
 
 ## What is filter mode
 

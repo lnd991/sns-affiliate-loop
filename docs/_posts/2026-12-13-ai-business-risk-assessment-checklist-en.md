@@ -29,7 +29,7 @@ Identifying risks in advance speeds up your response when trouble occurs. AI can
 - Do not include customer names, contact details or contract amounts
 - Generalize specific events
 - Check whether it is set not to be used for training
-- For details, see the checklist for using AI chat safely
+- For details, see [the checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 3. List types of risk
 
@@ -67,7 +67,7 @@ Identifying risks in advance speeds up your response when trouble occurs. AI can
 - Alternative means
 - Deciding on refunds or rework
 - Preserving evidence
-- For details, see the checklist for drafting complaint responses with AI and the checklist for drafting incident notifications with AI
+- For details, see [the checklist for drafting complaint responses with AI](/sns-affiliate-loop/en/2026/12/13/ai-complaint-response-checklist/) and [the checklist for drafting incident notifications with AI](/sns-affiliate-loop/en/2026/12/13/ai-incident-communication-checklist/)
 
 ## 7. Decide owners and deadlines
 
@@ -99,7 +99,7 @@ Identifying risks in advance speeds up your response when trouble occurs. AI can
 - When customers change
 - When you introduce a new tool
 - Whether risks decreased or increased
-- For the whole contract, also see the checklist for contracting AI for work, and for planning, the checklist for drafting a business plan with AI
+- For the whole contract, also see [the checklist for contracting AI for work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/), and for planning, [the checklist for drafting a business plan with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-plan-drafting-checklist/)
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%97%E3%83%AD
 affiliate_advertiser: "Amazon"
 ---
 
-To operate a projector's power or input switching from a PC, you use a serial control connector separate from the video connector. For telling connectors apart, see [checking a monitor's connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the cable, see the USB-C to RS-232 cable checklist; for the difference from TV control, see USB-C to RS-232 (TV control).
+To operate a projector's power or input switching from a PC, you use a serial control connector separate from the video connector. For telling connectors apart, see [checking a monitor's connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the cable, see the [USB-C to RS-232 cable checklist](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for the difference from TV control, see [USB-C to RS-232 (TV control)](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-tv-checklist/).
 
 ### Settle the control connector and settings
 

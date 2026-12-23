@@ -75,7 +75,7 @@ Business cards are important information that keeps the points of contact with c
 - Whether to share with the team
 - Who can access
 - Information that must not be shared
-- Check before giving it to AI (checklist for using AI chat safely)
+- Check before giving it to AI ([checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/))
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 

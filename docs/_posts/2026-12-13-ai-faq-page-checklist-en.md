@@ -49,7 +49,7 @@ An FAQ is a page that reduces inquiries and lets customers solve things themselv
 - Where to go if it cannot be done
 - Rephrase technical terms
 - Avoid overly long answers
-- If needed, see the checklist for making work manuals with AI too
+- If needed, see [the checklist for making work manuals with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-manual-checklist/) too
 
 ## 5. Check the facts
 

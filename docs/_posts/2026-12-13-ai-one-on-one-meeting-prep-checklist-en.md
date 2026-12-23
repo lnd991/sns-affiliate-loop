@@ -37,7 +37,7 @@ A one-on-one is less a place for evaluation and more time to create a space wher
 - Don't include evaluations, salary or health matters
 - Give only a generalized situation
 - Make sure training on your data is disabled
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Review the last session
 

@@ -27,7 +27,7 @@ When freelancers and small companies deal with large clients, payment terms dire
 - Don't include the client's name, contact person or amounts
 - If you give it contract clauses, mask proper nouns
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 3. Check the purchase order and contract
 
@@ -73,7 +73,7 @@ When freelancers and small companies deal with large clients, payment terms dire
 - What changes in exchange for a lower rate
 - Put the agreement in writing
 - Don't decide orally only
-- For thinking about the whole price list, also refer to the checklist for creating a freelancer's price list and menu with AI, and for negotiation, the checklist for preparing a negotiation with AI
+- For thinking about the whole price list, also refer to the [checklist for creating a freelancer's price list and menu with AI](/sns-affiliate-loop/en/2026/12/13/ai-pricing-menu-checklist/), and for negotiation, the [checklist for preparing a negotiation with AI](/sns-affiliate-loop/en/2026/12/13/ai-negotiation-prep-checklist/)
 
 ## 8. Keep records
 
@@ -84,14 +84,14 @@ When freelancers and small companies deal with large clients, payment terms dire
 - Payment date
 - Unpaid amounts
 - Changes of the person in charge
-- Store files encrypted
+- Store files [encrypted](/sns-affiliate-loop/en/2026/12/12/file-encryption-checklist/)
 
 ## 9. Know who to consult
 
 - Subcontracting information from the [Small and Medium Enterprise Agency](https://www.chusho.meti.go.jp/)
 - Consultation desks for freelancers
 - Lawyers and tax accountants
-- For the whole picture of the deal, see the checklist for contracting an AI service at work
+- For the whole picture of the deal, see the [checklist for contracting an AI service at work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/)
 
 ## 10. Issue the invoice
 
@@ -100,7 +100,7 @@ When freelancers and small companies deal with large clients, payment terms dire
 - Bank account
 - How withholding tax is handled
 - Number management to prevent reissuing
-- For details, see the confirmation checklist for drafting an invoice with AI
+- For details, see the [confirmation checklist for drafting an invoice with AI](/sns-affiliate-loop/en/2026/12/13/ai-invoice-creation-checklist/)
 
 ## Summary
 

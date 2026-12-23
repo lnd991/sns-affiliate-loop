@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When SSM video suddenly stops or (S,G) disappears, suspect whether the querier has settled on one device. Related: [MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/) and the MLDv2 query and SSM check.
+When SSM video suddenly stops or (S,G) disappears, suspect whether the querier has settled on one device. Related: [MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/) and [the MLDv2 query and SSM check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-query-checklist/).
 
 ## What is the querier
 

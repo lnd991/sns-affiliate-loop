@@ -36,7 +36,7 @@ A monthly report is a document that shares progress on the work with the client.
 - Don't include client names, contact details or contract amounts
 - If needed, use "Company A" and round the amounts
 - Make sure training on your data is disabled
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Compare with last month
 
@@ -44,7 +44,7 @@ A monthly report is a document that shares progress on the work with the client.
 - What the reason is
 - Whether it is a temporary fluctuation
 - Recheck the numbers in a spreadsheet
-- For how to approach the analysis, see also the checklist for data analysis with AI
+- For how to approach the analysis, see also the [checklist for data analysis with AI](/sns-affiliate-loop/en/2026/12/13/ai-data-analysis-checklist/)
 
 ## 5. Summarize results
 
@@ -75,7 +75,7 @@ A monthly report is a document that shares progress on the work with the client.
 - Units of the numbers
 - Comparison with last month
 - Colors and labels
-- For the basics of materials, see the checklist for creating presentation slides with AI
+- For the basics of materials, see the [checklist for creating presentation slides with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-slides-checklist/)
 
 ## 9. Check for errors
 
@@ -84,7 +84,7 @@ A monthly report is a document that shares progress on the work with the client.
 - Client names and dates
 - Distinguishing facts from guesses
 - Typos and garbled characters
-- For fact-checking, see the checklist for fact-checking AI output
+- For fact-checking, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 10. Send and record
 
@@ -93,7 +93,7 @@ A monthly report is a document that shares progress on the work with the client.
 - The response
 - Next commitments
 - Saving the file
-- For the monthly reflection, the checklist for weekly reviews with AI is also helpful
+- For the monthly reflection, the [checklist for weekly reviews with AI](/sns-affiliate-loop/en/2026/12/13/ai-weekly-review-checklist/) is also helpful
 
 ## Summary
 

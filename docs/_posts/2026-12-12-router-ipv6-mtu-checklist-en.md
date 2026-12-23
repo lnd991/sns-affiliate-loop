@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-In IPv6, routers along the path do not fragment packets. Traffic larger than what the path can carry does not arrive unless the sender shrinks it, so PMTUD (Path MTU Discovery) matters. Before touching settings, also see the checklist before changing router IPv6 settings, the checklist before isolating home network trouble, and the guide to measuring and reading home network latency (ping values).
+In IPv6, routers along the path do not fragment packets. Traffic larger than what the path can carry does not arrive unless the sender shrinks it, so PMTUD (Path MTU Discovery) matters. Before touching settings, also see [the checklist before changing router IPv6 settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/), and [the guide to measuring and reading home network latency (ping values)](/sns-affiliate-loop/en/2026/12/12/home-network-latency-checklist/).
 
 MTU (Maximum Transmission Unit) is the maximum size of one IP packet, including the IP header; 1500 is common on Ethernet. The IPv6 header is 40 bytes, so there is 20 bytes less room for data than with IPv4. MSS (Maximum Segment Size) is the upper limit on data TCP can carry in one segment; with MTU 1500, around 1440 (1500 minus 40 and 20) is the guideline.
 
@@ -38,7 +38,7 @@ Change only one place at a time. Even after lowering the router's MTU, hosts may
 
 To revert, restore the recorded original values in the admin screen, restart if needed, and try both small and large traffic. If you changed ICMPv6, also confirm that Packet Too Big passes. If it seems fixed but recurs within days, another device or tunnel is still a cause.
 
-Related articles you can also check: the IPv6 policy table checklist, the IPv4/IPv6 dual stack pre-check checklist, the checklist for IPv6 prefixes changing or not changing, the ICMPv6 "Packet Too Big" checklist, and the fiber-optic installation and activation checklist.
+Related articles you can also check: [the IPv6 policy table checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-policy-table-checklist/), [the IPv4/IPv6 dual stack pre-check checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dual-stack-checklist/), [the checklist for IPv6 prefixes changing or not changing](/sns-affiliate-loop/en/2026/12/12/router-ipv6-prefix-stability-checklist/), [the ICMPv6 "Packet Too Big" checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-packet-too-big-checklist/), and [the fiber-optic installation and activation checklist](/sns-affiliate-loop/en/2026/12/12/fiber-optic-installation-checklist/).
 
 ## Summary
 

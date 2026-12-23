@@ -40,7 +40,7 @@ After assembling, first go between the lowest and highest positions while empty 
 - Decide the height not just from numbers but by measuring your elbow position standing
 - After setup, check the lock, cables, and sway, and never force it to move with things on top
 
-Also worth reading: When your standing desk height does not fit — adjusting seated and standing positions separately
+Also worth reading: [When your standing desk height does not fit — adjusting seated and standing positions separately](/sns-affiliate-loop/en/2026/12/15/standing-desk-height-adjust/)
 
 ## References
 

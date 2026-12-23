@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When IPv6 addresses or DNS take a long time to arrive via DHCPv6, isolate the cause before changing settings. First check "how far the messages get." Overall DHCPv6 settings are organized in [the checklist before configuring DHCPv6 on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/), lease time in the checks before changing the DHCP lease time, and in-home isolation in [the home network troubleshooting checklist](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
+When IPv6 addresses or DNS take a long time to arrive via DHCPv6, isolate the cause before changing settings. First check "how far the messages get." Overall DHCPv6 settings are organized in [the checklist before configuring DHCPv6 on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/), lease time in [the checks before changing the DHCP lease time](/sns-affiliate-loop/en/2026/12/12/router-dhcp-lease-time-checklist/), and in-home isolation in [the home network troubleshooting checklist](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
 
 ## The message flow to look at first
 

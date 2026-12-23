@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20TTL%20%E3%82%A2%E3%83%80%E
 affiliate_advertiser: "Amazon"
 ---
 
-There are situations where you want to output TTL-level signals from a USB-C port: flashing microcontroller boards, router console operation, sensor logging. TTL is a method of communicating with 3.3 V or 5 V logic voltages, and even though it is also "serial," the way voltages are conceived differs from RS-232. First, write out the voltage and pin roles from the manual. For the difference in signaling, see the pre-purchase checklist for USB-C to UART conversion adapters; for choosing including RS-232, see the pre-purchase checklist for USB-C serial conversion adapters; if you want more USB ports, see the pre-purchase checklist for choosing a USB hub.
+There are situations where you want to output TTL-level signals from a USB-C port: flashing microcontroller boards, router console operation, sensor logging. TTL is a method of communicating with 3.3 V or 5 V logic voltages, and even though it is also "serial," the way voltages are conceived differs from RS-232. First, write out the voltage and pin roles from the manual. For the difference in signaling, see the [pre-purchase checklist for USB-C to UART conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-uart-adapter-checklist/); for choosing including RS-232, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); if you want more USB ports, see the [pre-purchase checklist for choosing a USB hub](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/).
 
 ## What to check before buying
 
@@ -40,7 +40,7 @@ Price: compare including not just the unit price but included jumper wires, pin 
 
 When it arrives, insert the adapter alone without connecting the other side, and see whether it appears as a serial port. Short TX and RX with a jumper wire and check whether input in the terminal comes back unchanged (loopback); this isolates wiring and driver. Before connecting to the other side, measure with a tester whether the signal voltage is the expected 3.3 V or 5 V. Start the connection with GND, and don't connect VCC to a self-powered device. For garbled text check the baud rate and parity; if not recognized, review the cable, port, and driver version. If you suspect an initial defect, contact the return terms and support desk early.
 
-As related articles, you can also check the guide to choosing a USB-C to LIN conversion adapter, the guide to choosing a USB-C to JTAG conversion adapter, and the guide to choosing a USB-C to CAN FD conversion adapter.
+As related articles, you can also check the [guide to choosing a USB-C to LIN conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-lin-adapter-checklist/), the [guide to choosing a USB-C to JTAG conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-jtag-adapter-checklist/), and the [guide to choosing a USB-C to CAN FD conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-can-fd-adapter-checklist/).
 
 ## Summary
 

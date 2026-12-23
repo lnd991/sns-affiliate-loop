@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When a printer, NAS or smart appliance can't be found, and it's right after you enabled IPv6, mDNS (multicast DNS) traffic may be blocked. mDNS resolves device names within the same network, and is separate from internet connectivity itself. IPv6 multicast settings are in the checklist for checking IPv6 MLD, the router-side entrance in [checks before changing your router's IPv6 firewall settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/), and overall isolation in [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
+When a printer, NAS or smart appliance can't be found, and it's right after you enabled IPv6, mDNS (multicast DNS) traffic may be blocked. mDNS resolves device names within the same network, and is separate from internet connectivity itself. IPv6 multicast settings are in [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), the router-side entrance in [checks before changing your router's IPv6 firewall settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/), and overall isolation in [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
 
 ## What is mDNS
 
@@ -61,7 +61,7 @@ On Windows, check that the network type is "Private" and that "Network discovery
 6. If IPv4 finds it but only IPv6 fails, temporarily disable IPv6 on one device and compare. Always record the original settings.
 7. NAS drives may offer sharing methods that don't use mDNS (direct IP address or SMB), so not being visible by name doesn't mean the appliance is broken.
 
-For connection steps on the printer side, see the checklist for connecting a printer to Wi-Fi, and for choosing a model, the pre-introduction checks for choosing a printer for working from home.
+For connection steps on the printer side, see [the checklist for connecting a printer to Wi-Fi](/sns-affiliate-loop/en/2026/12/13/printer-wifi-setup-checklist/), and for choosing a model, [the pre-introduction checks for choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/).
 
 ## How to roll back
 

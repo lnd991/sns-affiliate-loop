@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%
 affiliate_advertiser: "Amazon"
 ---
 
-Placing a webcam directly on the desk can leave it at the wrong height for the screen, making your face appear from below or hidden behind the keyboard. A stand makes it easier to match height and angle, but unless you compare the connection method between camera and stand and the dimensions of the placement before buying, you may find it unusable after it arrives. For mounting-related items, see the pre-purchase check for webcam covers; for lighting, the pre-purchase check for webcam lights; and for screen height, the pre-purchase check for monitor stands.
+Placing a webcam directly on the desk can leave it at the wrong height for the screen, making your face appear from below or hidden behind the keyboard. A stand makes it easier to match height and angle, but unless you compare the connection method between camera and stand and the dimensions of the placement before buying, you may find it unusable after it arrives. For mounting-related items, see [the pre-purchase check for webcam covers](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/); for lighting, [the pre-purchase check for webcam lights](/sns-affiliate-loop/en/2026/12/11/webcam-light-checklist/); and for screen height, [the pre-purchase check for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 
 ## Items to check before buying
 

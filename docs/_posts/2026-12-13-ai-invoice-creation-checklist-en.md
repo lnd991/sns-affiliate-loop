@@ -36,7 +36,7 @@ For invoice issuance procedures and tax calculations, check the existing article
 - The registration number of a qualified invoice issuer (invoice system)
 - The breakdown and amounts by tax rate
 - The requirements for electronic delivery and storage (Electronic Books Preservation Act)
-- Confirm these requirements with the articles on [Issuing invoices](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/) and Consumption tax rounding, as well as official information such as the National Tax Agency
+- Confirm these requirements with the articles on [Issuing invoices](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/) and [Consumption tax rounding](/sns-affiliate-loop/en/2026/12/13/invoice-rounding-tax-checklist/), as well as official information such as the National Tax Agency
 
 ## 4. Verify the amounts
 
@@ -101,7 +101,7 @@ For invoice issuance procedures and tax calculations, check the existing article
 - Confirm registration numbers, electronic storage and tax decisions with official information and specialists
 - Keep records of sending, payment and storage
 
-Also worth reading: Drafting an email reply with AI — closing the requirements and recipient yourself, Creating a table with AI — verifying the source data and totals, Structuring a presentation with AI — lining up the purpose and the evidence yourself
+Also worth reading: [Drafting an email reply with AI — closing the requirements and recipient yourself](/sns-affiliate-loop/en/2026/12/15/ai-email-reply-draft-check/), [Creating a table with AI — verifying the source data and totals](/sns-affiliate-loop/en/2026/12/15/ai-data-table-check/), [Structuring a presentation with AI — lining up the purpose and the evidence yourself](/sns-affiliate-loop/en/2026/12/15/ai-presentation-outline-check/)
 
 ## References
 

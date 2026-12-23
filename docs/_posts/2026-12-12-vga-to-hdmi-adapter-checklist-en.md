@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=VGA%20HDMI%20%E5%A4%89%E6%8F%9B%E3
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to output video from the VGA port of an old laptop or desktop to a monitor or TV that only has HDMI, you need a conversion adapter. However, VGA is an analog standard that carries video only, while HDMI is a digital standard that carries video and audio together, so conversion requires a dedicated chip. First check the monitor-side ports in the pre-purchase check for choosing monitor connection ports; for choosing a monitor overall, see the pre-purchase check for choosing an external monitor; and for the HDMI-side cable, the pre-purchase check for choosing an HDMI cable.
+When you want to output video from the VGA port of an old laptop or desktop to a monitor or TV that only has HDMI, you need a conversion adapter. However, VGA is an analog standard that carries video only, while HDMI is a digital standard that carries video and audio together, so conversion requires a dedicated chip. First check the monitor-side ports in the [pre-purchase check for choosing monitor connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for choosing a monitor overall, see the [pre-purchase check for choosing an external monitor](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/); and for the HDMI-side cable, the [pre-purchase check for choosing an HDMI cable](/sns-affiliate-loop/en/2026/12/12/hdmi-cable-selection-checklist/).
 
 ## Items to check before buying
 

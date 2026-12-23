@@ -36,7 +36,7 @@ AI can summarize job listings and help organize your skills. But choosing a job 
 - Don't include your name, address, contact details or résumé photo
 - Mask specific company names in your work history
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Look for jobs
 
@@ -74,7 +74,7 @@ AI can summarize job listings and help organize your skills. But choosing a job 
 - Who bears expenses
 - Prohibited items
 - Whether they can provide a contract
-- For checking contracts, see the checklist for contracting with AI at work
+- For checking contracts, see the [checklist for contracting with AI at work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/)
 
 ## 8. Prepare your application documents
 
@@ -82,7 +82,7 @@ AI can summarize job listings and help organize your skills. But choosing a job 
 - Self-introduction
 - Portfolio
 - Adjust them to the job
-- For details, see the checklist for creating a work history and application documents with AI
+- For details, see the [checklist for creating a work history and application documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-resume-application-checklist/)
 
 ## 9. Keep records
 
@@ -96,7 +96,7 @@ AI can summarize job listings and help organize your skills. But choosing a job 
 
 ## 10. Move on to interviews and contracts
 
-- Interview practice (the checklist for practicing interviews with AI)
+- Interview practice ([the checklist for practicing interviews with AI](/sns-affiliate-loop/en/2026/12/13/ai-interview-practice-checklist/))
 - Prepare questions
 - Check the conditions
 - Ask about anything unclear before signing

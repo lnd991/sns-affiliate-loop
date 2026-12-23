@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%82%B1%E3%83%BC%E3%83%9
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. A USB-C to RS-232 adapter doesn't connect just because the connectors fit; whether the pinout matches the device decides whether communication succeeds. Here, before buying, we summarize the checking order for being able to read pin assignment tables and wiring diagrams yourself. For choosing the whole cable, see the pre-purchase checklist for USB-C to RS-232 cables; for the device's role, see the guide to telling DTE and DCE apart with USB-C to RS-232 adapters; for crossover wiring, see the pre-purchase checklist for USB-C to RS-232 null modem adapters.
+RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. A USB-C to RS-232 adapter doesn't connect just because the connectors fit; whether the pinout matches the device decides whether communication succeeds. Here, before buying, we summarize the checking order for being able to read pin assignment tables and wiring diagrams yourself. For choosing the whole cable, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for the device's role, see the [guide to telling DTE and DCE apart with USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-dte-dce-checklist/); for crossover wiring, see the [pre-purchase checklist for USB-C to RS-232 null modem adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-null-modem-adapter-checklist/).
 
 ## Main DB9 and DB25 signals
 

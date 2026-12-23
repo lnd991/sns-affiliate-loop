@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%83%AB%E3%83%BC%E3%83%9
 affiliate_advertiser: "Amazon"
 ---
 
-When you buy a USB-C to RS-232 adapter, the loopback test checks whether it works with just the PC, before connecting it to a router or measuring instrument. Before suspecting the wiring or the device, it lets you isolate where the problem is: the adapter, the driver, or the terminal settings. For cables in general, see the pre-purchase checklist for USB-C to RS-232 cables; for telling DTE/DCE apart, see the guide to telling DTE and DCE apart with USB-C to RS-232 adapters; for the basics of serial connections, see the pre-purchase checklist for USB-C serial conversion adapters.
+When you buy a USB-C to RS-232 adapter, the loopback test checks whether it works with just the PC, before connecting it to a router or measuring instrument. Before suspecting the wiring or the device, it lets you isolate where the problem is: the adapter, the driver, or the terminal settings. For cables in general, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for telling DTE/DCE apart, see the [guide to telling DTE and DCE apart with USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-dte-dce-checklist/); for the basics of serial connections, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## What a loopback test is
 

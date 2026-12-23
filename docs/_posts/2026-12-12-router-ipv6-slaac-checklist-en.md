@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SLAAC is the IPv6 mechanism by which hosts automatically build their own addresses from the prefix a router advertises. It connects without a distribution server, but if the advertisement and host settings do not line up, communication fails. Before touching anything, get the overall picture from the router IPv6 settings checklist, the current state from the IPv6 connection checklist, and also look at the DHCP reservation checks for fixed assignments.
+SLAAC is the IPv6 mechanism by which hosts automatically build their own addresses from the prefix a router advertises. It connects without a distribution server, but if the advertisement and host settings do not line up, communication fails. Before touching anything, get the overall picture from [the router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), the current state from [the IPv6 connection checklist](/sns-affiliate-loop/en/2026/12/12/ipv6-connection-checklist/), and also look at [the DHCP reservation checks](/sns-affiliate-loop/en/2026/12/12/router-dhcp-reservation-checklist/) for fixed assignments.
 
 ## Check items before starting
 

@@ -113,7 +113,7 @@ Renovation quotes are written differently by each contractor, even for the same 
 - Inspections six months and one year later
 - Tell them early about anything that bothers you
 
-As related articles, you can also check the [checklist for improving inquiry forms with AI](/sns-affiliate-loop/en/2026/12/13/ai-inquiry-form-improvement-checklist/) and the checklist for comparing elderly parent monitoring services with AI.
+As related articles, you can also check the [checklist for improving inquiry forms with AI](/sns-affiliate-loop/en/2026/12/13/ai-inquiry-form-improvement-checklist/) and the [checklist for comparing elderly parent monitoring services with AI](/sns-affiliate-loop/en/2026/12/13/ai-elderly-parent-monitoring-service-checklist/).
 
 ## Summary
 

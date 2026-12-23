@@ -53,7 +53,7 @@ How consumption tax applies to you changes with your sales and your relationship
 - The administrative burden
 - The difference from staying tax-exempt
 - When to register
-- For details, see the confirmation checklist for drafting invoices with AI
+- For details, see [the confirmation checklist for drafting invoices with AI](/sns-affiliate-loop/en/2026/12/13/ai-invoice-creation-checklist/)
 
 ## 5. Compare simplified taxation
 
@@ -72,7 +72,7 @@ How consumption tax applies to you changes with your sales and your relationship
 - Direct debit of taxes
 - Electronic filing
 - Put the deadlines on the calendar
-- For details, see the checklist for preparing a tax return with AI
+- For details, see [the checklist for preparing a tax return with AI](/sns-affiliate-loop/en/2026/12/13/ai-tax-filing-prep-checklist/)
 
 ## 7. Decide records and storage
 

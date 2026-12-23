@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B7%E3%83%AA%E3%82%A
 affiliate_advertiser: "Amazon"
 ---
 
-USB-C to serial conversion cables are used in work from home too: router and switch console connections, logging from measuring instruments, board debugging. Even with the same-looking RJ45 or DB9, a console cable changes the devices it connects to and the drivers you need depending on whether it is RS-232 or TTL inside and which conversion chip it uses. For checking the adapter type, see the pre-purchase checklist for USB-C serial conversion adapters; for RS-232 devices, see the pre-purchase checklist for USB-C to RS-232 conversion adapters; for router-side settings, see the checklist for checking initial settings in a router's admin screen.
+USB-C to serial conversion cables are used in work from home too: router and switch console connections, logging from measuring instruments, board debugging. Even with the same-looking RJ45 or DB9, a console cable changes the devices it connects to and the drivers you need depending on whether it is RS-232 or TTL inside and which conversion chip it uses. For checking the adapter type, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for RS-232 devices, see the [pre-purchase checklist for USB-C to RS-232 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for router-side settings, see the [checklist for checking initial settings in a router's admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 ## What to check before buying
 
@@ -38,7 +38,7 @@ For the chip, there are several makers such as FTDI, Silicon Labs, Prolific, and
 
 When it arrives, plug only the cable into the PC without connecting the device, and check whether it is recognized as a COM port, `/dev/ttyUSB0`, `/dev/cu.*`. Next, open the terminal software and match the baud rate, data bits, parity, stop bits, and flow control in the device manual. Console connections often specify 9600 baud, 8 data bits, no parity, 1 stop bit, no flow control, but values differ by model, so the manual takes priority. For garbled text check the baud rate and parity; if only transmission fails, review the TX/RX swap and common ground.
 
-As a related article, you can also check the pre-purchase checklist for USB-C to serial console adapters.
+As a related article, you can also check the [pre-purchase checklist for USB-C to serial console adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-serial-console-checklist/).
 
 ## Summary
 

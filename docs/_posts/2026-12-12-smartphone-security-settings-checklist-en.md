@@ -59,7 +59,7 @@ The Ministry of Internal Affairs and Communications lists three points for publi
 
 Screen lock and a short lock time, the latest OS and apps, minimal permissions, restorable backups, and careful handling on public Wi-Fi. After checking these five points, set up your work accounts on the device. Names and locations of settings change by model and OS version, so when in doubt see the device maker's official help.
 
-The design around work communication is summarized in the article on protecting work communication on your smartphone.
+The design around work communication is summarized in [the article on protecting work communication on your smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/).
 
 ## References
 

@@ -63,7 +63,7 @@ A privacy policy is a document that shows users how you handle their personal in
 - Materials from the Personal Information Protection Commission on [Protection of Personal Information](https://www.ppc.go.jp/personalinfo/)
 - The relevant sections of the guidelines
 - Ask AI what terms mean, then confirm in the original text
-- If the guidelines are long, the checklist for summarizing long documents with AI
+- If the guidelines are long, the [checklist for summarizing long documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-document-summary-checklist/)
 
 ## 7. Have AI point things out
 
@@ -96,7 +96,7 @@ A privacy policy is a document that shows users how you handle their personal in
 - Watch for revisions to laws and guidelines
 - Keep a revision history
 - Save old versions of the policy
-- For details, see [handling customer data](/sns-affiliate-loop/en/2026/12/12/private-customer-data-handling-checklist/) and the checklist for contracting AI services for work
+- For details, see [handling customer data](/sns-affiliate-loop/en/2026/12/12/private-customer-data-handling-checklist/) and the [checklist for contracting AI services for work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/)
 
 ## Summary
 

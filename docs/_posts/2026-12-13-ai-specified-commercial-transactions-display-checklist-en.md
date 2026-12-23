@@ -28,7 +28,7 @@ When selling products or services by mail order, disclosures such as the busines
 - Don't include names, addresses, phone numbers or bank accounts
 - Replace company names and contact details with "Company A" or a fictional contact
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 3. Identify the items that are commonly required
 
@@ -105,8 +105,8 @@ When selling products or services by mail order, disclosures such as the busines
 - When you change return conditions
 - When contact details change
 - Keep a change history
-- For preparing the shop, also refer to the online shop setup checklist
-- For the privacy policy, also refer to the checklist for drafting a privacy policy with AI, and for the price list, the checklist for creating a freelancer's price list and menu with AI
+- For preparing the shop, also refer to the [online shop setup checklist](/sns-affiliate-loop/en/2026/12/11/online-shop-setup-checklist/)
+- For the privacy policy, also refer to the [checklist for drafting a privacy policy with AI](/sns-affiliate-loop/en/2026/12/13/ai-privacy-policy-drafting-checklist/), and for the price list, the [checklist for creating a freelancer's price list and menu with AI](/sns-affiliate-loop/en/2026/12/13/ai-pricing-menu-checklist/)
 
 ## Summary
 

@@ -52,7 +52,7 @@ Monitoring is not for watching the parent but a system for helping them keep liv
 - Retention period
 - Whether the person can turn it off
 - How far to share with relatives
-- For details, see the checklist for reviewing home security as a family with AI
+- For details, see [the checklist for reviewing home security as a family with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-security-family-review-checklist/)
 
 ## 5. Compare costs and contracts
 
@@ -120,7 +120,7 @@ Monitoring is not for watching the parent but a system for helping them keep liv
 - If in trouble, see [the checklist for organizing a parent's eldercare procedures and records with AI](/sns-affiliate-loop/en/2026/12/13/ai-eldercare-procedures-checklist/) too
 - Official: [National Consumer Affairs Center of Japan](https://www.kokusen.go.jp/)
 
-Related articles: the checklist for discussing an elderly parent's driving as a family with AI and the checklist for comparing home renovation quotes with AI are also worth checking.
+Related articles: [the checklist for discussing an elderly parent's driving as a family with AI](/sns-affiliate-loop/en/2026/12/13/ai-elderly-driving-conversation-checklist/) and [the checklist for comparing home renovation quotes with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-renovation-quote-comparison-checklist/) are also worth checking.
 
 ## Summary
 

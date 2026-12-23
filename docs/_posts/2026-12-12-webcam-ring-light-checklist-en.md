@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%
 affiliate_advertiser: "Amazon"
 ---
 
-When you want your face to look bright in a web meeting or video recording, a ring light is an easy option. However, choosing by size or color alone leads to trouble after it arrives: it does not fit on the desk, it is too dazzling, or banding appears in the camera image. Writing out where you will put it and at what time of day you will use it before buying narrows down the features you need. For camera-side settings, see the pre-purchase check for choosing a webcam; for the room's overall lighting, the pre-purchase check for setting up web meeting lighting; and for desk lighting, the pre-purchase check for choosing a desk lamp bulb.
+When you want your face to look bright in a web meeting or video recording, a ring light is an easy option. However, choosing by size or color alone leads to trouble after it arrives: it does not fit on the desk, it is too dazzling, or banding appears in the camera image. Writing out where you will put it and at what time of day you will use it before buying narrows down the features you need. For camera-side settings, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for the room's overall lighting, [the pre-purchase check for setting up web meeting lighting](/sns-affiliate-loop/en/2026/12/12/web-meeting-lighting-checklist/); and for desk lighting, [the pre-purchase check for choosing a desk lamp bulb](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/).
 
 ## Items to check before buying
 

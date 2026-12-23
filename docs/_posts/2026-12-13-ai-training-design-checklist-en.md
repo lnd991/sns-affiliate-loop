@@ -43,7 +43,7 @@ AI is useful for drafting training structures and exercise questions, but people
 - Don't include customer names, employee names or contact details
 - Summarize or generalize confidential materials
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. Assemble the curriculum
 
@@ -75,8 +75,8 @@ AI is useful for drafting training structures and exercise questions, but people
 
 ## 8. Prepare materials
 
-- Slides: the checklist for creating presentation slides with AI
-- Procedure documents: the checklist for creating work manuals with AI
+- Slides: the [checklist for creating presentation slides with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-slides-checklist/)
+- Procedure documents: the [checklist for creating work manuals with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-manual-checklist/)
 - Are the handouts easy to read?
 - Exercise sheets
 - Filled-in examples
@@ -87,7 +87,7 @@ AI is useful for drafting training structures and exercise questions, but people
 - Don't rely only on diagrams
 - Support screen readers
 - Whether sign language or captions are needed
-- For details, see the checklist for checking accessibility with AI
+- For details, see the [checklist for checking accessibility with AI](/sns-affiliate-loop/en/2026/12/13/ai-accessibility-work-checklist/)
 
 ## 10. Run it and review
 
@@ -97,7 +97,7 @@ AI is useful for drafting training structures and exercise questions, but people
 - Take a survey
 - Have AI summarize the feedback (in a form that doesn't identify individuals)
 - Decide one improvement for next time
-- For how to make the survey, also refer to the checklist for designing a survey with AI
+- For how to make the survey, also refer to the [checklist for designing a survey with AI](/sns-affiliate-loop/en/2026/12/13/ai-survey-design-checklist/)
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When Wi-Fi becomes unstable while you work from home, or an update notice appears in the router's admin screen, consider updating the firmware. Updates may include bug fixes and security improvements, but a wrong procedure can erase settings or temporarily cut the connection. Noting the current state and how to revert before starting helps you stay calm if trouble occurs. If you are thinking of replacing the router itself, see the router replacement checklist; for everyday security settings, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); and if you are concerned about signal coverage, see [Wi-Fi router placement checks](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/).
+When Wi-Fi becomes unstable while you work from home, or an update notice appears in the router's admin screen, consider updating the firmware. Updates may include bug fixes and security improvements, but a wrong procedure can erase settings or temporarily cut the connection. Noting the current state and how to revert before starting helps you stay calm if trouble occurs. If you are thinking of replacing the router itself, see the [router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/); for everyday security settings, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); and if you are concerned about signal coverage, see [Wi-Fi router placement checks](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/).
 
 ## Checks before you start
 

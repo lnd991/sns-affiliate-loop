@@ -55,7 +55,7 @@ Running a seminar involves a lot of steady work. AI can help write text, notify 
 - Handouts
 - Exercise material
 - Rights to images
-- The checklist for making presentation materials with AI
+- [The checklist for making presentation materials with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-slides-checklist/)
 
 ## 6. Decide the flow for the day
 
@@ -72,7 +72,7 @@ Running a seminar involves a lot of steady work. AI can help write text, notify 
 - Handouts
 - Consent for recording audio and video
 - Consent for photos
-- Transcription (AI meeting minutes)
+- Transcription ([AI meeting minutes](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/))
 
 ## 8. Follow up
 
@@ -80,7 +80,7 @@ Running a seminar involves a lot of steady work. AI can help write text, notify 
 - Sending the materials
 - Survey
 - Information on the next session
-- Tallying the survey results (the checklist for making surveys with AI)
+- Tallying the survey results ([the checklist for making surveys with AI](/sns-affiliate-loop/en/2026/12/13/ai-survey-design-checklist/))
 
 ## 9. Check costs and the balance
 

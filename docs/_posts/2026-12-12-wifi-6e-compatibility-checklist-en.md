@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-Even if a standard name like Wi-Fi 6E or 7 makes you consider replacing your router, you will not feel the speed unless your existing devices support it. First write out which standards and frequency bands your currently connected devices support, then compare candidate routers. For choosing devices in general, see the pre-replacement checklist for a home Wi-Fi router; for placement, the check for where to put a Wi-Fi router; and for isolating connection trouble, the Wi-Fi interference check.
+Even if a standard name like Wi-Fi 6E or 7 makes you consider replacing your router, you will not feel the speed unless your existing devices support it. First write out which standards and frequency bands your currently connected devices support, then compare candidate routers. For choosing devices in general, see [the pre-replacement checklist for a home Wi-Fi router](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/); for placement, [the check for where to put a Wi-Fi router](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/); and for isolating connection trouble, [the Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/).
 
 Rather than judging only by the bigger standard number, check in order whether it fits three things: your devices, your home's size and walls, and your contract.
 

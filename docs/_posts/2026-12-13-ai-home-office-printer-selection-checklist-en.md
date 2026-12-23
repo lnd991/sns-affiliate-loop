@@ -91,7 +91,7 @@ With printers, ink and paper costs can pile up beyond the price of the unit. Whe
 - Where scans are saved
 - How print history is handled
 - Whether the same network as other appliances is fine
-- For details, see the checklist for reviewing your home Wi-Fi environment with AI
+- For details, see [the checklist for reviewing your home Wi-Fi environment with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-wifi-network-checklist/)
 
 ## 9. What to ask AI
 

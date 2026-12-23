@@ -41,7 +41,7 @@ AI tools are convenient, but how the text and images you input are handled diffe
 - Whether free and paid differ
 - Whether images and audio are also covered
 - Team settings
-- For details, see the checklist for using AI chat safely at work
+- For details, see [the checklist for using AI chat safely at work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Read the rights to output
 
@@ -60,7 +60,7 @@ AI tools are convenient, but how the text and images you input are handled diffe
 - How to cancel
 - Refunds
 - Price changes
-- For details, see the checklist for managing AI tool pricing and contracts with AI
+- For details, see [the checklist for managing AI tool pricing and contracts with AI](/sns-affiliate-loop/en/2026/12/13/ai-tool-cost-management-checklist/)
 
 ## 6. Accounts and security
 
@@ -77,7 +77,7 @@ AI tools are convenient, but how the text and images you input are handled diffe
 - Family accounts
 - Age requirements
 - Supervision
-- For details, see the checklist for using AI with family and children during remote work
+- For details, see [the checklist for using AI with family and children during remote work](/sns-affiliate-loop/en/2026/12/13/ai-family-kids-use-checklist/)
 
 ## 8. Check changes and notices
 
@@ -104,7 +104,7 @@ AI tools are convenient, but how the text and images you input are handled diffe
 - Do not include contract amounts
 - Generalize, like "a free plan for individuals, image generation"
 - Check whether it is set not to be used for training
-- For details, see the checklist for anonymizing data before giving it to AI
+- For details, see [the checklist for anonymizing data before giving it to AI](/sns-affiliate-loop/en/2026/12/13/ai-data-anonymization-checklist/)
 
 ## 11. Re-read every six months
 

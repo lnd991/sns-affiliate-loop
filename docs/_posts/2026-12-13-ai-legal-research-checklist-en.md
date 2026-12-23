@@ -82,7 +82,7 @@ AI can explain legal terminology and summarize provisions. However, it may give 
 - A judicial scrivener or administrative scrivener
 - The contact desk of the relevant authority
 - Organize your questions before consulting
-- Related articles: Specified Commercial Transactions Act disclosures, [Privacy policy](/sns-affiliate-loop/en/2026/12/13/ai-privacy-policy-drafting-checklist/), Subcontract payment terms
+- Related articles: [Specified Commercial Transactions Act disclosures](/sns-affiliate-loop/en/2026/12/13/ai-specified-commercial-transactions-display-checklist/), [Privacy policy](/sns-affiliate-loop/en/2026/12/13/ai-privacy-policy-drafting-checklist/), [Subcontract payment terms](/sns-affiliate-loop/en/2026/12/13/ai-subcontract-payment-terms-checklist/)
 
 ## 10. Keep records
 

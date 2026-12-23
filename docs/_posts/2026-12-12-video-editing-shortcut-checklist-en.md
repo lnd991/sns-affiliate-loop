@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Video editing can be done with the mouse alone, but if you repeat the same operations, shortcuts change how long it takes. For a plan when starting to learn, see the video editing learning plan; for the software, choosing video editing software; and if you are worried about performance, the PC for video editing.
+Video editing can be done with the mouse alone, but if you repeat the same operations, shortcuts change how long it takes. For a plan when starting to learn, see the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for the software, [choosing video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/); and if you are worried about performance, the [PC for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/).
 
 The order to learn starts with "operations you can undo even if you fail." If you learn save and undo first, you can always go back after trying a cut or delete. Then add play/pause/move, cut, select, copy and paste, and zoom in that order, and it gets less confusing. You can find the operations you use often by recording about 10 minutes of work and counting them.
 

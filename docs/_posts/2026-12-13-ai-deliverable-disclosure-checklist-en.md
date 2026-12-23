@@ -46,7 +46,7 @@ When making deliverables with AI, checking "can this be delivered" matters more 
 - Facts, numbers, proper nouns
 - Whether quotations and references actually exist
 - Consistency and readability of the text
-- For images, unnatural fingers, text or backgrounds (the AI image generation checklist)
+- For images, unnatural fingers, text or backgrounds ([the AI image generation checklist](/sns-affiliate-loop/en/2026/12/13/ai-image-generation-work-checklist/))
 - The specified format, resolution and length
 
 ## 5. Check data handling
@@ -89,7 +89,7 @@ When making deliverables with AI, checking "can this be delivered" matters more 
 - Check quality and data handling
 - Keep records and be able to handle revisions
 
-Also worth reading: A procedure for verifying the numbers in AI-made tables — how to check totals, counts and units, A check when summarizing long documents with AI — going back to the source for references and numbers, Notes on checking commercial use of AI-generated images — look at the terms service by service
+Also worth reading: [A procedure for verifying the numbers in AI-made tables — how to check totals, counts and units](/sns-affiliate-loop/en/2026/12/15/iteration-184-ai-check-table-numbers/), [A check when summarizing long documents with AI — going back to the source for references and numbers](/sns-affiliate-loop/en/2026/12/15/ai-document-summary-check/), [Notes on checking commercial use of AI-generated images — look at the terms service by service](/sns-affiliate-loop/en/2026/12/15/ai-generated-image-commercial-check/)
 
 ## References
 

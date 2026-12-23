@@ -78,7 +78,7 @@ AI transcription and summarization can produce a record of a meeting in a short 
 - For important meetings, use both AI records and human notes
 - Prepare an alternative way to record in case of a network outage
 
-As a related article, you can also check the checklist for using AI for side work.
+As a related article, you can also check the [checklist for using AI for side work](/sns-affiliate-loop/en/2026/12/13/ai-side-business-checklist/).
 
 ## Summary
 

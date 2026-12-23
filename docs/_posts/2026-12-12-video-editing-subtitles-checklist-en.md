@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Subtitles not only provide information for people who cannot hear the audio, but also help people watching where sound is not allowed and people who want to grasp the content quickly. Deciding first "who it is for and why it is shown" changes the accuracy and workload required. If you are just starting to learn video editing, see the video editing learning plan; if you want fewer operations, video editing shortcuts; and for the software, choosing video editing software.
+Subtitles not only provide information for people who cannot hear the audio, but also help people watching where sound is not allowed and people who want to grasp the content quickly. Deciding first "who it is for and why it is shown" changes the accuracy and workload required. If you are just starting to learn video editing, see the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); if you want fewer operations, [video editing shortcuts](/sns-affiliate-loop/en/2026/12/12/video-editing-shortcut-checklist/); and for the software, [choosing video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/).
 
 The work goes in the order transcription, deciding the style, timing adjustment, unifying notation, and export, which reduces rework. Do not rely only on automatic transcription for the transcript; fix proper nouns, numbers and technical terms by comparing with the audio. For places that are hard to hear, do not fill them in by guesswork; confirm from the video's context, and if you truly cannot tell, omit the statement or adjust the silent range.
 

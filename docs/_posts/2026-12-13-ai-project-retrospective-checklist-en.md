@@ -38,8 +38,8 @@ A retrospective is not a meeting to assign blame; it is time to make the next jo
 - Time spent
 - Budget
 - What happened
-- For the numbers, also refer to the metrics in the checklist for designing work KPIs with AI
-- Look back at the schedule with the checklist for creating a project schedule with AI
+- For the numbers, also refer to the metrics in the [checklist for designing work KPIs with AI](/sns-affiliate-loop/en/2026/12/13/ai-kpi-design-checklist/)
+- Look back at the schedule with the [checklist for creating a project schedule with AI](/sns-affiliate-loop/en/2026/12/13/ai-project-schedule-checklist/)
 
 ## 4. Decide what information is safe to give AI
 
@@ -47,7 +47,7 @@ A retrospective is not a meeting to assign blame; it is time to make the next jo
 - Convert amounts to percentages
 - Don't paste emotional remarks as they are
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. Write down what went well
 
@@ -96,7 +96,7 @@ A retrospective is not a meeting to assign blame; it is time to make the next jo
 - Share with people who didn't attend
 - Check when the deadline arrives
 - Don't blame people for what couldn't be done
-- Also refer to the checklist for creating meeting minutes with AI and the checklist for creating handover documents with AI
+- Also refer to the [checklist for creating meeting minutes with AI](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/) and the [checklist for creating handover documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-handover-documentation-checklist/)
 - Official: [IPA (Information-technology Promotion Agency)](https://www.ipa.go.jp/)
 
 ## Summary

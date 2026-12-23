@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-The IPv6 header has a 20-bit field called the "flow label." The name makes it sound like it needs configuring, but for ordinary home use 0 is fine. Here we organize everything from confirming its role to deciding whether to change it and how to roll back. Before touching settings screens, read the checks before introducing Wi-Fi QoS (priority settings) and the checklist for reviewing initial settings in the router admin screen, and review IPv6 settings overall with the checklist before changing IPv6 settings on your router to narrow down what you change.
+The IPv6 header has a 20-bit field called the "flow label." The name makes it sound like it needs configuring, but for ordinary home use 0 is fine. Here we organize everything from confirming its role to deciding whether to change it and how to roll back. Before touching settings screens, read [the checks before introducing Wi-Fi QoS (priority settings)](/sns-affiliate-loop/en/2026/12/12/wifi-qos-setting-checklist/) and [the checklist for reviewing initial settings in the router admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/), and review IPv6 settings overall with [the checklist before changing IPv6 settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) to narrow down what you change.
 
 The flow label is a marker that identifies packets belonging to the same flow as one group. The value is set by the sending device, and routers along the way must not rewrite it: it is end-to-end information. 0 means "no flow label," and is also a declaration that you don't expect special treatment.
 

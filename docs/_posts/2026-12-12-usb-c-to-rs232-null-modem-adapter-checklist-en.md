@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%82%AF%E3%83%AD%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used in work from home too: router console operation, logging from measuring instruments, PLC maintenance, and more. USB-C to RS-232 null modem adapters are all "crossover," but they mix types that swap only TX and RX, types that cross control lines as well, and types that loop them back. For cables in general, see the pre-purchase checklist for USB-C to RS-232 cables; for telling DTE/DCE apart, see the guide to telling DTE and DCE apart with USB-C to RS-232 adapters; for isolation after purchase, see the loopback test checklist for USB-C to RS-232 adapters.
+RS-232 equipment is used in work from home too: router console operation, logging from measuring instruments, PLC maintenance, and more. USB-C to RS-232 null modem adapters are all "crossover," but they mix types that swap only TX and RX, types that cross control lines as well, and types that loop them back. For cables in general, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for telling DTE/DCE apart, see the [guide to telling DTE and DCE apart with USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-dte-dce-checklist/); for isolation after purchase, see the [loopback test checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-loopback-checklist/).
 
 ## What a null modem adapter is for
 
