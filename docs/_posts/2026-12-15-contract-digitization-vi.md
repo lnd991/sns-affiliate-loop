@@ -63,7 +63,7 @@ Dấu thời gian là công nghệ chứng minh dữ liệu đã tồn tại t�
 
 ## Khi quét hợp đồng giấy
 
-Khi chuyển hợp đồng giấy thành dữ liệu cũng đừng vội vứt bản gốc. Với tệp đã quét, hãy kiểm tra độ phân giải, hướng, trang bị thiếu; nếu muốn tìm kiếm chữ thì chuyển thành PDF đã chạy OCR. Giống như số hóa biên lai, điều quan trọng là quyết định trước bản gốc là giấy hay dữ liệu. Quy trình có thể tham khảo thêm bài về số hóa biên lai.
+Khi chuyển hợp đồng giấy thành dữ liệu cũng đừng vội vứt bản gốc. Với tệp đã quét, hãy kiểm tra độ phân giải, hướng, trang bị thiếu; nếu muốn tìm kiếm chữ thì chuyển thành PDF đã chạy OCR. Giống như số hóa biên lai, điều quan trọng là quyết định trước bản gốc là giấy hay dữ liệu. Quy trình có thể tham khảo thêm bài [Số hóa biên lai](/sns-affiliate-loop/vi/2026/12/15/receipt-digitization/).
 
 Về yêu cầu lưu trữ thuế, phần Hỏi đáp của Cục Thuế quốc gia (Nhật Bản) giải thích yêu cầu đối với dữ liệu giao dịch điện tử từ góc độ "đảm bảo tính chân thực" và "đảm bảo khả năng hiển thị". Tính chân thực là dấu thời gian và lịch sử sửa・xóa; khả năng hiển thị là việc bố trí sẵn màn hình hay máy in, chức năng tìm kiếm v.v. Yêu cầu cần thiết cho khu vực khai thuế của bạn hãy xác nhận bằng thông tin chính thức.
 
@@ -71,7 +71,7 @@ Về yêu cầu lưu trữ thuế, phần Hỏi đáp của Cục Thuế quốc 
 
 Nguyên nhân khiến số hóa xong lại khó tìm là do tên đặt thiếu nhất quán nhiều hơn là yêu cầu lưu trữ. Hãy quyết định quy tắc xếp ngày・đối tác・tên hợp đồng・trạng thái cạnh nhau, như "2026-12-15_Tên đối tác_Hợp đồng ủy thác công việc_Bản ký kết.pdf". Không ghi đè các phiên bản, bản sửa đổi để lại thành tệp riêng. Nơi lưu đặt ở cả đám mây và ổ đĩa tại chỗ, định kỳ kiểm tra có khôi phục được không.
 
-Các mục xác nhận khi bảo quản hợp đồng giấy được tổng hợp trong bài về kiểm tra trước khi lưu trữ hợp đồng.
+Các mục xác nhận khi bảo quản hợp đồng giấy được tổng hợp trong bài [Kiểm tra trước khi lưu trữ hợp đồng](/sns-affiliate-loop/vi/2026/12/11/contract-checklist/).
 
 ## Quản lý cập nhật và thời hạn bằng bảng liệt kê
 

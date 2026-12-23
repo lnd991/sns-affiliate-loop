@@ -42,7 +42,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 感到头晕或站立不稳时，坐下休息
 - 如果症状持续，不要自行判断，请咨询医疗机构
 
-如果想重新审视长时间久坐本身，也请参考升降办公桌转换器和办公桌高度与姿势。
+如果想重新审视长时间久坐本身，也请参考[升降办公桌转换器](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)和[办公桌高度与姿势](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)。
 
 ## 总结
 
@@ -51,7 +51,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 准备每小时一次的定时器，以及脚边可以起身的富余空间
 - 如果疼痛或麻木持续，请停止并咨询
 
-相关文章: [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/), [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)
+相关文章: [站立办公桌转换器 — 不费力地交替使用坐姿与站姿](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)
 
 ## 参考资料
 

@@ -29,7 +29,7 @@ affiliate_advertiser: "京东 (JD.com)"
 
 ## 居家环境与团队协作的整合
 
-- **居家环境与协作**: 将居家环境（另请参阅居家办公作业环境的综合设计）与团队协作整合，支持协作。
+- **居家环境与协作**: 将居家环境（另请参阅[居家办公作业环境的综合设计](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)）与团队协作整合，支持协作。
 - **时间管理与协作**: 将时间管理（另请参阅[居家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)）与协作整合，实现高效的协作。
 
 ## 总结
@@ -39,8 +39,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 通过任务管理，管理期限和进展
 - 与居家环境和时间管理整合
 - 通过远程协作的机制，提高团队的成果
-
-相关文章: [线上会议的推进方法 — 会前准备、发言与会后跟进](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/), [线上会议的推进方法 — 会前准备、发言与会后跟进](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-107-home-office-communication/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-在选择名片夹之前，请务必确认要装入的名片和保管位置。关于名片订购，请参考工作用名片订购步骤，关于文件保管，请参考文件盒导入前确认。本文章包含联盟广告（产品链接）。
+在选择名片夹之前，请务必确认要装入的名片和保管位置。关于名片订购，请参考[工作用名片的订购步骤](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)，关于文件保管，请参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 导入后，请确认名片能够收纳并放入保管位置
 - 如果开合或取出困难，请重新考虑装入顺序和摆放方式
 
-相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/2026/12/11/contract-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/), [塑封机导入前确认 — 要塑封的文件与摆放位置确认](/sns-affiliate-loop/2026/12/11/laminator-checklist/), [活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/2026/12/11/binder-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/2026/12/11/document-case-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-folder-checklist/), [塑封机导入前确认 — 要塑封的文件与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/laminator-checklist/), [活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)
+相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/2026/12/11/contract-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/), [塑封机导入前确认 — 要塑封的文件与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/laminator-checklist/), [活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/2026/12/11/document-case-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-folder-checklist/)
 
 ## 参考资料
 

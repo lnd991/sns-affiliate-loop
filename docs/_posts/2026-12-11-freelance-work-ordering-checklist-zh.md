@@ -17,7 +17,7 @@ affiliate_advertiser: "京东 (JD.com)"
 
 ## 确认外包的前提
 
-首先，明确委托工作的目的和成果物。关于主页的制作与改善，请参考副业建站前需要确认的事项；关于内容传播的策划，请参考[内容营销的推进方法](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)。副业作为接单方的推进方法在副业入门方法中进行了说明。
+首先，明确委托工作的目的和成果物。关于主页的制作与改善，请参考[副业建站前需要确认的事项](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)；关于内容传播的策划，请参考[内容营销的推进方法](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)。副业作为接单方的推进方法在[副业入门方法](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)中进行了说明。
 
 ## 下单前需要整理的项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "京东 (JD.com)"
 
 ## 进行过程中的确认
 
-制作开始后，在各个节点确认成果物，并在期限内传达是否需要修改。如果发生追加作业，应先确认对费用和工期的影响，再提出委托。关于交易和记录的整理，请参考自由职业者的经费计入与开票手续。
+制作开始后，在各个节点确认成果物，并在期限内传达是否需要修改。如果发生追加作业，应先确认对费用和工期的影响，再提出委托。关于交易和记录的整理，请参考[自由职业者的经费计入与开票手续](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)。
 
 ## 总结
 

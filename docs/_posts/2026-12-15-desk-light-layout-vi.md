@@ -44,7 +44,7 @@ Bụi màn hình cũng làm tăng phản chiếu, nên lau trước khi đổi b
 
 Tiếp theo, ở tư thế viết gì đó lên giấy hay gõ bàn phím, xem tay có bị đổ bóng không. Đèn cùng phía với tay thuận thì bóng tay có khi chồng lên chữ. Trước hết đổi đèn trái phải để so độ đậm và cách vào của bóng. Bóng đậm thì thử theo thứ tự: nâng đèn lên một chút, xa tay ra, dùng chụp khuếch tán ánh sáng.
 
-Cũng xác nhận chân đế có làm chật chỗ đặt bàn phím và chuột không. Mặt bàn hẹp thì chuyển sang kiểu kẹp hay light bar màn hình là ứng viên, nhưng xác nhận trước khi mua được tổng hợp trong bài kiểm tra trước khi lắp đèn bàn.
+Cũng xác nhận chân đế có làm chật chỗ đặt bàn phím và chuột không. Mặt bàn hẹp thì chuyển sang kiểu kẹp hay light bar màn hình là ứng viên, nhưng xác nhận trước khi mua được tổng hợp trong bài [kiểm tra trước khi lắp đèn bàn](/sns-affiliate-loop/vi/2026/12/11/desk-light-checklist/).
 
 ## Khớp độ cao và góc
 
@@ -56,7 +56,7 @@ Kiểu kẹp thì cũng xác nhận cả khớp với độ dày mặt bàn khô
 
 Chỉ tay sáng mà xung quanh tối thì mắt dễ mỏi. Tài liệu OSHA cũng cho rằng chênh lệch độ sáng lớn giữa màn hình, mặt làm việc, xung quanh dẫn đến mệt mỏi và đau đầu, khuyên dùng ánh sáng khuếch tán được phân phối tốt. Tường và mặt bàn màu không bóng khó phản chiếu hơn, và thay vì đặt một đèn mạnh, chia thành nhiều đèn yếu thì chói ít hơn được cho là như vậy.
 
-Dùng chung đèn trần, ban đêm hạ độ sáng màn hình xuống một chút. Sự cân bằng với toàn bộ phòng cũng có thể tham khảo thêm bài về bóng tối phòng buổi tối và cách dùng đèn.
+Dùng chung đèn trần, ban đêm hạ độ sáng màn hình xuống một chút. Sự cân bằng với toàn bộ phòng cũng có thể tham khảo thêm bài về [bóng tối phòng buổi tối và cách dùng đèn](/sns-affiliate-loop/vi/2026/12/15/evening-room-lighting/).
 
 ## Sau khi đổi, những điều cần xác nhận
 
@@ -77,7 +77,7 @@ Dùng chung đèn trần, ban đêm hạ độ sáng màn hình xuống một ch
 
 Cho việc kiểm tra toàn bộ môi trường làm việc, cũng có thể dùng danh mục kiểm tra dùng để xác nhận môi trường làm việc trong hướng dẫn telework của Bộ Y tế, Lao động và Phúc lợi (Nhật Bản).
 
-Đọc thêm: Xem lại bố trí giá đỡ màn hình — xác nhận lần lượt độ cao, khoảng cách màn hình, sự cản trở.
+Đọc thêm: [Xem lại bố trí giá đỡ màn hình — xác nhận lần lượt độ cao, khoảng cách màn hình, sự cản trở](/sns-affiliate-loop/vi/2026/12/15/monitor-arm-layout/).
 
 ## Tài liệu tham khảo
 

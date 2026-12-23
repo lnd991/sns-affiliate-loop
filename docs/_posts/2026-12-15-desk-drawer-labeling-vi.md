@@ -66,7 +66,7 @@ Khi dùng vách ngăn hay khay, làm khớp ranh giới vách ngăn với phạm
 - Dán thẳng hàng chính giữa mặt trước, tránh mép cọ và chỗ ngón tay vào
 - Khớp ngăn của vách với phạm vi nhãn, quyết định cách đặt khi đồ tăng
 
-Khi ngăn kéo khó chuyển động, tham khảo bài [Xác nhận khi ngăn kéo bị kẹt](/sns-affiliate-loop/vi/2026/12/15/desk-drawer-stuck/), còn sắp xếp toàn bộ ngăn kéo thì tham khảo thêm bài về dọn dẹp ngăn kéo khi làm việc tại nhà.
+Khi ngăn kéo khó chuyển động, tham khảo bài [Xác nhận khi ngăn kéo bị kẹt](/sns-affiliate-loop/vi/2026/12/15/desk-drawer-stuck/), còn sắp xếp toàn bộ ngăn kéo thì tham khảo thêm bài [Dọn dẹp ngăn kéo khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Tài liệu tham khảo
 

@@ -54,7 +54,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 在1小时以内划分周期，安排10至15分钟的暂停休息
 - 把作业前检查和定期清洁养成习惯
 
-相关文章: [在家办公上班前检查 — 5分钟确认电源、通信和资料](/sns-affiliate-loop/2026/12/11/iteration-143-work-start-check/), [居家办公的数字排毒 — 屏幕与休息时间的平衡](/sns-affiliate-loop/2026/12/09/iteration-137-home-office-digital-detox/), [在家办公上班前检查 — 5分钟确认电源、通信和资料](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-143-work-start-check/), [居家办公的数字排毒 — 屏幕与休息时间的平衡](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-137-home-office-digital-detox/)
 
 ## 参考资料
 

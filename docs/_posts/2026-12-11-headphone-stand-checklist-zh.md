@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-在书桌上使用耳机时，可能会考虑导入耳机支架。在选择之前，确认摆放位置和尺寸很重要。关于耳机的处理，请参考居家办公耳机选择；关于桌面周围的设备，请参考[PC 音箱导入前确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)。本文章包含联盟广告（产品链接）。
+在书桌上使用耳机时，可能会考虑导入耳机支架。在选择之前，确认摆放位置和尺寸很重要。关于耳机的处理，请参考[居家办公耳机选择](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)；关于桌面周围的设备，请参考[PC 音箱导入前确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

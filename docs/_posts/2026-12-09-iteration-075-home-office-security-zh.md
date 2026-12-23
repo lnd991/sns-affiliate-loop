@@ -60,7 +60,6 @@ affiliate_advertiser: "Amazon"
 - 也要对邮件误发、数据保护、备份和销毁采取对策
 - 远程办公终端要将软件更新到最新版本，并采取恶意软件对策
 
-相关文章: [居家工作的电源与插座 — 安全持续工作的布线与设备选择](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/), [居家工作的电源与插座 — 安全持续工作的布线与设备选择](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)
 
 ## 参考资料
 

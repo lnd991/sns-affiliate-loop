@@ -13,7 +13,7 @@ affiliate_link: "https://www.jd.com/"
 affiliate_advertiser: "京东 (JD.com)"
 ---
 
-把文件集中放进箱子收在书架上，比平放更省空间。箱式文件盒组装后的尺寸是否与放置位置相符，会影响使用的便利性。立起来收纳的方法可参考文件盒的导入前确认，装订文件的方法也可参考[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
+把文件集中放进箱子收在书架上，比平放更省空间。箱式文件盒组装后的尺寸是否与放置位置相符，会影响使用的便利性。立起来收纳的方法可参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)，装订文件的方法也可参考[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 导入后看看底部是否翘起、侧面是否膨胀过度
 - 膨胀时，就减少放入的数量，或增加箱子分开存放
 
-相关文章: [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/), [索引标签的导入前确认 — 加标题的范围与粘贴位置的确认](/sns-affiliate-loop/2026/12/11/index-tab-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/), [索引标签的导入前确认 — 加标题的范围与粘贴位置的确认](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)
+相关文章: [业务文件命名与保存位置的确认 — 便于日后查找的统一命名](/sns-affiliate-loop/2026/12/15/work-file-naming/)
 
 ## 参考资料
 

@@ -32,13 +32,13 @@ affiliate_advertiser: "京东 (JD.com)"
 
 购买后，试着书写，确认是否好写、是否能放进摆放位置。如果不好写，重新审视书写内容的范围。如果摆放位置不合适，调整放置的位置。
 
+相关文章: [购买活页笔记本前确认 — 书写内容与翻开方式的确认](/sns-affiliate-loop/2026/12/11/ring-notebook-checklist/)、[购买手账前确认 — 记录安排与尺寸的确认](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[购买遮盖卡前确认 — 遮盖范围与尺寸的确认](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)、[购买绘图模板前确认 — 使用的图形与孔径尺寸的确认](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/)、[购买笔记本套前确认 — 收纳册数与搭扣的确认](/sns-affiliate-loop/2026/12/11/notebook-cover-checklist/)、[购买沙漏前确认 — 可计量的时间与沙量的看法](/sns-affiliate-loop/2026/12/12/hourglass-checklist/)。
+
 ## 总结
 
 - 购买前确认书写内容的范围、尺寸、装订方式、摆放位置、携带方式和价格条款
 - 购买后试着书写，确认是否好写、是否能放进摆放位置
 - 如果不好写，重新审视书写内容的范围
-
-相关文章: [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/), [绘画纸购买前确认 — 绘制内容与纸张厚度](/sns-affiliate-loop/2026/12/11/drawing-paper-checklist/), [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [方格纸的购买前确认 — 格线间距与书写内容的确认](/sns-affiliate-loop/2026/12/11/graph-paper-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/), [购买单词卡前确认 — 书写内容与装订方式](/sns-affiliate-loop/2026/12/11/flashcard-checklist/), [方格纸的购买前确认 — 格线间距与书写内容的确认](/sns-affiliate-loop/2026/12/11/graph-paper-checklist/), [购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)
 
 ## 参考资料
 

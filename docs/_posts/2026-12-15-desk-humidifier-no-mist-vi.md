@@ -70,7 +70,7 @@ Nếu giấy tờ hay đồ nhỏ tựa vào quanh thân máy, cửa ra sương 
 - Bụi của bộ lọc và cửa gió vệ sinh theo thủ tục bảo dưỡng từng mẫu
 - Nếu không hết, đừng gượng tháo rời, ghi lại số mẫu rồi hỏi nhà sản xuất
 
-Cùng với đó, có thể tham khảo thêm bài về thiết kế tổng hợp môi trường làm việc khi làm việc tại nhà, và bài [Xem lại bố trí trên mặt bàn làm việc](/sns-affiliate-loop/vi/2026/12/15/desk-top-layout/).
+Cùng với đó, có thể tham khảo thêm bài [Thiết kế tổng hợp môi trường làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/), và bài [Xem lại bố trí trên mặt bàn làm việc](/sns-affiliate-loop/vi/2026/12/15/desk-top-layout/).
 
 Đọc thêm: Xác nhận đối sách nhớt trong bình nước máy tạo ẩm — nhìn từ thay nước và bảo dưỡng theo hướng dẫn sử dụng.
 

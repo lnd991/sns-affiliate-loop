@@ -44,7 +44,7 @@ Tiếp theo, đặt thiết bị nhập dùng thường xuyên vào tầm với 
 
 ## Đảm bảo độ sâu
 
-Để giữ khoảng cách giữa màn hình và mắt, cần độ sâu mặt bàn và khoảng trống sau màn hình. Khi độ sâu thiếu, tài liệu nêu các phương pháp: kéo bàn ra khỏi tường tạo khoảng trống sau lưng màn hình, dùng màn hình mỏng, tận dụng vị trí góc. Nâng màn hình bằng giá đỡ thì mặt bàn trống đi phần đế. Cách lắp được xử lý trong bài về giá đỡ màn hình.
+Để giữ khoảng cách giữa màn hình và mắt, cần độ sâu mặt bàn và khoảng trống sau màn hình. Khi độ sâu thiếu, tài liệu nêu các phương pháp: kéo bàn ra khỏi tường tạo khoảng trống sau lưng màn hình, dùng màn hình mỏng, tận dụng vị trí góc. Nâng màn hình bằng giá đỡ thì mặt bàn trống đi phần đế. Cách lắp được xử lý trong bài về [giá đỡ màn hình](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Xác nhận mép và độ cao mặt bàn, không gian dưới
 
@@ -52,7 +52,7 @@ Tiếp theo, đặt thiết bị nhập dùng thường xuyên vào tầm với 
 
 ## Đẩy đi dây và trọng lượng xuống dưới mặt bàn
 
-Phần lớn nguyên nhân mặt bàn không gọn là đi dây và quanh nguồn điện. Dây dẫn dọc theo mặt sau mặt bàn hay kẹp, thành đường không bị đạp dưới chân. Tài liệu OSHA cũng đề cập đừng đặt quá nhiều thân PC dưới bàn. Giữ không gian chân, cách gom thì tham khảo bài về sắp xếp dây cáp.
+Phần lớn nguyên nhân mặt bàn không gọn là đi dây và quanh nguồn điện. Dây dẫn dọc theo mặt sau mặt bàn hay kẹp, thành đường không bị đạp dưới chân. Tài liệu OSHA cũng đề cập đừng đặt quá nhiều thân PC dưới bàn. Giữ không gian chân, cách gom thì tham khảo bài về [sắp xếp dây cáp](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/).
 
 Thứ tự xem lại cũng có thể tra ngược từ hiện tượng để ý.
 
@@ -71,7 +71,7 @@ Thứ tự xem lại cũng có thể tra ngược từ hiện tượng để ý.
 - Độ sâu thiếu thì khéo léo khoảng cách với tường và cách nâng màn hình
 - Xác nhận mép mặt bàn và không gian dưới, đi dây đẩy ra phía sau
 
-Khi muốn giảm thứ đặt trên mặt bàn, cũng có thể tham khảo cùng bài về sắp xếp bàn làm việc.
+Khi muốn giảm thứ đặt trên mặt bàn, cũng có thể tham khảo cùng bài về [sắp xếp bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Tài liệu tham khảo
 

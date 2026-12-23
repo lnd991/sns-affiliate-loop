@@ -24,7 +24,7 @@ affiliate_advertiser: "京东 (JD.com)"
 ## 居家作业中的安全
 
 - **数据的保护**: 妥善保护居家工作所处理的数据，防止泄漏（另请参阅[居家工作的数据管理](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)）。
-- **网络安全**: 确保网络安全（另请参阅居家工作的网络安全），进行安全的通信。
+- **网络安全**: 确保网络安全（另请参阅[居家工作的网络安全](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/)），进行安全的通信。
 - **终端安全**: 确保所用终端的安全，进行病毒防护和更新。
 
 ## 合规与规章

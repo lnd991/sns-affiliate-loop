@@ -56,8 +56,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 在公共Wi-Fi中确认HTTPS通信和文件共享功能
 - 使用多台终端时请确认设置的一致性
 
-相关文章: [居家办公的线路选择与Wi-Fi — 兼顾稳定与安全](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/), [居家办公的信息安全对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/), [引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/), [居家办公的线路选择与Wi-Fi — 兼顾稳定与安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-139-home-office-network/), [居家办公的信息安全对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/), [引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mesh-wifi-checklist/)
-
 ## 参考资料
 
 - 日本总务省“无线LAN（Wi-Fi）的安全使用（确保安全性）”: [页面](https://www.soumu.go.jp/main_sosiki/cybersecurity/wi-fi/) (确认日期: 2026-12-09)
