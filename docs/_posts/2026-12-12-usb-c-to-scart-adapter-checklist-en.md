@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20SCART%20%E3%82%A2%E3%83%80
 affiliate_advertiser: "Amazon"
 ---
 
-To show a laptop screen with only USB-C on an old TV with a SCART connector, you need a USB-C to SCART conversion adapter. However, SCART is a large connector that handles analog video and audio together, and the adapter direction and how audio is taken out differ by product. First check the PC-side and TV-side connectors with [choosing a monitor's connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for similar conversions, see the pre-purchase checklist for USB-C to RCA conversion adapters; for common caveats of conversion adapters, see the guide to choosing a VGA to HDMI adapter.
+To show a laptop screen with only USB-C on an old TV with a SCART connector, you need a USB-C to SCART conversion adapter. However, SCART is a large connector that handles analog video and audio together, and the adapter direction and how audio is taken out differ by product. First check the PC-side and TV-side connectors with [choosing a monitor's connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for similar conversions, see the pre-purchase checklist for [USB-C to RCA conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rca-adapter-checklist/); for common caveats of conversion adapters, see the guide to choosing a [VGA to HDMI adapter](/sns-affiliate-loop/en/2026/12/12/vga-to-hdmi-adapter-checklist/).
 
 SCART is a 21-pin connector used in European home electronics, and it is rarely seen on TVs in Japan. It is convenient in that video and audio are combined in one cable, but the connector direction is fixed as input or output, and the TV side accepts a limited range of signal types. It is hard to judge from the product page photos alone, so read the spec sheet and manual together.
 
@@ -44,7 +44,7 @@ For price, don't compare just the listed price; look at the total including a SC
 
 When it arrives, connect power first, then plug in USB-C and SCART. Switch the TV input to SCART, and once the picture appears, set the resolution and aspect ratio, and watch for a few minutes for flicker or missing color. Check that audio comes correctly from the left and right speakers. If there is no picture or sound, isolate in the order of replacing the SCART cable, removing the USB hub and connecting directly, and lowering the resolution one step.
 
-As related articles, you can also check the guide to choosing a USB-C to component video conversion adapter, the checklist for USB-C to RF modulator conversion, and the guide to choosing a label printer connected via USB-C.
+As related articles, you can also check the guide to choosing a [USB-C to component video conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-component-adapter-checklist/), the checklist for [USB-C to RF modulator conversion](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rf-modulator-checklist/), and the guide to choosing a [label printer connected via USB-C](/sns-affiliate-loop/en/2026/12/12/usb-c-to-label-printer-checklist/).
 
 ## Summary
 

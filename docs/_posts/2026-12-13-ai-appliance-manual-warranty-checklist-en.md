@@ -44,7 +44,7 @@ Manuals and warranties are needed when something breaks, when you move, or when 
 - External drive
 - Devices used by family
 - Keep what you need immediately at hand
-- For details, see the checklist for organizing work files with AI
+- For details, see [the checklist for organizing work files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 ## 4. Decide file naming rules
 
@@ -108,7 +108,7 @@ Manuals and warranties are needed when something breaks, when you move, or when 
 - Mask serial numbers
 - Generalize, like "refrigerator, 5 years old, warranty expiring soon"
 - Check whether it is set not to be used for training
-- For details, see the checklist for using AI chat safely at work
+- For details, see [the checklist for using AI chat safely at work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review once a year
 
@@ -117,7 +117,7 @@ Manuals and warranties are needed when something breaks, when you move, or when 
 - Warranty deadlines
 - Duplicate files
 - Recall notices
-- For records of the whole house, also see the checklist for managing home maintenance records with AI
+- For records of the whole house, also see [the checklist for managing home maintenance records with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-maintenance-record-checklist/)
 
 ## Summary
 

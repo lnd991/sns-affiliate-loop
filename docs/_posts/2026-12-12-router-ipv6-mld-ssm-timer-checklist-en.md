@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Symptoms such as the previous video lingering after switching channels in SSM, or (S,G) taking a long time to disappear after you stop watching, look different depending on which of the two MLDv2 timers is in effect. Reading this together with the MLDv2 SSM checklist for the basics, the MLDv2 SSM (S,G) state checklist for how state is created and removed, and the MLDv2 Robustness Variable and SSM state retention checklist for details on the Robustness Variable will help connect the pieces.
+Symptoms such as the previous video lingering after switching channels in SSM, or (S,G) taking a long time to disappear after you stop watching, look different depending on which of the two MLDv2 timers is in effect. Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/) for the basics, [the MLDv2 SSM (S,G) state checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-state-checklist/) for how state is created and removed, and [the MLDv2 Robustness Variable and SSM state retention checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-robustness-checklist/) for details on the Robustness Variable will help connect the pieces.
 
 ## What are MALI and LLQI
 

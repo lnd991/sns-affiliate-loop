@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-Symptoms like (S,G) remaining after you stopped SSM video can sometimes be explained by the relationship between the Max Response Code (MRC) in MLDv2 queries and device wait times. SSM basics are in [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), how to read queries in the SSM check checklist for receiving MLDv2 queries, and timers in the checklist for checking MALI and LLQI timers in MLDv2 SSM; reading them together makes the connections clear.
+Symptoms like (S,G) remaining after you stopped SSM video can sometimes be explained by the relationship between the Max Response Code (MRC) in MLDv2 queries and device wait times. SSM basics are in [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), how to read queries in [the SSM check checklist for receiving MLDv2 queries](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-query-checklist/), and timers in [the checklist for checking MALI and LLQI timers in MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-timer-checklist/); reading them together makes the connections clear.
 
 ## What is MRC
 

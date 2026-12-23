@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-On IPv6-capable lines, hosts tend to prefer IPv6 for name resolution results and DNS server selection. If you connect to WireGuard there and try to use an IPv4 DNS inside the tunnel, queries may flow to the IPv6 DNS distributed by router advertisements (RA) instead of the DNS you configured. The WireGuard DNS settings checks cover switching DNS in general, and the router DNS settings checklist covers reviewing values on the router side. Here we focus on environments where IPv6 and IPv4 are mixed, and organize what to look at before and after the work.
+On IPv6-capable lines, hosts tend to prefer IPv6 for name resolution results and DNS server selection. If you connect to WireGuard there and try to use an IPv4 DNS inside the tunnel, queries may flow to the IPv6 DNS distributed by router advertisements (RA) instead of the DNS you configured. [The WireGuard DNS settings checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-dns-checklist/) cover switching DNS in general, and [the router DNS settings checklist](/sns-affiliate-loop/en/2026/12/12/router-dns-settings-checklist/) covers reviewing values on the router side. Here we focus on environments where IPv6 and IPv4 are mixed, and organize what to look at before and after the work.
 
 ## Check items before starting
 

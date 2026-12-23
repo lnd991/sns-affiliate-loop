@@ -36,7 +36,7 @@ Red-teaming is the work of thinking ahead about "where will this fail" and "what
 - Don't include customer names, contact details or contract amounts
 - Blur the numbers if needed
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Write out the assumptions
 
@@ -89,7 +89,7 @@ Red-teaming is the work of thinking ahead about "where will this fail" and "what
 - Quick to fix
 - Check later
 - Address them from the top
-- For details, see the checklist for identifying business risks with AI
+- For details, see the [checklist for identifying business risks with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-risk-assessment-checklist/)
 
 ## 10. Record and review
 
@@ -98,7 +98,7 @@ Red-teaming is the work of thinking ahead about "where will this fail" and "what
 - What you changed
 - Why you decided
 - The next review date
-- For the plan as a whole, also refer to the checklist for drafting a business plan with AI, and for organizing decisions, the checklist for organizing decision-making with AI
+- For the plan as a whole, also refer to the [checklist for drafting a business plan with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-plan-drafting-checklist/), and for organizing decisions, the [checklist for organizing decision-making with AI](/sns-affiliate-loop/en/2026/12/13/ai-decision-support-checklist/)
 
 ## Summary
 

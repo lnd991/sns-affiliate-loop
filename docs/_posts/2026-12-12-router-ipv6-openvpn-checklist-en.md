@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When placing a VPN server on your home router so you can reach the home network from outside, IPv6 changes how you specify the endpoint and allow traffic through the firewall compared with IPv4. OpenVPN authenticates peers with certificates and keys, so deciding in advance on the purpose, key storage, endpoint, allowed scope, how to measure speed and how to revert makes the work stable. The router IPv6 settings checklist covers basic IPv6 items, the IPv6 tunnel checklist covers tunnels in general, and the IPv6 firewall checklist covers controlling the entry point.
+When placing a VPN server on your home router so you can reach the home network from outside, IPv6 changes how you specify the endpoint and allow traffic through the firewall compared with IPv4. OpenVPN authenticates peers with certificates and keys, so deciding in advance on the purpose, key storage, endpoint, allowed scope, how to measure speed and how to revert makes the work stable. [The router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers basic IPv6 items, [the IPv6 tunnel checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-tunnel-checklist/) covers tunnels in general, and [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/) covers controlling the entry point.
 
 ## Check items before starting
 

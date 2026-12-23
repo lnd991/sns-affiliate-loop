@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Because a podcast has no visuals, the audio quality directly determines how easy it is to listen to. When distributing audio made in video editing software, do not reuse the video export settings; review them for an audio-only format. For adjusting the voice, see video editing audio adjustment; for export in general, video editing export settings; and for listening techniques, how to get started with podcast learning.
+Because a podcast has no visuals, the audio quality directly determines how easy it is to listen to. When distributing audio made in video editing software, do not reuse the video export settings; review them for an audio-only format. For adjusting the voice, see [video editing audio adjustment](/sns-affiliate-loop/en/2026/12/12/video-editing-audio-mixing-checklist/); for export in general, [video editing export settings](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/); and for listening techniques, [how to get started with podcast learning](/sns-affiliate-loop/en/2026/12/12/podcast-learning-checklist/).
 
 Before exporting, decide three things: "which format to deliver," "which loudness to use as reference," and "how much goes into one episode." Recommended values and limits differ by destination, so check the official help instead of relying on past settings.
 

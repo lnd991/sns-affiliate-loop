@@ -76,7 +76,7 @@ Hometown tax donation (furusato nozei) is a system where you can choose the muni
 - Don't donate too much
 - Add up the family total
 - Don't decide everything at the end of the year
-- For details, see the checklist for preparing your tax return with AI
+- For details, see the [checklist for preparing your tax return with AI](/sns-affiliate-loop/en/2026/12/13/ai-tax-filing-prep-checklist/)
 
 ## 8. Manage donations for the family
 
@@ -85,7 +85,7 @@ Hometown tax donation (furusato nozei) is a system where you can choose the muni
 - Who keeps the documents
 - The total limit
 - Receiving the return gifts
-- For details, see the checklist for consolidating the family's schedule into one calendar with AI
+- For details, see the [checklist for consolidating the family's schedule into one calendar with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-calendar-sharing-checklist/)
 
 ## 9. What to ask AI
 
@@ -114,7 +114,7 @@ Hometown tax donation (furusato nozei) is a system where you can choose the muni
 - Whether to continue next year
 - Official: [National Tax Agency](https://www.nta.go.jp/)
 
-As related articles, you can also check the [checklist for choosing online courses with AI](/sns-affiliate-loop/en/2026/12/13/ai-online-course-selection-checklist/), the checklist for choosing a transcription tool with AI, and the checklist for reading food labels with AI.
+As related articles, you can also check the [checklist for choosing online courses with AI](/sns-affiliate-loop/en/2026/12/13/ai-online-course-selection-checklist/), the [checklist for choosing a transcription tool with AI](/sns-affiliate-loop/en/2026/12/13/ai-transcription-tool-selection-checklist/), and the [checklist for reading food labels with AI](/sns-affiliate-loop/en/2026/12/14/ai-food-label-reading-checklist/).
 
 ## Summary
 

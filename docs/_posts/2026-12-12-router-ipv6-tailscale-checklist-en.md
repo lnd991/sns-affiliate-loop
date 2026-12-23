@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-Tailscale is a VPN that connects multiple devices into one virtual network, built on WireGuard. On IPv6-enabled lines each device has a global address, so how you specify the endpoint and think about firewall allowances changes slightly from IPv4. The WireGuard checks cover WireGuard itself, the IPv6 firewall checklist covers narrowing the entry point, and the IPv6 settings checklist covers basic IPv6 configuration.
+Tailscale is a VPN that connects multiple devices into one virtual network, built on WireGuard. On IPv6-enabled lines each device has a global address, so how you specify the endpoint and think about firewall allowances changes slightly from IPv4. [The WireGuard checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/) cover WireGuard itself, [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/) covers narrowing the entry point, and [the IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers basic IPv6 configuration.
 
 Deciding the peers and scope first, with room to add devices later, saves you from redoing the configuration. Screen names and items change with the app version and OS, so map what you see against the documentation.
 

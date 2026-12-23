@@ -103,7 +103,7 @@ Handing materials to AI is convenient, but if they contain personal information 
 - Check file names, metadata and revision history too
 - Go as far as sending settings, records and deletion
 
-Also worth reading: How to ask AI when sharing your premises — passing purpose, constraints and material in order
+Also worth reading: [How to ask AI when sharing your premises — passing purpose, constraints and material in order](/sns-affiliate-loop/en/2026/12/15/iteration-183-ai-share-context/)
 
 ## References
 

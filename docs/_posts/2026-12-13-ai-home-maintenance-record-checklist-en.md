@@ -74,7 +74,7 @@ If you cannot remember when you did what about a problem in the house, it become
 - What to have looked at this month
 - What to keep an eye on
 - Get quotes from two companies
-- For the impact on the household budget, see the checklist for organizing household budgets and expenses with AI too
+- For the impact on the household budget, see [the checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/) too
 
 ## 8. Keep photos and dates
 

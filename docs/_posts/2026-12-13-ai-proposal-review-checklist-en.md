@@ -60,7 +60,7 @@ A proposal is a document that helps the reader decide "I can entrust this to the
 - Payment timing
 - Number of revisions
 - Conditions for additional work
-- For details, also refer to the checklist for organizing a pricing menu with AI
+- For details, also refer to the [checklist for organizing a pricing menu with AI](/sns-affiliate-loop/en/2026/12/13/ai-pricing-menu-checklist/)
 
 ## 6. Write assumptions and risks
 
@@ -70,7 +70,7 @@ A proposal is a document that helps the reader decide "I can entrust this to the
 - Reasons the schedule may change
 - Alternatives
 - Confirm before signing the contract
-- For details, see the checklist for reviewing a contract with AI
+- For details, see the [checklist for reviewing a contract with AI](/sns-affiliate-loop/en/2026/12/13/ai-contract-review-work-checklist/)
 
 ## 7. Decide what information is safe to give AI
 
@@ -79,7 +79,7 @@ A proposal is a document that helps the reader decide "I can entrust this to the
 - Don't include unreleased plans
 - Don't include personal information
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 8. Ask AI for a review
 
@@ -99,7 +99,7 @@ A proposal is a document that helps the reader decide "I can entrust this to the
 - Use diagrams and tables
 - Cut a proposal that is too long
 - Check for typos and garbled characters
-- For details, also refer to the checklist for drafting a business plan with AI
+- For details, also refer to the [checklist for drafting a business plan with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-plan-drafting-checklist/)
 
 ## 10. Do a final check before sending
 
@@ -112,7 +112,7 @@ A proposal is a document that helps the reader decide "I can entrust this to the
 - Make sure you don't send it to the wrong person
 - Save a copy after sending
 
-As related articles, you can also check the checklist for organizing late-payment follow-ups as a freelancer with AI and the checklist for organizing pensions and health insurance as a freelancer with AI.
+As related articles, you can also check the [checklist for organizing late-payment follow-ups as a freelancer with AI](/sns-affiliate-loop/en/2026/12/13/ai-late-payment-followup-checklist/) and the [checklist for organizing pensions and health insurance as a freelancer with AI](/sns-affiliate-loop/en/2026/12/13/ai-freelance-pension-health-insurance-checklist/).
 
 ## Summary
 

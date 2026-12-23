@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-Even when you think you have connected with WireGuard, you may not actually be communicating with the peer. This article uses the handshake and transfer display as clues to judge whether you are connected, and organizes the order to check when you are not. Basic connection settings are in the WireGuard over IPv6 checklist, name resolution after connecting in the WireGuard DNS settings checks, and entry allowances in the IPv6 firewall checklist.
+Even when you think you have connected with WireGuard, you may not actually be communicating with the peer. This article uses the handshake and transfer display as clues to judge whether you are connected, and organizes the order to check when you are not. Basic connection settings are in [the WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), name resolution after connecting in [the WireGuard DNS settings checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-dns-checklist/), and entry allowances in [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/).
 
 ## Check items before starting
 
@@ -56,7 +56,7 @@ Save the pre-change config files or admin screen settings and get to a state whe
 - If it does not succeed, check in order the keys, endpoint, UDP allowance and clock skew
 - Isolate further with transfer amounts and DNS, and save the pre-change settings so you can revert
 
-Also worth reading: steps to check whether it is a provider outage
+Also worth reading: [steps to check whether it is a provider outage](/sns-affiliate-loop/en/2026/12/15/iteration-161-network-provider-outage/)
 
 ## References
 

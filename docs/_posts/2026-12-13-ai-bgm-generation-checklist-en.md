@@ -35,7 +35,7 @@ BGM greatly changes the impression of a video. AI can make it, but you need to c
 - Do not include customer names or unreleased video content
 - Abstract it if necessary
 - Check whether it is set not to be used for training
-- For details, see the checklist for using AI chat safely
+- For details, see [the checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Check rights
 
@@ -44,7 +44,7 @@ BGM greatly changes the impression of a video. AI can make it, but you need to c
 - Whether credit is required
 - Do not specify the melody of an existing song
 - Do not instruct it to imitate an artist's name
-- For details, see the checklist for AI and copyright
+- For details, see [the checklist for AI and copyright](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ## 5. Generate
 
@@ -84,7 +84,7 @@ BGM greatly changes the impression of a video. AI can make it, but you need to c
 - Ease of hearing
 - Rights
 - Timing with subtitles
-- For the script, also see the checklist for making video scripts with AI
+- For the script, also see [the checklist for making video scripts with AI](/sns-affiliate-loop/en/2026/12/13/ai-video-script-checklist/)
 
 ## 10. Record saving and deletion
 

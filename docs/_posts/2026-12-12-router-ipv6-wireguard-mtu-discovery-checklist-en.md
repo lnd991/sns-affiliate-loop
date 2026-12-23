@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-WireGuard encrypts the inner packet and sends it wrapped in an outer IP packet. When the wrapped packet exceeds the path MTU, communication stops there. In IPv6, routers along the path do not fragment, so PMTUD (Path MTU Discovery) and ICMPv6 "Packet Too Big," which announce the path's minimum MTU, play important roles. The tunnel MTU value itself is covered in the WireGuard MTU checklist, IPv6 MTU and MSS as a whole in the IPv6 MTU and MSS checklist, and troubleshooting in the home network troubleshooting checklist.
+WireGuard encrypts the inner packet and sends it wrapped in an outer IP packet. When the wrapped packet exceeds the path MTU, communication stops there. In IPv6, routers along the path do not fragment, so PMTUD (Path MTU Discovery) and ICMPv6 "Packet Too Big," which announce the path's minimum MTU, play important roles. The tunnel MTU value itself is covered in the [WireGuard MTU checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-mtu-checklist/), IPv6 MTU and MSS as a whole in the [IPv6 MTU and MSS checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-checklist/), and troubleshooting in the [home network troubleshooting checklist](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
 
 With PMTUD, the sender starts with large packets, and a router that cannot forward returns ICMPv6 Packet Too Big (type 2). The notification contains the MTU that can pass, and the sender reduces its size accordingly. In a tunnel, a notification generated on the outer path must reach the WireGuard endpoint, and the endpoint must relay it to the inner sender. If ICMPv6 is blocked outside, or the notification from the endpoint to the inside does not arrive, only large packets vanish and retransmissions repeat.
 
@@ -40,7 +40,7 @@ MSS clamping rewrites the MSS in the TCP SYN and only affects TCP. Since WireGua
 
 To revert, restore the noted original value, restart, and check both small and large traffic and handshake refresh. On Linux restore with something like `ip link set wg0 mtu 1420`, and if you added an MTU line to the wg-quick config file, fix that line too. When working remotely you might lose the connection, so prepare a local entry point or a setting that reverts on restart before changing.
 
-Related articles you can also check: the checklist for checking DNS leaks when connected via WireGuard, and how to check the WireGuard handshake.
+Related articles you can also check: [the checklist for checking DNS leaks when connected via WireGuard](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-dns-leak-checklist/), and [how to check the WireGuard handshake](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-handshake-checklist/).
 
 ## Summary
 

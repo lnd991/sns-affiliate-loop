@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-On an IPv6-only line you cannot reach sites that have only an IPv4 address. That is where DNS64, which fills in name resolution, and NAT64, which translates the traffic, come in. If you understand before configuring what is translated and what isn't, you won't panic when only some apps fail to connect. For IPv6 itself, see the checklist before changing IPv6 settings on your router; for how DNS is handed out, [the checklist before changing IPv6 DNS settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/); and for isolating troubles, [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
+On an IPv6-only line you cannot reach sites that have only an IPv4 address. That is where DNS64, which fills in name resolution, and NAT64, which translates the traffic, come in. If you understand before configuring what is translated and what isn't, you won't panic when only some apps fail to connect. For IPv6 itself, see [the checklist before changing IPv6 settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/); for how DNS is handed out, [the checklist before changing IPv6 DNS settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/); and for isolating troubles, [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
 
 ## Checks before you start
 
@@ -50,7 +50,7 @@ Rollback is decided before the work. Keep the values and screens before the chan
 
 Changing one item at a time instead of several at once makes the cause easier to isolate.
 
-A related article you can check as well: the checklist before configuring CLAT (464XLAT).
+A related article you can check as well: [the checklist before configuring CLAT (464XLAT)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-clat-checklist/).
 
 ## Summary
 

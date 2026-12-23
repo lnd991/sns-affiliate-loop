@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-Port triggering is a mechanism where the router temporarily opens a fixed incoming port only when a device on the home network starts communicating to a specific port. While it is open, connections from outside are possible, so decide the purpose and how to revert before configuring. Understand the difference from [What to check before port forwarding](/sns-affiliate-loop/en/2026/12/12/port-forwarding-basics-checklist/), and also check the UPnP security checklist and [firewall rules](/sns-affiliate-loop/en/2026/12/12/router-firewall-rules-checklist/) to avoid duplication.
+Port triggering is a mechanism where the router temporarily opens a fixed incoming port only when a device on the home network starts communicating to a specific port. While it is open, connections from outside are possible, so decide the purpose and how to revert before configuring. Understand the difference from [What to check before port forwarding](/sns-affiliate-loop/en/2026/12/12/port-forwarding-basics-checklist/), and also check [UPnP security settings](/sns-affiliate-loop/en/2026/12/12/upnp-security-checklist/) and [firewall rules](/sns-affiliate-loop/en/2026/12/12/router-firewall-rules-checklist/) to avoid duplication.
 
 ## What to check before setup
 
@@ -61,7 +61,7 @@ While open, the port is forwarded only to the device that sent the trigger, but 
 
 Export the settings before the change, disable or delete the added rule, and save and apply. Because some settings come back after a reboot, check again after rebooting, confirm that connecting from outside fails, and update your records.
 
-Related articles: [Checklist before setting up MAC address filtering](/sns-affiliate-loop/en/2026/12/12/wifi-mac-filter-checklist/), Checklist before configuring spanning tree (STP), and [Checklist before configuring DNS64/NAT64](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns64-checklist/) are also available.
+Related articles: [Checklist before setting up MAC address filtering](/sns-affiliate-loop/en/2026/12/12/wifi-mac-filter-checklist/), [Checklist before configuring spanning tree (STP)](/sns-affiliate-loop/en/2026/12/12/router-spanning-tree-checklist/), and [Checklist before configuring DNS64/NAT64](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns64-checklist/) are also available.
 
 ## Summary
 

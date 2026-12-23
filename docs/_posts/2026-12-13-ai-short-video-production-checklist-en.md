@@ -32,7 +32,7 @@ Short videos are easier to make when you narrow it to one purpose. AI is handy f
 - The text on screen
 - The closing line
 - Cut the parts that are too long
-- For details, see the checklist for making a video script with AI
+- For details, see the [checklist for making a video script with AI](/sns-affiliate-loop/en/2026/12/13/ai-video-script-checklist/)
 
 ## 3. Gather the material
 
@@ -80,7 +80,7 @@ Short videos are easier to make when you narrow it to one purpose. AI is handy f
 - Text size
 - Contrast with the background
 - Readability
-- For details, see the checklist for making video captions with AI
+- For details, see the [checklist for making video captions with AI](/sns-affiliate-loop/en/2026/12/13/ai-video-captioning-checklist/)
 
 ## 8. Check before publishing
 
@@ -109,7 +109,7 @@ Short videos are easier to make when you narrow it to one purpose. AI is handy f
 - Don't include unreleased materials
 - Generalize it, like "working from home, 3 minutes, procedure introduction"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review after publishing
 
@@ -120,7 +120,7 @@ Short videos are easier to make when you narrow it to one purpose. AI is handy f
 - What to fix next
 - Change just one thing
 
-As related articles, you can also check the checklist for improving sleep while working from home with AI, the checklist for preparing for power outages while working from home with AI, and the checklist for reducing noise while working from home with AI.
+As related articles, you can also check the [checklist for improving sleep while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-sleep-routine-checklist/), the [checklist for preparing for power outages while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-power-outage-preparation-checklist/), and the [checklist for reducing noise while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-noise-reduction-checklist/).
 
 ## Summary
 

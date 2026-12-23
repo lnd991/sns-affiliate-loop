@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ND%E3%83%95%E3%82%A3%E3%83%AB%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-When a ring light or window light blows out your face to white, an ND filter is a tool that reduces the light entering the lens. However, webcams have small lenses, and some models have no filter thread, so decide the purpose and mounting method first. For the camera itself, see the pre-purchase check for choosing a webcam; for lighting, the pre-purchase check for choosing a ring light for a webcam; and for background brightness, the pre-purchase check for setting up a web meeting background.
+When a ring light or window light blows out your face to white, an ND filter is a tool that reduces the light entering the lens. However, webcams have small lenses, and some models have no filter thread, so decide the purpose and mounting method first. For the camera itself, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for lighting, [the pre-purchase check for choosing a ring light for a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-ring-light-checklist/); and for background brightness, [the pre-purchase check for setting up a web meeting background](/sns-affiliate-loop/en/2026/12/12/webcam-background-checklist/).
 
 ## Items to check before buying
 

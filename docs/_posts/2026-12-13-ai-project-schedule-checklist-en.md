@@ -49,7 +49,7 @@ A schedule is a table that decides "what will be finished by when." AI can point
 - Don't include contract amounts
 - Generalize confidential information
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. Sort out dependencies
 
@@ -91,7 +91,7 @@ A schedule is a table that decides "what will be finished by when." AI can point
 - Who views it
 - How often it is updated
 - Put a date on every change
-- For the meeting agenda, also refer to the checklist for creating a meeting agenda with AI
+- For the meeting agenda, also refer to the [checklist for creating a meeting agenda with AI](/sns-affiliate-loop/en/2026/12/13/ai-meeting-agenda-checklist/)
 
 ## 10. Review and update
 
@@ -99,7 +99,7 @@ A schedule is a table that decides "what will be finished by when." AI can point
 - Write down why things were late
 - Fix the estimates
 - Use it in the next project
-- For progress metrics, also refer to the checklist for designing work KPIs with AI
+- For progress metrics, also refer to the [checklist for designing work KPIs with AI](/sns-affiliate-loop/en/2026/12/13/ai-kpi-design-checklist/)
 
 ## Summary
 

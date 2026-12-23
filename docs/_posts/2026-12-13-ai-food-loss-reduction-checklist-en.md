@@ -23,7 +23,7 @@ Food waste comes from buying too much, failed storage, cooking too much and expi
 - Leftovers
 - Vegetables you could not finish
 - Bought too much
-- For the records, see how the table is made in the checklist for organizing household budgets and expenses with AI too
+- For the records, see how the table is made in [the checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/) too
 
 ## 2. Check the fridge's stock
 
@@ -68,7 +68,7 @@ Food waste comes from buying too much, failed storage, cooking too much and expi
 - Write the opening date
 - Divide into small portions
 - Date batch-cooked food
-- For details, see the checklist for planning a week's meals with AI too
+- For details, see [the checklist for planning a week's meals with AI](/sns-affiliate-loop/en/2026/12/13/ai-weekly-meal-plan-checklist/) too
 
 ## 7. Use up leftovers
 
@@ -91,7 +91,7 @@ Food waste comes from buying too much, failed storage, cooking too much and expi
 - Record harvest times
 - Give away or freeze what you cannot finish
 - Adjust how much you grow
-- For details, see the checklist for planning a kitchen garden's year with AI
+- For details, see [the checklist for planning a kitchen garden's year with AI](/sns-affiliate-loop/en/2026/12/13/ai-vegetable-garden-plan-checklist/)
 
 ## 10. Review after a month
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Switches that handle IPv6 multicast have an item called "MLD Snooping." Enabling it reduces unneeded duplication, but missing a setting can stop even basic IPv6 communication. Before touching it, also read [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), the checklist before enabling IGMP snooping, and the pre-review checks for Wi-Fi airtime on the wireless side, so the purpose of the change is clear.
+Switches that handle IPv6 multicast have an item called "MLD Snooping." Enabling it reduces unneeded duplication, but missing a setting can stop even basic IPv6 communication. Before touching it, also read [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), [the checklist before enabling IGMP snooping](/sns-affiliate-loop/en/2026/12/12/router-igmp-snooping-checklist/), and [the pre-review checks for Wi-Fi airtime](/sns-affiliate-loop/en/2026/12/12/wifi-airtime-fairness-checklist/) on the wireless side, so the purpose of the change is clear.
 
 ## What is snooping
 

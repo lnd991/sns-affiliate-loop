@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20USB-B%20%E3%82%B1%E3%83%BC
 affiliate_advertiser: "Amazon"
 ---
 
-A USB-C→USB-B cable is what you use to connect a device with a USB-B port, such as a printer, scanner or audio device, to a laptop that only has USB-C ports. The plug shapes differ at each end, and even within USB-B the shape can differ by standard, so it is easier to compare if you first look at the actual socket on the device and take a photo of it. The basics on the USB-C side are covered in the pre-purchase check for USB-C cables, and the reverse combination in the pre-purchase check for USB-C→USB-A cables. For choosing the printer side, the pre-purchase check for choosing a printer is also worth reading.
+A USB-C→USB-B cable is what you use to connect a device with a USB-B port, such as a printer, scanner or audio device, to a laptop that only has USB-C ports. The plug shapes differ at each end, and even within USB-B the shape can differ by standard, so it is easier to compare if you first look at the actual socket on the device and take a photo of it. The basics on the USB-C side are covered in the [pre-purchase check for USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/), and the reverse combination in the [pre-purchase check for USB-C→USB-A cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-cable-checklist/). For choosing the printer side, the [pre-purchase check for choosing a printer](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/) is also worth reading.
 
 ## Items to check before buying
 

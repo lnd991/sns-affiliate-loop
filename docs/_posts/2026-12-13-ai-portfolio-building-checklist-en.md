@@ -72,7 +72,7 @@ A portfolio is material that tells a prospective client what it will be like to 
 - The result
 - What you learned
 - Don't use AI's text as-is; rewrite it in your own words
-- To shorten it, see the checklist for summarizing long documents with AI
+- To shorten it, see the [checklist for summarizing long documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-document-summary-checklist/)
 
 ## 8. Handle numbers and images
 
@@ -98,9 +98,9 @@ A portfolio is material that tells a prospective client what it will be like to 
 - Update numbers
 - Typos and garbled characters
 - Use the outcome of jobs in your next descriptions
-- For your resume, see also the checklist for preparing a resume and application documents with AI
+- For your resume, see also the [checklist for preparing a resume and application documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-resume-application-checklist/)
 
-Related articles: the checklist for building a freelance sales lead list with AI and the [checklist for reviewing a freelance proposal with AI](/sns-affiliate-loop/en/2026/12/13/ai-proposal-review-checklist/) are worth a look too.
+Related articles: the [checklist for building a freelance sales lead list with AI](/sns-affiliate-loop/en/2026/12/13/ai-freelance-sales-lead-list-checklist/) and the [checklist for reviewing a freelance proposal with AI](/sns-affiliate-loop/en/2026/12/13/ai-proposal-review-checklist/) are worth a look too.
 
 ## Summary
 

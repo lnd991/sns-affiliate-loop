@@ -110,7 +110,7 @@ Against online fraud, a system of "not deciding alone" works better than knowled
 - The bank settings
 - Records of the discussion
 - Official: [IPA Information Security Consultation Desk](https://www.ipa.go.jp/security/anshin/index.html)
-- For reviewing home safety, see the checklist for reviewing home security as a family with AI too
+- For reviewing home safety, see [the checklist for reviewing home security as a family with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-security-family-review-checklist/) too
 
 ## Summary
 

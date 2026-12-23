@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When your work PC, smart home appliances, and guests' devices all share one network, it is hard to tell how far an incident reaches. A VLAN is a mechanism that logically divides a router or switch into multiple networks. Before touching the settings, it is reassuring to decide why you are separating things and how to revert if something goes wrong. For router-side safety settings see [What to check before securing your home network](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/), for guest separation the guest Wi-Fi checklist, and for choosing new equipment [Checklist before replacing your router](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/).
+When your work PC, smart home appliances, and guests' devices all share one network, it is hard to tell how far an incident reaches. A VLAN is a mechanism that logically divides a router or switch into multiple networks. Before touching the settings, it is reassuring to decide why you are separating things and how to revert if something goes wrong. For router-side safety settings see [What to check before securing your home network](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/), for guest separation the [guest Wi-Fi checklist](/sns-affiliate-loop/en/2026/12/12/wifi-guest-network-checklist/), and for choosing new equipment [Checklist before replacing your router](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/).
 
 VLAN settings screens differ greatly by model, both in item names and in what they can do. Read the following as a general checking flow and adapt it to the actual display.
 

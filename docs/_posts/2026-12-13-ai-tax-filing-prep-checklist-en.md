@@ -20,7 +20,7 @@ AI can be used to classify documents, draft tallies and organize unfamiliar term
 - Don't include My Number, bank account numbers, names or addresses
 - Replace amounts and client names if needed
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely and the article on data anonymization
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and [data anonymization](/sns-affiliate-loop/en/2026/12/13/ai-data-anonymization-checklist/)
 
 ## 2. Check the annual schedule
 
@@ -28,7 +28,7 @@ AI can be used to classify documents, draft tallies and organize unfamiliar term
 - Estimated prepayments
 - Resident tax
 - Consumption tax
-- Check the yearly flow with the freelancer's annual tax schedule
+- Check the yearly flow with the [freelancer's annual tax schedule](/sns-affiliate-loop/en/2026/12/12/freelance-annual-tax-schedule/)
 - Check the latest dates on the National Tax Agency's tax return feature page
 
 ## 3. Gather the documents
@@ -48,7 +48,7 @@ AI can be used to classify documents, draft tallies and organize unfamiliar term
 - The difference
 - Tally in a spreadsheet and compare with AI's totals
 - Check the rows that don't match one by one
-- Separate household and business finances (the checklist for organizing household budgets and expenses with AI)
+- Separate household and business finances ([the checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/))
 
 ## 5. Check how expenses are treated
 
@@ -70,8 +70,8 @@ AI can be used to classify documents, draft tallies and organize unfamiliar term
 ## 7. Check how consumption tax is handled
 
 - Whether you are a taxable or exempt business
-- The registration number on invoices (issuing invoices)
-- Cautions when drafting invoices with AI (drafting an invoice with AI)
+- The registration number on invoices ([issuing invoices](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/))
+- Cautions when drafting invoices with AI ([drafting an invoice with AI](/sns-affiliate-loop/en/2026/12/13/ai-invoice-creation-checklist/))
 - Confirm the judgment with a specialist
 
 ## 8. Decide the filing method
@@ -96,7 +96,7 @@ AI can be used to classify documents, draft tallies and organize unfamiliar term
 - Missing deduction entries
 - The submission date and a copy
 - Retention periods for the return, receipts and payment records
-- Manage files encrypted
+- Manage files [encrypted](/sns-affiliate-loop/en/2026/12/12/file-encryption-checklist/)
 
 ## Summary
 

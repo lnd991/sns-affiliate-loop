@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-With video editing, the more footage, audio, telops and exported files you have, the less you know which is the latest. If you decide on storage rules before starting work, you reduce later searching and overwriting. For the overall picture of editing, see the video editing learning plan; for export numbers, video editing export settings; and for choosing where to save, the pre-purchase check for a backup drive for your PC.
+With video editing, the more footage, audio, telops and exported files you have, the less you know which is the latest. If you decide on storage rules before starting work, you reduce later searching and overwriting. For the overall picture of editing, see the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for export numbers, [video editing export settings](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/); and for choosing where to save, the [pre-purchase check for a backup drive for your PC](/sns-affiliate-loop/en/2026/12/12/pc-backup-drive-checklist/).
 
 ## Items to check before starting
 

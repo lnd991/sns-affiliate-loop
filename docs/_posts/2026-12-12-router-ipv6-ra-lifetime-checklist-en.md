@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-IPv6 router advertisements (RA) contain several "lifetimes." Changing them changes at once how long the addresses and default router of smartphones and work PCs remain valid. The RA checklist covers RA items overall, and the SLAAC checklist covers automatic address generation.
+IPv6 router advertisements (RA) contain several "lifetimes." Changing them changes at once how long the addresses and default router of smartphones and work PCs remain valid. [The RA checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/) covers RA items overall, and [the SLAAC checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/) covers automatic address generation.
 
 ## Check items before starting
 

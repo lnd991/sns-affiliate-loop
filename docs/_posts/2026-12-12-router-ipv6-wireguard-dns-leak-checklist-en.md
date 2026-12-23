@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-Even with a WireGuard tunnel up, DNS queries alone can escape outside the tunnel. This is called a DNS leak: the server used for name resolution differs from the intended one. To organize where DNS is specified before connecting, see the WireGuard DNS settings checks; for router-side changes the router DNS settings checklist; and for overall home safety the home network security checklist.
+Even with a WireGuard tunnel up, DNS queries alone can escape outside the tunnel. This is called a DNS leak: the server used for name resolution differs from the intended one. To organize where DNS is specified before connecting, see [the WireGuard DNS settings checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-dns-checklist/); for router-side changes [the router DNS settings checklist](/sns-affiliate-loop/en/2026/12/12/router-dns-settings-checklist/); and for overall home safety [the home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
 
 ## Check items before starting
 

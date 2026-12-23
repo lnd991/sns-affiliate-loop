@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-DHCPv6 server settings are split across screens for the pool, RA flags, lease time, reservations and DNS distribution, so a change you intend in one place can end up contradicting another setting. The overall role of DHCPv6 is organized in [the checklist before configuring DHCPv6 on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/), fixed assignments in the checks before configuring a DHCP reservation, and DNS distribution via RA in the checklist before handing out DNS with IPv6 RA.
+DHCPv6 server settings are split across screens for the pool, RA flags, lease time, reservations and DNS distribution, so a change you intend in one place can end up contradicting another setting. The overall role of DHCPv6 is organized in [the checklist before configuring DHCPv6 on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/), fixed assignments in [the checks before configuring a DHCP reservation](/sns-affiliate-loop/en/2026/12/12/router-dhcp-reservation-checklist/), and DNS distribution via RA in [the checklist before handing out DNS with IPv6 RA](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ra-dns-checklist/).
 
 ## Checks before you start
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-WireGuard peer configuration is only a few lines, but a swapped public key or an over-broad AllowedIPs can do more than fail to connect: it can pull unintended traffic into the tunnel. Get the overall approach from the WireGuard over IPv6 checklist, multi-device setups from the multiple peers checks, and route ranges from the AllowedIPs checks.
+WireGuard peer configuration is only a few lines, but a swapped public key or an over-broad AllowedIPs can do more than fail to connect: it can pull unintended traffic into the tunnel. Get the overall approach from the [WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), multi-device setups from the [multiple peers checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-multiple-peers-checklist/), and route ranges from the [AllowedIPs checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-allowedips-checklist/).
 
 Edit one peer at a time. Save the pre-change config under another name and note what you added to which peer; isolation and recovery become much easier. Never distribute private keys; hand the peer only the public key.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E5%BB%B6%E9%95%B7%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-A USB-C extension cable is used to extend a cable as is when the distance between a laptop or phone and the charger, monitor, or peripheral is not enough. But the USB-C standard does not define extension cable usage in detail, and not everything (power, data, video) passes as advertised. Before buying, writing out one by one what you want to extend is the reliable approach. For the basics of cables in general see [What to check before buying a USB-C cable](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/), for thinking about connector orientation [What to check before buying a USB-C to USB-A cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-cable-checklist/), and for converting the USB-C to USB-A adapter checklist.
+A USB-C extension cable is used to extend a cable as is when the distance between a laptop or phone and the charger, monitor, or peripheral is not enough. But the USB-C standard does not define extension cable usage in detail, and not everything (power, data, video) passes as advertised. Before buying, writing out one by one what you want to extend is the reliable approach. For the basics of cables in general see [What to check before buying a USB-C cable](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/), for thinking about connector orientation [What to check before buying a USB-C to USB-A cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-cable-checklist/), and for converting [the USB-C to USB-A adapter checklist](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-adapter-checklist/).
 
 ## What to check before setup
 

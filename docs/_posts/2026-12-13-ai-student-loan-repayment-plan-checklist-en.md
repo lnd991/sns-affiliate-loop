@@ -40,7 +40,7 @@ A repayment plan starts with knowing the remaining balance and the monthly repay
 - Round the amounts or use percentages
 - Don't include your workplace or family information
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Compare the monthly repayment with your budget
 
@@ -48,7 +48,7 @@ A repayment plan starts with knowing the remaining balance and the monthly repay
 - Rent, food, communication costs
 - The repayment amount
 - Comfortable months and tight months
-- For details, see the checklist for organizing household budgets and expenses with AI
+- For details, see the [checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 - Ask AI to "make an example household budget with the repayment as a fixed cost"
 
 ## 5. Consider early repayment
@@ -104,7 +104,7 @@ A repayment plan starts with knowing the remaining balance and the monthly repay
 - The date you completed procedures
 - The next date to check
 - Review every six months
-- For notes, also refer to the checklist for organizing notes with AI
+- For notes, also refer to the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ## Summary
 

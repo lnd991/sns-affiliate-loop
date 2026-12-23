@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20DB25%20%E3%82%A2%E
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 devices with DB25 connectors are used in work from home too: old modems, serial printers, measuring instruments, PLC maintenance, and more. DB25 is a 25-pin D-sub connector, and connecting it to USB-C requires a conversion adapter or cable. Even when they look similar, the internal wiring, conversion chip, and supported OS differ by product, so once you have decided on the device to connect, match the specs. For cables in general, see the pre-purchase checklist for USB-C to RS-232 cables; for the thinking behind serial connections, see the pre-purchase checklist for USB-C serial conversion adapters; for projector control, see the checklist for USB-C to RS-232 (projector control).
+RS-232 devices with DB25 connectors are used in work from home too: old modems, serial printers, measuring instruments, PLC maintenance, and more. DB25 is a 25-pin D-sub connector, and connecting it to USB-C requires a conversion adapter or cable. Even when they look similar, the internal wiring, conversion chip, and supported OS differ by product, so once you have decided on the device to connect, match the specs. For cables in general, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for the thinking behind serial connections, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for projector control, see the [checklist for USB-C to RS-232 (projector control)](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-projector-checklist/).
 
 ## What to check before buying
 
@@ -51,7 +51,7 @@ Compare by the total including not just the unit price but DB9 and male/female c
 
 First, without connecting any device, plug only the adapter into the PC and check that it is recognized as a serial port. Next, short pins 2 and 3 of the DB25 and check whether characters sent from a terminal program come back unchanged, isolating the adapter itself. When connecting a device, power it off, wire it, and set the baud rate, data bits, parity, stop bits, and flow control to the same values as the device. For garbled text, review the baud rate and parity; if only transmission fails, review the TX/RX swap and common ground.
 
-As related articles, you can also check the guide to choosing a USB-C to RS-232 adapter (DB9 female), the guide to choosing a USB-C to RS-232 adapter (DB9 male), and the guide to choosing a USB-C to RS-232 (Mini-DIN 8-pin) adapter.
+As related articles, you can also check the [guide to choosing a USB-C to RS-232 adapter (DB9 female)](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-female-checklist/), the [guide to choosing a USB-C to RS-232 adapter (DB9 male)](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-male-checklist/), and the [guide to choosing a USB-C to RS-232 (Mini-DIN 8-pin) adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-mini-din8-checklist/).
 
 ## Summary
 

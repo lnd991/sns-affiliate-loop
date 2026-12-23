@@ -102,7 +102,7 @@ A job posting is the first document applicants use to judge "whether this job su
 - Readability on a smartphone
 - Applicants' reactions
 - What was asked at interviews
-- For preparation on the job-seeker side, see the checklist for finding remote-friendly jobs with AI, and for workplace rules, the checklist for setting AI use rules while working from home too
+- For preparation on the job-seeker side, see [the checklist for finding remote-friendly jobs with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-job-search-checklist/), and for workplace rules, [the checklist for setting AI use rules while working from home](/sns-affiliate-loop/en/2026/12/13/ai-workplace-rules-checklist/) too
 
 ## Summary
 

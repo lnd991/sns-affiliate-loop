@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-A thumbnail is the first point of contact that conveys a video's content in a listing screen. Whether people open it depends not only on the video itself but on what comes across when it is shown small. If you write out in one line "to whom, what do I want to convey at a glance" before making it, you will not over-add text or color. For the whole flow of video editing, see the video editing learning plan check; for showing text, the video editing telop animation check; and for export basics, the video editing export settings check.
+A thumbnail is the first point of contact that conveys a video's content in a listing screen. Whether people open it depends not only on the video itself but on what comes across when it is shown small. If you write out in one line "to whom, what do I want to convey at a glance" before making it, you will not over-add text or color. For the whole flow of video editing, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for showing text, [the video editing telop animation check](/sns-affiliate-loop/en/2026/12/12/video-editing-text-animation-checklist/); and for export basics, [the video editing export settings check](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).
 
 First, decide the thumbnail's purpose. Narrow it to one main role per image: "explain the content," "show it is a series," "make numbers or conclusions stand out." Next, imagine the screen where it plays. Assuming it will be seen in a smartphone listing rather than on a big screen keeps your judgment steady.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-The centerpiece of IPv6 host autoconfiguration is the router advertisement (RA). Changing RA changes at once how smartphones, work PCs and IoT devices connect. For IPv6 settings overall see the IPv6 settings check, for DNS the DNS settings check, and for the upstream prefix the prefix delegation check.
+The centerpiece of IPv6 host autoconfiguration is the router advertisement (RA). Changing RA changes at once how smartphones, work PCs and IoT devices connect. For IPv6 settings overall see [the IPv6 settings check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), for DNS [the DNS settings check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/), and for the upstream prefix [the prefix delegation check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-prefix-delegation-checklist/).
 
 ## Check items before starting
 

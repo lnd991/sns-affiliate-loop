@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20USB-A%20%E3%82%A2%E3%83%80
 affiliate_advertiser: "Amazon"
 ---
 
-You use a USB-C to USB-A adapter when you want to connect a mouse, keyboard, USB flash drive, printer, etc. with a USB-A connector to a laptop or smartphone with only USB-C ports. However, there are two directions depending on "whether you plug the USB-C side into the device or the USB-A side into the device," so before buying you need to write out the combination of device and port you will connect. If you get the direction wrong, the device won't be recognized even if the connectors fit. For the difference from similar products, see the pre-purchase checklist for USB-C to USB-A cables; for how to think about adding connection targets, see the pre-purchase checklist for [choosing a USB hub](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for cables in general, see the pre-purchase checklist for [USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/).
+You use a USB-C to USB-A adapter when you want to connect a mouse, keyboard, USB flash drive, printer, etc. with a USB-A connector to a laptop or smartphone with only USB-C ports. However, there are two directions depending on "whether you plug the USB-C side into the device or the USB-A side into the device," so before buying you need to write out the combination of device and port you will connect. If you get the direction wrong, the device won't be recognized even if the connectors fit. For the difference from similar products, see the [pre-purchase checklist for USB-C to USB-A cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-cable-checklist/); for how to think about adding connection targets, see the pre-purchase checklist for [choosing a USB hub](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for cables in general, see the pre-purchase checklist for [USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/).
 
 ## What to check before buying
 
@@ -34,7 +34,7 @@ When it arrives, first check the direction and connect it, and try in a short ti
 
 If you use it while charging, watch whether the charging indicator continues and whether the adapter or connector gets abnormally hot. If it is hot or the connection drops often, stop using it and isolate whether the cause is the device or the adapter with another combination. Plug and unplug straight while holding the connector, and don't pull by the cable.
 
-As related articles, you can also check the pre-purchase checklists for USB-C to Mini-USB conversion adapters, USB-C to PS/2 conversion adapters, and USB-C to FireWire conversion adapters.
+As related articles, you can also check the pre-purchase checklists for [USB-C to Mini-USB conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-mini-usb-adapter-checklist/), [USB-C to PS/2 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-ps2-adapter-checklist/), and [USB-C to FireWire conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-firewire-adapter-checklist/).
 
 ## Summary
 

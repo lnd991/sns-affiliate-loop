@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you want to match a webcam to screen height, a tripod or stand is an easy option. But it may be unusable after it arrives, because the connection does not fit, it cannot bear the weight, or the cable does not reach. For choosing the camera itself, see choosing a webcam; for attaching to the desk, the webcam mount pre-purchase check; and if you plan to move the screen, the monitor arm pre-purchase check is also worth reading.
+When you want to match a webcam to screen height, a tripod or stand is an easy option. But it may be unusable after it arrives, because the connection does not fit, it cannot bear the weight, or the cable does not reach. For choosing the camera itself, see [choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for attaching to the desk, [the webcam mount pre-purchase check](/sns-affiliate-loop/en/2026/12/12/webcam-mount-checklist/); and if you plan to move the screen, [the monitor arm pre-purchase check](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/) is also worth reading.
 
 ## Items to check before buying
 

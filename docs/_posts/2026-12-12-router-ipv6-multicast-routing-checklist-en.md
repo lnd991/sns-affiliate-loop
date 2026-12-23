@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-IPv6 multicast stays within the switch for link-local traffic like ff02::, with no need to cross routers. But when you want to deliver video across VLANs or subnets, or relay device discovery to a distant segment, you need multicast routing on the router. Here we organize items to check before and after configuration, together with the IPv6 MLD checklist, the IGMP/MLD proxy checks, and the IGMP snooping checks.
+IPv6 multicast stays within the switch for link-local traffic like ff02::, with no need to cross routers. But when you want to deliver video across VLANs or subnets, or relay device discovery to a distant segment, you need multicast routing on the router. Here we organize items to check before and after configuration, together with [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), [the IGMP/MLD proxy checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-igmp-proxy-checklist/), and [the IGMP snooping checks](/sns-affiliate-loop/en/2026/12/12/router-igmp-snooping-checklist/).
 
 ## PIM-SM and SSM concepts
 

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Animating telops (text shown on screen) draws the eye to topic changes or words you want to emphasize. On the other hand, if you keep adding motion without deciding what it means, the screen gets busy and the important text becomes harder to read. If you write out "when conveying what do I want to animate" before starting, later review becomes easy. To organize how to learn editing, see the video editing learning plan check; for subtitle basics, the video editing subtitles checklist; and for cautions before export, the video editing export settings check.
+Animating telops (text shown on screen) draws the eye to topic changes or words you want to emphasize. On the other hand, if you keep adding motion without deciding what it means, the screen gets busy and the important text becomes harder to read. If you write out "when conveying what do I want to animate" before starting, later review becomes easy. To organize how to learn editing, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for subtitle basics, [the video editing subtitles checklist](/sns-affiliate-loop/en/2026/12/12/video-editing-subtitles-checklist/); and for cautions before export, [the video editing export settings check](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).
 
 First, narrow the scenes where you add motion to things like "topic changes," "emphasizing numbers or conclusions," and "calling attention." If you decide not to animate explanations that are enough to read, or scenes that display the same content for a long time, you will not hesitate.
 

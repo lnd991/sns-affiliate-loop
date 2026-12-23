@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-In IPv6, routers along the path do not fragment packets. A router that receives an unsendable-size packet notifies the sender with ICMPv6 "Packet Too Big" (type 2). The IPv6 MTU and MSS checklist covers the basics of MTU and MSS, the MTU-ICMPv6 relationship checklist covers how they interact, and the ICMPv6 filter checklist covers reviewing filters overall.
+In IPv6, routers along the path do not fragment packets. A router that receives an unsendable-size packet notifies the sender with ICMPv6 "Packet Too Big" (type 2). [The IPv6 MTU and MSS checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-checklist/) covers the basics of MTU and MSS, [the MTU-ICMPv6 relationship checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-icmp-checklist/) covers how they interact, and [the ICMPv6 filter checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-icmp-filter-checklist/) covers reviewing filters overall.
 
 ## Meaning of the message
 

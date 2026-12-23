@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%A1%E3%82%B9
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used even when working from home: router console operation, logging from measuring instruments, PLC maintenance, and more. A DB9 female adapter plugs into the male (pin) connector on the device side. For adapters in general, see the pre-purchase checklist for USB-C to RS-232 conversion adapters; for DB9 female cables, see the pre-purchase checklist for USB-C to RS-232 (DB9 female) cables; for serial connections in general, see the pre-purchase checklist for USB-C serial conversion adapters.
+RS-232 equipment is used even when working from home: router console operation, logging from measuring instruments, PLC maintenance, and more. A DB9 female adapter plugs into the male (pin) connector on the device side. For adapters in general, see the pre-purchase checklist for [USB-C to RS-232 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for DB9 female cables, see the pre-purchase checklist for [USB-C to RS-232 (DB9 female) cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-female-checklist/); for serial connections in general, see the pre-purchase checklist for [USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## Adapter vs cable
 

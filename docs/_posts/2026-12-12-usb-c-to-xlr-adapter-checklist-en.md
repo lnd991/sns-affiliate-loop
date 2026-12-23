@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20XLR%20%E3%82%A2%E3%83%80%E
 affiliate_advertiser: "Amazon"
 ---
 
-When you connect an XLR microphone directly to a USB-C laptop or smartphone, a USB-C→XLR adapter is one option. But even under the same name, the contents differ depending on whether the XLR side is a microphone input or an output to a mixer or speakers. If the direction is reversed, your voice will not be captured, and if the microphone type does not match, the volume will be too low. If you first organize how to choose the microphone itself in the pre-purchase check for home-office microphones, the recording input in the pre-purchase check for USB audio interfaces, and the closely related pre-purchase check for USB-C audio adapters, you can narrow down what you need.
+When you connect an XLR microphone directly to a USB-C laptop or smartphone, a USB-C→XLR adapter is one option. But even under the same name, the contents differ depending on whether the XLR side is a microphone input or an output to a mixer or speakers. If the direction is reversed, your voice will not be captured, and if the microphone type does not match, the volume will be too low. If you first organize how to choose the microphone itself in the [pre-purchase check for home-office microphones](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/), the recording input in the [pre-purchase check for USB audio interfaces](/sns-affiliate-loop/en/2026/12/12/usb-audio-interface-checklist/), and the closely related [pre-purchase check for USB-C audio adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-audio-adapter-checklist/), you can narrow down what you need.
 
 ## Items to check before buying
 
@@ -34,7 +34,7 @@ XLR female and male look similar, and direction is hard to judge from photos alo
 
 When it arrives, first see whether the PC or smartphone settings screen recognizes it as a recording device. If it is not recognized, change the USB-C port and try a direct connection with the hub removed. Next, record a short clip toward the microphone and play it back to check whether your voice is captured, whether the volume is too low, and whether it is clipping. For a condenser microphone, turn phantom power ON, and for a dynamic microphone, compare with it OFF. If latency bothers you, record a short sound and play it back to see the offset.
 
-Related articles you can also check: the pre-purchase check for a USB-C→6.35mm adapter.
+Related articles you can also check: the [pre-purchase check for a USB-C→6.35mm adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-6-35mm-adapter-checklist/).
 
 ## Summary
 

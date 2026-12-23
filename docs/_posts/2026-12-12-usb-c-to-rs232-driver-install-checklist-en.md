@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A USB-C to RS-232 adapter is often assumed to work just by plugging it in, whether for a router console, PLC maintenance, or logging from measuring instruments. In reality, though, it is recognized as a COM port only after the driver for the conversion chip inside is installed. Here we summarize the order to check before installing the driver. For choosing the adapter itself, see the pre-purchase checklist for USB-C to RS-232 adapters; for cable-type products, see the pre-purchase checklist for USB-C to RS-232 cables; for wiring, see the guide to reading the pinout on USB-C to RS-232 adapters.
+A USB-C to RS-232 adapter is often assumed to work just by plugging it in, whether for a router console, PLC maintenance, or logging from measuring instruments. In reality, though, it is recognized as a COM port only after the driver for the conversion chip inside is installed. Here we summarize the order to check before installing the driver. For choosing the adapter itself, see the [pre-purchase checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for cable-type products, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for wiring, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/).
 
 ## First, identify the chip
 
@@ -77,7 +77,7 @@ Drivers are generally distributed free by chip makers, and price comparison is o
 | Not recognized after a driver update | Roll back to the previous version. Also suspect a counterfeit chip |
 | Blocked on macOS | Allow in Privacy & Security and restart |
 
-As a related article, you can also check how to identify a USB-C to RS-232 adapter by chip maker.
+As a related article, you can also check [how to identify a USB-C to RS-232 adapter by chip maker](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/).
 
 ## Summary
 

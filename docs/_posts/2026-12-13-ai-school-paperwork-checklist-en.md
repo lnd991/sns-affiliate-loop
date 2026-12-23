@@ -39,7 +39,7 @@ School paperwork comes in many kinds - event notices, submissions, fee collectio
 - Don't include the teacher's name or contact details either
 - Give only the text, or mask proper nouns
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely and the checklist for when families and children use AI
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and the [checklist for when families and children use AI](/sns-affiliate-loop/en/2026/12/13/ai-family-kids-use-checklist/)
 
 ## 4. Do it on the day it arrives
 
@@ -87,7 +87,7 @@ School paperwork comes in many kinds - event notices, submissions, fee collectio
 - Grades, meetings, health records
 - Review once a year
 - How to dispose of personal information
-- For organizing files, also refer to the checklist for organizing files with AI
+- For organizing files, also refer to the [checklist for organizing files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 ## 10. Review each term
 
@@ -95,7 +95,7 @@ School paperwork comes in many kinds - event notices, submissions, fee collectio
 - Throw away what you didn't use
 - Fix how deadlines are entered
 - Review the family's division of work
-- Gather notes using the method in the checklist for organizing notes with AI
+- Gather notes using the method in the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 - Official: [Ministry of Education, Culture, Sports, Science and Technology](https://www.mext.go.jp/)
 
 ## Summary

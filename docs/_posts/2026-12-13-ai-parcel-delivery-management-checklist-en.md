@@ -60,7 +60,7 @@ While working from home, the intercom rings during a meeting, or a family member
 - Check whether they clash with meeting times
 - Change the pickup location early
 - Share the schedule with your family
-- For details, see the checklist for gathering family schedules into one calendar with AI
+- For details, see the [checklist for gathering family schedules into one calendar with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-calendar-sharing-checklist/)
 
 ## 6. Decide how to notify when you are out
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08B6C1XQN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Connecting a USB-C laptop to RS-232 equipment also happens when working from home: router consoles, logging from measuring instruments, PLC maintenance, and more. Many adapters are short, and if you add cable just because it doesn't reach the device, communication can seem to work and then drop out. For the basics on the RS-232 side, see the pre-purchase checklist for USB-C to RS-232 cables; for connections in general, see the pre-purchase checklist for USB-C serial conversion adapters; for power, see the power checklist for USB-C to RS-232 adapters.
+Connecting a USB-C laptop to RS-232 equipment also happens when working from home: router consoles, logging from measuring instruments, PLC maintenance, and more. Many adapters are short, and if you add cable just because it doesn't reach the device, communication can seem to work and then drop out. For the basics on the RS-232 side, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for connections in general, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for power, see the [power checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-power-checklist/).
 
 ## Length and signal quality
 

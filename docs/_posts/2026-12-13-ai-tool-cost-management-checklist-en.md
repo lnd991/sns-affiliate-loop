@@ -62,7 +62,7 @@ AI tools may be free to try, but the cost grows as you keep using them. If you k
 - Keeping invoices
 - How tax is handled
 - Cancellation deadlines
-- Record it as an expense (the checklist for organizing household budgets and expenses with AI)
+- Record it as an expense ([the checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/))
 - Don't put card numbers, account numbers, API keys, passwords or customer information into AI
 - Encrypt the list and limit who can access it
 - Verify the total against the statements, and the seats and overlap against each tool's admin screen
@@ -82,7 +82,7 @@ AI tools may be free to try, but the cost grows as you keep using them. If you k
 - Retention period
 - Whether it is okay to use at work
 - Checking the contract and privacy
-- For details, see the checklist for contracting an AI service at work, the checklist for using AI chat safely, and for thinking about local AI, also the local AI privacy checklist
+- For details, see the [checklist for contracting an AI service at work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/), the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/), and for thinking about local AI, also the [local AI privacy checklist](/sns-affiliate-loop/en/2026/12/13/ai-local-ai-privacy-checklist/)
 
 ## 9. Review how you choose
 
@@ -91,7 +91,7 @@ AI tools may be free to try, but the cost grows as you keep using them. If you k
 - Ease of use
 - Price
 - Migration if you switch
-- For choosing tools, also refer to the checklist for choosing a writing tool with AI
+- For choosing tools, also refer to the [checklist for choosing a writing tool with AI](/sns-affiliate-loop/en/2026/12/13/ai-writing-tool-selection-checklist/)
 
 ## 10. Review regularly
 
@@ -100,7 +100,7 @@ AI tools may be free to try, but the cost grows as you keep using them. If you k
 - Once a year: all tools
 - Record the results of the review
 
-As related articles, you can also check the checklist for reviewing AI tool terms of service and the procedure for reviewing when an AI tool changes its pricing.
+As related articles, you can also check the [checklist for reviewing AI tool terms of service](/sns-affiliate-loop/en/2026/12/13/ai-ai-tool-terms-review-checklist/) and the [procedure for reviewing when an AI tool changes its pricing](/sns-affiliate-loop/en/2026/12/15/iteration-182-ai-price-review/).
 
 ## Summary
 

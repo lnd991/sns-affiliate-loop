@@ -77,7 +77,7 @@ Outsourcing can reduce your work, but it can also increase communication and qua
 - Intellectual property
 - Confidentiality
 - Subcontracting
-- For details, see the checklist for contracting AI for work
+- For details, see the [checklist for contracting AI for work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/)
 
 ## 8. Manage the vendor after ordering
 
@@ -86,7 +86,7 @@ Outsourcing can reduce your work, but it can also increase communication and qua
 - Check the deliverables
 - Request revisions
 - Payment records
-- For handover, see the checklist for creating handover documents with AI
+- For handover, see the [checklist for creating handover documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-handover-documentation-checklist/)
 
 ## 9. Evaluate
 

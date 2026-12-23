@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When SSM (source-specific multicast) video stops, or playback continues but the router's (S,G) disappears, responses to source-specific queries may be involved. The querier sends this query to check "is there still a host that wants to receive this source?", and a missing response is often caused by a mismatch between the query's source and the host's receiving source. Reading this together with the MLDv2 SSM checklist, the checklist for reading SSM when an MLDv2 query arrives, and the MLDv2 SSM source specification checklist will help connect the pieces.
+When SSM (source-specific multicast) video stops, or playback continues but the router's (S,G) disappears, responses to source-specific queries may be involved. The querier sends this query to check "is there still a host that wants to receive this source?", and a missing response is often caused by a mismatch between the query's source and the host's receiving source. Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [the checklist for reading SSM when an MLDv2 query arrives](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-query-checklist/), and [the MLDv2 SSM source specification checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-source-checklist/) will help connect the pieces.
 
 ## What is a source-specific query
 

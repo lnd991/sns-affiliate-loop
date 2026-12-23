@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-Before you know it, you have several smart speakers, cameras, lights, robot vacuums and other IoT devices connected to your home Wi-Fi. If they stay on the same network as your work PC and NAS, it becomes hard to tell how far a device malfunction or update will affect things. For the idea of separation, see the home network security pre-setup check; for a network for visitors, see [Checklist before setting up a guest Wi-Fi at home](/sns-affiliate-loop/en/2026/12/12/wifi-guest-network-checklist/); and for finer segmentation, see the router VLAN pre-setup checklist as well.
+Before you know it, you have several smart speakers, cameras, lights, robot vacuums and other IoT devices connected to your home Wi-Fi. If they stay on the same network as your work PC and NAS, it becomes hard to tell how far a device malfunction or update will affect things. For the idea of separation, see [the home network security pre-setup check](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); for a network for visitors, see [Checklist before setting up a guest Wi-Fi at home](/sns-affiliate-loop/en/2026/12/12/wifi-guest-network-checklist/); and for finer segmentation, see [the router VLAN pre-setup checklist](/sns-affiliate-loop/en/2026/12/12/router-vlan-checklist/) as well.
 
 However, separating the SSID alone may not fully isolate devices. Some models still allow devices to communicate even on different SSIDs of the same router. Conversely, if you separate too strictly, control from your phone or printing to a printer stops working. Before changing settings, the shortest path is to decide what to separate and what to keep connected.
 

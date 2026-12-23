@@ -68,7 +68,7 @@ AI can quickly produce survey questions and answer options. But it also produces
 - The period for collecting responses
 - Factors likely to bias the responses
 - Whether to offer an incentive
-- For how to build the form, also refer to the inquiry form checklist
+- For how to build the form, also refer to the [inquiry form checklist](/sns-affiliate-loop/en/2026/12/11/inquiry-form-checklist/)
 
 ## 8. Check privacy
 
@@ -78,7 +78,7 @@ AI can quickly produce survey questions and answer options. But it also produces
 - Whether data is provided to third parties
 - Identification of individuals in the tallied results
 - Where response data is stored and who has access
-- Data handling when analyzing responses with AI (the checklist for using AI chat safely)
+- Data handling when analyzing responses with AI ([the checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/))
 
 ([Personal Information Protection Commission](https://www.ppc.go.jp/personalinfo/), [OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -98,7 +98,7 @@ AI can quickly produce survey questions and answer options. But it also produces
 - Retention period and deletion
 - Backup
 
-As a related article, you can also check the checklist for classifying free-text survey answers with AI.
+As a related article, you can also check the [checklist for classifying free-text survey answers with AI](/sns-affiliate-loop/en/2026/12/13/ai-survey-free-text-analysis-checklist/).
 
 ## Summary
 

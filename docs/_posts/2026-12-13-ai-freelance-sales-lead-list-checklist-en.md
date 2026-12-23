@@ -111,7 +111,7 @@ With a sales lead list, checking each lead one by one leads to better results th
 - Whether to grow the list
 - Fix just one thing next time
 
-Related articles: the checklist for reviewing a freelancer's proposal with AI and the checklist for organizing follow-ups on late payments as a freelancer with AI are also worth checking.
+Related articles: [the checklist for reviewing a freelancer's proposal with AI](/sns-affiliate-loop/en/2026/12/13/ai-proposal-review-checklist/) and [the checklist for organizing follow-ups on late payments as a freelancer with AI](/sns-affiliate-loop/en/2026/12/13/ai-late-payment-followup-checklist/) are also worth checking.
 
 ## Summary
 

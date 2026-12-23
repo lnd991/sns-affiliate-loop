@@ -13,9 +13,11 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS422%20%E3%82%A2%E3%83%80
 affiliate_advertiser: "Amazon"
 ---
 
-RS-422 is a 4-wire standard that uses two differential signal pairs for transmit and receive. USB-C to RS-422 adapters look similar but differ in the supported standard, pin assignment, presence of termination resistors, and driver availability. Before buying, check the manuals of the device you connect and the adapter side by side. For related standards, see the pre-purchase checklists for USB-C to RS485 conversion adapters and USB-C to RS-232 conversion adapters; for serial connections in general, see USB-C serial conversion adapters.
+RS-422 is a 4-wire standard that uses two differential signal pairs for transmit and receive. USB-C to RS-422 adapters look similar but differ in the supported standard, pin assignment, presence of termination resistors, and driver availability. Before buying, check the manuals of the device you connect and the adapter side by side. For related standards, see the pre-purchase checklists for [USB-C to RS485 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs485-adapter-checklist/) and [USB-C to RS-232 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for serial connections in general, see [USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## What to check before buying
+
+Once you find candidates, write out the following six items and match the product information against the manual of the device you will connect. For items you don't understand, don't fill them in by guessing; confirm with the manufacturer's contact.
 
 | Check | What to confirm |
 | --- | --- |
@@ -48,7 +50,7 @@ When it arrives, plug only the adapter into the PC and check whether a port appe
 4. For garbled text suspect the speed and parity; for one direction only, the wiring crossover.
 5. If unstable, review the termination position, cable length, and distance from noise sources.
 
-As a related article, you can also check how to choose a USB-C to RS-485 isolation adapter.
+As a related article, you can also check [how to choose a USB-C to RS-485 isolation adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs485-isolated-checklist/).
 
 ## Summary
 

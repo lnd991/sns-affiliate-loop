@@ -46,7 +46,7 @@ When it arrives, plug in the receiver or register it over Bluetooth and check wh
 
 After using it for a few days, see whether your wrist is bent or you change your grip on every click. If the cursor jumps or drops, plug the receiver directly into the PC, keep it away from the Wi-Fi router and USB 3.0 devices, and if needed use an extension cable to change its position. If it still does not improve, check the return or exchange deadline and contact the vendor early.
 
-As related articles, you can also check Choosing a wireless numpad: what to check before buying, Choosing a wireless trackpad: what to check before buying, [Mouse grip tape: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/12/mouse-grip-tape-checklist/), and [Mouse DPI and polling rate settings: decide by use and verify in practice](/sns-affiliate-loop/en/2026/12/12/mouse-dpi-polling-checklist/).
+As related articles, you can also check [Choosing a wireless numpad: what to check before buying](/sns-affiliate-loop/en/2026/12/12/wireless-numpad-selection-checklist/), [Choosing a wireless trackpad: what to check before buying](/sns-affiliate-loop/en/2026/12/12/wireless-trackpad-selection-checklist/), [Mouse grip tape: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/12/mouse-grip-tape-checklist/), and [Mouse DPI and polling rate settings: decide by use and verify in practice](/sns-affiliate-loop/en/2026/12/12/mouse-dpi-polling-checklist/).
 
 ## Summary
 

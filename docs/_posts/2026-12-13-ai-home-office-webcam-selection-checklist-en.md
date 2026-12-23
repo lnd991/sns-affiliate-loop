@@ -68,7 +68,7 @@ With a webcam, what matters more than image quality is how you look to the other
 - Check the camera permissions of your apps
 - Get consent before recording meetings
 - Put away things you don't want shown
-- For checking permissions, see also the checklist for reviewing smartphone app permissions with AI
+- For checking permissions, see also the [checklist for reviewing smartphone app permissions with AI](/sns-affiliate-loop/en/2026/12/13/ai-smartphone-app-permissions-checklist/)
 
 ## 7. Check the connection method
 

@@ -38,7 +38,7 @@ Requirements definition is the work of deciding "what to build." If it proceeds 
 - Where mistakes are common
 - The tools in use
 - What the numbers show
-- For the workflow, also refer to the checklist for making a business process map with AI
+- For the workflow, also refer to the [checklist for making a business process map with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-process-mapping-checklist/)
 
 ## 4. Decide what information is safe to give AI
 
@@ -46,7 +46,7 @@ Requirements definition is the work of deciding "what to build." If it proceeds 
 - Don't include contract amounts
 - Generalize confidential information
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. Write functional requirements
 
@@ -93,7 +93,7 @@ Requirements definition is the work of deciding "what to build." If it proceeds 
 - Attach examples of screens or workflows
 - Confirmation by the requester and the person in charge
 - The procedure for changes
-- If it is close to a contract, also refer to the checklist for reviewing a contract with AI
+- If it is close to a contract, also refer to the [checklist for reviewing a contract with AI](/sns-affiliate-loop/en/2026/12/13/ai-contract-review-work-checklist/)
 
 ## 10. Manage changes
 
@@ -102,10 +102,10 @@ Requirements definition is the work of deciding "what to build." If it proceeds 
 - Who decided
 - The impact on cost and deadline
 - Keep records
-- Connect to the schedule with the checklist for creating a project schedule with AI
+- Connect to the schedule with the [checklist for creating a project schedule with AI](/sns-affiliate-loop/en/2026/12/13/ai-project-schedule-checklist/)
 - Official: [IPA (Information-technology Promotion Agency)](https://www.ipa.go.jp/)
 
-As related articles, you can also check the checklist for organizing an email inbox with AI, the checklist for organizing small-business inventory with AI, the checklist for organizing a blog's internal links with AI, the checklist for organizing ideas before a patent application with AI, the checklist for organizing a New Year's card address book with AI, the checklist for organizing online shopping returns with AI, the checklist for organizing neighborhood association circulars with AI, the checklist for revising your own writing with AI, and the checklist for comparing and selecting subcontractors with AI.
+As related articles, you can also check the [checklist for organizing an email inbox with AI](/sns-affiliate-loop/en/2026/12/13/ai-email-inbox-triage-checklist/), the [checklist for organizing small-business inventory with AI](/sns-affiliate-loop/en/2026/12/13/ai-inventory-management-checklist/), the [checklist for organizing a blog's internal links with AI](/sns-affiliate-loop/en/2026/12/13/ai-internal-link-organization-checklist/), the [checklist for organizing ideas before a patent application with AI](/sns-affiliate-loop/en/2026/12/13/ai-patent-idea-organization-checklist/), the [checklist for organizing a New Year's card address book with AI](/sns-affiliate-loop/en/2026/12/13/ai-new-year-card-address-book-checklist/), the [checklist for organizing online shopping returns with AI](/sns-affiliate-loop/en/2026/12/14/ai-online-shopping-return-checklist/), the [checklist for organizing neighborhood association circulars with AI](/sns-affiliate-loop/en/2026/12/14/ai-neighborhood-association-circular-checklist/), the [checklist for revising your own writing with AI](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/), and the [checklist for comparing and selecting subcontractors with AI](/sns-affiliate-loop/en/2026/12/13/ai-outsourcing-vendor-selection-checklist/).
 
 ## Summary
 

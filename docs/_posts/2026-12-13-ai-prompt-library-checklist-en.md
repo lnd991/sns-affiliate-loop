@@ -69,14 +69,14 @@ Rewriting the same instructions every time makes the results inconsistent. If yo
 - The team
 - Whether to share with clients
 - Check the permissions
-- For internal rules, see the checklist for deciding AI usage rules for remote work
+- For internal rules, see the [checklist for deciding AI usage rules for remote work](/sns-affiliate-loop/en/2026/12/13/ai-workplace-rules-checklist/)
 
 ## 8. Keep personal information out
 
 - Remove customer names, contact details and contract information from examples
 - Use dummy data
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 9. Review regularly
 
@@ -92,9 +92,9 @@ Rewriting the same instructions every time makes the results inconsistent. If yo
 - Who updates it
 - How to use it
 - Who to ask when stuck
-- For work manuals, also refer to the checklist for creating work manuals with AI, and for embedding it in automation, the checklist for automating routine work with AI
+- For work manuals, also refer to the [checklist for creating work manuals with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-manual-checklist/), and for embedding it in automation, the [checklist for automating routine work with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-automation-checklist/)
 
-As a related article, you can also check "Six things to confirm before writing a prompt for AI".
+As a related article, you can also check "[Six things to confirm before writing a prompt for AI](/sns-affiliate-loop/en/2026/12/12/ai-prompt-basics-checklist/)".
 
 ## Summary
 

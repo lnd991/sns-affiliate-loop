@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-In IPv6, routers periodically send router advertisements (RA), and hosts use them to configure IPv6 addresses, default gateways and DNS automatically. If a device on the same network sends a fake RA, it can redirect a host's traffic, so RA Guard blocks advertisements from places that should not send RAs. Before changing settings, also read the IPv6 settings checklist, the home network security checklist and the router firewall rules check.
+In IPv6, routers periodically send router advertisements (RA), and hosts use them to configure IPv6 addresses, default gateways and DNS automatically. If a device on the same network sends a fake RA, it can redirect a host's traffic, so RA Guard blocks advertisements from places that should not send RAs. Before changing settings, also read [the IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), [the home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) and [the router firewall rules check](/sns-affiliate-loop/en/2026/12/12/router-firewall-rules-checklist/).
 
 Screen names and layout differ by model. Treat the following as a general procedure.
 

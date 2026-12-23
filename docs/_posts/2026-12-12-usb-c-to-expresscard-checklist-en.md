@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20ExpressCard%20%E3%82%A2%E3
 affiliate_advertiser: "Amazon"
 ---
 
-You want to read, on today's USB-C-only PC, an ExpressCard you used in an old laptop, camera or measuring instrument — the USB-C to ExpressCard adapter is a candidate for that. But ExpressCard is a standard laid down in 2003, with revisions stopped after the 2009 edition and a period when its spec was removed from the USB-IF site. Adapters and cards are often secondhand or limited-run, and it is not as simple as "it works if the shape fits". Before buying, write out the card you have and the PC port you will use. For card readers in general, see USB-C card reader; for storage connections, USB-C to SATA adapter.
+You want to read, on today's USB-C-only PC, an ExpressCard you used in an old laptop, camera or measuring instrument — the USB-C to ExpressCard adapter is a candidate for that. But ExpressCard is a standard laid down in 2003, with revisions stopped after the 2009 edition and a period when its spec was removed from the USB-IF site. Adapters and cards are often secondhand or limited-run, and it is not as simple as "it works if the shape fits". Before buying, write out the card you have and the PC port you will use. For card readers in general, see [USB-C card reader](/sns-affiliate-loop/en/2026/12/12/usb-c-card-reader-checklist/); for storage connections, [USB-C to SATA adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-sata-adapter-checklist/).
 
 ## What to check before you buy
 

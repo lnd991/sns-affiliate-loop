@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Band steering is the feature that puts the 2.4GHz and 5GHz bands of your home Wi-Fi under the same SSID and assigns devices to them automatically. Before enabling it, narrow down the cause of the slowness with Wi-Fi interference check; if you want stable meetings, also see the QoS (prioritization) check; and if you are thinking of replacing your router, see the router replacement checklist as well.
+Band steering is the feature that puts the 2.4GHz and 5GHz bands of your home Wi-Fi under the same SSID and assigns devices to them automatically. Before enabling it, narrow down the cause of the slowness with [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); if you want stable meetings, also see [the QoS (prioritization) check](/sns-affiliate-loop/en/2026/12/12/wifi-qos-setting-checklist/); and if you are thinking of replacing your router, see [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/) as well.
 
 ## What to check before setting it up
 

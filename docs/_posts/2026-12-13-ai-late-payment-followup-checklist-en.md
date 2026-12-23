@@ -89,7 +89,7 @@ Late payments are handled with records and procedure rather than emotion. AI can
 - Whether to require advance payment
 - Milestone payments
 - Whether a purchase order exists
-- For details, see also the [Checklist for reviewing an invoice draft made with AI](/sns-affiliate-loop/en/2026/12/13/ai-invoice-creation-checklist/) and the Checklist for checking subcontract payment terms with AI
+- For details, see also the [Checklist for reviewing an invoice draft made with AI](/sns-affiliate-loop/en/2026/12/13/ai-invoice-creation-checklist/) and the [Checklist for checking subcontract payment terms with AI](/sns-affiliate-loop/en/2026/12/13/ai-subcontract-payment-terms-checklist/)
 
 ## 9. Check where to get legal advice
 

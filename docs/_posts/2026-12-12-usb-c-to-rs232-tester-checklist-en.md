@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-Cable testers and LED breakout boards are useful for isolating the wiring of RS-232 equipment: router consoles, logging from measuring instruments, PLC maintenance, and more. Both are RS-232-side tools and cannot check USB-C-side recognition or drivers. For pinouts, see the guide to reading the pinout on USB-C to RS-232 adapters; for loopback, see the loopback test checklist for USB-C to RS-232 adapters; for choosing a board, see the pre-purchase checklist for USB-C to RS-232 breakout boards.
+Cable testers and LED breakout boards are useful for isolating the wiring of RS-232 equipment: router consoles, logging from measuring instruments, PLC maintenance, and more. Both are RS-232-side tools and cannot check USB-C-side recognition or drivers. For pinouts, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/); for loopback, see the [loopback test checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-loopback-checklist/); for choosing a board, see the [pre-purchase checklist for USB-C to RS-232 breakout boards](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-breakout-checklist/).
 
 ## What can be checked
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-In IPv6, each host normally has a global address, so address translation like IPv4's is not needed in principle. However, when switching lines or using multiple ISPs, you may not want to renumber internal addresses to match the upstream prefix. A candidate for that is NPTv6 (Network Prefix Translation for IPv6), which translates only the IPv6 prefix. The router IPv6 settings checklist covers the overall picture of IPv6 settings, the prefix delegation (PD) checklist covers receiving prefixes from upstream, and the home network IP planning checks cover address design inside the home.
+In IPv6, each host normally has a global address, so address translation like IPv4's is not needed in principle. However, when switching lines or using multiple ISPs, you may not want to renumber internal addresses to match the upstream prefix. A candidate for that is NPTv6 (Network Prefix Translation for IPv6), which translates only the IPv6 prefix. [The router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers the overall picture of IPv6 settings, [the prefix delegation (PD) checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-prefix-delegation-checklist/) covers receiving prefixes from upstream, and [the home network IP planning checks](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/) cover address design inside the home.
 
 NPTv6 is a scheme defined in RFC 6296 that rewrites only the prefix portion of the IPv6 address that goes upstream. With a typical /48, the interface ID (IID) identifying the host is preserved, but with /49 or longer (more than 48 bits) prefixes part of the IID is adjusted. Translation is one-to-one and keeps no per-connection state. It adjusts so checksums do not change, so there is no need to rewrite TCP or UDP headers.
 
@@ -42,7 +42,7 @@ NPTv6 is a candidate when you cannot have provider-independent (PI) addresses an
 
 After configuring, access an external check site from an internal host and see whether the displayed address is the external prefix. Then try internal-to-internal communication, outbound name resolution, and inbound connections allowed by the firewall separately. If DNS is split inside and outside, check that AAAA records are correct both from inside and from outside. If a problem appears, temporarily disable NPTv6 to isolate the impact and confirm you can return to the pre-translation state. Keep the pre-change internal and external prefixes, DNS and firewall rules noted so you can revert.
 
-Related articles you can also check: the checklist before using the IPv6 ND proxy, and the checks before introducing a PLC (powerline communication) adapter.
+Related articles you can also check: [the checklist before using the IPv6 ND proxy](/sns-affiliate-loop/en/2026/12/12/router-ipv6-nd-proxy-checklist/), and [the checks before introducing a PLC (powerline communication) adapter](/sns-affiliate-loop/en/2026/12/12/powerline-adapter-checklist/).
 
 ## Summary
 

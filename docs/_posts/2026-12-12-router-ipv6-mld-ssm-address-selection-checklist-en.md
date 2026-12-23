@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-MLDv2 reports (ICMPv6 type 143) contain a value called "source address" in two places. The source address in the IPv6 header is the receiving device's own address, while the Source Address inside a multicast address record is the sender (S) you want to receive in SSM. If the former isn't link-local, the router discards the whole report, so the SSM join never arrives and playback fails. For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for reading SSM records, the checklist for checking MLDv2 SSM; and for router-to-router forwarding, reading IPv6 multicast routing checks alongside makes the distinction easier.
+MLDv2 reports (ICMPv6 type 143) contain a value called "source address" in two places. The source address in the IPv6 header is the receiving device's own address, while the Source Address inside a multicast address record is the sender (S) you want to receive in SSM. If the former isn't link-local, the router discards the whole report, so the SSM join never arrives and playback fails. For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for reading SSM records, [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/); and for router-to-router forwarding, reading [IPv6 multicast routing checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/) alongside makes the distinction easier.
 
 ## The two kinds of source address
 

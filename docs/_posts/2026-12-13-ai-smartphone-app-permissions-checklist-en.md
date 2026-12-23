@@ -85,7 +85,7 @@ Convenient as apps are, some are set up to use more information than they need. 
 - The scope the family looks at
 - A promise not to change things without asking
 - Do it together while explaining
-- For details, see the checklist for helping with an elderly parent's smartphone settings with AI
+- For details, see the [checklist for helping with an elderly parent's smartphone settings with AI](/sns-affiliate-loop/en/2026/12/13/ai-parent-smartphone-support-checklist/)
 
 ## 9. What to ask AI
 
@@ -104,7 +104,7 @@ Convenient as apps are, some are set up to use more information than they need. 
 - Don't include location information
 - Generalize it, like "video app, uses the camera, shared with family"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review every three months
 

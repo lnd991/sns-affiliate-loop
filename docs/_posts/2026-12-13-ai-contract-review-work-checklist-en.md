@@ -102,7 +102,7 @@ AI is useful for picking out the key points of a long contract and organizing wh
 - Revision history
 - Keeping the signed version ([encryption](/sns-affiliate-loop/en/2026/12/12/file-encryption-checklist/))
 
-As related articles, you can also check Checklist for checking year-end tax adjustment documents with AI, Checklist for checking product recall information with AI, and [Checklist for reviewing cloud sharing settings with AI](/sns-affiliate-loop/en/2026/12/13/ai-cloud-sharing-settings-checklist/).
+As related articles, you can also check [Checklist for checking year-end tax adjustment documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-year-end-tax-adjustment-checklist/), [Checklist for checking product recall information with AI](/sns-affiliate-loop/en/2026/12/14/ai-product-recall-check-checklist/), and [Checklist for reviewing cloud sharing settings with AI](/sns-affiliate-loop/en/2026/12/13/ai-cloud-sharing-settings-checklist/).
 
 ## Summary
 

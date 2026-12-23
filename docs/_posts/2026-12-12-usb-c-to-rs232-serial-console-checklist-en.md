@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B3%E3%83%B3
 affiliate_advertiser: "Amazon"
 ---
 
-Routers, switches, servers, and NAS can be configured from a serial console even when the network is unavailable. USB-C to RS-232 adapters look similar but differ in voltage, pinout, chip, and supported OS. For the overall picture, see the pre-purchase checklist for USB-C serial conversion adapters; for the cable type, see the guide to choosing a USB-C to RS-232 cable; for the router side, see the checklist for checking initial settings in a router's admin screen.
+Routers, switches, servers, and NAS can be configured from a serial console even when the network is unavailable. USB-C to RS-232 adapters look similar but differ in voltage, pinout, chip, and supported OS. For the overall picture, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for the cable type, see the [guide to choosing a USB-C to RS-232 cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for the router side, see the [checklist for checking initial settings in a router's admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 ## What to check before buying
 

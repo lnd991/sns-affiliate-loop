@@ -37,7 +37,7 @@ When switching tools, "not losing data and settings" matters more than new featu
 - Don't include customer names, contact details, passwords or API keys
 - Give only the field names of the data
 - Whether your data is used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Back up
 
@@ -88,7 +88,7 @@ When switching tools, "not losing data and settings" matters more than new featu
 - Stopping billing
 - Removing access rights
 - Retention and deletion
-- For checking the contract, also refer to the checklist for contracting an AI service at work, and for costs, the checklist for managing AI tool costs and contracts with AI
+- For checking the contract, also refer to the [checklist for contracting an AI service at work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/), and for costs, the [checklist for managing AI tool costs and contracts with AI](/sns-affiliate-loop/en/2026/12/13/ai-tool-cost-management-checklist/)
 
 ## 10. Keep records
 

@@ -63,7 +63,7 @@ Freelancers often handle pension and health insurance procedures themselves. The
 - Proof for deductions
 - Receipts
 - Use them for the tax return
-- For details, see the checklist for preparing a tax return with AI
+- For details, see [the checklist for preparing a tax return with AI](/sns-affiliate-loop/en/2026/12/13/ai-tax-filing-prep-checklist/)
 
 ## 6. Organize the relationship with the tax return
 
@@ -81,7 +81,7 @@ Freelancers often handle pension and health insurance procedures themselves. The
 - The municipal counter
 - Deadlines
 - Mail forwarding
-- For details, see the checklist for organizing moving procedures with AI
+- For details, see [the checklist for organizing moving procedures with AI](/sns-affiliate-loop/en/2026/12/13/ai-moving-checklist/)
 
 ## 8. Decide records and storage
 
@@ -90,7 +90,7 @@ Freelancers often handle pension and health insurance procedures themselves. The
 - Store the deduction certificates
 - Check whether deduction certificates can be received on a smartphone too
 - Tell the family where they are kept
-- For My Number matters, see the checklist for checking My Number card procedures with AI
+- For My Number matters, see [the checklist for checking My Number card procedures with AI](/sns-affiliate-loop/en/2026/12/13/ai-mynumber-card-procedures-checklist/)
 
 ## 9. What to ask AI
 

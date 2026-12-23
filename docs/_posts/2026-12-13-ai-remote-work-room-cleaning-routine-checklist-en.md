@@ -61,7 +61,7 @@ Cleaning doesn't last if you try to do it all at once. If you record where dirt 
 - Wipe the screen
 - Turn the keyboard upside down
 - Tidy the cables
-- For details, see the checklist for choosing desk storage for remote work with AI
+- For details, see the [checklist for choosing desk storage for remote work with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-office-desk-storage-checklist/)
 
 ## 6. Do it together with ventilation
 
@@ -70,7 +70,7 @@ Cleaning doesn't last if you try to do it all at once. If you record where dirt 
 - Tasks that stir up dust
 - Wear a mask
 - Wash your hands after cleaning
-- For details, see the checklist for adjusting room temperature and ventilation while working from home with AI
+- For details, see the [checklist for adjusting room temperature and ventilation while working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-work-room-ventilation-checklist/)
 
 ## 7. Timebox it
 
@@ -88,7 +88,7 @@ Cleaning doesn't last if you try to do it all at once. If you record where dirt 
 - Together with the children
 - Pet hair
 - Make a chore chart
-- For details, see the checklist for putting the family's plans into one calendar with AI
+- For details, see the [checklist for putting the family's plans into one calendar with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-calendar-sharing-checklist/)
 
 ## 9. What to ask AI
 
@@ -106,7 +106,7 @@ Cleaning doesn't last if you try to do it all at once. If you record where dirt 
 - Don't put in photos of your floor plan as they are
 - Generalize it, like "working from home, apartment, no pets"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review after a month
 

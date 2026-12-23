@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When your laptop runs out of ports while working from home, you want to add connection points with a USB hub. But choosing by port count alone causes mismatches: connected devices not working, no charging, no display, slow transfer. First write out the devices you want to connect and the laptop's ports, decide what to prioritize, and then narrow the candidates. For port basics, see the pre-purchase check for USB-C hubs; for choosing cables, the pre-purchase check for USB-C cables; and for charging, the pre-purchase check for USB-C chargers.
+When your laptop runs out of ports while working from home, you want to add connection points with a USB hub. But choosing by port count alone causes mismatches: connected devices not working, no charging, no display, slow transfer. First write out the devices you want to connect and the laptop's ports, decide what to prioritize, and then narrow the candidates. For port basics, see the [pre-purchase check for USB-C hubs](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for choosing cables, the [pre-purchase check for USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/); and for charging, the [pre-purchase check for USB-C chargers](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/).
 
 ## Items to check before buying
 

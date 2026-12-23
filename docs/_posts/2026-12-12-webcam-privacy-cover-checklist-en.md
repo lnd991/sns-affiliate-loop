@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%
 affiliate_advertiser: "Amazon"
 ---
 
-Wanting to physically cover the camera after every video meeting is common when working from home too. A privacy cover is a small part, but if you attach it and then find the size does not fit or that it hides the lens, removing it is a hassle. Measuring the camera's outer shape and lens position with a ruler before attaching is the starting point. For cover-mounting basics, see the pre-purchase check for webcam covers; for camera placement, the pre-purchase check for a webcam stand; and for the brightness of what appears on screen, the pre-purchase check for webcam lights.
+Wanting to physically cover the camera after every video meeting is common when working from home too. A privacy cover is a small part, but if you attach it and then find the size does not fit or that it hides the lens, removing it is a hassle. Measuring the camera's outer shape and lens position with a ruler before attaching is the starting point. For cover-mounting basics, see [the pre-purchase check for webcam covers](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/); for camera placement, [the pre-purchase check for a webcam stand](/sns-affiliate-loop/en/2026/12/12/webcam-stand-checklist/); and for the brightness of what appears on screen, [the pre-purchase check for webcam lights](/sns-affiliate-loop/en/2026/12/11/webcam-light-checklist/).
 
 ## Items to check before buying
 
@@ -40,7 +40,7 @@ Once attached, first open the video call app's preview and check that the screen
 
 If after a few days the edges lift, do not force them down; peel it off once and wipe the surface again. If the adhesive has weakened, replacing it with reattachment tape or another cover is safer than continuing to use it half peeled.
 
-Related articles you can also check: the pre-purchase check for a webcam privacy shutter and the pre-purchase check for a teleprompter for webcams.
+Related articles you can also check: [the pre-purchase check for a webcam privacy shutter](/sns-affiliate-loop/en/2026/12/12/webcam-privacy-shutter-checklist/) and [the pre-purchase check for a teleprompter for webcams](/sns-affiliate-loop/en/2026/12/12/webcam-teleprompter-checklist/).
 
 ## Summary
 

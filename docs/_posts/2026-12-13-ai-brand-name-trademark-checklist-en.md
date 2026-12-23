@@ -76,7 +76,7 @@ AI can produce many candidates for a business or product name. However, if it re
 - Class judgment
 - Whether it resembles an existing trademark
 - Consult a patent attorney or lawyer
-- For preparing, see the checklist for preparing a consultation with an expert with AI
+- For preparing, see [the checklist for preparing a consultation with an expert with AI](/sns-affiliate-loop/en/2026/12/13/ai-professional-consultation-prep-checklist/)
 
 ## 10. Decide and record
 

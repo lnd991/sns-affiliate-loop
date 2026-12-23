@@ -9,7 +9,7 @@ permalink: /en/2026/12/13/ai-focus-time-design-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50025.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
 ---
 
@@ -105,7 +105,7 @@ When working from home, meetings and tasks blur together in the same place. AI c
 - Work that took too long
 - Time lost to notifications
 - Change just one block for next week
-- For details, see the checklist for reviewing your week with AI
+- For details, see [the checklist for reviewing your week with AI](/sns-affiliate-loop/en/2026/12/13/ai-weekly-review-checklist/)
 
 ## Summary
 

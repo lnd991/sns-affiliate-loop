@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E5%85%89%E3%82%AA%E3%83%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to send the sound of desktop speakers, an amplifier or a TV from your laptop, an adapter that converts one USB-C port to optical digital (TOSLINK) is a candidate. But even products that look the same differ in the direction of the audio, the audio formats they handle, and the supported sampling rates, so after it arrives you may find "no sound" or "only some sources are silent". First organize the speaker you plan to connect with [desktop speaker selection](/sns-affiliate-loop/en/2026/12/12/monitor-speaker-selection-checklist/), the audio input for meetings with [headset selection](/sns-affiliate-loop/en/2026/12/12/headset-selection-checklist/), and USB-C audio with USB-C audio adapter, and the items you need narrow down.
+When you want to send the sound of desktop speakers, an amplifier or a TV from your laptop, an adapter that converts one USB-C port to optical digital (TOSLINK) is a candidate. But even products that look the same differ in the direction of the audio, the audio formats they handle, and the supported sampling rates, so after it arrives you may find "no sound" or "only some sources are silent". First organize the speaker you plan to connect with [desktop speaker selection](/sns-affiliate-loop/en/2026/12/12/monitor-speaker-selection-checklist/), the audio input for meetings with [headset selection](/sns-affiliate-loop/en/2026/12/12/headset-selection-checklist/), and USB-C audio with [USB-C audio adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-audio-adapter-checklist/), and the items you need narrow down.
 
 ## What to check before you buy
 

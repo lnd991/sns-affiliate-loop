@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=6.35mm%20%E5%A4%89%E6%8F%9B%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-There are times when you want to connect the USB-C port of a laptop or smartphone to the 6.35mm jack of a guitar, keyboard, mixer or headphones. 6.35mm is a standard often used for instruments and audio gear, but plugs come in 2-pole TS, 3-pole TRS and 4-pole TRRS, and they look the same while being different inside. First organize the big picture with the related articles on USB-C audio adapters, [USB-C to XLR adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-xlr-adapter-checklist/) and [USB audio interfaces](/sns-affiliate-loop/en/2026/12/12/usb-audio-interface-checklist/) and comparisons get easier.
+There are times when you want to connect the USB-C port of a laptop or smartphone to the 6.35mm jack of a guitar, keyboard, mixer or headphones. 6.35mm is a standard often used for instruments and audio gear, but plugs come in 2-pole TS, 3-pole TRS and 4-pole TRRS, and they look the same while being different inside. First organize the big picture with the related articles on [USB-C audio adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-audio-adapter-checklist/), [USB-C to XLR adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-xlr-adapter-checklist/) and [USB audio interfaces](/sns-affiliate-loop/en/2026/12/12/usb-audio-interface-checklist/) and comparisons get easier.
 
 ## What to check before you buy
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you set a virtual background or blur because the background bothers you, the outline of your hair or glasses can drop out, or the PC fan can suddenly spin up. Before changing settings, checking the actual area the camera sees and the conditions of the app you use saves panic during the meeting. For choosing a camera, see the pre-purchase check for choosing a webcam; for face brightness, the pre-purchase check for setting up web meeting lighting; and for fill light, the pre-purchase check for choosing a ring light for a webcam.
+When you set a virtual background or blur because the background bothers you, the outline of your hair or glasses can drop out, or the PC fan can suddenly spin up. Before changing settings, checking the actual area the camera sees and the conditions of the app you use saves panic during the meeting. For choosing a camera, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for face brightness, [the pre-purchase check for setting up web meeting lighting](/sns-affiliate-loop/en/2026/12/12/web-meeting-lighting-checklist/); and for fill light, [the pre-purchase check for choosing a ring light for a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-ring-light-checklist/).
 
 ## Items to check before starting
 

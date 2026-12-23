@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-IPv6 multicast video or meetings sometimes cut out right after changing channels or when another device stops watching. One cause is "MLD Snooping Fast Leave" on switches and access points. To grasp how it works and its side effects, it helps to read the checklist before enabling IPv6 MLD snooping, the checklist for checking IPv6 MLDv2 queries (Listener Query), and [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/) for the basic terms.
+IPv6 multicast video or meetings sometimes cut out right after changing channels or when another device stops watching. One cause is "MLD Snooping Fast Leave" on switches and access points. To grasp how it works and its side effects, it helps to read [the checklist before enabling IPv6 MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/), [the checklist for checking IPv6 MLDv2 queries (Listener Query)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-listener-query-checklist/), and [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/) for the basic terms.
 
 ## What is fast leave
 

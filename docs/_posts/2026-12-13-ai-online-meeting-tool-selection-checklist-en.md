@@ -70,7 +70,7 @@ For a meeting tool, what matters more than a long feature list is whether it wor
 - Screen permissions
 - Display of participant names
 - Recording permissions
-- For app permissions, see also the checklist for reviewing smartphone app permissions with AI
+- For app permissions, see also the [checklist for reviewing smartphone app permissions with AI](/sns-affiliate-loop/en/2026/12/13/ai-smartphone-app-permissions-checklist/)
 
 ## 7. Compare pricing and contracts
 
@@ -119,7 +119,7 @@ For a meeting tool, what matters more than a long feature list is whether it wor
 - What participants said
 - Official: [IPA Information Security Consultation Desk](https://www.ipa.go.jp/security/anshin/index.html)
 
-Related articles: [the checklist for choosing an online course with AI](/sns-affiliate-loop/en/2026/12/13/ai-online-course-selection-checklist/), the checklist for choosing a transcription tool with AI, and [the AI work smartphone selection checklist](/sns-affiliate-loop/en/2026/12/13/ai-work-smartphone-selection-checklist/) are also worth a look.
+Related articles: [the checklist for choosing an online course with AI](/sns-affiliate-loop/en/2026/12/13/ai-online-course-selection-checklist/), the [checklist for choosing a transcription tool with AI](/sns-affiliate-loop/en/2026/12/13/ai-transcription-tool-selection-checklist/), and [the AI work smartphone selection checklist](/sns-affiliate-loop/en/2026/12/13/ai-work-smartphone-selection-checklist/) are also worth a look.
 
 ## Summary
 

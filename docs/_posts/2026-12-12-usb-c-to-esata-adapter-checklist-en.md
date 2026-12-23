@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20eSATA%20%E3%82%A2%E3%83%80
 affiliate_advertiser: "Amazon"
 ---
 
-If you have an external case or dock with an eSATA port, or an old drive on hand, you want to connect it to your current laptop with a USB-C to eSATA adapter. But eSATA is a data-only standard, and depending on the adapter's chip and the case design you get differences: not recognized, no speed, or not safely removable. Before buying, compare the device you want to connect with the following seven items. For SATA connection basics, see USB-C to SATA adapter; for choosing the drive, [external SSD selection](/sns-affiliate-loop/en/2026/12/12/ssd-selection-checklist/); for connectors and storage scope, [external SSD checklist](/sns-affiliate-loop/en/2026/12/11/external-ssd-checklist/).
+If you have an external case or dock with an eSATA port, or an old drive on hand, you want to connect it to your current laptop with a USB-C to eSATA adapter. But eSATA is a data-only standard, and depending on the adapter's chip and the case design you get differences: not recognized, no speed, or not safely removable. Before buying, compare the device you want to connect with the following seven items. For SATA connection basics, see [USB-C to SATA adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-sata-adapter-checklist/); for choosing the drive, [external SSD selection](/sns-affiliate-loop/en/2026/12/12/ssd-selection-checklist/); for connectors and storage scope, [external SSD checklist](/sns-affiliate-loop/en/2026/12/11/external-ssd-checklist/).
 
 ## What eSATA is used for
 

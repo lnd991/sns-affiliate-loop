@@ -67,7 +67,7 @@ Decluttering a parents' home is not just about reducing belongings; it is about 
 - Real estate documents
 - Confirm with the family
 - Consult a professional for inheritance matters
-- The checklist for making an end-of-life notebook with AI is also helpful
+- [The checklist for making an end-of-life notebook with AI](/sns-affiliate-loop/en/2026/12/13/ai-end-of-life-planning-checklist/) is also helpful
 
 ## 7. Sell, donate, discard
 

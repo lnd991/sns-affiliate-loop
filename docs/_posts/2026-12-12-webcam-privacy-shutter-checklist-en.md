@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%
 affiliate_advertiser: "Amazon"
 ---
 
-In web meetings at home, the lens keeps facing you and your room even when the camera is not in use. A privacy shutter that physically covers it is a small part that reduces that worry. However, with sticker-type products, if the size or surface does not match, it fails to hide the lens, and the position may shift each time you open or close it. For choosing the camera itself, see the pre-purchase check for choosing a webcam; for placement, the pre-purchase check for a webcam mount and stand; and for protecting around the ports, the pre-purchase check for laptop port covers.
+In web meetings at home, the lens keeps facing you and your room even when the camera is not in use. A privacy shutter that physically covers it is a small part that reduces that worry. However, with sticker-type products, if the size or surface does not match, it fails to hide the lens, and the position may shift each time you open or close it. For choosing the camera itself, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for placement, [the pre-purchase check for a webcam mount and stand](/sns-affiliate-loop/en/2026/12/12/webcam-mount-checklist/); and for protecting around the ports, [the pre-purchase check for laptop port covers](/sns-affiliate-loop/en/2026/12/12/laptop-port-cover-checklist/).
 
 ## Items to check before buying
 
@@ -32,7 +32,7 @@ Before purchasing, match the following items against the actual camera and the p
 
 After attaching, first open the camera image with the shutter closed and check that the lens is completely hidden. Next, with it open, confirm that the image is not clipped and the edges are not shadowed. Repeat opening and closing a few times and check that the tab does not come off and the adhesive surface does not lift. In web meeting apps, check that the shutter state matches the image when you switch cameras. To avoid the failure of thinking it was closed while it was still showing, open and close once before and after each meeting and compare with the image.
 
-Related articles you can also check: the pre-purchase check for a privacy cover for webcams and the pre-purchase check for a teleprompter for webcams.
+Related articles you can also check: [the pre-purchase check for a privacy cover for webcams](/sns-affiliate-loop/en/2026/12/12/webcam-privacy-cover-checklist/) and [the pre-purchase check for a teleprompter for webcams](/sns-affiliate-loop/en/2026/12/12/webcam-teleprompter-checklist/).
 
 ## Summary
 

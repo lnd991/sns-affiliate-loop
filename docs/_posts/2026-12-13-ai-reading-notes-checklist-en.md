@@ -36,7 +36,7 @@ AI helps with summaries and explaining terminology, but it sometimes adds things
 - Don't include customer names or personal information
 - Narrow the range of long excerpts from the book
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Create questions before reading
 
@@ -52,6 +52,7 @@ AI helps with summaries and explaining terminology, but it sometimes adds things
 - Copy the quoted words exactly
 - Be suspicious of quotations made by AI
 - Go back to the book and find them
+- For numbers and chronologies, see also the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 6. Check the summary
 
@@ -59,7 +60,7 @@ AI helps with summaries and explaining terminology, but it sometimes adds things
 - Compare it with the original text
 - Are important points missing?
 - Conversely, has anything that isn't written been added?
-- For handling long documents, see the checklist for summarizing long documents with AI
+- For handling long documents, see the [checklist for summarizing long documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-document-summary-checklist/)
 
 ## 7. Write your own impressions and actions
 
@@ -78,7 +79,7 @@ AI helps with summaries and explaining terminology, but it sometimes adds things
 - Your own impressions
 - Related books and articles
 - Put the date in the file name
-- For organizing tips, see the checklist for organizing notes with AI
+- For organizing tips, see the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ## 9. If you share it
 
@@ -86,7 +87,7 @@ AI helps with summaries and explaining terminology, but it sometimes adds things
 - Be considerate about spoilers
 - Separate the book's content from your own opinion
 - Don't use images or tables without permission
-- For details, see the checklist on AI and copyright
+- For details, see the [checklist on AI and copyright](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ## 10. Review
 
@@ -95,7 +96,7 @@ AI helps with summaries and explaining terminology, but it sometimes adds things
 - Decide the next theme
 - Delete unnecessary notes
 
-As related articles, you can also check the checklist for creating an in-house glossary with AI, the checklist for creating a job posting with AI, the checklist for creating spreadsheet formulas with AI, the checklist for creating a travel itinerary and packing list with AI, the safety checklist before generating images with AI, the checklist for creating narration with your own voice using AI, the checklist for drafting replies to online reviews with AI, the checklist for advancing a summer research project with AI, the checklist for researching childcare support from local governments with AI, and the pre-checks for making meeting notes with AI.
+As related articles, you can also check the [checklist for creating an in-house glossary with AI](/sns-affiliate-loop/en/2026/12/13/ai-glossary-creation-checklist/), the [checklist for creating a job posting with AI](/sns-affiliate-loop/en/2026/12/13/ai-hiring-job-posting-checklist/), the [checklist for creating spreadsheet formulas with AI](/sns-affiliate-loop/en/2026/12/13/ai-spreadsheet-formula-checklist/), the [checklist for creating a travel itinerary and packing list with AI](/sns-affiliate-loop/en/2026/12/13/ai-travel-itinerary-checklist/), the [safety checklist before generating images with AI](/sns-affiliate-loop/en/2026/12/12/ai-image-generation-safety-checklist/), the [checklist for creating narration with your own voice using AI](/sns-affiliate-loop/en/2026/12/13/ai-voice-narration-checklist/), the [checklist for drafting replies to online reviews with AI](/sns-affiliate-loop/en/2026/12/13/ai-review-response-checklist/), the [checklist for advancing a summer research project with AI](/sns-affiliate-loop/en/2026/12/13/ai-summer-research-project-checklist/), the [checklist for researching childcare support from local governments with AI](/sns-affiliate-loop/en/2026/12/13/ai-childcare-support-research-checklist/), and the [pre-checks for making meeting notes with AI](/sns-affiliate-loop/en/2026/12/12/ai-meeting-notes-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20DisplayPort%20%E3%82%B1%E3
 affiliate_advertiser: "Amazon"
 ---
 
-When you send video from a laptop's USB-C port to an external monitor, a USB-C to DisplayPort cable is a handy option that combines adapter and cable in one. But even if the shape fits, the screen will not appear unless the PC port supports video output. For identifying ports, see [monitor port selection](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the difference from an adapter, USB-C to DisplayPort adapter; for the cable on the monitor side, [DisplayPort cable selection](/sns-affiliate-loop/en/2026/12/12/displayport-cable-selection-checklist/).
+When you send video from a laptop's USB-C port to an external monitor, a USB-C to DisplayPort cable is a handy option that combines adapter and cable in one. But even if the shape fits, the screen will not appear unless the PC port supports video output. For identifying ports, see [monitor port selection](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the difference from an adapter, [USB-C to DisplayPort adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-dp-adapter-checklist/); for the cable on the monitor side, [DisplayPort cable selection](/sns-affiliate-loop/en/2026/12/12/displayport-cable-selection-checklist/).
 
 USB-C ports share one shape but not one capability; sending video requires support such as DisplayPort Alternate Mode (DP Alt Mode). Check whether the symbol next to the port, the PC spec sheet or the manual mentions "video output", "DisplayPort Alt Mode", "Thunderbolt" and so on. If you cannot find it, check the PC specs before buying the cable.
 

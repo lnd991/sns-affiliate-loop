@@ -91,7 +91,7 @@ When you work alone, everything stops when you stop. A BCP is not only for big c
 - What the insurance covers
 - Payment terms in contracts
 - Tax deadlines
-- For details, see [the checklist for checking a business partner's creditworthiness with AI](/sns-affiliate-loop/en/2026/12/13/ai-credit-check-checklist/) and the checklist for preparing a tax return with AI
+- For details, see [the checklist for checking a business partner's creditworthiness with AI](/sns-affiliate-loop/en/2026/12/13/ai-credit-check-checklist/) and [the checklist for preparing a tax return with AI](/sns-affiliate-loop/en/2026/12/13/ai-tax-filing-prep-checklist/)
 
 ## 10. Drill and update
 
@@ -100,7 +100,7 @@ When you work alone, everything stops when you stop. A BCP is not only for big c
 - Whether you can restore from backup
 - Try it with a small outage
 - Rewrite what you noticed
-- For identifying risks, see [the checklist for assessing business risks with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-risk-assessment-checklist/), and for handover, the checklist for making handover documents with AI
+- For identifying risks, see [the checklist for assessing business risks with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-risk-assessment-checklist/), and for handover, [the checklist for making handover documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-handover-documentation-checklist/)
 
 ## Summary
 

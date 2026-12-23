@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When a PC has multiple IPv6 addresses, the OS picks one source for each communication and also decides the order in which destinations are tried. The basis for this selection is the policy table (destination precedence) and the label table (matching with sources). Checking first how addresses are assigned (SLAAC), the overall arrangement (home network IP planning), and narrowing down symptoms (home network isolation) makes it easier to judge whether you need to touch anything.
+When a PC has multiple IPv6 addresses, the OS picks one source for each communication and also decides the order in which destinations are tried. The basis for this selection is the policy table (destination precedence) and the label table (matching with sources). Checking first [how addresses are assigned (SLAAC)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/), [the overall arrangement (home network IP planning)](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/), and [narrowing down symptoms (home network isolation)](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/) makes it easier to judge whether you need to touch anything.
 
 ## Check items before starting
 

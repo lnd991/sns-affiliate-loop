@@ -55,7 +55,7 @@ Checking creditworthiness is the work of estimating whether you can collect the 
 - Borrowings
 - Net assets
 - Whether losses continue
-- For details, see the checklist for reading financial statements with AI
+- For details, see [the checklist for reading financial statements with AI](/sns-affiliate-loop/en/2026/12/13/ai-financial-statements-reading-checklist/)
 
 ## 6. Check payment history
 
@@ -64,7 +64,7 @@ Checking creditworthiness is the work of estimating whether you can collect the 
 - Bills and offsets
 - Payment contact
 - Responses to inquiries
-- For payment terms, the checklist for checking subcontractor payment terms with AI is also useful
+- For payment terms, [the checklist for checking subcontractor payment terms with AI](/sns-affiliate-loop/en/2026/12/13/ai-subcontract-payment-terms-checklist/) is also useful
 
 ## 7. Decide transaction terms
 
@@ -100,7 +100,7 @@ Checking creditworthiness is the work of estimating whether you can collect the 
 - Limit decided and the reason
 - Payment history
 - If unsure, consult a lawyer, tax accountant or financial institution
-- For competitor research, the checklists for competitor research with AI and for finding public statistics with AI are also useful
+- For competitor research, the checklists for [competitor research with AI](/sns-affiliate-loop/en/2026/12/13/ai-competitor-research-checklist/) and for [finding public statistics with AI](/sns-affiliate-loop/en/2026/12/13/ai-public-statistics-research-checklist/) are also useful
 
 ## Summary
 

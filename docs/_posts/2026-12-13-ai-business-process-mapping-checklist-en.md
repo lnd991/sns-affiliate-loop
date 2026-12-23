@@ -47,7 +47,7 @@ A business flow diagram is a tool for finding missing steps and waste. AI can br
 - Replace confidential items with role names
 - Make amounts example numbers
 - Check whether it is set not to be used for training
-- For details, see the checklist for using AI chat safely
+- For details, see [the checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. Break down the steps
 
@@ -91,7 +91,7 @@ A business flow diagram is a tool for finding missing steps and waste. AI can br
 - Places with many checks
 - Candidates for automation
 - Ask AI "which steps seem wasteful?" and decide yourself
-- For automation, also see the checklist for automating work with AI
+- For automation, also see [the checklist for automating work with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-automation-checklist/)
 
 ## 10. Record and update
 
@@ -100,7 +100,7 @@ A business flow diagram is a tool for finding missing steps and waste. AI can br
 - The work covered
 - Change history
 - Next date to check
-- Shape the manual like the checklist for making work manuals with AI, and store files the way described in the checklist for organizing files with AI
+- Shape the manual like [the checklist for making work manuals with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-manual-checklist/), and store files the way described in [the checklist for organizing files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Learning video editing is not finished by buying one piece of material; it proceeds as a combination: grasp the basics from a book, watch the operations in a video course, ask the community when you get stuck, and verify exact specifications in the official documentation. Decide what to start with and from where in the video editing learning plan check; when comparing courses, see choosing an online course; and if the software is not decided yet, read choosing video editing software first, which makes it easier to judge whether the material's content is what you need.
+Learning video editing is not finished by buying one piece of material; it proceeds as a combination: grasp the basics from a book, watch the operations in a video course, ask the community when you get stuck, and verify exact specifications in the official documentation. Decide what to start with and from where in [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); when comparing courses, see [choosing an online course](/sns-affiliate-loop/en/2026/12/12/online-course-selection-checklist/); and if the software is not decided yet, read [choosing video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/) first, which makes it easier to judge whether the material's content is what you need.
 
 ## Items to check before starting
 

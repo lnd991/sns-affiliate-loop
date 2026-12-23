@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%
 affiliate_advertiser: "Amazon"
 ---
 
-A speakerphone that sits on the desk and picks up several people's voices is chosen to match the number of participants and the size of the room. If the pickup range and placement do not fit, problems appear: voices at the edge of the table are not picked up, or your own voice comes back delayed. Before buying, write out how many people, how large a space, and which app you will use. For microphone basics, see the pre-purchase check for home-office microphones; for the difference from a headset for one person, the pre-purchase check for choosing a headset; and for placement combined with a camera, the pre-purchase check for choosing a webcam.
+A speakerphone that sits on the desk and picks up several people's voices is chosen to match the number of participants and the size of the room. If the pickup range and placement do not fit, problems appear: voices at the edge of the table are not picked up, or your own voice comes back delayed. Before buying, write out how many people, how large a space, and which app you will use. For microphone basics, see [the pre-purchase check for home-office microphones](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/); for the difference from a headset for one person, [the pre-purchase check for choosing a headset](/sns-affiliate-loop/en/2026/12/12/headset-selection-checklist/); and for placement combined with a camera, [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/).
 
 ## Items to check before buying
 

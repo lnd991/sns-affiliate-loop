@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20TV&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Before controlling a TV with a USB-C to RS-232 adapter, check the model number and connector name and open the control chapter of the manual. For telling connectors apart, see [checking a monitor's connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the difference from a cable, see the USB-C to RS-232 cable checklist; if you want to compare with network control, see the router admin screen checklist.
+Before controlling a TV with a USB-C to RS-232 adapter, check the model number and connector name and open the control chapter of the manual. For telling connectors apart, see [checking a monitor's connection ports](/sns-affiliate-loop/en/2026/12/12/monitor-port-selection-checklist/); for the difference from a cable, see the [USB-C to RS-232 cable checklist](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); if you want to compare with network control, see the [router admin screen checklist](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 ### Settle the TV-side connector
 

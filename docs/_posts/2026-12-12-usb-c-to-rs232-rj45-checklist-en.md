@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20RJ45&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-For initial setup of routers, switches, firewalls, UPSes, and PLCs, a serial cable from USB-C to the RJ45 console port is sometimes used. It looks like a LAN cable, but what flows is an RS-232 signal, and the RJ45 pin assignment is not consistent across manufacturers. For checking the cable alone, see the pre-purchase checklist for USB-C to RS-232 cables; for serial connections in general, see the pre-purchase checklist for USB-C serial cables (console cables); for settings after connecting, see the checklist for checking initial settings in a router's admin screen.
+For initial setup of routers, switches, firewalls, UPSes, and PLCs, a serial cable from USB-C to the RJ45 console port is sometimes used. It looks like a LAN cable, but what flows is an RS-232 signal, and the RJ45 pin assignment is not consistent across manufacturers. For checking the cable alone, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for serial connections in general, see the [pre-purchase checklist for USB-C serial cables (console cables)](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-cable-checklist/); for settings after connecting, see the [checklist for checking initial settings in a router's admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 ## What to check before buying
 

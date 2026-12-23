@@ -63,7 +63,7 @@ Communications about incidents and complaints need both speed and accuracy. AI c
 - Date and time it occurred, and when it was restored
 - Number and scope affected
 - Service name and version
-- Always verify numbers AI wrote against the original records (checklist for fact-checking AI output)
+- Always verify numbers AI wrote against the original records ([checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/))
 
 ## 7. Legal and contractual checks
 

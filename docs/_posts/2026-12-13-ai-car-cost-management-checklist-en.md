@@ -39,7 +39,7 @@ Cars cost more than you expect: insurance, taxes, parking, fuel and repairs. AI 
 - Do not include insurance policy numbers
 - Round amounts or turn them into percentages
 - Check whether it is set not to be used for training
-- For details, see the checklist for using AI chat safely
+- For details, see [the checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Organize fixed costs
 
@@ -80,7 +80,7 @@ Cars cost more than you expect: insurance, taxes, parking, fuel and repairs. AI 
 - Inspection receipts
 - Symptoms of failures
 - Photos
-- For files, also see the checklist for organizing files with AI
+- For files, also see [the checklist for organizing files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 ## 8. Consider replacing the car
 
@@ -99,7 +99,7 @@ Cars cost more than you expect: insurance, taxes, parking, fuel and repairs. AI 
 - Road service number
 - Order of steps in an accident
 - Take photos
-- For reviewing insurance, also see the checklist for reviewing household insurance with AI
+- For reviewing insurance, also see [the checklist for reviewing household insurance with AI](/sns-affiliate-loop/en/2026/12/13/ai-insurance-review-checklist/)
 
 ## 10. Review once a year
 
@@ -107,10 +107,10 @@ Cars cost more than you expect: insurance, taxes, parking, fuel and repairs. AI 
 - Items that got more expensive
 - Unused insurance
 - Mileage and fuel efficiency
-- For the impact on your household, see the checklist for organizing household budgets and expenses with AI
+- For the impact on your household, see [the checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 - Official: [Ministry of Land, Infrastructure, Transport and Tourism](https://www.mlit.go.jp/)
 
-As related articles, you can also check [Checklist for managing business cards and contacts with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-card-management-checklist/), Checklist for managing garbage sorting and collection days with AI, and Checklist for managing and reusing prompts with AI.
+As related articles, you can also check [Checklist for managing business cards and contacts with AI](/sns-affiliate-loop/en/2026/12/13/ai-business-card-management-checklist/), [Checklist for managing garbage sorting and collection days with AI](/sns-affiliate-loop/en/2026/12/13/ai-waste-sorting-schedule-checklist/), and [Checklist for managing and reusing prompts with AI](/sns-affiliate-loop/en/2026/12/13/ai-prompt-library-checklist/).
 
 ## Summary
 

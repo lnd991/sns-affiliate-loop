@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When a visitor comes during remote work, you may wonder whether it is okay to give them your home Wi-Fi as is. Your work PC and network devices are on the same line, so deciding in advance what you are okay showing them saves you from panicking later. For the router's safety settings, see the home network security pre-setup check; for choosing new equipment, see the router replacement checklist; and for password management, see [Password manager: what to check before installing](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/).
+When a visitor comes during remote work, you may wonder whether it is okay to give them your home Wi-Fi as is. Your work PC and network devices are on the same line, so deciding in advance what you are okay showing them saves you from panicking later. For the router's safety settings, see [the home network security pre-setup check](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); for choosing new equipment, see [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/); and for password management, see [Password manager: what to check before installing](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/).
 
 Guest Wi-Fi differs by model: some only separate the SSID, while others block device-to-device communication. Item names in the settings screen also differ by model, so read the following as the labels on your device.
 

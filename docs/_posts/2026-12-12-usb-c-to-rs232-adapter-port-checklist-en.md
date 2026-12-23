@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%
 affiliate_advertiser: "Amazon"
 ---
 
-Using a USB-C to RS-232 adapter for router console connections, PLC maintenance, logging from measuring instruments, and so on also happens in a work-from-home environment. Port configuration seems like "plug it in and it works," but connecting several devices at once can trip over mismatched COM numbers or an underpowered hub. For choosing the adapter itself, see the pre-purchase checklist for USB-C to RS-232 conversion adapters; for cable-type products, see the pre-purchase checklist for USB-C to RS-232 cables; for how to install the driver, see the driver installation checklist for USB-C to RS-232 adapters.
+Using a USB-C to RS-232 adapter for router console connections, PLC maintenance, logging from measuring instruments, and so on also happens in a work-from-home environment. Port configuration seems like "plug it in and it works," but connecting several devices at once can trip over mismatched COM numbers or an underpowered hub. For choosing the adapter itself, see the [pre-purchase checklist for USB-C to RS-232 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for cable-type products, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for how to install the driver, see the [driver installation checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-driver-install-checklist/).
 
 ## The six points to check in a port configuration
 

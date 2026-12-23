@@ -42,7 +42,7 @@ Security is more effective when the family keeps doing the basics than when you 
 - Don't post your trip in real time on social media
 - Don't talk about long absences
 - Share travel plans with your family
-- For details, see also the checklist for organizing a family disaster meeting with AI
+- For details, see also the [checklist for organizing a family disaster meeting with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-disaster-meeting-checklist/)
 
 ## 4. Be careful with deliveries and visitors
 

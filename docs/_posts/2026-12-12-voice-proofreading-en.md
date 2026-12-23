@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-When you read the same text silently many times, your head fills in the errors and you repeat the same oversights. An effective remedy is having the text read aloud. Hearing it changes where you stumble. It is not perfect, though, so know its limits and combine it with a checklist. The basics of proofreading are gathered in the steps for revising and proofreading text.
+When you read the same text silently many times, your head fills in the errors and you repeat the same oversights. An effective remedy is having the text read aloud. Hearing it changes where you stumble. It is not perfect, though, so know its limits and combine it with a checklist. The basics of proofreading are gathered in [the steps for revising and proofreading text](/sns-affiliate-loop/en/2026/12/11/proofreading-writing-checklist/).
 
 ## Errors that reading aloud makes easier to find
 
@@ -57,7 +57,7 @@ Do not fix a stumbling spot on the spot; record its position first. If you note 
 | 3. Silent read | Check kanji conversion errors, notation consistency and punctuation by eye |
 | 4. Fact check | Cross-check numbers, dates and proper nouns with the source document |
 
-The habit of learning by ear is also covered in tips for learning with audiobooks.
+The habit of learning by ear is also covered in [tips for learning with audiobooks](/sns-affiliate-loop/en/2026/12/11/audiobook-learning-habit/).
 
 ## Handling confidential documents
 

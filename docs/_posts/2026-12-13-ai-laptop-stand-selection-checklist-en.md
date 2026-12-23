@@ -31,7 +31,7 @@ If you work with the laptop flat on the desk, the screen sits low and your neck 
 - The height of the chair
 - The height of the desk
 - Whether the height can be changed
-- For details, see the Checklist for choosing a chair for working from home with AI
+- For details, see the [Checklist for choosing a chair for working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-office-chair-selection-checklist/)
 
 ## 3. Decide the angle
 
@@ -58,7 +58,7 @@ If you work with the laptop flat on the desk, the screen sits low and your neck 
 - The height of your wrists
 - A mouse pad
 - The position of your elbows
-- For details, see the Checklist for choosing a keyboard and mouse for working from home with AI
+- For details, see the [Checklist for choosing a keyboard and mouse for working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-office-keyboard-mouse-checklist/)
 
 ## 6. Look at heat dissipation
 

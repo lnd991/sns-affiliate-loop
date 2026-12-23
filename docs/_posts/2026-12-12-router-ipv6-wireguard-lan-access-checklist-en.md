@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you want to use your home NAS, printer and the router's admin page all at once from outside, you allow access to the whole LAN. The cause of traffic not passing is not always on the client side: it arrives only when the server-side peer configuration, IP forwarding and firewall forwarding allowances are all in place. Destination routing is covered by the WireGuard split tunnel checks, the concept of AllowedIPs by the WireGuard AllowedIPs checks, and home-side address design by home network IP planning.
+When you want to use your home NAS, printer and the router's admin page all at once from outside, you allow access to the whole LAN. The cause of traffic not passing is not always on the client side: it arrives only when the server-side peer configuration, IP forwarding and firewall forwarding allowances are all in place. Destination routing is covered by [WireGuard split tunnel checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/), the concept of AllowedIPs by [WireGuard AllowedIPs checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-allowedips-checklist/), and home-side address design by [home network IP planning](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/).
 
 Reaching the whole LAN needs both directions of routes. The client must "send LAN-bound traffic into the tunnel," the server must "forward traffic from the tunnel to the LAN," and LAN devices need "a route to send replies back to the server." Only then does it round-trip. If anything is missing you get symptoms like ping arriving but the admin page not opening, or only one direction working.
 
@@ -38,7 +38,7 @@ Test reachability in both directions. Ping from the client to a LAN device, and 
 
 To revert, disable the tunnel and then restore the saved settings. When working remotely, changes on the server can lock you out, so schedule an automatic revert after a set time or prepare a local entry point before changing.
 
-Related articles you can also check: the checks before setting up a WireGuard server at home.
+Related articles you can also check: [the checks before setting up a WireGuard server at home](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-server-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-DHCPv6 Rapid Commit is a candidate when you want to finish distributing IPv6 addresses quickly. But it is a feature that shortens the message exchange; it does not solve problems like not getting an address or DNS not arriving. Reading the DHCPv6 checklist, the DHCP lease time checks, and the home network troubleshooting checklist together will make this easier to organize.
+DHCPv6 Rapid Commit is a candidate when you want to finish distributing IPv6 addresses quickly. But it is a feature that shortens the message exchange; it does not solve problems like not getting an address or DNS not arriving. Reading [the DHCPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/), [the DHCP lease time checks](/sns-affiliate-loop/en/2026/12/12/router-dhcp-lease-time-checklist/), and [the home network troubleshooting checklist](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/) together will make this easier to organize.
 
 ## What is Rapid Commit
 

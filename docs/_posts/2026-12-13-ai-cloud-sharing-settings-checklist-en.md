@@ -73,7 +73,7 @@ Sharing is convenient, but once a link spreads it is hard to stop. Decide first 
 - Personal folders
 - Naming rules
 - Do not leave old shares
-- For details, see the checklist for organizing work files with AI
+- For details, see [the checklist for organizing work files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 ## 8. Review when something changes
 

@@ -70,7 +70,7 @@ A sit-stand desk suits people who want to gradually increase the time they spend
 - Whether cables get pulled when it rises
 - Cable lengths
 - Storage under the desk
-- For details, see the checklist for organizing desk wiring and power with AI
+- For details, see the [checklist for organizing desk wiring and power with AI](/sns-affiliate-loop/en/2026/12/13/ai-desk-cable-power-organization-checklist/)
 
 ## 7. Check the safety features
 
@@ -107,7 +107,7 @@ A sit-stand desk suits people who want to gradually increase the time they spend
 - Include your height only as a range if needed
 - Generalize it, like "working from home, average build"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review after buying
 
@@ -116,7 +116,7 @@ A sit-stand desk suits people who want to gradually increase the time they spend
 - Wobble
 - Wiring
 - Review after one month
-- Also see the checklist for choosing a chair for working from home with AI
+- Also see the [checklist for choosing a chair for working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-office-chair-selection-checklist/)
 - Official: [Ministry of Health, Labour and Welfare, Guidelines for the Appropriate Introduction and Implementation of Telework](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
 
 ## Summary

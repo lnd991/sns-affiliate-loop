@@ -84,7 +84,7 @@ AI chat is convenient for drafting text, summarizing and research. On the other 
 - Check facts and rights before using output
 - Check unclear points with your employer and each service's official information
 
-Also worth reading: Organizing your AI chat history: separating what to keep, delete and export
+Also worth reading: [Organizing your AI chat history: separating what to keep, delete and export](/sns-affiliate-loop/en/2026/12/15/iteration-179-ai-chat-history/)
 
 ## References
 

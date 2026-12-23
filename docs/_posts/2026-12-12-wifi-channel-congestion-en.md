@@ -21,11 +21,11 @@ The 2.4GHz band reaches far easily, but it is a band that easily collides with n
 
 ## Overlapping channels
 
-Channels in the 2.4GHz band are wide, and adjacent numbers overlap. So it is not enough to pick a single free number. TP-Link recommends one of 1, 6 or 11 for 2.4GHz, with a channel width of 20MHz. For 5GHz, 36–44 and similar can be candidates, while channels 52 and above are subject to DFS to avoid radar waves and may cause disconnects. The idea behind channel width is summarized in Wi-Fi channel width: what to check before changing it.
+Channels in the 2.4GHz band are wide, and adjacent numbers overlap. So it is not enough to pick a single free number. TP-Link recommends one of 1, 6 or 11 for 2.4GHz, with a channel width of 20MHz. For 5GHz, 36–44 and similar can be candidates, while channels 52 and above are subject to DFS to avoid radar waves and may cause disconnects. The idea behind channel width is summarized in [Wi-Fi channel width: what to check before changing it](/sns-affiliate-loop/en/2026/12/12/wifi-channel-width-checklist/).
 
 ## Checking congestion with an analyzer app
 
-Analyzer apps on a smartphone or PC let you list nearby SSIDs, channels and signal strength. App values vary by device and measurement position, so treat them as a guide rather than absolute values. Measure several times at the desk where you actually work, not next to the router, with the same device and in the same time window. For choosing an app, Wi-Fi channel scan apps: what to check before installing is also helpful.
+Analyzer apps on a smartphone or PC let you list nearby SSIDs, channels and signal strength. App values vary by device and measurement position, so treat them as a guide rather than absolute values. Measure several times at the desk where you actually work, not next to the router, with the same device and in the same time window. For choosing an app, [Wi-Fi channel scan apps: what to check before installing](/sns-affiliate-loop/en/2026/12/12/wifi-channel-scan-app-checklist/) is also helpful.
 
 ## Watching for appliance interference
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20DTE%20DCE&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. Before choosing a USB-C to RS-232 adapter, determine whether the device you connect is DTE (terminal side) or DCE (communication equipment side). Get this wrong and, even if the connector fits, transmit and receive are swapped, causing no response or garbled text. For cables in general, see the pre-purchase checklist for USB-C to RS-232 cables; for DB25 devices, see the pre-purchase checklist for USB-C to RS-232 (DB25) adapters; for the basics of serial connections, see the pre-purchase checklist for USB-C serial conversion adapters.
+RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. Before choosing a USB-C to RS-232 adapter, determine whether the device you connect is DTE (terminal side) or DCE (communication equipment side). Get this wrong and, even if the connector fits, transmit and receive are swapped, causing no response or garbled text. For cables in general, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for DB25 devices, see the [pre-purchase checklist for USB-C to RS-232 (DB25) adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-db25-checklist/); for the basics of serial connections, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## The difference between DTE and DCE
 

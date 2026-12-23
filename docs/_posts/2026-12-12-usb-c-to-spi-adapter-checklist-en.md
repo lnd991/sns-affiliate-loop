@@ -34,7 +34,7 @@ Voltage levels are especially easy to overlook: if the device runs at 3.3 V but 
 
 When it arrives, first connect it to the PC with nothing attached and check whether it is recognized. Next, measure input/output voltages with a tester and check the logic levels before powering the device. For the first communication, set the clock low, and check whether CS is deasserted when idle and whether the expected signal appears on MISO. If it doesn't work, suspect in order a mix-up between SCLK and MISO, the CS polarity, and the common GND connection.
 
-As related articles, you can also check the guide to choosing a USB-C to JTAG conversion adapter, the guide to choosing a USB-C to SFP conversion adapter, and the guide to choosing a USB-C to CAN FD conversion adapter.
+As related articles, you can also check the [guide to choosing a USB-C to JTAG conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-jtag-adapter-checklist/), the [guide to choosing a USB-C to SFP conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-ethernet-sfp-checklist/), and the [guide to choosing a USB-C to CAN FD conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-can-fd-adapter-checklist/).
 
 ## Summary
 

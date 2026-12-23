@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When a video call drops or video stalls while working from home, a channel scan app visualizes which channels the surrounding Wi-Fi is crowded on. The app is only a measuring tool, though; installing it does not make your connection faster. First read Wi-Fi interference check to narrow down the cause, check the home Wi-Fi router replacement checklist before replacing equipment, and if your setup spans rooms, consider it together with [Checklist before placing mesh Wi-Fi satellites](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/) to clarify what you need to measure.
+When a video call drops or video stalls while working from home, a channel scan app visualizes which channels the surrounding Wi-Fi is crowded on. The app is only a measuring tool, though; installing it does not make your connection faster. First read [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/) to narrow down the cause, check [the home Wi-Fi router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/) before replacing equipment, and if your setup spans rooms, consider it together with [Checklist before placing mesh Wi-Fi satellites](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/) to clarify what you need to measure.
 
 ## What to check before setting it up
 

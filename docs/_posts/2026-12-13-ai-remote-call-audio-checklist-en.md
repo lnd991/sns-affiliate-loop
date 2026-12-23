@@ -85,7 +85,7 @@ If your voice is hard to hear, the content of the meeting doesn't get across and
 - For audio data, check the training-use settings
 - Don't record without the participants' consent
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 9. Handling recordings and minutes
 
@@ -94,7 +94,7 @@ If your voice is hard to hear, the content of the meeting doesn't get across and
 - The scope you share
 - The date you delete it
 - A person checks the minutes even when AI creates them
-- For details, see the checklist for using AI minutes at work
+- For details, see the [checklist for using AI minutes at work](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/)
 
 ## 10. Review after the meeting
 

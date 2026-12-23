@@ -67,7 +67,7 @@ Eldercare starts suddenly, and procedures and records keep increasing. AI is use
 - Facilities and housing
 - Costs of procedures
 - The family's burden
-- For details, see the checklist for organizing household budgets and expenses with AI too
+- For details, see [the checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/) too
 
 ## 7. Keep daily records
 
@@ -103,7 +103,7 @@ Eldercare starts suddenly, and procedures and records keep increasing. AI is use
 - Consider [encryption](/sns-affiliate-loop/en/2026/12/12/file-encryption-checklist/) for important documents
 - Review every three months
 - Update when something changes
-- For organizing notes, see the checklist for organizing notes with AI too
+- For organizing notes, see [the checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/) too
 
 ## Summary
 

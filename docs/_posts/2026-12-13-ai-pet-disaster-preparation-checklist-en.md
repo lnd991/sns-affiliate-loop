@@ -109,7 +109,7 @@ Pet evacuation has too many decisions to make on the day. Deciding family roles 
 - Contacts
 - Evacuation site information
 - Family roles
-- For a family disaster meeting, the checklist for holding a family disaster meeting with AI is also helpful
+- For a family disaster meeting, [the checklist for holding a family disaster meeting with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-disaster-meeting-checklist/) is also helpful
 - Official: [Ministry of the Environment Animal welfare and proper management](https://www.env.go.jp/nature/dobutsu/aigo/)
 
 ## Summary

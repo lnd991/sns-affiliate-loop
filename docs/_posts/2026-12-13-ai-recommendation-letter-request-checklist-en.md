@@ -36,7 +36,7 @@ A recommendation letter is a third party's assessment that you cannot write your
 - Don't include the recommender's contact details or personal information
 - Replace customer names and confidential information
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Write the request email
 
@@ -81,7 +81,7 @@ A recommendation letter is a third party's assessment that you cannot write your
 - The numbers
 - Make sure you haven't written anything the recommender doesn't know
 - The recommender's name and affiliation
-- For fact-checking, see the checklist for fact-checking AI output
+- For fact-checking, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 9. Thank them and follow up
 
@@ -96,7 +96,7 @@ A recommendation letter is a third party's assessment that you cannot write your
 - A memo of materials
 - The thank-you note
 - Use it next time
-- For application documents, also refer to the checklist for creating a work history and application documents with AI; for interviews, the checklist for practicing interviews with AI; and for portfolios, the checklist for building a freelancer's portfolio with AI
+- For application documents, also refer to the [checklist for creating a work history and application documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-resume-application-checklist/); for interviews, the [checklist for practicing interviews with AI](/sns-affiliate-loop/en/2026/12/13/ai-interview-practice-checklist/); and for portfolios, the [checklist for building a freelancer's portfolio with AI](/sns-affiliate-loop/en/2026/12/13/ai-portfolio-building-checklist/)
 
 ## Summary
 

@@ -43,7 +43,7 @@ Do not judge by a single record; consider that a smartphone, printer, or a visit
 
 ### How to preserve records
 
-When you find a suspicious record, preserve it before making changes. Take a screenshot or export the screen, and add the date, model name, and firmware version. Logs contain SSIDs, MAC addresses, and global IP addresses, so do not publish them; keep several generations in a password-protected folder. For camera records, the Wi-Fi security camera pre-installation checklist is also useful.
+When you find a suspicious record, preserve it before making changes. Take a screenshot or export the screen, and add the date, model name, and firmware version. Logs contain SSIDs, MAC addresses, and global IP addresses, so do not publish them; keep several generations in a password-protected folder. For camera records, the [Wi-Fi security camera pre-installation checklist](/sns-affiliate-loop/en/2026/12/12/wifi-security-camera-checklist/) is also useful.
 
 ### Order of response
 

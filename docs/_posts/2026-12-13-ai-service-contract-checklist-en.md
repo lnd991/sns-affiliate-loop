@@ -29,7 +29,7 @@ AI services have different terms depending on whether it is a free individual pl
 - The retention period and how to delete
 - Where data is stored
 - Backups and export
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -50,7 +50,7 @@ AI services have different terms depending on whether it is a free individual pl
 - Member permission management
 - Audit logs
 - Who to contact in an incident
-- For managing authentication, also refer to password managers and two-factor authentication
+- For managing authentication, also refer to [password managers and two-factor authentication](/sns-affiliate-loop/en/2026/12/12/password-manager-mfa-checklist/)
 
 ## 5. Check pricing and payment
 
@@ -58,7 +58,7 @@ AI services have different terms depending on whether it is a free individual pl
 - Usage limits and the charge when exceeded
 - Automatic renewal after the free trial
 - Tax, invoices and payment methods
-- Review it every fiscal year with the subscription audit
+- Review it every fiscal year with the [subscription audit](/sns-affiliate-loop/en/2026/12/12/subscription-audit/)
 
 ## 6. Check cancellation and data migration
 
@@ -88,7 +88,7 @@ AI services have different terms depending on whether it is a free individual pl
 - Information that must not be entered
 - Training and communication
 - Who to contact in an incident
-- For details, see the checklist for deciding AI usage rules for remote work
+- For details, see the [checklist for deciding AI usage rules for remote work](/sns-affiliate-loop/en/2026/12/13/ai-workplace-rules-checklist/)
 
 ## 10. Keep records
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When SSM video does not reach another segment, or conversely flows over a wider area than expected, the cause can be the "scope" of the group address. The scope is only one digit of the address, but routers do not forward across its boundary. Reading this together with the MLDv2 SSM checklist, the IPv6 multicast routing check, and the IPv6 MLD checklist will help connect the pieces.
+When SSM video does not reach another segment, or conversely flows over a wider area than expected, the cause can be the "scope" of the group address. The scope is only one digit of the address, but routers do not forward across its boundary. Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [the IPv6 multicast routing check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/), and [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/) will help connect the pieces.
 
 ## What is scope
 

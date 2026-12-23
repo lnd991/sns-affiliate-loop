@@ -87,8 +87,8 @@ A family tree is not just lining up names; it is work to preserve the family's m
 - Make it easy to read
 - Add explanations
 - Make it possible to correct mistakes
-- For photos, see the checklist for organizing photos with AI too
-- Put notes together using the method in the checklist for organizing notes with AI
+- For photos, see [the checklist for organizing photos with AI](/sns-affiliate-loop/en/2026/12/13/ai-photo-organizing-checklist/) too
+- Put notes together using the method in [the checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ## 10. Store and update
 

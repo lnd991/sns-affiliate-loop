@@ -79,7 +79,7 @@ When handling materials that cannot be sent to cloud AI, local AI running on you
 - Small models make many mistakes
 - Check numbers, proper nouns and negations
 - Confirm important decisions with people and primary sources
-- For details, see the Checklist for fact-checking AI output
+- For details, see the [Checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 10. Follow your work's rules
 

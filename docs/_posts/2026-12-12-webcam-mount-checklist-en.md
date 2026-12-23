@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-A webcam's image changes a lot depending on where it sits. Placed directly on the desk, your face is seen from below; clipped to the monitor, it gets closer to your eye line as you look at the screen, but if the mounting method and size do not match, it can slide down under its weight or scratch the top edge of the monitor. Before buying, write out your monitor and desk dimensions and the camera's shape and weight, and compare them with the product information. For choosing the camera itself, see the pre-purchase check for choosing a webcam; for arm-side conditions, the pre-purchase check for monitor arms; and for how it looks and lighting, the pre-purchase check for setting up web meeting lighting.
+A webcam's image changes a lot depending on where it sits. Placed directly on the desk, your face is seen from below; clipped to the monitor, it gets closer to your eye line as you look at the screen, but if the mounting method and size do not match, it can slide down under its weight or scratch the top edge of the monitor. Before buying, write out your monitor and desk dimensions and the camera's shape and weight, and compare them with the product information. For choosing the camera itself, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for arm-side conditions, [the pre-purchase check for monitor arms](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/); and for how it looks and lighting, [the pre-purchase check for setting up web meeting lighting](/sns-affiliate-loop/en/2026/12/12/web-meeting-lighting-checklist/).
 
 ## Items to check before buying
 

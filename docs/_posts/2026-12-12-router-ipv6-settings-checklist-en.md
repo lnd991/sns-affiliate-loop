@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-IPv6 does not become comfortable automatically just because you "support" it; it works only when the contract's method, the router settings and host support all line up. Deciding the purpose and how to revert before changing settings makes isolation easier when something stops connecting. The IPv6 connection checklist covers how to verify that you are actually communicating over IPv6, the router admin settings checklist covers basic admin screen review, and the home network security checklist covers overall safety settings.
+IPv6 does not become comfortable automatically just because you "support" it; it works only when the contract's method, the router settings and host support all line up. Deciding the purpose and how to revert before changing settings makes isolation easier when something stops connecting. [The IPv6 connection checklist](/sns-affiliate-loop/en/2026/12/12/ipv6-connection-checklist/) covers how to verify that you are actually communicating over IPv6, [the router admin settings checklist](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/) covers basic admin screen review, and [the home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) covers overall safety settings.
 
 ## Check items before starting
 
@@ -49,7 +49,7 @@ How to revert matters most before starting. Take screenshots before changes, sav
 
 If it does not connect, check in the order: router restart, firmware, provider's recommended settings. Do not change multiple items at once; trying one at a time makes the cause easier to isolate.
 
-Related articles you can also check: the checklist before changing DHCPv6 server settings, the checklist before changing IPv6 firewall zone settings, and the checklist before keeping router logs externally (syslog).
+Related articles you can also check: [the checklist before changing DHCPv6 server settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-server-checklist/), [the checklist before changing IPv6 firewall zone settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-zone-checklist/), and [the checklist before keeping router logs externally (syslog)](/sns-affiliate-loop/en/2026/12/12/router-syslog-server-checklist/).
 
 ## Summary
 

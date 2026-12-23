@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-RS-232 equipment on your desk, such as for router console work or logging from measuring instruments, is fixed with the screws on either side of the DB9 connector. If the standard or length doesn't match, the screw won't engage, can loosen, or can damage the other side. Here we summarize the order of checks before buying and before mounting. For choosing the whole cable, see the pre-purchase checklist for USB-C to RS-232 cables; for housing and installation, see the housing and installation checklist for USB-C to RS-232 adapters; for signal direction, see the guide to reading the pinout on USB-C to RS-232 adapters.
+RS-232 equipment on your desk, such as for router console work or logging from measuring instruments, is fixed with the screws on either side of the DB9 connector. If the standard or length doesn't match, the screw won't engage, can loosen, or can damage the other side. Here we summarize the order of checks before buying and before mounting. For choosing the whole cable, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for housing and installation, see the [housing and installation checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-case-checklist/); for signal direction, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/).
 
 ## What 4-40 UNC is
 
@@ -71,7 +71,7 @@ Products with screws, isolation, or genuine chips tend to cost more. Don't compa
 3. Install the driver and check that the adapter is recognized as a COM port.
 4. After tightening the screws, match the speed, data length, parity, and flow control to the device side.
 
-As related articles, you can also check the port configuration checklist for USB-C to RS-232 adapters, the shield and ground checklist for USB-C to RS-232 adapters, and the gender changer checklist for USB-C to RS-232.
+As related articles, you can also check the [port configuration checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-port-checklist/), the [shield and ground checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-shield-checklist/), and the [gender changer checklist for USB-C to RS-232](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-gender-changer-checklist/).
 
 ## Summary
 

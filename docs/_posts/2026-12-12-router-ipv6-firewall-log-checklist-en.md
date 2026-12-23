@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-The IPv6 firewall is the place that decides whether communication entering devices from outside is let through or stopped. The logs keep a record of those decisions. But home router logs have short retention and may disappear on reboot, so decide first what to look at and how to keep it. The overall settings are covered in [checks before changing your router's IPv6 firewall settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/), how to keep logs in the pre-introduction checklist for reviewing router logs, and whole-home safety settings in [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
+The IPv6 firewall is the place that decides whether communication entering devices from outside is let through or stopped. The logs keep a record of those decisions. But home router logs have short retention and may disappear on reboot, so decide first what to look at and how to keep it. The overall settings are covered in [checks before changing your router's IPv6 firewall settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/), how to keep logs in [the pre-introduction checklist for reviewing router logs](/sns-affiliate-loop/en/2026/12/12/router-log-review-checklist/), and whole-home safety settings in [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
 
 Item names and their order differ by model, so read the following against what your admin screen actually shows.
 

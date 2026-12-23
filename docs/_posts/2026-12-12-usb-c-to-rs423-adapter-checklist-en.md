@@ -13,9 +13,11 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS423%20%E3%82%A2%E3%83%80
 affiliate_advertiser: "Amazon"
 ---
 
-RS-423 (TIA/EIA-423) is an unbalanced (single-ended) serial standard that sends data as the voltage difference between one signal line and a common ground. Though its voltages look similar to differential RS-422, the way signals are conceived differs. Adapters converting USB-C to RS-423 are limited in number, so before buying, check the manuals of the device you connect and the adapter side by side. For the differential 4-wire type, see the pre-purchase checklist for USB-C to RS422 conversion adapters; for common devices, see the pre-purchase checklist for USB-C to RS-232 conversion adapters; for serial connections in general, see the pre-purchase checklist for USB-C serial conversion adapters.
+RS-423 (TIA/EIA-423) is an unbalanced (single-ended) serial standard that sends data as the voltage difference between one signal line and a common ground. Though its voltages look similar to differential RS-422, the way signals are conceived differs. Adapters converting USB-C to RS-423 are limited in number, so before buying, check the manuals of the device you connect and the adapter side by side. For the differential 4-wire type, see the pre-purchase checklist for [USB-C to RS422 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs422-adapter-checklist/); for common devices, see the pre-purchase checklist for [USB-C to RS-232 conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-checklist/); for serial connections in general, see the pre-purchase checklist for [USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/).
 
 ## What to check before buying
+
+Once you find candidates, write out the following six items and match the product information against the manual of the connected device. For items you don't understand, don't fill them in by guessing; confirm with the manufacturer's contact.
 
 | Check | What to confirm |
 | --- | --- |

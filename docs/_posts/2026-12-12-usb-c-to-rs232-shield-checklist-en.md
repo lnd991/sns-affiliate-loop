@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. A USB-C to RS-232 adapter seems to work if the signal lines (TX, RX) and GND match, but how the shield and ground are handled changes communication stability. For the basics of the cable type, see the guide to choosing a USB-C to RS-232 cable; for comparison with isolated models, see the pre-purchase checklist for USB-C to RS-232 isolated adapters; for GND pin positions, see the guide to reading the pinout on USB-C to RS-232 adapters.
+RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. A USB-C to RS-232 adapter seems to work if the signal lines (TX, RX) and GND match, but how the shield and ground are handled changes communication stability. For the basics of the cable type, see the [guide to choosing a USB-C to RS-232 cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for comparison with isolated models, see the [pre-purchase checklist for USB-C to RS-232 isolated adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-isolation-checklist/); for GND pin positions, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/).
 
 ## What a shield is
 

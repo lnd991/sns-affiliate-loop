@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Before moving brightness and color by feel, it is easier not to get lost if you decide on a "viewing environment" and a "correction order" for color adjustment. For a plan when you are just starting to learn, see the video editing learning plan; for operating efficiency, video editing shortcuts; and for how the screen looks, monitor color adjustment.
+Before moving brightness and color by feel, it is easier not to get lost if you decide on a "viewing environment" and a "correction order" for color adjustment. For a plan when you are just starting to learn, see the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for operating efficiency, [video editing shortcuts](/sns-affiliate-loop/en/2026/12/12/video-editing-shortcut-checklist/); and for how the screen looks, [monitor color adjustment](/sns-affiliate-loop/en/2026/12/12/monitor-calibration-checklist/).
 
 First decide the purpose. A short video for social media, a client deliverable, and a mood-focused piece differ in how far you should match colors. Once the purpose is decided, you can narrow down what to check.
 

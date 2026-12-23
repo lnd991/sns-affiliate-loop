@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%AA%E3%82%B9
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used in work from home too: router console operation, logging from measuring instruments, UPS status monitoring, PLC maintenance, and more. A cable with a male (pin) DB9 side plugs into the female (hole) connector on the device. Even with the same DB9, wiring, conversion chip, and supported OS differ by product, so once you have decided the device to connect, match the specs. For cables in general, see the pre-purchase checklist for USB-C to RS-232 cables; for crossover wiring, see the pre-purchase checklist for USB-C to RS-232 null modem cables; for router-side settings, see the checklist for checking initial settings in a router's admin screen.
+RS-232 equipment is used in work from home too: router console operation, logging from measuring instruments, UPS status monitoring, PLC maintenance, and more. A cable with a male (pin) DB9 side plugs into the female (hole) connector on the device. Even with the same DB9, wiring, conversion chip, and supported OS differ by product, so once you have decided the device to connect, match the specs. For cables in general, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for crossover wiring, see the [pre-purchase checklist for USB-C to RS-232 null modem cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-null-modem-checklist/); for router-side settings, see the [checklist for checking initial settings in a router's admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).
 
 ## What to check before buying
 

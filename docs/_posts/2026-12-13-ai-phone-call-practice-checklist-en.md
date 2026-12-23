@@ -97,7 +97,7 @@ Phone calls are a medium where you cannot see the other person, which makes aski
 - What you could not catch
 - Gaps in your notes
 - The situation to practice next
-- For organizing notes, the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/) is also useful; for transcription, see the checklist for using voice input at work with AI
+- For organizing notes, the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/) is also useful; for transcription, see [the checklist for using voice input at work with AI](/sns-affiliate-loop/en/2026/12/13/ai-voice-input-work-checklist/)
 
 Related articles: the [checklist for retouching work photos with AI](/sns-affiliate-loop/en/2026/12/13/ai-photo-editing-checklist/) and the [checklist for red-teaming a work plan with AI](/sns-affiliate-loop/en/2026/12/13/ai-red-teaming-plan-checklist/) are worth a look too.
 

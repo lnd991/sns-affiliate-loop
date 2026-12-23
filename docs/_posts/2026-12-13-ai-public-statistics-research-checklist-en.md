@@ -34,7 +34,7 @@ Statistics back up articles and proposals. AI helps organize terminology and exp
 - Don't include customer names, contact details or confidential information
 - Only give it published statistical tables
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Organize the keywords
 
@@ -79,7 +79,7 @@ Statistics back up articles and proposals. AI helps organize terminology and exp
 - Possible reasons for the change
 - Points to watch out for
 - Compare AI's explanation with the original table
-- For details, see the checklist for analyzing data with AI and the checklist for summarizing long documents with AI
+- For details, see the [checklist for analyzing data with AI](/sns-affiliate-loop/en/2026/12/13/ai-data-analysis-checklist/) and the [checklist for summarizing long documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-document-summary-checklist/)
 
 ## 9. Write the citation and source
 
@@ -89,7 +89,7 @@ Statistics back up articles and proposals. AI helps organize terminology and exp
 - The URL
 - The date you viewed it
 - Quote the numbers as they are
-- For details, see the checklist for fact-checking AI output
+- For details, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 10. Record it
 

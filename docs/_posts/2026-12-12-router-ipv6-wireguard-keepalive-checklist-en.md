@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-WireGuard basically sends no packets when there is no traffic. So when a NAT or stateful firewall sits in between, its translation entries can expire during idle periods, and you can no longer reconnect from outside. `PersistentKeepalive` compensates for this. First get the overall settings from the WireGuard over IPv6 checklist, the NAT concept from the NAT66 checklist, and the assumptions for connecting from outside from the road warrior checklist.
+WireGuard basically sends no packets when there is no traffic. So when a NAT or stateful firewall sits in between, its translation entries can expire during idle periods, and you can no longer reconnect from outside. `PersistentKeepalive` compensates for this. First get the overall settings from [the WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), the NAT concept from [the NAT66 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-nat66-checklist/), and the assumptions for connecting from outside from [the road warrior checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/).
 
 `PersistentKeepalive` is a setting that keeps sending a small packet to the peer if no authenticated packet has been sent for the specified number of seconds. Understand it not as a peer liveness monitor, but as a way to keep NAT mappings and firewall state from expiring. In IPv6 each device has a global address and many setups have no NAT, so it is not always needed. It tends to be needed when one side is behind NAT and wants to initiate from outside, or when the destination address changes on a mobile line.
 

@@ -35,7 +35,7 @@ AI can quickly produce slide outlines, text and explanations of diagrams. Howeve
 - Don't use AI-generated numbers as-is
 - Check the source, the date and the units
 - Whether they match the underlying chart data
-- For details, see the checklist for fact-checking AI output
+- For details, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 4. Create diagrams and images
 

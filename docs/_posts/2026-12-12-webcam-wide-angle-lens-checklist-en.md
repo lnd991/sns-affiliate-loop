@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to show the state of the room or even a whiteboard in a web meeting, you may consider a wide-angle lens. However, many webcams have a fixed lens, and some can only take a clip-on auxiliary lens. Before buying, check the shape of your camera's lens area and how the lens attaches. For choosing the camera itself, see the pre-purchase check for choosing a webcam; for tidying the background when the wide angle shows more, the pre-purchase check for setting up a web meeting background is also worth reading.
+When you want to show the state of the room or even a whiteboard in a web meeting, you may consider a wide-angle lens. However, many webcams have a fixed lens, and some can only take a clip-on auxiliary lens. Before buying, check the shape of your camera's lens area and how the lens attaches. For choosing the camera itself, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for tidying the background when the wide angle shows more, [the pre-purchase check for setting up a web meeting background](/sns-affiliate-loop/en/2026/12/12/webcam-background-checklist/) is also worth reading.
 
 ## Items to check before buying
 

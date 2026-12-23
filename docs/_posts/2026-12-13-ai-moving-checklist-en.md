@@ -46,7 +46,7 @@ Moving involves many kinds of procedures, some with deadlines. You can have AI m
 - Mask client names and contract numbers
 - Give only the names of the procedure items
 - Make sure training on your data is disabled
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. Submit the change-of-address notice
 
@@ -71,7 +71,7 @@ Moving involves many kinds of procedures, some with deadlines. You can have AI m
 - Electricity and gas final bills
 - Address on insurance policies
 - Billing address for credit cards
-- For the overall budget, see also the checklist for organizing household finances and expenses with AI
+- For the overall budget, see also the [checklist for organizing household finances and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 
 ## 8. Packing
 

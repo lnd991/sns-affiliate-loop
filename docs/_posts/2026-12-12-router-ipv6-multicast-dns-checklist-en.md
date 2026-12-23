@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When a printer, NAS or smart speaker cannot be found, especially right after enabling IPv6, the mDNS (multicast DNS) traffic is worth suspecting. But before changing router or firewall settings, understanding "what mDNS does and how far it reaches" speeds up isolation. For basic mDNS check items see the checklist before configuring mDNS in an IPv6 environment, for multicast control the IPv6 MLD checklist, and for overall isolation the checklist before isolating home network trouble.
+When a printer, NAS or smart speaker cannot be found, especially right after enabling IPv6, the mDNS (multicast DNS) traffic is worth suspecting. But before changing router or firewall settings, understanding "what mDNS does and how far it reaches" speeds up isolation. For basic mDNS check items see [the checklist before configuring mDNS in an IPv6 environment](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mdns-checklist/), for multicast control [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), and for overall isolation [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).
 
 ## Difference between mDNS and DNS
 

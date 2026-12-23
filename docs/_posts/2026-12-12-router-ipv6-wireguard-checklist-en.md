@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-WireGuard is a VPN mechanism that works with few configuration items, used for example to connect a device on the go to home devices or networks. In IPv6 each device has a global address, so how you specify the endpoint and think about allowances changes slightly from IPv4. The IPv6 firewall checklist covers how to handle the IPv6 entry point, so reading it together makes decisions easier. The password manager checklist is also a useful reference for storing private keys, discussed below.
+WireGuard is a VPN mechanism that works with few configuration items, used for example to connect a device on the go to home devices or networks. In IPv6 each device has a global address, so how you specify the endpoint and think about allowances changes slightly from IPv4. [The IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/) covers how to handle the IPv6 entry point, so reading it together makes decisions easier. [The password manager checklist](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/) is also a useful reference for storing private keys, discussed below.
 
 ## Check items before starting
 
@@ -36,7 +36,7 @@ For speed, measure without and with the VPN on the same device and line at the s
 
 When you change keys, also remove the old public key from the peer's configuration. Do not keep configurations for connections you no longer use; do not paste private keys into shared notes or chats, and store them in limited places such as a password manager.
 
-Related articles you can also check: IPv4 DNS over WireGuard in an IPv6-preferring environment, setting the WireGuard preshared key (PSK), and getting started with Tailscale in an IPv6 environment.
+Related articles you can also check: [IPv4 DNS over WireGuard in an IPv6-preferring environment](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-ipv4-dns-checklist/), [setting the WireGuard preshared key (PSK)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-preshared-key-checklist/), and [getting started with Tailscale in an IPv6 environment](/sns-affiliate-loop/en/2026/12/12/router-ipv6-tailscale-checklist/).
 
 ## Summary
 

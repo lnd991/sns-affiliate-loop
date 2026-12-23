@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-A video's impression changes a lot with sound, not just with the visuals. Problems like voice that is too quiet, background music that is too loud, or leftover air-conditioner noise are more work to fix if you notice them at the end of editing. If you decide before starting audio adjustment "which loudness to use as the reference" and "on what environment you will compare," you will not hesitate during the work. For preparing video editing software, see the pre-purchase check for video editing software; for how to proceed with learning, the checklist for a video editing learning plan; and for recording gear, choosing a microphone.
+A video's impression changes a lot with sound, not just with the visuals. Problems like voice that is too quiet, background music that is too loud, or leftover air-conditioner noise are more work to fix if you notice them at the end of editing. If you decide before starting audio adjustment "which loudness to use as the reference" and "on what environment you will compare," you will not hesitate during the work. For preparing video editing software, see the [pre-purchase check for video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/); for how to proceed with learning, the [checklist for a video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); and for recording gear, [choosing a microphone](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/).
 
 First, decide on one purpose for the adjustment. Whether you prioritize "make the voice easier to hear," "set the music to a volume that does not get in the way," or "reduce environmental noise" changes which settings you touch. Do not try to fix everything at once; try one thing at a time on a short clip of about 30 seconds, and the changes become easier to tell apart.
 
@@ -36,7 +36,7 @@ Compare at a low volume. Something audible at high volume may be buried on a sma
 
 Save the exported file in a different folder from the original material, with the date and purpose in the file name. Play the export once and check that no audio is missing, that the left and right channels are as intended, and that there is no unwanted sound at the start or end. If you keep the original audio files instead of deleting them, you can redo the work.
 
-Related articles you can also check: the checklist before adding transitions in video editing, the checklist before exporting for a podcast in video editing, and the pre-purchase checklist for choosing background music for videos.
+Related articles you can also check: the [checklist before adding transitions in video editing](/sns-affiliate-loop/en/2026/12/12/video-editing-transitions-checklist/), the [checklist before exporting for a podcast in video editing](/sns-affiliate-loop/en/2026/12/12/video-editing-podcast-workflow-checklist/), and the [pre-purchase checklist for choosing background music for videos](/sns-affiliate-loop/en/2026/12/12/video-editing-music-selection-checklist/).
 
 ## Summary
 

@@ -28,7 +28,7 @@ AI can help you put your issues into words and summarize long application guidel
 - Don't include company names, personal names, addresses, bank accounts or My Number
 - Replace sales and employee counts with ranges or rough figures if needed
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 3. Look for candidates
 
@@ -49,7 +49,7 @@ AI can help you put your issues into words and summarize long application guidel
 ## 5. Have it summarize the application guidelines
 
 - Get the guidelines PDF from the official site
-- Have AI summarize it (the checklist for summarizing long documents with AI)
+- Have AI summarize it ([the checklist for summarizing long documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-document-summary-checklist/))
 - Have it extract eligible expenses, subsidy rate, maximum amount, application period and required documents
 - Have it give the page numbers in the original
 - Always compare the summary with the original
@@ -60,7 +60,7 @@ AI can help you put your issues into words and summarize long application guidel
 - The official subsidy page
 - The start of applications and the deadline
 - Don't trust the maximum amount alone (it may be reduced in screening)
-- AI's answers may contain old information (the checklist for fact-checking AI output)
+- AI's answers may contain old information ([the checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/))
 
 ## 7. Draft the business plan
 
@@ -70,7 +70,7 @@ AI can help you put your issues into words and summarize long application guidel
 - Schedule
 - Cost breakdown
 - Use AI for the draft, and check the numbers and facts yourself
-- For the presentation materials, also refer to the checklist for creating presentation slides with AI
+- For the presentation materials, also refer to the [checklist for creating presentation slides with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-slides-checklist/)
 
 ## 8. Prepare the submitted documents
 
@@ -96,7 +96,7 @@ AI can help you put your issues into words and summarize long application guidel
 - The grant decision notice
 - Expenditures and receipts
 - The deadline for the performance report
-- Store the documents encrypted
+- Store the documents [encrypted](/sns-affiliate-loop/en/2026/12/12/file-encryption-checklist/)
 
 ## Summary
 

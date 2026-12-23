@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-In IPv6, the provider assigns a block of addresses (a prefix) per line, and the router divides it among the networks in the home. This mechanism is called prefix delegation (PD). Changing PD can change every IPv6 address in the house at once, so deciding the purpose and how to revert beforehand is important. The router IPv6 settings checklist covers IPv6 settings overall, home network IP planning covers address design inside the home, and the IPv6 DNS settings checklist covers how DNS is distributed.
+In IPv6, the provider assigns a block of addresses (a prefix) per line, and the router divides it among the networks in the home. This mechanism is called prefix delegation (PD). Changing PD can change every IPv6 address in the house at once, so deciding the purpose and how to revert beforehand is important. [The router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers IPv6 settings overall, [home network IP planning](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/) covers address design inside the home, and [the IPv6 DNS settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/) covers how DNS is distributed.
 
 With PD, the router requests "give me a prefix of this length" on the WAN side, and the provider delegates an allowed range. The router splits the received prefix into /64 per LAN (normally) and distributes to hosts. The delegated length and reuse timing differ by contract and device, so check the provider's guidance and the router's display.
 

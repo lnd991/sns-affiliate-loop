@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-When you enable IPv6, the router translates and relays addresses less than with IPv4, and devices such as PCs and smartphones may each hold a global address. Because an address reachable from outside is assigned directly to the device, the firewall's job of deciding "what to let through" becomes bigger. IPv6 settings themselves are organized in the checklist before changing IPv6 settings on your router, general rules in the checklist before changing router firewall rules, and whole-home safety in [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
+When you enable IPv6, the router translates and relays addresses less than with IPv4, and devices such as PCs and smartphones may each hold a global address. Because an address reachable from outside is assigned directly to the device, the firewall's job of deciding "what to let through" becomes bigger. IPv6 settings themselves are organized in [the checklist before changing IPv6 settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/), general rules in [the checklist before changing router firewall rules](/sns-affiliate-loop/en/2026/12/12/router-firewall-rules-checklist/), and whole-home safety in [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).
 
 With IPv6, most routers take the policy of "block new inbound communication from outside by default, and allow only responses to communication you initiated." Unlike IPv4 port forwarding, there is no NAT address translation, so the range you allow reaches the device as is. Also, blocking ICMPv6 entirely, which is used for neighbor discovery and path MTU adjustment, can make communication itself unstable. Whether devices use temporary addresses (privacy extensions) also affects how logs look.
 
@@ -36,7 +36,7 @@ After changing, first re-read in the router's admin screen that an IPv6 address 
 
 If you see unexpected connections, check the source and destination ports in the router log and, if needed, remove all allowances once and return to default blocking. After restoring the settings, reboot and compare IPv6 address acquisition, existing device communication and UPnP state with what you recorded at the start. If it doesn't go back, restore the backup or reset, and change the admin password again.
 
-A related article you can check as well: checks before reviewing the router's IPv6 firewall logs, and checks before using ZeroTier over IPv6 (purpose, network ID, IPv6 handling, firewall, speed, rollback).
+A related article you can check as well: [checks before reviewing the router's IPv6 firewall logs](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-log-checklist/), and [checks before using ZeroTier over IPv6 (purpose, network ID, IPv6 handling, firewall, speed, rollback)](/sns-affiliate-loop/en/2026/12/12/router-ipv6-zerotier-checklist/).
 
 ## Summary
 

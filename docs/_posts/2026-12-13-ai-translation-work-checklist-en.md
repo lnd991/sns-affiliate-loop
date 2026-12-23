@@ -66,7 +66,7 @@ The quality of AI translation depends on how it is ordered and how the deliverab
 - Whether you need to disclose that AI translation was used
 - The translator's name or credit
 - The client's instructions
-- For checking deliverables, also refer to the delivery check for AI deliverables
+- For checking deliverables, also refer to the [delivery check for AI deliverables](/sns-affiliate-loop/en/2026/12/13/ai-deliverable-disclosure-checklist/)
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/))
 
@@ -76,7 +76,7 @@ The quality of AI translation depends on how it is ordered and how the deliverab
 - The tools and settings used
 - The glossary
 - Who checked it and when
-- Manage the saved files encrypted
+- Manage the saved files [encrypted](/sns-affiliate-loop/en/2026/12/12/file-encryption-checklist/)
 
 ## 8. After delivery
 

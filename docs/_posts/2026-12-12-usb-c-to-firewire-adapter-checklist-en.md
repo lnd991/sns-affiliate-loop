@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20FireWire%20%E3%82%A2%E3%83
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to use an old external HDD, DV camcorder or FireWire audio interface on a USB-C-only laptop, you go looking for a "USB-C to FireWire adapter". But USB and FireWire are different standards, and an adapter that only changes the connector shape will not work. First, as with USB-C to USB-A adapter, write out the combination of device and port you will connect; for audio gear see also [USB audio interface](/sns-affiliate-loop/en/2026/12/12/usb-audio-interface-checklist/), and for protecting ports, [laptop port cover](/sns-affiliate-loop/en/2026/12/12/laptop-port-cover-checklist/).
+When you want to use an old external HDD, DV camcorder or FireWire audio interface on a USB-C-only laptop, you go looking for a "USB-C to FireWire adapter". But USB and FireWire are different standards, and an adapter that only changes the connector shape will not work. First, as with [USB-C to USB-A adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-usb-a-adapter-checklist/), write out the combination of device and port you will connect; for audio gear see also [USB audio interface](/sns-affiliate-loop/en/2026/12/12/usb-audio-interface-checklist/), and for protecting ports, [laptop port cover](/sns-affiliate-loop/en/2026/12/12/laptop-port-cover-checklist/).
 
 ## FireWire 400 vs 800
 

@@ -13,9 +13,11 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%97%E3%83%AD
 affiliate_advertiser: "Amazon"
 ---
 
-Old plotters are still used today for outputting drawings and illustrations. To connect one over RS-232 from a laptop with only USB-C ports, match the plotter's communication settings against the specs of the conversion adapter or cable. A single mismatched item causes garbled text or stopping partway, so check the manual before buying. For the basics of cables, see the guide to choosing a USB-C to RS-232 cable; for the adapter alone, see the guide to choosing a USB-C serial conversion adapter; for choosing a printer overall, see the guide to choosing a printer for working from home.
+Old plotters are still used today for outputting drawings and illustrations. To connect one over RS-232 from a laptop with only USB-C ports, match the plotter's communication settings against the specs of the conversion adapter or cable. A single mismatched item causes garbled text or stopping partway, so check the manual before buying. For the basics of cables, see the [guide to choosing a USB-C to RS-232 cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for the adapter alone, see the [guide to choosing a USB-C serial conversion adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for choosing a printer overall, see the [guide to choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/).
 
 ## What to check before buying
+
+Once you have narrowed down the candidates, note the following six items and check them side by side with the plotter manual and the product spec sheet. For items you can't fill in, don't guess; ask the plotter maker or dealer.
 
 | Check | What to confirm |
 | --- | --- |
@@ -26,7 +28,7 @@ Old plotters are still used today for outputting drawings and illustrations. To 
 | Driver | Conversion chip part number, OS support, plotter command language, sending software |
 | Price | Total payment including cable, conversion connector, shipping, returns, and warranty |
 
-Check the serial specs from the connector shape and pinout. There are DB25/DB9 and male/female variants; look at TX, RX, GND, and the positions of RTS, CTS, DTR, and DSR in the manual's pin table. Whether you need crossover (null modem) wiring that swaps TX and RX depends on whether the plotter is DTE or DCE, so also read the guide to choosing a USB-C to RS-232 null modem cable.
+Check the serial specs from the connector shape and pinout. There are DB25/DB9 and male/female variants; look at TX, RX, GND, and the positions of RTS, CTS, DTR, and DSR in the manual's pin table. Whether you need crossover (null modem) wiring that swaps TX and RX depends on whether the plotter is DTE or DCE, so also read the [guide to choosing a USB-C to RS-232 null modem cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-null-modem-checklist/).
 
 Check baud rate, data bits, parity, and stop bits as a set of four. Even if the manual says "9600 8N1," some units have been changed by DIP switch or menu. For a used unit, compare the default with the current settings, and set the terminal software on the PC to the same values. Mismatched parity or data bits cause garbled text, so suspect them first.
 

@@ -39,7 +39,7 @@ Moving out involves a lot: the notice deadline, cleaning, the joint inspection a
 - Mask proper nouns in the contract clauses
 - Don't include detailed amounts
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Check the scope of restoration
 
@@ -58,7 +58,7 @@ Moving out involves a lot: the notice deadline, cleaning, the joint inspection a
 - Close-ups of scratches and dirt
 - Dates
 - Before and after the joint inspection
-- Store the photos using the method in the checklist for organizing photos with AI
+- Store the photos using the method in the [checklist for organizing photos with AI](/sns-affiliate-loop/en/2026/12/13/ai-photo-organizing-checklist/)
 
 ## 6. Clean and clear out
 
@@ -88,7 +88,7 @@ Moving out involves a lot: the notice deadline, cleaning, the joint inspection a
 - The basis for offsets
 - Compare it with the contract
 - Ask questions in writing about anything unclear
-- Record the amounts with the checklist for organizing household budgets and expenses with AI
+- Record the amounts with the [checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 
 ## 9. Keys, utilities and mail
 
@@ -97,7 +97,7 @@ Moving out involves a lot: the notice deadline, cleaning, the joint inspection a
 - Cancelling internet
 - Mail forwarding
 - Address change
-- For moving procedures, also refer to the checklist for organizing moving procedures with AI
+- For moving procedures, also refer to the [checklist for organizing moving procedures with AI](/sns-affiliate-loop/en/2026/12/13/ai-moving-checklist/)
 
 ## 10. Record it after moving out
 

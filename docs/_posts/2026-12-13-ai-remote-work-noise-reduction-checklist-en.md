@@ -60,7 +60,7 @@ Trying to solve every sound problem with soundproofing gets expensive. If you fi
 - Mute
 - The family in the background
 - Pets
-- For details, see the checklist for improving call audio when working from home with AI
+- For details, see the [checklist for improving call audio when working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-remote-call-audio-checklist/)
 
 ## 6. Protect your ears
 
@@ -88,7 +88,7 @@ Trying to solve every sound problem with soundproofing gets expensive. If you fi
 - Time for focused work
 - Breaks
 - The family's schedule
-- For details, see the checklist for designing focus time when working from home with AI
+- For details, see the [checklist for designing focus time when working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-focus-time-design-checklist/)
 
 ## 9. What to ask AI
 
@@ -106,7 +106,7 @@ Trying to solve every sound problem with soundproofing gets expensive. If you fi
 - Don't include neighbors' names
 - Generalize it, like "working from home, by the window, two children"
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review after a week
 

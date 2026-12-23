@@ -45,7 +45,7 @@ Thinking through anticipated questions in advance helps you present calmly. AI i
 - Assumptions
 - Whether the information is out of date
 - Separate what you can answer from what you cannot
-- For details, see the checklist for fact-checking AI output
+- For details, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 5. Decide how long answers should be
 
@@ -94,7 +94,7 @@ Thinking through anticipated questions in advance helps you present calmly. AI i
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/))
 
-Related articles: the [checklist for preparing a scholarship application with AI](/sns-affiliate-loop/en/2026/12/14/ai-scholarship-application-preparation-checklist/), the checklist for preparing to move out of a rental home with AI, and the [checklist for preparing for a workation (working remotely from your travel destination) with AI](/sns-affiliate-loop/en/2026/12/13/ai-workation-travel-checklist/) are worth a look too.
+Related articles: the [checklist for preparing a scholarship application with AI](/sns-affiliate-loop/en/2026/12/14/ai-scholarship-application-preparation-checklist/), the [checklist for preparing to move out of a rental home with AI](/sns-affiliate-loop/en/2026/12/13/ai-rental-move-out-checklist/), and the [checklist for preparing for a workation (working remotely from your travel destination) with AI](/sns-affiliate-loop/en/2026/12/13/ai-workation-travel-checklist/) are worth a look too.
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+60WN6"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-When learning video editing, it is easier to keep going if you first write out "what you want to be able to make" and "when you will practice," rather than installing software and fiddling with it aimlessly. For checking the PC you will use, see [the PC for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/); if you are unsure about signing up for a school, the pre-purchase check for video editing schools; and for structuring your study time, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/).
+When learning video editing, it is easier to keep going if you first write out "what you want to be able to make" and "when you will practice," rather than installing software and fiddling with it aimlessly. For checking the PC you will use, see [the PC for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/); if you are unsure about signing up for a school, see [the pre-purchase check for video editing schools](/sns-affiliate-loop/en/2026/12/09/iteration-069-video-school-checklist/); and for structuring your study time, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/).
 
 The first things to decide are the goal and the deliverable. Making the finished form concrete, like "edit a travel video into three minutes" or "make a 30-second product introduction," decides what you practice. Once the goal is fixed, block out the time you can use for practice in a week first, and work backward to what you will make in that time.
 
@@ -40,7 +40,7 @@ Each time you learn one feature of the software, try it on a short clip. Writing
 
 For courses or software that cost money, put the day the free period ends on your calendar. If it renews automatically, decide before renewal whether to continue, and if you will cancel, check the procedure and deadline.
 
-Related articles you can also check: items to check before designing a video editing learning challenge, items to check before starting video editing project work, and the hearing check before taking on a video editing request.
+Related articles you can also check: [items to check before designing a video editing learning challenge](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-challenge-checklist/), [items to check before starting video editing project work](/sns-affiliate-loop/en/2026/12/12/video-editing-portfolio-project-checklist/), and [the hearing check before taking on a video editing request](/sns-affiliate-loop/en/2026/12/12/video-editing-client-brief-checklist/).
 
 ## Summary
 

@@ -28,7 +28,7 @@ AI can produce ideas and text for social media posts in a short time. But there 
 - Changes to systems or fees
 - Whether there are exaggerated claims of effect
 - Whether to cite sources
-- For details, see the checklist for fact-checking AI output
+- For details, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 3. Check advertising disclosure
 
@@ -42,7 +42,7 @@ AI can produce ideas and text for social media posts in a short time. But there 
 - The usage conditions for AI-generated images
 - Whether they resemble real people, brands or characters
 - The licenses of stock sites
-- For details, see the checklist for using AI image generation at work and the copyright checklist for work using AI
+- For details, see the [checklist for using AI image generation at work](/sns-affiliate-loop/en/2026/12/13/ai-image-generation-work-checklist/) and the [copyright checklist for work using AI](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ([Agency for Cultural Affairs, "AI and Copyright"](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html))
 
@@ -52,7 +52,7 @@ AI can produce ideas and text for social media posts in a short time. But there 
 - Addresses, workplaces, family information
 - Customer information
 - Information visible in screenshots
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 6. Check the risk of backlash
 

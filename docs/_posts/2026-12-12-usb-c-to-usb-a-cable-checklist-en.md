@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When you want to power a device with a USB-C port from a USB-A port or exchange data with it, you need a cable whose two ends use different standards. A USB-C→USB-A cable is normally used with the USB-C end plugged into the device and the USB-A end into a charger or computer. Start by writing out the combination of devices and ports you will connect. For USB-C cables in general, see the pre-purchase check for USB-C cables; for the charger side, the pre-purchase check for USB-C chargers.
+When you want to power a device with a USB-C port from a USB-A port or exchange data with it, you need a cable whose two ends use different standards. A USB-C→USB-A cable is normally used with the USB-C end plugged into the device and the USB-A end into a charger or computer. Start by writing out the combination of devices and ports you will connect. For USB-C cables in general, see the [pre-purchase check for USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/); for the charger side, the [pre-purchase check for USB-C chargers](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/).
 
 ## Items to check before buying
 

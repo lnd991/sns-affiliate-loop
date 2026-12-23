@@ -96,7 +96,7 @@ AI can produce wrong information in plausible-sounding prose. OpenAI's terms of 
 - Confirm professional judgments with experts
 - Keep records of what you checked
 
-Also worth reading: How to make checking the sources of AI answers a habit — a procedure for going back to primary information
+Also worth reading: [How to make checking the sources of AI answers a habit — a procedure for going back to primary information](/sns-affiliate-loop/en/2026/12/15/ai-source-verification-habit/)
 
 ## References
 

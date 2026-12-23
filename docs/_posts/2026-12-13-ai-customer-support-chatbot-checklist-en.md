@@ -102,7 +102,7 @@ An AI chatbot can automate first-line responses to inquiries and reception. Howe
 - Disclose that it is AI and how to reach a human
 - Check logs and build a system for correcting wrong answers
 
-Also worth reading: Organizing the data you hand to AI chat — narrow the purpose, remove, and separate
+Also worth reading: [Organizing the data you hand to AI chat — narrow the purpose, remove, and separate](/sns-affiliate-loop/en/2026/12/15/ai-chat-data-prep/)
 
 ## References
 

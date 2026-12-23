@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you feel your laptop does not have enough ports, consider adding connection points with a USB hub. However, choosing by port count alone tends to cause mismatches such as connected devices not working, charging not happening, or no display appearing. Before buying, it is important to match what you want to connect against what the laptop's ports support. For organizing peripherals, see the pre-purchase check for USB-C hubs; for carrying data, the pre-purchase check for USB flash drives; and for reading cards, the pre-purchase check for SD card readers.
+When you feel your laptop does not have enough ports, consider adding connection points with a USB hub. However, choosing by port count alone tends to cause mismatches such as connected devices not working, charging not happening, or no display appearing. Before buying, it is important to match what you want to connect against what the laptop's ports support. For organizing peripherals, see the [pre-purchase check for USB-C hubs](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for carrying data, the [pre-purchase check for USB flash drives](/sns-affiliate-loop/en/2026/12/11/usb-memory-checklist/); and for reading cards, the [pre-purchase check for SD card readers](/sns-affiliate-loop/en/2026/12/11/sd-card-reader-checklist/).
 
 ## Items to check before buying
 

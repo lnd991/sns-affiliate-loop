@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 NFC is 13.56MHz contactless communication that reads and writes cards and tags held within a few centimeters. There are several supported standards, such as ISO/IEC 14443 Type A/B, ISO/IEC 15693, ISO/IEC 18092 and JIS X 6319-4 (FeliCa), and the range differs by device. Before buying a USB-C NFC reader, checking six points — supported standards, read/write capability, OS and drivers, use, security and price — helps avoid mismatches after it arrives.
 
-Write out the cards and services you use. If you handle the electronic certificate on a My Number Card, you need a reader that supports the public personal authentication service (JPKI). For general IC card readers, see USB-C IC card reader; reading SD cards is a different use from USB-C card reader. For managing PINs, see also [password manager](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/).
+Write out the cards and services you use. If you handle the electronic certificate on a My Number Card, you need a reader that supports the public personal authentication service (JPKI). For general IC card readers, see [USB-C IC card reader](/sns-affiliate-loop/en/2026/12/12/usb-c-to-smart-card-reader-checklist/); reading SD cards is a different use from [USB-C card reader](/sns-affiliate-loop/en/2026/12/12/usb-c-card-reader-checklist/). For managing PINs, see also [password manager](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/).
 
 ## What to check before you buy
 
@@ -28,7 +28,7 @@ Write out the cards and services you use. If you handle the electronic certifica
 | Security | Whether you can enter the PIN in official software, and whether you can check a tag's contents before writing |
 | Price | The total of the unit, cable and conversion adapter, shipping, warranty and support period |
 
-For "supported standards", compare the product's supported card list with the standard of your card. NFC Forum specifications cover several standards, but actual devices may support only some. For My Number Cards, check the model number in JPKI's "list of IC card readers/writers compatible with My Number Card", and note that cards with Braille may not be readable by contactless readers.
+For "supported standards", compare the product's supported card list with the standard of your card. NFC Forum specifications cover several standards, but actual devices may support only some. For My Number Cards, check the model number in JPKI's "list of IC card readers/writers compatible with My Number Card", and note that cards with Braille may not be readable by contact-type readers.
 
 "Read/write capability" is about whether it is read-only or can also write. Transit IC history and balance can be read, but writing such as topping up requires a dedicated service. If you write to NFC tags, check capacity and whether the tag can be locked after writing.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you talk while flipping slides at a presentation, a wireless presenter you can operate in your hand reduces how often you walk back to the PC. However, if it does not match the PC or presentation software you use, the buttons may not respond on the day. For putting the whole presentation together, see presentation preparation: pre-event checklist; for audio in online streaming, see Webcam speakerphone: pre-purchase checklist; and if you want more ports at the venue, read [USB hub selection: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/) as well to reduce forgotten items.
+When you talk while flipping slides at a presentation, a wireless presenter you can operate in your hand reduces how often you walk back to the PC. However, if it does not match the PC or presentation software you use, the buttons may not respond on the day. For putting the whole presentation together, see [presentation preparation: pre-event checklist](/sns-affiliate-loop/en/2026/12/12/presentation-preparation-checklist/); for audio in online streaming, see [Webcam speakerphone: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/12/webcam-speakerphone-checklist/); and if you want more ports at the venue, read [USB hub selection: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/) as well to reduce forgotten items.
 
 ## What to check before setting it up
 

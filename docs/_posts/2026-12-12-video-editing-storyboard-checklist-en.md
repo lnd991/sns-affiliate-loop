@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-Video editing is a task where you get lost easily after lining up material on the timeline. If you make one storyboard before shooting or editing, you can trace later why each cut exists. If you are starting to learn video editing, see [the pre-application check for a video editing school](/sns-affiliate-loop/en/2026/12/09/iteration-069-video-school-checklist/); for how to proceed with learning, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/) is also worth reading. If you draw on paper, choosing paper thickness in the pre-purchase check for sketchbooks makes it easier to draw.
+Video editing is a task where you get lost easily after lining up material on the timeline. If you make one storyboard before shooting or editing, you can trace later why each cut exists. If you are starting to learn video editing, see [the pre-application check for a video editing school](/sns-affiliate-loop/en/2026/12/09/iteration-069-video-school-checklist/); for how to proceed with learning, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/) is also worth reading. If you draw on paper, choosing paper thickness in the [pre-purchase check for sketchbooks](/sns-affiliate-loop/en/2026/12/12/sketchbook-checklist/) makes it easier to draw.
 
 ## Items to check before starting
 
@@ -42,7 +42,7 @@ Once the storyboard is done, follow it from start to finish with your eyes and s
 - For composition, prioritize information over drawing skill, and attach material numbers to cuts
 - After writing, read through it, check the length and unshot cuts, and save versions separately
 
-Also worth reading: Getting the most from books and video courses — criteria for choosing by purpose and content
+Also worth reading: [Getting the most from books and video courses — criteria for choosing by purpose and content](/sns-affiliate-loop/en/2026/12/15/iteration-164-learn-book-vs-video/)
 
 ## References
 

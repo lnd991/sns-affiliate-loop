@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%
 affiliate_advertiser: "Amazon"
 ---
 
-RS-232 equipment is used even when working from home: router consoles, logging from measuring instruments, controlling old machine tools, and more. A USB-C to RS-232 adapter seems to work just by plugging it in, but if you don't check how power is drawn and its capacity, communication can drop or the port can go down. For connections in general, see the pre-purchase checklist for USB-C serial conversion adapters; for cable-type products, see the pre-purchase checklist for USB-C to RS-232 cables; for the idea of isolation, see the pre-purchase checklist for USB-C to RS-232 isolated adapters.
+RS-232 equipment is used even when working from home: router consoles, logging from measuring instruments, controlling old machine tools, and more. A USB-C to RS-232 adapter seems to work just by plugging it in, but if you don't check how power is drawn and its capacity, communication can drop or the port can go down. For connections in general, see the [pre-purchase checklist for USB-C serial conversion adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-serial-adapter-checklist/); for cable-type products, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for the idea of isolation, see the [pre-purchase checklist for USB-C to RS-232 isolated adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-isolation-checklist/).
 
 ## What bus power is
 

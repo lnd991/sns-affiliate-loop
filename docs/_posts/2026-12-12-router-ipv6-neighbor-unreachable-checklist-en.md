@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-When IPv6 shows "Neighbor Unreachable," most often the destination's MAC address cannot be resolved, or the resolution response is being dropped along the way. The IPv6 NDP cache checklist covers reading the cache, the IPv6 MLD checklist covers multicast, and the checklist before isolating home network trouble covers overall home troubleshooting.
+When IPv6 shows "Neighbor Unreachable," most often the destination's MAC address cannot be resolved, or the resolution response is being dropped along the way. [The IPv6 NDP cache checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ndp-cache-checklist/) covers reading the cache, [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/) covers multicast, and [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/) covers overall home troubleshooting.
 
 ## What "Neighbor Unreachable" means
 

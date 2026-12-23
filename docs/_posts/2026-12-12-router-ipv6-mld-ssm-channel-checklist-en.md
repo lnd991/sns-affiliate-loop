@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-In SSM (Source-Specific Multicast), you receive the pair of source S and group G, (S,G), as a "channel." When joins and leaves don't take effect as expected, the quickest way is to identify which layer still holds state. SSM basics are in [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), address-to-(S,G) mapping in MLDv2 SSM and multicast address mapping, and router-to-router forwarding in IPv6 multicast routing checks; reading them together makes the connections clear.
+In SSM (Source-Specific Multicast), you receive the pair of source S and group G, (S,G), as a "channel." When joins and leaves don't take effect as expected, the quickest way is to identify which layer still holds state. SSM basics are in [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), address-to-(S,G) mapping in [MLDv2 SSM and multicast address mapping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-mapping-checklist/), and router-to-router forwarding in [IPv6 multicast routing checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/); reading them together makes the connections clear.
 
 ## What is a channel (S,G)
 

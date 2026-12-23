@@ -35,7 +35,7 @@ Notes are not useful just because you wrote them. Summarizing and sorting them w
 - Unreleased plans
 - Passwords
 - Whether training on your data is disabled
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 

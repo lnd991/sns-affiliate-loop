@@ -77,7 +77,7 @@ If you tell AI what aggregation you want, it suggests functions and formulas. Ho
 - Don't put customer names or amounts into AI as they are
 - Replace them with dummy data
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely and the article on data anonymization
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and [data anonymization](/sns-affiliate-loop/en/2026/12/13/ai-data-anonymization-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -86,7 +86,7 @@ If you tell AI what aggregation you want, it suggests functions and formulas. Ho
 - Leave the purpose of the formula in a comment or memo
 - Save the source data and the results separately
 - Keep a change history
-- For spreadsheet basics, also refer to the spreadsheet basics checklist
+- For spreadsheet basics, also refer to the [spreadsheet basics checklist](/sns-affiliate-loop/en/2026/12/12/spreadsheet-basics-checklist/)
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/))
 
