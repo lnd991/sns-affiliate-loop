@@ -3466,3 +3466,10 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
   - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F4198147%2Fk256adstw01978%2F&af_id=chi-kun-990&ch=api
   - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api
   - https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api
+
+## 2026-12-23 A8新規承認プログラムの確認と広告見直し
+
+- A8管理画面（参加中プログラム・提携日順）で新規承認を確認（2026-12-23）。新規承認: Cherish Palette（s00000013963005、購入800円）、オリジナルファクトリー（s00000025971001、購入11%）、サプライズボックス（s00000022246002、定期購入10%）、スペースマーケット（s00000027019001、スペース利用10%、EPC 23.23）、PIXTA（s00000012391001、素材購入500円）。
+- 配置: スペースマーケットを `2026-12-11-rental-office-meeting-checklist`（レンタルオフィス・貸会議室の記事）へ1記事1枠で配置（旧: Regus `https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX` を差し替え）。テキスト広告リンク: `https://px.a8.net/svt/ejp?a8mat=4BIWSN+85IQSA+5SHA+5YJRM`。
+- 未配置の候補: PIXTA（画像素材系）、オリジナルファクトリー（ノベルティ・名刺系）、KAGOYA MAIL（ビジネスメール系）。Cherish Palette（推し活グッズ）は oshi-katsu-guide 向けで Loop Blog には不向き、サプライズボックスはテーマが合わないため見送り。
+- A8掲載URL管理: 差し替えに伴い、旧 Regus の提出URLは不要（削除は次回管理画面で整理）。スペースマーケットの掲載URLは提出が必要。
