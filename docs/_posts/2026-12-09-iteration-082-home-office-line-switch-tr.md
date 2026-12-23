@@ -59,7 +59,7 @@ Evden çalışırken iletişim kalitesini korumak ve iyileştirmek için yeni bi
 
 İlgili okuma olarak [evden çalışmada elektrik ve prizler](/sns-affiliate-loop/tr/2026/12/09/iteration-083-home-office-power/) ve [evden çalışmada bilgi güvenliği önlemleri](/sns-affiliate-loop/tr/2026/12/09/iteration-075-home-office-security/) yazılarına da bakabilirsiniz.
 
-İlgili makale olarak, [hat geçişinde cayma bedeli ve iptal ücreti kontrol listesi](/sns-affiliate-loop/tr/2026/12/13/internet-contract-penalty-checklist/) yazısına da göz atabilirsiniz.
+İlgili makale olarak, hat geçişinde cayma bedeli ve iptal ücreti kontrol listesi yazısına da göz atabilirsiniz.
 
 ## Özet
 

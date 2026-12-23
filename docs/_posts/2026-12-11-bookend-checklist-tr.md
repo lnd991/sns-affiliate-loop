@@ -32,7 +32,7 @@ Satın almadan önce aşağıdaki maddeleri kontrol edin.
 
 Kitapları bunlara yasladıktan sonra hiçbirinin eğilmediğini kontrol edin. Bir kitap eğiliyorsa kitapların düzenini ve kitap desteklerinin durduğu yeri gözden geçirin.
 
-İlgili yazılar: [Kitap rafı satın almadan önce — koyulacak kitaplar ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/bookshelf-checklist/), [Masa için çöp kutusu satın almadan önce — boyut ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-trash-bin-checklist/), [Masa kitap desteği satın almadan önce — kitap miktarına ve yerleşime göre seçim](/sns-affiliate-loop/tr/2026/12/12/desk-bookend-checklist/)
+İlgili yazılar: [Kitap rafı satın almadan önce — koyulacak kitaplar ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/bookshelf-checklist/), [Masa için çöp kutusu satın almadan önce — boyut ve yerleşim kontrolü](/sns-affiliate-loop/tr/2026/12/11/desk-trash-bin-checklist/), Masa kitap desteği satın almadan önce — kitap miktarına ve yerleşime göre seçim
 
 ## Özet
 

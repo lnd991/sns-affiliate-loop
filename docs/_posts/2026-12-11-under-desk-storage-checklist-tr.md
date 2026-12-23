@@ -33,7 +33,7 @@ Yerleştirme yerini belirlemeden önce aşağıdaki maddeleri kontrol edin.
 
 Yerleştirdikten sonra sandalyede otururken çekmeceyi açıp kapatın; dize veya ayak parmaklarına çarpıp çarpmadığına bakın. Çarpıyorsa depolamayı sağa sola kaydırın ya da yüksekliğini değiştirip bacakların dışına alın. Kablolar sıkışıyorsa kabloyu depolamanın arka tarafına doğru yeniden geçirin.
 
-İlgili yazılar: [Masanın sallanmasını düzeltmeden önceki kontrol — bacak ile zeminin temas noktalarını sırayla incelemek](/sns-affiliate-loop/tr/2026/12/15/desk-wobble-fix/)
+İlgili yazılar: Masanın sallanmasını düzeltmeden önceki kontrol — bacak ile zeminin temas noktalarını sırayla incelemek
 
 ## Özet
 

@@ -38,7 +38,7 @@ Kurduktan sonra ayaklarınız üzerindeyken çalışın ve çalışmanın kolay 
 - Kurduktan sonra ayaklarınız üzerindeyken çalışın ve çalışmanın kolay olup olmadığını doğrulayın
 - Yükseklik veya açı size uygun değilse sandalye yüksekliğini de yeniden gözden geçirin
 
-Birlikte okunabilecekler: [Ayak desteğinin açısı uymadığında kontrol edilecekler — ayak konumu, sandalye yüksekliği ve kayma sırasına göre bakma](/sns-affiliate-loop/tr/2026/12/15/footrest-angle-adjust/)
+Birlikte okunabilecekler: Ayak desteğinin açısı uymadığında kontrol edilecekler — ayak konumu, sandalye yüksekliği ve kayma sırasına göre bakma
 
 ## Kaynaklar
 

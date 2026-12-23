@@ -40,7 +40,7 @@ Montajdan sonra, önce boş haldeyken en alçak ve en yüksek konum arasında gi
 - Yüksekliği sadece rakama göre değil, ayakta durduğunuz duruşta dirsek konumunu ölçerek belirleyin
 - Kurulumdan sonra kilidi, kabloları ve sallanmayı kontrol edin, eşya varken zorla hareket ettirmeyin
 
-Birlikte okumanız önerilir: [Yükseklik ayarlı masanın yüksekliği uymadığında kontrol — oturma ve ayakta durma pozisyonunu ayrı ayrı ayarlamak](/sns-affiliate-loop/tr/2026/12/15/standing-desk-height-adjust/)
+Birlikte okumanız önerilir: Yükseklik ayarlı masanın yüksekliği uymadığında kontrol — oturma ve ayakta durma pozisyonunu ayrı ayrı ayarlamak
 
 ## Kaynaklar
 

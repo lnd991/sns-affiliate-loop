@@ -32,7 +32,7 @@ Almadan önce aşağıdaki maddeleri kontrol edin.
 
 Kurduktan sonra şarj edilecek cihazların üzerine yerleştirilebildiğini ve şarjın başladığını kontrol edin. Yerleşim uygun değilse konumunu ayarlayın. Kablolar engel oluyorsa kablo düzenini gözden geçirin.
 
-İlgili yazılar: [Anahtar yağlama istasyonu satın almadan önce](/sns-affiliate-loop/tr/2026/12/12/keyboard-switch-lube-station-checklist/), [Çalışma istasyonunu gözden geçirme — çalışma ortamını düzenli olarak denetlemek](/sns-affiliate-loop/tr/2026/12/09/iteration-110-home-office-workstation-assessment/)
+İlgili yazılar: Anahtar yağlama istasyonu satın almadan önce, [Çalışma istasyonunu gözden geçirme — çalışma ortamını düzenli olarak denetlemek](/sns-affiliate-loop/tr/2026/12/09/iteration-110-home-office-workstation-assessment/)
 
 ## Özet
 

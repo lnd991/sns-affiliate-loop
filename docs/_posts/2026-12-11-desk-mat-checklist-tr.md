@@ -38,7 +38,7 @@ Kurduktan sonra altlığın kaymadığını ve çalışmanın rahat olduğunu ko
 - Kurduktan sonra altlığın kaymadığını ve çalışmanın rahat olduğunu kontrol edin
 - Boyut uymuyorsa yerleştirileceği alanı yeniden gözden geçirin
 
-İlgili makaleler olarak [masa altı yorgunluk azaltıcı mat satın almadan önceki kontrol](/sns-affiliate-loop/tr/2026/12/12/desk-anti-fatigue-mat-checklist/), [zımpara kâğıdı almadan önce — tane numarası seçimi ve talaşın idaresi](/sns-affiliate-loop/tr/2026/12/11/sandpaper-checklist/) yazılarına da göz atabilirsiniz.
+İlgili makaleler olarak masa altı yorgunluk azaltıcı mat satın almadan önceki kontrol, [zımpara kâğıdı almadan önce — tane numarası seçimi ve talaşın idaresi](/sns-affiliate-loop/tr/2026/12/11/sandpaper-checklist/) yazılarına da göz atabilirsiniz.
 
 ## Kaynaklar
 

@@ -38,7 +38,7 @@ Katmanı elinizdeki materyalin üzerine koyun ve gizlemek istediğiniz metnin ok
 - Satın aldıktan sonra materyalin üzerine koyun ve gizlemek istediğiniz metnin okunamaz hale gelip gelmediğini görün
 - Görünür kalan bir şey varsa konumu kaydırın veya katmanı ikiye çıkarın
 
-İlgili yazılar: [Ücretsiz öğrenme materyali ararken kontrol — «ücretsiz» kapsamına ve kullanım koşullarına bakmak](/sns-affiliate-loop/tr/2026/12/15/iteration-166-learn-free-materials/)
+İlgili yazılar: Ücretsiz öğrenme materyali ararken kontrol — «ücretsiz» kapsamına ve kullanım koşullarına bakmak
 
 ## Kaynaklar
 

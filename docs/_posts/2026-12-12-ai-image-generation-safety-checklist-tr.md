@@ -33,7 +33,7 @@ Referans görselleri veya yüz fotoğrafları yükleyecekseniz malzemeyi kullanm
 - Ticari kullanım mümkün mü, künye gösterimi gerekiyor mu
 - Üretilen görselin hakları kime geçiyor
 
-OpenAI'nin bireysel kullanım koşullarına göre kullanıcı çıktının sahibidir ve OpenAI'nin çıktıyla ilgili haklarını kendisine devreder. Giriş konusunda ise gerekli hak ve izinlere sahip olmayı kullanıcı beyan eder. Kurumsal sözleşmede ve API'de başka sözleşme uygulanabileceğinden kendi planınızı kontrol edin ([OpenAI Kullanım Koşulları](https://openai.com/policies/terms-of-use/)). Veri göndermeden önceki kontroller [yapay zekâ sohbetini güvenli kullanma kontrol listesinde](/sns-affiliate-loop/tr/2026/12/13/ai-chat-work-safety-checklist/) toplanmıştır.
+OpenAI'nin bireysel kullanım koşullarına göre kullanıcı çıktının sahibidir ve OpenAI'nin çıktıyla ilgili haklarını kendisine devreder. Giriş konusunda ise gerekli hak ve izinlere sahip olmayı kullanıcı beyan eder. Kurumsal sözleşmede ve API'de başka sözleşme uygulanabileceğinden kendi planınızı kontrol edin ([OpenAI Kullanım Koşulları](https://openai.com/policies/terms-of-use/)). Veri göndermeden önceki kontroller yapay zekâ sohbetini güvenli kullanma kontrol listesinde toplanmıştır.
 
 ## 3. Kişilerden, markalardan ve karakterlerden kaçının
 
@@ -50,7 +50,7 @@ Yapay zekâ üretimi olsa bile gerçek kişilere benzemesi kişilik hakları vey
 - Aracın istediği künye, referans malzemenin lisansı (CC BY gibi)
 - Müşterinin veya yayımlanacak yerin kuralları
 
-Kültür İşleri Ajansı yapay zekâ ve telif hakkı konusunda öğrenme aşaması ile üretim ve kullanım aşamasının ayrı düşünülmesi gerektiğini belirtir. Üretilen iş mevcut eserlere benziyorsa yapay zekâyla yapılmış olması ihlalden kurtarmaz. Ayrıntılar için [yapay zekâ ile çalışmada telif hakkı kontrol listesi](/sns-affiliate-loop/tr/2026/12/13/ai-copyright-work-checklist/) ile [Kültür İşleri Ajansı'nın «Yapay zekâ ve telif hakkı hakkında» sayfasına](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html) bakın.
+Kültür İşleri Ajansı yapay zekâ ve telif hakkı konusunda öğrenme aşaması ile üretim ve kullanım aşamasının ayrı düşünülmesi gerektiğini belirtir. Üretilen iş mevcut eserlere benziyorsa yapay zekâyla yapılmış olması ihlalden kurtarmaz. Ayrıntılar için yapay zekâ ile çalışmada telif hakkı kontrol listesi ile [Kültür İşleri Ajansı'nın «Yapay zekâ ve telif hakkı hakkında» sayfasına](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html) bakın.
 
 ## 5. Üretim kaydını bırakın
 
@@ -62,7 +62,7 @@ Yayımdan önce ters görsel araması, parmak ve yazı tuhaflıkları, gerçek l
 
 Yayımdan sonra da koşul değişikliklerine veya hak sahiplerinden gelecek iletişime hazır olmak için görsel listesi yapıp hemen değiştirme ve silme mümkün durumda tutun, kayıtları gerekli süre boyunca saklayın.
 
-Amacı ve hakları önce belirleyin, kişi ve markalardan kaçının, gösterim ile kaydı bırakın. Bu sırayla kontrol etmek rahat kullanılabilecek kapsamı netleştirir. Fotoğraf malzemelerinin düzenlenmesi için [fotoğraf düzenleme kontrol listesi](/sns-affiliate-loop/tr/2026/12/12/photo-organizing-checklist/) de faydalı olur.
+Amacı ve hakları önce belirleyin, kişi ve markalardan kaçının, gösterim ile kaydı bırakın. Bu sırayla kontrol etmek rahat kullanılabilecek kapsamı netleştirir. Fotoğraf malzemelerinin düzenlenmesi için fotoğraf düzenleme kontrol listesi de faydalı olur.
 
 ## Kaynaklar
 

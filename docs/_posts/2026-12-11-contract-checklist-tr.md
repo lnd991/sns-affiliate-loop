@@ -38,7 +38,7 @@ Sakladıktan sonra kutunun veya çantanın üzerine karşı tarafın adını ve 
 - Sakladıktan sonra yeri etiket ve kayıt defteriyle kaydedin, açıp eklerin aynı sette olduğunu onaylayın
 - Kâğıt ve elektronik nüshaları aynı ad altında tutun ve hangisinin asıl olduğuna karar verin
 
-İlgili yazılar: [Makbuzların saklama süresi ve düzenleme kontrolü — türlere göre ayırarak saklama](/sns-affiliate-loop/tr/2026/12/15/receipt-retention-period/), [Çalışma kayıtlarını tutma yönteminin kontrolü — günlük kayıtları sonradan kullanılabilir biçimde](/sns-affiliate-loop/tr/2026/12/15/work-record-diary/), [Kâğıt makbuzların saklama yönteminin kontrolü — tarih sırasına göre düzenleme ve saklama süresinin kontrolü](/sns-affiliate-loop/tr/2026/12/15/receipt-paper-storage/)
+İlgili yazılar: Makbuzların saklama süresi ve düzenleme kontrolü — türlere göre ayırarak saklama, Çalışma kayıtlarını tutma yönteminin kontrolü — günlük kayıtları sonradan kullanılabilir biçimde, Kâğıt makbuzların saklama yönteminin kontrolü — tarih sırasına göre düzenleme ve saklama süresinin kontrolü
 
 ## Kaynaklar
 

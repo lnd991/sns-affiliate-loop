@@ -38,7 +38,7 @@ Standı edindikten sonra ekranın nasıl göründüğünü ve şarj kablosunun n
 - Kurulumdan sonra ekranın nasıl göründüğünü ve şarj kablosunun nasıl döşendiğini kontrol edin
 - Açı size uygun değilse stand tipini yeniden değerlendirin
 
-Yazı girişinin çok olduğu işlerde [akıllı telefon + harici klavye çalışma ortamı](/sns-affiliate-loop/tr/2026/12/17/smartphone-keyboard-accessory-checklist/) yazısına da göz atın.
+Yazı girişinin çok olduğu işlerde akıllı telefon + harici klavye çalışma ortamı yazısına da göz atın.
 
 ## Kaynaklar
 

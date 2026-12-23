@@ -38,7 +38,7 @@ Rapor yazıldıktan sonra rotanın her gününü baştan gözden geçirin ve o g
 - Sunmadan önce her günün seyahati ile harcamasının karşılık gelip gelmediğini ve fişsiz tutarların açıklamasını yeniden okuyun
 - Göndermeden önce sunulacak kişinin formatını ve onay sırasını doğrulayın
 
-İlgili yazı: [Teklif uyuşmadığında yeniden öneri — indirimden önce koşulları yeniden hizalama](/sns-affiliate-loop/tr/2026/12/15/iteration-169-business-quote-mismatch/)
+İlgili yazı: Teklif uyuşmadığında yeniden öneri — indirimden önce koşulları yeniden hizalama
 
 ## Kaynaklar
 

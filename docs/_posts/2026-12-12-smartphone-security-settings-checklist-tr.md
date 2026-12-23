@@ -59,7 +59,7 @@ MIC, ortak Wi-Fi kullanıcıları için bağlantı noktasının kontrolü, HTTPS
 
 Ekran kilidi ve kısa kilit süresi, güncel işletim sistemi ve uygulamalar, en az izin, geri yüklenebilir yedek, ortak Wi-Fi'de dikkatli kullanım. Bu 5 noktayı kontrol ettikten sonra iş hesabını cihaza ekleyin. Ayarların adı ve yeri modele ve işletim sistemi sürümüne göre değiştiği için kararsız kalırsanız üreticinin resmi yardım sayfasına bakın.
 
-İş iletişiminin düzenlenmesi [akıllı telefonda iş iletişimini koruma düzeni](/sns-affiliate-loop/tr/2026/12/17/smartphone-work-communication-checklist/) yazısında toplanmıştır.
+İş iletişiminin düzenlenmesi akıllı telefonda iş iletişimini koruma düzeni yazısında toplanmıştır.
 
 ## Kaynaklar
 

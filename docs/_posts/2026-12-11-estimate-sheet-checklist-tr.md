@@ -38,7 +38,7 @@ Alıcının şirket adını ve hitap unvanını yeniden okuyun, tarih ve geçerl
 - Göndermeden önce alıcı ve son tarih girdilerini, miktar ve birim fiyatların uyuşmasını ve toplam hesabını gözden geçirin
 - Süresi geçmiş teklif belgesini yeniden kullanmayın; yeniden düzenlenip düzenlenmeyeceğine karar verin
 
-Birlikte okunabilecekler: [Teklif belgesinin geçerlilik süresini nasıl ileteceğiniz — süre ve koşulları yazılı olarak netleştirme](/sns-affiliate-loop/tr/2026/12/15/estimate-validity-period/), [Teklif belgesi gönderdikten sonra iletişimin kontrolü — yanıtı ne kadar bekleyeceğiniz ve sonraki iletişimi belirleme](/sns-affiliate-loop/tr/2026/12/15/estimate-followup-check/)
+Birlikte okunabilecekler: Teklif belgesinin geçerlilik süresini nasıl ileteceğiniz — süre ve koşulları yazılı olarak netleştirme, Teklif belgesi gönderdikten sonra iletişimin kontrolü — yanıtı ne kadar bekleyeceğiniz ve sonraki iletişimi belirleme
 
 ## Kaynaklar
 

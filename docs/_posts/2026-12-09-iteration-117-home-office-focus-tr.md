@@ -46,7 +46,7 @@ Evden çalışmaya geçiş, ofiste var olan konsantrasyon üzerindeki fiziksel o
 - Çoklu işlemden kaçının ve aşamaları ayırarak odaklanmayı destekleyin
 - Odaklanma sonrası dinlenme ve yansıma ile konsantrasyonu sürekli iyileştirin
 
-Zamanlayıcı ve engelleyici uygulamaların seçim adımlarını [odağı koruyan uygulamaları seçme](/sns-affiliate-loop/tr/2026/12/16/focus-apps-checklist/) sayfasından da kontrol edebilirsiniz.
+Zamanlayıcı ve engelleyici uygulamaların seçim adımlarını odağı koruyan uygulamaları seçme sayfasından da kontrol edebilirsiniz.
 
 ## Kaynaklar
 

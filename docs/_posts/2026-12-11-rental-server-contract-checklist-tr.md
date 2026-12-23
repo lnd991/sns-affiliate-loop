@@ -32,7 +32,7 @@ Kaydolmadan önce sağlayıcının bilgilerinde aşağıdaki noktaları kontrol 
 
 Kaydolduktan sonra web sitesinin görüntülendiğini ve kendi alan adınız üzerinden erişilebildiğini kontrol edin. İletişim formu veya e-posta adresleri kurduysanız gönderme ve almayı gerçekten test edin. Yenileme son tarihini unutmamak için kaydedin.
 
-İlgili makaleler: [İnternet faksı kullanım adımları — gönderme ve almadan önce kontrol edilecek maddeler](/sns-affiliate-loop/tr/2026/12/11/internet-fax-usage-checklist/), [İki adımlı doğrulamanın kurtarma yöntemlerini hazırlamak — telefon kaybı ve cihaz değişikliğine hazırlık adımları](/sns-affiliate-loop/tr/2026/12/12/two-factor-recovery/) yazılarına da göz atabilirsiniz.
+İlgili makaleler: [İnternet faksı kullanım adımları — gönderme ve almadan önce kontrol edilecek maddeler](/sns-affiliate-loop/tr/2026/12/11/internet-fax-usage-checklist/), İki adımlı doğrulamanın kurtarma yöntemlerini hazırlamak — telefon kaybı ve cihaz değişikliğine hazırlık adımları yazılarına da göz atabilirsiniz.
 
 ## Özet
 
