@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Trying to memorize a whole list of shortcut keys doesn't last. It is more realistic to learn them one at a time, starting from operations you repeat many times in your daily work. Using desk work from home as an example, this article covers how to choose, the order to practice, how to make a cheat sheet, and how to check differences between OS and apps. This article contains affiliate advertising (product links).
+Trying to memorize a whole list of shortcut keys doesn't last. It is more realistic to learn them one at a time, starting from operations you repeat many times in your daily work. Using desk work from home as an example, this article covers how to choose, the order to practice, how to make a cheat sheet, and how to check differences between OS and apps.
 
 ## Start by choosing five you use every day
 

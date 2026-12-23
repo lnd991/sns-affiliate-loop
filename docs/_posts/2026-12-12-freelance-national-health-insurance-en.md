@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20health%20in
 affiliate_advertiser: "Amazon"
 ---
 
-When you leave a company and become a freelancer, your health insurance switches from your employer's plan to National Health Insurance. National Health Insurance is a system for residents not covered by other medical insurance, and enrollment, withdrawal, and premiums are handled at your city, town, or village office (including special wards), except for National Health Insurance Associations. Since procedures have deadlines, it is reassuring to check the municipal guidance as soon as your last day is set. This article contains affiliate advertising (product links).
+When you leave a company and become a freelancer, your health insurance switches from your employer's plan to National Health Insurance. National Health Insurance is a system for residents not covered by other medical insurance, and enrollment, withdrawal, and premiums are handled at your city, town, or village office (including special wards), except for National Health Insurance Associations. Since procedures have deadlines, it is reassuring to check the municipal guidance as soon as your last day is set.
 
 ### Enrollment after leaving your job
 

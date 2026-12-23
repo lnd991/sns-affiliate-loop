@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Relative poverty rate 15.0% — reading the lower end of income in the Comprehensive Survey of Living Conditions"
+title: "Relative poverty rate 15.0% – reading the lower end of income in the Comprehensive Survey of Living Conditions"
 description: "Using the Ministry of Health, Labour and Welfare's 2025 Comprehensive Survey of Living Conditions, we read the relative poverty rate: 15.0% overall, 11.0% for children, and 44.7% for single-parent households, and what these figures suggest about diversifying income sources."
 category: market
 translation_key: poverty-rate-data
@@ -51,7 +51,9 @@ There are three things to note.
 - Single-parent households (one adult) are at 44.7%, showing the burden concentrates by household structure
 - Diversifying income sources and relearning belong in your plan as a buffer against the lower end of income
 
-For the distribution of household income, see the household income mean and median data; for the structure of savings and borrowing, see the data on 82.1% with savings and 23.5% with debt.
+For the distribution of household income, see [Average and median household income](/sns-affiliate-loop/en/2026/12/17/household-income-survey-2026/); for the structure of savings and borrowing, see [Data: 82.1% have savings, 23.5% have debt](/sns-affiliate-loop/en/2026/12/17/savings-debt-household-data/).
+
+This article contains affiliate advertising.
 
 ## References
 

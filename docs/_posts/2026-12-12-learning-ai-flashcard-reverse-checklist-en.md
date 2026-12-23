@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI to "make reverse cards too" and it quickly mass-produces cards that just swap the front and back of existing ones. But even if the swap leaves multiple answers or a question too long to recall, it outputs them as-is. Before you start, getting the basic flow from [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/) and the question shape from [what to check before making one-question-per-card cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-question-checklist/) will reduce the number you have to fix later. This article contains affiliate advertising (product links).
+Ask AI to "make reverse cards too" and it quickly mass-produces cards that just swap the front and back of existing ones. But even if the swap leaves multiple answers or a question too long to recall, it outputs them as-is. Before you start, getting the basic flow from [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/) and the question shape from [what to check before making one-question-per-card cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-question-checklist/) will reduce the number you have to fix later.
 
 ## Checklist
 

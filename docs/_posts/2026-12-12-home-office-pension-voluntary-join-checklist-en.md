@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20pension%20voluntar
 affiliate_advertiser: "Amazon"
 ---
 
-Freelancers and sole proprietors pay National Pension premiums as Category 1 insured persons until age 60. But if you have periods of non-payment or exemption, you may fall short of the 40 years (480 months) of paid contributions, and your basic old-age pension may not be the full amount. In that case, you can enroll voluntarily after age 60 as well to increase your pension. This article contains affiliate advertising (product links).
+Freelancers and sole proprietors pay National Pension premiums as Category 1 insured persons until age 60. But if you have periods of non-payment or exemption, you may fall short of the 40 years (480 months) of paid contributions, and your basic old-age pension may not be the full amount. In that case, you can enroll voluntarily after age 60 as well to increase your pension.
 
 ## 1. Check whether voluntary enrollment applies to you
 

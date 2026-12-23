@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you print documents, you may consider getting a printer. Before choosing one, it helps to check where you'll put it and how you'll connect it. For preparing a place for it, see [Printer stand before you buy](/sns-affiliate-loop/en/2026/12/11/printer-stand-checklist/); for paper-handling work, see [Laminator before you buy](/sns-affiliate-loop/en/2026/12/11/laminator-checklist/). This article contains affiliate advertising (product links).
+When you print documents, you may consider getting a printer. Before choosing one, it helps to check where you'll put it and how you'll connect it. For preparing a place for it, see [Printer stand before you buy](/sns-affiliate-loop/en/2026/12/11/printer-stand-checklist/); for paper-handling work, see [Laminator before you buy](/sns-affiliate-loop/en/2026/12/11/laminator-checklist/).
 
 ## Before you buy: what to check
 

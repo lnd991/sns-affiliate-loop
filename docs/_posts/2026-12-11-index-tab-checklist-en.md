@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to mark the edges of documents and notebooks to cut down the time you spend searching, index tabs are one option. Before buying, it helps to write down which pages or documents will get headings and where the tabs will be stuck. For checking documents before you file them, see [the clear file checklist](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/); for organizing bound documents, see [the binder checklist](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) as well. To save the trouble of peeling tabs off later, draw the positions on a sheet of paper once and check them first. This article contains affiliate advertising (product links).
+When you want to mark the edges of documents and notebooks to cut down the time you spend searching, index tabs are one option. Before buying, it helps to write down which pages or documents will get headings and where the tabs will be stuck. For checking documents before you file them, see [the clear file checklist](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/); for organizing bound documents, see [the binder checklist](/sns-affiliate-loop/en/2026/12/11/binder-checklist/) as well. To save the trouble of peeling tabs off later, draw the positions on a sheet of paper once and check them first.
 
 ## Before you buy: what to check
 

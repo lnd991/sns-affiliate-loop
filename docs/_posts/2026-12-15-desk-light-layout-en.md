@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-People tend to choose a desk light by where it fits. But even the same light changes how easy it is to work depending on whether it reflects on the screen, casts a shadow on your hands, or shines into your eyes at its height. Here we organize the steps for reviewing placement in the order: screen reflections, shadows on your hands, height and angle, and the difference from room lighting. This article contains affiliate advertising (product links).
+People tend to choose a desk light by where it fits. But even the same light changes how easy it is to work depending on whether it reflects on the screen, casts a shadow on your hands, or shines into your eyes at its height. Here we organize the steps for reviewing placement in the order: screen reflections, shadows on your hands, height and angle, and the difference from room lighting.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Review desk light placement in the order of screen reflection, shadow on hands, height and angle, and difference from room lighting">

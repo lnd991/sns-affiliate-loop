@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20find%20errors&t
 affiliate_advertiser: "Amazon"
 ---
 
-AI translation often returns grammatically natural text. But reading naturally and conveying the original's meaning correctly are different things. Errors slip in quietly as reversed meaning, dropped conditions, changed numbers. Here, instead of rereading the translation evenly from start to finish, we organize the order for finding and classifying errors starting from the places where they tend to appear. This article contains affiliate advertising (product links).
+AI translation often returns grammatically natural text. But reading naturally and conveying the original's meaning correctly are different things. Errors slip in quietly as reversed meaning, dropped conditions, changed numbers. Here, instead of rereading the translation evenly from start to finish, we organize the order for finding and classifying errors starting from the places where they tend to appear.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Find AI translation errors by reading risky spots first, placing the original alongside, sorting by type, and checking with another translation">

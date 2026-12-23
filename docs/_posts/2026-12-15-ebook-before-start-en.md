@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20before%20start&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Ebooks are easy to start: install an app, buy a book, and read. But if you don't decide things beforehand, you run into troubles like not being able to read on another device, charges continuing without meaning to, or notes you can't find. Here we organize what to check before you start reading and before you sign up. This article contains affiliate advertising (product links).
+Ebooks are easy to start: install an app, buy a book, and read. But if you don't decide things beforehand, you run into troubles like not being able to read on another device, charges continuing without meaning to, or notes you can't find. Here we organize what to check before you start reading and before you sign up.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Before starting with ebooks, check purpose, device, account, and pricing terms in that order">

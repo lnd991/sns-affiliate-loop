@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Labeling desk drawers, document files, and cable or small-item storage reduces searching time and makes it harder to hesitate about where things go back. A label maker is a tool that prints text on tape and sticks it on, but after buying you often find that "the tape width I want isn't available," "it won't connect to my phone or PC," or "the battery dies quickly." Before buying, writing down what you will label reduces mistakes.
 
-First, take out the things you want to label, and count the places and the length of text. If you are gathering small desk items, see [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); if you are sorting documents, [the desk file holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); and if you are labeling receipts or expense documents, [the freelance receipt management pre-purchase check](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/). This article contains affiliate advertising (product links).
+First, take out the things you want to label, and count the places and the length of text. If you are gathering small desk items, see [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); if you are sorting documents, [the desk file holder pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); and if you are labeling receipts or expense documents, [the freelance receipt management pre-purchase check](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/).
 
 ## Before you buy: what to check
 

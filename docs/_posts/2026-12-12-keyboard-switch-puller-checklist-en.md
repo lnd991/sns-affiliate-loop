@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-The switch puller is the tool that pulls switches out of the PCB when you replace them or remove them for lubrication. It is often used after removing keycaps with [the keycap puller checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-keycap-puller-checklist/); for opening switches also read [the switch opener checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-opener-checklist/), and for choosing replacement switches [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/) will connect the workflow. This article contains affiliate advertising (product links).
+The switch puller is the tool that pulls switches out of the PCB when you replace them or remove them for lubrication. It is often used after removing keycaps with [the keycap puller checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-keycap-puller-checklist/); for opening switches also read [the switch opener checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-opener-checklist/), and for choosing replacement switches [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/) will connect the workflow.
 
 Switch pullers commonly grip the top and bottom of the switch with prongs and pull straight up. However, switches soldered directly to the PCB cannot be removed, so first check whether your keyboard supports switch replacement. Here we look at the items to write down before buying.
 

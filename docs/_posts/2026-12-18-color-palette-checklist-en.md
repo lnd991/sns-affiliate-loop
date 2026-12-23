@@ -40,7 +40,7 @@ The more you narrow the colors, the more polished the look. Choose a tool that e
 
 A week in, fix your own "three base colors plus one accent." Make documents with just these four colors to stop the drift.
 
-For related tools, see how to choose free video design apps, how to choose a task management app, and how to choose a focus app.
+For related tools, see [how to choose free video design apps](/sns-affiliate-loop/en/2026/12/16/video-design-free-apps-checklist/), [how to choose a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), and [how to choose a focus app](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose free video design apps, how to choose a tas
 - Finish with a contrast check
 - Name the palette and share it
 
-Also worth reading: how to choose a glossary tool.
+Also worth reading: [how to choose a glossary tool](/sns-affiliate-loop/en/2026/12/18/glossary-tool-checklist/).
 
 ## References
 

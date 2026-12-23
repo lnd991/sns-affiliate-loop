@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=marketing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Marketing and attracting customers while working at home in home work and side jobs is essential for a side job to grow. This article proposes ways to expand a side job you start at home. This article contains affiliate advertising (product links).
+Marketing and attracting customers while working at home in home work and side jobs is essential for a side job to grow. This article proposes ways to expand a side job you start at home.
 
 ## Basic principles of marketing
 

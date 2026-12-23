@@ -43,7 +43,7 @@ Three points stand out.
 | Matching spending | Balance spending to your income bracket |
 | Multiple income sources | Include diversifying income in your plan |
 
-See also: the average and median of household income, savings and debt data, and the 15.0% relative poverty rate.
+See also: [the average and median of household income](/sns-affiliate-loop/en/2026/12/17/household-income-survey-2026/), [savings and debt data](/sns-affiliate-loop/en/2026/12/17/savings-debt-household-data/), and [the 15.0% relative poverty rate](/sns-affiliate-loop/en/2026/12/17/poverty-rate-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: the average and median of household income, savings and debt data, and
 - The 5.752 million average is 1.24 million above the 4.51 million median
 - 61.5% of households are below average
 
-Also worth reading: households with children
+Also worth reading: [households with children](/sns-affiliate-loop/en/2026/12/18/household-with-children-income-data/).
 
 ## References
 

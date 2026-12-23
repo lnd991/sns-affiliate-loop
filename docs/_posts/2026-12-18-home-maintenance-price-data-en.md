@@ -43,7 +43,7 @@ Three points stand out.
 | Saving up | Calculate maintenance as a monthly amount to set aside |
 | Records | Keep a record of repairs and payments |
 
-See also: price data for daily necessities, what to check when buying a home, and household consumption data.
+See also: [price data for daily necessities](/sns-affiliate-loop/en/2026/12/18/daily-goods-price-data/), [what to check when buying a home](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), and [household consumption data](/sns-affiliate-loop/en/2026/12/16/household-budget-environment-investment/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: price data for daily necessities, what to check when buying a home, an
 - High-cost jobs such as exterior painting are +7.3%
 - The more time at home, the easier it is to move to planned repairs
 
-Also worth reading: items whose prices are falling
+Also worth reading: [items whose prices are falling](/sns-affiliate-loop/en/2026/12/18/falling-items-price-data/).
 
 ## References
 

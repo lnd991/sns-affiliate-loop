@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-If you sell products as a side job, opening an online shop requires not only registering products, but also preparing payment, delivery, and inquiry handling. Organising the items to check before opening can help prevent trouble after sales begin. For acquiring a domain, see also the side-job website domain registration procedure, and for contracting a server, see also the rental server contract pre-check procedure for a side-job website. This article contains affiliate advertising (product links).
+If you sell products as a side job, opening an online shop requires not only registering products, but also preparing payment, delivery, and inquiry handling. Organising the items to check before opening can help prevent trouble after sales begin. For acquiring a domain, see also the side-job website domain registration procedure, and for contracting a server, see also the rental server contract pre-check procedure for a side-job website.
 
 ## Before opening: what to check
 

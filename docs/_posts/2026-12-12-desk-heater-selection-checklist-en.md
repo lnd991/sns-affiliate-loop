@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20heater%20selection&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-In winter, when your feet or hands get cold while working from home, concentration breaks. A desk heater is a small appliance that uses a lot of power, so checking your desk-area outlets and placement before buying reduces problems like "not enough outlets" or "no place to put it." For the environment around your desk, see [the desk fan pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-fan-selection-checklist/) and [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for thinking about power, [home-office power and outlets](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/) is also helpful. This article contains affiliate advertising (product links).
+In winter, when your feet or hands get cold while working from home, concentration breaks. A desk heater is a small appliance that uses a lot of power, so checking your desk-area outlets and placement before buying reduces problems like "not enough outlets" or "no place to put it." For the environment around your desk, see [the desk fan pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-fan-selection-checklist/) and [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for thinking about power, [home-office power and outlets](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/) is also helpful.
 
 ## Before you buy: what to check
 

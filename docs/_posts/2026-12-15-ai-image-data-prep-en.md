@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20data%20prep&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-AI image generation is not just about handing over a prompt. More and more, you feed in assets you already have: editing an existing photo, or combining reference images of a person or product. When asset names and formats are inconsistent, you lose track of which image plays which role, and redos multiply. Here is a procedure for organizing data into four parts before you pass it in: "purpose and output, asset roles, format and size, rights and records." This article contains affiliate advertising (product links).
+AI image generation is not just about handing over a prompt. More and more, you feed in assets you already have: editing an existing photo, or combining reference images of a person or product. When asset names and formats are inconsistent, you lose track of which image plays which role, and redos multiply. Here is a procedure for organizing data into four parts before you pass it in: "purpose and output, asset roles, format and size, rights and records."
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Organizing data for image generation proceeds in the order of purpose and output, asset roles, format and size, rights and records">

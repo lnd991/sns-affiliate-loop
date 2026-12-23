@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you use a smartphone for filming or streaming, you may consider buying a smartphone gimbal. Before choosing one, it is important to check the size of the smartphone you will mount and how it connects. For a fixed filming setup, see [Checking a smartphone tripod before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-tripod-checklist/); for a filming setup using a computer, see Webcam use when working from home. This article contains affiliate advertising (product links).
+If you use a smartphone for filming or streaming, you may consider buying a smartphone gimbal. Before choosing one, it is important to check the size of the smartphone you will mount and how it connects. For a fixed filming setup, see [Checking a smartphone tripod before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-tripod-checklist/); for a filming setup using a computer, see Webcam use when working from home.
 
 ## Before you buy: what to check
 

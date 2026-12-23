@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Choosing a scheduling and booking app ? automating meeting coordination"
+title: "Choosing a scheduling and booking app – automating meeting coordination"
 description: "How to choose a scheduling and booking app to automate meeting coordination in remote work. Points to check on calendar integration, publishing availability, and handling changes and cancellations."
 category: apps
 translation_key: calendar-booking-app-checklist

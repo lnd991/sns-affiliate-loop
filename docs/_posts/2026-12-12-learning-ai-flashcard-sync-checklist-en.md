@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20sync&t
 affiliate_advertiser: "Amazon"
 ---
 
-When you have AI make flashcards, the same question can appear several times with slightly different wording, or old cards remain after you rebuild. Start using several devices in that state, and not only do duplicates multiply, but answers you fixed on one device and cards you deleted can come back with every sync. Getting the basics from [the checklist before starting flashcard sync](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-sync-checklist/), and the options for syncing and exporting from [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/), will narrow down what you need to decide here. This article contains affiliate advertising (product links).
+When you have AI make flashcards, the same question can appear several times with slightly different wording, or old cards remain after you rebuild. Start using several devices in that state, and not only do duplicates multiply, but answers you fixed on one device and cards you deleted can come back with every sync. Getting the basics from [the checklist before starting flashcard sync](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-sync-checklist/), and the options for syncing and exporting from [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/), will narrow down what you need to decide here.
 
 ## Choose a single sync target
 

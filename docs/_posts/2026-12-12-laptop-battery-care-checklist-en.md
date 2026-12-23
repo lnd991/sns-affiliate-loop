@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20battery%20care&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Laptops are often used plugged in, and battery condition tends to get neglected. Lithium-ion batteries degrade faster from heat and from staying at extremely high or low charge levels, so before changing how you handle yours, check your charging habits, where you use it, and your power settings. For charging basics see [the smartphone charging habits checklist](/sns-affiliate-loop/en/2026/12/12/smartphone-battery-charging-checklist/), for heat dissipation [the laptop stand fan checklist](/sns-affiliate-loop/en/2026/12/12/laptop-stand-fan-checklist/), and for chargers [the USB-C charger checklist](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/). This article contains affiliate advertising (product links).
+Laptops are often used plugged in, and battery condition tends to get neglected. Lithium-ion batteries degrade faster from heat and from staying at extremely high or low charge levels, so before changing how you handle yours, check your charging habits, where you use it, and your power settings. For charging basics see [the smartphone charging habits checklist](/sns-affiliate-loop/en/2026/12/12/smartphone-battery-charging-checklist/), for heat dissipation [the laptop stand fan checklist](/sns-affiliate-loop/en/2026/12/12/laptop-stand-fan-checklist/), and for chargers [the USB-C charger checklist](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/).
 
 ## What to check first
 

@@ -13,7 +13,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "【楽ピク】"
 ---
 
-AI is good at answering "a question that has been given." Put the other way, if the question is off, it is fast at being wrong. Problem-setting skill is a core skill that remains with people in the AI era.
+AI is good at answering "a question that has been given." Put another way, if the question is off, it is fast at being wrong. Problem-setting skill is a core skill that remains with people in the AI era.
 
 ## What problem-setting skill is
 

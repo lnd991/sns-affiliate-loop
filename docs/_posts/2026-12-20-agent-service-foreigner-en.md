@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=agent%20service%20foreigner&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Using an agent helps you find projects that are hard to discover on your own, and companies that understand hiring foreign workers. For a comparison of the whole route, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/). This article contains affiliate advertising (product links).
+Using an agent helps you find projects that are hard to discover on your own, and companies that understand hiring foreign workers. For a comparison of the whole route, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/).
 
 ## Types of agents
 

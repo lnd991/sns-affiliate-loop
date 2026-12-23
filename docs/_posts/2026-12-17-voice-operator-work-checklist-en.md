@@ -50,7 +50,7 @@ There are three things to note.
 
 About two weeks in, check actual working time and load per shift. Also record how your voice feels (throat fatigue) and whether surrounding noise is a problem. Environment problems are often solved by replacing earphones or rearranging the room.
 
-For posture and environment during work, see desk height and sitting posture safety; for audio tools, see the earphone checklist.
+For posture and environment during work, see [Desk height and sitting posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/); for audio tools, see the earphone checklist ([Checking an earphone before you buy](/sns-affiliate-loop/en/2026/12/11/earphone-checklist/)).
 
 ## Summary
 
@@ -58,7 +58,7 @@ For posture and environment during work, see desk height and sitting posture saf
 - Taxes and terms differ between employment and sole proprietorship. The recruiter sets environment standards
 - Start with 2 to 3 shifts a week, check actual working time and load after two weeks, then increase
 
-Also worth reading: types of smartphone side work and how to choose one.
+Also worth reading: [Types of side work you can start on a smartphone and how to choose one](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/).
 
 ## References
 

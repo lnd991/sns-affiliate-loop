@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Using colored pencils to separate notes or color in diagrams lets you assign meaning by color, which makes the content easier to follow when you look back later. Too many colors can also make choosing harder, so decide which colors you will use first, then build your set. For tools to keep the lead in shape, see pencil sharpener before you buy; for tools to rewrite, see eraser before you buy. This article contains affiliate advertising (product links).
+Using colored pencils to separate notes or color in diagrams lets you assign meaning by color, which makes the content easier to follow when you look back later. Too many colors can also make choosing harder, so decide which colors you will use first, then build your set. For tools to keep the lead in shape, see pencil sharpener before you buy; for tools to rewrite, see eraser before you buy.
 
 ## Before you buy: what to check
 

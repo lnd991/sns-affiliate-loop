@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=microphone%20before%20reset&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-When your microphone misbehaves, "reset the settings" looks like a quick fix. But a reset is not an undo: it replaces your settings with defaults. Input device, volume, per-app permissions and audio enhancements all change, and you can end up losing your settings without fixing the problem. Here we organize the checks to do before a reset, based on official Microsoft and Google support. This article contains affiliate advertising (product links).
+When your microphone misbehaves, "reset the settings" looks like a quick fix. But a reset is not an undo: it replaces your settings with defaults. Input device, volume, per-app permissions and audio enhancements all change, and you can end up losing your settings without fixing the problem. Here we organize the checks to do before a reset, based on official Microsoft and Google support.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Reset the microphone only after noting symptoms, recording settings and isolating the cause, then restore the settings at the end">

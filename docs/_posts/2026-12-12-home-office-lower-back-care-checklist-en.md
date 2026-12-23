@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20lower%20back%20car
 affiliate_advertiser: "Amazon"
 ---
 
-Lower back pain from working at home is less about one posture and more about staying in the same position for hours in a chair, with a footrest and screen setup that don't fit you. Check both your environment and your breaks. This article contains affiliate advertising (product links).
+Lower back pain from working at home is less about one posture and more about staying in the same position for hours in a chair, with a footrest and screen setup that don't fit you. Check both your environment and your breaks.
 
 ## Environment to check first
 

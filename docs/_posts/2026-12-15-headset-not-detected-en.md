@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=headset%20not%20detected&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Even for the same "headset isn't recognized," the likely cause differs across wired USB, USB-C, 3.5 mm, and Bluetooth. Isolating by connection type before buying a new device reveals what can be fixed. Here is the check order, mainly on Windows. This article contains affiliate advertising (product links).
+Even for the same "headset isn't recognized," the likely cause differs across wired USB, USB-C, 3.5 mm, and Bluetooth. Isolating by connection type before buying a new device reveals what can be fixed. Here is the check order, mainly on Windows.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When a headset isn't recognized, check connection and port, device recognition, app and permissions, and another PC, in that order">

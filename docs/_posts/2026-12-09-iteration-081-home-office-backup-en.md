@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-To protect the data on the PC used for home-office work, this article sets out backup and system-recovery steps. Windows 11 includes backup features that are ready to use right after initial setup. Based on Microsoft's guidelines, this article covers backup settings made in advance and recovery procedures for system trouble. This article contains affiliate advertising (product links).
+To protect the data on the PC used for home-office work, this article sets out backup and system-recovery steps. Windows 11 includes backup features that are ready to use right after initial setup. Based on Microsoft's guidelines, this article covers backup settings made in advance and recovery procedures for system trouble.
 
 ## Types of backup and their purposes
 
@@ -23,20 +23,20 @@ To protect the data on the PC used for home-office work, this article sets out b
 ## Setup steps
 
 1. **Secure storage**
-   - Save to an external hard disk or NAS. Having two to three times the amount of storage space you are using leaves comfortable headroom.
+ - Save to an external hard disk or NAS. Having two to three times the amount of storage space you are using leaves comfortable headroom.
 2. **Enable File History**
-   - From "Settings" → "System" → "Storage" → "File History", select an external drive and turn it on. The main folders — Documents, Pictures, Music, and Desktop — are saved automatically.
+ - From "Settings" → "System" → "Storage" → "File History", select an external drive and turn it on. The main folders — Documents, Pictures, Music, and Desktop — are saved automatically.
 3. **Create a system image**
-   - From "System and Security" → "Backup and Restore" in Control Panel, click "Create a system image". Select the destination drive and start creating it. Creating one regularly is recommended.
+ - From "System and Security" → "Backup and Restore" in Control Panel, click "Create a system image". Select the destination drive and start creating it. Creating one regularly is recommended.
 
 ## Recovery steps when trouble occurs
 
 1. **Prepare a startup repair disk**
-   - If you run "Create a system repair disk" when creating a system image, it can save you when the PC will not start.
+ - If you run "Create a system repair disk" when creating a system image, it can save you when the PC will not start.
 2. **Recover from a backup**
-   - Restart the PC and, using F11 or Shift + power button, go to "Troubleshoot" → "Advanced options" → "System Image Recovery". Follow the steps shown to recover.
+ - Restart the PC and, using F11 or Shift + power button, go to "Troubleshoot" → "Advanced options" → "System Image Recovery". Follow the steps shown to recover.
 3. **Recover from File History**
-   - From "Settings" → "Update & Security" → "Backup" → "File History", click "Restore personal files", and select the files you need from the destination to restore them.
+ - From "Settings" → "Update & Security" → "Backup" → "File History", click "Restore personal files", and select the files you need from the destination to restore them.
 
 See also [PC updates and maintenance for home-office work](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/) and [desk drawer organization](/sns-affiliate-loop/en/2026/12/09/iteration-103-home-office-drawer-organization/).
 

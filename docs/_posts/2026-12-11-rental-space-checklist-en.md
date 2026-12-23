@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-You may use a rental space as a venue for a small gathering or meeting. Before booking, checking the group size, time available, and facilities makes it easier to prepare for the day. For meeting room use, also refer to the rental office and rental meeting room pre-use checklist, and for address-related preparations, the virtual office pre-use checklist. This article contains affiliate advertising (product links).
+You may use a rental space as a venue for a small gathering or meeting. Before booking, checking the group size, time available, and facilities makes it easier to prepare for the day. For meeting room use, also refer to the rental office and rental meeting room pre-use checklist, and for address-related preparations, the virtual office pre-use checklist.
 
 ## Before you book: what to check
 

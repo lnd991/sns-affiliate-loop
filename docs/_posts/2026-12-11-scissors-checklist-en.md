@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you cut paper or tape, you may consider getting scissors. Before choosing a pair, it helps to check the range of what you'll cut and where you'll keep them. For a way to cut things in bulk, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/); for a way to cut tape, see [Tape dispenser before you buy](/sns-affiliate-loop/en/2026/12/11/tape-dispenser-checklist/) as well. This article contains affiliate advertising (product links).
+When you cut paper or tape, you may consider getting scissors. Before choosing a pair, it helps to check the range of what you'll cut and where you'll keep them. For a way to cut things in bulk, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/); for a way to cut tape, see [Tape dispenser before you buy](/sns-affiliate-loop/en/2026/12/11/tape-dispenser-checklist/) as well.
 
 ## Before you buy: what to check
 

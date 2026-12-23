@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20keep%20going&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-When English study doesn't stick, it isn't necessarily because you lack willpower. Often the cause is on the system side: a session that is too big, deciding what to do every time, or never recording what you accomplished. Here are tips for turning short sessions into a habit and keeping it going while adjusting with records. This article contains affiliate advertising (product links).
+When English study doesn't stick, it isn't necessarily because you lack willpower. Often the cause is on the system side: a session that is too big, deciding what to do every time, or never recording what you accomplished. Here are tips for turning short sessions into a habit and keeping it going while adjusting with records.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="The cycle for keeping up English study: start small, fixed slot, rotate four skills, record, adjust once a week">

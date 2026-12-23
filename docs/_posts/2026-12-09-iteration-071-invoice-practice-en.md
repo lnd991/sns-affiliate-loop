@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When freelancers start issuing and receiving invoices, it is time to confirm how to handle the qualified invoice system. Japan's consumption tax invoice system began on 1 October 2023. This article contains affiliate advertising (product links).
+When freelancers start issuing and receiving invoices, it is time to confirm how to handle the qualified invoice system. Japan's consumption tax invoice system began on 1 October 2023.
 
 ## Why an invoice becomes necessary
 

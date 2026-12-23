@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-If you use a fax to send and receive documents, there is a way to use an internet fax service when working from home. Before you start using it, checking how to obtain a number and how received data is handled will help keep operations stable. For document management such as invoices, see also side-job invoicing and payment management. This article contains affiliate advertising (product links).
+If you use a fax to send and receive documents, there is a way to use an internet fax service when working from home. Before you start using it, checking how to obtain a number and how received data is handled will help keep operations stable. For document management such as invoices, see also side-job invoicing and payment management.
 
 ## Before you use it: what to check
 

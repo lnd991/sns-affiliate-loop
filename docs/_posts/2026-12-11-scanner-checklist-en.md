@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to handle documents as electronic data, you may consider a scanner. Before choosing one, it is important to check the connection method and placement. For storing the data you handle, see also PC backup and recovery, and for equipment around connections, see also [USB-C hub before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This article contains affiliate advertising (product links).
+When you want to handle documents as electronic data, you may consider a scanner. Before choosing one, it is important to check the connection method and placement. For storing the data you handle, see also PC backup and recovery, and for equipment around connections, see also [USB-C hub before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/).
 
 ## Before you buy: what to check
 

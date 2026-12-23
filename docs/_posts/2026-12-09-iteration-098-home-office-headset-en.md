@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=headset&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In online meetings when working from home, whether your voice is easy to hear affects how well you get your message across. You also want to avoid background noise typical at home, such as air-conditioner noise, traffic noise, and family members talking. Here we organize how to choose a headset and what to check before a meeting. This article contains affiliate advertising (product links).
+In online meetings when working from home, whether your voice is easy to hear affects how well you get your message across. You also want to avoid background noise typical at home, such as air-conditioner noise, traffic noise, and family members talking. Here we organize how to choose a headset and what to check before a meeting.
 
 ## How to choose a headset
 

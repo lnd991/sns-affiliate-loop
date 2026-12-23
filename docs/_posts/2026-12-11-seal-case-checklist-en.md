@@ -38,7 +38,7 @@ Once you start using it, put the seals in and check whether you can open and clo
 - After you start, put the seals in and check whether you can open and close it and whether it fits the place you'll keep it
 - If it is hard to open and close, review how you open and close it
 
-This article contains affiliate advertising (product links).
+
 
 ## References
 

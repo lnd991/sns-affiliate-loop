@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-When you summarize research results concisely, a settled report structure keeps the reader from getting lost. Deciding up front whether to put the conclusion first or the evidence later makes writing easier. For meeting records, see the [minutes check before use](/sns-affiliate-loop/en/2026/12/11/minutes-checklist/); for the shape of a proposal, the [proposal check before writing](/sns-affiliate-loop/en/2026/12/11/proposal-checklist/) is also helpful. This article contains affiliate advertising (product links).
+When you summarize research results concisely, a settled report structure keeps the reader from getting lost. Deciding up front whether to put the conclusion first or the evidence later makes writing easier. For meeting records, see the [minutes check before use](/sns-affiliate-loop/en/2026/12/11/minutes-checklist/); for the shape of a proposal, the [proposal check before writing](/sns-affiliate-loop/en/2026/12/11/proposal-checklist/) is also helpful.
 
 ## What to check before writing
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Home-office expenses are judged by whether they were necessary for the work. Even so, costs at home mix living and working. Based on National Tax Agency information, here is how to treat a PC, desk, and communications costs. This article contains affiliate advertising (product links).
+Home-office expenses are judged by whether they were necessary for the work. Even so, costs at home mix living and working. Based on National Tax Agency information, here is how to treat a PC, desk, and communications costs.
 
 ## 1. The basics of necessary expenses
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20data%20prep&tag
 affiliate_advertiser: "Amazon"
 ---
 
-When AI translation comes out unnatural, the cause is often not the translated side but the source text you handed over. Just shortening and tidying the source, settling terminology, and preserving the position of symbols makes checking the translation easier. Here is a procedure for preparing text before AI translation. This article contains affiliate advertising (product links).
+When AI translation comes out unnatural, the cause is often not the translated side but the source text you handed over. Just shortening and tidying the source, settling terminology, and preserving the position of symbols makes checking the translation easier. Here is a procedure for preparing text before AI translation.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Data for AI translation is prepared in the order of purpose, source text, terminology and symbols">

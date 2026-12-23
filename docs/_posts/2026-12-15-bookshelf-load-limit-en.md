@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf%20load%20limit&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-People tend to choose bookshelves by "how many books fit", but what a shelf supports is weight, not count. Stuffing it while overlooking the load capacity leads to sagging boards, a back panel coming off, or tipping. Here is the order to check before loading. This article contains affiliate advertising (product links).
+People tend to choose bookshelves by "how many books fit", but what a shelf supports is weight, not count. Stuffing it while overlooking the load capacity leads to sagging boards, a back panel coming off, or tipping. Here is the order to check before loading.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bookshelf load capacity is checked in order: model and specs, total and per shelf, book weight, imbalance and sag">

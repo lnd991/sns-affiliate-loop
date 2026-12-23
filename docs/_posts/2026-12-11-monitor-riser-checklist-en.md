@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to adjust the height at which you place your monitor, you may consider a monitor riser. Before choosing one, check its height and placement. For arrangement around the screen, also refer to Home-office monitor arms and desk ergonomics, and for laptop placement, refer to Laptop stand before you buy. This article contains affiliate advertising (product links).
+If you want to adjust the height at which you place your monitor, you may consider a monitor riser. Before choosing one, check its height and placement. For arrangement around the screen, also refer to Home-office monitor arms and desk ergonomics, and for laptop placement, refer to Laptop stand before you buy.
 
 ## Before you buy: what to check
 

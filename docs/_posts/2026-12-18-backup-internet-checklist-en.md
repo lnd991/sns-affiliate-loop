@@ -40,7 +40,7 @@ When working from home, "the line going down means work stops." Design redundanc
 
 One month in, do one switching drill and complete one meeting over the backup line. Keep the written procedure posted somewhere visible at home.
 
-For related topics, see running tethering, making use of an eSIM, and how to read speed tests.
+For related topics, see [running tethering](/sns-affiliate-loop/en/2026/12/18/hotspot-tethering-checklist/), [making use of an eSIM](/sns-affiliate-loop/en/2026/12/18/esim-checklist/), and [how to read speed tests](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see running tethering, making use of an eSIM, and how to rea
 - Write a procedure you can follow in five minutes
 - Do a switching drill once a month
 
-Also worth reading: docking stations.
+Also worth reading: [docking stations](/sns-affiliate-loop/en/2026/12/18/docking-station-checklist/).
 
 ## References
 

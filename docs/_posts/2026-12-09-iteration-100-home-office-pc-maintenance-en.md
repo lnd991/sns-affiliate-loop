@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you use a PC every day for working from home, dust builds up, exhaust airflow worsens, and free space decreases. Rather than waiting until a major problem occurs, checking its condition regularly can reduce interruptions to your work. Here we organize maintenance you can do routinely. This article contains affiliate advertising (product links).
+If you use a PC every day for working from home, dust builds up, exhaust airflow worsens, and free space decreases. Rather than waiting until a major problem occurs, checking its condition regularly can reduce interruptions to your work. Here we organize maintenance you can do routinely.
 
 ## Hardware cleaning
 

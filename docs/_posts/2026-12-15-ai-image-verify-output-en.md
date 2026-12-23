@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20verify%20output&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-An image made with AI may look tidy at a glance yet have broken text or the wrong number of fingers or objects. If you use it in a document or blog, you need to judge it not by "does it look nice" but by "does it correctly show what I want to convey." Here is a top-to-bottom procedure for checking an image made in remote work or a side job before publishing or delivering it. This article contains affiliate advertising (product links).
+An image made with AI may look tidy at a glance yet have broken text or the wrong number of fingers or objects. If you use it in a document or blog, you need to judge it not by "does it look nice" but by "does it correctly show what I want to convey." Here is a top-to-bottom procedure for checking an image made in remote work or a side job before publishing or delivering it.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Verifying an AI image goes in the order of purpose and criteria, text and numbers, shape and physics, matching against instructions, provenance and records">

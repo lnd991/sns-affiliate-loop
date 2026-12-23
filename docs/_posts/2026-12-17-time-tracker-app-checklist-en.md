@@ -38,7 +38,7 @@ Toggl Track and Clockify are representative examples of time trackers offered on
 
 One to two weeks in, check how often you forget to record. The trick to continuing is making operations lighter: if you forget often with a manual type, simplify the start trigger; if the automatic type's categories are too coarse, make project granularity broader. Also use weekly reports to check whether the gap from your expectations is shrinking.
 
-Alongside making time visible, see the guide to choosing a task management app and the guide to checking focus apps.
+Alongside making time visible, see [Choosing a free task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/) and [How to check focus apps](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -46,7 +46,7 @@ Alongside making time visible, see the guide to choosing a task management app a
 - Free-tier history retention matters if you want a long-term record
 - Watch how often you forget to record and adjust toward lighter operations
 
-Also worth reading: how to choose a meeting transcription app.
+Also worth reading: [Choosing meeting note and transcription apps](/sns-affiliate-loop/en/2026/12/16/meeting-transcription-apps-checklist/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you place a microphone on your desk, you may consider introducing a microphone arm. Before choosing one, it is important to check the mounting location and the compatible microphone. For the microphone itself, see [PC microphone before you buy](/sns-affiliate-loop/en/2026/12/11/pc-microphone-checklist/), and for overall audio, also refer to Web meeting audio check. This article contains affiliate advertising (product links).
+If you place a microphone on your desk, you may consider introducing a microphone arm. Before choosing one, it is important to check the mounting location and the compatible microphone. For the microphone itself, see [PC microphone before you buy](/sns-affiliate-loop/en/2026/12/11/pc-microphone-checklist/), and for overall audio, also refer to Web meeting audio check.
 
 ## Before you buy: what to check
 

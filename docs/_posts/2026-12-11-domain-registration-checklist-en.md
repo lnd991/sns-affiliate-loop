@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When you have a website for side work or a sole proprietorship, you need to decide on a domain early on. Obtaining one is itself simple, but mishandling the scope of published registrant information or renewal deadlines can mean extra work later. Here, we organise the steps to check at registration and in subsequent management. This article contains affiliate advertising (product links).
+When you have a website for side work or a sole proprietorship, you need to decide on a domain early on. Obtaining one is itself simple, but mishandling the scope of published registrant information or renewal deadlines can mean extra work later. Here, we organise the steps to check at registration and in subsequent management.
 
 ## Choosing a domain name
 

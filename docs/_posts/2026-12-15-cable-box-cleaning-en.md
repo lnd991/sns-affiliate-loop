@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20management%20box&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-A cable box tidies up the look of your wiring, but it is also a place where dust collects easily. Around power strips and plugs in particular, dust plus moisture can cause ignition. Here is the procedure for safely taking the contents out, cleaning, inspecting, and putting them back. This article contains affiliate advertising (product links).
+A cable box tidies up the look of your wiring, but it is also a place where dust collects easily. Around power strips and plugs in particular, dust plus moisture can cause ignition. Here is the procedure for safely taking the contents out, cleaning, inspecting, and putting them back.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Cleaning a cable box is done in order: turn off power, take out contents, dry wipe, inspect and put back">

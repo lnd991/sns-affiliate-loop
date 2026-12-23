@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When reviewing your network setup at home or at work, you may consider introducing mesh Wi-Fi. Before choosing one, it is important to check placement and the devices you will connect. For how to connect peripheral devices, see also the switching hub pre-purchase checklist, and for connectivity away from home or the office, see also the mobile Wi-Fi router pre-purchase checklist. This article contains affiliate advertising (product links).
+When reviewing your network setup at home or at work, you may consider introducing mesh Wi-Fi. Before choosing one, it is important to check placement and the devices you will connect. For how to connect peripheral devices, see also the switching hub pre-purchase checklist, and for connectivity away from home or the office, see also the mobile Wi-Fi router pre-purchase checklist.
 
 ## Before you buy: what to check
 

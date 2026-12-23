@@ -48,7 +48,7 @@ There are three things to note.
 - The connectivity foundation is in place for both households and companies, and the difference has shifted to quality
 - Starting work on a smartphone is statistically supported; what to check next is quality and security
 
-For overall household and company usage, see the connectivity foundation data; for communication cost inflation, see the digital cost price data.
+For overall household and company usage, see [The foundation of remote work as seen in internet usage statistics](/sns-affiliate-loop/en/2026/12/16/internet-usage-telework-foundation/); for communication cost inflation, see [Data: communications +3.2%, mobile phones +17.2%](/sns-affiliate-loop/en/2026/12/17/cpi-digital-cost-data/).
 
 ## References
 

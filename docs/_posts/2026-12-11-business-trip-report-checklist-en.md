@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-After you return from a business trip, line up your itinerary with the expenses you have on hand so you can explain where you went, on what dates, and how much you spent. A report is easier for the reader to check when the travel record and the spending record can be followed in the same order. For tallying travel costs, see also [the expense sheet before you buy](/sns-affiliate-loop/en/2026/12/11/expense-sheet-checklist/), and for organizing receipts, see also [the receipt file before you buy](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/). This article contains affiliate advertising (product links).
+After you return from a business trip, line up your itinerary with the expenses you have on hand so you can explain where you went, on what dates, and how much you spent. A report is easier for the reader to check when the travel record and the spending record can be followed in the same order. For tallying travel costs, see also [the expense sheet before you buy](/sns-affiliate-loop/en/2026/12/11/expense-sheet-checklist/), and for organizing receipts, see also [the receipt file before you buy](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/).
 
 ## What to check before writing
 

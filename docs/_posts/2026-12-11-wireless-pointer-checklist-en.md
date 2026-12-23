@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-If the pointer disconnects or runs low on charge while you are working, your work is more likely to be interrupted. Before choosing one, check its connection method and how it is charged. For web-meeting audio, also see [Web Meeting Audio Check](/sns-affiliate-loop/en/2026/12/11/iteration-144-web-meeting-audio-check/); for camera settings, also see the [Home Office Webcam guide](/sns-affiliate-loop/en/2026/12/09/iteration-092-home-office-webcam/). This article contains affiliate advertising (product links).
+If the pointer disconnects or runs low on charge while you are working, your work is more likely to be interrupted. Before choosing one, check its connection method and how it is charged. For web-meeting audio, also see [Web Meeting Audio Check](/sns-affiliate-loop/en/2026/12/11/iteration-144-web-meeting-audio-check/); for camera settings, also see the [Home Office Webcam guide](/sns-affiliate-loop/en/2026/12/09/iteration-092-home-office-webcam/).
 
 ## Before you buy: what to check
 

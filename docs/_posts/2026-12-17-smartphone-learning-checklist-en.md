@@ -49,7 +49,7 @@ There are three things to note.
 
 After a month, check how many hours a week your study log shows. If you are short of the goal, adjust the mix of forms (for example, more audio). Every three months, review whether what you learned is usable at work, and change the learning method for anything that is not.
 
-For education-related price trends (timing for relearning), see the digital cost price data; for recording time, see the guide to choosing a time tracker.
+For education-related price trends (timing for relearning), see [Data: communications +3.2%, mobile phones +17.2%](/sns-affiliate-loop/en/2026/12/17/cpi-digital-cost-data/); for recording time, see [How to choose a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/).
 
 ## Summary
 
@@ -57,7 +57,7 @@ For education-related price trends (timing for relearning), see the digital cost
 - Concentrate on one goal and deadline, and record study time weekly
 - Check the record monthly and review how it applies to work every three months
 
-Also worth reading: app combinations for getting work done on a smartphone.
+Also worth reading: [App combinations for running your work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## References
 

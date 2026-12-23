@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Hint cards give you a clue when you can't recall the answer, and train you to finally say the answer yourself. If you make them without deciding what the hints contain or their order, you may end up showing the answer outright or relying on hints entirely. Before you start, check how to leave blanks and context with the [fill-in-the-blank flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-fill-in-blank-checklist/), the basics of one question per card with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and review spacing with [the quiz-style review checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/); you will save rework later. This article contains affiliate advertising (product links).
+Hint cards give you a clue when you can't recall the answer, and train you to finally say the answer yourself. If you make them without deciding what the hints contain or their order, you may end up showing the answer outright or relying on hints entirely. Before you start, check how to leave blanks and context with the [fill-in-the-blank flashcard checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-fill-in-blank-checklist/), the basics of one question per card with the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and review spacing with [the quiz-style review checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/); you will save rework later.
 
 ## What to check before you start
 

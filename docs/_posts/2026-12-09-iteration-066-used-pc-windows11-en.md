@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=used%20pc%20windows%2011&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Even for the same model number, a used PC's usable period changes depending on its OS state and support status. Before deciding on price alone, check the OS deadline and the Windows 11 requirements. This article contains affiliate advertising (product links).
+Even for the same model number, a used PC's usable period changes depending on its OS state and support status. Before deciding on price alone, check the OS deadline and the Windows 11 requirements.
 
 ## First, check the support deadline
 

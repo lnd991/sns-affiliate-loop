@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When using a power strip around your desk, it is important to check the devices to plug in and where you will place it before choosing one. Organising the types and number of devices you will plug in and the space where you will place it will make choosing easier. For your overall wiring approach, see Power and outlets for remote work, and for another option around power, see [Portable power station before you buy](/sns-affiliate-loop/en/2026/12/11/portable-power-checklist/). This article contains affiliate advertising (product links).
+When using a power strip around your desk, it is important to check the devices to plug in and where you will place it before choosing one. Organising the types and number of devices you will plug in and the space where you will place it will make choosing easier. For your overall wiring approach, see Power and outlets for remote work, and for another option around power, see [Portable power station before you buy](/sns-affiliate-loop/en/2026/12/11/portable-power-checklist/).
 
 ## Before you buy: what to check
 

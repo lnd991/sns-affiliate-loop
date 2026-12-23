@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=web%20meeting%20audio%20check&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-When you find voices hard to hear in a web meeting, the cause may lie in your own audio environment, or it may be on the other side or in the connection. Before replacing equipment at random, it helps to split the possible causes into four and check them in order, so you can see what actually needs fixing. Here, we organize the isolation steps you can use before and during a meeting. This article contains affiliate advertising (product links).
+When you find voices hard to hear in a web meeting, the cause may lie in your own audio environment, or it may be on the other side or in the connection. Before replacing equipment at random, it helps to split the possible causes into four and check them in order, so you can see what actually needs fixing. Here, we organize the isolation steps you can use before and during a meeting.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Check audio in the order of your own input, room sound, connection, and app settings">

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=monitor&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When dust and fingerprints stand out on a monitor, you want to wipe them off with a tissue. But the surface of a liquid crystal panel is delicate, and the wrong cloth or liquid can lead to scratches or discoloration. Here we organize a safe procedure based on official EIZO and Dell support guidance. This article contains affiliate advertising (product links).
+When dust and fingerprints stand out on a monitor, you want to wipe them off with a tissue. But the surface of a liquid crystal panel is delicate, and the wrong cloth or liquid can lead to scratches or discoloration. Here we organize a safe procedure based on official EIZO and Dell support guidance.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Monitor cleaning goes in the order: turn off the power, put liquid on the cloth, wipe in one direction, let it dry, then turn it on">

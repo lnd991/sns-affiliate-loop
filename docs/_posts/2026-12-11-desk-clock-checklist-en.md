@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to check the time at your desk, you may consider bringing in a desk clock. Before choosing one, it is important to check where it will go and how well the display can be seen. For desk arrangement when working from home, see [home office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/), and for where to place notes, see [checking a desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/). This article contains affiliate advertising (product links).
+If you want to check the time at your desk, you may consider bringing in a desk clock. Before choosing one, it is important to check where it will go and how well the display can be seen. For desk arrangement when working from home, see [home office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/), and for where to place notes, see [checking a desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/).
 
 ## Before you buy: what to check
 

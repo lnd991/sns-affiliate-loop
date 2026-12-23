@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20exam&t
 affiliate_advertiser: "Amazon"
 ---
 
-AI can produce a large number of Q&A or multiple-choice items in a short time, but it also mixes in content outside the exam scope and wrong answers that only look plausible. It is safest to use it on the assumption that you will check every card, rather than stopping when it is done. For question shapes, see [the checklist before making flashcards with better question forms](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-question-checklist/); for AI study tools in general, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); and for planning exam prep overall, see [the checklist before starting exam preparation](/sns-affiliate-loop/en/2026/12/12/learning-exam-strategy-checklist/). This article contains affiliate advertising (product links).
+AI can produce a large number of Q&A or multiple-choice items in a short time, but it also mixes in content outside the exam scope and wrong answers that only look plausible. It is safest to use it on the assumption that you will check every card, rather than stopping when it is done. For question shapes, see [the checklist before making flashcards with better question forms](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-question-checklist/); for AI study tools in general, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); and for planning exam prep overall, see [the checklist before starting exam preparation](/sns-affiliate-loop/en/2026/12/12/learning-exam-strategy-checklist/).
 
 ## Checklist
 

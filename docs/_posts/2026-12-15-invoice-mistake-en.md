@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20mistake&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-After you send an invoice, it is tempting to notice a wrong digit in the amount or a wrong addressee and simply rebuild it with the same content and send it again. But if you send a new invoice before the other party has reconciled the payment, the payment can end up being made twice. The National Tax Agency's Q&A also describes what to do when the details on an invoice are wrong, including issuing a corrected version and keeping records. Here we lay out the sequence from noticing the mistake to finishing the corrected version. This article contains affiliate advertising (product links).
+After you send an invoice, it is tempting to notice a wrong digit in the amount or a wrong addressee and simply rebuild it with the same content and send it again. But if you send a new invoice before the other party has reconciled the payment, the payment can end up being made twice. The National Tax Agency's Q&A also describes what to do when the details on an invoice are wrong, including issuing a corrected version and keeping records. Here we lay out the sequence from noticing the mistake to finishing the corrected version.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For an invoice mistake, respond in the order: notice, identify, contact, issue a corrected copy, keep records">

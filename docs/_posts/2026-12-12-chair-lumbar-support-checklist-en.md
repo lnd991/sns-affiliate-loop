@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20lumbar%20support&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-When you notice your lower back rounding while you work at your chair, you may consider adding lumbar support. But if the height or firmness doesn't match your chair and posture, it can actually make sitting less comfortable. Before buying, measure the shape of the backrest and where your lower back sits when you are seated. For choosing the chair itself, see also [Choosing a chair for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for strain on your wrists, Before adding a keyboard wrist rest; and for the height at your feet, [Before choosing a footrest](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/). This article contains affiliate advertising (product links).
+When you notice your lower back rounding while you work at your chair, you may consider adding lumbar support. But if the height or firmness doesn't match your chair and posture, it can actually make sitting less comfortable. Before buying, measure the shape of the backrest and where your lower back sits when you are seated. For choosing the chair itself, see also [Choosing a chair for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for strain on your wrists, Before adding a keyboard wrist rest; and for the height at your feet, [Before choosing a footrest](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/).
 
 ## What to check before buying
 

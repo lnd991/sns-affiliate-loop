@@ -40,7 +40,7 @@ A docking station is a tool that removes the hassle of reconnecting. Since it co
 
 A week in, check whether waking from sleep with everything connected is stable. Devices that drop out should be split into a routine of reconnecting them individually.
 
-For related topics, see working with a smartphone and external keyboard, app combinations for running work on a smartphone, and how to read speed tests.
+For related topics, see [working with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), [app combinations for running work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/), and [how to read speed tests](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see working with a smartphone and external keyboard, app com
 - Power delivery should meet your PC's requirements
 - Check sleep-wake stability after a week
 
-Also worth reading: monitor arms.
+Also worth reading: [monitor arms](/sns-affiliate-loop/en/2026/12/18/monitor-arm-checklist/).
 
 ## References
 

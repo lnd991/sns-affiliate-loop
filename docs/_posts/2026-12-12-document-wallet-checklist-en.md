@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=document%20wallet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you take documents to a meeting, stacking envelopes and clear files on top of each other makes it slow to find the paper you need. A document wallet's advantage is that you can carry documents thin and separated. Deciding in advance what goes in and how you'll take it out keeps you from getting lost in size choices. For document storage, see [the document case checklist](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/); for sorting, see [the clear file checklist](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/). This article contains affiliate advertising (product links).
+When you take documents to a meeting, stacking envelopes and clear files on top of each other makes it slow to find the paper you need. A document wallet's advantage is that you can carry documents thin and separated. Deciding in advance what goes in and how you'll take it out keeps you from getting lost in size choices. For document storage, see [the document case checklist](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/); for sorting, see [the clear file checklist](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/).
 
 ## What to check before you buy
 

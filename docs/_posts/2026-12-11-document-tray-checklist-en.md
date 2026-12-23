@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A document tray lets you separate documents by tier, so writing out the types and amounts of documents you'll store beforehand makes it easier to decide the number of tiers. Decide what goes in each tier, then choose by comparing depth and whether there is a non-slip feature. For storage location options, see [what to check before buying drawer organizers](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/); if you'll put it on the desk, also check [what to check before buying a desk tray](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/). This article contains affiliate advertising (product links).
+A document tray lets you separate documents by tier, so writing out the types and amounts of documents you'll store beforehand makes it easier to decide the number of tiers. Decide what goes in each tier, then choose by comparing depth and whether there is a non-slip feature. For storage location options, see [what to check before buying drawer organizers](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/); if you'll put it on the desk, also check [what to check before buying a desk tray](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=browser%20profile%20separation&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Using the same browser for home-office work and personal life leads to login mix-ups and tangled extensions and sync. Separate profiles let you keep bookmarks, history, and passwords organized by purpose. This article contains affiliate advertising (product links).
+Using the same browser for home-office work and personal life leads to login mix-ups and tangled extensions and sync. Separate profiles let you keep bookmarks, history, and passwords organized by purpose.
 
 ## Why separate them
 

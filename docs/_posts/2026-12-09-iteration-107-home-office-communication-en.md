@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In online meetings, facial expressions and pauses differ from face-to-face meetings, and problems arise such as voices being hard to hear and not knowing when to speak. In addition to setting up equipment and tools, you need ideas for how to run the meeting. Here, preparation through to follow-up after the meeting is organized. This article contains affiliate advertising (product links).
+In online meetings, facial expressions and pauses differ from face-to-face meetings, and problems arise such as voices being hard to hear and not knowing when to speak. In addition to setting up equipment and tools, you need ideas for how to run the meeting. Here, preparation through to follow-up after the meeting is organized.
 
 ## Preparation before the meeting
 

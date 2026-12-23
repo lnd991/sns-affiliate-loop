@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to listen to PC audio through speakers, you may consider PC speakers. Before choosing them, check the connection method and placement. For audio check procedures, see also the web meeting audio check, and for handling headsets, see also the home-office headset selection guide. This article contains affiliate advertising (product links).
+If you want to listen to PC audio through speakers, you may consider PC speakers. Before choosing them, check the connection method and placement. For audio check procedures, see also the web meeting audio check, and for handling headsets, see also the home-office headset selection guide.
 
 ## Before you buy: what to check
 

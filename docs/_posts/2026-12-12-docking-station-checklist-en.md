@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%89%E3%83%83%E3%82%A
 affiliate_advertiser: "Amazon"
 ---
 
-Adding a docking station to your laptop lets you connect a display, keyboard, mouse, network, and more all at once, reducing the hassle of plugging and unplugging cables every time you work. But not every laptop and docking station combination works the same way. First, it's important to write out your laptop's ports and the devices you want to connect. For the basics around ports, see [the USB-C hub checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for connecting a display, see [the DisplayPort cable checklist](/sns-affiliate-loop/en/2026/12/11/displayport-cable-checklist/); and for power, see [the power strip checklist](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/). This article contains affiliate advertising (product links).
+Adding a docking station to your laptop lets you connect a display, keyboard, mouse, network, and more all at once, reducing the hassle of plugging and unplugging cables every time you work. But not every laptop and docking station combination works the same way. First, it's important to write out your laptop's ports and the devices you want to connect. For the basics around ports, see [the USB-C hub checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for connecting a display, see [the DisplayPort cable checklist](/sns-affiliate-loop/en/2026/12/11/displayport-cable-checklist/); and for power, see [the power strip checklist](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/).
 
 ## What to check before you buy
 

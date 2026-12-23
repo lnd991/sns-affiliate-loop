@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When ordering printed items such as flyers, you may use online printing. Before placing an order, it is important to decide how to prepare your manuscript data and how to check the finished product. For New Year's card printing, see the check steps for business New Year's card printing, and for business cards, see the ordering steps for business cards. This article contains affiliate advertising (product links).
+When ordering printed items such as flyers, you may use online printing. Before placing an order, it is important to decide how to prepare your manuscript data and how to check the finished product. For New Year's card printing, see the check steps for business New Year's card printing, and for business cards, see the ordering steps for business cards.
 
 ## Before ordering: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When handling clients from home, records of contact and confirmation tend to remain only in your head, making it harder to notice a gap in understanding. Trust is maintained not only through polite wording, but also by what has been agreed remaining on record. Here, we organise a way to treat contact, confirmation, and records as a single flow. This article contains affiliate advertising (product links).
+When handling clients from home, records of contact and confirmation tend to remain only in your head, making it harder to notice a gap in understanding. Trust is maintained not only through polite wording, but also by what has been agreed remaining on record. Here, we organise a way to treat contact, confirmation, and records as a single flow.
 
 ## Basic principles of client communication
 

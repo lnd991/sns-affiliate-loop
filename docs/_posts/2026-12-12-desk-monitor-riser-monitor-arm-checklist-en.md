@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A monitor arm frees the space under the screen, and placing a monitor riser in that gap adds room for a keyboard and small items. But putting the arm's base under the riser is a setup where the riser and arm easily collide or the clamp can no longer be tightened. Before buying, measure your arm, monitor, and desk and compare them with the specs. For choosing the arm itself, see [the monitor arm buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/); for protecting against marks under the clamp, [the clamp pad checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-clamp-pad-checklist/); and for the basics of risers, [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
+A monitor arm frees the space under the screen, and placing a monitor riser in that gap adds room for a keyboard and small items. But putting the arm's base under the riser is a setup where the riser and arm easily collide or the clamp can no longer be tightened. Before buying, measure your arm, monitor, and desk and compare them with the specs. For choosing the arm itself, see [the monitor arm buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/); for protecting against marks under the clamp, [the clamp pad checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-clamp-pad-checklist/); and for the basics of risers, [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 
 ## What to measure first
 

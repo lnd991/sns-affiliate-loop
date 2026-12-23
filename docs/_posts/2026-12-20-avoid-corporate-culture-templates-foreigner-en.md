@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=avoid%20corporate%20culture%20temp
 affiliate_advertiser: "Amazon"
 ---
 
-The stress of Japanese corporate culture <u>shrinks a lot just by deciding the "templates" for contracts and communication</u>. <u>This article is general information, not legal advice</u>. For large or complex contracts, consult a professional. For the big picture, go to the [Guide](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/). This article contains affiliate advertising (product links).
+The stress of Japanese corporate culture <u>shrinks a lot just by deciding the "templates" for contracts and communication</u>. <u>This article is general information, not legal advice</u>. For large or complex contracts, consult a professional. For the big picture, go to the [Guide](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).
 
 ## Pre-contract checklist
 

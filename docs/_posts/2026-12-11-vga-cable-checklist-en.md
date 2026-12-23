@@ -40,7 +40,7 @@ As a related article, you can also check [USB extension cable before you buy: ch
 - Tighten the screws lightly and check whether the image shows and whether the colors are off
 - If nothing shows, reseat the terminal
 
-This article contains affiliate advertising (product links).
+
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-If you are aiming to obtain a qualification, it is important to decide in advance which qualification to target and how you will make time to keep studying. Before enrolling, check the subject of study, the pricing terms, and the cancellation procedure. For technical courses, also see [Learning a technical course from home](/sns-affiliate-loop/en/2026/12/11/technical-course-learning-habit/), and for structuring a study plan, see Home-office learning plan. This article contains affiliate advertising (product links).
+If you are aiming to obtain a qualification, it is important to decide in advance which qualification to target and how you will make time to keep studying. Before enrolling, check the subject of study, the pricing terms, and the cancellation procedure. For technical courses, also see [Learning a technical course from home](/sns-affiliate-loop/en/2026/12/11/technical-course-learning-habit/), and for structuring a study plan, see Home-office learning plan.
 
 ## Before you start: items to check
 

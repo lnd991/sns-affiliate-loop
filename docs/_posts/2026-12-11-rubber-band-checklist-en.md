@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-You may be considering rubber bands to bundle documents or small items. Before choosing, it is important to check the scope of what you'll bundle and where you'll keep them. For related checks, see [Clip case before you buy: checking the clips to store and where to keep them](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/) and [Pen case before you buy: checking the writing tools you put in and where you keep it](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/). 
+
+You may be considering rubber bands to bundle documents or small items. Before choosing, it is important to check the scope of what you'll bundle and where you'll keep them. For related checks, see [Clip case before you buy: checking the clips to store and where to keep them](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/) and [Pen case before you buy: checking the writing tools you put in and where you keep it](/sns-affiliate-loop/en/2026/12/11/pen-case-checklist/).
 
 ## Checks before you start
 

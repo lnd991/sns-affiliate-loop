@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Having a backup configured is not the same as being able to get your data back. In a restore drill, you restore to a different location without damaging your current data, open the files, and check their contents and permissions. This article contains affiliate advertising (product links).
+Having a backup configured is not the same as being able to get your data back. In a restore drill, you restore to a different location without damaging your current data, open the files, and check their contents and permissions.
 
 ## Scope and goals
 

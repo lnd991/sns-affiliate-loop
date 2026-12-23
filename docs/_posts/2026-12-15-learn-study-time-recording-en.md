@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learn%20study%20time%20recording&t
 affiliate_advertiser: "Amazon"
 ---
 
-For a study-time record, "being able to keep it up" comes before accuracy. Adding too many detailed tags or subject categories makes the record itself a burden and you stop. Here is a minimal method: leave only the start and end, and review just once a week. This article contains affiliate advertising (product links).
+For a study-time record, "being able to keep it up" comes before accuracy. Adding too many detailed tags or subject categories makes the record itself a burden and you stop. Here is a minimal method: leave only the start and end, and review just once a week.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a study record, proceed in order: record the start, record the end, tag the subject, review weekly">

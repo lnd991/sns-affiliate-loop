@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you take photos or data from an SD card into a device, you may consider introducing an SD card reader. Before choosing one, it is important to check the type of card to read and the connection method. For preparing a storage destination, see External SSD before you buy, and for checking the device to connect, also refer to [Tablet before you buy](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/). This article contains affiliate advertising (product links).
+If you take photos or data from an SD card into a device, you may consider introducing an SD card reader. Before choosing one, it is important to check the type of card to read and the connection method. For preparing a storage destination, see External SSD before you buy, and for checking the device to connect, also refer to [Tablet before you buy](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/).
 
 ## Before you buy: what to check
 

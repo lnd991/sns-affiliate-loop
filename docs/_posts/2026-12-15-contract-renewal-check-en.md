@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=contract%20renewal%20check&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-If you only check the terms once the renewal date is near, you may find it is too late to change anything. Knowing whether it renews automatically, the price and scope of work, and how to contact the other party lets you calmly decide whether to renew or review it. Here we organize what to review before renewal and how to keep records when you check with the other party. This article contains affiliate advertising (product links).
+If you only check the terms once the renewal date is near, you may find it is too late to change anything. Knowing whether it renews automatically, the price and scope of work, and how to contact the other party lets you calmly decide whether to renew or review it. Here we organize what to review before renewal and how to keep records when you check with the other party.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Before renewing a contract, go in order: re-read the contract, check for changed terms, confirm with the other party, save the updated terms">

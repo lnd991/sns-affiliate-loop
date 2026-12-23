@@ -43,7 +43,7 @@ Three points stand out.
 | Combining with remote work | How well remote work fits the child-rearing years |
 | Checking benefits | Whether any child allowance or similar benefit has been missed |
 
-See also: data showing 35.4% single households, the average and median of household income, and income data for mother households.
+See also: [data showing 35.4% single households](/sns-affiliate-loop/en/2026/12/17/single-household-data/), [the average and median of household income](/sns-affiliate-loop/en/2026/12/17/household-income-survey-2026/), and [income data for mother households](/sns-affiliate-loop/en/2026/12/18/mother-household-income-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: data showing 35.4% single households, the average and median of househ
 - Growth of +4.5% is slower than for all households
 - Diversifying income and planning education costs are key
 
-Also worth reading: types of income
+Also worth reading: [types of income](/sns-affiliate-loop/en/2026/12/18/income-source-data/).
 
 ## References
 

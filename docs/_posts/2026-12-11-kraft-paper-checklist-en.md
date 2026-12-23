@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you wrap gifts or documents, having kraft paper on hand lets you wrap them easily. Deciding in advance whether the size of what you wrap matches the paper thickness makes wrinkles less likely. For envelopes to wrap things in, see [the envelope checklist](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/); for storing things after you wrap them, see [the file box checklist](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) as well. This article contains affiliate advertising (product links).
+When you wrap gifts or documents, having kraft paper on hand lets you wrap them easily. Deciding in advance whether the size of what you wrap matches the paper thickness makes wrinkles less likely. For envelopes to wrap things in, see [the envelope checklist](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/); for storing things after you wrap them, see [the file box checklist](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) as well.
 
 ## Before you buy: what to check
 

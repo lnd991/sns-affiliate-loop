@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Before choosing a business card case, it is important to check the business cards it will hold and the storage place. For ordering business cards for work, see [the ordering steps for business cards for work](/sns-affiliate-loop/en/2026/12/11/business-card-ordering-checklist/), and for storing documents, see [the checks before introducing a document case](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This article contains affiliate advertising (product links).
+Before choosing a business card case, it is important to check the business cards it will hold and the storage place. For ordering business cards for work, see [the ordering steps for business cards for work](/sns-affiliate-loop/en/2026/12/11/business-card-ordering-checklist/), and for storing documents, see [the checks before introducing a document case](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/).
 
 ## Before you buy: what to check
 

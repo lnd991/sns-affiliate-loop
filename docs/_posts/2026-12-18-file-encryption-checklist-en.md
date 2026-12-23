@@ -40,7 +40,7 @@ Encryption aims not at "locking" but at "being able to open." If the recipient c
 
 A week in, check every time whether the recipient could open it. Use cases that failed as grounds to change the method, and fix how you pass on passwords as a procedure.
 
-For related topics, see how to choose large file transfer tools, how to choose a password management app, and designing work communication on a smartphone.
+For related topics, see [how to choose large file transfer tools](/sns-affiliate-loop/en/2026/12/17/large-file-transfer-checklist/), [how to choose a password management app](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/), and [designing work communication on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see how to choose large file transfer tools, how to choose a
 - Pass the password by a route separate from the URL
 - Check receipt over a week and then fix the method
 
-Also worth reading: organizing screenshots.
+Also worth reading: [organizing screenshots](/sns-affiliate-loop/en/2026/12/18/screenshot-organizer-checklist/).
 
 ## References
 

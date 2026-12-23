@@ -43,7 +43,7 @@ There are three things to note.
 | Sorting out the options | Comparing closure, business transfer, and third-party succession |
 | Preparing records | Keeping the company's financial records in a form that can be handed over |
 
-For related data, see startup and closure rate data and the guide to preparing for opening a business and taxes, and how to read income tax filing and e-Tax data.
+For related data, see [startup and closure rate data](/sns-affiliate-loop/en/2026/12/17/startup-closure-rate-data/), [the guide to preparing for opening a business and taxes](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/), and [how to read income tax filing and e-Tax data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ For related data, see startup and closure rate data and the guide to preparing f
 - Closing while profitable has fallen below half
 - Aging owners and succession problems are the background
 
-Also worth reading: wages in your 60s.
+Also worth reading: [wages in your 60s](/sns-affiliate-loop/en/2026/12/18/wage-at-sixties-data/).
 
 ## References
 

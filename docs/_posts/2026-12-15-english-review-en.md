@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20review&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Reviewing English study isn't about filling a notebook neatly. It's about recording what you did, telling apart why you couldn't do something, and deciding one thing to try in the next week. Here is a review routine you can keep up in a short time, in the order of record, sort, next move, and monthly check of where you are. This article contains affiliate advertising (product links).
+Reviewing English study isn't about filling a notebook neatly. It's about recording what you did, telling apart why you couldn't do something, and deciding one thing to try in the next week. Here is a review routine you can keep up in a short time, in the order of record, sort, next move, and monthly check of where you are.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Reviewing English study cycles: one-line record, sort the reasons, next move, monthly check of where you are">

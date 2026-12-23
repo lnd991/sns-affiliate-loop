@@ -43,7 +43,7 @@ Three points stand out.
 | Diversifying | Plan to add side income or asset income |
 | Planning for later years | Choose work you can keep doing from home |
 
-See also: the distribution of income, data showing 31.9% elderly households, and types of side jobs you can start with a smartphone.
+See also: [the distribution of income](/sns-affiliate-loop/en/2026/12/18/income-distribution-data/), [data showing 31.9% elderly households](/sns-affiliate-loop/en/2026/12/17/elderly-household-data/), and [types of side jobs you can start with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: the distribution of income, data showing 31.9% elderly households, and
 - For elderly households the mix flips to 61.3% pensions
 - 41.3% of elderly households rely entirely on pensions
 
-Also worth reading: income of mother households
+Also worth reading: [income of mother households](/sns-affiliate-loop/en/2026/12/18/mother-household-income-data/).
 
 ## References
 

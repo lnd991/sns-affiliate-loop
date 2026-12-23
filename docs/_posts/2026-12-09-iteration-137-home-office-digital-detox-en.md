@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, including side work done at home, time spent looking at a screen tends to become long. This article offers suggestions for a digital detox and for finding balance, so you can build a healthier relationship with your screen. This article contains affiliate advertising (product links).
+When working from home, including side work done at home, time spent looking at a screen tends to become long. This article offers suggestions for a digital detox and for finding balance, so you can build a healthier relationship with your screen.
 
 ## Digital detox basics
 

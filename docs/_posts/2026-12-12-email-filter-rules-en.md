@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-When inquiries, invoices, deliveries, and notifications all land in one inbox, the mail you need to read gets buried. Here is an order of work: decide the classification first, keep the rules narrow, and test them. This article contains affiliate advertising (product links).
+When inquiries, invoices, deliveries, and notifications all land in one inbox, the mail you need to read gets buried. Here is an order of work: decide the classification first, keep the rules narrow, and test them.
 
 ## Decide the folder design first
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-iDeCo is a system where you build up contributions and receive them in retirement. Before you start receiving, confirm when and how you'll take the money. In principle, you can't cash out early. Decide based on your living expenses outlook and the tax treatment at the time of receipt. This article contains affiliate advertising (product links).
+iDeCo is a system where you build up contributions and receive them in retirement. Before you start receiving, confirm when and how you'll take the money. In principle, you can't cash out early. Decide based on your living expenses outlook and the tax treatment at the time of receipt.
 
 ## 1. Check the age you can start receiving
 

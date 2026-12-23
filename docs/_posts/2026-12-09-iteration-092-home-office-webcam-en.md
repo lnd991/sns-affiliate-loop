@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=webcam&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-On video calls when working from home, how your face appears and how clear your audio is shape your business impression. By choosing a webcam well and organizing sound quality and lighting conditions, you can create a video-call environment that makes a good impression on the other party. This article contains affiliate advertising (product links).
+On video calls when working from home, how your face appears and how clear your audio is shape your business impression. By choosing a webcam well and organizing sound quality and lighting conditions, you can create a video-call environment that makes a good impression on the other party.
 
 ## How to choose a webcam
 

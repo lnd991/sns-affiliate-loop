@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20expense%20categorizati
 affiliate_advertiser: "Amazon"
 ---
 
-When you start organizing expenses to prepare your tax return, you often get stuck on which category the same purchase belongs in. Categorizing is not something you decide once and finish; what matters is leaving the reasoning behind so you can repeat the same judgment next year. For how to store receipts, see [the pre-start check for freelance receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/); for the overall flow of filing, see [the pre-start check for preparing a freelance tax return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/). How to estimate tax from revenue and expenses is covered in the freelance tax simulation article. This article contains affiliate advertising (product links).
+When you start organizing expenses to prepare your tax return, you often get stuck on which category the same purchase belongs in. Categorizing is not something you decide once and finish; what matters is leaving the reasoning behind so you can repeat the same judgment next year. For how to store receipts, see [the pre-start check for freelance receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/); for the overall flow of filing, see [the pre-start check for preparing a freelance tax return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/). How to estimate tax from revenue and expenses is covered in the freelance tax simulation article.
 
 ## Before you start: items to confirm
 

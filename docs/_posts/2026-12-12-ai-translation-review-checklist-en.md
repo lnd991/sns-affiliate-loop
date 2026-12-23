@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20review&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-This article contains affiliate advertising (product links).
+
 
 AI translation can draft documents and emails in a short time, but it leaves omissions of meaning, inconsistent terminology, and unnatural phrasing. For documents you send to business partners or text you publish, deciding the order of checks before use reduces oversights. For choosing a tool, the guide to choosing an AI writing tool is also useful (Japanese edition); for handling confidential information, the checklist for using AI chat safely (Japanese edition).
 

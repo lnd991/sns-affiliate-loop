@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you type for long hours every day, choosing a keyboard layout based on what you type and your work setup leads to fewer regrets. Basic checkpoints are collected in [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/). Here we go through Japanese vs US layout, numpad, size, familiarity, replacement, and price in order. For practice, see [Before practicing typing](/sns-affiliate-loop/en/2026/12/12/typing-practice-checklist/); for wrist support, [Before buying a keyboard wrist rest](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/). This article contains affiliate advertising (product links).
+If you type for long hours every day, choosing a keyboard layout based on what you type and your work setup leads to fewer regrets. Basic checkpoints are collected in [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/). Here we go through Japanese vs US layout, numpad, size, familiarity, replacement, and price in order. For practice, see [Before practicing typing](/sns-affiliate-loop/en/2026/12/12/typing-practice-checklist/); for wrist support, [Before buying a keyboard wrist rest](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/).
 
 ## What to check before buying
 

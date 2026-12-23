@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "New job openings by industry ? data where information and communications +5.5% stands out"
+title: "New job openings by industry – data where information and communications +5.5% stands out"
 description: "Based on the MHLW General Employment Placement Situation (Reiwa 8 October), we read new job openings by industry. Information and communications stands out at +5.5% year-on-year while life-related services and education decline: checking where your skills sit."
 category: market
 translation_key: industry-vacancy-data
@@ -53,6 +53,8 @@ Three points stand out.
 - Check whether your skills are in a growing industry; digital work is easier to do remotely
 
 For regional figures, see [Regional differences in the job openings ratio](/sns-affiliate-loop/en/2026/12/17/job-vacancy-region-data/); for hiring and separations, [Employment Trend Survey data](/sns-affiliate-loop/en/2026/12/17/job-entry-exit-rate-data/).
+
+This article contains affiliate advertising.
 
 ## References
 

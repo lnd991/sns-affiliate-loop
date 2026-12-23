@@ -43,7 +43,7 @@ There are three things to note.
 | Timing of a career change | Plan to aim for periods when entry rates are high |
 | Designing for balance | Timing of career changes with childcare and caregiving |
 
-For related data, see childcare leave and management data, nursing care and work data, and the 35.4% single-household data.
+For related data, see [childcare leave and management data](/sns-affiliate-loop/en/2026/12/17/childcare-leave-ratio-data/), [nursing care and work data](/sns-affiliate-loop/en/2026/12/17/nursing-care-work-balance-data/), and [the 35.4% single-household data](/sns-affiliate-loop/en/2026/12/17/single-household-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ For related data, see childcare leave and management data, nursing care and work
 - Net entry for women is +1.0 point
 - A high entry rate shows there are many places to move into
 
-Also worth reading: the career-track reversal.
+Also worth reading: [the career-track reversal](/sns-affiliate-loop/en/2026/12/18/career-track-reversal-data/).
 
 ## References
 

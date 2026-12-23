@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20essay&
 affiliate_advertiser: "Amazon"
 ---
 
-Short-answer and essay questions don't have a single correct answer like multiple-choice ones. Because the score changes with what you write and how far you go, deciding the scope and criteria first matters for the quality of your answer even when you have AI draft or grade it. The basics before using AI for study are covered in [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), and how to make Q&A cards is covered in [the checklist for making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/). Here we focus on written answers and check the following six points in order. This article contains affiliate advertising (product links).
+Short-answer and essay questions don't have a single correct answer like multiple-choice ones. Because the score changes with what you write and how far you go, deciding the scope and criteria first matters for the quality of your answer even when you have AI draft or grade it. The basics before using AI for study are covered in [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), and how to make Q&A cards is covered in [the checklist for making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/). Here we focus on written answers and check the following six points in order.
 
 | Item | What to check |
 | --- | --- |

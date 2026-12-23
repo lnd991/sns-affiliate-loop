@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to increase the devices outputting to a screen, you may consider introducing an HDMI splitter. Before choosing one, it is important to check the devices you will connect and the number of outputs first. For preparing cables, also refer to the HDMI cable pre-install checklist, and for how to switch devices, also refer to the KVM switch pre-install checklist. This article contains affiliate advertising (product links).
+If you want to increase the devices outputting to a screen, you may consider introducing an HDMI splitter. Before choosing one, it is important to check the devices you will connect and the number of outputs first. For preparing cables, also refer to the HDMI cable pre-install checklist, and for how to switch devices, also refer to the KVM switch pre-install checklist.
 
 ## Before installation: what to check
 

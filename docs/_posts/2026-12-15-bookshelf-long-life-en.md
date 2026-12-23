@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf%20long%20life&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-A bookshelf is furniture you use for years once placed. Beyond wiping dust, checking moisture, weight, and looseness now and then lets you keep it longer without replacing it. Weak points differ by material: wooden boards, metal frames, glass doors. Here is daily care and seasonal inspection in order. This article contains affiliate advertising (product links).
+A bookshelf is furniture you use for years once placed. Beyond wiping dust, checking moisture, weight, and looseness now and then lets you keep it longer without replacing it. Weak points differ by material: wooden boards, metal frames, glass doors. Here is daily care and seasonal inspection in order.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bookshelf care continues in order: check the material, wipe, dry, inspect">

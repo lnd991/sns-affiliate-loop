@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learn%20review%20notes%20method&ta
 affiliate_advertiser: "Amazon"
 ---
 
-The reason a review notebook does not last is usually that you try to write too much. Fix a short template and leave only the stumbling point and the next step, and you can keep it up even on busy days. Review what you wrote once a week and feed it into your next study. This article contains affiliate advertising (product links).
+The reason a review notebook does not last is usually that you try to write too much. Fix a short template and leave only the stumbling point and the next step, and you can keep it up even on busy days. Review what you wrote once a week and feed it into your next study.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a review notebook, proceed in order: write short, note stumbling points, write the next step, review weekly">

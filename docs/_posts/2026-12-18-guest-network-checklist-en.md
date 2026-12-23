@@ -40,7 +40,7 @@ When you hand over the Wi-Fi password, that device joins your work network. With
 
 One month after setup, take inventory of the connected devices and sort them into four groups: work equipment, family equipment, IoT and guests. Stop the connection for any device you cannot identify.
 
-See also: guest network isolation, network isolation for IoT devices, and choosing a password manager.
+See also: [guest network isolation](/sns-affiliate-loop/en/2026/12/18/guest-network-checklist/), [network isolation for IoT devices](/sns-affiliate-loop/en/2026/12/18/iot-device-security-checklist/), and [choosing a password manager](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: guest network isolation, network isolation for IoT devices, and choosi
 - Keep the option of placing IoT on the guest side
 - Remove unknown devices with a monthly inventory
 
-Also worth reading: how to read a speed test
+Also worth reading: [how to read a speed test](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/).
 
 ## References
 

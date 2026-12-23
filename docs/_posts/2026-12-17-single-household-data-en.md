@@ -55,7 +55,7 @@ There are three things to note.
 - They grew about 2.9 times in 40 years, solidifying the premise of an era where one person assembles their own income
 - For households on one income, diversifying income sources and designing fixed costs pay off
 
-For where household income stands, see the household income mean and median data; for the structure of elderly people living alone, see the data on the 31.9% elderly household share.
+For where household income stands, see [Average and median household income](/sns-affiliate-loop/en/2026/12/17/household-income-survey-2026/); for the structure of elderly people living alone, see [Elderly households are 31.9% of all households](/sns-affiliate-loop/en/2026/12/17/elderly-household-data/).
 
 ## References
 

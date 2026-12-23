@@ -50,7 +50,7 @@ There are three things to note.
 
 Two weeks in, check whether notification volume and reply delays are causing problems. If the reply rules cause friction, review whether you shared them in advance. Once a month, set aside time to review app permissions and notification settings together.
 
-For detailed security setup steps, see the smartphone security settings checklist for remote work; for two-factor recovery, see two-factor authentication recovery options.
+For detailed security setup steps, see [Smartphone security settings checklist for remote work](/sns-affiliate-loop/en/2026/12/12/smartphone-security-settings-checklist/); for two-factor recovery, see [Two-factor authentication recovery options](/sns-affiliate-loop/en/2026/12/12/two-factor-recovery/).
 
 ## Summary
 
@@ -58,7 +58,7 @@ For detailed security setup steps, see the smartphone security settings checklis
 - Design notifications on the assumption they are off, and share reply rules with the other side in advance
 - Make a habit of checking operations every two weeks and reviewing permissions and notifications monthly
 
-Also worth reading: app combinations for getting work done on a smartphone.
+Also worth reading: [App combinations for running your work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## References
 

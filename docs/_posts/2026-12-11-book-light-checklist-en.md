@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you are considering a book light, before choosing one it is important to check the mounting location and brightness adjustment. Depending on where you place the book, also see [the book stand checklist](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). For overall desk lighting, see also [home office lighting](/sns-affiliate-loop/en/2026/12/09/iteration-089-home-office-lighting/). This article contains affiliate advertising (product links).
+If you are considering a book light, before choosing one it is important to check the mounting location and brightness adjustment. Depending on where you place the book, also see [the book stand checklist](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). For overall desk lighting, see also [home office lighting](/sns-affiliate-loop/en/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Before you buy: what to check
 

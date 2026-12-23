@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20review%20sc
 affiliate_advertiser: "Amazon"
 ---
 
-As the number of flashcards grows, deciding "what do I review today" gets harder. At the stage of choosing an app, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); the thinking behind review is gathered in the [spaced review checklist](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/). If you combine it with a quiz-style way of questioning yourself, the [quiz method checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/) is also worth reading. This article contains affiliate advertising (product links).
+As the number of flashcards grows, deciding "what do I review today" gets harder. At the stage of choosing an app, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); the thinking behind review is gathered in the [spaced review checklist](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/). If you combine it with a quiz-style way of questioning yourself, the [quiz method checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/) is also worth reading.
 
 This article walks through six items to decide, top to bottom, before you start cycling reviews. You don't have to decide everything from the start. It is enough to set intervals, numbers, and time of day provisionally and adjust them after a week. What matters is recording your initial settings so you can look back later on "why isn't this working".
 

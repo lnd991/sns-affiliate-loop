@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=first%2010000%20yen%20action%20pla
 affiliate_advertiser: "Amazon"
 ---
 
-Your first goal is not "100,000 yen a month" but your **first 10,000 yen**. Once you deliver one small project, the next one gets much easier. This is a plan to get moving over the two days of this weekend. For the big picture, go to the [Guide](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/). This article contains affiliate advertising (product links).
+Your first goal is not "100,000 yen a month" but your **first 10,000 yen**. Once you deliver one small project, the next one gets much easier. This is a plan to get moving over the two days of this weekend. For the big picture, go to the [Guide](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).
 
 ## Goal
 

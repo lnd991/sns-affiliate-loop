@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-As the amount you write on a whiteboard grows, you may consider getting markers. Before choosing, it is important to check what you will write and how you will erase it. For preparing the board surface, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/); for dealing with writing that does not erase, see [Oil marker before you buy](/sns-affiliate-loop/en/2026/12/11/oil-marker-checklist/). 
+
+As the amount you write on a whiteboard grows, you may consider getting markers. Before choosing, it is important to check what you will write and how you will erase it. For preparing the board surface, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/); for dealing with writing that does not erase, see [Oil marker before you buy](/sns-affiliate-loop/en/2026/12/11/oil-marker-checklist/).
 
 ## Before you buy: what to check
 

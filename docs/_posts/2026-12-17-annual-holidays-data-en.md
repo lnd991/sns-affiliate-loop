@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Data on 112.4 annual holidays ? the reality of days off read from the General Survey on Working Conditions"
+title: "Data on 112.4 annual holidays – the reality of days off read from the General Survey on Working Conditions"
 description: "Based on the MHLW General Survey on Working Conditions (Reiwa 7), we read the trend in total annual holidays. What it means that the company average of 112.4 days is the highest ever, and how to use it when planning days off."
 category: market
 translation_key: annual-holidays-data

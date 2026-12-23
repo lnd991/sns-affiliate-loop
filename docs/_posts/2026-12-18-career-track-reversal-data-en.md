@@ -43,7 +43,7 @@ There are three things to note.
 | Career design | Check whether and when you can change courses |
 | Taking stock of skills | Record your experience in career-track-type work |
 
-For related data, see childcare leave and management data, the 76.6 gender wage gap data, and the 2026 work-from-home market report.
+For related data, see [childcare leave and management data](/sns-affiliate-loop/en/2026/12/17/childcare-leave-ratio-data/), [the 76.6 gender wage gap data](/sns-affiliate-loop/en/2026/12/17/gender-wage-gap-data/), and [the 2026 work-from-home market report](/sns-affiliate-loop/en/2026/12/16/wfh-market-report-2026/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ For related data, see childcare leave and management data, the 76.6 gender wage 
 - Department-head level is 9.2%, still under 10%
 - Confirm the widening of choices through the systems themselves
 
-Also worth reading: the gender gap in telework.
+Also worth reading: [the gender gap in telework](/sns-affiliate-loop/en/2026/12/18/telework-gender-gap-data/).
 
 ## References
 

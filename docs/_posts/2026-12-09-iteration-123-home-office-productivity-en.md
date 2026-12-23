@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home or doing side work, designing the work itself is important if you want to balance productivity and quality. This article suggests ways to improve productivity and quality when working from home. This article contains affiliate advertising (product links).
+When working from home or doing side work, designing the work itself is important if you want to balance productivity and quality. This article suggests ways to improve productivity and quality when working from home.
 
 ## The basics of work design
 

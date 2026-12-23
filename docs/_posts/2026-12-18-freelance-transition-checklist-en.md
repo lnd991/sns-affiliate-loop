@@ -40,7 +40,7 @@ Moving from employee to sole proprietor is decided by "the order of steps." We o
 
 One month in, work through the procedural checklist and confirm your first order. Also check monthly whether you are keeping to your funding guidance.
 
-For related topics, see startup and closure rate data, how to read income tax filing and e-Tax data, and your first step into crowdsourcing.
+For related topics, see [startup and closure rate data](/sns-affiliate-loop/en/2026/12/17/startup-closure-rate-data/), [how to read income tax filing and e-Tax data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/), and [your first step into crowdsourcing](/sns-affiliate-loop/en/2026/12/17/crowdsourcing-first-step-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see startup and closure rate data, how to read income tax fi
 - Prioritize insurance and pension switching
 - Keep 3 to 6 months of funds
 
-Also worth reading: filing for side work.
+Also worth reading: [filing for side work](/sns-affiliate-loop/en/2026/12/18/side-job-notice-checklist/).
 
 ## References
 

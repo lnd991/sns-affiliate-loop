@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The first step in crowdsourcing ? an order of tasks you can start from a smartphone"
+title: "The first step in crowdsourcing – an order of tasks you can start from a smartphone"
 description: "How to choose tasks and the order to do them when starting crowdsourcing on a smartphone. The flow from surveys and data entry to text work, plus tax cautions."
 category: business
 translation_key: crowdsourcing-first-step-checklist

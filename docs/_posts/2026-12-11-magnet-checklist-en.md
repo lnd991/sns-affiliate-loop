@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-When holding paper or small items with magnets, it is easier to choose if you check both what you will hold and the surface you will stick them to first. It is important to see whether the item you want to hold is a material magnets attract, and whether the surface is metal. For related checks, also see Push pins before you buy and [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/). 
+
+When holding paper or small items with magnets, it is easier to choose if you check both what you will hold and the surface you will stick them to first. It is important to see whether the item you want to hold is a material magnets attract, and whether the surface is metal. For related checks, also see Push pins before you buy and [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to keep mail and envelopes together in one place, you may consider a letter case. Before choosing one, it is important to check the range of mail you will put in and where the case will go. For storage that holds documents upright, see [the file stand checklist](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/); for a place for small items, see [the desk tray checklist](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/) as well. This article contains affiliate advertising (product links).
+When you want to keep mail and envelopes together in one place, you may consider a letter case. Before choosing one, it is important to check the range of mail you will put in and where the case will go. For storage that holds documents upright, see [the file stand checklist](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/); for a place for small items, see [the desk tray checklist](/sns-affiliate-loop/en/2026/12/11/desk-tray-checklist/) as well.
 
 ## Before you buy: what to check
 

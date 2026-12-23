@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you are concentrating on work from home, responses to work calls can end up being put off. If you use phone forwarding, deciding the forwarding destination, reception hours, and how to record messages beforehand can help prevent missed call handling. For how to handle clients while working from home, see "Client handling when working from home," and for scheduling, see [How to schedule meetings](/sns-affiliate-loop/en/2026/12/11/meeting-scheduling-checklist/). This article contains affiliate advertising (product links).
+When you are concentrating on work from home, responses to work calls can end up being put off. If you use phone forwarding, deciding the forwarding destination, reception hours, and how to record messages beforehand can help prevent missed call handling. For how to handle clients while working from home, see "Client handling when working from home," and for scheduling, see [How to schedule meetings](/sns-affiliate-loop/en/2026/12/11/meeting-scheduling-checklist/).
 
 ## Before you use it: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20purifier&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When dust or smells bother you while you work, you may start thinking about a desk air purifier. But with small models, the stated coverage area and operating noise are hard to read, and if you buy without deciding where it will go, your desk tends to get cramped. Before buying, checking the size of your room, your desk dimensions, and where the power outlet is reduces surprises after it arrives. For airflow around the desk, see also Before buying a desk fan; for winter heating, Before buying a desk heater; and for tidying the desktop, Before buying a desk tray. This article contains affiliate advertising (product links).
+When dust or smells bother you while you work, you may start thinking about a desk air purifier. But with small models, the stated coverage area and operating noise are hard to read, and if you buy without deciding where it will go, your desk tends to get cramped. Before buying, checking the size of your room, your desk dimensions, and where the power outlet is reduces surprises after it arrives. For airflow around the desk, see also Before buying a desk fan; for winter heating, Before buying a desk heater; and for tidying the desktop, Before buying a desk tray.
 
 ## What to check before buying
 

@@ -40,7 +40,7 @@ For a certification, deciding the exam date is the starting point of your plan. 
 
 A week in, applying for (booking) the exam date is the single biggest action. After that, record your weekly study volume and manage the gap against the plan.
 
-For related topics, see designing relearning on a smartphone, app combinations for running work on a smartphone, and how to choose a time tracker.
+For related topics, see [designing relearning on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [app combinations for running work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/), and [how to choose a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see designing relearning on a smartphone, app combinations f
 - Narrow materials to one
 - Applying is the biggest action
 
-Also worth reading: how to take a video course.
+Also worth reading: [how to take a video course](/sns-affiliate-loop/en/2026/12/18/video-course-checklist/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20vdt%20health%20che
 affiliate_advertiser: "Amazon"
 ---
 
-Even when you work from home, there are rules for health management when you work with a PC or tablet for long hours. The Ministry of Health, Labour and Welfare's "Guidelines for occupational health management in information-device work" state that employers should provide health checkups to the people covered, and they also cover managing work hours, posture, lighting, and more. Here is how to check in order whether you are covered and what you should have done. This article contains affiliate advertising (product links).
+Even when you work from home, there are rules for health management when you work with a PC or tablet for long hours. The Ministry of Health, Labour and Welfare's "Guidelines for occupational health management in information-device work" state that employers should provide health checkups to the people covered, and they also cover managing work hours, posture, lighting, and more. Here is how to check in order whether you are covered and what you should have done.
 
 ## 1. Confirm whether your work is covered
 

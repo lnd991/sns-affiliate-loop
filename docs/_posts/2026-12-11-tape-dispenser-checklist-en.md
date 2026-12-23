@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%BC%E3%83%97%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 If you use tape every day, you may consider getting a tape dispenser. Before choosing one, it is important to check the range of tape you use and where you will place it. For tools that keep documents together, see also [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/); for tools for sticking notes, see [Sticky notes before you buy](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/).
 

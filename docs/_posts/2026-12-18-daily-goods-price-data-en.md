@@ -43,7 +43,7 @@ There are three things to note.
 | Considering substitutes | Whether there is a cheaper substitute with the same use |
 | Household records | Visualizing frequent expenses in a recording app |
 
-For related data, see the breakdown of food prices, digital cost inflation, and how to choose an expense and household budget app.
+For related data, see [the breakdown of food prices](/sns-affiliate-loop/en/2026/12/17/food-price-cpi-breakdown/), [digital cost inflation](/sns-affiliate-loop/en/2026/12/17/cpi-digital-cost-data/), and [how to choose an expense and household budget app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ For related data, see the breakdown of food prices, digital cost inflation, and 
 - The more frequent the item, the more directly you feel it
 - Make shopping decisions with item-level numbers
 
-Also worth reading: prices for hobbies and entertainment.
+Also worth reading: [prices for hobbies and entertainment](/sns-affiliate-loop/en/2026/12/18/hobby-price-data/).
 
 ## References
 

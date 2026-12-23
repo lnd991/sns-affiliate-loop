@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20plant&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Using the gap under a monitor riser as a spot for a houseplant raises your screen while keeping your desktop tidy. But the space underneath is also close to the monitor and cables where watering can spill. Check not just whether it looks right but whether the pot fits and whether it is safe if water spills. This article contains affiliate advertising (product links).
+Using the gap under a monitor riser as a spot for a houseplant raises your screen while keeping your desktop tidy. But the space underneath is also close to the monitor and cables where watering can spill. Check not just whether it looks right but whether the pot fits and whether it is safe if water spills.
 
 For the basics of height adjustment, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for placing plants, [the pre-purchase checks for a desk plant stand](/sns-affiliate-loop/en/2026/12/12/desk-plant-stand-checklist/); and for non-slip pads under the pot, see also [the pre-purchase checks for a desk anti-slip pad](/sns-affiliate-loop/en/2026/12/12/desk-anti-slip-pad-checklist/).
 

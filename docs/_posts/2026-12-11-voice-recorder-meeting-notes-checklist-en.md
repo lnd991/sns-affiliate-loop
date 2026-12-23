@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes
 affiliate_advertiser: "Amazon"
 ---
 
-When recording the content of a web meeting, deciding in advance how to take notes and how to handle the recording makes it easier to check the content later. For audio checks for web meetings, see also Web meeting audio check. This article contains affiliate advertising (product links).
+When recording the content of a web meeting, deciding in advance how to take notes and how to handle the recording makes it easier to check the content later. For audio checks for web meetings, see also Web meeting audio check.
 
 ## Items to check before use
 

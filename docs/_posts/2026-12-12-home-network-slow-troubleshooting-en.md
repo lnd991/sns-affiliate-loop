@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20slow%20troublesho
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, it's easy to be left not knowing whether "slow" problems like web meetings cutting out or uploads that never finish come from the line, Wi-Fi, or the PC. First, change one condition at a time and narrow down where the speed drops. This article contains affiliate advertising (product links).
+When you work from home, it's easy to be left not knowing whether "slow" problems like web meetings cutting out or uploads that never finish come from the line, Wi-Fi, or the PC. First, change one condition at a time and narrow down where the speed drops.
 
 ### 1. Make "slow" specific
 

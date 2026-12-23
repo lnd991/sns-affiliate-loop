@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Information and knowledge handled in working from home and a side job become an important asset that accumulates over time. Systematic information management and knowledge management build an environment that improves learning, work, and creativity. This article contains affiliate advertising (product links).
+Information and knowledge handled in working from home and a side job become an important asset that accumulates over time. Systematic information management and knowledge management build an environment that improves learning, work, and creativity.
 
 ## Fundamentals of information management
 

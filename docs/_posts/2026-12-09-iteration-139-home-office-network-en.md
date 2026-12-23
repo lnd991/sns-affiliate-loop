@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, a connection problem can stop work directly. Because video meetings and file sharing are central, "not dropping out" and "being able to check settings yourself" matter more than maximum speed when choosing a connection. This article sets out how to choose a connection and how to isolate problems when symptoms appear. This article contains affiliate advertising (product links).
+When working from home, a connection problem can stop work directly. Because video meetings and file sharing are central, "not dropping out" and "being able to check settings yourself" matter more than maximum speed when choosing a connection. This article sets out how to choose a connection and how to isolate problems when symptoms appear.
 
 ## Criteria for choosing a connection
 

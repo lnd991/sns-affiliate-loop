@@ -40,7 +40,7 @@ Learning spending swells on the reassurance of buying materials. Set an annual c
 
 Three months in, check how much you actually used the courses and materials you bought. Anything with zero use gets dropped from next year's budget.
 
-See also: designing reskilling on a smartphone, choosing an expense and household record app, and taking stock of skills and gaps.
+See also: [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [choosing an expense and household record app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/), and [taking stock of skills and gaps](/sns-affiliate-loop/en/2026/12/18/skill-gap-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: designing reskilling on a smartphone, choosing an expense and househol
 - Set priorities along your skill inventory
 - Check usage every three months
 
-Also worth reading: how to receive feedback
+Also worth reading: [how to receive feedback](/sns-affiliate-loop/en/2026/12/18/mentor-feedback-checklist/).
 
 ## References
 

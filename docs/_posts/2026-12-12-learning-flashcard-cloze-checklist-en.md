@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Cloze cards are practice in recalling a word from the surrounding context by blanking out part of a short sentence. Unlike front-back cards that ask only about a term, they make it easy to learn how a word is used in a sentence; but if you build the blanks wrong, the answer becomes obvious from context alone, or you can't answer because there aren't enough clues. Before you start making them, get the one-question-per-card principle with [the pre-start checklist for making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and decide review intervals with [the pre-start checklist for quiz-style review](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/), to save the trouble of remaking them later. This article contains affiliate advertising (product links).
+Cloze cards are practice in recalling a word from the surrounding context by blanking out part of a short sentence. Unlike front-back cards that ask only about a term, they make it easy to learn how a word is used in a sentence; but if you build the blanks wrong, the answer becomes obvious from context alone, or you can't answer because there aren't enough clues. Before you start making them, get the one-question-per-card principle with [the pre-start checklist for making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and decide review intervals with [the pre-start checklist for quiz-style review](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/), to save the trouble of remaking them later.
 
 ## Before you start: what to check
 

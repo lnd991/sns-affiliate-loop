@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20tax%20deduction&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Freelancers have no year-end adjustment, so they must also gather income deductions themselves and reflect them in their tax return. There are many kinds of deductions, and certificates may be hard to find if you remember them later, so make a list before you start writing the return. For the overall filing process, see [the pre-introduction check for preparing your return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/); for expected tax amounts, [the checklist before simulating your tax](/sns-affiliate-loop/en/2026/12/12/freelance-tax-simulation-checklist/); and for receipts that support expenses, [the pre-introduction check for receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/). This article contains affiliate advertising (product links).
+Freelancers have no year-end adjustment, so they must also gather income deductions themselves and reflect them in their tax return. There are many kinds of deductions, and certificates may be hard to find if you remember them later, so make a list before you start writing the return. For the overall filing process, see [the pre-introduction check for preparing your return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/); for expected tax amounts, [the checklist before simulating your tax](/sns-affiliate-loop/en/2026/12/12/freelance-tax-simulation-checklist/); and for receipts that support expenses, [the pre-introduction check for receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/).
 
 ## Items to confirm before starting
 

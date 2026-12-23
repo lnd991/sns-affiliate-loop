@@ -50,7 +50,7 @@ There are three things to note.
 
 After about a month, check whether it makes sense in hourly terms. Recording the pay per task and the time it took lets you judge which types to keep and which to drop. Rather than spending time on types with very low rates, gradually shifting to types with upside (voice, writing, production) is the long-term path.
 
-For ways to stabilize work-from-home income, see the job market timing data for career changes and side work; for the basics of setting up your environment, see desk height and sitting posture safety.
+For ways to stabilize work-from-home income, see [Job-change and side-job timing data](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/); for the basics of setting up your environment, see [Desk height and sitting posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## Summary
 
@@ -58,7 +58,7 @@ For ways to stabilize work-from-home income, see the job market timing data for 
 - Knowing the reality of pay rates first (some types are a few hundred to a few thousand yen a month) keeps your judgment steady
 - Check the hourly equivalent monthly and shift to types with upside
 
-Also worth reading: how to start as a work-from-home voice operator.
+Also worth reading: [How to start as a work-from-home voice operator](/sns-affiliate-loop/en/2026/12/17/voice-operator-work-checklist/).
 
 ## References
 

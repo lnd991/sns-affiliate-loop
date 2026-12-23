@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If your monitor riser has space underneath, you can tuck a desk lamp in front of the keyboard and use more of the desktop. But choosing one just because it looks like the lamp will fit can lead to problems: the lamp head hits the riser, the cord cannot get out, or heat builds up. For choosing the riser itself, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the lamp alone, [the desk lamp arm checklist](/sns-affiliate-loop/en/2026/12/12/desk-lamp-arm-checklist/) and [the under-desk light checklist](/sns-affiliate-loop/en/2026/12/12/desk-under-desk-light-checklist/) are also helpful. This article contains affiliate advertising (product links).
+If your monitor riser has space underneath, you can tuck a desk lamp in front of the keyboard and use more of the desktop. But choosing one just because it looks like the lamp will fit can lead to problems: the lamp head hits the riser, the cord cannot get out, or heat builds up. For choosing the riser itself, see the [monitor riser buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the lamp alone, [the desk lamp arm checklist](/sns-affiliate-loop/en/2026/12/12/desk-lamp-arm-checklist/) and [the under-desk light checklist](/sns-affiliate-loop/en/2026/12/12/desk-under-desk-light-checklist/) are also helpful.
 
 ## Before you buy: what to check
 

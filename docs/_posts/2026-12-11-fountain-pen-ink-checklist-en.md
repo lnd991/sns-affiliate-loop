@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When choosing fountain pen ink, it is reassuring to first check the range of ink you will use and how you will refill from the bottle. Decide the procedure for cleaning the nib and how to store the ink at the same time. For ideas on refills, see [Ballpoint pen refills before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-refill-checklist/), and for how to top up ink, see Seal ink before you buy as well. This article contains affiliate advertising (product links).
+When choosing fountain pen ink, it is reassuring to first check the range of ink you will use and how you will refill from the bottle. Decide the procedure for cleaning the nib and how to store the ink at the same time. For ideas on refills, see [Ballpoint pen refills before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-refill-checklist/), and for how to top up ink, see Seal ink before you buy as well.
 
 ## Before you buy: what to check
 

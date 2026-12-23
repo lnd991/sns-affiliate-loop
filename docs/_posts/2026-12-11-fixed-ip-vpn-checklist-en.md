@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When connecting remotely to equipment at home, using a fixed IP address or a dedicated VPN may be considered. Before applying, it is important to check the device you will connect to and your line combination, and how you will manage credentials. For general VPN use, see "Checks when using a VPN for working from home", and for introducing a home NAS, see "Checks before introducing a home NAS". This article contains affiliate advertising (product links).
+When connecting remotely to equipment at home, using a fixed IP address or a dedicated VPN may be considered. Before applying, it is important to check the device you will connect to and your line combination, and how you will manage credentials. For general VPN use, see "Checks when using a VPN for working from home", and for introducing a home NAS, see "Checks before introducing a home NAS".
 
 ## Points to check before use
 

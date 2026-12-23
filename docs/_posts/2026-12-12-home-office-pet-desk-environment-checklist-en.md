@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20pet%20desk%20envir
 affiliate_advertiser: "Amazon"
 ---
 
-When you spend long hours working from home with a pet, it is not only cute: small troubles increase too, such as chewed cords, a pet sitting on the keyboard, or shed hair getting into your devices. Here is an order for checking your desk environment that protects both your pet's safety and your own focus. For animal health and training, consult your vet or your local government office as well. This article contains affiliate advertising (product links).
+When you spend long hours working from home with a pet, it is not only cute: small troubles increase too, such as chewed cords, a pet sitting on the keyboard, or shed hair getting into your devices. Here is an order for checking your desk environment that protects both your pet's safety and your own focus. For animal health and training, consult your vet or your local government office as well.
 
 ## 1. Workspace and your pet's paths
 

@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 When you carry several notebooks together, their covers and pages are easily damaged inside a bag. Whether a notebook cover makes notebooks easy to take in and out depends on whether the number of notebooks it holds and the closure type match your needs. For choosing the notebooks themselves, see [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/); for carrying ideas, see [Laptop bag before you buy](/sns-affiliate-loop/en/2026/12/11/laptop-bag-checklist/).
 

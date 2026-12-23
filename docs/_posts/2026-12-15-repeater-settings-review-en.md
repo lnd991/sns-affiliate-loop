@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20settings%20review&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-A repeater often keeps the settings it had when it was installed for a long time. After you replace the main router, move house, change security settings, or connect more devices, the repeater alone may still be carrying old settings. Here is the order to check when reviewing repeater settings. Item names and the information shown vary by model, so keep each maker's manual at hand as you go. This article contains affiliate advertising (product links).
+A repeater often keeps the settings it had when it was installed for a long time. After you replace the main router, move house, change security settings, or connect more devices, the repeater alone may still be carrying old settings. Here is the order to check when reviewing repeater settings. Item names and the information shown vary by model, so keep each maker's manual at hand as you go.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When reviewing repeater settings, check in the order of record, connection status, SSID and encryption, then coexistence and updates">

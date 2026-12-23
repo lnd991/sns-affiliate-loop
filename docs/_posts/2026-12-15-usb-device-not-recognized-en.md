@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20hub&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When a USB device does not respond after you plug it in, it is often not the device's fault but the port, cable or hub. Start with the least-effort isolation, such as connecting directly to another port. Checking the state in Device Manager makes it easier to narrow down the cause. This article contains affiliate advertising (product links).
+When a USB device does not respond after you plug it in, it is often not the device's fault but the port, cable or hub. Start with the least-effort isolation, such as connecting directly to another port. Checking the state in Device Manager makes it easier to narrow down the cause.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When a USB device is not recognized, check in the order of another port and direct connection, swapping the cable, Device Manager, then checking on another PC">

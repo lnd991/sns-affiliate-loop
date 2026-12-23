@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-For a PC used for video editing, you need to confirm the editing software's operating requirements before deciding to buy it. Here, this is organized from the perspective of checking OS support status and the editing software's system requirements. This article contains affiliate advertising (product links).
+For a PC used for video editing, you need to confirm the editing software's operating requirements before deciding to buy it. Here, this is organized from the perspective of checking OS support status and the editing software's system requirements.
 
 ## OS and software requirements for video editing
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Some monitor risers are convertible types that can be used both as a top plate for the screen and with the lower tier switched to a drawer or storage. One unit can cover height adjustment and small-item organization, but if the monitor's weight or the drawer's movement does not suit it, it becomes hard to use. If you only care about screen height, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the basic form with a drawer, see [the pre-purchase checks for a monitor riser with a drawer](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/). This article contains affiliate advertising (product links).
+Some monitor risers are convertible types that can be used both as a top plate for the screen and with the lower tier switched to a drawer or storage. One unit can cover height adjustment and small-item organization, but if the monitor's weight or the drawer's movement does not suit it, it becomes hard to use. If you only care about screen height, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the basic form with a drawer, see [the pre-purchase checks for a monitor riser with a drawer](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/).
 
 When considering a height-adjustable riser, decide first whether the convertible switching method suits how you work.
 

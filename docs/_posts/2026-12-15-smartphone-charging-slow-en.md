@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20charger&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When charging takes longer than before, the combination of cable and charger, the power source you connect to, and the phone's temperature may be involved. Before buying a new charger, change the combination you already have and compare. This article contains affiliate advertising (product links).
+When charging takes longer than before, the combination of cable and charger, the power source you connect to, and the phone's temperature may be involved. Before buying a new charger, change the combination you already have and compare.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the phone charges slowly, check in the order of cable and charger, power source, port, then temperature and usage">

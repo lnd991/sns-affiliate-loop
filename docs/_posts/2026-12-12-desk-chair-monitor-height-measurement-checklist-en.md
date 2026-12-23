@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Even if you match your desk to "about 70 cm," your elbow position will not fit if your seat, shoes, or chair cushion change. Measuring in a fixed order helps you find what can be fixed without replacing the desk. This article contains affiliate advertising (product links).
+Even if you match your desk to "about 70 cm," your elbow position will not fit if your seat, shoes, or chair cushion change. Measuring in a fixed order helps you find what can be fixed without replacing the desk.
 
 ## What to prepare before measuring
 - A tape measure (or a long ruler), memo paper to put on the floor, and the chair you normally use

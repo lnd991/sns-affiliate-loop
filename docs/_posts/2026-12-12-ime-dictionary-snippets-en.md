@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Retyping the same text every time costs not only time but also attention. If you register boilerplate in your IME's word registration (user dictionary), you can type a short reading and enter the whole thing from the candidate list. Start by registering only what you really use repeatedly. This article contains affiliate advertising (product links).
+Retyping the same text every time costs not only time but also attention. If you register boilerplate in your IME's word registration (user dictionary), you can type a short reading and enter the whole thing from the candidate list. Start by registering only what you really use repeatedly.
 
 ## Boilerplate that is worth registering
 

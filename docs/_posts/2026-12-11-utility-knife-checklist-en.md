@@ -38,7 +38,7 @@ After cutting, retract the blade before setting the knife down. If the cut edge 
 - After cutting, retract the blade before setting the knife down
 - If the edge frays, review the thickness of what you are cutting
 
-This article contains affiliate advertising (product links).
+
 
 ## References
 

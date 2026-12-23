@@ -40,7 +40,7 @@ Convenient as they are, IoT devices are the slowest equipment on a network to be
 
 One month after setup, make a list of IoT devices (model, purpose, update status) and either disconnect devices whose updates have ended or replace them.
 
-See also: guest network isolation, updating router firmware, and choosing a password manager.
+See also: [guest network isolation](/sns-affiliate-loop/en/2026/12/18/guest-network-checklist/), [updating router firmware](/sns-affiliate-loop/en/2026/12/18/router-firmware-checklist/), and [choosing a password manager](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: guest network isolation, updating router firmware, and choosing a pass
 - Check camera and microphone settings
 - Disconnect devices whose updates have ended
 
-Also worth reading: running tethering
+Also worth reading: [running tethering](/sns-affiliate-loop/en/2026/12/18/hotspot-tethering-checklist/).
 
 ## References
 

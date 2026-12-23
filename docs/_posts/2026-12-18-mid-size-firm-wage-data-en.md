@@ -43,7 +43,7 @@ Three points stand out.
 | Overall conditions | Compare including allowances and days off, not just wages |
 | Supplementing with side work | A guide for deciding whether side work can make up the gap |
 
-See also: wage data by firm size, data on the average salary of 4.87 million yen, and the timing of job changes and side jobs.
+See also: [wage data by firm size](/sns-affiliate-loop/en/2026/12/17/firm-size-wage-data/), [data on the average salary of 4.87 million yen](/sns-affiliate-loop/en/2026/12/17/average-salary-data-minkan-survey/), and [the timing of job changes and side jobs](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: wage data by firm size, data on the average salary of 4.87 million yen
 - Year on year: large +5.7%, mid-size +1.0%, so the gap is widening
 - The "big or small" dichotomy invites misreading
 
-Also worth reading: data on years of service
+Also worth reading: [data on years of service](/sns-affiliate-loop/en/2026/12/18/tenure-wage-data/).
 
 ## References
 

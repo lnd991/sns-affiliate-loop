@@ -40,7 +40,7 @@ Chat is a tool that has both "speed" and "staying power." If notification design
 
 Two weeks in, compare how many items you could retrieve by search against how many you could not. For cases you cannot retrieve, shift to a practice of "keeping at least the key points in text."
 
-For related topics, see designing work communication on a smartphone, how to choose a password management app, and how to choose a task management app.
+For related topics, see [designing work communication on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/), [how to choose a password management app](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/), and [how to choose a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see designing work communication on a smartphone, how to cho
 - Keep important points in text
 - Check after two weeks whether you could find things
 
-Also worth reading: organizing meeting recordings.
+Also worth reading: [organizing meeting recordings](/sns-affiliate-loop/en/2026/12/18/meeting-archive-checklist/).
 
 ## References
 

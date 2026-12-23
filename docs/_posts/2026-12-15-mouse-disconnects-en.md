@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=computer%20mouse&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When the mouse suddenly stops or the cursor jumps far, the first thing to suspect is the connection. Dead batteries, distance to the receiver and Bluetooth dropouts are common causes, and a fault in the mouse itself is considered last. Check in the order of least effort. This article contains affiliate advertising (product links).
+When the mouse suddenly stops or the cursor jumps far, the first thing to suspect is the connection. Dead batteries, distance to the receiver and Bluetooth dropouts are common causes, and a fault in the mouse itself is considered last. Check in the order of least effort.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the mouse cuts out, check in the order of connection and battery, mouse settings, interference and distance, and another PC">

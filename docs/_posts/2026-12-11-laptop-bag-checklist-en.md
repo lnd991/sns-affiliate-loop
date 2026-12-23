@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you choose a bag to match the laptop you carry, first decide the size that fits the machine and whether you will carry it over your shoulder or by hand. For checking the size, see [the laptop checklist](/sns-affiliate-loop/en/2026/12/11/laptop-checklist/); reading it together with [the laptop stand checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/) for how to set the laptop down at your destination makes it easier to narrow down the conditions you need. This article contains affiliate advertising (product links).
+When you choose a bag to match the laptop you carry, first decide the size that fits the machine and whether you will carry it over your shoulder or by hand. For checking the size, see [the laptop checklist](/sns-affiliate-loop/en/2026/12/11/laptop-checklist/); reading it together with [the laptop stand checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/) for how to set the laptop down at your destination makes it easier to narrow down the conditions you need.
 
 ## Before you buy: what to check
 

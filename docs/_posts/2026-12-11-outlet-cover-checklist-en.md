@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In homes with children or pets, you may want to block unused sockets. With an outlet cover, it is easier to choose if you first check whether the shape of the sockets it covers and how easily it opens and closes match your needs. For organizing around power outlets, see [Power strip before you buy](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/); for cable management, see [Cable cover before you buy](/sns-affiliate-loop/en/2026/12/11/cable-cover-checklist/). This article contains affiliate advertising (product links).
+In homes with children or pets, you may want to block unused sockets. With an outlet cover, it is easier to choose if you first check whether the shape of the sockets it covers and how easily it opens and closes match your needs. For organizing around power outlets, see [Power strip before you buy](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/); for cable management, see [Cable cover before you buy](/sns-affiliate-loop/en/2026/12/11/cable-cover-checklist/).
 
 ## What to check before buying
 

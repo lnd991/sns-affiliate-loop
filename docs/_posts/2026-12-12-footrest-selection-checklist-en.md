@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=footrest%20selection&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-When your feet don't reach the floor at your desk and dangle, or your knees feel compressed, you may consider a footrest. If the height or angle is wrong, though, it can put more strain on your back and legs. Start by adjusting your chair height and how you sit, and if needed review your desk setup too. For choosing a chair, see [The home-office chair](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for the desk, [Before buying a desk mat](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); and for the height at your hands, [the keyboard wrist rest pre-purchase check](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/). This article contains affiliate advertising (product links).
+When your feet don't reach the floor at your desk and dangle, or your knees feel compressed, you may consider a footrest. If the height or angle is wrong, though, it can put more strain on your back and legs. Start by adjusting your chair height and how you sit, and if needed review your desk setup too. For choosing a chair, see [The home-office chair](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for the desk, [Before buying a desk mat](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); and for the height at your hands, [the keyboard wrist rest pre-purchase check](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/).
 
 ## What to check before you buy
 

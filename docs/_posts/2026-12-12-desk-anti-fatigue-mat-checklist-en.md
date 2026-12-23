@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti%20fatigue%20mat&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-When your feet bother you during standing work or long desk sessions, you may lay a cushioned mat under your desk. But a mat that is too thick throws off the height balance with the desk, and a slippery one shifts while you work. Before buying, write down your working posture and what is around your feet. For tips on keeping up standing work, see also [Before starting a standing desk habit](/sns-affiliate-loop/en/2026/12/12/standing-desk-habit-checklist/); for the work surface, [Before buying a desk mat](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); and for supporting your feet, [Before choosing a footrest](/sns-affiliate-loop/en/2026/12/12/footrest-selection-checklist/). This article contains affiliate advertising (product links).
+When your feet bother you during standing work or long desk sessions, you may lay a cushioned mat under your desk. But a mat that is too thick throws off the height balance with the desk, and a slippery one shifts while you work. Before buying, write down your working posture and what is around your feet. For tips on keeping up standing work, see also [Before starting a standing desk habit](/sns-affiliate-loop/en/2026/12/12/standing-desk-habit-checklist/); for the work surface, [Before buying a desk mat](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); and for supporting your feet, [Before choosing a footrest](/sns-affiliate-loop/en/2026/12/12/footrest-selection-checklist/).
 
 ## What to check before buying
 

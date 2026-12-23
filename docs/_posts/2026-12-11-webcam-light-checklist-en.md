@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-Before choosing a webcam light, writing down how far the area you want lit reaches and how you will attach it to the camera or monitor makes the check easier. Because the position of your face changes with how you sit, do not assume it fixed; check whether you can test it while actually seated. For checking things around the mount, see [Webcam cover before you buy](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/); for lighting around the screen, see [Monitor light bar before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/). 
+
+Before choosing a webcam light, writing down how far the area you want lit reaches and how you will attach it to the camera or monitor makes the check easier. Because the position of your face changes with how you sit, do not assume it fixed; check whether you can test it while actually seated. For checking things around the mount, see [Webcam cover before you buy](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/); for lighting around the screen, see [Monitor light bar before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/).
 
 ## Before you buy: what to check
 

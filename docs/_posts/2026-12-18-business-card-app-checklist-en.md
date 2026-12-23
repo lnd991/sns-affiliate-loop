@@ -40,7 +40,7 @@ The purpose of card management is not "reading them" but "finding them and being
 
 Two weeks in, count how many follow-ups you made to people you scanned. If it is zero, add a routine of "adding a one-line note on the day of the meeting."
 
-For related tools, see how to choose an OCR and document scanning app, how to choose an expense and household budget app, and designing work communication on a smartphone.
+For related tools, see [how to choose an OCR and document scanning app](/sns-affiliate-loop/en/2026/12/17/ocr-scan-app-checklist/), [how to choose an expense and household budget app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/), and [designing work communication on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose an OCR and document scanning app, how to ch
 - Keep room to migrate with CSV export
 - Check follow-up counts after two weeks
 
-Also worth reading: invoicing tools.
+Also worth reading: [invoicing tools](/sns-affiliate-loop/en/2026/12/18/invoice-tool-checklist/).
 
 ## References
 

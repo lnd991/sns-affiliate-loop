@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you look at a monitor for long periods while working from home, eye strain changes depending on the brightness and direction of the lighting. Too bright or too dark can both put a strain on your eyes, so adjust the lighting to suit the task and the time of day. This article organizes the basic thinking behind desk lighting. This article contains affiliate advertising (product links).
+When you look at a monitor for long periods while working from home, eye strain changes depending on the brightness and direction of the lighting. Too bright or too dark can both put a strain on your eyes, so adjust the lighting to suit the task and the time of day. This article organizes the basic thinking behind desk lighting.
 
 ## Brightness and color temperature
 

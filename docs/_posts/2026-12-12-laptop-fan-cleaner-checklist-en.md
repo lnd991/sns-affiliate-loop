@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-When dust collects in a laptop's vents or fan, it can get louder or the body can heat up more easily. A fan cleaner looks convenient, but depending on the model the reachable area from outside is limited, and depending on how you use it you can damage the fan. Start by sorting out what you want to clean with the [laptop cleaning kit buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-cleaning-kit-checklist/); if scattered dust bothers you, see the [air duster buying checklist](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/); for placement when heat builds up, the [laptop cooling pad buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-cooling-pad-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+When dust collects in a laptop's vents or fan, it can get louder or the body can heat up more easily. A fan cleaner looks convenient, but depending on the model the reachable area from outside is limited, and depending on how you use it you can damage the fan. Start by sorting out what you want to clean with the [laptop cleaning kit buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-cleaning-kit-checklist/); if scattered dust bothers you, see the [air duster buying checklist](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/); for placement when heat builds up, the [laptop cooling pad buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-cooling-pad-checklist/) is also worth a look.
 
 ## Before you buy: what to check
 

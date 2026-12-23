@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, you use tools for contact, meetings, file sharing, and progress management. There are many convenient tools, but if you introduce them without a clear purpose, communication scatters across multiple places. Here we organize the points to check for each purpose. This article contains affiliate advertising (product links).
+When working from home, you use tools for contact, meetings, file sharing, and progress management. There are many convenient tools, but if you introduce them without a clear purpose, communication scatters across multiple places. Here we organize the points to check for each purpose.
 
 ## Video conferencing tools
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to bind documents together for storage, you may consider a binder. Before choosing one, check what documents it will hold and its size. For document storage, see [the document case check before buying](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/), and for upright document storage, see [the file stand check before buying](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/). This article contains affiliate advertising (product links).
+If you want to bind documents together for storage, you may consider a binder. Before choosing one, check what documents it will hold and its size. For document storage, see [the document case check before buying](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/), and for upright document storage, see [the file stand check before buying](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/).
 
 ## Before you buy: what to check
 

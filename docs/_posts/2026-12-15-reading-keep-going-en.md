@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=reading%20keep%20going&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Reading is a habit that's harder to keep than to start. If you can't read in a busy week, you drift away from books. What you need to keep going isn't willpower but a small design you can carry out even on busy days. Here are tips for keeping the amount, time, and records small. This article contains affiliate advertising (product links).
+Reading is a habit that's harder to keep than to start. If you can't read in a busy week, you drift away from books. What you need to keep going isn't willpower but a small design you can carry out even on busy days. Here are tips for keeping the amount, time, and records small.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Tips for keeping reading going, in order: decide a small amount, fix the time, leave one line, review once a week">

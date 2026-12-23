@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&t
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to charge a smartphone or tablet, you may consider a USB-C charger. Before choosing one, check the devices you charge, the cables you need, and outlet placement. For charging on the go, see also the mobile battery pre-purchase check, and for checking your connection setup, see also the [USB-C hub pre-purchase check](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/). This article contains affiliate advertising (product links).
+If you want to charge a smartphone or tablet, you may consider a USB-C charger. Before choosing one, check the devices you charge, the cables you need, and outlet placement. For charging on the go, see also the mobile battery pre-purchase check, and for checking your connection setup, see also the [USB-C hub pre-purchase check](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/).
 
 ## Before you buy: what to check
 

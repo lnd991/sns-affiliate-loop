@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=foreigner%20corporate%20culture%20
 affiliate_advertiser: "Amazon"
 ---
 
-If you work at a Japanese company and feel "the culture does not fit me," it is <u>not a problem of your ability</u>. Seniority-based systems, internal consensus-building (nemawashi), too many meetings, drinking parties — these are customs unique to Japanese companies, and for foreigners they are <u>"unwritten rules" that take time to learn</u>. Rather than forcing yourself to keep fitting in, choosing a path to earn from home without belonging to an organization is one realistic option. This article contains affiliate advertising (product links).
+If you work at a Japanese company and feel "the culture does not fit me," it is <u>not a problem of your ability</u>. Seniority-based systems, internal consensus-building (nemawashi), too many meetings, drinking parties — these are customs unique to Japanese companies, and for foreigners they are <u>"unwritten rules" that take time to learn</u>. Rather than forcing yourself to keep fitting in, choosing a path to earn from home without belonging to an organization is one realistic option.
 
 ## The barrier is not language but "unwritten rules"
 

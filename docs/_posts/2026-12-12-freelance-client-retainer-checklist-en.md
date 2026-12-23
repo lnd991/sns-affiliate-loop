@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20client%20retainer&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-A retainer or monthly ongoing contract lasts for months, unlike a one-off project. If you don't set the scope and limits at the start, requests creep up, hours swell, and the fee stops matching the work. For terms on one-off jobs, see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for confirming payment, [payment terms and payment confirmation](/sns-affiliate-loop/en/2026/12/12/freelance-payment-terms-checklist/); and for estimating time, [A freelancer's capacity plan: what to check first](/sns-affiliate-loop/en/2026/12/12/freelance-capacity-planning-checklist/). This article contains affiliate advertising (product links).
+A retainer or monthly ongoing contract lasts for months, unlike a one-off project. If you don't set the scope and limits at the start, requests creep up, hours swell, and the fee stops matching the work. For terms on one-off jobs, see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for confirming payment, [payment terms and payment confirmation](/sns-affiliate-loop/en/2026/12/12/freelance-payment-terms-checklist/); and for estimating time, [A freelancer's capacity plan: what to check first](/sns-affiliate-loop/en/2026/12/12/freelance-capacity-planning-checklist/).
 
 First, pick the six items out of the contract or proposal one line at a time, and mark the ones that aren't settled. For anything agreed verbally, turn it into bullet points the same day, email it back asking "Is this the right understanding?," and keep the reply as a record.
 

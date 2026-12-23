@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20fixed%20sum%20pens
 affiliate_advertiser: "Amazon"
 ---
 
-Freelancers and sole proprietors pay a flat National Pension premium as Category 1 insured persons. By adding the additional pension premium, you can increase your future basic old-age pension. However, you cannot pay it during periods when you are receiving an exemption, and you need to be careful about how it interacts with iDeCo and other systems. Check the points in order. This article contains affiliate advertising (product links).
+Freelancers and sole proprietors pay a flat National Pension premium as Category 1 insured persons. By adding the additional pension premium, you can increase your future basic old-age pension. However, you cannot pay it during periods when you are receiving an exemption, and you need to be careful about how it interacts with iDeCo and other systems. Check the points in order.
 
 ## 1. Understand how the system works
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=headset%20connection%20drops&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-The sound disappears mid-meeting. Only the mic drops. Every time you wake from sleep, it's disconnected. Even for the same "connection drops," what you look at changes depending on whether it's wired or Bluetooth, and whether it's audio or the mic. Before replacing it, here is how to narrow the cause using how it drops and the connection type as clues. This article contains affiliate advertising (product links).
+The sound disappears mid-meeting. Only the mic drops. Every time you wake from sleep, it's disconnected. Even for the same "connection drops," what you look at changes depending on whether it's wired or Bluetooth, and whether it's audio or the mic. Before replacing it, here is how to narrow the cause using how it drops and the connection type as clues.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Record how it drops, check the connection type, then isolate power saving and drivers, interference and distance, and another device, in that order">

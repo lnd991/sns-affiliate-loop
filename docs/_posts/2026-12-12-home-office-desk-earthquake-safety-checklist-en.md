@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20desk%20earthquake%
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, you spend a lot of time around your desk. During an earthquake, there is danger of injury from falling furniture and objects. The Fire and Disaster Management Agency says wardrobes can fall over at seismic intensity 5 upper, and cites examples where furniture tipped over or scattered in about 60% of rooms. Start by assuming "furniture will always fall" and inspect the area around your desk. This article contains affiliate advertising (product links).
+When you work from home, you spend a lot of time around your desk. During an earthquake, there is danger of injury from falling furniture and objects. The Fire and Disaster Management Agency says wardrobes can fall over at seismic intensity 5 upper, and cites examples where furniture tipped over or scattered in about 60% of rooms. Start by assuming "furniture will always fall" and inspect the area around your desk.
 
 ## 1. Secure tall furniture
 

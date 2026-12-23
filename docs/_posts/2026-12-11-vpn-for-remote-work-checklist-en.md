@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=vpn%20for%20remote%20work&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-When doing remote work from a place other than home, or using public Wi-Fi, it is important to check the communication path. A VPN creates an encrypted communication path between your device and the destination, and deciding how to check things before using it helps you avoid confusion on the spot. Here, I organize the items to check before connecting and how to narrow down problems when trouble occurs. This article contains affiliate advertising (product links).
+When doing remote work from a place other than home, or using public Wi-Fi, it is important to check the communication path. A VPN creates an encrypted communication path between your device and the destination, and deciding how to check things before using it helps you avoid confusion on the spot. Here, I organize the items to check before connecting and how to narrow down problems when trouble occurs.
 
 ## Check the prerequisites for use
 

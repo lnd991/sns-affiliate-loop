@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When charging devices during a power outage or while out, you may consider introducing a portable power station. Before choosing one, it is important to check the devices you will charge and where you will place it. For organising power around your workspace, see Power and outlets for remote work, and for a portable option, see Checking a mobile battery before you buy. This article contains affiliate advertising (product links).
+When charging devices during a power outage or while out, you may consider introducing a portable power station. Before choosing one, it is important to check the devices you will charge and where you will place it. For organising power around your workspace, see Power and outlets for remote work, and for a portable option, see Checking a mobile battery before you buy.
 
 ## What to check before you buy
 

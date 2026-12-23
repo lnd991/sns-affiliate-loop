@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20error%
 affiliate_advertiser: "Amazon"
 ---
 
-If you turn a question you missed straight into a card, you only memorize "the answer is this", and you stumble at the same point next time. When you ask AI to build cards from an error log, the starting point is to hand over not just what you got wrong but why you got it wrong. For the shape of the record, see [the checklist before starting a learning error log](/sns-affiliate-loop/en/2026/12/12/learning-error-log-checklist/); for how to run reviews, see [the checklist before starting a flashcard review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/); and for how to phrase requests, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
+If you turn a question you missed straight into a card, you only memorize "the answer is this", and you stumble at the same point next time. When you ask AI to build cards from an error log, the starting point is to hand over not just what you got wrong but why you got it wrong. For the shape of the record, see [the checklist before starting a learning error log](/sns-affiliate-loop/en/2026/12/12/learning-error-log-checklist/); for how to run reviews, see [the checklist before starting a flashcard review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/); and for how to phrase requests, see [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## Checklist
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Choosing how to send and receive large files ? handing data over safely in remote work"
+title: "Choosing how to send and receive large files – handing data over safely in remote work"
 description: "How to choose file transfer services and sharing methods for heavy data in remote work. Points to check: size limits, retention period, encryption, and the recipient's effort."
 category: apps
 translation_key: large-file-transfer-checklist

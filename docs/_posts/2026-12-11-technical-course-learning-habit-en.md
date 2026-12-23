@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20ha
 affiliate_advertiser: "Amazon"
 ---
 
-When learning with a technical course or correspondence course in between telework tasks, checking the course period and how to work through the materials in advance helps you avoid stopping midway. This article organizes the items to check before enrolling and how to keep records as you continue. For how to structure study time, also see Home-office learning plan. This article contains affiliate advertising (product links).
+When learning with a technical course or correspondence course in between telework tasks, checking the course period and how to work through the materials in advance helps you avoid stopping midway. This article organizes the items to check before enrolling and how to keep records as you continue. For how to structure study time, also see Home-office learning plan.
 
 ## Before you enroll: items to check
 

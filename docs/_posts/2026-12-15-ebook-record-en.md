@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20record&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ebooks are convenient because you can highlight and take notes as you read. But those records pile up inside the store or app, and unlike a paper book they don't stay on your shelf. So that you never wonder "where did that note go?" when you change devices or delete a book, here is how to organize things around three moments: reading, finishing, and looking back. This article contains affiliate advertising (product links).
+Ebooks are convenient because you can highlight and take notes as you read. But those records pile up inside the store or app, and unlike a paper book they don't stay on your shelf. So that you never wonder "where did that note go?" when you change devices or delete a book, here is how to organize things around three moments: reading, finishing, and looking back.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ebook records are kept in order: mark, check sync, export, copy down">

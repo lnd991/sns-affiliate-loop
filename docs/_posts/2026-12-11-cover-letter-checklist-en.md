@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you send documents, a cover letter makes it clear at a glance what you sent. Confirming first that the recipient and the enclosures match reduces mix-ups after sending. For how to wrap documents, see the [envelope before you buy](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/), and for organizing documents before sending, see also the [clear file before you buy](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/). This article contains affiliate advertising (product links).
+When you send documents, a cover letter makes it clear at a glance what you sent. Confirming first that the recipient and the enclosures match reduces mix-ups after sending. For how to wrap documents, see the [envelope before you buy](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/), and for organizing documents before sending, see also the [clear file before you buy](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/).
 
 ## What to check before writing
 

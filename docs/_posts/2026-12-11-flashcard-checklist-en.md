@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Splitting what you want to remember onto small cards makes it easier to carry them and look back at them. With word cards, ease of use changes depending on whether the amount to write on each card and how they are bound are decided. For organizing in a notebook, see also Notebook before you buy; for marking and reviewing, see [Highlighter before you buy](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/). This article contains affiliate advertising (product links).
+Splitting what you want to remember onto small cards makes it easier to carry them and look back at them. With word cards, ease of use changes depending on whether the amount to write on each card and how they are bound are decided. For organizing in a notebook, see also Notebook before you buy; for marking and reviewing, see [Highlighter before you buy](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/).
 
 ## Before you buy: what to check
 

@@ -43,7 +43,7 @@ There are three things to note.
 | Balancing with work | Checking care leave and short-time work systems |
 | Budget plan | Saving and recording for care costs |
 
-For related data, see nursing care and work data, the 35.4% single-household data, and the 31.9% elderly household data.
+For related data, see [nursing care and work data](/sns-affiliate-loop/en/2026/12/17/nursing-care-work-balance-data/), [the 35.4% single-household data](/sns-affiliate-loop/en/2026/12/17/single-household-data/), and [the 31.9% elderly household data](/sns-affiliate-loop/en/2026/12/17/elderly-household-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ For related data, see nursing care and work data, the 35.4% single-household dat
 - Three-generation households are declining, changing the assumptions
 - Plan housing and work first
 
-Also worth reading: cancer screening rates.
+Also worth reading: [cancer screening rates](/sns-affiliate-loop/en/2026/12/18/cancer-screening-rate-data/).
 
 ## References
 

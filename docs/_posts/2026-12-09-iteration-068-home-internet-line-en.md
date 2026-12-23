@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, if your connection goes down, your work stops. If you decide based only on the monthly price shown on comparison sites, the activation date or the actual speed may turn out differently from what you expected. Check the following four points before applying. This article contains affiliate advertising (product links).
+When working from home, if your connection goes down, your work stops. If you decide based only on the monthly price shown on comparison sites, the activation date or the actual speed may turn out differently from what you expected. Check the following four points before applying.
 
 ## 1. Coverage area and building conditions
 

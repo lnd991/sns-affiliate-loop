@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B8K7G5ZQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to protect the cover of a book you carry around, a book cover makes it less likely to get damaged. How easy it is to put on depends on whether the size of the book you are wrapping matches the dimensions of the cover. For a way to read with the book upright, see [Book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/), and for a way to mark where you are reading, see [Page marker before you buy](/sns-affiliate-loop/en/2026/12/11/page-marker-checklist/). This article contains affiliate advertising (product links).
+When you want to protect the cover of a book you carry around, a book cover makes it less likely to get damaged. How easy it is to put on depends on whether the size of the book you are wrapping matches the dimensions of the cover. For a way to read with the book upright, see [Book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/), and for a way to mark where you are reading, see [Page marker before you buy](/sns-affiliate-loop/en/2026/12/11/page-marker-checklist/).
 
 ## Before you buy: what to check
 

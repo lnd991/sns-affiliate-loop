@@ -40,7 +40,7 @@ IPv6 is a connection method that lets you avoid congested IPv4. Evening slowdown
 
 Two weeks after switching, compare evening speeds before and after. If there is no improvement, the cause is likely something other than IPv4 congestion, so move on to Wi-Fi-side measures.
 
-See also: how to read a speed test, dealing with Wi-Fi channel congestion, and data on smartphone-centered internet use.
+See also: [how to read a speed test](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/), [dealing with Wi-Fi channel congestion](/sns-affiliate-loop/en/2026/12/18/wifi-channel-checklist/), and [data on smartphone-centered internet use](/sns-affiliate-loop/en/2026/12/17/smartphone-internet-usage-data/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: how to read a speed test, dealing with Wi-Fi channel congestion, and d
 - Check line and device compatibility
 - Measure the effect by evening speed before and after
 
-Also worth reading: duplicating your line
+Also worth reading: [duplicating your line](/sns-affiliate-loop/en/2026/12/18/backup-internet-checklist/).
 
 ## References
 

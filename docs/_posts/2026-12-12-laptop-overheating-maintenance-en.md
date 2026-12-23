@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-When your laptop gets hot or the fan gets loud, you worry something may have failed. But often the cause is how it is placed, dust, or the apps you are running, and it can frequently be checked from the outside. Here we go through, in order, how to isolate the cause and what care you can safely do. This article contains affiliate advertising (product links).
+When your laptop gets hot or the fan gets loud, you worry something may have failed. But often the cause is how it is placed, dust, or the apps you are running, and it can frequently be checked from the outside. Here we go through, in order, how to isolate the cause and what care you can safely do.
 
 ## First, isolate the cause
 

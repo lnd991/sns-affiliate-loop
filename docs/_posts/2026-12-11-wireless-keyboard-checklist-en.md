@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you do not want to route a keyboard cable, you may consider a wireless keyboard. Before choosing one, check how it connects and where to place it. For adjusting placement, see also the keyboard tray pre-purchase check, and for protecting the keyboard, see also the [keyboard cover pre-purchase check](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/). This article contains affiliate advertising (product links).
+If you do not want to route a keyboard cable, you may consider a wireless keyboard. Before choosing one, check how it connects and where to place it. For adjusting placement, see also the keyboard tray pre-purchase check, and for protecting the keyboard, see also the [keyboard cover pre-purchase check](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/).
 
 ## Before you buy: what to check
 

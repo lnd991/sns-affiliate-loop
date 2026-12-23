@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A drawing template is a tool for passing a writing instrument through holes shaped like circles, triangles, squares, and so on, and tracing the outline along the edge. Writing out the shapes you want to draw first, and testing on paper whether the barrel of the pen you'll use goes through a hole and whether a hole is so large that the line wobbles, makes choosing easier. For tools that measure straight lines and angles, see also [what to check before buying a triangle ruler](/sns-affiliate-loop/en/2026/12/11/triangle-ruler-checklist/) and [what to check before buying a protractor](/sns-affiliate-loop/en/2026/12/11/protractor-checklist/). This article contains affiliate advertising (product links).
+A drawing template is a tool for passing a writing instrument through holes shaped like circles, triangles, squares, and so on, and tracing the outline along the edge. Writing out the shapes you want to draw first, and testing on paper whether the barrel of the pen you'll use goes through a hole and whether a hole is so large that the line wobbles, makes choosing easier. For tools that measure straight lines and angles, see also [what to check before buying a triangle ruler](/sns-affiliate-loop/en/2026/12/11/triangle-ruler-checklist/) and [what to check before buying a protractor](/sns-affiliate-loop/en/2026/12/11/protractor-checklist/).
 
 ## Before you buy: what to check
 

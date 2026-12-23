@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Data on 255.7 people with subjective symptoms ? health realities read from the Comprehensive Survey of Living Conditions"
+title: "Data on 255.7 people with subjective symptoms – health realities read from the Comprehensive Survey of Living Conditions"
 description: "Based on the MHLW 2025 Comprehensive Survey of Living Conditions, we read subjective symptoms (prevalence rate) and mental state: low back pain 111.9, 2.9% scoring 15+, 6.0% in their 30s, and what that means for health management in remote work."
 category: market
 translation_key: health-awareness-data

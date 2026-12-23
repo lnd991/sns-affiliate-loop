@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In rented or older homes, even if there is a LAN jack (network outlet) in the wall, plugging in may not just work. The outlet shape may match while the wiring behind it is disconnected or was used for telephone lines. Start by reading [the notes before drawing your home network diagram](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/) and [the checklist before replacing your router](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/), and write out the devices and line you use on paper; later troubleshooting gets easier. For choosing the cable itself, [the LAN cable pre-purchase check](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+In rented or older homes, even if there is a LAN jack (network outlet) in the wall, plugging in may not just work. The outlet shape may match while the wiring behind it is disconnected or was used for telephone lines. Start by reading [the notes before drawing your home network diagram](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/) and [the checklist before replacing your router](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/), and write out the devices and line you use on paper; later troubleshooting gets easier. For choosing the cable itself, [the LAN cable pre-purchase check](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/) is also worth a look.
 
 ## What to check before using it
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=exam%20restart&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Qualification exam study tends to stop when work, health, and scores that don't rise as hoped pile up. If you think "I'll start over from the beginning" after stopping, you often get stuck again on the same range. This article lays out the steps for restarting after a setback in order: sort the reasons, check official information, and return from a short first step. This article contains affiliate advertising (product links).
+Qualification exam study tends to stop when work, health, and scores that don't rise as hoped pile up. If you think "I'll start over from the beginning" after stopping, you often get stuck again on the same range. This article lays out the steps for restarting after a setback in order: sort the reasons, check official information, and return from a short first step.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Restarting proceeds in order: sort why you stopped, official information, 10-minute restart, fixed slot, records">

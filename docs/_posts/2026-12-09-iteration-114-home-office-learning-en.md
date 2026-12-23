@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Continuing to learn new skills in remote work and side work is a source of growth. However, without a habit of continuing to learn, learning often ends as a short-term effort. This article proposes how to design a continuing learning habit and pursue self-development effectively. This article contains affiliate advertising (product links).
+Continuing to learn new skills in remote work and side work is a source of growth. However, without a habit of continuing to learn, learning often ends as a short-term effort. This article proposes how to design a continuing learning habit and pursue self-development effectively.
 
 ## Learning goals and roadmap
 

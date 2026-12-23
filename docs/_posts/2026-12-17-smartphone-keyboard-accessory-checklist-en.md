@@ -50,7 +50,7 @@ There are three things to note.
 
 After a week of use, check typing speed and how often you mistype. If the keyboard is too small, mistyping increases and you end up slower. Recording battery life weekly also helps you decide when to replace it.
 
-For stands, see the smartphone stand checklist; for posture in your input environment, see desk height and sitting posture safety.
+For stands, see [Smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/); for posture in your input environment, see [Desk height and sitting posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## Summary
 
@@ -58,7 +58,7 @@ For stands, see the smartphone stand checklist; for posture in your input enviro
 - Check the Japanese or US layout and smartphone compatibility before buying
 - After a week of use, check typing speed, mistyping, and battery life before making it your standard
 
-Also worth reading: app combinations for getting work done on a smartphone.
+Also worth reading: [App combinations for running your work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## References
 

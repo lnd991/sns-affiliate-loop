@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20bookkeeping%20routine&
 affiliate_advertiser: "Amazon"
 ---
 
-The reason bookkeeping doesn't last is often not motivation but things you haven't decided. Where to put receipts, when to do what, what to look at when unsure about a category. Deciding these in advance cuts the time you spend stopping to think each time. For handling receipts and documents, see [the freelancer's pre-check for receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/); for deciding categories, [the freelancer's pre-check for categorizing expenses](/sns-affiliate-loop/en/2026/12/12/freelance-expense-categorization-checklist/); and for storing data, [the checklist for electronic storage under the Electronic Bookkeeping Act](/sns-affiliate-loop/en/2026/12/12/electronic-bookkeeping-storage-checklist/). This article contains affiliate advertising (product links).
+The reason bookkeeping doesn't last is often not motivation but things you haven't decided. Where to put receipts, when to do what, what to look at when unsure about a category. Deciding these in advance cuts the time you spend stopping to think each time. For handling receipts and documents, see [the freelancer's pre-check for receipt management](/sns-affiliate-loop/en/2026/12/12/receipt-management-checklist/); for deciding categories, [the freelancer's pre-check for categorizing expenses](/sns-affiliate-loop/en/2026/12/12/freelance-expense-categorization-checklist/); and for storing data, [the checklist for electronic storage under the Electronic Bookkeeping Act](/sns-affiliate-loop/en/2026/12/12/electronic-bookkeeping-storage-checklist/).
 
 ## What to check before you start
 

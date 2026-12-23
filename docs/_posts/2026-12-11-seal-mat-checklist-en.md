@@ -38,7 +38,7 @@ Put a document on the mat and stamp it, then look at whether the impression is m
 - After you start, stamp a document and check whether the impression is missing parts and whether it has shifted
 - If the impression is missing parts, check whether the mat reaches under the document
 
-This article contains affiliate advertising (product links).
+
 
 ## References
 

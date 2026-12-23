@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-When you use a laptop at a desk for hours, its bottom sits flush against the desk and heat tends to build up. A ventilation stand is a tool that lifts the body and creates a path for air, but buying one doesn't guarantee it will cool. It's important to first check where your laptop's exhausts are and decide together with how you'll place it. For the basics of stands, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for products with fans, the [laptop cooling pad buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-cooling-pad-checklist/); if your goal is raising the screen, the [laptop riser buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-riser-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+When you use a laptop at a desk for hours, its bottom sits flush against the desk and heat tends to build up. A ventilation stand is a tool that lifts the body and creates a path for air, but buying one doesn't guarantee it will cool. It's important to first check where your laptop's exhausts are and decide together with how you'll place it. For the basics of stands, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for products with fans, the [laptop cooling pad buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-cooling-pad-checklist/); if your goal is raising the screen, the [laptop riser buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-riser-checklist/) is also worth a look.
 
 ## Before you buy: what to check
 

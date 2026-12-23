@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20wood%20dr
 affiliate_advertiser: "Amazon"
 ---
 
-A wooden monitor riser with drawers raises the screen a little while storing pens, notes, cables, and other small items at hand. You get both the texture of wood and storage, but since the screen sits on top, you need to check the drawer movement and the overall stability separately. First, for judging the wooden riser itself, see the [wooden monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); for the storage dimensions of drawers, see [the guide for monitor riser drawers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/); for height adjustment, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/). This article contains affiliate advertising (product links).
+A wooden monitor riser with drawers raises the screen a little while storing pens, notes, cables, and other small items at hand. You get both the texture of wood and storage, but since the screen sits on top, you need to check the drawer movement and the overall stability separately. First, for judging the wooden riser itself, see the [wooden monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); for the storage dimensions of drawers, see [the guide for monitor riser drawers](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-drawer-checklist/); for height adjustment, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 
 ## What to check before buying
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, you spend long hours looking at a screen, which makes eye fatigue and dryness more likely. Blue-light cutting glasses are one option, but distance from the screen and how you take breaks can matter more. This article organizes methods you can continue without forcing yourself. This article contains affiliate advertising (product links).
+When working from home, you spend long hours looking at a screen, which makes eye fatigue and dryness more likely. Blue-light cutting glasses are one option, but distance from the screen and how you take breaks can matter more. This article organizes methods you can continue without forcing yourself.
 
 ## How to choose blue-light cutting glasses
 

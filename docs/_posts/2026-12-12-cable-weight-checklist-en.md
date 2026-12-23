@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When cables slip off the back of the monitor or the edge of the desk, or the wiring moves every time you pull out your chair, placing cable weights can hold them in place. They look simple because they are small weights, but they don't work well if they don't match the cable thickness or count, and if they are too heavy they can leave marks on the desk. For bundling cables, see the [cable ties buying checklist](/sns-affiliate-loop/en/2026/12/12/cable-ties-checklist/); for storage around the desk, the desk cable box buying checklist; for fixing methods, see the [cable holder buying checklist](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/). This article contains affiliate advertising (product links).
+When cables slip off the back of the monitor or the edge of the desk, or the wiring moves every time you pull out your chair, placing cable weights can hold them in place. They look simple because they are small weights, but they don't work well if they don't match the cable thickness or count, and if they are too heavy they can leave marks on the desk. For bundling cables, see the [cable ties buying checklist](/sns-affiliate-loop/en/2026/12/12/cable-ties-checklist/); for storage around the desk, the desk cable box buying checklist; for fixing methods, see the [cable holder buying checklist](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/).
 
 ## What to check before buying
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6Y6TVH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you are considering an external DVD drive, it is important to check in advance the types of discs you will read and how you will connect it. For preparing the connection, see also [USB flash drive before you buy](/sns-affiliate-loop/en/2026/12/11/usb-memory-checklist/); for organizing what you read, see [SD card reader before you buy](/sns-affiliate-loop/en/2026/12/11/sd-card-reader-checklist/). This article contains affiliate advertising (product links).
+If you are considering an external DVD drive, it is important to check in advance the types of discs you will read and how you will connect it. For preparing the connection, see also [USB flash drive before you buy](/sns-affiliate-loop/en/2026/12/11/usb-memory-checklist/); for organizing what you read, see [SD card reader before you buy](/sns-affiliate-loop/en/2026/12/11/sd-card-reader-checklist/).
 
 ## Before you buy: what to check
 

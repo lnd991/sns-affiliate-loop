@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-If business cards contain errors in the printed information or deficiencies in the print-ready data, they will need to be remade. Deciding what to check before ordering makes proofing and delivery-date management easier. The ordering procedure for printed items is also covered in [Steps for checking business New Year card printing](/sns-affiliate-loop/en/2026/12/11/business-new-year-card-printing/). This article contains affiliate advertising (product links).
+If business cards contain errors in the printed information or deficiencies in the print-ready data, they will need to be remade. Deciding what to check before ordering makes proofing and delivery-date management easier. The ordering procedure for printed items is also covered in [Steps for checking business New Year card printing](/sns-affiliate-loop/en/2026/12/11/business-new-year-card-printing/).
 
 ## Items to check before ordering
 

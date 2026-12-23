@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=foot%20massager&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Between stretches of desk work, you may feel like using a foot massager to relax and loosen your feet. But the space under a desk is tight, with constraints like outlet positions, chair movement, and operating noise. Checking before you buy or start using one whether it fits comfortably in your work setup reduces trouble later. If you are sorting out the space at your feet, see also [Before buying a footrest](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/) and [Before buying a foot warmer](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/). This article contains affiliate advertising (product links).
+Between stretches of desk work, you may feel like using a foot massager to relax and loosen your feet. But the space under a desk is tight, with constraints like outlet positions, chair movement, and operating noise. Checking before you buy or start using one whether it fits comfortably in your work setup reduces trouble later. If you are sorting out the space at your feet, see also [Before buying a footrest](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/) and [Before buying a foot warmer](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/).
 
 Note that a foot massager is a device for relaxation that loosens muscle stiffness. It is not intended for treatment, so this article avoids any wording that guarantees effects. If your feet hurt, stop using it and consult a doctor.
 

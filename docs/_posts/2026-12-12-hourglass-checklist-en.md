@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=hourglass&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When deciding how many minutes each focus interval should be, using the time it takes an hourglass's sand to run out as a guide lets you see the remaining time through the falling sand rather than a number. An hourglass uses no battery and makes no sound, and flipping it repeats the same length, so a single one on your desk becomes a signal for your intervals. For tuning your work environment, see [digital detox for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-137-home-office-digital-detox/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This article contains affiliate advertising (product links).
+When deciding how many minutes each focus interval should be, using the time it takes an hourglass's sand to run out as a guide lets you see the remaining time through the falling sand rather than a number. An hourglass uses no battery and makes no sound, and flipping it repeats the same length, so a single one on your desk becomes a signal for your intervals. For tuning your work environment, see [digital detox for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-137-home-office-digital-detox/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Before you buy: what to check
 

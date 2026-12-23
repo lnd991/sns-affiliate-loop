@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=document%20scanner%20app&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-When digitizing work documents with a smartphone or PC, choosing an app just for convenience can cause trouble later with save formats or where you share them. A document scanner app is a tool that determines the flow not only of scanning but of saving, searching, sharing, and deleting. Writing out the documents you handle and where they're submitted before buying makes it easier to narrow down the features you need. This article contains affiliate advertising (product links).
+When digitizing work documents with a smartphone or PC, choosing an app just for convenience can cause trouble later with save formats or where you share them. A document scanner app is a tool that determines the flow not only of scanning but of saving, searching, sharing, and deleting. Writing out the documents you handle and where they're submitted before buying makes it easier to narrow down the features you need.
 
 If you want to organize where scanned data is stored first, see [the scanner checklist](/sns-affiliate-loop/en/2026/12/11/scanner-checklist/); for how to think about storage destinations, see [the home NAS backup checklist](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/); and for connection devices, see [the USB-C hub checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/).
 

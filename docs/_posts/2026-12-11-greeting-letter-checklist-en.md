@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A greeting letter is a document that sends a short message of seasonal words and respect for the recipient. Before you start writing, deciding what you will write and when you will send it helps the wording and the timing match. For how to put the wording together, see also the thank-you letter pre-send checklist, and for the elements of a notice, the notice letter pre-send checklist. This article contains affiliate advertising (product links).
+A greeting letter is a document that sends a short message of seasonal words and respect for the recipient. Before you start writing, deciding what you will write and when you will send it helps the wording and the timing match. For how to put the wording together, see also the thank-you letter pre-send checklist, and for the elements of a notice, the notice letter pre-send checklist.
 
 ## Before you write: what to check
 

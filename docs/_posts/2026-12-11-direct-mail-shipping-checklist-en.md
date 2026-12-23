@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-When sending invitation letters and similar items in bulk, you may outsource the shipping work. Before placing an order, it is important to decide the type of mail pieces, how address data will be handled, and the shipping timing. For invitations by email, see [the checks before using mail delivery](/sns-affiliate-loop/en/2026/12/11/mail-delivery-checklist/), and for storing and shipping products, see [the checks before using a logistics warehouse](/sns-affiliate-loop/en/2026/12/11/logistics-warehouse-checklist/). This article contains affiliate advertising (product links).
+When sending invitation letters and similar items in bulk, you may outsource the shipping work. Before placing an order, it is important to decide the type of mail pieces, how address data will be handled, and the shipping timing. For invitations by email, see [the checks before using mail delivery](/sns-affiliate-loop/en/2026/12/11/mail-delivery-checklist/), and for storing and shipping products, see [the checks before using a logistics warehouse](/sns-affiliate-loop/en/2026/12/11/logistics-warehouse-checklist/).
 
 ## Before ordering: what to check
 

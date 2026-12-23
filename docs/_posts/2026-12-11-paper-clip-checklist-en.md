@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you bundle a thin stack of documents, you may consider getting paper clips. Before choosing, it helps to check the shape types and how many sheets you'll fasten. For larger clips, see [Binder clip before you buy](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/); for storing clips, see [Clip case before you buy](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/). This article contains affiliate advertising (product links).
+When you bundle a thin stack of documents, you may consider getting paper clips. Before choosing, it helps to check the shape types and how many sheets you'll fasten. For larger clips, see [Binder clip before you buy](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/); for storing clips, see [Clip case before you buy](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you come across a kanji you cannot read or a word whose meaning is unclear, a Japanese dictionary lets you search by following the page with your finger. If you write down the words you want to look up first and decide whether you will search in gojuon order or by kanji radical, you will not hesitate when choosing. If you want to cover similar uses at hand, see [the electronic dictionary checklist](/sns-affiliate-loop/en/2026/12/11/electronic-dictionary-checklist/); if you want clues for finding words, see [the index tab checklist](/sns-affiliate-loop/en/2026/12/11/index-tab-checklist/) as well. This article contains affiliate advertising (product links).
+When you come across a kanji you cannot read or a word whose meaning is unclear, a Japanese dictionary lets you search by following the page with your finger. If you write down the words you want to look up first and decide whether you will search in gojuon order or by kanji radical, you will not hesitate when choosing. If you want to cover similar uses at hand, see [the electronic dictionary checklist](/sns-affiliate-loop/en/2026/12/11/electronic-dictionary-checklist/); if you want clues for finding words, see [the index tab checklist](/sns-affiliate-loop/en/2026/12/11/index-tab-checklist/) as well.
 
 ## Before you buy: what to check
 

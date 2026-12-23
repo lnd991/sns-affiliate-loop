@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=privacy%20filter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, customer information and chat content displayed on your screen may come into view of family members or visitors. A privacy filter makes the screen visible from directly in front but hard to see from an angle. However, a filter alone cannot prevent information leaks. This article sets out how to choose one, together with other measures. This article contains affiliate advertising (product links).
+When working from home, customer information and chat content displayed on your screen may come into view of family members or visitors. A privacy filter makes the screen visible from directly in front but hard to see from an angle. However, a filter alone cannot prevent information leaks. This article sets out how to choose one, together with other measures.
 
 ## How to choose a filter
 

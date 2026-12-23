@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armrest%20adjust&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-An armrest is where your arms rest, but too high and your shoulders shrug, too low and it does nothing. Adjust it in relation to the seat height and desk height, and judge by whether your arms can relax when you actually sit and rest them. Checking by feel while seated is more practical than matching numbers. This article contains affiliate advertising (product links).
+An armrest is where your arms rest, but too high and your shoulders shrug, too low and it does nothing. Adjust it in relation to the seat height and desk height, and judge by whether your arms can relax when you actually sit and rest them. Checking by feel while seated is more practical than matching numbers.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Adjust the armrest in order: height, width, front-back, seat and desk coordination">

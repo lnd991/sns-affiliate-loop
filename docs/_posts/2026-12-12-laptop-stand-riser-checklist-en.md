@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-Even when you use a laptop stand, the screen height may not match your chair or desk, leaving you looking down. Height-adjustment parts are components you add to a stand to fine-tune its height, but they can't be attached to every stand. For choosing the stand itself, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for balancing the screen and your hands, the [laptop riser buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-riser-checklist/) is also worth a look. Checking the six points before buying reduces the chance of finding out after it arrives that it can't be attached. This article contains affiliate advertising (product links).
+Even when you use a laptop stand, the screen height may not match your chair or desk, leaving you looking down. Height-adjustment parts are components you add to a stand to fine-tune its height, but they can't be attached to every stand. For choosing the stand itself, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for balancing the screen and your hands, the [laptop riser buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-riser-checklist/) is also worth a look. Checking the six points before buying reduces the chance of finding out after it arrives that it can't be attached.
 
 ## Before you buy: what to check
 

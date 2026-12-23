@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organizer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When pens, sticky notes, clips, cables, and so on scatter across your desk, it adds a step before you can start work. An organizer tray is a tool for gathering such small items, but after buying you often end up with "it doesn't fit," "there's nowhere to put it," or "it gets cluttered again right away." Deciding beforehand what goes where reduces the chance of choosing wrong. This article contains affiliate advertising (product links).
+When pens, sticky notes, clips, cables, and so on scatter across your desk, it adds a step before you can start work. An organizer tray is a tool for gathering such small items, but after buying you often end up with "it doesn't fit," "there's nowhere to put it," or "it gets cluttered again right away." Deciding beforehand what goes where reduces the chance of choosing wrong.
 
 First, take everything you want to put on the tray out onto the desk, sort it by type, and count the compartments you need.
 

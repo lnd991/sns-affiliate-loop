@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you cover your keyboard when you are not using it, you may consider a keyboard cover. Before choosing one, it is important to check its size and how it is fitted. For choosing input devices, see Home office input devices; for arrangement on the desk, see Home office desk organization. This article contains affiliate advertising (product links).
+If you cover your keyboard when you are not using it, you may consider a keyboard cover. Before choosing one, it is important to check its size and how it is fitted. For choosing input devices, see Home office input devices; for arrangement on the desk, see Home office desk organization.
 
 ## Before you buy: what to check
 

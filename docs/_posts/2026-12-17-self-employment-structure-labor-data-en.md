@@ -53,7 +53,7 @@ Over ten years, employees increased by about 6 million while the self-employed f
 | Procedures | Whether you need a business opening notification, blue-return approval application, etc. |
 | Tax filing | Timing of the tax return and applicable deductions |
 
-The steps for opening a business and preparing taxes are summarized in [A freelancer's annual tax schedule](/sns-affiliate-loop/en/2026/12/12/freelance-annual-tax-schedule/); market data on business openings and closures is in the startup and closure rate data; and how to read demand by employment type is in the data on non-regular employment and work-from-home demand.
+The steps for opening a business and preparing taxes are summarized in [A freelancer's annual tax schedule](/sns-affiliate-loop/en/2026/12/12/freelance-annual-tax-schedule/); market data on business openings and closures is in [Startup and closure rate data](/sns-affiliate-loop/en/2026/12/17/startup-closure-rate-data/); and how to read demand by employment type is in [Demand for remote work seen in non-regular employment data](/sns-affiliate-loop/en/2026/12/16/nonregular-employment-wfh-data/).
 
 ## Summary
 

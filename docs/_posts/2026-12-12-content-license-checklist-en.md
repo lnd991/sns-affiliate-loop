@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=content%20license&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Images and text are easy to find through search results and download pages. But being able to see or download something is different from being allowed to use it in your own documents or on your site. Before using it, open the distributor's terms and licence and check the conditions on purpose, modification, and credit; that reduces replacements and apologies after publishing. If you use material in videos or thumbnails, see also Before making a video thumbnail; and if your work involves receiving material from a client, [A freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/). This article contains affiliate advertising (product links).
+Images and text are easy to find through search results and download pages. But being able to see or download something is different from being allowed to use it in your own documents or on your site. Before using it, open the distributor's terms and licence and check the conditions on purpose, modification, and credit; that reduces replacements and apologies after publishing. If you use material in videos or thumbnails, see also Before making a video thumbnail; and if your work involves receiving material from a client, [A freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/).
 
 ## What to check before using material
 

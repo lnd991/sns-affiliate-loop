@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawer%20stuck&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When a drawer catches, pulling harder right away backfires. Often something inside is simply jammed, and sometimes a dirty rail or a loose screw is the cause. Check the contents as far as the drawer opens, and narrow down the cause in a sensible order. This article contains affiliate advertising (product links).
+When a drawer catches, pulling harder right away backfires. Often something inside is simply jammed, and sometimes a dirty rail or a loose screw is the cause. Check the contents as far as the drawer opens, and narrow down the cause in a sensible order.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a desk drawer, check contents, rail, screws, and the tilt of the body in that order">

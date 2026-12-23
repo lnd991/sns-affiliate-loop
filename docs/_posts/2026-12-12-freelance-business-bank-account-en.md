@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business%20bank%20acco
 affiliate_advertiser: "Amazon"
 ---
 
-When you start out as a freelancer or sole proprietor, you wonder, "Do I need a business account?" and "Can I use my trade name as the account name?" The short answer is that sole proprietors are not required to open a business account. However, if revenue and living expenses mix in the same account, bookkeeping and cash-flow tracking get harder. MUFG Bank likewise says there is no legal obligation to separate them, but notes that once you connect an accounting app, even personal deposits and withdrawals enter your books, requiring "owner loan" and "owner withdrawal" entries. This article contains affiliate advertising (product links).
+When you start out as a freelancer or sole proprietor, you wonder, "Do I need a business account?" and "Can I use my trade name as the account name?" The short answer is that sole proprietors are not required to open a business account. However, if revenue and living expenses mix in the same account, bookkeeping and cash-flow tracking get harder. MUFG Bank likewise says there is no legal obligation to separate them, but notes that once you connect an accounting app, even personal deposits and withdrawals enter your books, requiring "owner loan" and "owner withdrawal" entries.
 
 ## What a trade-name account lets you do
 

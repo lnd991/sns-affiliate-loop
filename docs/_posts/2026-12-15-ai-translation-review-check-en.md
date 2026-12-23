@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20review%20check&
 affiliate_advertiser: "Amazon"
 ---
 
-AI translation can produce a fast first draft, but in contracts and notices, terminology slips and mistaken subjects stay in place. Rather than judging by fluency alone, put the translation side by side with the source and check whether the meaning is inverted and whether the terminology is consistent. Splitting the text into short sentences and comparing them makes mistakes easier to notice. This article contains affiliate advertising (product links).
+AI translation can produce a fast first draft, but in contracts and notices, terminology slips and mistaken subjects stay in place. Rather than judging by fluency alone, put the translation side by side with the source and check whether the meaning is inverted and whether the terminology is consistent. Splitting the text into short sentences and comparing them makes mistakes easier to notice.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Translation review proceeds in order: split the source, align terminology, check numbers, read aloud">

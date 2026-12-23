@@ -40,7 +40,7 @@ Most order trouble is decided by "insufficient checking before accepting." Check
 
 After adopting this, prepare a standard phrase for declining (for example, "I will pass this time because it overlaps with other work"). Deciding your criteria for declining in advance raises the quality of the jobs you take.
 
-For related topics, see your first step into crowdsourcing, building a portfolio on a smartphone, and how to raise your rates.
+For related topics, see [your first step into crowdsourcing](/sns-affiliate-loop/en/2026/12/17/crowdsourcing-first-step-checklist/), [building a portfolio on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-portfolio-checklist/), and [how to raise your rates](/sns-affiliate-loop/en/2026/12/18/rate-raise-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see your first step into crowdsourcing, building a portfolio
 - Define the scope of revisions before accepting
 - Have a standard decline message ready
 
-Also worth reading: how to raise your rates.
+Also worth reading: [how to raise your rates](/sns-affiliate-loop/en/2026/12/18/rate-raise-checklist/).
 
 ## References
 

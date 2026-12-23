@@ -50,7 +50,7 @@ There are three things to note.
 
 After a month, record the amount you actually cashed out and the time it took. In most cases the hourly equivalent is a low number. After that, judge "whether it is worth continuing" by opportunity cost. If you can only use spare minutes, it works well enough, but if you have time to focus, moving to another type is also a reasonable decision.
 
-For where the whole category fits, see the types of smartphone side work and how to choose one; for taxes, see the smartphone side-work tax primer.
+For where the whole category fits, see [Types of side work you can start on a smartphone and how to choose one](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/); for taxes, see [A tax primer for smartphone side work](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-tax-checklist/).
 
 ## Summary
 
@@ -58,7 +58,7 @@ For where the whole category fits, see the types of smartphone side work and how
 - Check the minimum cash-out amount and fees first
 - Record the hourly equivalent monthly and decide whether to continue from an opportunity-cost perspective
 
-Also worth reading: your first step into crowdsourcing.
+Also worth reading: [The first step in crowdsourcing](/sns-affiliate-loop/en/2026/12/17/crowdsourcing-first-step-checklist/).
 
 ## References
 

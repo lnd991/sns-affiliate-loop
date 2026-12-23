@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you use headphones at your desk, you may consider a headphone stand. Before choosing one, check its placement and size. For handling headphones, see the article on choosing a headset for working from home, and for equipment around your desk, see [the PC speaker checklist](/sns-affiliate-loop/en/2026/12/11/pc-speaker-checklist/). This article contains affiliate advertising (product links).
+If you use headphones at your desk, you may consider a headphone stand. Before choosing one, check its placement and size. For handling headphones, see the article on choosing a headset for working from home, and for equipment around your desk, see [the PC speaker checklist](/sns-affiliate-loop/en/2026/12/11/pc-speaker-checklist/).
 
 ## Items to check before you buy
 

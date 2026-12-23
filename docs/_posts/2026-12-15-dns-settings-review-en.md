@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=dns%20settings%20review&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Switching lines, replacing the router, adding a work device. Around occasions like these, DNS settings alone can be left stale. The point of a review is not to install a "faster setting" but to understand what is set where now, and to reduce unexplained overrides. The premise is to make it possible to revert before you change anything. This article contains affiliate advertising (product links).
+Switching lines, replacing the router, adding a work device. Around occasions like these, DNS settings alone can be left stale. The point of a review is not to install a "faster setting" but to understand what is set where now, and to reduce unexplained overrides. The premise is to make it possible to revert before you change anything.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Reviewing DNS settings goes in the order: record, check the current state, priority items, change one at a time, verify and record">

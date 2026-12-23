@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When you want to put your schedule, deadline notes, business cards, or reference materials up on the wall, a pin board is a tool for gathering that information where you can see it. If you buy without deciding how to mount it, though, you'll run into problems like "I can't put holes in the wall," "the pins fall out," or "it blocks my view." Deciding where it goes and how it will be fixed before you buy reduces the chance of choosing wrong.
 
-Because a pin board goes on the wall, the points to check differ from small items that sit on the desk, like [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). Also, while [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) is about protecting the desktop surface, a pin board uses the space on the wall side, so choose with that in mind. If you're considering a wall-mounted planner, comparing it with a calendar board also helps clarify what you need. This article contains affiliate advertising (product links).
+Because a pin board goes on the wall, the points to check differ from small items that sit on the desk, like [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). Also, while [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) is about protecting the desktop surface, a pin board uses the space on the wall side, so choose with that in mind. If you're considering a wall-mounted planner, comparing it with a calendar board also helps clarify what you need.
 
 ## What to check before you buy
 

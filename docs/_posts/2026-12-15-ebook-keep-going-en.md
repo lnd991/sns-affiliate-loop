@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20keep%20going&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Ebooks are easy to buy, but once you start reading, small stumbling blocks tend to stop you: "I lost my place", "the text is hard to read", "the position is different on another device". Even without a paper bookmark, tidying up the app's settings and records makes it easier to continue. Here we organize the order to review. This article contains affiliate advertising (product links).
+Ebooks are easy to buy, but once you start reading, small stumbling blocks tend to stop you: "I lost my place", "the text is hard to read", "the position is different on another device". Even without a paper bookmark, tidying up the app's settings and records makes it easier to continue. Here we organize the order to review.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="To keep up with ebooks, review in the order: narrow the device, adjust display, check sync, leave one line">

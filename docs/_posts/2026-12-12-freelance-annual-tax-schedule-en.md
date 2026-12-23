@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20annual%20tax%20schedul
 affiliate_advertiser: "Amazon"
 ---
 
-For tax matters as a freelancer or side jobber, concentrating only on filing season makes it easy to miss notices and payments. It helps to see the year as a repeating cycle of "record → check notices → file and pay" and to put each step in your monthly schedule. For decisions about whether rules apply and how much you owe, check with a tax office, a tax accountant, or another professional. This article contains affiliate advertising (product links).
+For tax matters as a freelancer or side jobber, concentrating only on filing season makes it easy to miss notices and payments. It helps to see the year as a repeating cycle of "record → check notices → file and pay" and to put each step in your monthly schedule. For decisions about whether rules apply and how much you owe, check with a tax office, a tax accountant, or another professional.
 
 ## The year at a glance, month by month
 

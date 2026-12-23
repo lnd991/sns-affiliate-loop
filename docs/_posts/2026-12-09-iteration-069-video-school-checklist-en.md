@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20school&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-There are many ways to learn video editing, including self-study, books, online courses, and schools. Courses are prone to disputes over cancellation and refunds after enrollment, so decide what to check before pressing the enrollment button. This article contains affiliate advertising (product links).
+There are many ways to learn video editing, including self-study, books, online courses, and schools. Courses are prone to disputes over cancellation and refunds after enrollment, so decide what to check before pressing the enrollment button.
 
 ## 1. Disclosures required by law
 

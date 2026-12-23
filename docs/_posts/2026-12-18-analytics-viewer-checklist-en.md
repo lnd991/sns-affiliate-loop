@@ -40,7 +40,7 @@ Analytics takes away working time the more often you look. Choose a tool that na
 
 Two weeks in, measure the time it takes to check. If it is under five minutes, the setup is appropriate. If it has grown, narrow the metrics further.
 
-For related tools, see how to choose a time tracker, how to choose a task management app, and how to choose automation tools for routine work.
+For related tools, see [how to choose a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/), [how to choose a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), and [how to choose automation tools for routine work](/sns-affiliate-loop/en/2026/12/17/work-automation-tools-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose a time tracker, how to choose a task manage
 - Configure it to notify only changes
 - Measure checking time after two weeks
 
-Also worth reading: social media scheduling tools.
+Also worth reading: [social media scheduling tools](/sns-affiliate-loop/en/2026/12/18/sns-scheduler-checklist/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-A template isn't just a convenient form to fill in and send. Deciding in advance what you change every time and what stays fixed reduces wrong addressees, missing subjects, and forgotten attachments. Emails also serve as a record of your exchanges, so it's worth making them easy to reread before sending. For checking documents before sending, see the [contract checklist](/sns-affiliate-loop/en/2026/12/11/contract-checklist/); for how to build a quote template, the freelance quote template checklist is also worth a look. This article contains affiliate advertising (product links).
+A template isn't just a convenient form to fill in and send. Deciding in advance what you change every time and what stays fixed reduces wrong addressees, missing subjects, and forgotten attachments. Emails also serve as a record of your exchanges, so it's worth making them easy to reread before sending. For checking documents before sending, see the [contract checklist](/sns-affiliate-loop/en/2026/12/11/contract-checklist/); for how to build a quote template, the freelance quote template checklist is also worth a look.
 
 First, write out the situations where you will use templates. First requests, replies, reminders, and thank-yous each need slightly different information and tone. Reusing one template for everything makes the closing and the request mismatch, so decide how many variants you need per situation before organizing the items.
 

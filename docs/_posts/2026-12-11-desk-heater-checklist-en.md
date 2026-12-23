@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-With a desk heater, deciding where to put it and how to supply power before you choose saves you trouble when setting it up after it arrives. Measure the space for your feet and the position of the outlet, and also check the temperature settings and how the timer works in the product information. If you want to adjust how you rest your feet, see the [footrest before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); if you want to compare ways to warm your feet, see the [foot warmer before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/). This article contains affiliate advertising (product links).
+With a desk heater, deciding where to put it and how to supply power before you choose saves you trouble when setting it up after it arrives. Measure the space for your feet and the position of the outlet, and also check the temperature settings and how the timer works in the product information. If you want to adjust how you rest your feet, see the [footrest before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); if you want to compare ways to warm your feet, see the [foot warmer before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/foot-warmer-checklist/).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=note%20before%20start&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-You try to take notes and your hand stops within the first few minutes. You hesitate over what to write, agonize over choosing tools, and never read what you wrote again. These stumbling blocks can be prevented not after you start writing but by settling fewer decisions beforehand. Here we organize the items to check before starting notes for learning. This article contains affiliate advertising (product links).
+You try to take notes and your hand stops within the first few minutes. You hesitate over what to write, agonize over choosing tools, and never read what you wrote again. These stumbling blocks can be prevented not after you start writing but by settling fewer decisions beforehand. Here we organize the items to check before starting notes for learning.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Before starting notes, check in the order of purpose, scope, tools, and reviewing">

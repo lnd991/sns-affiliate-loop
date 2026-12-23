@@ -50,7 +50,7 @@ There are three things to note.
 
 Two weeks in, check whether input is complete on the smartphone alone. If tasks appear that can only be done on a PC, design things so those tasks are gathered into "PC time." A good habit is reviewing once a month whether the four roles have become scattered.
 
-For choosing each role, see the guides to choosing a task management app, choosing free cloud storage, and choosing a meeting transcription app.
+For choosing each role, see [Choosing a free task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [Choosing among free cloud storage services](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/), and [Choosing meeting note and transcription apps](/sns-affiliate-loop/en/2026/12/16/meeting-transcription-apps-checklist/).
 
 ## Summary
 
@@ -58,7 +58,7 @@ For choosing each role, see the guides to choosing a task management app, choosi
 - Decide the PC exit and sync directions first
 - Check completeness every two weeks and review scatter monthly
 
-Also worth reading: designing relearning on a smartphone.
+Also worth reading: [Designing your relearning on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/).
 
 ## References
 

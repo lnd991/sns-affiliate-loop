@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-iDeCo (the individual defined contribution pension) is a system where you build up your own retirement funds and invest them yourself. Freelancers and sole proprietors can end up with thin retirement savings on the National Pension alone, so it's one option. However, in principle the money you put in can't be withdrawn until 60. Before starting, check the following. This article contains affiliate advertising (product links).
+iDeCo (the individual defined contribution pension) is a system where you build up your own retirement funds and invest them yourself. Freelancers and sole proprietors can end up with thin retirement savings on the National Pension alone, so it's one option. However, in principle the money you put in can't be withdrawn until 60. Before starting, check the following.
 
 ## 1. Understand the basics
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20start%20foreigner&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Freelancing is the clearest option for earning from home without conforming to Japanese corporate culture. But for foreigners there is a Japan-specific checkpoint: residence status. This article organizes, in order, the flow from going independent to your first project and your final tax return. This article contains affiliate advertising (product links).
+Freelancing is the clearest option for earning from home without conforming to Japanese corporate culture. But for foreigners there is a Japan-specific checkpoint: residence status. This article organizes, in order, the flow from going independent to your first project and your final tax return.
 
 ## 0. Checking residence status comes first
 

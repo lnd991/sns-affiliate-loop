@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20listening%20habit&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-English audio reaches your ears even if you just let it play, but if you start without deciding what you want to be able to hear, you end up switching materials again and again and can't tell whether you're improving. For practicing out loud, see [the English shadowing pre-start check](/sns-affiliate-loop/en/2026/12/12/english-shadowing-checklist/); to increase chances to talk with people, [tips for keeping up online English conversation](/sns-affiliate-loop/en/2026/12/11/online-english-conversation-habit/); and for an overall study plan, [how to approach qualification study](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/). This article contains affiliate advertising (product links).
+English audio reaches your ears even if you just let it play, but if you start without deciding what you want to be able to hear, you end up switching materials again and again and can't tell whether you're improving. For practicing out loud, see [the English shadowing pre-start check](/sns-affiliate-loop/en/2026/12/12/english-shadowing-checklist/); to increase chances to talk with people, [tips for keeping up online English conversation](/sns-affiliate-loop/en/2026/12/11/online-english-conversation-habit/); and for an overall study plan, [how to approach qualification study](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/).
 
 Listening isn't just choosing material and playing it; it's easier to keep going if you decide up front what state counts as the goal and what you do when you can't make something out. Before starting, write down the following items.
 

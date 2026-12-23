@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-AI organizes the causes of mistakes plausibly, but with too little information it tends toward safe answers like "careless mistake." Before asking for analysis, shape your records with the [error log checklist](/sns-affiliate-loop/en/2026/12/12/learning-error-log-checklist/), and remember the "do not hand it over wholesale" attitude from the [AI study assistant checklist](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). Since mistaken assumptions can be the cause, also doubt your own understanding, as in the [checklist for sorting out common misconceptions about flashcard study](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-misconception-checklist/). This article contains affiliate advertising (product links).
+AI organizes the causes of mistakes plausibly, but with too little information it tends toward safe answers like "careless mistake." Before asking for analysis, shape your records with the [error log checklist](/sns-affiliate-loop/en/2026/12/12/learning-error-log-checklist/), and remember the "do not hand it over wholesale" attitude from the [AI study assistant checklist](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). Since mistaken assumptions can be the cause, also doubt your own understanding, as in the [checklist for sorting out common misconceptions about flashcard study](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-misconception-checklist/).
 
 ## Check items
 

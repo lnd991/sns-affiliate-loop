@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20electricity%20cost
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, commuting decreases, but you use PCs, monitors, lighting, and air conditioning at home for long hours, so electricity costs tend to rise. This article organizes the order for reviewing costs while recording numbers, rather than saving power by feel. It is not an article about enduring heat or cold. It is a checklist for reducing waste while keeping safety and comfort. This article contains affiliate advertising (product links).
+When you work from home, commuting decreases, but you use PCs, monitors, lighting, and air conditioning at home for long hours, so electricity costs tend to rise. This article organizes the order for reviewing costs while recording numbers, rather than saving power by feel. It is not an article about enduring heat or cold. It is a checklist for reducing waste while keeping safety and comfort.
 
 ## 1. First record one month
 

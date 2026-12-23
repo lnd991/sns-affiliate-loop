@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 If the mouse doesn't move steadily, your aim drifts during fine operations. With a mouse pad, the feel depends on whether the surface material and the non-slip backing suit your desk. For arranging things on the desk, see the [desk mat check before buying](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for choosing input devices, [Mice and keyboards for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/) is also helpful.
 

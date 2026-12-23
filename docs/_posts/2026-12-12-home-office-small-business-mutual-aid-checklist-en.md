@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20small%20business%2
 affiliate_advertiser: "Amazon"
 ---
 
-Small Business Mutual Aid is a savings-based retirement benefit system for managers and officers of small businesses and sole proprietors, run by the Organization for Small & Medium Enterprises and Regional Innovation (SMRJ) ([SMRJ: Overview of the system](https://www.smrj.go.jp/kyosai/skyosai/features/index.html)). Freelancers have no company retirement allowance, so it can be one way to prepare funds for old age or for closing the business yourself. Before deciding to join, check in the following order. This article contains affiliate advertising (product links).
+Small Business Mutual Aid is a savings-based retirement benefit system for managers and officers of small businesses and sole proprietors, run by the Organization for Small & Medium Enterprises and Regional Innovation (SMRJ) ([SMRJ: Overview of the system](https://www.smrj.go.jp/kyosai/skyosai/features/index.html)). Freelancers have no company retirement allowance, so it can be one way to prepare funds for old age or for closing the business yourself. Before deciding to join, check in the following order.
 
 ## 1. Confirm the purpose of the system
 

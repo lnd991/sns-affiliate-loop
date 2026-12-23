@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When carrying a bundle of cards, threading them onto a card ring is one option. Before buying, check whether the hole size of the cards you want to bundle matches the ring diameter. For storing clips and small items, see the [clip case check before buying](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/); for clamping a stack of paper, the [binder clip check before buying](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/) uses a different way of bundling. This article contains affiliate advertising (product links).
+When carrying a bundle of cards, threading them onto a card ring is one option. Before buying, check whether the hole size of the cards you want to bundle matches the ring diameter. For storing clips and small items, see the [clip case check before buying](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/); for clamping a stack of paper, the [binder clip check before buying](/sns-affiliate-loop/en/2026/12/11/binder-clip-checklist/) uses a different way of bundling.
 
 ## Before you buy: what to check
 

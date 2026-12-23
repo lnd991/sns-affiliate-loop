@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20minutes%20when%20to%20use&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 Using AI for meeting records lets you draft transcription, summaries and To-dos in a short time. But not every meeting should be handed to AI. Depending on consent for remarks, the sensitivity of the information and the accuracy the record needs, some meetings fit and some do not. Here we organize the axes for deciding, and how to split what you delegate.
 

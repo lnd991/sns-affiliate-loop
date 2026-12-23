@@ -51,7 +51,9 @@ There are three things to note.
 - Households with children are at 54.3% with debt and an average of 12.262 million yen, a stage where debt is standard
 - Averages look different depending on the skew of the distribution. Check your position by bracket and household type
 
-For where household income stands, see the household income mean and median data; for the structure of assets overall, see the data on household assets and income.
+For where household income stands, see [Average and median household income](/sns-affiliate-loop/en/2026/12/17/household-income-survey-2026/); for the structure of assets overall, see [Household assets and annual income data](/sns-affiliate-loop/en/2026/12/17/household-assets-income-survey/).
+
+This article contains affiliate advertising.
 
 ## References
 

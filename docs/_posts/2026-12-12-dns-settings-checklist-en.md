@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When a website won't open or is slow, changing DNS right away is not a good idea. DNS is the system that converts domain names into IP addresses. First, determine whether the cause is DNS, your connection, or the site itself. This article contains affiliate advertising (product links).
+When a website won't open or is slow, changing DNS right away is not a good idea. DNS is the system that converts domain names into IP addresses. First, determine whether the cause is DNS, your connection, or the site itself.
 
 ## Signs that suggest DNS
 

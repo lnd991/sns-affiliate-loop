@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you open a website for a side business or sole proprietorship, organizing first what it is for, who it is for, and what you want to convey — not just the design — can reduce having to catch up later in production and operation. This article contains affiliate advertising (product links).
+If you open a website for a side business or sole proprietorship, organizing first what it is for, who it is for, and what you want to convey — not just the design — can reduce having to catch up later in production and operation.
 
 ## Purpose and structure
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Having greenery on your desk can make it easier to switch your mood when you look away from the screen. On the other hand, choosing the wrong placement or mishandling watering can damage the leaves or dirty your desk with soil and water. Here, we organise how to think about placing a plant on your home-office desk. This article contains affiliate advertising (product links).
+Having greenery on your desk can make it easier to switch your mood when you look away from the screen. On the other hand, choosing the wrong placement or mishandling watering can damage the leaves or dirty your desk with soil and water. Here, we organise how to think about placing a plant on your home-office desk.
 
 ## Before you place a plant
 

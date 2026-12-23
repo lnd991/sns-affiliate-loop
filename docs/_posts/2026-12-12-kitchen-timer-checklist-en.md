@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=kitchen%20timer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you decide the boundaries between work and rest, having one timing tool on hand makes it easier to switch. If you check a kitchen timer's timing range and alarm volume beforehand, it will work in more places. For a device to check the time constantly, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for structuring your intervals, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This article contains affiliate advertising (product links).
+When you decide the boundaries between work and rest, having one timing tool on hand makes it easier to switch. If you check a kitchen timer's timing range and alarm volume beforehand, it will work in more places. For a device to check the time constantly, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for structuring your intervals, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Before you buy: what to check
 

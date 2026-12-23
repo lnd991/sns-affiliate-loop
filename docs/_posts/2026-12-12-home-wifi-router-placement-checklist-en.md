@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20wifi%20router%20placement&t
 affiliate_advertiser: "Amazon"
 ---
 
-If you work from home, where you put your Wi-Fi router directly affects how comfortable your work is. Deciding by working back from the desk you actually use, rather than from the spot where you want to put it, saves you from redoing the wiring later. If you want to cover several rooms, see also [checking mesh Wi-Fi before you buy](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/); for the wired part, [checking a LAN cable](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/); and if you are torn between that and mobile communication, [checking a mobile Wi-Fi router](/sns-affiliate-loop/en/2026/12/11/mobile-wifi-router-checklist/). This article contains affiliate advertising (product links).
+If you work from home, where you put your Wi-Fi router directly affects how comfortable your work is. Deciding by working back from the desk you actually use, rather than from the spot where you want to put it, saves you from redoing the wiring later. If you want to cover several rooms, see also [checking mesh Wi-Fi before you buy](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/); for the wired part, [checking a LAN cable](/sns-affiliate-loop/en/2026/12/11/lan-cable-checklist/); and if you are torn between that and mobile communication, [checking a mobile Wi-Fi router](/sns-affiliate-loop/en/2026/12/11/mobile-wifi-router-checklist/).
 
 ## Items to check before setting it up
 

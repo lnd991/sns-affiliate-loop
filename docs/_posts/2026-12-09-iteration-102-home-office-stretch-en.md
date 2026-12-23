@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you stay in the same posture while working from home, tension builds up in your shoulders, neck, and lower back. You can start stretching without any special equipment, but the premise is not to push yourself when you are in pain or have an existing medical condition. Here, we organize movements you can do between periods of work. This article contains affiliate advertising (product links).
+When you stay in the same posture while working from home, tension builds up in your shoulders, neck, and lower back. You can start stretching without any special equipment, but the premise is not to push yourself when you are in pain or have an existing medical condition. Here, we organize movements you can do between periods of work.
 
 ## Upper-body stretches
 

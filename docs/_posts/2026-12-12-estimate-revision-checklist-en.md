@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20revision&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-An estimate isn't done once it's sent; adding to the scope or changing materials can change the amount and delivery date. If you send only the new amount at that point, the client has to work out for themselves what changed and why. For the basics before revising, see [the estimate pre-purchase check](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/); for choosing a format, [the freelance quote template pre-purchase check](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/); and for terms, [the pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+An estimate isn't done once it's sent; adding to the scope or changing materials can change the amount and delivery date. If you send only the new amount at that point, the client has to work out for themselves what changed and why. For the basics before revising, see [the estimate pre-purchase check](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/); for choosing a format, [the freelance quote template pre-purchase check](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/); and for terms, [the pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/) is also worth a look.
 
 A revision isn't overwriting the original estimate; it's explaining the difference from the previous version. Before you start, put the trigger for the revision, the items that change, and the date you need the client's reply on one sheet of notes so you don't hesitate when writing the message.
 

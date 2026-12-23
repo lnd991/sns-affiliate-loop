@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When you make cards in bulk with AI, you get several similar cards, or more than you can get through today. That is when "bury" comes in. It is a light operation that only hides them until the next day; it is neither deleting nor suspending.
 
-In Anki, Bury Card / Note hides the card, or all cards in the note, from review until the next day. They come back automatically the next day, and you can also bring them back manually with Unbury in the deck overview. Sibling cards may also be buried automatically depending on settings. This article contains affiliate advertising (product links).
+In Anki, Bury Card / Note hides the card, or all cards in the note, from review until the next day. They come back automatically the next day, and you can also bring them back manually with Unbury in the deck overview. Sibling cards may also be buried automatically depending on settings.
 
 ## The difference between burying, postponing, and suspending
 

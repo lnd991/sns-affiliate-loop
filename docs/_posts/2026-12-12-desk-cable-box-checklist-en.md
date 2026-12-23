@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20cable%20box&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When power strips and adapters clutter your desk, cleaning and swapping cables become a chore. Gathering them into a cable box tidies the look, but stuffing them in without thinking about heat dissipation or access can trap heat or make cables hard to pull out. For organising cables, see also [Before buying a cable holder](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/), and for securing power, [Before buying a power strip](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/). This article contains affiliate advertising (product links).
+When power strips and adapters clutter your desk, cleaning and swapping cables become a chore. Gathering them into a cable box tidies the look, but stuffing them in without thinking about heat dissipation or access can trap heat or make cables hard to pull out. For organising cables, see also [Before buying a cable holder](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/), and for securing power, [Before buying a power strip](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/).
 
 ## What to check before buying
 

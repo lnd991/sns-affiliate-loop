@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=monitor&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When the screen is dark and the text is hard to read with no sign of returning, it is not necessarily a fault in the monitor itself. Often the brightness setting is low, another input is selected, or a cable or power connection is loose. Check in the order that is easiest to fix. This article contains affiliate advertising (product links).
+When the screen is dark and the text is hard to read with no sign of returning, it is not necessarily a fault in the monitor itself. Often the brightness setting is low, another input is selected, or a cable or power connection is loose. Check in the order that is easiest to fix.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the monitor stays dark, check in the order of brightness settings, the monitor's own menu, input switching and connections, and power">

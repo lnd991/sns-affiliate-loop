@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=projector&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When dust collects on a projector's lens or intake, the image blurs and the body retains heat more easily. At the same time, the lens is delicate, and wiping it the wrong way can scratch it. Manufacturers' guidance also lists what to use and what to avoid, differing by model. Before cleaning based on assumptions, check the steps in the manual. Checking the placement and connections is covered in [Pre-installation checklist for a projector](/sns-affiliate-loop/en/2026/12/11/projector-checklist/). This article contains affiliate advertising (product links).
+When dust collects on a projector's lens or intake, the image blurs and the body retains heat more easily. At the same time, the lens is delicate, and wiping it the wrong way can scratch it. Manufacturers' guidance also lists what to use and what to avoid, differing by model. Before cleaning based on assumptions, check the steps in the manual. Checking the placement and connections is covered in [Pre-installation checklist for a projector](/sns-affiliate-loop/en/2026/12/11/projector-checklist/).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="To clean a projector, turn it off and let it cool, then do the lens, filter, and casing in order">

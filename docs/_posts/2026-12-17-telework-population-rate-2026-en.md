@@ -53,7 +53,7 @@ The implementation rate shows "whether it is still being used now," so look at t
 | Environment | The state of your connection, desk, chair, and other home setup |
 | Room for self-employment | How much can be completed from home through contracting or self-employed work |
 
-Telework overall rests on communication and internet usage; those figures are summarized in the internet usage statistics on the foundation for working from home, and market-wide movements in the 2026 work-from-home market report.
+Telework overall rests on communication and internet usage; those figures are summarized in [The foundation of remote work as seen in internet usage statistics](/sns-affiliate-loop/en/2026/12/16/internet-usage-telework-foundation/), and market-wide movements in [Remote work market report 2026](/sns-affiliate-loop/en/2026/12/16/wfh-market-report-2026/).
 
 ## Summary
 
@@ -61,7 +61,7 @@ Telework overall rests on communication and internet usage; those figures are su
 - It remains above the pre-pandemic level and can be read as a settling trend rather than a temporary phenomenon
 - The self-employed teleworker share is 30.7%, above the employed share, showing a certain number of people choose work that suits working from home
 
-Once your telework environment is ready, see the job market timing data for career changes and side work, and the paid leave usage rate data for designing time off.
+Once your telework environment is ready, see [Job-change and side-job timing data](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/) for career changes and side work, and [Paid leave usage rate 66.9%](/sns-affiliate-loop/en/2026/12/17/paid-leave-usage-data/) for designing time off.
 
 ## References
 

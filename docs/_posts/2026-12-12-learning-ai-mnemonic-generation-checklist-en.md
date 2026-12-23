@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-AI is quick at picking up initials or turning things into short stories or jingles. But if you memorize the finished mnemonic as-is, it may drift from the original content, have an awkward sound sequence, or stay meaningless. Before you start, get the basics of making mnemonics from [the pre-start checklist for starting memory techniques](/sns-affiliate-loop/en/2026/12/12/learning-mnemonic-checklist/), and combine it with [the check items for the memory palace](/sns-affiliate-loop/en/2026/12/12/learning-mind-palace-checklist/) and [the check items for an AI study assistant](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); that reduces rework later. This article contains affiliate advertising (product links).
+AI is quick at picking up initials or turning things into short stories or jingles. But if you memorize the finished mnemonic as-is, it may drift from the original content, have an awkward sound sequence, or stay meaningless. Before you start, get the basics of making mnemonics from [the pre-start checklist for starting memory techniques](/sns-affiliate-loop/en/2026/12/12/learning-mnemonic-checklist/), and combine it with [the check items for the memory palace](/sns-affiliate-loop/en/2026/12/12/learning-mind-palace-checklist/) and [the check items for an AI study assistant](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); that reduces rework later.
 
 ## Checks before and after building
 

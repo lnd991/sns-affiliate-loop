@@ -40,7 +40,7 @@ Choose a drafting tool by how little stands between you and starting to write. D
 
 Two weeks in, check whether you have consolidated drafts into one place. Decide where unfinished drafts go and keep the count at zero.
 
-See also: choosing a task management app, choosing free cloud storage, and app combinations for getting work done on a smartphone.
+See also: [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [choosing free cloud storage](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/), and [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a task management app, choosing free cloud storage, and app c
 - One storage place, zero unfinished drafts
 - Check sync reliability after two weeks
 
-Also worth reading: settling how to read analytics
+Also worth reading: [settling how to read analytics](/sns-affiliate-loop/en/2026/12/18/analytics-viewer-checklist/).
 
 ## References
 

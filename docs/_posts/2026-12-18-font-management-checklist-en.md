@@ -40,7 +40,7 @@ With fonts, the main question is not "installing" but "whether you may use them.
 
 A week in, check whether license confirmation for the typefaces you use has moved to "before the work." Fix your confirmation pattern across three items (commercial use, modification, embedding).
 
-For related tools, see how to choose free video design apps, how to choose a task management app, and how to choose free cloud storage.
+For related tools, see [how to choose free video design apps](/sns-affiliate-loop/en/2026/12/16/video-design-free-apps-checklist/), [how to choose a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), and [how to choose free cloud storage](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose free video design apps, how to choose a tas
 - Check three items: commercial use, modification, embedding
 - Put the check before the work
 
-Also worth reading: how to choose a color palette tool.
+Also worth reading: [how to choose a color palette tool](/sns-affiliate-loop/en/2026/12/18/color-palette-checklist/).
 
 ## References
 

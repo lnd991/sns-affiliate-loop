@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-This article sets out how to choose power and outlets for a PC, monitor, printer, and other peripherals used for home-office work, and key points for safe wiring. Connecting equipment that exceeds the capacity of a household outlet creates a risk of overheating and fire. Here are the basics of electrical safety and how to choose wiring equipment suited to a home office. This article contains affiliate advertising (product links).
+This article sets out how to choose power and outlets for a PC, monitor, printer, and other peripherals used for home-office work, and key points for safe wiring. Connecting equipment that exceeds the capacity of a household outlet creates a risk of overheating and fire. Here are the basics of electrical safety and how to choose wiring equipment suited to a home office.
 
 ## Outlet basics and load calculation
 

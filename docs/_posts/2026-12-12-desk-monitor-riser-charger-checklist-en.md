@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20charger&t
 affiliate_advertiser: "Amazon"
 ---
 
-Making the space under your monitor riser a home for chargers gives you more desktop. But "it fit" is not enough. Chargers get hot, cables bend, and the monitor's weight rests on the riser. Before buying, measuring your existing charger, monitor, and desk dimensions and matching them against the product listing helps you avoid redoing the job after delivery. This article contains affiliate advertising (product links).
+Making the space under your monitor riser a home for chargers gives you more desktop. But "it fit" is not enough. Chargers get hot, cables bend, and the monitor's weight rests on the riser. Before buying, measuring your existing charger, monitor, and desk dimensions and matching them against the product listing helps you avoid redoing the job after delivery.
 
 For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a type that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing a charger, see [the pre-purchase checks for a desk wireless charger](/sns-affiliate-loop/en/2026/12/12/desk-wireless-charger-checklist/); and for measuring power delivery, see [the pre-purchase checks for a USB-C power meter](/sns-affiliate-loop/en/2026/12/12/usb-c-power-meter-checklist/).
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you choose a laptop, writing down what you will use it for and where you will carry it first makes it easier to narrow down the conditions you need. The screen size and the kinds of ports change with what you use it for, and how often you carry it changes the priority of weight and charging method. For arranging it on the desk, see [the laptop stand checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for using it for long periods, see [the laptop cooling pad checklist](/sns-affiliate-loop/en/2026/12/11/laptop-cooling-pad-checklist/) as well. This article contains affiliate advertising (product links).
+When you choose a laptop, writing down what you will use it for and where you will carry it first makes it easier to narrow down the conditions you need. The screen size and the kinds of ports change with what you use it for, and how often you carry it changes the priority of weight and charging method. For arranging it on the desk, see [the laptop stand checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for using it for long periods, see [the laptop cooling pad checklist](/sns-affiliate-loop/en/2026/12/11/laptop-cooling-pad-checklist/) as well.
 
 ## Before you buy: what to check
 

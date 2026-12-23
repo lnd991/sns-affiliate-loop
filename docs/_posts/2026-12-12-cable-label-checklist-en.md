@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20label&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When cables tangle behind the desk, you can't tell which is which every time you swap something, and you may unplug the wrong one. Labels let you tell a charger from a monitor at a glance. But if you don't think about position or material, they peel off quickly or the text is too small to read. Before bundling cables, see the [cable holder buying checklist](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); to hide cables on the desk, the desk cable box buying checklist; for power, see the [power tap buying checklist](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/). This article contains affiliate advertising (product links).
+When cables tangle behind the desk, you can't tell which is which every time you swap something, and you may unplug the wrong one. Labels let you tell a charger from a monitor at a glance. But if you don't think about position or material, they peel off quickly or the text is too small to read. Before bundling cables, see the [cable holder buying checklist](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); to hide cables on the desk, the desk cable box buying checklist; for power, see the [power tap buying checklist](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/).
 
 ## What to check before buying
 

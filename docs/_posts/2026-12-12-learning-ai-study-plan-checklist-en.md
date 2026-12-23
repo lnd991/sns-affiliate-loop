@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20study%20plan&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-AI produces a plausible study plan in seconds, but with little information handed over, it tends to become a table that "works anywhere but doesn't fit you". The quality of the plan is mostly decided by the conditions you set before asking. First get the basics from [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/), check how to insert reviews from [the pre-start checklist for spaced review](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/), and decide how to work with AI together with [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), for peace of mind. This article contains affiliate advertising (product links).
+AI produces a plausible study plan in seconds, but with little information handed over, it tends to become a table that "works anywhere but doesn't fit you". The quality of the plan is mostly decided by the conditions you set before asking. First get the basics from [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/), check how to insert reviews from [the pre-start checklist for spaced review](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/), and decide how to work with AI together with [what to check before using an AI study assistant in your learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/), for peace of mind.
 
 ## Check items before requesting
 

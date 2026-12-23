@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp%20clamp&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A clamp-on desk light doesn't take up desktop space like a base-type light, but instead clamps to the edge of the desktop. So checking before buying is less about "is it bright" and more about "can it attach to my desk" if you want to avoid mistakes. For choosing desk lights overall, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for replacing bulbs, [choosing a desk light bulb](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/); and for light around the screen, [the monitor light bar placement check](/sns-affiliate-loop/en/2026/12/12/monitor-light-bar-placement-checklist/). This article contains affiliate advertising (product links).
+A clamp-on desk light doesn't take up desktop space like a base-type light, but instead clamps to the edge of the desktop. So checking before buying is less about "is it bright" and more about "can it attach to my desk" if you want to avoid mistakes. For choosing desk lights overall, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for replacing bulbs, [choosing a desk light bulb](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/); and for light around the screen, [the monitor light bar placement check](/sns-affiliate-loop/en/2026/12/12/monitor-light-bar-placement-checklist/).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20rebuil
 affiliate_advertiser: "Amazon"
 ---
 
-Asking AI to tidy up your flashcards lets it rewrite questions and answers in a short time. But rebuilding is also "adding new cards". If you delete the original cards, you may lose the review history you've built up along with them. For the basics of making cards, see [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/); for how to ask AI, [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); and for handling cards you keep failing, [what to check before dealing with leeches (problem cards)](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-leech-checklist/). This article contains affiliate advertising (product links).
+Asking AI to tidy up your flashcards lets it rewrite questions and answers in a short time. But rebuilding is also "adding new cards". If you delete the original cards, you may lose the review history you've built up along with them. For the basics of making cards, see [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/); for how to ask AI, [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/); and for handling cards you keep failing, [what to check before dealing with leeches (problem cards)](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-leech-checklist/).
 
 ## Decide the criteria for rebuilding first
 

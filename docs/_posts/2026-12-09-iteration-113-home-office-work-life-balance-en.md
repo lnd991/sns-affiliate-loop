@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=work%20life%20balance&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-As home-based work becomes established, the boundary between work and private life tends to blur. By not only fixing your desk as your work place, but also organizing how you spend time with your family and use your time, you can keep your concentration at work while maintaining good relationships with your family. This article contains affiliate advertising (product links).
+As home-based work becomes established, the boundary between work and private life tends to blur. By not only fixing your desk as your work place, but also organizing how you spend time with your family and use your time, you can keep your concentration at work while maintaining good relationships with your family.
 
 ## The boundary between work and private life
 

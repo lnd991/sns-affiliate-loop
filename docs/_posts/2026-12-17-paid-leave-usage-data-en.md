@@ -49,7 +49,7 @@ The survey covered 4,448 private companies with 30 or more regular employees and
 | Allocation with side work and learning | Whether holidays go to income, learning, or recovery |
 | Work injury and insurance | How insurance treats side work or working from home during leave |
 
-Telework adoption data is summarized in the telework population rate data, and labor mobility data in the job entry and exit rate data.
+Telework adoption data is summarized in [How telework has taken hold, seen in adoption rate data](/sns-affiliate-loop/en/2026/12/17/telework-population-rate-2026/), and labor mobility data in [Labor mobility read from hiring and separation rate data](/sns-affiliate-loop/en/2026/12/17/job-entry-exit-rate-data/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20hay%20fever&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Working from home lets you arrange your own environment, but during pollen season, "open the window for ventilation" isn't always a good idea. Prioritize keeping pollen out of the room, and get creative with airing out and humidifying. Checking the pollen forecast on the Ministry of the Environment's pollen information site before you start makes it easier to decide. A stuffy nose or sneezing can also hurt concentration, so it's a good idea to squeeze care into breaks. For the basics of ventilation, see also [how to arrange ventilation and room temperature for home office work](/sns-affiliate-loop/en/2026/12/12/home-office-ventilation-temperature-checklist/). This article contains affiliate advertising (product links).
+Working from home lets you arrange your own environment, but during pollen season, "open the window for ventilation" isn't always a good idea. Prioritize keeping pollen out of the room, and get creative with airing out and humidifying. Checking the pollen forecast on the Ministry of the Environment's pollen information site before you start makes it easier to decide. A stuffy nose or sneezing can also hurt concentration, so it's a good idea to squeeze care into breaks. For the basics of ventilation, see also [how to arrange ventilation and room temperature for home office work](/sns-affiliate-loop/en/2026/12/12/home-office-ventilation-temperature-checklist/).
 
 ### Before you start work
 

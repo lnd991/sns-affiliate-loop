@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20new%20year%20card%20pri
 affiliate_advertiser: "Amazon"
 ---
 
-Business New Year cards are usually prepared all together during the busy year-end period. When you outsource printing, mistakes in your data or a missed delivery time directly affect the impression you make on the recipient. This article organises the steps for checking addresses, wording, quantity, and delivery times before outsourcing. This article contains affiliate advertising (product links).
+Business New Year cards are usually prepared all together during the busy year-end period. When you outsource printing, mistakes in your data or a missed delivery time directly affect the impression you make on the recipient. This article organises the steps for checking addresses, wording, quantity, and delivery times before outsourcing.
 
 ## Preparing your address list
 

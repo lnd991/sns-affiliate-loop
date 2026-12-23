@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=device%20headset%20mic%20not%20use
 affiliate_advertiser: "Amazon"
 ---
 
-When you wear a headset but your voice does not get through, the cause is not necessarily a broken device. Often it is one of: another microphone is selected, permission has not been granted, or mute is still on. We check in order of least effort. This article contains affiliate advertising (product links).
+When you wear a headset but your voice does not get through, the cause is not necessarily a broken device. Often it is one of: another microphone is selected, permission has not been granted, or mute is still on. We check in order of least effort.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the mic is not used, check in order: input device, OS permission, app permission, mute and connection">

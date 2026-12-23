@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, including as a side job, business data tends to accumulate. Managing that data systematically helps maintain efficiency and quality at work. This article contains affiliate advertising (product links).
+When working from home, including as a side job, business data tends to accumulate. Managing that data systematically helps maintain efficiency and quality at work.
 
 ## Basic principles of data management
 

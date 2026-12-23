@@ -40,7 +40,7 @@ Chat is a tool that "always reaches you." With order handling, if you do not dec
 
 Two weeks in, compare the number of replies at night with the time it takes to reply during the day. If work continues even with zero replies at night, the boundary holds.
 
-For related topics, see how to choose a chat tool, designing work communication on a smartphone, and how to choose a password management app.
+For related topics, see [how to choose a chat tool](/sns-affiliate-loop/en/2026/12/18/chat-tool-checklist/), [designing work communication on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/), and [how to choose a password management app](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see how to choose a chat tool, designing work communication 
 - Separate notifications by project
 - Try zero replies at night for two weeks
 
-Also worth reading: managing multiple projects.
+Also worth reading: [managing multiple projects](/sns-affiliate-loop/en/2026/12/18/multi-project-checklist/).
 
 ## References
 

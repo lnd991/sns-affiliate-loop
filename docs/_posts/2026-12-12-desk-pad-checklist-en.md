@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pad&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A desk pad is an item to consider when you want to use the keyboard and mouse on the same surface. Laying one large sheet makes things look tidy, but it also changes how usable the desktop is and how easy it is to clean. Before buying, check whether it suits your desk and how you work. For the difference from a mat, see the [desk mat before you buy](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for keyboard height, the [keyboard tray before you buy](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A desk pad is an item to consider when you want to use the keyboard and mouse on the same surface. Laying one large sheet makes things look tidy, but it also changes how usable the desktop is and how easy it is to clean. Before buying, check whether it suits your desk and how you work. For the difference from a mat, see the [desk mat before you buy](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for keyboard height, the [keyboard tray before you buy](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/) is also worth a look.
 
 ## What to check before buying
 

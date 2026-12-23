@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=internet%20contract%20renewal%20ch
 affiliate_advertiser: "Amazon"
 ---
 
-When your internet contract renews, and by when you must contact the provider if you don't want to renew, can't be judged reliably from memory. The conditions differ by provider, so rather than setting expectations on price or period from other people's information, check your own contract documents and account page. Proceed in the order of documents, account page, deadline notes, and records. This article contains affiliate advertising (product links).
+When your internet contract renews, and by when you must contact the provider if you don't want to renew, can't be judged reliably from memory. The conditions differ by provider, so rather than setting expectations on price or period from other people's information, check your own contract documents and account page. Proceed in the order of documents, account page, deadline notes, and records.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Check renewal in order: contract documents, account page, contact deadline, record and review">

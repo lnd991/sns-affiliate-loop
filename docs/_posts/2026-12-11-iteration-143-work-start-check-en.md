@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 In remote work, a small glitch before you start can stop your morning work. A loose power cable, an unstable connection, a document that should open but cannot be found. Investigating these after work has begun takes time, so checking them in order in the few minutes before starting makes troubleshooting faster. This article sets out a pre-work check you can finish in five minutes a day.
 

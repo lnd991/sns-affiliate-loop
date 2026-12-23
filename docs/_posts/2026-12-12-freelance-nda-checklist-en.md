@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20nda&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-An NDA (non-disclosure agreement) is an arrangement that sets how far, for how long, and in what cases you can use information received in meetings or prototypes. Freelancers often read the full text for the first time when a client says "please sign the NDA first", and tend to be forced to decide on the spot. For checking the whole contract, see [the pre-contract checklist for freelancers](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for handling copies after signing, see [the pre-storage check for contracts](/sns-affiliate-loop/en/2026/12/11/contract-checklist/). Here we go through what to read and what to ask before signing. This article contains affiliate advertising (product links).
+An NDA (non-disclosure agreement) is an arrangement that sets how far, for how long, and in what cases you can use information received in meetings or prototypes. Freelancers often read the full text for the first time when a client says "please sign the NDA first", and tend to be forced to decide on the spot. For checking the whole contract, see [the pre-contract checklist for freelancers](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for handling copies after signing, see [the pre-storage check for contracts](/sns-affiliate-loop/en/2026/12/11/contract-checklist/). Here we go through what to read and what to ask before signing.
 
 ## What to check before signing
 

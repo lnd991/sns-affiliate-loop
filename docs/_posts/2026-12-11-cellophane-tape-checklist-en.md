@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When fastening the edges of paper or temporarily sticking something in place, you may consider introducing cellophane tape. Before choosing, it is important to check the tape width and the range of the surface you will stick it to. For the tool that cuts it, the [tape dispenser check before buying](/sns-affiliate-loop/en/2026/12/11/tape-dispenser-checklist/) is also helpful; for how to stick things, the [double-sided tape check before buying](/sns-affiliate-loop/en/2026/12/11/double-sided-tape-checklist/) is worth a look. This article contains affiliate advertising (product links).
+When fastening the edges of paper or temporarily sticking something in place, you may consider introducing cellophane tape. Before choosing, it is important to check the tape width and the range of the surface you will stick it to. For the tool that cuts it, the [tape dispenser check before buying](/sns-affiliate-loop/en/2026/12/11/tape-dispenser-checklist/) is also helpful; for how to stick things, the [double-sided tape check before buying](/sns-affiliate-loop/en/2026/12/11/double-sided-tape-checklist/) is worth a look.
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A contract is a document for confirming later what was agreed, so before you file it away, check what you signed and how you will keep it. Review the signature fields and dates, and confirm that you have your own copy separate from the one you gave the other party. Before deciding on a box or place to store it, see the [file box before you buy](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) and the [document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/) for how to stand up and hold documents. This article contains affiliate advertising (product links).
+A contract is a document for confirming later what was agreed, so before you file it away, check what you signed and how you will keep it. Review the signature fields and dates, and confirm that you have your own copy separate from the one you gave the other party. Before deciding on a box or place to store it, see the [file box before you buy](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) and the [document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/) for how to stand up and hold documents.
 
 ## What to check before storing
 

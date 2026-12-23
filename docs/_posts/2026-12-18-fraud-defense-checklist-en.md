@@ -40,7 +40,7 @@ Order fraud can be spotted by "terms that are too good" and "requests for money 
 
 One month in, turn the six pre-acceptance checks into a checklist applied to every job. Make it a rule not to move a single suspicious job forward.
 
-For related topics, see how to choose a password management app, your first step into crowdsourcing, and how to choose a chat tool.
+For related topics, see [how to choose a password management app](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/), [your first step into crowdsourcing](/sns-affiliate-loop/en/2026/12/17/crowdsourcing-first-step-checklist/), and [how to choose a chat tool](/sns-affiliate-loop/en/2026/12/18/chat-tool-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see how to choose a password management app, your first step
 - Confirm the company exists and the requirements are clear
 - Do not send identity documents
 
-Also worth reading: deciding when consumption tax starts.
+Also worth reading: [deciding when consumption tax starts](/sns-affiliate-loop/en/2026/12/18/consumption-tax-start-checklist/).
 
 ## References
 

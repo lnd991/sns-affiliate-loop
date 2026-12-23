@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20dead%20zone&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Trying to cover a whole house with one router can leave Wi-Fi weak in the corners of rooms or at the end of hallways. Before replacing anything, check starting with the placement and obstacles. Here is how to isolate the cause, in order of least effort. This article contains affiliate advertising (product links).
+Trying to cover a whole house with one router can leave Wi-Fi weak in the corners of rooms or at the end of hallways. Before replacing anything, check starting with the placement and obstacles. Here is how to isolate the cause, in order of least effort.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For spots Wi-Fi cannot reach, check in the order of placement, obstacles, frequency band, then a repeater or mesh">

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wall%20clock&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A wall clock lets you check the time just by looking up while you work, so it suits people who want to keep their desk space clear. However, if you don't decide the mounting height and orientation beforehand, light can reflect off it and make it hard to read. For a device to check the time at hand, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/). This article contains affiliate advertising (product links).
+A wall clock lets you check the time just by looking up while you work, so it suits people who want to keep their desk space clear. However, if you don't decide the mounting height and orientation beforehand, light can reflect off it and make it hard to read. For a device to check the time at hand, see [desk clock before you buy](/sns-affiliate-loop/en/2026/12/11/desk-clock-checklist/); for planning your day, see [time management for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Before you buy: what to check
 

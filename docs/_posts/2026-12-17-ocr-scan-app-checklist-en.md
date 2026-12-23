@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Choosing OCR and document scanning apps ? digitizing documents to reduce paper"
+title: "Choosing OCR and document scanning apps – digitizing documents to reduce paper"
 description: "What to check when choosing OCR and scanning apps to digitize paper documents for remote work: Japanese recognition accuracy, multi-page handling, output formats and free limits."
 category: apps
 translation_key: ocr-scan-app-checklist

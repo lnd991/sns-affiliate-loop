@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20chat%20free%20tier&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-"Free to use" for an AI chat does not mean every feature is unlimited. Basic chat is widely available, but image generation, voice, file attachments and research features may come with usage caps. Here we organize, based on what can be confirmed on the official pages of the three major services, how to read a free tier and what to do when you hit a limit. This article contains affiliate advertising (product links).
+"Free to use" for an AI chat does not mean every feature is unlimited. Basic chat is widely available, but image generation, voice, file attachments and research features may come with usage caps. Here we organize, based on what can be confirmed on the official pages of the three major services, how to read a free tier and what to do when you hit a limit.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Check a free tier in the order of what you can do, usage caps, data handling, and whether to go paid">

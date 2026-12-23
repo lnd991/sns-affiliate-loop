@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=sketchbook&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you summarize what you have learned in diagrams, having a notebook where you can write things down in any order makes organizing much easier. With a sketchbook, the writing experience changes depending on whether your medium and the paper thickness match, so decide those first. For something to put under the paper, see [writing boards before you buy](/sns-affiliate-loop/en/2026/12/11/writing-board-checklist/); for holding loose pages, see [clipboards before you buy](/sns-affiliate-loop/en/2026/12/11/clipboard-checklist/). This article contains affiliate advertising (product links).
+When you summarize what you have learned in diagrams, having a notebook where you can write things down in any order makes organizing much easier. With a sketchbook, the writing experience changes depending on whether your medium and the paper thickness match, so decide those first. For something to put under the paper, see [writing boards before you buy](/sns-affiliate-loop/en/2026/12/11/writing-board-checklist/); for holding loose pages, see [clipboards before you buy](/sns-affiliate-loop/en/2026/12/11/clipboard-checklist/).
 
 ## Before you buy: what to check
 

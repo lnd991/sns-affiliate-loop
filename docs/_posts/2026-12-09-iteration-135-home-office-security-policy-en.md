@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, you more often have to manage devices, data, and accounts yourself. Here we organize the rules to decide, in the order of information protection, access management, and incident response. This article contains affiliate advertising (product links).
+When you work from home, you more often have to manage devices, data, and accounts yourself. Here we organize the rules to decide, in the order of information protection, access management, and incident response.
 
 ## Basic principles of a security policy
 

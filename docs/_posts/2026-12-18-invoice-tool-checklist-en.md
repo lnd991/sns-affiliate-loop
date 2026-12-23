@@ -40,7 +40,7 @@ Invoices become the same task every month, so choose by templates and number man
 
 One month after adopting it, measure the time from closing to sending. With templates and a recipient list in place, you can cut it to less than half from the next month.
 
-See also: choosing an expense and household record app, how to read e-Tax and tax filing data, and choosing a task management app.
+See also: [choosing an expense and household record app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/), [how to read e-Tax and tax filing data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/), and [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing an expense and household record app, how to read e-Tax and ta
 - Fix the required fields without rewriting
 - Measure the close time after a month and halve it
 
-Also worth reading: chat tools
+Also worth reading: [chat tools](/sns-affiliate-loop/en/2026/12/18/chat-tool-checklist/).
 
 ## References
 

@@ -40,7 +40,7 @@ Tethering is a "handy spare line." Knowing rough figures for data volume and spe
 
 Within two weeks of setting it up, measure tethering speed once under normal conditions and note down how to configure it. The goal is being able to start it within five minutes in an emergency.
 
-See also: duplicating your line, making use of eSIM, and how to read a speed test.
+See also: [duplicating your line](/sns-affiliate-loop/en/2026/12/18/backup-internet-checklist/), [making use of eSIM](/sns-affiliate-loop/en/2026/12/18/esim-checklist/), and [how to read a speed test](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: duplicating your line, making use of eSIM, and how to read a speed tes
 - Measure data volume and speed under normal conditions
 - Be ready to start it within five minutes in an emergency
 
-Also worth reading: designing QoS settings
+Also worth reading: [designing QoS settings](/sns-affiliate-loop/en/2026/12/18/qos-setting-checklist/).
 
 ## References
 

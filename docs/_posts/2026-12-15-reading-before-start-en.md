@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=reading%20before%20start&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-You decide to read a book, then stop after a few pages. The cause isn't only willpower; often it's a lack of preparation before starting. If you decide the purpose, the time available, and where you'll read beforehand, you won't hesitate once the book is open. Here are the things to check before you start reading. This article contains affiliate advertising (product links).
+You decide to read a book, then stop after a few pages. The cause isn't only willpower; often it's a lack of preparation before starting. If you decide the purpose, the time available, and where you'll read beforehand, you won't hesitate once the book is open. Here are the things to check before you start reading.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Before starting to read, check in order: purpose, time, setting, book">

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%9A%E3%83%BC%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-When you read e-books on a tablet, a page turner with buttons in your hand lets you keep reading without changing posture or tapping the screen every time. But a page turner that "connects via Bluetooth" doesn't necessarily work in the app you want to use. For the basics of connections, see the [Bluetooth adapter buying checklist](/sns-affiliate-loop/en/2026/12/12/bluetooth-adapter-selection-checklist/); for reading habits, how to choose a flashcard app; for long texts, what to check before starting reading-comprehension study. This article contains affiliate advertising (product links).
+When you read e-books on a tablet, a page turner with buttons in your hand lets you keep reading without changing posture or tapping the screen every time. But a page turner that "connects via Bluetooth" doesn't necessarily work in the app you want to use. For the basics of connections, see the [Bluetooth adapter buying checklist](/sns-affiliate-loop/en/2026/12/12/bluetooth-adapter-selection-checklist/); for reading habits, how to choose a flashcard app; for long texts, what to check before starting reading-comprehension study.
 
 ## What to check before buying
 

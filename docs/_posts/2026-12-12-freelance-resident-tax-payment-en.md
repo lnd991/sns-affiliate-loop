@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20resident%20tax%20payme
 affiliate_advertiser: "Amazon"
 ---
 
-Individual resident tax is levied and collected by the municipality where you lived on January 1, based on your income from the previous year. Because it must be paid separately from income tax, knowing "when, from where, and what will arrive" helps people with side jobs or freelance income avoid missing payments. This article contains affiliate advertising (product links).
+Individual resident tax is levied and collected by the municipality where you lived on January 1, based on your income from the previous year. Because it must be paid separately from income tax, knowing "when, from where, and what will arrive" helps people with side jobs or freelance income avoid missing payments.
 
 ## The difference between ordinary collection and special collection
 

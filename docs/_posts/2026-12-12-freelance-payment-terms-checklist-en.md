@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20payment%20terms&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-If deliverables and payment proceed unconnected, payment delays and amount mismatches happen. Check at three points: at contract, at delivery, and at payment. This article contains affiliate advertising (product links).
+If deliverables and payment proceed unconnected, payment delays and amount mismatches happen. Check at three points: at contract, at delivery, and at payment.
 
 ## Decide at contract time
 

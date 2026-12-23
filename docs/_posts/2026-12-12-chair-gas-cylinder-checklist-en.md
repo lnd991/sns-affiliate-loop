@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20gas%20cylinder&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-The gas cylinder is the part that holds your chair at its height. If the seat sinks every time you sit down, drops even after you release the lever, or makes unusual noises, don't force yourself to keep using it; separate the possible causes and check them one by one. This article contains affiliate advertising (product links).
+The gas cylinder is the part that holds your chair at its height. If the seat sinks every time you sit down, drops even after you release the lever, or makes unusual noises, don't force yourself to keep using it; separate the possible causes and check them one by one.
 
 ## Sorting out the symptoms
 

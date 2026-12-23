@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 A work history is a document that conveys the work you have done. Whether the periods and achievements are organized changes how well the reader understands it. For the document that records basic information, see [Resume: what to check before you write](/sns-affiliate-loop/en/2026/12/11/resume-checklist/); for storing submitted documents, see [File box: what to check before you buy](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) as well. This edition does not include the affiliate link found in the Japanese edition.
 

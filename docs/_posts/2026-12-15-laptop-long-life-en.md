@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20cooling%20stand&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-A laptop's lifespan depends on the accumulation of where you place it, how you charge it, the settings and the care. Starting from releasing heat and then reviewing charging, settings and care in that order makes it easier to see where the strain is. This article contains affiliate advertising (product links).
+A laptop's lifespan depends on the accumulation of where you place it, how you charge it, the settings and the care. Starting from releasing heat and then reviewing charging, settings and care in that order makes it easier to see where the strain is.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="To make a laptop last longer, review in order: heat, charging, settings, care">

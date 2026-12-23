@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-If your laptop has few ports, you may consider a USB-C hub to add more connection points. Before introducing one, it is important to check the devices you will connect, the ports you need, and how to supply power. For reviewing your setup, also see the pre-purchase check for a laptop stand, and for the peripherals overall, see home office peripherals for telework. This article contains affiliate advertising (product links).
+If your laptop has few ports, you may consider a USB-C hub to add more connection points. Before introducing one, it is important to check the devices you will connect, the ports you need, and how to supply power. For reviewing your setup, also see the pre-purchase check for a laptop stand, and for the peripherals overall, see home office peripherals for telework.
 
 ## Before you buy: what to check
 

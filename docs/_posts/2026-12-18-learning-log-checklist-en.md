@@ -40,7 +40,7 @@ Learning stops when the sense of having kept it up gets vague. Design a lightwei
 
 Two weeks in, check that the log takes under a minute. If it does, review quantity and quality in the monthly review.
 
-See also: designing reskilling on a smartphone, choosing a time tracker, and choosing a free note-taking app.
+See also: [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [choosing a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/), and [choosing a free note-taking app](/sns-affiliate-loop/en/2026/12/18/note-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: designing reskilling on a smartphone, choosing a time tracker, and cho
 - Taking under a minute is what keeps it going
 - Check the effort after two weeks
 
-Also worth reading: taking stock of skills
+Also worth reading: [taking stock of skills](/sns-affiliate-loop/en/2026/12/18/skill-gap-checklist/).
 
 ## References
 

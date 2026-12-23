@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armrest%20pad&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When you sit in your chair and work, the armrest may be hard and hurt your elbows, or your arms may slide on sweat. In that case you would consider an armrest pad (a cushion for the armrest), but if the size or attachment doesn't fit, your elbows end up less stable than before. Measure your chair's armrests before buying. For choosing the chair itself, see the [home-office chair article](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for lower-back load, the chair lumbar support buying checklist; for wrist load, the keyboard wrist rest buying checklist. This article contains affiliate advertising (product links).
+When you sit in your chair and work, the armrest may be hard and hurt your elbows, or your arms may slide on sweat. In that case you would consider an armrest pad (a cushion for the armrest), but if the size or attachment doesn't fit, your elbows end up less stable than before. Measure your chair's armrests before buying. For choosing the chair itself, see the [home-office chair article](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for lower-back load, the chair lumbar support buying checklist; for wrist load, the keyboard wrist rest buying checklist.
 
 ## What to check before buying
 

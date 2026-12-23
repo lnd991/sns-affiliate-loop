@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=input%20devices&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Using a mouse and keyboard for long hours when working from home can strain your wrists if they bend and your shoulders if they hunch. It is important to adjust not only the shape of the tools but also the desk height and placement. Here are the points to check when choosing. This article contains affiliate advertising (product links).
+Using a mouse and keyboard for long hours when working from home can strain your wrists if they bend and your shoulders if they hunch. It is important to adjust not only the shape of the tools but also the desk height and placement. Here are the points to check when choosing.
 
 ## Choosing a mouse
 

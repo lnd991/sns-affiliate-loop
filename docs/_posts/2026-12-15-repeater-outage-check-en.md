@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=repeater%20outage%20check&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-When the repeater you set up to extend Wi-Fi around the house misbehaves, you want to suspect the main unit and the line too. But a repeater is just one hop between the main unit and your devices. Isolating in this order is the shortcut: are you connected to the repeater, is it receiving the signal from the main unit, or is it the line side? This article contains affiliate advertising (product links).
+When the repeater you set up to extend Wi-Fi around the house misbehaves, you want to suspect the main unit and the line too. But a repeater is just one hop between the main unit and your devices. Isolating in this order is the shortcut: are you connected to the repeater, is it receiving the signal from the main unit, or is it the line side?
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When checking a repeater fault, proceed in order: check the connection target, record the symptom, placement, settings and main unit, line and consulting">

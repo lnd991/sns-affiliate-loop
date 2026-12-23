@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quality management is important for home-based work, including telework and side work. This article proposes quality management methods to protect the results of that work. This article contains affiliate advertising (product links).
+Quality management is important for home-based work, including telework and side work. This article proposes quality management methods to protect the results of that work.
 
 ## Basic principles of quality management
 

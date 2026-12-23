@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-After finishing a call, you may consider introducing a webcam cover to cover the camera. Before choosing one, it is important to check how it attaches and how it opens and closes. For checking the camera around your workspace, see Webcam for remote work, and for handling information, see Information security measures for remote work. This article contains affiliate advertising (product links).
+After finishing a call, you may consider introducing a webcam cover to cover the camera. Before choosing one, it is important to check how it attaches and how it opens and closes. For checking the camera around your workspace, see Webcam for remote work, and for handling information, see Information security measures for remote work.
 
 ## Before you buy: what to check
 

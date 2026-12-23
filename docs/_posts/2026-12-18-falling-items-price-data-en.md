@@ -44,7 +44,7 @@ There are three things to note.
 | Checking education costs | Whether reductions or benefits are being missed |
 | Reflecting it in the household budget | Recording savings redirected to other expenses |
 
-For related data, see the breakdown of food prices, daily necessities price data, and household consumption expenditure data.
+For related data, see [the breakdown of food prices](/sns-affiliate-loop/en/2026/12/17/food-price-cpi-breakdown/), [daily necessities price data](/sns-affiliate-loop/en/2026/12/18/daily-goods-price-data/), and [household consumption expenditure data](/sns-affiliate-loop/en/2026/12/16/household-budget-environment-investment/).
 
 ## Summary
 
@@ -52,7 +52,7 @@ For related data, see the breakdown of food prices, daily necessities price data
 - Note the variety gap (-9.8% for rice other than Koshihikari)
 - Use the savings to review your household budget
 
-Also worth reading: average age 44.4.
+Also worth reading: [average age 44.4](/sns-affiliate-loop/en/2026/12/18/worker-average-age-data/).
 
 ## References
 

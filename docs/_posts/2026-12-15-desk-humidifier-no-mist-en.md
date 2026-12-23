@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20humidifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When a desktop humidifier stops producing mist, start with the basics before assuming it is broken. Often a simple cause is stopping it: no water, a tank that isn't seated, a dirty filter. Check power, water, maintenance, and placement in order, following the manual. This article contains affiliate advertising (product links).
+When a desktop humidifier stops producing mist, start with the basics before assuming it is broken. Often a simple cause is stopping it: no water, a tank that isn't seated, a dirty filter. Check power, water, maintenance, and placement in order, following the manual.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When a desktop humidifier produces no mist, check power, water, maintenance, and placement in that order">

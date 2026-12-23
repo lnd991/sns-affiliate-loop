@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20pension%20exemptio
 affiliate_advertiser: "Amazon"
 ---
 
-Freelancers' income changes month to month, so there may be times when paying the National Pension premium is hard. The Japan Pension Service has an exemption system and a payment deferment system for people who can't pay for financial reasons. However, exemption and deferment affect your future pension differently. Start by checking the difference. This article contains affiliate advertising (product links).
+Freelancers' income changes month to month, so there may be times when paying the National Pension premium is hard. The Japan Pension Service has an exemption system and a payment deferment system for people who can't pay for financial reasons. However, exemption and deferment affect your future pension differently. Start by checking the difference.
 
 ## 1. Check who is eligible
 

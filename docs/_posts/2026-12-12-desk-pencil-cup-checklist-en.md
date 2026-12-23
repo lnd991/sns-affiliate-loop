@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pencil%20cup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A pen cup keeps pens, pencils, rulers, scissors and other writing tools together in one place. Left scattered across the desk, they take time to find when you need them, and their tips can knock together and get damaged. If the depth or diameter doesn't fit, though, short pens get buried at the bottom and long rulers lean over and fall. Before buying, decide on the length and number of writing tools you want to store and where you'll put the cup, and you'll reduce mismatches after delivery. This article contains affiliate advertising (product links).
+A pen cup keeps pens, pencils, rulers, scissors and other writing tools together in one place. Left scattered across the desk, they take time to find when you need them, and their tips can knock together and get damaged. If the depth or diameter doesn't fit, though, short pens get buried at the bottom and long rulers lean over and fall. Before buying, decide on the length and number of writing tools you want to store and where you'll put the cup, and you'll reduce mismatches after delivery.
 
 Start by taking out every writing tool on your desk and in your drawers, lining them up by length, and counting them.
 

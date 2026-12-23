@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-With a magnetic board, deciding what you want to hold first makes it easier to narrow down the surface area you need and how to mount it. Before deciding whether to put it on a wall or stand it beside your desk, check that the spot can support the board and that your use matches the weight of what you will hold. For organizing similar uses, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/) and [Magnets before you buy](/sns-affiliate-loop/en/2026/12/11/magnet-checklist/). 
+
+With a magnetic board, deciding what you want to hold first makes it easier to narrow down the surface area you need and how to mount it. Before deciding whether to put it on a wall or stand it beside your desk, check that the spot can support the board and that your use matches the weight of what you will hold. For organizing similar uses, see [Desk whiteboard before you buy](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/) and [Magnets before you buy](/sns-affiliate-loop/en/2026/12/11/magnet-checklist/).
 
 ## Before you buy: what to check
 

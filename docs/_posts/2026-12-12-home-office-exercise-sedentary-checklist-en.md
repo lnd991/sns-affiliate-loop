@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20exercise%20sedenta
 affiliate_advertiser: "Amazon"
 ---
 
-Working from home means less commuting and moving around, so your daily step count tends to drop. The Ministry of Health, Labour and Welfare's "Physical Activity and Exercise Guide for Health Promotion 2023" recommends that adults do at least 23 MET-hours a week of physical activity at 3 METs or more (equivalent to 60 minutes or more a day, roughly 8,000 steps or more) and strength training 2-3 days a week. Here is a summary ordered so it is easy to act on between desk work sessions. This article contains affiliate advertising (product links).
+Working from home means less commuting and moving around, so your daily step count tends to drop. The Ministry of Health, Labour and Welfare's "Physical Activity and Exercise Guide for Health Promotion 2023" recommends that adults do at least 23 MET-hours a week of physical activity at 3 METs or more (equivalent to 60 minutes or more a day, roughly 8,000 steps or more) and strength training 2-3 days a week. Here is a summary ordered so it is easy to act on between desk work sessions.
 
 ## 1. First, record your steps for one week
 

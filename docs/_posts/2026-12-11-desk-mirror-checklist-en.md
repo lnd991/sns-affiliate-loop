@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you check your appearance before a call, you may consider introducing a desk mirror. Before choosing one, it is important to check the placement and size. For checks around the camera, see also [Home-office webcam](/sns-affiliate-loop/en/2026/12/09/iteration-092-home-office-webcam/), and for arrangement on the desk, see also [Home-office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/). This article contains affiliate advertising (product links).
+If you check your appearance before a call, you may consider introducing a desk mirror. Before choosing one, it is important to check the placement and size. For checks around the camera, see also [Home-office webcam](/sns-affiliate-loop/en/2026/12/09/iteration-092-home-office-webcam/), and for arrangement on the desk, see also [Home-office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Items to check before you buy
 

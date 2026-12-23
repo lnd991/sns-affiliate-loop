@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-When you use a laptop at a desk for hours, you tend to end up looking down at the screen. A riser lifts the body so the screen comes closer to eye level, but then the keyboard becomes harder to type on. Before buying, it's important to check both the screen and your hands. For choosing a stand, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for placing input devices, the [keyboard tray buying checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+When you use a laptop at a desk for hours, you tend to end up looking down at the screen. A riser lifts the body so the screen comes closer to eye level, but then the keyboard becomes harder to type on. Before buying, it's important to check both the screen and your hands. For choosing a stand, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for placing input devices, the [keyboard tray buying checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/) is also worth a look.
 
 ## Before you buy: what to check
 

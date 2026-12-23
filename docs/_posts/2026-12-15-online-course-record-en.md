@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20record&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-With online courses, it's easy to end up with the certificate in your email, the receipt on your card statement, and your notes in a separate app. Later, when you want to use "what you learned" to explain your work or a tax filing, scattered records cost you time just searching for them. Decide what to keep first, then organize it in the order of before the course, during the course, and after completion. This article contains affiliate advertising (product links).
+With online courses, it's easy to end up with the certificate in your email, the receipt on your card statement, and your notes in a separate app. Later, when you want to use "what you learned" to explain your work or a tax filing, scattered records cost you time just searching for them. Decide what to keep first, then organize it in the order of before the course, during the course, and after completion.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For course records, gather course information, study notes, certificate, and receipt in that order, then save everything in one place">

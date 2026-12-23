@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Data: communications +3.2%, mobile phones +17.2% ? reading digital costs in the CPI"
+title: "Data: communications +3.2%, mobile phones +17.2% – reading digital costs in the CPI"
 description: "Based on the MIC consumer price index (Reiwa 8 October), we read price trends around communications and culture/entertainment. Mobile phones +17.2%, accommodation +6.7%, education falling: thinking about digital spending design."
 category: market
 translation_key: cpi-digital-cost-data
@@ -47,6 +47,8 @@ Three points stand out.
 - Education (tuition, etc.) -5.4% is falling, a good time to consider relearning
 
 The same month's data around food is in [Food price data](/sns-affiliate-loop/en/2026/12/17/food-price-cpi-breakdown/); actual household spending is in [Household consumption expenditure data](/sns-affiliate-loop/en/2026/12/16/household-budget-environment-investment/).
+
+This article contains affiliate advertising.
 
 ## References
 

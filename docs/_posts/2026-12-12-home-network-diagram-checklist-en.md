@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-Once you have more lines, routers, and repeaters for working from home, you stop being able to remember "which device connects to what and how". Keeping a single diagram makes it faster to narrow things down when the connection is slow or you replace a device. Before you start, look through [checking your home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/), [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/), and [the check before adding a Wi-Fi extender](/sns-affiliate-loop/en/2026/12/12/wifi-extender-checklist/), so that your device and settings perspectives are aligned and the information you put in the diagram stays consistent. This article contains affiliate advertising (product links).
+Once you have more lines, routers, and repeaters for working from home, you stop being able to remember "which device connects to what and how". Keeping a single diagram makes it faster to narrow things down when the connection is slow or you replace a device. Before you start, look through [checking your home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/), [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/), and [the check before adding a Wi-Fi extender](/sns-affiliate-loop/en/2026/12/12/wifi-extender-checklist/), so that your device and settings perspectives are aligned and the information you put in the diagram stays consistent.
 
 First, write out the following six items.
 

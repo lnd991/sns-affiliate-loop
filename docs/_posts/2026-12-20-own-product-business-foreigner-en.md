@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=own%20product%20business%20foreign
 affiliate_advertiser: "Amazon"
 ---
 
-Your own products and services are the work style with the most distance from Japanese corporate culture. Instead of conforming to a company or client, you sell the value you made yourself, directly. This article summarizes the basics for a foreigner starting from home. For the overall picture of work styles, see the [Complete guide to remote work](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/). This article contains affiliate advertising (product links).
+Your own products and services are the work style with the most distance from Japanese corporate culture. Instead of conforming to a company or client, you sell the value you made yourself, directly. This article summarizes the basics for a foreigner starting from home. For the overall picture of work styles, see the [Complete guide to remote work](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).
 
 ## Types of own products
 
@@ -60,7 +60,7 @@ The trick to reducing failure is not to "finish then sell" but to "<u>sell while
 ## Minimum line for taxes and legal matters
 
 - Startup notification and final tax return ([National Tax Agency](https://www.nta.go.jp/))
-- Act against Unjustifiable Premiums and Misleading Representations notation for mail order (Specified Commercial Transactions Act display)
+- For mail order, the notation required by the Specified Commercial Transactions Act
 - Confirm whether the activity is permitted under your residence status ([Immigration Services Agency of Japan](https://www.moj.go.jp/isa/))
 
 ## First-month plan
