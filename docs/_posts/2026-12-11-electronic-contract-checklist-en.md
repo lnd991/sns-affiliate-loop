@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When you work with customers from home, sending and exchanging contracts takes effort. When using electronic contracts, it is also important to confirm before concluding them the content agreed with the other party, the identity verification method, and how documents will be stored after conclusion. For how to handle customer correspondence, see [home-office client correspondence](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/); for organizing invoicing, see also [freelance expense recording and invoicing procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/). This article contains affiliate advertising (product links).
+When you work with customers from home, sending and exchanging contracts takes effort. When using electronic contracts, it is also important to confirm before concluding them the content agreed with the other party, the identity verification method, and how documents will be stored after conclusion. For how to handle customer correspondence, see [home-office client correspondence](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/); for organizing invoicing, see also [freelance expense recording and invoicing procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Before you use them: what to check
 

@@ -40,7 +40,7 @@ The purpose of a backup is not "taking one" but "being able to restore it." Choo
 
 Two weeks in, do one restore drill. If there are cases you cannot restore, add separated storage and put a monthly drill on your schedule.
 
-For related topics, see how to choose free cloud storage, how to choose a home server and Jellyfin, and how to choose a password management app.
+For related topics, see [how to choose free cloud storage](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/), [how to choose a home server and Jellyfin](/sns-affiliate-loop/en/2026/12/16/jellyfin-home-server-checklist/), and [how to choose a password management app](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see how to choose free cloud storage, how to choose a home s
 - Separate storage to another location
 - Do one restore drill within two weeks
 
-Also worth reading: how to choose a note app.
+Also worth reading: [how to choose a note app](/sns-affiliate-loop/en/2026/12/18/note-app-checklist/).
 
 ## References
 

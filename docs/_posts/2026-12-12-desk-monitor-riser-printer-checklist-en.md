@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20printer&t
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a printer under a monitor riser frees up desktop space, but a printer takes more room than it looks and vibrates every time it prints. You need to measure both the weight of the monitor on top and the dimensions of the printer below. For choosing the riser, see [the pre-purchase checks for a wooden monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); for adjusting screen height, [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); and for comparing printers, see also [the pre-purchase checks for choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/). This article contains affiliate advertising (product links).
+Putting a printer under a monitor riser frees up desktop space, but a printer takes more room than it looks and vibrates every time it prints. You need to measure both the weight of the monitor on top and the dimensions of the printer below. For choosing the riser, see [the pre-purchase checks for a wooden monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/); for adjusting screen height, [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); and for comparing printers, see also [the pre-purchase checks for choosing a printer for working from home](/sns-affiliate-loop/en/2026/12/12/printer-selection-checklist/).
 
 ## What to check before you buy
 

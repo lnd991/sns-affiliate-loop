@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20speed%20test&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-When web meetings cut out or file transfers feel slow during remote work, you first want to measure the speed. But measuring without a purpose just produces numbers and doesn't tell you what to fix. Use measurement as material for narrowing down whether it is the whole line, Wi-Fi, or a particular time of day. For the approach to narrowing down, see [troubleshooting steps when the connection is slow](/sns-affiliate-loop/en/2026/12/12/home-network-slow-troubleshooting/); if Wi-Fi is suspected, [the Wi-Fi interference checks](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); and when you reach the stage of considering replacing equipment, [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/). This article contains affiliate advertising (product links).
+When web meetings cut out or file transfers feel slow during remote work, you first want to measure the speed. But measuring without a purpose just produces numbers and doesn't tell you what to fix. Use measurement as material for narrowing down whether it is the whole line, Wi-Fi, or a particular time of day. For the approach to narrowing down, see [troubleshooting steps when the connection is slow](/sns-affiliate-loop/en/2026/12/12/home-network-slow-troubleshooting/); if Wi-Fi is suspected, [the Wi-Fi interference checks](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); and when you reach the stage of considering replacing equipment, [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/).
 
 ## Checks before you start
 

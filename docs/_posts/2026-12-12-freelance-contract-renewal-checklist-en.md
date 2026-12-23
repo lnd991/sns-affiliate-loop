@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20contract%20renewal&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Renewing a contract is not just extending the previous one. The work itself has often grown or changed since it started, and if you enter the next term with a rate or scope that no longer matches reality, adjustments get harder later. Before renewing, line up the old contract, the current work, and recent invoices, and take time to spot the differences. For checking a contract as a whole, see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for handling copies, [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/); and if payment is late, [the pre-check for payment reminders](/sns-affiliate-loop/en/2026/12/12/payment-reminder-checklist/). This article contains affiliate advertising (product links).
+Renewing a contract is not just extending the previous one. The work itself has often grown or changed since it started, and if you enter the next term with a rate or scope that no longer matches reality, adjustments get harder later. Before renewing, line up the old contract, the current work, and recent invoices, and take time to spot the differences. For checking a contract as a whole, see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for handling copies, [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/); and if payment is late, [the pre-check for payment reminders](/sns-affiliate-loop/en/2026/12/12/payment-reminder-checklist/).
 
 ## What to check before you start
 

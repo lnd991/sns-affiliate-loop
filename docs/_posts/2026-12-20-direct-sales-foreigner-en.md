@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20sales%20foreigner&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Direct sales means pitching clients directly, without going through a platform. There are no fees, but you have to find contacts yourself and face being turned down. For a comparison of routes, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/). This article contains affiliate advertising (product links).
+Direct sales means pitching clients directly, without going through a platform. There are no fees, but you have to find contacts yourself and face being turned down. For a comparison of routes, see [Comparing routes for getting remote work projects](/sns-affiliate-loop/en/2026/12/20/foreigner-job-acquisition-routes/).
 
 ## Who to sell to
 

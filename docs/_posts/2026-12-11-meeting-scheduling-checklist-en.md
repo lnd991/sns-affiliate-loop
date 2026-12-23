@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, scheduling meetings with clients and other stakeholders can take time. Deciding how to propose candidate times and the confirmation steps in advance can reduce the number of exchanges. For structuring your day, see the article on time management for working from home, and for recording client interactions, see the article on client communication for working from home. This article contains affiliate advertising (product links).
+When working from home, scheduling meetings with clients and other stakeholders can take time. Deciding how to propose candidate times and the confirmation steps in advance can reduce the number of exchanges. For structuring your day, see the article on time management for working from home, and for recording client interactions, see the article on client communication for working from home.
 
 ## Items to check before proposing candidates
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-As you keep using flashcards, some cards stay wrong no matter how often you review them. These troublesome cards are called leeches, and if left alone they eat up review time and weigh down your overall pace. For basic app features, see [the flashcard app selection guide](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); for reading the numbers, [the flashcard study stats checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-stats-checklist/). Temporarily resting a card ("suspend") has a different purpose from fixing a leech. This article contains affiliate advertising (product links).
+As you keep using flashcards, some cards stay wrong no matter how often you review them. These troublesome cards are called leeches, and if left alone they eat up review time and weigh down your overall pace. For basic app features, see [the flashcard app selection guide](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); for reading the numbers, [the flashcard study stats checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-stats-checklist/). Temporarily resting a card ("suspend") has a different purpose from fixing a leech.
 
 ## What to check before you start
 

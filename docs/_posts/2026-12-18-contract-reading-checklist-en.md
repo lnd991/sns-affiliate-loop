@@ -40,7 +40,7 @@ A contract is something that "makes you more anxious the more you read it," but 
 
 After adopting this, make a "contract review memo" for the first one and record your judgment on the six items. From the second one on, you can compare in the same format, halving the time.
 
-For related topics, see your first step into crowdsourcing, how to choose invoicing and quotation tools, and building a portfolio on a smartphone.
+For related topics, see [your first step into crowdsourcing](/sns-affiliate-loop/en/2026/12/17/crowdsourcing-first-step-checklist/), [how to choose invoicing and quotation tools](/sns-affiliate-loop/en/2026/12/18/invoice-tool-checklist/), and [building a portfolio on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-portfolio-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see your first step into crowdsourcing, how to choose invoic
 - Resolve gaps between verbal agreements and clauses before signing
 - Reuse the memo format for the second contract
 
-Also worth reading: how to tell good clients.
+Also worth reading: [how to tell good clients](/sns-affiliate-loop/en/2026/12/18/client-selection-checklist/).
 
 ## References
 

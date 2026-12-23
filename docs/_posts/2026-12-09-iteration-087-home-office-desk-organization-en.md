@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In remote work, a PC, monitor, stationery, materials, and other items tend to spread across the desk. When the workspace becomes narrow, time spent searching for documents increases, and concentration is more easily interrupted. Here, I organize how to tidy the desktop based on frequency of use. This article contains affiliate advertising (product links).
+In remote work, a PC, monitor, stationery, materials, and other items tend to spread across the desk. When the workspace becomes narrow, time spent searching for documents increases, and concentration is more easily interrupted. Here, I organize how to tidy the desktop based on frequency of use.
 
 ## Assess the current situation
 

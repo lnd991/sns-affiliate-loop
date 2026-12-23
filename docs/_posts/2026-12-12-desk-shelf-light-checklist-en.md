@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf%20light&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-A light that illuminates under a shelf helps brighten your documents and keyboard and frees up the space where you'd otherwise put a lamp on the desk. But if you don't check the shelf board's thickness and depth and the cable route first, you may find yourself stuck for a place to put it after mounting. For overall task lighting, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for lighting around the screen, [the monitor light bar pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/); and for choosing the shelf itself, [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/). This article contains affiliate advertising (product links).
+A light that illuminates under a shelf helps brighten your documents and keyboard and frees up the space where you'd otherwise put a lamp on the desk. But if you don't check the shelf board's thickness and depth and the cable route first, you may find yourself stuck for a place to put it after mounting. For overall task lighting, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for lighting around the screen, [the monitor light bar pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/); and for choosing the shelf itself, [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/).
 
 ## What to check before you buy
 

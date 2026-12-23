@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 Giving AI a meeting recording or transcript lets it draft notes in a short time. On the other hand, recording without consent or sharing transcription errors as they are causes extra correction work or information leaks later. Decide that AI is the one that drafts, and have people check the following six points. This edition does not include the affiliate link found in the Japanese edition.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20sleeve&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bundling the cables behind your desk into one sleeve keeps dust from collecting and makes things easier to move when cleaning. But once threaded, a sleeve makes it hard to add or remove cables, so decide what goes inside and how long it must be before buying. For fixing cables, see the [cable holder buying checklist](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); for storage under the desk, the desk cable box buying checklist; for fastening short bundles, see the [cable ties buying checklist](/sns-affiliate-loop/en/2026/12/12/cable-ties-checklist/). This article contains affiliate advertising (product links).
+Bundling the cables behind your desk into one sleeve keeps dust from collecting and makes things easier to move when cleaning. But once threaded, a sleeve makes it hard to add or remove cables, so decide what goes inside and how long it must be before buying. For fixing cables, see the [cable holder buying checklist](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); for storage under the desk, the desk cable box buying checklist; for fastening short bundles, see the [cable ties buying checklist](/sns-affiliate-loop/en/2026/12/12/cable-ties-checklist/).
 
 ## What to check before buying
 

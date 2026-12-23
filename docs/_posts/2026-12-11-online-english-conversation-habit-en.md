@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20
 affiliate_advertiser: "Amazon"
 ---
 
-When continuing online English conversation lessons between work-from-home tasks, deciding the lesson time slot and preparation steps in advance makes it easier to keep learning without disrupting the flow of work. Here, the items to check before, during, and after lessons are set out. This article contains affiliate advertising (product links). For how to structure study time, see the working from home learning plan, and for reading and note-taking habits, also see keeping learning going with ebooks.
+When continuing online English conversation lessons between work-from-home tasks, deciding the lesson time slot and preparation steps in advance makes it easier to keep learning without disrupting the flow of work. Here, the items to check before, during, and after lessons are set out. For how to structure study time, see the working from home learning plan, and for reading and note-taking habits, also see keeping learning going with ebooks.
 
 ## Decide before the lesson
 

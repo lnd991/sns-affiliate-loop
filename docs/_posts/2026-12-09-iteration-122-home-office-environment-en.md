@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=environment&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In remote work and side work, balancing focus and creativity in a single place shows the importance of environment design. Designing your home work environment as a whole can raise productivity and creativity. This article contains affiliate advertising (product links).
+In remote work and side work, balancing focus and creativity in a single place shows the importance of environment design. Designing your home work environment as a whole can raise productivity and creativity.
 
 ## Basic principles of environment design
 

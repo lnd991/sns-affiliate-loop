@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%85%85%E9%9B%BB%E5%99%A8&tag
 affiliate_advertiser: "Amazon"
 ---
 
-A charging station is a spot to charge smartphones, tablets, earphones, and more together. Stowing one under your monitor riser frees up desktop space, but it brings more plugs, adapters, and cables than a single charger. Before buying, counting the devices you will charge and measuring the inside dimensions and weight of the riser helps you avoid redoing the job after delivery. This article contains affiliate advertising (product links).
+A charging station is a spot to charge smartphones, tablets, earphones, and more together. Stowing one under your monitor riser frees up desktop space, but it brings more plugs, adapters, and cables than a single charger. Before buying, counting the devices you will charge and measuring the inside dimensions and weight of the riser helps you avoid redoing the job after delivery.
 
 For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the basics of a charging station, see [the pre-purchase checks for a charging station](/sns-affiliate-loop/en/2026/12/11/charging-station-checklist/); and for a stand that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/).
 

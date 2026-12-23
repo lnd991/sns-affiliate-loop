@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, the boundaries between starting and finishing work can easily become vague. Deciding how you will start and finish your work makes it easier to switch into focus, and reduces the time spent drifting on without a clear break. Below are habits you can continue without putting strain on yourself. This article contains affiliate advertising (product links).
+When working from home, the boundaries between starting and finishing work can easily become vague. Deciding how you will start and finish your work makes it easier to switch into focus, and reduces the time spent drifting on without a clear break. Below are habits you can continue without putting strain on yourself.
 
 ## Before you start work
 

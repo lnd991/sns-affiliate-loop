@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20s
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a cable sleeve under your monitor riser reduces the wiring visible on the desk. However, a sleeve is hard to add to or pull cables out of once threaded, and the space under a riser tends to trap heat. Before buying, measuring the cables you will bundle, the sleeve, the riser, and the desk dimensions and weight helps you avoid redoing the job after delivery. This article contains affiliate advertising (product links).
+Putting a cable sleeve under your monitor riser reduces the wiring visible on the desk. However, a sleeve is hard to add to or pull cables out of once threaded, and the space under a riser tends to trap heat. Before buying, measuring the cables you will bundle, the sleeve, the riser, and the desk dimensions and weight helps you avoid redoing the job after delivery.
 
 For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the sleeve on its own, see [the pre-purchase checks for a cable sleeve](/sns-affiliate-loop/en/2026/12/12/cable-sleeve-checklist/); for a type that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); and for tidying wiring, see [the pre-purchase checks for a cable management kit](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/).
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-For freelancers earning income from working from home or a side business, expense recording and invoicing are important practical tasks that protect the business. Appropriate expense recording and a smooth invoicing flow prevent tax problems and confusion in running the business. This article proposes practical steps for expense management and invoicing procedures when working from home. This article contains affiliate advertising (product links).
+For freelancers earning income from working from home or a side business, expense recording and invoicing are important practical tasks that protect the business. Appropriate expense recording and a smooth invoicing flow prevent tax problems and confusion in running the business. This article proposes practical steps for expense management and invoicing procedures when working from home.
 
 ## The basics of recording expenses
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20arm&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Long hours of work from home tend to increase visual strain and disrupt posture, which can lower work efficiency. Introducing a monitor arm and setting up the ergonomics around your desk can optimise your eye level and reduce strain on your shoulders and neck. Here, we organise the key points of a setup that helps you work efficiently. This article contains affiliate advertising (product links).
+Long hours of work from home tend to increase visual strain and disrupt posture, which can lower work efficiency. Introducing a monitor arm and setting up the ergonomics around your desk can optimise your eye level and reduce strain on your shoulders and neck. Here, we organise the key points of a setup that helps you work efficiently.
 
 ## How to choose a monitor arm
 

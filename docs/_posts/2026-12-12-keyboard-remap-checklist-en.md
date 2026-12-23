@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Pressing the same key by mistake, tiring only your pinky, or having unused keys in the way. In such cases, remapping key assignments helps. But if you change many keys at once, you lose track of the cause, so change one key at a time and test it. This article contains affiliate advertising (product links).
+Pressing the same key by mistake, tiring only your pinky, or having unused keys in the way. In such cases, remapping key assignments helps. But if you change many keys at once, you lose track of the cause, so change one key at a time and test it.
 
 ## 1. Narrow the problem down to one key
 

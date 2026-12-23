@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ipv6%20connection&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Even if you hear that something "supports IPv6", it does not necessarily mean you are actually communicating over IPv6. Check the router display and the measurement results separately. This article contains affiliate advertising (product links).
+Even if you hear that something "supports IPv6", it does not necessarily mean you are actually communicating over IPv6. Check the router display and the measurement results separately.
 
 ## Information to check
 

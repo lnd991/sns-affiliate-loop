@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20contract%20template&ta
 affiliate_advertiser: "Amazon"
 ---
 
-A service contract template is a starting point that gives your contract a skeleton. But distributed templates are written in general terms, and using one as-is doesn't guarantee it fits your work. For the broader contract questions, see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for handling confidential information, [the pre-check for a freelancer's non-disclosure agreement (NDA)](/sns-affiliate-loop/en/2026/12/12/freelance-nda-checklist/); and for keeping copies after signing, [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/). This article lays out the order for checking things from the moment you pick up a template to the moment you sign. This article contains affiliate advertising (product links).
+A service contract template is a starting point that gives your contract a skeleton. But distributed templates are written in general terms, and using one as-is doesn't guarantee it fits your work. For the broader contract questions, see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); for handling confidential information, [the pre-check for a freelancer's non-disclosure agreement (NDA)](/sns-affiliate-loop/en/2026/12/12/freelance-nda-checklist/); and for keeping copies after signing, [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/). This article lays out the order for checking things from the moment you pick up a template to the moment you sign.
 
 ## What to check before you start
 

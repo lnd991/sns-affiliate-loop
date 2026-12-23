@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf%20layout&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A bookshelf isn't just furniture for storing books. In a work-from-home room it is both a work surface for taking materials in and out and a wall standing behind the desk. If you keep stuffing it casually, needed books sit at heights you can't reach, or heavy shelves drift upward and make it easier to tip. Before buying more, rethink the contents and location of the shelves you have, in the order of reachability, weight, and walkway. This article contains affiliate advertising (product links).
+A bookshelf isn't just furniture for storing books. In a work-from-home room it is both a work surface for taking materials in and out and a wall standing behind the desk. If you keep stuffing it casually, needed books sit at heights you can't reach, or heavy shelves drift upward and make it easier to tip. Before buying more, rethink the contents and location of the shelves you have, in the order of reachability, weight, and walkway.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Bookshelf placement is reviewed in order: measure, unload everything, sort by frequency, put back and secure">

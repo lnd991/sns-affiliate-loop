@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20t
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a cable tray under your monitor riser lets you gather the power strip, AC adapters, and excess cable in one place and use more of the desktop. But it is not enough that the tray "fit." Cables enter and leave the tray, adapters get hot, and the monitor's weight rests on the riser. Before buying, measuring the monitor, tray, and desk dimensions and weight and matching them against the product listing helps you avoid redoing the job after delivery. This article contains affiliate advertising (product links).
+Putting a cable tray under your monitor riser lets you gather the power strip, AC adapters, and excess cable in one place and use more of the desktop. But it is not enough that the tray "fit." Cables enter and leave the tray, adapters get hot, and the monitor's weight rests on the riser. Before buying, measuring the monitor, tray, and desk dimensions and weight and matching them against the product listing helps you avoid redoing the job after delivery.
 
 For choosing a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a type that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the tray on its own, see [the pre-purchase checks for a monitor cable tray](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/); and for tidying wiring, see [the pre-purchase checks for a cable management kit](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/).
 

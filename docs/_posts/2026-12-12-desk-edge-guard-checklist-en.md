@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20edge%20guard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When the corner of your desk hits your arm or wrist and hurts, one option is to attach an edge guard. But desktop thickness and corner roundness differ from desk to desk, so a guard that doesn't fit can lift at the edges or leave marks when you remove it. Measure your desktop before attaching one. If you are organizing the top of your desk, see [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for wrist placement, [the keyboard wrist rest pre-purchase check](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/); and if you plan to use the underside of the desktop, [the under-desk mount pre-purchase check](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/). This article contains affiliate advertising (product links).
+When the corner of your desk hits your arm or wrist and hurts, one option is to attach an edge guard. But desktop thickness and corner roundness differ from desk to desk, so a guard that doesn't fit can lift at the edges or leave marks when you remove it. Measure your desktop before attaching one. If you are organizing the top of your desk, see [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for wrist placement, [the keyboard wrist rest pre-purchase check](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/); and if you plan to use the underside of the desktop, [the under-desk mount pre-purchase check](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/).
 
 ## Before you buy: what to check
 

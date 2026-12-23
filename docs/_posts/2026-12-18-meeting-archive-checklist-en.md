@@ -40,7 +40,7 @@ Recordings only take up more space, and few people watch them again. Rather than
 
 One month in, check view counts and storage use. If almost nobody watches them, settle on "recordings for those involved only, minutes for everyone."
 
-See also: choosing a meeting transcription app, choosing a screen recording tool, and choosing free cloud storage.
+See also: [choosing a meeting transcription app](/sns-affiliate-loop/en/2026/12/16/meeting-transcription-apps-checklist/), [choosing a screen recording tool](/sns-affiliate-loop/en/2026/12/16/screen-recording-free-tools-checklist/), and [choosing free cloud storage](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a meeting transcription app, choosing a screen recording tool
 - Separate minutes from recordings and narrow the sharing scope
 - Check view counts and storage after one month
 
-Also worth reading: choosing a translation app
+Also worth reading: [choosing a translation app](/sns-affiliate-loop/en/2026/12/18/translation-app-checklist/).
 
 ## References
 

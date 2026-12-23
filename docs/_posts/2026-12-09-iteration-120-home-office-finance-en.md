@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=finance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you earn income from working from home or a side job, income and expense management and funding plans are important for protecting your business. This article proposes ways to establish an economic foundation for your side job and aim for sustainable management. This article contains affiliate advertising (product links).
+If you earn income from working from home or a side job, income and expense management and funding plans are important for protecting your business. This article proposes ways to establish an economic foundation for your side job and aim for sustainable management.
 
 ## Basics of income and expense management
 

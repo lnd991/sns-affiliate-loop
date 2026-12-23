@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=client%20contract&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A contract is an arrangement that puts the scope of the work and the money terms in a form you can check later. If you start with only a quotation, a verbal request, or a chat exchange, you can end up disagreeing after delivery over whether something was included. For signing the contract and checking your copy, see also [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/); for additional requests after work begins, [Before issuing a quotation](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/); and for how withholding tax on your fee is handled, Withholding tax for freelancers and side jobs. This article contains affiliate advertising (product links).
+A contract is an arrangement that puts the scope of the work and the money terms in a form you can check later. If you start with only a quotation, a verbal request, or a chat exchange, you can end up disagreeing after delivery over whether something was included. For signing the contract and checking your copy, see also [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/); for additional requests after work begins, [Before issuing a quotation](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/); and for how withholding tax on your fee is handled, Withholding tax for freelancers and side jobs.
 
 ## What to check before signing
 

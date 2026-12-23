@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20designer%20foreigner&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Design is a remote job type where <u>your work can speak for you</u> even if your Japanese is not perfect. With tool skills and sample works, foreigners can win projects too. For the list of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/). This article contains affiliate advertising (product links).
+Design is a remote job type where <u>your work can speak for you</u> even if your Japanese is not perfect. With tool skills and sample works, foreigners can win projects too. For the list of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/).
 
 ## Types of remote design work
 

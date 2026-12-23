@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20bookend&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Choosing bookends that match the number of books they hold and the depth of the shelf keeps your desk from collapsing into a pile. Before buying, measuring the total thickness of the books you want to stand up and the width and height of where they will go reduces the risk of finding out after delivery that they don't fit. For organising your desk shelf, see also [Before buying a desk shelf](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for standing up books you are partway through, [Before buying a bookstand](/sns-affiliate-loop/en/2026/12/12/desk-bookstand-checklist/); and for stationery storage, [Before buying desk storage](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). This article contains affiliate advertising (product links).
+Choosing bookends that match the number of books they hold and the depth of the shelf keeps your desk from collapsing into a pile. Before buying, measuring the total thickness of the books you want to stand up and the width and height of where they will go reduces the risk of finding out after delivery that they don't fit. For organising your desk shelf, see also [Before buying a desk shelf](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for standing up books you are partway through, [Before buying a bookstand](/sns-affiliate-loop/en/2026/12/12/desk-bookstand-checklist/); and for stationery storage, [Before buying desk storage](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/).
 
 ## What to check before buying
 

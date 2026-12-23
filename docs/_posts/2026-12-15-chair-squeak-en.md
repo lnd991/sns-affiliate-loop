@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20squeak&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A chair that creaks every time you sit down is distracting, even in the middle of a quiet meeting. Most squeaks come from loose screws or parts rubbing against each other. Before replacing anything, work through the fasteners first. This article contains affiliate advertising (product links).
+A chair that creaks every time you sit down is distracting, even in the middle of a quiet meeting. Most squeaks come from loose screws or parts rubbing against each other. Before replacing anything, work through the fasteners first.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Check a chair squeak in the order of loose screws, leg-to-floor contact, casters, and parts rubbing">

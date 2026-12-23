@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%B5%8C%E5%96%B6%E3%82%BB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-If a client suddenly goes bankrupt and you can't collect receivables, freelancers and sole proprietors also face a chain reaction in cash flow. The Business Safety Mutual Aid System (Small and Medium Enterprise Bankruptcy Prevention Mutual Aid System) is a system to prepare for such situations. You build up contributions and can borrow when needed, and the contributions can be counted as a business expense. This article contains affiliate advertising (product links).
+If a client suddenly goes bankrupt and you can't collect receivables, freelancers and sole proprietors also face a chain reaction in cash flow. The Business Safety Mutual Aid System (Small and Medium Enterprise Bankruptcy Prevention Mutual Aid System) is a system to prepare for such situations. You build up contributions and can borrow when needed, and the contributions can be counted as a business expense.
 
 ## 1. Confirm the purpose of the system
 
@@ -34,8 +34,8 @@ If a client suddenly goes bankrupt and you can't collect receivables, freelancer
 
 - Borrowing of mutual aid loans becomes possible after a client's bankruptcy once the transaction is confirmed
 - The borrowing limit is the smaller of the following
-  - The amount of receivables that have become difficult to collect
-  - 10 times the total contributions paid (maximum 80 million yen)
+ - The amount of receivables that have become difficult to collect
+ - 10 times the total contributions paid (maximum 80 million yen)
 - Borrowing is unsecured and requires no guarantor
 - Confirm the repayment terms at contract time
 

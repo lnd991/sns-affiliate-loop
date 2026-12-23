@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20optic%20installation&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Fiber isn't something that works as soon as you apply. It only becomes stable when the property, the line, the installation date, router settings, and cancellation of the old line all come together. This article splits the checks into before and after installation. This article contains affiliate advertising (product links).
+Fiber isn't something that works as soon as you apply. It only becomes stable when the property, the line, the installation date, router settings, and cancellation of the old line all come together. This article splits the checks into before and after installation.
 
 ## Before applying
 

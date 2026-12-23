@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 A proposal is a document that conveys, in limited space, how you understand the other party's issues and which option solves them. If you decide what to include and in what order before you start writing, your claims and evidence line up. For checking missing items, see the [estimate sheet check before use](/sns-affiliate-loop/en/2026/12/11/estimate-sheet-checklist/); for re-reading after you write, the [report check before writing](/sns-affiliate-loop/en/2026/12/11/report-checklist/) is also helpful. This English edition does not include the affiliate link from the Japanese edition.
 

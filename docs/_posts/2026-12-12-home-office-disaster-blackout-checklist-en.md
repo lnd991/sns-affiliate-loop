@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20disaster%20blackou
 affiliate_advertiser: "Amazon"
 ---
 
-During a blackout or disaster, what matters for remote work is not keeping work going but prioritizing safety and communication. This article focuses on what to do when it happens. For power, see [power and outlets when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/) and [pre-setup checks for a UPS](/sns-affiliate-loop/en/2026/12/11/ups-checklist/). This article contains affiliate advertising (product links).
+During a blackout or disaster, what matters for remote work is not keeping work going but prioritizing safety and communication. This article focuses on what to do when it happens. For power, see [power and outlets when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-083-home-office-power/) and [pre-setup checks for a UPS](/sns-affiliate-loop/en/2026/12/11/ups-checklist/).
 
 ## 1. Whether to keep working or stop
 

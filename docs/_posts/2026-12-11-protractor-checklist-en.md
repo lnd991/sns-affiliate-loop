@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-With a protractor, you align the center with the vertex of the angle you want to measure, and how you read it changes depending on which side the 0-degree scale overlaps. First decide the range of angles you'll measure; if you note on the drawing whether it's a semicircle or a full circle and whether you'll read the inner or outer scale, you won't get confused. For a tool to draw straight lines, see [Ruler before you buy](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/); for paper to draw diagrams, see [Graph paper before you buy](/sns-affiliate-loop/en/2026/12/11/graph-paper-checklist/). This article contains affiliate advertising (product links).
+With a protractor, you align the center with the vertex of the angle you want to measure, and how you read it changes depending on which side the 0-degree scale overlaps. First decide the range of angles you'll measure; if you note on the drawing whether it's a semicircle or a full circle and whether you'll read the inner or outer scale, you won't get confused. For a tool to draw straight lines, see [Ruler before you buy](/sns-affiliate-loop/en/2026/12/11/ruler-checklist/); for paper to draw diagrams, see [Graph paper before you buy](/sns-affiliate-loop/en/2026/12/11/graph-paper-checklist/).
 
 ## Before you buy: what to check
 

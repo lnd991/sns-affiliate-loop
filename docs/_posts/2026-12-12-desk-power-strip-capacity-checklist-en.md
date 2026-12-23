@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20power%20strip%20capacity&ta
 affiliate_advertiser: "Amazon"
 ---
 
-Power strips are convenient, but if the total of the connected devices exceeds the rating, they can cause overheating or fire. Think in terms of the total for the whole strip, not the power draw of each device one at a time. This article contains affiliate advertising (product links).
+Power strips are convenient, but if the total of the connected devices exceeds the rating, they can cause overheating or fire. Think in terms of the total for the whole strip, not the power draw of each device one at a time.
 
 ## How to read the ratings
 

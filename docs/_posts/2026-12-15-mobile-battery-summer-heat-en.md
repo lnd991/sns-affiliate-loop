@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20battery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Out and about in summer or near a window, a power bank tends to get hot. Trapped heat raises the risk of degradation and accidents, so check in the order of placement, charging, use, and warning signs. How to choose a product is covered in [Pre-purchase check for a power bank](/sns-affiliate-loop/en/2026/12/11/mobile-battery-checklist/). This article contains affiliate advertising (product links).
+Out and about in summer or near a window, a power bank tends to get hot. Trapped heat raises the risk of degradation and accidents, so check in the order of placement, charging, use, and warning signs. How to choose a product is covered in [Pre-purchase check for a power bank](/sns-affiliate-loop/en/2026/12/11/mobile-battery-checklist/).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Summer heat measures for a power bank: check in the order of placement, charging, use, and warning signs">

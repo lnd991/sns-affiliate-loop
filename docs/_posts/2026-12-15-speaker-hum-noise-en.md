@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=speaker%20hum%20noise&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When you hear a "boo" hum even with the music stopped, or a scratchy sound only when you raise the volume, the speaker itself may not be faulty; the cause is often how the cables are routed or how things are connected. Observe how the sound appears, then check in order. This article contains affiliate advertising (product links).
+When you hear a "boo" hum even with the music stopped, or a scratchy sound only when you raise the volume, the speaker itself may not be faulty; the cause is often how the cables are routed or how things are connected. Observe how the sound appears, then check in order.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For speaker noise and hum, check in the order of the relation to volume, the cable, the power arrangement, then the settings">

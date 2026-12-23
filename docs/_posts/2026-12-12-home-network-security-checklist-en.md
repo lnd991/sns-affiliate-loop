@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20security&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, your home network becomes the communication path for work. Deciding what to do about security settings before replacing a router or getting new provider equipment reduces work after installation. At the device-selection stage, also see [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/); for placement, [the Wi-Fi router placement checks](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/); and for password management, [the password manager pre-setup checks](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/). This article contains affiliate advertising (product links).
+When you work from home, your home network becomes the communication path for work. Deciding what to do about security settings before replacing a router or getting new provider equipment reduces work after installation. At the device-selection stage, also see [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/); for placement, [the Wi-Fi router placement checks](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/); and for password management, [the password manager pre-setup checks](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/).
 
 This article separates "what to decide before purchase or contract" from "what to check after installation". Screen names differ by model, so read the specific item names as they appear on your actual admin screen.
 

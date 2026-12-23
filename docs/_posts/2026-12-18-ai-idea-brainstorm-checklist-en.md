@@ -40,7 +40,7 @@ AI brainstorming has a weakness: "the partner gives uniform answers." Design the
 
 Two weeks after adopting it, record whether the ideas you adopted were your own first ideas or the AI's. If a high share of the AI's ideas are adopted, the brainstorming design is working.
 
-For related tools, see how to choose a mind map app, how to choose a Markdown drafting tool, and how to choose a translation app.
+For related tools, see [how to choose a mind map app](/sns-affiliate-loop/en/2026/12/18/mindmap-app-checklist/), [how to choose a Markdown drafting tool](/sns-affiliate-loop/en/2026/12/18/markdown-draft-checklist/), and [how to choose a translation app](/sns-affiliate-loop/en/2026/12/18/translation-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose a mind map app, how to choose a Markdown dr
 - Decide your adoption criteria first
 - Record the breakdown of what you adopted over two weeks
 
-Also worth reading: how to keep a learning log.
+Also worth reading: [how to keep a learning log](/sns-affiliate-loop/en/2026/12/18/learning-log-checklist/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-As side-work transactions increase, matching invoices to receipts tends to be put off. Discovering an unpaid invoice only after its due date affects not only cash flow but also your relationship with the client. Here, we organize how to track receipts invoice by invoice and how to follow up when payment is late. This article contains affiliate advertising (product links).
+As side-work transactions increase, matching invoices to receipts tends to be put off. Discovering an unpaid invoice only after its due date affects not only cash flow but also your relationship with the client. Here, we organize how to track receipts invoice by invoice and how to follow up when payment is late.
 
 ## Basic principles of invoice management
 

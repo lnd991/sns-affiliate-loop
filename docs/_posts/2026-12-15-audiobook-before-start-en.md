@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20before%20start&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-You signed up thinking "I'd like to try audiobooks", but you don't have time to listen and it doesn't last. Or the volume is wrong and your ears get tired. These stumbles can be prevented to some extent by checking before you start. Here we organize the four points to decide before subscribing (purpose, device, price, and sound) and how to keep notes once you start listening. This article contains affiliate advertising (product links).
+You signed up thinking "I'd like to try audiobooks", but you don't have time to listen and it doesn't last. Or the volume is wrong and your ears get tired. These stumbles can be prevented to some extent by checking before you start. Here we organize the four points to decide before subscribing (purpose, device, price, and sound) and how to keep notes once you start listening.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Before starting audiobooks, check in order: purpose and time, device and app, price and cancellation, sound and notes">

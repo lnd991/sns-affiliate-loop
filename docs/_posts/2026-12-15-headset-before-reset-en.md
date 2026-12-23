@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=headset%20before%20reset&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Your headset won't connect, sound comes out of one side only, the mic isn't recognized in a meeting. The first thing you want to try then is a reset. But a reset erases pairing records and settings tuned to your sound, costing you time to redo them. If the cause is a dead battery or a PC setting, a reset won't change the symptom. Here is the order to check before resetting, based on official information. This article contains affiliate advertising (product links).
+Your headset won't connect, sound comes out of one side only, the mic isn't recognized in a meeting. The first thing you want to try then is a reset. But a reset erases pairing records and settings tuned to your sound, costing you time to redo them. If the cause is a dead battery or a PC setting, a reset won't change the symptom. Here is the order to check before resetting, based on official information.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Resetting a headset only after noting the symptom, checking on another device, and checking PC and app settings">

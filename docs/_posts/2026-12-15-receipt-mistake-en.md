@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20mistake&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Even if you didn't notice right away, you may go "huh?" on a receipt when you're compiling expenses: a blank payee name, a wrong digit in the amount, a different date, a missing registration number. But the worst thing to do is to panic and rewrite it yourself or throw it away. Here is the order for checking and fixing. This article contains affiliate advertising (product links).
+Even if you didn't notice right away, you may go "huh?" on a receipt when you're compiling expenses: a blank payee name, a wrong digit in the amount, a different date, a missing registration number. But the worst thing to do is to panic and rewrite it yourself or throw it away. Here is the order for checking and fixing.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a receipt mistake, proceed in order: identify the error, keep the original, ask the issuer, reconcile with the books">

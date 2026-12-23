@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you make labels to get organized, you may consider introducing a label printer. Before choosing one, it is important to check what you will print and the tape type. For organizing your desk area, see home-office desk organization; for organizing paper files, see also the [shredder pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/). This article contains affiliate advertising (product links).
+If you make labels to get organized, you may consider introducing a label printer. Before choosing one, it is important to check what you will print and the tape type. For organizing your desk area, see home-office desk organization; for organizing paper files, see also the [shredder pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/).
 
 ## Before you buy: what to check
 

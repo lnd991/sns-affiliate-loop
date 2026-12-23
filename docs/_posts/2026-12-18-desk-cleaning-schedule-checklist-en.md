@@ -40,7 +40,7 @@ Cleaning declines when you do it "when you feel like it." Split the scope into w
 
 One month in, check whether the weekly 5-minute clean continues. If it sticks, add the monthly 30 minutes and fix the schedule.
 
-For related topics, see how to choose a task management app, how to choose a focus app, and app combinations for running work on a smartphone.
+For related topics, see [how to choose a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [how to choose a focus app](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/), and [app combinations for running work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see how to choose a task management app, how to choose a foc
 - Keep tools within reach
 - Check weekly continuity after a month
 
-Also worth reading: making use of a wall board.
+Also worth reading: [making use of a wall board](/sns-affiliate-loop/en/2026/12/18/wall-board-checklist/).
 
 ## References
 

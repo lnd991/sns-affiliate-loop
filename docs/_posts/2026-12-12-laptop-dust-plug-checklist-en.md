@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-A laptop has several ports on its sides that you don't use every day. Putting dust plugs in them makes it harder for dust and small debris to get in. However, there are also failures such as plugs that don't fit, pop out right away, or are hard to remove, so it's important to write out your ports before buying. For parts that cover whole ports, see the [laptop port cover buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-port-cover-checklist/); when you want more ports, see the [USB-C hub buying checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for protection while carrying, the [laptop sleeve buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-sleeve-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A laptop has several ports on its sides that you don't use every day. Putting dust plugs in them makes it harder for dust and small debris to get in. However, there are also failures such as plugs that don't fit, pop out right away, or are hard to remove, so it's important to write out your ports before buying. For parts that cover whole ports, see the [laptop port cover buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-port-cover-checklist/); when you want more ports, see the [USB-C hub buying checklist](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for protection while carrying, the [laptop sleeve buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-sleeve-checklist/) is also worth a look.
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20number%20management&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Once you are sending out many invoices, numbers get duplicated or skipped, and checking payments becomes a chore. If you decide the numbering method first, it becomes easier to trace later which invoice a payment belongs to. For how to write invoices, see [invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/); for storage, [checking a contract before you store it](/sns-affiliate-loop/en/2026/12/11/contract-checklist/). This article contains affiliate advertising (product links).
+Once you are sending out many invoices, numbers get duplicated or skipped, and checking payments becomes a chore. If you decide the numbering method first, it becomes easier to trace later which invoice a payment belongs to. For how to write invoices, see [invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/); for storage, [checking a contract before you store it](/sns-affiliate-loop/en/2026/12/11/contract-checklist/).
 
 ## Items to check before you start
 

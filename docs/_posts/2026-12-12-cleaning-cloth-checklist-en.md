@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cleaning%20cloth&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you wipe fingerprints and dust off a screen, not just any cloth lying around will do. Rubbing with a cloth that has picked up hard grit can scratch the screen, and the wrong cleaning product can discolour the surface coating. Start by reading the instructions for both the thing you are cleaning and the cloth. For removing dust, see also [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/); for caring for the area around your keyboard, [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/); and for how your screen looks, Before calibrating your monitor's colours. This article contains affiliate advertising (product links).
+When you wipe fingerprints and dust off a screen, not just any cloth lying around will do. Rubbing with a cloth that has picked up hard grit can scratch the screen, and the wrong cleaning product can discolour the surface coating. Start by reading the instructions for both the thing you are cleaning and the cloth. For removing dust, see also [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/); for caring for the area around your keyboard, [Before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/); and for how your screen looks, Before calibrating your monitor's colours.
 
 ## What to check before buying
 

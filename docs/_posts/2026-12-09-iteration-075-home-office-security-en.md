@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 When working from home, you process work information using a computer, smartphone, and home Wi-Fi. Unlike an office, you need to manage devices and protect communications yourself, so it is important to check information security measures.
 

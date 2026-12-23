@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Choose a work number after deciding what you need it for. This article contains affiliate advertising (product links).
+Choose a work number after deciding what you need it for.
 
 ## 1. Write out your needs first
 

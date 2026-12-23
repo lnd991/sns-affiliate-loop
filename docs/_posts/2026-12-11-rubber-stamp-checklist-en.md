@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-When you stamp the same mark on documents over and over, a rubber stamp saves effort. How easy the handle is to hold and the ink is to refill changes how easy it is to stamp. For the surface you stamp on, see [Before you buy a seal mat: checking the documents you'll stamp and the mat size](/sns-affiliate-loop/en/2026/12/11/seal-mat-checklist/); for handling ink, see [Before you buy stamp ink: easy refilling and storage](/sns-affiliate-loop/en/2026/12/11/seal-ink-checklist/). 
+
+When you stamp the same mark on documents over and over, a rubber stamp saves effort. How easy the handle is to hold and the ink is to refill changes how easy it is to stamp. For the surface you stamp on, see [Before you buy a seal mat: checking the documents you'll stamp and the mat size](/sns-affiliate-loop/en/2026/12/11/seal-mat-checklist/); for handling ink, see [Before you buy stamp ink: easy refilling and storage](/sns-affiliate-loop/en/2026/12/11/seal-ink-checklist/).
 
 ## Checks before you start
 

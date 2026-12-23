@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you need a place to store your work data, you may consider an external SSD. Before choosing one, it is important to check the connector you will use and the range of data you will store. For backup procedures, see PC backup and recovery, and for a network storage destination, see Home NAS before you buy. This article contains affiliate advertising (product links).
+If you need a place to store your work data, you may consider an external SSD. Before choosing one, it is important to check the connector you will use and the range of data you will store. For backup procedures, see PC backup and recovery, and for a network storage destination, see Home NAS before you buy.
 
 ## Before you buy: what to check
 

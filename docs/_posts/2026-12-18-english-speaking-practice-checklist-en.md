@@ -40,7 +40,7 @@ Speaking is decided by the number of opportunities to speak. We organize a pract
 
 Two weeks in, record the number of speaking practice sessions per week. If you keep three or more, compare recordings month by month to check progress.
 
-For related topics, see designing relearning on a smartphone, how to choose a translation app, and app combinations for running work on a smartphone.
+For related topics, see [designing relearning on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [how to choose a translation app](/sns-affiliate-loop/en/2026/12/18/translation-app-checklist/), and [app combinations for running work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see designing relearning on a smartphone, how to choose a tr
 - Build the habit of listening back to recordings
 - Fix the situations you use it in and practice
 
-Also worth reading: designing a budget for learning costs.
+Also worth reading: [designing a budget for learning costs](/sns-affiliate-loop/en/2026/12/18/learning-budget-checklist/).
 
 ## References
 

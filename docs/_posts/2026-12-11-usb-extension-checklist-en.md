@@ -38,7 +38,7 @@ Once connected, see whether the device is recognized and whether plugging and un
 - After connecting, see whether it is recognized and whether plugging and unplugging is not stiff
 - If it is not recognized, check that the connector type matches
 
-This article contains affiliate advertising (product links).
+
 
 ## References
 

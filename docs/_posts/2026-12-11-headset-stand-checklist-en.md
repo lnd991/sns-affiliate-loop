@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you leave a headset lying on the desk, the cable tends to tangle. A stand lets you keep the headset hanging and gives it a fixed place. For choosing a headset, see [choosing a headset for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/); for tidying cables, see [the cable box checklist](/sns-affiliate-loop/en/2026/12/11/cable-box-checklist/) as well. This article contains affiliate advertising (product links).
+If you leave a headset lying on the desk, the cable tends to tangle. A stand lets you keep the headset hanging and gives it a fixed place. For choosing a headset, see [choosing a headset for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/); for tidying cables, see [the cable box checklist](/sns-affiliate-loop/en/2026/12/11/cable-box-checklist/) as well.
 
 ## Before you buy: what to check
 

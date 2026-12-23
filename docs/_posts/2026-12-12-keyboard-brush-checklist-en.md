@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20brush&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-You may consider buying a brush to clear the dust that collects between keyboard keys. How well the bristle tips reach between the keys changes how usable it is, so before buying, compare your keyboard's shape with what you want the brush to do. Read the instructions, and check the manufacturer's guidance for anything unclear. For general cleaning, see also [Before buying a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/); for dust in the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also helpful. This article contains affiliate advertising (product links).
+You may consider buying a brush to clear the dust that collects between keyboard keys. How well the bristle tips reach between the keys changes how usable it is, so before buying, compare your keyboard's shape with what you want the brush to do. Read the instructions, and check the manufacturer's guidance for anything unclear. For general cleaning, see also [Before buying a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/); for dust in the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also helpful.
 
 Bristle stiffness affects the key surfaces and the legends. Stiff bristles are good at digging out dust deep inside, but rubbing too hard on keycap edges or legends can cause scratches. Soft bristles suit low-profile keys and keys with glossy surfaces.
 

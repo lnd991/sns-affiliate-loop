@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How to choose a free password manager — organizing your work-from-home accounts safely"
+title: "How to choose a free password manager – organizing your work-from-home accounts safely"
 description: "A summary of what to check when organizing the growing number of logins from remote work in a free password manager: device limits, sync, recovery options, and two-factor authentication."
 category: apps
 translation_key: password-manager-free-checklist
@@ -38,7 +38,7 @@ The open-source Bitwarden advertises unlimited login storage on its free plan an
 
 About a week after you start, check whether saving each new account in the app has become a habit. Except when a login fails, phase out keeping passwords in a plain-text notes file. It is reassuring to check your master password recovery options once, right after setting it up.
 
-Alongside reviewing your working environment, see also the guide to choosing free cloud storage and the guide to checking focus apps.
+Alongside reviewing your working environment, see also [Choosing among free cloud storage services](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/) and [How to check focus apps](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -46,7 +46,7 @@ Alongside reviewing your working environment, see also the guide to choosing fre
 - Two-factor authentication and ease of migration matter for continued use
 - This field changes often, so check the latest information on the official site before adopting
 
-Also worth reading: what to check before starting a home server and Jellyfin.
+Also worth reading: [What to check before starting a home server and Jellyfin](/sns-affiliate-loop/en/2026/12/16/jellyfin-home-server-checklist/).
 
 ## References
 

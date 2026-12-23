@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20referral&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Work that comes through a referral tends to move forward while the terms are still vague. Start by putting the request in writing, and check it against the items in [the pre-contract checklist for confirming work scope, compensation, and copyright](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/). Before discussing money, set a response deadline with [the pre-introduction checklist for following up estimates](/sns-affiliate-loop/en/2026/12/12/estimate-followup-checklist/), and organize the estimate with [the pre-introduction check for freelance estimate templates](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/). Decide how to handle the thank-you fee up front as well. This article contains affiliate advertising (product links).
+Work that comes through a referral tends to move forward while the terms are still vague. Start by putting the request in writing, and check it against the items in [the pre-contract checklist for confirming work scope, compensation, and copyright](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/). Before discussing money, set a response deadline with [the pre-introduction checklist for following up estimates](/sns-affiliate-loop/en/2026/12/12/estimate-followup-checklist/), and organize the estimate with [the pre-introduction check for freelance estimate templates](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/). Decide how to handle the thank-you fee up front as well.
 
 ## Items to confirm before starting
 

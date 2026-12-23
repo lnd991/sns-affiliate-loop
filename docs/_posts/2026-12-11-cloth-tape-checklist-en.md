@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cloth tape is used when closing cardboard boxes or temporarily fastening cables laid on the floor. Deciding in advance the type of surface you will stick it to and whether you will cut it by hand or with a tool reduces re-sticking. Tape with a cloth backing can be torn by hand, but the cut edge tends to end up slanted, so decide the direction and the target length before using it. Before packing things up, the [kraft paper check before buying](/sns-affiliate-loop/en/2026/12/11/kraft-paper-checklist/) and, for containers when sending, the [envelope check before buying](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/) are also worth a look. This article contains affiliate advertising (product links).
+Cloth tape is used when closing cardboard boxes or temporarily fastening cables laid on the floor. Deciding in advance the type of surface you will stick it to and whether you will cut it by hand or with a tool reduces re-sticking. Tape with a cloth backing can be torn by hand, but the cut edge tends to end up slanted, so decide the direction and the target length before using it. Before packing things up, the [kraft paper check before buying](/sns-affiliate-loop/en/2026/12/11/kraft-paper-checklist/) and, for containers when sending, the [envelope check before buying](/sns-affiliate-loop/en/2026/12/11/envelope-checklist/) are also worth a look.
 
 ## Before you buy: what to check
 

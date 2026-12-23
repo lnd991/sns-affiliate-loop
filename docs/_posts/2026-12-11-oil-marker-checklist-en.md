@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-You may consider getting an oil marker to mark documents or tools. Before choosing one, it helps to check the range of things you will mark and where you will keep it. For related checks, see [Highlighter before you buy](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/) and [Ballpoint pen before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/). This article contains affiliate advertising (product links).
+You may consider getting an oil marker to mark documents or tools. Before choosing one, it helps to check the range of things you will mark and where you will keep it. For related checks, see [Highlighter before you buy](/sns-affiliate-loop/en/2026/12/11/highlighter-checklist/) and [Ballpoint pen before you buy](/sns-affiliate-loop/en/2026/12/11/ballpoint-pen-checklist/).
 
 ## Before you buy: what to check
 

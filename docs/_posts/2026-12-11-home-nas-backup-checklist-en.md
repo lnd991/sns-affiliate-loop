@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A home NAS is considered as a destination for placing backup data on the same network. Before introducing one, deciding the scope of the data to save and how roles are divided with other destinations makes it easier to secure a means of recovery. For the basics of backup, refer also to home-office PC backup and recovery, and for cloud-side storage, to home-office file sharing. This article contains affiliate advertising (product links).
+A home NAS is considered as a destination for placing backup data on the same network. Before introducing one, deciding the scope of the data to save and how roles are divided with other destinations makes it easier to secure a means of recovery. For the basics of backup, refer also to home-office PC backup and recovery, and for cloud-side storage, to home-office file sharing.
 
 ## Before you buy: what to check
 

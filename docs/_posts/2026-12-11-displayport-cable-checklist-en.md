@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When connecting a monitor to a PC, whether the connector shape matches decides whether you get a picture. With a DisplayPort cable, it helps to check first whether the connector shape and cable length suit where you will install it. For cables with a different connector, see the [HDMI cable before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/hdmi-cable-checklist/); for an older monitor, see the [VGA cable before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/vga-cable-checklist/). This article contains affiliate advertising (product links).
+When connecting a monitor to a PC, whether the connector shape matches decides whether you get a picture. With a DisplayPort cable, it helps to check first whether the connector shape and cable length suit where you will install it. For cables with a different connector, see the [HDMI cable before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/hdmi-cable-checklist/); for an older monitor, see the [VGA cable before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/vga-cable-checklist/).
 
 ## Before you buy: what to check
 

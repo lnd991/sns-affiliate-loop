@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Keyboard switches change the feel and sound dramatically even among products that look the same. For home workers who type for long hours every day, checking switches before looks leads to fewer regrets. Basic checklist items are collected in [the keyboard checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/). For layout and size see [the keyboard layout selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/), and for typing practice see [the typing practice checklist](/sns-affiliate-loop/en/2026/12/12/typing-practice-checklist/). Here we focus on switches and look at six items to write down before buying. This article contains affiliate advertising (product links).
+Keyboard switches change the feel and sound dramatically even among products that look the same. For home workers who type for long hours every day, checking switches before looks leads to fewer regrets. Basic checklist items are collected in [the keyboard checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/). For layout and size see [the keyboard layout selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/), and for typing practice see [the typing practice checklist](/sns-affiliate-loop/en/2026/12/12/typing-practice-checklist/). Here we focus on switches and look at six items to write down before buying.
 
 ## What to check before buying
 

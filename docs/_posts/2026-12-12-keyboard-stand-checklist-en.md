@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to improve your typing posture, you may consider a keyboard stand. It can add an angle or change the height, but if it doesn't match the size or weight of your keyboard, it can cause wobbling or slipping. For wrist support see [the palm rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/), for angle [the keyboard feet checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-feet-checklist/), and for under the desk [the keyboard tray checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/). This article contains affiliate advertising (product links).
+When you want to improve your typing posture, you may consider a keyboard stand. It can add an angle or change the height, but if it doesn't match the size or weight of your keyboard, it can cause wobbling or slipping. For wrist support see [the palm rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/), for angle [the keyboard feet checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-feet-checklist/), and for under the desk [the keyboard tray checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/).
 
 First, measure your keyboard's width, depth, thickness, and weight. Even if a compatible size is listed, it is safer to add room for the cable to the actual dimensions and also measure your desk's depth.
 

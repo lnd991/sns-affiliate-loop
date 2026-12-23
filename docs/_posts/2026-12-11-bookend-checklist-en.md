@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you rearrange books on a shelf or desk, you may consider bookends. Before choosing a pair, check the size of the books and where they will stand. Together, please also refer to [Book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/) and [File stand before you buy](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/). This article contains affiliate advertising (product links).
+When you rearrange books on a shelf or desk, you may consider bookends. Before choosing a pair, check the size of the books and where they will stand. Together, please also refer to [Book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/) and [File stand before you buy](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/).
 
 ## Before you buy: what to check
 

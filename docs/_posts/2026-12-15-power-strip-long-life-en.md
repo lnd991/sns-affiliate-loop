@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Around a work-from-home desk, the PC, monitor, charger, and more tend to gather on a single power strip. It's a component that carries current and heats up every day, so how you use it can speed up its wear. Here are the things to check, in the order of how dangerous they are. This article contains affiliate advertising (product links).
+Around a work-from-home desk, the PC, monitor, charger, and more tend to gather on a single power strip. It's a component that carries current and heats up every day, so how you use it can speed up its wear. Here are the things to check, in the order of how dangerous they are.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a power strip, review in order: check the rating, deal with dust, protect the cord, and replace it if something is wrong">

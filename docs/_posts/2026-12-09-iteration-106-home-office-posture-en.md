@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=posture&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When stiff shoulders or back pain continues during home work, the cause may lie in the combination of desk and chair height. Before replacing your equipment, check the chair height, desk height, monitor position, and how you rest your wrists, in that order. This article contains affiliate advertising (product links).
+When stiff shoulders or back pain continues during home work, the cause may lie in the combination of desk and chair height. Before replacing your equipment, check the chair height, desk height, monitor position, and how you rest your wrists, in that order.
 
 ## Start by adjusting the chair
 

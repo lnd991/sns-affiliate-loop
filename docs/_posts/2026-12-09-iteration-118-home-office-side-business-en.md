@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Many people earn income through work from home or a side job, but if you are starting a side job from scratch, preparation and setting up your environment are important. This article proposes a first step toward starting a side job from home and the basics of preparing to start. This article contains affiliate advertising (product links).
+Many people earn income through work from home or a side job, but if you are starting a side job from scratch, preparation and setting up your environment are important. This article proposes a first step toward starting a side job from home and the basics of preparing to start.
 
 ## Preparing before starting a side job
 

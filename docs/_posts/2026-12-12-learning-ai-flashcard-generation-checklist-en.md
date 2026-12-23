@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-AI quickly handles splitting a passage into several cards or turning it into fill-in-the-blank form. But if you memorize the finished cards as they are, you easily end up with explanations not in the source, or cards that repeat the same content with only the wording changed. Before you start, get the one-question-per-card principle from [the checklist before making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and confirm question forms with unique answers in [the checklist before introducing question-generation study](/sns-affiliate-loop/en/2026/12/12/learning-question-generation-checklist/), so you have fewer cards to fix later. This article contains affiliate advertising (product links).
+AI quickly handles splitting a passage into several cards or turning it into fill-in-the-blank form. But if you memorize the finished cards as they are, you easily end up with explanations not in the source, or cards that repeat the same content with only the wording changed. Before you start, get the one-question-per-card principle from [the checklist before making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and confirm question forms with unique answers in [the checklist before introducing question-generation study](/sns-affiliate-loop/en/2026/12/12/learning-question-generation-checklist/), so you have fewer cards to fix later.
 
 ## Checklist before making cards
 

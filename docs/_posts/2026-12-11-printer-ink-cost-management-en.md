@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&
 affiliate_advertiser: "Amazon"
 ---
 
-There are not a few occasions to print materials when working from home, but ink is a consumable, and forgetting to buy it brings work to a halt. Here we organize how to track how much you print, what to check when choosing ink, and how to make costs visible. This article contains affiliate advertising (product links).
+There are not a few occasions to print materials when working from home, but ink is a consumable, and forgetting to buy it brings work to a halt. Here we organize how to track how much you print, what to check when choosing ink, and how to make costs visible.
 
 ## Know how much you print
 

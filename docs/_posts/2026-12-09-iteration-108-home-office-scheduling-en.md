@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, there is no commute or clocking-out boundary, so how you use your time is left to you. Packing your schedule too full, or deciding nothing at all, both make it hard to stay focused. Here, we organize how to structure your day and how to reduce distractions that break your focus. This article contains affiliate advertising (product links).
+When working from home, there is no commute or clocking-out boundary, so how you use your time is left to you. Packing your schedule too full, or deciding nothing at all, both make it hard to stay focused. Here, we organize how to structure your day and how to reduce distractions that break your focus.
 
 ## Setting priorities
 

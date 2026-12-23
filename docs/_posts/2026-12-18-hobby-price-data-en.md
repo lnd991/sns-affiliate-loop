@@ -43,7 +43,7 @@ Three points stand out.
 | Buying equipment | Consider used or rental when goods prices are high |
 | Planning continuity | Record learning and leisure separately each month |
 
-See also: the breakdown of food prices, data on paid leave usage, and how to choose a time tracker.
+See also: [the breakdown of food prices](/sns-affiliate-loop/en/2026/12/17/food-price-cpi-breakdown/), [data on paid leave usage](/sns-affiliate-loop/en/2026/12/17/paid-leave-usage-data/), and [how to choose a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: the breakdown of food prices, data on paid leave usage, and how to cho
 - Goods are +6.1%, and some items differ by an order of magnitude
 - Treat rest as something to plan for budget and timing too
 
-Also worth reading: the cost of maintaining a home
+Also worth reading: [the cost of maintaining a home](/sns-affiliate-loop/en/2026/12/18/home-maintenance-price-data/).
 
 ## References
 

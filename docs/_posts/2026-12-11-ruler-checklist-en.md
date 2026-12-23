@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D8GCQ37Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you measure things, you may consider getting a ruler. Before choosing one, it helps to check the range of what you'll measure and where you'll keep it. For related checks, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/) and [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/). This article contains affiliate advertising (product links).
+When you measure things, you may consider getting a ruler. Before choosing one, it helps to check the range of what you'll measure and where you'll keep it. For related checks, see [Paper cutter before you buy](/sns-affiliate-loop/en/2026/12/11/paper-cutter-checklist/) and [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20ventilation%20temp
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, you manage the air and temperature of the room yourself. The Ministry of Health, Labour and Welfare's telework guidelines include a worker checklist for checking the work environment when working from home. First, go through the checklist and review your current environment once. This article contains affiliate advertising (product links).
+When you work from home, you manage the air and temperature of the room yourself. The Ministry of Health, Labour and Welfare's telework guidelines include a worker checklist for checking the work environment when working from home. First, go through the checklist and review your current environment once.
 
 ## Use the work environment checklist
 

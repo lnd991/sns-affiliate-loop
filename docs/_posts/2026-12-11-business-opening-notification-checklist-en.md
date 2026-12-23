@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&
 affiliate_advertiser: "Amazon"
 ---
 
-If you are starting work as a sole proprietor, you will need to prepare the notifications that accompany opening your business. Before submitting, checking the items to fill in, where to submit them, and how to keep your copy makes the procedure easier to proceed with. For how to start a side business at home, see [Starting a side business at home](/sns-affiliate-loop/en/2026/12/09/iteration-118-home-office-side-business/), and for organizing invoicing, see [Freelance expense accounting and invoicing procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/). This article contains affiliate advertising (product links).
+If you are starting work as a sole proprietor, you will need to prepare the notifications that accompany opening your business. Before submitting, checking the items to fill in, where to submit them, and how to keep your copy makes the procedure easier to proceed with. For how to start a side business at home, see [Starting a side business at home](/sns-affiliate-loop/en/2026/12/09/iteration-118-home-office-side-business/), and for organizing invoicing, see [Freelance expense accounting and invoicing procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Items to check before submitting
 

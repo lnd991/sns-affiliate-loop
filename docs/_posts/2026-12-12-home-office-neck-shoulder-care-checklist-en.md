@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20neck%20shoulder%20
 affiliate_advertiser: "Amazon"
 ---
 
-No one inspects your work setup when you work from home. Neck and shoulder stiffness comes from several causes overlapping: the screen, how you sit, your input devices, and breaks. Check from the top. This article contains affiliate advertising (product links).
+No one inspects your work setup when you work from home. Neck and shoulder stiffness comes from several causes overlapping: the screen, how you sit, your input devices, and breaks. Check from the top.
 
 ## 1. Screen height and distance
 

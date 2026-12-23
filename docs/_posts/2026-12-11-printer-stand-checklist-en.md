@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-If you need space to place a printer, you may consider a printer stand. Before choosing one, it is important to check the size of the printer you will place on it and where it will go. For handling unwanted documents, see [Shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/); for storing documents, see [Document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). This article contains affiliate advertising (product links).
+If you need space to place a printer, you may consider a printer stand. Before choosing one, it is important to check the size of the printer you will place on it and where it will go. For handling unwanted documents, see [Shredder before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/); for storing documents, see [Document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/).
 
 ## Before you buy: what to check
 

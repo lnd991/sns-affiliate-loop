@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20review&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-With an online course, nothing is left in your hands the moment you finish the video. Review doesn't have to be hours of revision. A short routine you repeat is enough: recall right after watching, use it in an exercise, record it briefly, and revisit it later. This article contains affiliate advertising (product links).
+With an online course, nothing is left in your hands the moment you finish the video. Review doesn't have to be hours of revision. A short routine you repeat is enough: recall right after watching, use it in an exercise, record it briefly, and revisit it later.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Reviewing a course cycles in order: recall, use, a three-line record, revisit a week later">

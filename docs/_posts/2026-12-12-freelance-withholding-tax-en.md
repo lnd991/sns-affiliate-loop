@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20withholding%20tax&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Compensation for freelancers and side jobs may have part of the income tax deducted before it is paid. This is withholding tax. The deducted amount is settled in your tax return, so it is not abnormal for the invoiced amount and the amount received to differ. However, if you record it the wrong way, you will stumble when tracking revenue or checking refunds. This article contains affiliate advertising (product links).
+Compensation for freelancers and side jobs may have part of the income tax deducted before it is paid. This is withholding tax. The deducted amount is settled in your tax return, so it is not abnormal for the invoiced amount and the amount received to differ. However, if you record it the wrong way, you will stumble when tracking revenue or checking refunds.
 
 ## When withholding applies
 

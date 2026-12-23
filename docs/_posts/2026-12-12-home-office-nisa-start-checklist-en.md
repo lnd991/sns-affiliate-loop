@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20nisa%20start&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-NISA is a system that makes investment gains tax-free. Normally, capital gains and dividends on stocks and investment trusts are taxed at about 20%, but profits on products held in a NISA account are tax-free ([Financial Services Agency, "Get to know NISA"](https://www.fsa.go.jp/policy/nisa2/know/)). Freelancers have large swings in income, so it's important to think of living-expense reserves and retirement money separately, and to understand the quotas and how easy withdrawal is before starting. This article contains affiliate advertising (product links).
+NISA is a system that makes investment gains tax-free. Normally, capital gains and dividends on stocks and investment trusts are taxed at about 20%, but profits on products held in a NISA account are tax-free ([Financial Services Agency, "Get to know NISA"](https://www.fsa.go.jp/policy/nisa2/know/)). Freelancers have large swings in income, so it's important to think of living-expense reserves and retirement money separately, and to understand the quotas and how easy withdrawal is before starting.
 
 ## 1. Understand the basics
 

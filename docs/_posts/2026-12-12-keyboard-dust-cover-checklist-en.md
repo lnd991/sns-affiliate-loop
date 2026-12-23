@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A keyboard collects dust even when it isn't in use. A dust cover sits over the keys, but if the shape doesn't fit, the edges lift or the keys get harder to press. Before putting one on, write down your keyboard's model name and layout. For a cloth type used when not typing, see [Before buying a keyboard cover](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for a silicone type that sits close on the keys, [Before buying a silicone keyboard skin](/sns-affiliate-loop/en/2026/12/12/keyboard-skin-checklist/); and for blowing dust out of the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A keyboard collects dust even when it isn't in use. A dust cover sits over the keys, but if the shape doesn't fit, the edges lift or the keys get harder to press. Before putting one on, write down your keyboard's model name and layout. For a cloth type used when not typing, see [Before buying a keyboard cover](/sns-affiliate-loop/en/2026/12/11/keyboard-cover-checklist/); for a silicone type that sits close on the keys, [Before buying a silicone keyboard skin](/sns-affiliate-loop/en/2026/12/12/keyboard-skin-checklist/); and for blowing dust out of the gaps, [Before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/) is also worth a look.
 
 ## What to check before buying
 

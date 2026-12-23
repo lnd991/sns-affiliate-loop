@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=monitor&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When your monitor misbehaves, you might think "resetting the settings will fix it." But a reset is not an undo: it replaces everything with factory values. Brightness, color, input switching and even gaming-oriented settings all change at once. If the symptom has another cause, you just add the work of redoing your settings. Here we organize the checks to do before a reset. This article contains affiliate advertising (product links).
+When your monitor misbehaves, you might think "resetting the settings will fix it." But a reset is not an undo: it replaces everything with factory values. Brightness, color, input switching and even gaming-oriented settings all change at once. If the symptom has another cause, you just add the work of redoing your settings. Here we organize the checks to do before a reset.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Before resetting, note the symptoms, record the settings and isolate the cause; after resetting, restore the settings">

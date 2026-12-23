@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20battery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you suspect battery swelling, such as the bottom of a laptop lifting or the area around the touchpad bulging, it is safest to stop using it before continuing. Pressing hard or forcing it apart is dangerous, so follow the manufacturer's official guidance. This article lays out the first actions to take in order. This article contains affiliate advertising (product links).
+When you suspect battery swelling, such as the bottom of a laptop lifting or the area around the touchpad bulging, it is safest to stop using it before continuing. Pressing hard or forcing it apart is dangerous, so follow the manufacturer's official guidance. This article lays out the first actions to take in order.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the battery swells, respond in order: stop using it, do not press it, do not remove it, contact the manufacturer, follow their instructions">

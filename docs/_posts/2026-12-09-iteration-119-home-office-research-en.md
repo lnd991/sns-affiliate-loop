@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=research&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When starting work-from-home or side work, gathering information and researching the market are keys to success. This article proposes research methods that support starting a side job from home, and a process for making decisions using information. This article contains affiliate advertising (product links).
+When starting work-from-home or side work, gathering information and researching the market are keys to success. This article proposes research methods that support starting a side job from home, and a process for making decisions using information.
 
 ## Basics of gathering information
 

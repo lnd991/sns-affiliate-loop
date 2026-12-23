@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When the sun sets in the evening, a room that was fine at midday suddenly feels dark. When adjusting lighting, it's easier to start with the light at hand and work outward than to brighten the whole room at once. This article contains affiliate advertising (product links).
+When the sun sets in the evening, a room that was fine at midday suddenly feels dark. When adjusting lighting, it's easier to start with the light at hand and work outward than to brighten the whole room at once.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Evening room lighting is adjusted in order: desk light, overall room light, screen brightness, light position">

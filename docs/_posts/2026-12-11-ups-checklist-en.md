@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to keep devices running during a power outage, you may consider a UPS. Before choosing one, check the devices you will connect and where you will place it. For general checks around power, also refer to Home-office power and outlets, and for another way to place a power source, refer to Portable power station before you buy. This article contains affiliate advertising (product links).
+If you want to keep devices running during a power outage, you may consider a UPS. Before choosing one, check the devices you will connect and where you will place it. For general checks around power, also refer to Home-office power and outlets, and for another way to place a power source, refer to Portable power station before you buy.
 
 ## Before you buy: what to check
 

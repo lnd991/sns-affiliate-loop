@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-When sharing files while working from home, checking the sharing scope and permission settings for cloud storage can help prevent unnecessary sharing and accidental disclosure. Here, the items to check before use and the review steps during operation are set out. This article contains affiliate advertising (product links).
+When sharing files while working from home, checking the sharing scope and permission settings for cloud storage can help prevent unnecessary sharing and accidental disclosure. Here, the items to check before use and the review steps during operation are set out.
 
 ## Items to check before use
 

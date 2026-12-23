@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20eye%20strain&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, no one inspects your work environment for you. Eye strain can improve just by checking four things: distance, breaks, lighting and dryness. Here are practical items based on the Ministry of Health, Labour and Welfare's guidelines for VDT work. This article contains affiliate advertising (product links).
+When you work from home, no one inspects your work environment for you. Eye strain can improve just by checking four things: distance, breaks, lighting and dryness. Here are practical items based on the Ministry of Health, Labour and Welfare's guidelines for VDT work.
 
 ## 1. Distance to the screen and its height
 

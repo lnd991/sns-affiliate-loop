@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G1TD8CTB/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to lower the humidity indoors, you may consider introducing a dehumidifier. Before choosing one, it is important to check where it will go and how the tank is handled. For appliances that raise humidity, see also [Desk humidifier before you buy](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/); for air-related appliances, see [Compact air purifier before you buy](/sns-affiliate-loop/en/2026/12/11/air-purifier-checklist/). This article contains affiliate advertising (product links).
+When you want to lower the humidity indoors, you may consider introducing a dehumidifier. Before choosing one, it is important to check where it will go and how the tank is handled. For appliances that raise humidity, see also [Desk humidifier before you buy](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/); for air-related appliances, see [Compact air purifier before you buy](/sns-affiliate-loop/en/2026/12/11/air-purifier-checklist/).
 
 ## Before you buy: what to check
 

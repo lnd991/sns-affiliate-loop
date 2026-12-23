@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Capacity planning starts not from "motivation" but from estimating the time you actually have. If you work out billable hours beforehand in [the rate calculation pre-check](/sns-affiliate-loop/en/2026/12/12/freelance-rate-calculation-checklist/), they won't conflict with the ceiling you set here. For following up after sending a quote, see [the checklist before following up on an estimate](/sns-affiliate-loop/en/2026/12/12/estimate-followup-checklist/); for confirming terms with a new client, [the pre-check for a first response to a client](/sns-affiliate-loop/en/2026/12/12/client-onboarding-checklist/) is also useful. This article contains affiliate advertising (product links).
+Capacity planning starts not from "motivation" but from estimating the time you actually have. If you work out billable hours beforehand in [the rate calculation pre-check](/sns-affiliate-loop/en/2026/12/12/freelance-rate-calculation-checklist/), they won't conflict with the ceiling you set here. For following up after sending a quote, see [the checklist before following up on an estimate](/sns-affiliate-loop/en/2026/12/12/estimate-followup-checklist/); for confirming terms with a new client, [the pre-check for a first response to a client](/sns-affiliate-loop/en/2026/12/12/client-onboarding-checklist/) is also useful.
 
 First, write down how much time you can actually work in a week. From the hours left after sleep, meals, housework, appointments, commuting, and admin, subtract the time each project needs for waiting on confirmations and revisions. Divide that by the average time per project and you have a rough idea of how many you can carry at once.
 

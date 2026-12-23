@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When working from home, there are plenty of moments when you use your phone as a second screen for notifications or your calendar, or set it on the desk while waiting for a video meeting. Lying flat, you end up looking down at the screen, and the charging cable tends to tangle on the desk. A stand is a tool for tidying that arrangement, but if the angle or size doesn't fit, it can be awkward to operate the phone while mounted, or the cable bends and comes loose.
 
-The items worth checking before you start, thinking about how you normally use the phone, are the same as the "decide what goes where" thinking laid out in [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). If you're rethinking your desk layout, [the desk clock selection pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-clock-selection-checklist/) is also useful, and for laptop angle, [the laptop stand pre-purchase check](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/). This article contains affiliate advertising (product links).
+The items worth checking before you start, thinking about how you normally use the phone, are the same as the "decide what goes where" thinking laid out in [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). If you're rethinking your desk layout, [the desk clock selection pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-clock-selection-checklist/) is also useful, and for laptop angle, [the laptop stand pre-purchase check](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/).
 
 ## What to check before you buy
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-An estimate sheet is a document that conveys, on one page, the breakdown and amount per item, the addressee, and the validity period. Deciding the items to write in advance helps reduce missing breakdowns and forgotten validity dates. Decide in advance whether the validity period will be written as a number of days counted from the issue date or as the deadline date itself. For how to express amounts, see also [the invoice and invoice system check](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/), and for organizing received documents, [the receipt file pre-send checklist](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/). This article contains affiliate advertising (product links).
+An estimate sheet is a document that conveys, on one page, the breakdown and amount per item, the addressee, and the validity period. Deciding the items to write in advance helps reduce missing breakdowns and forgotten validity dates. Decide in advance whether the validity period will be written as a number of days counted from the issue date or as the deadline date itself. For how to express amounts, see also [the invoice and invoice system check](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/), and for organizing received documents, [the receipt file pre-send checklist](/sns-affiliate-loop/en/2026/12/11/receipt-file-checklist/).
 
 ## Before you write: what to check
 

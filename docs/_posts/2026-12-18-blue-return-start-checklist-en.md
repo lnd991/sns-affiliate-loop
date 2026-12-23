@@ -40,7 +40,7 @@ The blue return has a strong impression of "complex bookkeeping," but you can de
 
 One month in, check whether bookkeeping once a week continues. If you fix a monthly closing, filing season becomes just checking the books.
 
-For related tools, see how to choose an expense and household budget app, how to read income tax filing and e-Tax data, and the smartphone side-work tax primer.
+For related tools, see [how to choose an expense and household budget app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/), [how to read income tax filing and e-Tax data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/), and [the smartphone side-work tax primer](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-tax-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose an expense and household budget app, how to
 - The 650,000 yen deduction requires double-entry bookkeeping and filing on time
 - Weekly bookkeeping and monthly closing make filing lighter
 
-Also worth reading: how to write a quotation.
+Also worth reading: [how to write a quotation](/sns-affiliate-loop/en/2026/12/18/quotation-writing-checklist/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20bookkeeping%20storage
 affiliate_advertiser: "Amazon"
 ---
 
-Whether you keep invoices and receipts on paper or save them as data directly affects how much accounting work you do and how easily you can find things. Under the Electronic Bookkeeping Act, the requirements differ by what you store and how. This article contains affiliate advertising (product links).
+Whether you keep invoices and receipts on paper or save them as data directly affects how much accounting work you do and how easily you can find things. Under the Electronic Bookkeeping Act, the requirements differ by what you store and how.
 
 ## The three storage categories
 

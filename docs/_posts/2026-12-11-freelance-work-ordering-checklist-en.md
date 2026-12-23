@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-When outsourcing website production, design, writing, video production, and similar work, clarifying your requirements and terms before ordering can help prevent misunderstandings. Here, we organize the items to confirm when ordering and what to write in your request. This article contains affiliate advertising (product links).
+When outsourcing website production, design, writing, video production, and similar work, clarifying your requirements and terms before ordering can help prevent misunderstandings. Here, we organize the items to confirm when ordering and what to write in your request.
 
 ## Confirm the premise of the outsourcing
 

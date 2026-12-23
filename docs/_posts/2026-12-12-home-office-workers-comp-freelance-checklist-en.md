@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%B4%E7%81%BD%E4%BF%9D%E9%99%
 affiliate_advertiser: "Amazon"
 ---
 
-Freelancers are not employees, so they are not automatically covered by workers' accident insurance. But with the special enrollment system, you can receive compensation for injury, illness, or death during work or commuting. Since November 1, 2024, freelancers who receive work orders from companies are covered regardless of industry or occupation ([Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00010.html)). This article contains affiliate advertising (product links).
+Freelancers are not employees, so they are not automatically covered by workers' accident insurance. But with the special enrollment system, you can receive compensation for injury, illness, or death during work or commuting. Since November 1, 2024, freelancers who receive work orders from companies are covered regardless of industry or occupation ([Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00010.html)).
 
 ## 1. Understand how special enrollment works
 

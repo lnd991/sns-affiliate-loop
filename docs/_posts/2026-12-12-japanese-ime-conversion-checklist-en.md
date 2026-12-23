@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-The speed of Japanese input is decided not only by typing but by how many times you "convert, fix, and confirm". Reducing wrong conversions and registering the words you use often changes the number of keystrokes and the stress, even for the same sentence. This article contains affiliate advertising (product links).
+The speed of Japanese input is decided not only by typing but by how many times you "convert, fix, and confirm". Reducing wrong conversions and registering the words you use often changes the number of keystrokes and the stress, even for the same sentence.
 
 ## Check your settings first
 - Check which IME you use (the OS standard one, Google Japanese Input, and so on) and its version.

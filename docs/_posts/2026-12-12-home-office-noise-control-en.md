@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20noise%20control&ta
 affiliate_advertiser: "Amazon"
 ---
 
-For noise control when working from home, it's more efficient to check the source and how sound travels before buying anything. According to the Tokyo Metropolitan Government Bureau of Environment's material on everyday noise, sound reflects, is absorbed, and passes through walls, and also travels through gaps and above ceilings ("flanking transmission"). The basics are the source, distance, and shielding. This article contains affiliate advertising (product links).
+For noise control when working from home, it's more efficient to check the source and how sound travels before buying anything. According to the Tokyo Metropolitan Government Bureau of Environment's material on everyday noise, sound reflects, is absorbed, and passes through walls, and also travels through gaps and above ceilings ("flanking transmission"). The basics are the source, distance, and shielding.
 
 ## 1. Isolate the source
 

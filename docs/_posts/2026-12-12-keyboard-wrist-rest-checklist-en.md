@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20wrist%20rest&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-When your wrists bend back or hit the desk edge while typing, you may consider a palm rest. However, if the height doesn't match, it puts extra strain on your wrists, so prioritize dimensions over looks. For keyboard position see [the keyboard tray checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/), and for the desk environment see [the desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
+When your wrists bend back or hit the desk edge while typing, you may consider a palm rest. However, if the height doesn't match, it puts extra strain on your wrists, so prioritize dimensions over looks. For keyboard position see [the keyboard tray checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/), and for the desk environment see [the desk mat checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/).
 
 ## What to check before buying
 

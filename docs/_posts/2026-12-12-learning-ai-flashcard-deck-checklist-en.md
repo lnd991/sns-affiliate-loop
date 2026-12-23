@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20deck&t
 affiliate_advertiser: "Amazon"
 ---
 
-Ask AI to "make cards from this material" and you have a deck in no time. But if the subject area is too broad or cards with the same content are mixed in, review efficiency drops. Checking how to divide decks with [What to check before you start organizing your flashcard decks](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/), how to make each card with [What to check before you start making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and how to work with AI with [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) beforehand will leave you fewer cards to fix later. This article contains affiliate advertising (product links).
+Ask AI to "make cards from this material" and you have a deck in no time. But if the subject area is too broad or cards with the same content are mixed in, review efficiency drops. Checking how to divide decks with [What to check before you start organizing your flashcard decks](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/), how to make each card with [What to check before you start making flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and how to work with AI with [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) beforehand will leave you fewer cards to fix later.
 
 ## Check items before building the deck
 

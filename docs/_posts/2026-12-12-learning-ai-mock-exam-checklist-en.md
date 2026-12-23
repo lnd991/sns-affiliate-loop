@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20mock%20exam&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-A mock exam only becomes practice when you solve it under conditions close to the real thing. AI can prepare questions quickly, but if you don't state the range, it mixes in general knowledge; if you don't fix the format, free-response and multiple choice get mixed together. If the answer is visible while you're solving, it's rereading, not a test. Based on the range and time targets decided in [the overall exam-prep approach](/sns-affiliate-loop/en/2026/12/12/learning-exam-strategy-checklist/), and combined with [how to self-test](/sns-affiliate-loop/en/2026/12/12/learning-self-testing-checklist/), you can keep the quality of practice high. This article contains affiliate advertising (product links).
+A mock exam only becomes practice when you solve it under conditions close to the real thing. AI can prepare questions quickly, but if you don't state the range, it mixes in general knowledge; if you don't fix the format, free-response and multiple choice get mixed together. If the answer is visible while you're solving, it's rereading, not a test. Based on the range and time targets decided in [the overall exam-prep approach](/sns-affiliate-loop/en/2026/12/12/learning-exam-strategy-checklist/), and combined with [how to self-test](/sns-affiliate-loop/en/2026/12/12/learning-self-testing-checklist/), you can keep the quality of practice high.
 
 ## Check items
 

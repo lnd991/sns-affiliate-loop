@@ -40,7 +40,7 @@ Feedback has no effect if it ends when you receive it. Design the cycle: ask, ab
 
 One month in, check how many comments you acted on. Once more than half are implemented, the same comments start to decrease.
 
-See also: designing reskilling on a smartphone, taking stock of skills and gaps, and building a portfolio on a smartphone.
+See also: [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [taking stock of skills and gaps](/sns-affiliate-loop/en/2026/12/18/skill-gap-checklist/), and [building a portfolio on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-portfolio-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: designing reskilling on a smartphone, taking stock of skills and gaps,
 - Pick one thing to change next time
 - Check the response rate after one month
 
-Also worth reading: greenery around the desk
+Also worth reading: [greenery around the desk](/sns-affiliate-loop/en/2026/12/18/desk-plant-checklist/).
 
 ## References
 

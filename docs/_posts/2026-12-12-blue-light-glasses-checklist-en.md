@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light%20glasses&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-When you look at screens late into the evening, you may consider blue light glasses to reduce eye strain. Rather than chasing a cut-rate number, it is easier to choose if you first decide where you will use them and whether you need a prescription. For screen brightness, see the [monitor light bar buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/); for your workspace, the desk light buying checklist is also worth a look. This article contains affiliate advertising (product links).
+When you look at screens late into the evening, you may consider blue light glasses to reduce eye strain. Rather than chasing a cut-rate number, it is easier to choose if you first decide where you will use them and whether you need a prescription. For screen brightness, see the [monitor light bar buying checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/); for your workspace, the desk light buying checklist is also worth a look.
 
 ## What to check before buying
 

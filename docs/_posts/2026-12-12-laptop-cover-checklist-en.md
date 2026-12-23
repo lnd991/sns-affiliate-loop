@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-A protective cover on your laptop reduces scratches on the lid and corners and shields the body from minor knocks while carrying it or setting it on a desk. On the other hand, covers are also prone to failures: they don't fit, they block the vents, or they interfere with the ports. Before buying, check whether you can use the laptop as usual with the cover on. For how to place the PC, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for carrying and storage, see the [laptop sleeve buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-sleeve-checklist/); for decorating the lid, the [laptop skin sticker buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-skin-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A protective cover on your laptop reduces scratches on the lid and corners and shields the body from minor knocks while carrying it or setting it on a desk. On the other hand, covers are also prone to failures: they don't fit, they block the vents, or they interfere with the ports. Before buying, check whether you can use the laptop as usual with the cover on. For how to place the PC, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for carrying and storage, see the [laptop sleeve buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-sleeve-checklist/); for decorating the lid, the [laptop skin sticker buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-skin-checklist/) is also worth a look.
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20mistake&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-After sending a quote, you may notice a multiplication error in quantities, a misaligned consumption tax row, or a wrong addressee. If you quietly redo it under the same number, it won't match the version the other side holds, and "how much did we agree on" becomes a problem later. Here is the order of corrections from the moment you notice. This article contains affiliate advertising (product links).
+After sending a quote, you may notice a multiplication error in quantities, a misaligned consumption tax row, or a wrong addressee. If you quietly redo it under the same number, it won't match the version the other side holds, and "how much did we agree on" becomes a problem later. Here is the order of corrections from the moment you notice.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Correcting a quote proceeds in order: identify the error, judge the impact, send the correction, issue the corrected version and record">

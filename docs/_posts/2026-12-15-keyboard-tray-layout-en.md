@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you put the keyboard directly on the desktop, you may feel discomfort such as raised shoulders, bent-back wrists or a mouse that is too far away. A keyboard tray is one adjustment for these, but installing one does not solve everything; if the height or width does not fit, a different strain appears. Here, based on OSHA's (the US Occupational Safety and Health Administration) computer workstation material, we lay out the order for checking height, angle, width, interference and foot space. This article contains affiliate advertising (product links).
+If you put the keyboard directly on the desktop, you may feel discomfort such as raised shoulders, bent-back wrists or a mouse that is too far away. A keyboard tray is one adjustment for these, but installing one does not solve everything; if the height or width does not fit, a different strain appears. Here, based on OSHA's (the US Occupational Safety and Health Administration) computer workstation material, we lay out the order for checking height, angle, width, interference and foot space.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a keyboard tray, check in order: height, angle, width, foot space">

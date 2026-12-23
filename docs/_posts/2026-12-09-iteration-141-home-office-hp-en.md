@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-For a side job done at home, a website becomes your base for publishing information. Here, we organize the flow from deciding your purpose and audience, to planning the structure, to reviewing the site after publication. This article contains affiliate advertising (product links).
+For a side job done at home, a website becomes your base for publishing information. Here, we organize the flow from deciding your purpose and audience, to planning the structure, to reviewing the site after publication.
 
 ## Purpose and approach for building a website
 

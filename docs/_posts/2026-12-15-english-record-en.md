@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20record&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Keeping a record of English study doesn't last when the recording itself becomes the goal. What matters is a record you can look at later and use to decide "what next." Narrow the items you write, split them by skill, and review once a week, and you can keep it up without adding burden. This article contains affiliate advertising (product links).
+Keeping a record of English study doesn't last when the recording itself becomes the goal. What matters is a record you can look at later and use to decide "what next." Narrow the items you write, split them by skill, and review once a week, and you can keep it up without adding burden.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="English study records cycle: one line, split by skill, note material and range, review weekly, update goals">

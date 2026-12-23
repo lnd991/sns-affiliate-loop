@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you want to place a tablet for work or viewing, you may consider a tablet stand. Before choosing one, it is important to check the tablet's size and placement. For how to place small devices, see also [smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/), and for how to place documents, see also [book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This article contains affiliate advertising (product links).
+When you want to place a tablet for work or viewing, you may consider a tablet stand. Before choosing one, it is important to check the tablet's size and placement. For how to place small devices, see also [smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/), and for how to place documents, see also [book stand before you buy](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/).
 
 ## Before you buy: what to check
 

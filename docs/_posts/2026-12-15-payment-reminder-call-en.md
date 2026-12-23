@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=payment%20reminder%20call&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-When a payment is past due and you can't confirm it, you want to call right away, but without preparation the conversation often proceeds on a mismatch like "it should already be paid." Checking in order before you call — the invoice, the payment status, the contact, and the points to convey — lets you make a short call based on facts. This article contains affiliate advertising (product links).
+When a payment is past due and you can't confirm it, you want to call right away, but without preparation the conversation often proceeds on a mismatch like "it should already be paid." Checking in order before you call — the invoice, the payment status, the contact, and the points to convey — lets you make a short call based on facts.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Before calling to chase a payment, check in order: invoice, payment status, contacts, key points for the call">

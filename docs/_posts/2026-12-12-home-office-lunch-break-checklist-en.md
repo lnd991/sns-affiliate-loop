@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20lunch%20break&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-At home, lunch breaks blur: you eat while looking at a screen, or do chores thinking it's a break, and carry the fatigue into the afternoon. Here's a short procedure. This article contains affiliate advertising (product links).
+At home, lunch breaks blur: you eat while looking at a screen, or do chores thinking it's a break, and carry the fatigue into the afternoon. Here's a short procedure.
 
 ## 1. Decide when lunch starts and ends
 

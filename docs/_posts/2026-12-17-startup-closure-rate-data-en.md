@@ -46,7 +46,7 @@ There are three things to note.
 | Financial runway | A break-even plan that lasts several years in an environment with a 3.7% closure rate |
 | Procedures | Whether you need a business opening notification, blue return, or invoice registration |
 
-The annual tax schedule is summarized in [A freelancer's annual tax schedule](/sns-affiliate-loop/en/2026/12/12/freelance-annual-tax-schedule/); filing-method data is in the e-Tax home filing data.
+The annual tax schedule is summarized in [A freelancer's annual tax schedule](/sns-affiliate-loop/en/2026/12/12/freelance-annual-tax-schedule/); filing-method data is in [Wider at-home filing read from tax return data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/).
 
 ## Summary
 

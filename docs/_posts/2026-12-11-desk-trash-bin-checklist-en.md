@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to collect trash around your desk, you may consider a desk trash bin. Before choosing one, it is important to check its size and placement. For desk arrangement, see also [the work-from-home desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/); for handling paper, see also [the shredder pre-purchase check](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/). This article contains affiliate advertising (product links).
+If you want to collect trash around your desk, you may consider a desk trash bin. Before choosing one, it is important to check its size and placement. For desk arrangement, see also [the work-from-home desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/); for handling paper, see also [the shredder pre-purchase check](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/).
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-You may use a rental office or a rental meeting room as a place to meet with a client or to concentrate on work. Checking the purpose and the terms of use before applying can help prevent trouble on the day. For how to proceed with client correspondence, also refer to Client communication for working from home, and for organizing records, also refer to Freelance expense accounting and invoicing procedures. This article contains affiliate advertising (product links).
+You may use a rental office or a rental meeting room as a place to meet with a client or to concentrate on work. Checking the purpose and the terms of use before applying can help prevent trouble on the day. For how to proceed with client correspondence, also refer to Client communication for working from home, and for organizing records, also refer to Freelance expense accounting and invoicing procedures.
 
 ## Before you use it: what to check
 

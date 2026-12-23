@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20job%20catalog%20foreigner
 affiliate_advertiser: "Amazon"
 ---
 
-"There are few jobs you can earn from at home" is a misconception. In reality, the range runs from jobs that barely use Japanese to jobs where language skills are your weapon. Start by listing the 12 job types and matching them against your strengths. For the whole guide, see [here](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/). This article contains affiliate advertising (product links).
+"There are few jobs you can earn from at home" is a misconception. In reality, the range runs from jobs that barely use Japanese to jobs where language skills are your weapon. Start by listing the 12 job types and matching them against your strengths. For the whole guide, see [here](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).
 
 ## The 12 job types
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20summar
 affiliate_advertiser: "Amazon"
 ---
 
-Just hand AI your handwritten or app notes, and flashcards appear in surprisingly little time. But reviewing the finished cards as-is copies the notes' omissions and misstatements into the cards, and only fragments of low learning value multiply. On top of the basics covered in [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/), here we focus on the "making them from notes" situation and organize how to pass notes and how to verify. This article contains affiliate advertising (product links).
+Just hand AI your handwritten or app notes, and flashcards appear in surprisingly little time. But reviewing the finished cards as-is copies the notes' omissions and misstatements into the cards, and only fragments of low learning value multiply. On top of the basics covered in [what to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/), here we focus on the "making them from notes" situation and organize how to pass notes and how to verify.
 
 | Item to check | What to confirm |
 | --- | --- |

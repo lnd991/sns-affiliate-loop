@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=time%20tracking&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 Introducing telework raises the question of how to manage working hours between the office and home. The Ministry of Health, Labour and Welfare has published guidelines for promoting the appropriate introduction and implementation of telework.
 

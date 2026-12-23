@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=router%20outage%20check&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-When the internet suddenly stops working, you want to blame the router first. But if the line provider has an outage, restarting or replacing the router changes nothing. Conversely, if the router is the cause, waiting for outage information will not fix it. Start by separating "the line side" from "the device side". This article contains affiliate advertising (product links).
+When the internet suddenly stops working, you want to blame the router first. But if the line provider has an outage, restarting or replacing the router changes nothing. Conversely, if the router is the cause, waiting for outage information will not fix it. Start by separating "the line side" from "the device side".
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When checking whether the router is at fault, proceed in the order of recording the symptoms, the lights and admin screen, outage information for the line, comparing with a direct connection, then restarting and consulting">

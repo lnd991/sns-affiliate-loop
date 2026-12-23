@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20meals%20snacks&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Working from home, you decide both what and when to eat. This focuses on portions, snacks, hydration, desk hygiene and prep time. This article contains affiliate advertising (product links).
+Working from home, you decide both what and when to eat. This focuses on portions, snacks, hydration, desk hygiene and prep time.
 
 ## Lunch portions and drowsiness
 

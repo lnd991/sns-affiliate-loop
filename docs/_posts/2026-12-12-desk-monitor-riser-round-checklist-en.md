@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20round&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Round and curved monitor risers have rounded contact surfaces and tops, so they tend to touch the desk at a point or a line. Before buying, measure your desk and monitor and compare them with the product page. For the basics of height, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for curved monitors, [the monitor riser for curved monitors](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-curved-checklist/); and for wooden ones, [the wooden monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/). This article contains affiliate advertising (product links).
+Round and curved monitor risers have rounded contact surfaces and tops, so they tend to touch the desk at a point or a line. Before buying, measure your desk and monitor and compare them with the product page. For the basics of height, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for curved monitors, [the monitor riser for curved monitors](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-curved-checklist/); and for wooden ones, [the wooden monitor riser](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/).
 
 ## What to check before you buy
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20load%20capacity&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-On a desk, you need to look at "can it support it" rather than "can it fit." A monitor arm concentrates force at the clamp, and speakers and printers vibrate. This article contains affiliate advertising (product links).
+On a desk, you need to look at "can it support it" rather than "can it fit." A monitor arm concentrates force at the clamp, and speakers and printers vibrate.
 
 ## What to check
 

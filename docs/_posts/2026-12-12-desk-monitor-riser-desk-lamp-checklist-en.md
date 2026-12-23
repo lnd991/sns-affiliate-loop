@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20desk%20la
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a desk lamp under a monitor riser lets you light your hands while keeping the front of the top surface clear. But if you choose by looks alone, assuming it will fit, you can run into failures: the lamp head hits the top board, the cord gets pulled every time you move the arm, or light reflects on the screen. For choosing the riser itself, see [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the lamp alone, see [Checking a desk lamp arm before you buy](/sns-affiliate-loop/en/2026/12/12/desk-lamp-arm-checklist/); and for tidying cables, see [Checking a monitor cable tray before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/). This article contains affiliate advertising (product links).
+Putting a desk lamp under a monitor riser lets you light your hands while keeping the front of the top surface clear. But if you choose by looks alone, assuming it will fit, you can run into failures: the lamp head hits the top board, the cord gets pulled every time you move the arm, or light reflects on the screen. For choosing the riser itself, see [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for the lamp alone, see [Checking a desk lamp arm before you buy](/sns-affiliate-loop/en/2026/12/12/desk-lamp-arm-checklist/); and for tidying cables, see [Checking a monitor cable tray before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-cable-tray-checklist/).
 
 ## What to check before buying
 

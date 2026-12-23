@@ -34,7 +34,7 @@ Even a first reply greatly reduces the other person's worry.
 <rect x="240" y="44" width="420" height="18" rx="4" fill="#eef2f7"/>
 <rect x="240" y="44" width="420" height="18" rx="4" fill="#2563eb"/>
 <text x="668" y="58" font-size="13" fill="#333">5</text>
-<text x="0" y="98" font-size="13" fill="#333">A positive review</text>
+<text x="0" y="98" font-size="13" fill="#333">Positive consideration</text>
 <rect x="240" y="84" width="420" height="18" rx="4" fill="#eef2f7"/>
 <rect x="240" y="84" width="336" height="18" rx="4" fill="#2563eb"/>
 <text x="668" y="98" font-size="13" fill="#333">4</text>
@@ -68,7 +68,7 @@ Even a first reply greatly reduces the other person's worry.
 ## Summary
 
 - <u>Repeat requests are decided by "I want to ask them again"</u>
-- Fast replies, a positive review, gratitude
+- Fast replies, positive consideration, gratitude
 - Look back each time with the checklist
 
 ## References

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When you start relearning or studying for a qualification, choosing a learning app is as confusing as choosing materials. Even in the same field, what an app can do and how it charges differ. Deciding your purpose first makes it easier. If the qualification is fixed, [how to proceed with qualification study](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/); if learning through courses, [learning technical courses at home](/sns-affiliate-loop/en/2026/12/11/technical-course-learning-habit/); and for how to place study time in a week, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/) are also worth reading. This article contains affiliate advertising (product links).
+When you start relearning or studying for a qualification, choosing a learning app is as confusing as choosing materials. Even in the same field, what an app can do and how it charges differ. Deciding your purpose first makes it easier. If the qualification is fixed, [how to proceed with qualification study](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/); if learning through courses, [learning technical courses at home](/sns-affiliate-loop/en/2026/12/11/technical-course-learning-habit/); and for how to place study time in a week, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/) are also worth reading.
 
 ## Check items before installing
 

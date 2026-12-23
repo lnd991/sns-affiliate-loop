@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt%20basics&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-This article contains affiliate advertising (product links).
+
 
 When instructions to AI do not go well, the cause is often "not enough information passed in" rather than the AI's ability. Checking the following six points in order before pressing send reduces rework.
 

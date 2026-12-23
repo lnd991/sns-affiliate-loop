@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20trouble&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Invoice problems do not always have a single cause. Depending on the symptom — "the invoice never arrived", "it is past the due date and still unpaid", "they say the amount does not match" — the place to check and the order of contact change. Before rushing to rebuild the invoice or sending reminder after reminder, separate the symptoms and record the facts. This article contains affiliate advertising (product links).
+Invoice problems do not always have a single cause. Depending on the symptom — "the invoice never arrived", "it is past the due date and still unpaid", "they say the amount does not match" — the place to check and the order of contact change. Before rushing to rebuild the invoice or sending reminder after reminder, separate the symptoms and record the facts.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For invoice problems, respond in the order: sort the symptom, check the records, contact the other party, seek advice or take legal steps">

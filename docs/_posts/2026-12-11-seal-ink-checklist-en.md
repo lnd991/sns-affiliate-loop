@@ -40,7 +40,7 @@ As a related article, you can also check [Before you buy staple refills: the sta
 - After you start, stamp something and see whether the imprint is faint
 - If it is faint, refill it following the guide
 
-This article contains affiliate advertising (product links).
+
 
 ## References
 

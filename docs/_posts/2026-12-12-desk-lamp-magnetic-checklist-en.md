@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B0%E3%83%8D%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-A magnetic desk light attaches to metal surfaces on desks or shelves without a base, so if the material at the installation spot doesn't match, you may not be able to attach it after buying. Start by checking "will it stick magnetically to my desk" rather than "is it bright." For choosing desk lights overall, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for clamp type, [the clamp-on desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-lamp-clamp-checklist/); and for replacing bulbs, [choosing a desk light bulb](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/). This article contains affiliate advertising (product links).
+A magnetic desk light attaches to metal surfaces on desks or shelves without a base, so if the material at the installation spot doesn't match, you may not be able to attach it after buying. Start by checking "will it stick magnetically to my desk" rather than "is it bright." For choosing desk lights overall, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for clamp type, [the clamp-on desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-lamp-clamp-checklist/); and for replacing bulbs, [choosing a desk light bulb](/sns-affiliate-loop/en/2026/12/12/desk-lamp-bulb-checklist/).
 
 ## Before you buy: what to check
 

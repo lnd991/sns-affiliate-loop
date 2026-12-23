@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Leaving a short record at the end of the day makes it easier to plan the next morning. A daily report lasts longer when you decide at what point you write what, and what you carry over. For summarizing by the week, see the [weekly report before you buy](/sns-affiliate-loop/en/2026/12/11/weekly-report-checklist/), and for meeting notes, see also the [minutes before you buy](/sns-affiliate-loop/en/2026/12/11/minutes-checklist/). This article contains affiliate advertising (product links).
+Leaving a short record at the end of the day makes it easier to plan the next morning. A daily report lasts longer when you decide at what point you write what, and what you carry over. For summarizing by the week, see the [weekly report before you buy](/sns-affiliate-loop/en/2026/12/11/weekly-report-checklist/), and for meeting notes, see also the [minutes before you buy](/sns-affiliate-loop/en/2026/12/11/minutes-checklist/).
 
 ## What to check before the end of the day
 

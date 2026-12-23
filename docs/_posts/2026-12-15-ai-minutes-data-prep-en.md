@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20minutes%20data%20prep&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-If you hand meeting audio and materials to AI minutes as is, the key points blur or content nobody said gets filled in. The quality of AI minutes depends far more on the input data than on the summarization instructions. Here we organize the data to gather before and after a meeting, and the order in which to review it before handing it over. This article contains affiliate advertising (product links).
+If you hand meeting audio and materials to AI minutes as is, the key points blur or content nobody said gets filled in. The quality of AI minutes depends far more on the input data than on the summarization instructions. Here we organize the data to gather before and after a meeting, and the order in which to review it before handing it over.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Data for AI minutes is organized in order: purpose and agenda, audio and transcript, materials and participants, then masking and splitting">

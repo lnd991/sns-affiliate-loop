@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 When you flip through a thick document, knowing which chapter is where shortens the time it takes to find things. With index tabs, how easy it is to flip depends on whether the order and height are consistent. For ways to divide documents, see [Index tabs before you buy](/sns-affiliate-loop/en/2026/12/11/index-tab-checklist/), and for ways to bind them, see [Binder before you buy](/sns-affiliate-loop/en/2026/12/11/binder-checklist/).
 

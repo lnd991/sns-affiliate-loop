@@ -40,7 +40,7 @@ Leaving a headset on the desk damages the cable and the band. A stand improves b
 
 One week after setup, check whether taking the headset out and putting it away before and after meetings becomes a habit. If the cable catches less often, it is working.
 
-See also: how to start as a home-based voice operator, a work environment with a smartphone and external keyboard, and app combinations for getting work done on a smartphone.
+See also: [how to start as a home-based voice operator](/sns-affiliate-loop/en/2026/12/17/voice-operator-work-checklist/), [a work environment with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), and [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: how to start as a home-based voice operator, a work environment with a
 - A stand with a built-in charger is also an option
 - Check the improvement in handling after one week
 
-Also worth reading: fact-checking AI output
+Also worth reading: [fact-checking AI output](/sns-affiliate-loop/en/2026/12/18/ai-factcheck-checklist/).
 
 ## References
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Data on the 76.6 gender wage gap ? wage differences read from the Basic Survey on Wage Structure"
+title: "Data on the 76.6 gender wage gap – wage differences read from the Basic Survey on Wage Structure"
 description: "Based on the MHLW Reiwa 7 Basic Survey on Wage Structure, we read wages by gender and the trend of the gender wage gap. Checking the structure where the gap doesn't close even when women's wage growth exceeds men's."
 category: market
 translation_key: gender-wage-gap-data

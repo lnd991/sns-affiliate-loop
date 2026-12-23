@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20headrest&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you sit in your chair for long hours working from home, your neck and the back of your head can get tired, and you may start thinking about adding a headrest. But a headrest is a part that attaches to the backrest, so if the shape or dimensions don't match, it may not fit, or it may push your head forward when you sit. Before buying, measure your chair's backrest and check where your head sits when you are seated. For choosing the chair itself, see also [Choosing a chair for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for lower-back support, [Before adding lumbar support to your chair](/sns-affiliate-loop/en/2026/12/12/chair-lumbar-support-checklist/); and for the height at your feet, Before choosing a footrest. This article contains affiliate advertising (product links).
+When you sit in your chair for long hours working from home, your neck and the back of your head can get tired, and you may start thinking about adding a headrest. But a headrest is a part that attaches to the backrest, so if the shape or dimensions don't match, it may not fit, or it may push your head forward when you sit. Before buying, measure your chair's backrest and check where your head sits when you are seated. For choosing the chair itself, see also [Choosing a chair for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for lower-back support, [Before adding lumbar support to your chair](/sns-affiliate-loop/en/2026/12/12/chair-lumbar-support-checklist/); and for the height at your feet, Before choosing a footrest.
 
 ## What to check before buying
 

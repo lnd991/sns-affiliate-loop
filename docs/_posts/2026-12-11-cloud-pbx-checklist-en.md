@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A cloud PBX can be used as a way to use a business phone number regardless of location. Before adopting one, it is important to confirm the number you will use, the scope of extensions, and the flow of making and receiving calls. Also refer to [the steps for using phone forwarding](/sns-affiliate-loop/en/2026/12/11/phone-forwarding-checklist/) and to [client work from home](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/). This article contains affiliate advertising (product links).
+A cloud PBX can be used as a way to use a business phone number regardless of location. Before adopting one, it is important to confirm the number you will use, the scope of extensions, and the flow of making and receiving calls. Also refer to [the steps for using phone forwarding](/sns-affiliate-loop/en/2026/12/11/phone-forwarding-checklist/) and to [client work from home](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/).
 
 ## Checks before adoption
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-For publishing information about a side job, narrowing down "whose problem, and which concern, you are answering" rather than the volume of publishing is what makes it sustainable. If the theme is vague, searching for a topic each time becomes tiring. Here we organize how to pick publishing themes from records of your actual work and turn them into an update plan that is sustainable. This article contains affiliate advertising (product links).
+For publishing information about a side job, narrowing down "whose problem, and which concern, you are answering" rather than the volume of publishing is what makes it sustainable. If the theme is vague, searching for a topic each time becomes tiring. Here we organize how to pick publishing themes from records of your actual work and turn them into an update plan that is sustainable.
 
 ## Basic principles of content marketing
 

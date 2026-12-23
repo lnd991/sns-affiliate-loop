@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20wide&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-A wide monitor is broad, and its legs are often far apart left and right, so an ordinary monitor riser may overhang at the edges or sag in the middle. Before putting the screen on a riser, the basic approach is to measure your monitor and desk and compare them with what the product states. For screen height adjustment, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing the monitor itself, see [the guide for external monitor selection](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/); for wooden risers, the [wooden monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+A wide monitor is broad, and its legs are often far apart left and right, so an ordinary monitor riser may overhang at the edges or sag in the middle. Before putting the screen on a riser, the basic approach is to measure your monitor and desk and compare them with what the product states. For screen height adjustment, see [the guide for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing the monitor itself, see [the guide for external monitor selection](/sns-affiliate-loop/en/2026/12/12/external-monitor-selection-checklist/); for wooden risers, the [wooden monitor riser before you buy](/sns-affiliate-loop/en/2026/12/12/desk-monitor-riser-wood-checklist/) is also worth a look.
 
 ## What to check before buying
 

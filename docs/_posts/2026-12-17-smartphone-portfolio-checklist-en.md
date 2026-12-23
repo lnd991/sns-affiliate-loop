@@ -49,7 +49,7 @@ There are three things to note.
 
 After a month, check which route inquiries come from. If none are coming, fixing how you write your terms often works better than adding more work. Every three months, rotate the work you show (tidy up older pieces).
 
-For handing off deliverables, see the guide to sending and receiving large files; for securing time to publish, see the guide to choosing a task management app.
+For handing off deliverables, see [Choosing how to send and receive large files](/sns-affiliate-loop/en/2026/12/17/large-file-transfer-checklist/); for securing time to publish, see [Choosing a free task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/).
 
 ## Summary
 
@@ -57,7 +57,7 @@ For handing off deliverables, see the guide to sending and receiving large files
 - For work you cannot show, substitute a statement of scope
 - Run it with weekly updates and a rotation every three months
 
-Also worth reading: types of side work you can start on a smartphone and how to choose one.
+Also worth reading: [Types of side work you can start on a smartphone and how to choose one](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/).
 
 ## References
 

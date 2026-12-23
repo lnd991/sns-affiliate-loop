@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you use a tablet for drawing or text input, it is important to first check compatible devices and connection methods. Before choosing one to suit the device you will use, also check the [tablet pre-introduction checklist](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/) and the [stylus pen pre-introduction checklist](/sns-affiliate-loop/en/2026/12/11/stylus-pen-checklist/). This article contains affiliate advertising (product links).
+If you use a tablet for drawing or text input, it is important to first check compatible devices and connection methods. Before choosing one to suit the device you will use, also check the [tablet pre-introduction checklist](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/) and the [stylus pen pre-introduction checklist](/sns-affiliate-loop/en/2026/12/11/stylus-pen-checklist/).
 
 ## Before you buy: what to check
 

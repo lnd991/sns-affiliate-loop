@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 After a meeting ends, putting what was decided into words makes it easier to check later. Whether minutes are useful depends on whether the decisions and next actions can be read from them. For preparing for meetings, see the [notebook check before buying](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/); for organizing what you wrote, the [index tab check before buying](/sns-affiliate-loop/en/2026/12/11/index-tab-checklist/) is also helpful. This edition does not include the affiliate link found in the Japanese edition.
 

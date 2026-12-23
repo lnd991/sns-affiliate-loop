@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When storing data such as photos and documents, you may consider introducing an external HDD. Before choosing one, it is important to check the scope of the data to store and how to connect it. For a comparison of external storage, also refer to external SSD before you buy, and for handling data on your computer, home-office PC backup. This article contains affiliate advertising (product links).
+When storing data such as photos and documents, you may consider introducing an external HDD. Before choosing one, it is important to check the scope of the data to store and how to connect it. For a comparison of external storage, also refer to external SSD before you buy, and for handling data on your computer, home-office PC backup.
 
 ## Before you buy: what to check
 

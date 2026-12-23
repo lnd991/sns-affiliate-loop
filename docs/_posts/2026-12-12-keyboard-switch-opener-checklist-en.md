@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-If you open key switches to lubricate them, add films, or swap springs, you need a tool to separate the top and bottom housings. Prying with your fingers or a thin screwdriver can break the prongs or scratch the housing, so using a switch opener is the basic approach. For planning the whole job see [the keyboard lubricant kit checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-lubricant-kit-checklist/); if you are inserting films also read [the switch film checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-film-checklist/), and if you are replacing springs [the switch springs checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-springs-checklist/) to organize the tools you need. This article contains affiliate advertising (product links).
+If you open key switches to lubricate them, add films, or swap springs, you need a tool to separate the top and bottom housings. Prying with your fingers or a thin screwdriver can break the prongs or scratch the housing, so using a switch opener is the basic approach. For planning the whole job see [the keyboard lubricant kit checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-lubricant-kit-checklist/); if you are inserting films also read [the switch film checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-film-checklist/), and if you are replacing springs [the switch springs checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-springs-checklist/) to organize the tools you need.
 
 Here we organize the items to write down before buying a switch opener.
 

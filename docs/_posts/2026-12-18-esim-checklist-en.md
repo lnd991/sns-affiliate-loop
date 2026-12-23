@@ -40,7 +40,7 @@ An eSIM is a mechanism for "switching lines without swapping a physical SIM." It
 
 Two weeks in, try a speed test and a switching operation on the sub line once. If you confirm you can switch smoothly in an emergency, you are prepared.
 
-For related topics, see redundant internet, running tethering, and smartphone-centered internet usage data.
+For related topics, see [redundant internet](/sns-affiliate-loop/en/2026/12/18/backup-internet-checklist/), [running tethering](/sns-affiliate-loop/en/2026/12/18/hotspot-tethering-checklist/), and [smartphone-centered internet usage data](/sns-affiliate-loop/en/2026/12/17/smartphone-internet-usage-data/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see redundant internet, running tethering, and smartphone-ce
 - Use a data-only plan as your backup line
 - Try the switching operation once within two weeks
 
-Also worth reading: firmware updates.
+Also worth reading: [firmware updates](/sns-affiliate-loop/en/2026/12/18/router-firmware-checklist/).
 
 ## References
 

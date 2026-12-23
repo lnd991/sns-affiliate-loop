@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=reading%20restart&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-The more you want to restart reading after giving up last time, the more likely you are to overdo it at first and repeat the same failure. What restarting needs isn't summoning willpower but a design for how much to read that you can keep even on busy days. Here is how to start again from one book and 10 minutes, keep the content, and carry it into the next day. This article contains affiliate advertising (product links).
+The more you want to restart reading after giving up last time, the more likely you are to overdo it at first and repeat the same failure. What restarting needs isn't summoning willpower but a design for how much to read that you can keep even on busy days. Here is how to start again from one book and 10 minutes, keep the content, and carry it into the next day.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Restarting reading goes in order: pick just one book, read just 10 minutes, leave a one-line note, open it again the next day">

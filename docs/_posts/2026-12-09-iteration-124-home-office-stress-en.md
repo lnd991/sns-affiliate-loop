@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Working from home, including as a side job, can involve different stress factors from working in an office. Long hours of screen work, loneliness, an excessive sense of responsibility, and environmental factors can all contribute, so managing stress and improving wellbeing are needed to prevent stress and harm to your physical and mental health. This article contains affiliate advertising (product links).
+Working from home, including as a side job, can involve different stress factors from working in an office. Long hours of screen work, loneliness, an excessive sense of responsibility, and environmental factors can all contribute, so managing stress and improving wellbeing are needed to prevent stress and harm to your physical and mental health.
 
 ## Recognizing and managing stress
 

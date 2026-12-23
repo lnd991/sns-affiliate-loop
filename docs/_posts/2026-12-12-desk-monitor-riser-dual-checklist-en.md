@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Consolidating two monitors onto one riser frees up desk space and makes it easier to align the screens at the same height. But choosing as if it were one monitor leads to problems: the top board sags under the weight of two, the width is too narrow and the screens overhang, or the keyboard underneath becomes hard to slide in and out. The basics of a screen riser are in [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), height planning in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and if you use arms, see [Checking the setup for two monitor arms before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-arm-double-checklist/). This article contains affiliate advertising (product links).
+Consolidating two monitors onto one riser frees up desk space and makes it easier to align the screens at the same height. But choosing as if it were one monitor leads to problems: the top board sags under the weight of two, the width is too narrow and the screens overhang, or the keyboard underneath becomes hard to slide in and out. The basics of a screen riser are in [Checking a monitor riser before you buy](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), height planning in [Checking a monitor stand before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/), and if you use arms, see [Checking the setup for two monitor arms before you buy](/sns-affiliate-loop/en/2026/12/12/monitor-arm-double-checklist/).
 
 ## What to check before buying
 

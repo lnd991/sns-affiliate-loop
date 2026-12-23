@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-For home network monitoring, deciding "what counts as normal" first matters more than gathering expensive equipment. Without a baseline, your judgment wobbles every time a notification arrives, and eventually you stop looking. First write out the devices currently connected with [the home network device inventory checklist](/sns-affiliate-loop/en/2026/12/12/home-network-device-inventory-checklist/), and record the current state of your settings with [the Wi-Fi security audit checklist](/sns-affiliate-loop/en/2026/12/12/wifi-security-audit-checklist/), and you have a foundation to compare against. For keeping logs, also see [the router log review checklist](/sns-affiliate-loop/en/2026/12/12/router-log-review-checklist/). This article contains affiliate advertising (product links).
+For home network monitoring, deciding "what counts as normal" first matters more than gathering expensive equipment. Without a baseline, your judgment wobbles every time a notification arrives, and eventually you stop looking. First write out the devices currently connected with [the home network device inventory checklist](/sns-affiliate-loop/en/2026/12/12/home-network-device-inventory-checklist/), and record the current state of your settings with [the Wi-Fi security audit checklist](/sns-affiliate-loop/en/2026/12/12/wifi-security-audit-checklist/), and you have a foundation to compare against. For keeping logs, also see [the router log review checklist](/sns-affiliate-loop/en/2026/12/12/router-log-review-checklist/).
 
 ## Checks before you start
 

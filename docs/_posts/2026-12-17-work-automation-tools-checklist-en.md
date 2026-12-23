@@ -38,7 +38,7 @@ IFTTT and Zapier are representative examples of automation services offered on f
 
 About two weeks in, check whether the automated flows are actually still running. Error notifications are the only mechanism that lets you notice when something is not running, so set them up first without fail. Noting down the "manual steps for when it fails" along with each automated task makes recovery faster when it stops.
 
-If you combine this with a record-keeping setup, see the guide to choosing a time tracker; for storage, see the guide to choosing free cloud storage.
+If you combine this with a record-keeping setup, see [How to choose a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/); for storage, see [Choosing among free cloud storage services](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/).
 
 ## Summary
 
@@ -46,7 +46,7 @@ If you combine this with a record-keeping setup, see the guide to choosing a tim
 - Set up error notifications first. Automation that is not running is just an ornament
 - Automate small flows first, check they work after two weeks, then add more
 
-Also worth reading: how to choose a task management app.
+Also worth reading: [Choosing a free task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/).
 
 ## References
 

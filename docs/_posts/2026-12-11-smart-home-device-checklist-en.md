@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Smart home devices can also be built into a work-from-home environment as a way to automate lighting and appliances. Deciding the purpose and approach to settings before introducing them helps prevent unintended operation and inconvenience. For choosing lighting, see work-from-home lighting, and for organizing power, see work-from-home power management. This article contains affiliate advertising (product links).
+Smart home devices can also be built into a work-from-home environment as a way to automate lighting and appliances. Deciding the purpose and approach to settings before introducing them helps prevent unintended operation and inconvenience. For choosing lighting, see work-from-home lighting, and for organizing power, see work-from-home power management.
 
 ## Before you buy: what to check
 

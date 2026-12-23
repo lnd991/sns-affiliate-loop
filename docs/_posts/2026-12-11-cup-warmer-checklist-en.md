@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you leave a drink on your desk, you may consider buying a cup warmer. Before choosing one, it is important to check where it will go and how it will be powered. For desk equipment, see [Before you buy: desk humidifier](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/), and for arranging items on your desk, see [Organizing your desk when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/). This article contains affiliate advertising (product links).
+If you leave a drink on your desk, you may consider buying a cup warmer. Before choosing one, it is important to check where it will go and how it will be powered. For desk equipment, see [Before you buy: desk humidifier](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/), and for arranging items on your desk, see [Organizing your desk when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Before you buy: what to check
 

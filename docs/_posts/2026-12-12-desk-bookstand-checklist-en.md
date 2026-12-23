@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20bookstand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you work at your desk while looking at a book, leaving it flat lowers your line of sight and you need a hand to hold the pages. A bookstand saves you that trouble, but if the angle or size doesn't fit, the book topples or the desk gets cramped. Before buying, decide concretely which books you will use and where it will go. This article contains affiliate advertising (product links).
+When you work at your desk while looking at a book, leaving it flat lowers your line of sight and you need a hand to hold the pages. A bookstand saves you that trouble, but if the angle or size doesn't fit, the book topples or the desk gets cramped. Before buying, decide concretely which books you will use and where it will go.
 
 For storage on the desk, [Before buying a desk shelf](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/) and [Before buying a desk tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) are also helpful. Thinking about your posture at the screen together with [Before adjusting your monitor height](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/) helps even out the height of your whole workspace.
 

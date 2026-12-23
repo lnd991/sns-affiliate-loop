@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Regional differences in the job openings ratio read from data ? the structure of Yamanashi 1.76 and Osaka 0.96"
+title: "Regional differences in the job openings ratio read from data – the structure of Yamanashi 1.76 and Osaka 0.96"
 description: "Based on the MHLW General Employment Placement Situation (Reiwa 8 October), we read job openings-to-applicants ratios by prefecture. How to confirm where you stand regionally from the highest and lowest by place of work and by place of acceptance."
 category: market
 translation_key: job-vacancy-region-data
@@ -51,6 +51,8 @@ Three points stand out.
 - Look at the job market with your region's numbers, not the national average. Remote work is an option less affected by regional differences
 
 For movements by industry, see [New job openings by industry](/sns-affiliate-loop/en/2026/12/17/industry-vacancy-data/); for timing a job change or side job, [Job-change and side-job timing data](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/).
+
+This article contains affiliate advertising.
 
 ## References
 

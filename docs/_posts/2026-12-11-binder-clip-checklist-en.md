@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When bundling documents together, you may consider binder clips. Before choosing, it is important to check the scope of documents to bundle and where you will keep them. For storing clips, see [the clip case check before buying](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/), and for a way to fasten documents, see [the stapler check before buying](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/). This article contains affiliate advertising (product links).
+When bundling documents together, you may consider binder clips. Before choosing, it is important to check the scope of documents to bundle and where you will keep them. For storing clips, see [the clip case check before buying](/sns-affiliate-loop/en/2026/12/11/clip-case-checklist/), and for a way to fasten documents, see [the stapler check before buying](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/).
 
 ## Before you buy: what to check
 

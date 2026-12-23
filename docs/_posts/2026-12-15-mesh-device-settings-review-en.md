@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20device%20settings%20review&
 affiliate_advertiser: "Amazon"
 ---
 
-Mesh Wi-Fi is a system where multiple devices work as one network. When you add a node, move things during a move or rearrangement, or firmware updates, the settings quietly stop matching "your current home". The purpose of a review is not to reset everything, but to fix the ineffective and the risky settings one by one while keeping the current state. This article contains affiliate advertising (product links).
+Mesh Wi-Fi is a system where multiple devices work as one network. When you add a node, move things during a move or rearrangement, or firmware updates, the settings quietly stop matching "your current home". The purpose of a review is not to reset everything, but to fix the ineffective and the risky settings one by one while keeping the current state.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For reviewing mesh Wi-Fi settings, proceed in order: record, placement and backhaul, SSID and band, roaming, update and security">

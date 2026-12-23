@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C7T5LF48/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When assembling application documents, a missing resume field is something you notice after submitting. Deciding the sections and how to handle the photo in advance reduces rewrites. For a document that details your work history, the [work history check before preparing](/sns-affiliate-loop/en/2026/12/11/work-history-checklist/) is also helpful; for storing application documents, the [clear file check before buying](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/) is worth a look. This article contains affiliate advertising (product links).
+When assembling application documents, a missing resume field is something you notice after submitting. Deciding the sections and how to handle the photo in advance reduces rewrites. For a document that details your work history, the [work history check before preparing](/sns-affiliate-loop/en/2026/12/11/work-history-checklist/) is also helpful; for storing application documents, the [clear file check before buying](/sns-affiliate-loop/en/2026/12/11/clear-file-checklist/) is worth a look.
 
 ## What to check before preparing
 

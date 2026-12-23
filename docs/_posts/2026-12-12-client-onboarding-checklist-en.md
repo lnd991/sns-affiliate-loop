@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=client%20onboarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-The first exchanges with a new client are an important chance to reduce misunderstandings later. Rather than stopping at exchanging business cards, settling up front who decides what and where invoices should go reduces the number of times you have to re-confirm once the work is under way. For storing the contract, see also [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/), and for preparing invoices, [Practising invoicing](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/). This article contains affiliate advertising (product links).
+The first exchanges with a new client are an important chance to reduce misunderstandings later. Rather than stopping at exchanging business cards, settling up front who decides what and where invoices should go reduces the number of times you have to re-confirm once the work is under way. For storing the contract, see also [Before storing a contract](/sns-affiliate-loop/en/2026/12/11/contract-checklist/), and for preparing invoices, [Practising invoicing](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/).
 
 ## What to check before the first meeting
 

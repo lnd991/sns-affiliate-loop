@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-To learn new skills while continuing home-based work or side work, you need both time and a way to keep going. Many people set learning goals but find their plans falling apart when work gets busy. Here, we organize how to make a learning plan that is sustainable without overdoing it, and how to record and review it. This article contains affiliate advertising (product links).
+To learn new skills while continuing home-based work or side work, you need both time and a way to keep going. Many people set learning goals but find their plans falling apart when work gets busy. Here, we organize how to make a learning plan that is sustainable without overdoing it, and how to record and review it.
 
 ## How to make a learning plan
 

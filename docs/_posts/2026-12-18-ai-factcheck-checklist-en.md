@@ -40,7 +40,7 @@ AI output contains "plausible errors." Decide the procedure for cross-checking w
 
 Two weeks after adopting it, record the time spent checking and the number of errors found. For topics with fewer errors, you can decide to make cross-checking lighter.
 
-For related tools, see how to choose a translation app, how to choose a Markdown drafting tool, and taking stock of skills and checking gaps.
+For related tools, see [how to choose a translation app](/sns-affiliate-loop/en/2026/12/18/translation-app-checklist/), [how to choose a Markdown drafting tool](/sns-affiliate-loop/en/2026/12/18/markdown-draft-checklist/), and [taking stock of skills and checking gaps](/sns-affiliate-loop/en/2026/12/18/skill-gap-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose a translation app, how to choose a Markdown
 - Do not take AI-cited sources at face value
 - Record checking time and error counts over two weeks
 
-Also worth reading: using AI as a sounding board.
+Also worth reading: [using AI as a sounding board](/sns-affiliate-loop/en/2026/12/18/ai-idea-brainstorm-checklist/).
 
 ## References
 

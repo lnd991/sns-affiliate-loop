@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-AI readily hides part of a sentence you give it to make a cloze card. But if you make the blanks the wrong way, the answer can be too easy to guess from context, or conversely there may be too few clues to answer at all. Before starting, get the basics from [Before you start making cloze cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/). Reading it together with [What to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/) and [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) will help you divide what to leave to AI from what to check yourself. This article contains affiliate advertising (product links).
+AI readily hides part of a sentence you give it to make a cloze card. But if you make the blanks the wrong way, the answer can be too easy to guess from context, or conversely there may be too few clues to answer at all. Before starting, get the basics from [Before you start making cloze cards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/). Reading it together with [What to check when making flashcards with AI](/sns-affiliate-loop/en/2026/12/12/learning-ai-flashcard-generation-checklist/) and [What to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) will help you divide what to leave to AI from what to check yourself.
 
 ## Decide when to use cloze
 

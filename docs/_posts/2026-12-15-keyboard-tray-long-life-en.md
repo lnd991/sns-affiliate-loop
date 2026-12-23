@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A keyboard tray is a part that takes the weight of your arms while being pulled out and moved up and down many times. When it starts to misbehave, it usually fits one of these: "the mount loosens", "the moving parts get stiff", "dirt makes it stop sliding". Inspecting in this order before buying a replacement makes it easier to tell whether it can be fixed by adjustment or should be treated as end of life. This article contains affiliate advertising (product links).
+A keyboard tray is a part that takes the weight of your arms while being pulled out and moved up and down many times. When it starts to misbehave, it usually fits one of these: "the mount loosens", "the moving parts get stiff", "dirt makes it stop sliding". Inspecting in this order before buying a replacement makes it easier to tell whether it can be fixed by adjustment or should be treated as end of life.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a keyboard tray, inspect in order: mount, moving parts, cleaning, what you put on it">

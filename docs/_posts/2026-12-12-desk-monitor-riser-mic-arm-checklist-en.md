@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Clamping a mic arm to a monitor riser brings the mic to your mouth without damaging the desktop. But an arm is a lever with a mic on the end, and it puts a different kind of force on the clamp and top board than placing something on the riser. For the riser, see [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the arm, [the mic arm selection checklist](/sns-affiliate-loop/en/2026/12/12/microphone-arm-selection-checklist/); and for free-standing types, [the mic stand buying checklist](/sns-affiliate-loop/en/2026/12/12/mic-stand-checklist/). This article contains affiliate advertising (product links).
+Clamping a mic arm to a monitor riser brings the mic to your mouth without damaging the desktop. But an arm is a lever with a mic on the end, and it puts a different kind of force on the clamp and top board than placing something on the riser. For the riser, see [the monitor stand buying checklist](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for the arm, [the mic arm selection checklist](/sns-affiliate-loop/en/2026/12/12/microphone-arm-selection-checklist/); and for free-standing types, [the mic stand buying checklist](/sns-affiliate-loop/en/2026/12/12/mic-stand-checklist/).
 
 Before buying, note the specs of the riser and arm and your mic's measurements, and compare the following six items.
 

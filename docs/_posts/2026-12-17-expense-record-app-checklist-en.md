@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Choosing an expense and household budget app ? record-keeping habits that avoid panic at tax time"
+title: "Choosing an expense and household budget app – record-keeping habits that avoid panic at tax time"
 description: "What to check when choosing an app to record expenses and household spending for remote work: receipt scanning, separating business use, CSV export, and free tier limits."
 category: apps
 translation_key: expense-record-app-checklist

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20pronunciation&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Even if you want to practice English pronunciation, just imitating sounds without knowing what to fix first makes it hard to tell whether you're improving. If you decide your goal and the sounds you struggle with before starting, and how you'll keep a record, you can see change even in short sessions. To combine with listening practice, see [the English shadowing pre-start check](/sns-affiliate-loop/en/2026/12/12/english-shadowing-checklist/); to fix things while talking with people, [tips for keeping up online English conversation](/sns-affiliate-loop/en/2026/12/11/online-english-conversation-habit/); and for a daily practice habit, [tips for keeping up practice with an English app](/sns-affiliate-loop/en/2026/12/11/english-app-practice-habit/). This article contains affiliate advertising (product links).
+Even if you want to practice English pronunciation, just imitating sounds without knowing what to fix first makes it hard to tell whether you're improving. If you decide your goal and the sounds you struggle with before starting, and how you'll keep a record, you can see change even in short sessions. To combine with listening practice, see [the English shadowing pre-start check](/sns-affiliate-loop/en/2026/12/12/english-shadowing-checklist/); to fix things while talking with people, [tips for keeping up online English conversation](/sns-affiliate-loop/en/2026/12/11/online-english-conversation-habit/); and for a daily practice habit, [tips for keeping up practice with an English app](/sns-affiliate-loop/en/2026/12/11/english-app-practice-habit/).
 
 ## What to check before starting
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When storing documents together, you may consider introducing a document case. Before choosing one, it is important to check the range of documents it will hold and its size. For storing documents upright, see also the [file stand checklist before you buy](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/), and for handling documents you no longer need, see also the [shredder checklist before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/). This article contains affiliate advertising (product links).
+When storing documents together, you may consider introducing a document case. Before choosing one, it is important to check the range of documents it will hold and its size. For storing documents upright, see also the [file stand checklist before you buy](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/), and for handling documents you no longer need, see also the [shredder checklist before you buy](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/).
 
 ## Before you buy: what to check
 

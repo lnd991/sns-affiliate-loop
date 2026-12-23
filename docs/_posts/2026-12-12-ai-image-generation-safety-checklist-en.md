@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20generation%20safety&t
 affiliate_advertiser: "Amazon"
 ---
 
-This article contains affiliate advertising (product links).
+
 
 AI images can be regenerated, but once published they remain in search results, social media, and deliverables. Separating the checks before creation from the checks before publication makes it easier to explain their provenance and scope of use.
 

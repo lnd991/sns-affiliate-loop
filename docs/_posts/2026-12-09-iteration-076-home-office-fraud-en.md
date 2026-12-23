@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 When you work from home, you handle work information using devices and networks at home. For that reason, it is important to take measures against phishing scams that impersonate email and websites. On the Ministry of Internal Affairs and Communications' "Cybersecurity Site for the Public," measures against phishing scams and targeted attacks are set out.
 

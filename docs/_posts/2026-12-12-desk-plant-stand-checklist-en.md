@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Putting a houseplant on your desk gives your eyes somewhere to rest between tasks and changes the feel of the room. A plant stand is a tool for lifting the pot to add height, but when you consider the weight of the pot and the water from watering, choosing on looks alone tends to make things unstable on the desk. Before buying, check the combination of the pot you want to place and the stand in numbers.
 
-While you're tidying the desktop, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) and [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) are also useful references for thinking about placement. If you're considering storage that adds height, look at it together with [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/) to make the arrangement on your desk easier to decide. This article contains affiliate advertising (product links).
+While you're tidying the desktop, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/) and [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/) are also useful references for thinking about placement. If you're considering storage that adds height, look at it together with [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/) to make the arrangement on your desk easier to decide.
 
 ## What to check before you buy
 

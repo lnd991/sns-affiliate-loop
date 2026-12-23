@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Setting up your work environment once is not the end. If your chair seat no longer feels comfortable, you add a monitor, or your clothing changes with the season, settings that once fit may no longer do so. Here, we organize what to check when reviewing your setup regularly. This article contains affiliate advertising (product links).
+Setting up your work environment once is not the end. If your chair seat no longer feels comfortable, you add a monitor, or your clothing changes with the season, settings that once fit may no longer do so. Here, we organize what to check when reviewing your setup regularly.
 
 ## Chair and desk
 

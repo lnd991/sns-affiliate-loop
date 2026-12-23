@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=email%20misdelivery%20prevention&t
 affiliate_advertiser: "Amazon"
 ---
 
-Misdelivery, unlike an accident where you receive a dangerous link, is when someone with the right intent sends to the wrong person or with the wrong content. Pause once before sending, then after sending check the record and whether it can be recalled. This article contains affiliate advertising (product links).
+Misdelivery, unlike an accident where you receive a dangerous link, is when someone with the right intent sends to the wrong person or with the wrong content. Pause once before sending, then after sending check the record and whether it can be recalled.
 
 ## Before sending
 

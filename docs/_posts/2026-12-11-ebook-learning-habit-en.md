@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Ebooks are a handy way to learn in between work when working from home. However, if you only read and stop there, little sticks in memory and time simply passes. Here, we organize how to choose books and keep notes so that your learning remains in your work. This article contains affiliate advertising (product links).
+Ebooks are a handy way to learn in between work when working from home. However, if you only read and stop there, little sticks in memory and time simply passes. Here, we organize how to choose books and keep notes so that your learning remains in your work.
 
 ## Choosing books
 

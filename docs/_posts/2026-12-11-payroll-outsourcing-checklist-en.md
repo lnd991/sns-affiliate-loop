@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When you employ staff, the amount of payroll work can increase. If you outsource it, it is important to confirm in advance the scope of the work covered and how information will be shared. For preparations to open a business, see [Procedure for submitting a business opening notification](/sns-affiliate-loop/en/2026/12/11/business-opening-notification-checklist/); for organizing expenses, see freelance expense posting and invoicing procedures. This article contains affiliate advertising (product links).
+When you employ staff, the amount of payroll work can increase. If you outsource it, it is important to confirm in advance the scope of the work covered and how information will be shared. For preparations to open a business, see [Procedure for submitting a business opening notification](/sns-affiliate-loop/en/2026/12/11/business-opening-notification-checklist/); for organizing expenses, see freelance expense posting and invoicing procedures.
 
 ## Before ordering: items to check
 

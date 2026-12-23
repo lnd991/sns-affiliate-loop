@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you are considering a screen protector film, it is important to check first which device it is compatible with and how to apply it before choosing. Checking the size, how to remove it, and where to store it as well will make it easier to understand the steps after installation. For placement in relation to other peripherals, please also refer to the pre-installation check for tablet cases and the pre-installation check for webcam covers. This article contains affiliate advertising (product links).
+If you are considering a screen protector film, it is important to check first which device it is compatible with and how to apply it before choosing. Checking the size, how to remove it, and where to store it as well will make it easier to understand the steps after installation. For placement in relation to other peripherals, please also refer to the pre-installation check for tablet cases and the pre-installation check for webcam covers.
 
 ## Before you buy: what to check
 

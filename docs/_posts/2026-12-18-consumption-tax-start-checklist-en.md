@@ -40,7 +40,7 @@ Consumption tax starts "two years after sales exceed 10 million yen." We organiz
 
 After adopting this, make the annual check of the base period a fixed task in January. If your sales records are kept monthly, the decision takes five minutes.
 
-For related topics, see how to read income tax filing and e-Tax data, the smartphone side-work tax primer, and how to choose an expense and household budget app.
+For related topics, see [how to read income tax filing and e-Tax data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/), [the smartphone side-work tax primer](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-tax-checklist/), and [how to choose an expense and household budget app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see how to read income tax filing and e-Tax data, the smartp
 - Make checking the base period an annual task
 - Check the invoice impact at the same time
 
-Also worth reading: moving to sole proprietorship.
+Also worth reading: [moving to sole proprietorship](/sns-affiliate-loop/en/2026/12/18/freelance-transition-checklist/).
 
 ## References
 

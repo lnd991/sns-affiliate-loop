@@ -40,7 +40,7 @@ A mind map is a tool for thinking in progress, not a finished product. Choose by
 
 One week in, measure the time from map to starting to write. If tidying takes too long, switch to a style centered on auto layout.
 
-See also: choosing a task management app, designing reskilling on a smartphone, and app combinations for getting work done on a smartphone.
+See also: [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), and [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a task management app, designing reskilling on a smartphone, 
 - Use export as a bridge to a document
 - Measure the time to start writing after a week
 
-Also worth reading: choosing an RSS reader
+Also worth reading: [choosing an RSS reader](/sns-affiliate-loop/en/2026/12/18/rss-reader-checklist/).
 
 ## References
 

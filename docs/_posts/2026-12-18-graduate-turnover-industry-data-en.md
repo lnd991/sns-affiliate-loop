@@ -43,7 +43,7 @@ Three points stand out.
 | The next move | Prepare options for after leaving in advance |
 | Learning while working | Plan for reskilling while employed |
 
-See also: data on turnover within three years for new graduates, designing reskilling on a smartphone, and the timing of job changes and side jobs.
+See also: [data on turnover within three years for new graduates](/sns-affiliate-loop/en/2026/12/17/new-graduate-turnover-data/), [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), and [the timing of job changes and side jobs](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: data on turnover within three years for new graduates, designing reski
 - The top five industries are the same regardless of education
 - Turnover can also be read as the speed of workforce mobility
 
-Also worth reading: businesses closing while still profitable
+Also worth reading: [businesses closing while still profitable](/sns-affiliate-loop/en/2026/12/18/closure-with-profit-data/).
 
 ## References
 

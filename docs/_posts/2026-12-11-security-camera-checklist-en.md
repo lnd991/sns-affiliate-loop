@@ -38,7 +38,7 @@ Once you have installed it, check whether it connects without problems in the pl
 - After you install it, check whether it connects without problems in the place you put it
 - If it gets in the way, adjust where you put it and how you route the cable
 
-This article contains affiliate advertising (product links).
+
 
 ## References
 

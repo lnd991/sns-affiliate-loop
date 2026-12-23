@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20multiple%20
 affiliate_advertiser: "Amazon"
 ---
 
-Multiple-choice flashcards show a question on the front and have you pick the answer from several options. They make it easy to record your hesitation while recalling, but if the options are written badly, you can score by elimination alone, or you lose the reason you fell for a plausible wrong answer. Before you start, organize the question format with the [quiz method checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/), get how to divide card roles from the [cloze card checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/), and confirm the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and you'll save rework later. This article contains affiliate advertising (product links).
+Multiple-choice flashcards show a question on the front and have you pick the answer from several options. They make it easy to record your hesitation while recalling, but if the options are written badly, you can score by elimination alone, or you lose the reason you fell for a plausible wrong answer. Before you start, organize the question format with the [quiz method checklist](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/), get how to divide card roles from the [cloze card checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cloze-checklist/), and confirm the one-question-per-card principle from the [flashcard creation checklist](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/), and you'll save rework later.
 
 ## Checks before you start
 

@@ -40,7 +40,7 @@ Greenery at your desk is effective as a break for your eyes, but if caring for i
 
 One month in, record watering and the plant's condition. If care is a burden, consider switching to a type that needs it less often.
 
-For related topics, see monitor color settings, how to choose a focus app, and app combinations for running work on a smartphone.
+For related topics, see [monitor color settings](/sns-affiliate-loop/en/2026/12/18/monitor-color-setting-checklist/), [how to choose a focus app](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/), and [app combinations for running work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see monitor color settings, how to choose a focus app, and a
 - Placing it outside your line of sight is good for eye breaks
 - Check the care burden with a month of records
 
-Also worth reading: chair cushions.
+Also worth reading: [chair cushions](/sns-affiliate-loop/en/2026/12/18/chair-cushion-checklist/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20sleeve&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you carry a laptop in a bag, you may use a sleeve to protect it from scratches and impacts. If the size doesn't fit, it's a hassle to take the laptop in and out; if it's too loose, the laptop moves around inside, so decide first on the device you'll store and how you'll carry it. For how to place the PC, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for storing small items, the [gadget pouch buying checklist](/sns-affiliate-loop/en/2026/12/11/gadget-pouch-checklist/) is also worth a look. This article contains affiliate advertising (product links).
+When you carry a laptop in a bag, you may use a sleeve to protect it from scratches and impacts. If the size doesn't fit, it's a hassle to take the laptop in and out; if it's too loose, the laptop moves around inside, so decide first on the device you'll store and how you'll carry it. For how to place the PC, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/); for storing small items, the [gadget pouch buying checklist](/sns-affiliate-loop/en/2026/12/11/gadget-pouch-checklist/) is also worth a look.
 
 ## Before you buy: what to check
 

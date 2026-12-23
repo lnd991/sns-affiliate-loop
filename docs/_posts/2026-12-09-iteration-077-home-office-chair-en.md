@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, sitting for long periods carries a risk of back pain and poor posture. Unlike an office, there is no facilities manager to provide equipment, so you need to choose and set up your own chair. Based on the Ministry of Health, Labour and Welfare's Guidelines for Occupational Health in Work Using Information Equipment, this article sets out how to check and set up a chair. This article contains affiliate advertising (product links).
+When you work from home, sitting for long periods carries a risk of back pain and poor posture. Unlike an office, there is no facilities manager to provide equipment, so you need to choose and set up your own chair. Based on the Ministry of Health, Labour and Welfare's Guidelines for Occupational Health in Work Using Information Equipment, this article sets out how to check and set up a chair.
 
 ## Chair basics
 

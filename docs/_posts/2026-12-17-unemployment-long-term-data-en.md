@@ -55,7 +55,7 @@ Monthly figures (unadjusted) since the start of 2026 have run 2.8% in January, 2
 - The pandemic rise (2.9%) was temporary, and the market's room has returned
 - Note that only job seekers are in the denominator, and check with several employment indicators
 
-For judging the market when starting side work, see the job market timing data for career changes and side work; for the flow of entries and exits, see the Employment Trend Survey data.
+For judging the market when starting side work, see [Job-change and side-job timing data](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/); for the flow of entries and exits, see [Labor mobility read from hiring and separation rate data](/sns-affiliate-loop/en/2026/12/17/job-entry-exit-rate-data/).
 
 ## References
 

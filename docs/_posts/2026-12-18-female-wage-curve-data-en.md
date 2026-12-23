@@ -43,7 +43,7 @@ There are three things to note.
 | The effect of tenure | Whether the environment reflects years of service in wages |
 | Side work as a supplement | A way to supplement in decades when your main job grows slowly |
 
-For related data, see the age-based wage curve data, the 76.6 gender wage gap data, and judging the market when starting side work.
+For related data, see [the age-based wage curve data](/sns-affiliate-loop/en/2026/12/17/age-wage-curve-data/), [the 76.6 gender wage gap data](/sns-affiliate-loop/en/2026/12/17/gender-wage-gap-data/), and [judging the market when starting side work](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ For related data, see the age-based wage curve data, the 76.6 gender wage gap da
 - The 40s and 50s are at the same level, and it keeps growing
 - At +4.0% year on year, the gain is larger than men's
 
-Also worth reading: wages at mid-size firms.
+Also worth reading: [wages at mid-size firms](/sns-affiliate-loop/en/2026/12/18/mid-size-firm-wage-data/).
 
 ## References
 

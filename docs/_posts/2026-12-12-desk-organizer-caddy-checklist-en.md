@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 When stationery, cables, sticky notes, a calculator, and so on scatter across your desk, you spend more time searching and tidying. An organizer caddy is storage that gathers small items in a box with a handle and dividers, and can be carried as needed. But if the size or compartments don't match, you tend to end up with "it doesn't fit," "it's too heavy to carry," or "there's nowhere to put it." Before buying, writing down what you'll store and where it will go reduces mismatches after it arrives.
 
-For desk organization in general, see the [desk organizer tray before you buy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); for paper documents, see [the guide for document holders](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); for a fixed spot for keys and wallet, [the guide for small-item trays](/sns-affiliate-loop/en/2026/12/12/desk-wallet-key-tray-checklist/) is also worth a look. A caddy differs from a tray in that you can carry it by the handle, so ease of moving is also a point to check. This article contains affiliate advertising (product links).
+For desk organization in general, see the [desk organizer tray before you buy](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); for paper documents, see [the guide for document holders](/sns-affiliate-loop/en/2026/12/12/desk-file-holder-checklist/); for a fixed spot for keys and wallet, [the guide for small-item trays](/sns-affiliate-loop/en/2026/12/12/desk-wallet-key-tray-checklist/) is also worth a look. A caddy differs from a tray in that you can carry it by the handle, so ease of moving is also a point to check.
 
 ## What to check before buying
 

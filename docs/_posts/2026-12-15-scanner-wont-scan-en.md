@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=scanner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When the scanner does not start reading, the cause is not necessarily the scanner itself. Often it is one of these: it is not powered on, it has not been added to the PC as a device, or the scanning app is not selected. Check them in order of least effort. This article contains affiliate advertising (product links).
+When the scanner does not start reading, the cause is not necessarily the scanner itself. Often it is one of these: it is not powered on, it has not been added to the PC as a device, or the scanning app is not selected. Check them in order of least effort.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When the scanner does not read, check in the order of power and connection, adding the scanner, choosing the app, then the document and lid">

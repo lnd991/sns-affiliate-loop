@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20fan%20selection&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Working in summer or in a heated room, you often want a breeze at your hands. Even a small desk fan varies a lot in usability depending on the strength of the airflow, the noise, and how it is powered. Before buying, checking your desktop space and the position of your outlets reduces surprises after delivery, such as "it doesn't fit" or "the noise bothers me." For desk lighting, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for laptop heat, [the laptop stand fan pre-purchase check](/sns-affiliate-loop/en/2026/12/12/laptop-stand-fan-checklist/); and for protecting the desk surface, [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/). This article contains affiliate advertising (product links).
+Working in summer or in a heated room, you often want a breeze at your hands. Even a small desk fan varies a lot in usability depending on the strength of the airflow, the noise, and how it is powered. Before buying, checking your desktop space and the position of your outlets reduces surprises after delivery, such as "it doesn't fit" or "the noise bothers me." For desk lighting, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for laptop heat, [the laptop stand fan pre-purchase check](/sns-affiliate-loop/en/2026/12/12/laptop-stand-fan-checklist/); and for protecting the desk surface, [the desk mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/).
 
 ## Before you buy: what to check
 

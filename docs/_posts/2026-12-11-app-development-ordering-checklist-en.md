@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-You may outsource app development as a way to promote a side business or business venture. Before ordering, it is important to organize the required features, usage environment, and maintenance scope in advance. For how general outsourcing works, also see [the checklist for outsourcing work](/sns-affiliate-loop/en/2026/12/11/freelance-work-ordering-checklist/), and for server contracts, see [the checklist before contracting a rental server for a side-business website](/sns-affiliate-loop/en/2026/12/11/rental-server-contract-checklist/). This article contains affiliate advertising (product links).
+You may outsource app development as a way to promote a side business or business venture. Before ordering, it is important to organize the required features, usage environment, and maintenance scope in advance. For how general outsourcing works, also see [the checklist for outsourcing work](/sns-affiliate-loop/en/2026/12/11/freelance-work-ordering-checklist/), and for server contracts, see [the checklist before contracting a rental server for a side-business website](/sns-affiliate-loop/en/2026/12/11/rental-server-contract-checklist/).
 
 ## Before ordering: items to check
 

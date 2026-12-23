@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0042IQRD0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When deciding where to place your laptop, you may consider introducing a laptop lock. Before choosing one, it is important to check the position of the lock slot and the cable length. See also home-office information security measures and the pre-purchase check for a laptop stand. This article contains affiliate advertising (product links).
+When deciding where to place your laptop, you may consider introducing a laptop lock. Before choosing one, it is important to check the position of the lock slot and the cable length. See also home-office information security measures and the pre-purchase check for a laptop stand.
 
 ## Before you buy: what to check
 

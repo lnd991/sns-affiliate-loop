@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=dns%20not%20resolving&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-You may see "server not found" while Wi-Fi itself is connected. What to suspect then is DNS, which handles name resolution. If you check whether connecting by IP address works, you can see where the problem is. This article contains affiliate advertising (product links).
+You may see "server not found" while Wi-Fi itself is connected. What to suspect then is DNS, which handles name resolution. If you check whether connecting by IP address works, you can see where the problem is.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When names won't resolve, check IP connection, cache, DNS settings, and router in that order">

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-As you add peripherals such as a mouse, keyboard, external drive, and camera, your cables multiply too. A USB hub can bring your connections together, but choosing the wrong one can leave you with slow speeds or devices that will not charge. Here, we organize the steps for tidying up and the points to check for a hub. This article contains affiliate advertising (product links).
+As you add peripherals such as a mouse, keyboard, external drive, and camera, your cables multiply too. A USB hub can bring your connections together, but choosing the wrong one can leave you with slow speeds or devices that will not charge. Here, we organize the steps for tidying up and the points to check for a hub.
 
 ## Steps to organize your peripherals
 

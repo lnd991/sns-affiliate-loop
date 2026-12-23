@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A8%92%E9%9F%B3%E8%A8%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Noises that bother you while working from home, such as voices, outside traffic, PC fans, fans, and the hum of the refrigerator, need different measures depending on the source. Before buying sound-absorbing material or earplugs, pinning down where each sound comes from can reduce wasted spending. For sound at your ears, see [the guide for sound-isolating earplugs](/sns-affiliate-loop/en/2026/12/12/noise-cancelling-earplugs-checklist/); for how you hear calls and music, [headphones before you buy](/sns-affiliate-loop/en/2026/12/11/headphone-checklist/) is also worth a look; for wind noise, [the desk fan before you buy](/sns-affiliate-loop/en/2026/12/11/desk-fan-checklist/) is worth consulting too. This article contains affiliate advertising (product links).
+Noises that bother you while working from home, such as voices, outside traffic, PC fans, fans, and the hum of the refrigerator, need different measures depending on the source. Before buying sound-absorbing material or earplugs, pinning down where each sound comes from can reduce wasted spending. For sound at your ears, see [the guide for sound-isolating earplugs](/sns-affiliate-loop/en/2026/12/12/noise-cancelling-earplugs-checklist/); for how you hear calls and music, [headphones before you buy](/sns-affiliate-loop/en/2026/12/11/headphone-checklist/) is also worth a look; for wind noise, [the desk fan before you buy](/sns-affiliate-loop/en/2026/12/11/desk-fan-checklist/) is worth consulting too.
 
 ## What to check before buying
 

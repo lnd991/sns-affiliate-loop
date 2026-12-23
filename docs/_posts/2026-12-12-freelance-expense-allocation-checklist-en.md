@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20expense%20allocation&t
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, part of your rent and electricity bill is used for work. Household expense allocation is the idea of splitting that share on a reasonable basis and deducting only the business portion as an expense. This article contains affiliate advertising (product links).
+When you work from home, part of your rent and electricity bill is used for work. Household expense allocation is the idea of splitting that share on a reasonable basis and deducting only the business portion as an expense.
 
 ## What you can allocate, and what to watch
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=label%20maker&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Every time you open a drawer and dig for something, you want to label it. But if you stick labels on while the contents are still a mess, vague words like "small items" and "misc" multiply and you end up just as lost. The right order matters: empty and sort first, decide the wording, then label. This article contains affiliate advertising (product links).
+Every time you open a drawer and dig for something, you want to label it. But if you stick labels on while the contents are still a mess, vague words like "small items" and "misc" multiply and you end up just as lost. The right order matters: empty and sort first, decide the wording, then label.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Labeling is checked in the order of emptying and sorting, deciding the wording, the placement, and how to arrange the contents">

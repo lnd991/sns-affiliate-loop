@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20restart&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-With online courses, watching between work and chores, it's easy to stop opening them within a few weeks. Rather than forcing yourself to start over from the beginning, the shortcut is to check where you stopped and cut the course back down to a size you can restart. Here is a step-by-step way to get going again after losing momentum. This article contains affiliate advertising (product links).
+With online courses, watching between work and chores, it's easy to stop opening them within a few weeks. Rather than forcing yourself to start over from the beginning, the shortcut is to check where you stopped and cut the course back down to a size you can restart. Here is a step-by-step way to get going again after losing momentum.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Restarting goes in order: record where you stopped, shrink the scope, set a fixed slot, restart for 10 minutes, and write one line">

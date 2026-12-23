@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20story&
 affiliate_advertiser: "Amazon"
 ---
 
-Give AI a list of terms and it turns them into a short story. But if you memorize the finished story as-is, settings that aren't in the original get mixed in, or the elements you wanted to learn get buried in the story. Deciding the story's skeleton first with [what to check before making story-based flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-story-checklist/), and keeping the unit to memorize short with [the mnemonic checklist](/sns-affiliate-loop/en/2026/12/12/learning-mnemonic-checklist/), will make your instructions to AI more specific. For using the AI study assistant as a whole, see also [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/). This article contains affiliate advertising (product links).
+Give AI a list of terms and it turns them into a short story. But if you memorize the finished story as-is, settings that aren't in the original get mixed in, or the elements you wanted to learn get buried in the story. Deciding the story's skeleton first with [what to check before making story-based flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-story-checklist/), and keeping the unit to memorize short with [the mnemonic checklist](/sns-affiliate-loop/en/2026/12/12/learning-mnemonic-checklist/), will make your instructions to AI more specific. For using the AI study assistant as a whole, see also [what to check before using an AI study assistant for learning](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/).
 
 ## What to decide before making them
 

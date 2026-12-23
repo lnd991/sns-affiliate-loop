@@ -43,7 +43,7 @@ There are three things to note.
 | Recording lifestyle habits | Visualize exercise and sleep records in an app |
 | Family checkups | Manage the checkup plans of household members together |
 
-For related data, see health awareness data, nursing care and work data, and the 2026 work-from-home market report.
+For related data, see [health awareness data](/sns-affiliate-loop/en/2026/12/17/health-awareness-data/), [nursing care and work data](/sns-affiliate-loop/en/2026/12/17/nursing-care-work-balance-data/), and [the 2026 work-from-home market report](/sns-affiliate-loop/en/2026/12/16/wfh-market-report-2026/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ For related data, see health awareness data, nursing care and work data, and the
 - Screening rates are rising, but about 40% remain unscreened
 - Put the checkup date on your calendar first
 
-Also worth reading: turnover rates by industry.
+Also worth reading: [turnover rates by industry](/sns-affiliate-loop/en/2026/12/18/graduate-turnover-industry-data/).
 
 ## References
 

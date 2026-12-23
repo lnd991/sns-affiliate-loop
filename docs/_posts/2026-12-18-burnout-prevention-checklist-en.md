@@ -40,7 +40,7 @@ Working from home removes the "stopping device." Design your own work limit and 
 
 One month in, look at the share of weeks where you kept the cap. If it falls below 70%, redesign either the amount of work or the cap.
 
-For related tools, see how to choose a time tracker, how to choose a focus app, and the relative poverty rate data.
+For related tools, see [how to choose a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/), [how to choose a focus app](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/), and [the relative poverty rate data](/sns-affiliate-loop/en/2026/12/17/poverty-rate-data/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose a time tracker, how to choose a focus app, 
 - Fix one fully-off day per week
 - Check the compliance rate after a month
 
-Also worth reading: how to spot order fraud.
+Also worth reading: [how to spot order fraud](/sns-affiliate-loop/en/2026/12/18/fraud-defense-checklist/).
 
 ## References
 

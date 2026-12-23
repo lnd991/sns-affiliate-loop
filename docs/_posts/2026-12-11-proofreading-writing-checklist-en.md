@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Work writing can avoid errors and passages that are hard to read by proofreading and editing it after it is written. The same checking flow can be used for writing for publication and for contacting customers. For planning published content, see how to proceed with content marketing, and for customer handling, see client handling when working from home. This article contains affiliate advertising (product links).
+Work writing can avoid errors and passages that are hard to read by proofreading and editing it after it is written. The same checking flow can be used for writing for publication and for contacting customers. For planning published content, see how to proceed with content marketing, and for customer handling, see client handling when working from home.
 
 ## Items to check when proofreading
 

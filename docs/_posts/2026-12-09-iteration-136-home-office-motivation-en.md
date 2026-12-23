@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, including as a side job, staying motivated and keeping going greatly affects your results. Unlike in an office, self-management is entirely your own responsibility, so it is important to put systems in place to maintain motivation. This article contains affiliate advertising (product links).
+When working from home, including as a side job, staying motivated and keeping going greatly affects your results. Unlike in an office, self-management is entirely your own responsibility, so it is important to put systems in place to maintain motivation.
 
 ## Basic principles of staying motivated
 

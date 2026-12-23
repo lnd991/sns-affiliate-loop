@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20keep%20going&tag
 affiliate_advertiser: "Amazon"
 ---
 
-With an online course, it's easy to sign up with momentum but then stop opening it while squeezing it in between work and chores. The trick to keeping going isn't adding willpower; it's making each session small, progressing in fixed slots, and using records to recover from slips. Here we organize how to structure it so you keep going. This article contains affiliate advertising (product links).
+With an online course, it's easy to sign up with momentum but then stop opening it while squeezing it in between work and chores. The trick to keeping going isn't adding willpower; it's making each session small, progressing in fixed slots, and using records to recover from slips. Here we organize how to structure it so you keep going.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="A system for keeping going cycles in the order: fixed slot, smaller session, record, weekend adjustment, monthly review">

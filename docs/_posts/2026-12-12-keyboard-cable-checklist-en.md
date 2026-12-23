@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-When your keyboard misbehaves or you want tidier wiring, you may wonder whether to replace just the cable. Even cables with the same standard name can differ in connector shape or supported uses, so checking the port and how you use it before buying reduces the chance of finding it unusable after it arrives. For peripherals, see [Before buying a USB-C cable](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/); for tidying cables, [Before buying a cable holder](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); and for where to put the keyboard, [Before buying a keyboard tray](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/). This article contains affiliate advertising (product links).
+When your keyboard misbehaves or you want tidier wiring, you may wonder whether to replace just the cable. Even cables with the same standard name can differ in connector shape or supported uses, so checking the port and how you use it before buying reduces the chance of finding it unusable after it arrives. For peripherals, see [Before buying a USB-C cable](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/); for tidying cables, [Before buying a cable holder](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/); and for where to put the keyboard, [Before buying a keyboard tray](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/).
 
 ## What to check before buying
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-An external HDD is a device you use for a long time as a backup or video storage. Even when you just want to remove surface dust, wiping it while powered on or rubbing hard with alcohol can actually shorten its life. Here is the order for safely caring for the outside only, following the manufacturer's manual. This article contains affiliate advertising (product links).
+An external HDD is a device you use for a long time as a backup or video storage. Even when you just want to remove surface dust, wiping it while powered on or rubbing hard with alcohol can actually shorten its life. Here is the order for safely caring for the outside only, following the manufacturer's manual.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Caring for an external HDD goes in order: turn off, unplug, dry wipe, dry and reconnect">

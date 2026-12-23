@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E
 affiliate_advertiser: "Amazon"
 ---
 
-For connecting and charging devices, the length of a USB-C cable and the orientation of its connector affect how easy it is to use. Before choosing one, check the device you will use and the distance to where it is placed. For checking your connection environment, see "USB-C hub checklist before you buy"; for checking your charger, see "USB-C charger checklist before you buy" as well. This article contains affiliate advertising (product links).
+For connecting and charging devices, the length of a USB-C cable and the orientation of its connector affect how easy it is to use. Before choosing one, check the device you will use and the distance to where it is placed. For checking your connection environment, see "USB-C hub checklist before you buy"; for checking your charger, see "USB-C charger checklist before you buy" as well.
 
 ## Before you buy: what to check
 

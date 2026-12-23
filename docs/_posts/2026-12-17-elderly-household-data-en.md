@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Elderly households are 31.9% of all households ? the parent generation's finances read from the Comprehensive Survey of Living Conditions"
+title: "Elderly households are 31.9% of all households – the parent generation's finances read from the Comprehensive Survey of Living Conditions"
 description: "Based on the MHLW 2025 Comprehensive Survey of Living Conditions, we read the number and structure of elderly households: 17.546 million households and a 31.9% share, 53.2% single-person, and an income structure dependent on pensions."
 category: market
 translation_key: elderly-household-data

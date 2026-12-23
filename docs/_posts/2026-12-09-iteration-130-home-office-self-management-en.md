@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, including as a side job, self-management and the ability to keep going determine the results. Unlike in an office, where self-management is entirely your own responsibility, it is important to put self-management systems in place. This article contains affiliate advertising (product links).
+When working from home, including as a side job, self-management and the ability to keep going determine the results. Unlike in an office, where self-management is entirely your own responsibility, it is important to put self-management systems in place.
 
 ## Basic principles of self-management
 

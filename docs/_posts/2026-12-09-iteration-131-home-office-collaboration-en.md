@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, including as a side job, remote collaboration with team members and clients is important. This article proposes ways to collaborate as a team. This article contains affiliate advertising (product links).
+When working from home, including as a side job, remote collaboration with team members and clients is important. This article proposes ways to collaborate as a team.
 
 ## Basic principles of team collaboration
 

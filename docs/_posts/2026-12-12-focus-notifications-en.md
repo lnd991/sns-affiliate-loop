@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, every notification breaks your concentration, and it takes time to get back into the task. Rather than turning everything off, it is more practical to sort notifications into "look now," "look at a set time," and "not needed," and let only the necessary messages through during focus time. On Windows this feature is called Do Not Disturb, and on Apple devices it is called Focus. This article contains affiliate advertising (product links).
+When you work from home, every notification breaks your concentration, and it takes time to get back into the task. Rather than turning everything off, it is more practical to sort notifications into "look now," "look at a set time," and "not needed," and let only the necessary messages through during focus time. On Windows this feature is called Do Not Disturb, and on Apple devices it is called Focus.
 
 ## Taking stock of notifications by importance
 

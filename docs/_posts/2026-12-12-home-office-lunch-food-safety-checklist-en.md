@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20lunch%20food%20saf
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, some days you cook lunch yourself and other days you make do with stocked food or delivery. The Ministry of Health, Labour and Welfare warns that food poisoning happens at home as well as in restaurants, and mild symptoms are easily mistaken for a cold. Here are check items for your daily lunch, in an easy-to-follow order. This article contains affiliate advertising (product links).
+When you work from home, some days you cook lunch yourself and other days you make do with stocked food or delivery. The Ministry of Health, Labour and Welfare warns that food poisoning happens at home as well as in restaurants, and mild symptoms are easily mistaken for a cold. Here are check items for your daily lunch, in an easy-to-follow order.
 
 ## 1. Learn the three principles of food poisoning prevention
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you need an internet connection when you are out or on the move, you may consider introducing a mobile Wi-Fi router. Before choosing one, it is important to check your contract terms and where you will use it. For charging the devices you carry, see the pre-purchase check for a mobile battery, and for devices with screens, see [the pre-purchase check for a tablet](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/). This article contains affiliate advertising (product links).
+If you need an internet connection when you are out or on the move, you may consider introducing a mobile Wi-Fi router. Before choosing one, it is important to check your contract terms and where you will use it. For charging the devices you carry, see the pre-purchase check for a mobile battery, and for devices with screens, see [the pre-purchase check for a tablet](/sns-affiliate-loop/en/2026/12/11/tablet-checklist/).
 
 ## Before you buy: what to check
 

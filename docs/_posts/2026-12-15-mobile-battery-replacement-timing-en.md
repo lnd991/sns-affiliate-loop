@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20battery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Replace a power bank based on the unit's condition and changes in charging, not on how many years you have used it. METI notes that a battery damaged by strong impact or high heat can overheat or catch fire, and urges you to turn off the power and stop charging immediately if you feel unusual heat while charging or using it. Here we check in order, starting with the signs that mean replace it now. This article contains affiliate advertising (product links).
+Replace a power bank based on the unit's condition and changes in charging, not on how many years you have used it. METI notes that a battery damaged by strong impact or high heat can overheat or catch fire, and urges you to turn off the power and stop charging immediately if you feel unusual heat while charging or using it. Here we check in order, starting with the signs that mean replace it now.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a power bank, check in the order of safety signs, capacity changes, standards and recalls, and the phone's own battery">

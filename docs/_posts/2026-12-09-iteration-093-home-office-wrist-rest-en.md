@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wrist%20rest&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Typing for long periods when working from home strains your wrists and forearms. Desk mats and wrist rests are tools that support your wrists and help prevent scratches and slipping on the desk surface. However, using them incorrectly can increase the strain. Here, we organize how to choose and use them. This article contains affiliate advertising (product links).
+Typing for long periods when working from home strains your wrists and forearms. Desk mats and wrist rests are tools that support your wrists and help prevent scratches and slipping on the desk surface. However, using them incorrectly can increase the strain. Here, we organize how to choose and use them.
 
 ## How to choose a desk mat
 

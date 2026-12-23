@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20subcontracting&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Subcontracting lets you hand off work you cannot handle yourself, but if instructions stay vague, misunderstandings arise over deliverable standards and payment terms. Before ordering, write down what, to whom, for how much, and by when you are asking, and make sure both sides can see the same content. For the contract overall, also see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); when handing over confidential information, [the pre-introduction check for NDAs](/sns-affiliate-loop/en/2026/12/12/freelance-nda-checklist/); and for compensation and payment, [the checklist for payment terms and payment confirmation](/sns-affiliate-loop/en/2026/12/12/freelance-payment-terms-checklist/). This article contains affiliate advertising (product links).
+Subcontracting lets you hand off work you cannot handle yourself, but if instructions stay vague, misunderstandings arise over deliverable standards and payment terms. Before ordering, write down what, to whom, for how much, and by when you are asking, and make sure both sides can see the same content. For the contract overall, also see [the freelancer's pre-contract checklist](/sns-affiliate-loop/en/2026/12/12/client-contract-checklist/); when handing over confidential information, [the pre-introduction check for NDAs](/sns-affiliate-loop/en/2026/12/12/freelance-nda-checklist/); and for compensation and payment, [the checklist for payment terms and payment confirmation](/sns-affiliate-loop/en/2026/12/12/freelance-payment-terms-checklist/).
 
 ## Items to confirm before starting
 

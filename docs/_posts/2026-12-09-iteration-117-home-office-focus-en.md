@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Moving to working from home has removed the physical environmental restraints on concentration that were present in an office. Instead, controlling your own concentration has become more important. This article proposes ways to build an environment and habits that improve concentration and prevent multitasking. This article contains affiliate advertising (product links).
+Moving to working from home has removed the physical environmental restraints on concentration that were present in an office. Instead, controlling your own concentration has become more important. This article proposes ways to build an environment and habits that improve concentration and prevent multitasking.
 
 ## Creating an environment for focus
 

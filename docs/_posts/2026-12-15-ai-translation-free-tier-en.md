@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20free%20tier&tag
 affiliate_advertiser: "Amazon"
 ---
 
-"Free to use" for AI translation means something completely different depending on the service. Translation tools used from a screen are bounded by monthly characters and features, while APIs are bounded by a monthly free allowance or an hourly cap. Comparing only the numbers makes you miss differences in features and limits. Here, based on what could be confirmed on each company's official pages, we organize how to read a free tier and how to check whether it is enough. This article contains affiliate advertising (product links).
+"Free to use" for AI translation means something completely different depending on the service. Translation tools used from a screen are bounded by monthly characters and features, while APIs are bounded by a monthly free allowance or an hourly cap. Comparing only the numbers makes you miss differences in features and limits. Here, based on what could be confirmed on each company's official pages, we organize how to read a free tier and how to check whether it is enough.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Check a free tier in the order of character count, available features, data handling, and whether it is enough for your use">

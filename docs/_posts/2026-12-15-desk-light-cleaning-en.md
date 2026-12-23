@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A desk light is a tool you use beside you every day. Left on, dust gathers on the cover, and fingerprints stay on the arm you touch. Dust dulls the light and also holds heat around the light source. A light fixture uses electricity, so even casual wiping needs care. Here we organize the steps to clean and inspect each part after confirming safety. This article contains affiliate advertising (product links).
+A desk light is a tool you use beside you every day. Left on, dust gathers on the cover, and fingerprints stay on the arm you touch. Dust dulls the light and also holds heat around the light source. A light fixture uses electricity, so even casual wiping needs care. Here we organize the steps to clean and inspect each part after confirming safety.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Caring for a desk light is done in the order: turn off power, let it cool, dust, wipe, check it lights">

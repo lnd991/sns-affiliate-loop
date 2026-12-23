@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A2%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Lining up two monitors on your home desk widens your workspace, but this is also the moment when setup tends to trip you up. Problems like a monitor that stays dark after you plug in the cable, a mouse that stops between screens, or text that looks blurry on only one of them are easier to isolate if you check in the order: cabling → detection → placement → display settings → desk arrangement. The checks for a first monitor are collected in [the monitor pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-checklist/). This article contains affiliate advertising (product links).
+Lining up two monitors on your home desk widens your workspace, but this is also the moment when setup tends to trip you up. Problems like a monitor that stays dark after you plug in the cable, a mouse that stops between screens, or text that looks blurry on only one of them are easier to isolate if you check in the order: cabling → detection → placement → display settings → desk arrangement. The checks for a first monitor are collected in [the monitor pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-checklist/).
 
 ### 1. Check the ports and cables
 

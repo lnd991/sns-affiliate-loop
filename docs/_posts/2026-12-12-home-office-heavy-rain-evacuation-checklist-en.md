@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20heavy%20rain%20eva
 affiliate_advertiser: "Amazon"
 ---
 
-When heavy rain or a typhoon approaches while you work from home, you have to keep working and decide on evacuation at the same time. As a rule, finish evacuating by warning level 4. If you wait for level 5, the disaster has already happened or is imminent. Start by confirming what the information means. This article contains affiliate advertising (product links).
+When heavy rain or a typhoon approaches while you work from home, you have to keep working and decide on evacuation at the same time. As a rule, finish evacuating by warning level 4. If you wait for level 5, the disaster has already happened or is imminent. Start by confirming what the information means.
 
 ## 1. Check the warning levels
 

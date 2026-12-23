@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20sleep%20quality&ta
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home there is no commute, and the boundary between finishing work and going to bed easily becomes vague. Here is a checklist for reviewing your sleep quality yourself, ordered from easiest to act on. It is not a medical judgment; use it as a guide for reviewing your daily rhythm. This article contains affiliate advertising (product links).
+When you work from home there is no commute, and the boundary between finishing work and going to bed easily becomes vague. Here is a checklist for reviewing your sleep quality yourself, ordered from easiest to act on. It is not a medical judgment; use it as a guide for reviewing your daily rhythm.
 
 ## 1. Record for one week first
 

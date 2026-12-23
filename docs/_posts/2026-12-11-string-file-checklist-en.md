@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%BF%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-There are times when you want to keep documents together for storage without opening and closing them. With a string file, how easy it is to avoid damaging documents depends on whether handling the string and the direction for putting documents in and out match. For forms with fasteners, see [Case file before you buy](/sns-affiliate-loop/en/2026/12/11/case-file-checklist/), and for ways to divide documents into finer groups, see [Index tabs before you buy](/sns-affiliate-loop/en/2026/12/11/index-tab-checklist/). 
+
+There are times when you want to keep documents together for storage without opening and closing them. With a string file, how easy it is to avoid damaging documents depends on whether handling the string and the direction for putting documents in and out match. For forms with fasteners, see [Case file before you buy](/sns-affiliate-loop/en/2026/12/11/case-file-checklist/), and for ways to divide documents into finer groups, see [Index tabs before you buy](/sns-affiliate-loop/en/2026/12/11/index-tab-checklist/).
 
 ## Checks before you start
 

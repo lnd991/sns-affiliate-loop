@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Picture-word flashcards suit fixing vocabulary while recalling shapes and scenes. But a striking picture is not necessarily easier to remember; how easily you can review depends on whether the picture narrows the meaning to one. Before you start, check the division of roles between image and text in the [image flashcard pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), the effort estimate for drawing in the [handwritten/illustrated flashcard pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-drawing-checklist/), and tips for keeping diagrams simple in the [visual aids pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-visual-aids-checklist/). This article contains affiliate advertising (product links).
+Picture-word flashcards suit fixing vocabulary while recalling shapes and scenes. But a striking picture is not necessarily easier to remember; how easily you can review depends on whether the picture narrows the meaning to one. Before you start, check the division of roles between image and text in the [image flashcard pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-image-checklist/), the effort estimate for drawing in the [handwritten/illustrated flashcard pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-drawing-checklist/), and tips for keeping diagrams simple in the [visual aids pre-start check](/sns-affiliate-loop/en/2026/12/12/learning-visual-aids-checklist/).
 
 ## Checks before you start
 

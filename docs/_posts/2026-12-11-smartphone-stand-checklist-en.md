@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you use a smartphone for web meetings or filming, you may consider introducing a stand. Before placing your phone, it is important to check the type of stand and how the charging cable is routed. For choosing a camera, also refer to Webcam for remote work, and for checking audio, also refer to Web meeting audio check. This article contains affiliate advertising (product links).
+If you use a smartphone for web meetings or filming, you may consider introducing a stand. Before placing your phone, it is important to check the type of stand and how the charging cable is routed. For choosing a camera, also refer to Webcam for remote work, and for checking audio, also refer to Web meeting audio check.
 
 ## Before you buy: what to check
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-As working from home becomes established, your home network environment becomes the foundation of your work. With appropriate security measures and use of a VPN, you can protect business data and build a secure remote-access environment. This article contains affiliate advertising (product links).
+As working from home becomes established, your home network environment becomes the foundation of your work. With appropriate security measures and use of a VPN, you can protect business data and build a secure remote-access environment.
 
 ## Home network security measures
 

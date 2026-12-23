@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20engineer%20foreigner&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Engineering is a job type where you are easily judged on ability even without perfect Japanese, and there are many remote projects. This article summarizes the learning order and actions for a foreigner to reach the first project fastest. For the list of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/). This article contains affiliate advertising (product links).
+Engineering is a job type where you are easily judged on ability even without perfect Japanese, and there are many remote projects. This article summarizes the learning order and actions for a foreigner to reach the first project fastest. For the list of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/).
 
 ## Who it suits
 

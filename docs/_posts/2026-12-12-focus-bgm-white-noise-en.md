@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=focus%20bgm%20white%20noise&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-When you work from home, you notice your family's everyday noises, sounds from the neighborhood, or a room that is too quiet. Whether to add sound or remove it looks like a matter of taste, but research shows results change with the conditions. The practical approach is to try things out for each type of task and choose accordingly. This article contains affiliate advertising (product links).
+When you work from home, you notice your family's everyday noises, sounds from the neighborhood, or a room that is too quiet. Whether to add sound or remove it looks like a matter of taste, but research shows results change with the conditions. The practical approach is to try things out for each type of task and choose accordingly.
 
 ## The difference between music with and without lyrics
 

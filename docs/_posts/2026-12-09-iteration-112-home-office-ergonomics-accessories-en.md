@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ergonomics%20accessories&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-When you try to set up your working environment, all kinds of tools catch your eye. However, adding more tools does not necessarily make things more comfortable. A practical order is to adjust height and position first, and then use tools to make up for what is still missing. Here, we organise the order in which to consider tools and the points to check. This article contains affiliate advertising (product links).
+When you try to set up your working environment, all kinds of tools catch your eye. However, adding more tools does not necessarily make things more comfortable. A practical order is to adjust height and position first, and then use tools to make up for what is still missing. Here, we organise the order in which to consider tools and the points to check.
 
 ## Adjust first
 

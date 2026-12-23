@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a USB hub under a monitor riser gets the hub off the desk and lets you gather cables under the riser too. However, the space under the riser is lower than you expect, and squeezing the hub and power adapter in can make cables hard to unplug or trap heat. For the basics of raising the screen, see [the pre-purchase check for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing the hub itself, see [the pre-purchase check for USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); and for attaching it to the back of the monitor, see [the pre-purchase check for USB hubs on the back of the monitor](/sns-affiliate-loop/en/2026/12/12/monitor-usb-hub-checklist/) as well. This article contains affiliate advertising (product links).
+Putting a USB hub under a monitor riser gets the hub off the desk and lets you gather cables under the riser too. However, the space under the riser is lower than you expect, and squeezing the hub and power adapter in can make cables hard to unplug or trap heat. For the basics of raising the screen, see [the pre-purchase check for monitor stands](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); for choosing the hub itself, see [the pre-purchase check for USB hub selection](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); and for attaching it to the back of the monitor, see [the pre-purchase check for USB hubs on the back of the monitor](/sns-affiliate-loop/en/2026/12/12/monitor-usb-hub-checklist/) as well.
 
 ## What to check before buying
 

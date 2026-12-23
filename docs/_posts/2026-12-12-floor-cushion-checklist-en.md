@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=floor%20cushion&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-During long hours of seated work, even a slight difference in seat height changes how your lower back and knees feel. Adding one floor cushion raises the seat, so it is worth checking the height combination with your desk first. For sorting out your feet, see [footrest before you buy](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); for supporting your hands, see [desk mats and wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/) as well. This article contains affiliate advertising (product links).
+During long hours of seated work, even a slight difference in seat height changes how your lower back and knees feel. Adding one floor cushion raises the seat, so it is worth checking the height combination with your desk first. For sorting out your feet, see [footrest before you buy](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); for supporting your hands, see [desk mats and wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/) as well.
 
 ## Before you buy: what to check
 

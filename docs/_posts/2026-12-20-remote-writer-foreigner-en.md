@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=remote%20writer%20foreigner&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-You do not need to think that "writing articles in Japanese is only possible for native speakers." Foreign writers have jobs where <u>your native language or language background is your weapon</u>, such as translation, English articles and research. For the list of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/). This article contains affiliate advertising (product links).
+You do not need to think that "writing articles in Japanese is only possible for native speakers." Foreign writers have jobs where <u>your native language or language background is your weapon</u>, such as translation, English articles and research. For the list of job types, see the [Remote job catalog](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-job-catalog/).
 
 ## Jobs foreign writers can aim at
 

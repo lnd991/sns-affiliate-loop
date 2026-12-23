@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you glue paper together, you may consider buying a glue stick. Before choosing one, it helps to check what you'll be gluing and where you'll keep it. For a way to stick and mark things, see also the masking tape before-you-buy checklist, and for sticky note methods, the [sticky notes before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/). This article contains affiliate advertising (product links).
+When you glue paper together, you may consider buying a glue stick. Before choosing one, it helps to check what you'll be gluing and where you'll keep it. For a way to stick and mark things, see also the masking tape before-you-buy checklist, and for sticky note methods, the [sticky notes before-you-buy checklist](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/).
 
 ## Before you buy: what to check
 

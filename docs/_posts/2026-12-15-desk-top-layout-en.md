@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20top%20layout&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-What goes on the desktop is easily decided by "does it fit". But even the same tools change the viewing angle, how far your arms reach, and how much top is left over depending on where they go, and that affects your posture while working. Here we organize the steps to review the desktop layout in the order: monitor, keyboard and mouse, depth, the edge and height of the top, and cabling. The reference distances and angles draw on the US Occupational Safety and Health Administration (OSHA) computer workstation material. The Ministry of Health, Labour and Welfare's telework guidelines also include a checklist for checking your home work environment, so compare with that too. This article contains affiliate advertising (product links).
+What goes on the desktop is easily decided by "does it fit". But even the same tools change the viewing angle, how far your arms reach, and how much top is left over depending on where they go, and that affects your posture while working. Here we organize the steps to review the desktop layout in the order: monitor, keyboard and mouse, depth, the edge and height of the top, and cabling. The reference distances and angles draw on the US Occupational Safety and Health Administration (OSHA) computer workstation material. The Ministry of Health, Labour and Welfare's telework guidelines also include a checklist for checking your home work environment, so compare with that too.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Review the desktop layout in the order of monitor, input devices, depth, edges and cabling">

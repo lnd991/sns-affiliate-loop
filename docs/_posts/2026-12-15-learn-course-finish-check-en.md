@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learn%20course%20finish%20check&ta
 affiliate_advertiser: "Amazon"
 ---
 
-An online course is not finished just because you pressed play. Knowing three things up front — the total number of units and the time needed, the completion requirements, and the deadline — keeps you from getting lost along the way. Check the big picture before starting, record as you go, and confirm the completion requirements at the end. This article contains affiliate advertising (product links).
+An online course is not finished just because you pressed play. Knowing three things up front — the total number of units and the time needed, the completion requirements, and the deadline — keeps you from getting lost along the way. Check the big picture before starting, record as you go, and confirm the completion requirements at the end.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="To finish an online course, check in order: the big picture, the study plan, progress, completion requirements">

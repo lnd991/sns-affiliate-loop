@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=storage%20rack%20load%20limit&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Choosing a storage rack by "how much it can hold" rather than "how many shelves it has" reduces your worry after setting it up. It is too late to notice sagging after you have loaded equipment and books, so read the load rating before loading. Here is how to read the label and the checks to do before installation. This article contains affiliate advertising (product links).
+Choosing a storage rack by "how much it can hold" rather than "how many shelves it has" reduces your worry after setting it up. It is too late to notice sagging after you have loaded equipment and books, so read the load rating before loading. Here is how to read the label and the checks to do before installation.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a storage rack, add up the weight of what you will put on it, then check in the order of the total load rating, the per-shelf load rating, and the balance and tip-over prevention">

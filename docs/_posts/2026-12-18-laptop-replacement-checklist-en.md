@@ -40,7 +40,7 @@ Decide on replacement not by a subjective sense of slowness but by numbers and c
 
 Afterward, write down your replacement conditions (for example: battery under 2 hours, support expired, repair costing more than half the machine's price) so the decision does not get postponed.
 
-See also: app combinations for getting work done on a smartphone, how to read e-Tax and tax filing data, and choosing a password manager.
+See also: [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/), [how to read e-Tax and tax filing data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/), and [choosing a password manager](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: app combinations for getting work done on a smartphone, how to read e-
 - Compare support deadlines and repair costs
 - Write down the conditions and don't postpone
 
-Also worth reading: monitor color settings
+Also worth reading: [monitor color settings](/sns-affiliate-loop/en/2026/12/18/monitor-color-setting-checklist/).
 
 ## References
 

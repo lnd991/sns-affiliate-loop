@@ -50,7 +50,7 @@ There are three things to note.
 
 After a month of recording, check whether you can close the month (total income and expenses for that month). Monthly closing is the most effective way to avoid panicking at filing time. If the number of payers grows, keep payment statements in one place.
 
-For e-Tax data (the share of electronic filing and the state of filing from home), see the e-Tax income tax filing data; for choosing a record-keeping app, see the guide to choosing an expense and household budget app. For detailed decisions, checking with the tax office or a professional is reliable.
+For e-Tax data (the share of electronic filing and the state of filing from home), see [Wider at-home filing read from tax return data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/); for choosing a record-keeping app, see [Choosing an expense and household budget app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/). For detailed decisions, checking with the tax office or a professional is reliable.
 
 ## Summary
 
@@ -58,7 +58,7 @@ For e-Tax data (the share of electronic filing and the state of filing from home
 - Record expenses by photograph and set up a monthly closing routine within a month
 - If you want the blue-return deduction, watch the approval deadline. Check detailed decisions with a professional
 
-Also worth reading: the reality of survey and monitoring apps.
+Also worth reading: [The reality of survey and monitoring apps](/sns-affiliate-loop/en/2026/12/17/survey-monitoring-app-checklist/).
 
 ## References
 

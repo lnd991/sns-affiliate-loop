@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Switch films are thin sheets placed between the top and bottom housings of a key switch. They are used to reduce play between the housings and to change how the typing sound rings out. They are small parts, but if the thickness or hole positions don't match, the housing won't close or the switch legs shift. First cover the basics of switches in [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/), and for combining with lubrication see [the keyboard lubricant kit checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-lubricant-kit-checklist/). Here we look at six items to write down before buying films. This article contains affiliate advertising (product links).
+Switch films are thin sheets placed between the top and bottom housings of a key switch. They are used to reduce play between the housings and to change how the typing sound rings out. They are small parts, but if the thickness or hole positions don't match, the housing won't close or the switch legs shift. First cover the basics of switches in [the switch selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-switch-selection-checklist/), and for combining with lubrication see [the keyboard lubricant kit checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-lubricant-kit-checklist/). Here we look at six items to write down before buying films.
 
 ## What to check before buying
 

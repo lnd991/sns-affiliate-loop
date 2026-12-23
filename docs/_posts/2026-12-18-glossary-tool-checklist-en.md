@@ -40,7 +40,7 @@ Terminology drift quietly lowers the trust in your documents. Choose a glossary 
 
 One month in, check the number of entries and how often they are cited in documents. For terms with zero citations, consider rephrasing or deleting them to keep the glossary lean.
 
-For related tools, see how to choose a task management app, how to choose a meeting transcription app, and app combinations for running work on a smartphone.
+For related tools, see [how to choose a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [how to choose a meeting transcription app](/sns-affiliate-loop/en/2026/12/16/meeting-transcription-apps-checklist/), and [app combinations for running work on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related tools, see how to choose a task management app, how to choose a meet
 - Hold abbreviations and official names together to prevent drift
 - Trim the glossary monthly
 
-Also worth reading: Markdown drafting.
+Also worth reading: [Markdown drafting](/sns-affiliate-loop/en/2026/12/18/markdown-draft-checklist/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20scope%20change&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-"While you're at it," "just a little," and "actually, after all" after work has begun can change the boundary of a contract. To keep the client's intent and the contractor's burden from drifting apart, agree on changes in writing or in a record that can be checked. This article contains affiliate advertising (product links).
+"While you're at it," "just a little," and "actually, after all" after work has begun can change the boundary of a contract. To keep the client's intent and the contractor's burden from drifting apart, agree on changes in writing or in a record that can be checked.
 
 ## First, confirm the current agreement
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to add another way to confirm your identity when logging in, you may consider introducing a security key. Before choosing one, it is important to check the services it supports and how it connects. For protecting your device, see also [the pre-purchase check for a laptop lock](/sns-affiliate-loop/en/2026/12/11/laptop-lock-checklist/), and for checking the screen, [the pre-purchase check for a webcam cover](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/). This article contains affiliate advertising (product links).
+If you want to add another way to confirm your identity when logging in, you may consider introducing a security key. Before choosing one, it is important to check the services it supports and how it connects. For protecting your device, see also [the pre-purchase check for a laptop lock](/sns-affiliate-loop/en/2026/12/11/laptop-lock-checklist/), and for checking the screen, [the pre-purchase check for a webcam cover](/sns-affiliate-loop/en/2026/12/11/webcam-cover-checklist/).
 
 ## Before you buy: what to check
 

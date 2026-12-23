@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E
 affiliate_advertiser: "Amazon"
 ---
 
-A laptop's lid is a spot that easily picks up scratches and scuff marks every time you carry it. If you decide how you carry the laptop and where you set it while using it before applying a protector sheet, it becomes easier to judge the size and material to choose. For sorting out how you carry it, see the [laptop sleeve buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-sleeve-checklist/); for deciding how to set it up while working, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/). If heat dissipation or the battery worries you, reading the [laptop battery care checklist](/sns-affiliate-loop/en/2026/12/12/laptop-battery-care-checklist/) as well gives you an idea of the care needed after applying the sheet. This article contains affiliate advertising (product links).
+A laptop's lid is a spot that easily picks up scratches and scuff marks every time you carry it. If you decide how you carry the laptop and where you set it while using it before applying a protector sheet, it becomes easier to judge the size and material to choose. For sorting out how you carry it, see the [laptop sleeve buying checklist](/sns-affiliate-loop/en/2026/12/12/laptop-sleeve-checklist/); for deciding how to set it up while working, see the [laptop stand buying checklist](/sns-affiliate-loop/en/2026/12/11/laptop-stand-checklist/). If heat dissipation or the battery worries you, reading the [laptop battery care checklist](/sns-affiliate-loop/en/2026/12/12/laptop-battery-care-checklist/) as well gives you an idea of the care needed after applying the sheet.
 
 ## Before you buy: what to check
 

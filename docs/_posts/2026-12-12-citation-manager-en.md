@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=citation%20manager&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In a report, sources multiply with every claim you make. If you collect references after you finish writing, you lose track of which claim rests on which source. The basic habit is to record sources as you read them, so you can always get back to the original material when you cite it. This article contains affiliate advertising (product links).
+In a report, sources multiply with every claim you make. If you collect references after you finish writing, you lose track of which claim rests on which source. The basic habit is to record sources as you read them, so you can always get back to the original material when you cite it.
 
 ## Record sources as you read
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under%20desk%20drawer&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-An under-desk drawer is a way to store pens, notebooks, and small devices under the desktop and keep your work surface broad. If you install one and then find that the drawer hits the desktop or that the desktop sags under the weight, you'll need to move it or repair the holes. Before installing, write down where you'll put it and what you want to store. For mounting under the desk in general, see [the pre-purchase check for under-desk mounts](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/); for storage on the desktop, see [the pre-purchase check for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); and for choosing shelving, see [the desk shelf checklist](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/). This article contains affiliate advertising (product links).
+An under-desk drawer is a way to store pens, notebooks, and small devices under the desktop and keep your work surface broad. If you install one and then find that the drawer hits the desktop or that the desktop sags under the weight, you'll need to move it or repair the holes. Before installing, write down where you'll put it and what you want to store. For mounting under the desk in general, see [the pre-purchase check for under-desk mounts](/sns-affiliate-loop/en/2026/12/12/under-desk-mount-checklist/); for storage on the desktop, see [the pre-purchase check for a desk organizer tray](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/); and for choosing shelving, see [the desk shelf checklist](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/).
 
 ## What to check before you buy
 

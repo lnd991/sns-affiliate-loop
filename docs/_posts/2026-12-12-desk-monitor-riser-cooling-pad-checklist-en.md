@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-Putting a laptop cooling pad under your monitor riser lets you keep the screen high while securing a place to blow air on the laptop's underside. But "it fit under the stand" is not enough. Coolers are surprisingly thick and deep, fans need intake and exhaust paths, and the monitor's weight rests on the top plate. Before buying, measuring your cooler, laptop, monitor, and desk dimensions and matching them against the product listing helps you avoid repositioning after delivery. This article contains affiliate advertising (product links).
+Putting a laptop cooling pad under your monitor riser lets you keep the screen high while securing a place to blow air on the laptop's underside. But "it fit under the stand" is not enough. Coolers are surprisingly thick and deep, fans need intake and exhaust paths, and the monitor's weight rests on the top plate. Before buying, measuring your cooler, laptop, monitor, and desk dimensions and matching them against the product listing helps you avoid repositioning after delivery.
 
 For the basics of a riser, see [the pre-purchase checks for a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); for a type that holds the screen, see [the pre-purchase checks for a monitor stand](/sns-affiliate-loop/en/2026/12/12/monitor-stand-checklist/); and for cooling on the laptop side, see [the cooling efficiency checks for a laptop stand](/sns-affiliate-loop/en/2026/12/12/laptop-stand-cooling-checklist/) and [the pre-purchase checks for a laptop ventilation stand](/sns-affiliate-loop/en/2026/12/12/laptop-vent-stand-checklist/).
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20trouble&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Receipt troubles are often found not right after receiving them but when compiling expenses or before filing your tax return: no payee name, a mismatched amount, the same receipt booked twice, received electronically but unsure how to store it. Where to check and how to fix differ by symptom, so first sort the type, then act. This article contains affiliate advertising (product links).
+Receipt troubles are often found not right after receiving them but when compiling expenses or before filing your tax return: no payee name, a mismatched amount, the same receipt booked twice, received electronically but unsure how to store it. Where to check and how to fix differ by symptom, so first sort the type, then act.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For receipt troubles, respond in order: sort the symptom, match the records, check with the issuer, then storage and consulting">

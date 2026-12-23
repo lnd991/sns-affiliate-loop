@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20heat%20hydration&t
 affiliate_advertiser: "Amazon"
 ---
 
-Without a commute, it's easy to keep working while putting up with the heat. Heat stroke happens indoors too. Here is a summer heat and hydration plan in the order you'd check it before starting work. This article contains affiliate advertising (product links).
+Without a commute, it's easy to keep working while putting up with the heat. Heat stroke happens indoors too. Here is a summer heat and hydration plan in the order you'd check it before starting work.
 
 ## 1. First, measure the temperature at your desk
 

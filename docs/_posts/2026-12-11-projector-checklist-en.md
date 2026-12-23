@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When considering introducing a projector, it is important to check the placement and connection method before choosing one. For preparations around the screen, see also the portable monitor checklist before you buy, and for preparations around connections, see also the HDMI cable checklist before you buy. This article contains affiliate advertising (product links).
+When considering introducing a projector, it is important to check the placement and connection method before choosing one. For preparations around the screen, see also the portable monitor checklist before you buy, and for preparations around connections, see also the HDMI cable checklist before you buy.
 
 ## Before you buy: what to check
 

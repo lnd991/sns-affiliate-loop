@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, you may hesitate to give your home address to business contacts. A virtual office can be used for address presentation and receiving mail, but it is important to check what uses are permitted before applying. For using meeting rooms, see [Checking rental offices and meeting rooms before use](/sns-affiliate-loop/en/2026/12/11/rental-office-meeting-checklist/); for recording client interactions, see Client interactions when working from home. This article contains affiliate advertising (product links).
+When working from home, you may hesitate to give your home address to business contacts. A virtual office can be used for address presentation and receiving mail, but it is important to check what uses are permitted before applying. For using meeting rooms, see [Checking rental offices and meeting rooms before use](/sns-affiliate-loop/en/2026/12/11/rental-office-meeting-checklist/); for recording client interactions, see Client interactions when working from home.
 
 ## Before you use it: what to check
 

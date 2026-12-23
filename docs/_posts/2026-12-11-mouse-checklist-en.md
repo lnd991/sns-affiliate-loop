@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 With a mouse you use every day, how tired you get depends on whether it fits your hand. When choosing, checking the click sound and connection method as well makes it easier to imagine how it will feel after you buy it. For thinking about input devices as a whole, see [Mice and keyboards for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/); for smoothing out the glide, the [mouse pad check before buying](/sns-affiliate-loop/en/2026/12/11/mouse-pad-checklist/) is also helpful.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp%20arm&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Unlike base-type lamps, a desk lamp arm clamps to the edge of the desk, so you need to measure desktop thickness and depth first. Once you decide where to install it, check how far the arm reaches your hands, screen, and documents when moved. For lighting your whole work area, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for lighting around the screen, [the monitor light bar pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/); and for lighting attached to shelves, [the under-shelf light pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-shelf-light-checklist/). This article contains affiliate advertising (product links).
+Unlike base-type lamps, a desk lamp arm clamps to the edge of the desk, so you need to measure desktop thickness and depth first. Once you decide where to install it, check how far the arm reaches your hands, screen, and documents when moved. For lighting your whole work area, see [the desk light pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for lighting around the screen, [the monitor light bar pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/); and for lighting attached to shelves, [the under-shelf light pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-shelf-light-checklist/).
 
 ## Before you buy: what to check
 

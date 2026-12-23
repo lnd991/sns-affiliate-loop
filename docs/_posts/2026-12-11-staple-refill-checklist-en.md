@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-Staples may not load well if the size code that fits the stapler and the staple leg length don't match. Before refilling, check the size on the empty staple box or on the stapler itself, and decide where you'll store the leftover staples so you won't hesitate the next time. For the stapler itself, see [Stapler before you buy](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/), and for handling removed staples, see [Staple remover before you buy](/sns-affiliate-loop/en/2026/12/11/staple-remover-checklist/). 
+
+Staples may not load well if the size code that fits the stapler and the staple leg length don't match. Before refilling, check the size on the empty staple box or on the stapler itself, and decide where you'll store the leftover staples so you won't hesitate the next time. For the stapler itself, see [Stapler before you buy](/sns-affiliate-loop/en/2026/12/11/stapler-checklist/), and for handling removed staples, see [Staple remover before you buy](/sns-affiliate-loop/en/2026/12/11/staple-remover-checklist/).
 
 ## Checks before you start
 

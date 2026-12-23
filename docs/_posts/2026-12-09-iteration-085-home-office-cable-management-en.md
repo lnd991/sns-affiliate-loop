@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20management&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home, cables for your PC, monitor, printer, speakers, and other devices tend to pile up and clutter your desk and the floor around it. Tangled cables not only look messy, but also collect dust more easily and can trip you up. This article organizes a reasonable approach to tidying cables. This article contains affiliate advertising (product links).
+When working from home, cables for your PC, monitor, printer, speakers, and other devices tend to pile up and clutter your desk and the floor around it. Tangled cables not only look messy, but also collect dust more easily and can trip you up. This article organizes a reasonable approach to tidying cables.
 
 ## First, decide your priorities
 

@@ -40,7 +40,7 @@ When your chair does not fit, the first move is a cushion. Reduce lower back str
 
 Two weeks in, compare how you feel right after sitting down and two hours later. If it has not improved, move on to adjusting the height of the chair itself or the desk.
 
-For related topics, see working with a smartphone and external keyboard, monitor color settings, and how to choose a focus app.
+For related topics, see [working with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), [monitor color settings](/sns-affiliate-loop/en/2026/12/18/monitor-color-setting-checklist/), and [how to choose a focus app](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ For related topics, see working with a smartphone and external keyboard, monitor
 - Choose material with firmness that is not too soft
 - Compare lower back strain before and after over two weeks
 
-Also worth reading: a cleaning schedule.
+Also worth reading: [a cleaning schedule](/sns-affiliate-loop/en/2026/12/18/desk-cleaning-schedule-checklist/).
 
 ## References
 

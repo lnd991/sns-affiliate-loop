@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf%20riser&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Stacking shelves on your desk adds storage under the monitor or printer and makes better use of the desktop area. But if the height or load capacity doesn't match, what you put on it leans or the shelf board flexes. With a riser, deciding first what you'll put on it and then measuring dimensions and weight before choosing reduces mistakes. For choosing the shelf itself, see [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for monitor height, [the monitor riser pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); and for small-item storage, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/). This article contains affiliate advertising (product links).
+Stacking shelves on your desk adds storage under the monitor or printer and makes better use of the desktop area. But if the height or load capacity doesn't match, what you put on it leans or the shelf board flexes. With a riser, deciding first what you'll put on it and then measuring dimensions and weight before choosing reduces mistakes. For choosing the shelf itself, see [the desk shelf pre-purchase check](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/); for monitor height, [the monitor riser pre-purchase check](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/); and for small-item storage, [the desk organizer tray pre-purchase check](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/).
 
 ## What to check before you buy
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you use it for web meetings or calls, you may consider introducing a PC microphone. Before choosing one, it is important to check the placement and connection method. For how to test audio, see Web meeting audio check, and for equipment used together, also refer to [headphone checklist](/sns-affiliate-loop/en/2026/12/11/headphone-checklist/). This article contains affiliate advertising (product links).
+If you use it for web meetings or calls, you may consider introducing a PC microphone. Before choosing one, it is important to check the placement and connection method. For how to test audio, see Web meeting audio check, and for equipment used together, also refer to [headphone checklist](/sns-affiliate-loop/en/2026/12/11/headphone-checklist/).
 
 ## Before you buy: what to check
 

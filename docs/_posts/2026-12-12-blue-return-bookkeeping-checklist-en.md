@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=blue%20return%20bookkeeping&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-The blue return system gives you benefits such as deductions and loss carryforwards if you keep proper books. If you set deadlines and an order for your records, you won't panic at tax filing season. This article contains affiliate advertising (product links).
+The blue return system gives you benefits such as deductions and loss carryforwards if you keep proper books. If you set deadlines and an order for your records, you won't panic at tax filing season.
 
 ## Before you start
 

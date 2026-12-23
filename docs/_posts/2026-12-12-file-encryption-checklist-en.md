@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9A%97%E5%8F%B7%E5%8C%96%20USB%
 affiliate_advertiser: "Amazon"
 ---
 
-In home work or a side business, client documents, invoices, and project files tend to concentrate on one laptop or USB drive. Encryption protects the contents if the device is lost or stolen, but it is no substitute for backups or checking before sharing. This article contains affiliate advertising (product links).
+In home work or a side business, client documents, invoices, and project files tend to concentrate on one laptop or USB drive. Encryption protects the contents if the device is lost or stolen, but it is no substitute for backups or checking before sharing.
 
 ### 1. Check full-disk encryption
 

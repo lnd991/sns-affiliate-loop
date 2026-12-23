@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
+
 
 When pinning paper or cards, you may consider bringing in push pins. Before you choose, it matters to check what you will pin and where you will put them. Related checks: the [desk whiteboard check before buying](/sns-affiliate-loop/en/2026/12/11/desk-whiteboard-checklist/) and the [sticky notes check before buying](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/). This English edition does not include the affiliate link from the Japanese edition.
 

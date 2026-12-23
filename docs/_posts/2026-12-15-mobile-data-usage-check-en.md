@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20data%20usage%20check&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Whether your data usage has gone up is something you can confirm from the device display, not a feeling. But because the device and the carrier measure it differently, you need to compare both. Check in the order of the total, the period, the per-app breakdown, and the carrier display. This article contains affiliate advertising (product links).
+Whether your data usage has gone up is something you can confirm from the device display, not a feeling. But because the device and the carrier measure it differently, you need to compare both. Check in the order of the total, the period, the per-app breakdown, and the carrier display.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For data usage, check in the order of the device total, the period, the per-app breakdown, and the carrier display">

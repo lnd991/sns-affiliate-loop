@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20tenting%20wrist%20comfo
 affiliate_advertiser: "Amazon"
 ---
 
-Keyboard tilt is not a matter of taste; it is decided by wrist angle and shoulder position. Rather than how "easy to type" it looks, check whether your wrists bend back while typing and whether your shoulders rise. This article contains affiliate advertising (product links).
+Keyboard tilt is not a matter of taste; it is decided by wrist angle and shoulder position. Rather than how "easy to type" it looks, check whether your wrists bend back while typing and whether your shoulders rise.
 
 ## Types of tilt
 

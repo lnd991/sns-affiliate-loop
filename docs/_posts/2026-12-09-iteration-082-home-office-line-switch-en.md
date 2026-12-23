@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-To maintain and improve communication quality when working from home, this article organizes the paperwork and points to check when switching to a new fiber-optic line. When switching from your current provider to a new provider, mistakes in the procedures can temporarily make the line unusable, so preparation in advance is important. This article contains affiliate advertising (product links).
+To maintain and improve communication quality when working from home, this article organizes the paperwork and points to check when switching to a new fiber-optic line. When switching from your current provider to a new provider, mistakes in the procedures can temporarily make the line unusable, so preparation in advance is important.
 
 ## Flow of switching
 

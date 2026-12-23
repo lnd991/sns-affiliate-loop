@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=drawer%20organization&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-How you use your drawers affects keeping your desk surface clear. If you store everything away, you cannot find what you need, and if you add too much storage, you may actually spend longer searching. Here, I organize the steps for tidying your drawers and rules for maintaining them. This article contains affiliate advertising (product links).
+How you use your drawers affects keeping your desk surface clear. If you store everything away, you cannot find what you need, and if you add too much storage, you may actually spend longer searching. Here, I organize the steps for tidying your drawers and rules for maintaining them.
 
 ## Steps for organizing
 

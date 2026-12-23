@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20air%20quality&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Spending long hours at home, stale air, dryness, and dust gradually affect your concentration. Before buying air-quality tools, decide first whether you want to ventilate, adjust humidity, or reduce dust, and you can avoid unnecessary purchases. When you want to lower humidity, see [pre-purchase checks for a dehumidifier](/sns-affiliate-loop/en/2026/12/11/dehumidifier-checklist/); when dryness bothers you, [pre-purchase checks for a desktop humidifier](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/); and for dust measures, [pre-purchase checks for a compact air purifier](/sns-affiliate-loop/en/2026/12/11/air-purifier-checklist/). This article contains affiliate advertising (product links).
+Spending long hours at home, stale air, dryness, and dust gradually affect your concentration. Before buying air-quality tools, decide first whether you want to ventilate, adjust humidity, or reduce dust, and you can avoid unnecessary purchases. When you want to lower humidity, see [pre-purchase checks for a dehumidifier](/sns-affiliate-loop/en/2026/12/11/dehumidifier-checklist/); when dryness bothers you, [pre-purchase checks for a desktop humidifier](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/); and for dust measures, [pre-purchase checks for a compact air purifier](/sns-affiliate-loop/en/2026/12/11/air-purifier-checklist/).
 
 ## Checks before you start
 

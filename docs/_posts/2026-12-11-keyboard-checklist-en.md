@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you type for long stretches, how well the key arrangement suits your fingers changes how tired you get. With a keyboard, deciding the layout and the key spacing first makes the choice easier. For choosing a wireless model, see [the wireless keyboard checklist](/sns-affiliate-loop/en/2026/12/11/wireless-keyboard-checklist/); for wrist support, see [desk mats and wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/) as well. This article contains affiliate advertising (product links).
+If you type for long stretches, how well the key arrangement suits your fingers changes how tired you get. With a keyboard, deciding the layout and the key spacing first makes the choice easier. For choosing a wireless model, see [the wireless keyboard checklist](/sns-affiliate-loop/en/2026/12/11/wireless-keyboard-checklist/); for wrist support, see [desk mats and wrist rests](/sns-affiliate-loop/en/2026/12/09/iteration-093-home-office-wrist-rest/) as well.
 
 ## Before you buy: what to check
 

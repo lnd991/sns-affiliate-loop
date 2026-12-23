@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wages by company size: large firms 385.1 thousand yen, small firms 305.6 thousand yen ? the Basic Survey on Wage Structure"
+title: "Wages by company size: large firms 385.1 thousand yen, small firms 305.6 thousand yen – the Basic Survey on Wage Structure"
 description: "Based on the MHLW Reiwa 7 Basic Survey on Wage Structure, we read wages by company size. Large 385.1, medium 326.2, small 305.6 thousand yen, and a 79.4% ratio between sizes: thinking about where to work."
 category: market
 translation_key: firm-size-wage-data
@@ -53,6 +53,8 @@ Three points stand out.
 - Tenure differences are the background. Project-based remote work is less affected by the size gap
 
 For the gender wage gap, see [Data on the 76.6 gender wage gap](/sns-affiliate-loop/en/2026/12/17/gender-wage-gap-data/); for the curve by age, [Age-wage curve data](/sns-affiliate-loop/en/2026/12/17/age-wage-curve-data/).
+
+This article contains affiliate advertising.
 
 ## References
 

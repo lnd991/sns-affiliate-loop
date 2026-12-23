@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=job%20acquisition%20routes%20forei
 affiliate_advertiser: "Amazon"
 ---
 
-Ways of getting projects fall into 4 types. Each has different strengths, so <u>the right answer is to combine them according to your stage</u>. For the whole guide, see [here](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/). This article contains affiliate advertising (product links).
+Ways of getting projects fall into 4 types. Each has different strengths, so <u>the right answer is to combine them according to your stage</u>. For the whole guide, see [here](/sns-affiliate-loop/en/2026/12/20/foreigner-remote-work-guide-overview/).
 
 ## Quick comparison
 

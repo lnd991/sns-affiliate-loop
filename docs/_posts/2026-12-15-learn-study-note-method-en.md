@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learn%20study%20note%20method&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-A study notebook matters more for being able to recall things later than for being neatly copied. Copying the board or the material verbatim increases how much you read without showing whether you understood. Narrowing the purpose and key points and restating them briefly in your own words raises the efficiency of review. This article contains affiliate advertising (product links).
+A study notebook matters more for being able to recall things later than for being neatly copied. Copying the board or the material verbatim increases how much you read without showing whether you understood. Narrowing the purpose and key points and restating them briefly in your own words raises the efficiency of review.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="For a study notebook, proceed in order: write the purpose, narrow the key points, summarize in your own words, add marks for later review">

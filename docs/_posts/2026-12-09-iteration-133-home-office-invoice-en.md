@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working from home on a side job, the invoice system and the treatment of expenses are important. This article sets out tax points to check. This article contains affiliate advertising (product links).
+When working from home on a side job, the invoice system and the treatment of expenses are important. This article sets out tax points to check.
 
 ## Basics of the invoice system
 

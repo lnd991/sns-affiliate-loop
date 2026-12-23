@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organizer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-For work from home, including side work, using remote-work tools can raise productivity and efficiency. This article proposes ways to use remote-work tools. This article contains affiliate advertising (product links).
+For work from home, including side work, using remote-work tools can raise productivity and efficiency. This article proposes ways to use remote-work tools.
 
 ## Basic principles for remote-work tools
 

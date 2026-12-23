@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you are considering introducing a KVM switch, it is important to check the devices you will connect and the switching method before choosing one. For how to connect peripherals, also see Pre-purchase checks for a USB-C hub, and for how to connect to a screen, also see Pre-purchase checks for an HDMI cable. This article contains affiliate advertising (product links).
+If you are considering introducing a KVM switch, it is important to check the devices you will connect and the switching method before choosing one. For how to connect peripherals, also see Pre-purchase checks for a USB-C hub, and for how to connect to a screen, also see Pre-purchase checks for an HDMI cable.
 
 ## Before you introduce it: items to check
 

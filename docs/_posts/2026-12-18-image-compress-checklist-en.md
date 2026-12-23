@@ -40,7 +40,7 @@ The goal with images is to reduce size while the appearance stays the same. Choo
 
 Within a week of adopting it, settle on one compression level you will use routinely. Fixing it just before the point where the appearance changes removes the need to decide each time.
 
-See also: choosing a way to hand over large files, choosing a screen recording tool, and choosing free apps for video design.
+See also: [choosing a way to hand over large files](/sns-affiliate-loop/en/2026/12/17/large-file-transfer-checklist/), [choosing a screen recording tool](/sns-affiliate-loop/en/2026/12/16/screen-recording-free-tools-checklist/), and [choosing free apps for video design](/sns-affiliate-loop/en/2026/12/16/video-design-free-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a way to hand over large files, choosing a screen recording t
 - Check batch processing and resizing
 - Keep the original image without overwriting
 
-Also worth reading: choosing font management
+Also worth reading: [choosing font management](/sns-affiliate-loop/en/2026/12/18/font-management-checklist/).
 
 ## References
 

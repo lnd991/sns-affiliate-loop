@@ -12,9 +12,9 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-This article contains affiliate advertising (product links).
 
-A letter file holds documents between stiff covers and builds up thickness along the spine, so it is easier to choose one if you decide which documents you will file first, then match the number of dividers and the stiffness of the cover to them. Checking how finely you want to separate the documents and whether the thickness fits within the spine width saves you the trouble of swapping files later. Related storage options are covered in [File box before you buy](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) and [Document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/). 
+
+A letter file holds documents between stiff covers and builds up thickness along the spine, so it is easier to choose one if you decide which documents you will file first, then match the number of dividers and the stiffness of the cover to them. Checking how finely you want to separate the documents and whether the thickness fits within the spine width saves you the trouble of swapping files later. Related storage options are covered in [File box before you buy](/sns-affiliate-loop/en/2026/12/11/file-box-checklist/) and [Document case before you buy](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/).
 
 ## Before you buy: what to check
 

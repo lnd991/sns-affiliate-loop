@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-An awl is useful when you want to make small holes in paper or add fold lines. Whether the thinness of the tip and your grip are well balanced changes how easily you can hit the spot you aim for. For tools that make holes, [a hole punch before-you-buy check](/sns-affiliate-loop/en/2026/12/11/hole-punch-checklist/) is helpful; for cutting tools, [a utility knife before-you-buy check](/sns-affiliate-loop/en/2026/12/11/utility-knife-checklist/) is helpful too. This article contains affiliate advertising (product links).
+An awl is useful when you want to make small holes in paper or add fold lines. Whether the thinness of the tip and your grip are well balanced changes how easily you can hit the spot you aim for. For tools that make holes, [a hole punch before-you-buy check](/sns-affiliate-loop/en/2026/12/11/hole-punch-checklist/) is helpful; for cutting tools, [a utility knife before-you-buy check](/sns-affiliate-loop/en/2026/12/11/utility-knife-checklist/) is helpful too.
 
 ## Before you buy: what to check
 

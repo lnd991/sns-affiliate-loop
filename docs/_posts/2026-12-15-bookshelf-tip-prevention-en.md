@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf%20tip%20prevention&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-A bookshelf is tall and heavy inside, so the impact when it falls is large. Small everyday shaking, or placing heavy books on the upper shelves, can set off a tip. Check in the order of location, stacking, whether to secure, and inspection after an earthquake. The securing work itself assumes following the building's structure and the maker's instructions. This article contains affiliate advertising (product links).
+A bookshelf is tall and heavy inside, so the impact when it falls is large. Small everyday shaking, or placing heavy books on the upper shelves, can set off a tip. Check in the order of location, stacking, whether to secure, and inspection after an earthquake. The securing work itself assumes following the building's structure and the maker's instructions.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Preventing bookshelf tipping and falling is checked in order: location, stacking, whether to secure, inspection after an earthquake">

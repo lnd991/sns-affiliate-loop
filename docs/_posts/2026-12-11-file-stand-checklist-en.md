@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When organizing documents standing upright at your desk, you may consider introducing a file stand. Before choosing one, it is important to check the size of the documents you will store and where you will place it. For organizing around your desk, see desk organization when working from home, and for devices you read standing upright, see [checks before buying a book stand](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/). This article contains affiliate advertising (product links).
+When organizing documents standing upright at your desk, you may consider introducing a file stand. Before choosing one, it is important to check the size of the documents you will store and where you will place it. For organizing around your desk, see desk organization when working from home, and for devices you read standing upright, see [checks before buying a book stand](/sns-affiliate-loop/en/2026/12/11/book-stand-checklist/).
 
 ## Items to check before you buy
 

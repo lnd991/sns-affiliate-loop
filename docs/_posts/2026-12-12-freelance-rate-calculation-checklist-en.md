@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20rate%20calculation&tag
 affiliate_advertiser: "Amazon"
 ---
 
-Set your floor from your own numbers before looking at market rates. If hours, costs and taxes, working days, and a reserve aren't settled, you can't judge whether an offered amount is high or low. For raising rates, see [the pre-start check for raising your rates](/sns-affiliate-loop/en/2026/12/12/freelance-price-increase-checklist/); for estimates, [the pre-start check for quote templates](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/); for taxes, [the pre-start check for preparing your tax return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/). This article contains affiliate advertising (product links).
+Set your floor from your own numbers before looking at market rates. If hours, costs and taxes, working days, and a reserve aren't settled, you can't judge whether an offered amount is high or low. For raising rates, see [the pre-start check for raising your rates](/sns-affiliate-loop/en/2026/12/12/freelance-price-increase-checklist/); for estimates, [the pre-start check for quote templates](/sns-affiliate-loop/en/2026/12/12/freelance-quote-template-checklist/); for taxes, [the pre-start check for preparing your tax return](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/).
 
 Measure your working hours rather than assuming them, recording per project including email, revisions, waiting for confirmation, and preparation.
 

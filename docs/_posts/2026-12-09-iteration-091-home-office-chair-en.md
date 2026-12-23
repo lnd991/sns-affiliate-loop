@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Long hours sitting while working from home can cause lower back pain, stiff shoulders, and poor circulation. This article organizes tools and methods that reduce strain on your body and improve work efficiency by choosing an appropriate desk chair and practicing ergonomic sitting. This article contains affiliate advertising (product links).
+Long hours sitting while working from home can cause lower back pain, stiff shoulders, and poor circulation. This article organizes tools and methods that reduce strain on your body and improve work efficiency by choosing an appropriate desk chair and practicing ergonomic sitting.
 
 ## How to choose a desk chair
 
