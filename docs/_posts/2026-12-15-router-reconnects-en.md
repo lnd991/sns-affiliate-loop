@@ -35,7 +35,7 @@ When Wi-Fi drops every few minutes and reconnects, web meetings and online work 
 
 ## Separate "reconnection" from "restart"
 
-First check which phenomenon it is. A restart means the lights go out once and take tens of seconds to minutes to come back. A reconnection means the lights stay on while only the Wi-Fi icon drops, reconnecting a few seconds later. Microsoft's support explains that while the signal bars move up and down, the connection is being processed. For a reconnection, check the device and IP address before power or heat. For checking the restart side, see the article on what to check when the router restarts frequently.
+First check which phenomenon it is. A restart means the lights go out once and take tens of seconds to minutes to come back. A reconnection means the lights stay on while only the Wi-Fi icon drops, reconnecting a few seconds later. Microsoft's support explains that while the signal bars move up and down, the connection is being processed. For a reconnection, check the device and IP address before power or heat. For checking the restart side, see [the article on what to check when the router restarts frequently](/sns-affiliate-loop/en/2026/12/15/router-reboot-frequent/).
 
 ## Check the device's power-saving settings
 

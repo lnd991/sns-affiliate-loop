@@ -35,7 +35,7 @@ AI is good at turning scattered notes into the shape of a procedure document. Th
 - Customer names, personal information, passwords
 - Screens marked confidential
 - Replace them with sample data
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Organize the steps with AI
 

@@ -74,7 +74,7 @@ Finally, the floor and the chair's base. For flooring, dry wiping is the basis, 
 - Keep damp wiping within the manual, and check around outlets only when dry
 - Inspect the floor once a month, and the wiring and plugs at each change of season
 
-Also worth reading: [Cleaning and caring for a cable tray: steps to check dust and heat](/sns-affiliate-loop/en/2026/12/15/cable-tray-cleaning/), Cleaning and caring for a monitor stand: tidying the top, the gap below and the wiring without damaging them
+Also worth reading: [Cleaning and caring for a cable tray: steps to check dust and heat](/sns-affiliate-loop/en/2026/12/15/cable-tray-cleaning/), [Cleaning and caring for a monitor stand: tidying the top, the gap below and the wiring without damaging them](/sns-affiliate-loop/en/2026/12/15/monitor-stand-cleaning/)
 
 ## References
 

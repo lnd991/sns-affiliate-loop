@@ -104,7 +104,7 @@ Food labels help with safety and purchase decisions. When they are hard to read,
 - Don't paste product photos as they are
 - Generalize, like "processed food, have children, want to understand label terms"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review after shopping and eating
 
@@ -113,10 +113,10 @@ Food labels help with safety and purchase decisions. When they are hard to read,
 - Your family's preferences
 - Make a shopping list
 - Reduce food waste
-- For how to look things up, see also the checklist for using a library for research with AI
+- For how to look things up, see also the [checklist for using a library for research with AI](/sns-affiliate-loop/en/2026/12/14/ai-library-research-checklist/)
 - Official: [Consumer Affairs Agency](https://www.caa.go.jp/)
 
-As a related article, the checklist for shopping and storage to reduce food waste with AI is also worth a look.
+As a related article, the [checklist for shopping and storage to reduce food waste with AI](/sns-affiliate-loop/en/2026/12/13/ai-food-loss-reduction-checklist/) is also worth a look.
 
 ## Summary
 

@@ -59,7 +59,7 @@ Write the next review date at the end of the notebook. For building up home stud
 - Mark unclear points and check them later with the material or by asking
 - Write the review day in the notebook in advance to make an entrance for review
 
-Related reading: Checking when you redo a vocabulary notebook — lining up meaning, example sentence and source in order, Checking when you photograph study notes to keep them — making them readable, searchable and reviewable
+Related reading: [Checking when you redo a vocabulary notebook — lining up meaning, example sentence and source in order](/sns-affiliate-loop/en/2026/12/15/learn-vocabulary-notebook-method/), [Checking when you photograph study notes to keep them — making them readable, searchable and reviewable](/sns-affiliate-loop/en/2026/12/15/learn-note-photo-organizing/)
 
 ## References
 

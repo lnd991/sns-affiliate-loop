@@ -76,7 +76,7 @@ For study time too, a form you can keep matters more than accuracy. [What to che
 
 Reviewing after intervals, and practice recalling and using what you read, also help knowledge stick. Go at a pace that fits you.
 
-Also worth reading: [Tips for keeping e-book reading going — setting up your position and display settings](/sns-affiliate-loop/en/2026/12/15/ebook-keep-going/), Video course tips for keeping going — structuring viewing so you don't just watch.
+Also worth reading: [Tips for keeping e-book reading going — setting up your position and display settings](/sns-affiliate-loop/en/2026/12/15/ebook-keep-going/), [Video course tips for keeping going](/sns-affiliate-loop/en/2026/12/15/video-course-keep-going/) — structuring viewing so you don't just watch.
 
 ## References
 

@@ -62,7 +62,7 @@ After making an estimate from the rate card, recalculate quantity × rate and th
 | Scope | Included work and revisions | Revisions look unlimited |
 | Version | Revision date and number | Taking an old version for the latest |
 
-The assumptions behind the rates themselves are organized in [Pre-introduction check for freelance rate calculation](/sns-affiliate-loop/en/2026/12/12/freelance-rate-calculation-checklist/); the check items for estimates are in the estimate document check, and for invoices in the invoice document check.
+The assumptions behind the rates themselves are organized in [Pre-introduction check for freelance rate calculation](/sns-affiliate-loop/en/2026/12/12/freelance-rate-calculation-checklist/); the check items for estimates are in [the estimate document check](/sns-affiliate-loop/en/2026/12/15/estimate-document-check/), and for invoices in [the invoice document check](/sns-affiliate-loop/en/2026/12/15/invoice-document-check/).
 
 ## Summary
 

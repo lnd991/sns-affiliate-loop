@@ -46,7 +46,7 @@ A vegetable garden fails less when you start with a plan. AI can draft crop comb
 - Describe the region roughly, like "southern Tohoku"
 - Don't include photos that identify individuals
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. Make a seasonal calendar
 
@@ -66,7 +66,7 @@ A vegetable garden fails less when you start with a plan. AI can draft crop comb
 - Watering can
 - Work gloves
 - Stakes
-- Manage the costs with the checklist for organizing household budgets and expenses with AI
+- Manage the costs with the [checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 
 ## 7. Prepare for pests and diseases
 
@@ -94,7 +94,7 @@ A vegetable garden fails less when you start with a plan. AI can draft crop comb
 - Photos
 - Harvest amounts
 - What went poorly
-- For organizing photos, the checklist for organizing photos with AI; for notes, the checklist for organizing notes with AI
+- For organizing photos, the [checklist for organizing photos with AI](/sns-affiliate-loop/en/2026/12/13/ai-photo-organizing-checklist/); for notes, the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ## 10. Review at the end of the season
 

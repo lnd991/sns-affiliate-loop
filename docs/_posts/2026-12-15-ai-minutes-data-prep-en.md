@@ -68,7 +68,7 @@ Handing everything over at once can mix key points from different parts. Split b
 | Splitting | Division by agenda, and a heading for each section |
 | Instructions | Separate data from instructions, and specify the output format |
 
-Even after handing it over, a person checks proper nouns and numbers. The procedure for fixing a transcript is gathered in Checking a transcript before correcting it, and overall items to check for minutes in the AI meeting minutes work checklist.
+Even after handing it over, a person checks proper nouns and numbers. The procedure for fixing a transcript is gathered in [Checking a transcript before correcting it](/sns-affiliate-loop/en/2026/12/15/ai-transcript-proofread-check/), and overall items to check for minutes in the [AI meeting minutes work checklist](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/).
 
 ## Summary
 

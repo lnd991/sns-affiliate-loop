@@ -60,7 +60,7 @@ Since usage is counted differently by service, this does not guarantee savings. 
 
 ## Check how output is handled as part of the free tier
 
-Even for images made for free, conditions for publishing and commercial use need a separate check. Gemini's image generation page explains that generated images carry an invisible watermark called SynthID. It is a mechanism that shows an image is AI-generated, so do not try to remove it; keep it as is. For whether commercial use is allowed and credit requirements, check each service's terms, as in the commercial-use check for AI images. How to choose among image types is gathered in [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/).
+Even for images made for free, conditions for publishing and commercial use need a separate check. Gemini's image generation page explains that generated images carry an invisible watermark called SynthID. It is a mechanism that shows an image is AI-generated, so do not try to remove it; keep it as is. For whether commercial use is allowed and credit requirements, check each service's terms, as in the [commercial-use check for AI images](/sns-affiliate-loop/en/2026/12/15/ai-generated-image-commercial-check/). How to choose among image types is gathered in [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/).
 
 ## Deciding whether to switch to a paid plan
 

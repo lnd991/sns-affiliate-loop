@@ -62,7 +62,7 @@ Next are the paths that let people enter your home from the internet side. If yo
 
 ## The connected-device list and unfamiliar devices
 
-Compare the connection list in the admin screen with the devices in your home. Even if names are model numbers or "unknown", the count and connection times give you a clue. If there is a device you don't recognize, first change the Wi-Fi password, and then identify the device afterward. MAC address filtering can be spoofed, so it is no substitute for encryption. For the full picture of the audit, see the [checklist to confirm before starting a home Wi-Fi security audit](/sns-affiliate-loop/en/2026/12/12/wifi-security-audit-checklist/); for how to change the admin password, see Changing the router's admin password as well.
+Compare the connection list in the admin screen with the devices in your home. Even if names are model numbers or "unknown", the count and connection times give you a clue. If there is a device you don't recognize, first change the Wi-Fi password, and then identify the device afterward. MAC address filtering can be spoofed, so it is no substitute for encryption. For the full picture of the audit, see the [checklist to confirm before starting a home Wi-Fi security audit](/sns-affiliate-loop/en/2026/12/12/wifi-security-audit-checklist/); for how to change the admin password, see [Changing the router's admin password](/sns-affiliate-loop/en/2026/12/15/iteration-163-network-router-password/) as well.
 
 ## Summary
 
@@ -72,7 +72,7 @@ Compare the connection list in the admin screen with the devices in your home. E
 - For remote management, UPnP, and port forwarding, close anything you can't explain
 - Cross-check the connected-device list, and make checking twice a year a habit
 
-Also worth reading: When Wi-Fi connected devices increase — checking the list and usage in order
+Also worth reading: [When Wi-Fi connected devices increase — checking the list and usage in order](/sns-affiliate-loop/en/2026/12/15/wifi-many-devices-check/)
 
 ## References
 

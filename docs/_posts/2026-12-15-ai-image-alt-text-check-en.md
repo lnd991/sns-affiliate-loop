@@ -65,7 +65,7 @@ The length of the description changes with where it's placed. For alt text, keep
 - Delete unsupported additions such as names or guessed intent not in the image
 - Fit length and expression to the setting, and keep to facts as the baseline
 
-For fixing text, see also the AI writing revision check, and for confirming sources, [The habit of verifying AI sources](/sns-affiliate-loop/en/2026/12/15/ai-source-verification-habit/).
+For fixing text, see also the [AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/), and for confirming sources, [The habit of verifying AI sources](/sns-affiliate-loop/en/2026/12/15/ai-source-verification-habit/).
 
 ## References
 

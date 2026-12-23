@@ -50,7 +50,7 @@ In the Ministry of Internal Affairs and Communications' 2021 monitor survey, the
 
 ## Measure wired, and check the in-home limit
 
-Suspecting the line from Wi-Fi results alone leads to the wrong cause. Connect directly with a LAN cable where possible. NTT East explains that if any of the router, hub, LAN cable or LAN card is only 10BASE-T or 100BASE-TX, the maximum becomes 10 or 100Mbps. As a guide, use a Category 5e or higher straight cable and a 1000BASE-T LAN port on the PC. If you use a USB adapter, check the product's specification too. Narrowing down is summarized in What to check when wired LAN speed is low, and the wireless side in [What to check when Wi-Fi speed is low](/sns-affiliate-loop/en/2026/12/15/wifi-slow-speed/).
+Suspecting the line from Wi-Fi results alone leads to the wrong cause. Connect directly with a LAN cable where possible. NTT East explains that if any of the router, hub, LAN cable or LAN card is only 10BASE-T or 100BASE-TX, the maximum becomes 10 or 100Mbps. As a guide, use a Category 5e or higher straight cable and a 1000BASE-T LAN port on the PC. If you use a USB adapter, check the product's specification too. Narrowing down is summarized in [What to check when wired LAN speed is low](/sns-affiliate-loop/en/2026/12/15/wired-lan-slow-speed/), and the wireless side in [What to check when Wi-Fi speed is low](/sns-affiliate-loop/en/2026/12/15/wifi-slow-speed/).
 
 ## Check the contract and device settings, record, and consult
 

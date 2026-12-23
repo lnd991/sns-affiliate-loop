@@ -70,7 +70,7 @@ Automation goes more smoothly when you start with work that repeats often and ha
 - Settings that keep data from being used for training
 - Access permissions
 - API key management
-- For details, see the checklist for using AI chat safely and the checklist for contracting AI for work
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) and the [checklist for contracting AI for work](/sns-affiliate-loop/en/2026/12/13/ai-service-contract-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -81,7 +81,7 @@ Automation goes more smoothly when you start with work that repeats often and ha
 - Checkpoints
 - Contacts for trouble
 - The person in charge
-- For details, see the checklist for making work manuals with AI
+- For details, see the [checklist for making work manuals with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-manual-checklist/)
 
 ## 9. Measure the effect
 

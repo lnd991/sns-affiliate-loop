@@ -42,7 +42,7 @@ Before isolating, note "since when, on which device, what cannot be done". Wheth
 
 ## Check the state with the lights and admin screen
 
-The lights on the unit are usually split into power, line side, LAN, Wi-Fi and so on. Colors and the meaning of steady or blinking lights differ by model, so do not judge a fault by appearance alone; compare with the manual. On the admin screen, check the line-side connection status, whether an IP address has been obtained, and the firmware version. How to read them is covered in detail in the article on checking what router lights mean.
+The lights on the unit are usually split into power, line side, LAN, Wi-Fi and so on. Colors and the meaning of steady or blinking lights differ by model, so do not judge a fault by appearance alone; compare with the manual. On the admin screen, check the line-side connection status, whether an IP address has been obtained, and the firmware version. How to read them is covered in detail in [the article on checking what router lights mean](/sns-affiliate-loop/en/2026/12/15/router-led-meanings/).
 
 ## Check the outage information from the line provider and ISP
 
@@ -57,7 +57,7 @@ NTT East publishes notices about failures, outages and disasters affecting its c
 
 ## Narrow down the location by comparing with a direct connection
 
-If possible, connect the PC directly to the ONU/modem rather than the router, and compare the same site via the router and directly. TP-Link also describes comparing downloads under the same conditions with and without the router. If it improves with a direct connection, the router is the suspect; if not, the line side or the PC side remains. If you are on wireless, also look at the difference from wired. For speed, the article on what to check when the router is not delivering speed is also helpful.
+If possible, connect the PC directly to the ONU/modem rather than the router, and compare the same site via the router and directly. TP-Link also describes comparing downloads under the same conditions with and without the router. If it improves with a direct connection, the router is the suspect; if not, the line side or the PC side remains. If you are on wireless, also look at the difference from wired. For speed, [the article on what to check when the router is not delivering speed](/sns-affiliate-loop/en/2026/12/15/router-slow-speed/) is also helpful.
 
 ## Check the restart and wiring one at a time
 
@@ -74,7 +74,7 @@ If there is no outage on the line side, a direct connection does not improve it,
 - Check the provider's outage information, then narrow the cause with a direct-connection comparison
 - Restart once at a time and check the result; if it does not recover, consult with the model number and history
 
-Also worth reading: Checking whether it is a wired LAN fault: isolating cable, port and line in order; Checking whether it is a fiber line fault: isolating with the ONU lights and construction/failure information; VPN fault check: the order of isolation and items to record, [Checking whether it is a repeater fault: isolating main router, repeater and line in order](/sns-affiliate-loop/en/2026/12/15/repeater-outage-check/), ONU fault check: inspecting power, lights and cables in order, and Mesh Wi-Fi device fault check: a procedure for separating a child unit being offline from a line outage.
+Also worth reading: [Checking whether it is a wired LAN fault: isolating cable, port and line in order](/sns-affiliate-loop/en/2026/12/15/wired-lan-outage-check/), [Checking whether it is a fiber line fault: isolating with the ONU lights and construction/failure information](/sns-affiliate-loop/en/2026/12/15/fiber-line-outage-check/), [VPN fault check: the order of isolation and items to record](/sns-affiliate-loop/en/2026/12/15/vpn-outage-check/), [Checking whether it is a repeater fault: isolating main router, repeater and line in order](/sns-affiliate-loop/en/2026/12/15/repeater-outage-check/), [ONU fault check: inspecting power, lights and cables in order](/sns-affiliate-loop/en/2026/12/15/onu-outage-check/), and [Mesh Wi-Fi device fault check: a procedure for separating a child unit being offline from a line outage](/sns-affiliate-loop/en/2026/12/15/mesh-device-outage-check/).
 
 ## References
 

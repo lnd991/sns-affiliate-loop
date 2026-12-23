@@ -56,7 +56,7 @@ Finally, add the date of the next meeting and the method you want confirmation b
 - Compare numbers and dates with the original notes, and replace ambiguous wording
 - Narrow the next meeting and reply method to one, then send
 
-For polishing your signature, see email signature setup; for organizing email, see organizing email folders.
+For polishing your signature, see [email signature setup](/sns-affiliate-loop/en/2026/12/15/email-signature-setup/); for organizing email, see [organizing email folders](/sns-affiliate-loop/en/2026/12/15/email-folder-organization/).
 
 ## References
 

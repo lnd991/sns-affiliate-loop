@@ -72,7 +72,7 @@ Separately from errors, check whether the image resembles a real logo, product o
 - Zoom in and compare text and numbers character by character
 - Do not hide unfixable errors with edits; regenerate or switch to a diagramming tool
 
-Also worth reading: AI image generation work checklist, [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/), [Tips for directing composition in AI image generation](/sns-affiliate-loop/en/2026/12/15/iteration-180-ai-image-composition/), [Verifying AI image output — checking purpose, text, shape, instructions and provenance](/sns-affiliate-loop/en/2026/12/15/ai-image-verify-output/), [Finding mistakes in AI translation — priority-checking reversals, omissions and numbers against the original](/sns-affiliate-loop/en/2026/12/15/ai-translation-find-errors/), Finding mistakes in AI chat — a procedure for doubting plausible answers
+Also worth reading: [AI image generation work checklist](/sns-affiliate-loop/en/2026/12/13/ai-image-generation-work-checklist/), [Using AI image generation for the right jobs](/sns-affiliate-loop/en/2026/12/15/ai-image-when-to-use/), [Tips for directing composition in AI image generation](/sns-affiliate-loop/en/2026/12/15/iteration-180-ai-image-composition/), [Verifying AI image output — checking purpose, text, shape, instructions and provenance](/sns-affiliate-loop/en/2026/12/15/ai-image-verify-output/), [Finding mistakes in AI translation — priority-checking reversals, omissions and numbers against the original](/sns-affiliate-loop/en/2026/12/15/ai-translation-find-errors/), [Finding mistakes in AI chat — a procedure for doubting plausible answers](/sns-affiliate-loop/en/2026/12/15/ai-chat-find-errors/)
 
 ## References
 

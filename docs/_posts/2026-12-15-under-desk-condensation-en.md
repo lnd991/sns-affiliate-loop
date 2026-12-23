@@ -49,7 +49,7 @@ Don't tidy blindly; look first at what you can reach while seated. The bottom of
 | Boxes and paper on the floor | Absorb moisture, bottoms get damp | Empty, dry, then put back |
 | Chair mat / carpet | Moisture builds up over time | Lift and dry occasionally |
 
-Dealing with the whole desk area is gathered in desk-area mold and condensation countermeasures, and condensation on the back of furniture in [condensation and mold on storage racks](/sns-affiliate-loop/en/2026/12/15/storage-rack-condensation/).
+Dealing with the whole desk area is gathered in [desk-area mold and condensation countermeasures](/sns-affiliate-loop/en/2026/12/15/iteration-155-desk-mold-condensation/), and condensation on the back of furniture in [condensation and mold on storage racks](/sns-affiliate-loop/en/2026/12/15/storage-rack-condensation/).
 
 ## When you find it, wipe and dry
 

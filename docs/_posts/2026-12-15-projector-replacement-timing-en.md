@@ -46,7 +46,7 @@ The first thing to look at is the conditions under which the symptom reproduces.
 - Dark or washed out on every input: suspect dirt on the unit, image settings or light source degradation
 - Strange odor, loud noise, too hot to touch: stop using it and contact the manufacturer
 
-Checking when a monitor connection drops is a useful reference for isolating cables and ports. The idea of testing input and power separately applies the same way.
+[Checking when a monitor connection drops](/sns-affiliate-loop/en/2026/12/15/monitor-connection-drops/) is a useful reference for isolating cables and ports. The idea of testing input and power separately applies the same way.
 
 ## The light source type changes the yardstick
 
@@ -77,7 +77,7 @@ Rather than deciding "it's old" while unsure of the purchase year, use these to 
 3. Input side: change resolution, cable and source device, and see whether the same symptom appears
 4. The unit: warning display and hours used
 
-If it recovers here, no replacement is needed. If there is heat or odor, the approach of checking the cord, heat and years of installation, as in a desk light safety check, is a useful way to think about it.
+If it recovers here, no replacement is needed. If there is heat or odor, the approach of checking the cord, heat and years of installation, as in [a desk light safety check](/sns-affiliate-loop/en/2026/12/15/desk-light-safety-check/), is a useful way to think about it.
 
 ## Comparing repair, successor model and disposal together
 

@@ -59,7 +59,7 @@ Before pasting confidential information, personal names, or unreleased numbers i
 - Cut parts not in the original, or show them separately as additions
 - Before pasting confidential or personal information, check how the service handles it
 
-For the order to write before summarizing, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing after shortening, the AI writing revision check.
+For the order to write before summarizing, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing after shortening, the [AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 Also worth reading: [Checks when using AI to support language learning — corrections and pronunciation](/sns-affiliate-loop/en/2026/12/15/ai-language-learning-support/), [Checks when asking AI to clean up tabular data — source data and verification](/sns-affiliate-loop/en/2026/12/15/ai-data-cleaning-check/), [Checks before sharing an AI conversation — visibility and content](/sns-affiliate-loop/en/2026/12/15/ai-chat-sharing-check/)
 

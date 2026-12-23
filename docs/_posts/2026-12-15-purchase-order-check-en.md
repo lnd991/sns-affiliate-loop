@@ -56,7 +56,7 @@ Match the amount against the estimate and write it so that the consumption tax t
 - Write the delivery date, delivery location and inspection deadline as concrete dates and places
 - Align the amount, payment date and payment method with what was agreed in advance
 
-Also see the pre-issue check for estimates, the pre-issue check for invoices, and [Checking contracts and seals](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/) for the handling of seals.
+Also see [the pre-issue check for estimates](/sns-affiliate-loop/en/2026/12/15/estimate-document-check/), [the pre-issue check for invoices](/sns-affiliate-loop/en/2026/12/15/invoice-document-check/), and [Checking contracts and seals](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/) for the handling of seals.
 
 ## References
 

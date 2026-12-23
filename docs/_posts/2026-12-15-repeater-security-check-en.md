@@ -56,7 +56,7 @@ Repeaters have modes such as a repeater mode that extends the main router's SSID
 
 Finally, SSID visibility and updates. Hiding the SSID cannot prevent detection and is discouraged by Apple, so protecting with encryption is the basic approach. MAC address–based connection restrictions are also no substitute for encryption, since addresses can be spoofed (Apple). Firmware updates are also mentioned by the Ministry of Internal Affairs and Communications, and Apple recommends enabling automatic updates. For models whose support has ended, consider replacing them. Placement and the connection state to the main router are covered, separately from security, in [the article on reviewing repeater settings](/sns-affiliate-loop/en/2026/12/15/repeater-settings-review/).
 
-Related: also see the procedure for checking Wi-Fi security and the [router security check](/sns-affiliate-loop/en/2026/12/15/router-security-check/).
+Related: also see [the procedure for checking Wi-Fi security](/sns-affiliate-loop/en/2026/12/15/wifi-security-check/) and the [router security check](/sns-affiliate-loop/en/2026/12/15/router-security-check/).
 
 ## Summary
 

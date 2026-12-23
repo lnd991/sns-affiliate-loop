@@ -79,9 +79,9 @@ Apple advises placing HomePod on an indoor hard surface, away from heat sources 
 - Since whether alcohol or detergents are okay differs by manufacturer, follow the manual for your model
 - Keep liquid out of the mesh, dry it completely, then plug it back in
 
-If you want to care for all your devices at once, the headset cleaning tips that won't break it are also worth a look. When the sound seems off, see reducing speaker noise, and if you are considering a replacement, the [pre-purchase checklist for choosing a Bluetooth speaker](/sns-affiliate-loop/en/2026/12/12/bluetooth-speaker-selection-checklist/) has the details.
+If you want to care for all your devices at once, [the headset cleaning tips that won't break it](/sns-affiliate-loop/en/2026/12/15/headset-cleaning/) are also worth a look. When the sound seems off, see [reducing speaker noise](/sns-affiliate-loop/en/2026/12/15/speaker-noise-reduction/), and if you are considering a replacement, the [pre-purchase checklist for choosing a Bluetooth speaker](/sns-affiliate-loop/en/2026/12/12/bluetooth-speaker-selection-checklist/) has the details.
 
-Also worth reading: [What to check before updating your smart speaker's firmware — how to confirm the version and cautions during the update](/sns-affiliate-loop/en/2026/12/15/smart-speaker-firmware-update/), cleaning a microphone safely without touching the element and washing only removable parts
+Also worth reading: [What to check before updating your smart speaker's firmware — how to confirm the version and cautions during the update](/sns-affiliate-loop/en/2026/12/15/smart-speaker-firmware-update/), [cleaning a microphone safely without touching the element and washing only removable parts](/sns-affiliate-loop/en/2026/12/15/microphone-cleaning/)
 
 ## References
 

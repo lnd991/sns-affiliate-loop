@@ -45,7 +45,7 @@ Take extra care while charging. The Ministry of Economy, Trade and Industry says
 
 ## Reduce load and ensure airflow
 
-Using GPS navigation, playing demanding games, or using the camera for a long time makes the device heat up more easily in hot places or direct sunlight. Just taking breaks instead of using it continuously makes a difference. It also matters not to put it under a blanket or pillow, where heat cannot escape. When it gets hot, move it to a cool place out of direct sunlight and let it cool naturally. For thinking about your whole summer work environment, the article on summer room temperature and PC heat countermeasures is also helpful.
+Using GPS navigation, playing demanding games, or using the camera for a long time makes the device heat up more easily in hot places or direct sunlight. Just taking breaks instead of using it continuously makes a difference. It also matters not to put it under a blanket or pillow, where heat cannot escape. When it gets hot, move it to a cool place out of direct sunlight and let it cool naturally. For thinking about your whole summer work environment, [summer room temperature and PC heat countermeasures](/sns-affiliate-loop/en/2026/12/15/iteration-159-desk-summer-heat/) is also helpful.
 
 ## Steps when a temperature warning appears
 

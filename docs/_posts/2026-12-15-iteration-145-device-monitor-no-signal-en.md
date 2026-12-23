@@ -48,7 +48,7 @@ Next, check that the monitor's input source matches the port the cable is actual
 
 Unplug and replug both ends of the cable, and check the connector for bends and the sheath for damage. If a different cable shows a picture, the original cable is the cause. On desktop PCs, also check that you're plugged into the graphics card's video output, not the motherboard's. If there are several video outputs, try another port.
 
-If your cabling is a mess, the article on cable management is also useful.
+If your cabling is a mess, the article on [cable management](/sns-affiliate-loop/en/2026/12/09/iteration-085-home-office-cable-management/) is also useful.
 
 ## Separate the monitor side from the PC side
 
@@ -56,7 +56,7 @@ When a new cable still shows nothing, tell apart whether the cause is the monito
 
 Microsoft's support information also says that using the external monitor on another system can tell the monitor side from the PC side. Dell's support information says that if the monitor shows an image on another computer, the computer's graphics card side is the suspect; if not, run the monitor's self-test. If nothing displays, consult support about repair.
 
-Before narrowing down, detach peripherals such as docks, dongles and adapters to reduce the chance of conflicts. If the screen flickers or shows stripes, also check the article on narrowing down screen flicker.
+Before narrowing down, detach peripherals such as docks, dongles and adapters to reduce the chance of conflicts. If the screen flickers or shows stripes, also check the article on [narrowing down screen flicker](/sns-affiliate-loop/en/2026/12/13/screen-flicker-checklist/).
 
 ## Check the Windows side
 
@@ -64,7 +64,7 @@ When the PC runs but the screen shows nothing, check Windows too. Press Windows 
 
 Windows key + Ctrl + Shift + B can sometimes reset the graphics driver. If nothing changes, restart, and if that fails, consider rolling back or reinstalling the display driver. In Device Manager under "Display adapters" you can check the manufacturer and name.
 
-For reviewing display settings, the article on refresh rate settings is also useful. If Safe Mode shows a picture, resident programs or drivers may be the cause.
+For reviewing display settings, the article on [refresh rate settings](/sns-affiliate-loop/en/2026/12/13/monitor-refresh-rate-checklist/) is also useful. If Safe Mode shows a picture, resident programs or drivers may be the cause.
 
 ## Reset the monitor settings, and if it still fails
 

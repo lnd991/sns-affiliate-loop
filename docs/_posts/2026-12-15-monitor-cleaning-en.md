@@ -65,7 +65,7 @@ After cleaning, let the surface dry completely, confirm no liquid remains, and t
 
 Guidance on alcohol also differs by purpose. Dell's general cleaning guidance mentions a mix of 70% isopropyl alcohol and water, while its monitor guidance says to avoid alcohol. EIZO rates ethanol for disinfection as "low risk" but notes frequent use can cause gloss changes or discoloration. Keep disinfection and routine cleaning separate, and in the end give priority to the product's own manual.
 
-For screen cleaning steps, see the checklist for cleaning monitor and laptop screens; for choosing tools, the pre-purchase check for a monitor cleaning kit; and for cleaning around them, [Cleaning and caring for a desk light](/sns-affiliate-loop/en/2026/12/15/desk-light-cleaning/) is also useful.
+For screen cleaning steps, see [the checklist for cleaning monitor and laptop screens](/sns-affiliate-loop/en/2026/12/13/screen-cleaning-checklist/); for choosing tools, [the pre-purchase check for a monitor cleaning kit](/sns-affiliate-loop/en/2026/12/12/monitor-cleaning-kit-checklist/); and for cleaning around them, [Cleaning and caring for a desk light](/sns-affiliate-loop/en/2026/12/15/desk-light-cleaning/) is also useful.
 
 ## Summary
 
@@ -75,7 +75,7 @@ For screen cleaning steps, see the checklist for cleaning monitor and laptop scr
 - Avoid prohibited chemicals, and turn it on only after it is completely dry
 - When guidance differs, give priority to the product's own manual
 
-See also: How to clean a smart speaker without damaging it, [How to clean a projector without damaging it](/sns-affiliate-loop/en/2026/12/15/projector-cleaning/), and [How to clean an external HDD without damaging it](/sns-affiliate-loop/en/2026/12/15/external-hdd-cleaning/).
+See also: [How to clean a smart speaker without damaging it](/sns-affiliate-loop/en/2026/12/15/smart-speaker-cleaning/), [How to clean a projector without damaging it](/sns-affiliate-loop/en/2026/12/15/projector-cleaning/), and [How to clean an external HDD without damaging it](/sns-affiliate-loop/en/2026/12/15/external-hdd-cleaning/).
 
 ## References
 

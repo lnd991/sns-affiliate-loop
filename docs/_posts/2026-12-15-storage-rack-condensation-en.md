@@ -50,13 +50,13 @@ The back of furniture, the bottom of chests and the back of bookshelves are also
 
 Wipe up moisture soon after you find it with a towel or cloth. Leaving it invites mold and corrosion. If mold has appeared, a commonly introduced method is wiping with a cloth soaked in disinfecting ethanol. Use sodium hypochlorite mold remover only where it can be rinsed with water, and use it up within about three months of opening. Citric acid and baking soda are said to have almost no effect on removing mold.
 
-Don't rinse the cloth in water; put it in a bag, close it, and throw it away as is. Ventilate by opening a window while working, and gloves make it safer. After wiping, aim a circulator or fan at it to dry the back panel, shelves and the inside of boxes. The overall flow of dealing with mold is gathered in desk-area mold and condensation countermeasures.
+Don't rinse the cloth in water; put it in a bag, close it, and throw it away as is. Ventilate by opening a window while working, and gloves make it safer. After wiping, aim a circulator or fan at it to dry the back panel, shelves and the inside of boxes. The overall flow of dealing with mold is gathered in [desk-area mold and condensation countermeasures](/sns-affiliate-loop/en/2026/12/15/iteration-155-desk-mold-condensation/).
 
 ## Let air through between the wall and shelves
 
 Once furniture is placed, airflow stagnates and that spot condenses more easily. Install the rack with a gap wide enough to fit your hand, rather than flush against the wall. Just switching to a type without a back panel, or not stuffing cardboard or cloth behind it, changes how air escapes. Open the doors of closets and cupboards occasionally to exchange the air inside, too.
 
-On days when you notice the whole room feels stale, also check blocked furniture and how windows and doors are opened with the steps in what to check when airflow around the desk stops.
+On days when you notice the whole room feels stale, also check blocked furniture and how windows and doors are opened with the steps in [what to check when airflow around the desk stops](/sns-affiliate-loop/en/2026/12/15/desk-airflow-check/).
 
 ## Change how you pack stored items
 

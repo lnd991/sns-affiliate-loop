@@ -55,7 +55,7 @@ If you live with family or housemates, tell them in one sentence, "I'll be focus
 
 If you start preparing after sitting down, physical discomfort interrupts your focus. Take care of things before starting: prepare a glass of water, use the bathroom, check the chair height and foot placement, adjust screen brightness.
 
-Don't forget to ventilate the room. Working long in a closed room makes you sleepy, so open a window or run a fan before work. The relationship between ventilation and sleepiness is summarized in Ventilation and drowsiness.
+Don't forget to ventilate the room. Working long in a closed room makes you sleepy, so open a window or run a fan before work. The relationship between ventilation and sleepiness is summarized in [Ventilation and drowsiness](/sns-affiliate-loop/en/2026/12/15/ventilation-drowsiness/).
 
 On days after too little sleep the night before, use shorter blocks and more breaks rather than sitting long. The Ministry of Health, Labour and Welfare publishes the "Sleep Guide 2023 for Health Promotion," and not putting sleep off also improves the quality of your work. The work environment itself can be checked with the work environment checklist in the telework guidelines.
 

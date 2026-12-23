@@ -71,7 +71,7 @@ Clicking or grinding noises may signal internal failure, not dust. Buffalo also 
 - Avoid humidity and direct sunlight, and don't block ventilation
 - With odd noises or trouble, back up before cleaning
 
-Also worth reading: cleaning a mouse without breaking it — what to remove before wiping, and which cleaners to avoid.
+Also worth reading: [cleaning a mouse without breaking it — what to remove before wiping, and which cleaners to avoid](/sns-affiliate-loop/en/2026/12/15/mouse-cleaning/).
 
 ## References
 

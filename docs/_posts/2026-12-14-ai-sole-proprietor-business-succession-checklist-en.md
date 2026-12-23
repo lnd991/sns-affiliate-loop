@@ -82,7 +82,7 @@ Succession of a sole proprietorship depends on whether you will keep the busines
 - Taking over obligations
 - What can be done while alive
 - Consult a tax accountant or lawyer
-- For details, see the checklist for confirming consumption tax taxable status as a freelancer with AI
+- For details, see the [checklist for confirming consumption tax taxable status as a freelancer with AI](/sns-affiliate-loop/en/2026/12/13/ai-freelance-consumption-tax-registration-checklist/)
 
 ## 8. Gather documents and contacts
 
@@ -112,7 +112,7 @@ Succession of a sole proprietorship depends on whether you will keep the busines
 - Do not include the full text of contracts
 - Generalize, like "sole proprietor, succeeding to family, no employees"
 - Check whether your data is excluded from training
-- For details, see the checklist for using AI chat safely during remote work
+- For details, see the [checklist for using AI chat safely during remote work](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review once a year
 
@@ -121,7 +121,7 @@ Succession of a sole proprietorship depends on whether you will keep the busines
 - Licenses and permits
 - Where the documents are
 - Specialist contacts
-- See also the checklist for creating a business continuity plan (BCP) as a freelancer with AI
+- See also the [checklist for creating a business continuity plan (BCP) as a freelancer with AI](/sns-affiliate-loop/en/2026/12/13/ai-freelance-bcp-checklist/)
 - Official: [Small and Medium Enterprise Agency](https://www.chusho.meti.go.jp/)
 
 ## Summary

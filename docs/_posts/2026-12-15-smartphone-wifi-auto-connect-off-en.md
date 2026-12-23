@@ -65,7 +65,7 @@ After changing settings, check whether you can connect to Wi-Fi at home, and whe
 - Leave home Wi-Fi on auto-connect as needed, and review only the networks you use outside
 - After changing, check your home connection and mobile data usage
 
-If Wi-Fi gets slow at night, [what to check when Wi-Fi is slow at night](/sns-affiliate-loop/en/2026/12/15/wifi-slow-at-night/), and for caution when out, public Wi-Fi use cautions are also worth reading.
+If Wi-Fi gets slow at night, see [what to check when Wi-Fi is slow at night](/sns-affiliate-loop/en/2026/12/15/wifi-slow-at-night/); for caution when out, [public Wi-Fi use cautions](/sns-affiliate-loop/en/2026/12/15/public-wifi-caution-check/) are also worth reading.
 
 Also worth reading: [Reviewing your phone's Wi-Fi settings — saved networks, auto-connect and private address](/sns-affiliate-loop/en/2026/12/15/smartphone-wifi-settings-review/)
 

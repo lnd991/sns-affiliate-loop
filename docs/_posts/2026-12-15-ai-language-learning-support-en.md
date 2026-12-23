@@ -65,7 +65,7 @@ If you submit work emails or personal diaries for correction as-is, mask names, 
 - Keep important expressions in your notes only after checking dictionaries or textbooks
 - Mask personal information, and compare pronunciation verdicts with textbooks
 
-For getting started with learning, see also [Starting to learn in remote work](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/), and for reviewing text, the AI writing revision checklist.
+For getting started with learning, see also [Starting to learn in remote work](/sns-affiliate-loop/en/2026/12/09/iteration-114-home-office-learning/), and for reviewing text, the [AI writing revision checklist](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 ## References
 

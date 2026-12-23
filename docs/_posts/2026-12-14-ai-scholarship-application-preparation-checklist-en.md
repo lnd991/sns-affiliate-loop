@@ -89,7 +89,7 @@ Scholarships differ in conditions and deadlines by type. AI can help organize do
 - Receipt number
 - Notice of the result
 - Record of inquiries
-- For details, see the checklist for organizing your child's school documents with AI
+- For details, see the [checklist for organizing your child's school documents with AI](/sns-affiliate-loop/en/2026/12/13/ai-school-paperwork-checklist/)
 
 ## 9. What to ask AI
 
@@ -114,10 +114,10 @@ Scholarships differ in conditions and deadlines by type. AI can help organize do
 - Accepted or not
 - Procedures after enrollment
 - Repayment orientation
-- For loans, the checklist for planning student loan repayment with AI is also useful
+- For loans, the [checklist for planning student loan repayment with AI](/sns-affiliate-loop/en/2026/12/13/ai-student-loan-repayment-plan-checklist/) is also useful
 - Official: [Japan Student Services Organization](https://www.jasso.go.jp/)
 
-Related articles: the checklist for preparing to move out of a rental with AI, the checklist for preparing anticipated questions for a presentation with AI, and [Sole proprietor business succession checklist — 11 items to prepare for handing over to family or employees](/sns-affiliate-loop/en/2026/12/14/ai-sole-proprietor-business-succession-checklist/) are also worth a look.
+Related articles: the [checklist for preparing to move out of a rental with AI](/sns-affiliate-loop/en/2026/12/13/ai-rental-move-out-checklist/), the [checklist for preparing anticipated questions for a presentation with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-qa-checklist/), and [Sole proprietor business succession checklist — 11 items to prepare for handing over to family or employees](/sns-affiliate-loop/en/2026/12/14/ai-sole-proprietor-business-succession-checklist/) are also worth a look.
 
 ## Summary
 

@@ -53,7 +53,7 @@ Days are shorter in winter, so keep plants where they get as much light as possi
 
 Window spots get sun during the day but also get cold at night. Move plants a little away from the window at night to avoid the chill. Also avoid spots near heaters or where AC warm air hits directly. Sudden temperature changes and dryness can damage leaves.
 
-Cold tolerance differs by species: some need a minimum around 10°C, others tolerate down to about 5°C. Watch out for frost, freezing, and cold drafts. Winter measures for a whole window-side desk are organized in Winter measures for a desk by the window.
+Cold tolerance differs by species: some need a minimum around 10°C, others tolerate down to about 5°C. Watch out for frost, freezing, and cold drafts. Winter measures for a whole window-side desk are organized in [Winter measures for a desk by the window](/sns-affiliate-loop/en/2026/12/15/window-desk-winter/).
 
 ## Watering: check dryness first, then water in the morning
 

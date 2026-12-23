@@ -51,7 +51,7 @@ Checks before handing over extend to the contract and settings. Listing training
 
 ## Do not trust the minutes that come out as is
 
-AI minutes can contain misattributed speakers, decisions that were never made, wrong numbers or dates, and mangled proper nouns. Decisions, To-dos, amounts, dates and assignee names are checked by a person against the audio or the transcript. Instructing the AI "do not add anything not in the materials" and "write 'unknown' where unclear" also helps. Overall items to check for minutes are gathered in the AI meeting minutes work checklist.
+AI minutes can contain misattributed speakers, decisions that were never made, wrong numbers or dates, and mangled proper nouns. Decisions, To-dos, amounts, dates and assignee names are checked by a person against the audio or the transcript. Instructing the AI "do not add anything not in the materials" and "write 'unknown' where unclear" also helps. Overall items to check for minutes are gathered in the [AI meeting minutes work checklist](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/).
 
 ## Decide scope and retention before sharing
 
@@ -71,7 +71,7 @@ Even summarized, fragments of personal or confidential information remain. Decid
 - Match AI output (decisions, numbers, speakers) against the original
 - Decide recipients, permissions and deletion timing before distributing minutes
 
-Also worth reading: Using AI summaries safely — checking omissions, additions, numbers and sharing scope against the original
+Also worth reading: [Using AI summaries safely — checking omissions, additions, numbers and sharing scope against the original](/sns-affiliate-loop/en/2026/12/15/ai-summary-safety-check/)
 
 ## References
 

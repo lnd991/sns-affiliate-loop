@@ -109,7 +109,7 @@ Returns may be refused once the conditions or deadline pass. Check as soon as it
 - Don't paste product photos as they are
 - Generalize, like "mail order, clothing, wrong size, considering a return"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review after returning it
 

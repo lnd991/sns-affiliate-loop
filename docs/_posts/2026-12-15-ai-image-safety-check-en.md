@@ -58,7 +58,7 @@ A generated image may look clean while fingers or text are broken, counts do not
 
 ## Keep provenance and records, and review before publishing
 
-C2PA provides "Content Credentials," a technical standard for recording the origin and edits of digital content. On supported services, generated content carries provenance information, but posting to SNS and the like can strip metadata. Record the service name, model, date, prompt, reference assets, edit history and who checked it in a table, and keep the image in a state where you can replace or delete it. On the relationship with copyright, the Agency for Cultural Affairs' "Approach to AI and copyright" and the checklist & guidance are also useful. Rights checks before publishing or delivery follow the safety checklist for making images with AI.
+C2PA provides "Content Credentials," a technical standard for recording the origin and edits of digital content. On supported services, generated content carries provenance information, but posting to SNS and the like can strip metadata. Record the service name, model, date, prompt, reference assets, edit history and who checked it in a table, and keep the image in a state where you can replace or delete it. On the relationship with copyright, the Agency for Cultural Affairs' "Approach to AI and copyright" and the checklist & guidance are also useful. Rights checks before publishing or delivery follow the [safety checklist for making images with AI](/sns-affiliate-loop/en/2026/12/12/ai-image-generation-safety-checklist/).
 
 ## Summary
 

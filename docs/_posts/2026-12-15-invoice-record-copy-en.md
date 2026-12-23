@@ -59,7 +59,7 @@ Even after payment matching is done, don't discard them until the period has pas
 
 The key to finding copies is a file name built around the invoice number. Order the issue date (8 digits), number, addressee, amount and status, like "20261215_INV-0152_Client-A_110000_sent.pdf". So you can spot gaps in numbers, also write the copy location and payment status in a list.
 
-Bind paper copies in number order and paste a list on the cover. For data, split folders like "year/unpaid" and "year/paid", or mark the status in the name. When there are several versions, include "final" or "reissued" in the name. For naming, see the notes on naming work files; for paper storage, see the notes on storing receipts.
+Bind paper copies in number order and paste a list on the cover. For data, split folders like "year/unpaid" and "year/paid", or mark the status in the name. When there are several versions, include "final" or "reissued" in the name. For naming, see the notes on [naming work files](/sns-affiliate-loop/en/2026/12/15/work-file-naming/); for paper storage, see the notes on [storing receipts](/sns-affiliate-loop/en/2026/12/15/receipt-paper-storage/).
 
 Scanned data should be stored in a state where the number, addressee and amount are legible. Under certain requirements you can substitute electromagnetic record storage, but documents exchanged as email attachments or via cloud must in principle be kept as electronic transaction data. Check the details in the [Overview of the Electronic Books Preservation Act](https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/02.htm).
 

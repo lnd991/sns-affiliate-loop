@@ -65,7 +65,7 @@ Finally, the owner of the work reviews the content and publishes after approval.
 - Verify steps through actual work, and hold anything unverifiable
 - Get owner review and version control before publishing
 
-For checking article creation, see also the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for revising, the AI writing revision checklist.
+For checking article creation, see also the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for revising, the [AI writing revision checklist](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 ## References
 

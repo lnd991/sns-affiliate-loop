@@ -69,7 +69,7 @@ A quarterly review is a checkpoint so you don't get swept up in busyness and for
 - Rest
 - A weekly guideline
 - Put it in your schedule
-- For details, see the checklist for gathering family schedules into one calendar with AI
+- For details, see the [checklist for gathering family schedules into one calendar with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-calendar-sharing-checklist/)
 
 ## 7. Talk with your family
 
@@ -105,7 +105,7 @@ A quarterly review is a checkpoint so you don't get swept up in busyness and for
 - Don't include family diagnoses
 - Generalize, like "working from home, side job, learning"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review every month
 
@@ -114,7 +114,7 @@ A quarterly review is a checkpoint so you don't get swept up in busyness and for
 - Health
 - Family
 - Change just one thing
-- For weekly reviews, see also the checklist for doing a weekly review with AI
+- For weekly reviews, see also the [checklist for doing a weekly review with AI](/sns-affiliate-loop/en/2026/12/13/ai-weekly-review-checklist/)
 
 ## Summary
 

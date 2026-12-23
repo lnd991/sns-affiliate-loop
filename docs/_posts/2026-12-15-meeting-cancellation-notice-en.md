@@ -47,7 +47,7 @@ The message goes together with the calendar action. Microsoft explains that in O
 
 ## Check both sides' displays after sending
 
-After sending, check that the target event is gone from the calendar, and that the remainder of a recurring event is as intended. Google Calendar's help notes that after deletion it may take time before it disappears from other people's calendars. Even if the other side's display doesn't change immediately, confirm that the deletion has completed on the organizer side, and add a short note if needed. For how to summarize post-meeting messages, see before sending a meeting follow-up.
+After sending, check that the target event is gone from the calendar, and that the remainder of a recurring event is as intended. Google Calendar's help notes that after deletion it may take time before it disappears from other people's calendars. Even if the other side's display doesn't change immediately, confirm that the deletion has completed on the organizer side, and add a short note if needed. For how to summarize post-meeting messages, see [before sending a meeting follow-up](/sns-affiliate-loop/en/2026/12/15/meeting-followup-send-check/).
 
 ## Where to check by situation
 

@@ -58,13 +58,13 @@ There are roughly three reasons for stopping: the content is hard, you can't fin
 
 Next, cut the rest of the course into units you can finish in one sitting. Instead of the whole video, aim for a chunk with a visible end: a 10-minute segment, one exercise, a summary of one chapter. Rather than a plan to finish everything, decide the next one session.
 
-Go back to earlier chapters only when you feel your foundation is shaky. Otherwise, start just before the section where you stopped, and go back only when an unfamiliar term appears. Match playback speed to the content: normal speed for step-by-step explanations, a bit faster for review. How to use speeds is covered in the article on watching online courses at faster speeds.
+Go back to earlier chapters only when you feel your foundation is shaky. Otherwise, start just before the section where you stopped, and go back only when an unfamiliar term appears. Match playback speed to the content: normal speed for step-by-step explanations, a bit faster for review. How to use speeds is covered in [the article on watching online courses at faster speeds](/sns-affiliate-loop/en/2026/12/13/online-course-playback-speed-checklist/).
 
 ## Put a fixed restart slot on the calendar
 
 "Do it when I have free time" usually means you never do. Decide a day and time, two to three times a week, even 30 minutes, and put it in your schedule. If 60 minutes stalls you, 20–30 minutes lasts longer.
 
-Don't put other errands in the same time slot, and keep the next slot even if you skip one. The article on planning your video-editing learning is also useful for how to plan a week.
+Don't put other errands in the same time slot, and keep the next slot even if you skip one. [The article on planning your video-editing learning](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/) is also useful for how to plan a week.
 
 ## Check the deadline and course requirements
 
@@ -85,7 +85,7 @@ At the end of every session, leave one line for where to start next. If you reco
 - Put a short fixed slot on the calendar, and check deadlines and completion requirements
 - Make day one just 10 minutes, and leave the next start point at the end
 
-Also worth reading: [Restarting exam prep after falling behind — a small way to begin again when studying stops](/sns-affiliate-loop/en/2026/12/15/exam-restart/), Restarting video editing after falling behind — getting your flow back from a one-minute finished piece, [Checking that you finish an online course](/sns-affiliate-loop/en/2026/12/15/learn-course-finish-check/).
+Also worth reading: [Restarting exam prep after falling behind — a small way to begin again when studying stops](/sns-affiliate-loop/en/2026/12/15/exam-restart/), [Restarting video editing after falling behind](/sns-affiliate-loop/en/2026/12/15/video-editing-restart/) — getting your flow back from a one-minute finished piece, [Checking that you finish an online course](/sns-affiliate-loop/en/2026/12/15/learn-course-finish-check/).
 
 ## References
 

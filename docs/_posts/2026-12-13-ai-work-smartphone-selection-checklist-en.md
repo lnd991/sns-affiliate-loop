@@ -62,7 +62,7 @@ For a work smartphone, "can it be used safely for a long time" matters more than
 - Microphone sound
 - Speaker
 - Whether it works for meetings
-- For details, see the checklist for choosing a webcam for working from home with AI
+- For details, see the [checklist for choosing a webcam for working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-office-webcam-selection-checklist/)
 
 ## 6. Check security
 
@@ -72,7 +72,7 @@ For a work smartphone, "can it be used safely for a long time" matters more than
 - Automatic updates
 - App permissions
 - Features for when it is lost
-- For details, see the checklist for deciding how to manage family passwords with AI
+- For details, see the [checklist for deciding how to manage family passwords with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-password-management-checklist/)
 
 ## 7. Compare pricing and contracts
 
@@ -91,7 +91,7 @@ For a work smartphone, "can it be used safely for a long time" matters more than
 - How much help to give with settings
 - Privacy boundaries
 - Do not look through family members' things without permission
-- For details, see the checklist for helping an elderly parent with smartphone settings using AI
+- For details, see the [checklist for helping an elderly parent with smartphone settings using AI](/sns-affiliate-loop/en/2026/12/13/ai-parent-smartphone-support-checklist/)
 
 ## 9. What to ask AI for
 
@@ -109,7 +109,7 @@ For a work smartphone, "can it be used safely for a long time" matters more than
 - Do not paste the full contract
 - Generalize, like "working from home, calls and email, two devices"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review every six months
 
@@ -120,7 +120,7 @@ For a work smartphone, "can it be used safely for a long time" matters more than
 - App permissions
 - Official support desk: [IPA Information Security Consultation Service](https://www.ipa.go.jp/security/anshin/index.html)
 
-As related articles, the desk mat selection checklist and the [checklist for troubleshooting a slow PC at work](/sns-affiliate-loop/en/2026/12/13/ai-work-pc-slowness-troubleshooting-checklist/) are also worth a look.
+As related articles, the [desk mat selection checklist](/sns-affiliate-loop/en/2026/12/13/ai-desk-mat-selection-checklist/) and the [checklist for troubleshooting a slow PC at work](/sns-affiliate-loop/en/2026/12/13/ai-work-pc-slowness-troubleshooting-checklist/) are also worth a look.
 
 ## Summary
 

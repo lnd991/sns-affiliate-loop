@@ -65,7 +65,7 @@ Before sending, check the share link's visibility, viewing permissions, and expi
 - Match answers against primary sources; don't use sources you can't open as a basis
 - Check visibility and how to revoke before sharing
 
-For checking your writing, see also the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for revising drafts, the AI writing revision checklist.
+For checking your writing, see also the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for revising drafts, the [AI writing revision checklist](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 ## References
 

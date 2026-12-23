@@ -78,7 +78,7 @@ Apple advises that if AirPods get wet, you should put them in the charging case,
 - Alcohol rules differ by maker, so follow the manual
 - Keep liquid out of openings and use only after it's completely dry
 
-If you want to care for your desk tools together, see the tips for cleaning a keyboard without breaking it and cleaning and caring for a wrist rest. For choosing a headset, see [Choosing a headset for home work](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/).
+If you want to care for your desk tools together, see [tips for cleaning a keyboard without breaking it](/sns-affiliate-loop/en/2026/12/15/keyboard-cleaning/) and [cleaning and caring for a wrist rest](/sns-affiliate-loop/en/2026/12/15/wrist-rest-cleaning/). For choosing a headset, see [Choosing a headset for home work](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/).
 
 ## References
 

@@ -39,7 +39,7 @@ A travel itinerary is a memo so you don't wonder "what next?" on the day. AI hel
 - Don't include seat or hotel room numbers
 - Share only preferences and a budget range
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Check destinations and bookings
 
@@ -60,7 +60,7 @@ A travel itinerary is a memo so you don't wonder "what next?" on the day. AI hel
 - Insurance card
 - Cash
 - Booking confirmations
-- For the medicine you bring, also refer to the checklist for managing household medicine and the first-aid kit with AI
+- For the medicine you bring, also refer to the [checklist for managing household medicine and the first-aid kit with AI](/sns-affiliate-loop/en/2026/12/13/ai-home-medicine-cabinet-checklist/)
 
 ## 6. Check money and insurance
 
@@ -70,7 +70,7 @@ A travel itinerary is a memo so you don't wonder "what next?" on the day. AI hel
 - Souvenir budget
 - Payment methods
 - Travel insurance
-- For the overall household budget, also refer to the checklist for organizing household budgets and expenses with AI
+- For the overall household budget, also refer to the [checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 
 ## 7. Think about health and safety
 
@@ -85,7 +85,7 @@ A travel itinerary is a memo so you don't wonder "what next?" on the day. AI hel
 
 - Family contact details
 - Whether to bring pets or leave them
-- For pet records, also refer to the checklist for organizing pet health records and vet visit notes with AI
+- For pet records, also refer to the [checklist for organizing pet health records and vet visit notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-pet-health-record-checklist/)
 - Who to contact on days the house is empty
 
 ## 9. Write the itinerary
@@ -105,7 +105,7 @@ A travel itinerary is a memo so you don't wonder "what next?" on the day. AI hel
 - Check the return time
 - Note the costs
 - Organize photos and impressions after the trip
-- For memories, also refer to the checklist for organizing photos with AI
+- For memories, also refer to the [checklist for organizing photos with AI](/sns-affiliate-loop/en/2026/12/13/ai-photo-organizing-checklist/)
 
 ## Summary
 

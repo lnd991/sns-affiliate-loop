@@ -27,7 +27,7 @@ AI can quickly draft video structures and spoken wording. However, it may mix in
 - Don't include customer names, contact details or unreleased materials
 - Replace internal proper nouns if needed
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 3. Build the structure
 
@@ -53,7 +53,7 @@ AI can quickly draft video structures and spoken wording. However, it may mix in
 - Dates
 - Quotations
 - Service and product specifications
-- Compare with the original materials (the checklist for fact-checking AI output)
+- Compare with the original materials ([the checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/))
 
 ## 6. Read it aloud
 
@@ -79,7 +79,7 @@ AI can quickly draft video structures and spoken wording. However, it may mix in
 - The scope of quotations
 - Other companies' logos and screens
 - Permission from performers and shooting locations
-- For details, see the checklist on AI and copyright
+- For details, see the [checklist on AI and copyright](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ## 9. Revise with shooting and editing in mind
 
@@ -96,10 +96,10 @@ AI can quickly draft video structures and spoken wording. However, it may mix in
 - Whether personal information is shown
 - Links and contact details
 - The publication date and a record of corrections
-- If outsourcing, the video production ordering checklist
-- If making presentation materials too, the checklist for creating presentation slides with AI
+- If outsourcing, the [video production ordering checklist](/sns-affiliate-loop/en/2026/12/11/video-production-ordering-checklist/)
+- If making presentation materials too, the [checklist for creating presentation slides with AI](/sns-affiliate-loop/en/2026/12/13/ai-presentation-slides-checklist/)
 
-As related articles, you can also check the checklist for making background music for videos with AI and the checklist for creating social media posts with AI.
+As related articles, you can also check the [checklist for making background music for videos with AI](/sns-affiliate-loop/en/2026/12/13/ai-bgm-generation-checklist/) and the [checklist for creating social media posts with AI](/sns-affiliate-loop/en/2026/12/13/ai-sns-content-checklist/).
 
 ## Summary
 

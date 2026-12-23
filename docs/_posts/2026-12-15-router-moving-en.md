@@ -76,7 +76,7 @@ For your own router, if the model can export its settings, save the file, and no
 
 After the installation, rewire the ONU and router with the power off, then turn them on in order. NTT West says you set up the device connection yourself. First check the speed test and a web meeting over a wired connection, then enable Wi-Fi and connect each device. If you replaced devices, register them again one at a time.
 
-Do not cancel the line at your old home until the new home is activated and the connection is confirmed. If it does not connect, isolate the problem in the order of the wiring, restarting the router, then the PC settings. For choosing a line, see [What to check before applying for a fiber line](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/); for switching, [Paperwork for switching fiber lines](/sns-affiliate-loop/en/2026/12/09/iteration-082-home-office-line-switch/); and for placement, Wi-Fi router placement check.
+Do not cancel the line at your old home until the new home is activated and the connection is confirmed. If it does not connect, isolate the problem in the order of the wiring, restarting the router, then the PC settings. For choosing a line, see [What to check before applying for a fiber line](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/); for switching, [Paperwork for switching fiber lines](/sns-affiliate-loop/en/2026/12/09/iteration-082-home-office-line-switch/); and for placement, [Wi-Fi router placement check](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/).
 
 ## Summary
 
@@ -86,7 +86,7 @@ Do not cancel the line at your old home until the new home is activated and the 
 - Save the router settings and wiring, and check the return of rental equipment
 - Do not cancel the old line until activation and connection are confirmed
 
-Also worth reading: [Fiber line moving procedures: from choosing between transfer and new/cancellation to confirming activation](/sns-affiliate-loop/en/2026/12/15/fiber-line-moving/), and Provider moving procedures: checking provider change, transfer and address move separately.
+Also worth reading: [Fiber line moving procedures: from choosing between transfer and new/cancellation to confirming activation](/sns-affiliate-loop/en/2026/12/15/fiber-line-moving/), and [Provider moving procedures: checking provider change, transfer and address move separately](/sns-affiliate-loop/en/2026/12/15/provider-moving/).
 
 ## References
 

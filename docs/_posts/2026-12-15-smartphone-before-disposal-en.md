@@ -63,7 +63,7 @@ When you are ready, run "Erase all content and settings" and enter the screen lo
 | Municipal collection / small appliances | Check the collection counter and accepted items, and erase it yourself beforehand |
 | Company / business use | Follow the company's procedure and hand it to the administrator |
 
-The Ministry of the Environment's pages on small home appliance recycling include an overview of the system, certified operators and explanations for consumers. Collection counters and accepted items differ by where you live, so check your municipality's guidance. For tablets and laptops, [organizing data before letting go of a tablet](/sns-affiliate-loop/en/2026/12/15/tablet-before-disposal/) and organizing data before letting go of a laptop are also helpful.
+The Ministry of the Environment's pages on small home appliance recycling include an overview of the system, certified operators and explanations for consumers. Collection counters and accepted items differ by where you live, so check your municipality's guidance. For tablets and laptops, [organizing data before letting go of a tablet](/sns-affiliate-loop/en/2026/12/15/tablet-before-disposal/) and [organizing data before letting go of a laptop](/sns-affiliate-loop/en/2026/12/15/laptop-before-disposal/) are also helpful.
 
 ## Summary
 

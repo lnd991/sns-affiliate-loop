@@ -69,7 +69,7 @@ Your seated height is determined by the chair height and how your feet reach. If
 - If your feet dangle, adjust the chair height or a footrest, not just the desk
 - Don't push through heights that cause pain; change the position and see how it goes
 
-Also see checking the height of a laptop stand, [checking the chair seat layout](/sns-affiliate-loop/en/2026/12/15/chair-seat-layout/), and [posture for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
+Also see [checking the height of a laptop stand](/sns-affiliate-loop/en/2026/12/15/laptop-stand-height/), [checking the chair seat layout](/sns-affiliate-loop/en/2026/12/15/chair-seat-layout/), and [posture for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## References
 

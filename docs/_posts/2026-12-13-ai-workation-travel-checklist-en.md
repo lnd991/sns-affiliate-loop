@@ -85,7 +85,7 @@ A workation is a style of working while traveling. AI can help organize your iti
 - Work schedule
 - Meeting times
 - Travel time
-- For how to use it, see also the checklist for making meeting agendas with AI
+- For how to use it, see also the [checklist for making meeting agendas with AI](/sns-affiliate-loop/en/2026/12/13/ai-meeting-agenda-checklist/)
 
 ## 10. Prepare for emergencies
 

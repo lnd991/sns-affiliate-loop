@@ -45,7 +45,7 @@ Rather than copying a summary, leave just one line: whichever of these three app
 - Something you weren't convinced by, or a question
 - Something you want to try next
 
-Trying to write everything won't last. Just add the page number and chapter, and you can return to the book later. If you use AI to organize your notes, Checklist for making reading notes with AI is also useful.
+Trying to write everything won't last. Just add the page number and chapter, and you can return to the book later. If you use AI to organize your notes, [Checklist for making reading notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-reading-notes-checklist/) is also useful.
 
 ## "Use" what you read once
 

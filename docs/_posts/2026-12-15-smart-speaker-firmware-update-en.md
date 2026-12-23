@@ -65,7 +65,7 @@ When updating HomePod manually, Apple advises first updating your iPhone, iPad o
 
 ## What to check after updating
 
-After the update, check the version in the app and try voice responses, music playback, volume and smart home control one at a time. If the sound seems off, reducing speaker noise; for cleaning, see [cleaning a smart speaker](/sns-affiliate-loop/en/2026/12/15/smart-speaker-cleaning/); if you are unsure whether it is Wi-Fi, [the Wi-Fi security check](/sns-affiliate-loop/en/2026/12/15/wifi-security-check/) is helpful. If the problem does not improve, contact official support with the model number and symptoms.
+After the update, check the version in the app and try voice responses, music playback, volume and smart home control one at a time. If the sound seems off, see [reducing speaker noise](/sns-affiliate-loop/en/2026/12/15/speaker-noise-reduction/); for cleaning, see [cleaning a smart speaker](/sns-affiliate-loop/en/2026/12/15/smart-speaker-cleaning/); if you are unsure whether it is Wi-Fi, [the Wi-Fi security check](/sns-affiliate-loop/en/2026/12/15/wifi-security-check/) is helpful. If the problem does not improve, contact official support with the model number and symptoms.
 
 ## Summary
 

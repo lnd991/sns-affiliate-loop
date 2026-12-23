@@ -43,7 +43,7 @@ Creating each invoice from scratch invites missing amounts or addressees. Prepar
 
 ## For sending, keep both the recipient and the record
 
-Sending methods include email, cloud share links, and the send function of accounting software. Whichever you use, put the invoice number in the subject and file name, and record who you sent it to and when. Keep the sent version as the copy, and when you correct one, avoid mixing it with the old version. The overall procedure is organized in the notes on sending invoices and managing copies.
+Sending methods include email, cloud share links, and the send function of accounting software. Whichever you use, put the invoice number in the subject and file name, and record who you sent it to and when. Keep the sent version as the copy, and when you correct one, avoid mixing it with the old version. The overall procedure is organized in [Sending invoices and managing copies](/sns-affiliate-loop/en/2026/12/15/invoice-sending-and-filing/).
 
 ## Store what you received electronically, electronically
 
@@ -75,7 +75,7 @@ An issued invoice is only finished when payment is confirmed. Match the payment 
 - Invoices received electronically should be stored electronically, not printed with the original data deleted
 - Prepare a naming rule and a list, and close the flow from issue to payment matching
 
-Also worth reading: digitizing quotes — sorting out creating, sending and keeping separately
+Also worth reading: [Digitizing quotes — sorting out creating, sending and keeping separately](/sns-affiliate-loop/en/2026/12/15/estimate-digitization/)
 
 ## References
 

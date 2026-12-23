@@ -55,7 +55,7 @@ First, decide what counts as a record. Keeping everything doesn't last, so narro
 
 ## Before the course, save the course page and enrollment copy
 
-Before you sign up, save the course page as a PDF or screenshot. Check that the course name, provider, price, period, completion requirements, and cancellation terms are visible. Pages can change later, or the course can close. Public course listings can also be found on Manapass, run by MEXT. Move the enrollment confirmation email and the payment record into a folder for each course or a dedicated email label. How to read material formats and terms of use is organized in Choosing materials for online courses.
+Before you sign up, save the course page as a PDF or screenshot. Check that the course name, provider, price, period, completion requirements, and cancellation terms are visible. Pages can change later, or the course can close. Public course listings can also be found on Manapass, run by MEXT. Move the enrollment confirmation email and the payment record into a folder for each course or a dedicated email label. How to read material formats and terms of use is organized in [Choosing materials for online courses](/sns-affiliate-loop/en/2026/12/15/online-course-materials/).
 
 ## During the course, keep a one-line study note
 
@@ -82,7 +82,7 @@ Saving alone doesn't guarantee a record still exists. Once every six months, pic
 - Save the certificate and receipt as PDFs the day they arrive, checking names and dates
 - Unify file names and storage locations, and actually open the files once every six months
 
-Also worth reading: Video course records — notes and review that go beyond just watching, Online English lesson records — turning corrected phrases into your next lesson, [E-book records — gathering highlights, notes, and purchase history in one hand](/sns-affiliate-loop/en/2026/12/15/ebook-record/).
+Also worth reading: [Video course records](/sns-affiliate-loop/en/2026/12/15/video-course-record/) — notes and review that go beyond just watching, [Online English lesson records](/sns-affiliate-loop/en/2026/12/15/online-english-record/) — turning corrected phrases into your next lesson, [E-book records — gathering highlights, notes, and purchase history in one hand](/sns-affiliate-loop/en/2026/12/15/ebook-record/).
 
 ## References
 

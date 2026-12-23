@@ -49,7 +49,7 @@ Before deciding "it won't move," check whether your floor and caster combination
 
 If rolling is poor, hair or lint may be tangled in the casters. Sanwa Direct's FAQ also names debris wrapped around as a cause alongside floor compatibility for poor rolling. Their caster care page explains that continuing to move with hair wrapped around makes it tangle on the axle and roll poorly, and that pulling forcefully can shave the caster (that explanation is about suitcase casters, but the point that debris on the axle impedes rolling applies to chairs too).
 
-If your casters are removable, take them off and remove debris between the stem and wheel. Don't twist the stem forcedly; check whether it pulls out straight. How to remove them and check dimensions before replacement is summarized in [Checking before replacing chair casters](/sns-affiliate-loop/en/2026/12/12/chair-caster-wheels-checklist/).
+If your casters are removable, take them off and remove debris between the stem and wheel. Don't twist the stem forcibly; check whether it pulls out straight. How to remove them and check dimensions before replacement is summarized in [Checking before replacing chair casters](/sns-affiliate-loop/en/2026/12/12/chair-caster-wheels-checklist/).
 
 ## Check whether the stopper is engaged
 

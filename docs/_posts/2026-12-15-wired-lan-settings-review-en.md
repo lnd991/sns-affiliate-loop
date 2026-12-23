@@ -62,7 +62,7 @@ If the setting that turns off the adapter to save power is enabled, brief discon
 
 ## Check ports and settings on the router
 
-Connect the PC to the router's LAN port, and the router to the wall line via the WAN port. If there are several LAN ports, simply swapping and comparing gives you a clue. In the admin screen, check items that could affect wired connections: LAN-side DHCP, QoS (priority control), power-saving (eco) mode and so on. For reviewing all settings, [Reviewing router settings](/sns-affiliate-loop/en/2026/12/15/router-settings-review/) is helpful; for the Wi-Fi side, [Reviewing Wi-Fi settings](/sns-affiliate-loop/en/2026/12/15/smartphone-wifi-settings-review/) is helpful.
+Connect the PC to the router's LAN port, and the router to the wall line via the WAN port. If there are several LAN ports, simply swapping and comparing gives you a clue. In the admin screen, check items that could affect wired connections: LAN-side DHCP, QoS (priority control), power-saving (eco) mode and so on. For reviewing all settings, [Reviewing router settings](/sns-affiliate-loop/en/2026/12/15/router-settings-review/) is helpful; for the Wi-Fi side, [Reviewing Wi-Fi settings](/sns-affiliate-loop/en/2026/12/15/wifi-settings-review/) is helpful.
 
 ## Verify so you can revert after changes
 

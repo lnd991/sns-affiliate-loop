@@ -43,7 +43,7 @@ The cause of slowness is not always old hardware; it can be free disk space or s
 - The downloads folder
 - The recycle bin
 - Move things to an external drive
-- For details, see the checklist for organizing work files with AI
+- For details, see the [checklist for organizing work files with AI](/sns-affiliate-loop/en/2026/12/13/ai-file-organization-checklist/)
 
 ## 4. Check for updates
 
@@ -108,7 +108,7 @@ The cause of slowness is not always old hardware; it can be free disk space or s
 - Do not paste screenshots as they are
 - Generalize, like "image editing, an older laptop, little free space"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Try one thing at a time and record it
 

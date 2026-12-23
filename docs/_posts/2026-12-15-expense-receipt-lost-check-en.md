@@ -56,7 +56,7 @@ If it is still not enough, ask the shop or service you paid whether they can rei
 - Back up the payment with a card statement or bankbook, and pair it with a note of the content
 - Ask the payee whether they can reissue, and note the search trail
 
-For the format of a receipt, see Checking receipts, for paper storage, [How to store receipts](/sns-affiliate-loop/en/2026/12/15/receipt-paper-storage/), and for how to think about expenses, [Home office expenses](/sns-affiliate-loop/en/2026/12/09/iteration-070-home-office-expenses/).
+For the format of a receipt, see [Checking receipts](/sns-affiliate-loop/en/2026/12/15/receipt-document-check/), for paper storage, [How to store receipts](/sns-affiliate-loop/en/2026/12/15/receipt-paper-storage/), and for how to think about expenses, [Home office expenses](/sns-affiliate-loop/en/2026/12/09/iteration-070-home-office-expenses/).
 
 ## References
 

@@ -47,7 +47,7 @@ Use these three to split tasks into "delegate," "delegate after a person checks,
 - Transforming: fixing inconsistent notation, formatting into bullet lists, first-pass translation
 - Ideation: listing options and check items
 
-In every case, a person reads the final output before using it. The procedure for automating routine work is gathered in the checklist for automating routine work with AI.
+In every case, a person reads the final output before using it. The procedure for automating routine work is gathered in the [checklist for automating routine work with AI](/sns-affiliate-loop/en/2026/12/13/ai-work-automation-checklist/).
 
 ## Work to delegate after a person checks
 
@@ -56,7 +56,7 @@ In every case, a person reads the final output before using it. The procedure fo
 - Processing that includes personal information: decide first whether customer lists or account details may be entered
 - Organizing key points of contracts, tax and legal matters: have an expert confirm the judgment itself
 
-The Personal Information Protection Commission has issued advisories on the use of generative AI services. Before entering personal information, check the service's terms and whether input is used for training. If you run AI on your own PC, the checklist for using AI locally (offline) is also a useful reference.
+The Personal Information Protection Commission has issued advisories on the use of generative AI services. Before entering personal information, check the service's terms and whether input is used for training. If you run AI on your own PC, the [checklist for using AI locally (offline)](/sns-affiliate-loop/en/2026/12/13/ai-local-ai-privacy-checklist/) is also a useful reference.
 
 ## Work not to delegate
 
@@ -65,7 +65,7 @@ The Personal Information Protection Commission has issued advisories on the use 
 - Entering confidential or personal information: decide in advance what range may be sent
 - Verifying grounds: don't use numbers or facts without a source as-is
 
-Especially when using something like an AI agent that operates files, decide permissions and checkpoints first. For details, see the checklist for delegating work to an AI agent. As guidance for those using AI in business, the Ministry of Economy, Trade and Industry has also published the AI Business Operator Guidelines.
+Especially when using something like an AI agent that operates files, decide permissions and checkpoints first. For details, see the [checklist for delegating work to an AI agent](/sns-affiliate-loop/en/2026/12/13/ai-agent-delegation-checklist/). As guidance for those using AI in business, the Ministry of Economy, Trade and Industry has also published the AI Business Operator Guidelines.
 
 ## Keep a record after delegating
 

@@ -67,7 +67,7 @@ If there is noise while the load is low, a burning smell, or the PC shutting dow
 
 For PC care, see also [Home office PC maintenance](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/); for evaluating a used PC, see [Used PCs and Windows 11](/sns-affiliate-loop/en/2026/12/09/iteration-066-used-pc-windows11/).
 
-Also worth reading: Desktop PC heat measures for summer use — checking placement, airflow, fans and load in order
+Also worth reading: [Desktop PC heat measures for summer use](/sns-affiliate-loop/en/2026/12/15/desktop-pc-summer-heat/) — checking placement, airflow, fans and load in order
 
 ## References
 

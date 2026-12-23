@@ -65,7 +65,7 @@ Slime and mold relate not only to water management but to placement. Panasonic s
 - Replace cleaning agents and filters as the manual for your model says
 - Dry washed parts before reassembly, and review humidity and placement too
 
-If the mist seems weak, see [Checking your desk humidifier](/sns-affiliate-loop/en/2026/12/15/desk-humidifier-no-mist/); for winter humidity and condensation, see the notes on caring for houseplants in winter.
+If the mist seems weak, see [Checking your desk humidifier](/sns-affiliate-loop/en/2026/12/15/desk-humidifier-no-mist/); for winter humidity and condensation, see [houseplant care in winter](/sns-affiliate-loop/en/2026/12/15/plant-winter/) too.
 
 ## References
 

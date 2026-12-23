@@ -34,7 +34,7 @@ AI can point out mistakes and unclear parts in your writing. However, if it rewr
 - Don't include customer names, contact details, or unpublished information
 - Replace company names if needed
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Ask for one viewpoint at a time
 
@@ -52,7 +52,7 @@ AI can point out mistakes and unclear parts in your writing. However, if it rewr
 - Proper nouns
 - Quotations
 - Cross-check against the original material
-- For details, see the checklist for fact-checking AI output
+- For details, see the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## 6. Check the structure
 
@@ -92,7 +92,7 @@ AI can point out mistakes and unclear parts in your writing. However, if it rewr
 - Facts
 - Whether it is rude to the reader
 - Take a fresh look before publishing
-- For writing articles in general, see also the checklist for writing blog articles with AI, and for the basics of proofreading, the [proofreading checklist](/sns-affiliate-loop/en/2026/12/11/proofreading-writing-checklist/)
+- For writing articles in general, see also the [checklist for writing blog articles with AI](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for the basics of proofreading, the [proofreading checklist](/sns-affiliate-loop/en/2026/12/11/proofreading-writing-checklist/)
 
 ## Summary
 

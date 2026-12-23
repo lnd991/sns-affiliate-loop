@@ -48,7 +48,7 @@ Even with the same "disconnect," the way it comes back changes where to suspect.
 
 Microsoft's support advises unplugging the USB cable, waiting a while for the driver to be released, then plugging it back in, and trying another USB port. If you use a hub, check whether it has its own power supply; if that doesn't fix it, remove the hub and connect directly to the PC. Also check the cable for damage and the connector for looseness.
 
-If only some keys don't respond, suspect causes other than connection, such as dirt between the keys. Power off before checking. Detailed steps for drops that happen only through a hub are gathered in what to check when devices drop via a USB hub.
+If only some keys don't respond, suspect causes other than connection, such as dirt between the keys. Power off before checking. Detailed steps for drops that happen only through a hub are gathered in [what to check when devices drop via a USB hub](/sns-affiliate-loop/en/2026/12/15/usb-hub-device-drop/).
 
 ## Review USB power-saving settings
 
@@ -73,7 +73,7 @@ If it isn't fixed, note the following and contact the maker's support:
 - What you did right before the drop (waking from sleep, plugging peripherals, etc.)
 - Results of trying another USB port or another PC
 
-If it drops on another PC too, suspect the keyboard; if only on this PC, suspect the PC or its connection environment. The procedure for when it isn't recognized at all is gathered in the check order for when a keyboard isn't detected. For choosing a keyboard itself, mice and keyboards for remote work is also a useful reference.
+If it drops on another PC too, suspect the keyboard; if only on this PC, suspect the PC or its connection environment. The procedure for when it isn't recognized at all is gathered in the [check order for when a keyboard isn't detected](/sns-affiliate-loop/en/2026/12/15/keyboard-not-detected/). For choosing a keyboard itself, [mice and keyboards for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/) is also a useful reference.
 
 ## Summary
 

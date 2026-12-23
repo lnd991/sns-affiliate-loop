@@ -43,7 +43,7 @@ The most effective is writing the length at the start of the request. A length i
 
 - "One sentence for the conclusion. Then one reason on the next line."
 - "Three bullets, one line each."
-- "Within 200 words. No preamble."
+- "Within 200 characters. No preamble."
 - "As a table, up to three rows."
 
 Numbers rather than "short" make it easier to share how much to cut. There's no guarantee it follows the count exactly, so check at the end yourself.
@@ -57,7 +57,7 @@ Specify the shape along with the length.
 | Conclusion | "One sentence starting with the conclusion. Then one line of grounds." |
 | Steps | "3–5 steps. Start each with a verb." |
 | Comparison | "A table. Rows are three candidates, columns are cost, effort, cautions." |
-| Email text | "Within 150 words. No greeting, ready to send as-is." |
+| Email text | "Within 150 characters. No greeting, ready to send as-is." |
 | Review | "Quote the relevant part of the original, then comment in one line." |
 
 Specifying tables or bullets makes it harder for the AI to repeat the same content in prose.

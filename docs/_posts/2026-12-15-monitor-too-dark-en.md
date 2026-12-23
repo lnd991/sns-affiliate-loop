@@ -67,9 +67,9 @@ If it stays dark no matter what, isolate with another PC or another monitor, and
 - Check the monitor's own menu, preset and input switching
 - Review the cable and power, and if it doesn't improve, isolate with other devices
 
-For the basics of choosing a monitor, see [Pre-purchase monitor check](/sns-affiliate-loop/en/2026/12/11/monitor-checklist/); if it is completely black and shows nothing, the article on when the monitor is not detected is also useful.
+For the basics of choosing a monitor, see [Pre-purchase monitor check](/sns-affiliate-loop/en/2026/12/11/monitor-checklist/); if it is completely black and shows nothing, [the article on when the monitor is not detected](/sns-affiliate-loop/en/2026/12/15/monitor-not-detected/) is also useful.
 
-See also: [When the screen resolution changes on its own](/sns-affiliate-loop/en/2026/12/15/display-resolution-changed/), and When no sound comes from the monitor's built-in speaker.
+See also: [When the screen resolution changes on its own](/sns-affiliate-loop/en/2026/12/15/display-resolution-changed/), and [When no sound comes from the monitor's built-in speaker](/sns-affiliate-loop/en/2026/12/15/monitor-speaker-no-sound/).
 
 ## References
 

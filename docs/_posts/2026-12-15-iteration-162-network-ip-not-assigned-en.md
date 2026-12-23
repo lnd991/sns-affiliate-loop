@@ -71,7 +71,7 @@ On Windows, running `ipconfig /release` followed by `ipconfig /renew` in an admi
 - Try another device or wired connection to separate device side from line side
 - Resets initialize settings, so note them down and do resets last
 
-Also worth reading: [When name resolution fails — starting from DNS](/sns-affiliate-loop/en/2026/12/15/dns-not-resolving/), narrowing down a slow evening connection by comparing wired and Wi-Fi, [Suspecting an IP address conflict — checking whether the same number is duplicated](/sns-affiliate-loop/en/2026/12/15/ip-address-conflict/), [Narrowing down frequent mobile router reconnections](/sns-affiliate-loop/en/2026/12/15/mobile-router-reconnects/)
+Also worth reading: [When name resolution fails — starting from DNS](/sns-affiliate-loop/en/2026/12/15/dns-not-resolving/), [Narrowing down a slow evening connection by comparing wired and Wi-Fi](/sns-affiliate-loop/en/2026/12/15/evening-internet-slow/), [Suspecting an IP address conflict — checking whether the same number is duplicated](/sns-affiliate-loop/en/2026/12/15/ip-address-conflict/), [Narrowing down frequent mobile router reconnections](/sns-affiliate-loop/en/2026/12/15/mobile-router-reconnects/)
 
 ## References
 

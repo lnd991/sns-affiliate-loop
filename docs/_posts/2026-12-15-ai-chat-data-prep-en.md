@@ -39,7 +39,7 @@ Start by writing in one sentence "what I want out of this data." Whether it is a
 
 ## Check the contents before handing it over
 
-Before attaching a file or note, go through the contents from the top. Look for names, addresses, contact details, account or card numbers, customer names, pre-release sales figures. The Personal Information Protection Commission, in its advisory on using generative AI services, calls for attention to how input information is handled. Details of how to remove such data can be checked in the checklist for anonymizing data before handing it to AI. Look not only at the body text but also at file names, authors, comments, revision history, and hidden rows or columns.
+Before attaching a file or note, go through the contents from the top. Look for names, addresses, contact details, account or card numbers, customer names, pre-release sales figures. The Personal Information Protection Commission, in its advisory on using generative AI services, calls for attention to how input information is handled. Details of how to remove such data can be checked in the [checklist for anonymizing data before handing it to AI](/sns-affiliate-loop/en/2026/12/13/ai-data-anonymization-checklist/). Look not only at the body text but also at file names, authors, comments, revision history, and hidden rows or columns.
 
 ## Align the format for readability
 
@@ -47,7 +47,7 @@ Write information with the same meaning in the same way. Unify dates as either "
 
 ## Separate the instruction from the data
 
-Keep requests and materials apart, not mixed. Anthropic's documentation recommends enclosing instructions, context, and input in XML tags. Google's guide for Gemini also says to delimit with either XML-style tags or Markdown headings, consistently. The shared advice also includes putting long materials first and questions or instructions last. Having it quote the relevant part of the material before doing the work makes it less likely to be pulled toward unrelated parts. For how to hand over assumptions, the guide on asking AI to share context is also useful.
+Keep requests and materials apart, not mixed. Anthropic's documentation recommends enclosing instructions, context, and input in XML tags. Google's guide for Gemini also says to delimit with either XML-style tags or Markdown headings, consistently. The shared advice also includes putting long materials first and questions or instructions last. Having it quote the relevant part of the material before doing the work makes it less likely to be pulled toward unrelated parts. For how to hand over assumptions, the [guide on asking AI to share context](/sns-affiliate-loop/en/2026/12/15/iteration-183-ai-share-context/) is also useful.
 
 ## Keep sources and assumptions together
 

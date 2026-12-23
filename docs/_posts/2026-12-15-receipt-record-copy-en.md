@@ -62,7 +62,7 @@ Copies can get lost even when saved. In a monthly list, record one line per tran
 
 ## Open and verify once a month
 
-Having the file is not enough. Once a month, pick a few entries from the list and actually open the images or PDFs: is the text readable, do the amount and date agree? Check that the backup opens the same way. Retention periods vary by filing category and document type, so check the No. 2080 and No. 2070 guidance. When deleting expired items, decide on originals, copies and backups together. A copy you cannot find is worthless, so for what to check when something is lost, see also Checking when an expense receipt is lost.
+Having the file is not enough. Once a month, pick a few entries from the list and actually open the images or PDFs: is the text readable, do the amount and date agree? Check that the backup opens the same way. Retention periods vary by filing category and document type, so check the No. 2080 and No. 2070 guidance. When deleting expired items, decide on originals, copies and backups together. A copy you cannot find is worthless, so for what to check when something is lost, see also [Checking when an expense receipt is lost](/sns-affiliate-loop/en/2026/12/15/expense-receipt-lost-check/).
 
 ## Summary
 

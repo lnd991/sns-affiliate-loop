@@ -71,7 +71,7 @@ Write the reason honestly and briefly. Even if you feel like explaining at lengt
 
 ## When it looks like it could become trouble
 
-If declining led to one-sided loss of contact, or pay was left ambiguous, don't carry it alone. Freelance Troubles 110, run by the Tokyo Bar Association (Second Tokyo Bar Association) under a Ministry of Health, Labour and Welfare commission, is a free consultation desk for freelancers and sole proprietors, and you can consult anonymously. The site also carries harassment examples like being told "I won't give you work if you decline." The Freelance Act took effect on November 1, 2024.
+If declining led to one-sided loss of contact, or pay was left ambiguous, don't carry it alone. Freelance Troubles 110, run by the Second Tokyo Bar Association under a Ministry of Health, Labour and Welfare commission, is a free consultation desk for freelancers and sole proprietors, and you can consult anonymously. The site also carries harassment examples like being told "I won't give you work if you decline." The Freelance Act took effect on November 1, 2024.
 
 The guidelines for self-employed telework also point out that troubles are common when oral contracts leave the fee or deadline unclear, or when a contract is unilaterally cut off, and recommend confirming the contract contents in writing before accepting work.
 

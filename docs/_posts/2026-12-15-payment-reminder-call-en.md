@@ -65,9 +65,9 @@ When the call ends, record the date and time, the other person's name, what was 
 - Convey four facts: amount, invoice date, invoice number, and bank account
 - After the call, record what was agreed and the next confirmation date, and share it by email too
 
-For the steps to issue an invoice, see the invoice checklist; for tidying up invoice handling in general, [Invoice work from home](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/) is also useful.
+For the steps to issue an invoice, see [the invoice checklist](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/); for tidying up invoice handling in general, [Invoice work from home](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/) is also useful.
 
-Also worth reading: What to check before switching accounting software
+Also worth reading: [What to check before switching accounting software](/sns-affiliate-loop/en/2026/12/15/accounting-software-migration/)
 
 ## References
 

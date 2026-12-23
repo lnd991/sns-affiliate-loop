@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=router%20settings%20review&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-A router is sometimes used for years with the settings it had when it was installed. After moves, provider switches, device replacements, adding guest Wi-Fi and the like pile up, the admin screen mixes "settings still needed" with "leftovers from the past". Reviewing is not about changing every setting; it is about recording the current state and checking high-priority items one at a time. For the basics of the admin screen, see the checklist for checking initial settings in the router admin screen; for saving before changes, the pre-backup checklist for router settings; and for points to inspect, the checklist to review before starting a home Wi-Fi security audit. This article contains affiliate advertising (product links).
+A router is sometimes used for years with the settings it had when it was installed. After moves, provider switches, device replacements, adding guest Wi-Fi and the like pile up, the admin screen mixes "settings still needed" with "leftovers from the past". Reviewing is not about changing every setting; it is about recording the current state and checking high-priority items one at a time. For the basics of the admin screen, see [the checklist for checking initial settings in the router admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for saving before changes, [the pre-backup checklist for router settings](/sns-affiliate-loop/en/2026/12/12/router-backup-config-checklist/); and for points to inspect, [the checklist to review before starting a home Wi-Fi security audit](/sns-affiliate-loop/en/2026/12/12/wifi-security-audit-checklist/). This article contains affiliate advertising (product links).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="When reviewing router settings, proceed in the order of record, priority items, Wi-Fi, overall settings, updating the record">
@@ -77,7 +77,7 @@ A good rule is once every six months, plus right after a move, a line change or 
 - Tidy up settings you cannot explain, such as port forwarding and UPnP, and leave the ones you should not touch
 - Change one thing at a time, through to connection checks and updating the record
 
-Also worth reading: [Reviewing DNS settings: items and how to revert when auditing name resolution at home](/sns-affiliate-loop/en/2026/12/15/dns-settings-review/), and Reviewing VPN settings: checking the connection target, authentication, traffic scope and name resolution in order.
+Also worth reading: [Reviewing DNS settings: items and how to revert when auditing name resolution at home](/sns-affiliate-loop/en/2026/12/15/dns-settings-review/), and [Reviewing VPN settings: checking the connection target, authentication, traffic scope and name resolution in order](/sns-affiliate-loop/en/2026/12/15/vpn-settings-review/).
 
 ## References
 

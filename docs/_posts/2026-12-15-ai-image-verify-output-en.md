@@ -74,7 +74,7 @@ Finally, keep a record of how the image was made. C2PA's Content Credentials is 
 - Zoom in and check text, numbers and countable shapes one by one
 - Treat matching the instructions, checking edge oddities and recording provenance as one set
 
-Also worth reading: [Finding mistakes in AI images — checking count, text, light and meaning in order](/sns-affiliate-loop/en/2026/12/15/ai-image-find-errors/), Verifying AI coding output — steps to check "works," "correct" and "safe" separately, [Verifying AI translation output — an evaluation procedure starting from pass criteria and error categories](/sns-affiliate-loop/en/2026/12/15/ai-translation-verify-output/)
+Also worth reading: [Finding mistakes in AI images — checking count, text, light and meaning in order](/sns-affiliate-loop/en/2026/12/15/ai-image-find-errors/), [Verifying AI coding output — steps to check "works," "correct" and "safe" separately](/sns-affiliate-loop/en/2026/12/15/ai-coding-verify-output/), [Verifying AI translation output — an evaluation procedure starting from pass criteria and error categories](/sns-affiliate-loop/en/2026/12/15/ai-translation-verify-output/)
 
 ## References
 

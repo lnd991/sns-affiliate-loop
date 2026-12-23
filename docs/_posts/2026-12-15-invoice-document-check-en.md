@@ -58,11 +58,11 @@ The registration number on an invoice is a 13-digit number following "T". Just l
 
 ## Match amounts against the transaction
 
-Next, line up the quote, purchase order and delivery note with the invoice, and compare amounts and quantities. Check for unit price or quantity mismatches, a duplicated previous month's bill, and gaps in invoice numbers. If you're the one waiting for payment, you'll be sending a payment confirmation later, so aligning the amount now makes matching easier. How to write a payment confirmation is organized in the notes on preparing a payment confirmation message.
+Next, line up the quote, purchase order and delivery note with the invoice, and compare amounts and quantities. Check for unit price or quantity mismatches, a duplicated previous month's bill, and gaps in invoice numbers. If you're the one waiting for payment, you'll be sending a payment confirmation later, so aligning the amount now makes matching easier. How to write a payment confirmation is organized in the notes on [preparing a payment confirmation message](/sns-affiliate-loop/en/2026/12/15/payment-confirmation-email/).
 
 ## Check the copy and storage before issuing
 
-On the issuing side, reread the destination name, registration number, tax-rate split and total before sending. Qualified invoice issuers are obliged to keep copies of invoices delivered. Received invoices must in principle also be kept for 7 years, and in the 6th and 7th years it's said to be enough to keep either the books or the invoices. The storage categories are summarized in the notes on receipt retention periods and organizing. For the basics of invoice entries, see the [article on invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/). Invoices received electronically have separate requirements when kept as data, so don't treat them like paper.
+On the issuing side, reread the destination name, registration number, tax-rate split and total before sending. Qualified invoice issuers are obliged to keep copies of invoices delivered. Received invoices must in principle also be kept for 7 years, and in the 6th and 7th years it's said to be enough to keep either the books or the invoices. The storage categories are summarized in the notes on [receipt retention periods and organizing](/sns-affiliate-loop/en/2026/12/15/receipt-retention-period/). For the basics of invoice entries, see the [article on invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/). Invoices received electronically have separate requirements when kept as data, so don't treat them like paper.
 
 ## Summary
 

@@ -67,7 +67,7 @@ The device display and the carrier's figures do not always match. Google's help 
 
 For isolating slow speeds at night, see [Checking when Wi-Fi is slow at night](/sns-affiliate-loop/en/2026/12/15/wifi-slow-at-night/); when a band is not visible, [Checking when 5GHz is not visible](/sns-affiliate-loop/en/2026/12/15/wifi-5ghz-invisible/); and for the basics of choosing a line, [Home internet line](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/).
 
-See also: [Checking when to renew your internet contract](/sns-affiliate-loop/en/2026/12/15/internet-contract-renewal-check/) — reading the contract documents and your account page in order, and When turning off your phone's Wi-Fi auto-connect — looking at saved networks and settings.
+See also: [Checking when to renew your internet contract](/sns-affiliate-loop/en/2026/12/15/internet-contract-renewal-check/) — reading the contract documents and your account page in order, and [When turning off your phone's Wi-Fi auto-connect](/sns-affiliate-loop/en/2026/12/15/smartphone-wifi-auto-connect-off/) — looking at saved networks and settings.
 
 ## References
 

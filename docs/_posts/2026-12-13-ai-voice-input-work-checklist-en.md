@@ -37,7 +37,7 @@ Voice input is handy for drafting long texts and taking notes when your hands ar
 - Whether it is used for training
 - The retention period
 - How to delete it
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -69,12 +69,12 @@ Voice input is handy for drafting long texts and taking notes when your hands ar
 - Where audio files are stored
 - Where the text is stored and backed up
 - The sharing scope
-- Encrypt the saved files
+- Use [encryption](/sns-affiliate-loop/en/2026/12/12/file-encryption-checklist/) for the saved files
 
 ## 8. When using it for meeting records
 
 - Get the participants' consent to record and transcribe
-- For how to make minutes, see the checklist for using AI minutes at work
+- For how to make minutes, see the [checklist for using AI minutes at work](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/)
 
 ## 9. Know the situations where it is hard to use
 

@@ -59,7 +59,7 @@ Even if you couldn't open it for a week, you don't need to start over from the f
 
 ## Adjust speed and environment to yourself
 
-Use playback speed according to the content. Normal speed for step-by-step explanations, and a little faster for review or the overview of a lecture, lets you secure time comfortably. A guide to speed is collected in the checklist for watching online courses at faster speeds. Keep only your course notes and a drink on the desk, and turn off smartphone notifications, so even short study sessions are less likely to be interrupted.
+Use playback speed according to the content. Normal speed for step-by-step explanations, and a little faster for review or the overview of a lecture, lets you secure time comfortably. A guide to speed is collected in [the checklist for watching online courses at faster speeds](/sns-affiliate-loop/en/2026/12/13/online-course-playback-speed-checklist/). Keep only your course notes and a drink on the desk, and turn off smartphone notifications, so even short study sessions are less likely to be interrupted.
 
 ## Once a month, review whether the course fits
 

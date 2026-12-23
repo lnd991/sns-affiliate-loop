@@ -80,7 +80,7 @@ As a rule, keep the volume modest within a range you can hear, rather than raisi
 - Hum caused by cables or power should be isolated using the steps in the hum article
 - Don't mask it by raising the volume; protect how you listen
 
-Also worth reading: reducing desktop PC noise by classifying the sound and checking load, airflow and placement in order, and reducing microphone noise by isolating ambient sound, electrical noise and settings in order.
+Also worth reading: [Reducing desktop PC noise — classifying the sound and checking load, airflow and placement in order](/sns-affiliate-loop/en/2026/12/15/desktop-pc-noise-reduction/), and [Reducing microphone noise — isolating ambient sound, electrical noise and settings in order](/sns-affiliate-loop/en/2026/12/15/microphone-noise-reduction/).
 
 ## References
 

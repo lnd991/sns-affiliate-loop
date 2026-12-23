@@ -75,7 +75,7 @@ When every device in the house goes offline at once, suspect an outage outside t
 - Is there an outage on the maker's status page?
 - Does the same symptom occur when wired directly to the main unit?
 
-Official help also advises checking the ISP for outages and checking the maker's service status dashboard. During an outage, the basics are not to reset or unlink your account, but to wait for recovery. How to tell whether it's an ISP outage is gathered in checking whether it's a provider outage.
+Official help also advises checking the ISP for outages and checking the maker's service status dashboard. During an outage, the basics are not to reset or unlink your account, but to wait for recovery. How to tell whether it's an ISP outage is gathered in [checking whether it's a provider outage](/sns-affiliate-loop/en/2026/12/15/iteration-161-network-provider-outage/).
 
 ## Summary
 

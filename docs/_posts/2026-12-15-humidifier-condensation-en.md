@@ -39,7 +39,7 @@ Running a humidifier all day at a winter desk can leave the window glass, the de
 
 ## Place the humidifier away from windows and walls
 
-As a condensation measure, Panasonic lists not placing the humidifier near a window. Windows are the coldest part of a room, and mist hitting them condenses easily. Point the outlet not directly at monitors, paper or the desktop, and orient it so mist doesn't collect behind walls or furniture. Circulating air with a fan reduces temperature unevenness. For condensation trails along windows, see the notes on dealing with condensation and mold at a window-side desk.
+As a condensation measure, Panasonic lists not placing the humidifier near a window. Windows are the coldest part of a room, and mist hitting them condenses easily. Point the outlet not directly at monitors, paper or the desktop, and orient it so mist doesn't collect behind walls or furniture. Circulating air with a fan reduces temperature unevenness. For condensation trails along windows, see [condensation and mold at a window-side desk](/sns-affiliate-loop/en/2026/12/15/window-desk-condensation/).
 
 ## Think of humidity as "40–60%" and "below 60%" separately
 

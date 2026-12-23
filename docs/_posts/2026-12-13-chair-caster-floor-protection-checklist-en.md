@@ -52,7 +52,7 @@ Caster scratches come less from the wheels themselves than from trapped dust, ha
 - Buying casters without checking the standard.
 - Moving by rolling quickly across the mat.
 
-As related articles, the pre-replacement check for chair casters and the [checklist for when a chair's gas cylinder sinks](/sns-affiliate-loop/en/2026/12/12/chair-gas-cylinder-checklist/) are also worth a look.
+As related articles, the [pre-replacement check for chair casters](/sns-affiliate-loop/en/2026/12/12/chair-caster-wheels-checklist/) and the [checklist for when a chair's gas cylinder sinks](/sns-affiliate-loop/en/2026/12/12/chair-gas-cylinder-checklist/) are also worth a look.
 
 ## Summary
 

@@ -50,11 +50,11 @@ The ONU's own settings are managed by the carrier.
 
 ## Check the installation location and wiring
 
-Don't place the ONU or home gateway where anyone can unplug cables. Know the path from the fiber drop-in to the devices, and check whether cables are left in unused LAN ports. Don't pull the wiring by force. Lamp colors and blinking meanings differ by model, so check the manual. Wiring and connected devices around your desk are covered in detail in the wired LAN security check article.
+Don't place the ONU or home gateway where anyone can unplug cables. Know the path from the fiber drop-in to the devices, and check whether cables are left in unused LAN ports. Don't pull the wiring by force. Lamp colors and blinking meanings differ by model, so check the manual. Wiring and connected devices around your desk are covered in detail in [the wired LAN security check article](/sns-affiliate-loop/en/2026/12/15/wired-lan-security-check/).
 
 ## Lock down the way into the settings screen
 
-According to NTT West, you open `192.168.1.1` in a browser for the home gateway settings screen, and set a password yourself the first time. Note the password down and store it, using something hard to guess that differs from the Wi-Fi encryption key. The SSID and encryption key are printed on the device label. After changing them, keep them somewhere the family can find. For Wi-Fi, choose WPA2 or WPA3 and use a long password that is hard for others to guess (Ministry of Internal Affairs and Communications). Firmware can be checked on the support page for each model; apply updates when available. For how to check each item, the router security check is also a good reference.
+According to NTT West, you open `192.168.1.1` in a browser for the home gateway settings screen, and set a password yourself the first time. Note the password down and store it, using something hard to guess that differs from the Wi-Fi encryption key. The SSID and encryption key are printed on the device label. After changing them, keep them somewhere the family can find. For Wi-Fi, choose WPA2 or WPA3 and use a long password that is hard for others to guess (Ministry of Internal Affairs and Communications). Firmware can be checked on the support page for each model; apply updates when available. For how to check each item, [the router security check](/sns-affiliate-loop/en/2026/12/15/router-security-check/) is also a good reference.
 
 ## Record connection details and lamps
 
@@ -62,7 +62,7 @@ Your provider connection account and password are on the documents from activati
 
 ## Unused features and tidying up at return time
 
-For paths in from outside, such as remote support or unused port forwarding, keep only those whose purpose you can explain. When moving or canceling, return the rental equipment, and before that initialize the home gateway and tidy up your copies of passwords and connection details. The overall picture of lines, contracts, and cancellation is covered in the fiber line security check article.
+For paths in from outside, such as remote support or unused port forwarding, keep only those whose purpose you can explain. When moving or canceling, return the rental equipment, and before that initialize the home gateway and tidy up your copies of passwords and connection details. The overall picture of lines, contracts, and cancellation is covered in [the fiber line security check article](/sns-affiliate-loop/en/2026/12/15/fiber-line-security-check/).
 
 ## Summary
 

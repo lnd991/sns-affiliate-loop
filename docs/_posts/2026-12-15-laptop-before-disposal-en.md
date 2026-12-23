@@ -50,7 +50,7 @@ Once the data is out, remove the "identity" left on the device. Sign out of emai
 
 ## Choose how to erase the storage
 
-Deleting files or formatting the drive doesn't necessarily make the data unreadable. The PC 3R Promotion Association also explains that deleted data can be restored, and lists methods such as dedicated software, dedicated equipment, and physical destruction. NIST's guidelines describe choosing, according to the media's confidentiality, a method that makes access to the data impossible with realistic effort. If the storage is encrypted, "crypto erase" by destroying the encryption key is also one of the methods NIST covers. Microsoft describes BitLocker as a feature that protects data from loss, theft or improper disposal. For cleaning up other media such as USB drives, see organizing data before letting go of a USB drive as well.
+Deleting files or formatting the drive doesn't necessarily make the data unreadable. The PC 3R Promotion Association also explains that deleted data can be restored, and lists methods such as dedicated software, dedicated equipment, and physical destruction. NIST's guidelines describe choosing, according to the media's confidentiality, a method that makes access to the data impossible with realistic effort. If the storage is encrypted, "crypto erase" by destroying the encryption key is also one of the methods NIST covers. Microsoft describes BitLocker as a feature that protects data from loss, theft or improper disposal. For cleaning up other media such as USB drives, see [organizing data before letting go of a USB drive](/sns-affiliate-loop/en/2026/12/15/usb-memory-before-disposal/) as well.
 
 ## Check items by how you dispose of it
 

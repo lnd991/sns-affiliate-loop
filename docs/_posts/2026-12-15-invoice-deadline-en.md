@@ -56,7 +56,7 @@ Keep deadlines in one table, not in your head. These are the minimum items.
 | Reminder start date | Decide the day to contact after the due date passes | When payment hasn't arrived |
 | Retention period | Invoices about 5 years, statutory books 7 years | Month-end and year-end |
 
-Record the day you sent the invoice, how, to whom, the amount, and the due date on the same row. If sending by email, writing the invoice number and due date in the body makes it easier to find later. Copy management is covered in detail in the notes on sending invoices and managing copies.
+Record the day you sent the invoice, how, to whom, the amount, and the due date on the same row. If sending by email, writing the invoice number and due date in the body makes it easier to find later. Copy management is covered in detail in [Sending invoices and managing copies](/sns-affiliate-loop/en/2026/12/15/invoice-sending-and-filing/).
 
 ## What to do when the due date passes
 

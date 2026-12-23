@@ -54,7 +54,7 @@ Working from a home with family means competing for space and time. AI can help 
 - Distance to the screen
 - Brightness
 - Whether cables get in the way
-- For details, see also the checklist for checking work-from-home accessibility with AI
+- For details, see also the [checklist for checking work-from-home accessibility with AI](/sns-affiliate-loop/en/2026/12/13/ai-accessibility-work-checklist/)
 
 ## 5. Adjust sound and light
 
@@ -63,7 +63,7 @@ Working from a home with family means competing for space and time. AI can help 
 - Window light and screen orientation
 - Partitions and curtains
 - Tell your family when you have meetings
-- For details, see also the checklist for designing focus time for working from home with AI
+- For details, see also the [checklist for designing focus time for working from home with AI](/sns-affiliate-loop/en/2026/12/13/ai-focus-time-design-checklist/)
 
 ## 6. Decide on storage
 
@@ -107,7 +107,7 @@ Working from a home with family means competing for space and time. AI can help 
 - Generalize, like "one-bedroom apartment, two children"
 - Don't include confidential work information
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Try it for a week and review
 

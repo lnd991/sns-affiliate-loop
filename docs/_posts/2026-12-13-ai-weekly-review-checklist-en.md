@@ -89,11 +89,11 @@ Reviewing at the end of the week makes it easier to set next week's priorities. 
 - Save the review note
 - Add tags and dates
 - Read it again at the start of next week
-- Also refer to the checklist for organizing memos and notes with AI
+- Also refer to the [checklist for organizing memos and notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/), [METI AI Operator Guidelines Study Group](https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/index.html))
 
-As a related article, you can also check the checklist for running a project retrospective with AI.
+As a related article, you can also check the [checklist for running a project retrospective with AI](/sns-affiliate-loop/en/2026/12/13/ai-project-retrospective-checklist/).
 
 ## Summary
 

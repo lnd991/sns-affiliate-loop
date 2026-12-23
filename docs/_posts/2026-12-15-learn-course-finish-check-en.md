@@ -69,7 +69,7 @@ Once you reach the final unit, check the requirements for the certificate or com
 - Record where and why you stopped, and adjust the plan on the weekend
 - Finally, check the completion requirements and progress display on the official page
 
-For choosing a course before you start, see the pre-enrollment check for online courses; for restarting a stalled course, [Restarting an online course](/sns-affiliate-loop/en/2026/12/15/online-course-restart/); and for tracking study time, [Recording your study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/).
+For choosing a course before you start, see [the pre-enrollment check for online courses](/sns-affiliate-loop/en/2026/12/15/learn-course-enrollment-check/); for restarting a stalled course, [Restarting an online course](/sns-affiliate-loop/en/2026/12/15/online-course-restart/); and for tracking study time, [Recording your study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/).
 
 ## References
 

@@ -70,7 +70,7 @@ Installing a tray narrows the space under the desktop. OSHA's desk material indi
 
 The full set of inspection items for your work environment is gathered in the [Desk environment checklist for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-067-home-desk-checklist/). If pain persists, do not judge it yourself; consult a medical institution.
 
-Related reading: Cleaning and caring for the keyboard tray — checking dust, rails and height in order, [Making the keyboard tray last longer — inspecting the mount, moving parts and cleaning in order](/sns-affiliate-loop/en/2026/12/15/keyboard-tray-long-life/)
+Related reading: [Cleaning and caring for the keyboard tray — checking dust, rails and height in order](/sns-affiliate-loop/en/2026/12/15/keyboard-tray-cleaning/), [Making the keyboard tray last longer — inspecting the mount, moving parts and cleaning in order](/sns-affiliate-loop/en/2026/12/15/keyboard-tray-long-life/)
 
 ## References
 

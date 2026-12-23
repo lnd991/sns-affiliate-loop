@@ -54,7 +54,7 @@ When free space is low, OS updates, app behavior, and saving become unstable. Be
 - Not checking the original files after moving them to an external drive.
 - Forcing a big update while still short of space.
 
-As related articles, the checklist for cleaning monitor and laptop screens, the [checklist for checking a laptop's battery gauge](/sns-affiliate-loop/en/2026/12/13/laptop-battery-gauge-checklist/), the [checklist for checking a keyboard's JIS or US layout](/sns-affiliate-loop/en/2026/12/13/keyboard-jis-us-layout-checklist/), the [Backup restore drill checklist](/sns-affiliate-loop/en/2026/12/12/backup-restore-drill-checklist/), the checklist for narrowing down screen flicker, and the [checklist for safely removing an external drive](/sns-affiliate-loop/en/2026/12/13/external-drive-safe-removal-checklist/) are also worth a look.
+As related articles, the [checklist for cleaning monitor and laptop screens](/sns-affiliate-loop/en/2026/12/13/screen-cleaning-checklist/), the [checklist for checking a laptop's battery gauge](/sns-affiliate-loop/en/2026/12/13/laptop-battery-gauge-checklist/), the [checklist for checking a keyboard's JIS or US layout](/sns-affiliate-loop/en/2026/12/13/keyboard-jis-us-layout-checklist/), the [Backup restore drill checklist](/sns-affiliate-loop/en/2026/12/12/backup-restore-drill-checklist/), the [checklist for narrowing down screen flicker](/sns-affiliate-loop/en/2026/12/13/screen-flicker-checklist/), and the [checklist for safely removing an external drive](/sns-affiliate-loop/en/2026/12/13/external-drive-safe-removal-checklist/) are also worth a look.
 
 ## Summary
 

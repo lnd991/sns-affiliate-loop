@@ -53,7 +53,7 @@ Waste sorting differs by local government. AI can help organize a sorting chart 
 - Don't include family members' personal information
 - Enter only the waste items
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 5. What to ask AI
 
@@ -91,7 +91,7 @@ Waste sorting differs by local government. AI can help organize a sorting chart 
 - Whether it falls under the Home Appliance Recycling Act
 - Where small appliances are collected
 - Pickup dates and times
-- For details, see the checklist for organizing moving procedures with AI
+- For details, see the [checklist for organizing moving procedures with AI](/sns-affiliate-loop/en/2026/12/13/ai-moving-checklist/)
 
 ## 9. Moving and decluttering
 
@@ -99,7 +99,7 @@ Waste sorting differs by local government. AI can help organize a sorting chart 
 - The rules at the new home
 - Put out oversized items first
 - Consult the local government about belongings of the deceased or large clean-outs
-- For details, see the checklist for planning the cleanup of a parent's home with AI
+- For details, see the [checklist for planning the cleanup of a parent's home with AI](/sns-affiliate-loop/en/2026/12/13/ai-parent-home-decluttering-checklist/)
 
 ## 10. Share with family and review
 

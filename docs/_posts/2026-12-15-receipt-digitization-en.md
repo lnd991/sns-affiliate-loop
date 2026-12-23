@@ -66,7 +66,7 @@ Receipts should correspond to your bookkeeping records, not stand alone. If you 
 | Correspondence with the books | Can you link journal entries and file names? |
 | Backup | Do you have a copy somewhere else too? |
 
-The retention period varies by document type and filing category, so check Receipt retention period and don't delete them early. For what counts as an expense, [Home office expenses](/sns-affiliate-loop/en/2026/12/09/iteration-070-home-office-expenses/) is useful.
+The retention period varies by document type and filing category, so check [Receipt retention period](/sns-affiliate-loop/en/2026/12/15/receipt-retention-period/) and don't delete them early. For what counts as an expense, [Home office expenses](/sns-affiliate-loop/en/2026/12/09/iteration-070-home-office-expenses/) is useful.
 
 ## Summary
 
@@ -75,7 +75,7 @@ The retention period varies by document type and filing category, so check Recei
 - Unify file names and shallow folders, and match them to your books
 - Check the retention period and backups
 
-Also worth reading: [Digitizing contracts — separating electronic contracts, scanner storage, and electronic transaction storage](/sns-affiliate-loop/en/2026/12/15/contract-digitization/), Withholding tax digitization — organizing electronic submission of year-end adjustment, statutory records, and withholding slips.
+Also worth reading: [Digitizing contracts — separating electronic contracts, scanner storage, and electronic transaction storage](/sns-affiliate-loop/en/2026/12/15/contract-digitization/), [Withholding tax digitization](/sns-affiliate-loop/en/2026/12/15/withholding-digitization/) — organizing electronic submission of year-end adjustment, statutory records, and withholding slips.
 
 ## References
 

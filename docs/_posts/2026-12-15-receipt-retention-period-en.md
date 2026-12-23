@@ -69,7 +69,7 @@ Once a month, not just at filing season, review the file you added documents to.
 
 Related articles: the [side job expense record checklist](/sns-affiliate-loop/en/2026/12/13/side-job-expense-record-checklist/) and the [tax filing preparation checklist](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/) may also help.
 
-Also worth reading: Storing and managing paper business cards — checking right after receiving and in periodic clean-ups
+Also worth reading: [Storing and managing paper business cards — checking right after receiving and in periodic clean-ups](/sns-affiliate-loop/en/2026/12/15/paper-business-card-management/)
 
 ## References
 

@@ -65,7 +65,7 @@ When you finish, turn Wi-Fi off and delete the network. If auto-connect stays on
 - Check HTTPS and the domain name, and avoid important input on public Wi-Fi
 - Disconnect and delete the network when done
 
-For secure settings at home, see [Home Wi-Fi security](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/); for connecting from outside, when a VPN will not connect is a useful reference; and for the whole home office setup, [Home office network](/sns-affiliate-loop/en/2026/12/09/iteration-139-home-office-network/).
+For secure settings at home, see [Home Wi-Fi security](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/); for connecting from outside, [when a VPN will not connect](/sns-affiliate-loop/en/2026/12/15/vpn-connection-fails/) is a useful reference; and for the whole home office setup, [Home office network](/sns-affiliate-loop/en/2026/12/09/iteration-139-home-office-network/).
 
 ## References
 

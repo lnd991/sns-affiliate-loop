@@ -81,7 +81,7 @@ AI is a gateway to research, but a library helps you verify the books and materi
 - Pages
 - Library
 - Date searched
-- For details, see the checklist for taking reading notes with AI
+- For details, see the [checklist for taking reading notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-reading-notes-checklist/)
 
 ## 8. Check services you can use at home
 
@@ -109,7 +109,7 @@ AI is a gateway to research, but a library helps you verify the books and materi
 - Don't include information about people who borrowed things
 - Generalize, like "local history, Showa era, municipal library"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Final review
 
@@ -118,7 +118,7 @@ AI is a gateway to research, but a library helps you verify the books and materi
 - Gaps in the records
 - Return deadlines
 - What to research next
-- For public statistics, see also the checklist for finding official statistics with AI
+- For public statistics, see also the [checklist for finding official statistics with AI](/sns-affiliate-loop/en/2026/12/13/ai-public-statistics-research-checklist/)
 
 ## Summary
 

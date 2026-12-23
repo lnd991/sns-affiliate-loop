@@ -70,7 +70,7 @@ How to handle the number on a reissue is partly decided by agreement with the bu
 - Assigning a new number: a sub-number (such as -1) is fine, but keep the relationship to the old number in the ledger
 - Avoiding double counting: do not erase the original number; show it struck through or with a note
 
-If you change the number without recording it in the ledger, you can no longer reconcile the difference later. For related practice, see also managing invoice numbers as a freelancer.
+If you change the number without recording it in the ledger, you can no longer reconcile the difference later. For related practice, see also [managing invoice numbers as a freelancer](/sns-affiliate-loop/en/2026/12/12/freelance-invoice-numbering-checklist/).
 
 ## Label the reissue and keep a record
 
@@ -82,7 +82,7 @@ In the ledger, record the reissue date, requester, reason, old number, new numbe
 
 Even when you turn a paper invoice into a PDF and send it as an email attachment, it counts as an electronic transaction and the record-keeping requirements of the Electronic Bookkeeping Act apply. The National Tax Agency's guidance states that data from electronic transactions must be kept by the person obliged to keep it, under certain requirements. Do not delete the sending email either; keep it together with the invoice data.
 
-The items required on an invoice are the six the National Tax Agency specifies (addressee, seller's name and registration number, transaction date, transaction content, consideration per tax rate, tax amount per tax rate), and do not include a seal. A seller must issue an invoice when requested by a taxable buyer, and is also required to keep a copy of what was issued. The recipient also needs to keep it for the input tax credit (not required if using the simplified system or a special exception). Retention periods are summarized in the checklist for retaining books, invoices and receipts.
+The items required on an invoice are the six the National Tax Agency specifies (addressee, seller's name and registration number, transaction date, transaction content, consideration per tax rate, tax amount per tax rate), and do not include a seal. A seller must issue an invoice when requested by a taxable buyer, and is also required to keep a copy of what was issued. The recipient also needs to keep it for the input tax credit (not required if using the simplified system or a special exception). Retention periods are summarized in the [checklist for retaining books, invoices and receipts](/sns-affiliate-loop/en/2026/12/13/business-document-retention-checklist/).
 
 ## Summary
 

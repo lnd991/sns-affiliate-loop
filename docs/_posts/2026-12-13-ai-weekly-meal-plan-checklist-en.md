@@ -38,7 +38,7 @@ Thinking up meals every day is quietly hard work. AI helps with a week of ideas 
 - Generalize allergies, like "one person with an egg allergy"
 - Don't include detailed shopping amounts
 - Check that your data isn't used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Make a week of meals
 
@@ -56,7 +56,7 @@ Thinking up meals every day is quietly hard work. AI helps with a week of ideas 
 - Align the quantities
 - Split it into early and late in the week
 - Arrange by how long things keep
-- For the household budget impact, also refer to the checklist for organizing household budgets and expenses with AI
+- For the household budget impact, also refer to the [checklist for organizing household budgets and expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-household-budget-checklist/)
 
 ## 6. Use leftovers in the fridge
 
@@ -89,7 +89,7 @@ Thinking up meals every day is quietly hard work. AI helps with a week of ideas 
 - The family's reactions
 - Time spent
 - Leftover ingredients
-- For notes, also refer to the checklist for organizing notes with AI
+- For notes, also refer to the [checklist for organizing notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-notes-organization-checklist/)
 
 ## 10. Review
 
