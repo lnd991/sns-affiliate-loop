@@ -33,7 +33,7 @@ Kullanmaya başlamadan önce aşağıdaki maddeleri kontrol edin.
 
 Kullanmaya başladıktan sonra kullanılacak cihaza bağlanabildiğini ve şarj yöntemini kontrol edin. Kullanımı zorlaşıyorsa konumu veya tutuş şeklini ayarlayın. Düğmeler zor basılıyorsa dizilimi yeniden kontrol edin.
 
-İlgili yazı olarak [kablosuz presenter kullanmadan önce kontrol — uyumlu OS, bağlantı yöntemi, düğmeler, batarya ve fiyat](/sns-affiliate-loop/tr/2026/12/12/wireless-presenter-checklist/) yazısını birlikte inceleyebilirsiniz.
+İlgili yazı olarak kablosuz presenter kullanmadan önce kontrol — uyumlu OS, bağlantı yöntemi, düğmeler, batarya ve fiyat yazısını birlikte inceleyebilirsiniz.
 
 ## Özet
 

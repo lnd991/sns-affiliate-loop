@@ -32,7 +32,7 @@ Yan iş dahil evden çalışırken iş verileri birikme eğilimindedir. Bu veril
 - **Veri ve iş tasarımı**: Verilerinizden en iyi şekilde yararlanmak için veri yönetimini iş tasarımıyla (bkz. [evden çalışmada verimlilik ve kalite](/sns-affiliate-loop/tr/2026/12/09/iteration-123-home-office-productivity/)) bütünleştirin.
 - **Ortam ve veri**: Veri işlemlerinin verimliliğini artırmak için ev çalışma ortamınızı (bkz. [evde çalışma ortamının bütünsel tasarımı](/sns-affiliate-loop/tr/2026/12/09/iteration-122-home-office-environment/)) veri yönetimiyle bütünleştirin.
 
-İlgili makaleler olarak [Evden çalışmada kalite yönetimi — teslimatları koruyan standartlar ve kontroller](/sns-affiliate-loop/tr/2026/12/09/iteration-125-home-office-quality/), [odak zamanını korumak için bildirimleri düzenleme](/sns-affiliate-loop/tr/2026/12/12/focus-notifications/) yazılarına da göz atabilirsiniz.
+İlgili makaleler olarak [Evden çalışmada kalite yönetimi — teslimatları koruyan standartlar ve kontroller](/sns-affiliate-loop/tr/2026/12/09/iteration-125-home-office-quality/), odak zamanını korumak için bildirimleri düzenleme yazılarına da göz atabilirsiniz.
 
 ## Özet
 

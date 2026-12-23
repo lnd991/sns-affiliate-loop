@@ -38,7 +38,7 @@ Aldıktan sonra, ezberlemek istediğiniz kapsama göre kullanabildiğinizi ve sa
 - Aldıktan sonra ezberlenecek kapsama göre kullanabildiğinizi ve saklama yerine sığdığını kontrol edin
 - Kullanımı zorsa kullanım ve saklama şeklinizi gözden geçirin
 
-Birlikte okunabilecekler: [Sınav günü yanınıza alacaklarınız ve akışın kontrolü — sınav kılavuzuna göre bir gün önceden hazırlama](/sns-affiliate-loop/tr/2026/12/15/learn-qualification-exam-day/)
+Birlikte okunabilecekler: Sınav günü yanınıza alacaklarınız ve akışın kontrolü — sınav kılavuzuna göre bir gün önceden hazırlama
 
 ## Kaynaklar
 

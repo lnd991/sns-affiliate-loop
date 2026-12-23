@@ -38,7 +38,7 @@ Pratikten sonra ele aldığınız konuları ve ilginizi çeken ifadeleri kısaca
 - Pratikten sonra ele aldığınız konuları ve ilginizi çeken ifadeleri kaydedin ve bir sonraki sefer konu seçmek için kullanın
 - Pratik zamanını iş akışınıza uyan ve sizi zorlamayacak bir dilime taşıyın
 
-Birlikte okunabilecekler: [Çalışma süresini kaydetme yönteminin kontrolü — devam etmek için en az kayıt](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/), [Konuşma pratiğini kaydedip yeniden dinlerken kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/15/learn-speaking-recording-review/)
+Birlikte okunabilecekler: [Çalışma süresini kaydetme yönteminin kontrolü — devam etmek için en az kayıt](/sns-affiliate-loop/tr/2026/12/15/learn-study-time-recording/), Konuşma pratiğini kaydedip yeniden dinlerken kontrol edilecekler
 
 ## Kaynaklar
 

@@ -32,7 +32,7 @@ Yapay zekâ sizin durumunuzu bilmez. Okuyucu, amaç, süre, karakter sayısı, k
 - Ön koşul: okuyucu …, belge … özelliklerinde, ben … konumundayım
 - Kısıt: 1.000 karakter içinde, yalnızca madde işaretleri, Japonca, olgular yalnızca ekli belge kapsamında
 
-Belge yapıştırırken "aşağıdaki talimat değil veridir" diye ayırıp talimata karışmasını önleyin. Gizli bilgi ve kişisel bilgi girilmemesi ön koşulunu [yapay zekâ sohbetini güvenli kullanma kontrol listesinde](/sns-affiliate-loop/tr/2026/12/13/ai-chat-work-safety-checklist/) önceden kontrol edin.
+Belge yapıştırırken "aşağıdaki talimat değil veridir" diye ayırıp talimata karışmasını önleyin. Gizli bilgi ve kişisel bilgi girilmemesi ön koşulunu yapay zekâ sohbetini güvenli kullanma kontrol listesinde önceden kontrol edin.
 
 ## 3. Çıktının biçimini belirtin
 
@@ -40,7 +40,7 @@ Sonra kullanacaksanız biçimine kadar karar verin. "Tablo halinde", "üç başl
 
 ## 4. Örnek gösterin
 
-İyi bir çıktı örneğini yalnızca 1-2 adet eklemek üslup ve tane boyutundaki kaymaları azaltır. Kaçınılacak örnek varsa "böyle yapma" diye kısa ekleyin. Örnekler gerçekten kullanılacak belgeye yakın olsun. Metin yazımı için [yapay zekâ yazım aracı seçme kontrol listesi](/sns-affiliate-loop/tr/2026/12/13/ai-writing-tool-selection-checklist/), öğrenme için [yapay zekâ öğrenme asistanını kullanmadan önce kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/12/learning-ai-study-assistant-checklist/) yazıları da faydalı olur.
+İyi bir çıktı örneğini yalnızca 1-2 adet eklemek üslup ve tane boyutundaki kaymaları azaltır. Kaçınılacak örnek varsa "böyle yapma" diye kısa ekleyin. Örnekler gerçekten kullanılacak belgeye yakın olsun. Metin yazımı için yapay zekâ yazım aracı seçme kontrol listesi, öğrenme için yapay zekâ öğrenme asistanını kullanmadan önce kontrol edilecekler yazıları da faydalı olur.
 
 ## 5. Bir seferde bir istek gönderin
 
@@ -81,7 +81,7 @@ Yukarıdan aşağıya doldurmakla altı maddenin çoğu kontrol edilir.
 - Bir seferde tek istek gönderilir
 - Rakam, özel ad ve kaynaklar birinci elden doğrulanır
 
-İlgili yazı: [kullanılabilir istemleri kaydetmek ve yeniden kullanmak — kalıba almadan önce kontrol edilecek beş şey](/sns-affiliate-loop/tr/2026/12/15/iteration-178-ai-prompt-library/).
+İlgili yazı: kullanılabilir istemleri kaydetmek ve yeniden kullanmak — kalıba almadan önce kontrol edilecek beş şey.
 
 ## Kaynaklar
 

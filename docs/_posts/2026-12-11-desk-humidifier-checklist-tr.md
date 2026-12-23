@@ -38,7 +38,7 @@ Kurduktan sonra yerleştirilen alanın çevresinde su damlaları oluşmadığın
 - Kurduktan sonra yerleştirilen alanın çevresinde su damlaları oluşmadığını kontrol edin
 - Bakım sıklığı çalışmanıza uymuyorsa yerleşimi ve kullanım biçimini yeniden gözden geçirin
 
-İlgili yazı: [Masa üstündeki belgeleri yerleştirme düzeni — nereye konulacağına, hangi sırayla çıkarılacağına ve neyin saklanacağına karar verme](/sns-affiliate-loop/tr/2026/12/15/desk-paperwork-tray/)
+İlgili yazı: Masa üstündeki belgeleri yerleştirme düzeni — nereye konulacağına, hangi sırayla çıkarılacağına ve neyin saklanacağına karar verme
 
 ## Kaynaklar
 

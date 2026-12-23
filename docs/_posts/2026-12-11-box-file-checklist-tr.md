@@ -38,7 +38,7 @@ Monte ettikten sonra tabanın havada durup durmadığını ve belgeler konulduğ
 - Kurulumdan sonra tabanın havada durup durmadığını ve yanların çok fazla şişip şişmediğini kontrol edin
 - Şişiyorsa içine koyduğunuz miktarı azaltın veya bir kutu daha ekleyip belgeleri bölün
 
-İlgili yazı: [İş dosyalarını adlandırma ve saklama yeri kontrolü — sonradan bulunabilecek adlarda toplama](/sns-affiliate-loop/tr/2026/12/15/work-file-naming/)
+İlgili yazı: İş dosyalarını adlandırma ve saklama yeri kontrolü — sonradan bulunabilecek adlarda toplama
 
 ## Kaynaklar
 

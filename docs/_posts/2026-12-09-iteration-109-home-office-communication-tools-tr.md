@@ -48,7 +48,7 @@ Evden çalışırken iletişim, toplantı, dosya paylaşımı ve ilerleme yönet
 
 Toplantıların nasıl yürütüleceği için [online toplantı makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-107-home-office-communication/), ses ortamı için [kulaklık makalesine](/sns-affiliate-loop/tr/2026/12/09/iteration-098-home-office-headset/) bakabilirsiniz.
 
-İlgili makale olarak, [Evden çalışma için uzaktan çalışma araçları — amaca göre seçim ve kalıcılık](/sns-affiliate-loop/tr/2026/12/09/iteration-129-home-office-tool/), [evden çalışmada odaklanma için BGM ve beyaz gürültü seçimi](/sns-affiliate-loop/tr/2026/12/12/focus-bgm-white-noise/) yazılarına da göz atabilirsiniz.
+İlgili makale olarak, [Evden çalışma için uzaktan çalışma araçları — amaca göre seçim ve kalıcılık](/sns-affiliate-loop/tr/2026/12/09/iteration-129-home-office-tool/), evden çalışmada odaklanma için BGM ve beyaz gürültü seçimi yazılarına da göz atabilirsiniz.
 
 ## Özet
 

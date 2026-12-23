@@ -38,7 +38,7 @@ Kurmadan önce aşağıdaki maddeleri kontrol edin.
 - Toplanan alanları yanıt için gerekli kapsamda tutun ve gönderilen bilginin saklama kapsamını belirleyin
 - Yanıt için hedef süre işe uygun değilse yanıt sürecini ayarlayın
 
-Birlikte okunabilecekler: [E-posta imzasını hazırlama ve kontrolü — göndermeden önce yazılacak alanları ve görünümü kontrol etme](/sns-affiliate-loop/tr/2026/12/15/email-signature-setup/), [Vergi ödeme yöntemlerinin kontrolü — ödeme yöntemine göre hazırlığı resmî bilgilerden görme](/sns-affiliate-loop/tr/2026/12/15/tax-payment-method-check/)
+Birlikte okunabilecekler: E-posta imzasını hazırlama ve kontrolü — göndermeden önce yazılacak alanları ve görünümü kontrol etme, Vergi ödeme yöntemlerinin kontrolü — ödeme yöntemine göre hazırlığı resmî bilgilerden görme
 
 ## Kaynaklar
 

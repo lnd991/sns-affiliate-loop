@@ -46,7 +46,7 @@ Talebinize amacı, teslim edilecekleri, ihtiyaçları, yaklaşık teslim tarihin
 - Talebinizde koşulları kısaca belirtin ve göstergenin gerçek koşullarla çelişmediğini kontrol edin
 - İş sürerken her aşamada kontrol edin ve ek iş talep etmeden önce maliyet ile teslim tarihi üzerindeki etkisini doğrulayın
 
-Birlikte okunabilecekler: [Teslim tarihi gecikecek gibi olduğunda iletişim — erken haber verip seçenekler sunma adımları](/sns-affiliate-loop/tr/2026/12/15/iteration-176-business-delay-contact/), [KDV faturalandırırken gösterim — vergi oranına göre ayrım ve yuvarlama düzenlemesi](/sns-affiliate-loop/tr/2026/12/15/iteration-174-business-consumption-tax-billing/), [İşi reddederken nasıl anlatılır — sonuç, gerekçe, alternatif ve teşekkür sırasıyla yazmak](/sns-affiliate-loop/tr/2026/12/15/iteration-170-business-decline-work/)
+Birlikte okunabilecekler: Teslim tarihi gecikecek gibi olduğunda iletişim — erken haber verip seçenekler sunma adımları, KDV faturalandırırken gösterim — vergi oranına göre ayrım ve yuvarlama düzenlemesi, İşi reddederken nasıl anlatılır — sonuç, gerekçe, alternatif ve teşekkür sırasıyla yazmak
 
 ## Kaynaklar
 

@@ -47,7 +47,7 @@ Yayından önce iletişim bilgilerini, bozuk bağlantıları, görüntüleme sor
 - İşletme bilgileri ve satış koşullarının doğruluğunu ve etiketleme gerekliliklerini kontrol edin
 - Kişisel bilgi toplamayı ve gizlilik politikasını, bakımı, hak bildirimleri ve kullanım haklarını kontrol edin
 
-Ayrıca okumanızı öneririz: [Sözleşme yenilemesinden önce kontrol edilecek şey — koşulların ve iletişim yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/15/contract-renewal-check/), [Ödeme onayı duyuru metnini hazırlarken kontrol edilecekler](/sns-affiliate-loop/tr/2026/12/15/payment-confirmation-email/)
+Ayrıca okumanızı öneririz: [Sözleşme yenilemesinden önce kontrol edilecek şey — koşulların ve iletişim yönteminin kontrolü](/sns-affiliate-loop/tr/2026/12/15/contract-renewal-check/), Ödeme onayı duyuru metnini hazırlarken kontrol edilecekler
 
 ## Kaynaklar
 

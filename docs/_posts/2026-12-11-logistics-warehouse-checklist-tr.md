@@ -32,7 +32,7 @@ Kullanmadan önce aşağıdaki maddeleri kontrol edin.
 
 Kullanım başladıktan sonra giriş ve çıkış akışının sipariş akışına uyduğunu kontrol edin. Depolanacak ürünlerin türü veya miktarı değişirse kullanımdan önce koşulları doğrulayın. Teslimat bilgilerini yalnızca iş operasyonları için gerekli olduğu ölçüde işleyin ve artık ihtiyaç duyulmayan bilgilerin nasıl işlendiğini gözden geçirin.
 
-İlgili yazılar: [Elektronik sözleşme kullanım öncesi kontrol — sözleşme işlerinin yürütülmesi ve kontrol maddeleri](/sns-affiliate-loop/tr/2026/12/11/electronic-contract-checklist/), [Kiralık alan kullanım öncesi kontrol — küçük toplantılar için yer seçimi](/sns-affiliate-loop/tr/2026/12/11/rental-space-checklist/), [Web toplantılarının kayıt, ses kaydı ve deşifresinin saklanması ve silinmesi](/sns-affiliate-loop/tr/2026/12/12/meeting-recording-retention-and-deletion/)
+İlgili yazılar: [Elektronik sözleşme kullanım öncesi kontrol — sözleşme işlerinin yürütülmesi ve kontrol maddeleri](/sns-affiliate-loop/tr/2026/12/11/electronic-contract-checklist/), [Kiralık alan kullanım öncesi kontrol — küçük toplantılar için yer seçimi](/sns-affiliate-loop/tr/2026/12/11/rental-space-checklist/), Web toplantılarının kayıt, ses kaydı ve deşifresinin saklanması ve silinmesi
 
 ## Özet
 
