@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Trước khi chọn hộp đựng danh thiếp, điều quan trọng là xác nhận trước danh thiếp sẽ đựng và nơi bảo quản. Về việc đặt in danh thiếp, có thể tham khảo [quy trình đặt in danh thiếp cho công việc](/sns-affiliate-loop/vi/2026/12/11/business-card-ordering-checklist/), về bảo quản hồ sơ có thể xem bài kiểm tra trước khi mua hộp đựng tài liệu.
+Trước khi chọn hộp đựng danh thiếp, điều quan trọng là xác nhận trước danh thiếp sẽ đựng và nơi bảo quản. Về việc đặt in danh thiếp, có thể tham khảo [quy trình đặt in danh thiếp cho công việc](/sns-affiliate-loop/vi/2026/12/11/business-card-ordering-checklist/), về bảo quản hồ sơ có thể xem [bài kiểm tra trước khi mua hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

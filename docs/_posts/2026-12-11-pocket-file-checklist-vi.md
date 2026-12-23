@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Túi hồ sơ nhiều ngăn là dụng cụ giúp lấy ngay ra tờ tài liệu cần thiết bằng cách cho mỗi ngăn một tờ. Trước khi mua, nếu xác nhận số ngăn có đủ so với số tài liệu muốn phân loại không và tài liệu được lấy ra theo hướng nào thì sẽ không băn khoăn khi bắt đầu dùng. Cách đóng tài liệu lại với nhau có thể tham khảo bài kiểm tra trước khi mua sổ trong suốt, cách chia từng tờ mang theo trong bài kiểm tra trước khi mua túi trong.
+Túi hồ sơ nhiều ngăn là dụng cụ giúp lấy ngay ra tờ tài liệu cần thiết bằng cách cho mỗi ngăn một tờ. Trước khi mua, nếu xác nhận số ngăn có đủ so với số tài liệu muốn phân loại không và tài liệu được lấy ra theo hướng nào thì sẽ không băn khoăn khi bắt đầu dùng. Cách đóng tài liệu lại với nhau có thể tham khảo [bài kiểm tra trước khi mua sổ trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-book-checklist/), cách chia từng tờ mang theo trong [bài kiểm tra trước khi mua túi trong](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/).
 
 ## Các mục cần kiểm tra trước khi mua
 

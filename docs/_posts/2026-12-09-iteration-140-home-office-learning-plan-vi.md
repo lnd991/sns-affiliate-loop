@@ -21,7 +21,7 @@ Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 - **Đặt mục tiêu**: Quyết định cụ thể muốn học gì, muốn đạt được khi nào.
 - **Sắp xếp ưu tiên**: Học trước những kỹ năng gắn trực tiếp với công việc tại nhà.
-- **Phân bổ thời gian**: Đảm bảo thời gian học mỗi tuần và lập kế hoạch không quá sức (xem thêm bài về quản lý thời gian khi làm việc tại nhà).
+- **Phân bổ thời gian**: Đảm bảo thời gian học mỗi tuần và lập kế hoạch không quá sức (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Cách nâng cao kỹ năng
 
@@ -31,9 +31,9 @@ Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 ## Chuẩn bị môi trường học tập
 
-- **Nơi có thể tập trung**: Đảm bảo không gian riêng cho việc học và tạo môi trường dễ tập trung (xem thêm bài về thiết kế tổng thể môi trường làm việc tại nhà).
+- **Nơi có thể tập trung**: Đảm bảo không gian riêng cho việc học và tạo môi trường dễ tập trung (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)).
 - **Thiết bị và công cụ**: Chuẩn bị thiết bị và phần mềm cần cho học tập (xem thêm bài về [chọn và chăm sóc thiết bị làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-138-home-office-device-maintenance/)).
-- **Ghi chép và nhìn lại**: Ghi chép, sắp xếp nội dung học để sau này xem lại (xem thêm bài về quản lý thông tin và tri thức khi làm việc tại nhà, bài về quản lý dữ liệu khi làm việc tại nhà).
+- **Ghi chép và nhìn lại**: Ghi chép, sắp xếp nội dung học để sau này xem lại (xem thêm bài [Quản lý thông tin và tri thức khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-121-home-office-knowledge/), bài [Quản lý dữ liệu khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-126-home-office-data/)).
 
 ## Ghi chép học tập để xem lại hằng tuần
 

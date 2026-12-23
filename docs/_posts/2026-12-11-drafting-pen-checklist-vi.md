@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Bút vẽ kỹ thuật là dụng cụ để kẻ từng nét, nên hãy viết ra trước những độ dày cần từ nét mảnh đến nét đậm. Vì nhiều loại có thể nạp mực để dùng lâu dài, nếu xác nhận loại mực và quy trình nạp trước thì sẽ không bối rối khi nét bị nhạt giữa chừng. Nền tảng để kẻ nét thẳng là thước kẻ trong bài về kiến thức cơ bản của vẽ kỹ thuật, còn khi kẻ đường song song, đọc thêm bài về thước tam giác sẽ giúp dễ chọn độ dày hơn.
+Bút vẽ kỹ thuật là dụng cụ để kẻ từng nét, nên hãy viết ra trước những độ dày cần từ nét mảnh đến nét đậm. Vì nhiều loại có thể nạp mực để dùng lâu dài, nếu xác nhận loại mực và quy trình nạp trước thì sẽ không bối rối khi nét bị nhạt giữa chừng. Nền tảng để kẻ nét thẳng là [thước kẻ trong bài về kiến thức cơ bản của vẽ kỹ thuật](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/), còn khi kẻ đường song song, đọc thêm [bài về thước tam giác](/sns-affiliate-loop/vi/2026/12/11/triangle-ruler-checklist/) sẽ giúp dễ chọn độ dày hơn.
 
 ## Các mục cần xác nhận trước khi dùng
 

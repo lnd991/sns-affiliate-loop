@@ -19,7 +19,7 @@ Khi gõ phím lâu khi làm việc tại nhà, cổ tay và cẳng tay chịu g�
 ## Cách chọn lót bàn làm việc
 
 - **Kích thước**: Xác nhận xem đặt bàn phím và chuột rồi có còn dư địa không.
-- **Độ dày**: Quá dày thì chuột bất ổn định, quá mỏng thì thiếu độ đệm. Lấy khoảng 2〜5mm làm chuẩn, chọn theo thao tác thực tế.
+- **Độ dày**: Quá dày thì chuột bất ổn định, quá mỏng thì thiếu độ đệm. Lấy khoảng 2-5mm làm chuẩn, chọn theo thao tác thực tế.
 - **Chất liệu**: Loại cao su khó trượt, loại vải có xu hướng cảm giác mềm khi chạm.
 - **Lớp chống trượt mặt sau**: Xác nhận xem có không bị di chuyển trên bàn không.
 - **Dễ vệ sinh**: Chọn chất liệu dễ lau vết bẩn.
@@ -48,7 +48,7 @@ Nếu chồng lót bàn và đế cổ tay, có trường hợp chiều cao quá
 - Nếu chuột trượt quá trên lót bàn, dùng chung lót chuột (mousepad)
 - Định kỳ giặt vỏ bọc và lau bụi
 
-Ngoài ra, có thể tham khảo bài [Cách chọn chuột và bàn phím](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/) và bài về chiều cao bàn và tư thế.
+Ngoài ra, có thể tham khảo bài [Cách chọn chuột và bàn phím](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/) và bài [Chiều cao bàn và tư thế](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 ## Tóm tắt
 

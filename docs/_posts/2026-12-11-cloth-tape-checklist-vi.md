@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Băng dính vải dùng để dán kín thùng các-tông hay tạm cố định dây cáp trải trên sàn; nếu quyết định trước loại bề mặt cần dán và việc cắt bằng tay hay bằng dụng cụ thì sẽ ít phải dán lại hơn. Băng dính lấy vải làm lớp nền có thể xé bằng tay, nhưng mép cắt dễ bị xiên, nên hãy xác định hướng cắt và độ dài ước chừng trước khi dùng. Trước khi gói đồ, bạn cũng có thể tham khảo bài giấy kraft trước khi mua, còn vật đựng khi gửi đi là bài phong bì trước khi mua.
+Băng dính vải dùng để dán kín thùng các-tông hay tạm cố định dây cáp trải trên sàn; nếu quyết định trước loại bề mặt cần dán và việc cắt bằng tay hay bằng dụng cụ thì sẽ ít phải dán lại hơn. Băng dính lấy vải làm lớp nền có thể xé bằng tay, nhưng mép cắt dễ bị xiên, nên hãy xác định hướng cắt và độ dài ước chừng trước khi dùng. Trước khi gói đồ, bạn cũng có thể tham khảo bài [giấy kraft trước khi mua](/sns-affiliate-loop/vi/2026/12/11/kraft-paper-checklist/), còn vật đựng khi gửi đi là bài [phong bì trước khi mua](/sns-affiliate-loop/vi/2026/12/11/envelope-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy quyết định lần lượt các mục sau.
 
 Sau khi dán, hãy lấy ngón tay ấn mép xem có bị bong không. Khi cắt bằng tay, hãy kiểm tra mép cắt có bị xiên không; nếu xiên thì lần sau đổi hướng xé. Khi bóc ra, hãy kéo chậm và ở góc thấp để không làm hỏng bề mặt.
 
-Bạn cũng có thể tham khảo thêm các bài sau: băng dính giấy bảo vệ trước khi mua, băng dính trong trước khi mua, keo nước trước khi mua, và dùi giấy trước khi mua.
+Bạn cũng có thể tham khảo thêm các bài sau: [băng dính giấy bảo vệ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/masking-film-tape-checklist/), [băng dính trong trước khi mua](/sns-affiliate-loop/vi/2026/12/11/cellophane-tape-checklist/), [keo nước trước khi mua](/sns-affiliate-loop/vi/2026/12/11/liquid-glue-checklist/), và [dùi giấy trước khi mua](/sns-affiliate-loop/vi/2026/12/11/awl-checklist/).
 
 ## Tóm tắt
 

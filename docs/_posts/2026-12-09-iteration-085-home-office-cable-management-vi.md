@@ -50,7 +50,7 @@ Nếu quyết định vị trí lắp trước rồi mới mua, có thể giảm
 - Không chặn lỗ thoát nhiệt của thiết bị tỏa nhiệt
 - Định kỳ lau bụi và kiểm tra xem vỏ dây có hư hỏng hay phát nhiệt không
 
-Nếu cảm nhận có bất thường trong đi dây, đừng tự tháo rời mà cân nhắc thay thế thiết bị hoặc tap nguồn. Ngoài ra, có thể tham khảo bài về sắp xếp thiết bị ngoại vi và bài [Xác nhận nguồn điện và ổ cắm](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/).
+Nếu cảm nhận có bất thường trong đi dây, đừng tự tháo rời mà cân nhắc thay thế thiết bị hoặc tap nguồn. Ngoài ra, có thể tham khảo bài [Sắp xếp thiết bị ngoại vi](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/) và bài [Xác nhận nguồn điện và ổ cắm](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/).
 
 ## Tóm tắt
 

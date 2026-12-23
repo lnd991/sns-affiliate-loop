@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi nối màn hình với PC, việc hình dạng cổng có khớp hay không quyết định hình ảnh có hiển thị được hay không. Với cáp DisplayPort, bạn sẽ yên tâm hơn nếu kiểm tra trước xem hình dạng cổng và độ dài cáp có phù hợp với nơi lắp đặt không. Với cáp dùng cổng khác, hãy tham khảo bài kiểm tra trước khi dùng cáp HDMI; với màn hình cũ, tham khảo bài kiểm tra trước khi dùng cáp VGA.
+Khi nối màn hình với PC, việc hình dạng cổng có khớp hay không quyết định hình ảnh có hiển thị được hay không. Với cáp DisplayPort, bạn sẽ yên tâm hơn nếu kiểm tra trước xem hình dạng cổng và độ dài cáp có phù hợp với nơi lắp đặt không. Với cáp dùng cổng khác, hãy tham khảo bài [kiểm tra trước khi dùng cáp HDMI](/sns-affiliate-loop/vi/2026/12/11/hdmi-cable-checklist/); với màn hình cũ, tham khảo bài [kiểm tra trước khi dùng cáp VGA](/sns-affiliate-loop/vi/2026/12/11/vga-cable-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 

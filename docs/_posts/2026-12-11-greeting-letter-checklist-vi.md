@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Thư chào hỏi là loại thư gói gọn lời chào theo mùa và sự kính trọng người nhận trong một văn bản ngắn. Trước khi bắt đầu viết, việc quyết định viết gì và gửi khi nào giúp nội dung ăn khớp với thời điểm. Cách dựng văn bản có thể tham khảo bài kiểm tra trước khi gửi thư cảm ơn, các yếu tố của thông báo có thể tham khảo bài kiểm tra trước khi gửi thư thông báo.
+Thư chào hỏi là loại thư gói gọn lời chào theo mùa và sự kính trọng người nhận trong một văn bản ngắn. Trước khi bắt đầu viết, việc quyết định viết gì và gửi khi nào giúp nội dung ăn khớp với thời điểm. Cách dựng văn bản có thể tham khảo [bài kiểm tra trước khi gửi thư cảm ơn](/sns-affiliate-loop/vi/2026/12/11/thank-you-letter-checklist/), các yếu tố của thông báo có thể tham khảo [bài kiểm tra trước khi gửi thư thông báo](/sns-affiliate-loop/vi/2026/12/11/notice-letter-checklist/).
 
 ## Những mục cần kiểm tra trước khi viết
 

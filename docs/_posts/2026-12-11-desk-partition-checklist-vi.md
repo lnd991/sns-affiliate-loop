@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20partition&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn phân chia khu vực quanh bàn làm việc, bạn có thể cân nhắc mua vách ngăn để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và kích thước. Về cách phân chia môi trường làm việc, hãy xem bài khả năng tập trung khi làm việc tại nhà; về bố trí trên bàn, hãy xem bài sắp xếp bàn làm việc khi làm việc tại nhà.
+Khi muốn phân chia khu vực quanh bàn làm việc, bạn có thể cân nhắc mua vách ngăn để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và kích thước. Về cách phân chia môi trường làm việc, hãy xem bài [khả năng tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/); về bố trí trên bàn, hãy xem bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

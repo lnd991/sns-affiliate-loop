@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi gom giấy tờ lại thành một xấp, bạn có thể cân nhắc dùng kẹp bướm. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi giấy tờ cần gom và nơi đặt. Việc cất giữ kẹp có thể tham khảo bài kiểm tra trước khi mua hộp đựng kẹp, cách cố định giấy tờ có thể xem bài kiểm tra trước khi mua dập ghim.
+Khi gom giấy tờ lại thành một xấp, bạn có thể cân nhắc dùng kẹp bướm. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi giấy tờ cần gom và nơi đặt. Việc cất giữ kẹp có thể tham khảo bài [Kiểm tra trước khi mua hộp đựng kẹp](/sns-affiliate-loop/vi/2026/12/11/clip-case-checklist/), cách cố định giấy tờ có thể xem bài [Kiểm tra trước khi mua dập ghim](/sns-affiliate-loop/vi/2026/12/11/stapler-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kẹp giấy tờ vào và kiểm tra xem có dễ gom không và có vừa nơi đặt không. Nếu khó gom, hãy xem lại phạm vi giấy tờ cần gom. Nếu khó tháo, hãy xem lại cách tháo ra.
 
-Bạn cũng có thể tham khảo thêm các bài viết liên quan: Kẹp giấy trước khi mua — xác nhận giấy tờ cần gom và nơi đặt, Chặn giấy trước khi mua — xác nhận giấy tờ cần giữ và nơi đặt.
+Bạn cũng có thể tham khảo thêm các bài viết liên quan: [Kẹp giấy trước khi mua — xác nhận giấy tờ cần gom và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/paper-clip-checklist/), [Chặn giấy trước khi mua — xác nhận giấy tờ cần giữ và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/paperweight-checklist/).
 
 ## Tóm tắt
 

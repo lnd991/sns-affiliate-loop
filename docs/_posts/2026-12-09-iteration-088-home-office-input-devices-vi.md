@@ -41,7 +41,7 @@ Bàn phím tách rời (split keyboard) hoặc hình dạng công thái học c�
 - Đế cổ tay chỉ đỡ ở mức cổ tay không bị hổng, không đè mạnh lên đó.
 - Đặt chuột ngay cạnh bàn phím, ở vị trí có thể thao tác trong khi vai vẫn mở thoải mái.
 
-Cách chọn đế cổ tay được trình bày chi tiết trong bài [Đế cổ tay](/sns-affiliate-loop/vi/2026/12/09/iteration-093-home-office-wrist-rest/), còn chiều cao bàn và tư thế được trình bày trong bài về tư thế.
+Cách chọn đế cổ tay được trình bày chi tiết trong bài [Đế cổ tay](/sns-affiliate-loop/vi/2026/12/09/iteration-093-home-office-wrist-rest/), còn chiều cao bàn và tư thế được trình bày trong bài [Tư thế](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 ## Xem lại cài đặt
 

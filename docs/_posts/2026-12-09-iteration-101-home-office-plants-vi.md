@@ -40,7 +40,7 @@ Nếu có màu xanh trên bàn, khi rời tầm nhìn khỏi màn hình dễ chu
 
 ## Không kỳ vọng quá mức
 
-Cây cảnh đôi khi được cho là có hiệu quả làm sạch không khí, nhưng chất lượng không khí trong nhà chịu ảnh hưởng lớn của việc thông gió và không phải là thứ chỉ bằng cây là cải thiện được. Ưu tiên thông gió định kỳ và quản lý độ ẩm, nhiệt độ. Việc xem lại toàn bộ môi trường bàn làm việc có thể tham khảo bài [Sắp xếp bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), còn cách nghỉ ngơi — bài về bài tập giãn cơ.
+Cây cảnh đôi khi được cho là có hiệu quả làm sạch không khí, nhưng chất lượng không khí trong nhà chịu ảnh hưởng lớn của việc thông gió và không phải là thứ chỉ bằng cây là cải thiện được. Ưu tiên thông gió định kỳ và quản lý độ ẩm, nhiệt độ. Việc xem lại toàn bộ môi trường bàn làm việc có thể tham khảo bài [Sắp xếp bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), còn cách nghỉ ngơi thì tham khảo [bài về bài tập giãn cơ](/sns-affiliate-loop/vi/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Tóm tắt
 

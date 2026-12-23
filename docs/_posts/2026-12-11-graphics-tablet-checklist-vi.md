@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dùng máy tính bảng để vẽ hoặc nhập chữ, điều quan trọng là kiểm tra trước thiết bị tương thích và cách kết nối. Trước khi chọn theo thiết bị sử dụng, hãy tham khảo thêm bài kiểm tra trước khi dùng máy tính bảng và bài kiểm tra trước khi dùng bút cảm ứng.
+Khi dùng máy tính bảng để vẽ hoặc nhập chữ, điều quan trọng là kiểm tra trước thiết bị tương thích và cách kết nối. Trước khi chọn theo thiết bị sử dụng, hãy tham khảo thêm [bài kiểm tra trước khi dùng máy tính bảng](/sns-affiliate-loop/vi/2026/12/11/tablet-checklist/) và [bài kiểm tra trước khi dùng bút cảm ứng](/sns-affiliate-loop/vi/2026/12/11/stylus-pen-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

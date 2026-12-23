@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi gửi gộp nhiều thư mời cùng lúc, có thể thuê ngoài công việc gửi. Trước khi đặt hàng, điều quan trọng là quyết định trước loại ấn phẩm gửi, cách xử lý dữ liệu người nhận và thời điểm gửi. Về thông báo qua email, hãy tham khảo bài kiểm tra trước khi dùng dịch vụ gửi email; về lưu kho và gửi hàng hóa, tham khảo bài kiểm tra trước khi dùng kho logistics.
+Khi gửi gộp nhiều thư mời cùng lúc, có thể thuê ngoài công việc gửi. Trước khi đặt hàng, điều quan trọng là quyết định trước loại ấn phẩm gửi, cách xử lý dữ liệu người nhận và thời điểm gửi. Về thông báo qua email, hãy tham khảo bài [kiểm tra trước khi dùng dịch vụ gửi email](/sns-affiliate-loop/vi/2026/12/11/mail-delivery-checklist/); về lưu kho và gửi hàng hóa, tham khảo bài [kiểm tra trước khi dùng kho logistics](/sns-affiliate-loop/vi/2026/12/11/logistics-warehouse-checklist/).
 
 ## Các mục cần xác nhận trước khi đặt hàng
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi chọn phong bì, nếu xác nhận trước xem giấy tờ định gửi có vào được hay không, bạn sẽ không phải cho vào lại sau khi đã dán kín. Hãy liệt kê loại và số tờ giấy tờ muốn đựng, quyết định xem đựng không gấp hay gấp lại, rồi đối chiếu với kích thước phong bì. Về cách sắp xếp giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua túi trong suốt; về cách dựng đứng để bảo quản giấy tờ, tham khảo bài kiểm tra trước khi mua hộp đựng tài liệu.
+Khi chọn phong bì, nếu xác nhận trước xem giấy tờ định gửi có vào được hay không, bạn sẽ không phải cho vào lại sau khi đã dán kín. Hãy liệt kê loại và số tờ giấy tờ muốn đựng, quyết định xem đựng không gấp hay gấp lại, rồi đối chiếu với kích thước phong bì. Về cách sắp xếp giấy tờ, bạn có thể tham khảo [bài kiểm tra trước khi mua túi trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/); về cách dựng đứng để bảo quản giấy tờ, tham khảo [bài kiểm tra trước khi mua hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi cầm phong bì lên, hãy kiểm tra lần lượt các mục sau.
 
 Trước khi dán kín, hãy kiểm tra xem góc giấy tờ có bị gấp không, mép dán có bị thừa ra không. Sau khi dán, nếu là loại có ô cửa sổ, hãy xem địa chỉ người nhận có lệch khỏi vị trí ô cửa sổ không. Nếu ghi sai, lần sau hãy xác định vị trí địa chỉ người nhận trước rồi mới ghi.
 
-Bài viết liên quan: Kiểm tra trước khi mua con dấu cao su — cách cầm đế và bảo dưỡng, Kiểm tra trước khi mua ví đựng tài liệu, Kiểm tra trước khi mua PBX đám mây — các bước xác nhận số và máy lẻ.
+Bài viết liên quan: [Kiểm tra trước khi mua con dấu cao su — cách cầm đế và bảo dưỡng](/sns-affiliate-loop/vi/2026/12/11/rubber-stamp-checklist/), Kiểm tra trước khi mua ví đựng tài liệu, [Kiểm tra trước khi mua PBX đám mây — các bước xác nhận số và máy lẻ](/sns-affiliate-loop/vi/2026/12/11/cloud-pbx-checklist/).
 
 ## Tóm tắt
 

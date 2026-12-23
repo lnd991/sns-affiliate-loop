@@ -24,14 +24,14 @@ Trong công việc tại nhà và nghề phụ, việc duy trì động lực v�
 
 ## Duy trì động lực trong công việc tại nhà
 
-- **Nhìn lại định kỳ**: Định kỳ nhìn lại và cảm nhận sự trưởng thành (xem thêm bài Quản lý bản thân khi làm việc tại nhà).
-- **Kết nối với đồng hành**: Kết nối với cộng đồng trực tuyến hoặc bạn đồng hành, giảm cảm giác cô đơn (xem thêm bài Hợp tác của nhóm từ xa).
-- **Học tập và trưởng thành**: Học kỹ năng mới và cảm nhận sự trưởng thành (xem thêm bài Thói quen học tập khi làm việc tại nhà và nghề phụ).
+- **Nhìn lại định kỳ**: Định kỳ nhìn lại và cảm nhận sự trưởng thành (xem thêm bài [Quản lý bản thân khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-130-home-office-self-management/)).
+- **Kết nối với đồng hành**: Kết nối với cộng đồng trực tuyến hoặc bạn đồng hành, giảm cảm giác cô đơn (xem thêm bài [Hợp tác của nhóm từ xa](/sns-affiliate-loop/vi/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Học tập và trưởng thành**: Học kỹ năng mới và cảm nhận sự trưởng thành (xem thêm bài [Thói quen học tập khi làm việc tại nhà và nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/)).
 
 ## Môi trường làm việc tại nhà và duy trì động lực
 
-- **Môi trường làm việc tại nhà và động lực**: Kết hợp môi trường làm việc tại nhà (xem thêm bài Thiết kế tổng thể môi trường làm việc tại nhà) và việc duy trì động lực, bảo đảm môi trường dễ làm việc.
-- **Quản lý căng thẳng và động lực**: Kết hợp quản lý căng thẳng (xem thêm bài Quản lý căng thẳng khi làm việc tại nhà) và việc duy trì động lực, cân bằng sức khỏe tinh thần lẫn thể chất với năng suất.
+- **Môi trường làm việc tại nhà và động lực**: Kết hợp môi trường làm việc tại nhà (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)) và việc duy trì động lực, bảo đảm môi trường dễ làm việc.
+- **Quản lý căng thẳng và động lực**: Kết hợp quản lý căng thẳng (xem thêm bài [Quản lý căng thẳng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-124-home-office-stress/)) và việc duy trì động lực, cân bằng sức khỏe tinh thần lẫn thể chất với năng suất.
 
 ## Tóm tắt
 

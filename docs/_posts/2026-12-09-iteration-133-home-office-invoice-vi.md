@@ -25,8 +25,8 @@ Khi làm việc tại nhà trong công việc tại nhà hoặc công việc ph�
 
 ## Xử lý chi phí
 
-- **Ghi chép chi phí**: Ghi chép chi phí chính xác và thực hiện xử lý về thuế (xem thêm bài về ghi nhận chi phí và thủ tục xuất hóa đơn của người làm nghề tự do).
-- **Kế hoạch tài chính và chi phí**: Kết hợp kế hoạch tài chính (xem thêm bài về quản lý thu chi và kế hoạch tài chính của công việc phụ) với chi phí để quản lý dòng tiền.
+- **Ghi chép chi phí**: Ghi chép chi phí chính xác và thực hiện xử lý về thuế (xem thêm bài [Ghi nhận chi phí và thủ tục xuất hóa đơn của người làm nghề tự do](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/)).
+- **Kế hoạch tài chính và chi phí**: Kết hợp kế hoạch tài chính (xem thêm bài [Quản lý thu chi và kế hoạch tài chính của công việc phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-120-home-office-finance/)) với chi phí để quản lý dòng tiền.
 
 ## Làm việc tại nhà và chế độ hóa đơn
 

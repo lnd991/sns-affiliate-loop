@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn chiếu tài liệu hay đồ vật lên màn hình, có thể cân nhắc dùng camera tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước vị trí đặt và cách kết nối. Về cách chọn thiết bị kết nối, hãy tham khảo bài về webcam làm việc tại nhà; về chuẩn bị đọc tài liệu, tham khảo bài kiểm tra trước khi dùng máy scan.
+Khi muốn chiếu tài liệu hay đồ vật lên màn hình, có thể cân nhắc dùng camera tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước vị trí đặt và cách kết nối. Về cách chọn thiết bị kết nối, hãy tham khảo bài về [webcam làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/); về chuẩn bị đọc tài liệu, tham khảo bài [kiểm tra trước khi dùng máy scan](/sns-affiliate-loop/vi/2026/12/18/scanner-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 

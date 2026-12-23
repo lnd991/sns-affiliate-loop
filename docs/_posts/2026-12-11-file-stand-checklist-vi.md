@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn dựng đứng giấy tờ để sắp xếp trên bàn, bạn có thể cân nhắc mua giá đỡ tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước kích thước giấy tờ đặt vào và nơi đặt. Về sắp xếp quanh bàn làm việc, bạn có thể tham khảo bài về sắp xếp bàn khi làm việc tại nhà; về thiết bị dựng đứng để đọc, tham khảo bài kiểm tra trước khi mua giá đỡ sách.
+Khi muốn dựng đứng giấy tờ để sắp xếp trên bàn, bạn có thể cân nhắc mua giá đỡ tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước kích thước giấy tờ đặt vào và nơi đặt. Về sắp xếp quanh bàn làm việc, bạn có thể tham khảo [bài về sắp xếp bàn khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/); về thiết bị dựng đứng để đọc, tham khảo [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

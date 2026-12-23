@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi sắp xếp lại sách trên kệ hay trên bàn, bạn có thể cân nhắc dùng chặn sách. Trước khi chọn, điều quan trọng là xác nhận trước kích thước sách đặt và nơi đặt. Đồng thời, hãy tham khảo thêm [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/) và bài kiểm tra trước khi mua giá đỡ hồ sơ.
+Khi sắp xếp lại sách trên kệ hay trên bàn, bạn có thể cân nhắc dùng chặn sách. Trước khi chọn, điều quan trọng là xác nhận trước kích thước sách đặt và nơi đặt. Đồng thời, hãy tham khảo thêm [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/) và bài [Kiểm tra trước khi mua giá đỡ hồ sơ](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kiểm tra xem sách có bị nghiêng khi đặt vào không. Nếu nghiêng, hãy xem lại cách xếp sách và vị trí lắp đặt.
 
-Bạn cũng có thể tham khảo thêm các bài viết liên quan: [Kệ sách trước khi mua — xác nhận sách đặt và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/bookshelf-checklist/), Thùng rác để bàn trước khi mua — xác nhận kích thước và nơi đặt, Chặn sách để bàn trước khi mua — cách chọn phù hợp với lượng sách và nơi đặt.
+Bạn cũng có thể tham khảo thêm các bài viết liên quan: [Kệ sách trước khi mua — xác nhận sách đặt và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/bookshelf-checklist/), [Thùng rác để bàn trước khi mua — xác nhận kích thước và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/desk-trash-bin-checklist/), Chặn sách để bàn trước khi mua — cách chọn phù hợp với lượng sách và nơi đặt.
 
 ## Tóm tắt
 

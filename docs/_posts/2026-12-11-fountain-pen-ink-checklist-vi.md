@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi chọn mực cho bút máy, trước hết nên kiểm tra loại mực sẽ dùng và cách bơm từ lọ để yên tâm hơn. Cách rửa ngòi bút và cách bảo quản cũng nên được quyết định cùng lúc. Cách chọn ruột thay thế có thể tham khảo bài kiểm tra trước khi dùng ruột bút bi, còn cách bơm mực có thể tham khảo bài kiểm tra trước khi dùng mực dấu.
+Khi chọn mực cho bút máy, trước hết nên kiểm tra loại mực sẽ dùng và cách bơm từ lọ để yên tâm hơn. Cách rửa ngòi bút và cách bảo quản cũng nên được quyết định cùng lúc. Cách chọn ruột thay thế có thể tham khảo [bài kiểm tra trước khi dùng ruột bút bi](/sns-affiliate-loop/vi/2026/12/11/ballpoint-refill-checklist/), còn cách bơm mực có thể tham khảo [bài kiểm tra trước khi dùng mực dấu](/sns-affiliate-loop/vi/2026/12/11/seal-ink-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 
@@ -34,7 +34,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi bơm, trước hết hãy viết thử xem có bị nhạt mực hay lem không. Về màu sắc, hãy kẻ một đoạn ngắn trên giấy trắng, đặt cạnh mẫu màu và kiểm tra xem có gần với màu mong đợi không. Nếu viết nặng tay, hãy rửa nhẹ bằng nước, phơi thật khô rồi bơm lại.
 
-Bài liên quan bạn cũng có thể xem: kiểm tra trước khi dùng bút vẽ kỹ thuật — độ dày nét và cách bơm mực.
+Bài liên quan bạn cũng có thể xem: [kiểm tra trước khi dùng bút vẽ kỹ thuật — độ dày nét và cách bơm mực](/sns-affiliate-loop/vi/2026/12/11/drafting-pen-checklist/).
 
 ## Tóm tắt
 

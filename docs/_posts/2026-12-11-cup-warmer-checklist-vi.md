@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi để đồ uống trên bàn làm việc, bạn có thể cân nhắc dùng đế hâm cốc. Trước khi chọn, điều quan trọng là kiểm tra nơi đặt và cách lấy nguồn điện. Về thiết bị quanh bàn, bạn tham khảo bài máy tạo độ ẩm để bàn trước khi mua; về bố trí trên bàn, bài sắp xếp bàn làm việc khi làm việc tại nhà.
+Khi để đồ uống trên bàn làm việc, bạn có thể cân nhắc dùng đế hâm cốc. Trước khi chọn, điều quan trọng là kiểm tra nơi đặt và cách lấy nguồn điện. Về thiết bị quanh bàn, bạn tham khảo bài [máy tạo độ ẩm để bàn trước khi mua](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về bố trí trên bàn, bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

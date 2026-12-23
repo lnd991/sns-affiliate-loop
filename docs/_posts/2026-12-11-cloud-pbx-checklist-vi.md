@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Tổng đài PBX đám mây được dùng như một cơ chế giúp dùng số điện thoại công việc ở bất kỳ đâu. Trước khi dùng, điều quan trọng là kiểm tra số điện thoại sử dụng, phạm vi máy lẻ và luồng gọi đến/gọi đi. Cách nhận điện thoại được đề cập trong bài quy trình dùng dịch vụ chuyển cuộc gọi, còn ghi chép hỗ trợ khách hàng trong bài ứng phó với khách hàng khi làm việc tại nhà.
+Tổng đài PBX đám mây được dùng như một cơ chế giúp dùng số điện thoại công việc ở bất kỳ đâu. Trước khi dùng, điều quan trọng là kiểm tra số điện thoại sử dụng, phạm vi máy lẻ và luồng gọi đến/gọi đi. Cách nhận điện thoại được đề cập trong bài [quy trình dùng dịch vụ chuyển cuộc gọi](/sns-affiliate-loop/vi/2026/12/11/phone-forwarding-checklist/), còn ghi chép hỗ trợ khách hàng trong bài [ứng phó với khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cân nhắc mua máy lọc không khí nhỏ quanh bàn làm việc, điều quan trọng là xác nhận vị trí đặt và cách chăm sóc trước khi chọn. Như các kiểm tra liên quan, có thể tham khảo bài kiểm tra trước khi mua máy tạo ẩm để bàn và bài sắp xếp bàn làm việc khi làm việc tại nhà.
+Khi cân nhắc mua máy lọc không khí nhỏ quanh bàn làm việc, điều quan trọng là xác nhận vị trí đặt và cách chăm sóc trước khi chọn. Như các kiểm tra liên quan, có thể tham khảo bài [Kiểm tra trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/) và bài [Sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

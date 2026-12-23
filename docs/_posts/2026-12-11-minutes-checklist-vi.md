@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=minutes&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Sau khi cuộc họp kết thúc, việc ghi lại bằng lời những gì đã quyết định sẽ giúp dễ xác nhận về sau. Giá trị của biên bản họp phụ thuộc vào việc người đọc có đọc ra được các quyết định và việc cần làm tiếp theo hay không. Về chuẩn bị họp, có thể tham khảo bài kiểm tra trước khi mua sổ tay; về sắp xếp ghi chép, bài kiểm tra trước khi mua tab đánh dấu.
+Sau khi cuộc họp kết thúc, việc ghi lại bằng lời những gì đã quyết định sẽ giúp dễ xác nhận về sau. Giá trị của biên bản họp phụ thuộc vào việc người đọc có đọc ra được các quyết định và việc cần làm tiếp theo hay không. Về chuẩn bị họp, có thể tham khảo [bài kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/); về sắp xếp ghi chép, [bài kiểm tra trước khi mua tab đánh dấu](/sns-affiliate-loop/vi/2026/12/11/index-tab-checklist/).
 
 ## Những mục cần kiểm tra trước khi viết
 
@@ -32,7 +32,7 @@ Trước khi viết, hãy kiểm tra các mục sau.
 
 Sau khi viết xong, hãy đọc lại xem có đếm được các quyết định theo con số không. Cũng hãy xem lại tên người tham gia và ngày tháng có sai sót không. Nếu quá dài, hãy đặt ý chính lên trước rồi thêm chi tiết.
 
-Cũng có thể tham khảo thêm bài viết liên quan: Kiểm tra trước khi làm báo cáo doanh thu — các mục tổng hợp và xác nhận trước khi chia sẻ.
+Cũng có thể tham khảo thêm bài viết liên quan: [Kiểm tra trước khi làm báo cáo doanh thu — các mục tổng hợp và xác nhận trước khi chia sẻ](/sns-affiliate-loop/vi/2026/12/11/sales-report-checklist/).
 
 ## Tóm tắt
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn gom đồ nhỏ trên bàn, bạn có thể cân nhắc mua khay đựng đồ để bàn. Trước khi chọn, điều quan trọng là kiểm tra phạm vi đồ cần đựng và vị trí đặt. Về bố trí trên bàn, hãy xem bài sắp xếp bàn làm việc khi làm việc tại nhà; về cất giữ dụng cụ viết, hãy xem thêm bài trước khi mua cốc đựng bút.
+Khi muốn gom đồ nhỏ trên bàn, bạn có thể cân nhắc mua khay đựng đồ để bàn. Trước khi chọn, điều quan trọng là kiểm tra phạm vi đồ cần đựng và vị trí đặt. Về bố trí trên bàn, hãy xem bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/); về cất giữ dụng cụ viết, hãy xem thêm bài [trước khi mua cốc đựng bút](/sns-affiliate-loop/vi/2026/12/11/pen-holder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

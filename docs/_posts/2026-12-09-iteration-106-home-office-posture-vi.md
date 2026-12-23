@@ -20,24 +20,24 @@ Khi làm việc tại nhà mà đau vai hoặc đau lưng kéo dài, nguyên nh�
 
 1. **Chiều cao ghế**: Chỉnh ở độ cao mà gan bàn chân chạm sàn và gối gần như vuông góc.
 2. **Tựa lưng**: Chỉnh sao cho thắt lưng được đỡ nhẹ. Nếu tựa quá sâu, chỉ có cổ dễ đưa về phía trước.
-3. **Tay vịn**: Chỉnh ở độ cao khuỷu tay được tựa nhẹ trong trạng thái gần sát thân người. Qua cao thì vai bị co lên.
+3. **Tay vịn**: Chỉnh ở độ cao khuỷu tay được tựa nhẹ trong trạng thái gần sát thân người. Quá cao thì vai bị co lên.
 
 Quyết định ghế trước là vì nó trở thành tiêu chuẩn đo chiều cao bàn.
 
 ## Chiều cao bàn làm việc
 
-Khi ngồi trên ghế, độ cao mà khuỷu tay gần như vuông góc là tiêu chuẩn. Bàn qua cao thì cánh tay bị nhấc lên, qua thấp thì vai bị co. Nếu không đổi được chiều cao, hãy điều chỉnh bằng chiều cao ghế hoặc giá đỡ chân.
+Khi ngồi trên ghế, độ cao mà khuỷu tay gần như vuông góc là tiêu chuẩn. Bàn quá cao thì cánh tay bị nhấc lên, quá thấp thì vai bị co. Nếu không đổi được chiều cao, hãy điều chỉnh bằng chiều cao ghế hoặc giá đỡ chân.
 
 - Nếu chân không chạm sàn, dùng giá đỡ chân
-- Nếu mặt bàn qua cao, nâng ghế lên và đỡ chân bằng giá đỡ chân
-- Nếu qua thấp, cũng có cách chèn chân điều chỉnh dưới mặt bàn, nhưng chú ý độ lắc lư
+- Nếu mặt bàn quá cao, nâng ghế lên và đỡ chân bằng giá đỡ chân
+- Nếu quá thấp, cũng có cách chèn chân điều chỉnh dưới mặt bàn, nhưng chú ý độ lắc lư
 
 ## Vị trí màn hình
 
 - Giữ khoảng cách dễ nhìn từ mắt đến màn hình. Theo hướng dẫn của Bộ Y tế, Lao động và Phúc lợi Nhật Bản, 40 cm trở lên là tiêu chuẩn.
 - Đặt sao cho mép trên màn hình ở tầm mắt hoặc hơi thấp hơn.
 - Đặt màn hình đối diện, tránh nhìn chéo trong thời gian dài.
-- Nếu dùng tay đỡ màn hình, dễ điều chỉnh chiều cao và khoảng cách hơn. Có thể tham khảo thêm bài về tay đỡ màn hình.
+- Nếu dùng tay đỡ màn hình, dễ điều chỉnh chiều cao và khoảng cách hơn. Có thể tham khảo thêm [bài về tay đỡ màn hình](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Cổ tay và vai
 
@@ -46,7 +46,7 @@ Khi ngồi trên ghế, độ cao mà khuỷu tay gần như vuông góc là ti�
 - Không ấn mạnh cổ tay vào đệm đỡ cổ tay
 - Đặt chuột ngay cạnh bàn phím, thao tác trong trạng thái vai mở thoải mái
 
-Cách chọn đệm đỡ cổ tay được đề cập trong bài về đệm đỡ cổ tay, còn thiết bị nhập liệu — bài về chuột và bàn phím.
+Cách chọn đệm đỡ cổ tay được đề cập trong [bài về đệm đỡ cổ tay](/sns-affiliate-loop/vi/2026/12/09/iteration-093-home-office-wrist-rest/), còn thiết bị nhập liệu thì tham khảo [bài về chuột và bàn phím](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Thói quen thay đổi tư thế
 

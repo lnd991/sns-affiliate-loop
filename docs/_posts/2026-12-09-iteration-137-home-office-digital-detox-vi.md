@@ -26,7 +26,7 @@ Trong công việc tại nhà và nghề phụ, thời gian nhìn màn hình d�
 
 - **Quy tắc 20-20-20**: Cứ mỗi 20 phút nhìn vào điểm cách xa 20 feet (khoảng 6 mét) trong 20 giây để giảm mỏi mắt.
 - **Đối sách ánh sáng xanh**: Ban đêm tận dụng chức năng cắt ánh sáng xanh hoặc điều chỉnh nhiệt độ màu, giảm ảnh hưởng đến giấc ngủ.
-- **Tư thế và nghỉ ngơi**: Tránh làm việc ngồi lâu, định kỳ đứng lên giãn cơ (xem thêm bài Quản lý căng thẳng khi làm việc tại nhà).
+- **Tư thế và nghỉ ngơi**: Tránh làm việc ngồi lâu, định kỳ đứng lên giãn cơ (xem thêm bài [Quản lý căng thẳng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-124-home-office-stress/)).
 
 ## Làm phong phú hoạt động offline
 

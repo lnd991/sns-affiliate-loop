@@ -20,7 +20,7 @@ Khi làm việc tại nhà, sự cố đường truyền đồng nghĩa với vi
 ## Tiêu chí chọn đường truyền
 
 - **Tốc độ và độ ổn định**: Đảm bảo tốc độ cần thiết cho họp video và truyền tệp, chú trọng độ ổn định của kết nối.
-- **Thay đổi nhà cung cấp, chuyển mạng**: Nếu đường truyền hiện tại không ổn định, hãy cân nhắc thay đổi nhà cung cấp hoặc chuyển mạng (xem thêm bài về 4 điểm cần kiểm tra trước khi đăng ký cáp quang tại nhà, bài về chuyển mạng cáp quang và thủ tục hành chính khi làm việc tại nhà).
+- **Thay đổi nhà cung cấp, chuyển mạng**: Nếu đường truyền hiện tại không ổn định, hãy cân nhắc thay đổi nhà cung cấp hoặc chuyển mạng (xem thêm bài [4 điểm cần kiểm tra trước khi đăng ký cáp quang tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/), bài [Chuyển mạng cáp quang và thủ tục hành chính khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-082-home-office-line-switch/)).
 - **Phân biệt có dây và không dây**: Dùng LAN có dây cho công việc quan trọng, dùng Wi-Fi cho thiết bị di động.
 
 ## Trang bị môi trường Wi-Fi
@@ -33,7 +33,7 @@ Khi làm việc tại nhà, sự cố đường truyền đồng nghĩa với vi
 
 - **Mật khẩu Wi-Fi**: Đặt mật khẩu mạnh và thay định kỳ.
 - **Mạng khách**: Tách riêng mạng khách cho thiết bị của khách tới chơi.
-- **Cập nhật firmware**: Giữ firmware router ở bản mới nhất để phòng chống lỗ hổng (xem thêm bài về bảo mật mạng khi làm việc tại nhà).
+- **Cập nhật firmware**: Giữ firmware router ở bản mới nhất để phòng chống lỗ hổng (xem thêm bài [Bảo mật mạng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Phân loại theo triệu chứng
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ringi&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Để thúc đẩy công việc trong công ty, có những trường hợp phải truyền đạt nội dung cho người ra quyết định và xin phê duyệt. Với tờ trình phê duyệt, việc mất nhiều thời gian xác nhận hay không phụ thuộc vào việc nội dung có được viết theo thứ tự dễ để người phê duyệt đưa ra quyết định không. Về hình thức báo cáo, có thể tham khảo bài kiểm tra trước khi làm báo cáo; về hình thức đề xuất, bài kiểm tra trước khi làm đề xuất.
+Để thúc đẩy công việc trong công ty, có những trường hợp phải truyền đạt nội dung cho người ra quyết định và xin phê duyệt. Với tờ trình phê duyệt, việc mất nhiều thời gian xác nhận hay không phụ thuộc vào việc nội dung có được viết theo thứ tự dễ để người phê duyệt đưa ra quyết định không. Về hình thức báo cáo, có thể tham khảo bài [kiểm tra trước khi làm báo cáo](/sns-affiliate-loop/vi/2026/12/11/report-checklist/); về hình thức đề xuất, [bài kiểm tra trước khi làm đề xuất](/sns-affiliate-loop/vi/2026/12/11/proposal-checklist/).
 
 ## Những mục cần kiểm tra trước
 

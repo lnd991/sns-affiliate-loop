@@ -24,14 +24,14 @@ Trong công việc tại nhà của làm việc tại nhà và nghề phụ, b�
 
 ## Cách áp dụng công cụ dành cho làm việc từ xa
 
-- **Hợp tác**: Áp dụng công cụ phù hợp cho hợp tác với nhóm (xem thêm bài Công cụ giao tiếp khi làm việc tại nhà).
+- **Hợp tác**: Áp dụng công cụ phù hợp cho hợp tác với nhóm (xem thêm bài [Công cụ giao tiếp khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-109-home-office-communication-tools/)).
 - **Chia sẻ tệp**: Tích hợp chia sẻ tệp và quản lý tài liệu, làm mượt dòng chảy thông tin.
-- **Quản lý dự án**: Áp dụng công cụ quản lý dự án, trực quan hóa tác vụ và tiến độ (xem thêm bài Quản lý thời gian khi làm việc tại nhà).
+- **Quản lý dự án**: Áp dụng công cụ quản lý dự án, trực quan hóa tác vụ và tiến độ (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Tích hợp môi trường tại nhà và công cụ
 
 - **Môi trường tại nhà và công cụ**: Tích hợp môi trường tại nhà (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)) và việc áp dụng công cụ, nâng cao năng suất.
-- **Quản lý thời gian và công cụ**: Tích hợp quản lý thời gian (xem thêm bài Quản lý thời gian khi làm việc tại nhà) và việc áp dụng công cụ, nâng cao năng suất.
+- **Quản lý thời gian và công cụ**: Tích hợp quản lý thời gian (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)) và việc áp dụng công cụ, nâng cao năng suất.
 
 ## Tóm tắt
 

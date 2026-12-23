@@ -39,13 +39,13 @@ Về cách chia thời gian, có làm việc 25 phút nghỉ 5 phút, làm việ
 - Dùng tai nghe hoặc headset để hạn chế âm thanh xung quanh
 - Khi có việc xen ngang, ghi tạm vào sổ và xử lý ở điểm dừng
 
-Việc dọn dẹp bàn làm việc có thể tham khảo bài về sắp xếp bàn làm việc, còn cách nghỉ ngơi — bài [Giãn cơ giữa các phiên làm việc tại bàn](/sns-affiliate-loop/vi/2026/12/09/iteration-102-home-office-stretch/).
+Việc dọn dẹp bàn làm việc có thể tham khảo [bài về sắp xếp bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), còn cách nghỉ ngơi thì tham khảo [bài Giãn cơ giữa các phiên làm việc tại bàn](/sns-affiliate-loop/vi/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Ghi lại và xem lại
 
 Trong 1 tuần, ghi lại đơn giản nội dung và thời gian làm việc. Khi thấy được chênh lệch giữa kế hoạch và kết quả, số lần bị xen ngang, khung giờ tập trung được, có thể điều chỉnh cách xếp của tuần tiếp theo. Để bản thân việc ghi chép không trở thành mục đích, nếu gánh nặng lớn thì giảm bớt các mục.
 
-Là các bài liên quan, có thể cùng xác nhận bài [Thói quen làm việc khi làm việc tại nhà — quy trình bắt đầu và kết thúc](/sns-affiliate-loop/vi/2026/12/09/iteration-104-home-office-productivity/) và bài về bảo trì PC khi làm việc tại nhà — quản lý bụi, nhiệt, dung lượng trống.
+Là các bài liên quan, có thể cùng xác nhận bài [Thói quen làm việc khi làm việc tại nhà — quy trình bắt đầu và kết thúc](/sns-affiliate-loop/vi/2026/12/09/iteration-104-home-office-productivity/) và bài [Bảo trì PC khi làm việc tại nhà — quản lý bụi, nhiệt, dung lượng trống](/sns-affiliate-loop/vi/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Tóm tắt
 

@@ -45,7 +45,7 @@ Ban ngày có thể tận dụng ánh sáng tự nhiên từ cửa sổ, nhưng 
 
 Dù chỉnh đèn thế nào, làm việc liên tục trong thời gian dài vẫn dẫn đến mỏi mệt. Nếu cứ sau 20 phút nghỉ khoảng 20 giây nhìn xa, dễ chuyển đổi sự căng thẳng của mắt. Việc chủ động chớp mắt cũng quan trọng để không giảm số lần chớp mắt. Nếu mỏi mắt hoặc đau kéo dài, đừng chỉ dựa vào đèn để đánh giá mà hãy tham khảo cơ sở y tế.
 
-Ngoài ra, có thể tham khảo bài [Ánh sáng xanh và chăm sóc mắt](/sns-affiliate-loop/vi/2026/12/09/iteration-099-home-office-blue-light/) và bài về chiều cao bàn và tư thế.
+Ngoài ra, có thể tham khảo bài [Ánh sáng xanh và chăm sóc mắt](/sns-affiliate-loop/vi/2026/12/09/iteration-099-home-office-blue-light/) và bài [Chiều cao bàn và tư thế](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 Ngoài ra, có thể kiểm tra cùng bài [Ghế làm việc và công thái học khi làm việc tại nhà — sự thoải mái khi ngồi và sự quan tâm đến cơ thể](/sns-affiliate-loop/vi/2026/12/09/iteration-091-home-office-chair/).
 

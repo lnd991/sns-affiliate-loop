@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Danh thiếp nhận từ đối tác nên được sắp xếp để sau này có thể tìm lại. Khi chọn bìa đựng danh thiếp, ngoài việc danh thiếp có vừa kích thước hay số ngăn có đủ không, việc quyết định trước thứ tự thêm vào sẽ giúp bạn ít bối rối hơn. Cách lấy danh thiếp ra ngay có thể tham khảo [bài kiểm tra trước khi mua hộp đựng danh thiếp](/sns-affiliate-loop/vi/2026/12/11/business-card-case-checklist/), cách bảo quản cùng hồ sơ có thể xem bài kiểm tra trước khi mua bìa clear file.
+Danh thiếp nhận từ đối tác nên được sắp xếp để sau này có thể tìm lại. Khi chọn bìa đựng danh thiếp, ngoài việc danh thiếp có vừa kích thước hay số ngăn có đủ không, việc quyết định trước thứ tự thêm vào sẽ giúp bạn ít bối rối hơn. Cách lấy danh thiếp ra ngay có thể tham khảo [bài kiểm tra trước khi mua hộp đựng danh thiếp](/sns-affiliate-loop/vi/2026/12/11/business-card-case-checklist/), cách bảo quản cùng hồ sơ có thể xem [bài kiểm tra trước khi mua bìa clear file](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

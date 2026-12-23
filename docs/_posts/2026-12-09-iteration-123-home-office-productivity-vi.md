@@ -19,13 +19,13 @@ Trong làm việc tại nhà và nghề phụ, để kết hợp năng suất v�
 ## Cơ bản về thiết kế công việc
 
 - **Thiết lập mục tiêu rõ ràng**: Làm rõ mục tiêu của từng công việc, làm rõ định nghĩa kết quả. Mục tiêu mơ hồ dẫn đến suy giảm năng suất và chất lượng.
-- **Kế hoạch thực tế**: Lập kế hoạch thực tế có tính đến thời gian và nguồn lực. Kế hoạch quá lớn dẫn đến suy giảm chất lượng hoặc kiệt sức (xem thêm bài Quản lý thời gian khi làm việc tại nhà, [Quản lý thông tin và quản lý tri thức khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-121-home-office-knowledge/)).
+- **Kế hoạch thực tế**: Lập kế hoạch thực tế có tính đến thời gian và nguồn lực. Kế hoạch quá lớn dẫn đến suy giảm chất lượng hoặc kiệt sức (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/), [Quản lý thông tin và quản lý tri thức khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Xếp thứ tự ưu tiên**: Ưu tiên công việc quan trọng, quản lý phù hợp các công việc không khẩn cấp, không quan trọng.
 
 ## Nâng cao năng suất
 
-- **Môi trường để tập trung**: Chỉnh môi trường tập trung, hiện thực hóa sự tập trung sâu (xem thêm bài Sự tập trung khi làm việc tại nhà, [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)).
-- **Quản lý thời gian**: Áp dụng kỹ thuật Pomodoro hoặc khối thời gian, nâng cao năng suất (xem thêm bài Quản lý thời gian khi làm việc tại nhà).
+- **Môi trường để tập trung**: Chỉnh môi trường tập trung, hiện thực hóa sự tập trung sâu (xem thêm bài [Sự tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/), [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)).
+- **Quản lý thời gian**: Áp dụng kỹ thuật Pomodoro hoặc khối thời gian, nâng cao năng suất (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Loại bỏ công việc không cần thiết**: Loại bỏ các cuộc họp, xác nhận, thủ tục không cần thiết, dành thời gian cho công việc bản chất.
 
 ## Bảo đảm chất lượng

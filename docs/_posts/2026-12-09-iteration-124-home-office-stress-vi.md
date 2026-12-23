@@ -24,21 +24,21 @@ Công việc tại nhà trong làm việc tại nhà và nghề phụ có thể 
 
 ## Nâng cao sức khỏe tổng thể
 
-- **Nghỉ ngơi và phục hồi**: Sau khi làm việc trong thời gian dài, tiến hành nghỉ ngơi và phục hồi phù hợp (xem thêm bài Giãn cơ giữa các phiên làm việc tại bàn).
+- **Nghỉ ngơi và phục hồi**: Sau khi làm việc trong thời gian dài, tiến hành nghỉ ngơi và phục hồi phù hợp (xem thêm bài [Giãn cơ giữa các phiên làm việc tại bàn](/sns-affiliate-loop/vi/2026/12/09/iteration-102-home-office-stretch/)).
 - **Vận động và nhịp điệu**: Qua vận động và hoạt động thể chất định kỳ, duy trì sức khỏe tinh thần và thể chất.
 - **Chánh niệm**: Đưa vào các kỹ thuật như chánh niệm hoặc thiền định, quản lý căng thẳng.
 
 ## Môi trường và sức khỏe tổng thể
 
 - **Sự thoải mái của môi trường**: Nhận thức rằng môi trường làm việc ảnh hưởng đến sức khỏe tổng thể như chiếu sáng, tiếng ồn, nhiệt độ v.v. Bảo đảm môi trường thoải mái.
-- **Bảo đảm không gian riêng**: Khi làm việc tại nhà dễ thiếu không gian riêng. Bảo đảm không gian để nghỉ ngơi (xem thêm bài Cân bằng công việc và cuộc sống khi làm việc tại nhà).
+- **Bảo đảm không gian riêng**: Khi làm việc tại nhà dễ thiếu không gian riêng. Bảo đảm không gian để nghỉ ngơi (xem thêm bài [Cân bằng công việc và cuộc sống khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Tích hợp môi trường tại nhà và quản lý căng thẳng
 
 - **Môi trường và căng thẳng**: Tích hợp môi trường tại nhà (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)) và quản lý căng thẳng, bảo đảm môi trường giảm căng thẳng.
 - **Công việc và sức khỏe**: Tích hợp thiết kế công việc (xem thêm bài [Năng suất và chất lượng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-123-home-office-productivity/)) và sức khỏe tổng thể, giữ cân bằng năng suất và sức khỏe.
 
-Là các bài viết liên quan, bạn cũng có thể xem cùng Duy trì động lực khi làm việc tại nhà — cơ chế giữ ý chí và [Quản lý chất lượng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-125-home-office-quality/).
+Là các bài viết liên quan, bạn cũng có thể xem cùng [Duy trì động lực khi làm việc tại nhà — cơ chế giữ ý chí](/sns-affiliate-loop/vi/2026/12/09/iteration-136-home-office-motivation/) và [Quản lý chất lượng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-125-home-office-quality/).
 
 ## Tóm tắt
 

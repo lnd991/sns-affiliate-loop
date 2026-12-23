@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=push%20pin&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi ghim giấy hay thẻ, có lúc bạn sẽ cân nhắc dùng đinh ghim. Trước khi chọn, điều quan trọng là xác nhận vật cần ghim và vị trí đặt. Các kiểm tra liên quan có thể tham khảo ở bài Kiểm tra trước khi dùng bảng trắng để bàn và bài Kiểm tra trước khi dùng giấy ghi chú.
+Khi ghim giấy hay thẻ, có lúc bạn sẽ cân nhắc dùng đinh ghim. Trước khi chọn, điều quan trọng là xác nhận vật cần ghim và vị trí đặt. Các kiểm tra liên quan có thể tham khảo ở bài [Kiểm tra trước khi dùng bảng trắng để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-whiteboard-checklist/) và bài [Kiểm tra trước khi dùng giấy ghi chú](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần chia đồ nhỏ trong ngăn kéo, có thể cân nhắc dùng khay chia ngăn kéo. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ nhỏ cần chứa và vị trí đặt. Về cách đặt đồ nhỏ, tham khảo bài kiểm tra trước khi dùng khay để bàn; về lưu trữ dụng cụ viết, tham khảo bài kiểm tra trước khi dùng túi bút.
+Khi cần chia đồ nhỏ trong ngăn kéo, có thể cân nhắc dùng khay chia ngăn kéo. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ nhỏ cần chứa và vị trí đặt. Về cách đặt đồ nhỏ, tham khảo [bài kiểm tra trước khi dùng khay để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-tray-checklist/); về lưu trữ dụng cụ viết, tham khảo [bài kiểm tra trước khi dùng túi bút](/sns-affiliate-loop/vi/2026/12/11/pen-case-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 
@@ -34,7 +34,7 @@ Trước khi dùng, hãy xác nhận các mục sau.
 
 Sau khi dùng, hãy cho đồ nhỏ vào và kiểm tra xem có dễ lấy ra không, có vừa ngăn kéo không. Nếu khó lấy, hãy xem lại phạm vi đồ nhỏ cần chứa. Nếu kích thước không khớp, hãy điều chỉnh chỗ đặt.
 
-Các bài liên quan cũng có thể tham khảo: kiểm tra trước khi dùng hộp đựng thư — xác nhận thư từ cần chứa và vị trí đặt; kiểm tra trước khi dùng khay lưu trữ dưới màn hình — xác nhận đồ nhỏ cần chứa và chiều cao; kiểm tra trước khi dùng lưu trữ dưới bàn — xác nhận không vướng chân và cách kéo ra.
+Các bài liên quan cũng có thể tham khảo: [kiểm tra trước khi dùng hộp đựng thư — xác nhận thư từ cần chứa và vị trí đặt](/sns-affiliate-loop/vi/2026/12/11/letter-case-checklist/); [kiểm tra trước khi dùng khay lưu trữ dưới màn hình — xác nhận đồ nhỏ cần chứa và chiều cao](/sns-affiliate-loop/vi/2026/12/11/under-monitor-storage-checklist/); [kiểm tra trước khi dùng lưu trữ dưới bàn — xác nhận không vướng chân và cách kéo ra](/sns-affiliate-loop/vi/2026/12/11/under-desk-storage-checklist/).
 
 ## Tóm tắt
 

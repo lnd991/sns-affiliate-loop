@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=japanese%20dictionary&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Khi gặp chữ kanji không đọc được hay từ có nghĩa mơ hồ, từ điển tiếng Nhật cho phép tra bằng cách lần theo trang giấy bằng ngón tay. Nếu viết ra trước những từ muốn tra và quyết định tra từ thứ tự a-i-u-e-o hay bộ thủ của kanji, bạn sẽ không lúng túng khi chọn. Nếu muốn đáp ứng mục đích tương tự ngay tại chỗ, có thể tham khảo bài kiểm tra trước khi dùng từ điển điện tử; nếu muốn thêm manh mối để tìm từ, có thể tham khảo [bài kiểm tra trước khi dùng tab đánh dấu](/sns-affiliate-loop/vi/2026/12/11/index-tab-checklist/).
+Khi gặp chữ kanji không đọc được hay từ có nghĩa mơ hồ, từ điển tiếng Nhật cho phép tra bằng cách lần theo trang giấy bằng ngón tay. Nếu viết ra trước những từ muốn tra và quyết định tra từ thứ tự a-i-u-e-o hay bộ thủ của kanji, bạn sẽ không lúng túng khi chọn. Nếu muốn đáp ứng mục đích tương tự ngay tại chỗ, có thể tham khảo [bài kiểm tra trước khi dùng từ điển điện tử](/sns-affiliate-loop/vi/2026/12/11/electronic-dictionary-checklist/); nếu muốn thêm manh mối để tìm từ, có thể tham khảo [bài kiểm tra trước khi dùng tab đánh dấu](/sns-affiliate-loop/vi/2026/12/11/index-tab-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

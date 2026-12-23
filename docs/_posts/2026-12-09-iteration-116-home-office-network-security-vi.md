@@ -37,7 +37,7 @@ Do việc làm việc tại nhà bám rễ, môi trường mạng tại nhà tr�
 
 ## Xem lại mạng tại nhà
 
-- **Xem lại đường truyền**: Cân nhắc tăng cường đường truyền theo lượng công việc (xem thêm bài về 4 điểm cần kiểm tra trước khi đăng ký đường truyền quang tại nhà). Bảo đảm băng thông và độ ổn định đủ.
+- **Xem lại đường truyền**: Cân nhắc tăng cường đường truyền theo lượng công việc (xem thêm bài [4 điểm cần kiểm tra trước khi đăng ký đường truyền quang tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/)). Bảo đảm băng thông và độ ổn định đủ.
 - **Môi trường di động**: Tận dụng thiết bị di động và điện thoại thông minh, tăng tính linh hoạt của môi trường mạng.
 - **Xem lại định kỳ**: Định kỳ xem lại cấu hình mạng và biện pháp bảo mật, đối ứng mối đe dọa mới.
 
@@ -47,7 +47,7 @@ Do việc làm việc tại nhà bám rễ, môi trường mạng tại nhà tr�
 - Thực hiện tách mạng khách và cập nhật firmware
 - Tận dụng VPN, bảo đảm mã hóa dữ liệu công việc và truy cập từ xa
 - Tăng cường bảo vệ dữ liệu bằng sao lưu định kỳ và quản lý truy cập
-- Tận dụng đường truyền (xem thêm bài về 4 điểm cần kiểm tra trước khi đăng ký đường truyền quang tại nhà) và môi trường di động, duy trì mạng làm việc tại nhà an toàn
+- Tận dụng đường truyền (xem thêm bài [4 điểm cần kiểm tra trước khi đăng ký đường truyền quang tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/)) và môi trường di động, duy trì mạng làm việc tại nhà an toàn
 
 ## Tài liệu tham khảo
 

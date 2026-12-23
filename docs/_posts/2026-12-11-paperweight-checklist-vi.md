@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần giữ tài liệu không bị xê dịch, bạn có thể cân nhắc dùng chặn giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi tài liệu cần giữ và nơi đặt. Bạn có thể tham khảo thêm bài bìa còng trước khi mua cho cách đóng tài liệu, và [máy cắt giấy trước khi mua](/sns-affiliate-loop/vi/2026/12/11/paper-cutter-checklist/) cho cách sắp tài liệu.
+Khi cần giữ tài liệu không bị xê dịch, bạn có thể cân nhắc dùng chặn giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi tài liệu cần giữ và nơi đặt. Bạn có thể tham khảo thêm [bìa còng trước khi mua](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/) cho cách đóng tài liệu, và [máy cắt giấy trước khi mua](/sns-affiliate-loop/vi/2026/12/11/paper-cutter-checklist/) cho cách sắp tài liệu.
 
 ## Những điểm cần kiểm tra trước khi mua
 

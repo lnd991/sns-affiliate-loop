@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=charging%20station&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi sạc nhiều thiết bị cùng lúc, bạn có thể cân nhắc dùng trạm sạc. Trước khi chọn, điều quan trọng là kiểm tra thiết bị cần sạc và vị trí đặt. Sạc bằng dây có thể tham khảo ở bài Kiểm tra trước khi dùng củ sạc USB-C, sạc không dây ở bài Kiểm tra trước khi dùng sạc không dây.
+Khi sạc nhiều thiết bị cùng lúc, bạn có thể cân nhắc dùng trạm sạc. Trước khi chọn, điều quan trọng là kiểm tra thiết bị cần sạc và vị trí đặt. Sạc bằng dây có thể tham khảo ở bài [Kiểm tra trước khi dùng củ sạc USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-charger-checklist/), sạc không dây ở bài [Kiểm tra trước khi dùng sạc không dây](/sns-affiliate-loop/vi/2026/12/11/wireless-charger-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, xác nhận thiết bị cần sạc có đặt được không và có bắt đầu sạc không. Nếu vị trí đặt không hợp, điều chỉnh vị trí. Nếu cáp vướng víu, xem lại cách đi dây.
 
-Các bài liên quan như Kiểm tra trước khi dùng trạm bôi trơn switch bàn phím và Rà soát trạm làm việc — kiểm tra định kỳ môi trường làm việc cũng có thể tham khảo.
+Các bài liên quan như Kiểm tra trước khi dùng trạm bôi trơn switch bàn phím và [Rà soát trạm làm việc — kiểm tra định kỳ môi trường làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-110-home-office-workstation-assessment/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

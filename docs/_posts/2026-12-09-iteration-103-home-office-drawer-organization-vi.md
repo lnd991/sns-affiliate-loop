@@ -47,7 +47,7 @@ Nếu số ngăn kéo ít, hãy chia một ngăn kéo bằng vách ngăn. Nếu 
 - 3 tháng một lần xem lại bên trong, thanh lý đồ không cần
 - Trước khi mua đồ mới, quyết định chỗ cất
 
-Việc sắp xếp toàn bộ bàn làm việc có thể tham khảo bài về sắp xếp bàn làm việc, còn cách xử lý tài liệu — bài về quản lý tài liệu.
+Việc sắp xếp toàn bộ bàn làm việc có thể tham khảo [bài về sắp xếp bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), còn cách xử lý tài liệu thì tham khảo [bài về quản lý tài liệu](/sns-affiliate-loop/vi/2026/12/09/iteration-126-home-office-data/).
 
 ## Tóm tắt
 

@@ -32,7 +32,7 @@ Yêu cầu tối thiểu của Windows 11 do Microsoft công bố như sau:
 - Đồ họa tương thích DirectX 12 trở lên (trình điều khiển WDDM 2.0)
 - Màn hình có đường chéo từ 9 inch trở lên, độ phân giải từ 720p trở lên
 
-Đây là mức dưới hạn để có thể cài đặt. Tùy nội dung công việc thực tế, bộ nhớ và dung lượng lưu trữ cần thiết sẽ khác nhau.
+Đây là mức tối thiểu để có thể cài đặt. Tùy nội dung công việc thực tế, bộ nhớ và dung lượng lưu trữ cần thiết sẽ khác nhau.
 
 ## Các bước kiểm tra PC cũ
 
@@ -62,7 +62,7 @@ Ngoài ra, có thể tham khảo thêm bài [Kiểm tra yêu cầu của PC dùn
 - Hỗ trợ thông thường của Windows 10 đã kết thúc
 - Windows 11 có các yêu cầu về CPU, TPM, Secure Boot, v.v.
 - Với PC cũ, hãy kiểm tra đồng thời mã máy, hệ điều hành, bảo hành và điều kiện trả lại
-- Yêu cầu tối thiểu chỉ là "mức dưới để chạy được". Dư địa phù hợp với mục đích sử dụng cần xem xét riêng
+- Yêu cầu tối thiểu chỉ là "mức tối thiểu để chạy được". Dư địa phù hợp với mục đích sử dụng cần xem xét riêng
 
 ## Tài liệu tham khảo
 

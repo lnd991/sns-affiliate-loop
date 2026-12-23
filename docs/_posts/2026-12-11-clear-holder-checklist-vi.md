@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=clear%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn mang theo nguyên tài liệu được phát, có bìa kẹp trong suốt sẽ giúp giấy tờ khó bị xáo trộn hơn. Vì gom nhiều tờ lại, độ dày và có khóa hay không ảnh hưởng đến mức tiện dụng. Cách chia từng tờ có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng bìa hồ sơ trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/), cách mang giấy tờ gọn nhẹ ở bài Kiểm tra trước khi dùng cặp đựng hồ sơ.
+Khi muốn mang theo nguyên tài liệu được phát, có bìa kẹp trong suốt sẽ giúp giấy tờ khó bị xáo trộn hơn. Vì gom nhiều tờ lại, độ dày và có khóa hay không ảnh hưởng đến mức tiện dụng. Cách chia từng tờ có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng bìa hồ sơ trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/), cách mang giấy tờ gọn nhẹ ở bài [Kiểm tra trước khi dùng cặp đựng hồ sơ](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

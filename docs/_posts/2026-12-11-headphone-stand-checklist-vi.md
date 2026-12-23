@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dùng tai nghe tại bàn, bạn có thể cân nhắc dùng giá đỡ tai nghe. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và kích thước. Cách sử dụng tai nghe có thể tham khảo bài chọn tai nghe có mic khi làm việc tại nhà, thiết bị quanh bàn có thể tham khảo bài kiểm tra trước khi dùng loa máy tính.
+Khi dùng tai nghe tại bàn, bạn có thể cân nhắc dùng giá đỡ tai nghe. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và kích thước. Cách sử dụng tai nghe có thể tham khảo [bài chọn tai nghe có mic khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/), thiết bị quanh bàn có thể tham khảo [bài kiểm tra trước khi dùng loa máy tính](/sns-affiliate-loop/vi/2026/12/11/pc-speaker-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 
@@ -34,7 +34,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, hãy kiểm tra xem có đặt được ở vị trí dự định không và dây cáp có gây vướng không. Nếu kích thước không phù hợp, hãy xem lại vị trí đặt. Nếu không có chỗ cất, hãy điều chỉnh vị trí đặt.
 
-Các bài liên quan bạn cũng có thể xem: kiểm tra trước khi dùng gương để bàn — vị trí đặt và kích thước, kiểm tra trước khi dùng bàn di chuột cảm ứng — vị trí đặt và phạm vi thao tác.
+Các bài liên quan bạn cũng có thể xem: [kiểm tra trước khi dùng gương để bàn — vị trí đặt và kích thước](/sns-affiliate-loop/vi/2026/12/11/desk-mirror-checklist/), [kiểm tra trước khi dùng bàn di chuột cảm ứng — vị trí đặt và phạm vi thao tác](/sns-affiliate-loop/vi/2026/12/11/trackpad-checklist/).
 
 ## Tóm tắt
 

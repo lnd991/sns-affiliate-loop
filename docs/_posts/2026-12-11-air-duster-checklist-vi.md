@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Bụi tích tụ trong khe bàn phím hay lỗ thông gió có thể khó lau sạch chỉ bằng khăn. Với bình xịt bụi khí nén, nếu quyết định nơi thổi và hướng vòi trước khi dùng thì bụi khó bắn tung ra xung quanh hơn. Về cách xử lý bàn phím, có thể tham khảo bài kiểm tra trước khi mua tấm phủ bàn phím; về vệ sinh quanh bàn làm việc, bài kiểm tra trước khi mua dung dịch vệ sinh màn hình.
+Bụi tích tụ trong khe bàn phím hay lỗ thông gió có thể khó lau sạch chỉ bằng khăn. Với bình xịt bụi khí nén, nếu quyết định nơi thổi và hướng vòi trước khi dùng thì bụi khó bắn tung ra xung quanh hơn. Về cách xử lý bàn phím, có thể tham khảo bài [Kiểm tra trước khi mua tấm phủ bàn phím](/sns-affiliate-loop/vi/2026/12/11/keyboard-cover-checklist/); về vệ sinh quanh bàn làm việc, bài [Kiểm tra trước khi mua dung dịch vệ sinh màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-cleaner-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

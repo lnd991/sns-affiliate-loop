@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần kẹp giấy tờ để xử lý, bạn có thể cân nhắc dùng bảng kẹp giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi và kích thước giấy tờ cần kẹp. Việc cất giữ giấy tờ được đề cập trong bài hộp đựng giấy tờ trước khi mua, cách đóng tập giấy tờ trong bài bìa kẹp tài liệu trước khi mua.
+Khi cần kẹp giấy tờ để xử lý, bạn có thể cân nhắc dùng bảng kẹp giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi và kích thước giấy tờ cần kẹp. Việc cất giữ giấy tờ được đề cập trong bài [hộp đựng giấy tờ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/), cách đóng tập giấy tờ trong bài [bìa kẹp tài liệu trước khi mua](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

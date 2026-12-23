@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn xem lại công việc mở thư, bạn có thể cân nhắc mua dao mở thư. Trước khi chọn, điều quan trọng là kiểm tra thư cần mở và vị trí đặt. Về các kiểm tra liên quan, hãy xem thêm bài kiểm tra trước khi mua máy cắt giấy và bài kiểm tra trước khi mua máy hủy giấy.
+Khi muốn xem lại công việc mở thư, bạn có thể cân nhắc mua dao mở thư. Trước khi chọn, điều quan trọng là kiểm tra thư cần mở và vị trí đặt. Về các kiểm tra liên quan, hãy xem thêm [bài kiểm tra trước khi mua máy cắt giấy](/sns-affiliate-loop/vi/2026/12/11/paper-cutter-checklist/) và [bài kiểm tra trước khi mua máy hủy giấy](/sns-affiliate-loop/vi/2026/12/11/shredder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

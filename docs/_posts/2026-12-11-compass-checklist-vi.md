@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi vẽ đường tròn, bạn có thể cân nhắc mua compa. Trước khi chọn, điều quan trọng là kiểm tra kích thước đường tròn muốn vẽ và nơi sẽ dùng. Bạn cũng có thể tham khảo các bài liên quan: thước kẻ trước khi mua và bút chì cơ trước khi mua.
+Khi vẽ đường tròn, bạn có thể cân nhắc mua compa. Trước khi chọn, điều quan trọng là kiểm tra kích thước đường tròn muốn vẽ và nơi sẽ dùng. Bạn cũng có thể tham khảo các bài liên quan: [thước kẻ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/) và [bút chì cơ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/mechanical-pencil-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

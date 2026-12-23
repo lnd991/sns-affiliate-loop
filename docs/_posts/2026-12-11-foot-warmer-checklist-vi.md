@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi làm việc tại bàn trong mùa lạnh, bạn có thể cân nhắc dùng máy sưởi chân. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và cách lấy nguồn điện. Cách đặt chân được trình bày trong bài [kiểm tra trước khi dùng ghế đỡ chân](/sns-affiliate-loop/vi/2026/12/11/footrest-checklist/), còn thiết bị quanh bàn làm việc có thể tham khảo bài kiểm tra trước khi dùng máy tạo ẩm để bàn.
+Khi làm việc tại bàn trong mùa lạnh, bạn có thể cân nhắc dùng máy sưởi chân. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và cách lấy nguồn điện. Cách đặt chân được trình bày trong bài [kiểm tra trước khi dùng ghế đỡ chân](/sns-affiliate-loop/vi/2026/12/11/footrest-checklist/), còn thiết bị quanh bàn làm việc có thể tham khảo [bài kiểm tra trước khi dùng máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 
@@ -34,7 +34,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, hãy kiểm tra xem có đặt được dưới chân không và dây cáp có gây vướng không. Nếu vị trí đặt không phù hợp, hãy điều chỉnh vị trí. Nếu không có chỗ cất, hãy xem lại vị trí đặt.
 
-Các bài liên quan bạn cũng có thể xem: kiểm tra trước khi dùng máy hâm cốc — vị trí đặt và nguồn điện, kiểm tra trước khi dùng máy sưởi để bàn — vị trí đặt và nguồn điện, kiểm tra trước khi dùng thiết bị nhà thông minh — cách tích hợp vào môi trường làm việc tại nhà.
+Các bài liên quan bạn cũng có thể xem: [kiểm tra trước khi dùng máy hâm cốc — vị trí đặt và nguồn điện](/sns-affiliate-loop/vi/2026/12/11/cup-warmer-checklist/), [kiểm tra trước khi dùng máy sưởi để bàn — vị trí đặt và nguồn điện](/sns-affiliate-loop/vi/2026/12/11/desk-heater-checklist/), [kiểm tra trước khi dùng thiết bị nhà thông minh — cách tích hợp vào môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/11/smart-home-device-checklist/).
 
 ## Tóm tắt
 

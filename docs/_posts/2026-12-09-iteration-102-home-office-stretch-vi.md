@@ -43,7 +43,7 @@ Khi làm việc tại nhà mà giữ nguyên một tư thế trong thời gian d
 - Nếu thấy chóng mặt hoặc choáng váng, hãy ngồi nghỉ
 - Nếu triệu chứng kéo dài, không tự ý phán đoán mà hãy tham vấn cơ sở y tế
 
-Khi muốn xem lại chính việc ngồi lâu, có thể tham khảo thêm bài về bàn đứng chuyển đổi (standing desk converter) và bài [Chiều cao bàn làm việc và tư thế ngồi](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
+Khi muốn xem lại chính việc ngồi lâu, có thể tham khảo thêm bài [bàn đứng chuyển đổi (standing desk converter)](/sns-affiliate-loop/vi/2026/12/09/iteration-090-standing-desk-converter/) và bài [Chiều cao bàn làm việc và tư thế ngồi](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 ## Tóm tắt
 

@@ -30,14 +30,14 @@ Khi bắt đầu làm việc tại nhà hoặc nghề phụ, thu thập thông t
 
 ## Tích hợp khảo sát và học tập
 
-- **Vòng tuần hoàn học tập và khảo sát**: Phản ánh các vấn đề và nhu cầu thu được từ khảo sát vào chủ đề học tập, học các kỹ năng cần thiết (xem thêm bài Thói quen học tập khi làm việc tại nhà và nghề phụ).
-- **Thực hành và phản hồi**: Dựa trên khảo sát và kế hoạch, tiến hành thực hành nhỏ (thử nghiệm), nhận phản hồi và cập nhật kế hoạch (xem thêm bài Bắt đầu nghề phụ tại nhà).
+- **Vòng tuần hoàn học tập và khảo sát**: Phản ánh các vấn đề và nhu cầu thu được từ khảo sát vào chủ đề học tập, học các kỹ năng cần thiết (xem thêm bài [Thói quen học tập khi làm việc tại nhà và nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/)).
+- **Thực hành và phản hồi**: Dựa trên khảo sát và kế hoạch, tiến hành thực hành nhỏ (thử nghiệm), nhận phản hồi và cập nhật kế hoạch (xem thêm bài [Bắt đầu nghề phụ tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-118-home-office-side-business/)).
 - **Khảo sát liên tục**: Theo sự thay đổi của thị trường và nhu cầu, tiến hành thu thập thông tin và khảo sát liên tục.
 
 ## Quan hệ giữa môi trường tại nhà và khảo sát
 
-- **Môi trường cho khảo sát**: Chỉnh môi trường tập trung (xem thêm bài Sự tập trung khi làm việc tại nhà), bảo đảm môi trường có thể tập trung vào khảo sát và học tập.
-- **Quản lý thời gian**: Bảo đảm thời gian khảo sát và học tập theo kế hoạch, cân bằng với công việc chính và nghề phụ (xem thêm bài Cân bằng công việc và cuộc sống khi làm việc tại nhà).
+- **Môi trường cho khảo sát**: Chỉnh môi trường tập trung (xem thêm bài [Sự tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/)), bảo đảm môi trường có thể tập trung vào khảo sát và học tập.
+- **Quản lý thời gian**: Bảo đảm thời gian khảo sát và học tập theo kế hoạch, cân bằng với công việc chính và nghề phụ (xem thêm bài [Cân bằng công việc và cuộc sống khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Tóm tắt
 
@@ -45,7 +45,7 @@ Khi bắt đầu làm việc tại nhà hoặc nghề phụ, thu thập thông t
 - Thiết lập mục đích khảo sát, xác định nguồn thông tin và sắp xếp dữ liệu
 - Phản ánh kết quả khảo sát vào chủ đề học tập, cập nhật kế hoạch qua thực hành và phản hồi
 - Đối ứng với biến động thị trường bằng khảo sát và học tập liên tục
-- Thực hiện kết hợp môi trường tại nhà (xem thêm bài Phụ kiện công thái học, Sự tập trung khi làm việc tại nhà) và quản lý thời gian (xem thêm bài Cân bằng công việc và cuộc sống khi làm việc tại nhà, Bắt đầu nghề phụ tại nhà)
+- Thực hiện kết hợp môi trường tại nhà (xem thêm bài [Phụ kiện công thái học](/sns-affiliate-loop/vi/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [Sự tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/)) và quản lý thời gian (xem thêm bài [Cân bằng công việc và cuộc sống khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-113-home-office-work-life-balance/), [Bắt đầu nghề phụ tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-118-home-office-side-business/))
 
 ## Tài liệu tham khảo
 

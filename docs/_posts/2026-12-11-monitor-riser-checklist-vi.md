@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20riser&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi điều chỉnh độ cao đặt màn hình, bạn có thể cân nhắc dùng giá kê màn hình. Trước khi chọn, điều quan trọng là kiểm tra độ cao và vị trí đặt. Về bố trí quanh màn hình, có thể tham khảo bài về tay đỡ màn hình và công thái học quanh bàn làm việc khi làm việc tại nhà; về cách đặt laptop, bài kiểm tra trước khi mua giá đỡ laptop.
+Khi điều chỉnh độ cao đặt màn hình, bạn có thể cân nhắc dùng giá kê màn hình. Trước khi chọn, điều quan trọng là kiểm tra độ cao và vị trí đặt. Về bố trí quanh màn hình, có thể tham khảo [tay đỡ màn hình và công thái học quanh bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/); về cách đặt laptop, [bài kiểm tra trước khi mua giá đỡ laptop](/sns-affiliate-loop/vi/2026/12/11/laptop-stand-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

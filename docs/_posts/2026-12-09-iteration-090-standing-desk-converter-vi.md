@@ -39,7 +39,7 @@ Bộ chuyển đổi bàn đứng (standing desk converter) là thiết bị đ�
 - Trên sàn trơn, tránh để thiết bị di chuyển
 - Khi cảm thấy chóng mặt hoặc đau, ngồi xuống nghỉ ngay
 
-Hiệu quả của công việc ở tư thế đứng có sự khác biệt cá nhân. Tùy thể trạng, tăng thêm thời gian ngồi cũng không có vấn đề. Ngoài ra, có thể tham khảo bài về chiều cao bàn và tư thế, và bài về bài tập giãn cơ (stretch).
+Hiệu quả của công việc ở tư thế đứng có sự khác biệt cá nhân. Tùy thể trạng, tăng thêm thời gian ngồi cũng không có vấn đề. Ngoài ra, có thể tham khảo bài [Chiều cao bàn và tư thế](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/) và bài [Bài tập giãn cơ (stretch)](/sns-affiliate-loop/vi/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Kiểm tra trước khi đưa vào sử dụng
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cáp bừa bộn trên mặt bàn, bạn có thể cân nhắc dùng giá đỡ cáp. Trước khi chọn, điều quan trọng là kiểm tra phạm vi và vị trí của cáp cần cố định. Cách bố trí khu vực sạc có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng trạm sạc](/sns-affiliate-loop/vi/2026/12/11/charging-station-checklist/), cách chọn dây cáp ở bài Kiểm tra trước khi dùng cáp USB-C.
+Khi cáp bừa bộn trên mặt bàn, bạn có thể cân nhắc dùng giá đỡ cáp. Trước khi chọn, điều quan trọng là kiểm tra phạm vi và vị trí của cáp cần cố định. Cách bố trí khu vực sạc có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng trạm sạc](/sns-affiliate-loop/vi/2026/12/11/charging-station-checklist/), cách chọn dây cáp ở bài [Kiểm tra trước khi dùng cáp USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-cable-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, cố định cáp và kiểm tra xem cáp có bị xê dịch không và có tháo ra được không. Nếu bị xê dịch, điều chỉnh vị trí cố định. Nếu số sợi không khớp, xem lại phạm vi cáp cần cố định.
 
-Các bài liên quan như Kiểm tra trước khi dùng dây giữ chuột (mouse bungee) và Kiểm tra trước khi dùng nắp che ổ cắm điện cũng có thể tham khảo.
+Các bài liên quan như [Kiểm tra trước khi dùng dây giữ chuột (mouse bungee)](/sns-affiliate-loop/vi/2026/12/11/mouse-bungee-checklist/) và [Kiểm tra trước khi dùng nắp che ổ cắm điện](/sns-affiliate-loop/vi/2026/12/11/outlet-cover-checklist/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

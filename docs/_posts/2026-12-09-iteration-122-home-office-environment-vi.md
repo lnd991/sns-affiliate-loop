@@ -18,15 +18,15 @@ Trong làm việc tại nhà và nghề phụ, việc kết hợp tập trung v�
 
 ## Nguyên tắc cơ bản của thiết kế môi trường
 
-- **Phân tách chức năng**: Cân nhắc chia môi trường theo từng chức năng như công việc cần tập trung, công việc sáng tạo, công việc quản lý. Nếu để lẫn lộn ở một nơi, chi phí chuyển đổi sẽ tăng lên (xem thêm bài Sự tập trung khi làm việc tại nhà).
-- **Bảo đảm chỗ**: Bảo đảm chỗ để nghỉ ngơi và sáng tạo, làm mượt việc chuyển đổi giữa tập trung và sáng tạo (xem thêm bài Cân bằng công việc và cuộc sống khi làm việc tại nhà).
+- **Phân tách chức năng**: Cân nhắc chia môi trường theo từng chức năng như công việc cần tập trung, công việc sáng tạo, công việc quản lý. Nếu để lẫn lộn ở một nơi, chi phí chuyển đổi sẽ tăng lên (xem thêm bài [Sự tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/)).
+- **Bảo đảm chỗ**: Bảo đảm chỗ để nghỉ ngơi và sáng tạo, làm mượt việc chuyển đổi giữa tập trung và sáng tạo (xem thêm bài [Cân bằng công việc và cuộc sống khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Điều chỉnh không gian**: Tiến hành điều chỉnh không gian theo nội dung công việc như diện tích cần, chiếu sáng, đối sách tiếng ồn v.v.
 
 ## Thiết kế môi trường tập trung
 
-- **Tối giản bàn làm việc**: Tối giản bàn làm việc cho công việc cần tập trung, chỉ bố trí những thứ cần thiết (xem thêm bài Sắp xếp thiết bị ngoại vi và cách chọn hub USB, Phụ kiện công thái học).
-- **Phân tách thông báo**: Chỉnh cơ chế chặn thông báo trong khung giờ tập trung (xem thêm bài Sự tập trung khi làm việc tại nhà).
-- **Phân tách thị giác**: Cân nhắc chia môi trường thị giác giữa công việc tập trung và công việc sáng tạo (xem thêm bài Cân bằng công việc và cuộc sống khi làm việc tại nhà).
+- **Tối giản bàn làm việc**: Tối giản bàn làm việc cho công việc cần tập trung, chỉ bố trí những thứ cần thiết (xem thêm bài [Sắp xếp thiết bị ngoại vi và cách chọn hub USB](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/), [Phụ kiện công thái học](/sns-affiliate-loop/vi/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Phân tách thông báo**: Chỉnh cơ chế chặn thông báo trong khung giờ tập trung (xem thêm bài [Sự tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/)).
+- **Phân tách thị giác**: Cân nhắc chia môi trường thị giác giữa công việc tập trung và công việc sáng tạo (xem thêm bài [Cân bằng công việc và cuộc sống khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Thiết kế môi trường sáng tạo
 

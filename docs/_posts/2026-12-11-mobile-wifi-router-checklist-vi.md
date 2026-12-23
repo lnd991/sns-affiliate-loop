@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20wifi%20router&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cần kết nối Internet ở ngoài hoặc khi di chuyển, bạn có thể cân nhắc dùng router Wi-Fi di động. Trước khi chọn, điều quan trọng là kiểm tra nội dung hợp đồng và nơi sử dụng. Về sạc thiết bị mang theo, có thể tham khảo bài [Kiểm tra trước khi mua pin sạc dự phòng](/sns-affiliate-loop/vi/2026/12/11/mobile-battery-checklist/); về thiết bị có màn hình, bài kiểm tra trước khi mua máy tính bảng.
+Khi cần kết nối Internet ở ngoài hoặc khi di chuyển, bạn có thể cân nhắc dùng router Wi-Fi di động. Trước khi chọn, điều quan trọng là kiểm tra nội dung hợp đồng và nơi sử dụng. Về sạc thiết bị mang theo, có thể tham khảo bài [Kiểm tra trước khi mua pin sạc dự phòng](/sns-affiliate-loop/vi/2026/12/11/mobile-battery-checklist/); về thiết bị có màn hình, [bài kiểm tra trước khi mua máy tính bảng](/sns-affiliate-loop/vi/2026/12/11/tablet-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

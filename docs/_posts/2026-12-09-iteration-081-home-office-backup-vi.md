@@ -24,7 +24,7 @@ affiliate_advertiser: "Catchy"
 ## Các bước thiết lập
 
 1. **Bảo đảm bộ lưu trữ**
-   - Lưu vào ổ cứng ngoài hoặc NAS. Dung lượng lưu nếu có gấp 2〜3 lần dữ liệu đang dùng thì dư dả.
+   - Lưu vào ổ cứng ngoài hoặc NAS. Dung lượng lưu nếu có gấp 2-3 lần dữ liệu đang dùng thì dư dả.
 2. **Bật Lịch sử file (File History)**
    - Từ "Cài đặt" → "Hệ thống" → "Bộ lưu trữ" → "Lịch sử file", chọn ổ đĩa ngoài và bật. Các thư mục chính như Tài liệu, Hình ảnh, Nhạc và Desktop được lưu tự động.
 3. **Tạo ảnh hệ thống**
@@ -39,7 +39,7 @@ affiliate_advertiser: "Catchy"
 3. **Khôi phục từ Lịch sử file**
    - Từ "Cài đặt" → "Cập nhật và Bảo mật" → "Sao lưu" → "Lịch sử file", nhấn "Khôi phục file cá nhân", chọn file cần thiết từ nơi lưu và phục hồi.
 
-Ngoài ra, có thể tham khảo thêm bài [Cập nhật và bảo trì PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/) và bài về sắp xếp ngăn kéo bàn làm việc.
+Ngoài ra, có thể tham khảo thêm bài [Cập nhật và bảo trì PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/) và bài [Sắp xếp ngăn kéo bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-103-home-office-drawer-organization/).
 
 ## Tóm tắt
 

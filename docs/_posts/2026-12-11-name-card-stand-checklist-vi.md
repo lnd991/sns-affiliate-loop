@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Giá đựng thẻ tên có dạng cắm thẻ vào để dựng lên, nên đo trước độ dày và kích thước của thẻ sẽ cắm sẽ dễ chọn hơn. Hãy đối chiếu với hướng dẫn để kiểm tra khe cắm có đủ rộng không và góc có đọc được từ vị trí ngồi không. Bạn có thể tham khảo thêm bài hộp đựng danh thiếp trước khi mua cho phía cất giữ danh thiếp, và bài giá đỡ thẻ trước khi mua cho giá dựng thẻ.
+Giá đựng thẻ tên có dạng cắm thẻ vào để dựng lên, nên đo trước độ dày và kích thước của thẻ sẽ cắm sẽ dễ chọn hơn. Hãy đối chiếu với hướng dẫn để kiểm tra khe cắm có đủ rộng không và góc có đọc được từ vị trí ngồi không. Bạn có thể tham khảo thêm [hộp đựng danh thiếp trước khi mua](/sns-affiliate-loop/vi/2026/12/11/business-card-folder-checklist/) cho phía cất giữ danh thiếp, và [giá đỡ thẻ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/card-stand-checklist/) cho giá dựng thẻ.
 
 ## Những điểm cần kiểm tra trước khi mua
 

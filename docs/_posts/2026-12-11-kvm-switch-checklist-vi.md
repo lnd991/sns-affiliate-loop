@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=kvm%20switch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cân nhắc dùng KVM switch, điều quan trọng là xác nhận thiết bị kết nối và cách chuyển đổi trước khi chọn. Cách nối thiết bị ngoại vi có ở bài kiểm tra trước khi dùng hub USB-C, cách nối với màn hình có ở bài kiểm tra trước khi dùng cáp HDMI.
+Khi cân nhắc dùng KVM switch, điều quan trọng là xác nhận thiết bị kết nối và cách chuyển đổi trước khi chọn. Cách nối thiết bị ngoại vi có ở [bài kiểm tra trước khi dùng hub USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-hub-checklist/), cách nối với màn hình có ở [bài kiểm tra trước khi dùng cáp HDMI](/sns-affiliate-loop/vi/2026/12/11/hdmi-cable-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

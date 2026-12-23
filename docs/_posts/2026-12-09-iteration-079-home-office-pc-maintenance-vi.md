@@ -39,7 +39,7 @@ Ngoài cập nhật, nếu định kỳ thực hiện tạo ổ đĩa sửa ch�
 
 Ngoài ra, có thể tham khảo thêm bài [Sao lưu và khôi phục PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/) và bài [Xác nhận yêu cầu của PC dùng để biên tập video](/sns-affiliate-loop/vi/2026/12/09/iteration-074-video-edit-pc/).
 
-Là các bài liên quan, có thể cùng xác nhận bài [Laptop và desktop khi làm việc tại nhà — cách chọn theo mục đích sử dụng](/sns-affiliate-loop/vi/2026/12/09/iteration-078-home-office-pc-choice/) và bài về bảo trì PC khi làm việc tại nhà — quản lý bụi bẩn, nhiệt và dung lượng trống.
+Là các bài liên quan, có thể cùng xác nhận bài [Laptop và desktop khi làm việc tại nhà — cách chọn theo mục đích sử dụng](/sns-affiliate-loop/vi/2026/12/09/iteration-078-home-office-pc-choice/) và bài [Bảo trì PC khi làm việc tại nhà — quản lý bụi bẩn, nhiệt và dung lượng trống](/sns-affiliate-loop/vi/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Tóm tắt
 

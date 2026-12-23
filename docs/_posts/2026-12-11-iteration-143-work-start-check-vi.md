@@ -29,7 +29,7 @@ Việc kiểm tra thực hiện 5 mục sau theo cùng thứ tự mỗi lần. N
 
 ## Kiểm tra nguồn điện và sạc
 
-Đầu tiên kiểm tra phần nguồn điện. Với laptop, không chỉ xem mức pin mà còn xác nhận dây sạc có được cắm chắc chắn không. Với PC để bàn hay màn hình, không chỉ xem có hiển thị không mà còn xem dây có vướng vào chân bàn hay ngăn kéo không. Với thiết bị dễ nóng, hãy kiểm tra thêm xem có vật gì đặt quanh khe hút gió không. Việc kiểm tra phần nguồn điện cũng được đề cập ở bài kiểm tra nguồn điện và ổ cắm.
+Đầu tiên kiểm tra phần nguồn điện. Với laptop, không chỉ xem mức pin mà còn xác nhận dây sạc có được cắm chắc chắn không. Với PC để bàn hay màn hình, không chỉ xem có hiển thị không mà còn xem dây có vướng vào chân bàn hay ngăn kéo không. Với thiết bị dễ nóng, hãy kiểm tra thêm xem có vật gì đặt quanh khe hút gió không. Việc kiểm tra phần nguồn điện cũng được đề cập ở [bài kiểm tra nguồn điện và ổ cắm](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/).
 
 ## Kiểm tra mạng và công cụ
 
@@ -37,11 +37,11 @@ Tiếp theo là mạng. Không chỉ xem đã kết nối chưa mà còn kiểm 
 
 ## Chuẩn bị tài liệu và nơi làm việc
 
-Kiểm tra xem tài liệu dùng cho công việc có thể mở ngay không. Với tệp trên thư mục chia sẻ hay đám mây, nếu quyết định một cách mở duy nhất để có thể tìm bằng ngày hoặc tên dự án thay vì danh từ riêng, thời gian tìm kiếm sẽ giảm. Trên bàn, chỉ để lại những thứ dùng hôm nay và dọn những gì còn lại từ hôm trước. Vị trí màn hình, chiều cao ghế và ánh sáng phòng chỉ cần chỉnh một lần khi bắt đầu làm việc. Kết hợp với các ý tưởng bố trí được đề cập ở bài sắp xếp bàn làm việc sẽ giúp việc chuẩn bị mỗi sáng ổn định hơn.
+Kiểm tra xem tài liệu dùng cho công việc có thể mở ngay không. Với tệp trên thư mục chia sẻ hay đám mây, nếu quyết định một cách mở duy nhất để có thể tìm bằng ngày hoặc tên dự án thay vì danh từ riêng, thời gian tìm kiếm sẽ giảm. Trên bàn, chỉ để lại những thứ dùng hôm nay và dọn những gì còn lại từ hôm trước. Vị trí màn hình, chiều cao ghế và ánh sáng phòng chỉ cần chỉnh một lần khi bắt đầu làm việc. Kết hợp với các ý tưởng bố trí được đề cập ở [bài sắp xếp bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/) sẽ giúp việc chuẩn bị mỗi sáng ổn định hơn.
 
 ## Cách duy trì việc kiểm tra
 
-Các mục kiểm tra nên được cố định ở nơi dễ thấy như ghi chú giấy hay giấy nhớ bên cạnh màn hình. Khi các mục tăng lên, hãy chia thành những mục xem hằng ngày và những mục xem một lần mỗi tuần là đủ. Ví dụ, chuyển cập nhật phần mềm sang kiểm tra mỗi tuần một lần thay vì hằng ngày, chỉ giữ kiểm tra cơ bản nguồn điện và mạng ở các mục hằng ngày. Với mục có bất thường, nếu ghi ngắn gọn nguyên nhân và cách xử lý ngay trong ngày, lần sau khi sự cố tương tự lặp lại sẽ phân định nhanh hơn. Danh sách kiểm tra môi trường bàn làm việc cũng có thể dùng kèm như bước kiểm tra khi thiết lập.
+Các mục kiểm tra nên được cố định ở nơi dễ thấy như ghi chú giấy hay giấy nhớ bên cạnh màn hình. Khi các mục tăng lên, hãy chia thành những mục xem hằng ngày và những mục xem một lần mỗi tuần là đủ. Ví dụ, chuyển cập nhật phần mềm sang kiểm tra mỗi tuần một lần thay vì hằng ngày, chỉ giữ kiểm tra cơ bản nguồn điện và mạng ở các mục hằng ngày. Với mục có bất thường, nếu ghi ngắn gọn nguyên nhân và cách xử lý ngay trong ngày, lần sau khi sự cố tương tự lặp lại sẽ phân định nhanh hơn. [Danh sách kiểm tra môi trường bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/) cũng có thể dùng kèm như bước kiểm tra khi thiết lập.
 
 ## Tóm tắt
 

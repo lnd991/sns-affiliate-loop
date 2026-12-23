@@ -47,7 +47,7 @@ Với các cách diễn đạt như "kiếm được tiền" "chắc chắn có 
 - Ghi rõ các chi phí phát sinh như tiền nhập học, lệ phí thi
 - Có thể xác nhận căn cứ của cách diễn đạt về kết quả
 
-Ngoài ra, có thể tham khảo thêm bài về thu thập thông tin và khảo sát thị trường cho công việc phụ, và bài về quản lý thông tin và quản lý tri thức khi làm việc tại nhà.
+Ngoài ra, có thể tham khảo thêm bài [Thu thập thông tin và khảo sát thị trường cho công việc phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-119-home-office-research/) và bài [Quản lý thông tin và quản lý tri thức khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-121-home-office-knowledge/).
 
 ## Tóm tắt
 

@@ -30,7 +30,7 @@ Trước khi đặt, hãy kiểm tra các mục sau.
 | Số lượng, thời hạn giao | Số lượng cần thiết và thời hạn giao có được tính ngược từ lúc bắt đầu dùng không |
 | Định dạng gửi dữ liệu | Đã xác nhận định dạng dữ liệu và cách gửi mà nhà in chỉ định chưa |
 
-Nếu thống nhất cách ghi tên miền và thông tin liên hệ với nội dung đã đề cập trong bài mua tên miền cho trang web làm thêm, thông tin sẽ đồng nhất hơn.
+Nếu thống nhất cách ghi tên miền và thông tin liên hệ với nội dung đã đề cập trong [bài mua tên miền cho trang web làm thêm](/sns-affiliate-loop/vi/2026/12/11/domain-registration-checklist/), thông tin sẽ đồng nhất hơn.
 
 ## Kiểm tra dữ liệu gửi đi
 
@@ -40,7 +40,7 @@ Khi tạo dữ liệu gửi đi, hãy kiểm tra các điểm sau. Với chữ c
 
 Nếu dữ liệu hiệu đính được hiển thị, hãy kiểm tra từng ký tự cách ghi họ tên, thông tin liên hệ, đơn vị trước khi in. Nếu cần sửa, hãy báo sớm trong phạm vi không ảnh hưởng thời hạn giao. Danh thiếp nhận được nên được kiểm tra thông tin ghi và thành phẩm trước khi dùng. Thông tin liên hệ ghi trên danh thiếp có thể thuộc dạng thông tin cá nhân, nên khi bảo quản hay huỷ cần chú ý cách xử lý. Cách nghĩ về thông tin cá nhân có thể tham khảo tài liệu của Ủy ban Bảo vệ Thông tin Cá nhân.
 
-Bạn cũng có thể tham khảo thêm các bài viết liên quan: Quy trình đặt in qua mạng — chuẩn bị và kiểm tra dữ liệu bản thảo, Quy trình đặt dịch vụ nhập liệu — xác nhận phạm vi công việc và cách triển khai.
+Bạn cũng có thể tham khảo thêm các bài viết liên quan: [Quy trình đặt in qua mạng — chuẩn bị và kiểm tra dữ liệu bản thảo](/sns-affiliate-loop/vi/2026/12/11/online-printing-checklist/), [Quy trình đặt dịch vụ nhập liệu — xác nhận phạm vi công việc và cách triển khai](/sns-affiliate-loop/vi/2026/12/11/data-entry-outsourcing-checklist/).
 
 ## Tóm tắt
 

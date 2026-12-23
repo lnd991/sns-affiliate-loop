@@ -31,7 +31,7 @@ Phát thông tin nghề phụ, thay vì số lượng gửi đi, thu hẹp "tr�
 ## Tích hợp môi trường tại nhà và marketing nội dung
 
 - **Môi trường tại nhà và gửi thông tin**: Tích hợp môi trường tại nhà (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)) và marketing nội dung, hỗ trợ gửi thông tin.
-- **Quản lý thời gian và gửi thông tin**: Tích hợp quản lý thời gian (xem thêm bài Quản lý thời gian khi làm việc tại nhà) và gửi thông tin, hiện thực hóa hoạt động gửi thông tin bền vững.
+- **Quản lý thời gian và gửi thông tin**: Tích hợp quản lý thời gian (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)) và gửi thông tin, hiện thực hóa hoạt động gửi thông tin bền vững.
 
 ## Cách dựng chủ đề và cập nhật
 

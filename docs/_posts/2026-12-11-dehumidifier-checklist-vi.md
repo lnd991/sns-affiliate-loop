@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=dehumidifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn giảm độ ẩm trong phòng, bạn có thể cân nhắc mua máy hút ẩm. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và cách xử lý bồn nước. Về thiết bị làm tăng độ ẩm, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về thiết bị liên quan đến không khí, hãy xem thêm bài trước khi mua máy lọc không khí cỡ nhỏ.
+Khi muốn giảm độ ẩm trong phòng, bạn có thể cân nhắc mua máy hút ẩm. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và cách xử lý bồn nước. Về thiết bị làm tăng độ ẩm, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về thiết bị liên quan đến không khí, hãy xem thêm bài [trước khi mua máy lọc không khí cỡ nhỏ](/sns-affiliate-loop/vi/2026/12/11/air-purifier-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -32,7 +32,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy đặt máy ở vị trí đã chọn và kiểm tra xem có vận hành được không và có xử lý bồn nước được không. Nếu khó xử lý, hãy điều chỉnh vị trí đặt. Nếu không vận hành được, hãy xem lại cách vận hành.
 
-Bài liên quan: kiểm tra trước khi mua dụng cụ đục lỗ — trường hợp sử dụng và cách xử lý đầu mũi.
+Bài liên quan: [kiểm tra trước khi mua dụng cụ đục lỗ — trường hợp sử dụng và cách xử lý đầu mũi](/sns-affiliate-loop/vi/2026/12/11/awl-checklist/).
 
 ## Tóm tắt
 

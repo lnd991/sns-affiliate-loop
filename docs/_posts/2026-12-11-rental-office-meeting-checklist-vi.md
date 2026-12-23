@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-Có khi dùng văn phòng cho thuê hay phòng họp cho thuê làm nơi họp với khách hàng hay tập trung làm việc. Trước khi đăng ký, xác nhận mục đích và điều kiện sử dụng sẽ phòng tránh sự cố trong ngày sử dụng. Cách tiến hành ứng phó khách hàng có thể tham khảo ở bài Ứng phó khách hàng khi làm việc tại nhà, cách sắp xếp ghi chép ở bài Hạch toán chi phí và thủ tục hóa đơn của freelancer.
+Có khi dùng văn phòng cho thuê hay phòng họp cho thuê làm nơi họp với khách hàng hay tập trung làm việc. Trước khi đăng ký, xác nhận mục đích và điều kiện sử dụng sẽ phòng tránh sự cố trong ngày sử dụng. Cách tiến hành ứng phó khách hàng có thể tham khảo ở bài [Ứng phó khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/), cách sắp xếp ghi chép ở bài [Hạch toán chi phí và thủ tục hóa đơn của freelancer](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

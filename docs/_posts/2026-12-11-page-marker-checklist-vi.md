@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Que đánh dấu trang là dụng cụ kẹp mỏng vào trang cần nhớ của sách hay tài liệu để đánh dấu. Trước khi dùng, nếu quyết định sẽ kẹp vào trang nào và cất ở đâu khi không dùng thì sẽ ít bối rối hơn. Các dụng cụ đánh dấu giấy tương tự có thể xem trong bài bookmark trước khi mua và bài giấy nhớ trước khi mua.
+Que đánh dấu trang là dụng cụ kẹp mỏng vào trang cần nhớ của sách hay tài liệu để đánh dấu. Trước khi dùng, nếu quyết định sẽ kẹp vào trang nào và cất ở đâu khi không dùng thì sẽ ít bối rối hơn. Các dụng cụ đánh dấu giấy tương tự có thể xem trong [bookmark trước khi mua](/sns-affiliate-loop/vi/2026/12/11/bookmark-checklist/) và [giấy nhớ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

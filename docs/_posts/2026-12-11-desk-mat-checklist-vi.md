@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn chỉnh trang mặt bàn làm việc, bạn có thể cân nhắc mua thảm lót bàn. Trước khi đặt, điều quan trọng là kiểm tra diện tích bàn, kích thước và độ dày của thảm. Về sắp xếp quanh bàn làm việc, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về xem lại cách đặt, hãy xem thêm bài trước khi mua giá đỡ laptop.
+Khi muốn chỉnh trang mặt bàn làm việc, bạn có thể cân nhắc mua thảm lót bàn. Trước khi đặt, điều quan trọng là kiểm tra diện tích bàn, kích thước và độ dày của thảm. Về sắp xếp quanh bàn làm việc, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về xem lại cách đặt, hãy xem thêm bài [trước khi mua giá đỡ laptop](/sns-affiliate-loop/vi/2026/12/11/laptop-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -32,7 +32,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kiểm tra xem thảm có bị xê dịch không và có dễ làm việc không. Nếu không vừa kích thước, hãy xem lại phạm vi trải thảm. Nếu tần suất vệ sinh không phù hợp với công việc, hãy điều chỉnh cách vệ sinh.
 
-Bài liên quan: kiểm tra trước khi mua thảm giảm mỏi dưới bàn làm việc; kiểm tra trước khi mua giấy nhám — cách chọn số hạt mài và xử lý rác.
+Bài liên quan: kiểm tra trước khi mua thảm giảm mỏi dưới bàn làm việc; [kiểm tra trước khi mua giấy nhám — cách chọn số hạt mài và xử lý rác](/sns-affiliate-loop/vi/2026/12/11/sandpaper-checklist/).
 
 ## Tóm tắt
 

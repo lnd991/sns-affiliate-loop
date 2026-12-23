@@ -24,13 +24,13 @@ Thông tin và tri thức xử lý trong làm việc tại nhà, nghề phụ tr
 
 ## Phương pháp quản lý tri thức
 
-- **Ghi chép học tập**: Ghi lại nội dung học tập thành ghi chép hoặc tài liệu, tích lũy thành tri thức. Lưu lại nội dung đã đề cập trong bài viết về thói quen học tập dưới dạng ghi chép.
+- **Ghi chép học tập**: Ghi lại nội dung học tập thành ghi chép hoặc tài liệu, tích lũy thành tri thức. Lưu lại nội dung đã đề cập trong [bài viết về thói quen học tập](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/) dưới dạng ghi chép.
 - **Chia sẻ hiểu biết**: Bằng việc chia sẻ tri thức đã học và hiểu biết công việc với nhóm hoặc cộng đồng, góp phần tái sử dụng và phát sinh ý tưởng mới.
 - **Hệ thống hóa**: Tổ chức tri thức thành hệ thống, chuyển thành dạng có thể tái sử dụng. Áp dụng như danh mục kiểm tra hoặc mẫu biểu.
 
 ## Môi trường tại nhà và quản lý tri thức
 
-- **Môi trường tập trung**: Khi tiến hành quản lý tri thức kết hợp với công việc trong môi trường tập trung (xem thêm bài Sự tập trung khi làm việc tại nhà), có thể xử lý sâu.
+- **Môi trường tập trung**: Khi tiến hành quản lý tri thức kết hợp với công việc trong môi trường tập trung (xem thêm bài [Sự tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/)), có thể xử lý sâu.
 - **Quản lý thời gian**: Bảo đảm thời gian cho quản lý tri thức, cân bằng với công việc chính và nghề phụ (xem thêm bài [Quản lý thu chi và kế hoạch vốn của nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Tóm tắt

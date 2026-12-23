@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-Khi hướng đến lấy chứng chỉ, điều quan trọng là quyết định trước chứng chỉ nào là đối tượng và cách sắp thời gian để tiếp tục học. Trước khi đăng ký, hãy xác nhận đối tượng học, điều kiện giá và thủ tục hủy. Khóa học kỹ thuật có thể tham khảo ở bài Học khóa kỹ thuật tại nhà, cách lập kế hoạch học ở bài Kế hoạch học khi làm việc tại nhà.
+Khi hướng đến lấy chứng chỉ, điều quan trọng là quyết định trước chứng chỉ nào là đối tượng và cách sắp thời gian để tiếp tục học. Trước khi đăng ký, hãy xác nhận đối tượng học, điều kiện giá và thủ tục hủy. Khóa học kỹ thuật có thể tham khảo ở bài [Học khóa kỹ thuật tại nhà](/sns-affiliate-loop/vi/2026/12/11/technical-course-learning-habit/), cách lập kế hoạch học ở bài [Kế hoạch học khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Những mục cần kiểm tra trước khi bắt đầu
 

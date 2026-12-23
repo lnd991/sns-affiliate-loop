@@ -31,7 +31,7 @@ Marketing và thu hút khách trong công việc tại nhà của làm việc t�
 ## Tích hợp marketing với môi trường tại nhà
 
 - **Môi trường tại nhà và marketing**: Tích hợp môi trường tại nhà (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)) và marketing, hỗ trợ hoạt động marketing.
-- **Quản lý thời gian và marketing**: Tích hợp quản lý thời gian (xem thêm bài Quản lý thời gian khi làm việc tại nhà) và marketing, hiện thực hóa hoạt động marketing bền vững.
+- **Quản lý thời gian và marketing**: Tích hợp quản lý thời gian (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)) và marketing, hiện thực hóa hoạt động marketing bền vững.
 
 ## Tóm tắt
 

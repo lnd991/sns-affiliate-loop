@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi gom tài liệu vào một cuốn và xếp lên kệ, bạn sẽ dễ tìm hơn khi cần. Với bìa hồ sơ, mức độ dễ lấy ra vào hằng ngày thay đổi tùy theo loại bộ khóa và cách lấy tài liệu có phù hợp hay không. Khi đã quyết định lượng tài liệu cần chứa, hãy xác nhận trước quy trình mở đóng bộ khóa và hướng rút/đút tài liệu. Các nội dung liên quan được tóm tắt trong bài kiểm tra trước khi dùng tệp hồ sơ phẳng và bài kiểm tra trước khi dùng tệp hồ sơ dạng hộp.
+Khi gom tài liệu vào một cuốn và xếp lên kệ, bạn sẽ dễ tìm hơn khi cần. Với bìa hồ sơ, mức độ dễ lấy ra vào hằng ngày thay đổi tùy theo loại bộ khóa và cách lấy tài liệu có phù hợp hay không. Khi đã quyết định lượng tài liệu cần chứa, hãy xác nhận trước quy trình mở đóng bộ khóa và hướng rút/đút tài liệu. Các nội dung liên quan được tóm tắt trong [bài kiểm tra trước khi dùng tệp hồ sơ phẳng](/sns-affiliate-loop/vi/2026/12/11/flat-file-checklist/) và [bài kiểm tra trước khi dùng tệp hồ sơ dạng hộp](/sns-affiliate-loop/vi/2026/12/11/case-file-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 

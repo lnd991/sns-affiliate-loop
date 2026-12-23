@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Để tai nghe có mic trên bàn mãi thường khiến dây bị rối. Có giá đỡ thì có thể treo nguyên mà vẫn xác định được chỗ đặt. Cách chọn tai nghe có mic có thể tham khảo bài chọn tai nghe có mic khi làm việc tại nhà, cách sắp xếp dây có thể tham khảo bài kiểm tra trước khi dùng hộp đi dây.
+Để tai nghe có mic trên bàn mãi thường khiến dây bị rối. Có giá đỡ thì có thể treo nguyên mà vẫn xác định được chỗ đặt. Cách chọn tai nghe có mic có thể tham khảo [bài chọn tai nghe có mic khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/), cách sắp xếp dây có thể tham khảo [bài kiểm tra trước khi dùng hộp đi dây](/sns-affiliate-loop/vi/2026/12/11/cable-box-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

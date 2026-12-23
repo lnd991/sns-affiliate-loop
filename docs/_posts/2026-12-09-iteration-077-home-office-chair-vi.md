@@ -48,7 +48,7 @@ Trước khi thay mới, xác nhận ghế hiện tại dùng được cho công
 
 Trường hợp ứng phó được bằng điều chỉnh, trước hết xem lại thiết lập. Nếu gánh nặng lên lưng hoặc vai vẫn tiếp tục, phân tán gánh nặng bằng nghỉ ngơi và thay đổi tư thế, và đưa vào đối tượng cân nhắc thay mới.
 
-Ngoài ra, có thể tham khảo thêm bài [Danh mục kiểm tra sắp xếp môi trường bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/) và bài về đặt cây cảnh trên bàn làm việc khi làm việc tại nhà.
+Ngoài ra, có thể tham khảo thêm bài [Danh mục kiểm tra sắp xếp môi trường bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/) và bài [Đặt cây cảnh trên bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-101-home-office-plants/).
 
 ## Tóm tắt
 

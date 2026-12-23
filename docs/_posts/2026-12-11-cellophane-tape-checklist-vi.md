@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cellophane%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi giữ mép giấy hoặc dán tạm đồ vật, bạn có thể cân nhắc dùng băng dính trong. Trước khi chọn, điều quan trọng là kiểm tra chiều rộng băng và phạm vi bề mặt cần dán. Dụng cụ cắt có thể tham khảo ở bài Kiểm tra trước khi dùng máy cắt băng dính, cách dán ở bài Kiểm tra trước khi dùng băng dính hai mặt.
+Khi giữ mép giấy hoặc dán tạm đồ vật, bạn có thể cân nhắc dùng băng dính trong. Trước khi chọn, điều quan trọng là kiểm tra chiều rộng băng và phạm vi bề mặt cần dán. Dụng cụ cắt có thể tham khảo ở bài [Kiểm tra trước khi dùng máy cắt băng dính](/sns-affiliate-loop/vi/2026/12/11/tape-dispenser-checklist/), cách dán ở bài [Kiểm tra trước khi dùng băng dính hai mặt](/sns-affiliate-loop/vi/2026/12/11/double-sided-tape-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

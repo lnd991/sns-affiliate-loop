@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi mở sách hay tài liệu ra để làm việc, bạn có thể cân nhắc dùng giá đỡ sách. Trước khi chọn, điều quan trọng là xác nhận trước kích thước tài liệu đặt và nơi đặt trên bàn. Cách bố trí quanh màn hình có thể tham khảo bài kiểm tra trước khi mua giá đỡ điện thoại, cách học tập có thể xem bài thói quen học tập khi làm việc tại nhà và làm thêm.
+Khi mở sách hay tài liệu ra để làm việc, bạn có thể cân nhắc dùng giá đỡ sách. Trước khi chọn, điều quan trọng là xác nhận trước kích thước tài liệu đặt và nơi đặt trên bàn. Cách bố trí quanh màn hình có thể tham khảo bài [Kiểm tra trước khi mua giá đỡ điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-stand-checklist/), cách học tập có thể xem bài [Thói quen học tập khi làm việc tại nhà và làm thêm](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

@@ -19,12 +19,12 @@ Khi có thu nhập qua làm việc tại nhà hoặc nghề phụ, quản lý th
 ## Cơ bản về quản lý thu chi
 
 - **Nắm doanh thu**: Nắm định kỳ doanh thu của nghề phụ, nắm khuôn mẫu của doanh số và doanh thu. Nắm không chỉ doanh số mà cả thu chi (thu nhập - chi tiêu).
-- **Nắm chi tiêu**: Nắm các chi tiêu liên quan đến nghề phụ (thiết bị, chi phí thông tin liên lạc, chi phí quảng cáo, chi phí v.v.) (xem thêm bài Ghi nhận chi phí và thủ tục xuất hóa đơn của freelancer).
+- **Nắm chi tiêu**: Nắm các chi tiêu liên quan đến nghề phụ (thiết bị, chi phí thông tin liên lạc, chi phí quảng cáo, chi phí v.v.) (xem thêm bài [Ghi nhận chi phí và thủ tục xuất hóa đơn của freelancer](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Tính thu chi**: Tính thu chi theo tháng và theo năm, nắm khả năng sinh lời và dòng tiền.
 
 ## Kế hoạch vốn
 
-- **Ước tính đầu tư ban đầu**: Bảo đảm có kế hoạch đầu tư ban đầu để bắt đầu nghề phụ (thiết bị, chỉnh sửa môi trường v.v.) (xem thêm bài Sắp xếp thiết bị ngoại vi và cách chọn hub USB, Phụ kiện công thái học).
+- **Ước tính đầu tư ban đầu**: Bảo đảm có kế hoạch đầu tư ban đầu để bắt đầu nghề phụ (thiết bị, chỉnh sửa môi trường v.v.) (xem thêm bài [Sắp xếp thiết bị ngoại vi và cách chọn hub USB](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/), [Phụ kiện công thái học](/sns-affiliate-loop/vi/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Chuyển vốn**: Lập kế hoạch cách chuyển doanh thu của nghề phụ vào vốn (đầu tư nghề phụ, chi phí sinh hoạt, tiết kiệm).
 - **Tiết kiệm và quản lý chi tiêu**: Quản lý chi tiêu của nghề phụ, cắt giảm chi tiêu không cần thiết.
 
@@ -36,7 +36,7 @@ Khi có thu nhập qua làm việc tại nhà hoặc nghề phụ, quản lý th
 
 ## Thuế, pháp lý và tài chính
 
-- **Cân nhắc về thuế**: Ghi chép phù hợp doanh thu và chi tiêu của nghề phụ, xử lý về thuế (xem thêm bài Ghi nhận chi phí và thủ tục xuất hóa đơn của freelancer).
+- **Cân nhắc về thuế**: Ghi chép phù hợp doanh thu và chi tiêu của nghề phụ, xử lý về thuế (xem thêm bài [Ghi nhận chi phí và thủ tục xuất hóa đơn của freelancer](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Liên kết với chuyên gia**: Liên kết với chuyên gia kế toán, thuế, pháp lý, nhận tư vấn về tài chính và thuế.
 
 ## Tóm tắt

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn mở rộng màn hình laptop sang bên cạnh để làm việc, bạn có thể cân nhắc mua màn hình di động. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và vị trí đặt. Cách đặt laptop có thể tham khảo bài kiểm tra trước khi mua giá đỡ laptop, cách bố trí quanh màn hình trong bài về tay treo màn hình và công thái học khu vực bàn làm việc tại nhà.
+Khi muốn mở rộng màn hình laptop sang bên cạnh để làm việc, bạn có thể cân nhắc mua màn hình di động. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và vị trí đặt. Cách đặt laptop có thể tham khảo [bài kiểm tra trước khi mua giá đỡ laptop](/sns-affiliate-loop/vi/2026/12/11/laptop-stand-checklist/), cách bố trí quanh màn hình trong [bài về tay treo màn hình và công thái học khu vực bàn làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Các mục cần kiểm tra trước khi mua
 

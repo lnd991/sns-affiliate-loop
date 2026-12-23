@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi làm việc lâu tại bàn, bạn có thể cân nhắc dùng ghế đỡ chân để sắp xếp chỗ đặt chân. Trước khi đặt, điều quan trọng là kiểm tra độ cao ghế, cách đặt chân và cách điều chỉnh góc. Cách chọn ghế được trình bày trong bài ghế làm việc tại nhà, còn việc xem lại tư thế có thể tham khảo bài tư thế khi làm việc tại nhà.
+Khi làm việc lâu tại bàn, bạn có thể cân nhắc dùng ghế đỡ chân để sắp xếp chỗ đặt chân. Trước khi đặt, điều quan trọng là kiểm tra độ cao ghế, cách đặt chân và cách điều chỉnh góc. Cách chọn ghế được trình bày trong [bài ghế làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-077-home-office-chair/), còn việc xem lại tư thế có thể tham khảo [bài tư thế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

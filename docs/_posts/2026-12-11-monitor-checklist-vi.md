@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Khi chọn màn hình, đừng chỉ quyết định theo kích thước bề ngoài mà hãy xác nhận trước xem có phù hợp với nơi đặt và thiết bị kết nối không. Kích thước màn hình và loại cổng ảnh hưởng trực tiếp đến mức độ dễ làm việc và việc đi dây cáp. Khi muốn nâng độ cao, có thể tham khảo bài [Kiểm tra trước khi mua giá kê màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-riser-checklist/); khi muốn di chuyển vị trí, bài kiểm tra trước khi mua tay đỡ màn hình.
+Khi chọn màn hình, đừng chỉ quyết định theo kích thước bề ngoài mà hãy xác nhận trước xem có phù hợp với nơi đặt và thiết bị kết nối không. Kích thước màn hình và loại cổng ảnh hưởng trực tiếp đến mức độ dễ làm việc và việc đi dây cáp. Khi muốn nâng độ cao, có thể tham khảo bài [Kiểm tra trước khi mua giá kê màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-riser-checklist/); khi muốn di chuyển vị trí, [bài kiểm tra trước khi mua tay đỡ màn hình](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Khi nhận hàng, trước khi cắm cổng hãy kiểm tra chiều dài cáp và vị trí cắm. Khi màn hình hiển thị, hãy xem độ phân giải có chọn được trong cài đặt không, kích thước chữ có dễ nhìn không. Độ cao và góc của chân đế nên điều chỉnh dần cho khớp với tầm mắt khi ngồi.
 
-Cũng có thể tham khảo thêm các bài viết liên quan: Kiểm tra trước khi mua đồng hồ thông minh — xác nhận kích thước màn hình và cách sạc; Tấm chống nhìn trộm màn hình — cách chọn để tránh bị nhìn lén màn hình.
+Cũng có thể tham khảo thêm các bài viết liên quan: [Kiểm tra trước khi mua đồng hồ thông minh — xác nhận kích thước màn hình và cách sạc](/sns-affiliate-loop/vi/2026/12/11/smartwatch-checklist/); [Tấm chống nhìn trộm màn hình — cách chọn để tránh bị nhìn lén màn hình](/sns-affiliate-loop/vi/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Tóm tắt
 

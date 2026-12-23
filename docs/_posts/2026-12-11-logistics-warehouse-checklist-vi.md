@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Trong kinh doanh bán hàng hóa, việc lưu kho và gửi hàng tại nhà đôi khi trở thành gánh nặng. Khi cân nhắc dùng kho logistics, điều quan trọng là kiểm tra hàng hóa lưu kho, luồng nhập xuất kho và điều kiện hợp đồng. Về việc mở cửa hàng, hãy xem bài về các bước kiểm tra khi mở cửa hàng online; về việc chuẩn bị địa chỉ, hãy xem thêm bài kiểm tra trước khi dùng văn phòng ảo.
+Trong kinh doanh bán hàng hóa, việc lưu kho và gửi hàng tại nhà đôi khi trở thành gánh nặng. Khi cân nhắc dùng kho logistics, điều quan trọng là kiểm tra hàng hóa lưu kho, luồng nhập xuất kho và điều kiện hợp đồng. Về việc mở cửa hàng, hãy xem [bài về các bước kiểm tra khi mở cửa hàng online](/sns-affiliate-loop/vi/2026/12/11/online-shop-setup-checklist/); về việc chuẩn bị địa chỉ, hãy xem thêm [bài kiểm tra trước khi dùng văn phòng ảo](/sns-affiliate-loop/vi/2026/12/11/virtual-office-address-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 
@@ -34,7 +34,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Khi bắt đầu dùng, hãy kiểm tra xem luồng nhập xuất kho có khớp với luồng đơn hàng không. Nếu loại hay số lượng hàng hóa lưu kho thay đổi, hãy kiểm tra điều kiện trước khi dùng. Thông tin người nhận chỉ nên được xử lý trong phạm vi cần thiết cho công việc, và khi không còn cần nữa thì xem lại cách xử lý thông tin đó.
 
-Về các bài liên quan, bạn cũng có thể xem: kiểm tra trước khi dùng hợp đồng điện tử — cách tiến hành và các điểm cần kiểm tra trong công việc hợp đồng; kiểm tra trước khi thuê không gian cho thuê — chọn địa điểm cho buổi tụ họp nhỏ; cách lưu và xóa bản ghi hình, ghi âm, chép lời của cuộc họp web.
+Về các bài liên quan, bạn cũng có thể xem: [kiểm tra trước khi dùng hợp đồng điện tử — cách tiến hành và các điểm cần kiểm tra trong công việc hợp đồng](/sns-affiliate-loop/vi/2026/12/11/electronic-contract-checklist/); [kiểm tra trước khi thuê không gian cho thuê — chọn địa điểm cho buổi tụ họp nhỏ](/sns-affiliate-loop/vi/2026/12/11/rental-space-checklist/); cách lưu và xóa bản ghi hình, ghi âm, chép lời của cuộc họp web.
 
 ## Tóm tắt
 

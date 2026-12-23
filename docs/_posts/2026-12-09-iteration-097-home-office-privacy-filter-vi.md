@@ -18,7 +18,7 @@ Khi làm việc tại nhà, thông tin khách hàng và nội dung chat hiển t
 
 ## Cách chọn tấm lọc
 
-- **Kích thước màn hình**: Chọn sản phẩm tương ứng với kích thước màn hình đang dùng. Được triển khai theo từng kích thước như laptop 13〜15 inch, màn hình ngoài 21〜27 inch v.v. Xác nhận mã kiểu (model) rồi mới chọn.
+- **Kích thước màn hình**: Chọn sản phẩm tương ứng với kích thước màn hình đang dùng. Được triển khai theo từng kích thước như laptop 13-15 inch, màn hình ngoài 21-27 inch v.v. Xác nhận mã kiểu (model) rồi mới chọn.
 - **Hướng ngăn nhìn trộm**: Có loại chỉ ngăn trái phải và loại ngăn trên dưới trái phải. Nếu có tuyến di chuyển của gia đình đi ngang qua thì ứng phó trái phải cũng đủ. Nếu lo lắng cả tầm nhìn từ phía sau, cân nhắc loại ứng phó 4 hướng.
 - **Cách lắp**: Có kiểu nam châm, kiểu kẹp và kiểu dán. Nếu lắp tháo thường xuyên thì kiểu nam châm hoặc kiểu kẹp phù hợp, nếu dùng cố định thì kiểu dán phù hợp. Kiểu dán có thể để lại vết dính.
 - **Ảnh hưởng đến độ sáng**: Khi gắn tấm lọc, màn hình có thể trông tối hơn. Nếu độ xuyên sáng quá thấp, chữ khó đọc, vì vậy xác nhận sự cân bằng với nội dung công việc.
@@ -41,7 +41,7 @@ Tấm lọc hiệu quả với tầm nhìn từ chỗ ngồi xa, nhưng có gi�
 - Nếu tăng độ sáng màn hình quá mức, dễ bị nhìn trộm hơn
 - Do độ dày của tấm lọc, có trường hợp laptop khó đóng lại
 
-Về bố trí màn hình và ánh sáng, có thể tham khảo bài [Đèn bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/), còn về biện pháp mặt mạng, có thể tham khảo bài về bảo mật Wi-Fi.
+Về bố trí màn hình và ánh sáng, có thể tham khảo bài [Đèn bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/), còn về biện pháp mặt mạng, có thể tham khảo bài [Bảo mật Wi-Fi](/sns-affiliate-loop/vi/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Tóm tắt
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Dùng vở theo kiểu thay trang giúp việc đổi thứ tự và viết lại dễ hơn. Với giấy rời, cảm giác lật trang thay đổi tùy khoảng cách lỗ có khớp với bộ đóng không. Về cách chọn toàn bộ quyển vở, hãy xem bài kiểm tra trước khi mua vở; về bút để ghi, hãy xem thêm bài kiểm tra trước khi mua bút bi.
+Dùng vở theo kiểu thay trang giúp việc đổi thứ tự và viết lại dễ hơn. Với giấy rời, cảm giác lật trang thay đổi tùy khoảng cách lỗ có khớp với bộ đóng không. Về cách chọn toàn bộ quyển vở, hãy xem [bài kiểm tra trước khi mua vở](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/); về bút để ghi, hãy xem thêm [bài kiểm tra trước khi mua bút bi](/sns-affiliate-loop/vi/2026/12/11/ballpoint-pen-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

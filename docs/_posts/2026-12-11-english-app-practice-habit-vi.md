@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Ứng dụng hội thoại tiếng Anh thường được dùng khi muốn luyện nói trong khoảng thời gian ngắn giữa các công việc. Để duy trì, điều quan trọng là quyết định trước khung giờ luyện tập và cách ôn lại. Với hình thức học có buổi học, bạn có thể tham khảo bài về cách duy trì lớp hội thoại tiếng Anh trực tuyến; với việc học qua nghe, tham khảo bài về cách học bằng sách nói.
+Ứng dụng hội thoại tiếng Anh thường được dùng khi muốn luyện nói trong khoảng thời gian ngắn giữa các công việc. Để duy trì, điều quan trọng là quyết định trước khung giờ luyện tập và cách ôn lại. Với hình thức học có buổi học, bạn có thể tham khảo [bài về cách duy trì lớp hội thoại tiếng Anh trực tuyến](/sns-affiliate-loop/vi/2026/12/11/online-english-conversation-habit/); với việc học qua nghe, tham khảo [bài về cách học bằng sách nói](/sns-affiliate-loop/vi/2026/12/11/audiobook-learning-habit/).
 
 ## Những điểm cần kiểm tra trước khi bắt đầu
 
@@ -40,7 +40,7 @@ Sau khi luyện, hãy ghi ngắn gọn chủ đề đã luyện và những các
 - Sau khi luyện, ghi lại chủ đề đã luyện và những cách diễn đạt để ý, dùng cho việc chọn chủ đề lần sau
 - Sắp lại thời gian luyện theo nhịp công việc, vào khung giờ không quá gò bó
 
-Xem thêm: Cách ghi lại thời gian học — ghi chép tối thiểu để duy trì, Kiểm tra khi ghi âm và nghe lại phần luyện nói
+Xem thêm: [Cách ghi lại thời gian học — ghi chép tối thiểu để duy trì](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/), Kiểm tra khi ghi âm và nghe lại phần luyện nói
 
 ## Tài liệu tham khảo
 

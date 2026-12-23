@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Có trường hợp dùng không gian thuê làm địa điểm cho các buổi gặp nhỏ hoặc họp bàn. Nếu kiểm tra trước số người, thời gian sử dụng và thiết bị trước khi đặt, việc chuẩn bị trong ngày sẽ dễ tiến hành hơn. Về việc dùng phòng họp, hãy tham khảo thêm bài Kiểm tra trước khi dùng văn phòng cho thuê và phòng họp thuê, còn chuẩn bị về địa chỉ, hãy tham khảo thêm bài Kiểm tra trước khi dùng văn phòng ảo.
+Có trường hợp dùng không gian thuê làm địa điểm cho các buổi gặp nhỏ hoặc họp bàn. Nếu kiểm tra trước số người, thời gian sử dụng và thiết bị trước khi đặt, việc chuẩn bị trong ngày sẽ dễ tiến hành hơn. Về việc dùng phòng họp, hãy tham khảo thêm bài [Kiểm tra trước khi dùng văn phòng cho thuê và phòng họp thuê](/sns-affiliate-loop/vi/2026/12/11/rental-office-meeting-checklist/), còn chuẩn bị về địa chỉ, hãy tham khảo thêm bài [Kiểm tra trước khi dùng văn phòng ảo](/sns-affiliate-loop/vi/2026/12/11/virtual-office-address-checklist/).
 
 ## Mục cần kiểm tra trước khi sử dụng
 

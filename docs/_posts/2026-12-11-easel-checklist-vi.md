@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn dựng tài liệu lên để trình bày, có giá vẽ sẽ không phải cầm bằng tay. Kích thước vật cần đặt có khớp với diện tích nơi lắp đặt hay không là điểm quyết định khi chọn. Về cách dựng lên để đọc, tham khảo bài kiểm tra trước khi dùng giá đỡ sách; về cách trưng bày, tham khảo bài kiểm tra trước khi dùng giá để thẻ tên.
+Khi muốn dựng tài liệu lên để trình bày, có giá vẽ sẽ không phải cầm bằng tay. Kích thước vật cần đặt có khớp với diện tích nơi lắp đặt hay không là điểm quyết định khi chọn. Về cách dựng lên để đọc, tham khảo [bài kiểm tra trước khi dùng giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/); về cách trưng bày, tham khảo [bài kiểm tra trước khi dùng giá để thẻ tên](/sns-affiliate-loop/vi/2026/12/11/name-card-stand-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 

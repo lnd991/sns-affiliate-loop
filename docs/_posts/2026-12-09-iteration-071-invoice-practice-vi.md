@@ -48,7 +48,7 @@ Trước khi phát hành và trước khi lưu giữ, xác nhận theo thứ t�
 4. Lưu giữ bản sao hóa đơn đã phát hành, đồng thời lưu trữ cả hóa đơn đã nhận
 5. Việc có thể khấu trừ hay không và áp dụng đặc lệ được xác nhận theo từng hình thức giao dịch bằng thông tin của Cơ quan Thuế quốc gia
 
-Ngoài ra, có thể tham khảo thêm bài [Điều cần xác nhận trước khi mở trang web cho công việc phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-080-home-office-website-checklist/) và bài về tính chi phí và thủ tục yêu cầu thanh toán của freelancer.
+Ngoài ra, có thể tham khảo thêm bài [Điều cần xác nhận trước khi mở trang web cho công việc phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-080-home-office-website-checklist/) và bài [Tính chi phí và thủ tục yêu cầu thanh toán của freelancer](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Tóm tắt
 

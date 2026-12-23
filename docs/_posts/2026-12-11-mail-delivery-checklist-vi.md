@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi phát thông tin trong công việc tại nhà hay công việc phụ, có trường hợp bạn gửi hướng dẫn đến độc giả hay khách hàng qua email. Trước khi dùng dịch vụ gửi email, điều quan trọng là kiểm tra trước nguồn lấy danh sách người nhận, cách xin sự đồng ý và thủ tục hủy nhận. Về lập kế hoạch nội dung phát thông tin, có thể tham khảo bài về cách tiến hành tiếp thị nội dung; về ghi chép xử lý khách hàng, bài về xử lý khách hàng khi làm việc tại nhà.
+Khi phát thông tin trong công việc tại nhà hay công việc phụ, có trường hợp bạn gửi hướng dẫn đến độc giả hay khách hàng qua email. Trước khi dùng dịch vụ gửi email, điều quan trọng là kiểm tra trước nguồn lấy danh sách người nhận, cách xin sự đồng ý và thủ tục hủy nhận. Về lập kế hoạch nội dung phát thông tin, có thể tham khảo [bài về cách tiến hành tiếp thị nội dung](/sns-affiliate-loop/vi/2026/12/09/iteration-132-home-office-content-marketing/); về ghi chép xử lý khách hàng, [bài về xử lý khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

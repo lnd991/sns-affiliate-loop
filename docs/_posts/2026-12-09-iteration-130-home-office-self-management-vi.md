@@ -24,7 +24,7 @@ Trong công việc tại nhà của làm việc tại nhà và nghề phụ, t�
 
 ## Tự quản lý bản thân trong công việc tại nhà
 
-- **Khối thời gian**: Chia khối thời gian làm việc, phân tách rõ giờ tập trung và giờ nghỉ (xem thêm bài Quản lý thời gian khi làm việc tại nhà).
+- **Khối thời gian**: Chia khối thời gian làm việc, phân tách rõ giờ tập trung và giờ nghỉ (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Trực quan hóa tác vụ**: Trực quan hóa tác vụ bằng danh sách việc cần làm hoặc bảng Kanban v.v., nắm tiến độ (xem thêm bài [Quản lý dữ liệu khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-126-home-office-data/)).
 - **Nhìn lại và cải thiện**: Nhìn lại định kỳ, xác định điểm cần cải thiện của tự quản lý bản thân.
 

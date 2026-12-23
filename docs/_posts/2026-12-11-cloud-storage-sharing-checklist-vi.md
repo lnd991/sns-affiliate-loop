@@ -30,7 +30,7 @@ Trước khi bắt đầu dùng, hãy kiểm tra các mục sau.
 | Sao lưu | Đã phân định vai trò giữa tệp trên đám mây và bản sao lưu trên thiết bị chưa |
 | Cách xử lý khi kết thúc hợp đồng | Khi kết thúc hợp đồng, có rõ quy trình mang dữ liệu ra ngoài hoặc xóa dữ liệu không |
 
-Về sao lưu trên thiết bị, bạn cũng có thể tham khảo bài sao lưu và khôi phục PC khi làm việc tại nhà; về quản lý toàn bộ dữ liệu là bài quản lý dữ liệu khi làm việc tại nhà.
+Về sao lưu trên thiết bị, bạn cũng có thể tham khảo bài [sao lưu và khôi phục PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/); về quản lý toàn bộ dữ liệu là bài [quản lý dữ liệu khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-126-home-office-data/).
 
 ## Kiểm tra trong quá trình sử dụng
 

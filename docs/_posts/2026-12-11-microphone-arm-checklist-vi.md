@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=microphone%20arm&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi đặt micro trên bàn, bạn có thể cân nhắc dùng tay đỡ micro. Trước khi chọn, điều quan trọng là kiểm tra vị trí lắp và micro tương thích. Về kiểm tra bản thân micro, có thể tham khảo bài kiểm tra trước khi mua micro cho PC; về kiểm tra toàn bộ âm thanh, bài kiểm tra âm thanh cho hội nghị trực tuyến.
+Khi đặt micro trên bàn, bạn có thể cân nhắc dùng tay đỡ micro. Trước khi chọn, điều quan trọng là kiểm tra vị trí lắp và micro tương thích. Về kiểm tra bản thân micro, có thể tham khảo [bài kiểm tra trước khi mua micro cho PC](/sns-affiliate-loop/vi/2026/12/11/pc-microphone-checklist/); về kiểm tra toàn bộ âm thanh, [bài kiểm tra âm thanh cho hội nghị trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

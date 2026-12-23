@@ -29,7 +29,7 @@ Khi dùng PC mỗi ngày khi làm việc tại nhà, bụi tích tụ, xả nhi�
 - **Dung lượng trống**: Sắp xếp tệp tạm thời và ứng dụng không dùng. Nếu dung lượng trống quá ít, cập nhật và công việc bị cản trở.
 - **Ứng dụng khởi động cùng hệ thống**: Xác nhận ứng dụng tự khởi động bằng Task Manager, vô hiệu hóa những thứ không cần.
 - **Phòng chống virus**: Cập nhật định nghĩa virus mới nhất, quét định kỳ. Trong khi quét, vận hành có thể nặng hơn.
-- **Sao lưu**: Lưu tệp quan trọng vào ổ ngoài hoặc đám mây. Về sao lưu, có thể tham khảo thêm bài về sao lưu.
+- **Sao lưu**: Lưu tệp quan trọng vào ổ ngoài hoặc đám mây. Về sao lưu, có thể tham khảo thêm [bài về sao lưu](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/).
 
 ## Lưu ý về nhiệt và nguồn điện
 

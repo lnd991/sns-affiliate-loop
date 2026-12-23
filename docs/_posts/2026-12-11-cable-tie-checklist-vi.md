@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20tie&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi bó cáp sau bàn làm việc, bạn có thể cân nhắc dùng dây rút cáp. Trước khi chọn, điều quan trọng là kiểm tra phạm vi cáp cần bó và cách chọn chiều dài. Cách cố định cáp có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng giá đỡ cáp](/sns-affiliate-loop/vi/2026/12/11/cable-holder-checklist/), cách cất giữ cáp ở bài Kiểm tra trước khi dùng hộp đựng cáp.
+Khi bó cáp sau bàn làm việc, bạn có thể cân nhắc dùng dây rút cáp. Trước khi chọn, điều quan trọng là kiểm tra phạm vi cáp cần bó và cách chọn chiều dài. Cách cố định cáp có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng giá đỡ cáp](/sns-affiliate-loop/vi/2026/12/11/cable-holder-checklist/), cách cất giữ cáp ở bài [Kiểm tra trước khi dùng hộp đựng cáp](/sns-affiliate-loop/vi/2026/12/11/cable-box-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, bó cáp và kiểm tra xem có cố định được mà không siết quá chặt không, có vừa vị trí đặt không. Nếu siết quá chặt, xem lại lực siết. Nếu chiều dài còn thừa, điều chỉnh vị trí cắt.
 
-Các bài liên quan như Kiểm tra trước khi dùng dây giữ chuột (mouse bungee), [Kiểm tra trước khi dùng khoen thẻ — xác nhận thẻ cần gom và đường kính](/sns-affiliate-loop/vi/2026/12/11/card-ring-checklist/) cũng có thể tham khảo.
+Các bài liên quan như [Kiểm tra trước khi dùng dây giữ chuột (mouse bungee)](/sns-affiliate-loop/vi/2026/12/11/mouse-bungee-checklist/), [Kiểm tra trước khi dùng khoen thẻ — xác nhận thẻ cần gom và đường kính](/sns-affiliate-loop/vi/2026/12/11/card-ring-checklist/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

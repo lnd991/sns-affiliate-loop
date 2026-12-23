@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=calculator&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Trong công việc xác nhận số tiền, máy tính cầm tay có thể được dùng đến. Trước khi chọn, điều quan trọng là kiểm tra bố trí phím và cách hiển thị. Việc kiểm tra giấy tờ có thể tham khảo ở bài Hóa đơn và chế độ hóa đơn, cách bố trí trên bàn ở bài Sắp xếp bàn làm việc khi làm việc tại nhà.
+Trong công việc xác nhận số tiền, máy tính cầm tay có thể được dùng đến. Trước khi chọn, điều quan trọng là kiểm tra bố trí phím và cách hiển thị. Việc kiểm tra giấy tờ có thể tham khảo ở bài [Hóa đơn và chế độ hóa đơn](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/), cách bố trí trên bàn ở bài [Sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cân nhắc mua ổ DVD gắn ngoài, điều quan trọng là xác nhận trước loại đĩa cần đọc và cách kết nối. Về chuẩn bị phần kết nối, bạn có thể tham khảo bài kiểm tra trước khi mua USB; về sắp xếp phần đọc dữ liệu, tham khảo bài kiểm tra trước khi mua đầu đọc thẻ SD.
+Khi cân nhắc mua ổ DVD gắn ngoài, điều quan trọng là xác nhận trước loại đĩa cần đọc và cách kết nối. Về chuẩn bị phần kết nối, bạn có thể tham khảo [bài kiểm tra trước khi mua USB](/sns-affiliate-loop/vi/2026/12/11/usb-memory-checklist/); về sắp xếp phần đọc dữ liệu, tham khảo [bài kiểm tra trước khi mua đầu đọc thẻ SD](/sns-affiliate-loop/vi/2026/12/11/sd-card-reader-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

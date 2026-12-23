@@ -21,7 +21,7 @@ Môi trường làm việc không phải sắp xếp một lần là xong. Nếu
 - Gan bàn chân có chạm sàn và gối có gần như vuông góc không
 - Bàn có ở độ cao khuỷu tay gần như vuông góc không
 - Tựa lưng có đỡ thắt lưng không
-- Tay vịn có qua cao làm vai co lên không
+- Tay vịn có quá cao làm vai co lên không
 - Có bảo đảm không gian để đứng dậy không
 
 ## Màn hình và chiếu sáng
@@ -39,7 +39,7 @@ Môi trường làm việc không phải sắp xếp một lần là xong. Nếu
 - Có nhập liệu lâu trong trạng thái cổ tay nhấc lên không
 - Cáp có bị rối dưới chân không
 
-Cách dùng đệm đỡ cổ tay có thể tham khảo bài về đệm đỡ cổ tay, còn vị trí màn hình — bài về tay đỡ màn hình.
+Cách dùng đệm đỡ cổ tay có thể tham khảo [bài về đệm đỡ cổ tay](/sns-affiliate-loop/vi/2026/12/09/iteration-093-home-office-wrist-rest/), còn vị trí màn hình thì tham khảo [bài về tay đỡ màn hình](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Tần suất kiểm tra
 

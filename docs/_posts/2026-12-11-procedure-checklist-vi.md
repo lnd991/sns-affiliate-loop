@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=procedure&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nếu lặp lại cùng một công việc nhiều lần, ghi lại thành tài liệu quy trình sẽ giúp dễ tái hiện cùng kết quả dù người phụ trách thay đổi. Trước khi bắt đầu viết, nếu quyết định trước viết công việc nào thành một quy trình và chèn thời điểm xác nhận ở đâu, bạn sẽ giảm công sửa về sau. Cách sắp xếp ghi chép hằng ngày có thể tham khảo ở bài Kiểm tra trước khi dùng báo cáo hằng ngày, cách xây dựng thứ tự truyền đạt ở bài [Kiểm tra trước khi viết báo cáo](/sns-affiliate-loop/vi/2026/12/11/report-checklist/).
+Nếu lặp lại cùng một công việc nhiều lần, ghi lại thành tài liệu quy trình sẽ giúp dễ tái hiện cùng kết quả dù người phụ trách thay đổi. Trước khi bắt đầu viết, nếu quyết định trước viết công việc nào thành một quy trình và chèn thời điểm xác nhận ở đâu, bạn sẽ giảm công sửa về sau. Cách sắp xếp ghi chép hằng ngày có thể tham khảo ở bài [Kiểm tra trước khi dùng báo cáo hằng ngày](/sns-affiliate-loop/vi/2026/12/11/daily-report-checklist/), cách xây dựng thứ tự truyền đạt ở bài [Kiểm tra trước khi viết báo cáo](/sns-affiliate-loop/vi/2026/12/11/report-checklist/).
 
 ## Những mục cần xác nhận trước khi tạo
 

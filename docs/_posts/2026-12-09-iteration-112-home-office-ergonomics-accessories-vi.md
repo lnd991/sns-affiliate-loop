@@ -31,12 +31,12 @@ Có gánh nặng giải quyết được bằng 4 điều này. Dụng cụ ch�
 - **Chuột**: Xác nhận có khớp kích thước bàn tay và cách cầm hay không. Trackball là lựa chọn khi muốn giảm phạm vi di chuyển cánh tay.
 - **Đệm đỡ cổ tay**: Dùng ở mức đỡ cổ tay, tránh ấn mạnh.
 
-Chi tiết cách chọn được đề cập trong bài về chuột và bàn phím, và bài về đệm đỡ cổ tay.
+Chi tiết cách chọn được đề cập trong [bài về chuột và bàn phím](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/) và [bài về đệm đỡ cổ tay](/sns-affiliate-loop/vi/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Màn hình và quanh bàn làm việc
 
 - **Tay đỡ màn hình**: Điều chỉnh tinh chiều cao và khoảng cách. Xác nhận trọng lượng và kích thước màn hình nằm trong tải trọng cho phép.
-- **Tấm lót bàn**: Hạn chế trầy xước và trượt mặt bàn. Qua dày thì chuột mất ổn định.
+- **Tấm lót bàn**: Hạn chế trầy xước và trượt mặt bàn. Quá dày thì chuột mất ổn định.
 - **Khay cáp**: Giảm cáp dưới chân, dễ đứng dậy hơn.
 
 ## Ghế

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi đồ trên bàn tăng lên, bạn sẽ muốn thêm kệ để cất theo chiều dọc. Với kệ để bàn, trọng lượng đồ đặt lên có khớp với cách lắp đặt hay không sẽ thay đổi độ tiện dụng của bàn. Về cất giữ trên bàn, hãy xem bài trước khi mua ống đựng bút; về độ cao màn hình, hãy xem thêm bài trước khi mua giá nâng màn hình.
+Khi đồ trên bàn tăng lên, bạn sẽ muốn thêm kệ để cất theo chiều dọc. Với kệ để bàn, trọng lượng đồ đặt lên có khớp với cách lắp đặt hay không sẽ thay đổi độ tiện dụng của bàn. Về cất giữ trên bàn, hãy xem bài [trước khi mua ống đựng bút](/sns-affiliate-loop/vi/2026/12/11/pen-pot-checklist/); về độ cao màn hình, hãy xem thêm bài [trước khi mua giá nâng màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-riser-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

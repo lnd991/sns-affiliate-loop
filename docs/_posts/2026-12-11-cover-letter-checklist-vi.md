@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi gửi giấy tờ, có thư gửi kèm sẽ giúp nhìn một lần là biết đã gửi những gì. Nếu kiểm tra trước xem người nhận và tài liệu đính kèm có khớp không, sẽ giảm nhầm lẫn sau khi gửi. Về cách bọc giấy tờ, bạn tham khảo bài phong bì trước khi mua; về sắp xếp giấy tờ trước khi gửi, bài bìa hồ sơ trong trước khi mua.
+Khi gửi giấy tờ, có thư gửi kèm sẽ giúp nhìn một lần là biết đã gửi những gì. Nếu kiểm tra trước xem người nhận và tài liệu đính kèm có khớp không, sẽ giảm nhầm lẫn sau khi gửi. Về cách bọc giấy tờ, bạn tham khảo bài [phong bì trước khi mua](/sns-affiliate-loop/vi/2026/12/11/envelope-checklist/); về sắp xếp giấy tờ trước khi gửi, bài [bìa hồ sơ trong trước khi mua](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/).
 
 ## Những điểm cần kiểm tra trước khi viết
 
@@ -34,7 +34,7 @@ Trước khi viết, hãy kiểm tra các mục sau.
 
 Sau khi viết xong, hãy đếm tài liệu đính kèm và đối chiếu với danh sách. Đọc đối chiếu địa chỉ và tên người nhận với phong bì. Nếu gấp, hãy thêm một câu ngắn nêu mục đích rồi gửi.
 
-Bạn cũng có thể tham khảo thêm bài tờ trình phê duyệt trước khi mua.
+Bạn cũng có thể tham khảo thêm bài [tờ trình phê duyệt trước khi mua](/sns-affiliate-loop/vi/2026/12/11/ringi-checklist/).
 
 ## Tóm tắt
 

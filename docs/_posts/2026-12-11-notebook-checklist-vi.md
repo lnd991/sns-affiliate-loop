@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi ghi ra giấy để sắp xếp, bạn có thể cân nhắc dùng sổ tay. Trước khi chọn, điều quan trọng là kiểm tra phạm vi nội dung sẽ ghi và kích thước. Bạn có thể tham khảo thêm bài bảng ghi chú điện tử trước khi mua cho cách ghi bằng thiết bị điện tử, và bài bìa còng trước khi mua cho cách đóng tài liệu.
+Khi ghi ra giấy để sắp xếp, bạn có thể cân nhắc dùng sổ tay. Trước khi chọn, điều quan trọng là kiểm tra phạm vi nội dung sẽ ghi và kích thước. Bạn có thể tham khảo thêm [bảng ghi chú điện tử trước khi mua](/sns-affiliate-loop/vi/2026/12/11/electronic-memo-pad-checklist/) cho cách ghi bằng thiết bị điện tử, và [bìa còng trước khi mua](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/) cho cách đóng tài liệu.
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy viết thử và kiểm tra có dễ viết không, có vừa chỗ đặt không. Nếu khó viết, hãy xem lại phạm vi nội dung ghi. Nếu chỗ đặt không hợp, hãy điều chỉnh chỗ đặt.
 
-Các bài liên quan có thể xem thêm: sổ tay lò xo trước khi mua — kiểm tra nội dung ghi và cách mở, sổ kế hoạch trước khi mua — kiểm tra lịch ghi và kích thước, tấm che đỏ trước khi mua — kiểm tra phạm vi che và kích thước, thước vẽ hình mẫu trước khi mua — kiểm tra hình dùng và kích thước lỗ, [bìa sổ tay trước khi mua](/sns-affiliate-loop/vi/2026/12/11/notebook-cover-checklist/) — kiểm tra số cuốn chứa và nút giữ, đồng hồ cát trước khi mua — kiểm tra thời gian đo được và cách xem lượng cát.
+Các bài liên quan có thể xem thêm: [sổ tay lò xo trước khi mua — kiểm tra nội dung ghi và cách mở](/sns-affiliate-loop/vi/2026/12/11/ring-notebook-checklist/), [sổ kế hoạch trước khi mua — kiểm tra lịch ghi và kích thước](/sns-affiliate-loop/vi/2026/12/11/planner-checklist/), [tấm che đỏ trước khi mua — kiểm tra phạm vi che và kích thước](/sns-affiliate-loop/vi/2026/12/11/red-sheet-checklist/), [thước vẽ hình mẫu trước khi mua — kiểm tra hình dùng và kích thước lỗ](/sns-affiliate-loop/vi/2026/12/11/drawing-template-checklist/), [bìa sổ tay trước khi mua](/sns-affiliate-loop/vi/2026/12/11/notebook-cover-checklist/) — kiểm tra số cuốn chứa và nút giữ, [đồng hồ cát trước khi mua — kiểm tra thời gian đo được và cách xem lượng cát](/sns-affiliate-loop/vi/2026/12/12/hourglass-checklist/).
 
 ## Tóm tắt
 

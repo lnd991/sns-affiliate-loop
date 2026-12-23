@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Bìa hồ sơ treo là loại lưu trữ chia giấy tờ bằng tab rồi treo trong ngăn kéo. Trước khi mua, việc kiểm tra tab gắn ở đâu và thanh treo có hợp với ngăn kéo hiện có không giúp bạn khỏi phải thay sau. Cách dựng giấy tờ đứng có thể tham khảo bài kiểm tra trước khi dùng hộp hồ sơ, cách chia bên trong ngăn kéo có thể tham khảo bài kiểm tra trước khi dùng khay chia ngăn kéo.
+Bìa hồ sơ treo là loại lưu trữ chia giấy tờ bằng tab rồi treo trong ngăn kéo. Trước khi mua, việc kiểm tra tab gắn ở đâu và thanh treo có hợp với ngăn kéo hiện có không giúp bạn khỏi phải thay sau. Cách dựng giấy tờ đứng có thể tham khảo [bài kiểm tra trước khi dùng hộp hồ sơ](/sns-affiliate-loop/vi/2026/12/11/file-box-checklist/), cách chia bên trong ngăn kéo có thể tham khảo [bài kiểm tra trước khi dùng khay chia ngăn kéo](/sns-affiliate-loop/vi/2026/12/11/drawer-organizer-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

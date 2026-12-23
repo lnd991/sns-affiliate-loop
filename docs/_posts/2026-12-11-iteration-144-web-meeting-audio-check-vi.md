@@ -46,7 +46,7 @@ Nguyên nhân khó nghe chủ yếu chia thành 4 nhóm sau. Khi giọng đối 
 
 ## Kiểm tra giọng nói của mình
 
-Đầu tiên, kiểm tra giọng mình có được nhập đúng không. Thu thử giọng mình ngắn rồi phát lại bằng chức năng kiểm tra âm thanh hoặc ghi âm của ứng dụng họp. Kiểm tra xem đồng hồ âm lượng có phản ứng không, giọng có bị ngắt không. Với micro, âm lượng thay đổi nhiều theo khoảng cách và hướng so với miệng. Với thiết bị gần miệng như tai nghe có micro hay micro cài áo, chỉ cần đổi vị trí một chút là có thể cải thiện. Cách chọn thiết bị có thể tham khảo ở bài tai nghe, nhưng trước hết hãy kiểm tra vị trí và kết nối của thiết bị hiện có.
+Đầu tiên, kiểm tra giọng mình có được nhập đúng không. Thu thử giọng mình ngắn rồi phát lại bằng chức năng kiểm tra âm thanh hoặc ghi âm của ứng dụng họp. Kiểm tra xem đồng hồ âm lượng có phản ứng không, giọng có bị ngắt không. Với micro, âm lượng thay đổi nhiều theo khoảng cách và hướng so với miệng. Với thiết bị gần miệng như tai nghe có micro hay micro cài áo, chỉ cần đổi vị trí một chút là có thể cải thiện. Cách chọn thiết bị có thể tham khảo ở [bài tai nghe](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/), nhưng trước hết hãy kiểm tra vị trí và kết nối của thiết bị hiện có.
 
 ## Xem lại âm thanh trong phòng
 
@@ -54,11 +54,11 @@ Nếu lo âm vang của giọng nói, môi trường phòng cũng ảnh hưởng
 
 ## Phân định đường truyền và kết nối
 
-Với triệu chứng giọng bị ngắt, đến trễ, cũng nghĩ đến khả năng ở phía đường truyền. Có thể kiểm tra ảnh hưởng tải đường truyền bằng việc tắt hình ảnh chỉ để âm thanh xem có ổn định hơn không. Với kết nối không dây, khoảng cách tới router và vật cản cũng ảnh hưởng. Trong cuộc họp quan trọng, nếu có thể, chuyển sang kết nối có dây cũng là một lựa chọn. Việc kiểm tra thiết bị kết nối cũng được nhắc ở bài webcam, nhưng với vấn đề âm thanh, trước hết hãy tách đầu vào và đường truyền ra để xem xét.
+Với triệu chứng giọng bị ngắt, đến trễ, cũng nghĩ đến khả năng ở phía đường truyền. Có thể kiểm tra ảnh hưởng tải đường truyền bằng việc tắt hình ảnh chỉ để âm thanh xem có ổn định hơn không. Với kết nối không dây, khoảng cách tới router và vật cản cũng ảnh hưởng. Trong cuộc họp quan trọng, nếu có thể, chuyển sang kết nối có dây cũng là một lựa chọn. Việc kiểm tra thiết bị kết nối cũng được nhắc ở [bài webcam](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/), nhưng với vấn đề âm thanh, trước hết hãy tách đầu vào và đường truyền ra để xem xét.
 
 ## Kiểm tra 30 giây trước cuộc họp
 
-Ngay trước cuộc họp, chỉ kiểm tra 3 điểm sau: micro có đang bị tắt tiếng (mute) không, nơi kết nối tai nghe hoặc headset có được chọn đúng không, cài đặt có để âm thanh không cần thiết như âm thông báo lọt vào không. Sự cố âm thanh thường do chọn nhầm hay quên tắt tiếng hơn là hỏng thiết bị, nên chỉ việc kiểm tra này đôi khi đã phòng được. Tổng quan về công cụ họp có thể tham khảo ở bài công cụ giao tiếp.
+Ngay trước cuộc họp, chỉ kiểm tra 3 điểm sau: micro có đang bị tắt tiếng (mute) không, nơi kết nối tai nghe hoặc headset có được chọn đúng không, cài đặt có để âm thanh không cần thiết như âm thông báo lọt vào không. Sự cố âm thanh thường do chọn nhầm hay quên tắt tiếng hơn là hỏng thiết bị, nên chỉ việc kiểm tra này đôi khi đã phòng được. Tổng quan về công cụ họp có thể tham khảo ở [bài công cụ giao tiếp](/sns-affiliate-loop/vi/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Tóm tắt
 

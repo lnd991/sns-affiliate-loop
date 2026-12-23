@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn gom dụng cụ viết trên bàn, bạn có thể cân nhắc dùng ống đựng bút. Trước khi chọn, điều quan trọng là xác định phạm vi đồ vật sẽ đựng và vị trí đặt. Cách bố trí trên bàn có thể tham khảo bài về sắp xếp bàn làm việc tại nhà, cách cất tài liệu trong bài kiểm tra trước khi mua giá đỡ tài liệu.
+Khi muốn gom dụng cụ viết trên bàn, bạn có thể cân nhắc dùng ống đựng bút. Trước khi chọn, điều quan trọng là xác định phạm vi đồ vật sẽ đựng và vị trí đặt. Cách bố trí trên bàn có thể tham khảo [sắp xếp bàn làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), cách cất tài liệu trong [kiểm tra trước khi mua giá đỡ tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
 
 ## Các mục cần kiểm tra trước khi mua
 

@@ -35,7 +35,7 @@ Trong cuộc gọi video khi làm việc tại nhà, cách khuôn mặt hiện r
 - **Tận dụng đèn ring (ring light)**: Nếu lắp đèn ring quanh webcam, có thể chiếu sáng toàn bộ khuôn mặt bằng lượng sáng đồng đều. Nếu có chức năng điều chỉnh độ sáng, có thể điều chỉnh theo khoảng thời gian.
 - **Độ sáng phông nền**: Nếu làm phông nền tối hơn khuôn mặt, khuôn mặt nổi bật và dễ truyền đến đối tác. Điều chỉnh bằng đèn gián tiếp hoặc rèm cửa.
 
-Ngoài ra, có thể tham khảo bài [Cách chọn tai nghe đàm thoại khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/) và bài về lựa chọn và bảo trì thiết bị khi làm việc tại nhà.
+Ngoài ra, có thể tham khảo bài [Cách chọn tai nghe đàm thoại khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/) và bài [Lựa chọn và bảo trì thiết bị khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-138-home-office-device-maintenance/).
 
 ## Tóm tắt
 

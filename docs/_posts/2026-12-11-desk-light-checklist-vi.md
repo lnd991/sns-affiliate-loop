@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Với đèn bàn, phạm vi chiếu sáng tay làm việc và tài liệu quyết định vị trí đặt và cách chọn. Trước hết hãy xác định trên mặt bàn phạm vi muốn chiếu sáng và xem có đủ khoảng trống để đặt thân đèn không. Cũng là đèn cho bàn làm việc, nhưng quanh màn hình là bài kiểm tra trước khi mua thanh đèn màn hình, còn đọc sách tại chỗ là bài kiểm tra trước khi mua đèn đọc sách, với mục đích khác nhau.
+Với đèn bàn, phạm vi chiếu sáng tay làm việc và tài liệu quyết định vị trí đặt và cách chọn. Trước hết hãy xác định trên mặt bàn phạm vi muốn chiếu sáng và xem có đủ khoảng trống để đặt thân đèn không. Cũng là đèn cho bàn làm việc, nhưng quanh màn hình là bài [kiểm tra trước khi mua thanh đèn màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-light-bar-checklist/), còn đọc sách tại chỗ là bài [kiểm tra trước khi mua đèn đọc sách](/sns-affiliate-loop/vi/2026/12/11/book-light-checklist/), với mục đích khác nhau.
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -32,7 +32,7 @@ Sau khi quyết định bố trí trên bàn, hãy kiểm tra lần lượt các
 
 Sau khi lắp đặt, hãy xác nhận trong công việc thực tế xem ánh sáng có chiếu đến tay và tài liệu không. Hãy chuyển thử độ sáng và nhiệt độ màu, đồng thời xem lại xem đèn có ở vị trí dễ thao tác không. Nếu dây nguồn vướng vào cốc bút hay giấy tờ, hãy sắp xếp lại đường dây trước khi dùng.
 
-Bài liên quan: kiểm tra trước khi mua đèn kẹp — vị trí kẹp và phạm vi chiếu sáng.
+Bài liên quan: [kiểm tra trước khi mua đèn kẹp — vị trí kẹp và phạm vi chiếu sáng](/sns-affiliate-loop/vi/2026/12/11/clip-light-checklist/).
 
 ## Tóm tắt
 

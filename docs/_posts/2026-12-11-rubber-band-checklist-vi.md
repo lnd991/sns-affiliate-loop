@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rubber%20band&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Để gom tài liệu hay đồ nhỏ, bạn có thể cân nhắc dùng dây chun. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần gom và nơi đặt. Việc kiểm tra liên quan có thể tham khảo thêm bài kiểm tra trước khi dùng hộp kẹp giấy và bài kiểm tra trước khi dùng hộp bút.
+Để gom tài liệu hay đồ nhỏ, bạn có thể cân nhắc dùng dây chun. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần gom và nơi đặt. Việc kiểm tra liên quan có thể tham khảo thêm bài [kiểm tra trước khi dùng hộp kẹp giấy](/sns-affiliate-loop/vi/2026/12/11/clip-case-checklist/) và bài [kiểm tra trước khi dùng hộp bút](/sns-affiliate-loop/vi/2026/12/11/pen-case-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, hãy thử gom đồ thật rồi kiểm tra xem có tiện khi đặt ở nơi đã chọn không. Nếu đồ đã gom dễ bị bung ra, hãy xem lại phạm vi đồ cần gom và cách dùng.
 
-Các bài viết liên quan như Kiểm tra trước khi dùng kẹp giấy — tài liệu cần gom và nơi đặt, Kiểm tra trước khi dùng khoen thẻ — thẻ cần gom và đường kính cũng có thể tham khảo.
+Các bài viết liên quan như [Kiểm tra trước khi dùng kẹp giấy — tài liệu cần gom và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/paper-clip-checklist/), [Kiểm tra trước khi dùng khoen thẻ — thẻ cần gom và đường kính](/sns-affiliate-loop/vi/2026/12/11/card-ring-checklist/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

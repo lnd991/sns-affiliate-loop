@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn che bàn phím lúc không dùng, bạn có thể cân nhắc dùng nắp bọc bàn phím. Trước khi chọn, điều quan trọng là xác nhận kích thước và cách gắn. Cách chọn thiết bị nhập có ở bài chuột và bàn phím khi làm việc tại nhà, cách bố trí trên bàn có ở bài sắp xếp bàn làm việc khi làm việc tại nhà.
+Khi muốn che bàn phím lúc không dùng, bạn có thể cân nhắc dùng nắp bọc bàn phím. Trước khi chọn, điều quan trọng là xác nhận kích thước và cách gắn. Cách chọn thiết bị nhập có ở [bài chuột và bàn phím khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/), cách bố trí trên bàn có ở [bài sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

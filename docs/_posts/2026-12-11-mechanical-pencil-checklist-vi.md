@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mechanical%20pencil&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi viết chữ nhỏ hay vẽ hình, bạn có thể cân nhắc dùng bút chì kim. Trước khi chọn, điều quan trọng là kiểm tra độ dày ngòi tương ứng và lượng ngòi ra mỗi lần bấm. Với bút chì thường, có thể tham khảo bài kiểm tra trước khi mua bút chì; về chuẩn bị nơi viết, bài kiểm tra trước khi mua sổ tay.
+Khi viết chữ nhỏ hay vẽ hình, bạn có thể cân nhắc dùng bút chì kim. Trước khi chọn, điều quan trọng là kiểm tra độ dày ngòi tương ứng và lượng ngòi ra mỗi lần bấm. Với bút chì thường, có thể tham khảo [bài kiểm tra trước khi mua bút chì](/sns-affiliate-loop/vi/2026/12/11/pencil-checklist/); về chuẩn bị nơi viết, [bài kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, hãy viết thử và kiểm tra xem ngòi có ra được mà không bị tắc không, kẹp cài có vừa túi áo không. Nếu dễ bị tắc, hãy xem lại độ dày ngòi có phù hợp với thân bút không. Nếu ngòi ra quá nhiều, hãy điều chỉnh số lần bấm.
 
-Cũng có thể tham khảo thêm bài viết liên quan: Kiểm tra trước khi mua bút vẽ kỹ thuật — độ dày nét và cách nạp mực.
+Cũng có thể tham khảo thêm bài viết liên quan: [Kiểm tra trước khi mua bút vẽ kỹ thuật — độ dày nét và cách nạp mực](/sns-affiliate-loop/vi/2026/12/11/drafting-pen-checklist/).
 
 ## Tóm tắt
 

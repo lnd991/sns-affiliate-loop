@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calendar&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cần xem ngày tháng ở bàn làm việc, bạn có thể cân nhắc mua lịch để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và độ lớn của phần hiển thị. Về thiết bị xem giờ, hãy xem [Trước khi mua đồng hồ để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-clock-checklist/); về sắp xếp quanh bàn làm việc, hãy xem thêm bài sắp xếp bàn làm việc khi làm việc tại nhà.
+Khi cần xem ngày tháng ở bàn làm việc, bạn có thể cân nhắc mua lịch để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và độ lớn của phần hiển thị. Về thiết bị xem giờ, hãy xem [Trước khi mua đồng hồ để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-clock-checklist/); về sắp xếp quanh bàn làm việc, hãy xem thêm bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

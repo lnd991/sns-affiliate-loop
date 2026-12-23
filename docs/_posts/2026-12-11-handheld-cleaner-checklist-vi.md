@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dọn bụi nhỏ rơi quanh bàn làm việc, bạn có thể cân nhắc dùng máy hút bụi cầm tay. Trước khi chọn, điều quan trọng là kiểm tra phạm vi hút và vị trí đặt. Việc sắp xếp quanh bàn làm việc có thể tham khảo bài sắp xếp bàn làm việc khi làm việc tại nhà, việc quản lý giấy tờ có thể tham khảo bài kiểm tra trước khi dùng máy hủy giấy.
+Khi dọn bụi nhỏ rơi quanh bàn làm việc, bạn có thể cân nhắc dùng máy hút bụi cầm tay. Trước khi chọn, điều quan trọng là kiểm tra phạm vi hút và vị trí đặt. Việc sắp xếp quanh bàn làm việc có thể tham khảo [bài sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), việc quản lý giấy tờ có thể tham khảo [bài kiểm tra trước khi dùng máy hủy giấy](/sns-affiliate-loop/vi/2026/12/11/shredder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

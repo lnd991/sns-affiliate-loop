@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi quản lý lịch hẹn, bạn có thể cân nhắc dùng sổ kế hoạch. Trước khi chọn, điều quan trọng là xác định lịch hẹn cần ghi và kích thước. Cách xác nhận ngày tháng có thể tham khảo bài kiểm tra trước khi mua lịch để bàn, cách kiểm tra giấy để ghi trong bài kiểm tra trước khi mua sổ tay.
+Khi quản lý lịch hẹn, bạn có thể cân nhắc dùng sổ kế hoạch. Trước khi chọn, điều quan trọng là xác định lịch hẹn cần ghi và kích thước. Cách xác nhận ngày tháng có thể tham khảo [bài kiểm tra trước khi mua lịch để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-calendar-checklist/), cách kiểm tra giấy để ghi trong [bài kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/).
 
 ## Các mục cần kiểm tra trước khi mua
 

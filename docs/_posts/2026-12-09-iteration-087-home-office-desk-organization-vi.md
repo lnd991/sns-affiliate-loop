@@ -40,7 +40,7 @@ Trên bàn chỉ để lại những thứ cần thiết cho công việc hiện
 - **Hộp chia nhỏ**: Phân loại những thứ vụn như kẹp giấy, dây cáp.
 - **Nhãn**: Dán để biết bên trong có gì, có thể giảm thời gian tìm kiếm.
 
-Thay vì mua dụng cụ lưu trữ trước, nếu đo kích thước thứ cần cất rồi mới chọn, có thể không làm tăng những thứ thừa. Việc sắp xếp ngăn kéo được trình bày chi tiết trong bài về quản lý ngăn kéo, còn việc sắp xếp thiết bị ngoại vi trong bài về thiết bị ngoại vi.
+Thay vì mua dụng cụ lưu trữ trước, nếu đo kích thước thứ cần cất rồi mới chọn, có thể không làm tăng những thứ thừa. Việc sắp xếp ngăn kéo được trình bày chi tiết trong bài [Quản lý ngăn kéo](/sns-affiliate-loop/vi/2026/12/09/iteration-103-home-office-drawer-organization/), còn việc sắp xếp thiết bị ngoại vi trong bài [Thiết bị ngoại vi](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Duy trì sự gọn gàng
 

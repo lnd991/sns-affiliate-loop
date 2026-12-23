@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cắt giấy, sẽ yên tâm hơn nếu có lớp lót để bàn không bị xước. Với thảm cắt, mức dễ dùng thay đổi tùy theo vị trí vạch chia có phù hợp với quy mô công việc của bạn không. Về dụng cụ cắt, bạn tham khảo bài dao rọc giấy trước khi mua; về dụng cụ kẻ đường, bài thước kẻ trước khi mua.
+Khi cắt giấy, sẽ yên tâm hơn nếu có lớp lót để bàn không bị xước. Với thảm cắt, mức dễ dùng thay đổi tùy theo vị trí vạch chia có phù hợp với quy mô công việc của bạn không. Về dụng cụ cắt, bạn tham khảo bài [dao rọc giấy trước khi mua](/sns-affiliate-loop/vi/2026/12/11/utility-knife-checklist/); về dụng cụ kẻ đường, bài [thước kẻ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

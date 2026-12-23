@@ -20,19 +20,19 @@ Khi làm việc tại nhà trong công việc tại nhà hoặc công việc ph�
 ## Tiêu chí chọn thiết bị
 
 - **Chọn theo mục đích sử dụng**: Xác định thông số kỹ thuật cần thiết phù hợp với nội dung công việc tại nhà (văn phòng, biên tập video, lập trình, v.v.).
-- **Tận dụng máy cũ, hàng tái sử dụng**: Để giữ chi phí thấp mà vẫn đảm bảo chất lượng, có thể xem xét cả máy tính cũ và hàng tái sử dụng (xem thêm bài về những điều cần biết trước khi dùng máy tính cũ cho công việc).
+- **Tận dụng máy cũ, hàng tái sử dụng**: Để giữ chi phí thấp mà vẫn đảm bảo chất lượng, có thể xem xét cả máy tính cũ và hàng tái sử dụng (xem thêm bài [Những điều cần biết trước khi dùng máy tính cũ cho công việc](/sns-affiliate-loop/vi/2026/12/09/iteration-066-used-pc-windows11/)).
 - **Khả năng mở rộng và sửa chữa**: Xác nhận xem có thể nâng cấp bộ nhớ hay ổ lưu trữ không, và linh kiện sửa chữa có dễ tìm không.
 
 ## Bảo trì và kéo dài tuổi thọ
 
 - **Vệ sinh định kỳ**: Vệ sinh định kỳ bụi ở bàn phím, chuột, màn hình và bên trong máy tính.
 - **Cập nhật phần mềm**: Giữ hệ điều hành và ứng dụng ở phiên bản mới nhất để duy trì bảo mật và hiệu năng.
-- **Sao lưu**: Sao lưu định kỳ dữ liệu quan trọng để giảm rủi ro khi hỏng hóc (xem thêm bài về sao lưu và khôi phục máy tính khi làm việc tại nhà).
+- **Sao lưu**: Sao lưu định kỳ dữ liệu quan trọng để giảm rủi ro khi hỏng hóc (xem thêm bài [Sao lưu và khôi phục máy tính khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/)).
 
 ## Phối hợp với thiết bị ngoại vi
 
-- **Màn hình và thiết bị ngoại vi**: Sắp xếp các thiết bị ngoại vi ảnh hưởng trực tiếp đến hiệu suất như tay đỡ màn hình, bàn phím, chuột (xem thêm bài về tay đỡ màn hình và công thái học quanh bàn làm việc tại nhà, bài về sắp xếp thiết bị ngoại vi và cách chọn USB hub).
-- **Quản lý cáp**: Sắp xếp cáp để tránh rút nhầm hay làm xước hỏng (xem thêm bài về sắp xếp cáp khi làm việc tại nhà).
+- **Màn hình và thiết bị ngoại vi**: Sắp xếp các thiết bị ngoại vi ảnh hưởng trực tiếp đến hiệu suất như tay đỡ màn hình, bàn phím, chuột (xem thêm bài [Tay đỡ màn hình và công thái học quanh bàn làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/), bài [Sắp xếp thiết bị ngoại vi và cách chọn USB hub](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Quản lý cáp**: Sắp xếp cáp để tránh rút nhầm hay làm xước hỏng (xem thêm bài [Sắp xếp cáp khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/)).
 - **Quản lý nguồn điện**: Tắt nguồn các thiết bị không cần thiết, thực hiện triệt để quản lý nguồn điện.
 
 ## Tóm tắt

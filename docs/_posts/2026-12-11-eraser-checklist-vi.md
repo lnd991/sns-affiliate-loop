@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn sửa chữ hay nét, bạn có thể cân nhắc mua cục tẩy. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi nội dung cần sửa và nơi đặt. Bạn có thể tham khảo thêm các bài kiểm tra trước khi mua sổ ghi chép hoặc bút dạ quang.
+Khi muốn sửa chữ hay nét, bạn có thể cân nhắc mua cục tẩy. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi nội dung cần sửa và nơi đặt. Bạn có thể tham khảo thêm các [bài kiểm tra trước khi mua sổ ghi chép](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/) hoặc [bút dạ quang](/sns-affiliate-loop/vi/2026/12/11/highlighter-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

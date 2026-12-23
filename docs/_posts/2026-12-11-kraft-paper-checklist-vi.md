@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=kraft%20paper&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi gói quà hay tài liệu, có giấy kraft thì gói dễ dàng. Nếu quyết định trước kích thước vật cần gói có khớp với độ dày giấy không, sẽ khó bị nhăn hơn. Phong bì để gói có ở bài kiểm tra trước khi dùng phong bì, cách cất giữ sau khi gói có ở bài kiểm tra trước khi dùng hộp đựng tài liệu.
+Khi gói quà hay tài liệu, có giấy kraft thì gói dễ dàng. Nếu quyết định trước kích thước vật cần gói có khớp với độ dày giấy không, sẽ khó bị nhăn hơn. Phong bì để gói có ở [bài kiểm tra trước khi dùng phong bì](/sns-affiliate-loop/vi/2026/12/11/envelope-checklist/), cách cất giữ sau khi gói có ở [bài kiểm tra trước khi dùng hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-box-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

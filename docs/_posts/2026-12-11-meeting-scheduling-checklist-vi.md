@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Trong công việc tại nhà, việc điều chỉnh lịch họp với khách hàng hay người liên quan có thể mất thời gian. Nếu quyết định trước cách đưa ra ngày giờ dự kiến và quy trình xác nhận, bạn có thể giảm số lần trao đổi. Về cách sắp xếp một ngày làm việc, có thể tham khảo bài về quản lý thời gian khi làm việc tại nhà; về ghi chép xử lý khách hàng, bài về xử lý khách hàng khi làm việc tại nhà.
+Trong công việc tại nhà, việc điều chỉnh lịch họp với khách hàng hay người liên quan có thể mất thời gian. Nếu quyết định trước cách đưa ra ngày giờ dự kiến và quy trình xác nhận, bạn có thể giảm số lần trao đổi. Về cách sắp xếp một ngày làm việc, có thể tham khảo [bài về quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/); về ghi chép xử lý khách hàng, [bài về xử lý khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/).
 
 ## Những mục cần kiểm tra trước khi đưa ra phương án
 

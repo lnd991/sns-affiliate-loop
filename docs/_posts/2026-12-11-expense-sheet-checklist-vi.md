@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi thanh toán các khoản đã ứng trước, việc căn cứ cho số tiền có đầy đủ hay không sẽ ảnh hưởng đến số lần bị trả hồ sơ về. Với bảng thanh toán chi phí, nếu quyết định trước cách dán biên lai và cách kiểm tra tổng cộng, bạn sẽ dễ viết hơn. Về bảo quản biên lai, tham khảo bài kiểm tra trước khi mua tệp đựng biên lai; về ghi chép chuyến công tác, tham khảo bài kiểm tra trước khi mua mẫu báo cáo công tác.
+Khi thanh toán các khoản đã ứng trước, việc căn cứ cho số tiền có đầy đủ hay không sẽ ảnh hưởng đến số lần bị trả hồ sơ về. Với bảng thanh toán chi phí, nếu quyết định trước cách dán biên lai và cách kiểm tra tổng cộng, bạn sẽ dễ viết hơn. Về bảo quản biên lai, tham khảo [bài kiểm tra trước khi mua tệp đựng biên lai](/sns-affiliate-loop/vi/2026/12/11/receipt-file-checklist/); về ghi chép chuyến công tác, tham khảo [bài kiểm tra trước khi mua mẫu báo cáo công tác](/sns-affiliate-loop/vi/2026/12/11/business-trip-report-checklist/).
 
 ## Những điểm cần kiểm tra trước khi viết
 

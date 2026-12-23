@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi đặt in tờ rơi hay ấn phẩm, bạn có thể dùng dịch vụ in online. Trước khi đặt hàng, điều quan trọng là quyết định cách chuẩn bị dữ liệu bản thảo và cách kiểm tra thành phẩm. Bạn có thể tham khảo thêm bài quy trình kiểm tra in thiệp năm mới cho công việc cho việc in thiệp năm mới, và bài quy trình đặt in danh thiếp cho công việc cho việc đặt in danh thiếp.
+Khi đặt in tờ rơi hay ấn phẩm, bạn có thể dùng dịch vụ in online. Trước khi đặt hàng, điều quan trọng là quyết định cách chuẩn bị dữ liệu bản thảo và cách kiểm tra thành phẩm. Bạn có thể tham khảo thêm [quy trình kiểm tra in thiệp năm mới cho công việc](/sns-affiliate-loop/vi/2026/12/11/business-new-year-card-printing/) cho việc in thiệp năm mới, và [quy trình đặt in danh thiếp cho công việc](/sns-affiliate-loop/vi/2026/12/11/business-card-ordering-checklist/) cho việc đặt in danh thiếp.
 
 ## Những điểm cần kiểm tra trước khi đặt hàng
 

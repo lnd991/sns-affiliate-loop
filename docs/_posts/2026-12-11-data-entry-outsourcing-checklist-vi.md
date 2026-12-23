@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Khi khối lượng nhập liệu tài liệu tăng lên, bạn có thể cân nhắc nhờ bên ngoài thực hiện. Trước khi đặt hàng, điều quan trọng là xác định phạm vi công việc, định dạng đầu vào và cách kiểm tra. Về quy trình chung khi thuê ngoài, hãy xem bài các bước kiểm tra khi thuê ngoài công việc; về sắp xếp dữ liệu, hãy xem thêm bài quản lý dữ liệu khi làm việc tại nhà.
+Khi khối lượng nhập liệu tài liệu tăng lên, bạn có thể cân nhắc nhờ bên ngoài thực hiện. Trước khi đặt hàng, điều quan trọng là xác định phạm vi công việc, định dạng đầu vào và cách kiểm tra. Về quy trình chung khi thuê ngoài, hãy xem bài [các bước kiểm tra khi thuê ngoài công việc](/sns-affiliate-loop/vi/2026/12/11/freelance-work-ordering-checklist/); về sắp xếp dữ liệu, hãy xem thêm bài [quản lý dữ liệu khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-126-home-office-data/).
 
 ## Những điểm cần kiểm tra trước khi đặt hàng
 
@@ -32,7 +32,7 @@ Trước khi đặt hàng, hãy kiểm tra các mục sau.
 
 Khi công việc bắt đầu, hãy kiểm tra xem dữ liệu bàn giao có đúng chỉ định định dạng đầu vào không. Nếu phạm vi công việc thay đổi, hãy xác nhận phạm vi và điều kiện phí trước khi đặt thêm. Chỉ chia sẻ tài liệu trong phạm vi cần thiết cho công việc và xem lại cách xử lý tài liệu không còn dùng đến.
 
-Các bài liên quan: quy trình đặt dịch vụ tính lương thuê ngoài — xác nhận phạm vi công việc và cách triển khai; quy trình đặt dịch vụ gửi thư quảng cáo trực tiếp — kiểm tra vật phẩm gửi và cách triển khai; quy trình đặt phát triển ứng dụng — sắp xếp các chức năng cần thiết và các mục kiểm tra.
+Các bài liên quan: [quy trình đặt dịch vụ tính lương thuê ngoài — xác nhận phạm vi công việc và cách triển khai](/sns-affiliate-loop/vi/2026/12/11/payroll-outsourcing-checklist/); [quy trình đặt dịch vụ gửi thư quảng cáo trực tiếp — kiểm tra vật phẩm gửi và cách triển khai](/sns-affiliate-loop/vi/2026/12/11/direct-mail-shipping-checklist/); [quy trình đặt phát triển ứng dụng — sắp xếp các chức năng cần thiết và các mục kiểm tra](/sns-affiliate-loop/vi/2026/12/11/app-development-ordering-checklist/).
 
 ## Tóm tắt
 

@@ -26,7 +26,7 @@ Khi làm việc tại nhà, đường truyền ngừng đồng nghĩa công vi�
 
 ## 3. Thi công mở mạng và lịch trình
 
-Quy trình sau đăng ký có bước thi công mở mạng. Ngày thi công không nhất quyết trùng với mong muốn, nên hãy tính ngược từ ngày bắt đầu công việc để có dư địa. Nếu chuyển nhà, tránh để ngày hủy hợp đồng đường truyền cũ và ngày mở mạng đường truyền mới chồng nhau.
+Quy trình sau đăng ký có bước thi công mở mạng. Ngày thi công không phải lúc nào cũng trùng với ngày mong muốn, nên hãy tính ngược từ ngày bắt đầu công việc để có dư địa. Nếu chuyển nhà, tránh để ngày hủy hợp đồng đường truyền cũ và ngày mở mạng đường truyền mới chồng nhau.
 
 ## 4. "Tốc độ tối đa" không phải giá trị đo thực tế
 
@@ -47,7 +47,7 @@ Chưa hủy hợp đồng đường truyền hiện tại cho đến khi đườ
 - Điều kiện hủy hợp đồng đường truyền hiện tại
 - Chuẩn LAN của PC sử dụng
 
-Ngoài ra, có thể tham khảo thêm bài về chuyển đổi đường quang và thủ tục hành chính khi làm việc tại nhà, và bài [Biện pháp an ninh thông tin khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-075-home-office-security/).
+Ngoài ra, có thể tham khảo thêm bài [Chuyển đổi đường quang và thủ tục hành chính khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-082-home-office-line-switch/) và bài [Biện pháp an ninh thông tin khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-075-home-office-security/).
 
 ## Tóm tắt
 

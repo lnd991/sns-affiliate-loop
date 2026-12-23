@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Hợp đồng là giấy tờ để sau này xác nhận lại nội dung đã ký kết, nên trước khi cất đi, hãy kiểm tra "đã ký vào việc gì" và "giữ lại thế nào". Hãy xem lại ô chữ ký và ngày tháng, đồng thời kiểm tra xem bản lưu của mình có ở trong tay, tách khỏi bản đã đưa cho đối phương không. Trước khi quyết định hộp đựng hay nơi lưu trữ, bạn có thể tham khảo cách dựng và cất giấy tờ trong bài hộp đựng tài liệu trước khi mua và bài hộp đựng giấy tờ trước khi mua.
+Hợp đồng là giấy tờ để sau này xác nhận lại nội dung đã ký kết, nên trước khi cất đi, hãy kiểm tra "đã ký vào việc gì" và "giữ lại thế nào". Hãy xem lại ô chữ ký và ngày tháng, đồng thời kiểm tra xem bản lưu của mình có ở trong tay, tách khỏi bản đã đưa cho đối phương không. Trước khi quyết định hộp đựng hay nơi lưu trữ, bạn có thể tham khảo cách dựng và cất giấy tờ trong bài [hộp đựng tài liệu trước khi mua](/sns-affiliate-loop/vi/2026/12/11/file-box-checklist/) và bài [hộp đựng giấy tờ trước khi mua](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/).
 
 ## Những điểm cần kiểm tra trước khi lưu trữ
 

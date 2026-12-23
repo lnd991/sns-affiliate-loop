@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=printer%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cần chỗ đặt máy in, có lúc bạn sẽ cân nhắc dùng giá đỡ máy in. Trước khi chọn, điều quan trọng là xác nhận kích thước máy in định đặt và vị trí đặt. Cách xử lý giấy tờ không cần thiết có thể tham khảo ở bài Kiểm tra trước khi dùng máy hủy giấy, việc lưu trữ giấy tờ ở bài Kiểm tra trước khi dùng hộp đựng tài liệu.
+Khi cần chỗ đặt máy in, có lúc bạn sẽ cân nhắc dùng giá đỡ máy in. Trước khi chọn, điều quan trọng là xác nhận kích thước máy in định đặt và vị trí đặt. Cách xử lý giấy tờ không cần thiết có thể tham khảo ở bài [Kiểm tra trước khi dùng máy hủy giấy](/sns-affiliate-loop/vi/2026/12/11/shredder-checklist/), việc lưu trữ giấy tờ ở bài [Kiểm tra trước khi dùng hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi viết vào sổ tay hay giấy tờ, có thể cân nhắc mua bút bi. Trước khi chọn, điều quan trọng là xác nhận phạm vi nội dung cần viết và nơi đặt bút. Về chuẩn bị nơi viết, có thể tham khảo bài kiểm tra trước khi mua sổ tay; về cất giữ dụng cụ viết, bài kiểm tra trước khi mua hộp bút.
+Khi viết vào sổ tay hay giấy tờ, có thể cân nhắc mua bút bi. Trước khi chọn, điều quan trọng là xác nhận phạm vi nội dung cần viết và nơi đặt bút. Về chuẩn bị nơi viết, có thể tham khảo bài [Kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/); về cất giữ dụng cụ viết, bài [Kiểm tra trước khi mua hộp bút](/sns-affiliate-loop/vi/2026/12/11/pen-case-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy viết thử để kiểm tra có dễ viết không và có vừa nơi đặt không. Nếu khó viết, hãy xem lại phạm vi nội dung cần viết. Nếu nơi đặt không phù hợp, hãy điều chỉnh chỗ đặt.
 
-Như một bài viết liên quan, bạn cũng có thể tham khảo bài kiểm tra trước khi mua bút kỹ thuật — độ dày nét và nạp mực.
+Như một bài viết liên quan, bạn cũng có thể tham khảo bài [Kiểm tra trước khi mua bút kỹ thuật — độ dày nét và nạp mực](/sns-affiliate-loop/vi/2026/12/11/drafting-pen-checklist/).
 
 ## Tóm tắt
 

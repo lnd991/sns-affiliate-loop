@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi kết nối máy tính hay thiết bị ngoại vi, có thể cân nhắc mua bộ chuyển đổi. Trước khi chọn, điều quan trọng là xác nhận loại cổng kết nối và thiết bị tương thích. Về kiểm tra phần kết nối, có thể tham khảo thêm bài kiểm tra trước khi mua USB-C hub; về kết nối hình ảnh, bài kiểm tra trước khi mua cáp HDMI.
+Khi kết nối máy tính hay thiết bị ngoại vi, có thể cân nhắc mua bộ chuyển đổi. Trước khi chọn, điều quan trọng là xác nhận loại cổng kết nối và thiết bị tương thích. Về kiểm tra phần kết nối, có thể tham khảo thêm bài [Kiểm tra trước khi mua USB-C hub](/sns-affiliate-loop/vi/2026/12/11/usb-c-hub-checklist/); về kết nối hình ảnh, bài [Kiểm tra trước khi mua cáp HDMI](/sns-affiliate-loop/vi/2026/12/11/hdmi-cable-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
