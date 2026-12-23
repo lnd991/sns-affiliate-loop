@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Nếu thường xuyên gọt bút chì, việc kiểm tra bút chì cần gọt và vị trí đặt trước khi chọn sẽ giúp công việc thuận tiện hơn. Cách xử lý ngòi và thân bút chì có thể tham khảo [kiểm tra trước khi mua bút chì](/sns-affiliate-loop/vi/2026/12/11/pencil-checklist/), dụng cụ xóa chỗ viết sai trong bài kiểm tra trước khi mua cục tẩy. Cũng nên xem trước đó có phải là chỗ dễ rơi vụn gọt không.
+Nếu thường xuyên gọt bút chì, việc kiểm tra bút chì cần gọt và vị trí đặt trước khi chọn sẽ giúp công việc thuận tiện hơn. Cách xử lý ngòi và thân bút chì có thể tham khảo [kiểm tra trước khi mua bút chì](/sns-affiliate-loop/vi/2026/12/11/pencil-checklist/), dụng cụ xóa chỗ viết sai trong [kiểm tra trước khi mua cục tẩy](/sns-affiliate-loop/vi/2026/12/11/eraser-checklist/). Cũng nên xem trước đó có phải là chỗ dễ rơi vụn gọt không.
 
 ## Các mục cần kiểm tra trước khi mua
 

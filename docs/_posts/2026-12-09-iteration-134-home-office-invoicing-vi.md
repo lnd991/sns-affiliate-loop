@@ -57,7 +57,7 @@ Nếu quá thời hạn mà không xác nhận được tiền, liên lạc bao 
 - Kiểm tra phía mình xem thông tin tài khoản nhận tiền có sai sót không rồi mới gửi
 - Để lại ngày liên lạc vào bảng quản lý, quyết định thời điểm xác nhận lần sau
 
-Là bài viết liên quan, bạn cũng có thể xem cùng Chế độ hóa đơn và chi phí của công việc phụ — những điểm cần xác nhận về thuế.
+Là bài viết liên quan, bạn cũng có thể xem cùng [Chế độ hóa đơn và chi phí của công việc phụ — những điểm cần xác nhận về thuế](/sns-affiliate-loop/vi/2026/12/09/iteration-133-home-office-invoice/).
 
 ## Tóm tắt
 

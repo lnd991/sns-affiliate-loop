@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi duy trì học tiếng Anh online giữa giờ làm việc tại nhà, nếu quyết định trước khung giờ học và quy trình chuẩn bị thì dễ tiếp tục học mà không phá vỡ nhịp công việc. Dưới đây là các mục cần kiểm tra trước, trong và sau buổi học. Bạn có thể tham khảo thêm bài kế hoạch học tập khi làm việc tại nhà cho cách sắp xếp thời gian học, và bài mẹo tiếp tục học với sách điện tử cho thói quen đọc sách và ghi chú.
+Khi duy trì học tiếng Anh online giữa giờ làm việc tại nhà, nếu quyết định trước khung giờ học và quy trình chuẩn bị thì dễ tiếp tục học mà không phá vỡ nhịp công việc. Dưới đây là các mục cần kiểm tra trước, trong và sau buổi học. Bạn có thể tham khảo thêm [kế hoạch học tập khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-140-home-office-learning-plan/) cho cách sắp xếp thời gian học, và [mẹo tiếp tục học với sách điện tử](/sns-affiliate-loop/vi/2026/12/11/ebook-learning-habit/) cho thói quen đọc sách và ghi chú.
 
 ## Những điều cần quyết định trước buổi học
 
@@ -28,7 +28,7 @@ Trước tiên, hãy quyết định các mục sau.
 | Môi trường | Có đảm bảo nơi yên tĩnh và kết nối mạng ổn định không |
 | Thiết bị | Đã kiểm tra hoạt động của micro và loa (hoặc tai nghe) chưa |
 
-Quy trình kiểm tra âm thanh có thể tham khảo trong bài kiểm tra âm thanh họp trực tuyến.
+Quy trình kiểm tra âm thanh có thể tham khảo trong [bài kiểm tra âm thanh họp trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Kiểm tra trong buổi học
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn giữ sàn gọn theo chuyển động của ghế, bạn có thể cân nhắc dùng thảm lót ghế. Trước khi chọn, điều quan trọng là kiểm tra kích thước và chất liệu sàn. Cách đặt chân được mô tả trong bài về ghế đỡ chân, còn cách chọn ghế trong bài về ghế làm việc tại nhà.
+Khi muốn giữ sàn gọn theo chuyển động của ghế, bạn có thể cân nhắc dùng thảm lót ghế. Trước khi chọn, điều quan trọng là kiểm tra kích thước và chất liệu sàn. Cách đặt chân được mô tả trong bài [Kiểm tra trước khi dùng ghế đỡ chân](/sns-affiliate-loop/vi/2026/12/11/footrest-checklist/), còn cách chọn ghế trong bài [Ghế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-077-home-office-chair/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -33,6 +33,8 @@ Trước khi mua, hãy kiểm tra các mục sau.
 ## Sau khi mua
 
 Sau khi dùng, hãy di chuyển ghế và kiểm tra xem thảm có bị trượt ra ngoài không. Nếu bị trượt, hãy điều chỉnh vị trí. Nếu khó vệ sinh, hãy xem lại cách đặt.
+
+Các bài liên quan như [Chế độ hóa đơn và chi phí của công việc phụ — những điểm cần xác nhận về thuế](/sns-affiliate-loop/vi/2026/12/09/iteration-133-home-office-invoice/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Báo giá là loại giấy tờ truyền đạt trên một tờ: chi tiết và số tiền theo từng hạng mục, người nhận, và thời hạn hiệu lực. Nếu quyết định trước các mục cần ghi, bạn sẽ giảm được việc sót chi tiết hay quên ghi thời hạn. Với thời hạn hiệu lực, hãy quyết định ghi theo số ngày tính từ ngày phát hành hay ghi chính ngày hết hạn. Về cách thể hiện số tiền, bạn có thể tham khảo bài về hóa đơn và chế độ invoice; về sắp xếp giấy tờ nhận được, tham khảo bài kiểm tra trước khi mua tệp đựng biên lai.
+Báo giá là loại giấy tờ truyền đạt trên một tờ: chi tiết và số tiền theo từng hạng mục, người nhận, và thời hạn hiệu lực. Nếu quyết định trước các mục cần ghi, bạn sẽ giảm được việc sót chi tiết hay quên ghi thời hạn. Với thời hạn hiệu lực, hãy quyết định ghi theo số ngày tính từ ngày phát hành hay ghi chính ngày hết hạn. Về cách thể hiện số tiền, bạn có thể tham khảo [bài về hóa đơn và chế độ invoice](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/); về sắp xếp giấy tờ nhận được, tham khảo [bài kiểm tra trước khi mua tệp đựng biên lai](/sns-affiliate-loop/vi/2026/12/11/receipt-file-checklist/).
 
 ## Những điểm cần kiểm tra trước khi lập
 

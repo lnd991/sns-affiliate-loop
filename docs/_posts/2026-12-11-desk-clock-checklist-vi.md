@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20clock&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cần xem giờ trên bàn làm việc, bạn có thể cân nhắc mua đồng hồ để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và độ dễ đọc của phần hiển thị. Về bố trí trên bàn, hãy xem bài sắp xếp bàn làm việc khi làm việc tại nhà; về chỗ đặt ghi chú, hãy xem [Trước khi mua bảng trắng để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-whiteboard-checklist/).
+Khi cần xem giờ trên bàn làm việc, bạn có thể cân nhắc mua đồng hồ để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và độ dễ đọc của phần hiển thị. Về bố trí trên bàn, hãy xem bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/); về chỗ đặt ghi chú, hãy xem [Trước khi mua bảng trắng để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-whiteboard-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -32,7 +32,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kiểm tra xem từ chỗ ngồi có thấy giờ không và giờ có đúng không. Nếu khó nhìn, hãy điều chỉnh vị trí đặt. Nếu dễ đổ, hãy xem lại cách đặt.
 
-Bài liên quan: kiểm tra trước khi mua đồng hồ treo tường — vị trí lắp đặt và cách hiển thị.
+Bài liên quan: [kiểm tra trước khi mua đồng hồ treo tường — vị trí lắp đặt và cách hiển thị](/sns-affiliate-loop/vi/2026/12/12/wall-clock-checklist/).
 
 ## Tóm tắt
 

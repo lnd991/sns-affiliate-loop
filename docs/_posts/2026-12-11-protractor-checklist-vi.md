@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=protractor&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Với thước đo góc, bạn căn tâm vào đỉnh góc cần đo, và cách đọc thay đổi tùy vạch 0 độ trùng với cạnh nào. Trước hết hãy quyết định phạm vi góc đo, ghi vào hình nửa tròn hay tròn đủ, dùng vạch bên trong hay bên ngoài sẽ không bối rối. Dụng cụ kẻ đường thẳng có thể tham khảo ở bài Kiểm tra trước khi dùng thước kẻ, giấy vẽ hình ở bài Kiểm tra trước khi dùng giấy ô vuông.
+Với thước đo góc, bạn căn tâm vào đỉnh góc cần đo, và cách đọc thay đổi tùy vạch 0 độ trùng với cạnh nào. Trước hết hãy quyết định phạm vi góc đo, ghi vào hình nửa tròn hay tròn đủ, dùng vạch bên trong hay bên ngoài sẽ không bối rối. Dụng cụ kẻ đường thẳng có thể tham khảo ở bài [Kiểm tra trước khi dùng thước kẻ](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/), giấy vẽ hình ở bài [Kiểm tra trước khi dùng giấy ô vuông](/sns-affiliate-loop/vi/2026/12/11/graph-paper-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

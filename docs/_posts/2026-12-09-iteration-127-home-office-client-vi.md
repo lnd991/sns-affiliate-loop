@@ -31,7 +31,7 @@ Khi đối ứng khách hàng tại nhà, ghi chép liên lạc và xác nhận 
 ## Tích hợp đối ứng khách hàng với môi trường tại nhà
 
 - **Môi trường tại nhà và đối ứng**: Tích hợp môi trường tại nhà (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)) và đối ứng khách hàng, xây dựng quan hệ tin cậy.
-- **Quản lý thời gian và đối ứng**: Tích hợp quản lý thời gian (xem thêm bài Quản lý thời gian khi làm việc tại nhà) và đối ứng khách hàng, giữ cân bằng.
+- **Quản lý thời gian và đối ứng**: Tích hợp quản lý thời gian (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)) và đối ứng khách hàng, giữ cân bằng.
 
 ## Bảng ghi chép liên lạc
 

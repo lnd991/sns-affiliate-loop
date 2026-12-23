@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Khi đặt bàn phím dưới mặt bàn, bạn có thể cân nhắc dùng khay bàn phím. Trước khi chọn, điều quan trọng là xác nhận nơi lắp và chiều cao. Cách chọn thiết bị nhập có ở bài chuột và bàn phím khi làm việc tại nhà, cách kiểm tra môi trường bàn làm việc có ở bài danh sách kiểm tra sắp xếp môi trường bàn làm việc khi làm việc tại nhà.
+Khi đặt bàn phím dưới mặt bàn, bạn có thể cân nhắc dùng khay bàn phím. Trước khi chọn, điều quan trọng là xác nhận nơi lắp và chiều cao. Cách chọn thiết bị nhập có ở [bài chuột và bàn phím khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/), cách kiểm tra môi trường bàn làm việc có ở [bài danh sách kiểm tra sắp xếp môi trường bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

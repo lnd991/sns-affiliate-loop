@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dùng cho họp trực tuyến hoặc gọi điện, bạn có thể cân nhắc trang bị micro cho máy tính. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và cách kết nối. Cách thử âm thanh có thể tham khảo bài về kiểm tra âm thanh cho họp trực tuyến, thiết bị dùng kèm trong bài về kiểm tra trước khi mua tai nghe.
+Khi dùng cho họp trực tuyến hoặc gọi điện, bạn có thể cân nhắc trang bị micro cho máy tính. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và cách kết nối. Cách thử âm thanh có thể tham khảo [kiểm tra âm thanh cho họp trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/), thiết bị dùng kèm trong [kiểm tra trước khi mua tai nghe](/sns-affiliate-loop/vi/2026/12/11/headphone-checklist/).
 
 ## Các mục cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy đặt ở vị trí đã định và kiểm tra xem có kết nối được với thiết bị không. Nếu cáp vướng víu, hãy điều chỉnh chỗ đặt dây. Khi dùng xong, hãy cất lại vào nơi bảo quản.
 
-Có thể xem thêm các bài viết liên quan: kiểm tra trước khi mua camera an ninh — vị trí đặt và cách kết nối; kiểm tra trước khi mua máy ảnh tài liệu — vị trí đặt và cách kết nối; kiểm tra trước khi mua máy chiếu — vị trí đặt và cách kết nối; kiểm tra trước khi mua chuột bi lăn — vị trí đặt và cách kết nối; kiểm tra trước khi mua đèn vòng — vị trí đặt và cách điều chỉnh độ sáng; kiểm tra trước khi mua ổ đĩa DVD ngoài — loại đĩa đọc và cách kết nối.
+Có thể xem thêm các bài viết liên quan: [kiểm tra trước khi mua camera an ninh — vị trí đặt và cách kết nối](/sns-affiliate-loop/vi/2026/12/11/security-camera-checklist/); [kiểm tra trước khi mua máy ảnh tài liệu — vị trí đặt và cách kết nối](/sns-affiliate-loop/vi/2026/12/11/document-camera-checklist/); [kiểm tra trước khi mua máy chiếu — vị trí đặt và cách kết nối](/sns-affiliate-loop/vi/2026/12/11/projector-checklist/); [kiểm tra trước khi mua chuột bi lăn — vị trí đặt và cách kết nối](/sns-affiliate-loop/vi/2026/12/11/trackball-checklist/); [kiểm tra trước khi mua đèn vòng — vị trí đặt và cách điều chỉnh độ sáng](/sns-affiliate-loop/vi/2026/12/11/ring-light-checklist/); [kiểm tra trước khi mua ổ đĩa DVD ngoài — loại đĩa đọc và cách kết nối](/sns-affiliate-loop/vi/2026/12/11/external-dvd-drive-checklist/).
 
 ## Tóm tắt
 

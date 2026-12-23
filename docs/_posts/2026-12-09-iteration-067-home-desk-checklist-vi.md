@@ -34,7 +34,7 @@ Màn hình để cách mắt từ 40 cm trở lên, mép trên màn hình ngang 
 
 ## 5. Thời gian làm việc và nghỉ ngơi
 
-Giữ thời gian làm việc trong ngày không quá dài. Coi trong 1 giờ là một chu kỳ, giữa các chu kỳ dành 10〜15 phút tạm dừng công việc. Trong chu kỳ cũng xen vào 1〜2 lần nghỉ ngắn. Dùng hẹn giờ để chia đoạn sẽ dễ thực hiện hơn.
+Giữ thời gian làm việc trong ngày không quá dài. Coi trong 1 giờ là một chu kỳ, giữa các chu kỳ dành 10-15 phút tạm dừng công việc. Trong chu kỳ cũng xen vào 1-2 lần nghỉ ngắn. Dùng hẹn giờ để chia đoạn sẽ dễ thực hiện hơn.
 
 ## 6. Kiểm tra và vệ sinh
 
@@ -44,7 +44,7 @@ Trước khi bắt đầu làm việc, kiểm tra độ sáng của mặt làm v
 
 Theo hướng dẫn, trường hợp làm việc từ 4 giờ mỗi ngày trở lên với màn hình hoặc bàn phím thường xuyên, v.v., người sử dụng lao động được yêu cầu thực hiện khám sức khỏe cho công việc với thiết bị thông tin. Nếu hình thức làm việc của bạn thuộc diện này, hãy xác nhận với bên thuê hoặc đối tác ký kết. Nếu đau mắt hoặc đau vai kéo dài, đừng tự phán đoán mà hãy xin ý kiến cơ sở y tế.
 
-Ngoài ra, có thể tham khảo thêm bài [Ghế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-077-home-office-chair/) và bài về khả năng tập trung khi làm việc tại nhà.
+Ngoài ra, có thể tham khảo thêm bài [Ghế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-077-home-office-chair/) và bài [Khả năng tập trung khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-117-home-office-focus/).
 
 ## Tóm tắt
 
@@ -52,7 +52,7 @@ Ngoài ra, có thể tham khảo thêm bài [Ghế khi làm việc tại nhà](/
 - Với ghế, điều chỉnh mặt ngồi và tựa lưng, đặt toàn bộ lòng bàn chân trên sàn
 - Màn hình để cách mắt từ 40 cm trở lên, mép trên ngang tầm mắt
 - Chiếu sáng lấy tiêu chuẩn từ 300 lux trở lên, thu nhỏ chênh lệch sáng tối
-- Chia đoạn trong phạm vi 1 giờ, xen 10〜15 phút tạm nghỉ
+- Chia đoạn trong phạm vi 1 giờ, xen 10-15 phút tạm nghỉ
 - Thành thói quen kiểm tra trước khi làm việc và vệ sinh định kỳ
 
 ## Tài liệu tham khảo

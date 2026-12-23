@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Chia nội dung muốn nhớ ra những tấm thẻ nhỏ sẽ giúp bạn dễ mang theo và xem lại. Với thẻ từ vựng, mức độ dễ dùng thay đổi tùy việc lượng ghi trên mỗi thẻ và cách đóng gáy đã được quyết định chưa. Về cách tổng hợp vào sổ, bạn có thể tham khảo bài kiểm tra trước khi mua sổ ghi chép; về cách đánh dấu để xem lại, tham khảo bài kiểm tra trước khi mua bút dạ quang.
+Chia nội dung muốn nhớ ra những tấm thẻ nhỏ sẽ giúp bạn dễ mang theo và xem lại. Với thẻ từ vựng, mức độ dễ dùng thay đổi tùy việc lượng ghi trên mỗi thẻ và cách đóng gáy đã được quyết định chưa. Về cách tổng hợp vào sổ, bạn có thể tham khảo [bài kiểm tra trước khi mua sổ ghi chép](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/); về cách đánh dấu để xem lại, tham khảo [bài kiểm tra trước khi mua bút dạ quang](/sns-affiliate-loop/vi/2026/12/11/highlighter-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy lật thử các thẻ và xem có trả lại đúng thứ tự đã đóng không. Khi khó trả lại, hãy xếp lại và kiểm tra thứ tự trước khi đóng. Khi chỗ ghi chật, hãy giảm lượng ghi trên mỗi thẻ.
 
-Bài viết liên quan: [Kiểm tra trước khi mua thẻ ghi nhớ](/sns-affiliate-loop/vi/2026/12/11/flash-card-checklist/) — phạm vi cần nhớ và cách bảo quản, Kiểm tra trước khi mua từ điển tiếng Nhật — từ cần tra và cách tra.
+Bài viết liên quan: [Kiểm tra trước khi mua thẻ ghi nhớ](/sns-affiliate-loop/vi/2026/12/11/flash-card-checklist/) — phạm vi cần nhớ và cách bảo quản, [Kiểm tra trước khi mua từ điển tiếng Nhật](/sns-affiliate-loop/vi/2026/12/11/japanese-dictionary-checklist/) — từ cần tra và cách tra.
 
 ## Tóm tắt
 

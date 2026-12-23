@@ -58,7 +58,7 @@ affiliate_advertiser: "Comu"
 - **Quên kế thừa cài đặt**: Không kế thừa được cài đặt bộ định tuyến (tên Wi-Fi, mật khẩu) sang nhà cung cấp mới, đành phải làm lại từ đầu. Trước đó, ghi lại cài đặt bộ định tuyến hiện tại bằng ảnh chụp màn hình hoặc ghi chú.
 - **Sự cố kết nối do thay đổi địa chỉ IP**: Nếu đang dùng IP tĩnh, VPN hoặc hệ thống nội bộ có thể không kết nối được. Nguyên nhân là quên thông báo thay đổi IP hoặc cài đặt thiếu sót. Sau khi hoàn tất thủ tục thay đổi nhà cung cấp, chắc chắn thực hiện kiểm tra kết nối.
 
-Ngoài ra, có thể tham khảo bài [Nguồn điện và ổ cắm khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/) và bài về biện pháp an ninh thông tin khi làm việc tại nhà.
+Ngoài ra, có thể tham khảo bài [Nguồn điện và ổ cắm khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/) và bài [Biện pháp an ninh thông tin khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-075-home-office-security/).
 
 Ngoài ra, có thể kiểm tra cùng bài viết về checklist phí phạt và phí hủy hợp đồng khi chuyển đổi đường truyền.
 

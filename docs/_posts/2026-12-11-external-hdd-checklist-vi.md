@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi lưu dữ liệu như ảnh hay tài liệu, bạn có thể cân nhắc mua ổ HDD gắn ngoài. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi dữ liệu cần lưu và cách kết nối. Về so sánh ổ lưu trữ gắn ngoài, bạn có thể tham khảo [bài kiểm tra trước khi mua SSD gắn ngoài](/sns-affiliate-loop/vi/2026/12/11/external-ssd-checklist/); về xử lý dữ liệu trong máy tính, tham khảo bài về sao lưu PC khi làm việc tại nhà.
+Khi lưu dữ liệu như ảnh hay tài liệu, bạn có thể cân nhắc mua ổ HDD gắn ngoài. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi dữ liệu cần lưu và cách kết nối. Về so sánh ổ lưu trữ gắn ngoài, bạn có thể tham khảo [bài kiểm tra trước khi mua SSD gắn ngoài](/sns-affiliate-loop/vi/2026/12/11/external-ssd-checklist/); về xử lý dữ liệu trong máy tính, tham khảo [bài về sao lưu PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

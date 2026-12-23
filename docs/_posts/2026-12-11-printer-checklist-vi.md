@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=printer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi in tài liệu, có lúc bạn sẽ cân nhắc dùng máy in. Trước khi chọn, điều quan trọng là xác nhận vị trí đặt và cách kết nối. Việc chuẩn bị vị trí đặt có thể tham khảo ở bài [Kiểm tra trước khi dùng giá đỡ máy in](/sns-affiliate-loop/vi/2026/12/11/printer-stand-checklist/), công việc quanh giấy ở bài Kiểm tra trước khi dùng máy ép màng.
+Khi in tài liệu, có lúc bạn sẽ cân nhắc dùng máy in. Trước khi chọn, điều quan trọng là xác nhận vị trí đặt và cách kết nối. Việc chuẩn bị vị trí đặt có thể tham khảo ở bài [Kiểm tra trước khi dùng giá đỡ máy in](/sns-affiliate-loop/vi/2026/12/11/printer-stand-checklist/), công việc quanh giấy ở bài [Kiểm tra trước khi dùng máy ép màng](/sns-affiliate-loop/vi/2026/12/11/laminator-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

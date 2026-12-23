@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ring%20notebook&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn mở phẳng trang giấy để viết, sổ tay vòng sẽ tiện hơn. Cảm giác khi viết thay đổi tùy vào việc vị trí vòng và kích thước giấy có khớp không. Cách chọn sổ có thể xem bài kiểm tra trước khi dùng sổ tay; loại sổ có thể thay trang có thể tham khảo bài kiểm tra trước khi dùng giấy rời.
+Khi muốn mở phẳng trang giấy để viết, sổ tay vòng sẽ tiện hơn. Cảm giác khi viết thay đổi tùy vào việc vị trí vòng và kích thước giấy có khớp không. Cách chọn sổ có thể xem bài [kiểm tra trước khi dùng sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/); loại sổ có thể thay trang có thể tham khảo bài [kiểm tra trước khi dùng giấy rời](/sns-affiliate-loop/vi/2026/12/11/loose-leaf-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

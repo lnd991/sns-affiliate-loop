@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=highlighter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi đánh dấu tài liệu hay vở ghi, bạn có thể cân nhắc dùng bút dạ quang. Trước khi chọn, điều quan trọng là xác nhận phạm vi đánh dấu và nơi đặt. Các nội dung kiểm tra liên quan có thể tham khảo thêm ở bài kiểm tra trước khi dùng vở ghi và bài kiểm tra trước khi dùng giấy nhớ.
+Khi đánh dấu tài liệu hay vở ghi, bạn có thể cân nhắc dùng bút dạ quang. Trước khi chọn, điều quan trọng là xác nhận phạm vi đánh dấu và nơi đặt. Các nội dung kiểm tra liên quan có thể tham khảo thêm ở [bài kiểm tra trước khi dùng vở ghi](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/) và [bài kiểm tra trước khi dùng giấy nhớ](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

@@ -37,7 +37,7 @@ Trong họp trực tuyến, biểu cảm và cách lấy nhịp khác với gặ
 - **Chia sẻ**: Gửi tài liệu cho người tham dự, nếu cần thì đặt vào drive chung.
 - **Quyết định lịch lần tới**: Khi cần, quyết định lịch ngay tại chỗ và đưa vào lịch biểu.
 
-Về môi trường âm thanh của cuộc họp có thể tham khảo bài về tai nghe (headset), còn cách chọn công cụ sử dụng — bài [Công cụ giao tiếp khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-109-home-office-communication-tools/).
+Về môi trường âm thanh của cuộc họp có thể tham khảo [bài về tai nghe (headset)](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/), còn cách chọn công cụ sử dụng thì tham khảo [bài Công cụ giao tiếp khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Tóm tắt
 

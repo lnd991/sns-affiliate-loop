@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi viết bản nháp hoặc ghi chú, bạn có thể cân nhắc dùng bút chì. Trước khi chọn, điều quan trọng là xác định phạm vi nội dung viết và vị trí đặt. Việc chuẩn bị chỗ viết có thể tham khảo bài kiểm tra trước khi mua sổ tay, dụng cụ đánh dấu trong bài kiểm tra trước khi mua bút dạ quang.
+Khi viết bản nháp hoặc ghi chú, bạn có thể cân nhắc dùng bút chì. Trước khi chọn, điều quan trọng là xác định phạm vi nội dung viết và vị trí đặt. Việc chuẩn bị chỗ viết có thể tham khảo [kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/), dụng cụ đánh dấu trong [kiểm tra trước khi mua bút dạ quang](/sns-affiliate-loop/vi/2026/12/11/highlighter-checklist/).
 
 ## Các mục cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy viết thử để kiểm tra xem có dễ viết không và có vừa chỗ đặt không. Nếu khó viết, hãy xem lại phạm vi nội dung viết. Nếu vị trí đặt không phù hợp, hãy điều chỉnh chỗ đặt.
 
-Có thể xem thêm các bài viết liên quan: kiểm tra trước khi mua sổ tay lò xo — nội dung viết và cách mở; kiểm tra trước khi mua compa — đường tròn vẽ và vị trí đặt; kiểm tra trước khi mua giấy vẽ — nội dung vẽ và độ dày giấy; kiểm tra trước khi mua thước cong — cách áp và cách chăm sóc.
+Có thể xem thêm các bài viết liên quan: [kiểm tra trước khi mua sổ tay lò xo — nội dung viết và cách mở](/sns-affiliate-loop/vi/2026/12/11/ring-notebook-checklist/); [kiểm tra trước khi mua compa — đường tròn vẽ và vị trí đặt](/sns-affiliate-loop/vi/2026/12/11/compass-checklist/); [kiểm tra trước khi mua giấy vẽ — nội dung vẽ và độ dày giấy](/sns-affiliate-loop/vi/2026/12/11/drawing-paper-checklist/); [kiểm tra trước khi mua thước cong — cách áp và cách chăm sóc](/sns-affiliate-loop/vi/2026/12/11/curve-ruler-checklist/).
 
 ## Tóm tắt
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn dựng đứng giấy tờ và cất bên cạnh bàn, bạn có thể cân nhắc mua hộp đựng tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi giấy tờ sẽ dựng và độ sâu của hộp. Về cách phân loại giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua túi trong suốt; về cách dựng đứng để đọc giấy tờ, tham khảo [bài kiểm tra trước khi mua giá đỡ tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
+Khi muốn dựng đứng giấy tờ và cất bên cạnh bàn, bạn có thể cân nhắc mua hộp đựng tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi giấy tờ sẽ dựng và độ sâu của hộp. Về cách phân loại giấy tờ, bạn có thể tham khảo [bài kiểm tra trước khi mua túi trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/); về cách dựng đứng để đọc giấy tờ, tham khảo [bài kiểm tra trước khi mua giá đỡ tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy dựng giấy tờ lên và kiểm tra xem có đứng vững không, có dễ lấy ra không. Nếu dễ đổ, hãy điều chỉnh lượng giấy tờ cho vào. Nếu khó lấy ra, hãy xem lại cách dùng vách ngăn.
 
-Bài viết liên quan: Kiểm tra trước khi mua tệp hộp — cách lắp ráp và nơi đặt, Kiểm tra trước khi mua tệp loại ống cặp — đóng mở ống và nơi đặt, Kiểm tra trước khi mua tab chỉ mục dán keo — thứ tự dán và độ cao dán.
+Bài viết liên quan: [Kiểm tra trước khi mua tệp hộp — cách lắp ráp và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/box-file-checklist/), [Kiểm tra trước khi mua tệp loại ống cặp — đóng mở ống và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/pipe-file-checklist/), [Kiểm tra trước khi mua tab chỉ mục dán keo — thứ tự dán và độ cao dán](/sns-affiliate-loop/vi/2026/12/11/tack-index-checklist/).
 
 ## Tóm tắt
 

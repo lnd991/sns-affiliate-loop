@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Nếu muốn gom cáp dưới bàn, quyết định trước gắn khay ở đâu và bằng cách nào sẽ giúp việc chọn dễ hơn. Hãy kiểm tra cách cố định vào mặt dưới mặt bàn cùng độ dày và số sợi cáp luồn qua, rồi so sánh kích thước. Cách cất giữ quanh bàn có thể tham khảo thêm ở bài Kiểm tra trước khi dùng hộp đựng cáp, cách bó cáp ở bài [Kiểm tra trước khi dùng dây rút cáp](/sns-affiliate-loop/vi/2026/12/11/cable-tie-checklist/).
+Nếu muốn gom cáp dưới bàn, quyết định trước gắn khay ở đâu và bằng cách nào sẽ giúp việc chọn dễ hơn. Hãy kiểm tra cách cố định vào mặt dưới mặt bàn cùng độ dày và số sợi cáp luồn qua, rồi so sánh kích thước. Cách cất giữ quanh bàn có thể tham khảo thêm ở bài [Kiểm tra trước khi dùng hộp đựng cáp](/sns-affiliate-loop/vi/2026/12/11/cable-box-checklist/), cách bó cáp ở bài [Kiểm tra trước khi dùng dây rút cáp](/sns-affiliate-loop/vi/2026/12/11/cable-tie-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

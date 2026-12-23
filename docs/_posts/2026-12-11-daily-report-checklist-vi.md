@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=daily%20report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ghi lại một bản ngắn gọn vào cuối ngày giúp bạn dễ sắp xếp công việc cho sáng hôm sau. Nhật báo công việc sẽ duy trì được lâu nếu bạn quyết định trước ghi điều gì ở thời điểm nào và giữ lại những gì cho ngày mai. Về cách tổng hợp theo tuần, hãy xem bài kiểm tra trước khi áp dụng báo cáo tuần; về ghi chép cuộc họp, hãy xem thêm bài kiểm tra trước khi áp dụng biên bản họp.
+Ghi lại một bản ngắn gọn vào cuối ngày giúp bạn dễ sắp xếp công việc cho sáng hôm sau. Nhật báo công việc sẽ duy trì được lâu nếu bạn quyết định trước ghi điều gì ở thời điểm nào và giữ lại những gì cho ngày mai. Về cách tổng hợp theo tuần, hãy xem bài [kiểm tra trước khi áp dụng báo cáo tuần](/sns-affiliate-loop/vi/2026/12/11/weekly-report-checklist/); về ghi chép cuộc họp, hãy xem thêm bài [kiểm tra trước khi áp dụng biên bản họp](/sns-affiliate-loop/vi/2026/12/11/minutes-checklist/).
 
 ## Những điểm cần kiểm tra trước khi kết thúc ngày làm việc
 

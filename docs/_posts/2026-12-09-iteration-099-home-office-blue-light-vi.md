@@ -29,7 +29,7 @@ Không thể khẳng định chắc chắn rằng chặn ánh sáng xanh phòng 
 
 - **Cứ 20 phút nhìn xa**: Làm việc 20 phút thì nhìn về phía trước khoảng 6 mét trong khoảng 20 giây. Dùng đồng hồ bấm giờ thì khó quên.
 - **Chủ động chớp mắt**: Nhìn màn hình liên tục thì số lần chớp mắt giảm. Chủ động chớp mắt, nếu cần thì dùng thuốc nhỏ mắt.
-- **Khoảng cách với màn hình**: Lấy khoảng 50〜80cm từ mắt đến màn hình làm chuẩn, điều chỉnh để mép trên màn hình ở tầm mắt hoặc hơi thấp hơn.
+- **Khoảng cách với màn hình**: Lấy khoảng 50-80cm từ mắt đến màn hình làm chuẩn, điều chỉnh để mép trên màn hình ở tầm mắt hoặc hơi thấp hơn.
 - **Vận động cơ thể trong giờ nghỉ**: Đứng lên, quay vai v.v., chỉ thay đổi tư thế cũng làm cảm giác mỏi thay đổi.
 
 ## Cài đặt màn hình và ánh sáng
@@ -39,7 +39,7 @@ Không thể khẳng định chắc chắn rằng chặn ánh sáng xanh phòng 
 - Chỉnh góc để ánh sáng đèn bàn không phản chiếu trực tiếp vào màn hình
 - Không làm phòng quá tối, thu nhỏ chênh lệch sáng tối với màn hình
 
-Về tư duy ánh sáng, có thể tham khảo bài [Đèn bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/), còn tư thế và chiều cao màn hình — bài về chiều cao bàn và tư thế.
+Về tư duy ánh sáng, có thể tham khảo bài [Đèn bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/), còn tư thế và chiều cao màn hình — bài [Chiều cao bàn và tư thế](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 ## Điểm cần lưu ý
 

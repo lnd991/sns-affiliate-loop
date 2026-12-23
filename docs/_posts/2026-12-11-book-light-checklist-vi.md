@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cân nhắc mua đèn đọc sách, điều quan trọng là xác nhận trước vị trí lắp và cách điều chỉnh độ sáng trước khi chọn. Hãy tham khảo thêm [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/) cho khớp với vị trí đặt sách. Cách nghĩ về chiếu sáng cho cả bàn làm việc có thể xem bài chiếu sáng bàn làm việc khi làm việc tại nhà.
+Khi cân nhắc mua đèn đọc sách, điều quan trọng là xác nhận trước vị trí lắp và cách điều chỉnh độ sáng trước khi chọn. Hãy tham khảo thêm [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/) cho khớp với vị trí đặt sách. Cách nghĩ về chiếu sáng cho cả bàn làm việc có thể xem bài [Chiếu sáng bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kiểm tra xem vị trí lắp có ổn định không. Kiểm tra cách điều chỉnh độ sáng, nếu khó nhìn thì điều chỉnh hướng hoặc nơi đặt. Nếu dây cáp bị vướng, hãy xem lại cách đi dây.
 
-Bạn cũng có thể tham khảo thêm bài viết liên quan: Đèn kẹp trước khi mua — xác nhận chỗ kẹp và vùng chiếu sáng.
+Bạn cũng có thể tham khảo thêm bài viết liên quan: [Đèn kẹp trước khi mua — xác nhận chỗ kẹp và vùng chiếu sáng](/sns-affiliate-loop/vi/2026/12/11/clip-light-checklist/).
 
 ## Tóm tắt
 

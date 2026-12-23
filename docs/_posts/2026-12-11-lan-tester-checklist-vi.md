@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi kiểm tra kết nối của cáp LAN, bạn có thể cân nhắc mua máy kiểm tra LAN. Trước khi chọn, điều quan trọng là kiểm tra phạm vi cáp sẽ kiểm tra và cách kết nối. Về việc chuẩn bị cáp, hãy xem [Trước khi mua cáp LAN](/sns-affiliate-loop/vi/2026/12/11/lan-cable-checklist/); về việc sắp xếp phần kết nối, hãy xem thêm bài kiểm tra trước khi mua switch mạng.
+Khi kiểm tra kết nối của cáp LAN, bạn có thể cân nhắc mua máy kiểm tra LAN. Trước khi chọn, điều quan trọng là kiểm tra phạm vi cáp sẽ kiểm tra và cách kết nối. Về việc chuẩn bị cáp, hãy xem [Trước khi mua cáp LAN](/sns-affiliate-loop/vi/2026/12/11/lan-cable-checklist/); về việc sắp xếp phần kết nối, hãy xem thêm bài [kiểm tra trước khi mua switch mạng](/sns-affiliate-loop/vi/2026/12/11/switching-hub-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dán giấy, bạn có thể cân nhắc dùng keo dính dạng thỏi. Trước khi chọn, điều quan trọng là kiểm tra loại vật cần dán và vị trí đặt. Cách dán để đánh dấu có thể tham khảo bài kiểm tra trước khi dùng băng dính giấy, còn cách dán giấy ghi chú có thể tham khảo bài kiểm tra trước khi dùng giấy ghi chú.
+Khi dán giấy, bạn có thể cân nhắc dùng keo dính dạng thỏi. Trước khi chọn, điều quan trọng là kiểm tra loại vật cần dán và vị trí đặt. Cách dán để đánh dấu có thể tham khảo [bài kiểm tra trước khi dùng băng dính giấy](/sns-affiliate-loop/vi/2026/12/11/masking-tape-checklist/), còn cách dán giấy ghi chú có thể tham khảo [bài kiểm tra trước khi dùng giấy ghi chú](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

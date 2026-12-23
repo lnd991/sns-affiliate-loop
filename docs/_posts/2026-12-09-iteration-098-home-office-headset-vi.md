@@ -40,7 +40,7 @@ Trong cuộc họp trực tuyến khi làm việc tại nhà, giọng nói có d
 
 ## Kiểm tra trước cuộc họp
 
-Ngay trước cuộc họp, xác nhận giọng nói bằng chức năng ghi âm hoặc cuộc gọi thử. Nếu khó nghe, xem lại lần lượt khoảng cách với mic, âm lượng nhập và cài đặt khử tiếng ồn. Việc sắp xếp thiết bị ngoại vi có thể tham khảo bài về thiết bị ngoại vi, còn cách tiến hành cuộc họp — bài về họp trực tuyến.
+Ngay trước cuộc họp, xác nhận giọng nói bằng chức năng ghi âm hoặc cuộc gọi thử. Nếu khó nghe, xem lại lần lượt khoảng cách với mic, âm lượng nhập và cài đặt khử tiếng ồn. Việc sắp xếp thiết bị ngoại vi có thể tham khảo bài [Thiết bị ngoại vi](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/), còn cách tiến hành cuộc họp — bài [Họp trực tuyến](/sns-affiliate-loop/vi/2026/12/09/iteration-107-home-office-communication/).
 
 ## Tóm tắt
 

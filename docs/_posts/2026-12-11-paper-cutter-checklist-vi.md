@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần cắt giấy cho đều, bạn có thể cân nhắc dùng máy cắt giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi giấy sẽ cắt và nơi đặt. Bạn có thể tham khảo thêm bài máy hủy tài liệu trước khi mua cho việc xử lý tài liệu không cần, và bài hộp tài liệu trước khi mua cho việc cất tài liệu.
+Khi cần cắt giấy cho đều, bạn có thể cân nhắc dùng máy cắt giấy. Trước khi chọn, điều quan trọng là kiểm tra phạm vi giấy sẽ cắt và nơi đặt. Bạn có thể tham khảo thêm [máy hủy tài liệu trước khi mua](/sns-affiliate-loop/vi/2026/12/11/shredder-checklist/) cho việc xử lý tài liệu không cần, và [hộp tài liệu trước khi mua](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/) cho việc cất tài liệu.
 
 ## Những điểm cần kiểm tra trước khi mua
 

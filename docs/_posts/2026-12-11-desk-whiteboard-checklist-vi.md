@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20whiteboard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn sắp xếp ghi chú và kế hoạch trên bàn, bạn có thể cân nhắc mua bảng trắng để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và dụng cụ viết. Về bố trí trên bàn, hãy xem bài sắp xếp bàn làm việc khi làm việc tại nhà; về sắp xếp môi trường viết, hãy xem thêm bài trước khi mua giá đỡ sách.
+Khi muốn sắp xếp ghi chú và kế hoạch trên bàn, bạn có thể cân nhắc mua bảng trắng để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và dụng cụ viết. Về bố trí trên bàn, hãy xem bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/); về sắp xếp môi trường viết, hãy xem thêm bài [trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -32,7 +32,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kiểm tra xem có vừa chỗ đặt không và có phải vị trí dễ viết không. Nếu thấy vướng víu, hãy điều chỉnh vị trí đặt. Nếu khó viết, hãy xem lại góc đặt.
 
-Bài liên quan: kiểm tra trước khi mua dụng cụ xóa bảng trắng — mặt xóa và cách bảo dưỡng.
+Bài liên quan: [kiểm tra trước khi mua dụng cụ xóa bảng trắng — mặt xóa và cách bảo dưỡng](/sns-affiliate-loop/vi/2026/12/11/whiteboard-eraser-checklist/).
 
 ## Tóm tắt
 

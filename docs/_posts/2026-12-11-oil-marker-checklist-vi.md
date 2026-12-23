@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần đánh dấu lên tài liệu hay đồ dùng, bạn có thể cân nhắc dùng bút lông dầu. Trước khi chọn, điều quan trọng là kiểm tra phạm vi vật sẽ đánh dấu và nơi cất. Bạn có thể tham khảo thêm các bài kiểm tra liên quan như bút dạ quang trước khi mua và bút bi trước khi mua.
+Khi cần đánh dấu lên tài liệu hay đồ dùng, bạn có thể cân nhắc dùng bút lông dầu. Trước khi chọn, điều quan trọng là kiểm tra phạm vi vật sẽ đánh dấu và nơi cất. Bạn có thể tham khảo thêm các bài kiểm tra liên quan như [bút dạ quang trước khi mua](/sns-affiliate-loop/vi/2026/12/11/highlighter-checklist/) và [bút bi trước khi mua](/sns-affiliate-loop/vi/2026/12/11/ballpoint-pen-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

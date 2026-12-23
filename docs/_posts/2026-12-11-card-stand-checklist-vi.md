@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=card%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi dựng thẻ để trưng bày, bạn có thể cân nhắc dùng giá đỡ thẻ. Trước khi chọn, điều quan trọng là kiểm tra phạm vi thẻ dựng và vị trí đặt. Các bài liên quan như Kiểm tra trước khi dùng giá đỡ sách hay Kiểm tra trước khi dùng giá đỡ hồ sơ cũng có thể tham khảo.
+Khi dựng thẻ để trưng bày, bạn có thể cân nhắc dùng giá đỡ thẻ. Trước khi chọn, điều quan trọng là kiểm tra phạm vi thẻ dựng và vị trí đặt. Các bài liên quan như [Kiểm tra trước khi dùng giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/) hay [Kiểm tra trước khi dùng giá đỡ hồ sơ](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/) cũng có thể tham khảo.
 
 ## Những mục cần kiểm tra trước khi dùng
 

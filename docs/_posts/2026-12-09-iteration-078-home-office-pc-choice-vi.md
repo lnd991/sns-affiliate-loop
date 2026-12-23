@@ -40,7 +40,7 @@ Trước khi chọn mẫu máy, liệt kê ra nội dung công việc.
 3. Dù loại nào cũng xác nhận có đáp ứng tình trạng hỗ trợ của hệ điều hành và yêu cầu hoạt động không
 4. Xác nhận điều kiện bảo hành và trả lại rồi mới quyết định mua
 
-Ngoài ra, có thể tham khảo thêm bài [Cập nhật và bảo trì PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/) và bài về chuột và bàn phím khi làm việc tại nhà.
+Ngoài ra, có thể tham khảo thêm bài [Cập nhật và bảo trì PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/) và bài [Chuột và bàn phím khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Tóm tắt
 

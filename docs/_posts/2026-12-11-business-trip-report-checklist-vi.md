@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Sau khi đi công tác về, hãy xếp bảng hành trình cạnh các chi phí trong tay để có thể giải thích nơi đã đến, ngày tháng và số tiền đã dùng. Báo cáo sẽ dễ kiểm tra hơn cho người đọc nếu hồ sơ di chuyển và hồ sơ chi tiêu có thể theo cùng một thứ tự. Việc tổng hợp chi phí đi lại có thể tham khảo bài kiểm tra trước khi mua mẫu bảng thanh toán chi phí, việc sắp xếp hóa đơn có thể xem bài kiểm tra trước khi mua bìa đựng hóa đơn.
+Sau khi đi công tác về, hãy xếp bảng hành trình cạnh các chi phí trong tay để có thể giải thích nơi đã đến, ngày tháng và số tiền đã dùng. Báo cáo sẽ dễ kiểm tra hơn cho người đọc nếu hồ sơ di chuyển và hồ sơ chi tiêu có thể theo cùng một thứ tự. Việc tổng hợp chi phí đi lại có thể tham khảo [bài kiểm tra trước khi mua mẫu bảng thanh toán chi phí](/sns-affiliate-loop/vi/2026/12/11/expense-sheet-checklist/), việc sắp xếp hóa đơn có thể xem [bài kiểm tra trước khi mua bìa đựng hóa đơn](/sns-affiliate-loop/vi/2026/12/11/receipt-file-checklist/).
 
 ## Những điểm cần kiểm tra trước khi lập
 

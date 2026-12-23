@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi phết lên chữ viết nhầm để xóa, bút xóa nước phù hợp cả với phạm vi hẹp. Nếu quyết định trước cách phết và cách làm khô, khi viết lại đè lên sẽ khó bị nhòe hơn. Về cách sửa bằng băng dính, bạn tham khảo bài [băng xóa trước khi mua](/sns-affiliate-loop/vi/2026/12/11/correction-tape-checklist/); về dụng cụ viết, bài bút bi trước khi mua.
+Khi phết lên chữ viết nhầm để xóa, bút xóa nước phù hợp cả với phạm vi hẹp. Nếu quyết định trước cách phết và cách làm khô, khi viết lại đè lên sẽ khó bị nhòe hơn. Về cách sửa bằng băng dính, bạn tham khảo bài [băng xóa trước khi mua](/sns-affiliate-loop/vi/2026/12/11/correction-tape-checklist/); về dụng cụ viết, bài [bút bi trước khi mua](/sns-affiliate-loop/vi/2026/12/11/ballpoint-pen-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

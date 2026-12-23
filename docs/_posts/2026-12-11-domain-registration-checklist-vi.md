@@ -36,7 +36,7 @@ Việc đăng ký tên miền JP được thực hiện thông qua nhà đăng k
 
 ## Quản lý để tránh hết hạn
 
-Tên miền không phải mua xong là hết. Vì có thể không dùng được sau khi quá hạn gia hạn, hãy ghi chú hạn chót để quản lý. Kể cả khi đã đặt tự động gia hạn, hãy định kỳ kiểm tra hạn của phương thức thanh toán và xem có thay đổi thông tin đăng ký không. Nếu muốn chuyển (transfer), hãy xác nhận trước thông tin đăng ký và liên hệ hiện tại đã mới nhất chưa, và có cần thủ tục như khóa không. Về việc chuẩn bị trang web, hãy tham khảo bài về những điều cần kiểm tra trước khi mở trang web cho công việc làm thêm; về quy trình sản xuất, tham khảo bài về sản xuất trang web và trang thu hút khách hàng cho công việc làm thêm.
+Tên miền không phải mua xong là hết. Vì có thể không dùng được sau khi quá hạn gia hạn, hãy ghi chú hạn chót để quản lý. Kể cả khi đã đặt tự động gia hạn, hãy định kỳ kiểm tra hạn của phương thức thanh toán và xem có thay đổi thông tin đăng ký không. Nếu muốn chuyển (transfer), hãy xác nhận trước thông tin đăng ký và liên hệ hiện tại đã mới nhất chưa, và có cần thủ tục như khóa không. Về việc chuẩn bị trang web, hãy tham khảo [bài về những điều cần kiểm tra trước khi mở trang web cho công việc làm thêm](/sns-affiliate-loop/vi/2026/12/09/iteration-080-home-office-website-checklist/); về quy trình sản xuất, tham khảo [bài về sản xuất trang web và trang thu hút khách hàng cho công việc làm thêm](/sns-affiliate-loop/vi/2026/12/09/iteration-141-home-office-hp/).
 
 ## Tóm tắt
 

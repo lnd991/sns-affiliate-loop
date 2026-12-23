@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi tổng hợp ngắn kết quả đã tìm hiểu để truyền đạt, cấu trúc báo cáo rõ ràng sẽ giúp người đọc không bối rối. Nếu quyết định trước đặt kết luận trước hay căn cứ sau, bạn sẽ dễ viết hơn. Ghi chép họp có thể tham khảo ở bài Kiểm tra trước khi dùng biên bản họp, hình thức đề xuất ở bài [Kiểm tra trước khi viết đề xuất](/sns-affiliate-loop/vi/2026/12/11/proposal-checklist/).
+Khi tổng hợp ngắn kết quả đã tìm hiểu để truyền đạt, cấu trúc báo cáo rõ ràng sẽ giúp người đọc không bối rối. Nếu quyết định trước đặt kết luận trước hay căn cứ sau, bạn sẽ dễ viết hơn. Ghi chép họp có thể tham khảo ở bài [Kiểm tra trước khi dùng biên bản họp](/sns-affiliate-loop/vi/2026/12/11/minutes-checklist/), hình thức đề xuất ở bài [Kiểm tra trước khi viết đề xuất](/sns-affiliate-loop/vi/2026/12/11/proposal-checklist/).
 
 ## Những mục cần kiểm tra trước khi viết
 

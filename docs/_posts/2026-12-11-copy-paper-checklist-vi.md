@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Giấy dùng để in hay ghi chép sẽ dễ chọn hơn khi đã xác định mục đích. Với giấy in, việc độ dày giấy có phù hợp với tình huống sử dụng hay không sẽ ảnh hưởng đến mức dễ bị in xuyên hay kẹt giấy. Về kiểm tra thiết bị in, bạn tham khảo bài máy in trước khi mua; về cách chọn giấy để viết, bài sổ tay trước khi mua.
+Giấy dùng để in hay ghi chép sẽ dễ chọn hơn khi đã xác định mục đích. Với giấy in, việc độ dày giấy có phù hợp với tình huống sử dụng hay không sẽ ảnh hưởng đến mức dễ bị in xuyên hay kẹt giấy. Về kiểm tra thiết bị in, bạn tham khảo bài [máy in trước khi mua](/sns-affiliate-loop/vi/2026/12/11/printer-checklist/); về cách chọn giấy để viết, bài [sổ tay trước khi mua](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn biết mình đang đọc đến đâu trong sách, bạn có thể cân nhắc dùng thẻ đánh dấu trang. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi sách sẽ kẹp và nơi đặt. Việc chuẩn bị chỗ để viết có thể tham khảo bài kiểm tra trước khi mua sổ tay, cách dựng sách để đọc có thể xem [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/).
+Khi muốn biết mình đang đọc đến đâu trong sách, bạn có thể cân nhắc dùng thẻ đánh dấu trang. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi sách sẽ kẹp và nơi đặt. Việc chuẩn bị chỗ để viết có thể tham khảo bài [Kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/), cách dựng sách để đọc có thể xem [bài kiểm tra trước khi mua giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

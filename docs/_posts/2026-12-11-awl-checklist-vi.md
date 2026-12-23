@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn đục lỗ nhỏ trên giấy hay tạo nếp gấp, có thể dùng dùi nhọn. Tùy vào độ cân bằng giữa độ mảnh của đầu nhọn và cách cầm, mức độ dễ đưa trúng vị trí mong muốn sẽ khác nhau. Về dụng cụ đục lỗ, có thể tham khảo bài kiểm tra trước khi mua bấm lỗ; về dụng cụ cắt, bài kiểm tra trước khi mua dao rọc giấy.
+Khi muốn đục lỗ nhỏ trên giấy hay tạo nếp gấp, có thể dùng dùi nhọn. Tùy vào độ cân bằng giữa độ mảnh của đầu nhọn và cách cầm, mức độ dễ đưa trúng vị trí mong muốn sẽ khác nhau. Về dụng cụ đục lỗ, có thể tham khảo bài [Kiểm tra trước khi mua bấm lỗ](/sns-affiliate-loop/vi/2026/12/11/hole-punch-checklist/); về dụng cụ cắt, bài [Kiểm tra trước khi mua dao rọc giấy](/sns-affiliate-loop/vi/2026/12/11/utility-knife-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

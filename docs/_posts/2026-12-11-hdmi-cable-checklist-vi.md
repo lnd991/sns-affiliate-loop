@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi nối thiết bị với màn hình, loại cổng và độ dài cáp HDMI ảnh hưởng đến sự tiện dụng. Trước khi chọn, điều quan trọng là kiểm tra thiết bị kết nối và khoảng cách đến vị trí đặt. Về các loại cáp khác, có thể tham khảo bài kiểm tra trước khi dùng cáp USB-C; về môi trường kết nối, có thể tham khảo bài kiểm tra trước khi dùng hub USB-C.
+Khi nối thiết bị với màn hình, loại cổng và độ dài cáp HDMI ảnh hưởng đến sự tiện dụng. Trước khi chọn, điều quan trọng là kiểm tra thiết bị kết nối và khoảng cách đến vị trí đặt. Về các loại cáp khác, có thể tham khảo [bài kiểm tra trước khi dùng cáp USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-cable-checklist/); về môi trường kết nối, có thể tham khảo [bài kiểm tra trước khi dùng hub USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-hub-checklist/).
 
 ## Những điểm cần kiểm tra trước khi dùng
 

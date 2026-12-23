@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=proposal&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Đề xuất là tài liệu truyền đạt trong khuôn khổ giấy tờ hạn chế việc bạn hiểu vấn đề của đối phương thế nào và giải bằng phương án nào. Trước khi bắt đầu viết, nếu quyết định trước đưa gì lên và xếp theo thứ tự nào, luận điểm và căn cứ sẽ khớp nhau. Cách xác nhận mục bị thiếu có thể tham khảo ở bài Kiểm tra trước khi dùng bảng báo giá, cách đọc lại sau khi viết ở bài [Kiểm tra trước khi viết báo cáo](/sns-affiliate-loop/vi/2026/12/11/report-checklist/).
+Đề xuất là tài liệu truyền đạt trong khuôn khổ giấy tờ hạn chế việc bạn hiểu vấn đề của đối phương thế nào và giải bằng phương án nào. Trước khi bắt đầu viết, nếu quyết định trước đưa gì lên và xếp theo thứ tự nào, luận điểm và căn cứ sẽ khớp nhau. Cách xác nhận mục bị thiếu có thể tham khảo ở bài [Kiểm tra trước khi dùng bảng báo giá](/sns-affiliate-loop/vi/2026/12/11/estimate-sheet-checklist/), cách đọc lại sau khi viết ở bài [Kiểm tra trước khi viết báo cáo](/sns-affiliate-loop/vi/2026/12/11/report-checklist/).
 
 ## Những mục cần xác nhận trước khi tạo
 

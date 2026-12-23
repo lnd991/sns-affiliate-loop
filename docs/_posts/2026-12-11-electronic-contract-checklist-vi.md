@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi làm việc với khách hàng tại nhà, sẽ phát sinh công gửi và trao đổi hợp đồng. Kể cả khi dùng hợp đồng điện tử, điều quan trọng là xác nhận trước khi ký kết: nội dung đã thỏa thuận với bên kia, cách xác minh danh tính, cách lưu trữ sau khi ký. Về cách ứng xử với khách hàng, tham khảo bài về giao tiếp khách hàng khi làm việc tại nhà; về sắp xếp hóa đơn, tham khảo bài về hạch toán chi phí và thủ tục xuất hóa đơn cho người làm tự do.
+Khi làm việc với khách hàng tại nhà, sẽ phát sinh công gửi và trao đổi hợp đồng. Kể cả khi dùng hợp đồng điện tử, điều quan trọng là xác nhận trước khi ký kết: nội dung đã thỏa thuận với bên kia, cách xác minh danh tính, cách lưu trữ sau khi ký. Về cách ứng xử với khách hàng, tham khảo [bài về giao tiếp khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/); về sắp xếp hóa đơn, tham khảo [bài về hạch toán chi phí và thủ tục xuất hóa đơn cho người làm tự do](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Các mục cần xác nhận trước khi dùng
 

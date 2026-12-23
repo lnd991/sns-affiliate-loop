@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi gom hồ sơ vào hộp và cất lên kệ, bạn sẽ tốn ít chỗ hơn so với đặt ngang. Với hộp đựng hồ sơ, độ dễ dùng thay đổi tùy theo kích thước khi lắp ráp có khớp nơi đặt hay không. Cách cất dựng đứng có thể tham khảo bài kiểm tra trước khi mua hộp đựng tài liệu, cách kẹp hồ sơ có thể xem [bài kiểm tra trước khi mua bìa kẹp tài liệu](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/).
+Khi gom hồ sơ vào hộp và cất lên kệ, bạn sẽ tốn ít chỗ hơn so với đặt ngang. Với hộp đựng hồ sơ, độ dễ dùng thay đổi tùy theo kích thước khi lắp ráp có khớp nơi đặt hay không. Cách cất dựng đứng có thể tham khảo [bài kiểm tra trước khi mua hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-box-checklist/), cách kẹp hồ sơ có thể xem [bài kiểm tra trước khi mua bìa kẹp tài liệu](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -32,15 +32,15 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 ## Sau khi mua
 
-Sau khi lắp ráp, hãy xem đáy có bị hởng lên không và khi cho hồ sơ vào mặt bên có bị phồng quá mức không. Khi đáy bị hởng lên, hãy ấn lại nếp gấp. Khi bị phồng, hãy giảm lượng cho vào hoặc thêm hộp để chia ra.
-
-Đọc thêm: Cách đặt tên và xác nhận nơi lưu file công việc — thống nhất tên để sau này tìm lại được.
+Sau khi lắp ráp, hãy xem đáy có bị hổng lên không và khi cho hồ sơ vào mặt bên có bị phồng quá mức không. Khi đáy bị hổng lên, hãy ấn lại nếp gấp. Khi bị phồng, hãy giảm lượng cho vào hoặc thêm hộp để chia ra.
 
 ## Tóm tắt
 
 - Trước khi mua, kiểm tra phạm vi hồ sơ, cách lắp ráp, kích thước, nơi đặt, cách lấy ra và điều kiện giá
-- Sau khi mua, xem đáy có bị hởng lên không và mặt bên có bị phồng quá mức không
+- Sau khi mua, xem đáy có bị hổng lên không và mặt bên có bị phồng quá mức không
 - Khi bị phồng, hãy giảm lượng cho vào hoặc thêm hộp để chia ra
+
+Đọc thêm: Cách đặt tên và xác nhận nơi lưu file công việc — thống nhất tên để sau này tìm lại được.
 
 ## Tài liệu tham khảo
 

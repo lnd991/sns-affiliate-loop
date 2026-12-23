@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laminator&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi bọc tài liệu bằng màng, bạn có thể cân nhắc dùng máy ép màng. Trước khi chọn, điều quan trọng là xác nhận phạm vi tài liệu cần ép và nơi đặt. Cất giữ tài liệu có ở bài kiểm tra trước khi dùng hộp đựng tài liệu, chuẩn bị danh thiếp cho công việc có ở bài quy trình đặt in danh thiếp cho công việc.
+Khi bọc tài liệu bằng màng, bạn có thể cân nhắc dùng máy ép màng. Trước khi chọn, điều quan trọng là xác nhận phạm vi tài liệu cần ép và nơi đặt. Cất giữ tài liệu có ở [bài kiểm tra trước khi dùng hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/), chuẩn bị danh thiếp cho công việc có ở [bài quy trình đặt in danh thiếp cho công việc](/sns-affiliate-loop/vi/2026/12/11/business-card-ordering-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

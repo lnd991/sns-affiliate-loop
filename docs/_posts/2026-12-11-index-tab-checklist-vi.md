@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=index%20tab&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn đánh dấu mép tài liệu hay vở ghi để rút ngắn thời gian tìm, tab đánh dấu là một ứng viên. Trước khi mua, nếu viết ra những trang hay tài liệu nào cần đặt nhãn và vị trí dán tab, bạn sẽ dễ chọn hơn. Kiểm tra trước khi gom tài liệu có ở bài kiểm tra trước khi dùng bìa hồ sơ trong suốt, việc sắp xếp tài liệu đã kẹp có ở bài kiểm tra trước khi dùng bìa kẹp tài liệu. Để giảm công tháo ra sau khi dán, hãy thử vẽ trước vị trí ra giấy để xác nhận.
+Khi muốn đánh dấu mép tài liệu hay vở ghi để rút ngắn thời gian tìm, tab đánh dấu là một ứng viên. Trước khi mua, nếu viết ra những trang hay tài liệu nào cần đặt nhãn và vị trí dán tab, bạn sẽ dễ chọn hơn. Kiểm tra trước khi gom tài liệu có ở [bài kiểm tra trước khi dùng bìa hồ sơ trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/), việc sắp xếp tài liệu đã kẹp có ở [bài kiểm tra trước khi dùng bìa kẹp tài liệu](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/). Để giảm công tháo ra sau khi dán, hãy thử vẽ trước vị trí ra giấy để xác nhận.
 
 ## Những mục cần kiểm tra trước khi dùng
 

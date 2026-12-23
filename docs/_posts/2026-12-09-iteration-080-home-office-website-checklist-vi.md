@@ -40,7 +40,7 @@ Trường hợp đặt làm, xác nhận trước: kết quả bàn giao (số t
 
 Trước khi công khai, xác nhận thông tin liên hệ, liên kết chết, hiển thị vỡ, hiển thị trên điện thoại thông minh; sau khi công khai, định sẵn cập nhật thông tin và bảo trì. Dù tự làm, cũng xác nhận ghi chú quyền và quyền sử dụng, không sao chép văn bản, hình ảnh, tư liệu không có quyền.
 
-Ngoài ra, có thể tham khảo thêm bài [Hóa đơn và chế độ hóa đơn (invoice)](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/) và bài về làm trang web và trang thu hút khách cho công việc phụ.
+Ngoài ra, có thể tham khảo thêm bài [Hóa đơn và chế độ hóa đơn (invoice)](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/) và bài [Làm trang web và trang thu hút khách cho công việc phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-141-home-office-hp/).
 
 ## Tóm tắt
 
@@ -48,7 +48,7 @@ Ngoài ra, có thể tham khảo thêm bài [Hóa đơn và chế độ hóa đ�
 - Xác nhận tính chính xác của thông tin doanh nghiệp và điều kiện bán hàng, yêu cầu hiển thị
 - Xác nhận thu thập thông tin cá nhân và chính sách bảo mật, bảo trì, ghi chú quyền và quyền sử dụng
 
-Xem thêm: điều cần xác nhận trước khi gia hạn hợp đồng — kiểm tra điều kiện và cách liên lạc; và điều cần xác nhận khi chuẩn bị văn bản thông báo xác nhận tiền vào.
+Xem thêm: [điều cần xác nhận trước khi gia hạn hợp đồng — kiểm tra điều kiện và cách liên lạc](/sns-affiliate-loop/vi/2026/12/15/contract-renewal-check/); và điều cần xác nhận khi chuẩn bị văn bản thông báo xác nhận tiền vào.
 
 ## Tài liệu tham khảo
 

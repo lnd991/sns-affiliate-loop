@@ -20,13 +20,13 @@ Trong công việc tại nhà của làm việc tại nhà và nghề phụ, d�
 
 - **Phân loại dữ liệu**: Phân loại chủng loại và mục đích sử dụng dữ liệu như dữ liệu công việc, dữ liệu học tập, dữ liệu sáng tác v.v.
 - **Lưu trữ và sắp xếp**: Lưu dữ liệu ở nơi phù hợp, giữ trạng thái có thể tìm kiếm. Thống nhất quy tắc tên tệp và thẻ.
-- **Sao lưu**: Sao lưu định kỳ dữ liệu quan trọng để bảo vệ (xem thêm bài An ninh mạng khi làm việc tại nhà).
+- **Sao lưu**: Sao lưu định kỳ dữ liệu quan trọng để bảo vệ (xem thêm bài [An ninh mạng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Quản lý dữ liệu trong công việc tại nhà
 
 - **Ghi chép dữ liệu công việc**: Ghi lại hiểu biết và kết quả thu được qua công việc, tích lũy thành tri thức (xem thêm bài [Quản lý thông tin và quản lý tri thức khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Quản lý dữ liệu khách hàng, dự án**: Quản lý thành hệ thống thông tin về khách hàng hoặc dự án, bảo đảm tuân thủ pháp luật và hiệu quả công việc.
-- **Quản lý dữ liệu tài chính**: Quản lý khía cạnh tài chính của dữ liệu công việc, tích hợp ghi nhận chi phí (xem thêm bài Ghi nhận chi phí và thủ tục xuất hóa đơn của freelancer) và quản lý vốn (xem thêm bài [Quản lý thu chi và kế hoạch vốn của nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-120-home-office-finance/)).
+- **Quản lý dữ liệu tài chính**: Quản lý khía cạnh tài chính của dữ liệu công việc, tích hợp ghi nhận chi phí (xem thêm bài [Ghi nhận chi phí và thủ tục xuất hóa đơn của freelancer](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/)) và quản lý vốn (xem thêm bài [Quản lý thu chi và kế hoạch vốn của nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Tích hợp dữ liệu và công việc
 

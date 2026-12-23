@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20case&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-ก่อนเลือกกล่องนามบัตร ควรตรวจสอบนามบัตรที่จะใส่และที่เก็บให้ดี การสั่งนามบัตรดูได้จาก[ขั้นตอนการสั่งนามบัตรสำหรับงาน](/sns-affiliate-loop/th/2026/12/11/business-card-ordering-checklist/) และการเก็บเอกสารดูได้จากบทความการตรวจสอบก่อนซื้อกล่องเอกสาร
+ก่อนเลือกกล่องนามบัตร ควรตรวจสอบนามบัตรที่จะใส่และที่เก็บให้ดี การสั่งนามบัตรดูได้จาก[ขั้นตอนการสั่งนามบัตรสำหรับงาน](/sns-affiliate-loop/th/2026/12/11/business-card-ordering-checklist/) และการเก็บเอกสารดูได้จาก[บทความการตรวจสอบก่อนซื้อกล่องเอกสาร](/sns-affiliate-loop/th/2026/12/11/document-case-checklist/)
 
 ## รายการตรวจสอบก่อนซื้อ
 

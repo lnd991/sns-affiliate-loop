@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mirror&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn kiểm tra ngoại hình trước khi gọi điện, bạn có thể cân nhắc mua gương để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và kích thước. Về kiểm tra quanh camera, hãy xem bài webcam khi làm việc tại nhà; về bố trí trên bàn, hãy xem bài sắp xếp bàn làm việc khi làm việc tại nhà.
+Khi muốn kiểm tra ngoại hình trước khi gọi điện, bạn có thể cân nhắc mua gương để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và kích thước. Về kiểm tra quanh camera, hãy xem bài [webcam khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/); về bố trí trên bàn, hãy xem bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -32,7 +32,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kiểm tra xem từ chỗ ngồi có nhìn thấy không và có điều chỉnh được góc không. Nếu khó nhìn, hãy điều chỉnh vị trí đặt. Nếu dễ đổ, hãy xem lại cách đặt.
 
-Bài liên quan: kiểm tra trước khi mua đệm ngồi — độ cứng và kích thước mặt ngồi; kiểm tra trước khi mua trackpad — vị trí đặt và phạm vi thao tác.
+Bài liên quan: [kiểm tra trước khi mua đệm ngồi — độ cứng và kích thước mặt ngồi](/sns-affiliate-loop/vi/2026/12/12/floor-cushion-checklist/); [kiểm tra trước khi mua trackpad — vị trí đặt và phạm vi thao tác](/sns-affiliate-loop/vi/2026/12/11/trackpad-checklist/).
 
 ## Tóm tắt
 

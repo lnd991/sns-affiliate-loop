@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi chỉ muốn chiếu sáng sách hay khu vực tay đang làm việc, đèn kẹp có thể dùng mà không chiếm chỗ đặt. Nếu kiểm tra trước xem độ dày của chỗ kẹp và phạm vi chiếu sáng có phù hợp không, bạn sẽ thấy dễ dùng hơn. Bạn cũng có thể tham khảo bài đèn bàn trước khi mua cho phần chiếu sáng toàn bộ mặt bàn, và bài thanh đèn màn hình trước khi mua cho phần chiếu sáng quanh màn hình.
+Khi chỉ muốn chiếu sáng sách hay khu vực tay đang làm việc, đèn kẹp có thể dùng mà không chiếm chỗ đặt. Nếu kiểm tra trước xem độ dày của chỗ kẹp và phạm vi chiếu sáng có phù hợp không, bạn sẽ thấy dễ dùng hơn. Bạn cũng có thể tham khảo bài [đèn bàn trước khi mua](/sns-affiliate-loop/vi/2026/12/11/desk-light-checklist/) cho phần chiếu sáng toàn bộ mặt bàn, và bài [thanh đèn màn hình trước khi mua](/sns-affiliate-loop/vi/2026/12/11/monitor-light-bar-checklist/) cho phần chiếu sáng quanh màn hình.
 
 ## Những điểm cần kiểm tra trước khi mua
 

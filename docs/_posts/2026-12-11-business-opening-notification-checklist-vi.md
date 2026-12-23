@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi bắt đầu làm việc với tư cách hộ kinh doanh cá thể, cần chuẩn bị các thủ tục thông báo kèm theo việc khai trương. Nếu xác nhận trước các mục cần ghi, nơi nộp và cách bảo quản bản sao lưu trước khi nộp, thủ tục sẽ dễ tiến hành hơn. Cách bắt đầu làm thêm tại nhà có thể tham khảo bài Bắt đầu làm thêm tại nhà, cách sắp xếp phần hóa đơn có thể xem bài Hạch toán chi phí và thủ tục hóa đơn của freelancer.
+Khi bắt đầu làm việc với tư cách hộ kinh doanh cá thể, cần chuẩn bị các thủ tục thông báo kèm theo việc khai trương. Nếu xác nhận trước các mục cần ghi, nơi nộp và cách bảo quản bản sao lưu trước khi nộp, thủ tục sẽ dễ tiến hành hơn. Cách bắt đầu làm thêm tại nhà có thể tham khảo [bài Bắt đầu làm thêm tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-118-home-office-side-business/), cách sắp xếp phần hóa đơn có thể xem [bài Hạch toán chi phí và thủ tục hóa đơn của freelancer](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Những điểm cần kiểm tra trước khi nộp
 

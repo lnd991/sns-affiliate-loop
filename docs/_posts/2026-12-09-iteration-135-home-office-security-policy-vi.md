@@ -25,7 +25,7 @@ Khi làm việc tại nhà, những tình huống tự mình gánh quản lý th
 ## An ninh trong công việc tại nhà
 
 - **Bảo vệ dữ liệu**: Bảo vệ phù hợp dữ liệu xử lý trong công việc tại nhà, phòng rò rỉ (xem thêm bài [Quản lý dữ liệu khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-126-home-office-data/)).
-- **An ninh mạng**: Bảo đảm an ninh mạng (xem thêm bài An ninh mạng khi làm việc tại nhà), tiến hành liên lạc an toàn.
+- **An ninh mạng**: Bảo đảm an ninh mạng (xem thêm bài [An ninh mạng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-116-home-office-network-security/)), tiến hành liên lạc an toàn.
 - **An ninh thiết bị**: Bảo đảm an ninh thiết bị sử dụng, tiến hành đối sách virus và cập nhật.
 
 ## Tuân thủ và quy định

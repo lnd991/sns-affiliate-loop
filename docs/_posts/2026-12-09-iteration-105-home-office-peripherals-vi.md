@@ -40,7 +40,7 @@ Thiết bị không dùng, chuyển vào ngăn kéo hoặc nơi cất giữ khá
 - Càng xa càng tốt, tách cáp điện và cáp dữ liệu
 - Cáp dư thì cuộn lỏng và cố định lại
 
-Chi tiết về đi dây có thể tham khảo bài về quản lý dây cáp, còn kiểm tra phần nguồn điện — bài về nguồn điện và ổ cắm.
+Chi tiết về đi dây có thể tham khảo [bài về quản lý dây cáp](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/), còn kiểm tra phần nguồn điện thì tham khảo [bài về nguồn điện và ổ cắm](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/).
 
 ## Tóm tắt
 

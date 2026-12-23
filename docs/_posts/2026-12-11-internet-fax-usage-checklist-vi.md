@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Khi dùng FAX để gửi/nhận tài liệu, khi làm việc tại nhà có thể dùng FAX Internet. Nếu xác nhận cách lấy số và cách xử lý dữ liệu nhận trước khi bắt đầu dùng, việc vận hành sẽ ổn định hơn. Quản lý tài liệu như hóa đơn có thể tham khảo ở bài hóa đơn và quản lý thanh toán cho công việc phụ.
+Khi dùng FAX để gửi/nhận tài liệu, khi làm việc tại nhà có thể dùng FAX Internet. Nếu xác nhận cách lấy số và cách xử lý dữ liệu nhận trước khi bắt đầu dùng, việc vận hành sẽ ổn định hơn. Quản lý tài liệu như hóa đơn có thể tham khảo ở [bài hóa đơn và quản lý thanh toán cho công việc phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-134-home-office-invoicing/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -30,7 +30,7 @@ Trước khi bắt đầu dùng, hãy kiểm tra các mục sau.
 
 ## Kiểm tra hoạt động
 
-Sau khi thiết lập xong, hãy gửi và nhận thử tới số của chính mình, v.v., kiểm tra xem hình ảnh và chữ có đến ở trạng thái đọc được không. Tài liệu nhận được cần được quyết định nơi lưu và sắp xếp. Việc sắp xếp toàn bộ dữ liệu có thể tham khảo ở bài quản lý dữ liệu khi làm việc tại nhà.
+Sau khi thiết lập xong, hãy gửi và nhận thử tới số của chính mình, v.v., kiểm tra xem hình ảnh và chữ có đến ở trạng thái đọc được không. Tài liệu nhận được cần được quyết định nơi lưu và sắp xếp. Việc sắp xếp toàn bộ dữ liệu có thể tham khảo ở [bài quản lý dữ liệu khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-126-home-office-data/).
 
 ## Tóm tắt
 

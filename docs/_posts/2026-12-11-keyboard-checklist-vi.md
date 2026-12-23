@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nếu nhập chữ lâu dài, cách bố trí phím có hợp ngón tay hay không sẽ thay đổi mức mỏi. Với bàn phím, nếu quyết định trước bố cục và khoảng cách phím, bạn sẽ dễ chọn hơn. Cách chọn bàn phím không dây có ở bài kiểm tra trước khi dùng bàn phím không dây, phần đỡ cổ tay có ở bài thảm lót bàn và gối đỡ cổ tay.
+Nếu nhập chữ lâu dài, cách bố trí phím có hợp ngón tay hay không sẽ thay đổi mức mỏi. Với bàn phím, nếu quyết định trước bố cục và khoảng cách phím, bạn sẽ dễ chọn hơn. Cách chọn bàn phím không dây có ở [bài kiểm tra trước khi dùng bàn phím không dây](/sns-affiliate-loop/vi/2026/12/11/wireless-keyboard-checklist/), phần đỡ cổ tay có ở [bài thảm lót bàn và gối đỡ cổ tay](/sns-affiliate-loop/vi/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Gõ thử, xem ngón tay có với tới phím mong muốn không và cổ tay có bị hở không. Khi khó với, xem lại khoảng cách phím có phù hợp không. Khi cổ tay bị hở, điều chỉnh chiều cao đặt.
 
-Bài viết liên quan: bạn cũng có thể xem thêm Kiểm tra trước khi dùng bàn phím số — xác nhận bố trí phím và kết nối.
+Bài viết liên quan: bạn cũng có thể xem thêm [Kiểm tra trước khi dùng bàn phím số — xác nhận bố trí phím và kết nối](/sns-affiliate-loop/vi/2026/12/11/numeric-keypad-checklist/).
 
 ## Tóm tắt
 

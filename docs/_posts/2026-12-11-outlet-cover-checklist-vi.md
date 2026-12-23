@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Trong môi trường có trẻ em hay vật nuôi, ta thường muốn bịt các ổ cắm không dùng. Với nắp che ổ cắm, nếu kiểm tra trước hình dạng ổ cần che và độ dễ đóng mở có hợp không thì sẽ dễ chọn hơn. Bạn có thể tham khảo thêm bài ổ chia điện trước khi mua cho việc sắp xếp quanh nguồn điện, và bài nắp che dây điện trước khi mua cho việc sắp xếp dây.
+Trong môi trường có trẻ em hay vật nuôi, ta thường muốn bịt các ổ cắm không dùng. Với nắp che ổ cắm, nếu kiểm tra trước hình dạng ổ cần che và độ dễ đóng mở có hợp không thì sẽ dễ chọn hơn. Bạn có thể tham khảo thêm [ổ chia điện trước khi mua](/sns-affiliate-loop/vi/2026/12/11/power-tap-checklist/) cho việc sắp xếp quanh nguồn điện, và [nắp che dây điện trước khi mua](/sns-affiliate-loop/vi/2026/12/11/cable-cover-checklist/) cho việc sắp xếp dây.
 
 ## Những điểm cần kiểm tra trước khi mua
 

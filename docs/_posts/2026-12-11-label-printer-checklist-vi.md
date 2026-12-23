@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=label%20printer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi tạo nhãn để sắp xếp, bạn có thể cân nhắc dùng máy in nhãn. Trước khi chọn, điều quan trọng là xác nhận vật cần in và loại băng in. Sắp xếp quanh bàn làm việc có ở bài sắp xếp bàn làm việc khi làm việc tại nhà, sắp xếp giấy tờ có ở bài kiểm tra trước khi dùng máy hủy giấy.
+Khi tạo nhãn để sắp xếp, bạn có thể cân nhắc dùng máy in nhãn. Trước khi chọn, điều quan trọng là xác nhận vật cần in và loại băng in. Sắp xếp quanh bàn làm việc có ở [bài sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), sắp xếp giấy tờ có ở [bài kiểm tra trước khi dùng máy hủy giấy](/sns-affiliate-loop/vi/2026/12/11/shredder-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

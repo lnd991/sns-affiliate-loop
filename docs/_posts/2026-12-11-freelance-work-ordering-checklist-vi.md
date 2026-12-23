@@ -19,7 +19,7 @@ Khi đặt làm website, thiết kế, viết bài, sản xuất video… cho b�
 
 ## Kiểm tra tiền đề khi đặt việc ra ngoài
 
-Trước hết, hãy làm rõ mục đích và sản phẩm bàn giao của công việc. Về việc tạo và cải thiện trang chủ, có thể tham khảo bài những điều cần kiểm tra trước khi tạo trang web cho nghề phụ; về lên ý tưởng nội dung, có thể tham khảo bài cách triển khai tiếp thị nội dung. Cách làm từ phía nhận việc như một nghề phụ được trình bày trong bài cách bắt đầu nghề phụ.
+Trước hết, hãy làm rõ mục đích và sản phẩm bàn giao của công việc. Về việc tạo và cải thiện trang chủ, có thể tham khảo [bài những điều cần kiểm tra trước khi tạo trang web cho nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-141-home-office-hp/); về lên ý tưởng nội dung, có thể tham khảo [bài cách triển khai tiếp thị nội dung](/sns-affiliate-loop/vi/2026/12/09/iteration-132-home-office-content-marketing/). Cách làm từ phía nhận việc như một nghề phụ được trình bày trong [bài cách bắt đầu nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-118-home-office-side-business/).
 
 ## Những mục cần chuẩn bị trước khi đặt hàng
 
@@ -40,7 +40,7 @@ Trong văn bản yêu cầu, hãy viết ngắn gọn mục đích, sản phẩm
 
 ## Kiểm tra trong quá trình thực hiện
 
-Khi công việc bắt đầu, hãy kiểm tra sản phẩm theo từng mốc và thông báo trong thời hạn xem có cần chỉnh sửa hay không. Nếu phát sinh công việc thêm, hãy kiểm tra ảnh hưởng đến chi phí và thời hạn trước khi yêu cầu. Việc sắp xếp giao dịch và hồ sơ có thể tham khảo bài kê khai chi phí và thủ tục hóa đơn của người làm nghề tự do.
+Khi công việc bắt đầu, hãy kiểm tra sản phẩm theo từng mốc và thông báo trong thời hạn xem có cần chỉnh sửa hay không. Nếu phát sinh công việc thêm, hãy kiểm tra ảnh hưởng đến chi phí và thời hạn trước khi yêu cầu. Việc sắp xếp giao dịch và hồ sơ có thể tham khảo [bài kê khai chi phí và thủ tục hóa đơn của người làm nghề tự do](/sns-affiliate-loop/vi/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Tóm tắt
 

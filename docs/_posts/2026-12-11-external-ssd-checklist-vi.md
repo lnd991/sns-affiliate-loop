@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi chuẩn bị nơi lưu dữ liệu làm việc, bạn có thể cân nhắc mua ổ SSD gắn ngoài. Trước khi chọn, điều quan trọng là xác nhận trước cổng kết nối và phạm vi dữ liệu cần lưu. Về quy trình sao lưu, bạn có thể tham khảo bài về sao lưu và phục hồi PC; về nơi lưu qua mạng, tham khảo bài kiểm tra trước khi mua NAS tại nhà.
+Khi chuẩn bị nơi lưu dữ liệu làm việc, bạn có thể cân nhắc mua ổ SSD gắn ngoài. Trước khi chọn, điều quan trọng là xác nhận trước cổng kết nối và phạm vi dữ liệu cần lưu. Về quy trình sao lưu, bạn có thể tham khảo [bài về sao lưu và phục hồi PC](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/); về nơi lưu qua mạng, tham khảo [bài kiểm tra trước khi mua NAS tại nhà](/sns-affiliate-loop/vi/2026/12/11/home-nas-backup-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

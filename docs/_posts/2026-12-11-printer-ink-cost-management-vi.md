@@ -38,9 +38,9 @@ Hiển thị mực còn lại chỉ là ước tính, không nhất thiết là 
 
 ## Ghi chi phí
 
-Để nhìn rõ tiền mực, hãy ghi lại tháng và số tiền đã mua. Nếu lưu cùng số tờ đã in, bạn có thể ước lượng chi phí in mỗi tháng. Việc sắp xếp toàn bộ thiết bị ngoại vi có thể tham khảo ở bài Sắp xếp thiết bị ngoại vi và cách chọn USB hub.
+Để nhìn rõ tiền mực, hãy ghi lại tháng và số tiền đã mua. Nếu lưu cùng số tờ đã in, bạn có thể ước lượng chi phí in mỗi tháng. Việc sắp xếp toàn bộ thiết bị ngoại vi có thể tham khảo ở [bài Sắp xếp thiết bị ngoại vi và cách chọn USB hub](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/).
 
-Các bài liên quan như Bảo trì máy tính khi làm việc tại nhà — quản lý bụi, nhiệt và dung lượng trống, Thói quen làm việc khi làm việc tại nhà — thói quen bắt đầu và kết thúc công việc, cũng có thể tham khảo.
+Các bài liên quan như [Bảo trì máy tính khi làm việc tại nhà — quản lý bụi, nhiệt và dung lượng trống](/sns-affiliate-loop/vi/2026/12/09/iteration-100-home-office-pc-maintenance/), [Thói quen làm việc khi làm việc tại nhà — thói quen bắt đầu và kết thúc công việc](/sns-affiliate-loop/vi/2026/12/09/iteration-104-home-office-productivity/), cũng có thể tham khảo.
 
 ## Tóm tắt
 

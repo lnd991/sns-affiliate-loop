@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=resume&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi chuẩn bị hồ sơ ứng tuyển, nếu thiếu mục trong sơ yếu lý lịch thì thường chỉ nhận ra sau khi đã nộp. Nếu quyết định trước các mục cần viết và cách xử lý ảnh, bạn sẽ ít phải viết lại hơn. Với loại giấy tờ ghi chi tiết quá trình làm việc, hãy tham khảo thêm bài kiểm tra trước khi chuẩn bị bản mô tả quá trình công tác; với việc lưu trữ hồ sơ ứng tuyển, bài kiểm tra trước khi dùng bìa hồ sơ trong suốt.
+Khi chuẩn bị hồ sơ ứng tuyển, nếu thiếu mục trong sơ yếu lý lịch thì thường chỉ nhận ra sau khi đã nộp. Nếu quyết định trước các mục cần viết và cách xử lý ảnh, bạn sẽ ít phải viết lại hơn. Với loại giấy tờ ghi chi tiết quá trình làm việc, hãy tham khảo thêm bài [kiểm tra trước khi chuẩn bị bản mô tả quá trình công tác](/sns-affiliate-loop/vi/2026/12/11/work-history-checklist/); với việc lưu trữ hồ sơ ứng tuyển, [bài kiểm tra trước khi dùng bìa hồ sơ trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-file-checklist/).
 
 ## Những mục cần kiểm tra trước
 

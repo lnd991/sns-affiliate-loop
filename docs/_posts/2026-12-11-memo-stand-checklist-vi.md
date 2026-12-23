@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=memo%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cân nhắc dùng giá đựng giấy ghi chú, trước khi chọn hãy kiểm tra phạm vi giấy có thể dựng và vị trí đặt. Các mục kiểm tra liên quan có thể tham khảo thêm ở bài kiểm tra trước khi mua giấy ghi chú và bài kiểm tra trước khi mua bảng trắng để bàn.
+Khi cân nhắc dùng giá đựng giấy ghi chú, trước khi chọn hãy kiểm tra phạm vi giấy có thể dựng và vị trí đặt. Các mục kiểm tra liên quan có thể tham khảo thêm ở [bài kiểm tra trước khi mua giấy ghi chú](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/) và [bài kiểm tra trước khi mua bảng trắng để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-whiteboard-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

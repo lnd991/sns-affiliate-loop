@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi viết mãi mà mực nhạt đi, có cách chỉ thay ruột mà không đổi thân bút. Với ruột thay thế, việc có khớp với kiểu thân bút và chiều dài ruột hay không sẽ quyết định có lắp vừa khít không. Về cách chọn thân bút, có thể tham khảo [bài kiểm tra trước khi mua bút bi](/sns-affiliate-loop/vi/2026/12/11/ballpoint-pen-checklist/); về nạp mực, bài kiểm tra trước khi mua mực bút máy.
+Khi viết mãi mà mực nhạt đi, có cách chỉ thay ruột mà không đổi thân bút. Với ruột thay thế, việc có khớp với kiểu thân bút và chiều dài ruột hay không sẽ quyết định có lắp vừa khít không. Về cách chọn thân bút, có thể tham khảo [bài kiểm tra trước khi mua bút bi](/sns-affiliate-loop/vi/2026/12/11/ballpoint-pen-checklist/); về nạp mực, bài [Kiểm tra trước khi mua mực bút máy](/sns-affiliate-loop/vi/2026/12/11/fountain-pen-ink-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

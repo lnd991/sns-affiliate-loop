@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Như một phương tiện giới thiệu cho công việc phụ hay hoạt động kinh doanh, có trường hợp đặt làm ứng dụng ở bên ngoài. Trước khi đặt làm, điều quan trọng là sắp xếp tính năng cần thiết, môi trường sử dụng và phạm vi bảo trì. Về cách tiến hành nói chung khi thuê ngoài, có thể tham khảo bài về quy trình xác nhận khi thuê ngoài công việc; về hợp đồng máy chủ, bài về quy trình xác nhận trước khi ký hợp đồng máy chủ cho thuê của trang web công việc phụ.
+Như một phương tiện giới thiệu cho công việc phụ hay hoạt động kinh doanh, có trường hợp đặt làm ứng dụng ở bên ngoài. Trước khi đặt làm, điều quan trọng là sắp xếp tính năng cần thiết, môi trường sử dụng và phạm vi bảo trì. Về cách tiến hành nói chung khi thuê ngoài, có thể tham khảo bài [Quy trình xác nhận khi thuê ngoài công việc](/sns-affiliate-loop/vi/2026/12/11/freelance-work-ordering-checklist/); về hợp đồng máy chủ, bài [Quy trình xác nhận trước khi ký hợp đồng máy chủ cho thuê của trang web công việc phụ](/sns-affiliate-loop/vi/2026/12/11/rental-server-contract-checklist/).
 
 ## Những điểm cần kiểm tra trước khi đặt làm
 

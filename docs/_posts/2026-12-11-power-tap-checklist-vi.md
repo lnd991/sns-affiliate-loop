@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=power%20tap&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi dùng ổ cắm điện đa năng quanh bàn làm việc, điều quan trọng là xác nhận thiết bị sẽ cắm vào và vị trí đặt trước rồi mới chọn. Nếu nắm trước loại và số lượng thiết bị cắm vào, khoảng trống ở nơi đặt, bạn sẽ dễ chọn hơn. Cách bố trí toàn bộ dây điện có thể tham khảo ở bài Nguồn điện và ổ cắm khi làm việc tại nhà, các vấn đề nguồn điện khác ở bài Kiểm tra trước khi dùng trạm điện di động.
+Khi dùng ổ cắm điện đa năng quanh bàn làm việc, điều quan trọng là xác nhận thiết bị sẽ cắm vào và vị trí đặt trước rồi mới chọn. Nếu nắm trước loại và số lượng thiết bị cắm vào, khoảng trống ở nơi đặt, bạn sẽ dễ chọn hơn. Cách bố trí toàn bộ dây điện có thể tham khảo ở [bài Nguồn điện và ổ cắm khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/), các vấn đề nguồn điện khác ở [bài Kiểm tra trước khi dùng trạm điện di động](/sns-affiliate-loop/vi/2026/12/11/portable-power-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

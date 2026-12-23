@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn gom thư từ và phong bì vào một chỗ, bạn có thể cân nhắc mua hộp đựng thư. Trước khi chọn, điều quan trọng là kiểm tra phạm vi thư sẽ cất và vị trí đặt. Về lưu trữ tài liệu dựng đứng, hãy xem bài kiểm tra trước khi mua giá đựng tài liệu; về chỗ đặt đồ nhỏ, hãy xem thêm bài kiểm tra trước khi mua khay để bàn.
+Khi muốn gom thư từ và phong bì vào một chỗ, bạn có thể cân nhắc mua hộp đựng thư. Trước khi chọn, điều quan trọng là kiểm tra phạm vi thư sẽ cất và vị trí đặt. Về lưu trữ tài liệu dựng đứng, hãy xem [bài kiểm tra trước khi mua giá đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/); về chỗ đặt đồ nhỏ, hãy xem thêm [bài kiểm tra trước khi mua khay để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-tray-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

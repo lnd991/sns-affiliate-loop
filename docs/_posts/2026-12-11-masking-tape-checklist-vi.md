@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=masking%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cần cố định tạm ghi chú hay giấy tờ, bạn có thể cân nhắc dùng băng dính masking. Trước khi chọn, điều quan trọng là kiểm tra vị trí dán và kích thước. Các mục kiểm tra liên quan có thể tham khảo thêm ở bài kiểm tra trước khi mua giấy ghi chú và bài kiểm tra trước khi mua sổ tay.
+Khi cần cố định tạm ghi chú hay giấy tờ, bạn có thể cân nhắc dùng băng dính masking. Trước khi chọn, điều quan trọng là kiểm tra vị trí dán và kích thước. Các mục kiểm tra liên quan có thể tham khảo thêm ở [bài kiểm tra trước khi mua giấy ghi chú](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/) và [bài kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

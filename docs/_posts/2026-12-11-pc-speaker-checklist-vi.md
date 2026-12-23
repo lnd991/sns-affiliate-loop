@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi nghe âm thanh từ máy tính qua loa, bạn có thể cân nhắc trang bị loa cho máy tính. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và vị trí đặt. Quy trình kiểm tra âm thanh có thể tham khảo bài về kiểm tra âm thanh cho họp trực tuyến, cách dùng tai nghe có micro trong bài về chọn tai nghe cho làm việc tại nhà.
+Khi nghe âm thanh từ máy tính qua loa, bạn có thể cân nhắc trang bị loa cho máy tính. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và vị trí đặt. Quy trình kiểm tra âm thanh có thể tham khảo [kiểm tra âm thanh cho họp trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/), cách dùng tai nghe có micro trong [chọn tai nghe cho làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/).
 
 ## Các mục cần kiểm tra trước khi mua
 

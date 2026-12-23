@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi tập trung làm việc tại nhà, việc trả lời điện thoại công việc có thể bị để sau. Nếu dùng dịch vụ chuyển tiếp cuộc gọi, việc quyết định trước nơi chuyển đến, giờ tiếp nhận và cách ghi lời nhắn sẽ giúp tránh bỏ sót việc ứng phó cuộc gọi. Cách tiến hành ứng phó khách hàng có thể tham khảo bài về ứng phó khách hàng khi làm việc tại nhà, cách điều chỉnh lịch trong bài về cách sắp xếp cuộc hẹn.
+Khi tập trung làm việc tại nhà, việc trả lời điện thoại công việc có thể bị để sau. Nếu dùng dịch vụ chuyển tiếp cuộc gọi, việc quyết định trước nơi chuyển đến, giờ tiếp nhận và cách ghi lời nhắn sẽ giúp tránh bỏ sót việc ứng phó cuộc gọi. Cách tiến hành ứng phó khách hàng có thể tham khảo [ứng phó khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/), cách điều chỉnh lịch trong [cách sắp xếp cuộc hẹn](/sns-affiliate-loop/vi/2026/12/11/meeting-scheduling-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 

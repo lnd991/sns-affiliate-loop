@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Vì khay đựng tài liệu cho phép tách tài liệu theo từng tầng, nếu viết ra trước loại và lượng tài liệu cần đặt thì sẽ dễ quyết định số tầng. Hãy quyết định mỗi tầng đặt gì, rồi đối chiếu độ sâu và có chống trượt hay không để chọn. Về các lựa chọn nơi cất giữ, tham khảo bài kiểm tra trước khi dùng hộp lưu trữ ngăn kéo; nếu đặt trên bàn làm việc, tham khảo thêm bài kiểm tra trước khi dùng khay để bàn.
+Vì khay đựng tài liệu cho phép tách tài liệu theo từng tầng, nếu viết ra trước loại và lượng tài liệu cần đặt thì sẽ dễ quyết định số tầng. Hãy quyết định mỗi tầng đặt gì, rồi đối chiếu độ sâu và có chống trượt hay không để chọn. Về các lựa chọn nơi cất giữ, tham khảo [bài kiểm tra trước khi dùng hộp lưu trữ ngăn kéo](/sns-affiliate-loop/vi/2026/12/11/drawer-organizer-checklist/); nếu đặt trên bàn làm việc, hãy tham khảo thêm [bài kiểm tra trước khi dùng khay để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-tray-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 

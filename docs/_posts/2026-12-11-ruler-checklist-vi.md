@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ruler&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi đo đồ vật, bạn có thể cân nhắc dùng thước kẻ. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần đo và nơi đặt. Việc kiểm tra liên quan có thể tham khảo thêm bài kiểm tra trước khi dùng máy cắt giấy và bài kiểm tra trước khi dùng sổ tay.
+Khi đo đồ vật, bạn có thể cân nhắc dùng thước kẻ. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần đo và nơi đặt. Việc kiểm tra liên quan có thể tham khảo thêm bài [kiểm tra trước khi dùng máy cắt giấy](/sns-affiliate-loop/vi/2026/12/11/paper-cutter-checklist/) và bài [kiểm tra trước khi dùng sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, hãy đo thật rồi kiểm tra xem có tiện ở nơi đặt không. Nếu khó đo, hãy xem lại phạm vi đồ cần đo. Nếu khó đặt, hãy điều chỉnh cách dùng.
 
-Các bài viết liên quan: [Kiểm tra trước khi dùng dây chun — đồ cần gom và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/rubber-band-checklist/), [Kiểm tra trước khi dùng kim băng — đồ cần ghim và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/safety-pin-checklist/), Kiểm tra trước khi dùng dao rọc thư — thư cần mở và nơi đặt.
+Các bài viết liên quan: [Kiểm tra trước khi dùng dây chun — đồ cần gom và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/rubber-band-checklist/), [Kiểm tra trước khi dùng kim băng — đồ cần ghim và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/safety-pin-checklist/), [Kiểm tra trước khi dùng dao rọc thư — thư cần mở và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/letter-opener-checklist/).
 
 ## Tóm tắt
 

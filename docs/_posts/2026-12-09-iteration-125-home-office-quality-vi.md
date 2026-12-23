@@ -31,7 +31,7 @@ Công việc tại nhà trong làm việc tại nhà và nghề phụ, quản l�
 ## Môi trường tại nhà và quản lý chất lượng
 
 - **Môi trường và chất lượng**: Tích hợp môi trường tại nhà (xem thêm bài [Thiết kế tổng thể môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/)) và quản lý chất lượng, chỉnh môi trường bảo đảm chất lượng.
-- **Thời gian và chất lượng**: Tích hợp quản lý thời gian (xem thêm bài Quản lý thời gian khi làm việc tại nhà) và quản lý chất lượng, bảo đảm chất lượng không gồng sức.
+- **Thời gian và chất lượng**: Tích hợp quản lý thời gian (xem thêm bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/)) và quản lý chất lượng, bảo đảm chất lượng không gồng sức.
 
 ## Tóm tắt
 

@@ -25,7 +25,7 @@ Làm việc trong thời gian dài khi làm việc tại nhà dễ gây tải th
 ## Thiết lập công thái học quanh bàn làm việc
 
 - **Chiều cao màn hình**: Điều chỉnh để mép trên màn hình ở tầm mắt hoặc hơi thấp hơn. Khi dùng cánh tay màn hình, dễ giữ tầm nhìn hướng xuống và giảm gánh nặng cho cổ.
-- **Khoảng cách từ mắt đến màn hình**: Khoảng cách từ mắt đến màn hình được khuyến nghị khoảng 1,5〜2 lần kích thước đường chéo màn hình (khoảng 50-80cm). Điều này giúp kiềm chế mệt mỏi thị giác.
+- **Khoảng cách từ mắt đến màn hình**: Khoảng cách từ mắt đến màn hình được khuyến nghị khoảng 1,5-2 lần kích thước đường chéo màn hình (khoảng 50-80cm). Điều này giúp kiềm chế mệt mỏi thị giác.
 - **Vị trí bàn phím và chuột**: Đặt bàn phím ở độ cao khiến khuỷu tay khoảng 90 độ, đặt chuột ở vị trí thuận thao tác bên cạnh bàn phím. Nếu dùng đế cổ tay có độ đệm để cổ tay không bị hổng, gánh nặng cổ tay được giảm.
 - **Chiều cao bàn**: Chiều cao bàn khi làm việc đứng hoặc ngồi nên khớp với độ cao khuỷu tay. Nếu có bàn điều chỉnh được (bàn đứng), có thể phân biệt sử dụng giữa tư thế ngồi và đứng.
 

@@ -26,7 +26,7 @@ affiliate_advertiser: "Amazon"
 
 - **Chi tiêu môi trường bàn làm việc**: Xác nhận các thứ mua khi làm việc tại nhà như PC, màn hình, ghế, bàn, phụ kiện (xem thêm bài [Phụ kiện công thái học](/sns-affiliate-loop/vi/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) có phải cho sự nghiệp hay không, phán đoán có ghi nhận làm chi phí được không.
 - **Mua thiết bị gia dụng, nội thất**: Việc chi cho cải thiện công việc có thành chi phí sự nghiệp hay không được phán đoán theo tỷ lệ sử dụng cá nhân và sự nghiệp. Đôi khi bị yêu cầu tính toán phân bổ.
-- **Chi phí thông tin liên lạc**: Ghi nhận phần dùng cho sự nghiệp của môi trường thông tin liên lạc giá cao (xem thêm bài về 4 điểm cần kiểm tra trước khi đăng ký đường truyền quang tại nhà), đường truyền internet, thông tin liên lạc di động.
+- **Chi phí thông tin liên lạc**: Ghi nhận phần dùng cho sự nghiệp của môi trường thông tin liên lạc giá cao (xem thêm bài [4 điểm cần kiểm tra trước khi đăng ký đường truyền quang tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/)), đường truyền internet, thông tin liên lạc di động.
 
 ## Công việc thực tế thủ tục xuất hóa đơn
 

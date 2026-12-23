@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Trên trang chủ của công việc phụ hay trang giới thiệu công việc, biểu mẫu liên hệ được dùng như phương tiện liên lạc. Trước khi đặt biểu mẫu, điều quan trọng là quyết định các mục cần thu thập, cách xử lý thông tin cá nhân và cách phản hồi sau khi gửi. Kiểm tra trước khi mở trang chủ có ở bài những điều cần kiểm tra trước khi mở trang chủ cho công việc phụ, ghi chép hỗ trợ khách hàng có ở bài xử lý khách hàng khi làm việc tại nhà.
+Trên trang chủ của công việc phụ hay trang giới thiệu công việc, biểu mẫu liên hệ được dùng như phương tiện liên lạc. Trước khi đặt biểu mẫu, điều quan trọng là quyết định các mục cần thu thập, cách xử lý thông tin cá nhân và cách phản hồi sau khi gửi. Kiểm tra trước khi mở trang chủ có ở [bài những điều cần kiểm tra trước khi mở trang chủ cho công việc phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-080-home-office-website-checklist/), ghi chép hỗ trợ khách hàng có ở [bài xử lý khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/).
 
 ## Những mục cần kiểm tra trước khi đặt
 

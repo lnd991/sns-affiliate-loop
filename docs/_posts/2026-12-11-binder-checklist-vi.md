@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi kẹp giấy tờ để lưu trữ, bạn có thể cân nhắc dùng bìa kẹp tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi giấy tờ cần kẹp và kích thước. Việc bảo quản giấy tờ có thể tham khảo bài kiểm tra trước khi mua hộp đựng tài liệu, còn cách lưu trữ giấy tờ dựng đứng có thể xem bài kiểm tra trước khi mua giá đỡ hồ sơ.
+Khi kẹp giấy tờ để lưu trữ, bạn có thể cân nhắc dùng bìa kẹp tài liệu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi giấy tờ cần kẹp và kích thước. Việc bảo quản giấy tờ có thể tham khảo bài [Kiểm tra trước khi mua hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/), còn cách lưu trữ giấy tờ dựng đứng có thể xem bài [Kiểm tra trước khi mua giá đỡ hồ sơ](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

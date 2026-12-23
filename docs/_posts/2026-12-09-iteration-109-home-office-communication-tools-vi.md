@@ -48,9 +48,9 @@ Khi làm việc tại nhà, liên lạc, họp, chia sẻ tệp, quản lý ti�
 - Khi xử lý thông tin mật, kiểm tra nơi lưu trữ và quyền truy cập.
 - Tăng quá nhiều công cụ thì nơi phải kiểm tra tăng lên, trở thành gánh nặng.
 
-Về cách tiến hành cuộc họp có thể tham khảo bài [Cách tiến hành họp trực tuyến](/sns-affiliate-loop/vi/2026/12/09/iteration-107-home-office-communication/), còn môi trường âm thanh — bài về tai nghe (headset).
+Về cách tiến hành cuộc họp có thể tham khảo bài [Cách tiến hành họp trực tuyến](/sns-affiliate-loop/vi/2026/12/09/iteration-107-home-office-communication/), còn môi trường âm thanh thì tham khảo [bài về tai nghe (headset)](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/).
 
-Là các bài liên quan, có thể cùng xác nhận bài về tận dụng công cụ làm việc từ xa khi làm việc tại nhà — cách chọn theo mục đích và cách bám rễ, và bài về cách chọn BGM, white noise cho việc tập trung khi làm việc tại nhà.
+Là các bài liên quan, có thể cùng xác nhận bài [Tận dụng công cụ làm việc từ xa khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-129-home-office-tool/) và bài về cách chọn BGM, white noise cho việc tập trung khi làm việc tại nhà.
 
 ## Tóm tắt
 

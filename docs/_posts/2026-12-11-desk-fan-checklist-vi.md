@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20fan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi làm việc ở bàn trong mùa nóng, bạn có thể cân nhắc mua quạt để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và hướng gió. Về thiết bị quanh bàn làm việc, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về thiết bị cho chân, hãy xem thêm bài trước khi mua máy sưởi chân.
+Khi làm việc ở bàn trong mùa nóng, bạn có thể cân nhắc mua quạt để bàn. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và hướng gió. Về thiết bị quanh bàn làm việc, hãy xem [Trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về thiết bị cho chân, hãy xem thêm bài [trước khi mua máy sưởi chân](/sns-affiliate-loop/vi/2026/12/11/foot-warmer-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

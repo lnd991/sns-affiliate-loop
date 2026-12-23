@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Khi dùng smartphone hay máy tính bảng ở ngoài, bạn có thể cân nhắc dùng pin sạc dự phòng. Trước khi chọn, điều quan trọng là kiểm tra cách đọc dung lượng, cổng dùng để sạc và mức tiện mang theo. Về kiểm tra môi trường kết nối, có thể tham khảo bài kiểm tra trước khi mua hub USB-C; về xem lại cách đặt máy, bài kiểm tra trước khi mua giá đỡ điện thoại.
+Khi dùng smartphone hay máy tính bảng ở ngoài, bạn có thể cân nhắc dùng pin sạc dự phòng. Trước khi chọn, điều quan trọng là kiểm tra cách đọc dung lượng, cổng dùng để sạc và mức tiện mang theo. Về kiểm tra môi trường kết nối, có thể tham khảo [bài kiểm tra trước khi mua hub USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-hub-checklist/); về xem lại cách đặt máy, [bài kiểm tra trước khi mua giá đỡ điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-stand-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

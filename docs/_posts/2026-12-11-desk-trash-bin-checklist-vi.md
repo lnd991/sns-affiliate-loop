@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20trash%20bin&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn gom rác quanh bàn làm việc, bạn có thể cân nhắc mua thùng rác để bàn. Trước khi chọn, điều quan trọng là kiểm tra kích thước và vị trí đặt. Về bố trí trên bàn, hãy xem bài sắp xếp bàn làm việc khi làm việc tại nhà; về xử lý giấy tờ, hãy xem thêm bài trước khi mua máy hủy giấy.
+Khi muốn gom rác quanh bàn làm việc, bạn có thể cân nhắc mua thùng rác để bàn. Trước khi chọn, điều quan trọng là kiểm tra kích thước và vị trí đặt. Về bố trí trên bàn, hãy xem bài [sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/); về xử lý giấy tờ, hãy xem thêm bài [trước khi mua máy hủy giấy](/sns-affiliate-loop/vi/2026/12/11/shredder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

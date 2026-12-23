@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=card%20ring&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi gom thẻ mang theo bên mình, cách xâu thẻ vào khoen để gom lại là một phương án. Trước khi mua, hãy xác nhận kích thước lỗ trên thẻ cần gom có khớp với đường kính khoen không. Nếu cất kẹp giấy hay đồ nhỏ thì cách gom khác đi: có thể tham khảo bài [Kiểm tra trước khi dùng hộp kẹp giấy](/sns-affiliate-loop/vi/2026/12/11/clip-case-checklist/), còn nếu kẹp bó giấy thì ở bài Kiểm tra trước khi dùng kẹp bướm.
+Khi gom thẻ mang theo bên mình, cách xâu thẻ vào khoen để gom lại là một phương án. Trước khi mua, hãy xác nhận kích thước lỗ trên thẻ cần gom có khớp với đường kính khoen không. Nếu cất kẹp giấy hay đồ nhỏ thì cách gom khác đi: có thể tham khảo bài [Kiểm tra trước khi dùng hộp kẹp giấy](/sns-affiliate-loop/vi/2026/12/11/clip-case-checklist/), còn nếu kẹp bó giấy thì ở bài [Kiểm tra trước khi dùng kẹp bướm](/sns-affiliate-loop/vi/2026/12/11/binder-clip-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

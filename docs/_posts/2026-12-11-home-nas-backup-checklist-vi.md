@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-NAS tại nhà được cân nhắc như nơi lưu dữ liệu sao lưu trên cùng một mạng. Nếu quyết định trước phạm vi dữ liệu cần lưu và phân vai với nơi lưu khác, bạn sẽ dễ đảm bảo phương tiện khôi phục hơn. Kiến thức cơ bản về sao lưu có ở bài sao lưu và khôi phục PC khi làm việc tại nhà, việc lưu trữ phía đám mây có ở bài chia sẻ tệp khi làm việc tại nhà.
+NAS tại nhà được cân nhắc như nơi lưu dữ liệu sao lưu trên cùng một mạng. Nếu quyết định trước phạm vi dữ liệu cần lưu và phân vai với nơi lưu khác, bạn sẽ dễ đảm bảo phương tiện khôi phục hơn. Kiến thức cơ bản về sao lưu có ở [bài sao lưu và khôi phục PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/), việc lưu trữ phía đám mây có ở [bài chia sẻ tệp khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/11/cloud-storage-sharing-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

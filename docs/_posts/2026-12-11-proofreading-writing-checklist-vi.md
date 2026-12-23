@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Câu chữ công việc, nếu biên tập và hiệu đính sau khi viết xong, có thể phòng tránh sai sót và khó đọc. Dù là câu chữ trong công việc phát thông tin hay liên lạc với khách hàng, dòng kiểm tra đều dùng được. Lập kế hoạch nội dung phát thông tin có thể tham khảo ở bài Cách triển khai tiếp thị nội dung, ứng phó khách hàng ở bài Ứng phó khách hàng khi làm việc tại nhà.
+Câu chữ công việc, nếu biên tập và hiệu đính sau khi viết xong, có thể phòng tránh sai sót và khó đọc. Dù là câu chữ trong công việc phát thông tin hay liên lạc với khách hàng, dòng kiểm tra đều dùng được. Lập kế hoạch nội dung phát thông tin có thể tham khảo ở bài [Cách triển khai tiếp thị nội dung](/sns-affiliate-loop/vi/2026/12/09/iteration-132-home-office-content-marketing/), ứng phó khách hàng ở bài [Ứng phó khách hàng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-127-home-office-client/).
 
 ## Những mục cần kiểm tra khi hiệu đính
 

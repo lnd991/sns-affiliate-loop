@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần dán hai vật lại, có thể cân nhắc dùng băng dính hai mặt. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi vật cần dán và vị trí để. Về cách dán để đánh dấu, tham khảo bài kiểm tra trước khi dùng băng dính masking; về cách bôi keo rồi dán, tham khảo bài kiểm tra trước khi dùng keo dính.
+Khi cần dán hai vật lại, có thể cân nhắc dùng băng dính hai mặt. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi vật cần dán và vị trí để. Về cách dán để đánh dấu, tham khảo [bài kiểm tra trước khi dùng băng dính masking](/sns-affiliate-loop/vi/2026/12/11/masking-tape-checklist/); về cách bôi keo rồi dán, tham khảo [bài kiểm tra trước khi dùng keo dính](/sns-affiliate-loop/vi/2026/12/11/glue-stick-checklist/).
 
 ## Các mục cần xác nhận trước khi dùng
 
@@ -34,7 +34,7 @@ Trước khi dùng, hãy xác nhận các mục sau.
 
 Sau khi dùng, hãy dán thử thực tế và kiểm tra xem có dễ dán không và có vừa vị trí để không. Nếu khó dán, hãy xem lại phạm vi vật cần dán. Nếu vị trí để không phù hợp, hãy điều chỉnh chỗ đặt.
 
-Các bài liên quan cũng có thể tham khảo: kiểm tra trước khi dùng băng dính trong — xác nhận vật cần dán và bề mặt dán; kiểm tra trước khi dùng máy in nhãn — xác nhận nội dung in và loại băng; kiểm tra trước khi dùng băng dính bảo vệ bề mặt — xác nhận bề mặt dán và thời gian dán.
+Các bài liên quan cũng có thể tham khảo: [kiểm tra trước khi dùng băng dính trong — xác nhận vật cần dán và bề mặt dán](/sns-affiliate-loop/vi/2026/12/11/cellophane-tape-checklist/); [kiểm tra trước khi dùng máy in nhãn — xác nhận nội dung in và loại băng](/sns-affiliate-loop/vi/2026/12/11/label-printer-checklist/); [kiểm tra trước khi dùng băng dính bảo vệ bề mặt — xác nhận bề mặt dán và thời gian dán](/sns-affiliate-loop/vi/2026/12/11/masking-film-tape-checklist/).
 
 ## Tóm tắt
 

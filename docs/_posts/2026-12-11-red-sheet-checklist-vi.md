@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=red%20sheet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Trong tài liệu học, có khi từ cần nhớ được viết bằng chữ đỏ rồi chồng tấm giấy đỏ lên để che. Trước khi dùng, xác nhận phạm vi muốn che và kích thước tấm có hợp với tài liệu trong tay sẽ dễ chọn hơn. Cơ chế che chữ có thể tham khảo ở bài Kiểm tra trước khi dùng thẻ từ vựng, cách đánh dấu bằng màu ở bài Kiểm tra trước khi dùng bút dạ quang.
+Trong tài liệu học, có khi từ cần nhớ được viết bằng chữ đỏ rồi chồng tấm giấy đỏ lên để che. Trước khi dùng, xác nhận phạm vi muốn che và kích thước tấm có hợp với tài liệu trong tay sẽ dễ chọn hơn. Cơ chế che chữ có thể tham khảo ở bài [Kiểm tra trước khi dùng thẻ từ vựng](/sns-affiliate-loop/vi/2026/12/11/flashcard-checklist/), cách đánh dấu bằng màu ở bài [Kiểm tra trước khi dùng bút dạ quang](/sns-affiliate-loop/vi/2026/12/11/highlighter-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

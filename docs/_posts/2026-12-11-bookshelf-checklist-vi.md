@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần đặt nhiều sách, bạn có thể cân nhắc dùng kệ sách. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi sách đặt và nơi đặt. Dụng cụ dựng sách có thể tham khảo [bài kiểm tra trước khi mua chặn sách](/sns-affiliate-loop/vi/2026/12/11/bookend-checklist/), cách lưu trữ hồ sơ dựng đứng có thể xem bài kiểm tra trước khi mua giá đỡ hồ sơ.
+Khi cần đặt nhiều sách, bạn có thể cân nhắc dùng kệ sách. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi sách đặt và nơi đặt. Dụng cụ dựng sách có thể tham khảo [bài kiểm tra trước khi mua chặn sách](/sns-affiliate-loop/vi/2026/12/11/bookend-checklist/), cách lưu trữ hồ sơ dựng đứng có thể xem bài [Kiểm tra trước khi mua giá đỡ hồ sơ](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,13 +34,13 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy đặt sách vào và kiểm tra xem có vừa nơi đặt không và có dễ lấy ra không. Nếu không vừa, hãy xem lại phạm vi sách đặt. Nếu nơi đặt không hợp, hãy điều chỉnh chỗ đặt.
 
-Đọc thêm: Kiểm tra trước khi chống đổ và rơi cho kệ sách — xem theo thứ tự vị trí đặt, cách xếp và cố định.
-
 ## Tóm tắt
 
 - Trước khi mua, kiểm tra phạm vi sách, nơi đặt, kích thước, số ngăn kệ, cách lắp ráp và điều kiện giá
 - Sau khi mua, đặt sách vào và kiểm tra xem có vừa nơi đặt không và có dễ lấy ra không
 - Nếu không vừa, hãy xem lại phạm vi sách đặt
+
+Đọc thêm: [Kiểm tra trước khi chống đổ và rơi cho kệ sách — xem theo thứ tự vị trí đặt, cách xếp và cố định](/sns-affiliate-loop/vi/2026/12/15/bookshelf-tip-prevention/).
 
 ## Tài liệu tham khảo
 

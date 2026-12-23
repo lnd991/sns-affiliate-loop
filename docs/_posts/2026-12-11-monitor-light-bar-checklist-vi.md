@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20light%20bar&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Khi dùng đèn thanh gắn trên màn hình, điều quan trọng là kiểm tra vị trí lắp đặt và cách điều chỉnh độ sáng. Trước khi lắp, hãy kiểm tra khả năng kết hợp với màn hình và cách lấy nguồn điện. Về bố trí toàn bộ hệ thống chiếu sáng, có thể tham khảo bài về chiếu sáng khi làm việc tại nhà; về môi trường dưới chân, bài kiểm tra trước khi mua ghế đỡ chân.
+Khi dùng đèn thanh gắn trên màn hình, điều quan trọng là kiểm tra vị trí lắp đặt và cách điều chỉnh độ sáng. Trước khi lắp, hãy kiểm tra khả năng kết hợp với màn hình và cách lấy nguồn điện. Về bố trí toàn bộ hệ thống chiếu sáng, có thể tham khảo [bài về chiếu sáng khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/); về môi trường dưới chân, [bài kiểm tra trước khi mua ghế đỡ chân](/sns-affiliate-loop/vi/2026/12/11/footrest-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Bìa hồ sơ kiểu ống kẹp có cơ chế kẹp tài liệu vào rồi đóng ống kẹp lại để gom lại, nên nếu xác nhận trước độ dễ đóng mở và vị trí đặt thì sẽ dễ chọn hơn. Ống kẹp có đóng đến cuối mà không bị dừng giữa chừng không, lỗ tài liệu có khớp vị trí kim loại không là những điểm nên xem trước khi mua. Các mục kiểm tra liên quan được tổng hợp trong bài kiểm tra trước khi mua bìa kẹp hồ sơ và bài kiểm tra trước khi mua bìa hồ sơ phẳng.
+Bìa hồ sơ kiểu ống kẹp có cơ chế kẹp tài liệu vào rồi đóng ống kẹp lại để gom lại, nên nếu xác nhận trước độ dễ đóng mở và vị trí đặt thì sẽ dễ chọn hơn. Ống kẹp có đóng đến cuối mà không bị dừng giữa chừng không, lỗ tài liệu có khớp vị trí kim loại không là những điểm nên xem trước khi mua. Các mục kiểm tra liên quan được tổng hợp trong [kiểm tra trước khi mua bìa kẹp hồ sơ](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/) và [kiểm tra trước khi mua bìa hồ sơ phẳng](/sns-affiliate-loop/vi/2026/12/11/flat-file-checklist/).
 
 ## Các mục cần kiểm tra trước khi mua
 

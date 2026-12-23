@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20wifi&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi xem lại môi trường mạng ở nhà hay nơi làm việc, bạn có thể cân nhắc dùng mesh Wi-Fi. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và thiết bị kết nối. Về cách kết nối thiết bị ngoại vi, có thể tham khảo bài kiểm tra trước khi mua switch mạng; về phương tiện liên lạc khi ra ngoài, bài [Kiểm tra trước khi dùng router Wi-Fi di động](/sns-affiliate-loop/vi/2026/12/11/mobile-wifi-router-checklist/).
+Khi xem lại môi trường mạng ở nhà hay nơi làm việc, bạn có thể cân nhắc dùng mesh Wi-Fi. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và thiết bị kết nối. Về cách kết nối thiết bị ngoại vi, có thể tham khảo [bài kiểm tra trước khi mua switch mạng](/sns-affiliate-loop/vi/2026/12/11/switching-hub-checklist/); về phương tiện liên lạc khi ra ngoài, bài [Kiểm tra trước khi dùng router Wi-Fi di động](/sns-affiliate-loop/vi/2026/12/11/mobile-wifi-router-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -40,7 +40,7 @@ Sau khi dùng, hãy kiểm tra vị trí đặt và thiết bị kết nối. N�
 
 Bài viết này có chứa quảng cáo tiếp thị liên kết.
 
-Bài viết nên đọc thêm: Cách xử lý khi có nơi Wi-Fi không tới — kiểm tra lần lượt từ vị trí lắp đặt.
+Bài viết nên đọc thêm: [Cách xử lý khi có nơi Wi-Fi không tới — kiểm tra lần lượt từ vị trí lắp đặt](/sns-affiliate-loop/vi/2026/12/15/wifi-dead-zone/).
 
 ## Tài liệu tham khảo
 

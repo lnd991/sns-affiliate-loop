@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-File đựng tài liệu kẹp giấy tờ bằng bìa cứng và tạo độ dày ở gáy, nên nếu quyết định tài liệu cần cất trước rồi mới khớp số vách ngăn và độ cứng của bìa thì sẽ dễ chọn hơn. Nếu xem trước việc chia tài liệu đến mức nào và độ dày có vừa gáy không, bạn sẽ giảm được công thay lại về sau. Về các dạng lưu trữ có mục đích gần giống, hãy xem bài kiểm tra trước khi mua hộp đựng tài liệu và bài kiểm tra trước khi mua túi đựng tài liệu.
+File đựng tài liệu kẹp giấy tờ bằng bìa cứng và tạo độ dày ở gáy, nên nếu quyết định tài liệu cần cất trước rồi mới khớp số vách ngăn và độ cứng của bìa thì sẽ dễ chọn hơn. Nếu xem trước việc chia tài liệu đến mức nào và độ dày có vừa gáy không, bạn sẽ giảm được công thay lại về sau. Về các dạng lưu trữ có mục đích gần giống, hãy xem [bài kiểm tra trước khi mua hộp đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-box-checklist/) và [bài kiểm tra trước khi mua túi đựng tài liệu](/sns-affiliate-loop/vi/2026/12/11/document-case-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

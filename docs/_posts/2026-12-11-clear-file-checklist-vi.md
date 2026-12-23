@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=clear%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi mang giấy tờ chia theo loại, bạn có thể cân nhắc dùng bìa hồ sơ trong suốt. Trước khi chọn, điều quan trọng là kiểm tra kích thước giấy tờ cần đựng và số túi. Cách đóng giấy tờ có thể tham khảo ở bài Kiểm tra trước khi dùng bìa kẹp hồ sơ, cách dựng đứng giấy tờ ở bài Kiểm tra trước khi dùng giá đỡ hồ sơ.
+Khi mang giấy tờ chia theo loại, bạn có thể cân nhắc dùng bìa hồ sơ trong suốt. Trước khi chọn, điều quan trọng là kiểm tra kích thước giấy tờ cần đựng và số túi. Cách đóng giấy tờ có thể tham khảo ở bài [Kiểm tra trước khi dùng bìa kẹp hồ sơ](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/), cách dựng đứng giấy tờ ở bài [Kiểm tra trước khi dùng giá đỡ hồ sơ](/sns-affiliate-loop/vi/2026/12/11/file-stand-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, cho giấy tờ vào và xác nhận có dễ lấy ra lấy vào không, có dễ tìm theo tiêu đề không. Nếu khó cho vào, xem lại kích thước giấy tờ có khớp với túi không. Nếu khó tìm, điều chỉnh cách ghi tiêu đề.
 
-Các bài liên quan như Kiểm tra trước khi dùng bìa hồ sơ có túi, Kiểm tra trước khi dùng bìa hồ sơ cỡ thư, Kiểm tra trước khi dùng bìa hồ sơ treo cũng có thể tham khảo.
+Các bài liên quan như [Kiểm tra trước khi dùng bìa hồ sơ có túi](/sns-affiliate-loop/vi/2026/12/11/pocket-file-checklist/), [Kiểm tra trước khi dùng bìa hồ sơ cỡ thư](/sns-affiliate-loop/vi/2026/12/11/letter-file-checklist/), [Kiểm tra trước khi dùng bìa hồ sơ treo](/sns-affiliate-loop/vi/2026/12/11/hanging-file-checklist/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

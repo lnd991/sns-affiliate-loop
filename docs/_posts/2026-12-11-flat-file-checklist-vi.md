@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Nếu muốn bảo quản giấy tờ thành chồng dày, xem trước bộ kẹp và độ cứng của bìa tệp phẳng sẽ giúp bạn dễ chọn hơn. Bộ kẹp phẳng có dạng kẹp khi giấy tờ đã xếp chồng, nên hãy quyết định độ dày và phạm vi giấy tờ cần kẹp rồi tìm loại phù hợp. Các nội dung kiểm tra liên quan được tổng hợp trong bài kiểm tra trước khi mua bìa còng và bài kiểm tra trước khi mua sổ túi trong suốt.
+Nếu muốn bảo quản giấy tờ thành chồng dày, xem trước bộ kẹp và độ cứng của bìa tệp phẳng sẽ giúp bạn dễ chọn hơn. Bộ kẹp phẳng có dạng kẹp khi giấy tờ đã xếp chồng, nên hãy quyết định độ dày và phạm vi giấy tờ cần kẹp rồi tìm loại phù hợp. Các nội dung kiểm tra liên quan được tổng hợp trong [bài kiểm tra trước khi mua bìa còng](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/) và [bài kiểm tra trước khi mua sổ túi trong suốt](/sns-affiliate-loop/vi/2026/12/11/clear-book-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi đóng bộ kẹp, hãy kiểm tra xem giấy tờ có bị xô rơi khi nhấc gáy lên không. Nếu bìa bị cong, hãy chia nhỏ số tờ và xem lại xem chiều rộng gáy có bị quá sức không. Kiểm tra luôn xem nhãn ở gáy có đọc được khi dựng trên kệ không sẽ giúp bạn dễ tìm lại sau này.
 
-Bài viết liên quan: Kiểm tra trước khi mua tệp thư — giấy tờ cần đựng và vách ngăn, Kiểm tra trước khi mua tệp buộc dây — dây buộc và việc lấy ra cho vào, Kiểm tra trước khi mua tệp có ngăn túi — số ngăn túi và cách lấy ra.
+Bài viết liên quan: [Kiểm tra trước khi mua tệp thư — giấy tờ cần đựng và vách ngăn](/sns-affiliate-loop/vi/2026/12/11/letter-file-checklist/), [Kiểm tra trước khi mua tệp buộc dây — dây buộc và việc lấy ra cho vào](/sns-affiliate-loop/vi/2026/12/11/string-file-checklist/), [Kiểm tra trước khi mua tệp có ngăn túi — số ngăn túi và cách lấy ra](/sns-affiliate-loop/vi/2026/12/11/pocket-file-checklist/).
 
 ## Tóm tắt
 
