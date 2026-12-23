@@ -63,7 +63,7 @@ Before buying, check the weight with the case, the load limit, the desk top thic
 - Replace it if the base or clamp stability doesn't come back
 - Avoid strain on the charging cable and heat buildup
 
-Also worth reading: judging when to replace a projector, based on the light source type and symptoms
+Also worth reading: [Judging when to replace a projector — based on the light source type and symptoms](/sns-affiliate-loop/en/2026/12/15/projector-replacement-timing/)
 
 ## References
 

@@ -70,7 +70,7 @@ Update the driver with "Update driver" or Windows Update, and if that doesn't he
 
 ## Isolate with another PC and another mouse
 
-Try the same mouse on another PC. If it doesn't work there either, the mouse itself is at fault; if it works, the PC side is. Conversely, try another mouse on the current PC: if it works, the original mouse is the problem; if not, the PC side. If the cursor appears but cuts out or jumps, check the pointer speed and "Enhance pointer precision" in Settings > Bluetooth & devices > Mouse, and for details see [When the mouse cuts out](/sns-affiliate-loop/en/2026/12/15/mouse-disconnects/). If the keyboard doesn't respond either, the article on when the keyboard is not recognized is also worth a look.
+Try the same mouse on another PC. If it doesn't work there either, the mouse itself is at fault; if it works, the PC side is. Conversely, try another mouse on the current PC: if it works, the original mouse is the problem; if not, the PC side. If the cursor appears but cuts out or jumps, check the pointer speed and "Enhance pointer precision" in Settings > Bluetooth & devices > Mouse, and for details see [When the mouse cuts out](/sns-affiliate-loop/en/2026/12/15/mouse-disconnects/). If the keyboard doesn't respond either, [the article on when the keyboard is not recognized](/sns-affiliate-loop/en/2026/12/15/keyboard-not-detected/) is also worth a look.
 
 ## Summary
 

@@ -65,7 +65,7 @@ If it is not fixed after restoring settings, restart the PC and try the same ges
 - Adjust sensitivity, and check hand position and screen protectors
 - If a restart and driver update don't fix it, contact the manufacturer
 
-For reviewing all your peripherals, [choosing peripherals for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/), and for cursor instability, what to check when the mouse pointer drifts are also helpful.
+For reviewing all your peripherals, [choosing peripherals for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/), and for cursor instability, [what to check when the mouse pointer drifts](/sns-affiliate-loop/en/2026/12/15/mouse-pointer-drift/) are also helpful.
 
 ## References
 

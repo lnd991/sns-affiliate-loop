@@ -49,7 +49,7 @@ Even under "optical line," there are four places to look at. Separating what is 
 
 ## Inspect the ONU and in-home wiring
 
-The ONU is the carrier's rental device that receives the optical fiber, and the home gateway or router follows it. Lamp displays are used to narrow down failures, and their meanings can be checked per model in NTT East and NTT West support information. From a security perspective, check whether it is placed where anyone can plug or unplug it, whether cables remain in unused LAN ports, and whether relay devices have increased unnecessarily. Checking wiring and connected devices around the desk is covered in detail in Wired LAN security check.
+The ONU is the carrier's rental device that receives the optical fiber, and the home gateway or router follows it. Lamp displays are used to narrow down failures, and their meanings can be checked per model in NTT East and NTT West support information. From a security perspective, check whether it is placed where anyone can plug or unplug it, whether cables remain in unused LAN ports, and whether relay devices have increased unnecessarily. Checking wiring and connected devices around the desk is covered in detail in [Wired LAN security check](/sns-affiliate-loop/en/2026/12/15/wired-lan-security-check/).
 
 ## Manage connection IDs, passwords and the account page
 

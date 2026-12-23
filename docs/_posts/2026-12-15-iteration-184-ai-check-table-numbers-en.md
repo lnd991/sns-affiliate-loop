@@ -47,15 +47,15 @@ Next, compute the following three separately.
 | Breakdown | Whether the category subtotals add up to the overall total | Overlapping categories, uncategorized rows |
 | Count | Whether the number of detail lines explains the aggregated count | Blank rows, merged duplicates |
 
-Recalculate the total directly from the original column with the spreadsheet's SUM function. Asking the AI to "check" its own total can repeat the same mistake, so leave calculation to a deterministic tool. The spreadsheet basics checklist is also a useful reference for spreadsheet fundamentals.
+Recalculate the total directly from the original column with the spreadsheet's SUM function. Asking the AI to "check" its own total can repeat the same mistake, so leave calculation to a deterministic tool. The [spreadsheet basics checklist](/sns-affiliate-loop/en/2026/12/12/spreadsheet-basics-checklist/) is also a useful reference for spreadsheet fundamentals.
 
 ## Align units and digits
 
-For amounts and percentages, unit mix-ups are the most confusing mistakes. Check yen vs thousands of yen, percent vs percentage points, people vs items, against the table header, one row at a time. For percentage columns, check whether they sum to 100% or whether the gap is within rounding error. For dates, also check that the year isn't missing and that month and day aren't swapped. For reading formulas and specifying ranges, the checklist for building spreadsheet formulas with AI is also helpful.
+For amounts and percentages, unit mix-ups are the most confusing mistakes. Check yen vs thousands of yen, percent vs percentage points, people vs items, against the table header, one row at a time. For percentage columns, check whether they sum to 100% or whether the gap is within rounding error. For dates, also check that the year isn't missing and that month and day aren't swapped. For reading formulas and specifying ranges, the [checklist for building spreadsheet formulas with AI](/sns-affiliate-loop/en/2026/12/13/ai-spreadsheet-formula-checklist/) is also helpful.
 
 ## Recalculate a different way
 
-Produce the same numbers again by another procedure. For example: sort and look at the top and bottom, filter to count only rows matching a condition, or trace one line by hand from the original details. Tracing one line by hand reveals the assumptions the AI used in its calculation and can make you notice the overall tendency of errors. For extremely large or small values, check against the source data whether they are outliers or input mistakes. The overall flow for asking AI to organize or analyze data is gathered in the checklist for organizing and analyzing data with AI.
+Produce the same numbers again by another procedure. For example: sort and look at the top and bottom, filter to count only rows matching a condition, or trace one line by hand from the original details. Tracing one line by hand reveals the assumptions the AI used in its calculation and can make you notice the overall tendency of errors. For extremely large or small values, check against the source data whether they are outliers or input mistakes. The overall flow for asking AI to organize or analyze data is gathered in the [checklist for organizing and analyzing data with AI](/sns-affiliate-loop/en/2026/12/13/ai-data-analysis-checklist/).
 
 ## Don't use it until you can explain the difference
 

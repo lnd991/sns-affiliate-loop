@@ -36,7 +36,7 @@ For wiring, measuring the actual distance from the light to the outlet gives pea
 
 Once mounted, first shake it lightly to check that the fixing doesn't wobble. Next, with both your hands and the screen lit, review whether reflections or glare bother you, and whether dimming and color temperature switching move smoothly. Also check before daily use that the cable runs where your chair or feet won't catch it.
 
-As a related article, you can also check [Before you buy a clip light — where to clip it and what it illuminates"](/sns-affiliate-loop/en/2026/12/11/clip-light-checklist/).
+As a related article, you can also check [Before you buy a clip light — where to clip it and what it illuminates](/sns-affiliate-loop/en/2026/12/11/clip-light-checklist/).
 
 ## Summary
 

@@ -67,7 +67,7 @@ Whether the same mouse works when connected to another PC tells you whether the 
 
 For choosing peripherals, see [Choosing peripherals for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/); for caring for the PC itself, [PC maintenance for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
-See also: When the mouse cursor moves on its own, [When speaker noise or hum bothers you](/sns-affiliate-loop/en/2026/12/15/speaker-hum-noise/), When keyboard input repeats, When mouse scrolling jumps, When mouse clicks double, and When the PC clock drifts.
+See also: [When the mouse cursor moves on its own](/sns-affiliate-loop/en/2026/12/15/mouse-pointer-drift/), [When speaker noise or hum bothers you](/sns-affiliate-loop/en/2026/12/15/speaker-hum-noise/), [When keyboard input repeats](/sns-affiliate-loop/en/2026/12/15/keyboard-key-repeat/), [When mouse scrolling jumps](/sns-affiliate-loop/en/2026/12/15/mouse-scroll-jump/), [When mouse clicks double](/sns-affiliate-loop/en/2026/12/15/mouse-double-click/), and [When the PC clock drifts](/sns-affiliate-loop/en/2026/12/15/pc-time-drift/).
 
 ## References
 

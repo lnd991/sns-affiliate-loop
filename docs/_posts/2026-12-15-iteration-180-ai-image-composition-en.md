@@ -78,7 +78,7 @@ OpenAI's guide notes as model limits that elements are hard to place accurately 
 - Whether the position words are vague (turn "toward the right" into "the right third of the frame")
 - Whether text or logos can be overlaid in post-generation editing
 
-For everyday prompt basics, see [Six things to check before writing a prompt for AI](/sns-affiliate-loop/en/2026/12/12/ai-prompt-basics-checklist/). For check items when generating images at work, see the AI image generation for work checklist; for rights and safety, see the safety checklist before making images with AI.
+For everyday prompt basics, see [Six things to check before writing a prompt for AI](/sns-affiliate-loop/en/2026/12/12/ai-prompt-basics-checklist/). For check items when generating images at work, see the [AI image generation for work checklist](/sns-affiliate-loop/en/2026/12/13/ai-image-generation-work-checklist/); for rights and safety, see the [safety checklist before making images with AI](/sns-affiliate-loop/en/2026/12/12/ai-image-generation-safety-checklist/).
 
 ## Summary
 

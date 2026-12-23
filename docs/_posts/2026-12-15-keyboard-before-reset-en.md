@@ -46,7 +46,7 @@ How to reset the device differs by model. For example, on the Logitech PRO X2 RA
 
 Before resetting, check whether the symptom comes from settings or from the device or connection. Connect the same keyboard to another PC and see if the symptom appears. The reverse test, connecting another keyboard to the current PC, is also useful. If only certain keys fail on any PC, suspect the keyboard or stuck keys rather than settings. If the symptom follows the PC, it's on the OS or app settings side.
 
-If the keyboard doesn't work at all, use the on-screen keyboard. On Windows, Windows key + Ctrl + O shows the on-screen keyboard. The detailed checks are gathered in what to check when a keyboard isn't detected.
+If the keyboard doesn't work at all, use the on-screen keyboard. On Windows, Windows key + Ctrl + O shows the on-screen keyboard. The detailed checks are gathered in [what to check when a keyboard isn't detected](/sns-affiliate-loop/en/2026/12/15/keyboard-not-detected/).
 
 ## Record the current settings
 
@@ -64,13 +64,13 @@ Photographing each screen with a smartphone saves you from hunting for the item 
 
 Accessibility settings can be on without you meaning them to be. On Windows, holding the right Shift key for 8 seconds toggles Filter Keys, pressing Shift five times toggles Sticky Keys, and holding Num Lock for 5 seconds toggles Toggle Keys. If input is suddenly slow, the same character repeats, or keys you never pressed respond, checking these toggles first is a shortcut.
 
-Modifier key changes are also easy to leave behind. On macOS you can change them in "System Settings" → "Keyboard" → "Keyboard Shortcuts" → "Modifier Keys," and "Restore Defaults" undoes it. If you changed assignments on Windows, the remapping procedure for changing key assignments is also a useful reference. On Japanese layouts, the half-width/full-width, convert, non-convert and alphanumeric keys relate to IME settings, so resetting can change Japanese input behavior.
+Modifier key changes are also easy to leave behind. On macOS you can change them in "System Settings" → "Keyboard" → "Keyboard Shortcuts" → "Modifier Keys," and "Restore Defaults" undoes it. If you changed assignments on Windows, the [remapping procedure for changing key assignments](/sns-affiliate-loop/en/2026/12/12/keyboard-remap-checklist/) is also a useful reference. On Japanese layouts, the half-width/full-width, convert, non-convert and alphanumeric keys relate to IME settings, so resetting can change Japanese input behavior.
 
 ## Order for resetting, and how to restore
 
 First, restore what can be restored without resetting. PowerToys remaps stop when you exit PowerToys or disable Keyboard Manager. Note, though, that they don't work on the sign-in screen, so a problem at the password screen has a different cause.
 
-If that doesn't fix it, reset the device or the app. Afterward, reconnect Bluetooth or the receiver, reinstall the settings app, load the saved settings, and test both Japanese input on and off in a safe app like Notepad. If only the repeat settings are off, what to check when key input repeats is also a useful reference.
+If that doesn't fix it, reset the device or the app. Afterward, reconnect Bluetooth or the receiver, reinstall the settings app, load the saved settings, and test both Japanese input on and off in a safe app like Notepad. If only the repeat settings are off, [what to check when key input repeats](/sns-affiliate-loop/en/2026/12/15/keyboard-key-repeat/) is also a useful reference.
 
 ## Summary
 

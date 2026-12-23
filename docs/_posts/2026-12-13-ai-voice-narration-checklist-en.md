@@ -37,7 +37,7 @@ Using your own voice with AI lets you efficiently produce video narration and re
 - Don't hand over names or contact details together with it
 - Whether your data is used for training
 - The retention period
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Decide how to store the voice data
 
@@ -89,7 +89,7 @@ Using your own voice with AI lets you efficiently produce video narration and re
 - Personal information
 - Rights
 - The length of the audio
-- For the script, also refer to the checklist for making a video script with AI, and for rights, the checklist on AI and copyright
+- For the script, also refer to the [checklist for making a video script with AI](/sns-affiliate-loop/en/2026/12/13/ai-video-script-checklist/), and for rights, the [checklist on AI and copyright](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ## 10. Record storage and deletion
 

@@ -59,7 +59,7 @@ Brush the wheel gap and button seams outward with a dry brush. If using cotton s
 
 ## Try stubborn dirt in an inconspicuous place
 
-For dirt that won't come off, guidance lists a melamine sponge, isopropyl alcohol, or unscented antibacterial wipes. Before using them, try on an inconspicuous place like the bottom and confirm there's no discoloration or loss of markings. Damage from using them may not be covered by warranty. In addition, see cleaning and caring for a wrist rest and [pre-purchase check for a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/).
+For dirt that won't come off, guidance lists a melamine sponge, isopropyl alcohol, or unscented antibacterial wipes. Before using them, try on an inconspicuous place like the bottom and confirm there's no discoloration or loss of markings. Damage from using them may not be covered by warranty. In addition, see [cleaning and caring for a wrist rest](/sns-affiliate-loop/en/2026/12/15/wrist-rest-cleaning/) and [pre-purchase check for a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/).
 
 ## Dry and check functions after wiping
 

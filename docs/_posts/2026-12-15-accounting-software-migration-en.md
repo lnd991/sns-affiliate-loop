@@ -73,7 +73,7 @@ Books and documents are kept for seven years in principle, and some items such a
 - Match trial balances during a month of parallel operation
 - Keep a final export before canceling, and store things with the retention period in mind
 
-Related articles: [Tax filing preparation checklist](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/) and [Digitizing receipts](/sns-affiliate-loop/en/2026/12/15/receipt-digitization/) are also worth a look.
+Related articles: [Tax filing preparation checklist](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/), [Digitizing receipts](/sns-affiliate-loop/en/2026/12/15/receipt-digitization/), and the [side-job expense record checklist](/sns-affiliate-loop/en/2026/12/13/side-job-expense-record-checklist/) are also worth a look.
 
 ## References
 

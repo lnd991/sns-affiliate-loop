@@ -65,7 +65,7 @@ For the returned table, verify row count, totals, and the date range side by sid
 - State processing and exclusion conditions explicitly, in a reproducible form
 - Verify row counts and totals against the source data before making it official
 
-For expense-related cleanup, see also the AI expense and bookkeeping checklist, and for automating work, the [AI coding assistant checklist](/sns-affiliate-loop/en/2026/12/13/ai-coding-assistant-checklist/).
+For expense-related cleanup, see also the [AI expense and bookkeeping checklist](/sns-affiliate-loop/en/2026/12/13/ai-expense-bookkeeping-checklist/), and for automating work, the [AI coding assistant checklist](/sns-affiliate-loop/en/2026/12/13/ai-coding-assistant-checklist/).
 
 Also worth reading: [Checks for fixing AI transcripts](/sns-affiliate-loop/en/2026/12/15/ai-transcript-proofread-check/)
 

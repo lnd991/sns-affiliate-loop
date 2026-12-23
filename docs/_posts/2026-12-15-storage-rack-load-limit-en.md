@@ -43,7 +43,7 @@ Even within the same maker, the numbers differ by model number. The S type of th
 
 Before comparing with the load rating, add up the weight of what you want to place. Monitors, printers, NAS, external HDDs, UPS units, books, documents and the like are light one by one but add up to a lot. Add the masses given in the manuals or specifications and note them down, and it is easier to judge later when you add more.
 
-If the total is close to the limit, either reduce what you put on it or change the arrangement to leave some margin. For how to think about it when putting equipment on a desk top, the desk-top load capacity checklist is also helpful.
+If the total is close to the limit, either reduce what you put on it or change the arrangement to leave some margin. For how to think about it when putting equipment on a desk top, [the desk-top load capacity checklist](/sns-affiliate-loop/en/2026/12/12/desk-load-capacity-checklist/) is also helpful.
 
 ## Check the load balance and the installation site
 

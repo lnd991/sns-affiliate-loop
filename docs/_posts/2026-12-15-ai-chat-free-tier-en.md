@@ -55,11 +55,11 @@ If you still cannot wait, use another service with a free tier alongside it. Doi
 
 ## Data handling to check even on a free tier
 
-Even on a free tier, how your input is handled is not the same as on a paid plan. The pricing pages of ChatGPT and Claude state that you can opt out of using your content for model training. Default settings and retention periods differ by service, though, so check the settings screen and terms before use. Customer lists, national ID numbers, health information and the like should be removed or replaced before sending. The Personal Information Protection Commission has also issued advisories on using generative AI services. A checklist of items to confirm is gathered in the AI chat safety checklist.
+Even on a free tier, how your input is handled is not the same as on a paid plan. The pricing pages of ChatGPT and Claude state that you can opt out of using your content for model training. Default settings and retention periods differ by service, though, so check the settings screen and terms before use. Customer lists, national ID numbers, health information and the like should be removed or replaced before sending. The Personal Information Protection Commission has also issued advisories on using generative AI services. A checklist of items to confirm is gathered in the [AI chat safety checklist](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/).
 
 ## Deciding whether to upgrade to a paid plan
 
-Whether to upgrade depends on how often a limit stops your work and whether you need features unavailable on the free tier. If the wait happens a few times a month, rethinking how you split requests is often enough. If it stops you almost every day, weigh the price against the time it saves. For how to review things when a price changes, see the guide to reviewing AI tool pricing changes.
+Whether to upgrade depends on how often a limit stops your work and whether you need features unavailable on the free tier. If the wait happens a few times a month, rethinking how you split requests is often enough. If it stops you almost every day, weigh the price against the time it saves. For how to review things when a price changes, see the [guide to reviewing AI tool pricing changes](/sns-affiliate-loop/en/2026/12/15/iteration-182-ai-price-review/).
 
 ## Summary
 
@@ -68,7 +68,7 @@ Whether to upgrade depends on how often a limit stops your work and whether you 
 - Long conversations and large attachments cost more, so counter that with new conversations, shorter requests, and using services side by side
 - Even on a free tier, check the training-use settings and the information you input
 
-Also worth reading: Understanding AI coding free tiers — what you can do and what is missing, [Understanding AI image free tiers — reading features, usage and conditions in three layers](/sns-affiliate-loop/en/2026/12/15/ai-image-free-tier/), [Understanding AI minutes free tiers — separating minutes, usage and conditions](/sns-affiliate-loop/en/2026/12/15/ai-minutes-free-tier/)
+Also worth reading: [Understanding AI coding free tiers — what you can do and what is missing](/sns-affiliate-loop/en/2026/12/15/ai-coding-free-tier/), [Understanding AI image free tiers — reading features, usage and conditions in three layers](/sns-affiliate-loop/en/2026/12/15/ai-image-free-tier/), [Understanding AI minutes free tiers — separating minutes, usage and conditions](/sns-affiliate-loop/en/2026/12/15/ai-minutes-free-tier/)
 
 ## References
 

@@ -67,7 +67,7 @@ Whether the same device is recognized on another PC separates the PC side from t
 
 For PC care, see also [Maintaining your work-from-home PC](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/); for judging a used PC, [Used PCs and Windows 11](/sns-affiliate-loop/en/2026/12/09/iteration-066-used-pc-windows11/).
 
-Also worth reading: Checking when a device drops through a USB hub: isolating by removing the hub and connecting directly, [Checking when your phone charges slowly: separating cable, charger and temperature in order](/sns-affiliate-loop/en/2026/12/15/smartphone-charging-slow/)
+Also worth reading: [Checking when a device drops through a USB hub: isolating by removing the hub and connecting directly](/sns-affiliate-loop/en/2026/12/15/usb-hub-device-drop/), [Checking when your phone charges slowly: separating cable, charger and temperature in order](/sns-affiliate-loop/en/2026/12/15/smartphone-charging-slow/)
 
 ## References
 

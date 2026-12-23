@@ -71,7 +71,7 @@ If it still does not work, try another USB port or another PC, and check that th
 
 For PC care, see also [Maintaining your work-from-home PC](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/); for choosing peripherals, [Choosing peripherals for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/).
 
-Also worth reading: Checking when a scan is too dark to read: fixing from the settings and how the document is placed, When printer printing is slow: checking the queue, connection and settings in order, [When the monitor screen stays dark and will not come back: checking the brightness settings and connection in order](/sns-affiliate-loop/en/2026/12/15/monitor-too-dark/)
+Also worth reading: [Checking when a scan is too dark to read: fixing from the settings and how the document is placed](/sns-affiliate-loop/en/2026/12/15/scanner-contrast-dark/), [When printer printing is slow: checking the queue, connection and settings in order](/sns-affiliate-loop/en/2026/12/15/printer-printing-slow/), [When the monitor screen stays dark and will not come back: checking the brightness settings and connection in order](/sns-affiliate-loop/en/2026/12/15/monitor-too-dark/)
 
 ## References
 

@@ -43,7 +43,7 @@ Read not just the total but the breakdown by tax rate, discounts and the consump
 
 Next, look at the name of the business that issued the receipt and its registration number. A qualified invoice needs the issuer's name and registration number (No. 6625). The registration number is a "T" followed by 13 digits; for a corporation it is "T + corporate number" (No. 6498).
 
-If a handwritten receipt has no number, the issuer may not be a qualified invoice issuer. A typo in the number is hard to spot by eye, so verify it on the National Tax Agency's published list. The procedure for invoices is summarized in the invoice document check.
+If a handwritten receipt has no number, the issuer may not be a qualified invoice issuer. A typo in the number is hard to spot by eye, so verify it on the National Tax Agency's published list. The procedure for invoices is summarized in [the invoice document check](/sns-affiliate-loop/en/2026/12/15/invoice-document-check/).
 
 ## Look at the description and the tax rate breakdown
 

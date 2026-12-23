@@ -59,7 +59,7 @@ Before pasting customer information, quote amounts, or internal circumstances in
 - Match recipients, dates, amounts and attachments against the original information before sending
 - Check the rules before pasting confidential information, and write the closing line yourself
 
-For how to compose text, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for polishing before sending, the AI writing revision check.
+For how to compose text, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for polishing before sending, the [AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 Also worth reading: [Checks when drafting schedule coordination with AI — conditions and pre-send checks](/sns-affiliate-loop/en/2026/12/15/ai-schedule-coordination/)
 

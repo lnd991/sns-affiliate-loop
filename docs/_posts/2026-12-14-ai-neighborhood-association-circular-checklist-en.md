@@ -51,7 +51,7 @@ Circular boards are the mechanism for passing neighborhood notices around, but l
 - The order of distribution
 - Who holds it
 - Collect it when distribution is done
-- For details, see the checklist for deciding how to manage family passwords with AI
+- For details, see the [checklist for deciding how to manage family passwords with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-password-management-checklist/)
 
 ## 5. Write short wording
 
@@ -69,7 +69,7 @@ Circular boards are the mechanism for passing neighborhood notices around, but l
 - The event date
 - What to do if the deadline passes
 - Put it in your calendar
-- For details, see the checklist for gathering family schedules into one calendar with AI
+- For details, see the [checklist for gathering family schedules into one calendar with AI](/sns-affiliate-loop/en/2026/12/13/ai-family-calendar-sharing-checklist/)
 
 ## 7. Combine paper and digital
 
@@ -105,7 +105,7 @@ Circular boards are the mechanism for passing neighborhood notices around, but l
 - Don't include individual consultation content
 - Generalize, like "neighborhood association, circular board, meeting notice"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review for next time
 

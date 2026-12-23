@@ -62,7 +62,7 @@ Prepare an independent means. Search primary sources, calculate in a spreadsheet
 
 ## Recalculate numbers from the source data
 
-Tables and totals are a typical case where the tidy appearance makes errors hard to notice. Check totals, counts, averages, units, and the period covered against the source data in a spreadsheet. Have the AI output the formula and the rows it's based on, and enter the same formula yourself to see if they match. Trying how the result changes when you change one condition also makes missing rows easier to spot. The procedure is summarized in having AI check the numbers in a table.
+Tables and totals are a typical case where the tidy appearance makes errors hard to notice. Check totals, counts, averages, units, and the period covered against the source data in a spreadsheet. Have the AI output the formula and the rows it's based on, and enter the same formula yourself to see if they match. Trying how the result changes when you change one condition also makes missing rows easier to spot. The procedure is summarized in [having AI check the numbers in a table](/sns-affiliate-loop/en/2026/12/15/iteration-184-ai-check-table-numbers/).
 
 ## Open quotes and sources in the original
 

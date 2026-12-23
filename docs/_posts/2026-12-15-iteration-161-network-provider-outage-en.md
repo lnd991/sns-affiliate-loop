@@ -50,7 +50,7 @@ If the same site opens when you tether your phone to the mobile network, the pro
 
 - The lamp states on the router and ONU (optical network unit)
 - Whether the LAN cable has come out; reseat it
-- Unplug the router, wait several tens of seconds, restart
+- Unplug the router, wait a few dozen seconds, restart
 - Try another device or a wired connection
 
 If only Wi-Fi cuts out now and then, suspect radio conditions or device settings too. Details are organized in [Narrowing down Wi-Fi that drops now and then](/sns-affiliate-loop/en/2026/12/15/iteration-147-device-wifi-drops/). The difference between 2.4 GHz and 5 GHz is summarized in the [checklist for using 2.4 GHz and 5 GHz properly](/sns-affiliate-loop/en/2026/12/13/wifi-24ghz-5ghz-checklist/).

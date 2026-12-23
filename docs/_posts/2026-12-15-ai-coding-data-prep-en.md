@@ -43,7 +43,7 @@ In AI coding, the state of the data you hand over changes the result more than h
 
 ## Decide the goal and "what done looks like" in one sentence
 
-Narrow what you want fixed to one thing. Instead of a vague "fix the login bug," write the target, symptom and definition of done, like "login fails after the session expires. Check token refresh in src/auth/, write one failing test, then fix it." Claude Code's official guide also recommends stating the file name, the symptom, and the condition for judging it "fixed" up front. Deciding the output shape (diff only, tests included) also makes checking easier. For handing over assumptions, the guide on asking AI to share context is also useful.
+Narrow what you want fixed to one thing. Instead of a vague "fix the login bug," write the target, symptom and definition of done, like "login fails after the session expires. Check token refresh in src/auth/, write one failing test, then fix it." Claude Code's official guide also recommends stating the file name, the symptom, and the condition for judging it "fixed" up front. Deciding the output shape (diff only, tests included) also makes checking easier. For handing over assumptions, the [guide on asking AI to share context](/sns-affiliate-loop/en/2026/12/15/iteration-183-ai-share-context/) is also useful.
 
 ## Hand over only the relevant files
 

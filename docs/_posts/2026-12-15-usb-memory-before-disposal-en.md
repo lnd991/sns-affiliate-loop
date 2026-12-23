@@ -82,7 +82,7 @@ If it is so broken that it can't be read or written, consider physical destructi
 - Quick format doesn't overwrite the contents. Erase with /P or physical destruction
 - If it can't be erased, or for company devices, follow collection or company procedure
 
-Also worth reading: organizing data before letting go of an external SSD in the order move, verify, erase, and organizing data before letting go of a laptop in the order back up, sign out, erase
+Also worth reading: [organizing data before letting go of an external SSD in the order move, verify, erase](/sns-affiliate-loop/en/2026/12/15/external-ssd-before-disposal/), and [organizing data before letting go of a laptop in the order back up, sign out, erase](/sns-affiliate-loop/en/2026/12/15/laptop-before-disposal/)
 
 ## References
 

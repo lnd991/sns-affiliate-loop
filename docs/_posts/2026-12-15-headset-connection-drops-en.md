@@ -82,7 +82,7 @@ If it drops on any PC, suspect the headset itself and contact the maker. If othe
 - Check in the order of power saving, drivers, interference, and app settings
 - Isolate with another headset, another PC, and with or without a hub
 
-Also worth reading: isolating why the microphone connection drops, isolating why the mouse connection drops (narrowing the cause from how it drops and the connection type), and isolating why the keyboard connection drops (checking wired, wireless, and power saving in order).
+Also worth reading: [isolating why the microphone connection drops](/sns-affiliate-loop/en/2026/12/15/microphone-connection-drops/), [isolating why the mouse connection drops](/sns-affiliate-loop/en/2026/12/15/mouse-connection-drops/) (narrowing the cause from how it drops and the connection type), and [isolating why the keyboard connection drops](/sns-affiliate-loop/en/2026/12/15/keyboard-connection-drops/) (checking wired, wireless, and power saving in order).
 
 ## References
 

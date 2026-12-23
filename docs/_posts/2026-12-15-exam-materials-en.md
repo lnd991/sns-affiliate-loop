@@ -13,7 +13,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
 affiliate_advertiser: "いつでも書店"
 ---
 
-When choosing materials, the exam organizer's published scope and past questions are more reliable than a cover saying "pass with this one book." Materials have different roles, and you don't need all of them. Here is the order for buying only what you need, using official information as the standard. How to narrow down the certification itself is summarized in Choosing a certification for relearning.
+When choosing materials, the exam organizer's published scope and past questions are more reliable than a cover saying "pass with this one book." Materials have different roles, and you don't need all of them. Here is the order for buying only what you need, using official information as the standard. How to narrow down the certification itself is summarized in [Choosing a certification for relearning](/sns-affiliate-loop/en/2026/12/15/iteration-165-learn-certificate-choice/).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Choosing materials proceeds in the order: official scope, past questions, organizing roles, one book at a time">
@@ -39,7 +39,7 @@ First, check the exam scope and format on the organizer's official page. For IT 
 
 ## Count materials by role
 
-Even under "materials," the roles differ. Reading textbooks fill in prerequisite knowledge, while question collections get you used to the question format. Vocabulary apps and official learning paths suit repetition in spare moments. Courses or schools are for when you need questions answered or feedback. Some certifications, like Microsoft Learn, provide official training and practice assessments, so check free official materials before buying paid ones. For telling free materials apart, Checking when looking for free learning materials is useful.
+Even under "materials," the roles differ. Reading textbooks fill in prerequisite knowledge, while question collections get you used to the question format. Vocabulary apps and official learning paths suit repetition in spare moments. Courses or schools are for when you need questions answered or feedback. For some certifications, Microsoft Learn provides official training and practice assessments, so check free official materials before buying paid ones. For telling free materials apart, [Checking when looking for free learning materials](/sns-affiliate-loop/en/2026/12/15/iteration-166-learn-free-materials/) is useful.
 
 | Type | Main role | Points to check before choosing |
 | --- | --- | --- |

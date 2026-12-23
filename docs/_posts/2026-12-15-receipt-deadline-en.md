@@ -67,7 +67,7 @@ The statutory deadline for an income tax return is in principle March 15 of the 
 
 If you close the year at the end of December, gather receipts in January, finish recording and matching in early February, and file by March 15. If you pay salaries or fees, the main statutory reports are in principle due by January 31 of the following year (No. 7400). Other returns such as consumption tax have different deadlines per tax type; check official information.
 
-A refund claim can be filed for five years from January 1 of the following year, regardless of the filing season (No. 2030). Put deadlines on your calendar and in reminders; for how to build the list, managing invoice deadlines is also a useful reference.
+A refund claim can be filed for five years from January 1 of the following year, regardless of the filing season (No. 2030). Put deadlines on your calendar and in reminders; for how to build the list, [managing invoice deadlines](/sns-affiliate-loop/en/2026/12/15/invoice-deadline/) is also a useful reference.
 
 ## Write retention deadlines and planned disposal in the ledger
 
@@ -88,7 +88,7 @@ If you find an error after filing, overpayment is claimed by a request for corre
 - The income tax return is in principle due March 15 of the following year; make the bookkeeping cut-off one month earlier
 - As a guide, keep books 7 years and receipts 5 years. It varies by category, so check official information
 
-Also worth reading: [Managing contract deadlines — listing renewal, notice, payment and retention dates](/sns-affiliate-loop/en/2026/12/15/contract-deadline/), Managing estimate deadlines — tracking validity, response and payment dates in one list
+Also worth reading: [Managing contract deadlines — listing renewal, notice, payment and retention dates](/sns-affiliate-loop/en/2026/12/15/contract-deadline/), [Managing estimate deadlines](/sns-affiliate-loop/en/2026/12/15/estimate-deadline/) — tracking validity, response and payment dates in one list
 
 ## References
 

@@ -43,11 +43,13 @@ Move the height and angle once from one end of the range to the other. Look for 
 
 ## Start cleaning with a dry wipe
 
-The palm rest and the edges of the tray collect fingerprints and dust. Wipe first with a soft dry cloth, and only for dirt that does not come off, wipe with a cloth wrung out tightly in water. For products with manufacturer cleaning guidance, follow it; do not spray detergent directly or soak in water. Kensington lists products that can be wiped in line with the MIL-STD-810H liquid contamination test, but that applies only to the tested products, not to every tray. The underside of the tray and the rail grooves are easy to miss. Shine a light to check that dust has not built up. Tips for cleaning the keyboard itself are gathered in cleaning the keyboard without breaking it.
+The palm rest and the edges of the tray collect fingerprints and dust. Wipe first with a soft dry cloth, and only for dirt that does not come off, wipe with a cloth wrung out tightly in water. For products with manufacturer cleaning guidance, follow it; do not spray detergent directly or soak in water. Kensington lists products that can be wiped in line with the MIL-STD-810H liquid contamination test, but that applies only to the tested products, not to every tray. The underside of the tray and the rail grooves are easy to miss. Shine a light to check that dust has not built up. Tips for cleaning the keyboard itself are gathered in [cleaning the keyboard without breaking it](/sns-affiliate-loop/en/2026/12/15/keyboard-cleaning/).
 
 ## Revisit what you put on it and the cables
 
 You put a keyboard and mouse, and sometimes documents, on the tray, but try not to increase what stays there. More weight strains the drawer rails and the angle-adjustment springs. Route cables at a length and path where they are not pulled when the tray moves, and use a cable stopper. Also be aware that a thicker mouse pad or wrist rest narrows the gap with the desktop and makes it easier to pinch your fingers. If you are still unsure how to choose a tray, [Pre-installation check for a keyboard tray](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/) lays out the items to check for mounting location and height.
+
+## Inspection items and review timing
 
 | Where to inspect | What to look at | Tip for lasting longer |
 | --- | --- | --- |

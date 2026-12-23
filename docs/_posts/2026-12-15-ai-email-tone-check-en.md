@@ -56,7 +56,7 @@ Finally, check whether the text contains commitments like "we will handle it" or
 - Check names, dates, numbers, and quotes against the original materials
 - Confirm what you are committing to, and write "pending" for anything you can't decide
 
-For revising drafts, see also the AI writing revision checklist, for checking sources, [How to make source-checking AI answers a habit](/sns-affiliate-loop/en/2026/12/15/ai-source-verification-habit/), and for checking your signature, the email signature setup guide.
+For revising drafts, see also the [AI writing revision checklist](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/), for checking sources, [How to make source-checking AI answers a habit](/sns-affiliate-loop/en/2026/12/15/ai-source-verification-habit/), and for checking your signature, the [email signature setup guide](/sns-affiliate-loop/en/2026/12/15/email-signature-setup/).
 
 ## References
 

@@ -72,7 +72,7 @@ Compare whether the drop times coincide with times you use a microwave or induct
 
 The Ministry of Internal Affairs and Communications' guideline for home Wi-Fi lists five points: choosing WPA2 or WPA3, a hard-to-guess password, a router within its support period, firmware updates, and periodic review of settings. When drops continue, checking these five first puts your troubleshooting on solid ground.
 
-Information for each model number can be found at the maker's customer support.
+Information for each model number can be found at the maker's [customer support](https://www.buffalo.jp/support/).
 
 ## Check the device side
 
@@ -80,12 +80,12 @@ Information for each model number can be found at the maker's customer support.
 - Update the OS and Wi-Fi driver
 - Check whether a power-saving setting is turning off Wi-Fi
 
-If it started dropping right after you changed a setting, revert to the previous state and compare. Record the date and items you changed so you know whether you changed the router side or the device side. For details on encryption and passwords, see the article on setting up home Wi-Fi security.
+If it started dropping right after you changed a setting, revert to the previous state and compare. Record the date and items you changed so you know whether you changed the router side or the device side. For details on encryption and passwords, see the article on [setting up home Wi-Fi security](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/).
 
 ## When it still doesn't get fixed
 
 1. Switch to wired or mobile connection so work doesn't stop
-2. Check the line provider's outage information (the four points to check before applying for a fiber line)
+2. Check the line provider's outage information ([the four points to check before applying for a fiber line](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/))
 3. Contact support with your symptom records
 
 If it's stable over wired, the problem is narrowed to the wireless section; if it also drops over wired, that's material for consulting the line provider. Organizing the times and device scope of symptoms makes the inquiry go faster.

@@ -67,7 +67,7 @@ After repotting, water the plant. Hyponex Plantia explains that "plenty" means e
 
 For seasonal care, see also [Houseplant care in winter](/sns-affiliate-loop/en/2026/12/15/plant-winter/) and [Houseplant care in summer](/sns-affiliate-loop/en/2026/12/15/plant-summer/).
 
-Also worth reading: Cleaning dust from a desk fan — unplug it first, then check the blades and guard
+Also worth reading: [Cleaning dust from a desk fan](/sns-affiliate-loop/en/2026/12/15/desk-fan-dust-cleaning/) — unplug it first, then check the blades and guard
 
 ## References
 

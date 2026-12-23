@@ -59,7 +59,7 @@ A printer's Wi-Fi can drop after it has connected once, when you change the rout
 
 Check in the order printer SSID → router → PC registration → driver. Make a habit of fixing the IP address and reconfiguring the printer when the password changes.
 
-Also worth reading: When a printer's Wi-Fi connection drops — start by checking the same network and reconnecting
+Also worth reading: [When a printer's Wi-Fi connection drops — start by checking the same network and reconnecting](/sns-affiliate-loop/en/2026/12/15/printer-wifi-disconnect-check/)
 
 ## References
 

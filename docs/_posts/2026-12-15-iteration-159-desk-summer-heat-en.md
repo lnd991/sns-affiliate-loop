@@ -66,7 +66,7 @@ If it's hot even without heavy processing, or the fan runs for a long time, Appl
 - Place the PC somewhere flat and well ventilated, don't block exhaust or the bottom
 - Split heavy processing on hot days, and consult the maker if abnormal heat continues
 
-Also worth reading: [Cable routing so you don't hook a cable and drop things — slack first, then fixing](/sns-affiliate-loop/en/2026/12/15/cable-fall-prevention/), measures for sleepiness from poor ventilation — starting by exchanging the air
+Also worth reading: [Cable routing so you don't hook a cable and drop things — slack first, then fixing](/sns-affiliate-loop/en/2026/12/15/cable-fall-prevention/), [Measures for sleepiness from poor ventilation — starting by exchanging the air](/sns-affiliate-loop/en/2026/12/15/ventilation-drowsiness/)
 
 ## References
 

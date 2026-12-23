@@ -57,7 +57,7 @@ Photographing each screen with a smartphone saves you from hunting for item name
 
 Before resetting, confirm whether the symptom comes from settings. If nothing is displayed, check the signal cable connection and "Input select." BenQ's support FAQ also gives the same steps (supported products are listed on the page). If the input has simply switched to another port, a reset is unnecessary.
 
-If it is dark or the colors look wrong, swap the cable or see whether the symptom changes on another input port. A residual image like burn-in is not always just a settings problem either. BenQ's FAQ explains that LCD image retention is generally not permanent, and some models have a residual image cleaner. Screen details are covered in [Checking when the monitor stays dark](/sns-affiliate-loop/en/2026/12/15/monitor-too-dark/), and if the connection is suspect, see the article on checking when the monitor is not detected.
+If it is dark or the colors look wrong, swap the cable or see whether the symptom changes on another input port. A residual image like burn-in is not always just a settings problem either. BenQ's FAQ explains that LCD image retention is generally not permanent, and some models have a residual image cleaner. Screen details are covered in [Checking when the monitor stays dark](/sns-affiliate-loop/en/2026/12/15/monitor-too-dark/), and if the connection is suspect, see [the article on checking when the monitor is not detected](/sns-affiliate-loop/en/2026/12/15/monitor-not-detected/).
 
 ## Think of OS settings and monitor settings separately
 
@@ -65,7 +65,7 @@ The monitor's OSD and the display settings of an OS like Windows work separately
 
 ## How to restore after resetting
 
-Even if the screen goes black right after a reset, it is not necessarily broken. The input may have returned to another port, so select the port the cable is plugged into. Once the screen appears, restore the picture quality and input settings you recorded. For adjusting color and brightness, the steps in checking before calibrating your monitor are also a useful reference.
+Even if the screen goes black right after a reset, it is not necessarily broken. The input may have returned to another port, so select the port the cable is plugged into. Once the screen appears, restore the picture quality and input settings you recorded. For adjusting color and brightness, the steps in [checking before calibrating your monitor](/sns-affiliate-loop/en/2026/12/12/monitor-calibration-checklist/) are also a useful reference.
 
 If the symptom does not change after a reset, or the same symptom appears on another PC, it may be a fault in the unit rather than a settings problem. Check the manufacturer's guidance on the warranty period and repair desk, and consult them instead of forcing a self-fix.
 
@@ -75,7 +75,7 @@ If the symptom does not change after a reset, or the same symptom appears on ano
 - For symptoms like no display, a dark screen or residual images, isolate other causes such as input, cable or OS settings first
 - After resetting, restore the input port and picture settings; if nothing changes, check the manufacturer's repair guidance
 
-See also: What to check before resetting your keyboard settings, [What to check before resetting your microphone settings](/sns-affiliate-loop/en/2026/12/15/microphone-before-reset/), and What to check before resetting your mouse settings.
+See also: [What to check before resetting your keyboard settings](/sns-affiliate-loop/en/2026/12/15/keyboard-before-reset/), [What to check before resetting your microphone settings](/sns-affiliate-loop/en/2026/12/15/microphone-before-reset/), and [What to check before resetting your mouse settings](/sns-affiliate-loop/en/2026/12/15/mouse-before-reset/).
 
 ## References
 

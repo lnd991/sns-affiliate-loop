@@ -59,7 +59,7 @@ Confidential information such as customer names, unit prices, and unreleased sal
 - Note how missing values and rounding are handled on the table
 - Check the rules before pasting confidential data, and keep sources on the table
 
-For how to polish text, see also the AI writing revision check, and for handling numbers, the check when organizing expenses with AI.
+For how to polish text, see also the [AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/), and for handling numbers, the [check when organizing expenses with AI](/sns-affiliate-loop/en/2026/12/13/ai-expense-bookkeeping-checklist/).
 
 Also worth reading: [Checks when creating a manual with AI — steps and owners](/sns-affiliate-loop/en/2026/12/15/ai-manual-creation-check/), [Checks before asking AI to turn a table into a chart](/sns-affiliate-loop/en/2026/12/15/ai-chart-creation-check/), [Checks to align conditions before asking AI to research something](/sns-affiliate-loop/en/2026/12/15/ai-research-brief-check/), [Checks when verifying the answers to practice questions made by AI — comparing scope, conditions and sources in order](/sns-affiliate-loop/en/2026/12/15/ai-practice-question-check/)
 

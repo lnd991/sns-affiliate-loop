@@ -36,7 +36,7 @@ When AI tools are used for work, it is convenient, but "who entered what" and "w
 - Unpublished contracts, financial information, health information
 - Full text of third parties' copyrighted works
 - If in doubt, do not enter it; check with your supervisor or administrator
-- For detailed judgment, see also the checklist for using AI chat safely
+- For detailed judgment, see also the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 4. Decide the training-use and retention settings
 
@@ -59,7 +59,7 @@ When AI tools are used for work, it is convenient, but "who entered what" and "w
 - Whether the tool's terms allow commercial use
 - Who owns the rights to the output
 - Check that it does not resemble existing works
-- For details, see the copyright checklist for AI-assisted work
+- For details, see the [copyright checklist for AI-assisted work](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ## 7. Decide the rules for records
 

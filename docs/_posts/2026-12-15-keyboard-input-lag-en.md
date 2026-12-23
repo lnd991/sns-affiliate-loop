@@ -65,9 +65,9 @@ In Device Manager, check whether the keyboard has a warning mark. A wireless key
 - Compare whether the symptom reproduces on another port or another PC
 - If it isn't fixed, check drivers and re-pair Bluetooth, and finally contact the maker
 
-Also useful: choosing peripherals for remote work, and maintenance of your remote-work PC.
+Also useful: [choosing peripherals for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/), and [maintenance of your remote-work PC](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
-Also worth reading: Troubleshooting a monitor that keeps disconnecting — check order when it flickers off or repeats
+Also worth reading: [Troubleshooting a monitor that keeps disconnecting — check order when it flickers off or repeats](/sns-affiliate-loop/en/2026/12/15/monitor-connection-drops/)
 
 ## References
 

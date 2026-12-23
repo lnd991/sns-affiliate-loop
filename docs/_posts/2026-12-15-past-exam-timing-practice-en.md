@@ -67,7 +67,7 @@ After scoring, reflect on your time-allocation habits. Note which questions took
 - Keep 5–10 minutes of review at the end and check for mis-marked answers
 - Afterward, reflect on allocation habits and move mistakes to your notebook
 
-For planning a retake, see also Checking your retake plan for a certification exam, and for recording study time, [What to check when recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/).
+For planning a retake, see also [Checking your retake plan for a certification exam](/sns-affiliate-loop/en/2026/12/15/learn-certificate-retake-plan/), and for recording study time, [What to check when recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/).
 
 ## References
 

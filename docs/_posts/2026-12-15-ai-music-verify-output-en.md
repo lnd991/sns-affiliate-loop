@@ -75,7 +75,7 @@ Finally, confirm and record how you may handle the song. Google's SynthID is des
 
 Check the terms for the conditions of use, whether commercial use is allowed, and how output is handled. The U.S. Copyright Office's AI report addresses copyrightability of AI-generated works in Part 2, so record separately the creativity you added in lyrics, editing, and performance.
 
-Keep the prompt, model name and version, date, seed, length, source file, edits made, and license checked. Putting the use and date in the file name makes it easier to find. For images, verifying AI image generation output is also useful, and for text, [Verifying AI chat output](/sns-affiliate-loop/en/2026/12/15/ai-chat-verify-output/).
+Keep the prompt, model name and version, date, seed, length, source file, edits made, and license checked. Putting the use and date in the file name makes it easier to find. For images, [verifying AI image generation output](/sns-affiliate-loop/en/2026/12/15/ai-image-verify-output/) is also useful, and for text, [Verifying AI chat output](/sns-affiliate-loop/en/2026/12/15/ai-chat-verify-output/).
 
 ## Summary
 

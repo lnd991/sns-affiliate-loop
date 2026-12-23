@@ -60,7 +60,7 @@ Starting a business is a time when money goes out all at once. If you don't prep
 - Running out of money before payments arrive because there is no reserve.
 - Counting on a subsidy without calculating your own share.
 
-As related articles, the checklist for recording side-job expenses separately and [Registering IME dictionary entries for quick canned text input — reading, organizing, and backing up](/sns-affiliate-loop/en/2026/12/12/ime-dictionary-snippets/) are also worth a look.
+As related articles, the [checklist for recording side-job expenses separately](/sns-affiliate-loop/en/2026/12/13/side-job-expense-record-checklist/) and [Registering IME dictionary entries for quick canned text input — reading, organizing, and backing up](/sns-affiliate-loop/en/2026/12/12/ime-dictionary-snippets/) are also worth a look.
 
 ## Summary
 

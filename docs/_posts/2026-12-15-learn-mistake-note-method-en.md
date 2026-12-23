@@ -63,7 +63,7 @@ Review not only right after solving, but days later by solving similar problems.
 - Write the fix as an action usable on the next question, in 2–3 lines
 - Confirm with similar problems a few days later, and if it repeats, make the fix more granular
 
-For recording study time, see [recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/); for how to ask when you don't understand, see asking questions; for planning a retake, see [preparing to retake a certification exam](/sns-affiliate-loop/en/2026/12/15/learn-certificate-retake-plan/).
+For recording study time, see [recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/); for how to ask when you don't understand, see [asking questions](/sns-affiliate-loop/en/2026/12/15/learn-question-asking-method/); for planning a retake, see [preparing to retake a certification exam](/sns-affiliate-loop/en/2026/12/15/learn-certificate-retake-plan/).
 
 ## References
 

@@ -53,7 +53,7 @@ Consumption tax is, in principle, due within two months of the end of the taxabl
 
 ## Note weekends/holidays and transfer payment separately
 
-When a due date falls on a Saturday, Sunday, or a national holiday or substitute holiday, the next day becomes the due date. When registering on a calendar, write it with the assumption that it shifts, like "the next business day after month end," rather than a fixed date. Also, if you use transfer payment, the filing deadline and the account debit date are different. Register the debit date as an independent event, and check it together with the fact that late payment tax can apply if the balance is insufficient and the debit fails. For how to set deadlines themselves, the procedure in confirming to avoid missed work deadlines can be used.
+When a due date falls on a Saturday, Sunday, or a national holiday or substitute holiday, the next day becomes the due date. When registering on a calendar, write it with the assumption that it shifts, like "the next business day after month end," rather than a fixed date. Also, if you use transfer payment, the filing deadline and the account debit date are different. Register the debit date as an independent event, and check it together with the fact that late payment tax can apply if the balance is insufficient and the debit fails. For how to set deadlines themselves, the procedure in [confirming to avoid missed work deadlines](/sns-affiliate-loop/en/2026/12/15/deadline-miss-prevention/) can be used.
 
 ## Review in the month a notice arrives
 

@@ -35,11 +35,11 @@ Online courses are convenient: you can start the same day you sign up. On the ot
 
 ## Decide your purpose and goal in one sentence
 
-Write the state you'll be in when you finish as one sentence, like "I can export a 15-minute video with subtitles" rather than "learn video editing." A concrete goal also narrows down the form of materials you need (video only, or exercise files and feedback). Read the target audience and prerequisite knowledge stated in the course description too, and if there's something you're missing, fill it in first or start with an introductory course. For how to tell materials apart, see the guide to choosing e-learning materials.
+Write the state you'll be in when you finish as one sentence, like "I can export a 15-minute video with subtitles" rather than "learn video editing." A concrete goal also narrows down the form of materials you need (video only, or exercise files and feedback). Read the target audience and prerequisite knowledge stated in the course description too, and if there's something you're missing, fill it in first or start with an introductory course. For how to tell materials apart, see [the guide to choosing e-learning materials](/sns-affiliate-loop/en/2026/12/15/elearning-materials/).
 
 ## Work backward from time and deadlines
 
-Estimate by adding time beyond watching to the course's total hours: exercises, review, writing questions. Decide how much time you can use per week first, and for courses with a deadline, work backward from the end date to get the amount per week. If there is no deadline, set your own weekly boundaries and submission cutoffs. Building a system to keep going is covered in Tips for keeping up an online course.
+Estimate by adding time beyond watching to the course's total hours: exercises, review, writing questions. Decide how much time you can use per week first, and for courses with a deadline, work backward from the end date to get the amount per week. If there is no deadline, set your own weekly boundaries and submission cutoffs. Building a system to keep going is covered in [Tips for keeping up an online course](/sns-affiliate-loop/en/2026/12/15/online-course-keep-going/).
 
 ## Try your learning environment first
 
@@ -47,7 +47,7 @@ Using a trial lesson or sample video, check whether video and audio play smoothl
 
 ## Check the total cost and cancellation and refund terms
 
-Judge by the total cost, not the monthly payment. Also check whether it is a lump sum or installments, whether there is automatic renewal or recurring billing, and whether materials or certification exams cost extra. The official page's Specified Commercial Transactions Act disclosure shows the operator's name, address, and phone number, the price, payment timing and method, delivery timing, and matters concerning withdrawal from or termination of the application. Rules on returns and advertising for mail-order sales are summarized in the Consumer Affairs Agency's guide. If a course is designated by the Minister of Health, Labour and Welfare, it may be eligible for the education and training benefit, so check the eligibility requirements with Hello Work. For how to line up the terms before applying, see the check before course enrollment.
+Judge by the total cost, not the monthly payment. Also check whether it is a lump sum or installments, whether there is automatic renewal or recurring billing, and whether materials or certification exams cost extra. The official page's Specified Commercial Transactions Act disclosure shows the operator's name, address, and phone number, the price, payment timing and method, delivery timing, and matters concerning withdrawal from or termination of the application. Rules on returns and advertising for mail-order sales are summarized in the Consumer Affairs Agency's guide. If a course is designated by the Minister of Health, Labour and Welfare, it may be eligible for the education and training benefit, so check the eligibility requirements with Hello Work. For how to line up the terms before applying, see [the check before course enrollment](/sns-affiliate-loop/en/2026/12/15/learn-course-enrollment-check/).
 
 | Item to check | Where to look | What to decide |
 | --- | --- | --- |

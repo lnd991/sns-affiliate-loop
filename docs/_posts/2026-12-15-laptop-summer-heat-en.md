@@ -43,11 +43,11 @@ Soft, sinking surfaces like blankets, cushions, carpets or your lap block the bo
 
 ## Measure room temperature and sunlight, then adjust
 
-A laptop can only be cooled if the surrounding air is cooler than the machine. The Ministry of the Environment, for heat illness prevention, advises measuring the temperature even indoors, using air conditioning appropriately, and staying hydrated. Put a thermometer near the desk and record it once in the morning and once in the afternoon; you can then compare before and after your measures. Near a window, direct sunlight heats both desk and laptop, so block it with blinds or curtains and ventilate during the cooler morning and evening hours. For ideas around windows, see summer measures for a desk by the window; for heat guidelines, refer to the Ministry of the Environment's heat index (WBGT).
+A laptop can only be cooled if the surrounding air is cooler than the machine. The Ministry of the Environment, for heat illness prevention, advises measuring the temperature even indoors, using air conditioning appropriately, and staying hydrated. Put a thermometer near the desk and record it once in the morning and once in the afternoon; you can then compare before and after your measures. Near a window, direct sunlight heats both desk and laptop, so block it with blinds or curtains and ventilate during the cooler morning and evening hours. For ideas around windows, see [summer measures for a desk by the window](/sns-affiliate-loop/en/2026/12/15/window-desk-summer/); for heat guidelines, refer to the Ministry of the Environment's heat index (WBGT).
 
 ## Avoid overlapping charging and load
 
-Charging itself generates heat. Apple notes that charging in hot locations can seriously damage the battery, and that above the recommended temperature it may limit charging beyond 80%. According to the same guidance, MacBooks work best between 10°C and 35°C, and it's important not to expose them to environments above 35°C. Recommended ranges differ by model, so check the manual too. Avoid charging in direct sunlight or on a blanket, and keep space around the machine while charging. Video editing, games, many tabs and long meetings add heat, so avoid heavy work during the hottest hours, and close unused apps in Task Manager. For room temperature and PC heat in general, summer room temperature and PC heat measures is also a useful reference.
+Charging itself generates heat. Apple notes that charging in hot locations can seriously damage the battery, and that above the recommended temperature it may limit charging beyond 80%. According to the same guidance, MacBooks work best between 10°C and 35°C, and it's important not to expose them to environments above 35°C. Recommended ranges differ by model, so check the manual too. Avoid charging in direct sunlight or on a blanket, and keep space around the machine while charging. Video editing, games, many tabs and long meetings add heat, so avoid heavy work during the hottest hours, and close unused apps in Task Manager. For room temperature and PC heat in general, [summer room temperature and PC heat measures](/sns-affiliate-loop/en/2026/12/15/iteration-159-desk-summer-heat/) is also a useful reference.
 
 ## How to tell when it gets too hot
 
@@ -67,7 +67,7 @@ If the machine is merely warm and works fine, that's not unusual. If it's too ho
 - Avoid charging in hot places, and don't stack charging with heavy work
 - If there is swelling, an odd smell or smoke, stop using it and consult the maker
 
-Also worth reading: keeping a projector cool in summer — placement, airflow, room temperature and maintenance in order
+Also worth reading: [keeping a projector cool in summer — placement, airflow, room temperature and maintenance in order](/sns-affiliate-loop/en/2026/12/15/projector-summer-heat/)
 
 ## References
 

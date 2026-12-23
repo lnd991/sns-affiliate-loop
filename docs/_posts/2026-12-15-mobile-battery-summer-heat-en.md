@@ -45,7 +45,7 @@ The basic rule is not to leave it where heat collects, such as a car dashboard o
 
 Charge when you can check the product's condition, in a place that does not block heat release. METI advises watching it while charging during waking hours. Avoid a futon or bag, or a sunny windowsill, and remove the case if heat builds up. If you feel unusual heat while charging or using it, turn off the power immediately and stop charging.
 
-The device being charged also has temperature protection. Apple explains that when the device gets hot, charging may slow or stop and show "Charging on Hold." This is not a fault, and charging resumes when the temperature drops. For everyday charging decisions, the smartphone battery charging checklist is also a useful reference.
+The device being charged also has temperature protection. Apple explains that when the device gets hot, charging may slow or stop and show "Charging on Hold." This is not a fault, and charging resumes when the temperature drops. For everyday charging decisions, [the smartphone battery charging checklist](/sns-affiliate-loop/en/2026/12/12/smartphone-battery-charging-checklist/) is also a useful reference.
 
 ## In use: don't stack charging with heavy load
 
@@ -74,7 +74,7 @@ If it ever catches fire, NITE advises extinguishing it with plenty of water and 
 - Do not stack charging with heavy load; use it after the heat drops
 - If it swells, smells or deforms, do not press it; stop using it and seek advice
 
-See also: Measures when a smartphone gets hot in summer — adjusting placement, charging and load separately.
+See also: [Measures when a smartphone gets hot in summer](/sns-affiliate-loop/en/2026/12/15/smartphone-summer-heat/) — adjusting placement, charging and load separately.
 
 ## References
 

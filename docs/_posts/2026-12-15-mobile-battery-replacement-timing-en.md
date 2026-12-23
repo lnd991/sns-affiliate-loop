@@ -66,7 +66,7 @@ The power bank's remaining charge and the phone's own battery degradation are di
 - When replacing it, check the PSE mark and recall information
 - Check the phone's own battery through maximum capacity and performance in the settings screen
 
-See also: Judging when to replace a power strip — checking the signs of degradation from its condition and use, and Judging when to replace a tablet stand.
+See also: [Judging when to replace a power strip](/sns-affiliate-loop/en/2026/12/15/power-strip-replacement-timing/) — checking the signs of degradation from its condition and use, and [Judging when to replace a tablet stand](/sns-affiliate-loop/en/2026/12/15/tablet-stand-replacement-timing/).
 
 ## References
 

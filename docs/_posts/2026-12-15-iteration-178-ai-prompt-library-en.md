@@ -57,7 +57,7 @@ Saving only the prompt text leaves you unable to tell later "why it worked." Kee
 | Name and purpose | Meeting-minute summary for bullets | Easy to find, use is clear |
 | Model and tool used | Service name and the model name shown | Lets you judge the impact of updates |
 | Input examples | One that worked, one that failed | For reproduction and comparison |
-| Output format | Three headings, within 300 words | Shows the expected shape |
+| Output format | Three headings, within 300 characters | Shows the expected shape |
 | Created and updated dates | 2026-12-15 | Shows whether the instruction is old |
 
 OpenAI recommends pinning the model to a specific snapshot in production apps and preparing tests and evaluations that measure prompt behavior. Even for personal use, recording the tool and model name makes the cause easier to trace.

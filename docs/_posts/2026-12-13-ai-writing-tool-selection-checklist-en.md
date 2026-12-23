@@ -28,7 +28,7 @@ AI writing tools are better or worse suited to different uses: drafting, proofre
 - Whether there is a setting that keeps data out of training
 - How long input and output are retained
 - Whether the defaults differ between business and personal plans
-- If you handle confidential information, see also the checklist for using AI chat safely
+- If you handle confidential information, see also the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -38,7 +38,7 @@ AI writing tools are better or worse suited to different uses: drafting, proofre
 - Who owns the rights to what is generated
 - Whether credit attribution is required
 - Whether the terms differ between free and paid plans
-- Before publishing, check for similarity to existing works (the copyright checklist for AI-assisted work)
+- Before publishing, check for similarity to existing works ([the copyright checklist for AI-assisted work](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/))
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/), [Agency for Cultural Affairs "AI and copyright"](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html))
 

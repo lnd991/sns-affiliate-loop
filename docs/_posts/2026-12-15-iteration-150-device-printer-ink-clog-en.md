@@ -55,7 +55,7 @@ Next, run a nozzle check and print the test pattern. If there are no missing lin
 
 ## Decide how many times to run head cleaning
 
-Cleaning clears nozzle clogs, but each run uses ink. Repeating it carelessly adds cost, so the article on managing ink costs is also useful. After one run, check with the nozzle check, and follow the number of times the manual suggests. If a few runs don't fix it, turn off the printer, let it sit a while, then resume and check again.
+Cleaning clears nozzle clogs, but each run uses ink. Repeating it carelessly adds cost, so the article on [managing ink costs](/sns-affiliate-loop/en/2026/12/11/printer-ink-cost-management/) is also useful. After one run, check with the nozzle check, and follow the number of times the manual suggests. If a few runs don't fix it, turn off the printer, let it sit a while, then resume and check again.
 
 ## Review paper, settings and connection
 

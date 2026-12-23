@@ -75,7 +75,7 @@ If it won't connect after lightning or a power outage, first try power-cycling (
 - Push cables in until they click; on the LAN side, swap and compare
 - If lamps are off or red, contact the carrier; if lit but not connecting, check outage information and settings
 
-Also worth reading: Checking whether it's a fiber line outage, [Checking whether it's a router failure](/sns-affiliate-loop/en/2026/12/15/router-outage-check/), Fiber line security check
+Also worth reading: [Checking whether it's a fiber line outage](/sns-affiliate-loop/en/2026/12/15/fiber-line-outage-check/), [Checking whether it's a router failure](/sns-affiliate-loop/en/2026/12/15/router-outage-check/), [Fiber line security check](/sns-affiliate-loop/en/2026/12/15/fiber-line-security-check/)
 
 ## References
 

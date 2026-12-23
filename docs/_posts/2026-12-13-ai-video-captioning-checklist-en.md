@@ -35,7 +35,7 @@ AI can turn a video's audio into text and draft captions. However, misheard word
 - Whether the audio contains customer names or personal information
 - Whether it is okay to send it to an external service
 - Whether your data is used for training
-- For details, see the checklist for using AI chat safely
+- For details, see the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -77,7 +77,7 @@ AI can turn a video's audio into text and draft captions. However, misheard word
 - Consistent terminology
 - Cultural differences
 - Caption length limits
-- For details, see the checklist for ordering and delivering AI translation
+- For details, see the [checklist for ordering and delivering AI translation](/sns-affiliate-loop/en/2026/12/13/ai-translation-work-checklist/)
 
 ## 9. Check the file format and where it will be published
 
@@ -92,11 +92,11 @@ AI can turn a video's audio into text and draft captions. However, misheard word
 - Consent of the performers and speakers
 - Rights to the background music and footage
 - The scope of quotations and their sources
-- For details, see the copyright checklist for work using AI
+- For details, see the [copyright checklist for work using AI](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/)
 
 ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/))
 
-As related articles, you can also check the checklist for making background music for videos with AI and the checklist for creating social media posts with AI.
+As related articles, you can also check the [checklist for making background music for videos with AI](/sns-affiliate-loop/en/2026/12/13/ai-bgm-generation-checklist/) and the [checklist for creating social media posts with AI](/sns-affiliate-loop/en/2026/12/13/ai-sns-content-checklist/).
 
 ## Summary
 

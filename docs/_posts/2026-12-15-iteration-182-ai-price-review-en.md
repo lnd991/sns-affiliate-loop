@@ -37,7 +37,7 @@ When a pricing-change notice arrives for an AI tool, renewing as-is is too hasty
 
 Read a pricing-change notice by separating four points: which plan is affected, the new amount, the effective date, and the billing cycle. The real burden changes depending on whether the amount includes tax, and whether it is monthly or annual. If you have several seats, also check whether the change is per seat or for the total.
 
-Don't decide from the email wording alone: open the account's billing page and the terms of service, and compare the effective date with the cancellation deadline. Note that how a price increase is notified, and how consent is handled, differ by service and biller, and this article does not verify the conditions of individual services (unverified). For how to manage prices and subscriptions day to day, see the checklist for managing AI tool costs and subscriptions.
+Don't decide from the email wording alone: open the account's billing page and the terms of service, and compare the effective date with the cancellation deadline. Note that how a price increase is notified, and how consent is handled, differ by service and biller, and this article does not verify the conditions of individual services (unverified). For how to manage prices and subscriptions day to day, see the [checklist for managing AI tool costs and subscriptions](/sns-affiliate-loop/en/2026/12/13/ai-tool-cost-management-checklist/).
 
 ## Match the biller with the shape of the subscription
 
@@ -56,7 +56,7 @@ Whether an increase is expensive or cheap can only be judged against how much yo
 | Duplication | Another subscription for the same purpose | Narrow down to one |
 | Alternatives | Free tiers, other tools | Compare with the effort of switching |
 
-For taking stock of all your fixed costs, the subscription audit procedure is a useful reference.
+For taking stock of all your fixed costs, the [subscription audit procedure](/sns-affiliate-loop/en/2026/12/12/subscription-audit/) is a useful reference.
 
 ## Decide among four options: keep, change, switch, cancel
 
@@ -67,7 +67,7 @@ Sort the comparison into four options:
 - **Switch**: there is a better-fitting tool or cheaper combination for the same purpose
 - **Cancel**: you haven't used it recently, and saved data is enough
 
-When switching, proceed in the order: export data, back up, check integrations, cancel the old tool. The steps are detailed in the checklist for switching work tools with AI.
+When switching, proceed in the order: export data, back up, check integrations, cancel the old tool. The steps are detailed in the [checklist for switching work tools with AI](/sns-affiliate-loop/en/2026/12/13/ai-tool-migration-checklist/).
 
 ## Timing and pitfalls when making a change
 

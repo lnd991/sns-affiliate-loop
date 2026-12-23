@@ -58,7 +58,7 @@ Past questions are study material for seeing "why you got it wrong" more than "w
 - Using only old past questions that don't reflect revisions.
 - Spending time making records and not getting to the redoing.
 
-As related articles, the exam application procedure checklist, the online exam / CBT exam environment checklist, the checklist for setting study priorities from exam scoring, the checklist for turning commute time into study time, and the checklist for getting the most out of playback speed on online courses are also worth a look.
+As related articles, the [exam application procedure checklist](/sns-affiliate-loop/en/2026/12/13/exam-application-procedure-checklist/), the [online exam / CBT exam environment checklist](/sns-affiliate-loop/en/2026/12/13/online-exam-environment-checklist/), the [checklist for setting study priorities from exam scoring](/sns-affiliate-loop/en/2026/12/13/exam-score-weighting-study-priority-checklist/), the [checklist for turning commute time into study time](/sns-affiliate-loop/en/2026/12/13/commute-time-learning-checklist/), and the [checklist for getting the most out of playback speed on online courses](/sns-affiliate-loop/en/2026/12/13/online-course-playback-speed-checklist/) are also worth a look.
 
 ## Summary
 

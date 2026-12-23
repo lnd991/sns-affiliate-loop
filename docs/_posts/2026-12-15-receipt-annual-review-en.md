@@ -35,7 +35,7 @@ Even if you look at receipts every month, laying out a whole year reveals gaps a
 
 ## Pick the review day and gather a year
 
-Set the review day just before you start preparing your tax return, or at year end. Gather paper receipts, scanned folders, emailed receipts, online order histories, and card and bank statements in one place, and note which months are missing. Keeping them in monthly bundles prevents them from getting mixed up. The stocktake of the whole business is covered in Year-end business stocktake and preparation for next year.
+Set the review day just before you start preparing your tax return, or at year end. Gather paper receipts, scanned folders, emailed receipts, online order histories, and card and bank statements in one place, and note which months are missing. Keeping them in monthly bundles prevents them from getting mixed up. The stocktake of the whole business is covered in [Year-end business stocktake and preparation for next year](/sns-affiliate-loop/en/2026/12/15/year-end-business-review/).
 
 ## Match against the books, card and bank statements
 

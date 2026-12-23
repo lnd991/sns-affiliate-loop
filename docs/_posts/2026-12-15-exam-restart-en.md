@@ -68,7 +68,7 @@ At the end of each session, record three lines: what you did, what you understoo
 
 ## Decide whether to retake or use a course
 
-After failing once, repeating the same study may not lead to much growth. The steps for reviewing results and the exam outline are covered in preparing to retake a qualification exam.
+After failing once, repeating the same study may not lead to much growth. The steps for reviewing results and the exam outline are covered in [Preparing for a certification exam retake](/sns-affiliate-loop/en/2026/12/15/learn-certificate-retake-plan/).
 
 If you're torn between self-study and a course, check not only the cost but also the enrollment deadline and completion requirements. Manabi DX, run by METI and IPA, lets you search courses on digital skills. The MHLW education and training benefit pays part of the cost when you complete training designated by the Minister of Health, Labour and Welfare, and you apply at a Hello Work office. Dropping out midway doesn't qualify you, so check the deadline and completion requirements first. If an online course is stalled, see also [restarting after an online course setback](/sns-affiliate-loop/en/2026/12/15/online-course-restart/).
 

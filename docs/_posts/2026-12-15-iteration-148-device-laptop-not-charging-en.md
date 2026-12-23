@@ -78,7 +78,7 @@ When consulting, tell them the model number, adapter and cable, the conditions t
 - Charging may stop at extreme temperatures
 - If there's bulging, a strange smell or abnormal heat, stop using it and consult support
 
-Also worth reading: when the monitor won't power on — checking the power cable and input source
+Also worth reading: [when the monitor won't power on — checking the power cable and input source](/sns-affiliate-loop/en/2026/12/15/monitor-no-power/)
 
 ## References
 

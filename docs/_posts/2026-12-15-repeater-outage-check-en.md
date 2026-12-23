@@ -54,7 +54,7 @@ Note in one sentence "since when, on which device, what doesn't work." Even for 
 
 ## Check placement and how the signal is received
 
-The repeater receives the main unit's signal and retransmits it. Too far from the main unit, the signal it receives is weak, and repeating it doesn't improve quality. Place it halfway between the main unit and the area with no signal, away from obstacles and interference sources like microwaves. After moving it, do the same check on the same device in the same place and compare the results, and don't change several conditions at once. If disconnections are frequent, Isolating when Wi-Fi drops is also useful.
+The repeater receives the main unit's signal and retransmits it. Too far from the main unit, the signal it receives is weak, and repeating it doesn't improve quality. Place it halfway between the main unit and the area with no signal, away from obstacles and interference sources like microwaves. After moving it, do the same check on the same device in the same place and compare the results, and don't change several conditions at once. If disconnections are frequent, [Isolating when Wi-Fi drops](/sns-affiliate-loop/en/2026/12/15/iteration-147-device-wifi-drops/) is also useful.
 
 ## Look at the repeater's admin screen and settings
 
@@ -62,7 +62,7 @@ On the repeater's admin screen, check its connection status to the main unit, th
 
 ## Rule out the main unit and the line side
 
-Connect directly to the main unit's SSID near the repeater and try opening the same site. If it works when connected directly but not via the repeater, the repeater is the issue; if neither works, it's the main unit or the line. If the same symptom appears on wired LAN, it's likely outside the repeater. Check the provider's (such as NTT East) outage information in the same time window. A device can show "connected" yet fail to communicate because it couldn't get an address via DHCP, and it may keep using an old address until the lease expires (RFC 2131). The whole picture of isolation is in Checking whether it's a Wi-Fi outage, and the main unit side in [Checking whether it's the router at fault](/sns-affiliate-loop/en/2026/12/15/router-outage-check/).
+Connect directly to the main unit's SSID near the repeater and try opening the same site. If it works when connected directly but not via the repeater, the repeater is the issue; if neither works, it's the main unit or the line. If the same symptom appears on wired LAN, it's likely outside the repeater. Check the provider's (such as NTT East) outage information in the same time window. A device can show "connected" yet fail to communicate because it couldn't get an address via DHCP, and it may keep using an old address until the lease expires (RFC 2131). The whole picture of isolation is in [Checking whether it's a Wi-Fi outage](/sns-affiliate-loop/en/2026/12/15/wifi-outage-check/), and the main unit side in [Checking whether it's the router at fault](/sns-affiliate-loop/en/2026/12/15/router-outage-check/).
 
 ## Summary
 

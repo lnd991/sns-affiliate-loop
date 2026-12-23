@@ -49,7 +49,7 @@ If you use disinfecting wipes, check the maker's instructions too. Apple says wi
 
 ## Remove keycaps only when the manual covers it
 
-On mechanical keyboards you can remove keycaps to clean, but whether they come off, the order to remove them, and the right tools differ by model. On laptop built-in keyboards, keys can be impossible to put back. If the manual has no procedure, don't remove them; stick to cleaning the surface. Before buying tools, it's reassuring to organize the check items in the pre-purchase check for a keyboard cleaning kit.
+On mechanical keyboards you can remove keycaps to clean, but whether they come off, the order to remove them, and the right tools differ by model. On laptop built-in keyboards, keys can be impossible to put back. If the manual has no procedure, don't remove them; stick to cleaning the surface. Before buying tools, it's reassuring to organize the check items in the [pre-purchase check for a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/).
 
 ## Choosing tools by type of dirt
 
@@ -62,7 +62,7 @@ On mechanical keyboards you can remove keycaps to clean, but whether they come o
 
 ## What to check after cleaning
 
-Check that all keys are back in place and don't catch when pressed. If you used liquid, let it dry well before testing input. If a key doesn't respond or there is an odd smell, don't use more liquid; consult the maker. Apple advises contacting service if liquid has gotten inside, and states that liquid damage is not covered by warranty. The procedure for spilled drinks is gathered in what to do if you spill water on a keyboard.
+Check that all keys are back in place and don't catch when pressed. If you used liquid, let it dry well before testing input. If a key doesn't respond or there is an odd smell, don't use more liquid; consult the maker. Apple advises contacting service if liquid has gotten inside, and states that liquid damage is not covered by warranty. The procedure for spilled drinks is gathered in [what to do if you spill water on a keyboard](/sns-affiliate-loop/en/2026/12/15/iteration-152-device-keyboard-wet/).
 
 ## Summary
 
@@ -72,7 +72,7 @@ Check that all keys are back in place and don't catch when pressed. If you used 
 - Alcohol concentration and disinfecting wipes differ by maker, so the manual takes priority
 - Remove keycaps only if the manual covers the procedure
 
-If you are cleaning your whole desk area, the wrist rest cleaning guide is also worth a look.
+If you are cleaning your whole desk area, the [wrist rest cleaning guide](/sns-affiliate-loop/en/2026/12/15/wrist-rest-cleaning/) is also worth a look.
 
 ## References
 

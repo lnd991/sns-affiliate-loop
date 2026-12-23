@@ -106,7 +106,7 @@ Recalls are sometimes announced without you noticing, not only after an accident
 - Don't include names or addresses
 - Generalize, like "old appliance, swollen battery, want to check"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Check every six months
 

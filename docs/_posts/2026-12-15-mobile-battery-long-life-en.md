@@ -68,7 +68,7 @@ If it swells, deforms, smells strange, changes color or becomes unusually hot, s
 - For long-term storage, keep it around 50% somewhere cool and recharge every six months
 - If it swells, smells or deforms, stop using it. For when to replace it, see [Judging when to replace a power bank](/sns-affiliate-loop/en/2026/12/15/mobile-battery-replacement-timing/)
 
-See also: Making a tablet stand last longer — reviewing load, angle, contact surface, cabling and placement in order, and Making a power cord last longer — everyday handling that protects it from bending, heat and dust.
+See also: [Making a tablet stand last longer](/sns-affiliate-loop/en/2026/12/15/tablet-stand-long-life/) — reviewing load, angle, contact surface, cabling and placement in order, and [Making a power cord last longer](/sns-affiliate-loop/en/2026/12/15/power-cord-long-life/) — everyday handling that protects it from bending, heat and dust.
 
 ## References
 

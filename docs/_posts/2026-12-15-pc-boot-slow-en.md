@@ -67,7 +67,7 @@ If it doesn't improve, tell the manufacturer's support what the symptoms are and
 - If that doesn't help, narrow the cause by halves with a clean boot
 - Also check whether updates are applying and how much free space you have
 
-For everyday upkeep, see also [Home-office PC maintenance](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/); for restart-related problems, When your PC won't wake from sleep.
+For everyday upkeep, see also [Home-office PC maintenance](/sns-affiliate-loop/en/2026/12/09/iteration-079-home-office-pc-maintenance/); for restart-related problems, [When your PC won't wake from sleep](/sns-affiliate-loop/en/2026/12/15/pc-sleep-wake-fail/).
 
 ## References
 

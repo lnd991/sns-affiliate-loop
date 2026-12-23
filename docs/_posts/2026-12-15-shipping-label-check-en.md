@@ -67,7 +67,7 @@ If you have decided on a delivery company, that company's guidance for your cont
 - Write the contents clearly, and check the applicable handling category
 - Reread it all before attaching, attach it in a visible spot, and keep a copy
 
-For reviewing the documents around shipping, see Checking documents such as invoices and delivery notes; for handling delivery-note copies, see [Checking and storing delivery notes](/sns-affiliate-loop/en/2026/12/15/delivery-note-check/); for managing shipping after starting a business, see [Organizing invoicing and shipping for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/) as well.
+For reviewing the documents around shipping, see [Checking documents such as invoices and delivery notes](/sns-affiliate-loop/en/2026/12/15/invoice-document-check/); for handling delivery-note copies, see [Checking and storing delivery notes](/sns-affiliate-loop/en/2026/12/15/delivery-note-check/); for managing shipping after starting a business, see [Organizing invoicing and shipping for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/) as well.
 
 ## References
 

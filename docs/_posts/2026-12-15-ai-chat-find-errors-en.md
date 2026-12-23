@@ -46,7 +46,7 @@ When you see the following, pause before believing the content.
 
 ## Check numbers, units, and assumptions
 
-For answers containing figures, don't ask the AI back "is this right?"; calculate yourself. Check whether the total matches the breakdown, whether yen and thousand yen are mixed up, and which period the data is from, using the original materials or a spreadsheet. A procedure for checking tables is summarized in the steps for verifying numbers in tables made by AI.
+For answers containing figures, don't ask the AI back "is this right?"; calculate yourself. Check whether the total matches the breakdown, whether yen and thousand yen are mixed up, and which period the data is from, using the original materials or a spreadsheet. A procedure for checking tables is summarized in [the steps for verifying numbers in tables made by AI](/sns-affiliate-loop/en/2026/12/15/iteration-184-ai-check-table-numbers/).
 
 Assumption mix-ups are also common. If you added a condition like "for 2026" or "for sole proprietors" but the answer talks about another year or audience, re-asking with the conditions separated makes it easier to pinpoint where they drifted.
 
@@ -64,7 +64,7 @@ Mistakes you can't notice yourself surface more easily when you have the AI look
 
 When you find a mistake, write the suspicious spot in one sentence and check only that part against primary sources. If you can't confirm it, mark it clearly as "unconfirmed," and when correcting, go back to the original wording and fix it yourself. Do a final human check before using it at work.
 
-Items to check before publishing are organized in the checklist for fact-checking AI output. The AI Business Operator Guidelines Study Group at the Ministry of Economy, Trade and Industry also summarizes the idea of managing AI risks on both the operator and user sides.
+Items to check before publishing are organized in the [checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/). The AI Business Operator Guidelines Study Group at the Ministry of Economy, Trade and Industry also summarizes the idea of managing AI risks on both the operator and user sides.
 
 ## Summary
 

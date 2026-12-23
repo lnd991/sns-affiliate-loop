@@ -71,7 +71,7 @@ If it does not get fixed, isolate with another speaker or another PC, then conta
 
 For your listening setup, see also [Choosing a headset for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-098-home-office-headset/); for isolating audio, [Web meeting audio check](/sns-affiliate-loop/en/2026/12/11/iteration-144-web-meeting-audio-check/).
 
-Also worth reading: [When Bluetooth earphones lag: checking the connection mode and audio settings in order](/sns-affiliate-loop/en/2026/12/15/bluetooth-audio-delay/), When your video looks mirrored in a web meeting: checking from the preview behavior to the camera settings, When the PC shuts down on its own: starting from what to do if there is unusual heat or smell
+Also worth reading: [When Bluetooth earphones lag: checking the connection mode and audio settings in order](/sns-affiliate-loop/en/2026/12/15/bluetooth-audio-delay/), [When your video looks mirrored in a web meeting: checking from the preview behavior to the camera settings](/sns-affiliate-loop/en/2026/12/15/webcam-mirror-display/), [When the PC shuts down on its own: starting from what to do if there is unusual heat or smell](/sns-affiliate-loop/en/2026/12/15/pc-sudden-shutdown/)
 
 ## References
 

@@ -51,7 +51,7 @@ On Windows, running `powercfg /batteryreport` generates an HTML report of batter
 
 ## Tune the power settings and software
 
-`powercfg /energy` produces a report analyzing problems with energy efficiency and battery life. Use it together with reducing screen brightness, removing unused peripherals and cutting background apps. Also check for OS and driver updates regularly. How to decide on a replacement when the battery life drops a lot is covered in the article on when to replace a laptop.
+`powercfg /energy` produces a report analyzing problems with energy efficiency and battery life. Use it together with reducing screen brightness, removing unused peripherals and cutting background apps. Also check for OS and driver updates regularly. How to decide on a replacement when the battery life drops a lot is covered in [the article on when to replace a laptop](/sns-affiliate-loop/en/2026/12/15/laptop-replacement-timing/).
 
 ## Care for dust and the surroundings
 
@@ -64,7 +64,7 @@ Dust piling up on the intake and exhaust vents traps heat. After turning it off,
 - Check the condition with `powercfg /batteryreport` and `/energy`
 - If there is swelling or unusual heat, stop using it and consult the manufacturer
 
-Related reading: [How to make a mobile battery last longer — reviewing heat, charging, storage and impact](/sns-affiliate-loop/en/2026/12/15/mobile-battery-long-life/), How to make a projector last longer — managing heat, dust and the installation environment, [How to make a power strip last longer — an inspection habit that reduces heat, dust and cord strain](/sns-affiliate-loop/en/2026/12/15/power-strip-long-life/)
+Related reading: [How to make a mobile battery last longer — reviewing heat, charging, storage and impact](/sns-affiliate-loop/en/2026/12/15/mobile-battery-long-life/), [How to make a projector last longer — managing heat, dust and the installation environment](/sns-affiliate-loop/en/2026/12/15/projector-long-life/), [How to make a power strip last longer — an inspection habit that reduces heat, dust and cord strain](/sns-affiliate-loop/en/2026/12/15/power-strip-long-life/)
 
 ## References
 

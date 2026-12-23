@@ -35,7 +35,7 @@ When you feel the router is slow or won't connect, replacing it is the first thi
 
 ## Before buying, isolate whether the cause is the router
 
-First, compare the same device connected by wired LAN versus Wi-Fi. If it is slow even wired, the line, your plan, or time-of-day congestion are candidates; if only Wi-Fi is slow, you can narrow it to the radio or the device side. TP-Link explains that numbers like "300Mbps" on the product package are the maximum link speed between the router and the device, not the internet speed. NTT East Japan also explains that optical lines are best-effort, and actual throughput is affected by devices, the connection environment, and congestion. Isolating under consistent measurement conditions is summarized in What to check when Wi-Fi speed is slow.
+First, compare the same device connected by wired LAN versus Wi-Fi. If it is slow even wired, the line, your plan, or time-of-day congestion are candidates; if only Wi-Fi is slow, you can narrow it to the radio or the device side. TP-Link explains that numbers like "300Mbps" on the product package are the maximum link speed between the router and the device, not the internet speed. NTT East Japan also explains that optical lines are best-effort, and actual throughput is affected by devices, the connection environment, and congestion. Isolating under consistent measurement conditions is summarized in [What to check when Wi-Fi speed is slow](/sns-affiliate-loop/en/2026/12/15/wifi-slow-speed/).
 
 ## Check the support period and update status
 
@@ -70,7 +70,7 @@ Do the swap at a time when stopping work is acceptable. Keep the old router at h
 - Note the SSID, connection info, static IP, port forwarding and so on before the swap
 - Keep the old device until the new one is stable, and check device by device after the swap
 
-Also worth reading: Before replacing a mobile router device — checking the contract, battery, and settings handover
+Also worth reading: [Before replacing a mobile router device — checking the contract, battery, and settings handover](/sns-affiliate-loop/en/2026/12/15/mobile-router-replacement/)
 
 ## References
 

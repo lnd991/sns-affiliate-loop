@@ -91,7 +91,7 @@ The Freelance Act obligates ordering businesses to state the work content, deadl
 - Thinking a verbal agreement is enough, with no record
 - Waiting without reply until the date passes
 
-If there's no reply, resend "About the earlier matter, any thoughts?" one or two days before the date. So you don't have to compose each message from scratch, having patterns ready like [Checking business email templates before adopting them](/sns-affiliate-loop/en/2026/12/12/business-email-template-checklist/) lets you write calmly. If you're in trouble over a contract or payment, Freelance Troubles 110 (a free consultation desk operated by the Tokyo Bar Association under a Ministry of Health, Labour and Welfare commission) is also available.
+If there's no reply, resend "About the earlier matter, any thoughts?" one or two days before the date. So you don't have to compose each message from scratch, having patterns ready like [Checking business email templates before adopting them](/sns-affiliate-loop/en/2026/12/12/business-email-template-checklist/) lets you write calmly. If you're in trouble over a contract or payment, Freelance Troubles 110 (a free consultation desk operated by the Second Tokyo Bar Association under a Ministry of Health, Labour and Welfare commission) is also available.
 
 ## Summary
 
@@ -104,4 +104,4 @@ If there's no reply, resend "About the earlier matter, any thoughts?" one or two
 
 - Japan Fair Trade Commission "Efforts by the Japan Fair Trade Commission toward fair transactions with freelancers": [Page](https://www.jftc.go.jp/fllaw_limited.html) (checked: 2026-12-15)
 - Japan Fair Trade Commission "Special site to understand the Freelance Act": [Page](https://www.jftc.go.jp/freelancelaw_2026/index.html) (checked: 2026-12-15)
-- Freelance Troubles 110 (commissioned by the Ministry of Health, Labour and Welfare; operated by the Tokyo Bar Association): [Page](https://freelance110.mhlw.go.jp/) (checked: 2026-12-15)
+- Freelance Troubles 110 (commissioned by the Ministry of Health, Labour and Welfare; operated by the Second Tokyo Bar Association): [Page](https://freelance110.mhlw.go.jp/) (checked: 2026-12-15)

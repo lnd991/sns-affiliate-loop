@@ -68,7 +68,7 @@ Match the closing date, payment date and invoice destination written in contract
 - Store paper and electronic data in the form received, and take backups
 - Reconcile closing date, payment date and destination with actual payments, and catch unpaid bills early
 
-Related articles: [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/), year-end business review, and [Organizing invoices before consulting a tax accountant](/sns-affiliate-loop/en/2026/12/15/invoice-before-tax-advisor/).
+Related articles: [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/), [year-end business stocktake](/sns-affiliate-loop/en/2026/12/15/year-end-business-review/), and [Organizing invoices before consulting a tax accountant](/sns-affiliate-loop/en/2026/12/15/invoice-before-tax-advisor/).
 
 ## References
 

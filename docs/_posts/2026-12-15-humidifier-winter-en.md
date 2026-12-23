@@ -51,7 +51,7 @@ If water sits in a humidifier, dirt and odor build up in the tank and humidifyin
 
 ## Combine ventilation and heating
 
-Humidifying and ventilating look like opposites, but winter needs both. If you let moisture out by ventilating and then humidify, you don't accumulate condensation. Kerosene and gas stoves emit water vapor as they burn, so electric heating is an option on days when condensation worries you (Panasonic). Aim for room temperature around 20°C, and adjust by role: humidify when it's very dry, ventilate when condensation appears. For dealing with condensation and mold around the desk, see the notes on condensation and mold around the desk; if you're about to choose a humidifier, [Checking a desktop humidifier before you buy](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/) is also useful.
+Humidifying and ventilating look like opposites, but winter needs both. If you let moisture out by ventilating and then humidify, you don't accumulate condensation. Kerosene and gas stoves emit water vapor as they burn, so electric heating is an option on days when condensation worries you (Panasonic). Aim for room temperature around 20°C, and adjust by role: humidify when it's very dry, ventilate when condensation appears. For dealing with condensation and mold around the desk, see [mold and condensation around the desk](/sns-affiliate-loop/en/2026/12/15/iteration-155-desk-mold-condensation/); if you're about to choose a humidifier, [Checking a desktop humidifier before you buy](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/) is also useful.
 
 ## Winter humidifying checklist
 

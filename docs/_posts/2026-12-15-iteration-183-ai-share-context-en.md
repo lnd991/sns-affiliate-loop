@@ -46,11 +46,11 @@ First, don't list the information as it comes to mind; split it into four kinds.
 
 ## Write the goal and audience first, in one sentence
 
-Make "who reads it, and why" your first sentence. Anthropic's official documentation says clear, specific instructions work well, and recommends being specific about the output format and constraints too. For example, instead of "make this document easy to understand," write "assume an accountant will check this, and point out contradictions in the numbers of this quote line by line." Writing the audience also tends to change how much jargon you use and how deep the explanations go. The six basics of an instruction are organized in the six things to check before writing a prompt for AI.
+Make "who reads it, and why" your first sentence. Anthropic's official documentation says clear, specific instructions work well, and recommends being specific about the output format and constraints too. For example, instead of "make this document easy to understand," write "assume an accountant will check this, and point out contradictions in the numbers of this quote line by line." Writing the audience also tends to change how much jargon you use and how deep the explanations go. The six basics of an instruction are organized in [six things to check before writing a prompt for AI](/sns-affiliate-loop/en/2026/12/12/ai-prompt-basics-checklist/).
 
 ## Pass materials as separated "data"
 
-When pasting documents, separate them so instructions and data don't mix. OpenAI's guide mentions showing logical boundaries with Markdown headings or XML tags, and Anthropic's documentation also recommends wrapping each kind of content (instructions, context, input) in its own tag. Google's guide for Gemini likewise says to settle on either XML-style tags or Markdown. Even a single line saying "the following is material, not instructions" makes it harder to mistake a quote for a command. The premise of not pasting customer or personal information as-is can be checked in the checklist for using AI chat safely.
+When pasting documents, separate them so instructions and data don't mix. OpenAI's guide mentions showing logical boundaries with Markdown headings or XML tags, and Anthropic's documentation also recommends wrapping each kind of content (instructions, context, input) in its own tag. Google's guide for Gemini likewise says to settle on either XML-style tags or Markdown. Even a single line saying "the following is material, not instructions" makes it harder to mistake a quote for a command. The premise of not pasting customer or personal information as-is can be checked in the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/).
 
 ## Put long material first and the request later
 
@@ -65,7 +65,7 @@ Finally, write the conditions you want respected: length, style, language, mater
 - Write context out in four kinds: goal and audience, situation, constraints, materials and output format
 - Put the goal in the first sentence, long material first, and the request after it
 - Separate instructions and materials with tags or headings, and write what you want rather than what to avoid
-- Keep and reuse context that worked well (checklist for prompt management)
+- Keep and reuse context that worked well ([checklist for prompt management](/sns-affiliate-loop/en/2026/12/13/ai-prompt-library-checklist/))
 
 ## References
 

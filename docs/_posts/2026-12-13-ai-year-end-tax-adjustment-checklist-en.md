@@ -33,7 +33,7 @@ The year-end tax adjustment (nenmatsu chosei) is the procedure of reporting to y
 - Long-term care insurance
 - Social insurance premiums
 - Compare the amounts on the certificates with what you entered
-- For organizing insurance, see also the checklist for reviewing household insurance with AI
+- For organizing insurance, see also the [checklist for reviewing household insurance with AI](/sns-affiliate-loop/en/2026/12/13/ai-insurance-review-checklist/)
 
 ## 3. Check dependents
 
@@ -68,7 +68,7 @@ The year-end tax adjustment (nenmatsu chosei) is the procedure of reporting to y
 - A copy of the identity verification documents
 - For family members
 - How to store them
-- For details, see the checklist for checking My Number Card procedures with AI
+- For details, see the [checklist for checking My Number Card procedures with AI](/sns-affiliate-loop/en/2026/12/13/ai-mynumber-card-procedures-checklist/)
 
 ## 7. Check for mistakes in entries
 
@@ -105,14 +105,14 @@ The year-end tax adjustment (nenmatsu chosei) is the procedure of reporting to y
 - Don't include insurance premium amounts
 - Generalize, like "employee, life insurance, dependent documents"
 - Check whether the setting keeps data from being used for training
-- For details, see the checklist for using AI chat safely when working from home
+- For details, see the [checklist for using AI chat safely when working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/)
 
 ## 11. Review after submitting
 
 - Keep a copy
 - Correction notices from your company
 - Filing a tax return if the year-end adjustment doesn't cover everything
-- For details, see the checklist for preparing a tax return with AI
+- For details, see the [checklist for preparing a tax return with AI](/sns-affiliate-loop/en/2026/12/13/ai-tax-filing-prep-checklist/)
 - Official: [National Tax Agency](https://www.nta.go.jp/)
 
 ## Summary

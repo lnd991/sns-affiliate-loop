@@ -51,7 +51,7 @@ Cord damage is another reason to replace. NITE lists checking whether usage puts
 
 ## Stop using it if anything seems wrong
 
-Stop using it immediately if you notice abnormal heat, a strange smell, or anything else unusual: the strip is hot, smells burnt, the lamp is unstable, or the breaker trips repeatedly. If reducing connected devices doesn't help, replace it. If it is hot, don't touch it more than necessary; unplug the plugs you can and cut the power. The approach of isolating from the power side is also relevant to checking when a router keeps restarting.
+Stop using it immediately if you notice abnormal heat, a strange smell, or anything else unusual: the strip is hot, smells burnt, the lamp is unstable, or the breaker trips repeatedly. If reducing connected devices doesn't help, replace it. If it is hot, don't touch it more than necessary; unplug the plugs you can and cut the power. The approach of isolating from the power side is also relevant to [checking when a router keeps restarting](/sns-affiliate-loop/en/2026/12/15/router-reboot-frequent/).
 
 ## Checklist before replacing
 

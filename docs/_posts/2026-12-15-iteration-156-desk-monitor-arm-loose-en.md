@@ -47,7 +47,7 @@ First split the symptom in two. Tilting is "the set angle or height isn't held";
 
 ## Check the load capacity and the monitor's weight
 
-The first thing to check is whether the weight is within the range the arm was designed for. The manual for Ergotron's desk monitor arm (with Heavy Duty Tilt) states a load capacity of 28–42 lb (about 12.7–19 kg). In addition to the monitor itself, VESA adapters and trays also count toward the load. Exceeding the limit is dangerous, so compare the spec with the actual weight. How to think about choosing an arm is also covered in the article on monitor arms and desk ergonomics.
+The first thing to check is whether the weight is within the range the arm was designed for. The manual for Ergotron's desk monitor arm (with Heavy Duty Tilt) states a load capacity of 28–42 lb (about 12.7–19 kg). In addition to the monitor itself, VESA adapters and trays also count toward the load. Exceeding the limit is dangerous, so compare the spec with the actual weight. How to think about choosing an arm is also covered in the article on [monitor arms and desk ergonomics](/sns-affiliate-loop/en/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Re-adjust lift and tilt
 
@@ -59,7 +59,7 @@ Next, the mounting. Clamps and grommet mounts have a supported desktop thickness
 
 ## Tidy the cables and screen position
 
-Finally, cable routing. If a thick cable is taut, the arm is constantly pulled and the angle drifts every time you move it. Leave some slack and secure it so it doesn't pull tight when the screen moves. For position, the top edge of the screen should be at or slightly below eye level, the center 15–20 degrees below horizontal, tilt within 10–20 degrees, and distance 50–100 cm is a guide (OSHA). A screen that's too high leads to a head-back posture, so also see the posture article. Bringing the tilt back makes ceiling lighting reflect more easily, so [Tips for reducing monitor glare](/sns-affiliate-loop/en/2026/12/13/monitor-glare-reduction-checklist/) is also useful.
+Finally, cable routing. If a thick cable is taut, the arm is constantly pulled and the angle drifts every time you move it. Leave some slack and secure it so it doesn't pull tight when the screen moves. For position, the top edge of the screen should be at or slightly below eye level, the center 15–20 degrees below horizontal, tilt within 10–20 degrees, and distance 50–100 cm is a guide (OSHA). A screen that's too high leads to a head-back posture, so also see the [posture article](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/). Bringing the tilt back makes ceiling lighting reflect more easily, so [Tips for reducing monitor glare](/sns-affiliate-loop/en/2026/12/13/monitor-glare-reduction-checklist/) is also useful.
 
 ## Summary
 

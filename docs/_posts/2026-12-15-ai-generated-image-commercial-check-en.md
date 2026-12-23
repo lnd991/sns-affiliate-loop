@@ -59,7 +59,7 @@ When handing confidential information, unreleased designs, or customer photos to
 - Save the prompt, generation date/time, and the URL of the terms you checked
 - For uses you're unsure about, don't guess; check with the rights holder or official support
 
-For how to make articles that use images, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing before publishing, the AI writing revision check.
+For how to make articles that use images, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing before publishing, the [AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 ## References
 

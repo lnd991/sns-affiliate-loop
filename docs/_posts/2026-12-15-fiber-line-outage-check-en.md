@@ -64,7 +64,7 @@ For maintenance/failure information, distinguish maintenance (scheduled work) fr
 
 ## Compare with the ONU connected directly by cable
 
-The trick is not to judge from Wi-Fi results alone. Compare the same site through the router and with the ONU connected directly. If direct connection improves it, the router is the issue; if not, the line or the device. NTT West recommends a LAN cable and port of Category 5e or higher for FLET'S Hikari Next, and Category 6A or higher for Hikari Cross. If speed is low, see What to check when the optical line is slow, and for suspicion on the router side, [Procedure for checking whether the router is at fault](/sns-affiliate-loop/en/2026/12/15/router-outage-check/) is useful.
+The trick is not to judge from Wi-Fi results alone. Compare the same site through the router and with the ONU connected directly. If direct connection improves it, the router is the issue; if not, the line or the device. NTT West recommends a LAN cable and port of Category 5e or higher for FLET'S Hikari Next, and Category 6A or higher for Hikari Cross. If speed is low, see [What to check when the optical line is slow](/sns-affiliate-loop/en/2026/12/15/fiber-line-slow-speed/), and for suspicion on the router side, [Procedure for checking whether the router is at fault](/sns-affiliate-loop/en/2026/12/15/router-outage-check/) is useful.
 
 ## When it is an outage and when it isn't
 

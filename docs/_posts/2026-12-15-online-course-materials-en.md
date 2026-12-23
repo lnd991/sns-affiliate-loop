@@ -47,7 +47,7 @@ Even if a course page says "X hours of video" or "includes exercises," you may n
 
 ## Check the content with samples and the syllabus
 
-If there is a trial version, sample video, or free public page, open one from the middle rather than the first few minutes. Speaking speed, the size of on-screen text, and how detailed the exercise explanations are show up better in the middle than at the start. Check whether the syllabus states the goals and prerequisite knowledge for each lesson. How to read the terms of use is the same as in the check when looking for free learning materials: look at the provider and the update date together.
+If there is a trial version, sample video, or free public page, open one from the middle rather than the first few minutes. Speaking speed, the size of on-screen text, and how detailed the exercise explanations are show up better in the middle than at the start. Check whether the syllabus states the goals and prerequisite knowledge for each lesson. How to read the terms of use is the same as in [the check when looking for free learning materials](/sns-affiliate-loop/en/2026/12/15/iteration-166-learn-free-materials/): look at the provider and the update date together.
 
 ## Make sure it opens in your environment
 
@@ -59,7 +59,7 @@ If the materials include exercises, check whether answers are auto-graded, wheth
 
 ## Check the terms of use and deadlines
 
-Check the course period, viewing deadline, whether redistribution of materials is allowed, and the requirements for a certificate of completion. For courses with a short deadline, first compare the total volume with the time you can use. Terms are sometimes written both on the sign-up page and in the terms of service, so reading both is the reliable way. How to line up the content, period, and cancellation terms before applying is covered in the check before course enrollment, and how to resume when you get stuck midway is covered in restarting an online course after a setback.
+Check the course period, viewing deadline, whether redistribution of materials is allowed, and the requirements for a certificate of completion. For courses with a short deadline, first compare the total volume with the time you can use. Terms are sometimes written both on the sign-up page and in the terms of service, so reading both is the reliable way. How to line up the content, period, and cancellation terms before applying is covered in [the check before course enrollment](/sns-affiliate-loop/en/2026/12/15/learn-course-enrollment-check/), and how to resume when you get stuck midway is covered in [restarting an online course after a setback](/sns-affiliate-loop/en/2026/12/15/online-course-restart/).
 
 ## Check the update date and support
 

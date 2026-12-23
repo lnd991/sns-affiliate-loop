@@ -50,7 +50,7 @@ Matching every word is not realistic. Check first the parts that would change th
 | Negations and conditions | "Will not" or "cannot" dropped | Search for negative words and return to the original |
 | Speakers | Someone else's statement assigned | Check whose voice it is in the recording |
 
-For verifying numbers, the procedure for verifying numbers in tables made by AI is useful.
+For verifying numbers, [the procedure for verifying numbers in tables made by AI](/sns-affiliate-loop/en/2026/12/15/iteration-184-ai-check-table-numbers/) is useful.
 
 ## Check proper nouns against two references
 

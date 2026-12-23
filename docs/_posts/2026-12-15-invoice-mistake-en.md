@@ -48,7 +48,7 @@ First, write out what was wrong. The amount itself, the tax-rate category, the a
 | Registration number | Match with the issuer's name | Cannot be used as an invoice |
 | Number / date | Match with the issue ledger | Payment cannot be reconciled |
 
-Putting the quote, delivery note and purchase order side by side makes it easier to judge which figure is correct. Points to check before sending are summarized in the invoice document check.
+Putting the quote, delivery note and purchase order side by side makes it easier to judge which figure is correct. Points to check before sending are summarized in [Checking invoice documents](/sns-affiliate-loop/en/2026/12/15/invoice-document-check/).
 
 ## Check the payment status and the contact
 

@@ -55,7 +55,7 @@ Side-job expenses are limited to what was directly necessary to earn the side-jo
 - Mixing the side-job and living accounts.
 - Deciding on your own whether filing is needed.
 
-As related articles, the checklist for sorting out startup costs, the checklist for deciding whether you become a consumption tax taxable business, and [Separating work and personal browsing with browser profiles](/sns-affiliate-loop/en/2026/12/12/browser-profile-separation/) are also worth a look.
+As related articles, the [checklist for sorting out startup costs](/sns-affiliate-loop/en/2026/12/13/business-opening-costs-checklist/), the [checklist for deciding whether you become a consumption tax taxable business](/sns-affiliate-loop/en/2026/12/13/consumption-tax-taxable-status-checklist/), and [Separating work and personal browsing with browser profiles](/sns-affiliate-loop/en/2026/12/12/browser-profile-separation/) are also worth a look.
 
 ## Summary
 

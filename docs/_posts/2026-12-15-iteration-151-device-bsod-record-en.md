@@ -57,7 +57,7 @@ The dump file location depends on the type.
 | Complete memory dump | `%SystemRoot%\MEMORY.DMP` |
 | Automatic memory dump | `%SystemRoot%\MEMORY.DMP` |
 
-The dump is useful material for investigating the cause, but it takes up space. If free disk space is low, it is safer to free some up first, following the PC free space cleanup guide.
+The dump is useful material for investigating the cause, but it takes up space. If free disk space is low, it is safer to free some up first, following the [PC free space cleanup guide](/sns-affiliate-loop/en/2026/12/13/pc-disk-space-cleanup-checklist/).
 
 ## Check the time in the event log
 

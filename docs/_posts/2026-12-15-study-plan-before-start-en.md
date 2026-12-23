@@ -74,7 +74,7 @@ You don't need to wait until everything is ready. If you know which item is miss
 - Put time into the calendar as slots, and decide what happens when you miss a day
 - Keep records in one line; when you can't continue, review the conditions rather than the plan
 
-Also worth reading: before starting to focus, getting the task, time, notifications and body ready first; [Before starting a notebook — decide the purpose, scope and tools first](/sns-affiliate-loop/en/2026/12/15/note-before-start/)
+Also worth reading: [Before starting to focus — getting the task, time, notifications and body ready first](/sns-affiliate-loop/en/2026/12/15/focus-before-start/), [Before starting a notebook — decide the purpose, scope and tools first](/sns-affiliate-loop/en/2026/12/15/note-before-start/)
 
 ## References
 

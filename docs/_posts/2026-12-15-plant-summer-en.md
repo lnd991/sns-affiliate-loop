@@ -56,7 +56,7 @@ Adding fertilizer or water while assuming a cause can actually stress the roots,
 - Don't crowd pots together; leave gaps so air can pass
 - On a balcony, lift pots off the floor with a slatted rack or pot stand
 
-Indoors you don't get sunlight as strong as outdoors. Even so, continuous cold air tends to dry leaf tips and sap the plant's vigor. Measures for a whole window-side desk are organized in Summer measures for a desk by the window.
+Indoors you don't get sunlight as strong as outdoors. Even so, continuous cold air tends to dry leaf tips and sap the plant's vigor. Measures for a whole window-side desk are organized in [Summer measures for a desk by the window](/sns-affiliate-loop/en/2026/12/15/window-desk-summer/).
 
 ## Watering: after the soil dries, plenty, in the morning or evening
 
@@ -82,7 +82,7 @@ Potted plants have a limited amount of soil and are more affected by outside tem
 
 In summer the room gets hot, so air conditioning helps both plants and people. But don't let cold air hit plants directly; keep them away from the airflow.
 
-For people, the Ministry of the Environment's heat index (WBGT) is a useful reference. It accounts for humidity and solar radiation, not just temperature, and at each level appropriate AC use and hydration are recommended. If heat makes it hard to concentrate, plant care lapses too, so measures for the work environment matter as well. Room temperature and PC heat measures are covered in Summer room temperature and PC heat measures.
+For people, the Ministry of the Environment's heat index (WBGT) is a useful reference. It accounts for humidity and solar radiation, not just temperature, and at each level appropriate AC use and hydration are recommended. If heat makes it hard to concentrate, plant care lapses too, so measures for the work environment matter as well. Room temperature and PC heat measures are covered in [Summer room temperature and PC heat measures](/sns-affiliate-loop/en/2026/12/15/iteration-159-desk-summer-heat/).
 
 ## Steps to help a weakened plant recover
 
