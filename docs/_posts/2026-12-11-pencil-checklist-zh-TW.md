@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-撰寫草稿或筆記時，可能會考慮選購鉛筆。選購前，先確認書寫內容範圍與放置位置很重要。書寫場所的準備可參考筆記本的選購前確認，標記工具可參考螢光筆的選購前確認。
+撰寫草稿或筆記時，可能會考慮選購鉛筆。選購前，先確認書寫內容範圍與放置位置很重要。書寫場所的準備可參考[筆記本的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)，標記工具可參考[螢光筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/highlighter-checklist/)。
 
 ## 選購前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 選購後，實際書寫，確認是否好寫、是否能放入放置位置。若不好寫，重新檢視書寫內容範圍。若放置位置不適合，調整放置位置。
 
-相關文章也可一併參考：環裝筆記本的選購前確認 — 書寫內容與翻開方式的確認、圓規的選購前確認 — 描繪的圓與放置位置的確認、圖畫紙的選購前確認 — 描繪內容與紙張厚度的確認、曲線尺的選購前確認 — 靠放方式與保養的確認。
+相關文章也可一併參考：[環裝筆記本的選購前確認 — 書寫內容與翻開方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/ring-notebook-checklist/)、[圓規的選購前確認 — 描繪的圓與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/compass-checklist/)、[圖畫紙的選購前確認 — 描繪內容與紙張厚度的確認](/sns-affiliate-loop/zh-tw/2026/12/11/drawing-paper-checklist/)、[曲線尺的選購前確認 — 靠放方式與保養的確認](/sns-affiliate-loop/zh-tw/2026/12/11/curve-ruler-checklist/)。
 
 ## 總結
 

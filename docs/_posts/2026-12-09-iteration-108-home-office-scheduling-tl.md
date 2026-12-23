@@ -39,13 +39,13 @@ Bilang paraan ng paghahati ng oras, mayroong 25 minutong trabaho at 5 minutong p
 - Gamit ang earphone o headset, pigilan ang mga tunog sa paligid
 - Kapag may pumasok na pagkaantala, mag-iwan muna ng tala at harapin sa pagitan ng mga bahagi
 
-Ang pag-aayos ng desk ay makikita sa [artikulo sa pag-aayos ng desk](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/), at ang paraan ng pagpapahinga ay makatutulong ding tingnan ang artikulo sa stretch.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pag-aayos ng Desk sa Work-from-Home — Pag-iimbak at Paglalagay para Mapanatili ang Ibabaw ng Lamesa](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/) at [Stretching sa Pagitan ng mga Gawain sa Desk — Kaugalian sa Pagkalag ng Balikat, Leeg, at Baywang](/sns-affiliate-loop/tl/2026/12/09/home-office-stretch/).
 
 ## Itala at suriing muli
 
 Sa loob ng isang linggo, itala nang simple ang nilalaman at oras ng trabaho. Kapag nakikita ang pagitan ng plano at aktwal, ang bilang ng mga pagkaantala, at ang mga oras ng konsentrasyon, maaaring iayos ang pagbuo ng susunod na linggo. Upang ang patuloy na pagtatala mismo ay hindi maging layunin, bawasan ang mga aytem kung mabigat ang pasanin.
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang [mga gawi sa paggawa sa work-from-home — rutina ng pagsisimula at pagtatapos](/sns-affiliate-loop/tl/2026/12/09/home-office-productivity/) at ang pagpapanatili ng PC sa work-from-home — pamamahala ng alikabok, init, at bakanteng kapasidad.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Mga Gawi sa Paggawa sa Work-from-Home — Rutina ng Pagsisimula at Pagtatapos](/sns-affiliate-loop/tl/2026/12/09/home-office-productivity/) at [Pagpapanatili ng PC sa Work-from-Home — Pamamahala ng Alikabok, Init, at Bakanteng Kapasidad](/sns-affiliate-loop/tl/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Buod
 

@@ -47,7 +47,7 @@ Ang mga gamit sa pag-iimbak ay bilhin pagkatapos sukatin ang laki ng mga itatago
 - Isang beses kada 3 buwan, balikan ang laman at itapon ang mga hindi kailangan
 - Bago bumili ng bago, itakda muna ang itataguang lugar
 
-Ang pag-aayos ng buong desk ay makikita sa [artikulo sa pag-aayos ng desk](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/), at ang paghawak ng mga dokumento ay makatutulong ding tingnan ang artikulo sa pamamahala ng mga dokumento.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pag-aayos ng Desk sa Work-from-Home — Pag-iimbak at Paglalagay para Mapanatili ang Ibabaw ng Lamesa](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/) at [Pamamahala ng Data sa Work-from-Home — Pagsasaayos ng Pag-iimbak, Pagbabahagi, at Pagtatapon](/sns-affiliate-loop/tl/2026/12/09/home-office-data/).
 
 ## Buod
 

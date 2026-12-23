@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, sumulat nang aktwal at tiyakin kung madali itong sulatan at kung kasya ito sa lugar ng paglalagyan. Kung mahirap sulatan, balikan ang saklaw ng isusulat. Kung hindi angkop ang lugar ng paglalagyan, ayusin ang lugar kung saan ito ilalagay.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng drafting pen — kapal ng linya at pagpuno ng tinta.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Drafting Pen — Mga Kailangang Tingnan Bago Bumili: Kapal ng Linya at Pagpuno ng Tinta](/sns-affiliate-loop/tl/2026/12/11/drafting-pen-checklist/).
 
 ## Buod
 

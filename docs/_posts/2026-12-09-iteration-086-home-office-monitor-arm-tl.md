@@ -33,7 +33,7 @@ Ang mahabang oras ng trabaho sa work-from-home ay madaling nagdudulot ng bigat s
 
 - Sa pag-install ng monitor arm, madaling dumausdos ang cable, kaya ayusin ang mga cable gamit ang cable tray o clip. Kapag pinagsama sa paraang tinatalakay sa [artikulo sa pag-aayos ng cable](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/), mapapanatili ang malinis na kapaligiran ng desk.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang desk chair at ergonomics sa work-from-home — ginhawa sa pag-upo at pag-iingat sa katawan.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Chair at Ergonomics para sa Work-from-Home — Ginhawa sa Pag-upo at Pag-aalaga sa Katawan](/sns-affiliate-loop/tl/2026/12/09/iteration-091-home-office-chair/).
 
 ## Buod
 

@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, sumulat sa aktwal at tingnan kung nailalabas ang lead nang hindi naiipit, at kung kasya ang clip sa bulsa. Kung madalas maiipit, suriin muli kung tugma sa katawan ang kapal ng lead. Kung lumalabas nang sobra, ayusin ang bilang ng pindot.
 
-Bilang kaugnay na artikulo, maaari ring sabayang tingnan ang pagsusuri bago gumamit ng drafting pen — kapal ng linya at pagpuno ng tinta.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Drafting Pen — Mga Kailangang Tingnan Bago Bumili: Kapal ng Linya at Pagpuno ng Tinta](/sns-affiliate-loop/tl/2026/12/11/drafting-pen-checklist/).
 
 ## Buod
 

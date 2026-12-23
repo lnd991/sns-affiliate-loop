@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, tiyakin kung nakikita ito mula sa posisyon ng pagkaupo at kung naiaayos ang anggulo. Kung mahirap makita, ayusin ang lugar ng paglalagay. Kung madaling matumba, balikan ang paraan ng pagkakalagay.
 
-Bilang kaugnay na artikulo, maaari ring tiyakin ang mga kailangang tingnan bago gumamit ng floor cushion — pagtiyak sa tigas at laki ng bahaging kinauupuan, at ang mga kailangang tingnan bago gumamit ng trackpad — pagtiyak sa lugar ng paglalagay at saklaw ng operasyon.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Floor Cushion — Mga Kailangang Tingnan Bago Bumili: Tigas at Laki ng Kinuupuan](/sns-affiliate-loop/tl/2026/12/12/floor-cushion-checklist/) at [Trackpad — Mga Kailangang Tingnan Bago Gumamit: Lugar ng Paglalagyan at Saklaw ng Paggalaw](/sns-affiliate-loop/tl/2026/12/11/trackpad-checklist/).
 
 ## Buod
 

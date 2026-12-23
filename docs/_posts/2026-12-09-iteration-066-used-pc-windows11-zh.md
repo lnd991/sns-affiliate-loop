@@ -54,7 +54,7 @@ Microsoft公布的Windows 11最低要求如下。
 
 密码管理和磁盘加密的设置，也要在处理工作数据之前完成。保修和退货的条件，建议在开始初期设置之前留好照片和记录，以便之后确认。
 
-相关地，请参考[用于视频编辑的PC的要求确认](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)和[居家办公PC的更新与维护](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)。
+另外，也请参考[用于视频编辑的PC的要求确认](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)和[居家办公PC的更新与维护](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)。
 
 ## 总结
 

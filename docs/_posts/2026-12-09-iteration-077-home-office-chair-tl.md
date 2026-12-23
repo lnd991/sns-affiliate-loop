@@ -48,7 +48,7 @@ Bago palitan, tiyakin kung magagamit ang kasalukuyang upuan sa mahabang oras ng 
 
 Kung kayang harapin sa pamamagitan ng pag-ayos, unang suriin muli ang pag-set up. Kung nagpapatuloy pa rin ang bigat sa baywang o balikat, ihati ang bigat sa pamamagitan ng pahinga at pagbabago ng postura, at isama sa mga isasaalang-alang na palitan.
 
-Bilang karagdagang sanggunian, makatutulong din ang checklist sa pagsasaayos ng desk environment para sa work-from-home at ang paglalagay ng mga halaman sa desk para sa work-from-home.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Checklist sa Pagsasaayos ng Kapaligiran ng Desk para sa Work-from-Home — 6 na Aytem ayon sa Gabay ng MHLW](/sns-affiliate-loop/tl/2026/12/09/home-desk-checklist/) at [Paglalagay ng Halaman sa Desk ng Work-from-Home — Paraan ng Pagpili at Pag-aalaga](/sns-affiliate-loop/tl/2026/12/09/home-office-plants/).
 
 ## Buod
 

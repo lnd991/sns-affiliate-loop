@@ -58,7 +58,7 @@ Para mapanatili at mapabuti ang kalidad ng komunikasyon sa work-from-home, iniaa
 - **Nakaligtaan ang paglilipat ng setting**: Hindi nailipat sa bagong provider ang mga setting ng router (pangalan at password ng Wi-Fi), kaya mauuwi sa pagsisimula muli mula sa unang setting. Maghanda nang maaga sa pamamagitan ng pagtatala ng kasalukuyang mga setting ng router gamit ang screenshot o tala.
 - **Problema sa koneksyon dahil sa pagbabago ng IP address**: Kung gumagamit ng fixed IP, ang VPN at mga sistemang panloob ng kumpanya ay maaaring hindi makakonekta. Sanhi ito ng hindi pag-abiso sa pagbabago ng IP o ng depekto sa setting. Pagkatapos makumpleto ang proseso ng pagpapalit ng provider, tiyaking gumawa ng connection test.
 
-Kaugnay nito, makatutulong ding tingnan ang suplay ng kuryente at saksakan sa work-from-home at ang mga hakbang sa seguridad ng impormasyon sa work-from-home.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Suplay ng Kuryente at Saksakan sa Work-from-Home — Wiring at Pagpili ng mga Kagamitan para sa Ligtas na Pagpapatuloy ng Trabaho](/sns-affiliate-loop/tl/2026/12/09/home-office-power/) at [Mga Kontra-hakbang sa Seguridad ng Impormasyon sa Work-from-Home — Pinakamababang mga Hakbang na Dapat Pagtaglayin](/sns-affiliate-loop/tl/2026/12/09/home-office-security/).
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang checklist ng penalty at bayad sa pagkansela sa paglipat ng linya.
 

@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos i-setup, tiyakin kung matatag ang lugar kung saan ito inikabit. Suriin ang paraan ng pagsasaayos ng liwanag; kung mahirap makakita, ayusin ang direksyon o ang lugar ng paglalagyan. Kung naiipit ang cable, balikan ang paraan ng pagdadaan nito.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng clip light — lugar na ipipin at saklaw na nililiwanag.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Clip Light — Mga Kailangang Tingnan Bago Gumamit: Ipipitan at ang Saklaw ng Ilaw](/sns-affiliate-loop/tl/2026/12/11/clip-light-checklist/).
 
 ## Buod
 

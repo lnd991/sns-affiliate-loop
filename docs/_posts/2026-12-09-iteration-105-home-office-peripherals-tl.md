@@ -40,7 +40,7 @@ Ang mga kagamitang hindi ginagamit ay ilipat sa drawer o sa ibang lugar ng imbak
 - Ilayo ang mga cable ng kuryente at mga data cable hangga't maaari
 - Ang mga sobrang cable ay bigkisin nang maluwag at ayusin
 
-Ang detalye ng wiring ay makikita sa [artikulo sa pag-aayos ng cable](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/), at ang pagsusuri ng paligid ng suplay ng kuryente ay makatutulong ding tingnan ang artikulo sa suplay ng kuryente at saksakan.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Pag-aayos ng mga Cable sa Work-from-Home — Mga Tip para Mapanatiling Ligtas ang Ibabaw ng Lamesa at ang Paa](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/) at [Suplay ng Kuryente at Saksakan sa Work-from-Home — Wiring at Pagpili ng mga Kagamitan para sa Ligtas na Pagpapatuloy ng Trabaho](/sns-affiliate-loop/tl/2026/12/09/home-office-power/).
 
 ## Buod
 

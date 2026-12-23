@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos i-setup, ilipat ang upuan at tingnan kung lumalampas ito sa mat. Kung nagagalaw ito, ayusin ang posisyon. Kung mahirap linisin, isaalang-alang muli ang paraan ng paglalagay.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang sistema ng invoice at mga gastos sa side job — mga bagay na titingnan sa buwis.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Sistema ng Invoice at mga Gastos sa Side Job — Mga Bagay na Titingnan sa Buwis](/sns-affiliate-loop/tl/2026/12/09/home-office-invoice/).
 
 ## Buod
 

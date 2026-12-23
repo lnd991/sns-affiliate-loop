@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, itayo ang mga dokumento at tingnan kung nananatiling nakatayo nang hindi natutumba at kung madaling kunin. Kung madaling matumba, ayusin ang dami ng mga dokumentong isasama. Kung mahirap kunin, balikan ang paraan ng paggamit ng divider.
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang "Box File — Mga Kailangang Tingnan Bago Bumili: Paraan ng Pagbuo at Lugar ng Paglalagyan", ang "Pipe File — Mga Kailangang Tingnan Bago Bumili: Pagbubukas at Pagsasara ng Pipe at Lugar ng Paglalagyan", at ang "Tack Index — Mga Kailangang Tingnan Bago Bumili: Pagkakasunod ng Paglalagay at Taas ng Pagdidikit".
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Box File — Mga Kailangang Tingnan Bago Bumili: Paraan ng Pagbuo at Lugar ng Paglalagyan](/sns-affiliate-loop/tl/2026/12/11/box-file-checklist/), [Pipe File — Mga Kailangang Tingnan Bago Bumili: Pagbukas at Pagsara ng Pipe at Lugar ng Paglalagay](/sns-affiliate-loop/tl/2026/12/11/pipe-file-checklist/), at [Tack Index — Mga Kailangang Tingnan Bago Bumili: Pagkakasunod ng Paglalagay at Taas ng Pagdidikit](/sns-affiliate-loop/tl/2026/12/11/tack-index-checklist/).
 
 ## Buod
 

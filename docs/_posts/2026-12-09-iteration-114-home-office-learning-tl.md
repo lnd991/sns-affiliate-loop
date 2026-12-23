@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang patuloy na pagkatuto ng mga bagong kasanayan sa work-from-home o side job ay nagiging sangang-daan ng paglaki. Ngunit kapag walang gawi ng pagpapatuloy sa pag-aaral, madaling matapos lamang sa maikling pag-aaral. Iminumungkahi dito ang paraan ng pagdidisenyo ng tuloy-tuloy na gawi sa pag-aaral at ng epektibong pagsulong ng sariling pagpapaunlad.
+Ang patuloy na pagkatuto ng mga bagong kasanayan sa work-from-home o side job ay nagiging pinagmumulan ng paglaki. Ngunit kapag walang gawi ng pagpapatuloy sa pag-aaral, madaling matapos lamang sa maikling pag-aaral. Iminumungkahi dito ang paraan ng pagdidisenyo ng tuloy-tuloy na gawi sa pag-aaral at ng epektibong pagsulong ng sariling pagpapaunlad.
 
 ## Layunin at roadmap ng pag-aaral
 

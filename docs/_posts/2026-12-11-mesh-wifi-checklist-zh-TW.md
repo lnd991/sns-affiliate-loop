@@ -42,7 +42,7 @@ affiliate_advertiser: "Comu"
 
 本文包含聯盟廣告（產品連結）。
 
-延伸閱讀：Wi-Fi 訊號死角出現時的對策 — 從設置位置依序確認
+延伸閱讀：[Wi-Fi 訊號死角出現時的對策 — 從設置位置依序確認](/sns-affiliate-loop/zh-tw/2026/12/15/wifi-dead-zone/)
 
 ## 參考資料
 

@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Subukang i-type at tingnan kung naaabot ng mga daliri ang target na key at kung hindi nakataas ang mga pulso. Kung mahirap maabot, suriin muli kung angkop ang agwat ng mga key. Kung nakataas ang mga pulso, ayusin ang taas ng pagkakalagay.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng numeric keypad — pagsusuri sa ayos ng mga key at pagkonekta.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Numeric Keypad — Mga Kailangang Tingnan Bago Bumili: Ayos ng mga Boto at Koneksiyon](/sns-affiliate-loop/tl/2026/12/11/numeric-keypad-checklist/).
 
 ## Buod
 

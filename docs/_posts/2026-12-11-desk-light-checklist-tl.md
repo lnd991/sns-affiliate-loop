@@ -33,7 +33,7 @@ Matapos matukoy ang pagkakaayos ng mesa, tiyakin nang sunod-sunod ang mga sumusu
 
 Pagkatapos i-install, tiyakin sa aktwal na paggawa kung umaabot ang ilaw sa kamay at mga sanggunian. Palitan ang liwanag at temperatura ng kulay, at suriin muli kung nasa madaling posisyon ang ilaw para sa bawat operasyon. Kung nakakasagabal ang power cable sa pen holder o mga dokumento, ayusin muna ang daanan nito bago gamitin.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago bumili ng clip light — pagsusuri sa lugar ng pagkipit at saklaw ng ilaw.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Clip Light — Mga Kailangang Tingnan Bago Gumamit: Ipipitan at ang Saklaw ng Ilaw](/sns-affiliate-loop/tl/2026/12/11/clip-light-checklist/).
 
 ## Buod
 

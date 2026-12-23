@@ -44,7 +44,7 @@ Bago magsimula ng trabaho, suriin ang ibabaw ng trabaho at ang liwanag ng displa
 
 Ayon sa gabay, sa mga kaso tulad ng pagsasagawa nang hindi bababa sa 4 oras sa isang araw ng trabahong palaging gumagamit ng display o keyboard, kinakailangan ang health checkup para sa trabaho sa mga kagamitang pang-impormasyon mula sa negosyo. Kung pasok sa ganitong paraan ng pagtatrabaho, kumpirmahin sa employer o sa kausap sa kontrata. Kung nagpapatuloy ang pananakit ng mata o balikat, kumonsulta sa pasilidad medikal nang hindi nagpapasya mag-isa.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga upuan para sa work-from-home at ang konsentrasyon sa work-from-home.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Mga Upuan para sa Work-from-Home — Mga Hakbang sa Kaligtasan sa Kapaligiran ng Desk](/sns-affiliate-loop/tl/2026/12/09/home-office-chair/) at [Focus sa Work-from-Home — Pagbuo ng Kapaligiran na Iniiwasan ang Multitasking](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/).
 
 ## Buod
 

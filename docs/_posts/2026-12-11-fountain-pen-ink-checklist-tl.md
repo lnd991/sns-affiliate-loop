@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos magpuno, magsulat muna ng subok at tingnan kung may bahid o kalat na tinta. Para sa kulay, gumuhit ng maikling linya sa puting papel, ilagay katabi ng sampol, at tiyakin kung malapit ito sa inaasahang kulay. Kung mabigat ang daloy ng pagsulat, hugasan nang bahagya sa tubig, patuyuin nang mabuti, at punuin muli.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang "Drafting Pen — Mga Kailangang Tingnan Bago Bumili: Kapal ng Linya at Pagpuno ng Tinta".
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Drafting Pen — Mga Kailangang Tingnan Bago Bumili: Kapal ng Linya at Pagpuno ng Tinta](/sns-affiliate-loop/tl/2026/12/11/drafting-pen-checklist/).
 
 ## Buod
 

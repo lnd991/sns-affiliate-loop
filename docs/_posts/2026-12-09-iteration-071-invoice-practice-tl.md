@@ -48,7 +48,7 @@ Bago mag-issue at bago iingat, suriin sa sumusunod na pagkakasunod.
 4. Iingat ang kopya ng in-issued na invoice, at ingatan din nang magkasama ang mga natanggap na invoice
 5. Sa pagbabawas at sa aplikasyon ng espesyal na probisyon, kumpirmahin sa impormasyon ng National Tax Agency ng Japan ayon sa anyo ng transaksyon
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang [mga titingnan bago magbuksas ng website para sa side job](/sns-affiliate-loop/tl/2026/12/09/home-office-website-checklist/) at ang pag-uulat ng gastusin at proseso ng singilin ng freelancer.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Mga Titingnan Bago Magbuksas ng Website para sa Side Job — Checklist sa Pagbuo ng Homepage](/sns-affiliate-loop/tl/2026/12/09/home-office-website-checklist/) at [Mga Gastusin at Proseso ng Pagsingil ng Freelancer — Praktika sa Pangangalaga ng Kita](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/).
 
 ## Buod
 

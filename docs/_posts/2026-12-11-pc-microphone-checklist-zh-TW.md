@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-在網路會議或通話中使用時，可能會考慮選購 PC 麥克風。選購前，先確認放置位置與連接方式很重要。聲音的測試方式可參考網路會議的聲音檢查，搭配使用的機器可參考耳機的選購前確認。
+在網路會議或通話中使用時，可能會考慮選購 PC 麥克風。選購前，先確認放置位置與連接方式很重要。聲音的測試方式可參考[網路會議的聲音檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)，搭配使用的機器可參考[耳機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/headphone-checklist/)。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Catchy"
 
 選購後，放在決定的位置，確認是否能與連接的機器接通。若線材妨礙作業，調整走線位置。使用完畢後，放回保管地點收納。
 
-相關文章也可一併參考：防犯攝影機的選購前確認 — 放置位置與連接方式的確認、文件攝影機的選購前確認 — 放置位置與連接方式的確認、投影機的選購前確認 — 放置位置與連接方式的確認、軌跡球的選購前確認 — 放置位置與連接方式的確認、環形燈的選購前確認 — 放置位置與亮度調整方式的確認、外接 DVD 光碟機的選購前確認 — 讀取的光碟與連接方式的確認。
+相關文章也可一併參考：[防犯攝影機的選購前確認 — 放置位置與連接方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/security-camera-checklist/)、[文件攝影機的選購前確認 — 放置位置與連接方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-camera-checklist/)、[投影機的選購前確認 — 放置位置與連接方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/projector-checklist/)、[軌跡球的選購前確認 — 放置位置與連接方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/trackball-checklist/)、[環形燈的選購前確認 — 放置位置與亮度調整方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/ring-light-checklist/)、[外接 DVD 光碟機的選購前確認 — 讀取的光碟與連接方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/external-dvd-drive-checklist/)。
 
 ## 總結
 

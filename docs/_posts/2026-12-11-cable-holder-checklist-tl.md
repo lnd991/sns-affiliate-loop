@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, ikasa ang mga cable at tingnan kung hindi gumagalaw at kung matatanggal pa rin kung kailangan. Kung gumagalaw, ayusin ang lugar ng pagkakabit. Kung hindi tugma ang bilang, balikan ang saklaw ng mga cable na hahawakan.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago gumamit ng mouse bungee at ang mga kailangang tingnan bago gumamit ng outlet cover.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Mouse Bungee — Mga Kailangang Tingnan Bago Bumili: Kable na Ibibihin at Lugar ng Paglalagyan](/sns-affiliate-loop/tl/2026/12/11/mouse-bungee-checklist/) at [Outlet Cover — Mga Kailangang Tingnan Bago Bumili: Saklaw ng Takip at Pagbubukas-Pagsasara](/sns-affiliate-loop/tl/2026/12/11/outlet-cover-checklist/).
 
 ## Buod
 
