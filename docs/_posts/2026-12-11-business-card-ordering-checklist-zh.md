@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-工作用名片如果记载信息有误或入稿数据不完整，需要重新制作。提前确定订购前确认的项目，就更容易管理校对和交货期。印刷品的订购流程也在[工作用新年贺卡印刷的确认流程](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/)中进行了介绍。本文章包含联盟广告（产品链接）。
+工作用名片如果记载信息有误或入稿数据不完整，需要重新制作。提前确定订购前确认的项目，就更容易管理校对和交货期。印刷品的订购流程也在[工作用新年贺卡印刷的确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/business-new-year-card-printing/)中进行了介绍。本文章包含联盟广告（产品链接）。
 
 ## 订购前的确认项目
 
@@ -28,7 +28,7 @@ affiliate_advertiser: "Amazon"
 | 数量、交货期 | 是否为所需数量，以及从开始使用时期倒推的交货期 |
 | 入稿形式 | 是否确认了印刷公司指定的数据形式和入稿方法 |
 
-将域名和联系方式的表记与[副业网站域名注册](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)中处理的内容统一起来，可以实现信息的统一。
+将域名和联系方式的表记与[副业网站域名注册](/sns-affiliate-loop/zh-cn/2026/12/11/domain-registration-checklist/)中处理的内容统一起来，可以实现信息的统一。
 
 ## 入稿数据的确认
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 如果显示校对用数据，请在印刷前逐字确认姓名、联系方式和所属单位的表记。如需修改，请在不影响交货期的范围内尽早告知。收到名片后，请确认记载信息和成品情况后再使用。名片上记载的联系方式等有时属于个人信息，因此在保管或废弃时请注意处理。关于个人信息的思路，也请参考日本个人信息保护委员会的资料。
 
-作为相关文章，还可以一并确认[网络印刷的订购流程 — 原稿数据的准备与确认项目](/sns-affiliate-loop/2026/12/11/online-printing-checklist/)、[数据录入代行的订购流程 — 业务范围的确认与推进方法](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/)。
+作为相关文章，还可以一并确认[网络印刷的订购流程 — 原稿数据的准备与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/online-printing-checklist/)、[数据录入代行的订购流程 — 业务范围的确认与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/data-entry-outsourcing-checklist/)。
 
 ## 总结
 

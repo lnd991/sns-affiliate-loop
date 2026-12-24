@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20folder&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-从客户那里收到的名片，都希望整理好以便日后查找。选择名片册时，除了能装下名片尺寸、层数是否足够之外，事先决定好添加顺序也会更不容易犹豫。快速取出名片的方法可参考[名片夹的导入前确认](/sns-affiliate-loop/2026/12/11/business-card-case-checklist/)，连同文件一起保管的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)。本文章包含联盟广告（产品链接）。
+从客户那里收到的名片，都希望整理好以便日后查找。选择名片册时，除了能装下名片尺寸、层数是否足够之外，事先决定好添加顺序也会更不容易犹豫。快速取出名片的方法可参考[名片夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-case-checklist/)，连同文件一起保管的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认名片的尺寸适配、层数、跨页方向、保管位置、添加顺序、价格条款
 - 导入后确认每一层是否容易查看，以及合上时会不会错位
 - 如果不容易查看，就改变各层的用途
-
-相关文章: [合同书的保管前确认 — 签名栏与保管方式的确认](/sns-affiliate-loop/2026/12/11/contract-checklist/)
 
 ## 参考资料
 

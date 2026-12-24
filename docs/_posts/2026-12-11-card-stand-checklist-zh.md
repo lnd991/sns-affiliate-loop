@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=card%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-想把卡片立起来展示时，有时会考虑引入卡片座。挑选之前，先确认要立起的卡片范围和放置位置很重要。相关的确认也可参考[书立的导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)和[文件架的导入前确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
+想把卡片立起来展示时，有时会考虑引入卡片座。挑选之前，先确认要立起的卡片范围和放置位置很重要。相关的确认也可参考[书立的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)和[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认要立起的卡片范围、放置位置、角度、尺寸、安装方式、价格条款
 - 导入后实际把卡片立起来，确认在放置的位置上是否容易看清
 - 如果不容易看清，就调整角度
-
-相关文章: [扎带的导入前确认 — 要捆扎的电缆与放置位置的确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/), [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/2026/12/11/letter-case-checklist/), [理线盒的导入前确认 — 装入电缆与放置位置的确认](/sns-affiliate-loop/2026/12/11/cable-box-checklist/), [扎带的导入前确认 — 要捆扎的电缆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/), [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-case-checklist/), [理线盒的导入前确认 — 装入电缆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-box-checklist/)
 
 ## 参考资料
 

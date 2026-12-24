@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&
 affiliate_advertiser: "Amazon"
 ---
 
-以个人事业主身份开始工作时，需要准备伴随开业的申报手续。在提交之前，确认要填写的项目、提交对象和副本保管方法，会让手续更容易推进。在家做副业的开始方法可参考[在家开始副业](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)，单据方面的整理可参考[自由职业者的费用记账与开票手续](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)。本文章包含联盟广告（产品链接）。
+以个人事业主身份开始工作时，需要准备伴随开业的申报手续。在提交之前，确认要填写的项目、提交对象和副本保管方法，会让手续更容易推进。在家做副业的开始方法可参考[在家开始副业](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-118-home-office-side-business/)，单据方面的整理可参考[自由职业者的费用记账与开票手续](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/)。本文章包含联盟广告（产品链接）。
 
 ## 提交前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 提交前，请确认事业内容、开业日、纳税地、屋号、提交对象和副本保管
 - 提交后，请保管副本，并与事业记录一起整理
 - 如果填写内容发生变更，请确认是否需要办理相关手续
-
-相关文章: [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cable%20clip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-当电缆在桌边滑落时，用理线夹固定会更便于布线。先确认粘贴面的材质与要穿过的电缆粗细是否匹配，就更不容易失败。整理电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)，桌下的布线可参考理线托盘的导入前确认。本文章包含联盟广告（产品链接）。
+当电缆在桌边滑落时，用理线夹固定会更便于布线。先确认粘贴面的材质与要穿过的电缆粗细是否匹配，就更不容易失败。整理电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)，桌下的布线可参考[理线托盘的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tray-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认电缆的范围、粘贴面、尺寸、安装方法、拆卸方法、价格条款
 - 导入后穿过电缆，查看是否会脱落
 - 如果会掉落，就把粘贴面重新擦净后再贴一次
-
-相关文章: [配线槽的导入前确认 — 穿过的电缆与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cable-cover-checklist/), [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/), [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/), [布基胶带的导入前确认 — 粘贴面与剪切方式的确认](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/)
 
 ## 参考资料
 

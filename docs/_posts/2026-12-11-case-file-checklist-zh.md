@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=case%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-随身携带文件时，有时需要选择能合上、不让内容物散开的款式。文件盒的易用性取决于扣具的种类和有无内隔板是否合适。归拢较薄文件的方法可参考透明文件夹的导入前确认，存放大量文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
+随身携带文件时，有时需要选择能合上、不让内容物散开的款式。文件盒的易用性取决于扣具的种类和有无内隔板是否合适。归拢较薄文件的方法可参考[透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-holder-checklist/)，存放大量文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认扣具的种类、内隔板、封面的透明度、边角的保护、放置位置、价格条款
 - 导入后查看竖立起来时内容物是否会滑落
 - 如果滑落，就用内隔板分开
-
-相关文章: [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/), [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/box-file-checklist/), [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/2026/12/11/ring-file-checklist/), [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/), [箱式文件盒的导入前确认 — 组装方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/box-file-checklist/), [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-file-checklist/)
 
 ## 参考资料
 

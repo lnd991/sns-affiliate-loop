@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=calculator&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在确认金额时，有时会使用计算器。在选择之前，确认按键布局和显示的可见性很重要。关于文件方面的确认，请参考账单与发票制度；关于桌面上的布局，请参考居家办公的桌面整理。本文章包含联盟广告（产品链接）。
+在确认金额时，有时会使用计算器。在选择之前，确认按键布局和显示的可见性很重要。关于文件方面的确认，请参考[请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-071-invoice-practice/)；关于桌面上的布局，请参考[居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
