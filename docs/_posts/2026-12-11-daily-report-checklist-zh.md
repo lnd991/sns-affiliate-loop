@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=daily%20report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在一天结束时留下简短的记录，第二天早上就更容易安排。日报如果能事先决定在什么时点写什么、什么留到第二天，就更容易持续。按周汇总的方法可参考周报的导入前确认，会议的记录可参考会议记录的导入前确认。本文章包含联盟广告（产品链接）。
+在一天结束时留下简短的记录，第二天早上就更容易安排。日报如果能事先决定在什么时点写什么、什么留到第二天，就更容易持续。按周汇总的方法可参考[周报导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/weekly-report-checklist/)，会议的记录可参考[会议纪要的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/minutes-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 下班前要确认的项目
 
@@ -35,8 +35,6 @@ affiliate_advertiser: "Amazon"
 - 下班前确认时刻、工作的区段、数字、结转事项、提交对象、费用
 - 第二天早上重读，看结转事项是否与安排一致
 - 数字的单位统一成一种
-
-相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/zh-cn/2026/12/11/business-trip-report-checklist/)
 
 ## 参考资料
 

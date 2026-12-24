@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-如果要统一寄送介绍信等材料，可能需要将寄送业务委托给外部。在委托之前，确定寄送物品的种类、收件人数据的处理方式和寄送时期非常重要。关于邮件通知，请参考“邮件投递的使用前确认”；关于商品的保管与寄送，请参考“物流仓库的使用前确认”。本文章包含联盟广告（产品链接）。
+如果要统一寄送介绍信等材料，可能需要将寄送业务委托给外部。在委托之前，确定寄送物品的种类、收件人数据的处理方式和寄送时期非常重要。关于邮件通知，请参考[使用邮件发送服务前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mail-delivery-checklist/)；关于商品的保管与寄送，请参考[使用物流仓库前确认](/sns-affiliate-loop/zh-cn/2026/12/11/logistics-warehouse-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 委托前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 委托前，确认寄送物品的种类、收件人数据、寄送时期、工作的范围、收费条件和个人信息的处理
 - 确认寄送物品的数量和收件人数据是否符合指定要求
 - 仅在业务所需的范围内共享收件人数据，并重新审视不再需要的数据的处理方式
-
-相关文章: [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/), [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/)
 
 ## 参考资料
 

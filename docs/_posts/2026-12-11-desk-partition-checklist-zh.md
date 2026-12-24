@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20partition&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果需要将桌面周围分隔开，可以考虑引入桌面隔板。在选择之前，确认放置位置和尺寸很重要。工作环境的划分方式可参考在宅工作的专注力，桌面上的布局可参考在宅工作的桌面整理。本文章包含联盟广告（产品链接）。
+如果需要将桌面周围分隔开，可以考虑引入桌面隔板。在选择之前，确认放置位置和尺寸很重要。工作环境的划分方式可参考[居家办公的专注力](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-117-home-office-focus/)，桌面上的布局可参考[居家办公的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认放置位置、尺寸、稳定性、安装方法、收纳方法和费用条款
 - 导入后，请确认是否能放入放置位置，以及是否不易倒下
 - 如果碍事，请调整放置位置
-
-相关文章: [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/desk-mirror-checklist/), [桌面日历导入前确认 — 放置位置与显示确认](/sns-affiliate-loop/2026/12/11/desk-calendar-checklist/), [桌面垃圾桶引入前确认 — 尺寸与放置位置](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/), [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/desk-mirror-checklist/), [桌面日历导入前确认 — 放置位置与显示确认](/sns-affiliate-loop/2026/12/11/desk-calendar-checklist/), [桌面垃圾桶引入前确认 — 尺寸与放置位置](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/), [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/desk-mirror-checklist/), [桌面日历导入前确认 — 放置位置与显示确认](/sns-affiliate-loop/2026/12/11/desk-calendar-checklist/), [桌面垃圾桶引入前确认 — 尺寸与放置位置](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/)
 
 ## 参考资料
 
