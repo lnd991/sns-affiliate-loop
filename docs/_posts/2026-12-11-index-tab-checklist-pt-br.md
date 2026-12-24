@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer marcar as bordas de documentos e cadernos e encurtar o tempo de busca, introduzir tabulações de índice é uma opção. Antes de comprar, escreva em quais páginas ou documentos você colocará títulos e em que posição colará as tabulações; assim fica mais fácil escolher. Para confirmar antes de organizar documentos, veja também o guia das pastas com furos; para organizar documentos encadernados, veja o guia dos fichários.
+Quando você quer marcar as bordas de documentos e cadernos e encurtar o tempo de busca, introduzir tabulações de índice é uma opção. Antes de comprar, escreva em quais páginas ou documentos você colocará títulos e em que posição colará as tabulações; assim fica mais fácil escolher. Para confirmar antes de organizar documentos, veja também [o guia das pastas com furos](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/); para organizar documentos encadernados, veja [o guia dos fichários](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/).
 
 Para reduzir o trabalho de colar e depois descolar, desenhe a posição uma vez em papel e confirme antes.
 

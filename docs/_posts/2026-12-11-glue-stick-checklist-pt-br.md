@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao colar papéis, você pode considerar a introdução da cola em bastão. Antes de escolher, é importante confirmar a extensão do que será colado e o local de colocação. Para o método de colar e marcar, veja também o guia da fita adesiva de mascaramento; para o método de colar notas, veja também [o guia das notas adesivas](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao colar papéis, você pode considerar a introdução da cola em bastão. Antes de escolher, é importante confirmar a extensão do que será colado e o local de colocação. Para o método de colar e marcar, veja também [o guia da fita adesiva de mascaramento](/sns-affiliate-loop/pt-br/2026/12/11/masking-tape-checklist/); para o método de colar notas, veja também [o guia das notas adesivas](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

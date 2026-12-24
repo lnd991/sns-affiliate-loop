@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao furar documentos para arquivá-los em um fichário, há situações em que se fazem furos. Com o perfurador, a qualidade dos furos depende de a posição dos furos e a quantidade de folhas por vez combinarem com os documentos. Para o instrumento de arquivar, consulte também a confirmação antes de introduzir o fichário de anéis; para o modo de juntar documentos perfurados, a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
+Ao furar documentos para arquivá-los em um fichário, há situações em que se fazem furos. Com o perfurador, a qualidade dos furos depende de a posição dos furos e a quantidade de folhas por vez combinarem com os documentos. Para o instrumento de arquivar, consulte também [a confirmação antes de introduzir o fichário de anéis](/sns-affiliate-loop/pt-br/2026/12/11/ring-file-checklist/); para o modo de juntar documentos perfurados, a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Quando se usa fax para enviar e receber documentos, uma opção no trabalho em casa é o fax pela internet. Confirmar antes de começar a usar a forma de obtenção do número e o tratamento dos dados recebidos ajuda a manter a operação estável. Para a gestão de documentos como faturas, consulte também o guia de gestão de faturas e pagamentos do trabalho autônomo. Este artigo contém anúncios de afiliados (links de produtos).
+Quando se usa fax para enviar e receber documentos, uma opção no trabalho em casa é o fax pela internet. Confirmar antes de começar a usar a forma de obtenção do número e o tratamento dos dados recebidos ajuda a manter a operação estável. Para a gestão de documentos como faturas, consulte também [o guia de gestão de faturas e pagamentos do trabalho autônomo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-134-home-office-invoicing/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de usar
 
@@ -30,7 +30,7 @@ Antes de começar a usar, confirme os itens a seguir.
 
 ## Teste de funcionamento
 
-Depois de concluir a configuração, faça um envio e um recebimento de teste para o seu próprio número, por exemplo, e verifique se chegam com imagens e textos legíveis. Defina um local de armazenamento e organize os documentos recebidos. Para a organização geral dos dados, consulte também o guia de gestão de dados do trabalho em casa.
+Depois de concluir a configuração, faça um envio e um recebimento de teste para o seu próprio número, por exemplo, e verifique se chegam com imagens e textos legíveis. Defina um local de armazenamento e organize os documentos recebidos. Para a organização geral dos dados, consulte também [o guia de gestão de dados do trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/).
 
 ## Resumo
 

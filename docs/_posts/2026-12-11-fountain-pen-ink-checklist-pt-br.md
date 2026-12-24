@@ -38,6 +38,8 @@ Depois de recarregar, faça primeiro um teste de escrita e veja se há falhas ou
 - Depois de recarregar, faça um teste de escrita e compare falhas, borrões e cor com a amostra
 - Se a escrita estiver pesada, lave, seque e recarregue de novo
 
+Artigos relacionados: [Confirmação antes de introduzir a caneta de desenho — espessura da linha e recarga de tinta](/sns-affiliate-loop/pt-br/2026/12/11/drafting-pen-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)
