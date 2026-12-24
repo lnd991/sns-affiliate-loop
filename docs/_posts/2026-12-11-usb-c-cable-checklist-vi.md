@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi kết nối hay sạc thiết bị, chiều dài và hướng đầu nối của cáp USB-C ảnh hưởng đến độ tiện dụng. Trước khi chọn, điều quan trọng là xác nhận khoảng cách giữa thiết bị sử dụng và nơi đặt. Về kiểm tra môi trường kết nối, hãy tham khảo bài kiểm tra trước khi mua hub USB-C; về kiểm tra bộ sạc, bài kiểm tra trước khi mua bộ sạc USB-C.
+Khi kết nối hay sạc thiết bị, chiều dài và hướng đầu nối của cáp USB-C ảnh hưởng đến độ tiện dụng. Trước khi chọn, điều quan trọng là xác nhận khoảng cách giữa thiết bị sử dụng và nơi đặt. Về kiểm tra môi trường kết nối, hãy tham khảo [bài kiểm tra trước khi mua hub USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-hub-checklist/); về kiểm tra bộ sạc, [bài kiểm tra trước khi mua bộ sạc USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-charger-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

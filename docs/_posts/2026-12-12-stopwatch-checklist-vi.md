@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Một nhiệm vụ hay một khối học tập tốn bao nhiêu thời gian thì thường khó nắm được cho đến khi làm xong. Với đồng hồ bấm giờ, bạn có thể đo thẳng từ thời điểm bắt đầu đến lúc dừng, đồng thời lưu được từng vòng (lap) theo từng khoảng, nên sau đó có thể xem lại chênh lệch giữa dự kiến và thực tế. Nếu muốn dùng thời gian đã đo để hình thành thói quen, nếu đọc cùng bài Thói quen học tập khi làm việc tại nhà và nghề phụ và bài Quản lý thời gian khi làm việc tại nhà thì sẽ dễ quyết định cách dùng bản ghi hơn.
+Một nhiệm vụ hay một khối học tập tốn bao nhiêu thời gian thì thường khó nắm được cho đến khi làm xong. Với đồng hồ bấm giờ, bạn có thể đo thẳng từ thời điểm bắt đầu đến lúc dừng, đồng thời lưu được từng vòng (lap) theo từng khoảng, nên sau đó có thể xem lại chênh lệch giữa dự kiến và thực tế. Nếu muốn dùng thời gian đã đo để hình thành thói quen, nếu đọc cùng bài [Thói quen học tập khi làm việc tại nhà và nghề phụ](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/) và bài [Quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/) thì sẽ dễ quyết định cách dùng bản ghi hơn.
 
 ## Các mục cần kiểm tra trước khi dùng
 

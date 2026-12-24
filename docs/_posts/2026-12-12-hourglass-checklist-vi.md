@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi quyết định mỗi phiên tập trung kéo dài bao nhiêu phút, lấy độ dài cát chảy hết làm mốc sẽ giúp bạn thấy thời gian còn lại bằng lượng cát giảm dần thay vì con số. Đồng hồ cát không dùng pin hay âm thanh, lật lại là lặp được cùng độ dài, nên chỉ để một chiếc trên bàn đã là tín hiệu chia phiên. Chuyện sắp xếp môi trường làm việc tham khảo bài digital detox khi làm việc tại nhà, cách lắp một ngày tham khảo bài quản lý thời gian khi làm việc tại nhà.
+Khi quyết định mỗi phiên tập trung kéo dài bao nhiêu phút, lấy độ dài cát chảy hết làm mốc sẽ giúp bạn thấy thời gian còn lại bằng lượng cát giảm dần thay vì con số. Đồng hồ cát không dùng pin hay âm thanh, lật lại là lặp được cùng độ dài, nên chỉ để một chiếc trên bàn đã là tín hiệu chia phiên. Chuyện sắp xếp môi trường làm việc tham khảo [bài digital detox khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-137-home-office-digital-detox/), cách lắp một ngày tham khảo [bài quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Các mục kiểm tra trước khi mua
 

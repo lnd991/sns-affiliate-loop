@@ -88,7 +88,7 @@ Chỗ sửa thì không xóa câu gốc, mà thêm ngày và phiên bản khi b�
 - Đối chiếu tên người, con số với bản gốc, xóa thông tin cá nhân và xác thực trước khi chia sẻ
 - Liệt kê các mục rà soát trước chia sẻ, giữ lại chỉnh sửa kèm ngày và phiên bản
 
-Muốn đọc thêm: Quy trình kiểm tra bản dịch AI — đối chiếu thuật ngữ, con số, đuôi câu với bản gốc, Kiểm tra khi tạo văn bản mô tả ảnh bằng AI.
+Muốn đọc thêm: [Quy trình kiểm tra bản dịch AI — đối chiếu thuật ngữ, con số, đuôi câu với bản gốc](/sns-affiliate-loop/vi/2026/12/15/ai-translation-review-check/), Kiểm tra khi tạo văn bản mô tả ảnh bằng AI.
 
 ## Tài liệu tham khảo
 

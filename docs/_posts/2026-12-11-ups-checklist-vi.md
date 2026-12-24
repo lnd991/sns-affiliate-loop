@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn thiết bị không bị dừng ngay cả khi mất điện, bạn có thể cân nhắc dùng UPS. Trước khi chọn, điều quan trọng là xác nhận thiết bị sẽ kết nối và nơi đặt. Về kiểm tra chung quanh nguồn điện, hãy tham khảo bài nguồn điện và ổ cắm khi làm việc tại nhà; về cách đặt nguồn khác, bài kiểm tra trước khi mua nguồn điện di động.
+Khi muốn thiết bị không bị dừng ngay cả khi mất điện, bạn có thể cân nhắc dùng UPS. Trước khi chọn, điều quan trọng là xác nhận thiết bị sẽ kết nối và nơi đặt. Về kiểm tra chung quanh nguồn điện, hãy tham khảo [bài nguồn điện và ổ cắm khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/); về cách đặt nguồn khác, [bài kiểm tra trước khi mua nguồn điện di động](/sns-affiliate-loop/vi/2026/12/11/portable-power-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

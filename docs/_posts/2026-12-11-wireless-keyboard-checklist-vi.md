@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20keyboard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi không muốn đi dây cáp bàn phím, bạn có thể cân nhắc dùng bàn phím không dây. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và vị trí đặt. Về điều chỉnh vị trí đặt, hãy tham khảo bài «Kiểm tra trước khi dùng khay bàn phím»; về bảo vệ bàn phím, hãy xem bài «Kiểm tra trước khi dùng nắp bảo vệ bàn phím».
+Khi không muốn đi dây cáp bàn phím, bạn có thể cân nhắc dùng bàn phím không dây. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và vị trí đặt. Về điều chỉnh vị trí đặt, hãy tham khảo bài [Kiểm tra trước khi dùng khay bàn phím](/sns-affiliate-loop/vi/2026/12/11/keyboard-tray-checklist/); về bảo vệ bàn phím, hãy xem bài [Kiểm tra trước khi dùng nắp bảo vệ bàn phím](/sns-affiliate-loop/vi/2026/12/11/keyboard-cover-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

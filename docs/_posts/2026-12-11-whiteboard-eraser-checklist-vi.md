@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=whiteboard%20eraser&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nếu chữ viết trên bảng lau đi vẫn còn mờ thì lần viết sau sẽ khó nhìn. Với giẻ lau, cảm giác dùng thay đổi tùy chất liệu mặt lau và hình dạng tay cầm có hợp không. Về chuẩn bị bảng, hãy tham khảo bài «Kiểm tra trước khi dùng bảng trắng để bàn»; về dụng cụ viết, hãy xem bài [Kiểm tra trước khi dùng bút lông bảng trắng](/sns-affiliate-loop/vi/2026/12/11/whiteboard-marker-checklist/).
+Nếu chữ viết trên bảng lau đi vẫn còn mờ thì lần viết sau sẽ khó nhìn. Với giẻ lau, cảm giác dùng thay đổi tùy chất liệu mặt lau và hình dạng tay cầm có hợp không. Về chuẩn bị bảng, hãy tham khảo bài [«Kiểm tra trước khi dùng bảng trắng để bàn»](/sns-affiliate-loop/vi/2026/12/11/desk-whiteboard-checklist/); về dụng cụ viết, hãy xem bài [Kiểm tra trước khi dùng bút lông bảng trắng](/sns-affiliate-loop/vi/2026/12/11/whiteboard-marker-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

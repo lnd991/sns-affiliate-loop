@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi mở nắp và đóng thử, hãy xem dấu in có bị nhạt không. Nếu nhạt, hãy bổ sung theo hướng dẫn. Nếu mực dính ra xung quanh, hãy lau đi rồi đóng nắp.
 
-Bài viết liên quan: Kiểm tra trước khi dùng kim dập ghim — kích thước kim và bảo quản cũng có thể tham khảo.
+Bài viết liên quan: [Kiểm tra trước khi dùng kim dập ghim — kích thước kim và bảo quản](/sns-affiliate-loop/vi/2026/12/11/staple-refill-checklist/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

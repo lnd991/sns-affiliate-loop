@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=writing%20board&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi viết trong lúc mở vở, có mặt cứng bên dưới sẽ dễ truyền lực bút hơn. Cảm giác viết của tấm lót thay đổi tùy kích thước giấy viết và độ cứng có hợp không. Về cách chọn giấy, hãy tham khảo bài «Kiểm tra trước khi dùng vở»; về dụng cụ viết, hãy xem bài «Kiểm tra trước khi dùng bút bi».
+Khi viết trong lúc mở vở, có mặt cứng bên dưới sẽ dễ truyền lực bút hơn. Cảm giác viết của tấm lót thay đổi tùy kích thước giấy viết và độ cứng có hợp không. Về cách chọn giấy, hãy tham khảo bài [Kiểm tra trước khi dùng vở](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/); về dụng cụ viết, hãy xem bài [Kiểm tra trước khi dùng bút bi](/sns-affiliate-loop/vi/2026/12/11/ballpoint-pen-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

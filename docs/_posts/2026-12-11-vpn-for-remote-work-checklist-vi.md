@@ -30,7 +30,7 @@ Trước khi kết nối, hãy kiểm tra các mục sau.
 | Tự động kết nối | Đã đặt để VPN tự bật khi kết nối Wi-Fi chưa |
 | Tốc độ truyền thông | Khi bật và tắt VPN, tốc độ có gây trở ngại cho cuộc họp hay truyền tệp không |
 
-Khi dùng Wi-Fi công cộng, hãy kiểm tra điểm truy cập định kết nối có đúng không và dùng kèm kết nối HTTPS. Về cài đặt bảo mật cho bản thân Wi-Fi, hãy tham khảo thêm bài «Thiết lập bảo mật cho Wi-Fi tại nhà».
+Khi dùng Wi-Fi công cộng, hãy kiểm tra điểm truy cập định kết nối có đúng không và dùng kèm kết nối HTTPS. Về cài đặt bảo mật cho bản thân Wi-Fi, hãy tham khảo thêm bài [«Thiết lập bảo mật cho Wi-Fi tại nhà»](/sns-affiliate-loop/vi/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Phân loại khi gặp sự cố
 
@@ -41,7 +41,7 @@ Với các triệu chứng như không kết nối được, chậm đi hay bị
 3. Đổi đường truyền (đường nhà, đường di động, ...) xem triệu chứng có thay đổi không
 4. Với công việc quan trọng như họp, hãy ưu tiên sự ổn định kết nối và chuyển sang có dây hoặc làm việc từ nhà nếu cần
 
-Về giải pháp cho toàn bộ mạng, hãy tham khảo thêm bài «Bảo mật mạng khi làm việc tại nhà»; về các biện pháp tối thiểu, hãy xem bài «Biện pháp bảo mật thông tin khi làm việc tại nhà».
+Về giải pháp cho toàn bộ mạng, hãy tham khảo thêm bài [«Bảo mật mạng khi làm việc tại nhà»](/sns-affiliate-loop/vi/2026/12/09/iteration-116-home-office-network-security/); về các biện pháp tối thiểu, hãy xem bài [«Biện pháp bảo mật thông tin khi làm việc tại nhà»](/sns-affiliate-loop/vi/2026/12/09/iteration-075-home-office-security/).
 
 ## Tóm tắt
 

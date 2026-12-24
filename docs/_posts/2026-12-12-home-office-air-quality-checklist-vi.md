@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi ở nhà lâu, không khí ứ đọng, khô hanh, bụi bẩn ảnh hưởng dần đến sự tập trung làm việc. Trước khi mua dụng cụ chất lượng không khí, hãy quyết định trước "muốn thông gió, muốn chỉnh độ ẩm, hay muốn giảm bụi" để giảm mua sắm lãng phí. Khi muốn giảm độ ẩm, tham khảo bài kiểm tra trước khi mua máy hút ẩm; khi lo khô, bài kiểm tra trước khi mua máy tạo ẩm để bàn; chống bụi, bài kiểm tra trước khi mua máy lọc không khí cỡ nhỏ.
+Khi ở nhà lâu, không khí ứ đọng, khô hanh, bụi bẩn ảnh hưởng dần đến sự tập trung làm việc. Trước khi mua dụng cụ chất lượng không khí, hãy quyết định trước "muốn thông gió, muốn chỉnh độ ẩm, hay muốn giảm bụi" để giảm mua sắm lãng phí. Khi muốn giảm độ ẩm, tham khảo [bài kiểm tra trước khi mua máy hút ẩm](/sns-affiliate-loop/vi/2026/12/11/dehumidifier-checklist/); khi lo khô, [bài kiểm tra trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); chống bụi, [bài kiểm tra trước khi mua máy lọc không khí cỡ nhỏ](/sns-affiliate-loop/vi/2026/12/11/air-purifier-checklist/).
 
 ## Các mục kiểm tra trước khi mua
 

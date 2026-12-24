@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Thiết bị nhà thông minh có thể tích hợp vào môi trường làm việc tại nhà như phương tiện tự động hóa thao tác đèn và thiết bị gia dụng. Nếu quyết định trước cách nghĩ về mục đích sử dụng và cài đặt trước khi lắp, có thể phòng ngừa trục trặc và sự khó dùng. Về cách chọn đèn, hãy tham khảo thêm bài Đèn khi làm việc tại nhà; về sắp xếp quanh nguồn điện, hãy tham khảo thêm bài Quản lý nguồn điện khi làm việc tại nhà.
+Thiết bị nhà thông minh có thể tích hợp vào môi trường làm việc tại nhà như phương tiện tự động hóa thao tác đèn và thiết bị gia dụng. Nếu quyết định trước cách nghĩ về mục đích sử dụng và cài đặt trước khi lắp, có thể phòng ngừa trục trặc và sự khó dùng. Về cách chọn đèn, hãy tham khảo thêm bài [Đèn khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-089-home-office-lighting/); về sắp xếp quanh nguồn điện, hãy tham khảo thêm bài [Quản lý nguồn điện khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/).
 
 ## Mục cần kiểm tra trước khi lắp
 

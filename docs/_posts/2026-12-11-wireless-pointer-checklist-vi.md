@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20pointer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nếu pointer mất kết nối hay hết pin giữa chừng, công việc dễ bị dừng. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và cách sạc. Về kiểm tra quanh cuộc họp trực tuyến, hãy tham khảo bài «Kiểm tra âm thanh cuộc họp trực tuyến»; về cài đặt camera, hãy xem bài «Webcam khi làm việc tại nhà».
+Nếu pointer mất kết nối hay hết pin giữa chừng, công việc dễ bị dừng. Trước khi chọn, điều quan trọng là kiểm tra cách kết nối và cách sạc. Về kiểm tra quanh cuộc họp trực tuyến, hãy tham khảo bài [Kiểm tra âm thanh cuộc họp trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/); về cài đặt camera, hãy xem bài [Webcam khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

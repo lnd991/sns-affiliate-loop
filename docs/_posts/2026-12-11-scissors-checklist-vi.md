@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=scissors&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cắt giấy hay băng dính, bạn có thể cân nhắc dùng kéo. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần cắt và nơi đặt. Cách cắt nhiều tờ cùng lúc có thể xem bài kiểm tra trước khi dùng máy cắt giấy; cách cắt băng dính có thể tham khảo bài kiểm tra trước khi dùng dụng cụ cắt băng dính.
+Khi cắt giấy hay băng dính, bạn có thể cân nhắc dùng kéo. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi đồ cần cắt và nơi đặt. Cách cắt nhiều tờ cùng lúc có thể xem [bài kiểm tra trước khi dùng máy cắt giấy](/sns-affiliate-loop/vi/2026/12/11/paper-cutter-checklist/); cách cắt băng dính có thể tham khảo [bài kiểm tra trước khi dùng dụng cụ cắt băng dính](/sns-affiliate-loop/vi/2026/12/11/tape-dispenser-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -32,7 +32,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, hãy cắt thật rồi kiểm tra xem có dễ cắt không và có vừa nơi đặt không. Nếu khó cắt, hãy xem lại phạm vi đồ cần cắt. Nếu nơi đặt không phù hợp, hãy điều chỉnh chỗ đặt.
 
-Bài viết liên quan: Kiểm tra trước khi dùng giá vẽ — đồ cần đặt lên và nơi lắp đặt cũng có thể tham khảo.
+Bài viết liên quan: [Kiểm tra trước khi dùng giá vẽ — đồ cần đặt lên và nơi lắp đặt](/sns-affiliate-loop/vi/2026/12/11/easel-checklist/) cũng có thể tham khảo.
 
 ## Tóm tắt
 

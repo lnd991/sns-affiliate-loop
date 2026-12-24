@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi làm việc ngồi lâu, chỉ vài centimet khác biệt chiều cao mặt ngồi cũng làm cảm giác lưng và đầu gối khác đi. Thêm một đệm ngồi sẽ nâng mặt ngồi lên, nên cần xem trước sự kết hợp chiều cao với bàn. Nếu muốn chỉnh chân, tham khảo bài kiểm tra trước khi mua ghế đỡ chân; điểm tựa tay tham khảo thêm bài thảm lót bàn và đệm cổ tay.
+Khi làm việc ngồi lâu, chỉ vài centimet khác biệt chiều cao mặt ngồi cũng làm cảm giác lưng và đầu gối khác đi. Thêm một đệm ngồi sẽ nâng mặt ngồi lên, nên cần xem trước sự kết hợp chiều cao với bàn. Nếu muốn chỉnh chân, tham khảo [bài kiểm tra trước khi mua ghế đỡ chân](/sns-affiliate-loop/vi/2026/12/11/footrest-checklist/); điểm tựa tay tham khảo thêm [bài thảm lót bàn và đệm cổ tay](/sns-affiliate-loop/vi/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Các mục kiểm tra trước khi mua
 

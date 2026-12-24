@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20repeater&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi xem lại phạm vi phủ sóng không dây ở nhà hay nơi làm việc, bạn có thể cân nhắc dùng bộ lặp Wi-Fi. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và thiết bị sẽ kết nối. Đồng thời hãy tham khảo thêm bài «Kiểm tra trước khi dùng Wi-Fi dạng lưới (mesh)» và bài «Kiểm tra trước khi dùng router Wi-Fi di động».
+Khi xem lại phạm vi phủ sóng không dây ở nhà hay nơi làm việc, bạn có thể cân nhắc dùng bộ lặp Wi-Fi. Trước khi chọn, điều quan trọng là kiểm tra vị trí đặt và thiết bị sẽ kết nối. Đồng thời hãy tham khảo thêm bài [«Kiểm tra trước khi dùng Wi-Fi dạng lưới (mesh)»](/sns-affiliate-loop/vi/2026/12/11/mesh-wifi-checklist/) và bài [«Kiểm tra trước khi dùng router Wi-Fi di động»](/sns-affiliate-loop/vi/2026/12/11/mobile-wifi-router-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

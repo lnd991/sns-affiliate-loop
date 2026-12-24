@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Khi dùng điện thoại để quay phim hay livestream, có trường hợp cân nhắc dùng gimbal cho điện thoại. Trước khi chọn, điều quan trọng là xác nhận kích thước điện thoại lắp vào và cách kết nối. Về phương pháp quay cố định, hãy xem bài [Kiểm tra trước khi dùng chân máy cho điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-tripod-checklist/); về môi trường quay dùng máy tính, hãy tham khảo thêm bài Webcam khi làm việc tại nhà.
+Khi dùng điện thoại để quay phim hay livestream, có trường hợp cân nhắc dùng gimbal cho điện thoại. Trước khi chọn, điều quan trọng là xác nhận kích thước điện thoại lắp vào và cách kết nối. Về phương pháp quay cố định, hãy xem bài [Kiểm tra trước khi dùng chân máy cho điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-tripod-checklist/); về môi trường quay dùng máy tính, hãy tham khảo thêm bài [Webcam khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/).
 
 ## Mục cần kiểm tra trước khi dùng
 

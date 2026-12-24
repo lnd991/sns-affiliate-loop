@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=seal%20case&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cất giữ con dấu, bạn có thể cân nhắc dùng hộp đựng con dấu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi con dấu cần cất và nơi đặt. Cách gom tài liệu có thể xem bài kiểm tra trước khi dùng dập ghim; cách kẹp tài liệu có thể tham khảo bài kiểm tra trước khi dùng bìa kẹp tài liệu.
+Khi cất giữ con dấu, bạn có thể cân nhắc dùng hộp đựng con dấu. Trước khi chọn, điều quan trọng là xác nhận trước phạm vi con dấu cần cất và nơi đặt. Cách gom tài liệu có thể xem [bài kiểm tra trước khi dùng dập ghim](/sns-affiliate-loop/vi/2026/12/11/stapler-checklist/); cách kẹp tài liệu có thể tham khảo [bài kiểm tra trước khi dùng bìa kẹp tài liệu](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

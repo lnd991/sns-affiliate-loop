@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Khi thêm phương thức xác nhận khác lúc đăng nhập, có trường hợp cân nhắc dùng khóa bảo mật (security key). Trước khi chọn, điều quan trọng là xác nhận dịch vụ tương thích và cách kết nối. Về bảo vệ thiết bị, hãy tham khảo thêm bài Kiểm tra trước khi dùng khóa máy laptop; về xác nhận màn hình, hãy tham khảo thêm bài Kiểm tra trước khi dùng nắp che webcam.
+Khi thêm phương thức xác nhận khác lúc đăng nhập, có trường hợp cân nhắc dùng khóa bảo mật (security key). Trước khi chọn, điều quan trọng là xác nhận dịch vụ tương thích và cách kết nối. Về bảo vệ thiết bị, hãy tham khảo thêm bài [Kiểm tra trước khi dùng khóa máy laptop](/sns-affiliate-loop/vi/2026/12/11/laptop-lock-checklist/); về xác nhận màn hình, hãy tham khảo thêm bài [Kiểm tra trước khi dùng nắp che webcam](/sns-affiliate-loop/vi/2026/12/11/webcam-cover-checklist/).
 
 ## Mục cần kiểm tra trước khi dùng
 

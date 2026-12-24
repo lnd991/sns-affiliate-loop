@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Gom đồ nhỏ vào khoảng trống dưới màn hình giúp bạn dùng rộng hơn phần trước mặt bàn. Trước tiên, hãy đo độ cao của đồ nhỏ muốn cất và độ cao từ mép dưới màn hình đến mặt bàn. Về cách nghĩ độ cao, hãy tham khảo bài kiểm tra trước khi mua giá nâng màn hình; về sắp xếp phía trước, bài kiểm tra trước khi mua khay để bàn.
+Gom đồ nhỏ vào khoảng trống dưới màn hình giúp bạn dùng rộng hơn phần trước mặt bàn. Trước tiên, hãy đo độ cao của đồ nhỏ muốn cất và độ cao từ mép dưới màn hình đến mặt bàn. Về cách nghĩ độ cao, hãy tham khảo [bài kiểm tra trước khi mua giá nâng màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-riser-checklist/); về sắp xếp phía trước, [bài kiểm tra trước khi mua khay để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-tray-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
