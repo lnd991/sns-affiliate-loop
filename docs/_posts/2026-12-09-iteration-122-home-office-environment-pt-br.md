@@ -17,15 +17,15 @@ No trabalho em casa e nos trabalhos paralelos, buscar conciliar concentração e
 
 ## Princípios básicos do design do ambiente
 
-- **Separação de funções**: considere separar o ambiente por função, como trabalho de concentração, trabalho criativo e trabalho administrativo. Misturar tudo em um só lugar aumenta o custo de troca (veja também concentração no trabalho em casa).
-- **Garantia de espaço**: garanta um espaço para descanso e criação, tornando suave a troca entre concentração e criatividade (veja também equilíbrio entre vida pessoal e trabalho no home office).
+- **Separação de funções**: considere separar o ambiente por função, como trabalho de concentração, trabalho criativo e trabalho administrativo. Misturar tudo em um só lugar aumenta o custo de troca (veja também [concentração no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/)).
+- **Garantia de espaço**: garanta um espaço para descanso e criação, tornando suave a troca entre concentração e criatividade (veja também [equilíbrio entre vida pessoal e trabalho no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Ajuste espacial**: faça ajustes espaciais conforme o trabalho, como área necessária, iluminação e medidas contra ruído.
 
 ## Design do ambiente de concentração
 
-- **Minimizar a mesa**: minimize a mesa para trabalho de concentração e deixe apenas o necessário (veja também [organização de periféricos e como escolher um hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e acessórios de ergonomia).
-- **Separação de notificações**: prepare um mecanismo para bloquear notificações durante os períodos de concentração (veja também concentração no trabalho em casa).
-- **Separação visual**: considere separar o ambiente visual entre trabalho de concentração e trabalho criativo (veja também equilíbrio entre vida pessoal e trabalho no home office).
+- **Minimizar a mesa**: minimize a mesa para trabalho de concentração e deixe apenas o necessário (veja também [organização de periféricos e como escolher um hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e os [acessórios de ergonomia](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Separação de notificações**: prepare um mecanismo para bloquear notificações durante os períodos de concentração (veja também [concentração no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/)).
+- **Separação visual**: considere separar o ambiente visual entre trabalho de concentração e trabalho criativo (veja também [equilíbrio entre vida pessoal e trabalho no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Design do ambiente de criação
 

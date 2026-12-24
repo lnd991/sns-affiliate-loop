@@ -18,12 +18,12 @@ Quando se obtém renda com trabalho em casa ou atividade paralela, a gestão de 
 ## Fundamentos da gestão de receitas e despesas
 
 - **Acompanhamento das receitas**: acompanhe periodicamente as receitas da atividade paralela e entenda os padrões de vendas e de receita. Além das vendas, acompanhe o resultado (receita menos despesa).
-- **Acompanhamento das despesas**: acompanhe as despesas relacionadas à atividade paralela (equipamentos, comunicação, publicidade, custos etc.) (veja também o guia de contabilização de despesas e procedimentos de cobrança para freelancers).
+- **Acompanhamento das despesas**: acompanhe as despesas relacionadas à atividade paralela (equipamentos, comunicação, publicidade, custos etc.) (veja também o [guia de contabilização de despesas e procedimentos de cobrança para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Cálculo do resultado**: calcule o resultado mensal e anual e entenda a rentabilidade e o fluxo de caixa.
 
 ## Planejamento financeiro
 
-- **Estimativa do investimento inicial**: garanta de forma planejada o investimento inicial para começar a atividade paralela (equipamentos, preparação do ambiente etc.) (veja também organização de periféricos e escolha de hub USB, e acessórios ergonômicos).
+- **Estimativa do investimento inicial**: garanta de forma planejada o investimento inicial para começar a atividade paralela (equipamentos, preparação do ambiente etc.) (veja também a [organização de periféricos e escolha de hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e os [acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Transposição de recursos**: planeje como transpor as receitas da atividade paralela (investimento na atividade, despesas de vida, poupança).
 - **Economia e controle de despesas**: controle as despesas da atividade paralela e reduza as desnecessárias.
 
@@ -35,7 +35,7 @@ Quando se obtém renda com trabalho em casa ou atividade paralela, a gestão de 
 
 ## Tributos, questões jurídicas e finanças
 
-- **Considerações tributárias**: registre adequadamente receitas e despesas da atividade paralela e faça o tratamento tributário (veja também o guia de contabilização de despesas e procedimentos de cobrança para freelancers).
+- **Considerações tributárias**: registre adequadamente receitas e despesas da atividade paralela e faça o tratamento tributário (veja também o [guia de contabilização de despesas e procedimentos de cobrança para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Cooperação com especialistas**: conte com especialistas em contabilidade, tributos e direito para receber orientação financeira e tributária.
 
 ## Resumo
@@ -45,8 +45,6 @@ Quando se obtém renda com trabalho em casa ou atividade paralela, a gestão de 
 - Analise a rentabilidade e a estratégia de crescimento e tome as decisões de investimento
 - Conte com especialistas em tributos, direito e finanças para fazer o tratamento adequado
 - Com base no planejamento financeiro, realize uma gestão sustentável da atividade paralela
-
-Artigos relacionados: [Começar um trabalho paralelo em casa — preparação para abrir o negócio e o primeiro passo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-118-home-office-side-business/), [Domínio para o site do seu negócio paralelo — como registrar e renovar](/sns-affiliate-loop/pt-br/2026/12/11/domain-registration-checklist/), [Despesas do trabalho em casa — até onde é possível declarar PC, mesa e telecomunicações](/sns-affiliate-loop/pt-br/2026/12/09/iteration-070-home-office-expenses/)
 
 ## Referências
 

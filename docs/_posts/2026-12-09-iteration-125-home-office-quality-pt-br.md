@@ -19,7 +19,7 @@ No trabalho em casa, inclusive nas tarefas domiciliares do trabalho remoto e da 
 
 - **Definição de critérios de qualidade**: torne claros os critérios de qualidade do trabalho e defina as expectativas para os resultados. Os critérios de qualidade variam conforme a natureza da tarefa ou do serviço.
 - **Verificação de qualidade**: estabeleça listas de verificação e processos para validar a qualidade do trabalho. A verificação de qualidade é feita conforme a etapa do trabalho.
-- **Ciclo de feedback**: retorne os resultados da verificação de qualidade e reflita-os nas melhorias (consulte também o guia de produtividade e qualidade no trabalho em casa).
+- **Ciclo de feedback**: retorne os resultados da verificação de qualidade e reflita-os nas melhorias (consulte também o [guia de produtividade e qualidade no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Gestão da qualidade nas tarefas em casa
 
@@ -29,8 +29,8 @@ No trabalho em casa, inclusive nas tarefas domiciliares do trabalho remoto e da 
 
 ## Ambiente em casa e gestão da qualidade
 
-- **Ambiente e qualidade**: integre o ambiente de trabalho em casa (consulte também o guia de desenho geral do ambiente de trabalho em casa) à gestão da qualidade e prepare um ambiente que assegure a qualidade.
-- **Tempo e qualidade**: integre a gestão do tempo (consulte também o guia de gestão do tempo no trabalho em casa) à gestão da qualidade para assegurar a qualidade sem esforço excessivo.
+- **Ambiente e qualidade**: integre o ambiente de trabalho em casa (consulte também o [guia de desenho geral do ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) à gestão da qualidade e prepare um ambiente que assegure a qualidade.
+- **Tempo e qualidade**: integre a gestão do tempo (consulte também o [guia de gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) à gestão da qualidade para assegurar a qualidade sem esforço excessivo.
 
 ## Resumo
 

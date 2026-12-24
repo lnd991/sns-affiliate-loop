@@ -49,8 +49,6 @@ Continuar aprendendo novas habilidades no trabalho remoto e nas atividades paral
 - Construa um mecanismo que sustente o aprendizado com revisão e registro
 - Equilibre estudo, descanso e trabalho para um hábito sustentável
 
-Artigos relacionados: [Plano de estudos no trabalho remoto — uma estrutura para continuar se qualificando](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/), [Como continuar aprendendo com e-books — leitura e anotações no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/11/ebook-learning-habit/)
-
 ## Referências
 
 - Ministério da Saúde, Trabalho e Bem-Estar do Japão, «Diretrizes para a promoção da introdução e execução adequadas do trabalho remoto»: [Página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado em: 2026-12-10)

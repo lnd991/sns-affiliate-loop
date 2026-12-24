@@ -24,13 +24,13 @@ O marketing e a captação de clientes no trabalho feito em casa, dentro do trab
 ## Formas de captar clientes
 
 - **Captação online**: considere captar clientes online, como site, blog, redes sociais e anúncios. A captação online é viável no trabalho feito em casa.
-- **Indicações e networking**: use indicações e networking para captar clientes com base na confiança (veja também o atendimento a clientes no trabalho em casa).
-- **Marketing de conteúdo**: ofereça informações úteis e construa reconhecimento de marca e confiança (veja também a coleta de informações e a pesquisa de mercado do negócio paralelo).
+- **Indicações e networking**: use indicações e networking para captar clientes com base na confiança (veja também o [atendimento a clientes no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/)).
+- **Marketing de conteúdo**: ofereça informações úteis e construa reconhecimento de marca e confiança (veja também a [coleta de informações e a pesquisa de mercado do negócio paralelo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-119-home-office-research/)).
 
 ## Integração do marketing com o ambiente de casa
 
-- **Ambiente de casa e marketing**: integre o ambiente de casa (veja também o design geral do ambiente de trabalho em casa) ao marketing, apoiando as atividades de marketing.
-- **Gestão do tempo e marketing**: integre a gestão do tempo (veja também a gestão do tempo no trabalho em casa) ao marketing, realizando atividades de marketing sustentáveis.
+- **Ambiente de casa e marketing**: integre o ambiente de casa (veja também o [design geral do ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) ao marketing, apoiando as atividades de marketing.
+- **Gestão do tempo e marketing**: integre a gestão do tempo (veja também a [gestão do tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) ao marketing, realizando atividades de marketing sustentáveis.
 
 ## Resumo
 

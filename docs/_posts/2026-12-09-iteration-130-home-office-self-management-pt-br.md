@@ -23,14 +23,14 @@ No trabalho em home office, inclusive como atividade secundária, a autogestão 
 
 ## Autogestão no trabalho em home office
 
-- **Blocos de tempo**: dividir o tempo de trabalho em blocos e separar claramente os períodos de concentração e de descanso (veja também a gestão de tempo no home office).
-- **Visualização das tarefas**: visualizar as tarefas com listas de tarefas ou quadro kanban e acompanhar o progresso (veja também a gestão de dados no home office).
+- **Blocos de tempo**: dividir o tempo de trabalho em blocos e separar claramente os períodos de concentração e de descanso (veja também a [gestão de tempo no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Visualização das tarefas**: visualizar as tarefas com listas de tarefas ou quadro kanban e acompanhar o progresso (veja também a [gestão de dados no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/)).
 - **Revisão e melhoria**: revisar periodicamente e identificar pontos de melhoria na autogestão.
 
 ## Integração entre o ambiente de home office e a autogestão
 
-- **Ambiente de home office e autocontrole**: integrar o ambiente de home office (veja também o design geral do ambiente de trabalho no home office) à autogestão, apoiando o autocontrole.
-- **Gestão do estresse e autogestão**: integrar a gestão do estresse (veja também a gestão do estresse no home office) à autogestão, conciliando saúde física e mental com produtividade.
+- **Ambiente de home office e autocontrole**: integrar o ambiente de home office (veja também o [design geral do ambiente de trabalho no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) à autogestão, apoiando o autocontrole.
+- **Gestão do estresse e autogestão**: integrar a gestão do estresse (veja também a [gestão do estresse no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-124-home-office-stress/)) à autogestão, conciliando saúde física e mental com produtividade.
 
 ## Resumo
 
