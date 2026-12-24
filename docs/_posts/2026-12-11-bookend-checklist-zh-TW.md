@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/bookend-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=bookend&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在書櫃或桌面上重新排列書籍時，可能會考慮導入書擋。選購之前，先確認放置書籍的尺寸與放置位置是很重要的。同時也可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)與文件架的導入前確認。
+在書櫃或桌面上重新排列書籍時，可能會考慮導入書擋。選購之前，先確認放置書籍的尺寸與放置位置是很重要的。同時也可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)與[文件架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/file-stand-checklist/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，確認放上書籍時是否傾斜。若會傾斜，重新檢視書籍的排列方式與設置位置。
 
-另外，相關文章[書櫃的導入前確認 — 放置書籍與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/bookshelf-checklist/)、「桌用垃圾桶的導入前確認 — 尺寸與放置位置確認」、「桌面書擋的導入前確認 — 配合書籍數量與放置位置的選購方式」也可一併參考。
+另外，相關文章[書櫃的導入前確認 — 放置書籍與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/bookshelf-checklist/)、[桌用垃圾桶的導入前確認 — 尺寸與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-trash-bin-checklist/)、「桌面書擋的導入前確認 — 配合書籍數量與放置位置的選購方式」也可一併參考。
 
 ## 總結
 

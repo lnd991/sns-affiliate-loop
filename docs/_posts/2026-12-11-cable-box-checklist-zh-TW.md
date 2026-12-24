@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-287.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cable%20box&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-需要整理桌面周遭的線材時，可能會考慮導入集線盒。選購之前，先確認要收納的線材範圍與放置位置是很重要的。固定線材的方法可參考理線器的導入前確認，電源的取用方式可參考延長線的導入前確認。
+需要整理桌面周遭的線材時，可能會考慮導入集線盒。選購之前，先確認要收納的線材範圍與放置位置是很重要的。固定線材的方法可參考[理線器的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-holder-checklist/)，電源的取用方式可參考[延長線的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/power-tap-checklist/)。
 
 ## 導入前的確認項目
 

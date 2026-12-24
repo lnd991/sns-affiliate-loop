@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/bookmark-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-303.svg
 sponsor_unit: "eqhaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=bookmark&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想標示書本閱讀到哪裡時，可能會考慮導入書籤。選購之前，先確認要夾入的書籍範圍與放置位置是很重要的。準備書寫位置可參考筆記本的導入前確認，立書閱讀的方法可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。
+想標示書本閱讀到哪裡時，可能會考慮導入書籤。選購之前，先確認要夾入的書籍範圍與放置位置是很重要的。準備書寫位置可參考[筆記本的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)，立書閱讀的方法可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。
 
 ## 導入前的確認項目
 

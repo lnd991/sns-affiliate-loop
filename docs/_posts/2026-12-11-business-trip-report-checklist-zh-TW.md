@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/business-trip-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-434.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=business%20trip%20report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-出差回來後，把行程表與手邊的經費並排，讓去過的地點、日期、花費金額都能說明清楚。報告書若能用相同順序追蹤移動紀錄與支出紀錄，閱讀者會更容易確認。旅費的彙總可參考經費結算單的導入前確認，收據的整理可參考收據收納夾的導入前確認。
+出差回來後，把行程表與手邊的經費並排，讓去過的地點、日期、花費金額都能說明清楚。報告書若能用相同順序追蹤移動紀錄與支出紀錄，閱讀者會更容易確認。旅費的彙總可參考[經費結算單的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/expense-sheet-checklist/)，收據的整理可參考[收據收納夾的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/receipt-file-checklist/)。
 
 ## 製作前的確認項目
 

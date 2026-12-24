@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-以個人事業主身分開始工作時，需要準備開業相關的申報（開業届）。提出前先確認要填寫的項目、提出窗口與副本的保管方法，手續會更順利。居家副業的開始方式可參考「在家開始副業」，請款相關的整理可參考「自由工作者的費用列報與請款手續」。
+以個人事業主身分開始工作時，需要準備開業相關的申報（開業届）。提出前先確認要填寫的項目、提出窗口與副本的保管方法，手續會更順利。居家副業的開始方式可參考[在家開始副業](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-118-home-office-side-business/)，請款相關的整理可參考[自由工作者的費用列報與請款手續](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)。
 
 ## 提出前的確認項目
 

@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=box%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-將文件集中收進箱內再放到架上，比平放更省空間。檔案收納盒的組裝後尺寸是否適合放置位置，會影響使用的便利性。直立收納的方法可參考文件盒的導入前確認，裝訂文件的方法可參考[活頁夾的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-checklist/)。
+將文件集中收進箱內再放到架上，比平放更省空間。檔案收納盒的組裝後尺寸是否適合放置位置，會影響使用的便利性。直立收納的方法可參考[文件盒的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/file-box-checklist/)，裝訂文件的方法可參考[活頁夾的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-checklist/)。
 
 ## 導入前的確認項目
 

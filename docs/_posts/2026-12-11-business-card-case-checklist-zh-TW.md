@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20case&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-選購名片盒之前，先確認要放入的名片與保管場所是很重要的。名片的下單可參考[商用名片的下單流程](/sns-affiliate-loop/zh-tw/2026/12/11/business-card-ordering-checklist/)，文件保管可參考文件收納匣的導入前確認。
+選購名片盒之前，先確認要放入的名片與保管場所是很重要的。名片的下單可參考[商用名片的下單流程](/sns-affiliate-loop/zh-tw/2026/12/11/business-card-ordering-checklist/)，文件保管可參考[文件收納匣的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)。
 
 ## 導入前的確認項目
 

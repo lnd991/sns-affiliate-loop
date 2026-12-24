@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/book-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-416.svg
 sponsor_unit: "eqhaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=book%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想保護隨身攜帶書籍的封面時，套上書套可讓書較不易受損。要包裝的書籍尺寸與書套尺寸是否相符，會影響裝上的容易程度。立書閱讀的方法可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)，標記閱讀位置的方法可參考頁面標記的導入前確認。
+想保護隨身攜帶書籍的封面時，套上書套可讓書較不易受損。要包裝的書籍尺寸與書套尺寸是否相符，會影響裝上的容易程度。立書閱讀的方法可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)，標記閱讀位置的方法可參考[頁面標記的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/page-marker-checklist/)。
 
 ## 導入前的確認項目
 
