@@ -59,8 +59,6 @@ affiliate_advertiser: "Amazon"
 3. 分开确认广告主、商品与项目的批准，以及ASP、广告主与个别项目的条件。
 4. 留存一次资料、确认日期、再确认与停刊条件，定期复核容易变化的内容。
 
-本文包含联盟广告。
-
 ## 参考资料
 
 - 日本消费者厅“自令和5年（2023年）10月1日起，隐性营销将违反日本《景品表示法》。”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (确认日期: 2026-12-10)

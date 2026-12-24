@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-即使使用 AI 文章创作工具制作草稿，发布前的确认步骤也需要由人来进行。尤其是数值和专有名词，要确认其依据；表示和条件的表达，要复核是否与实际内容不一致。关于发信内容的企划，请参考内容营销的推进方法；关于包含广告的文章的确认，请参考将联盟广告放入文章之前的标示、内容与合作关系确认。本文章包含联盟广告（产品链接）。
+即使使用 AI 文章创作工具制作草稿，发布前的确认步骤也需要由人来进行。尤其是数值和专有名词，要确认其依据；表示和条件的表达，要复核是否与实际内容不一致。关于发信内容的企划，请参考[内容营销的推进方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-132-home-office-content-marketing/)；关于包含广告的文章的确认，请参考[在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 发布前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 发布前，确认出处、数值、专有名词、条件的表达、断定的表达和文章的整理方式
 - 将事实核对和文章修改分开进行，不留下没有依据的断定
 - 包含广告的文章，也要一并确认标示和合作条件
-
-相关文章: [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/zh-cn/2026/12/10/iteration-142-affiliate-advertising-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=binder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-装订文件进行保管时，可能会考虑选用活页夹。在选择之前，确认要装订的文件范围和尺寸很重要。文件保管可参考文件盒的选用前确认，文件竖放收纳可参考文件架的选用前确认。本文章包含联盟广告（产品链接）。
+装订文件进行保管时，可能会考虑选用活页夹。在选择之前，确认要装订的文件范围和尺寸很重要。文件保管可参考[引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)，文件竖放收纳可参考[导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 选用前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 选用后，请装订文件，确认能否开合，以及是否能放入存放位置。如果放不下，请重新考虑要装订的文件范围。如果开合不便，请重新确认装订方式。
 
+相关文章还可一并参阅《与家人、团队共享日程的日历设置》。
+
 ## 总结
 
 - 选用前，请确认文件范围、尺寸、装订方式、存放位置、取出方式和价格条款
 - 选用后，请装订文件，确认能否开合，以及是否能放入存放位置
 - 如果放不下，请重新考虑要装订的文件范围
-
-相关文章: [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/2026/12/11/document-file-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/), [信封的使用前确认 — 要装入的文书与尺寸的确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/)
 
 ## 参考资料
 

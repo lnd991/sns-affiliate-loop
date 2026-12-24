@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ballpoint%20refill&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-持续书写导致墨水变淡时，有不变换笔身、只更换笔芯的方法。替芯能否顺利装入，取决于笔芯型号与笔身是否匹配、笔芯长度是否合适。笔身的选择方法可参考[圆珠笔的导入前确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)，墨水补充可参考钢笔墨水的导入前确认。本文章包含联盟广告（产品链接）。
+持续书写导致墨水变淡时，有不变换笔身、只更换笔芯的方法。替芯能否顺利装入，取决于笔芯型号与笔身是否匹配、笔芯长度是否合适。笔身的选择方法可参考[圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)，墨水补充可参考[钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/fountain-pen-ink-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认笔芯型号、与笔身的适配、笔芯长度、更换步骤、保管方法和价格条款
 - 更换后试着书写，查看墨水是否顺畅、是否晃动
 - 不出墨时，确认笔芯是否装到底
-
-相关文章: [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/)
 
 ## 参考资料
 

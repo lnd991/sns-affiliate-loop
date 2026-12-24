@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-需要集中放置书籍时，有时会考虑引入书架。选择之前，先确认要放的书籍范围和摆放位置很重要。把书立起来的工具可参考[书挡的引入前确认](/sns-affiliate-loop/2026/12/11/bookend-checklist/)，竖放文档的收纳可参考[文件架的导入前确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
+需要集中放置书籍时，有时会考虑引入书架。选择之前，先确认要放的书籍范围和摆放位置很重要。把书立起来的工具可参考[引入书挡前确认 — 所放图书尺寸与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/bookend-checklist/)，竖放文档的收纳可参考[导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后放上书籍，确认能否放进摆放位置、是否便于取出
 - 如果放不下，就重新审视要放的书籍范围
 
-相关文章: [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/), [卡片环的导入前确认 — 要归拢的卡片与直径的确认](/sns-affiliate-loop/2026/12/11/card-ring-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/), [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/), [卡片环的导入前确认 — 要归拢的卡片与直径的确认](/sns-affiliate-loop/2026/12/11/card-ring-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/)
+另外阅读：[防止书架倾倒与坠物前的确认 — 按摆放位置、堆放方式、固定的顺序查看](/sns-affiliate-loop/zh-cn/2026/12/15/bookshelf-tip-prevention/)。
 
 ## 参考资料
 

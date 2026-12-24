@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=book%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-考虑引入阅读灯时，在选择之前，确认安装位置和亮度调节非常重要。根据书籍的摆放位置，还可参考[书立导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。关于整个桌面的照明思路，还可参考居家办公的桌面照明。本文章包含联盟广告（产品链接）。
+考虑引入阅读灯时，在选择之前，确认安装位置和亮度调节非常重要。根据书籍的摆放位置，还可参考[书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。关于整个桌面的照明思路，还可参考[居家办公的桌面照明 — 护眼的亮度与摆放](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/)。本文包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 引入后，请确认安装位置是否稳定。请确认调节亮度的方法，如果看不清，请调整方向或摆放位置。如果线缆容易被挂住，请重新考虑线缆的通过方式。
 
+作为相关文章，也可以参考[夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/zh-cn/2026/12/11/clip-light-checklist/)。
+
 ## 总结
 
 - 引入前，请确认安装位置、亮度调节、电源接法、摆放位置、线缆的整理和费用条件
 - 引入后，请确认安装位置是否稳定
 - 如果看不清或线缆容易被挂住，请调整摆放位置或线缆的通过方式
-
-相关文章: [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/2026/12/11/footrest-checklist/), [显示器灯条导入前确认 — 安装位置与亮度调节](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-light-bar-checklist/), [键盘托盘导入前确认 — 安装位置与高度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-tray-checklist/), [引入碎纸机前的确认 — 要碎的文书与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)
 
 ## 参考资料
 

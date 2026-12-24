@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=audio%20interface&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在购买音频接口之前，先列出要连接什么。可以设想麦克风和乐器接到输入端子，音箱和耳机接到输出端子，事先确认端子的数量和形状是否足够，会更容易选择。输入的基础可以参考[PC 麦克风的导入前确认](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)，耳边的确认可以参考耳机的导入前确认。本文章包含联盟广告（产品链接）。
+在购买音频接口之前，先列出要连接什么。可以设想麦克风和乐器接到输入端子，音箱和耳机接到输出端子，事先确认端子的数量和形状是否足够，会更容易选择。输入的基础可以参考[PC 麦克风的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-microphone-checklist/)，耳边的确认可以参考[耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/zh-cn/2026/12/11/earphone-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认要连接的设备、输入端子和输出端子、摆放位置、电源获取方式和价格条款
 - 连接后，请查看每个输入的增益旋钮是否能让音量变化、是否能切换输出目标
 - 电源请根据供电方式，确认空闲端口或插座的位置
-
-相关文章: [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/), [充电站导入前确认 — 要充电的设备与摆放位置确认](/sns-affiliate-loop/2026/12/11/charging-station-checklist/), [放置式充电的导入前确认 — 摆放位置与支持设备的确认](/sns-affiliate-loop/2026/12/11/wireless-charger-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-monitor-checklist/), [充电站导入前确认 — 要充电的设备与摆放位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/charging-station-checklist/), [放置式充电的导入前确认 — 摆放位置与支持设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/wireless-charger-checklist/)
 
 ## 参考资料
 
