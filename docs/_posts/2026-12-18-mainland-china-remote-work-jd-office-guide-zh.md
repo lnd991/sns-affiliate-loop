@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/18/mainland-china-remote-work-jd-office-guide/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-067c.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=mainland%20china%20remote%20work%20jd%20office%20guide&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 无论在北京、上海、广州、深圳，还是中国大陆其他城市，布置远程办公空间时都不必一次买齐所有装备。先确认自己的工作方式和现有条件，再决定需要补充什么。本文整理远程办公装备的检查步骤，以及在京东购买办公椅、桌面用品或配件前需要核对的条件。本文章包含联盟广告（产品链接）。

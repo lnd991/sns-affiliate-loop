@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=research&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 开始在家工作或副业时，信息收集和市场调研是成功的关键。本文提出支持在家开始副业的调研方法，以及利用信息进行决策的过程。本文章包含联盟广告（产品链接）。
@@ -45,8 +45,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 将调查结果反映到学习主题中，通过实践与反馈更新计划
 - 通过持续调查和学习，应对市场变化
 - 结合在家环境（[人体工学配件](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、“在家工作的专注力”）和时间管理（[在家工作的工作与生活平衡](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)、“在家开始副业”）一起执行
-
-相关文章: [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/), [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-121-home-office-knowledge/)
 
 ## 参考资料
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 居家办公时，联系、会议、文件共享和进度管理都通过工具进行。方便的工具很多，但如果在用途不明确的情况下引入，联系会分散到多个地方。本文按用途整理需要确认的要点。本文章包含联盟广告（产品链接）。

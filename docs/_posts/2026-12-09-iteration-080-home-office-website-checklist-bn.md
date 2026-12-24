@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 সাইড বিজনেস বা ব্যক্তিগত ব্যবসায় হোমপেজ চালু করার সময় ডিজাইনের পাশাপাশি কী উদ্দেশ্যে, কাকে, কী জানানো হবে তা আগে গুছিয়ে নিলে তৈরি ও পরিচালনায় পরে পিছিয়ে পড়ার ঝুঁকি কমে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

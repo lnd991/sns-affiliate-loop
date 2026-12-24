@@ -7,8 +7,8 @@ translation_key: rate-card-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52242.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 単価表は、見積もりや請求のたびに金額の根拠として参照する書類です。作業が増えるたびに行を足していくと、時給と案件単価が同じ表に混ざったり、税込みと税抜きの行が並んだりして、見積書や請求書との食い違いが起きます。人に送る前、そして自分の見積もりに使う前に、単位、税、範囲、版の順で点検しておくと、金額のずれに後から気づく手間が減ります。

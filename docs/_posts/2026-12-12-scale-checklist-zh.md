@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=scale&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 事先称好要寄的文件或包裹的重量，就能减少反复补贴邮票和邮费的麻烦。秤的易用性会因称量物的重量与显示单位是否匹配而不同，所以摆放前先写下要称什么。整理文件的方法可以参考信封的购买前确认，寄送易碎品的方法可以参考缓冲信封的购买前确认。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/microphone-arm-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-261.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=microphone%20arm&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果将麦克风放在桌子上，有时会考虑导入麦克风支架。在选择之前，确认安装位置和兼容的麦克风很重要。关于麦克风本体的确认，请参考[PC麦克风导入前的确认](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)，关于整体音频的确认，请参考Web会议的音频检查。本文章包含联盟广告（产品链接）。

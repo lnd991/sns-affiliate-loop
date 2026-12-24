@@ -7,8 +7,8 @@ translation_key: receipt-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52143.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 領収書は受け取った時点では安心しがちですが、申告の準備で並べると、日付の抜けや金額の読み違い、内容の分からない但し書きが見つかります。後から店舗へ問い合わせても補えないことがあるため、受け取った日のうちに、または月に一度まとめて点検します。ここでは、国税庁の案内で確認できる内容をもとに、領収書とレシートのチェック順序を整理します。

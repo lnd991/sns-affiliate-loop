@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-122-home-office-environment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=environment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在远程办公和副业中，在同一场所兼顾专注与创造，体现了环境设计的重要性。通过综合设计远程办公作业环境，可以提高生产力和创造力。本文章包含联盟广告（产品链接）。

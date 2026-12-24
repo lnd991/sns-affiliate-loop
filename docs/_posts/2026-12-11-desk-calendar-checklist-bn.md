@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calendar&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ডেস্কে তারিখ দেখতে হলে ডেস্ক ক্যালেন্ডার বসানোর কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জায়গা ও প্রদর্শনের আকার যাচাই করে নেওয়া গুরুত্বপূর্ণ। সময় দেখার যন্ত্রের জন্য [ডেস্ক ঘড়ি বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-clock-checklist/), আর ডেস্কের আশপাশ গোছানোর জন্য বাড়ি থেকে কাজের ডেস্ক গোছানোও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

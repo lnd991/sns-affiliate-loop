@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-119-home-office-research/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-119.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=research&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ বা সাইড কাজ শুরু করলে তথ্য সংগ্রহ ও বাজার গবেষণা সফলতার চাবিকাঠি হয়ে ওঠে। বাড়িতে শুরু করা সাইড কাজের জন্য সহায়ক জরিপের পদ্ধতি এবং তথ্য কাজে লাগিয়ে সিদ্ধান্ত নেওয়ার প্রক্রিয়া এখানে তুলে ধরা হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

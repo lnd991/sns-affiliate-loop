@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=ballpoint%20pen&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 নোট বা নথিতে লেখার সময় বলপয়েন্ট পেন কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে লেখার বিষয়বস্তুর পরিধি ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। লেখার জায়গা প্রস্তুত করার জন্য নোটবুক কেনার আগে যাচাই, আর লেখার সরঞ্জাম সংরক্ষণের জন্য পেন কেস কেনার আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

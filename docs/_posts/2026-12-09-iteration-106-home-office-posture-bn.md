@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=posture&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ করার সময় কাঁধে টান বা কোমরব্যথা লাগাতার হলে তার কারণ ডেস্ক ও চেয়ারের উচ্চতার সমন্বয়ে থাকতে পারে। নতুন আসবাব কেনার আগে চেয়ারের উচ্চতা, ডেস্কের উচ্চতা, মনিটরের অবস্থান ও কব্জি রাখার ধরন ধারাবাহিকভাবে যাচাই করুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

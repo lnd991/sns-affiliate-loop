@@ -7,8 +7,8 @@ translation_key: invoice-record-copy
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52150.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書は送って終わりではありません。金額の根拠を確かめるとき、入金を照合するとき、再発行を頼まれたとき、頼りになるのは手元の控えです。控えが散らばっていると、同じ請求書を二度作ったり、入金済みのものをもう一度督促したりといった取り違えが起きます。ここでは、控えを「そろえる・名前を付ける・突き合わせる・守る」の順で整理します。

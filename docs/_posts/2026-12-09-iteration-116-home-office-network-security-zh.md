@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-116-home-office-network-security/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-116.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 随着居家办公的普及，家庭网络环境已成为工作的基础。通过采取适当的安全措施并活用VPN，可以保护业务数据，构建安全的远程访问环境。本文章包含联盟广告（产品链接）。
@@ -47,8 +47,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 活用VPN，确保业务数据加密和远程访问
 - 通过定期备份和访问管理强化数据保护
 - 活用线路（也可参考[申请家庭光纤线路前需要确认的4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)）和移动环境，维持安全的居家办公网络
-
-相关文章: [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/), [居家办公的线路选择与Wi-Fi — 兼顾稳定与安全](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/), [居家办公的信息安全对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/), [居家办公的信息安全对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)
 
 ## 参考资料
 

@@ -7,8 +7,8 @@ translation_key: estimate-validity-period
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53026.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 見積書の金額は、材料費や人件費の変動で時間とともに合いません。有効期限を書面に明記しておくと、相手もいつまでに返事をすればよいか分かります。期限の置き場所、前提条件の書き方、期限が近づいたときの連絡の順でそろえます。

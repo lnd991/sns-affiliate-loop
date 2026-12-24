@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=awl&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在纸上开小孔或压折痕时，可以使用打孔锥。尖端的粗细与握持方式的平衡是否合适，会影响对准目标位置的容易程度。关于开孔的工具，也可以参考打孔器的导入前确认，切割的工具可以参考美工刀的导入前确认。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/binder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-270.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=binder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 装订文件进行保管时，可能会考虑选用活页夹。在选择之前，确认要装订的文件范围和尺寸很重要。文件保管可参考文件盒的选用前确认，文件竖放收纳可参考文件架的选用前确认。本文章包含联盟广告（产品链接）。

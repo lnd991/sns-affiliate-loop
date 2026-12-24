@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-076-home-office-fraud/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-076.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 本文章包含联盟广告（产品链接）。

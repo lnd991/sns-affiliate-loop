@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজের খরচ নির্ধারিত হয় «কাজের জন্য প্রয়োজন ছিল কিনা» দিয়ে। তবে বাড়ির খরচে জীবন ও কাজ মিশে যায়। জাপানের জাতীয় কর সংস্থার তথ্যের ভিত্তিতে পিসি, ডেস্ক ও যোগাযোগ খরচের ব্যবহার কীভাবে হবে তা সাজানো হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

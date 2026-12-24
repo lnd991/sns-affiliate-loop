@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calendar&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在桌面确认日期时，可能会考虑导入桌面日历。在选择之前，确认放置位置和显示尺寸很重要。确认时间的设备可参考[桌面时钟导入前确认](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)，桌面周边的整理可参考居家办公的办公桌整理。本文章包含联盟广告（产品链接）。

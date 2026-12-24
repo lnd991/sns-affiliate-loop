@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在居家办公的空隙学习，电子书很方便。不过，如果只是读完就结束，就很难记住，时间也会白白流逝。这里从选书方法到笔记记录方式，整理让学习成果留在工作中的使用方法。本文章包含联盟广告（产品链接）。

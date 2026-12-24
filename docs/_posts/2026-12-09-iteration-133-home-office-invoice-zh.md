@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在家工作·副业中的在家作业，发票制度和经费的处理很重要。现提出税务上的确认事项。本文章包含联盟广告（产品链接）。

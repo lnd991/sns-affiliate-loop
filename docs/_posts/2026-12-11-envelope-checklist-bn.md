@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=envelope&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 খাম বাছাই করার সময় পাঠানোর নথি ঠিকমতো ভেতরে ধরবে কি না আগে যাচাই করে নিলে খাম বন্ধ করার পর আবার ঢোকানোর দরকার হয় না। ভেতরে রাখতে চাওয়া নথির ধরন ও সংখ্যা লিখে নিন, ভাঁজ না করে রাখবেন না ভাঁজ করে রাখবেন তা ঠিক করে তারপর খামের মাপের সঙ্গে মিলিয়ে দেখুন। নথি গোছানোর পদ্ধতির জন্য ক্লিয়ার ফাইলের ব্যবহার আগে যাচাই, আর নথি খাড়া করে রাখার পদ্ধতির জন্য নথি কেসের ব্যবহার আগে যাচাইও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

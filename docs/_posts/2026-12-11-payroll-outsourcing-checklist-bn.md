@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কর্মচারী নিয়োগ করলে পে-রোলের কাজের পরিমাণ বেড়ে যেতে পারে। বাইরে দায়িত্ব দেওয়ার ক্ষেত্রে লক্ষ্য কাজের পরিসর ও তথ্য শেয়ারের পদ্ধতি আগে যাচাই করে নেওয়া জরুরি। ব্যবসা শুরুর প্রস্তুতির জন্য [ব্যবসা শুরুর নোটিশ জমা দেওয়ার পদ্ধতি](/sns-affiliate-loop/bn/2026/12/11/business-opening-notification-checklist/), খরচ সংক্রান্ত গোছানোর জন্য ফ্রিল্যান্সারের খরচ হিসাব ও চালান পদ্ধতি দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=clear%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 নথি আলাদা করে বহন করার সময় ক্লিয়ার ফাইল আনার কথা ভাবা হতে পারে। বেছে নেওয়ার আগে রাখার নথির আকার ও পকেটের সংখ্যা যাচাই করে নেওয়া জরুরি। নথি বাঁধাইয়ের পদ্ধতির জন্য [বাইন্ডার ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/), নথি খাড়া করে রাখার জন্য [ফাইল স্ট্যান্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-stand-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

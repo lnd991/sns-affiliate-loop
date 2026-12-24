@@ -7,8 +7,8 @@ translation_key: iteration-070-home-office-expenses
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 在宅ワークの経費は「業務に必要だったか」で判断します。とはいえ、自宅の費用は生活と仕事が混ざります。国税庁の情報をもとに、PC、デスク、通信費の扱いを整理します。

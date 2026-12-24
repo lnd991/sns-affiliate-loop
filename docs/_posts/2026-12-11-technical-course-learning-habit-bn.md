@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজের ফাঁকে কারিগরি কোর্স বা দূরশিক্ষণ কোর্সে শেখার সময় কোর্সের মেয়াদ ও পাঠ্যসামগ্রীর অগ্রগতির ধরন আগে থেকেই যাচাই করে রাখলে মাঝপথে থেমে যাওয়ার আশঙ্কা কমে। এখানে কোর্স শুরুর আগে যাচাই করার বিষয়গুলো এবং চালিয়ে যাওয়ার সময় রেকর্ড রাখার পদ্ধতি সাজানো হয়েছে। শেখার সময় কীভাবে ভাগ করে নেবেন, তা বাড়ি থেকে কাজের শেখার পরিকল্পনা থেকেও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

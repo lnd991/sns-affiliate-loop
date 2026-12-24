@@ -9,8 +9,8 @@ permalink: /bn/2026/12/12/sketchbook-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-445.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=sketchbook&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 শেখা বিষয়গুলো ছবিতে সাজিয়ে রাখার সময় ক্রম নিয়ে চিন্তা না করে এক খাতায় লিখে জমা করার মতো নোটবুক থাকলে গোছানো সহজ হয়। স্কেচবুকে ব্যবহারের উপকরণ ও কাগজের পুরুত্ব মিলে যায় কি না তার উপর লেখার অনুভূতি নির্ভর করে, তাই আগে ঠিক করে নিন। কাগজের নিচে বসানোর সরঞ্জামের জন্য রাইটিং বোর্ড আনার আগে যাচাই, আর অসমাপ্ত কাগজ আটকে রাখার সরঞ্জামের জন্য ক্লিপবোর্ড আনার আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

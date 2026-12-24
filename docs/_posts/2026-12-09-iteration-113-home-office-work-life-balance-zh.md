@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20life%20balance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 随着居家办公的普及，工作与私人生活的界限容易变得模糊。不仅要把桌子固定为工作场所，还要整顿与家人相处的方式和时间的使用方法，在保持工作专注力的同时，构建与家人关系也良好的环境。本文章包含联盟广告（产品链接）。
@@ -46,8 +46,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 确保休息时间、异步沟通和兴趣的时间
 - 兼顾副业时设定时间预算和切换流程
 - 确保休息，让生活质量保持良好
-
-相关文章: [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/2026/12/09/iteration-136-home-office-motivation/), [居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/), [远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/), [居家办公的数字排毒 — 屏幕与休息时间的平衡](/sns-affiliate-loop/2026/12/09/iteration-137-home-office-digital-detox/), [远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/), [居家办公的数字排毒 — 屏幕与休息时间的平衡](/sns-affiliate-loop/2026/12/09/iteration-137-home-office-digital-detox/), [远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/)
 
 ## 参考资料
 

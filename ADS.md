@@ -8,11 +8,11 @@
 
 - 記事: **15,257本**（日本語 2,267本・外国語 12,990本。`docs/_posts` の front matter で `lang` 未指定または `ja` を日本語、それ以外を外国語として集計。`lang: "ko"` のような引用符付き値も ko に含めた）。
 - `affiliate_link` 付き: 日本語 **2,267/2,267本**、外国語 **12,990/12,990本**（未設定0。2026-12-22に th の20本へ追加した）。
-- 広告主は **68種**。上位は Amazon 12,368、Catchy 794、楽天市場 731、Daraz Bangladesh 299、京東 (JD.com) 299、Comu 238、楽ピク 115、弥生シリーズ 103、クリエイターズジャパン 40、Value AI Writer 35、Yahoo!ショッピング 32、BSP Design まるなげHP 28、PC WRAP 27、オフィスコム 27、いつでも書店 18、GMOとくとくBB 15、フレッツ光 11、CJ School 6、EMEAO! 6、とくとくBB光 mini 5、インク革命.com 5、一括.jp 3、即モバ 3。
-- Daraz Bangladesh（bn 299本）・京東 JD.com（zh-CN 299本）はトラッキングパラメータのないホームページ直リンクで、アフィリエイト収益として計上しない（2026-12-18 の確認を維持）。
+- 広告主は **66種**。上位は Amazon 12,667、Catchy 794、楽天市場 731、Comu 238、楽ピク 115、弥生シリーズ 103、クリエイターズジャパン 40、Value AI Writer 35、Yahoo!ショッピング 32、BSP Design まるなげHP 28、PC WRAP 27、オフィスコム 27、いつでも書店 17、GMOとくとくBB 15、フレッツ光 11、CJ School 6、EMEAO! 6、とくとくBB光 mini 5、インク革命.com 5、一括.jp 3、即モバ 3。
+- Daraz Bangladesh（bn 299本）・京東 JD.com（zh-CN 299本）はトラッキングパラメータのないホームページ直リンクで、アフィリエイト収益として計上しない（2026-12-18 の確認を維持）。2026-12-23 に外国語記事 598本の掲載リンクを Amazon 検索リンクへ全差し替え済み。
 - A8掲載URL提出: Catchy **794/794本**、Comu **238/238本**（2026-12-22にCSV一括アップロードで全URLを提出し、管理画面の旧URLを削除して整理済み。提出済み件数は Catchy 794件・Comu 238件で現行記事と一致）。
 - 即モバ（s00000027692001）: 掲載 **3本**（ja `2026-12-12-mobile-tethering-checklist`・`2026-12-12-tethering-work-checklist`・`2026-12-15-mobile-data-usage-check`）。2026-12-20に外国語記事から即モバリンク1,022本を削除し、2026-12-22に残存した翻訳3本（am/pt-BR/tr）も Wi-Fi ルーターの Amazon 検索リンクへ差し替えた。
-- 日本語市場向けサービスの外国語記事への配置: 2026-12-22 の一括差し替え後は **0本**（日本語・英語以外の外国語記事6,707本の日本向けA8・楽天等を Amazon 検索リンクへ差し替え）。外国語で残る非Amazonは Catchy（device）・Comu（network）・Daraz・JD.com のみ。日本語記事は従来どおり日本向けプログラムを掲載。
+- 日本語市場向けサービスの外国語記事への配置: 2026-12-22 の一括差し替え後は **0本**（日本語・英語以外の外国語記事6,707本の日本向けA8・楽天等を Amazon 検索リンクへ差し替え）。外国語で残る非Amazonは Catchy（device）・Comu（network）のみ。日本語記事は従来どおり日本向けプログラムを掲載。
 - 2026-12-20 の是正: 外国語記事から即モバを1,022本削除し、Catchy（device 794本）・Comu（network 238本）を配置。Catchy/Comu は A8 提携完了（Catchy s00000023655001・有料プラン購入30%、Comu s00000027862001・購入10%）。Catchy のクリックURLは `https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M`、Comu は `https://px.a8.net/svt/ejp?a8mat=4BIO5B+B4OQWI+5YZG+5ZEMP`。
 
 ### 実測した掲載状況（2026-12-15時点・履歴）
@@ -3473,3 +3473,21 @@ SNS運用開始（STATE.md 2026-12-14エントリ）に伴い、各プログラ�
 - 配置: スペースマーケットを `2026-12-11-rental-office-meeting-checklist`（レンタルオフィス・貸会議室の記事）へ1記事1枠で配置（旧: Regus `https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2WG36+4WJ0+5Z6WX` を差し替え）。テキスト広告リンク: `https://px.a8.net/svt/ejp?a8mat=4BIWSN+85IQSA+5SHA+5YJRM`。
 - 未配置の候補: PIXTA（画像素材系）、オリジナルファクトリー（ノベルティ・名刺系）、KAGOYA MAIL（ビジネスメール系）。Cherish Palette（推し活グッズ）は oshi-katsu-guide 向けで Loop Blog には不向き、サプライズボックスはテーマが合わないため見送り。
 - A8掲載URL管理: 差し替えに伴い、旧 Regus の提出URLは不要（削除は次回管理画面で整理）。スペースマーケットの掲載URLは提出が必要。
+
+https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api
+https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315283%2Fk247asyuw03003%2F&af_id=chi-kun-990&ch=api
+https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6313929%2Fk665aghrs03542%2F&af_id=chi-kun-990&ch=api
+## 2026-12-23 外国語記事 Daraz/JD.com → Amazon差し替え
+
+- 背景: 外国語記事のDaraz Bangladesh・京東JD.comホームページ直リンクをAmazon検索リンクに差し替え。1記事1リンク。
+- 新規に使用したURL（10件・一意）:
+  - https://www.amazon.co.jp/s?k=dhaka%20freelance%20desk%20daraz%20guide&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=home%20wifi%20security&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=mainland%20china%20remote%20work%20jd%20office%20guide&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=office%20chair&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=screen%20film&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=sd%20card%20reader&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=security%20key&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=smartphone%20gimbal&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=smartphone%20tripod&tag=loopbg-22
+  - https://www.amazon.co.jp/s?k=usb%20adapter&tag=loopbg-22

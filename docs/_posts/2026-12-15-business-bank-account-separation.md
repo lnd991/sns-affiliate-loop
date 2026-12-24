@@ -7,8 +7,8 @@ translation_key: business-bank-account-separation
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52025.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 個人の口座で事業の入金と私用の支払いが混ざると、後から経費と生活費を分ける作業が増えます。事業用口座を分けると、入金の確認も経費の整理も進めやすくなります。ここでは、口座を分ける前に確認しておきたい用途の決め方と、切り替えの手順を整理します。

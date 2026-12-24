@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

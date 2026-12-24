@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=drafting%20pen&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 制图笔是一支笔画出不同线条的工具，所以先写出从细线到粗线需要哪些粗细。很多制图笔可以补充墨水长期使用，因此先确认墨水种类和补充步骤，即使中途线条变淡也不会慌张。画直线的底座可参考制图的基础是直尺，画平行线时也可以一起阅读平行线用三角尺，这样更容易决定粗细的选择。本文章包含联盟广告（产品链接）。

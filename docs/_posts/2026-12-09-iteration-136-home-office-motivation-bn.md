@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 হোম ওয়ার্ক ও সাইড জবের বাড়ির কাজে অনুপ্রেরণা ধরে রাখা ও চালিয়ে যাওয়াই ফলাফল নির্ধারণ করে। অফিসের মতো নয়, নিজের ব্যবস্থাপনা সম্পূর্ণ নিজের দায়িত্ব হওয়ায় অনুপ্রেরণা ধরে রাখার কাঠামো সাজানো গুরুত্বপূর্ণ। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

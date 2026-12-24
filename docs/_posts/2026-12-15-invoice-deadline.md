@@ -7,8 +7,8 @@ translation_key: invoice-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52136.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書の期限は、一枚の請求書の中にいくつも重なっています。相手が求める発行期限、契約で決めた支払期日、自分の入金確認日、督促を始める日、書類を保存しておく期間です。どれか一つだけを思い出して管理すると、別の期限を見落としやすくなります。ここでは、期限を種類ごとに分けて一覧にする手順と、遅れたときの動き方を整理します。

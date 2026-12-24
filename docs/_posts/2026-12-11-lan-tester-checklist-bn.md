@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=lan%20tester&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 LAN কেবলের সংযোগ যাচাই করার সময় LAN টেস্টার বসানোর কথা ভাবা যায়। বেছে নেওয়ার আগে যাচাইয়ের কেবলের পরিধি ও সংযোগের পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। কেবলের প্রস্তুতির জন্য LAN কেবল বসানোর আগে যাচাই, আর সংযোগের আশপাশ গোছানোর জন্য সুইচিং হাব বসানোর আগে যাচাই দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20partition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果需要将桌面周围分隔开，可以考虑引入桌面隔板。在选择之前，确认放置位置和尺寸很重要。工作环境的划分方式可参考在宅工作的专注力，桌面上的布局可参考在宅工作的桌面整理。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-083-home-office-power/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-083.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 整理居家工作中使用的 PC 和显示器、打印机等周边设备的电源与插座选择方法、安全布线要点。连接超过家用插座容量的设备存在过热、火灾的风险。这里提示电气安全的基础知识，以及适合居家办公室的布线设备的选择方法。本文章包含联盟广告（产品链接）。

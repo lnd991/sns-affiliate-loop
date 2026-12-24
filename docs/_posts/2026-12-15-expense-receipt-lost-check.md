@@ -7,8 +7,8 @@ translation_key: expense-receipt-lost-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54033.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 経費の領収書が見つからないとき、まず焦らず探し方を順番に試します。紙の領収書は財布やカバンに残っていることがありますし、電子の領収書ならメールに届いている場合もあります。何も見つからない場合に備えて、代替になる記録も合わせてそろえます。

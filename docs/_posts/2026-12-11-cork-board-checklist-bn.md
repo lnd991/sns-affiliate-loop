@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=cork%20board&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 নোট বা সময়সূচি দেয়ালে টাঙিয়ে রাখলে চোখে পড়ার সংখ্যা বেড়ে যায়। কর্ক বোর্ডের ক্ষেত্রে আটকানো জিনিসের ওজন আর পিনের ধরন মানানসই কিনা তার ওপর ব্যবহারের অনুভূতি নির্ভর করে। পিন বেছে নেওয়ার জন্য পুশ পিন কেনার আগে যাচাই, টাঙানো নোটের কৌশলের জন্য [স্টিকি নোট কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/sticky-notes-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

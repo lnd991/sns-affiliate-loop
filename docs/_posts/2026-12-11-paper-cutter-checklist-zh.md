@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/paper-cutter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-253.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=paper%20cutter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 需要将用纸整齐裁切时，可以考虑引入裁纸机。在选择之前，确认所裁用纸的范围和摆放位置很重要。也请参考碎纸机的引入前确认和文件盒的引入前确认。本文章包含联盟广告（产品链接）。

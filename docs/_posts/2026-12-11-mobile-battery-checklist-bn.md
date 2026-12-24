@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20battery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাইরে বেরিয়ে স্মার্টফোন বা ট্যাবলেট ব্যবহার করলে মোবাইল ব্যাটারি আনার কথা ভাবা যায়। বাছাইয়ের আগে ক্যাপাসিটি দেখার উপায়, চার্জ করার টার্মিনাল ও বহনের সহজতা যাচাই করে নেওয়া জরুরি। সংযোগের পরিবেশ যাচাইয়ের জন্য [USB-C হাব আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/usb-c-hub-checklist/), রাখার পদ্ধতি দেখার জন্য [স্মার্টফোন স্ট্যান্ড আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/smartphone-stand-checklist/)ও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

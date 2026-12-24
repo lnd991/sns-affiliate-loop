@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=used%20pc%20windows%2011&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 সেকেন্ড-হ্যান্ড পিসি একই মডেল নম্বর হলেও OS-এর অবস্থা ও সমর্থন পরিস্থিতির কারণে ব্যবহারযোগ্য সময়কাল ভিন্ন হয়। শুধু দাম দেখে সিদ্ধান্ত নেওয়ার আগে OS-এর মেয়াদ ও Windows 11-এর প্রয়োজনীয়তা যাচাই করুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

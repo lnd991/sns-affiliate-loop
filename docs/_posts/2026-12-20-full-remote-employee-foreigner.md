@@ -8,8 +8,8 @@ permalink: /2026/12/20/full-remote-employee-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60565.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 フルリモート正社員は、収入の安定と在宅勤務を両立できる働き方です。この記事では、外国人向けに在宅求人の探し方から面接の準備までをまとめます。ほかの働き方との比較は [4モデルの比較記事](/sns-affiliate-loop/2026/12/20/remote-work-4-models-foreigner/) をご覧ください。

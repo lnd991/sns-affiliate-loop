@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=privacy%20filter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在家办公时，屏幕上显示的客户信息或聊天内容可能会被家人或访客看到。隐私滤镜是这样一种工具：从屏幕正面看得见，从斜侧则看不清。但仅靠滤镜并不能防止信息泄露。这里整理其选择方法和其他的对策。本文章包含联盟广告（产品链接）。

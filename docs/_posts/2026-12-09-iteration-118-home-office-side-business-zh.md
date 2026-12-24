@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 靠在家工作或副业获得收入的人很多，但新开始副业时，准备与环境打造很重要。本文介绍在家开始副业的第一步与开业准备的基本事项。本文章包含联盟广告（产品链接）。
@@ -46,8 +46,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 彻底做好时间管理与经费管理（也请参阅[自由职业者的费用记账与开票手续](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)）
 - 从小实绩开始，逐步扩大规模
 - 在保持副业与本职工作平衡的同时持续下去
-
-相关文章: [开业届提交手续 — 个人事业主的开业准备](/sns-affiliate-loop/2026/12/11/business-opening-notification-checklist/), [副业的收支管理与资金计划 — 从数字看事业的基础](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/), [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/), [开业届提交手续 — 个人事业主的开业准备](/sns-affiliate-loop/zh-cn/2026/12/11/business-opening-notification-checklist/), [副业的收支管理与资金计划 — 从数字看事业的基础](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-120-home-office-finance/), [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-070-home-office-expenses/)
 
 ## 参考资料
 

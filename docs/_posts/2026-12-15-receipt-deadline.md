@@ -7,8 +7,8 @@ translation_key: receipt-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52138.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 領収書は受け取って終わりではありません。電子の領収書には取得できる期間があり、紙の領収書も再発行、記帳、申告、保存と期限が続きます。まとめて覚えると見落とすので、種類ごとに分けて一覧にします。

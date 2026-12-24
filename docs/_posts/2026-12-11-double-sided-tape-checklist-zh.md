@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/double-sided-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=double%20sided%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 粘贴物体时，可能会考虑使用双面胶。选择之前，先确认粘贴物的范围和放置位置很重要。粘贴并做标记的方法请参考遮蔽胶带的购买前确认，涂抹粘贴的方法请参考[固体胶的购买前确认](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)。本文章包含联盟广告（产品链接）。

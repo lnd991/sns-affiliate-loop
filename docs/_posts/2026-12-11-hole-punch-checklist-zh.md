@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=hole%20punch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 为了把文件装订进文件夹，有时需要打孔。打孔机的孔位置和可打页数是否与文件匹配，会影响打出的孔是否整齐。装订工具可参考环形文件夹的导入前确认，整理已打孔文件的方法可参考[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。

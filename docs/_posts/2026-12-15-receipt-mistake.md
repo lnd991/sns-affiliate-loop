@@ -7,8 +7,8 @@ translation_key: receipt-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52166.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 領収書は受け取った直後には気づかなくても、経費をまとめる段階で「あれ？」となることがあります。宛名が空欄、金額の桁が違う、日付が別の日、登録番号が見当たらない——。ただし、慌てて自分で書き換えたり、捨てたりするのが一番よくない対応です。ここでは、確認と直し方の順序を整理します。

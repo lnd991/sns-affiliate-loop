@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-079-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-079.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজের PC ব্যবহার করলে নিরাপত্তার জন্য OS ও সফটওয়্যারের আপডেট গুরুত্বপূর্ণ। বিশেষ করে Windows 10-এর সাপোর্ট শেষ হওয়ার পর Windows 11-এ যাওয়া ও আপডেট যাচাই করা প্রয়োজন। এখানে মাইক্রোসফটের সাপোর্ট পরিস্থিতি ও আপডেট নীতির ভিত্তিতে হোম অফিসে PC আপডেটের ধাপগুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

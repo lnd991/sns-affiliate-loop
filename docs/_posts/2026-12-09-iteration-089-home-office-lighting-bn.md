@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-089-home-office-lighting/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-089.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 হোম ওয়ার্কে দীর্ঘ সময় মনিটরের দিকে তাকালে আলোর উজ্জ্বলতা ও দিকভেদে চোখের ক্লান্তির ধরন বদলে যায়। খুব উজ্জ্বল বা খুব অন্ধকার—দুটোই চাপ তৈরি করে, তাই কাজের ধরন ও সময় অনুযায়ী সমন্বয় করতে হয়। এখানে ডেস্ক আলোর মৌলিক ধারণাগুলো সাজানো হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

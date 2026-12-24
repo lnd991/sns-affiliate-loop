@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-099-home-office-blue-light/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-099.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 居家办公时看屏幕的时间变长，更容易感到眼睛疲劳和干涩。防蓝光眼镜是选择之一，但屏幕距离和休息方式的影响可能更大。这里整理可以无负担持续进行的方法。本文章包含联盟广告（产品链接）。

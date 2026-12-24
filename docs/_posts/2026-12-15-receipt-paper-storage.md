@@ -7,8 +7,8 @@ translation_key: receipt-paper-storage
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53030.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 紙の領収書は、受け取ったときは小さな紙でも、月がたつと探しにくくなります。受領時の確認、日付順の整理、帳簿との照合、保管場所と保存期間の確認の順でそろえると、申告のときに慌てずに済みます。保存期間は申告区分などで異なるため、公式情報で確認しながら扱います。

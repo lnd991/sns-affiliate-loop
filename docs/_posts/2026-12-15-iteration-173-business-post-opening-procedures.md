@@ -7,8 +7,8 @@ translation_key: iteration-173-business-post-opening-procedures
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51029.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 開業届を提出しても、それで手続きが終わるわけではありません。個人事業主として事業を始めたことを示す届出のあとに、期限のある手続きが続きます。とくに青色申告の承認申請と、年金・健康保険の切り替えは期限が短く、過ぎてしまうと後から修正が面倒になります。ここでは、開業日と退職日を起点に、期限の早いものから順に確認できるように整理します。

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-072-telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=time%20tracking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -9,8 +9,8 @@ lang: bn
 permalink: /bn/2026/12/11/double-sided-tape-checklist/
 image: /assets/img/post-308.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=double%20sided%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 জিনিস জোড়া লাগাতে হলে দুই মুখো টেপ ব্যবহারের কথা ভাবা হতে পারে। বেছে নেওয়ার আগে আটকানোর বস্তুর পরিসর ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। আটকিয়ে দাগ দেওয়ার উপায়ের জন্য মাস্কিং টেপ ব্যবহারের আগে যাচাই, আর লাগিয়ে আটকানোর উপায়ের জন্য [গ্লু স্টিক ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/glue-stick-checklist/) দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

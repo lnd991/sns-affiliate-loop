@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 居家工作和副业中的居家作业，自我管理和持续力会影响成果。与办公室不同，自我管理全部要自己负责，因此构建自我管理的机制很重要。本文章包含联盟广告（产品链接）。

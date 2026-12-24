@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 销售商品的业务中，在家保管和发货可能会成为负担。如果考虑使用物流仓库，确认要保管的商品、出入库流程和合同条件很重要。店铺开设可参考网上商店开设的确认步骤，地址方面的准备可参考虚拟办公室的使用前确认。本文章包含联盟广告（产品链接）。

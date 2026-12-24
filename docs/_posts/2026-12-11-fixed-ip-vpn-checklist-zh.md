@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/fixed-ip-vpn-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-170.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如需远程连接家中的设备，可以考虑使用固定IP或专用VPN。在申请之前，请确认连接目标设备与线路的组合、认证信息的管理方法非常重要。一般VPN的确认请参考在宅办公时VPN使用的确认手续，家庭NAS的导入请参考家庭NAS导入前确认。本文章包含联盟广告（产品链接）。

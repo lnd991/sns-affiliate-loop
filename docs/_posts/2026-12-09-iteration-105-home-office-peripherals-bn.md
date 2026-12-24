@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 মাউস, কিবোর্ড, এক্সটার্নাল ড্রাইভ, ক্যামেরা ইত্যাদি পেরিফেরাল যন্ত্র বাড়লে কেবলও বাড়ে। USB হাব ব্যবহার করলে সংযোগ একসঙ্গে করা যায়, তবে ভুলভাবে বাছাই করলে গতি না পাওয়া, চার্জ না হওয়ার মতো অসুবিধা হয়। এখানে গোছানোর ধাপ ও হাবের যাচাইয়ের বিষয়গুলো সাজিয়ে দেওয়া হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

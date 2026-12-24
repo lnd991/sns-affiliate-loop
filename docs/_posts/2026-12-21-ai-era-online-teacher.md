@@ -7,8 +7,8 @@ translation_key: ai-era-online-teacher
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60777.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 AIが解説をすぐ出せる時代に、講師は不要になるのでしょうか。答えは「説明する人」から<u>「学びを設計し、伴走する人」へ変わると考えられます</u>。

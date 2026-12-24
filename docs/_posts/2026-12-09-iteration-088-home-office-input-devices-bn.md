@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-088-home-office-input-devices/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-088.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=input%20devices&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজে দীর্ঘ সময় মাউস ও কীবোর্ড ব্যবহার করলে কব্জির বাঁক ও কাঁধ শক্ত হয়ে ওঠা চাপ তৈরি করে। শুধু যন্ত্রের আকৃতি নয়, ডেস্কের উচ্চতা ও রাখার ধরনসহ সমন্বয় করা জরুরি। এখানে বাছাইয়ের সময় যাচাইয়ের বিষয়গুলো সাজানো হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

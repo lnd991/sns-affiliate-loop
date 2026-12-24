@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-113-home-office-work-life-balance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-113.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20life%20balance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ সাধারণ হয়ে ওঠায় কাজ ও ব্যক্তিগত জীবনের সীমারেখা সহজেই অস্পষ্ট হয়ে যায়। ডেস্ককে কেবল কাজের জায়গা হিসেবে স্থির করাই নয়, পরিবারের সঙ্গে সময় কাটানোর ধরন ও সময় ব্যবহার গুছিয়ে নিলে কাজের মনোযোগ ধরে রেখেই পরিবারের সঙ্গে সুসম্পর্ক বজায় রাখার পরিবেশ গড়ে তোলা যায়। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

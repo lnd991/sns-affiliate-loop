@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-090-standing-desk-converter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-090.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20converter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 站立办公桌转换器是放在现有办公桌上、可以改变高度的器具。无需购买新办公桌即可切换坐姿与站姿，但其目的不是长时间站立。这里整理选购方法及交替使用时的注意事项。本文章包含联盟广告（产品链接）。

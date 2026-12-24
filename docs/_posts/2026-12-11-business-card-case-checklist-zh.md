@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/business-card-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-252.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20case&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在选择名片夹之前，请务必确认要装入的名片和保管位置。关于名片订购，请参考[工作用名片的订购步骤](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)，关于文件保管，请参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。

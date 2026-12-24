@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/mobile-battery-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-191.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20battery&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 外出时使用智能手机或平板电脑时，可能会考虑引入移动电源。选择之前，确认容量的查看方法和充电端子、便携性很重要。连接环境的确认请参考[USB-C 集线器引入前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)，摆放方式的复核请参考[智能手机支架引入前确认](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)。本文章包含联盟广告（产品链接）。

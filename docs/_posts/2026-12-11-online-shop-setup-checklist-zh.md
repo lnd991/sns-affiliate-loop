@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/online-shop-setup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-169.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果从事副业销售商品，开设网店不仅需要登记商品，还需要准备结算、配送和咨询应对。开设前整理好确认事项，可以防止销售开始后出现问题。域名取得请参考副业网站的域名取得步骤，服务器签约请参考副业网站的租用服务器签约前确认步骤。本文章包含联盟广告（产品链接）。

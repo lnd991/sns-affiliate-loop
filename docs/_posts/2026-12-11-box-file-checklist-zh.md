@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/box-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-344.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=box%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 把文件集中放进箱子收在书架上，比平放更省空间。箱式文件盒组装后的尺寸是否与放置位置相符，会影响使用的便利性。立起来收纳的方法可参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)，装订文件的方法也可参考[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。

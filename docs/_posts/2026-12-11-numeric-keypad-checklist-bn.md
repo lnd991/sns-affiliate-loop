@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=numeric%20keypad&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 সংখ্যা ইনপুট করার কাজ বেশি হলে নিউমেরিক কি-প্যাড ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে কি-এর বিন্যাস ও সংযোগের পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। মূল্যের যাচাইয়ের জন্য [ক্যালকুলেটর ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/calculator-checklist/), এবং ইনপুট ডিভাইস বাছাইয়ের জন্য বাড়ি থেকে কাজের মাউস ও কিবোর্ডও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

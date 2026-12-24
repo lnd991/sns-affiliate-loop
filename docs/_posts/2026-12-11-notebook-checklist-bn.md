@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/notebook-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-279.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=notebook&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কাগজে লিখে গুছিয়ে রাখার ক্ষেত্রে নোটবুক ব্যবহারের কথা ভাবা যায়। বেছে নেওয়ার আগে লেখার বিষয়ের পরিসর ও আকার যাচাই করে নেওয়া গুরুত্বপূর্ণ। ইলেকট্রনিক যন্ত্রে লেখার উপায়ের জন্য [ইলেকট্রনিক মেমো প্যাড ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/electronic-memo-pad-checklist/), নথি বাঁধাইয়ের উপায়ের জন্য [বাইন্ডার ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/)ও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

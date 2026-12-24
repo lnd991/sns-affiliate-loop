@@ -7,8 +7,8 @@ translation_key: receipt-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52147.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 領収書のトラブルは、受け取った直後よりも、経費をまとめる時期や確定申告の前に見つかることが多いものです。宛名がない、金額が合わない、同じ領収書を二重に計上した、電子で受け取ったのに保存方法が分からない。症状によって確認する場所も直し方も違うので、まず種類を分けてから動きます。

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 সাইড হোমপেজ খোলার সময় ডোমেইন কেনার পাশাপাশি, এটি রাখার জায়গা রেন্টাল সার্ভারের চুক্তির শর্তগুলো আগে যাচাই করে নিন। হোমপেজ নিজের যাচাইয়ের বিষয়গুলো সাইডে HP খোলার আগে যাচাই করার বিষয়ে, আর ডোমেইন কেনার পদ্ধতি সাইড HP-এর ডোমেইন কেনাতে সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

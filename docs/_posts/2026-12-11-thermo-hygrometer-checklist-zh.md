@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/thermo-hygrometer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-269.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=thermo%20hygrometer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在需要确认室温和湿度时，可以考虑导入温湿度计。在选择之前，请务必确认放置位置和显示查看方法。关于湿度方面的家电，请参考桌面加湿器导入前确认，关于空气方面的家电，请参考小型空气净化器导入前确认。本文章包含联盟广告（产品链接）。

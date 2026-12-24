@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-078-home-office-pc-choice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-078.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在家工作时，选择笔记本电脑还是台式电脑会因工作内容而异。如果追求移动性，笔记本电脑更合适；如果追求扩展性或性能，台式电脑更合适。本文整理根据操作系统要求和工作内容进行判断的要点。本文章包含联盟广告（产品链接）。

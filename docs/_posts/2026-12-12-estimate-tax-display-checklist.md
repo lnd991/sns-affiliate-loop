@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-658.svg
 translation_key: estimate-tax-display-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 見積書の税表示は、金額の一行を足すだけの作業ではありません。税抜きの金額と税込の合計のどちらを見て判断するのか、端数をどう処理したのか、源泉徴収を引くのかどうかで、相手が読む金額は変わります。先に決めておけば、送ってから「どちらの金額か」と問い合わせを受ける回数を減らせます。書く項目の基本は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、テンプレートの選び方は[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、値引きと税の関係は[請求書に値引き・調整を載せる前のチェックリスト](/sns-affiliate-loop/2026/12/12/invoice-discount-checklist/)も参考にしてください。

@@ -7,8 +7,8 @@ translation_key: receipt-before-tax-advisor
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52170.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 領収書の扱いで迷ったとき、束をそのまま持って税理士に聞くより、何に困っているかを整理してから相談したほうが話は早く進みます。経費にできるか、この保存方法でよいか、消費税はどうなるか。相談の内容によって必要な書類は変わるため、まずは手元の記録を説明できる状態にします。

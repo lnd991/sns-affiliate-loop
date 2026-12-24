@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-462.svg
 translation_key: freelance-withholding-tax
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 フリーランスや副業の報酬は、支払われる前に所得税の一部が差し引かれることがあります。これが源泉徴収です。差し引かれた分は確定申告で精算されるため、請求額と入金額が一致しなくても異常とは限りません。ただし記録の付け方を間違えると、売上の把握や還付の確認でつまずきます。

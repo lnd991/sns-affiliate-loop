@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-664.svg
 translation_key: freelance-invoice-software-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書ソフトは、請求書を一枚ずつ作る手間を減らし、番号・入金・保存を一か所にまとめる道具です。表計算でも請求書は作れますが、件数が増えると「あの請求書はどこに保存したか」「入金済みだったか」を探す時間が増えます。導入を決める前に、自分の請求書の形と、毎月の作業の流れを書き出しておくと、必要な機能が絞れます。請求書を送る前の確認は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、番号の決め方は[フリーランスの請求書番号の管理 導入前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-invoice-numbering-checklist/)、経費側の書類は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)も参考にしてください。

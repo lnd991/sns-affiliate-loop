@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=air%20purifier&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果考虑在桌面周围导入小型空气净化器，在选购之前，请确认放置位置和保养方法非常重要。相关确认请参考[桌面加湿器导入前确认](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)和在宅办公的桌面整理。本文章包含联盟广告（产品链接）。

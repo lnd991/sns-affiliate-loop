@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 居家办公时，电脑、显示器、文具、资料等容易在桌面上铺开。作业空间变窄后，找文件的时间会增加，集中力也容易中断。这里按使用频率整理桌面整理的方法。本文章包含联盟广告（产品链接）。

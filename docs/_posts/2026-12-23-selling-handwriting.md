@@ -7,8 +7,8 @@ translation_key: selling-handwriting
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60869.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 手書き文字は、名前書き・カード・メニューなど小さな需要が各地にあります。うまく回すコツは「字のうまさ」より、<u>依頼の受け方と納品形式を最初に決めること</u>です。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-100-home-office-pc-maintenance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-100.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 远程办公每天使用电脑时，灰尘会积聚，排气变差，可用容量也会减少。不要等到出现较大故障才处理，而是定期确认状态，可以减少作业中断。这里整理日常可以进行的维护工作。本文章包含联盟广告（产品链接）。
@@ -46,8 +46,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 更新操作系统和应用，确认可用容量和启动应用
 - 不要堵住排气口，如果出现异响或断电，请停止使用
 - 确定每周、每月和每年的参考标准，持续进行备份和检修
-
-相关文章: [在家办公 PC 的更新与维护 — 操作系统与软件的定期更新](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)
 
 ## 参考资料
 

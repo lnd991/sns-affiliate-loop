@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 由于转向居家办公，不再有办公室那样的物理环境带来的对专注力的抑制。但是，也正因如此，自己控制专注力变得更加重要。这里提出提高专注力、防止多任务的环境营造与习惯建议。本文章包含联盟广告（产品链接）。
@@ -46,8 +46,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 划分出专注时间，并先进行环境检查再开始专注
 - 避免多任务，通过分阶段推进来支持专注
 - 通过专注后的休息与回顾，持续提高专注力
-
-相关文章: [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/2026/12/09/iteration-136-home-office-motivation/), [居家办公的椅子 — 桌面环境的安全措施](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/), [在居家办公的桌上摆放观叶植物 — 选择与养护](/sns-affiliate-loop/2026/12/09/iteration-101-home-office-plants/), [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/2026/12/09/iteration-136-home-office-motivation/), [居家办公的椅子 — 桌面环境的安全措施](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/), [在居家办公的桌上摆放观叶植物 — 选择与养护](/sns-affiliate-loop/2026/12/09/iteration-101-home-office-plants/)
 
 ## 参考资料
 

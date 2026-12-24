@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/technical-course-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-155.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在居家办公的间隙学习技术课程或函授课程时，如果事先确认学习期间和教材的推进方式，就不容易中途停下来。这里整理报名前要确认的项目，以及持续学习时的记录方法。学习时间的安排方法也请参考居家办公学习计划。本文章包含联盟广告（产品链接）。

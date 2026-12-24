@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/external-hdd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-244.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在保存照片、文档等数据时，有时会考虑引入外置HDD。在选择之前，确认要保存的数据范围和连接方式很重要。关于外置存储的比较，请参考外置SSD引入前确认；关于电脑内数据的处理，请参考居家工作的PC备份。本文章包含联盟广告（产品链接）。

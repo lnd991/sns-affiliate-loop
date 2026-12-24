@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ ও সাইড বিজনেসে ঘরের কাজে আত্ম-ব্যবস্থাপনা ও ধারাবাহিকতাই ফলাফল নির্ধারণ করে। অফিসের মতো নয় — এখানে আত্ম-ব্যবস্থাপনার পুরো দায়িত্ব নিজের, তাই সেলফ-ম্যানেজমেন্টের কাঠামো গুছিয়ে নেওয়া গুরুত্বপূর্ণ। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

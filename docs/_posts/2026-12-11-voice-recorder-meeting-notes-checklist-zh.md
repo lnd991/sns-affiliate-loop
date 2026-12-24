@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/voice-recorder-meeting-notes-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-157.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 记录网络会议内容时，如果事先决定记录笔记的方法以及如何处理记录，之后确认内容会更容易。关于音频的确认步骤，也请参考网络会议的音频检查。本文章包含联盟广告（产品链接）。

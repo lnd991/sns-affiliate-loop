@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 用于视频编辑的 PC，需要先确认编辑软件的运行要求，再决定是否购买。这里从确认操作系统的支持情况与编辑软件系统要求的角度进行整理。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在居家办公、副业的居家作业中，与团队成员和客户的远程协作很重要。现提出团队协作的方法。本文章包含联盟广告（产品链接）。

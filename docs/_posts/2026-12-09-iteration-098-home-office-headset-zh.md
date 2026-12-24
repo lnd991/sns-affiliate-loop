@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-098-home-office-headset/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-098.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在居家办公的线上会议中，声音是否清晰易听，会影响传达效果。空调声、交通声、家人说话声等居家特有的背景音也应尽量避免。这里整理耳机的选购方法，以及会议前需要确认的事项。本文章包含联盟广告（产品链接）。

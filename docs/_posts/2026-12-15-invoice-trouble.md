@@ -7,8 +7,8 @@ translation_key: invoice-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52145.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書まわりのトラブルは、原因がひとつとは限りません。「請求書が届いていない」「支払期日を過ぎても入金がない」「金額が合わないと言われた」といった症状ごとに、確認する場所と連絡の順序が変わります。慌てて作り直したり催促を繰り返したりする前に、症状を分けて事実を記録します。

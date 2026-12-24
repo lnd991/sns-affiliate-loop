@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 远程办公和副业中的居家工作，与办公室相比，压力来源可能有所不同。由于长时间的屏幕作业、孤独感、过度的责任感、环境因素等，需要进行管理以预防压力和身心不适，并提升身心健康状态。本文章包含联盟广告（产品链接）。

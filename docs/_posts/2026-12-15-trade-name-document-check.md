@@ -7,8 +7,8 @@ translation_key: trade-name-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52240.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 屋号は、個人事業主が会社名のように使える事業の通称です。ただし、法的な主体はあくまで個人である事業主自身なので、書類によって「屋号だけ」「屋号と氏名」「氏名だけ」が混ざりやすいという特徴があります。入金の照合や口座の申込みで迷わないように、名義の表記を一度洗い出してそろえておきましょう。

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=compass&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বৃত্ত আঁকতে গেলে কম্পাস কেনার কথা ভাবতে পারেন। বেছে নেওয়ার আগে আঁকতে চাওয়া বৃত্তের আকার এবং কোথায় ব্যবহার করবেন তা যাচাই করে নেওয়া জরুরি। সংশ্লিষ্ট যাচাইয়ের জন্য স্কেল কেনার আগে যাচাই এবং [মেকানিক্যাল পেন্সিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/mechanical-pencil-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

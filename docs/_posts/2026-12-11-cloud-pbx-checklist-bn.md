@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ব্যবসার ফোন নম্বর স্থান নির্বিশেষে ব্যবহার করার ব্যবস্থা হিসেবে ক্লাউড PBX ব্যবহার করা হয়। প্রবর্তনের আগে ব্যবহারের নম্বর ও এক্সটেনশনের পরিসর, কল আসা-যাওয়ার প্রবাহ যাচাই করে নেওয়া জরুরি। ফোন গ্রহণের পদ্ধতির জন্য কল ফরওয়ার্ডিং ব্যবহারের পদ্ধতি, গ্রাহকসেবার রেকর্ডের জন্য বাড়ি থেকে কাজে গ্রাহক সমন্বয়ও দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

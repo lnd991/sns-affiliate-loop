@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-273.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 打印文件时，可能会考虑购买打印机。在选择之前，重要的是先确认摆放位置和连接方式。摆放位置的准备可参考[打印机支架购买前确认](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/)，与纸张相关的工作可参考[塑封机购买前确认](/sns-affiliate-loop/2026/12/11/laminator-checklist/)。本文章包含联盟广告（产品链接）。

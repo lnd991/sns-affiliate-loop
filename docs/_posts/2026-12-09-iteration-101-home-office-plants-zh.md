@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 桌面上有绿色时，从屏幕上移开视线更容易切换心情。另一方面，如果摆放位置或浇水管理不当，叶片可能受损，或者土壤和水弄脏桌面。这里整理居家办公桌面摆放植物时的思路。本文章包含联盟广告（产品链接）。
@@ -47,8 +47,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 选择符合日照和养护频率的植物
 - 以无负担的频率持续浇水和叶片养护
 - 空气质量优先考虑通风，不要过信植物的效果
-
-相关文章: [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/)
 
 ## 参考资料
 

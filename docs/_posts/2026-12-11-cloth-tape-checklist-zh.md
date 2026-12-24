@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloth%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 封纸箱、临时固定地面上的线缆时使用的布基胶带，事先确定好粘贴面的种类，以及用手撕还是用工具剪，可以减少重贴的次数。以布为基材的胶带虽然可以用手撕开，但切口容易变斜，因此要先确定剪切的方向和长度参考标准再使用。打包物品之前，可参考牛皮纸的导入前确认；邮寄时的容器，可参考信封的导入前确认。本文章包含联盟广告（产品链接）。

@@ -7,8 +7,8 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9063.svg
 translation_key: ai-financial-statements-reading-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 決算書は、会社や自分の事業の状態を数字で示す資料です。AIは用語の説明や気になる点の指摘に使えますが、数字の転記ミスや誤った解釈があるため、元の書類と照らし合わせてください。

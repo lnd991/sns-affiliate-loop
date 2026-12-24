@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=clip%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 只想照亮书本或手边时，夹式灯无需占用桌面空间即可使用。事先确认夹持位置的厚度与照射范围是否匹配，使用起来会更方便。桌面整体照明请参考桌面灯的购买前确认，屏幕周围的照明请参考[显示器灯条的购买前确认](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)。本文章包含联盟广告（产品链接）。

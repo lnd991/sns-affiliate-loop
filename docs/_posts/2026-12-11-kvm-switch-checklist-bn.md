@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=kvm%20switch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 KVM সুইচ বসানোর কথা ভাবলে বেছে নেওয়ার আগে সংযুক্ত ডিভাইস ও সুইচ করার পদ্ধতি যাচাই করে নেওয়া জরুরি। পেরিফেরাল ডিভাইস জোড়ার জন্য USB-C হাবের ব্যবহার যাচাই, আর স্ক্রিনে জোড়ার জন্য HDMI কেবলের ব্যবহার যাচাইও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

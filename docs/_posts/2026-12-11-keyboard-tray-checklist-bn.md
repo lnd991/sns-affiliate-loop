@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20tray&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কীবোর্ড ডেস্কের নিচে রাখলে কীবোর্ড ট্রে বসানোর কথা ভাবা যায়। বেছে নেওয়ার আগে সংযোজনের জায়গা ও উচ্চতা যাচাই করে নেওয়া গুরুত্বপূর্ণ। ইনপুট যন্ত্র বাছাইয়ের জন্য বাড়ি থেকে কাজের মাউস ও কীবোর্ড, আর ডেস্কের পরিবেশ যাচাইয়ের জন্য বাড়ি থেকে কাজের ডেস্কের পরিবেশ গুছানোর চেকলিস্টও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

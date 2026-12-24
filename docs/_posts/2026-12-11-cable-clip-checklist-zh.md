@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cable-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-357.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20clip&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 当电缆在桌边滑落时，用理线夹固定会更便于布线。先确认粘贴面的材质与要穿过的电缆粗细是否匹配，就更不容易失败。整理电缆的方法可参考[扎带的导入前确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)，桌下的布线可参考理线托盘的导入前确认。本文章包含联盟广告（产品链接）。

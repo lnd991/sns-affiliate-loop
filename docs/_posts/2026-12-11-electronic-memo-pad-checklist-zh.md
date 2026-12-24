@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20memo%20pad&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果您考虑导入电子备忘板，在选择之前，请确认书写位置和擦除方式。在桌面上书写的方法，请参考桌面白板导入前确认；大画面作业方面，请参考[平板电脑导入前确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/)。同时确认放置位置和尺寸，会更容易选择。本文章包含联盟广告（产品链接）。

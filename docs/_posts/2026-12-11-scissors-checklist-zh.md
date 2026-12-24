@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/scissors-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-291.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=scissors&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 剪切纸张或胶带时，可能会考虑购买剪刀。选择之前，确认剪切对象的范围和放置位置很重要。批量裁剪的方法可参考[购买裁纸机前确认](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)，剪切胶带的方法可参考购买胶带座前确认。本文章包含联盟广告（产品链接）。

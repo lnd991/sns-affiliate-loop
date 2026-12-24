@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cellophane%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在固定纸张边缘或临时粘贴物品时，可能会考虑导入透明胶带。选择之前，先确认胶带的宽度和粘贴面的范围很重要。剪切工具可参考胶带切割机的导入前确认，粘贴方法也可参考双面胶带的导入前确认。本文章包含联盟广告（产品链接）。

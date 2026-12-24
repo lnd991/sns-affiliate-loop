@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/fountain-pen-ink-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-389.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=fountain%20pen%20ink&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 选择钢笔墨水时，先确认所用墨水的范围以及如何从瓶中补充，会更安心。清洗笔尖的步骤和保管方式也一并确定下来。替芯的思路可参考[圆珠笔替芯导入前确认](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)，补充墨水的方法可参考[印泥的导入前确认](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)。本文章包含联盟广告（产品链接）。

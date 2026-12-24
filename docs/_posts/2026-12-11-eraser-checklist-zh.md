@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=eraser&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 修正文字或线条时，有时会考虑导入橡皮。选择前，确认要修正的内容范围和放置位置很重要。相关的确认可参考笔记本的导入前确认和荧光笔的导入前确认。本文章包含联盟广告（产品链接）。

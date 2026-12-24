@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-074-video-edit-pc/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-074.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ভিডিও এডিটিংয়ের জন্য PC কিনবেন কি না তা ঠিক করার আগে এডিটিং সফটওয়্যার চলার শর্ত যাচাই করতে হয়। এখানে OS-এর সাপোর্ট পরিস্থিতি ও এডিটিং সফটওয়্যারের সিস্টেম শর্ত যাচাই করার দৃষ্টিকোণ থেকে সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

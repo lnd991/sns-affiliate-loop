@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=correction%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ভুল লেখা মুছতে সংশোধন টেপ শুকানোর প্রয়োজন ছাড়াই ঠিক করা যায়, এটাই এর বৈশিষ্ট্য। টেপের প্রস্থ ও ঠিক করার পরিমাণ মানানসই কিনা তার ওপর নির্ভর করে লেখা ছাপিয়ে যাওয়ার ঝুঁকি। কালি দিয়ে ঠিক করার পদ্ধতির জন্য সংশোধন তরল ব্যবহারের আগে যাচাই, আর লেখার সরঞ্জামের জন্য [বলপয়েন্ট পেন ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/ballpoint-pen-checklist/)ও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

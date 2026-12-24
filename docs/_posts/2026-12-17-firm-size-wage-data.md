@@ -7,8 +7,8 @@ translation_key: firm-size-wage-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2144.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 同じ職種でも、働く企業の規模で賃金水準は変わります。ここでは、厚生労働省「令和7年賃金構造基本統計調査」（2025年賃金）をもとに、企業規模別の賃金を読み解きます。

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/12/colored-pencil-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-444.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=colored%20pencil&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 নোটে লেখা আলাদা করে রাখা বা ছবিতে রং করার সময় রঙিন পেন্সিল ব্যবহার করলে রঙ দিয়ে অর্থ আলাদা করা যায়, তাই পরে ফিরে দেখার সময় বিষয়বস্তু বুঝতে সুবিধা হয়। রঙের সংখ্যা খুব বেশি হলেও বাছাইয়ে দ্বিধা হয়, তাই আগে যে রঙগুলো ব্যবহার করবেন সেগুলো ঠিক করে নিয়ে তারপর সংগ্রহ করুন। শিষ ঠিক করার সরঞ্জামের জন্য পেন্সিল শার্পনার আনার আগে যাচাই, আর আবার লেখার সরঞ্জামের জন্য ইরেজার আনার আগে যাচাইও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

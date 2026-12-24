@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/pen-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-226.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=pen%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 把书写工具集中放在桌面上时，可以考虑引入笔筒。在选择之前，先确认存放物品的范围和放置位置很重要。桌面布局可参考居家办公的桌面整理，文件收纳可参考文件架引入前确认。本文章包含联盟广告（产品链接）。

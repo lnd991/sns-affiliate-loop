@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-108-home-office-scheduling/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-108.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজে যাতায়াত ও অফিস ছাড়ার কোনো সীমা না থাকায় সময় কীভাবে ব্যবহার করবেন তা আপনার ওপর নির্ভর করে। কাজের সূচি খুব ভরে ফেললেও, উল্টো কিছু নির্ধারণ না করলেও মনোযোগ টেকে না। এখানে দিন কীভাবে গোছাবেন এবং মনোযোগে বাধা দেওয়া কারণ কীভাবে কমাবেন তা সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

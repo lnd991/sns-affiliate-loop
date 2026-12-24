@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-103-home-office-drawer-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=drawer%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ডেস্কের ওপর জায়গা খোলামেলা রাখতে ড্রয়ার ব্যবহারের ধরন প্রভাব ফেলে। সবকিছু গুঁজে রাখলে দরকারি জিনিস পাওয়া যায় না, আবার সংরক্ষণের জায়গা বেশি বাড়িয়ে দিলে উল্টো খুঁজতে বেশি সময় লাগে। এখানে ড্রয়ার গোছানোর ধাপ আর তা ধরে রাখার নিয়মগুলো সাজানো হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

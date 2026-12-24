@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=flash%20card&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 শেখার জন্য মুখস্থ কার্ড ব্যবহারের কথা ভাবলে বেছে নেওয়ার আগে মনে রাখার পরিসর ও সংরক্ষণ পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। মনে রাখার পরিসর অনুযায়ী আকার ও বহনের ধরনও যাচাই করুন। খোঁজার উপায় হিসেবে [ইলেকট্রনিক অভিধান বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/electronic-dictionary-checklist/) ও [ডেস্কের হোয়াইটবোর্ড বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-whiteboard-checklist/)ও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

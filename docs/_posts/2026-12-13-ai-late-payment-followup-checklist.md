@@ -8,8 +8,8 @@ image: /assets/img/post-50193-ai-late-payment-followup-checklist.svg
 translation_key: ai-late-payment-followup-checklist
 
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 入金遅れは、感情より記録と段取りで対応します。AIは催促文の下書きや時系列の整理に使えますが、契約上の請求や法的な判断は、契約書と専門家の確認が必要です。

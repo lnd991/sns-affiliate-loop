@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 হোম ওয়ার্কে ফাইল শেয়ার করার সময় ক্লাউড স্টোরেজের শেয়ারের পরিসর ও অনুমতির সেটিংস আগে যাচাই করে রাখলে অপ্রয়োজনীয় শেয়ারিং বা ভুলভাবে প্রকাশ আটকানো যায়। এখানে ব্যবহারের আগে যাচাইয়ের বিষয়গুলো এবং চালানোর সময়ের যাচাইয়ের ধাপগুলো সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

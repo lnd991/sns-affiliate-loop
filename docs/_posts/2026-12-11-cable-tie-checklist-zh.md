@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cable-tie-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20tie&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在桌面下捆扎电缆时，有时会考虑引入扎带。选择之前，先确认要捆扎的电缆范围和长度的选择方法很重要。固定电缆的方法可参考[电缆固定架的导入前确认](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)，电缆的收纳可参考[理线盒的导入前确认](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)。本文章包含联盟广告（产品链接）。

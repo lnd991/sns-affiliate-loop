@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-942.svg
 translation_key: freelance-annual-review-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 年間の振り返りは、思いついたまま反省を書くより、数字をそろえてから始めたほうが翌年の判断につながります。売上と経費をまとめる段階では[フリーランスの税額シミュレーション前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-tax-simulation-checklist/)が、申告書類の整理は[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)が役立ちます。来年の受け方まで決めたいときは[フリーランスの稼働計画の前確認](/sns-affiliate-loop/2026/12/12/freelance-capacity-planning-checklist/)もあわせて読んでください。

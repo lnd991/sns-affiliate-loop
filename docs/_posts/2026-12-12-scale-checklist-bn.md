@@ -9,8 +9,8 @@ permalink: /bn/2026/12/12/scale-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-447.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=scale&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 পাঠানোর কাগজপত্র বা পার্সেলের ওজন আগে মেপে রাখলে স্ট্যাম্প বা ডেলিভারি চার্জ বারবার লাগানোর ঝামেলা কমে। ওজন মাপার যন্ত্রে মাপা জিনিসের ভর ও দেখানো একক মিলে যায় কি না তার উপর ব্যবহারের সুবিধা নির্ভর করে, তাই রাখার আগে কী মাপবেন তা লিখে রাখুন। কাগজপত্র গোছানোর পদ্ধতির জন্য খাম আনার আগে যাচাই, আর ভঙ্গুর জিনিস পাঠানোর জন্য কুশন খাম আনার আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

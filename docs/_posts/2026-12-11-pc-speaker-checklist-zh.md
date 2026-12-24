@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/pc-speaker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-199.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20speaker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 通过扬声器收听电脑声音时，可以考虑导入 PC 扬声器。在选择之前，确认连接方式和放置位置很重要。音频确认步骤可参考 Web 会议音频检查，耳机方面可参考居家办公耳机选择。本文章包含联盟广告（产品链接）。

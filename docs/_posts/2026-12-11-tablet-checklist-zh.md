@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/tablet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-217.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=tablet&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果用平板电脑进行浏览和输入，可能会考虑引入。在选择之前，确认尺寸和连接方式很重要。摆放方式可参考平板电脑支架的引入前确认，小型设备的摆放方式可参考智能手机支架的引入前确认。本文章包含联盟广告（产品链接）。
