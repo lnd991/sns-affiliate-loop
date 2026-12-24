@@ -38,7 +38,7 @@ affiliate_advertiser: "Catchy"
 - 桌上只放該工作需要的東西
 - 告知家人或同住者工作時間
 - 用耳機或耳機麥克風隔絕周圍聲音
-- 有中斷事項進來時，先記在備忘，到段落時處理
+- 有中斷事項進來時，先記在備忘錄，到段落時處理
 
 桌面的整理可參考[桌面整理的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，休息的方式也可參考[伸展運動的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-102-home-office-stretch/)。
 
@@ -46,7 +46,7 @@ affiliate_advertiser: "Catchy"
 
 用一週的時間簡單記錄工作內容與時間。能看清預定與實績的差距、中斷次數、能夠專注的時段後，就能調整下一週的安排。為了避免記錄本身變成目的，負擔太大時就減少記錄項目。
 
-作為相關文章，也可以一併確認[居家工作的作業習慣 — 開始與結束的例行流程](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-104-home-office-productivity/)，以及[居家工作的 PC 維護 — 灰塵、發熱與可用容量的管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-100-home-office-pc-maintenance/)。
+作為相關文章，也可以一併確認[居家工作的作業習慣 — 開始與結束的例行流程](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-104-home-office-productivity/)，以及[居家工作的電腦維護 — 灰塵、熱、空間的管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-100-home-office-pc-maintenance/)。
 
 ## 總結
 
