@@ -19,7 +19,7 @@ Kung tuloy-tuloy ang masakit na balikat o baywang sa work-from-home, maaaring na
 ## Magsimula sa upuan
 
 1. **Taas ng upuan**: Gawing taas na nasa sahig ang talampakan at mga 90 degree ang tuhod.
-2. **Sandalan**: Iugma upang bahagyang masuportahan ang baywang. Kapag labis na sumandal nang malalim, madaling ang leeg lamang ang umunahad.
+2. **Sandalan**: Iugma upang bahagyang masuportahan ang baywang. Kapag labis na sumandal nang malalim, madaling ang leeg lamang ang umusbong pasulong.
 3. **Armrest**: Gawing taas na bahagyang nakasandig ang siko habang malapit sa gilid ng katawan. Kapag masyadong mataas, napapataas ang balikat.
 
 Ang upuan ang unang pinagpapasyahan dahil ito ang magiging batayan sa pagsukat ng taas ng desk.
@@ -30,34 +30,34 @@ Kapag nakaupo sa upuan, ang gabay ay ang taas kung saan mga 90 degree ang siko. 
 
 - Kung hindi umaabot ang paa sa sahig, gumamit ng footrest
 - Kung masyadong mataas ang ibabaw, itaas ang upuan at suportahan ang paa gamit ang footrest
-- Kung masyadong mababa, may paraan ding maglagay ng mga naiia-adjust na paa sa ilalim ng ibabaw, ngunit mag-ingat sa pagyanig
+- Kung masyadong mababa, may paraan ding ilagay ang mga adjustable na paa sa ilalim ng ibabaw, ngunit mag-ingat sa pagka-yoyog nito
 
 ## Lugar ng monitor
 
 - Manatili ang madaling tignan na layo mula sa mata hanggang sa screen. Sa gabay ng Ministry of Health, Labour and Welfare, ang 40cm o higit pa ang gabay.
 - Gawing sa taas ng tingin, o bahagyang mas mababa, ang itaas na gilid ng screen.
-- Ilagay ang screen sa harap at iwasang panoorin nang tagiliran sa mahabang oras.
+- Ilagay ang screen sa harap at iwasang panonoodin nang pahilis sa mahabang oras.
 - Sa paggamit ng monitor arm, madaling iayos ang taas at layo. Makatutulong ding tingnan ang [artikulo sa monitor arm](/sns-affiliate-loop/tl/2026/12/09/home-office-monitor-arm/).
 
 ## Pulso at balikat
 
 - Ilagay ang keyboard sa harap ng katawan
-- Huwag paanodin ang pulso; ibsan nang magaan sa desk o wrist rest
+- Huwag hayaang lumutang ang pulso; ilapag ito nang magaan sa desk o wrist rest
 - Huwag pindutin nang matindi ang pulso sa wrist rest
 - Ilagay ang mouse sa tabi lang ng keyboard at gamitin habang nakabuka ang balikat
 
-Ang paraan ng pagpili ng wrist rest ay tinatalakay sa artikulo sa wrist rest, at ang mga input device ay sa artikulo sa mouse at keyboard.
+Ang paraan ng pagpili ng wrist rest ay tinatalakay sa [artikulo sa wrist rest](/sns-affiliate-loop/tl/2026/12/09/home-office-wrist-rest/), at ang mga input device ay sa [artikulo sa mouse at keyboard](/sns-affiliate-loop/tl/2026/12/09/home-office-input-devices/).
 
 ## Gawi ng pagpapalit ng posisyon
 
-Anuman ang pagsasaayos, kapag pareho lang ang posisyon, nag-iipon ang bigat. Isang beses kada oras, tumayo at igalaw ang balikat at leeg. Ang nilalaman ng pag-unat ay makatutulong ding tingnan ang artikulo sa stretch.
+Anuman ang pagsasaayos, kapag pareho lang ang posisyon, nag-iipon ang bigat. Isang beses kada oras, tumayo at igalaw ang balikat at leeg. Ang nilalaman ng pag-unat ay makatutulong ding tingnan sa [artikulo sa stretch](/sns-affiliate-loop/tl/2026/12/09/home-office-stretch/).
 
 ## Buod
 
 - Unang iayos ang taas ng upuan at ang sandalan
 - Iugma ang desk sa taas kung saan mga 90 degree ang siko
 - Ilayo ang screen ng 40cm o higit pa at iugma ang itaas na gilid sa taas ng tingin
-- Huwag paanodin ang pulso at palitan ang posisyon kada oras
+- Huwag hayaang lumutang ang pulso at palitan ang posisyon kada oras
 
 ## Mga Sanggunian
 

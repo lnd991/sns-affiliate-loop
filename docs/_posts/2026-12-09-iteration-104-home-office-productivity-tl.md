@@ -26,7 +26,7 @@ Sa work-from-home, madaling mawalan ng malinaw na paghahati ang simula at katapu
 ## Habang nagtatrabaho
 
 - **Mag-focus sa isang gawain**: Huwag isabay ang maraming gawain; pagkatapos makumpleto ang isang bahagi, lumipat sa susunod.
-- **Gumamit ng timer**: Gaya ng 25 minutong trabaho at 5 minutong pahinga, o 90 minutong trabaho at 10-15 minutong pahinga — hatiin sa habang angkop sa iyo.
+- **Gumamit ng timer**: Gaya ng 25 minutong trabaho at 5 minutong pahinga, o 90 minutong trabaho at 10-15 minutong pahinga — hatiin ayon sa habang angkop sa iyo.
 - **Itala ang mga pagkaantala**: Kapag may biglaang mensahe, mag-iwan muna ng tala at harapin sa pagitan ng mga bahagi ng trabaho.
 - **Sa pahinga, lumayo sa screen**: Tumayo, tumingin sa malayo — palitan ang posisyon at ang tingin.
 
@@ -39,7 +39,7 @@ Sa work-from-home, madaling mawalan ng malinaw na paghahati ang simula at katapu
 
 ## Pagtatala at pagsusuri muli
 
-Kung itatala nang simple ang oras at nilalaman ng trabaho, makikita ang sariling mga ugali. Kahit app o kamayang sulat ay maaari. Isang beses kada linggo, tingnan ang pagitan ng plano at aktwal, ang dami ng mga pagkaantala, at ang mga oras ng matagumpay na konsentrasyon, at iayos ang pagbuo ng susunod na linggo. Ang mga kaisipan sa pamamahala ng oras ay makatutulong ding tingnan sa artikulo sa scheduling.
+Kung itatala nang simple ang oras at nilalaman ng trabaho, makikita ang sariling mga pattern. App man o manu-manong sulat, ayos lang. Isang beses kada linggo, tingnan ang pagitan ng plano at aktwal, ang dami ng mga pagkaantala, at ang mga oras kung kailan nakapag-focus, at iayos ang pagbuo ng susunod na linggo. Ang mga kaisipan sa pamamahala ng oras ay makatutulong ding tingnan sa [artikulo sa scheduling](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/).
 
 ## Buod
 

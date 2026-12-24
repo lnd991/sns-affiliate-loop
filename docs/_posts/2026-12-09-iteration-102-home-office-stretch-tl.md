@@ -14,32 +14,32 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag nagpapatuloy ang iisang postura sa work-from-home, madaling naiipon ang tensyon sa balikat, leeg, at baywang. Ang stretching ay masisimulan kahit walang espesyal na kagamitan, ngunit panimula ang hindi pagpupuwersa kapag may kirot o may dati nang sakit. Iniaayos dito ang mga galaw na magagawa sa pagitan ng mga gawain.
+Kapag nagpapatuloy ang iisang postura sa work-from-home, madaling naiipon ang tensyon sa balikat, leeg, at baywang. Ang stretching ay masisimulan kahit walang espesyal na kagamitan, ngunit tuntunin na huwag magpupuwersa kapag may kirot o may dati nang sakit. Iniaayos dito ang mga galaw na magagawa sa pagitan ng mga gawain.
 
 ## Stretching ng katawan sa itaas
 
 - **Pag-ikot ng balikat**: Iikot ang balikat nang malaki pasulong at paurong. Galawin nang dahan-dahan at iwasang pigilin ang hininga.
 - **Paglapit ng mga buto sa balikat**: Ituwid ang likod, ilapit ang mga buto sa balikat sa gitna ng likod at panatilihin nang ilang segundo.
-- **Paghilig ng leeg**: Hilingin nang dahan-dahan ang leeg pakaliwa at pakanan. Huwag pindutin nang malakas; gawin sa saklaw na walang kirot.
+- **Pag-ikiling ng leeg**: Ikiling nang dahan-dahan ang leeg pakaliwa at pakanan. Huwag pindutin nang malakas; gawin sa saklaw na walang kirot.
 - **Pag-igpit ng braso sa harap ng dibdib**: Iigpit ang isang braso sa harap ng dibdib at suportahan ng kabilang kamay. Palitan ang kaliwa at kanan.
 
 ## Katawan sa ibaba at mga pulso
 
 - **Pagtaas at pagbaba ng sakong**: Itaas at ibaba ang sakong habang nakatayo. Kung hindi matatag, magpahinga nang magaan ng kamay sa mesa o upuan.
 - **Pagtapak sa lugar**: Magtapak sa lugar nang humigit-kumulang 1 minuto. Angkop sa pagbabago pagkatapos ng tuloy-tuloy na pag-upo.
-- **Paghikig at pag-unat ng pulso**: Hikigin nang dahan-dahan ang pulso, at ulitin ang galaw ng pagkuyom at pagbukas.
+- **Pagbaluktot at pag-unat ng pulso**: Baluktotin nang dahan-dahan ang pulso, at ulitin ang galaw ng pagkuyom at pagbukas.
 
 ## Mga paraan para ipagpatuloy
 
 - Magtakda ng timer na tatayo isang beses kada 1 oras
 - Huwag maglagay ng mga bagay sa paligid ng upuan; mag-iwan ng espasyo para makatayo
 - Huwag hayaang gumapang ang mga kable sa paanan, para hindi matapilok
-- Isama ang malalim na paghinga; gumalaw habang bumubuga ng hininga
+- Isama ang malalim na paghinga; gumalaw habang naglalabas ng hininga
 
 ## Mga kailangang pansinin
 
 - Kapag may kirot o pamamanas, ihinto ang stretching
-- Huwag gumalaw nang may tulak; galawin nang dahan-dahan
+- Huwag gumamit ng momentum; galawin nang dahan-dahan
 - Kapag naramdaman ang pagkahilo o pagkakawala ng balanse, umupo at magpahinga
 - Kung nagpapatuloy ang mga sintomas, huwag magpasya mag-isa; kumonsulta sa pasilidad medikal
 

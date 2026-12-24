@@ -20,7 +20,7 @@ Ang paraan ng paggamit ng drawer ay nakaaapekto sa pagpapanatiling maluwang ang 
 
 1. **Ilabas ang lahat**: Ilabas ang buong nilalaman ng drawer at tingnan kung ano ang mga nasa loob.
 2. **Hatiin**: Hatiin sa "ginagamit araw-araw", "pinaminsan-minsan", "halos hindi na ginagamit", at "itapon".
-3. **Itakda ang babalikang lugar**: Ang mga madalas gamitin ay ilagay sa harap, at ang mga hindi masyado ay sa loob.
+3. **Itakda ang lugar ng pagbabalik**: Ang mga madalas gamitin ay ilagay sa harap, at ang mga hindi masyado ay sa loob.
 4. **Maglagay ng label**: Idikit ang label upang makita ang laman.
 
 ## Tungkulin ng bawat drawer
@@ -35,7 +35,7 @@ Kung kaunti ang mga drawer, hatiin ang isang drawer gamit ang divider. Kung papu
 
 - **Divider tray**: Angkop sa pag-uuri ng maliliit na gamit pang-opisina at accessory
 - **File stand**: Nakatayo ang mga dokumento sa imbakan, at nagagamit nang epektibo ang lalim
-- **Maliliit na case**: Hinihiwalay ang mga maliit na bagay gaya ng clip at cable
+- **Maliliit na case**: Ihinahati ang mga maliit na bagay gaya ng clip at cable
 - **Label sticker**: Isulat ang laman upang mabawasan ang oras ng paghahanap
 
 Ang mga gamit sa pag-iimbak ay bilhin pagkatapos sukatin ang laki ng mga itatago. Kung bibili nang hindi tinitingnan ang panloob na sukat ng drawer, maaaring hindi pumasok.
@@ -45,7 +45,7 @@ Ang mga gamit sa pag-iimbak ay bilhin pagkatapos sukatin ang laki ng mga itatago
 - Kapag natapos ang trabaho, ibalik sa dating lugar ang mga ginamit na gamit pang-opisina
 - Huwag maglagay ng mga bagay sa ibabaw ng drawer
 - Isang beses kada 3 buwan, balikan ang laman at itapon ang mga hindi kailangan
-- Bago bumili ng bago, itakda muna ang itataguang lugar
+- Bago bumili ng bago, itakda muna ang lugar ng pagtatago
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang [Pag-aayos ng Desk sa Work-from-Home — Pag-iimbak at Paglalagay para Mapanatili ang Ibabaw ng Lamesa](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/) at [Pamamahala ng Data sa Work-from-Home — Pagsasaayos ng Pag-iimbak, Pagbabahagi, at Pagtatapon](/sns-affiliate-loop/tl/2026/12/09/home-office-data/).
 
@@ -53,7 +53,7 @@ Bilang kaugnay na artikulo, maaari ring tingnan ang [Pag-aayos ng Desk sa Work-f
 
 - Ilabas ang lahat at hatiin sa apat ayon sa dalas ng paggamit
 - Sa harap ilagay ang mga ginagamit araw-araw, sa loob ang mga nakaimbak
-- Gamit ang divider at label, gawing malinaw ang babalikang lugar
+- Gamit ang divider at label, gawing malinaw ang lugar ng pagbabalik
 - Balikan kada 3 buwan, at itakda ang lugar ng paglalagay bago dumami ang mga bagay
 
 ## Mga Sanggunian

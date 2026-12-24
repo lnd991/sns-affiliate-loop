@@ -14,18 +14,18 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa pagkakatatag ng work-from-home, madaling magulong malabo ang hangganan sa pagitan ng trabaho at pribadong buhay. Hindi lamang pag-aayos ng desk bilang lugar ng trabaho; sa pamamagitan ng pagsasaayos ng paraan ng pagsasama sa pamilya at ng paggamit ng oras, binubuo ang kapaligiran na napapanatili ang konsentrasyon sa trabaho habang pinananatiling maganda ang relasyon sa pamilya.
+Sa pagkakatatag ng work-from-home, madaling maging malabo ang hangganan sa pagitan ng trabaho at pribadong buhay. Hindi lamang pag-aayos ng desk bilang lugar ng trabaho; sa pamamagitan ng pagsasaayos ng paraan ng pagsasama sa pamilya at ng paggamit ng oras, binubuo ang kapaligiran na napapanatili ang konsentrasyon sa trabaho habang pinananatiling maganda ang relasyon sa pamilya.
 
 ## Hangganan ng trabaho at pribadong buhay
 
 - **Pisikal na paghihiwalay ng desk**: Kung maaari, ihiwalay ang desk para sa trabaho at ang espasyo para sa pahinga. Sa paglalagay ng mga kagamitan sa trabaho sa imbakan na kailangang buksan at isara, napapadali ang sikolohikal na paglipat.
-- **Paggamit nang hiwalay ng mga lugar**: Sa mga araw ng pahinga at oras ng pahinga, iwasan ang desk at magpalipas sa ibang lugar (sala, espasyo ng pahinga, at iba pa) upang mapalitan ang kapaligiran ng trabaho.
+- **Paggamit nang hiwalay ng mga lugar**: Sa mga araw ng pahinga at oras ng pahinga, iwasan ang desk at magpalipas ng oras sa ibang lugar (sala, espasyo ng pahinga, at iba pa) upang mapalitan ang kapaligiran ng trabaho.
 - **Paglilinaw ng mga oras**: I-fixed ang oras ng trabaho at magtakda ng mga panuntunang ibinabahagi, gaya ng pagbibigay sa pamilya ng senyales ng "naka-concentrate" (headphone o pag-ookupa ng upuan) sa mga oras na iyon.
 
 ## Pagpapabatid at kooperasyon sa pamilya
 
 - **Paunang kasunduan**: Sumang-ayon nang maaga sa pamilya tungkol sa paraan ng paggugol ng oras sa trabaho, at magtakda ng mga panuntunang ibinabahagi (hal.: katahimikan sa oras ng konsentrasyon at paraan ng pag-abiso).
-- **Pagmamasid at hangganan**: Iayos habang iginagalang ang oras ng pahinga sa tanghalian at ang ritmo ng buhay ng pamilya. Sanayin ang pag-iwan sa desk sa oras ng pahinga.
+- **Pagmamasid at hangganan**: Iayos habang iginagalang ang oras ng pahinga sa tanghalian at ang ritmo ng buhay ng pamilya. Sanayin ang pag-alis sa desk sa oras ng pahinga.
 - **Pagbabahagi ng mga senyales**: Kapag naunawaan ng pamilya ang mga senyales ng konsentrasyon (headphone, label sa upuan, chat status), nababawasan ang mga hindi sinasadyang pagkaantala.
 
 ## Pagtiyak ng pahinga at pribadong oras

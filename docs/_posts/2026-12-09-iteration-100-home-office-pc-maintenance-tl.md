@@ -19,8 +19,8 @@ Kapag araw-araw ginagamit ang PC sa work-from-home, naiipon ang alikabok, sumasa
 ## Paglilinis ng hardware
 
 - **Keyboard**: Naiipon ang alikabok at mga piraso ng pagkain sa pagitan ng mga key. Patayin muna ang kapangyarihan bago paikliin ang pag-spray ng air duster. Iwasang direktang i-spray ang likidong cleaner.
-- **Monitor**: Ang alikabok at bakas ng daliri ay humahantong sa hindi kadalian ng pagtingin. Patayin ang kapangyarihan at hintaying lumamig bago banayad na punasin gamit ang microfiber cloth. Tungkol sa paggamit ng alcohol, tiyakin ang detalye ng screen.
-- **Butas ng paglabas ng hangin ng unit**: Kapag nabara ang butas ng paglabas, bumababa ang kahusayan ng paglamig. Patayin ang kapangyarihan, hubarin ang plug, at saka alisin ang alikabok sa labas. Dahil kasama ang pagkakalagot sa paglilinis sa loob, ipagkatiwala sa propesyonal kung walang kumpiyansa.
+- **Monitor**: Ang alikabok at bakas ng daliri ay nagiging sanhi ng mahirap makita ang screen. Patayin ang kapangyarihan at hintaying lumamig bago banayad na punasin gamit ang microfiber cloth. Tungkol sa paggamit ng alcohol, tiyakin ang detalye ng screen.
+- **Butas ng paglabas ng hangin ng unit**: Kapag nabara ang butas ng paglabas, bumababa ang kahusayan ng paglamig. Patayin ang kapangyarihan, hubarin ang plug, at saka alisin ang alikabok sa labas. Dahil ang paglilinis sa loob ay kasama ng pagdidisassemble ng unit, ipagkatiwala sa propesyonal kung walang kumpiyansa.
 - **Lugar ng paglalagay**: Mag-iwan ng espasyo sa pagitan ng dingding o muwebles, para hindi maipit ang paglabas ng hangin. Iwasang gamitin habang natatakpan ng tela o damit ang kagamitan.
 
 ## Pagsusuri ng software
@@ -29,7 +29,7 @@ Kapag araw-araw ginagamit ang PC sa work-from-home, naiipon ang alikabok, sumasa
 - **Bakanteng kapasidad**: Ayusin ang mga pansamantalang file at mga app na hindi ginagamit. Kapag labis na kaunti ang bakanteng kapasidad, nagkakaroon ng sagabal sa update at gawain.
 - **Mga app na awtomatikong bumubukas**: Tingnan sa task manager ang mga app na awtomatikong bumubukas, at huwag paganahin ang mga hindi kailangan.
 - **Kontra-virus**: Panatilihing pinakabago ang mga definition at mag-scan nang regular. Habang nag-scan, maaaring mabigat ang paggalaw.
-- **Backup**: Itago ang mga mahalagang file sa external na drive o cloud. Tungkol sa backup, tingnan din ang artikulo tungkol sa backup.
+- **Backup**: Itago ang mga mahalagang file sa external na drive o cloud. Tungkol sa backup, tingnan din ang [artikulo sa backup](/sns-affiliate-loop/tl/2026/12/09/home-office-backup/).
 
 ## Pansinin ang init at kapangyarihan
 

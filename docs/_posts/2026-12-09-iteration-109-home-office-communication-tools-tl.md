@@ -32,15 +32,15 @@ Sa work-from-home, ginagawa ang pakikipag-ugnayan, meeting, pagbabahagi ng file,
 ## Mga project management tool
 
 - **Paraan ng pagkakakita ng progreso**: Piliin ang format na madaling makita ng team, gaya ng board, listahan, o Gantt chart.
-- **Tagapagtaguyod at deadline**: Tingnan kung matatala kung sino ang gagawa ng ano hanggang kailan.
+- **Responsable at deadline**: Tingnan kung matatala kung sino ang gagawa ng ano hanggang kailan.
 - **Pagsasanib sa labas**: Kung makakakonekta sa chat o kalendaryo, nababawasan ang abala sa pag-update.
 
 ## Paraan ng pagpapakilala
 
-1. **Tukuyin ang mga yugong may problema**: Pasyahan kung anong problema ang lulutasin, gaya ng mga nakaligtaang mensahe, pagkakalat ng mga file, o hindi malinaw na progreso.
+1. **Tukuyin ang bahaging may problema**: Pasyahan kung anong problema ang lulutasin, gaya ng mga nakaligtaang mensahe, pagkakalat ng mga file, o hindi malinaw na progreso.
 2. **Subukan nang maliit**: Subukan sa ilang miyembro o sa isang proyekto.
 3. **Itakda ang mga panuntunan**: Pasyahan kung aling pakikipag-ugnayan ang gagawin sa aling tool, at ang gabay na oras ng pagtugon.
-4. **Suriing muli**: Gamitin ang 6 na buwan hanggang 1 taon bilang gabay at tingnan ang kalagayan ng paggamit at ang mga hindi pagkasiyahan.
+4. **Suriing muli**: Gamitin ang 6 na buwan hanggang 1 taon bilang gabay at tingnan ang kalagayan ng paggamit at ang mga hinaing.
 
 ## Mga puntong dapat pansinin
 
@@ -50,13 +50,13 @@ Sa work-from-home, ginagawa ang pakikipag-ugnayan, meeting, pagbabahagi ng file,
 
 Ang paraan ng pagpapatakbo ng meeting ay makikita sa [artikulo sa online meeting](/sns-affiliate-loop/tl/2026/12/09/home-office-communication/), at ang kapaligiran ng tunog ay sa [artikulo sa headset](/sns-affiliate-loop/tl/2026/12/09/home-office-headset/).
 
-Bilang mga kaugnay na artikulo, maaari ring tingnan ang paggamit ng mga remote tool sa work-from-home — pagpili ayon sa layunin at pag-aangkop, at ang pagpili ng BGM at white noise para sa konsentrasyon sa work-from-home.
+Bilang mga kaugnay na artikulo, maaari ring tingnan ang [Paggamit ng mga Remote Tool sa Work-from-Home — Pagpili ayon sa Layunin at Pagpapatibay](/sns-affiliate-loop/tl/2026/12/09/home-office-tool/), at ang pagpili ng BGM at white noise para sa konsentrasyon sa work-from-home.
 
 ## Buod
 
 - Piliin ang meeting, chat, at pamamahala ng progreso, hinati ayon sa layunin
 - Tingnan ang bilang ng kalahok, abiso, paghahanap, pagsasanib, at mga permiso
-- Pasyahan muna ang yugong may problema bago subukan nang maliit
+- Pasyahan muna ang bahaging may problema bago subukan nang maliit
 - Itakda ang mga panuntunan ng mga paraan ng pakikipag-ugnayan at balikan sa 6 na buwan hanggang 1 taon
 
 ## Mga Sanggunian

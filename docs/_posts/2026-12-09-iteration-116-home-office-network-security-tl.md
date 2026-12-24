@@ -14,11 +14,11 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Sa pagtibay ng work-from-home, ang kapaligiran ng network sa bahay ang nagiging saligan ng trabaho. Sa pamamagitan ng wastong mga hakbang sa seguridad at ng paggamit ng VPN, nabubuo ang proteksyon ng data sa trabaho at ang ligtas na kapaligiran ng remote access.
+Sa pagkakatatag ng work-from-home, ang kapaligiran ng network sa bahay ang nagiging saligan ng trabaho. Sa pamamagitan ng wastong mga hakbang sa seguridad at ng paggamit ng VPN, nabubuo ang proteksyon ng data sa trabaho at ang ligtas na kapaligiran ng remote access.
 
 ## Mga Hakbang sa Seguridad ng Network sa Bahay
 
-- **Pag-eenkripto ng Wi-Fi**: Inirerekomenda ang pag-eenkripto ng WPA2 o WPA3 at pagtakda ng malakas na password. Hindi angkop para sa pagpapadala ng data sa trabaho ang mga network na walang enkripsyon.
+- **Pag-encrypt ng Wi-Fi**: Inirerekomenda ang pag-encrypt ng WPA2 o WPA3 at pagtakda ng malakas na password. Hindi angkop para sa pagpapadala ng data sa trabaho ang mga network na walang enkripsyon.
 - **Pag-update ng firmware**: Sa pagpapanatiling bago ang firmware ng router at access point, natutugunan ang mga kilalang kahinaan (vulnerability).
 - **Tampok ng paghihiwalay**: Hiwalayin ang guest network at ihiwalay ang mga device na pangtrabaho mula sa mga device na pambahay.
 - **Seguridad ng DNS**: Gamitin ang DNS over HTTPS (DoH) o DNS over TLS (DoT) upang i-encrypt ang mga query na dumadaan sa DNS.
@@ -37,7 +37,7 @@ Sa pagtibay ng work-from-home, ang kapaligiran ng network sa bahay ang nagiging 
 
 ## Pagsusuri muli ng Network sa Bahay
 
-- **Pagsusuri ng linya**: Isaalang-alang ang pagpapalakas ng linya ayon sa dami ng trabaho (tingnan din ang apat na bagay na dapat tingnan bago mag-apply ng fiber line sa bahay). Tiyakin ang sapat na bandwidth at katatagan.
+- **Pagsusuri ng linya**: Isaalang-alang ang pagpapalakas ng linya ayon sa dami ng trabaho (tingnan din ang [4 na Bagay na Titingnan Bago Mag-apply ng Fiber Optic Line sa Bahay — Saklaw ng Serbisyo, Kabuuang Halaga, Konstruksyon, at Aktwal na Bilis](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/)). Tiyakin ang sapat na bandwidth at katatagan.
 - **Kapaligiran ng mobile**: Gamitin ang mga mobile device at smartphone upang mapataas ang kakayahang umangkop ng kapaligiran ng network.
 - **Regular na pagsusuri**: Regular na suriin muli ang configuration ng network at ang mga hakbang sa seguridad at tumugon sa mga bagong banta.
 
@@ -45,9 +45,9 @@ Sa pagtibay ng work-from-home, ang kapaligiran ng network sa bahay ang nagiging 
 
 - Protektahan ang Wi-Fi sa bahay gamit ang WPA2/WPA3 encryption at malakas na password
 - Isagawa ang paghihiwalay ng guest network at pag-update ng firmware
-- Gamitin ang VPN upang matiyak ang pag-eencrypt ng data sa trabaho at ang remote access
+- Gamitin ang VPN upang matiyak ang pag-encrypt ng data sa trabaho at ang remote access
 - Palakasin ang proteksyon ng data sa pamamagitan ng regular na backup at pamamahala ng access
-- Gamitin ang linya (tingnan din ang apat na bagay na dapat tingnan bago mag-apply ng fiber line sa bahay) at ang kapaligiran ng mobile upang mapanatili ang ligtas na network sa bahay
+- Gamitin ang linya (tingnan din ang [4 na Bagay na Titingnan Bago Mag-apply ng Fiber Optic Line sa Bahay — Saklaw ng Serbisyo, Kabuuang Halaga, Konstruksyon, at Aktwal na Bilis](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/)) at ang kapaligiran ng mobile upang mapanatili ang ligtas na network sa bahay
 
 ## Mga Sanggunian
 

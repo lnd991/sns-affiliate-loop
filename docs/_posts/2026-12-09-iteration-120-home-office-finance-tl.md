@@ -14,17 +14,17 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag kumikita sa work-from-home o side job, mahalaga ang pamamahala ng kita at gastos at ang plano ng pondo upang maprotektahan ang negosyo. Iniaalok dito ang mga paraan upang itatag ang saligan ng ekonomiya ng side job at layunin ang mapanatiling negosyo.
+Kapag kumikita sa work-from-home o side job, mahalaga ang pamamahala ng kita at gastos at ang plano ng pondo upang maprotektahan ang negosyo. Iniaalok dito ang mga paraan upang itatag ang saligan ng ekonomiya ng side job at maging target ang sustainable na pamamahala ng negosyo.
 
 ## Mga Pangunahing Kaalaman sa Pamamahala ng Kita at Gastos
 
-- **Pagkilala ng kita**: Regular na kilalanin ang kita ng side job at kilalanin ang pattern ng benta at kita. Hindi lamang benta, kilalanin din ang kita at gastos (kita minus gastos).
-- **Pagkilala ng mga gastos**: Kilalanin ang mga gastusing kaugnay ng side job (kagamitan, gastos sa komunikasyon, gastos sa ad, gastos, at iba pa) (tingnan din ang [mga gastusin at proseso ng pagsingil ng freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/)).
+- **Pagkilala ng kita**: Regular na kilalanin ang kita ng side job at kilalanin ang pattern ng benta at kita. Hindi lamang benta, kilalanin din ang netong kita (kita minus gastos).
+- **Pagkilala ng mga gastos**: Kilalanin ang mga gastos na kaugnay ng side job (kagamitan, gastos sa komunikasyon, gastos sa ad, gastos, at iba pa) (tingnan din ang [mga gastusin at proseso ng pagsingil ng freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/)).
 - **Kalkulasyon ng kita at gastos**: Kalkulahin ang buwanan at taunang kita at gastos at kilalanin ang profitability at cash flow.
 
 ## Plano ng Pondo
 
-- **Pagtatantya ng paunang investment**: Tiyakin nang plano ang paunang investment (kagamitan, pagsasaayos ng kapaligiran, at iba pa) para magsimula ng side job (tingnan din ang pagsasaayos ng mga peripheral at pagpili ng USB hub at ang mga ergonomics accessory).
+- **Pagtatantya ng paunang investment**: Tiyakin nang plano ang paunang investment (kagamitan, pagsasaayos ng kapaligiran, at iba pa) para magsimula ng side job (tingnan din ang [Pag-aayos ng mga Peripheral at Pagpili ng USB Hub — Pagbabawas ng mga Wiring sa Desk](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/) at ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/)).
 - **Paglipat ng pondo**: Planuhin kung paano ililipat ang kita ng side job sa pondo (investment ng side job, gastusin sa pamumuhay, ipon).
 - **Pagtitipid at pamamahala ng gastos**: Pangasiwaan ang mga gastos ng side job at bawasan ang mga hindi kinakailangang gastos.
 
@@ -32,7 +32,7 @@ Kapag kumikita sa work-from-home o side job, mahalaga ang pamamahala ng kita at 
 
 - **Pagsasaalang-alang sa revenue model**: Isaalang-alang ang revenue model ng side job (unit price, benta, profit margin) at gumawa ng strategy ng paglaki.
 - **Return on investment**: Ihambing ang investment na kailangan para sa pagpapalaki ng side job at ang inaasahang kita at magpasya sa investment.
-- **Pagtakda ng target ng pondo**: Linawin ang target ng side job (pagtaas ng kita, pag-iipon, investment) at ipakita ito sa plano ng pondo.
+- **Pagtakda ng target ng pondo**: Linawin ang target ng side job (pagtaas ng kita, pag-iipon, investment) at isama ito sa plano ng pondo.
 
 ## Buwis, Legal, at Pananalapi
 
@@ -45,7 +45,7 @@ Kapag kumikita sa work-from-home o side job, mahalaga ang pamamahala ng kita at 
 - Tiyakin nang plano ang paunang investment at ang paglipat ng pondo
 - Isaalang-alang ang profitability at strategy ng paglaki at magpasya sa investment
 - Makipagtulungan sa mga espesyalista sa buwis, legal, at pananalapi at isagawa ang wastong proseso
-- Batay sa plano ng pondo, makamit ang mapanatiling negosyo ng side job
+- Batay sa plano ng pondo, makamit ang sustainable na pamamahala ng negosyo ng side job
 
 ## Mga Sanggunian
 

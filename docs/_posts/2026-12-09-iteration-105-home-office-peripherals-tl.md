@@ -20,7 +20,7 @@ Kapag dumami ang mga peripheral gaya ng mouse, keyboard, external drive, at came
 
 1. **Ilabas ang lahat**: Tingnan ang mga kagamitan at cable sa paligid ng desk.
 2. **Hatiin ayon sa dalas ng paggamit**: Hatiin sa ginagamit araw-araw, paminsan-minsang ginagamit, at hindi ginagamit.
-3. **Hatiin ang laging konektado at ang pa-kabit-kabit**: Hatiin ang mga kagamitang laging nakakonekta at ang mga konektado lamang kapag kailangan.
+3. **Hatiin ang laging konektado at ang saksak-tanggal**: Hatiin ang mga kagamitang laging nakakonekta at ang mga ikakabit lamang kapag kailangan.
 4. **Maglagay ng label sa mga cable**: Upang malaman kung saang kagamitan kumokonekta.
 
 Ang mga kagamitang hindi ginagamit ay ilipat sa drawer o sa ibang lugar ng imbakan. Sa ibabaw ng desk, iwanan lamang ang mga ginagamit sa kasalukuyang trabaho.
@@ -31,20 +31,20 @@ Ang mga kagamitang hindi ginagamit ay ilipat sa drawer o sa ibang lugar ng imbak
 - **Bilis ng paglilipat**: Kung hahawakan ang external SSD o malalaking file, tingnan ang tala ng bilis gaya ng USB 3.0 at mas bago. Kinakailangan ding sumusuporta sa parehong standard ang kagamitang ikokonekta.
 - **Kakayahan sa power delivery**: Kung gagamitin habang nagcha-charge ang laptop, tingnan ang suporta sa power delivery at ang tala ng supply ng kuryente.
 - **Pag-iinit at katatagan**: May mga maliliit na hub na madaling mag-init. Tingnan ang paglalarawan ng produkto tungkol sa katatagan sa tuloy-tuloy na paggamit.
-- **Paraan ng paglalagay**: Piliin ang hugis na madaling wiring, gaya ng type na maiaayos sa desk o ang type na maikli ang cable.
+- **Paraan ng paglalagay**: Piliin ang hugis na madaling i-wire, gaya ng type na maiikabit sa desk o ang type na maikli ang cable.
 
 ## Pagsama-samahin ang wiring
 
-- I-install ang cable tray sa likod ng desk at huwag hayaang dumausdos diretso sa sahig
+- I-install ang cable tray sa likod ng desk at huwag hayaang gumapang diretso sa sahig
 - Isunod sa gilid ng lamesa gamit ang clip upang hindi manumbalay
 - Ilayo ang mga cable ng kuryente at mga data cable hangga't maaari
-- Ang mga sobrang cable ay bigkisin nang maluwag at ayusin
+- Ikabit nang maluwag ang mga sobrang cable at ayusin ang pagkakakabit
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang [Pag-aayos ng mga Cable sa Work-from-Home — Mga Tip para Mapanatiling Ligtas ang Ibabaw ng Lamesa at ang Paa](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/) at [Suplay ng Kuryente at Saksakan sa Work-from-Home — Wiring at Pagpili ng mga Kagamitan para sa Ligtas na Pagpapatuloy ng Trabaho](/sns-affiliate-loop/tl/2026/12/09/home-office-power/).
 
 ## Buod
 
-- Hatiin ang mga kagamitan ayon sa dalas ng paggamit at sa laging konektado o pa-kabit-kabit
+- Hatiin ang mga kagamitan ayon sa dalas ng paggamit at sa laging konektado o saksak-tanggal
 - Piliin ang hub ayon sa bilang at uri ng port, bilis, kakayahan sa supply ng kuryente, at pag-iinit
 - Tingnan din ang standard ng kagamitang ikokonekta
 - Pagsamahin ang wiring gamit ang tray at clip upang maging ligtas ang lugar ng paa
