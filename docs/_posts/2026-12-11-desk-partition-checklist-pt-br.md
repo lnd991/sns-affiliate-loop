@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08HVNSQNK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao separar o espaço ao redor da mesa, você pode considerar a introdução de uma divisória de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para saber como delimitar o ambiente de trabalho, veja também o guia de concentração no trabalho em casa; para a organização sobre a mesa, veja o guia de organização da mesa de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao separar o espaço ao redor da mesa, você pode considerar a introdução de uma divisória de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para saber como delimitar o ambiente de trabalho, veja também [o guia de concentração no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/); para a organização sobre a mesa, veja [o guia de organização da mesa de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,8 +37,6 @@ Depois de introduzir, confirme se ela cabe no local de instalação e se não to
 - Antes de introduzir, confirme local de instalação, tamanho, estabilidade, método de fixação, armazenamento e condições de preço
 - Após introduzir, confirme se cabe no local de instalação e se não tomba facilmente
 - Se atrapalhar, ajuste o local de instalação
-
-Artigos relacionados: [Antes de introduzir a lixeira de mesa — confirme o tamanho e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/desk-trash-bin-checklist/), [Antes de introduzir o espelho de mesa — confirme o local e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/desk-mirror-checklist/), [Antes de introduzir a bandeja de teclado — confirme o local de instalação e a altura](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-tray-checklist/)
 
 ## Referências
 

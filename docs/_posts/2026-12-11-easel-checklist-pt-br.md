@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer mostrar um material em pé, um cavalete evita que precise segurá-lo com as mãos. O ponto decisivo na escolha é se o tamanho do que será apoiado combina com o espaço do local de instalação. Para ler com o material em pé, veja também [verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/); para ideias de exibição, veja também a verificação antes de comprar um suporte para crachá. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você quer mostrar um material em pé, um cavalete evita que precise segurá-lo com as mãos. O ponto decisivo na escolha é se o tamanho do que será apoiado combina com o espaço do local de instalação. Para ler com o material em pé, veja também [verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/); para ideias de exibição, veja também [a verificação antes de comprar um suporte para crachá](/sns-affiliate-loop/pt-br/2026/12/11/name-card-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

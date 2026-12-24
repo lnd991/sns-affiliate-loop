@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao verificar a aparência antes de uma chamada, você pode considerar a introdução de um espelho de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para a verificação ao redor da câmera, veja também o guia de webcam para trabalho em casa; para a organização sobre a mesa, veja também o guia de organização de mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao verificar a aparência antes de uma chamada, você pode considerar a introdução de um espelho de mesa. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para a verificação ao redor da câmera, veja também [o guia de webcam para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-092-home-office-webcam/); para a organização sobre a mesa, veja também [o guia de organização de mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -32,7 +32,7 @@ Antes de introduzir, confirme os itens a seguir.
 
 Depois de introduzir, confirme se é visível a partir da posição sentada e se o ângulo pode ser ajustado. Se a visibilidade for difícil, ajuste o local de instalação. Se ele tombar facilmente, reveja a forma de colocação.
 
-Como artigos relacionados, você também pode conferir Antes de comprar uma almofada de assento — confirme a firmeza e o tamanho e Antes de comprar um touchpad — local de instalação e área de operação.
+Como artigos relacionados, você também pode conferir [Antes de comprar uma almofada de assento — confirme a firmeza e o tamanho](/sns-affiliate-loop/pt-br/2026/12/12/floor-cushion-checklist/) e [Antes de comprar um touchpad — local de instalação e área de operação](/sns-affiliate-loop/pt-br/2026/12/11/trackpad-checklist/).
 
 ## Resumo
 
