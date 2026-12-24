@@ -40,7 +40,7 @@ affiliate_advertiser: "Catchy"
 - 手腕是否長時間懸空輸入
 - 線材是否在腳下纏繞
 
-腕墊的使用方式可參考腕墊的文章，螢幕位置也可參考[螢幕支架的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-086-home-office-monitor-arm/)。
+腕墊的使用方式可參考[腕墊的文章](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-093-home-office-wrist-rest/)，螢幕位置也可參考[螢幕支架的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-086-home-office-monitor-arm/)。
 
 ## 檢查頻率
 

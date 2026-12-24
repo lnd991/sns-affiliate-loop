@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 sponsor_unit: "eqhaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在居家工作與副業中持續學習新技能，是成長的泉源。但若没有持續學習的習慣，多半會以短期的學習告終。本文提案設計持續性的學習習慣、有效推進自我啟發的方法。本繁體中文版不包含日文版的聯盟行銷連結。
+在居家工作與副業中持續學習新技能，是成長的泉源。但若沒有持續學習的習慣，多半會以短期的學習告終。本文提案設計持續性的學習習慣、有效推進自我啟發的方法。本繁體中文版不包含日文版的聯盟行銷連結。
 
 ## 學習的目標與路線圖
 

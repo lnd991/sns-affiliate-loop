@@ -32,7 +32,7 @@ affiliate_advertiser: "Catchy"
 - **滑鼠**: 確認是否符合手的大小與握法。軌跡球是想減少手臂移動範圍時的選擇。
 - **腕墊**: 以支撐手腕的程度使用，不要用力壓。
 
-選擇方法的詳細在滑鼠與鍵盤的文章、腕墊的文章中有說明。
+選擇方法的詳細在[滑鼠與鍵盤的文章](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-088-home-office-input-devices/)、[腕墊的文章](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-093-home-office-wrist-rest/)中有說明。
 
 ## 螢幕與桌面周邊
 
