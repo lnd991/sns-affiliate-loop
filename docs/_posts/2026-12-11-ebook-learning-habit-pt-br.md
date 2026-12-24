@@ -17,7 +17,7 @@ Para aprender nos intervalos do trabalho em casa, os e-books são práticos. No 
 
 ## Como escolher o livro
 
-Primeiro, defina um único tema diretamente ligado ao seu trabalho atual. Antes de escolher, veja o sumário e confirme se o assunto que você quer conhecer está incluído e se o livro tem um comprimento que você consegue terminar. Separar o período de ler amplamente livros populares do período de ler para resolver um problema prático específico ajuda a não hesitar na escolha. Para o planejamento do próprio estudo, consulte também o guia de plano de aprendizagem para trabalho em casa.
+Primeiro, defina um único tema diretamente ligado ao seu trabalho atual. Antes de escolher, veja o sumário e confirme se o assunto que você quer conhecer está incluído e se o livro tem um comprimento que você consegue terminar. Separar o período de ler amplamente livros populares do período de ler para resolver um problema prático específico ajuda a não hesitar na escolha. Para o planejamento do próprio estudo, consulte também o [guia de plano de aprendizagem para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Como registrar as anotações
 
@@ -43,7 +43,7 @@ Como as condições exibidas variam conforme a empresa, conferir o que está na 
 
 ## Ideias para transformar a leitura em hábito
 
-Coloque o tempo de leitura em pontos que possam ser incorporados à rotina diária, como as pausas entre tarefas ou o deslocamento. Para criar tempo para começar a estudar, consulte também o guia de hábito de estudo para trabalho em casa e renda extra. Se você revisar não pelo número de livros terminados, mas por se as anotações foram usadas no trabalho, a precisão na escolha dos livros vai aumentando.
+Coloque o tempo de leitura em pontos que possam ser incorporados à rotina diária, como as pausas entre tarefas ou o deslocamento. Para criar tempo para começar a estudar, consulte também o [guia de hábito de estudo para trabalho em casa e renda extra](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/). Se você revisar não pelo número de livros terminados, mas por se as anotações foram usadas no trabalho, a precisão na escolha dos livros vai aumentando.
 
 ## Resumo
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao corrigir letras ou linhas, pode-se considerar a compra de uma borracha. Antes de escolher, é importante confirmar o escopo do que vai corrigir e o lugar onde vai ficar. Para verificações relacionadas, consulte também o guia do caderno e o guia do marca-texto. Este artigo contém anúncios de afiliados (links de produtos).
+Ao corrigir letras ou linhas, pode-se considerar a compra de uma borracha. Antes de escolher, é importante confirmar o escopo do que vai corrigir e o lugar onde vai ficar. Para verificações relacionadas, consulte também o [guia do caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/) e o [guia do marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

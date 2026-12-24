@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao salvar dados como fotos e documentos, pode-se considerar a adoção de um HDD externo. Antes de escolher, é importante confirmar o escopo dos dados a salvar e o método de conexão. Para comparação de armazenamento externo, veja também o guia de SSD externo; para o tratamento dos dados no computador, o guia de backup de PC para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao salvar dados como fotos e documentos, pode-se considerar a adoção de um HDD externo. Antes de escolher, é importante confirmar o escopo dos dados a salvar e o método de conexão. Para comparação de armazenamento externo, veja também o [guia de SSD externo](/sns-affiliate-loop/pt-br/2026/12/11/external-ssd-checklist/); para o tratamento dos dados no computador, o [guia de backup de PC para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da adoção
 

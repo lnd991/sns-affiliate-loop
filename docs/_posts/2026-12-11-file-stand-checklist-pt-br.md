@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B099WTDGGP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar documentos em pé na mesa, você pode considerar a compra de um suporte para arquivos. Antes de escolher, é importante confirmar o tamanho dos documentos que serão colocados e o local de instalação. Para a organização ao redor da mesa, veja também o guia de organização de mesa para trabalho em casa; para equipamentos que você lê em pé, veja também o [guia de verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao organizar documentos em pé na mesa, você pode considerar a compra de um suporte para arquivos. Antes de escolher, é importante confirmar o tamanho dos documentos que serão colocados e o local de instalação. Para a organização ao redor da mesa, veja também o [guia de organização de mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para equipamentos que você lê em pé, veja também o [guia de verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -38,7 +38,6 @@ Depois de comprar, confirme se os documentos ficam firmes em pé e se o suporte 
 - Após a compra, confirme se os documentos ficam firmes em pé e se o suporte cabe no local de instalação
 - Se os documentos inclinarem ou o local não for adequado, ajuste a forma de colocar e a posição de instalação
 
-Artigos relacionados: [Antes de comprar uma almofada de assento — confirme a firmeza e o tamanho](/sns-affiliate-loop/pt-br/2026/12/12/floor-cushion-checklist/), [Antes de comprar um aspirador portátil — confirme a área de sucção e o local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/handheld-cleaner-checklist/), [Antes de comprar o clipe de papel — confirme os documentos a juntar e onde guardar](/sns-affiliate-loop/pt-br/2026/12/11/paper-clip-checklist/)
 
 ## Referências
 

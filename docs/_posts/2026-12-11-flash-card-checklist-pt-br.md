@@ -38,6 +38,10 @@ Depois de adquirir, confirme se consegue usar de acordo com o conteúdo a memori
 - Após a aquisição, confirme se consegue usar de acordo com o conteúdo e se cabe no local de armazenamento
 - Se o uso for difícil, reveja o modo de uso e o armazenamento
 
+## Artigos relacionados
+
+- Confirmação do que levar e do fluxo no dia do exame de qualificação — organize com antecedência conforme o guia de inscrição
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao pesquisar palavras para estudo ou trabalho, pode-se considerar a compra de um dicionário eletrônico. Antes de escolher, é importante confirmar o escopo das palavras a pesquisar e o local de uso. Para saber como conduzir os estudos, consulte também o guia de hábitos de estudo para trabalho em casa e atividades paralelas; para preparar o ambiente de uso, consulte também a [verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao pesquisar palavras para estudo ou trabalho, pode-se considerar a compra de um dicionário eletrônico. Antes de escolher, é importante confirmar o escopo das palavras a pesquisar e o local de uso. Para saber como conduzir os estudos, consulte também o [guia de hábitos de estudo para trabalho em casa e atividades paralelas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/); para preparar o ambiente de uso, consulte também a [verificação antes de comprar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

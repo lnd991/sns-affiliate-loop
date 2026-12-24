@@ -38,7 +38,6 @@ Depois de instalar, confirme se o disco desejado pode ser lido. Confirme também
 - Após a instalação, confirme a leitura do disco e o reconhecimento pelo dispositivo
 - Se a conexão estiver instável, reveja o método de conexão
 
-Artigos relacionados: [Antes de instalar um SSD externo — confirme o conector e o escopo dos dados](/sns-affiliate-loop/pt-br/2026/12/11/external-ssd-checklist/), [Antes de instalar um switch KVM — confirme os dispositivos conectados e o método de comutação](/sns-affiliate-loop/pt-br/2026/12/11/kvm-switch-checklist/)
 
 ## Referências
 

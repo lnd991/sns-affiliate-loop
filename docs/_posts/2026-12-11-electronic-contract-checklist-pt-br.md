@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Ao conduzir o trabalho com clientes no home office, surgem tarefas de envio e troca de contratos. Mesmo ao usar contratos eletrônicos, é importante confirmar antes da assinatura o conteúdo acordado com a outra parte, o método de verificação de identidade e a forma de guarda após a celebração. Para saber como conduzir o atendimento ao cliente, consulte também o artigo sobre atendimento a clientes no home office; para a organização da parte de faturamento, consulte também o artigo sobre contabilização de despesas e procedimento de faturamento para freelancers. Este artigo contém anúncios de afiliados (links de produtos).
+Ao conduzir o trabalho com clientes no home office, surgem tarefas de envio e troca de contratos. Mesmo ao usar contratos eletrônicos, é importante confirmar antes da assinatura o conteúdo acordado com a outra parte, o método de verificação de identidade e a forma de guarda após a celebração. Para saber como conduzir o atendimento ao cliente, consulte também o artigo [atendimento a clientes no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/); para a organização da parte de faturamento, consulte também o artigo [contabilização de despesas e procedimento de faturamento para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

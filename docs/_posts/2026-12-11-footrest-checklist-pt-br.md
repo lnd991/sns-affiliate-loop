@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao trabalhar por longos períodos na mesa, pode-se considerar a introdução de um apoio para os pés para organizar onde os pés ficam. Antes de colocá-lo, é importante confirmar a altura da cadeira, a posição dos pés e o método de ajuste do ângulo. Para a escolha da cadeira, veja também a cadeira para trabalho em casa; para revisar a postura, veja também a postura para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao trabalhar por longos períodos na mesa, pode-se considerar a introdução de um apoio para os pés para organizar onde os pés ficam. Antes de colocá-lo, é importante confirmar a altura da cadeira, a posição dos pés e o método de ajuste do ângulo. Para a escolha da cadeira, veja também a [cadeira para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-077-home-office-chair/); para revisar a postura, veja também a [postura para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,6 +37,10 @@ Depois de introduzi-lo, confirme a facilidade de trabalho com os pés apoiados. 
 - Antes da introdução, confirme a altura da cadeira, a posição dos pés, o ajuste do ângulo, o material do piso, o local de colocação e as condições de preço
 - Após a introdução, confirme a facilidade de trabalho com os pés apoiados
 - Se a altura ou o ângulo não combinarem, revise também a altura da cadeira
+
+## Artigos relacionados
+
+- Confirmação quando o ângulo do apoio para os pés não serve — verificar apoio dos pés, altura da cadeira e deslizamento, nesta ordem
 
 ## Referências
 
