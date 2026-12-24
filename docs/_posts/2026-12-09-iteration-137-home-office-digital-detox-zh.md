@@ -25,7 +25,7 @@ affiliate_advertiser: "Amazon"
 
 - **20-20-20规则**: 每20分钟看20英尺（约6米）远处20秒，以减轻眼睛疲劳。
 - **蓝光对策**: 夜晚利用蓝光过滤功能或色温调整，减少对睡眠的影响。
-- **姿势与休息**: 避开长时间坐姿作业，定期起身伸展（另请参见居家办公的压力管理）。
+- **姿势与休息**: 避开长时间坐姿作业，定期起身伸展（另请参见居家办公的[远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-124-home-office-stress/）)。
 
 ## 充实离线活动
 
@@ -41,7 +41,6 @@ affiliate_advertiser: "Amazon"
 - 充实模拟爱好和面对面的时间
 - 改善睡眠环境，与数字设备取得平衡
 
-相关文章: [居家办公的椅子 — 桌面环境的安全措施](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/), [在居家办公的桌上摆放观叶植物 — 选择与养护](/sns-affiliate-loop/2026/12/09/iteration-101-home-office-plants/), [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/), [居家办公的椅子 — 桌面环境的安全措施](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-077-home-office-chair/), [在居家办公的桌上摆放观叶植物 — 选择与养护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-101-home-office-plants/), [居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-109-home-office-communication-tools/)
 
 ## 参考资料
 

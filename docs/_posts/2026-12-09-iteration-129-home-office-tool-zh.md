@@ -23,14 +23,14 @@ affiliate_advertiser: "Amazon"
 
 ## 远程办公工具的应用方法
 
-- **协作**：运用适合与团队协作的工具（另请参阅“在家办公的沟通工具”）。
+- **协作**：运用适合与团队协作的工具（另请参阅“在家办公的[居家办公的沟通工具 — 按用途选择的方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-109-home-office-communication-tools/”）。
 - **文件共享**：将文件共享与文档管理整合，使信息流顺畅。
-- **项目管理**：运用项目管理工具，使任务和进度可视化（另请参阅[在家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)）。
+- **项目管理**：运用项目管理工具，使任务和进度可视化（另请参阅[在家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）。
 
 ## 在家环境与工具的整合
 
-- **在家环境与工具**：将在家环境（另请参阅“在家办公作业环境的综合设计”）与工具的应用整合，提高生产率。
-- **时间管理与工具**：将时间管理（另请参阅[在家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)）与工具的应用整合，提高生产率。
+- **在家环境与工具**：将在家环境（另请参阅“在家办公作业环境的[远程办公作业环境的综合设计 — 兼顾专注与创造的场所](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/”）与工具的应用整合，提高生产率。
+- **时间管理与工具**：将时间管理（另请参阅[在家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）与工具的应用整合，提高生产率。
 
 ## 总结
 
@@ -40,7 +40,6 @@ affiliate_advertiser: "Amazon"
 - 与在家环境和时间管理整合
 - 通过工具的应用提高生产率
 
-相关文章: [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/), [远程团队协作 — 联系、共享与会议规则](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-131-home-office-collaboration/)
 
 ## 参考资料
 

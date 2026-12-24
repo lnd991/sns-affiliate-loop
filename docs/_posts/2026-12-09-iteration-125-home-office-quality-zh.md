@@ -19,7 +19,7 @@ affiliate_advertiser: "Amazon"
 
 - **质量标准的设定**：明确作业的质量标准，定义成果的预期值。质量标准因业务或服务的性质而异。
 - **质量检查**：建立检查作业质量的检查清单和流程。根据作业阶段进行质量检查。
-- **反馈循环**：将质量检查结果反馈，反映到改进中（另请参考居家工作的生产力与质量）。
+- **反馈循环**：将质量检查结果反馈，反映到改进中（另请参考[居家工作的生产力与质量](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-123-home-office-productivity/)）。
 
 ## 居家作业的质量管理
 
@@ -39,8 +39,6 @@ affiliate_advertiser: "Amazon"
 - 设计作业流程并进行成果验证
 - 与环境和时间整合，保障质量
 - 通过持续改进提升质量
-
-相关文章: [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/), [居家工作的自我管理 — 自我管理与持续的机制](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/)
 
 ## 参考资料
 

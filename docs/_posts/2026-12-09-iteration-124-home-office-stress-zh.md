@@ -23,19 +23,19 @@ affiliate_advertiser: "Amazon"
 
 ## 提升身心健康状态
 
-- **休息与恢复**：长时间工作后，进行适当的休息和恢复（参见[工作间隙的伸展运动](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)）。
+- **休息与恢复**：长时间工作后，进行适当的休息和恢复（参见[办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)）。
 - **运动与节奏**：通过定期运动和身体活动，维持身心健康。
 - **正念**：引入正念、冥想等方法来管理压力。
 
 ## 环境与身心健康状态
 
 - **舒适的工作环境**：认识到照明、噪音、温度等工作环境会影响身心健康状态。确保舒适的环境。
-- **确保私人空间**：居家工作中容易缺少私人空间。确保休息的空间（参见“远程办公的工作与生活平衡”）。
+- **确保私人空间**：居家工作中容易缺少私人空间。确保休息的空间（参见[居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)）。
 
 ## 整合居家环境与压力管理
 
-- **环境与压力**：将居家环境（参见“远程办公作业环境的综合设计”）与压力管理整合，确保有利于减轻压力的环境。
-- **工作与身心健康状态**：将工作设计（参见“远程办公的生产力与品质”）与身心健康状态整合，在生产力和健康之间取得平衡。
+- **环境与压力**：将居家环境（参见“远程办公作业环境的[远程办公作业环境的综合设计 — 兼顾专注与创造的场所](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/”）与压力管理整合，确保有利于减轻压力的环境。
+- **工作与身心健康状态**：将工作设计（参见“远程办公的[远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-123-home-office-productivity/”）与身心健康状态整合，在生产力和健康之间取得平衡。
 
 ## 总结
 
@@ -45,7 +45,6 @@ affiliate_advertiser: "Amazon"
 - 整合环境与工作设计
 - 保持生产力、品质与身心健康状态之间的平衡
 
-相关文章: [远程办公的数据管理 — 保管、共享与废弃的整理](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/), [远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/2026/12/09/iteration-123-home-office-productivity/), [远程办公作业环境的综合设计 — 兼顾专注与创造的场所](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/), [远程办公的数据管理 — 保管、共享与废弃的整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-126-home-office-data/), [远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-123-home-office-productivity/), [远程办公作业环境的综合设计 — 兼顾专注与创造的场所](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/)
 
 ## 参考资料
 

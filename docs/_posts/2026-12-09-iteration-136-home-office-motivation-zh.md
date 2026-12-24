@@ -23,9 +23,9 @@ affiliate_advertiser: "Amazon"
 
 ## 居家作业中的动力维持
 
-- **定期复盘**：定期进行复盘，实感成长（[居家办公的自我管理](/sns-affiliate-loop/2026/12/09/iteration-130-home-office-self-management/)也请参考）。
-- **与伙伴的联系**：通过在线社区或与伙伴联系，减轻孤独感（[远程团队的协作](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)也请参考）。
-- **学习与成长**：学习新技能，实感成长（居家办公与副业的学习习惯也请参考）。
+- **定期复盘**：定期进行复盘，实感成长（[居家办公的自我管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-130-home-office-self-management/)也请参考）。
+- **与伙伴的联系**：通过在线社区或与伙伴联系，减轻孤独感（[远程团队的协作](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-131-home-office-collaboration/)也请参考）。
+- **学习与成长**：学习新技能，实感成长（居家办公与副业的[远程办公与副业的学习习惯 — 如何安排持续学习的时间](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-114-home-office-learning/)也请参考）。
 
 ## 居家环境与动力维持
 
@@ -40,7 +40,6 @@ affiliate_advertiser: "Amazon"
 - 与居家环境和压力管理结合起来
 - 通过动力维持与持续，实现可持续的居家办公
 
-相关文章: [居家办公的专注力 — 避免多任务、营造专注环境](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/), [居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/), [居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/), [居家办公的专注力 — 避免多任务、营造专注环境](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/), [居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/), [居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)
 
 ## 参考资料
 
