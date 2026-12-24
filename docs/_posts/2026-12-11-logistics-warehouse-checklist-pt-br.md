@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Em negócios que vendem produtos, o armazenamento e o envio a partir de casa podem se tornar um fardo. Ao considerar o uso de um armazém logístico, é importante confirmar antecipadamente os produtos a armazenar, o fluxo de entrada e saída e as condições de contrato. Para a abertura de loja, consulte também o procedimento de conferência para abrir uma loja online; para a preparação relacionada ao endereço, consulte também a conferência antes de usar um escritório virtual. Este artigo contém anúncios de afiliados (links de produtos).
+Em negócios que vendem produtos, o armazenamento e o envio a partir de casa podem se tornar um fardo. Ao considerar o uso de um armazém logístico, é importante confirmar antecipadamente os produtos a armazenar, o fluxo de entrada e saída e as condições de contrato. Para a abertura de loja, consulte também [o procedimento de conferência para abrir uma loja online](/sns-affiliate-loop/pt-br/2026/12/11/online-shop-setup-checklist/); para a preparação relacionada ao endereço, consulte também [a conferência antes de usar um escritório virtual](/sns-affiliate-loop/pt-br/2026/12/11/virtual-office-address-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 
@@ -31,6 +31,8 @@ Antes de usar, confirme os itens a seguir.
 ## Verificação após o início do uso
 
 Depois que o uso começar, confirme se o fluxo de entrada e saída corresponde ao fluxo de pedidos. Se os tipos ou as quantidades dos produtos armazenados mudarem, confirme as condições antes de usar. Trate as informações de destino dentro do escopo necessário para a operação e revise o tratamento das informações que deixarem de ser necessárias.
+
+Como artigos relacionados, também é possível confirmar [Confirmação prévia de uso de contrato eletrônico — como conduzir o trabalho contratual e itens de confirmação](/sns-affiliate-loop/pt-br/2026/12/11/electronic-contract-checklist/), [Confirmação prévia de uso de espaço alugado — definindo o local de pequenas reuniões](/sns-affiliate-loop/pt-br/2026/12/11/rental-space-checklist/) e Armazenamento e exclusão de gravação, áudio e transcrição de reuniões online também.
 
 ## Resumo
 

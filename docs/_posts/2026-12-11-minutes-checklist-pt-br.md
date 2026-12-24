@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Depois de uma reunião, deixar as decisões em palavras facilita a verificação posterior. A utilidade da ata muda conforme dá para ler as decisões e o que fazer a seguir. Para a preparação da reunião, veja também o guia dos cadernos; para organizar o registro escrito, veja o guia das tabulações de índice.
+Depois de uma reunião, deixar as decisões em palavras facilita a verificação posterior. A utilidade da ata muda conforme dá para ler as decisões e o que fazer a seguir. Para a preparação da reunião, veja também [o guia dos cadernos](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/); para organizar o registro escrito, veja [o guia das tabulações de índice](/sns-affiliate-loop/pt-br/2026/12/11/index-tab-checklist/).
 
 ## Itens a confirmar antes de escrever
 
@@ -32,7 +32,7 @@ Antes de escrever, confirme os itens a seguir.
 
 Depois de escrever, confira de cima a baixo se as decisões podem ser contabilizadas em números. Revise também se os nomes dos participantes e as datas não têm erros. Se ficar longo demais, coloque os pontos principais primeiro e acrescente os detalhes depois.
 
-Como artigo relacionado, também é possível confirmar o guia do relatório de vendas — verificação dos itens a somar e da revisão antes de compartilhar.
+Como artigo relacionado, também é possível confirmar [o guia do relatório de vendas — verificação dos itens a somar e da revisão antes de compartilhar](/sns-affiliate-loop/pt-br/2026/12/11/sales-report-checklist/).
 
 ## Resumo
 

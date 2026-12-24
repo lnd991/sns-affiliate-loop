@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao fixar papéis e pequenos objetos com ímãs, fica mais fácil de escolher confirmando antes tanto o que será fixado quanto a superfície. É importante ver se o material a fixar adere ao ímã e se a superfície é metálica. Para confirmações relacionadas, veja também os guias dos alfinetes de pressão e do quadro branco de mesa.
+Ao fixar papéis e pequenos objetos com ímãs, fica mais fácil de escolher confirmando antes tanto o que será fixado quanto a superfície. É importante ver se o material a fixar adere ao ímã e se a superfície é metálica. Para confirmações relacionadas, veja também [os guias dos alfinetes de pressão](/sns-affiliate-loop/pt-br/2026/12/11/push-pin-checklist/) e [do quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/).
 
 ## Itens a confirmar antes da compra
 
@@ -32,7 +32,7 @@ Antes de comprar, confirme os seis itens a seguir no entorno real da mesa.
 
 Depois de comprar, coloque na superfície de fixação de verdade e confirme se o item fixado fica apoiado sem deslizar. Se deslizar, revise o estado da superfície e a posição. Ao retirar, segure o lado do ímã e deslize, não o item fixado.
 
-Como artigos relacionados, também é possível confirmar o guia do clipe de ímã — verificação do que fixar e da superfície, o guia do quadro magnético — verificação do que fixar e do modo de instalação, e o guia do quadro de cortiça — verificação do que fixar e da manutenção da superfície.
+Como artigos relacionados, também é possível confirmar [o guia do clipe de ímã — verificação do que fixar e da superfície](/sns-affiliate-loop/pt-br/2026/12/11/magnetic-clip-checklist/), [o guia do quadro magnético — verificação do que fixar e do modo de instalação](/sns-affiliate-loop/pt-br/2026/12/11/magnetic-board-checklist/) e [o guia do quadro de cortiça — verificação do que fixar e da manutenção da superfície](/sns-affiliate-loop/pt-br/2026/12/11/cork-board-checklist/).
 
 ## Resumo
 

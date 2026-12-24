@@ -38,8 +38,6 @@ Depois de comprar, confirme na prática a combinação de aparelhos e conectores
 - Depois de comprar, confirme a combinação de aparelhos e conectores que conseguem carregar
 - Se for difícil de transportar, reveja onde guardá-lo dentro da bolsa
 
-Artigos relacionados: [Filtro de privacidade para monitor — como escolher para evitar olhares na tela](/sns-affiliate-loop/pt-br/2026/12/09/iteration-097-home-office-privacy-filter/)
-
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

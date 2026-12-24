@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao colocar o microfone sobre a mesa, é comum considerar a instalação de um braço de microfone. Antes de escolher, é importante confirmar o local de fixação e os microfones compatíveis. Para verificar o próprio microfone, consulte também a [verificação antes de instalar o microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar o áudio como um todo, consulte também a verificação de áudio para reuniões online. Este artigo contém anúncios de afiliados (links de produtos).
+Ao colocar o microfone sobre a mesa, é comum considerar a instalação de um braço de microfone. Antes de escolher, é importante confirmar o local de fixação e os microfones compatíveis. Para verificar o próprio microfone, consulte também a [verificação antes de instalar o microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar o áudio como um todo, consulte também [a verificação de áudio para reuniões online](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
