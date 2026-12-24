@@ -36,7 +36,7 @@ Kệ sách là đồ gia dụng dùng nguyên trạng nhiều năm sau khi đặ
 
 ## Trước hết xác nhận chất liệu và thông số
 
-Đầu tiên, xác nhận chất liệu và hoàn thiện vách tầng, vách sau, khung ở hướng dẫn hay bảng thông số. Cùng gỗ, gỗ nguyên khối, gỗ dán, ván dăm thì độ yếu với nước khác nhau. Nếu bề mặt là ván trang trí hay sơn, loại chất tẩy cũng khác. Sanwa Supply cũng giải thích đặc điểm chất liệu, sơn của đồ gia dụng trong thông tin sản phẩm. Không rõ thì ghi kiểu máy và hỏi nhà sản xuất. Các mục xác nhận trước khi mua được tổng hợp trong bài Xác nhận trước khi đưa kệ sách vào sử dụng.
+Đầu tiên, xác nhận chất liệu và hoàn thiện vách tầng, vách sau, khung ở hướng dẫn hay bảng thông số. Cùng gỗ, gỗ nguyên khối, gỗ dán, ván dăm thì độ yếu với nước khác nhau. Nếu bề mặt là ván trang trí hay sơn, loại chất tẩy cũng khác. Sanwa Supply cũng giải thích đặc điểm chất liệu, sơn của đồ gia dụng trong thông tin sản phẩm. Không rõ thì ghi kiểu máy và hỏi nhà sản xuất. Các mục xác nhận trước khi mua được tổng hợp trong bài [Xác nhận trước khi đưa kệ sách vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/bookshelf-checklist/).
 
 ## Bụi bắt đầu từ lau khô
 

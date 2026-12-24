@@ -36,7 +36,7 @@ affiliate_advertiser: "Amazon"
 - **进行共享**：将资料发送给参加者，必要时放入共享云端文件夹。
 - **决定下一次的日程**：如有需要，当场决定日程并写入日历。
 
-关于会议的音频环境，耳机方面的文章；关于所用工具的选择方法，沟通工具方面的文章，也可以参考。
+关于会议的音频环境，[耳机方面的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-098-home-office-headset/)；关于所用工具的选择方法，[沟通工具方面的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-109-home-office-communication-tools/)，也可以参考。
 
 ## 总结
 

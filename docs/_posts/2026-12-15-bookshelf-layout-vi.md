@@ -44,7 +44,7 @@ Trải tấm lót trước kệ sách, lấy hết sách xuống. Đồng thời
 
 ## Chia tầng theo tần suất sử dụng
 
-Khi trả lại, chia theo "mở mấy lần mỗi tuần" chứ không theo nội dung sách. Tài liệu dùng hằng ngày để tầng với tay tới được một cách tự nhiên khi đứng. Sách mở mỗi tháng một lần để tầng trên hay dưới, sách hầu như không mở cho vào hộp chuyển chỗ khác. Hướng dẫn trạm làm việc của OSHA cũng chỉ rõ: thiết bị thường dùng đặt trong phạm vi với tay, đừng tích trữ đồ dưới mặt làm việc. Xếp sách dưới bàn đi ra ngoài cách nghĩ này. Nếu chọn lại kệ, tham khảo thêm Xác nhận trước khi đưa kệ sách vào sử dụng.
+Khi trả lại, chia theo "mở mấy lần mỗi tuần" chứ không theo nội dung sách. Tài liệu dùng hằng ngày để tầng với tay tới được một cách tự nhiên khi đứng. Sách mở mỗi tháng một lần để tầng trên hay dưới, sách hầu như không mở cho vào hộp chuyển chỗ khác. Hướng dẫn trạm làm việc của OSHA cũng chỉ rõ: thiết bị thường dùng đặt trong phạm vi với tay, đừng tích trữ đồ dưới mặt làm việc. Xếp sách dưới bàn đi ra ngoài cách nghĩ này. Nếu chọn lại kệ, tham khảo thêm [Xác nhận trước khi đưa kệ sách vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/bookshelf-checklist/).
 
 ## Đồ nặng về tầng dưới, mở hướng đổ
 
@@ -52,7 +52,7 @@ Kệ sách cao và là đồ gia dụng có nội dung nặng. Sách hay tệp n
 
 ## Quyết định khoảng cách với bàn và lối đi
 
-Kệ sách đặt bên ngoài tuyến di chuyển kéo ghế đứng dậy. Cách đặt phải dạt ghế mỗi lần lấy ra không tiếp nổi. Phía trước kệ, mở bề rộng có thể đứng xuống ngồi. Xác nhận cả việc không chắn ổ cắm hay dây cáp. Khi muốn giảm đồ trên bàn, tham khảo thêm Sắp xếp bàn làm việc khi làm việc tại nhà.
+Kệ sách đặt bên ngoài tuyến di chuyển kéo ghế đứng dậy. Cách đặt phải dạt ghế mỗi lần lấy ra không tiếp nổi. Phía trước kệ, mở bề rộng có thể đứng xuống ngồi. Xác nhận cả việc không chắn ổ cắm hay dây cáp. Khi muốn giảm đồ trên bàn, tham khảo thêm [Sắp xếp bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Rời tường một chút, dễ chăm sóc
 

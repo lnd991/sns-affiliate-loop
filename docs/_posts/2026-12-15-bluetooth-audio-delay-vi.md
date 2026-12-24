@@ -64,7 +64,7 @@ Nếu tai nghe có chế độ quảng cáo độ trễ thấp hay cài đặt �
 - Hủy ghép nối rồi kết nối lại, xem lại khoảng cách và pin
 - Xác nhận cài đặt phía ứng dụng và cập nhật trình điều khiển, không sửa được thì tham vấn nhà sản xuất
 
-Nếu tạp âm lẫn vào, tham khảo thêm Khi tiếng ồn, tiếng ù của loa khiến bạn khó chịu; cách nghe tổng thể cuộc họp tham khảo Kiểm tra âm thanh cuộc họp web.
+Nếu tạp âm lẫn vào, tham khảo thêm [Khi tiếng ồn, tiếng ù của loa khiến bạn khó chịu](/sns-affiliate-loop/vi/2026/12/15/speaker-hum-noise/); cách nghe tổng thể cuộc họp tham khảo [Kiểm tra âm thanh cuộc họp web](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Tài liệu tham khảo
 

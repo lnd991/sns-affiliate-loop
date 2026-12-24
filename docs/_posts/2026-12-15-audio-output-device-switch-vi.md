@@ -66,7 +66,7 @@ Với headset Bluetooth, kết nối lại khi bật lại nguồn hay tỉnh t�
 - Sắp xếp thứ tự kết nối, vô hiệu hóa đầu ra không dùng
 - Bluetooth cố định lại mặc định bằng ngắt và kết nối lại
 
-Việc chọn headset tham khảo thêm Chọn headset cho làm việc tại nhà, phía micro tham khảo Kiểm tra trước khi dùng micro PC, kiểm tra tổng thể tham khảo Kiểm tra âm thanh cuộc họp web.
+Việc chọn headset tham khảo thêm [Chọn headset cho làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/), phía micro tham khảo [Kiểm tra trước khi dùng micro PC](/sns-affiliate-loop/vi/2026/12/11/pc-microphone-checklist/), kiểm tra tổng thể tham khảo [Kiểm tra âm thanh cuộc họp web](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Tài liệu tham khảo
 
