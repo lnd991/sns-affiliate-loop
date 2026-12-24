@@ -47,15 +47,13 @@ affiliate_advertiser: "京东 (JD.com)"
 
 如果通过调整可以应对，先重新审视设置。如果腰部和肩部的负担仍持续，则通过休息和改变姿势来分散负担，并将其列为考虑更换的对象。
 
-另外，请参阅[打造居家办公桌面环境的检查清单](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)和[在居家办公的桌上摆放观叶植物](/sns-affiliate-loop/2026/12/09/iteration-101-home-office-plants/)。
+另外，请参阅[打造居家办公桌面环境的检查清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-067-home-desk-checklist/)和[在居家办公的桌上摆放观叶植物](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-101-home-office-plants/)。
 
 ## 总结
 
 - 居家办公的椅子，要确认座面高度、靠背和座椅能否耐受长时间作业
 - 配合桌子高度进行调整，保持脚底整体接触地面的姿势
 - 长时间坐着时，结合休息和姿势改变
-
-相关文章: [打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/2026/12/09/iteration-135-home-office-security-policy/), [打造居家办公桌面环境的检查清单 — 从厚生劳动省指南看6个项目](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/2026/12/09/iteration-135-home-office-security-policy/)
 
 ## 参考资料
 

@@ -30,7 +30,9 @@ affiliate_advertiser: "京东 (JD.com)"
 
 ## 与线缆管理的配合
 
-- 引入显示器支架时线缆容易滑动，因此用线缆托盘或线夹固定线缆。与[线缆整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)文章中介绍的方法结合起来，就能保持整洁的桌面环境。
+- 引入显示器支架时线缆容易滑动，因此用线缆托盘或线夹固定线缆。与[线缆整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-085-home-office-cable-management/)文章中介绍的方法结合起来，就能保持整洁的桌面环境。
+
+相关文章还可一并参阅[居家办公的办公椅与人体工学](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-091-home-office-chair/)。
 
 ## 总结
 
@@ -38,8 +40,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 从人体工学的角度重新审视桌面周边的高度和配置
 - 与线缆管理结合起来，保持整洁的工作空间
 - 选择可动范围适合自己身体的设备
-
-相关文章: [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/2026/12/09/iteration-097-home-office-privacy-filter/), [显示器隐私滤镜 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/2026/12/09/iteration-097-home-office-privacy-filter/)
 
 ## 参考资料
 

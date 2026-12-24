@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "副业开设主页之前确认事项 — 主页制作清单"
-description: "副业或个人事业开设主页、委托制作时，需要确认目的、体制、标示和个人信息。参考日本消费者厅和个人情报保护委员会的公开资料，整理开设前的确认清单。"
+description: "副业或个人事业开设主页、委托制作时，需要确认目的、体制、标示和个人信息。参考日本消费者厅和个人信息保护委员会的公开资料，整理开设前的确认清单。"
 category: business
 translation_key: iteration-080-home-office-website-checklist
 lang: zh-CN
@@ -29,7 +29,7 @@ affiliate_advertiser: "京东 (JD.com)"
 
 ## 个人信息
 
-通过咨询表单或会员注册等取得个人信息时，请确认取得的信息、利用目的、保存方法、咨询窗口和隐私政策的内容。个人情报保护委员会公开了个人信息保护法等法令与指南等。
+通过咨询表单或会员注册等取得个人信息时，请确认取得的信息、利用目的、保存方法、咨询窗口和隐私政策的内容。个人信息保护委员会公开了个人信息保护法等法令与指南等。
 
 ## 委托制作与确认
 
@@ -39,7 +39,7 @@ affiliate_advertiser: "京东 (JD.com)"
 
 公开前，请确认联系方式、失效链接、显示错乱和智能手机显示；公开后，请决定信息的更新与维护。自己制作时，也请确认权利标示和使用权限，不要转载无权使用的文章、图片和素材。
 
-另外，也请参考[发票与发票制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)和[副业的主页制作与集客页面](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)。
+另外，也请参考[请求书与发票制度](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-071-invoice-practice/)和[副业网站制作与引流页面](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-141-home-office-hp/)。
 
 ## 总结
 
@@ -47,9 +47,9 @@ affiliate_advertiser: "京东 (JD.com)"
 - 确认经营者信息与销售条件的准确性、标示要件
 - 确认个人信息的取得与隐私政策、维护、权利标示·使用权限
 
-相关文章: [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/), [副业网站的域名取得 — 注册与续期确认步骤](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/), [副业主页的租赁服务器 — 签约前确认流程](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/), [副业网站的域名取得 — 注册与续期确认步骤](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)
+顺带推荐阅读：[合同续约前要确认的事 — 条件与联络方式的检查](/sns-affiliate-loop/zh-cn/2026/12/15/contract-renewal-check/)、准备入金确认通知文案时要确认的事
 
 ## 参考资料
 
 - 日本消费者厅“特定商取引法”: [页面](https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/) (确认日期: 2026-12-09)
-- 日本个人情报保护委员会“个人信息保护法等”: [页面](https://www.ppc.go.jp/personalinfo/) (确认日期: 2026-12-09)
+- 日本个人信息保护委员会“个人信息保护法等”: [页面](https://www.ppc.go.jp/personalinfo/) (确认日期: 2026-12-09)

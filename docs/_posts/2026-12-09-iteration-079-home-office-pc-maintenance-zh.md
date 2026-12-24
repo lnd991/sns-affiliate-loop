@@ -36,15 +36,15 @@ Microsoft 于 2025年10月14日终止了 Windows 10 的支持，不再提供常�
 3. 为出现问题时做好准备，备好修复驱动器等恢复手段
 4. 如使用支持终止临近的操作系统，先确认迁移目标的要求
 
-另外，也请参考《在家办公 PC 的备份与恢复》和《视频编辑所用 PC 的要求确认》。
+另外，请参阅[居家办公电脑的备份与恢复](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)和[用于视频编辑的 PC 的要求确认](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-074-video-edit-pc/)。
+
+相关文章请一并参阅[在家办公的笔记本电脑与台式电脑](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-078-home-office-pc-choice/)、[远程办公电脑维护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-100-home-office-pc-maintenance/)。
 
 ## 总结
 
 - 在家办公 PC 进行操作系统更新和支持终止后的迁移确认
 - 软件更新后进行备份和运行确认
 - 定期确认维护事项（修复驱动器、初始化）
-
-相关文章: [用于视频编辑的 PC 的要求确认 — 从官方系统要求判断](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/), [用于视频编辑的 PC 的要求确认 — 从官方系统要求判断](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)
 
 ## 参考资料
 

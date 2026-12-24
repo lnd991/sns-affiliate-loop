@@ -46,15 +46,13 @@ affiliate_advertiser: "京东 (JD.com)"
 | 支持诈骗 | 伪装成支持窗口的联系 | 联系方式是否为官方的，不要直接相信画面显示的号码 |
 | 单次点击诈骗 | 伪装成使用费等的账单 | 账单内容是否与合同状况一致，在官方个人页面确认 |
 
-另外，请参阅[居家办公的信息安全对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)和[设置家庭Wi-Fi安全](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)。
+另外，请参阅[居家办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)和[设置家庭Wi-Fi安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/)。
 
 ## 总结
 
 - 居家办公时，要注意网络钓鱼诈骗造成的信息泄漏和不正当访问
 - 以邮件发件人确认、URL确认、多要素认证、账号管理和访问控制为基本
 - 发生可疑现象时，按终端确认、更改密码、备份和事故应对的步骤处理
-
-相关文章: [居家办公的光纤线路更换与事务手续 — 运营商变更清单](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/), [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/), [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/), [居家办公的光纤线路更换与事务手续 — 运营商变更清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-082-home-office-line-switch/), [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-073-home-wifi-security/), [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-085-home-office-cable-management/)
 
 ## 参考资料
 
