@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-132-home-office-content-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-132.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -24,14 +25,14 @@ affiliate_advertiser: "Amazon"
 
 ## 內容發布的方法
 
-- **部落格與文章**: 將有用的資訊以部落格或文章形式發布，獲取讀者（參見「居家副業的行銷」）。
+- **部落格與文章**: 將有用的資訊以部落格或文章形式發布，獲取讀者（參見[居家副業的行銷](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-128-home-office-marketing/)）。
 - **社群媒體發布**: 善用社群媒體擴散資訊，獲取粉絲與客戶。
 - **電子報**: 透過電子報維持與既有顧客及潛在顧客的關係。
 
 ## 居家環境與內容行銷的整合
 
-- **居家環境與資訊發布**: 整合居家環境（參見「居家工作環境的整體設計」）與內容行銷，支援資訊發布。
-- **時間管理與資訊發布**: 整合時間管理（參見「居家工作的時間管理」）與資訊發布，實現可持續的發布活動。
+- **居家環境與資訊發布**: 整合居家環境（參見[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）與內容行銷，支援資訊發布。
+- **時間管理與資訊發布**: 整合時間管理（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-108-home-office-scheduling/)）與資訊發布，實現可持續的發布活動。
 
 ## 主題與更新的架構
 

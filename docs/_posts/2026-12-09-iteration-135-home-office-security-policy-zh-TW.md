@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -24,8 +25,8 @@ affiliate_advertiser: "Amazon"
 
 ## 居家作業中的資訊安全
 
-- **資料的保護**: 適切保護居家作業中處理的資料，防止外洩（參見「居家工作的資料管理」）。
-- **網路安全**: 確保網路安全（參見「居家工作的網路安全」），進行安全的通訊。
+- **資料的保護**: 妥善保護居家作業中處理的資料，防止外洩（參見[居家工作的資料管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-126-home-office-data/)）。
+- **網路安全**: 確保網路安全（參見[居家工作的網路安全](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-116-home-office-network-security/)），進行安全的通訊。
 - **裝置安全**: 確保使用中裝置的安全，進行病毒對策與更新。
 
 ## 合規與規章

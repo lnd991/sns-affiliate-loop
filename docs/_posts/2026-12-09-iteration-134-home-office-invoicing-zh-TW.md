@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -24,13 +25,13 @@ affiliate_advertiser: "Amazon"
 
 ## 付款管理的方法
 
-- **付款時程**: 管理付款時程，規劃資金週轉（參見「副業的收支管理與資金規劃」）。
+- **付款時程**: 管理付款時程，規劃資金週轉（參見[副業的收支管理與資金規劃](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-120-home-office-finance/)）。
 - **付款方式的選擇**: 選擇付款方式，考量手續費與時機。
 - **入金的確認**: 確認入金，及早解決未收款。
 
 ## 居家作業與請款單管理
 
-- **居家作業中的請款**: 適切管理居家作業產生的請款單並加以確認。
+- **居家作業中的請款**: 妥善管理居家作業產生的請款單並加以確認。
 - **與事務服務的合作**: 也可考慮與支援請款單開立或付款管理的服務合作。
 
 ## 入金確認的步驟
@@ -57,7 +58,7 @@ affiliate_advertiser: "Amazon"
 - 送出前先確認收款帳戶資訊是否有誤
 - 將聯絡日期記錄在管理表中，並決定下次確認的時間
 
-相關文章可一併參閱「副業的發票制度與經費 — 稅務上的確認事項」。
+相關文章可一併參閱[副業的發票制度與經費 — 稅務上的確認事項](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-133-home-office-invoice/)。
 
 ## 總結
 
@@ -69,4 +70,4 @@ affiliate_advertiser: "Amazon"
 ## 參考資料
 
 - 日本e-Gov法令檢索「消費稅法」: [頁面](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (確認日期: 2026-12-10)
-- 日本厚生勞動省「副業・兼業」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日期: 2026-12-10)
+- 日本厚生勞動省「副業與兼職」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日期: 2026-12-10)

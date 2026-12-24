@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 sponsor_unit: "eqhaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -20,7 +21,7 @@ affiliate_advertiser: "Amazon"
 
 - **設定目標**：具體決定想學什麼、希望何時達成。
 - **排出優先順序**：從與在家工作直接相關的技能優先學起。
-- **分配時間**：確保每週的學習時間，訂出不會勉強的計畫（也可參考「在家工作的時間管理」）。
+- **分配時間**：確保每週的學習時間，訂出不會勉強的計畫（也可參考[在家工作的時間管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-108-home-office-scheduling/)）。
 
 ## 提升技能的方法
 
@@ -30,9 +31,9 @@ affiliate_advertiser: "Amazon"
 
 ## 學習環境的整備
 
-- **能專注的地方**：確保學習專用的空間，打造能專注的環境（也可參考「在家工作環境的整體設計」）。
+- **能專注的地方**：確保學習專用的空間，打造能專注的環境（也可參考[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）。
 - **裝置與工具**：準備學習所需的裝置與軟體（也可參考[在家工作的裝置選購與保養](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-138-home-office-device-maintenance/)）。
-- **記錄與回顧**：記錄並整理學習內容，以便之後回顧（也可參考「在家工作的資訊管理與知識管理」、「在家工作的資料管理」）。
+- **記錄與回顧**：記錄並整理學習內容，以便之後回顧（也可參考[居家工作的資訊管理與知識管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-121-home-office-knowledge/)、[居家工作的資料管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-126-home-office-data/)）。
 
 ## 每週檢討的學習記錄
 

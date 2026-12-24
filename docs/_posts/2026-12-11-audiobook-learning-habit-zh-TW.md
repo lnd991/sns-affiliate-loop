@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 sponsor_unit: "eqhaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-有聲書是在移動時間或工作空檔聆聽書本內容的方法。為了不讓學習只停留在「聽過」，先決定聆聽時間與筆記方法，會更容易把內容運用到工作上。紙本或電子書的閱讀習慣可參考「用電子書持續學習的技巧」，學習計畫可參考[在家工作的學習計畫](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-140-home-office-learning-plan/)。
+有聲書是在移動時間或工作空檔聆聽書本內容的方法。為了不讓學習只停留在「聽過」，先決定聆聽時間與筆記方法，會更容易把內容運用到工作上。紙本或電子書的閱讀習慣可參考[用電子書持續學習的巧思](/sns-affiliate-loop/zh-tw/2026/12/11/ebook-learning-habit/)，學習計畫可參考[在家工作的學習計畫](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-140-home-office-learning-plan/)。
 
 ## 聆聽前的確認項目
 

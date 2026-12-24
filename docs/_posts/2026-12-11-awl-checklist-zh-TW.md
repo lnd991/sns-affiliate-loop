@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/awl-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-381.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=awl&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在紙上開小孔或壓摺痕時，可以使用錐子。尖端的粗細與握法是否平衡，會影響能否對準目標位置。開孔工具可參考打孔機的選購前確認，切割工具可參考美工刀的選購前確認。
+在紙上開小孔或壓摺痕時，可以使用錐子。尖端的粗細與握法是否平衡，會影響能否對準目標位置。開孔工具可參考[打孔機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hole-punch-checklist/)，切割工具可參考[美工刀的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/utility-knife-checklist/)。
 
 ## 選購前的確認項目
 
@@ -26,12 +27,12 @@ affiliate_advertiser: "Amazon"
 | 握法 | 是否確認握住時不會滑動 |
 | 尖端的處理 | 是否清楚不把尖端朝上放置的方法 |
 | 打孔的位置 | 是否已決定下方要鋪墊什麼 |
-| 保存方法 | 是否有筆蓋、是否清楚收納方式 |
+| 保存方法 | 是否有蓋子、是否清楚收納方式 |
 | 價格條件 | 是否清楚價格的顯示方式與實際支付總額 |
 
 ## 選購後的確認
 
-使用後，確認尖端是否朝向桌面放置。若不易打孔，把下方鋪墊物改為較硬的表面。若會滑動，先在握把上決定手指位置再使用。
+使用後，確認尖端沒有朝向桌面放置。若不易打孔，把下方鋪墊物改為較硬的表面。若會滑動，先在握把上決定手指位置再使用。
 
 ## 總結
 

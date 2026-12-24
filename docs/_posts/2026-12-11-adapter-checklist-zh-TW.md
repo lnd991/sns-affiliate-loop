@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-連接電腦或周邊設備時，可能會考慮使用轉接頭。選購前，先確認要連接的端子種類與相容設備很重要。連接周邊的確認可參考 USB-C 集線器的選購前確認，影像連接可參考 HDMI 線材的選購前確認。
+連接電腦或周邊設備時，可能會考慮使用轉接頭。選購前，先確認要連接的端子種類與相容設備很重要。連接周邊的確認可參考[USB-C 集線器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-hub-checklist/)，影像連接可參考[HDMI 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)。
 
 ## 選購前的確認項目
 
