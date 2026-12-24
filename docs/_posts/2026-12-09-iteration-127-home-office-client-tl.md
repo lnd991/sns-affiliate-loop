@@ -31,7 +31,7 @@ Kapag humaharap sa mga kliente sa bahay, ang mga tala ng komunikasyon at beripik
 ## Integrasyon ng Pagharap sa mga Kostumer at Kapaligiran sa Bahay
 
 - **Kapaligiran sa bahay at pagharap**: Isama ang kapaligiran sa bahay (tingnan din ang [komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/)) at ang pagharap sa mga kliente at buuin ang relasyon ng tiwala.
-- **Pamamahala ng oras at pagharap**: Isama ang pamamahala ng oras (tingnan din ang pamamahala ng oras sa work-from-home) at ang pagharap sa mga kostumer at panatilihin ang balanse.
+- **Pamamahala ng oras at pagharap**: Isama ang pamamahala ng oras (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/)) at ang pagharap sa mga kostumer at panatilihin ang balanse.
 
 ## Tala ng Komunikasyon
 

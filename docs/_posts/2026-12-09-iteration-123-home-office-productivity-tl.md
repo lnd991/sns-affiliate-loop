@@ -19,13 +19,13 @@ Sa work-from-home o side job, upang pagsamahin ang produktibidad at kalidad, mah
 ## Mga Pangunahing Kaalaman sa Disenyo ng Trabaho
 
 - **Malinaw na pagtakda ng goal**: Linawin ang goal ng bawat trabaho at linawin ang kahulugan ng resulta. Ang malabong goal ay humahantong sa pagbaba ng produktibidad at kalidad.
-- **Makatotohanang plano**: Gumawa ng makatotohanang plano na isinasaalang-alang ang oras at mga sangkap. Ang labis na plano ay humahantong sa pagbaba ng kalidad o burnout (tingnan din ang pamamahala ng oras sa work-from-home at ang [pamamahala ng impormasyon at kaalaman sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-knowledge/)).
+- **Makatotohanang plano**: Gumawa ng makatotohanang plano na isinasaalang-alang ang oras at mga mapagkukunan. Ang labis na plano ay humahantong sa pagbaba ng kalidad o burnout (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/) at ang [pamamahala ng impormasyon at kaalaman sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-knowledge/)).
 - **Pagraranggo ng prayoridad**: Prayoridad ang mahahalagang trabaho at pangasiwaan nang wasto ang mga hindi urgent at hindi mahalagang trabaho.
 
 ## Pagtaas ng Produktibidad
 
 - **Kapaligiran para sa focus**: Ayusin ang kapaligiran ng focus at makamit ang malalim na focus (tingnan din ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/) at ang [komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/)).
-- **Pamamahala ng oras**: Gamitin ang Pomodoro Technique at time block upang itaas ang produktibidad (tingnan din ang pamamahala ng oras sa work-from-home).
+- **Pamamahala ng oras**: Gamitin ang Pomodoro Technique at time block upang itaas ang produktibidad (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/)).
 - **Pag-alis ng mga hindi kinakailangang trabaho**: Alisin ang mga hindi kinakailangang miting, beripikasyon, at proseso at ilaan ang oras sa mahalagang trabaho.
 
 ## Pagtitiyak ng Kalidad

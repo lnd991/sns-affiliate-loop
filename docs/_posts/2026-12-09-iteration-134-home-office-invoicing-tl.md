@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Invoice at Pamamahala ng Bayad sa Side Job — Pagpatatag hanggang sa Pagdating ng Bayad"
-description: "Iniaayos dito ang mga hakbang upang mapatatag ang koleksyon mula sa paglalabas ng invoice hanggang sa pagkumpirma ng natanggap na bayad sa side job. Ipapakita ang pamamahala ng takdang petsa at ang daloy ng pakikipag-ugnayan kapag walang pa dumating na bayad."
+description: "Iniaayos dito ang mga hakbang upang mapatatag ang koleksyon mula sa paglalabas ng invoice hanggang sa pagkumpirma ng natanggap na bayad sa side job. Ipapakita ang pamamahala ng takdang petsa at ang daloy ng pakikipag-ugnayan kapag walang dumating na bayad."
 category: desk
 translation_key: iteration-134-home-office-invoicing
 lang: tl
@@ -24,7 +24,7 @@ Kapag dumami ang transaksyon sa side job, madaling mailagay sa huli ang pagtutug
 
 ## Mga Paraan ng Pamamahala ng Bayad
 
-- **Iskedyul ng bayad**: Pangasiwaan ang iskedyul ng bayad at magplano ng daloy ng pondo (tingnan din ang pamamahala ng kita at gastos at balak na pondo sa side job).
+- **Iskedyul ng bayad**: Pangasiwaan ang iskedyul ng bayad at magplano ng daloy ng pondo (tingnan din ang [pamamahala ng kita at gastos at balak na pondo sa side job](/sns-affiliate-loop/tl/2026/12/09/home-office-finance/)).
 - **Pagpili ng paraan ng bayad**: Piliin ang paraan ng bayad habang isinasaalang-alang ang bayarin at timing.
 - **Pagkumpirma ng natanggap na bayad**: Kumpirmahin ang pagdating ng bayad at lutasin nang maaga ang hindi nakokolekta.
 
@@ -44,11 +44,11 @@ Upang mabawasan ang mga singil na nakakalusot, pamahalaan sa sumusunod na pagkak
 
 ## Halimbawa ng Talahanayan ng Pamamahala kada Invoice
 
-Ang pamamahala ng bayad ay mas madaling sundan kung may listahan ng mga sumusunod na aytem kada isang invoice. Kahit spreadsheet o papel na ledger ay maaari, ngunit gawin itong nakikita agad sa isang tingon, tulad ng pagkakulay sa hilera ng bayad na hindi pa dumarating.
+Ang pamamahala ng bayad ay mas madaling sundan kung may listahan ng mga sumusunod na aytem kada isang invoice. Kahit spreadsheet o papel na ledger ay maaari, ngunit gawin itong nakikita agad sa isang tingin, tulad ng pagkakulay sa hilera ng bayad na hindi pa dumarating.
 
 | Kliyente | Petsa ng paglalabas | Takdang petsa ng bayad | Halaga | Pagkumpirma ng bayad |
 | --- | --- | --- | --- | --- |
-| Kliyente A (halimbawa ng paglalagay) | Buwan ○, Araw ○ ng 2026 | Buwan ○, Araw ○ ng 2026 | ○○,○○○ yen | Ilagay ang petsa pagkatapos kumpirmahin ang bayad |
+| Kliyente A (halimbawa ng pagpupuno) | Buwan ○, Araw ○ ng 2026 | Buwan ○, Araw ○ ng 2026 | ○○,○○○ yen | Ilagay ang petsa pagkatapos kumpirmahin ang bayad |
 
 Kung lumipas ang takdang petsa at walang nakukumpirmang bayad, makipag-ugnayan kasama ang mga sumusunod na elemento.
 

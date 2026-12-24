@@ -24,14 +24,14 @@ Sa gawaing-bahay sa work-from-home o side job, ang pagpapanatili ng motivation a
 
 ## Pagpapanatili ng Motivation sa Gawaing-Bahay
 
-- **Regular na balik-tanaw**: Magsagawa ng regular na balik-tanaw at maramdaman ang paglaki (tingnan din ang self-management sa work-from-home).
+- **Regular na balik-tanaw**: Magsagawa ng regular na balik-tanaw at maramdaman ang paglaki (tingnan din ang [self-management sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-self-management/)).
 - **Ugnayan sa mga kasamahan**: Makipag-ugnayan sa online community o mga kasamahan upang mabawasan ang pakiramdam ng pag-iisa (tingnan din ang [kolaborasyon ng remote team](/sns-affiliate-loop/tl/2026/12/09/home-office-collaboration/)).
-- **Pag-aaral at paglaki**: Matuto ng mga bagong kasanayan at maramdaman ang paglaki (tingnan din ang gawi sa pag-aaral sa work-from-home at side job).
+- **Pag-aaral at paglaki**: Matuto ng mga bagong kasanayan at maramdaman ang paglaki (tingnan din ang [gawi sa pag-aaral sa work-from-home at side job](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/)).
 
 ## Integrasyon ng Kapaligiran sa Bahay at Pagpapanatili ng Motivation
 
-- **Kapaligiran sa bahay at motivation**: Isama ang kapaligiran sa bahay (tingnan din ang komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home) at ang pagpapanatili ng motivation upang matiyak ang kapaligirang madaling magtrabaho.
-- **Pamamahala ng stress at motivation**: Isama ang pamamahala ng stress (tingnan din ang pamamahala ng stress sa work-from-home) at ang pagpapanatili ng motivation upang pagsamahin ang kalusugan ng isip at katawan at ang produktibidad.
+- **Kapaligiran sa bahay at motivation**: Isama ang kapaligiran sa bahay (tingnan din ang [komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/)) at ang pagpapanatili ng motivation upang matiyak ang kapaligirang madaling magtrabaho.
+- **Pamamahala ng stress at motivation**: Isama ang pamamahala ng stress (tingnan din ang [pamamahala ng stress sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-stress/)) at ang pagpapanatili ng motivation upang pagsamahin ang kalusugan ng isip at katawan at ang produktibidad.
 
 ## Buod
 

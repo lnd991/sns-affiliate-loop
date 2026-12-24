@@ -31,7 +31,7 @@ Sa trabaho sa bahay sa work-from-home o side job, mahalaga ang pamamahala ng kal
 ## Kapaligiran sa Bahay at Pamamahala ng Kalidad
 
 - **Kapaligiran at kalidad**: Isama ang kapaligiran sa bahay (tingnan din ang [komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/)) at ang pamamahala ng kalidad at ayusin ang kapaligirang nagtitiyak ng kalidad.
-- **Oras at kalidad**: Isama ang pamamahala ng oras (tingnan din ang pamamahala ng oras sa work-from-home) at ang pamamahala ng kalidad at isagawa ang pagtiyak ng kalidad na walang labis.
+- **Oras at kalidad**: Isama ang pamamahala ng oras (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/)) at ang pamamahala ng kalidad at isagawa ang pagtiyak ng kalidad na walang labis.
 
 ## Buod
 

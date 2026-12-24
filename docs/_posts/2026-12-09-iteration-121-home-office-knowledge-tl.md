@@ -24,7 +24,7 @@ Ang mga impormasyon at kaalaman sa work-from-home o side job ay nagiging mahalag
 
 ## Mga Paraan ng Pamamahala ng Kaalaman
 
-- **Mga tala ng pag-aaral**: Itala ang nilalaman ng pag-aaral bilang tala o dokumento at iipunin bilang kaalaman. Itira bilang tala ang nilalamang hawak sa artikulo ng gawi sa pag-aaral.
+- **Mga tala ng pag-aaral**: Itala ang nilalaman ng pag-aaral bilang tala o dokumento at iipunin bilang kaalaman. Itira bilang tala ang nilalamang hawak sa [artikulo ng gawi sa pag-aaral](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/).
 - **Pagbabahagi ng kaalaman**: Sa pagbabahagi sa team o komunidad ng mga natutunang kaalaman at mga kaalamang pangtrabaho, humahantong ito sa muling paggamit at sa paglitaw ng mga bagong ideya.
 - **Pagbubuo ng sistema**: Isayos ang kaalaman nang sistematiko at gawin sa anyong maaaring muling gamitin. Gamitin bilang checklist o template.
 
