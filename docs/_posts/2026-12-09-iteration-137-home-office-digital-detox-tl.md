@@ -25,8 +25,8 @@ Sa gawaing-bahay sa work-from-home o side job, mahaba ang oras na nakatuon sa sc
 ## Malusog na Pakikipag-ugnayan sa Screen
 
 - **20-20-20 rule**: Sa pagtingin sa bagay na nasa 20 talampakan (mga 6 na metro) ang layo sa loob ng 20 segundo kada 20 minuto, nababawasan ang pagod ng mata.
-- **Pangangalaga sa blue light**: Sa gabi, gamitin ang blue light cut na tungkulin o pagsasaayos ng temperatura ng kulay upang mabawasan ang epekto sa tulog.
-- **Posisyon at pahinga**: Iwasan ang mahabang trabahong nakaupo, at regular na tumayo at mag-stretch (tingnan din ang pamamahala ng stress sa work-from-home).
+- **Pangangalaga sa blue light**: Sa gabi, gamitin ang blue light cut na feature o pagsasaayos ng temperatura ng kulay upang mabawasan ang epekto sa tulog.
+- **Posisyon at pahinga**: Iwasan ang mahabang trabahong nakaupo, at regular na tumayo at mag-stretch (tingnan din ang [pamamahala ng stress sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-stress/)).
 
 ## Pagpapayaman ng mga Aktibidad na Offline
 

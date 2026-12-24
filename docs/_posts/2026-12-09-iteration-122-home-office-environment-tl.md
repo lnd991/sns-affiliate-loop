@@ -19,18 +19,18 @@ Sa work-from-home o side job, ang pagtatangka ng pagsasama ng focus at paglikha 
 ## Mga Pangunahing Prinsipyo ng Disenyo ng Kapaligiran
 
 - **Paghihiwalay ng tungkulin**: Isaalang-alang ang paghihiwalay ng kapaligiran ayon sa tungkulin, gaya ng pusong trabaho, malikhain na trabaho, at trabaho sa pamamahala. Kapag pinagsama sa iisang lugar, tumataas ang gastos ng paglipat (tingnan din ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)).
-- **Pagtiyak ng lugar**: Tiyakin ang lugar para sa pahinga at paglikha upang maging maayos ang paglipat mula sa focus hanggang sa paglikha (tingnan din ang work-life balance sa work-from-home).
+- **Pagtiyak ng lugar**: Tiyakin ang lugar para sa pahinga at paglikha upang maging maayos ang paglipat mula sa focus hanggang sa paglikha (tingnan din ang [work-life balance sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-work-life-balance/)).
 - **Pagsasaayos ng espasyo**: Isagawa ang pagsasaayos ng espasyo ayon sa nilalaman ng trabaho, gaya ng kinakailangang lugar, ilaw, at hakbang laban sa ingay.
 
 ## Disenyo ng Kapaligiran ng Focus
 
-- **Pagpapaliit ng desk**: Paliitin ang desk para sa pusong trabaho at ilagay lamang ang mga kinakailangan (tingnan din ang pagsasaayos ng mga peripheral at pagpili ng USB hub at ang mga ergonomics accessory).
+- **Pagpapaliit ng desk**: Paliitin ang desk para sa pusong trabaho at ilagay lamang ang mga kinakailangan (tingnan din ang [pagsasaayos ng mga peripheral at pagpili ng USB hub](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/) at ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/)).
 - **Paghihiwalay ng mga abiso**: Ayusin ang mekanismo ng pagharang sa mga abiso sa oras ng focus (tingnan din ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)).
-- **Biswal na paghihiwalay**: Isaalang-alang ang paghihiwalay ng biswal na kapaligiran sa pagitan ng pusong trabaho at malikhain na trabaho (tingnan din ang work-life balance sa work-from-home).
+- **Biswal na paghihiwalay**: Isaalang-alang ang paghihiwalay ng biswal na kapaligiran sa pagitan ng pusong trabaho at malikhain na trabaho (tingnan din ang [work-life balance sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-work-life-balance/)).
 
 ## Disenyo ng Kapaligiran ng Paglikha
 
-- **Espasyo ng paglikha**: Tiyakin ang kapaligiran (ilaw, hangin ng lugar, espasyo) para sa malikhain na trabaho.
+- **Espasyo ng paglikha**: Tiyakin ang kapaligiran (ilaw, atmosphere, espasyo) para sa malikhain na trabaho.
 - **Mga tool at sangkap**: Ihanda ang mga tool at sangkap na kailangan sa malikhain na trabaho.
 - **Espasyo ng pag-relax**: Tiyakin ang maluwag na espasyo para sa pahinga at paglikha.
 

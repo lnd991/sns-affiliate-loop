@@ -18,14 +18,14 @@ Kapag nagtatrabaho sa bahay, dumadami ang pagkakataong ikaw mismo ang humahawak 
 
 ## Mga Pangunahing Prinsipyo ng Patakaran sa Seguridad
 
-- **Proteksyon ng impormasyon**: Itakda ang antas ng proteksyon ayon sa kahalagahan ng hina-hawakang impormasyon.
+- **Proteksyon ng impormasyon**: Itakda ang antas ng proteksyon ayon sa kahalagahan ng impormasyong hinahawakan.
 - **Pamamahala ng access**: Pangasiwaan ang karapatang mag-access upang tanging mga taong kailangan lamang ang makapasok.
 - **Pagtugon sa insidente**: Ihanda ang mga hakbang ng pagtugon kapag nagkaroon ng insidente sa seguridad.
 
 ## Seguridad sa Gawaing-Bahay
 
-- **Proteksyon ng data**: Maayos na protektahan ang datang hina-hawak sa gawaing-bahay upang maiwasan ang pagtagas (tingnan din ang pamamahala ng data sa work-from-home).
-- **Seguridad ng network**: Tiyakin ang seguridad ng network (tingnan din ang seguridad ng network sa work-from-home) upang maging ligtas ang komunikasyon.
+- **Proteksyon ng data**: Maayos na protektahan ang data na hinahawakan sa gawaing-bahay upang maiwasan ang pagtagas (tingnan din ang [pamamahala ng data sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-data/)).
+- **Seguridad ng network**: Tiyakin ang seguridad ng network (tingnan din ang [seguridad ng network sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-network-security/)) upang maging ligtas ang komunikasyon.
 - **Seguridad ng device**: Tiyakin ang seguridad ng ginagamit na device at magsagawa ng pamamaraan laban sa virus at update.
 
 ## Pagsunod at mga Tuntunin
@@ -36,10 +36,10 @@ Kapag nagtatrabaho sa bahay, dumadami ang pagkakataong ikaw mismo ang humahawak 
 
 ## Mga Hakbang sa Pagtakda ng Panuntunan
 
-Bago isulat ang patakaran sa papel, magsagawa muna ng pagsusuri ng mga hawak sa sumusunod na pagkakasunod.
+Bago isulat ang patakaran sa papel, suriin muna ang mga kasalukuyang gamit at data sa sumusunod na pagkakasunod.
 
 1. Ilabas ang mga gagamiting device at account, at itakda ang tagapamahala
-2. Kada uri ng datang hina-hawak, itakda ang lugar ng pag-iimbak at saklaw ng pagbabahagi
+2. Kada uri ng data na hinahawakan, itakda ang lugar ng pag-iimbak at saklaw ng pagbabahagi
 3. Limitahan sa kinakailangang saklaw ang mga taong maaaring mag-access at suriin muli ang mga pahintulot
 4. Itakda nang maaga ang tatawagan at mga hakbang ng pagtugon kapag nagkaroon ng insidente
 5. Suriin muli ang nilalaman ng mga tuntunin sa pamamagitan ng pagkumpirma sa mga kaugnay na batas at sa dalubhasa

@@ -19,27 +19,27 @@ Sa mga gawaing bahay sa work-from-home at side job, ang mga device tulad ng PC a
 ## Mga pamantayan sa pagpili ng device
 
 - **Pagpili ayon sa paggamit**: Tukuyin ang kinakailangang specs ayon sa nilalaman ng gawain sa bahay (pang-opisina, pag-edit ng video, programming, at iba pa).
-- **Paggamit ng secondhand at mga produkto mula sa muling paggamit**: Para makatiyak ng kalidad habang binabawasan ang gastos, isama rin sa mga opsyon ang secondhand na PC at mga produkto mula sa muling paggamit (tingnan din ang bago gamitin ang secondhand na PC sa trabaho).
+- **Paggamit ng secondhand at mga produkto mula sa muling paggamit**: Para makatiyak ng kalidad habang binabawasan ang gastos, isama rin sa mga opsyon ang secondhand na PC at mga produkto mula sa muling paggamit (tingnan din ang [bago gamitin ang secondhand na PC sa trabaho](/sns-affiliate-loop/tl/2026/12/09/used-pc-windows11/)).
 - **Kakayahang palawakin at maipagawa**: Tiyakin kung maaaring madagdagan ang memorya o storage, at kung madaling makakuha ng mga piyesa para sa pagpapaayos.
 
 ## Pagpapanatili at pagpapahaba ng buhay
 
 - **Regular na paglilinis**: Regular na linisin ang alikabok sa keyboard, mouse, monitor, at loob ng PC.
 - **Pag-update ng software**: Panatilihing pinakabago ang OS at mga application, at panatilihin ang seguridad at galing.
-- **Backup**: Regular na i-backup ang mahahalagang data para mabawasan ang panganib sa oras ng sira (tingnan din ang backup at pagbabawi ng PC sa work-from-home).
+- **Backup**: Regular na i-backup ang mahahalagang data para mabawasan ang panganib sa oras ng sira (tingnan din ang [backup at pagbabawi ng PC sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-backup/)).
 
 ## Pakikipagtulungan sa mga peripheral device
 
-- **Monitor at mga peripheral device**: Ayusin ang mga peripheral device na direktang nakakaapekto sa kahusayan ng gawain, tulad ng monitor arm, keyboard, at mouse (tingnan din ang monitor arm at ergonomics sa paligid ng desk para sa work-from-home, at pag-aayos ng mga peripheral device at paraan ng pagpili ng USB hub).
-- **Pamamahala ng kable**: Ayusin ang mga kable at mag-ingat para hindi maaksidenteng mabunot o masira (tingnan din ang pag-aayos ng mga kable sa work-from-home).
-- **Pamamahala ng kapangyarihan**: Patayin ang kapangyarihan ng mga device na hindi kailangan; isagawa nang buo ang pamamahala ng kapangyarihan.
+- **Monitor at mga peripheral device**: Ayusin ang mga peripheral device na direktang nakakaapekto sa kahusayan ng gawain, tulad ng monitor arm, keyboard, at mouse (tingnan din ang [monitor arm at ergonomics sa paligid ng desk para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-monitor-arm/), at [pag-aayos ng mga peripheral device at paraan ng pagpili ng USB hub](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/)).
+- **Pamamahala ng kable**: Ayusin ang mga kable at mag-ingat para hindi maaksidenteng mabunot o masira (tingnan din ang [pag-aayos ng mga kable sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/)).
+- **Pamamahala ng kuryente**: Patayin ang kuryente ng mga device na hindi kailangan; isagawa nang buo ang pamamahala ng kuryente.
 
 ## Buod
 
 - Pumili ng device na angkop sa paggamit, at isaalang-alang din ang secondhand at mga produkto mula sa muling paggamit
 - Layunin ang pagpapahaba ng buhay sa pamamagitan ng regular na paglilinis at pag-update ng software
 - Pataasin ang kahusayan ng gawain sa pamamagitan ng mga peripheral device at pamamahala ng kable
-- Bawasan ang panganib sa pamamagitan ng backup at pamamahala ng kapangyarihan
+- Bawasan ang panganib sa pamamagitan ng backup at pamamahala ng kuryente
 
 ## Mga Sanggunian
 

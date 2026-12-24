@@ -24,7 +24,7 @@ Sa trabaho sa bahay sa work-from-home o side job, ang sariling pamamahala at lak
 
 ## Self-Management sa Trabaho sa Bahay
 
-- **Time block**: I-block ang oras ng trabaho at hiwalayin nang malinaw ang oras ng focus at oras ng pahinga (tingnan din ang pamamahala ng oras sa work-from-home).
+- **Time block**: I-block ang oras ng trabaho at hiwalayin nang malinaw ang oras ng focus at oras ng pahinga (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/)).
 - **Pagpapakita ng mga gawain**: Ipakita ang mga gawain sa ToDo list o kanban board at kilalanin ang progreso (tingnan din ang [pamamahala ng data sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-data/)).
 - **Balik-tanaw at pagpapabuti**: Regular na magsagawa ng balik-tanaw at tukuyin ang mga punto ng pagpapabuti ng self-management.
 

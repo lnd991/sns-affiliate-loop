@@ -24,14 +24,14 @@ Sa pagbabahagi ng impormasyon sa side job, ang pagpili ng "kanino at sa anong su
 
 ## Mga Paraan ng Pagpapalaganap ng Nilalaman
 
-- **Blog at artikulo**: Ilabas ang kapaki-pakinabang na impormasyon bilang blog o artikulo upang makakuha ng mambabasa (tingnan din ang marketing ng side job sa bahay).
+- **Blog at artikulo**: Ilabas ang kapaki-pakinabang na impormasyon bilang blog o artikulo upang makakuha ng mambabasa (tingnan din ang [marketing ng side job sa bahay](/sns-affiliate-loop/tl/2026/12/09/home-office-marketing/)).
 - **Paglalabas sa SNS**: Gamitin ang SNS upang ikalat ang impormasyon at makakuha ng tagahanga at kliyente.
 - **Newsletter**: Panatilihin ang ugnayan sa mga kasalukuyang kliyente at potensyal na kliyente sa pamamagitan ng newsletter.
 
 ## Integrasyon ng Kapaligiran sa Bahay at Content Marketing
 
-- **Kapaligiran sa bahay at pagpapalaganap ng impormasyon**: Isama ang kapaligiran sa bahay (tingnan din ang komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home) at ang content marketing upang suportahan ang pagbabahagi ng impormasyon.
-- **Pamamahala ng oras at pagpapalaganap ng impormasyon**: Isama ang pamamahala ng oras (tingnan din ang pamamahala ng oras sa work-from-home) at ang pagbabahagi ng impormasyon upang makamit ang napapanatiling gawain sa paglalabas.
+- **Kapaligiran sa bahay at pagpapalaganap ng impormasyon**: Isama ang kapaligiran sa bahay (tingnan din ang [komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/)) at ang content marketing upang suportahan ang pagbabahagi ng impormasyon.
+- **Pamamahala ng oras at pagpapalaganap ng impormasyon**: Isama ang pamamahala ng oras (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/)) at ang pagbabahagi ng impormasyon upang makamit ang napapanatiling gawain sa paglalabas.
 
 ## Pagbuo ng Tema at Pag-update
 

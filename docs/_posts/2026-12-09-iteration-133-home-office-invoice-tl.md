@@ -24,8 +24,8 @@ Sa gawaing ginagawa sa bahay para sa work-from-home at side job, mahalaga ang si
 
 ## Paghawak ng mga gastos
 
-- **Pagtatala ng mga gastos**: Itala nang tumpak ang mga gastos at isagawa ang pagproproseso sa buwis (tingnan din ang pagtatala ng mga gastos at proseso ng pagsingil ng mga freelancer).
-- **Plano sa pondo at mga gastos**: Isama ang plano sa pondo (tingnan din ang pamamahala ng kita at gastos at plano sa pondo sa side job) at ang mga gastos, at pamahalaan ang daloy ng pondo.
+- **Pagtatala ng mga gastos**: Itala nang tumpak ang mga gastos at isagawa ang pagproproseso sa buwis (tingnan din ang [pagtatala ng mga gastos at proseso ng pagsingil ng mga freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/)).
+- **Plano sa pondo at mga gastos**: Isama ang plano sa pondo (tingnan din ang [pamamahala ng kita at gastos at plano sa pondo sa side job](/sns-affiliate-loop/tl/2026/12/09/home-office-finance/)) at ang mga gastos, at pamahalaan ang daloy ng pondo.
 
 ## Gawaing bahay at sistema ng invoice
 
@@ -34,7 +34,7 @@ Sa gawaing ginagawa sa bahay para sa work-from-home at side job, mahalaga ang si
 
 ## Paraan ng pagtugon
 
-Sa pagtugon sa sistema, paghiwalaying tiyakin ang mga kinakailangan ng mga kapareho sa transaksyon at ang sariling kalagayan.
+Sa pagtugon sa sistema, tiyakin nang hiwalay ang mga kinakailangan ng mga kapareho sa transaksyon at ang sariling kalagayan.
 
 1. Tiyakin kung hinihingi ng mga pangunahing kapareho sa transaksyon ang pagkakaloob ng kwalipikadong invoice
 2. Pasyahan ang pagpaparehistro ayon sa nilalaman at laki ng mga transaksyong hinahawakan

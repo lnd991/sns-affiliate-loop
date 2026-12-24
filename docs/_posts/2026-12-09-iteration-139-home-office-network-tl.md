@@ -19,7 +19,7 @@ Sa work-from-home, ang problema sa linya ay direktang humahantong sa paghinto ng
 ## Mga pamantayan sa pagpili ng linya
 
 - **Bilis at katatagan**: Tiyakin ang bilis na kailangan sa video meeting at paglilipat ng file, at bigyang-halaga ang katatagan ng koneksyon.
-- **Pagbabago ng operator at paglipat**: Kapag hindi matatag ang kasalukuyang linya, isaalang-alang ang pagbabago ng operator o paglipat (tingnan din ang 4 na titingnan bago mag-apply ng fiber optic line sa bahay, at paglipat ng fiber optic line at mga prosesong pampapapelesya sa work-from-home).
+- **Pagbabago ng operator at paglipat**: Kapag hindi matatag ang kasalukuyang linya, isaalang-alang ang pagbabago ng operator o paglipat (tingnan din ang [4 na bagay na titingnan bago mag-apply ng fiber optic line sa bahay](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/), at [paglipat ng fiber optic line at mga prosesong pampapapelesya sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-line-switch/)).
 - **Pagpapalit ng wired at wireless**: Gamitin ang wired LAN sa mahahalagang gawain at ang Wi-Fi sa mga mobile device.
 
 ## Pag-aayos ng kapaligiran ng Wi-Fi
@@ -32,7 +32,7 @@ Sa work-from-home, ang problema sa linya ay direktang humahantong sa paghinto ng
 
 - **Password ng Wi-Fi**: Magtakda ng matibay na password at palitan nang regular.
 - **Guest network**: Hiwalayin ang guest network para sa mga device ng mga bisita.
-- **Pag-update ng firmware**: Panatilihing pinakabago ang firmware ng router at magsagawa ng mga kontra-hakbang sa kahinaan (tingnan din ang seguridad ng network sa work-from-home).
+- **Pag-update ng firmware**: Panatilihing pinakabago ang firmware ng router at magsagawa ng mga kontra-hakbang sa kahinaan (tingnan din ang [seguridad ng network sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-network-security/)).
 
 ## Paghihiwalay ayon sa sintomas
 

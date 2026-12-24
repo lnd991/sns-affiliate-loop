@@ -24,14 +24,14 @@ Ang trabaho sa bahay sa work-from-home o side job ay maaaring magkaroon ng iba p
 
 ## Pagpapabuti ng Kagalingan
 
-- **Pahinga at pagbawi**: Pagkatapos ng mahabang oras ng trabaho, kumuha ng angkop na pahinga at pagbawi (tingnan din ang stretch sa gitna ng desk work).
+- **Pahinga at pagbawi**: Pagkatapos ng mahabang oras ng trabaho, kumuha ng angkop na pahinga at pagbawi (tingnan din ang [stretch sa gitna ng desk work](/sns-affiliate-loop/tl/2026/12/09/home-office-stretch/)).
 - **Ehersisyo at rhythm**: Panatilihin ang kalusugan ng isip at katawan sa pamamagitan ng regular na ehersisyo at pisikal na aktibidad.
 - **Mindfulness**: Isama ang mga teknik, gaya ng mindfulness at meditation, upang pangasiwaan ang stress.
 
 ## Kapaligiran at Kagalingan
 
 - **Kaginhawahan ng kapaligiran**: Kilalanin na ang kapaligiran sa trabaho, gaya ng ilaw, ingay, at temperatura, ay nakakaapekto sa kagalingan. Tiyakin ang komportableng kapaligiran.
-- **Pagtiyak ng pribadong espasyo**: Sa trabaho sa bahay, madaling kulangin ang pribadong espasyo. Tiyakin ang espasyo para sa pahinga (tingnan din ang work-life balance sa work-from-home).
+- **Pagtiyak ng pribadong espasyo**: Sa trabaho sa bahay, madaling kulangin ang pribadong espasyo. Tiyakin ang espasyo para sa pahinga (tingnan din ang [work-life balance sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-work-life-balance/)).
 
 ## Integrasyon ng Kapaligiran sa Bahay at Pamamahala ng Stress
 

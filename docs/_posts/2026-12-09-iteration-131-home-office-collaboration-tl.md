@@ -24,14 +24,14 @@ Sa gawaing-bahay sa work-from-home o side job, mahalaga ang pakikipagtulungan sa
 
 ## Pagsasagawa ng Pakikipagtulungan sa Remote
 
-- **Regular na pulong**: Magsagawa ng regular na online meeting at ibahagi ang progreso at mga isyu (tingnan din ang paraan ng pagsasagawa ng online meeting).
-- **Pagbabahagi ng file at dokumento**: Isama ang cloud storage at pamamahala ng dokumento upang maging maayos ang pagbabahagi ng file (tingnan din ang pamamahala ng data sa work-from-home).
-- **Pamamahala ng gawain**: Gamitin ang mga tool sa pamamahala ng proyekto at gawain upang maging nakikita ang mga gawain at deadline (tingnan din ang pamamahala ng oras sa work-from-home).
+- **Regular na pulong**: Magsagawa ng regular na online meeting at ibahagi ang progreso at mga isyu (tingnan din ang [paraan ng pagpapatakbo ng online meeting](/sns-affiliate-loop/tl/2026/12/09/home-office-communication/)).
+- **Pagbabahagi ng file at dokumento**: Isama ang cloud storage at pamamahala ng dokumento upang maging maayos ang pagbabahagi ng file (tingnan din ang [pamamahala ng data sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-data/)).
+- **Pamamahala ng gawain**: Gamitin ang mga tool sa pamamahala ng proyekto at gawain upang maging nakikita ang mga gawain at deadline (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/)).
 
 ## Integrasyon ng Kapaligiran sa Bahay at Kolaborasyon ng Koponan
 
-- **Kapaligiran sa bahay at pakikipagtulungan**: Isama ang kapaligiran sa bahay (tingnan din ang komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home) at ang kolaborasyon ng koponan upang suportahan ang pakikipagtulungan.
-- **Pamamahala ng oras at pakikipagtulungan**: Isama ang pamamahala ng oras (tingnan din ang pamamahala ng oras sa work-from-home) at ang pakikipagtulungan upang makamit ang mahusay na kolaborasyon.
+- **Kapaligiran sa bahay at pakikipagtulungan**: Isama ang kapaligiran sa bahay (tingnan din ang [komprehensibong disenyo ng kapaligiran sa trabaho sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/)) at ang kolaborasyon ng koponan upang suportahan ang pakikipagtulungan.
+- **Pamamahala ng oras at pakikipagtulungan**: Isama ang pamamahala ng oras (tingnan din ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/)) at ang pakikipagtulungan upang makamit ang mahusay na kolaborasyon.
 
 ## Buod
 
