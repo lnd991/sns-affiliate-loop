@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20cooling%20pad&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-长时间使用笔记本电脑时，可能会考虑引入冷却台。在选择之前，请确认笔记本电脑排气口的位置和摆放位置。高度和摆放方式可参考笔记本电脑支架引入前确认，摆放位置的垫面可参考[办公桌垫引入前确认](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)。本文章包含联盟广告（产品链接）。
+长时间使用笔记本电脑时，可能会考虑引入冷却台。在选择之前，请确认笔记本电脑排气口的位置和摆放位置。高度和摆放方式可参考[笔记本电脑支架引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)，摆放位置的垫面可参考[办公桌垫引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mat-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认排气口没有被堵住
 - 如果晃动，请调整摆放位置
 
-相关文章: [笔记本电脑的导入前确认 — 使用用途与携带方式的确认](/sns-affiliate-loop/2026/12/11/laptop-checklist/)
+
 
 ## 参考资料
 

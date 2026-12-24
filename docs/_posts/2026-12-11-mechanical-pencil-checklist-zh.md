@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mechanical%20pencil&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-书写细小的文字或图形时，有时会考虑导入自动铅笔。选择之前，确认对应笔芯的粗细和按动出芯量非常重要。普通铅笔可参考[铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/)，书写场所的准备可参考笔记本的导入前确认。本文章包含联盟广告（产品链接）。
+书写细小的文字或图形时，有时会考虑导入自动铅笔。选择之前，确认对应笔芯的粗细和按动出芯量非常重要。普通铅笔可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，书写场所的准备可参考[笔记本的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后实际书写，确认笔芯能否不卡顿地送出、笔夹能否收好
 - 如果容易卡芯，检查笔芯粗细是否与笔身匹配
 
-相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/), [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/zh-cn/2026/12/11/drafting-pen-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/zh-cn/2026/12/12/colored-pencil-checklist/)
+相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/zh-cn/2026/12/11/drafting-pen-checklist/)
 
 ## 参考资料
 

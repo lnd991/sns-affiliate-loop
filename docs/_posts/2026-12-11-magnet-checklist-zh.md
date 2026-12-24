@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-用磁铁固定纸张或小物件时，先确认要固定的物品和要吸附的表面，挑选起来会更容易。重要的是弄清要固定的物品是否为磁铁能吸附的材质，以及表面是否为金属。相关确认还可参考图钉的导入前确认和[桌面白板的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本中文版不包含日文版的联盟广告链接。
+用磁铁固定纸张或小物件时，先确认要固定的物品和要吸附的表面，挑选起来会更容易。重要的是弄清要固定的物品是否为磁铁能吸附的材质，以及表面是否为金属。相关确认还可参考[图钉的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/push-pin-checklist/)和[桌面白板的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

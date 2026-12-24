@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 本文包含联盟广告（产品链接）。
 
-为携带的笔记本电脑挑选包时，先确定机身能放进去的尺寸，以及是用肩背还是手提来携带。尺寸的确认可参考[笔记本电脑的导入前确认](/sns-affiliate-loop/2026/12/11/laptop-checklist/)，携带目的地的摆放方式与[笔记本电脑支架的导入前确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)一起阅读，会更容易锁定必要条件。本中文版不包含日文版的联盟广告链接。
+为携带的笔记本电脑挑选包时，先确定机身能放进去的尺寸，以及是用肩背还是手提来携带。尺寸的确认可参考[笔记本电脑的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-checklist/)，携带目的地的摆放方式与[笔记本电脑支架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)一起阅读，会更容易锁定必要条件。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 
@@ -40,7 +40,7 @@ affiliate_advertiser: "Amazon"
 - 导入后把笔记本电脑放进去，查看拉链能否闭合、口袋是否好用、挂在肩上时重量是否偏移
 - 如果打算在雨天使用，就用说明书确认防水标示的范围
 
-相关文章: [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/), [键盘的导入前确认 — 按键布局与键距的确认](/sns-affiliate-loop/2026/12/11/keyboard-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/)
+
 
 ## 参考资料
 

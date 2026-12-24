@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=masking%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-临时固定便条或文件时，可能会考虑购买美纹纸胶带。选择之前，确认粘贴位置和尺寸很重要。相关确认可参考[购买便利贴前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)和[购买笔记本前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
+临时固定便条或文件时，可能会考虑购买美纹纸胶带。选择之前，确认粘贴位置和尺寸很重要。相关确认可参考[购买便利贴前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)和[购买笔记本前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际粘贴，确认撕下的情况和粘贴面的状态
 - 如果不易粘贴，请重新考虑粘贴位置范围
 
-相关文章: [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/2026/12/11/flash-card-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/2026/12/11/protractor-checklist/), [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/zh-cn/2026/12/11/flash-card-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-template-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/zh-cn/2026/12/11/protractor-checklist/)
+
 
 ## 参考资料
 

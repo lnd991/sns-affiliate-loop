@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在居家工作或副业的内容传播中，有时会通过电子邮件向读者或顾客发送通知。在使用邮件发送服务之前，确认收件人名单的获取渠道与同意获得方式、退订手续非常重要。内容传播的企划请参考内容营销的推进方式，顾客应对的记录请参考居家工作的客户应对。本文章包含联盟广告（产品链接）。
+在居家工作或副业的内容传播中，有时会通过电子邮件向读者或顾客发送通知。在使用邮件发送服务之前，确认收件人名单的获取渠道与同意获得方式、退订手续非常重要。内容传播的企划请参考[内容营销的推进方式](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-132-home-office-content-marketing/)，顾客应对的记录请参考[居家工作的客户应对](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 收件人仅限已获得同意的范围，妥善处理数据，如果获取渠道含糊不清，请重新审视
 - 对于退订的希望，请按照已说明的手续进行处理
 
-相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/), [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/), [日程调整的推进方法 — 会议候选日期的提出方式与确认项目](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/), [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/), [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/), [日程调整的推进方法 — 会议候选日期的提出方式与确认项目](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)
+
 
 ## 参考资料
 
