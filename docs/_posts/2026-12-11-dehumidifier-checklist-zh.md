@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=dehumidifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果需要降低室内湿度，可能会考虑购买除湿机。在选择之前，请先确认摆放位置和水箱的处理方式。想提高湿度的家电，可参考[桌面加湿器购买前确认](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)；空气相关家电，可参考[小型空气净化器购买前确认](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/)。本文章包含联盟广告（产品链接）。
+如果需要降低室内湿度，可能会考虑购买除湿机。在选择之前，请先确认摆放位置和水箱的处理方式。想提高湿度的家电，可参考[桌面加湿器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)；空气相关家电，可参考[小型空气净化器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/air-purifier-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 购买后，把它放在摆放位置，确认能否运行、能否处理水箱。如果不好处理，请调整摆放位置。如果无法运行，请重新查看运行方式。
 
+作为相关文章，还可以一并查看[打孔锥导入前确认 — 使用场景与尖端处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/awl-checklist/)。
+
 ## 总结
 
 - 购买前，请确认摆放位置、水箱处理、运行方式、电源接法、保管方法和价格条款
 - 购买后，请放在摆放位置，确认能否运行、能否处理水箱
 - 如果不好处理，请调整摆放位置
-
-相关文章: [购买桌面时钟前确认 — 摆放位置与显示确认](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/), [足温器选用前确认 — 摆放位置与电源确认](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/), [购买桌面时钟前确认 — 摆放位置与显示确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/), [足温器选用前确认 — 摆放位置与电源确认](/sns-affiliate-loop/zh-cn/2026/12/11/foot-warmer-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-fan-checklist/)
 
 ## 参考资料
 

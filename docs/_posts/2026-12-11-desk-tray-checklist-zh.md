@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要将小物件集中放在桌面上，可以考虑购买桌面托盘。在选择之前，确认摆放物品的范围和摆放位置很重要。关于桌面上的布局，请参考居家办公的桌面整理；关于书写用具的收纳，请参考[笔筒购买前确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)。本文章包含联盟广告（产品链接）。
+如果要将小物件集中放在桌面上，可以考虑购买桌面托盘。在选择之前，确认摆放物品的范围和摆放位置很重要。关于桌面上的布局，请参考[居家办公的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)；关于书写用具的收纳，请参考[引入笔筒前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前，请确认摆放物品的范围、摆放位置、尺寸、稳定性、收纳方法和价格条款
 - 购买后，请放上小物件，确认是否容易取出
 - 如果会滑动，请调整摆放位置
-
-相关文章: [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/), [引入笔筒前的确认事项 — 存放物品与尺寸的确认](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)
 
 ## 参考资料
 

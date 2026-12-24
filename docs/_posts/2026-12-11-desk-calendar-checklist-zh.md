@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calendar&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在桌面确认日期时，可能会考虑导入桌面日历。在选择之前，确认放置位置和显示尺寸很重要。确认时间的设备可参考[桌面时钟导入前确认](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)，桌面周边的整理可参考居家办公的办公桌整理。本文章包含联盟广告（产品链接）。
+在桌面确认日期时，可能会考虑导入桌面日历。在选择之前，确认放置位置和显示尺寸很重要。确认时间的设备可参考[购买桌面时钟前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-clock-checklist/)，桌面周边的整理可参考[居家办公的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认放置位置、显示的可见性、翻页方式、尺寸、是否可书写和费用条件
 - 导入后，请确认从放置的位置是否能看清日期和文字，以及翻页操作是否方便
 - 如果看不清楚，请调整放置位置；如果翻页方向不好用，请重新考虑朝向
-
-相关文章: [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-partition-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/2026/12/11/thermo-hygrometer-checklist/), [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/desk-mirror-checklist/), [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-partition-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/zh-cn/2026/12/11/thermo-hygrometer-checklist/), [桌面镜子导入前确认 — 放置位置与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mirror-checklist/)
 
 ## 参考资料
 

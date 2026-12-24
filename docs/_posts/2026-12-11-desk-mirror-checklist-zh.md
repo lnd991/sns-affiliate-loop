@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mirror&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-通话前确认仪容时，可能会考虑导入桌面镜子。在选择之前，确认放置位置和尺寸很重要。摄像头周围的确认可参考居家办公的网络摄像头，桌面上的布局可参考居家办公的桌面整理。本文章包含联盟广告（产品链接）。
+通话前确认仪容时，可能会考虑导入桌面镜子。在选择之前，确认放置位置和尺寸很重要。摄像头周围的确认可参考[居家工作的网络摄像头与视频通话环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/)，桌面上的布局可参考[居家办公的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 导入后，请从坐着的位置确认能否看到镜子，以及能否调整角度。如果看不清，请调整放置位置。如果容易倒下，请重新考虑摆放方式。
 
+作为相关文章，还可以一并查看[购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/zh-cn/2026/12/12/floor-cushion-checklist/)、[触控板的导入前确认 — 放置位置与操作范围的确认](/sns-affiliate-loop/zh-cn/2026/12/11/trackpad-checklist/)。
+
 ## 总结
 
 - 导入前，请确认放置位置、尺寸、角度调整、稳定性、收纳方法和价格条款
 - 导入后，请从坐着的位置确认能否看到，以及能否调整角度
 - 如果看不清，请调整放置位置
-
-相关文章: [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-partition-checklist/), [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/2026/12/11/thermo-hygrometer-checklist/), [购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/2026/12/11/desk-heater-checklist/), [气吹导入前确认 — 要吹的位置与喷嘴处理的确认](/sns-affiliate-loop/2026/12/11/air-duster-checklist/), [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/2026/12/11/cutting-mat-checklist/), [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-partition-checklist/), [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/2026/12/11/thermo-hygrometer-checklist/), [桌面隔板导入前确认 — 放置位置与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-partition-checklist/), [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/), [温湿度计导入前确认 — 放置位置与显示查看方法](/sns-affiliate-loop/2026/12/11/thermo-hygrometer-checklist/)
 
 ## 参考资料
 

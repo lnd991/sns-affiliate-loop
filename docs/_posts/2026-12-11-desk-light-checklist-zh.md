@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-台灯会根据需要照亮的手边和资料范围，改变摆放位置和选购方式。请先在桌面上确认想要照亮的范围，再看看放置灯具本体的位置是否有足够的空间。同样属于桌面照明，屏幕周边可参考[显示器灯条的购入前确认](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)，手边阅读则可参考[阅读灯的购入前确认](/sns-affiliate-loop/2026/12/11/book-light-checklist/)，用途各有分工。本文章包含联盟广告（产品链接）。
+台灯会根据需要照亮的手边和资料范围，改变摆放位置和选购方式。请先在桌面上确认想要照亮的范围，再看看放置灯具本体的位置是否有足够的空间。同样属于桌面照明，屏幕周边可参考[显示器灯条导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-light-bar-checklist/)，手边阅读则可参考[引入阅读灯前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-light-checklist/)，用途各有分工。本文章包含联盟广告（产品链接）。
 
 ## 购入前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 安装后，请通过实际工作确认光线是否能照到手边和资料。切换调光与色温，并检查灯具是否位于便于操作的位置。如果电源线容易被笔筒或文件挂住，请先整理好走线再使用。
 
+作为相关文章，还可以一并查看[夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/zh-cn/2026/12/11/clip-light-checklist/)。
+
 ## 总结
 
 - 购入前确认照亮范围、摆放位置、调光方式、色温切换、供电方式和价格条款
 - 安装后确认光线是否能照到手边和资料、调光与色温操作是否方便
 - 线缆容易被挂住时，先整理走线再使用
-
-相关文章: [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/2026/12/11/clip-light-checklist/), [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/2026/12/11/clip-light-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20heater&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-对于桌面取暖器，如果在选择之前先确定放置位置和电源的取用方式，到货后安装时就不会犹豫。请测量脚下空间和插座的位置，并从说明中确认温度切换和定时器的使用方法。如果想调整脚的放置方式，请参考[脚踏板的购买前确认](/sns-affiliate-loop/2026/12/11/footrest-checklist/)；如果想比较给脚部取暖的方法，请参考[暖脚器的购买前确认](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)。本文章包含联盟广告（产品链接）。
+对于桌面取暖器，如果在选择之前先确定放置位置和电源的取用方式，到货后安装时就不会犹豫。请测量脚下空间和插座的位置，并从说明中确认温度切换和定时器的使用方法。如果想调整脚的放置方式，请参考[使用脚踏板前的确认](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)；如果想比较给脚部取暖的方法，请参考[足温器选用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/foot-warmer-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前，请确认放置位置、电源的取用方式、温度切换、是否有定时器、清洁方法和价格条款
 - 开始使用时，请从较低温度开始尝试，查看操作部的显示和定时器的运行情况
 - 电源线被挂住时，请先调整放置位置和布线
-
-相关文章: [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/2026/12/11/cup-warmer-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/), [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/2026/12/11/cup-warmer-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/2026/12/12/kitchen-timer-checklist/), [暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/2026/12/11/cup-warmer-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/2026/12/12/kitchen-timer-checklist/)
 
 ## 参考资料
 

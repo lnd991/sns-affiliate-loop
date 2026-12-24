@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您想整理桌面的工作区域，可以考虑购买桌面垫。在摆放之前，请确认桌面的大小以及垫子的尺寸和厚度。桌面周边的整理可参考桌面加湿器引入前确认，摆放方式的调整可参考笔记本电脑支架引入前确认。本文章包含联盟广告（产品链接）。
+如果您想整理桌面的工作区域，可以考虑购买桌面垫。在摆放之前，请确认桌面的大小以及垫子的尺寸和厚度。桌面周边的整理可参考[桌面加湿器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)，摆放方式的调整可参考[导入笔记本电脑支架前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 引入后，请确认垫子是否会移位，以及作业是否方便。如果尺寸不合适，请重新考虑摆放范围。如果清洁频率不适合工作，请调整清洁方法。
 
+作为相关文章，还可以一并查看桌下疲劳缓解垫的导入前确认、[砂纸的导入前确认 — 粒度的选择与粉尘的处理](/sns-affiliate-loop/zh-cn/2026/12/11/sandpaper-checklist/)。
+
 ## 总结
 
 - 引入前，请确认桌面大小、尺寸、厚度、表面滑动程度、清洁方法和价格条款
 - 引入后，请确认垫子是否会移位，以及作业是否方便
 - 如果尺寸不合适，请重新考虑摆放范围
-
-相关文章: [购买椅垫前确认 — 尺寸与地板材质](/sns-affiliate-loop/2026/12/11/chair-mat-checklist/), [购买椅垫前确认 — 尺寸与地板材质](/sns-affiliate-loop/2026/12/11/chair-mat-checklist/), [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [键盘保护盖购买前确认 — 尺寸与安装方法](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/), [购买椅垫前确认 — 尺寸与地板材质](/sns-affiliate-loop/2026/12/11/chair-mat-checklist/), [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [键盘保护盖购买前确认 — 尺寸与安装方法](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)
 
 ## 参考资料
 
