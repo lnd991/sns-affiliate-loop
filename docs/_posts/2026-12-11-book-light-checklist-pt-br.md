@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GG42WXY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a instalação de uma luminária de leitura, é importante confirmar antes o local de fixação e o ajuste do brilho. De acordo com a posição em que você coloca o livro, veja também o guia de verificação antes de instalar um suporte para livros. Para pensar na iluminação de toda a mesa, veja também o guia de iluminação de mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao considerar a instalação de uma luminária de leitura, é importante confirmar antes o local de fixação e o ajuste do brilho. De acordo com a posição em que você coloca o livro, veja também o [guia de verificação antes de instalar um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Para pensar na iluminação de toda a mesa, veja também o [guia de iluminação de mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-089-home-office-lighting/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
@@ -31,6 +31,8 @@ Antes de instalar, confirme os itens a seguir.
 ## Após a instalação
 
 Depois de instalar, confirme se o local fixado está estável. Confirme como ajustar o brilho e, se a visão ficar difícil, ajuste a direção ou o local. Se o cabo ficar preso, reveja como passá-lo.
+
+Como artigo relacionado, você também pode conferir [Antes de adotar a luminária de clipe — onde prender e que área iluminar](/sns-affiliate-loop/pt-br/2026/12/11/clip-light-checklist/).
 
 ## Resumo
 

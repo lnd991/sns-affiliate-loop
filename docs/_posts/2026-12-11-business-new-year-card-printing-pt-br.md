@@ -46,8 +46,6 @@ Após o envio dos dados, verifique obrigatoriamente na prova os erros de digita�
 - Ajuste a linguagem do texto à relação com o destinatário e escolha um design legível
 - Confira quantidade, detalhamento do preço, prazo e se há impressão de endereços nas orientações oficiais antes de fazer o pedido
 
-Artigos relacionados: [Ao solicitar trabalho terceirizado — organize requisitos, prazo de entrega e condições de revisão](/sns-affiliate-loop/pt-br/2026/12/11/freelance-work-ordering-checklist/)
-
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

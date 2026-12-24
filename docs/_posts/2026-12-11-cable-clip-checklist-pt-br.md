@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G1HNTS8D/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando os cabos caem na borda da mesa, fixá-los com um clipe para cabos facilita o manuseio. Verificar antes se o material da superfície de fixação combina com a espessura dos cabos a passar ajuda a evitar erros. Para saber como agrupar os cabos, consulte também a [confirmação antes de introduzir a abraçadeira](/sns-affiliate-loop/pt-br/2026/12/11/cable-tie-checklist/); para a fiação sob a mesa, consulte também a confirmação antes de introduzir a bandeja para cabos. Este artigo contém anúncios de afiliados (links de produtos).
+Quando os cabos caem na borda da mesa, fixá-los com um clipe para cabos facilita o manuseio. Verificar antes se o material da superfície de fixação combina com a espessura dos cabos a passar ajuda a evitar erros. Para saber como agrupar os cabos, consulte também a [confirmação antes de introduzir a abraçadeira](/sns-affiliate-loop/pt-br/2026/12/11/cable-tie-checklist/); para a fiação sob a mesa, consulte também a [confirmação antes de introduzir a bandeja para cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-tray-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

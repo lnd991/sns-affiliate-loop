@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao juntar e organizar documentos, pode-se considerar a introdução do clipe de encadernação. Antes de escolher, é importante confirmar o escopo dos documentos a juntar e o local de armazenamento. Para guardar os clipes, consulte também a confirmação antes de introduzir o estojo de clipes; para o modo de prender documentos, a confirmação antes de introduzir o grampeador também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
+Ao juntar e organizar documentos, pode-se considerar a introdução do clipe de encadernação. Antes de escolher, é importante confirmar o escopo dos documentos a juntar e o local de armazenamento. Para guardar os clipes, consulte também a [confirmação antes de introduzir o estojo de clipes](/sns-affiliate-loop/pt-br/2026/12/11/clip-case-checklist/); para o modo de prender documentos, a [confirmação antes de introduzir o grampeador](/sns-affiliate-loop/pt-br/2026/12/11/stapler-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -32,13 +32,13 @@ Antes de introduzir, confirme os itens a seguir.
 
 Depois de introduzir, prenda documentos e confirme se é fácil de juntar e se cabe no local de armazenamento. Se for difícil de juntar, reveja o escopo dos documentos a juntar. Se for difícil de remover, reveja o modo de remoção.
 
+Como artigo relacionado, você também pode conferir [Antes de comprar o clipe de papel — confirme os documentos a juntar e onde guardar](/sns-affiliate-loop/pt-br/2026/12/11/paper-clip-checklist/) e [Antes de comprar o peso de papel — confira os documentos e o local de guarda](/sns-affiliate-loop/pt-br/2026/12/11/paperweight-checklist/).
+
 ## Resumo
 
 - Antes de introduzir, confirme o escopo dos documentos, o local de armazenamento, o modo de uso, o tamanho, o modo de remoção e as condições de preço
 - Depois de introduzir, prenda documentos e confirme se é fácil de juntar e se cabe no local de armazenamento
 - Se for difícil de juntar, reveja o escopo dos documentos a juntar
-
-Artigos relacionados: [Confirmação antes de introduzir o grampeador — documentos a grampear e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/stapler-checklist/)
 
 ## Referências
 

@@ -38,8 +38,6 @@ Depois de introduzir, coloque os cabos e confirme se é fácil retirá-los e se 
 - Depois de introduzir, coloque os cabos e confirme se é fácil retirá-los e se cabem no local
 - Se for difícil retirar, reveja o escopo dos cabos a inserir
 
-Artigos relacionados: [Confirmação antes de introduzir a estante de livros — livros a colocar e local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/bookshelf-checklist/), [Confirmação antes de introduzir a canaleta para cabos — cabos a passar e superfície de fixação](/sns-affiliate-loop/pt-br/2026/12/11/cable-cover-checklist/), [Confirmação antes de introduzir o suporte para cartões — cartões a exibir e local de colocação](/sns-affiliate-loop/pt-br/2026/12/11/card-stand-checklist/)
-
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)
