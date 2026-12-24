@@ -18,7 +18,7 @@ No trabalho remoto, um problema na conexão leva diretamente à interrupção do
 ## Critérios para escolher a conexão
 
 - **Velocidade e estabilidade**: Garanta a velocidade necessária para videochamadas e transferência de arquivos e dê prioridade à estabilidade da conexão.
-- **Troca ou mudança de operadora**: Se a conexão atual é instável, considere mudar de plano ou de operadora (veja também [4 pontos para verificar antes de contratar fibra óptica em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/) e «Troca de fibra óptica e procedimentos administrativos no trabalho remoto»).
+- **Troca ou mudança de operadora**: Se a conexão atual é instável, considere mudar de plano ou de operadora (veja também [4 pontos para verificar antes de contratar fibra óptica em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/) e [Troca de fibra óptica e procedimentos administrativos no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-082-home-office-line-switch/)).
 - **Uso de cabo e wireless**: Use LAN com cabo para tarefas importantes e Wi-Fi para dispositivos móveis.
 
 ## Preparação do ambiente Wi-Fi

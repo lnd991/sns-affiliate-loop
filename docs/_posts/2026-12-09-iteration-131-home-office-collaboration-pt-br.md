@@ -23,14 +23,14 @@ No trabalho em casa, no home office e na renda extra, a colaboração remota com
 
 ## Prática da colaboração remota
 
-- **Reuniões periódicas**: realize reuniões online periódicas e compartilhe o progresso e os desafios (consulte também «Como conduzir reuniões online»).
+- **Reuniões periódicas**: realize reuniões online periódicas e compartilhe o progresso e os desafios (consulte também [Como conduzir reuniões online](/sns-affiliate-loop/pt-br/2026/12/09/iteration-107-home-office-communication/)).
 - **Compartilhamento de arquivos e documentos**: unifique o armazenamento em nuvem e a gestão de documentos para facilitar o compartilhamento de arquivos (consulte também [Gestão de dados no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/)).
-- **Gestão de tarefas**: use ferramentas de gestão de projetos e de tarefas para tornar visíveis as tarefas e os prazos (consulte também «Gestão de tempo no trabalho em casa»).
+- **Gestão de tarefas**: use ferramentas de gestão de projetos e de tarefas para tornar visíveis as tarefas e os prazos (consulte também [Gestão de tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integração do ambiente de home office com a colaboração em equipe
 
-- **Ambiente de home office e colaboração**: integre o ambiente de home office (consulte também «Desenho integral do ambiente de trabalho em casa») à colaboração em equipe para apoiar a cooperação.
-- **Gestão de tempo e colaboração**: integre a gestão de tempo (consulte também «Gestão de tempo no trabalho em casa») à colaboração para realizar uma cooperação eficiente.
+- **Ambiente de home office e colaboração**: integre o ambiente de home office (consulte também [Desenho integral do ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) à colaboração em equipe para apoiar a cooperação.
+- **Gestão de tempo e colaboração**: integre a gestão de tempo (consulte também [Gestão de tempo no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) à colaboração para realizar uma cooperação eficiente.
 
 ## Resumo
 

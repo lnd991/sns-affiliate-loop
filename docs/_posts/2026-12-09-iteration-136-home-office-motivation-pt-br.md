@@ -24,13 +24,13 @@ No trabalho em home office, inclusive como atividade secundária, manter a motiv
 ## Manter a motivação no trabalho em home office
 
 - **Revisão periódica**: revisar periodicamente e perceber o próprio crescimento (veja também a [autogestão no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-130-home-office-self-management/)).
-- **Conexão com colegas**: conectar-se a comunidades online e a colegas e reduzir a sensação de solidão (veja também a colaboração em equipes remotas).
-- **Aprendizado e crescimento**: aprender novas habilidades e perceber o próprio crescimento (veja também o hábito de aprendizado no home office e em atividades paralelas).
+- **Conexão com colegas**: conectar-se a comunidades online e a colegas e reduzir a sensação de solidão (veja também a [colaboração em equipes remotas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-131-home-office-collaboration/)).
+- **Aprendizado e crescimento**: aprender novas habilidades e perceber o próprio crescimento (veja também o [hábito de aprendizado no home office e em atividades paralelas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/)).
 
 ## Ambiente de home office e manutenção da motivação
 
-- **Ambiente de home office e motivação**: integrar o ambiente de home office (veja também o design geral do ambiente de trabalho no home office) à manutenção da motivação, garantindo um ambiente propício ao trabalho.
-- **Gestão do estresse e motivação**: integrar a gestão do estresse (veja também a gestão do estresse no home office) à manutenção da motivação, conciliando saúde física e mental com produtividade.
+- **Ambiente de home office e motivação**: integrar o ambiente de home office (veja também o [design geral do ambiente de trabalho no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) à manutenção da motivação, garantindo um ambiente propício ao trabalho.
+- **Gestão do estresse e motivação**: integrar a gestão do estresse (veja também a [gestão do estresse no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-124-home-office-stress/)) à manutenção da motivação, conciliando saúde física e mental com produtividade.
 
 ## Resumo
 
