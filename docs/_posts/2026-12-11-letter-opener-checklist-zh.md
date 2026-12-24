@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 本文包含联盟广告（产品链接）。
 
-在重新审视拆邮件的工作时，有时会考虑引入开信刀。挑选之前，先确认要拆的邮件和放置位置很重要。相关的确认也可参考[裁纸机的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和碎纸机的导入前确认。本中文版不包含日文版的联盟广告链接。
+在重新审视拆邮件的工作时，有时会考虑引入开信刀。挑选之前，先确认要拆的邮件和放置位置很重要。相关的确认也可参考[裁纸机的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和[碎纸机的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在桌面上使用笔记本电脑时，摆放方式不同，屏幕位置也会改变。在导入支架之前，请事先确认摆放方式的种类、高度和散热保障，这一点很重要。关于照明的布置，请参考居家工作的照明，关于作业环境整体的搭建，请参考居家工作的作业环境综合设计。本文章包含联盟广告（产品链接）。
+在桌面上使用笔记本电脑时，摆放方式不同，屏幕位置也会改变。在导入支架之前，请事先确认摆放方式的种类、高度和散热保障，这一点很重要。关于照明的布置，请参考[居家工作的照明](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/)，关于作业环境整体的搭建，请参考[居家工作的作业环境综合设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-销售商品的业务中，在家保管和发货可能会成为负担。如果考虑使用物流仓库，确认要保管的商品、出入库流程和合同条件很重要。店铺开设可参考网上商店开设的确认步骤，地址方面的准备可参考虚拟办公室的使用前确认。本文章包含联盟广告（产品链接）。
+销售商品的业务中，在家保管和发货可能会成为负担。如果考虑使用物流仓库，确认要保管的商品、出入库流程和合同条件很重要。店铺开设可参考[网上商店开设的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/online-shop-setup-checklist/)，地址方面的准备可参考[虚拟办公室的使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/virtual-office-address-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 如果要保管商品的种类或数量发生变化，请在使用前确认条件
 - 收货地址信息要在业务所需的范围内处理，并重新审视不再需要的信息的处理方式
 
-相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/), [请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/), [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-contract-checklist/), [自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/), [请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-071-invoice-practice/)
+相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-contract-checklist/), [租赁空间的使用前确认 — 小型聚会的场地决定](/sns-affiliate-loop/zh-cn/2026/12/11/rental-space-checklist/), Web会议的录音、录制、文字转录的保存与删除
 
 ## 参考资料
 
