@@ -26,9 +26,9 @@ Kapag may berde sa desk, mas madaling mapalitan ang pakiramdam kapag inilalayo a
 ## Paraan ng pagpili ng halaman
 
 - **Sikat ng araw**: Ang mga halamang gustong-gusto ang maliwanag na indirect na ilaw ay angkop sa lugar na bahagyang malayo sa tabi ng bintana.
-- **Dalas ng pagdidilig**: Sa panahon ng siksikan sa trabaho, mas madaling pamahalaan ang barayti matibay sa katuyuan.
+- **Dalas ng pagdidilig**: Sa panahong abala sa trabaho, mas madaling pamahalaan ang barayting matibay sa tagtuyot.
 - **Laki**: Pasyahan kung maliit na ilalagay sa ibabaw ng desk o malaking inilalagay sa sahig.
-- **Mga alagang hayop at bata**: Dahil may mga halamang delikado kapag nginunguyat, pumili ayon sa kasapi ng pamilya.
+- **Mga alagang hayop at bata**: Dahil may mga halamang delikado kapag kinakagat, pumili ayon sa kasapi ng pamilya.
 
 ## Mga batayan ng pag-aalaga
 
@@ -40,7 +40,7 @@ Kapag may berde sa desk, mas madaling mapalitan ang pakiramdam kapag inilalayo a
 
 ## Huwag mag-asa nang labis
 
-Sinasabi minsan na may epekto ang mga halaman sa paglilinis ng hangin, ngunit malaki ang impluwensya ng pagpapalitan ng hangin sa kalidad ng hangin sa loob, at hindi ito nababago sa halaman lamang. Una ang regular na pagpapalitan ng hangin at ang pamamahala ng halumidad at temperatura. Tungkol sa buong pagrepaso ng kapaligiran ng desk, tingnan ang artikulo tungkol sa pag-aayos ng desk; tungkol sa paraan ng pagpapahinga, tingnan din ang [artikulo tungkol sa stretching](/sns-affiliate-loop/tl/2026/12/09/home-office-stretch/).
+Sinasabi minsan na may epekto ang mga halaman sa paglilinis ng hangin, ngunit malaki ang impluwensya ng pagpapalitan ng hangin sa kalidad ng hangin sa loob, at hindi ito nababago sa halaman lamang. Una ang regular na pagpapalitan ng hangin at ang pamamahala ng halumigmig at temperatura. Tungkol sa buong pagrepaso ng kapaligiran ng desk, tingnan ang [artikulo tungkol sa pag-aayos ng desk](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/); tungkol sa paraan ng pagpapahinga, tingnan din ang [artikulo tungkol sa stretching](/sns-affiliate-loop/tl/2026/12/09/home-office-stretch/).
 
 ## Buod
 

@@ -14,12 +14,12 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Ang kapaligiran ng trabaho ay hindi natatapos kapag naiayos nang minsan. Kapag nagbago ang ginhawa ng upuan, nadagdagan ang monitor, o nagbabago ang kasuotan ayon sa panahon, ang mga setting na dating angkop ay hindi na tumutugma. Iniaayos dito ang mga aytem na susuriin sa regular na pagsusuri.
+Ang kapaligiran ng trabaho ay hindi tapos kapag isang beses mo lamang ito naiayos. Kapag nagbago ang ginhawa ng upuan, nadagdagan ang monitor, o nagbabago ang kasuotan ayon sa panahon, ang mga setting na dating angkop ay hindi na tumutugma. Iniaayos dito ang mga aytem na susuriin sa regular na pagsusuri.
 
 ## Upuan at desk
 
 - Kung nasa sahig ang talampakan at mga 90 degree ang tuhod
-- Kung nasa taas na mga 90 degree ang siko ang desk
+- Kung nasa angkop na taas ang desk kung saan mga 90 degree ang siko
 - Kung sinusuportahan ng sandalan ang baywang
 - Kung hindi napapataas ang balikat dahil masyadong mataas ang armrest
 - Kung nakalaan ang espasyo para makatayo
@@ -28,7 +28,7 @@ Ang kapaligiran ng trabaho ay hindi natatapos kapag naiayos nang minsan. Kapag n
 
 - Kung nasa taas ng tingin, o bahagyang mas mababa, ang itaas na gilid ng screen
 - Kung may madaling tignan na layo mula sa mata hanggang sa screen
-- Kung walang bumabalik na ilaw o liwanag ng bintana sa screen
+- Kung hindi nakakareflect sa screen ang ilaw ng lampara o ang liwanag ng bintana
 - Kung hindi labis ang pagitan ng liwanag ng kuwarto at ng screen
 - Kung tama ang grado ng salamin o contact lens
 
@@ -50,7 +50,7 @@ Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Mat at Wrist Rest — 
 
 ## Unahin ang pagbabago ng katawan
 
-Ang mga pangkalahatang numero ay gabay lamang, at naiiba ang angkop na setting ayon sa pangangatawan at nilalaman ng trabaho. Kung may sakit o pangangalay, unahin ang damdamin ng katawan kaysa pagsunod sa mga numero. Kung nagpapatuloy ang mga sintomas, huwag hanggang pagsasaayos lang ng kapaligiran ng trabaho ang lutasin — kumonsulta sa pasilidad ng medisina.
+Ang mga pangkalahatang numero ay gabay lamang, at naiiba ang angkop na setting ayon sa pangangatawan at nilalaman ng trabaho. Kung may sakit o pangangalay, unahin ang damdamin ng katawan kaysa pagsunod sa mga numero. Kung nagpapatuloy ang mga sintomas, huwag umasa na ang pag-aayos lamang ng kapaligiran ng trabaho ang maglulutas nito — kumonsulta sa pasilidad ng medisina.
 
 ## Buod
 

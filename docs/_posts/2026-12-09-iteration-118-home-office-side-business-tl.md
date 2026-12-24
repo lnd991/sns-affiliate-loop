@@ -19,13 +19,13 @@ Marami ring kumikita sa work-from-home o side job, ngunit kapag magsisimula ng b
 ## Paghahanda Bago Magsimula ng Side Job
 
 - **Layunin at target ng side job**: Linawin ang layunin ng side job (pagtaas ng kita, karanasan, pagkatuto ng kasanayan, at iba pa) at itakda ang halagang target.
-- **Beripikasyon ng kasanayan at mga sangkap**: Isaalang-alang ang direksyon ng side job na gumagamit ng kasalukuyang kasanayan at tiyakin ang mga kinakailangang kagamitan (tingnan din ang pagsasaayos ng mga peripheral at pagpili ng USB hub at ang mga ergonomics accessory) at ang paghawak ng mga gastos (tingnan din ang [mga gastusin at proseso ng pagsingil ng freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/)).
+- **Beripikasyon ng kasanayan at mga sangkap**: Isaalang-alang ang direksyon ng side job na gumagamit ng kasalukuyang kasanayan at tiyakin ang mga kinakailangang kagamitan (tingnan din ang [Pag-aayos ng mga Peripheral at Pagpili ng USB Hub — Pagbabawas ng mga Wiring sa Desk](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/) at ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/)) at ang paghawak ng mga gastos (tingnan din ang [mga gastusin at proseso ng pagsingil ng freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/)).
 - **Pang-legal at pang-buwis na beripikasyon**: Sa pagsisimula ng side job, tiyakin ang pang-buwis na paghawak ayon sa uri ng kita (kita mula sa negosyo ba o sari-saring kita). Ang kailangan ng pagbubukas ng negosyo o pagpapatala ay kumpirmahin sa espesyalista.
 
 ## Pagsasaayos ng Kapaligiran sa Bahay
 
-- **Lugar ng trabaho**: Tiyakin ang lugar ng trabaho para sa side job at linawin ang hangganan mula sa pangunahing trabaho (tingnan din ang work-life balance sa work-from-home). Ayusin ang kapaligiran para sa focus (tingnan din ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)).
-- **Desk at kagamitan**: Ihanda ang mga kagamitang kailangan para sa side job (tingnan din ang pagsasaayos ng mga peripheral at pagpili ng USB hub at ang mga ergonomics accessory) at ayusin ang kapaligirang magagamit nang magkahiwalay sa pangunahing trabaho at sa side job.
+- **Lugar ng trabaho**: Tiyakin ang lugar ng trabaho para sa side job at linawin ang hangganan mula sa pangunahing trabaho (tingnan din ang [Work-Life Balance sa Work-from-Home — Paghihiwalay ng Oras ng Trabaho at ng Pamilya](/sns-affiliate-loop/tl/2026/12/09/home-office-work-life-balance/)). Ayusin ang kapaligiran para sa focus (tingnan din ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)).
+- **Desk at kagamitan**: Ihanda ang mga kagamitang kailangan para sa side job (tingnan din ang [Pag-aayos ng mga Peripheral at Pagpili ng USB Hub — Pagbabawas ng mga Wiring sa Desk](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/) at ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/)) at ayusin ang kapaligirang magagamit nang magkahiwalay sa pangunahing trabaho at sa side job.
 - **Pamamahala ng oras**: Planuhin ang hatian ng oras sa pagitan ng pangunahing trabaho at side job at tiyakin ang time block para sa side job.
 
 ## Paraan ng Pagsisimula ng Side Job
@@ -38,12 +38,12 @@ Marami ring kumikita sa work-from-home o side job, ngunit kapag magsisimula ng b
 
 - **Pamamahala ng kita**: Pangasiwaan nang wasto ang kita at mga gastos ng side job (tingnan din ang [mga gastusin at proseso ng pagsingil ng freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/)) at isagawa ang pang-buwis na proseso.
 - **Pagsasaalang-alang sa scale**: Kapag naipon ang dami ng order at kaalaman, isaalang-alang ang mga opsyon ng pag-unlad, gaya ng pagpapalaki o pagbuo ng team.
-- **Balanse ng side job at pangunahing trabaho**: Kapag naging mabigat ang pasanin ng side job, suriin muli ang hatian ng oras at ng kita (tingnan din ang work-life balance sa work-from-home).
+- **Balanse ng side job at pangunahing trabaho**: Kapag naging mabigat ang pasanin ng side job, suriin muli ang hatian ng oras at ng kita (tingnan din ang [Work-Life Balance sa Work-from-Home — Paghihiwalay ng Oras ng Trabaho at ng Pamilya](/sns-affiliate-loop/tl/2026/12/09/home-office-work-life-balance/)).
 
 ## Buod
 
 - Linawin ang layunin at target ng side job at gumawa ng plano sa yugto ng paghahanda
-- Ayusin ang kapaligiran sa bahay (tingnan din ang mga ergonomics accessory at ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)) para sa side job at sa pangunahing trabaho
+- Ayusin ang kapaligiran sa bahay (tingnan din ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/) at ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)) para sa side job at sa pangunahing trabaho
 - Isagawa nang masinsinan ang pamamahala ng oras at ng mga gastos (tingnan din ang [mga gastusin at proseso ng pagsingil ng freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/))
 - Magsimula sa maliliit na rekord at palawakin nang yugto-yugto ang laki
 - Panatilihin ito habang pinananatili ang balanse ng side job at pangunahing trabaho

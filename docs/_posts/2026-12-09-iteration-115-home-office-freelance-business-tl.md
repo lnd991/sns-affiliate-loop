@@ -18,15 +18,15 @@ Para sa mga freelancer na kumikita sa work-from-home o side job, ang pagtatala n
 
 ## Mga Pangunahing Kaalaman sa Pagtatala ng mga Gastusin
 
-- **Pagkilala sa mga gastusin**: Kilalanin ang mga gastusing kaugnay ng negosyo, gaya ng desk, upuan, PC, mga peripheral, monitor, ilaw, mga aklat, at software na ginagamit sa work-from-home. Mahalaga ang pananaw ng pagtitiyak kung "magagamit ba ito bilang gastusin" bago bumili (tingnan din ang mga ergonomics accessory at ang pagsasaayos ng mga peripheral at pagpili ng USB hub).
-- **Pag-iimbak ng mga resibo**: Sa mga gastusing kaugnay ng trabaho, isaayos at itago ang mga resibo at tala ng pagbabayad. Ang mga gastusin na walang resibo ay maaaring mahirap itala bilang gastusin.
-- **Pag-uuri-uri ng mga gastusin**: Isayos ayon sa mga kategorya ng gastusin sa buwis, gaya ng gastos sa mold, gastos sa paglalakbay, gastos sa komunikasyon, at gastos sa mga consumable. Isaalang-alang din ang paggamit ng accounting software o spreadsheet.
+- **Pagkilala sa mga gastusin**: Kilalanin ang mga gastos na kaugnay ng negosyo, gaya ng desk, upuan, PC, mga peripheral, monitor, ilaw, mga aklat, at software na ginagamit sa work-from-home. Mahalaga ang pananaw ng pagtitiyak kung "magagamit ba ito bilang gastusin" bago bumili (tingnan din ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/) at ang [pag-aayos ng mga peripheral at pagpili ng USB hub](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/)).
+- **Pag-iimbak ng mga resibo**: Sa mga gastos na kaugnay ng trabaho, isaayos at itago ang mga resibo at tala ng pagbabayad. Ang mga gastusin na walang resibo ay maaaring mahirap itala bilang gastusin.
+- **Pag-uuri ng mga gastusin**: Isayos ayon sa mga kategorya ng gastusin sa buwis, gaya ng gastos sa mold, gastos sa paglalakbay, gastos sa komunikasyon, at gastos sa mga consumable. Isaalang-alang din ang paggamit ng accounting software o spreadsheet.
 
 ## Pamamahala ng mga Gastos sa Work-from-Home
 
-- **Mga gastos sa kapaligiran ng desk**: Tiyakin kung pang-negosyo ang mga binili para sa work-from-home, gaya ng PC, monitor, upuan, desk, at mga accessory (tingnan din ang mga ergonomics accessory), at pasyahan kung maitatala bilang gastusin.
+- **Mga gastos sa kapaligiran ng desk**: Tiyakin kung pang-negosyo ang mga binili para sa work-from-home, gaya ng PC, monitor, upuan, desk, at mga accessory (tingnan din ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/)), at pasyahan kung maitatala bilang gastusin.
 - **Pagbili ng mga kagamitan at muwebles**: Ang pagpapasya kung magiging gastusin ng negosyo ang mga gastusin para sa pagpapabuti ng trabaho ay nakabatay sa proporsyon ng personal at pang-negosyong paggamit. Maaaring kailanganin ang prorated na kalkulasyon.
-- **Gastos sa komunikasyon**: Itala ang bahaging pang-negosyo ng mamahaling kapaligiran sa komunikasyon (tingnan din ang apat na bagay na dapat tingnan bago mag-apply ng fiber line sa bahay), ng internet line, at ng mobile na komunikasyon.
+- **Gastos sa komunikasyon**: Itala ang bahaging pang-negosyo ng mamahaling kapaligiran sa komunikasyon (tingnan din ang [4 na Bagay na Titingnan Bago Mag-apply ng Fiber Optic Line sa Bahay — Saklaw ng Serbisyo, Kabuuang Halaga, Konstruksyon, at Aktwal na Bilis](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/)), ng internet line, at ng mobile na komunikasyon.
 
 ## Praktika ng Proseso ng Pagsingil
 

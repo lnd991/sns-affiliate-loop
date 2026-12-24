@@ -26,10 +26,10 @@ Sa work-from-home, dahil walang paghahati ng pagpasok at pag-uwi, nakasalalay sa
 
 - **Umaga**: Magsimula sa gawaing pinakamataas ang pangangailangan ng konsentrasyon. Ipagpaliban ang pagsusuri ng email at SNS.
 - **Tanghali**: Kumain at magpahinga nang maikli. Kapag lumayo sa screen, mas madaling bumalik ang konsentrasyon sa hapon.
-- **Hapon**: Pagsamahin ang mga gawaing hindi nangangailangan ng konsentrasyon, gaya ng pakikipag-ugnayan at mga gawaing pampagawa.
+- **Hapon**: Pagsamahin ang mga gawaing hindi nangangailangan ng konsentrasyon, gaya ng pakikipag-ugnayan at mga gawaing administratif.
 - **Bago matapos**: Tiyakin ang mga natapos at ang mga natira, at itakda ang unang gawain bukas.
 
-Bilang paraan ng paghahati ng oras, mayroong 25 minutong trabaho at 5 minutong pahinga, o 90 minutong trabaho at 10-15 minutong pahinga. Piliin ang habang angkop sa iyo at hatiin gamit ang timer.
+Bilang paraan ng paghahati ng oras, mayroong 25 minutong trabaho at 5 minutong pahinga, o 90 minutong trabaho at 10-15 minutong pahinga. Piliin ang habang naaangkop sa iyo at hatiin gamit ang timer.
 
 ## Bawasan ang mga salik na humahadlang sa konsentrasyon
 
@@ -50,7 +50,7 @@ Bilang kaugnay na artikulo, maaari ring tingnan ang [Mga Gawi sa Paggawa sa Work
 ## Buod
 
 - Limitahan ang mga gawaing matatapos sa araw sa 1-3 at tantiyahin ang kinakailangang oras
-- Sa umaga, ang gawaing nangangailangan ng konsentrasyon; sa hapon, ang pakikipag-ugnayan at mga gawaing pampagawa
+- Sa umaga, ang gawaing nangangailangan ng konsentrasyon; sa hapon, ang pakikipag-ugnayan at mga gawaing administratif
 - Sa abiso, desk, at pagbabahagi sa pamilya, bawasan ang mga pagkaantala
 - Itala sa loob ng isang linggo at balikan ang pagbuo mula sa pagitan ng plano at aktwal
 

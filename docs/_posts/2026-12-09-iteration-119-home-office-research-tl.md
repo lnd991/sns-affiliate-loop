@@ -30,14 +30,14 @@ Sa pagsisimula ng work-from-home o side job, ang pagkolekta ng impormasyon at pa
 
 ## Integrasyon ng Pagsisiyasat at Pag-aaral
 
-- **Siklo ng pag-aaral at pagsisiyasat**: Ipakita sa mga tema ng pag-aaral ang mga suliranin at pangangailangang nakukuha sa pagsisiyasat at matuto ng mga kinakailangang kasanayan (tingnan din ang gawi sa pag-aaral ng work-from-home at side job).
+- **Siklo ng pag-aaral at pagsisiyasat**: Ipakita sa mga tema ng pag-aaral ang mga suliranin at pangangailangang nakukuha sa pagsisiyasat at matuto ng mga kinakailangang kasanayan (tingnan din ang [Gawi sa Pag-aaral ng Work-from-Home at Side Job — Paraan ng Paggawa ng Oras upang Ipagpatuloy ang Pagkatuto](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/)).
 - **Praktika at feedback**: Batay sa pagsisiyasat at plano, magsagawa ng maliliit na praktika (pagsubok), makakuha ng feedback at i-update ang plano (tingnan din ang [pagsisimula ng side job sa bahay](/sns-affiliate-loop/tl/2026/12/09/home-office-side-business/)).
 - **Tuloy-tuloy na pagsisiyasat**: Ayon sa pagbabago ng merkado at pangangailangan, magsagawa ng tuloy-tuloy na pagkolekta ng impormasyon at pagsisiyasat.
 
 ## Relasyon ng Kapaligiran sa Bahay at Pagsisiyasat
 
 - **Kapaligiran para sa pagsisiyasat**: Ayusin ang kapaligiran ng focus (tingnan din ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)) at tiyakin ang kapaligirang nakapag-focus sa pagsisiyasat at pag-aaral.
-- **Pamamahala ng oras**: Planuhin ang pagtiyak ng oras para sa pagsisiyasat at pag-aaral at itugma ito sa pangunahing trabaho at side job (tingnan din ang work-life balance sa work-from-home).
+- **Pamamahala ng oras**: Planuhin ang pagtiyak ng oras para sa pagsisiyasat at pag-aaral at itugma ito sa pangunahing trabaho at side job (tingnan din ang [Work-Life Balance sa Work-from-Home — Paghihiwalay ng Oras ng Trabaho at ng Pamilya](/sns-affiliate-loop/tl/2026/12/09/home-office-work-life-balance/)).
 
 ## Buod
 
@@ -45,7 +45,7 @@ Sa pagsisimula ng work-from-home o side job, ang pagkolekta ng impormasyon at pa
 - Itakda ang layunin ng pagsisiyasat, tukuyin ang mga pinagkunan at isayos ang data
 - Ipakita sa mga tema ng pag-aaral ang mga resulta ng pagsisiyasat at i-update ang plano sa praktika at feedback
 - Sa tuloy-tuloy na pagsisiyasat at pag-aaral, tumugon sa pagbabago ng merkado
-- Pagsamahin ang pagpapatupad ng kapaligiran sa bahay (tingnan din ang mga ergonomics accessory at ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)) at ang pamamahala ng oras (tingnan din ang work-life balance sa work-from-home at ang [pagsisimula ng side job sa bahay](/sns-affiliate-loop/tl/2026/12/09/home-office-side-business/))
+- Pagsamahin ang pagpapatupad ng kapaligiran sa bahay (tingnan din ang [mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/) at ang [focus sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-focus/)) at ang pamamahala ng oras (tingnan din ang [work-life balance sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-work-life-balance/) at ang [pagsisimula ng side job sa bahay](/sns-affiliate-loop/tl/2026/12/09/home-office-side-business/))
 
 ## Mga Sanggunian
 
