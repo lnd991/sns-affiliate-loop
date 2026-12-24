@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-远程工作中与客户推进业务，会产生寄送和互交合同书的手续。使用电子合同时，在缔结前确认与对方的合意内容、本人确认的方法以及缔结后的保管方法也很重要。客户应对的推进方式请参考“远程工作的客户应对”，账单相关的整理请参考“自由职业者的费用计入与开票手续”。本文章包含联盟广告（产品链接）。
+远程工作中与客户推进业务，会产生寄送和互交合同书的手续。使用电子合同时，在缔结前确认与对方的合意内容、本人确认的方法以及缔结后的保管方法也很重要。客户应对的推进方式请参考[居家办公的客户应对 — 维护信任的联系与记录](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)，账单相关的整理请参考[自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 使用前确认对方的合意、本人确认、对象文书、保管与检索、变更与解约、收费条件
 - 签名人的权限和本人确认的方法，在手续之前与对方确认
 - 缔结后记录保管场所和保存期间，并保持可以检索的状态
-
-相关文章: [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/), [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/)
 
 ## 参考资料
 

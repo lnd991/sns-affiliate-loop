@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=expense%20sheet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-报销垫付费用时，金额依据是否齐全会影响被退回的次数。经费报销单如果事先决定好收据的粘贴方式和合计的确认方法，就会更容易填写。关于收据的保管，也可参考“收据文件的前期确认”；关于出差的记录，也可参考[出差报告书的前期确认](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/)。本文章包含联盟广告（产品链接）。
+报销垫付费用时，金额依据是否齐全会影响被退回的次数。经费报销单如果事先决定好收据的粘贴方式和合计的确认方法，就会更容易填写。关于收据的保管，也可参考[收据文件的导入前确认 — 保管范围与隔页的确认](/sns-affiliate-loop/zh-cn/2026/12/11/receipt-file-checklist/)；关于出差的记录，也可参考[出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/zh-cn/2026/12/11/business-trip-report-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 填写前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 写之前确认项目范围、收据、日期、合计、提交方式和费用
 - 提交前，数一数收据的张数与行数是否相符
 - 零头的处理，事先决定是按行还是按合计
-
-相关文章: [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/), [在家办公的经费 — PC、办公桌和通信费到什么程度可以计入](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)
 
 ## 参考资料
 

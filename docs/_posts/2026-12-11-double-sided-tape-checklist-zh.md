@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=double%20sided%20tape&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-粘贴物体时，可能会考虑使用双面胶。选择之前，先确认粘贴物的范围和放置位置很重要。粘贴并做标记的方法请参考遮蔽胶带的购买前确认，涂抹粘贴的方法请参考[固体胶的购买前确认](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)。本文章包含联盟广告（产品链接）。
+粘贴物体时，可能会考虑使用双面胶。选择之前，先确认粘贴物的范围和放置位置很重要。粘贴并做标记的方法请参考[购买美纹纸胶带前确认](/sns-affiliate-loop/zh-cn/2026/12/11/masking-tape-checklist/)，涂抹粘贴的方法请参考[购买固体胶前确认](/sns-affiliate-loop/zh-cn/2026/12/11/glue-stick-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 购买后，实际粘贴一下，确认是否容易粘贴，以及是否能放进放置位置。如果不易粘贴，就重新审视粘贴物的范围。如果放置位置不合适，就调整放置位置。
 
+作为相关文章，还可一并确认[透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cellophane-tape-checklist/)、[标签打印机引入前确认 — 待打印物品与胶带确认](/sns-affiliate-loop/zh-cn/2026/12/11/label-printer-checklist/)、[遮蔽膜胶带的导入前确认 — 粘贴面与停留时间的确认](/sns-affiliate-loop/zh-cn/2026/12/11/masking-film-tape-checklist/)。
+
 ## 总结
 
 - 购买前确认粘贴物的范围、放置位置、裁剪方式、尺寸、使用后的处理方法和价格条款
 - 购买后实际粘贴，确认是否容易粘贴，以及是否能放进放置位置
 - 如果不易粘贴，就重新审视粘贴物的范围
-
-相关文章: [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/2026/12/11/scissors-checklist/), [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/2026/12/11/scissors-checklist/), [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/2026/12/11/scissors-checklist/)
 
 ## 参考资料
 

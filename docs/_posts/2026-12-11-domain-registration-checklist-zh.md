@@ -34,15 +34,13 @@ JP域名的注册是通过指定注册商进行的机制。关于注册信息的
 
 ## 续期与防止失效的管理
 
-域名取得后并不是结束。超过续期期限可能会无法使用，因此请记录期限进行管理。即使设置了自动续期，也要定期确认支付手段的有效期和注册信息有无变更。考虑转移（过户）时，请事先确认当前注册信息和联系方式是否为最新、锁定等手续是否必要。网站本身的准备请参考[副业创建网站前确认事项](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)，制作推进方法请参考[副业的网站制作与集客页面](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)。
+域名取得后并不是结束。超过续期期限可能会无法使用，因此请记录期限进行管理。即使设置了自动续期，也要定期确认支付手段的有效期和注册信息有无变更。考虑转移（过户）时，请事先确认当前注册信息和联系方式是否为最新、锁定等手续是否必要。网站本身的准备请参考[副业开设主页之前确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)，制作推进方法请参考[副业网站制作与引流页面](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-141-home-office-hp/)。
 
 ## 总结
 
 - 域名名从与商号接近、易于传达且不易混淆的候选中选择
 - 注册时确认注册者信息的公开范围、联系邮箱、支付方式和注册期间
 - 记录续期期限进行管理，注册信息变更时迅速办理手续
-
-相关文章: [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/2026/12/11/inquiry-form-checklist/), [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-118-home-office-side-business/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=drafting%20pen&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-制图笔是一支笔画出不同线条的工具，所以先写出从细线到粗线需要哪些粗细。很多制图笔可以补充墨水长期使用，因此先确认墨水种类和补充步骤，即使中途线条变淡也不会慌张。画直线的底座可参考制图的基础是直尺，画平行线时也可以一起阅读平行线用三角尺，这样更容易决定粗细的选择。本文章包含联盟广告（产品链接）。
+制图笔是一支笔画出不同线条的工具，所以先写出从细线到粗线需要哪些粗细。很多制图笔可以补充墨水长期使用，因此先确认墨水种类和补充步骤，即使中途线条变淡也不会慌张。画直线的底座可参考[购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)，画平行线时也可以一起阅读[购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/triangle-ruler-checklist/)，这样更容易决定粗细的选择。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认线条粗细的范围、墨水种类、补充方法、笔尖的处理、干燥难易和价格条款
 - 到手后并排画出相同粗细的线条，比较干燥情况和浓淡
 - 出现变淡或晕染时，清洗笔尖并晾干，重新补充后再画一遍
-
-相关文章: [电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-dictionary-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-069-video-school-checklist/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/english-app-practice-habit/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20memo%20pad&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-如果您考虑导入电子备忘板，在选择之前，请确认书写位置和擦除方式。在桌面上书写的方法，请参考桌面白板导入前确认；大画面作业方面，请参考[平板电脑导入前确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/)。同时确认放置位置和尺寸，会更容易选择。本文章包含联盟广告（产品链接）。
+如果您考虑导入电子备忘板，在选择之前，请确认书写位置和擦除方式。在桌面上书写的方法，请参考[桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)；大画面作业方面，请参考[平板电脑导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)。同时确认放置位置和尺寸，会更容易选择。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认书写位置、擦除方式、放置位置、尺寸、电池处理方法和价格条款
 - 导入后，请确认能否放在书写位置，以及擦除方式
 - 如果步骤不明确，请重新阅读产品说明，并调整摆放方式
-
-相关文章: [气吹导入前确认 — 要吹的位置与喷嘴处理的确认](/sns-affiliate-loop/2026/12/11/air-duster-checklist/), [打孔锥导入前确认 — 使用场景与尖端处理的确认](/sns-affiliate-loop/2026/12/11/awl-checklist/), [气吹导入前确认 — 要吹的位置与喷嘴处理的确认](/sns-affiliate-loop/2026/12/11/air-duster-checklist/), [打孔锥导入前确认 — 使用场景与尖端处理的确认](/sns-affiliate-loop/2026/12/11/awl-checklist/)
 
 ## 参考资料
 

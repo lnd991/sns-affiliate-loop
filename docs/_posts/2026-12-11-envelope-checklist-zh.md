@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=envelope&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-选择信封时，先确认要寄的文书能否好好装入，封口之后就不必重新装。写出想装入的文书种类和张数，决定是不折叠装入还是折叠装入，再与信封的尺寸对照。关于整理文书的方法，也可参考[透明文件夹的使用前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)；关于把文书立起来保管的方法，也可参考[文件盒的使用前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
+选择信封时，先确认要寄的文书能否好好装入，封口之后就不必重新装。写出想装入的文书种类和张数，决定是不折叠装入还是折叠装入，再与信封的尺寸对照。关于整理文书的方法，也可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)；关于把文书立起来保管的方法，也可参考[引入文件收纳盒前确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 封口之前，确认文书的角没有折、封口余量没有溢出。封口之后，若是带窗口的信封，查看收件人是否偏离窗口位置。写错时，下一份先确定收件人的位置再填写。
 
+作为相关文章，还可一并确认[橡皮章的导入前确认 — 握柄持法与保养的确认](/sns-affiliate-loop/zh-cn/2026/12/11/rubber-stamp-checklist/)、《文书钱包的导入前确认》、[引入云PBX前的确认事项 — 号码与分机的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/cloud-pbx-checklist/)。
+
 ## 总结
 
 - 使用前，确认要装入的文书范围、尺寸、封口余量、是否有窗口、写法和费用条件
 - 封口之前，查看文书是否折了、封口余量是否足够
 - 带窗口的，确认收件人的位置；写错时，下一份先定好位置再写
-
-相关文章: [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)
 
 ## 参考资料
 

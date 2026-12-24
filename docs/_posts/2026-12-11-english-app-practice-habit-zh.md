@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-英语会话应用可以在工作间隙用短时间进行口语练习。为了坚持下去，预先确定练习时间段和复习方法非常重要。关于授课型学习，请参考在线英语会话的持续方法，关于听力学习，请参考[通过有声书学习的方法](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/)。本文章包含联盟广告（产品链接）。
+英语会话应用可以在工作间隙用短时间进行口语练习。为了坚持下去，预先确定练习时间段和复习方法非常重要。关于授课型学习，请参考[持续在线英语会话的诀窍](/sns-affiliate-loop/zh-cn/2026/12/11/online-english-conversation-habit/)，关于听力学习，请参考[通过有声书学习的方法](/sns-affiliate-loop/zh-cn/2026/12/11/audiobook-learning-habit/)。本文章包含联盟广告（产品链接）。
 
 ## 开始前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 练习后，记录涉及的话题和在意的表达，用于选择下次的话题
 - 练习时间请配合工作流程，重新调整到不勉强的时间段
 
-相关文章: [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/), [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/audiobook-learning-habit/)
+延伸阅读：[学习时间记录方法的确认 — 为了坚持的最小记录](/sns-affiliate-loop/zh-cn/2026/12/15/learn-study-time-recording/)、《把口语练习录下来重听时的确认》。
 
 ## 参考资料
 

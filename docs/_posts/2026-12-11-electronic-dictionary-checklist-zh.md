@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20dictionary&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-在学习或工作中需要查询词语时，可能会考虑导入电子词典。在选择之前，确认查询词语的范围和放置位置很重要。学习推进方式可参考居家办公与副业的学习习惯，放置环境的整理方法可参考[书立导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
+在学习或工作中需要查询词语时，可能会考虑导入电子词典。在选择之前，确认查询词语的范围和放置位置很重要。学习推进方式可参考[远程办公与副业的学习习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-114-home-office-learning/)，放置环境的整理方法可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认查询词语的范围、放置位置、充电方式、文字大小、收纳盒的处理方法和收费条件
 - 导入后，请确认从放置的位置操作查询词语是否方便，以及文字是否看得清
 - 如果难以查询，请调整放置位置；如果充电方式使用不便，请重新考虑位置
-
-相关文章: [圆规的导入前确认 — 所画圆与放置位置的确认](/sns-affiliate-loop/2026/12/11/compass-checklist/), [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), [在家学习技术课程 — 持续学习函授课程的步骤与确认事项](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/), [圆规的导入前确认 — 所画圆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/compass-checklist/), [用电子书坚持学习的方法 — 居家办公的阅读与笔记](/sns-affiliate-loop/zh-cn/2026/12/11/ebook-learning-habit/), [在家学习技术课程 — 持续学习函授课程的步骤与确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/technical-course-learning-habit/)
 
 ## 参考资料
 
