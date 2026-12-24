@@ -36,7 +36,7 @@ Khi micro hoạt động không ổn, "khởi tạo cấu hình" trông như gi�
 
 ## Trước tiên biết những gì mất đi khi khởi tạo
 
-"Khởi tạo micro" không phải một cái. Đó là cấu hình âm thanh của Windows, quyền riêng tư, ứng dụng họp, quyền của trang web trên trình duyệt, driver, và cấu hình bản thân thiết bị như headset. Tầng khác nhau thì chỗ sửa cũng lệch nhau. Troubleshooting của Microsoft cũng chia giai đoạn: khuếch đại âm thanh, thiết bị mặc định, dịch vụ âm thanh, driver. Việc khởi tạo thiết bị gốc được sắp xếp trong phần xác nhận trước khi khởi tạo cấu hình headset.
+"Khởi tạo micro" không phải một cái. Đó là cấu hình âm thanh của Windows, quyền riêng tư, ứng dụng họp, quyền của trang web trên trình duyệt, driver, và cấu hình bản thân thiết bị như headset. Tầng khác nhau thì chỗ sửa cũng lệch nhau. Troubleshooting của Microsoft cũng chia giai đoạn: khuếch đại âm thanh, thiết bị mặc định, dịch vụ âm thanh, driver. Việc khởi tạo thiết bị gốc được sắp xếp trong phần [xác nhận trước khi khởi tạo cấu hình headset](/sns-affiliate-loop/vi/2026/12/15/headset-before-reset/).
 
 ## Ghi chú triệu chứng và ứng dụng đang dùng
 
@@ -68,7 +68,7 @@ Trước tiên, khôi phục những gì khôi phục được mà không khởi
 
 Nếu tình trạng kém tiếp tục, khởi động lại các dịch vụ như "Windows Audio" và "Windows Audio Endpoint Builder". Nếu tệ hơn sau cập nhật, cũng có thể chọn rollback driver.
 
-Sau khi khởi tạo, nhập lại theo thứ tự thiết bị vào, âm lượng, khuếch đại âm thanh, micro của ứng dụng, quyền của trang web, và xác nhận bằng ghi âm thử. Không hết lỗi thì tách nguyên nhân bằng phần trình tự xác nhận khi micro không được nhận diện hay phần kiểm tra âm thanh họp trực tuyến.
+Sau khi khởi tạo, nhập lại theo thứ tự thiết bị vào, âm lượng, khuếch đại âm thanh, micro của ứng dụng, quyền của trang web, và xác nhận bằng ghi âm thử. Không hết lỗi thì tách nguyên nhân bằng phần [trình tự xác nhận khi micro không được nhận diện](/sns-affiliate-loop/vi/2026/12/15/microphone-not-detected/) hay phần [kiểm tra âm thanh họp trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Tóm tắt
 
@@ -76,7 +76,7 @@ Sau khi khởi tạo, nhập lại theo thứ tự thiết bị vào, âm lượ
 - Trước khi khởi tạo, ghi chú triệu chứng, và xác nhận mute, thiết bị vào mặc định, quyền, khuếch đại âm thanh
 - Ghi lại cấu hình muốn khôi phục rồi khởi tạo, và làm cặp việc nhập lại cấu hình với ghi âm thử
 
-Các bài đọc kèm: Những điều cần xác nhận trước khi khởi tạo cấu hình màn hình.
+Các bài đọc kèm: [Những điều cần xác nhận trước khi khởi tạo cấu hình màn hình](/sns-affiliate-loop/vi/2026/12/15/monitor-before-reset/)
 
 ## Tài liệu tham khảo
 

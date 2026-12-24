@@ -55,7 +55,7 @@ Nếu đặt cạnh báo giá, phiếu giao hàng, đơn đặt hàng thì dễ 
 
 Tiếp theo, xác nhận đối phương đã thanh toán hay chưa. Đã thanh toán thì mục đích của bản sửa là thanh toán chênh lệch hay thay hồ sơ. Chưa thanh toán thì liên hệ sớm để đối phương thanh toán được bằng số tiền sau khi sửa.
 
-Liên hệ dùng người phụ trách và đầu mối đang trao đổi hàng ngày. Email yêu cầu đổi nơi chuyển tiền cùng lúc với sửa hóa đơn, dù từ đối tác thật cũng dễ nhầm với lừa đảo, nên không dùng tài khoản mới cho tới khi xác nhận được bằng điện thoại hay phương thức khác. Trình tự khi được đối phương yêu cầu phát hành lại được sắp xếp trong bài [khi được nhờ phát hành lại hóa đơn].
+Liên hệ dùng người phụ trách và đầu mối đang trao đổi hàng ngày. Email yêu cầu đổi nơi chuyển tiền cùng lúc với sửa hóa đơn, dù từ đối tác thật cũng dễ nhầm với lừa đảo, nên không dùng tài khoản mới cho tới khi xác nhận được bằng điện thoại hay phương thức khác. Trình tự khi được đối phương yêu cầu phát hành lại được sắp xếp trong bài [khi được nhờ phát hành lại hóa đơn](/sns-affiliate-loop/vi/2026/12/15/iteration-175-business-reissue-invoice/).
 
 ## Chọn bản sửa từ 2 phương pháp
 
@@ -64,7 +64,7 @@ Trong Q&A của Cục Thuế Quốc gia Nhật Bản (câu 33), chủ yếu có 
 1. Sửa nội dung sai, phát hành hóa đơn ghi lại toàn bộ các mục ghi một lần nữa
 2. Làm rõ quan hệ với hóa đơn ban đầu, phát hành hồ sơ nêu rõ nội dung đã sửa
 
-Sửa số tiền hay thuế suất thì 1, chỉ đổi tên người nhận thì 2 — dùng theo cách đó. Cả hai trường hợp, phía bán đều cần phát hành bản sửa cho phía mua. Cơ bản của hóa đơn và chế độ invoice, hãy tham khảo thêm bài [hóa đơn và chế độ invoice].
+Sửa số tiền hay thuế suất thì 1, chỉ đổi tên người nhận thì 2 — dùng theo cách đó. Cả hai trường hợp, phía bán đều cần phát hành bản sửa cho phía mua. Cơ bản của hóa đơn và chế độ invoice, hãy tham khảo thêm bài [hóa đơn và chế độ invoice](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/).
 
 ## Nêu rõ quan hệ với hóa đơn gốc
 

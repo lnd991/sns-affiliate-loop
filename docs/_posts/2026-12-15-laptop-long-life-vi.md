@@ -56,7 +56,7 @@ Trên Windows, chạy `powercfg /batteryreport` sẽ tạo báo cáo sử dụng
 
 ## Bảo dưỡng bụi và xung quanh
 
-Bụi tích ở cửa hút hay cửa thoát khí thì nhiệt bị giữ lại. Sau khi tắt máy, lấy nhẹ bụi trên bề mặt bằng chổi mềm. Vệ sinh bên trong bằng tháo rời có rủi ro mất bảo hành hay giật điện, nên theo hướng dẫn nhà sản xuất. Bảo dưỡng thường ngày cũng tham khảo được bài bảo trì PC làm việc tại nhà.
+Bụi tích ở cửa hút hay cửa thoát khí thì nhiệt bị giữ lại. Sau khi tắt máy, lấy nhẹ bụi trên bề mặt bằng chổi mềm. Vệ sinh bên trong bằng tháo rời có rủi ro mất bảo hành hay giật điện, nên theo hướng dẫn nhà sản xuất. Bảo dưỡng thường ngày cũng tham khảo được bài [bảo trì PC làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Tóm tắt
 
@@ -65,7 +65,7 @@ Bụi tích ở cửa hút hay cửa thoát khí thì nhiệt bị giữ lại. 
 - Xác nhận trạng thái bằng `powercfg /batteryreport` và `/energy`
 - Nếu phồng hay nhiệt bất thường, ngừng sử dụng và tham vấn nhà sản xuất
 
-Đọc thêm: Cách dùng để pin di động bền lâu — xem lại nhiệt・sạc・lưu trữ・va đập; Cách dùng để máy chiếu bền lâu — chỉnh nhiệt・bụi・môi trường lắp đặt; Cách dùng để ổ cắm điện bền lâu — thói quen điểm tra giảm phát nhiệt・bụi・gánh nặng dây
+Đọc thêm: [Cách dùng để pin di động bền lâu — xem lại nhiệt・sạc・lưu trữ・va đập](/sns-affiliate-loop/vi/2026/12/15/mobile-battery-long-life/); Cách dùng để máy chiếu bền lâu — chỉnh nhiệt・bụi・môi trường lắp đặt; [Cách dùng để ổ cắm điện bền lâu — thói quen điểm tra giảm phát nhiệt・bụi・gánh nặng dây](/sns-affiliate-loop/vi/2026/12/15/power-strip-long-life/)
 
 ## Tài liệu tham khảo
 

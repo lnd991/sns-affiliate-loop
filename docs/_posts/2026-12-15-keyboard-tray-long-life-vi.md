@@ -48,7 +48,7 @@ Mặt tựa cổ tay và mép khay là nơi dễ tích bẩn tay và bụi. Trư
 
 ## Xem lại đồ đặt lên và cáp
 
-Trên khay đặt bàn phím và chuột, thi thoảng cả tài liệu, nhưng đừng tăng đồ đặt thường xuyên. Trọng lượng tăng sẽ tạo gánh nặng lên ray ngăn kéo và lò xo điều chỉnh góc. Cáp nên có chiều dài và đường đi không bị kéo khi khay di chuyển, dùng cố định chống rút ra. Cũng chú ý điểm: nếu tăng độ dày lót chuột hay lót cổ tay, khe hở với mặt bàn hẹp lại, dễ kẹp ngón tay. Nếu còn băn khoăn cách chọn khay, bài kiểm tra trước khi lắp khay bàn phím có tóm tắt các mục xác nhận vị trí lắp và chiều cao.
+Trên khay đặt bàn phím và chuột, thi thoảng cả tài liệu, nhưng đừng tăng đồ đặt thường xuyên. Trọng lượng tăng sẽ tạo gánh nặng lên ray ngăn kéo và lò xo điều chỉnh góc. Cáp nên có chiều dài và đường đi không bị kéo khi khay di chuyển, dùng cố định chống rút ra. Cũng chú ý điểm: nếu tăng độ dày lót chuột hay lót cổ tay, khe hở với mặt bàn hẹp lại, dễ kẹp ngón tay. Nếu còn băn khoăn cách chọn khay, [bài kiểm tra trước khi lắp khay bàn phím](/sns-affiliate-loop/vi/2026/12/11/keyboard-tray-checklist/) có tóm tắt các mục xác nhận vị trí lắp và chiều cao.
 
 ## Các mục điểm tra và tiêu chí xem lại
 
@@ -60,7 +60,7 @@ Trên khay đặt bàn phím và chuột, thi thoảng cả tài liệu, nhưng 
 | Ray・ngăn kéo | Nặng, lỏng lẻo | Không tăng quá nhiều đồ đặt lên |
 | Cáp | Kéo, kẹp | Để chiều dài còn dư dù di chuyển |
 
-Dù điều chỉnh mà triệu chứng lỏng lẻo hay tự tụt vẫn tiếp tục thì coi là hết tuổi thọ bộ phận. Báo số model cho hướng dẫn sử dụng hay bộ phận hỗ trợ nhà sản xuất để tham vấn, xác nhận cách xử lý bảo hành rồi thay mới. Toàn bộ môi trường làm việc có thể điểm tra bằng checklist chuẩn bị môi trường bàn làm việc khi làm việc tại nhà.
+Dù điều chỉnh mà triệu chứng lỏng lẻo hay tự tụt vẫn tiếp tục thì coi là hết tuổi thọ bộ phận. Báo số model cho hướng dẫn sử dụng hay bộ phận hỗ trợ nhà sản xuất để tham vấn, xác nhận cách xử lý bảo hành rồi thay mới. Toàn bộ môi trường làm việc có thể điểm tra bằng [checklist chuẩn bị môi trường bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Tóm tắt
 
@@ -69,7 +69,7 @@ Dù điều chỉnh mà triệu chứng lỏng lẻo hay tự tụt vẫn tiếp
 - Vết bẩn bắt đầu từ lau khô, không đổ trực tiếp chất tẩy rửa hay nước
 - Lỏng lẻo hay tụt không hết dù điều chỉnh: tham vấn nhà sản xuất rồi thay mới
 
-Đọc thêm: Bảo dưỡng giữ kệ sách bền lâu — điểm tra theo thứ tự bụi・độ ẩm・trọng lượng・độ lỏng
+Đọc thêm: [Bảo dưỡng giữ kệ sách bền lâu — điểm tra theo thứ tự bụi・độ ẩm・trọng lượng・độ lỏng](/sns-affiliate-loop/vi/2026/12/15/bookshelf-long-life/)
 
 ## Tài liệu tham khảo
 

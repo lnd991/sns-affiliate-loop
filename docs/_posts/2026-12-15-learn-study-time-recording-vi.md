@@ -62,7 +62,7 @@ Cuối tuần, đưa ra tổng của tuần đó và phân loại theo môn. Ch�
 - Tổng hợp và xem lại mỗi tuần 1 lần, dùng để điều chỉnh lịch tuần sau
 - Nếu không tiếp tục nổi thì giảm bản ghi, ưu tiên tiếp tục hơn chính xác
 
-Cách bắt đầu việc học tham khảo cả phần bắt đầu học trong làm việc từ xa, cách dựng kế hoạch tham khảo phần kế hoạch học trong làm việc từ xa.
+Cách bắt đầu việc học tham khảo cả phần [bắt đầu học trong làm việc từ xa](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/), cách dựng kế hoạch tham khảo phần [kế hoạch học trong làm việc từ xa](/sns-affiliate-loop/vi/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Tài liệu tham khảo
 

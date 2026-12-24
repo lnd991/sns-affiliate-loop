@@ -48,11 +48,11 @@ Nếu dựng chân sau bàn phím, có khi phải gõ khi cổ tay vẫn ngửa 
 
 ## Bảo đảm chiều rộng để bàn phím và chuột nằm trên cùng một mặt
 
-Nếu khay nhỏ, chuột sẽ phải đặt ở vị trí xa trên mặt bàn, khuỷu tay rời khỏi thân và thao tác khi cánh tay vẫn nhấc. OSHA yêu cầu độ rộng để đặt được nhiều thiết bị đầu vào trên khay; với chiều rộng, kiểm tra cả bàn phím lẫn chuột có nằm trên được không, hoặc ít nhất quyết định được chỗ đặt chuột không. Trường hợp tựa tay xung đột với mặt bàn mà không quyết định được tư thế, khay cũng giúp dễ khớp vị trí hơn. Chiều cao tựa tay có thể xác nhận trong bài điều chỉnh tựa tay ghế.
+Nếu khay nhỏ, chuột sẽ phải đặt ở vị trí xa trên mặt bàn, khuỷu tay rời khỏi thân và thao tác khi cánh tay vẫn nhấc. OSHA yêu cầu độ rộng để đặt được nhiều thiết bị đầu vào trên khay; với chiều rộng, kiểm tra cả bàn phím lẫn chuột có nằm trên được không, hoặc ít nhất quyết định được chỗ đặt chuột không. Trường hợp tựa tay xung đột với mặt bàn mà không quyết định được tư thế, khay cũng giúp dễ khớp vị trí hơn. Chiều cao tựa tay có thể xác nhận trong bài [điều chỉnh tựa tay ghế](/sns-affiliate-loop/vi/2026/12/15/chair-armrest-adjust/).
 
 ## Kiểm tra xung đột và không gian chân
 
-Khi gắn khay, không gian dưới mặt bàn trở nên hẹp. Tài liệu bàn làm việc của OSHA chỉ ra không gian chân thông thường bảo đảm chiều cao khoảng 50–72cm, không đặt quá nhiều đồ cất giữ. Xem đùi hay gối có chạm khay hay phụ kiện lắp không, có thể đổi tư thế chân khi đang ngồi không. Ngoài ra, đừng để dây dẫn bị kẹp trong phạm vi nâng hạ khay. Bố trí đồ trên mặt bàn dễ sắp xếp hơn khi nghĩ cùng với bài xem lại bố trí mặt bàn làm việc.
+Khi gắn khay, không gian dưới mặt bàn trở nên hẹp. Tài liệu bàn làm việc của OSHA chỉ ra không gian chân thông thường bảo đảm chiều cao khoảng 50–72cm, không đặt quá nhiều đồ cất giữ. Xem đùi hay gối có chạm khay hay phụ kiện lắp không, có thể đổi tư thế chân khi đang ngồi không. Ngoài ra, đừng để dây dẫn bị kẹp trong phạm vi nâng hạ khay. Bố trí đồ trên mặt bàn dễ sắp xếp hơn khi nghĩ cùng với bài [xem lại bố trí mặt bàn làm việc](/sns-affiliate-loop/vi/2026/12/15/desk-top-layout/).
 
 | Điều băn khoăn | Nơi xem | Điều cần kiểm tra |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Khi gắn khay, không gian dưới mặt bàn trở nên hẹp. Tài liệu bà
 - Bảo đảm chiều rộng để bàn phím và chuột nằm trên cùng một mặt
 - Sau khi lắp, xác nhận xung đột quanh gối và dây dẫn khi đang ngồi
 
-Toàn bộ mục kiểm tra môi trường làm việc được tóm tắt trong checklist môi trường bàn làm việc khi làm việc tại nhà. Nếu đau kéo dài, đừng tự quyết mà hãy tham vấn cơ sở y tế.
+Toàn bộ mục kiểm tra môi trường làm việc được tóm tắt trong [checklist môi trường bàn làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/). Nếu đau kéo dài, đừng tự quyết mà hãy tham vấn cơ sở y tế.
 
 Đọc thêm: Vệ sinh và bảo dưỡng khay bàn phím — kiểm tra theo thứ tự bụi・ray・chiều cao; [Giữ khay bàn phím bền lâu — điểm tra theo thứ tự cố định・phần chuyển động・vệ sinh](/sns-affiliate-loop/vi/2026/12/15/keyboard-tray-long-life/)
 

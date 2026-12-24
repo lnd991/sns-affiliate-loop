@@ -68,9 +68,9 @@ Nếu không được đến đây, hãy kiểm tra thiết bị ghi âm có b�
 - Hủy công tắc tắt tiếng, kết nối Bluetooth và tắt tiếng của ứng dụng
 - Khi không được, thu hẹp chỗ nghi ngờ từ triệu chứng, cuối cùng hỏi nhà sản xuất
 
-Về cách chọn tai nghe, hãy tham khảo bài chọn tai nghe cho làm việc tại nhà; việc phân loại khó nghe rõ, tham khảo bài kiểm tra âm thanh họp trực tuyến; việc kiểm tra phía PC, tham khảo bài kiểm tra trước khi lắp micro cho PC.
+Về cách chọn tai nghe, hãy tham khảo bài [chọn tai nghe cho làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/); việc phân loại khó nghe rõ, tham khảo bài [kiểm tra âm thanh họp trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/); việc kiểm tra phía PC, tham khảo bài [kiểm tra trước khi lắp micro cho PC](/sns-affiliate-loop/vi/2026/12/11/pc-microphone-checklist/).
 
-Đọc thêm: Khi máy quét không đọc được — kiểm tra theo thứ tự nguồn điện・kết nối・ứng dụng; Khi chuột bị gián đoạn・con trỏ nhảy — kiểm tra theo thứ tự từ kết nối và cài đặt; Khi tai nghe chỉ nghe được một bên — kiểm tra từ cách cắm và cân bằng trái phải; Khi cử chỉ trên touchpad không hoạt động — kiểm tra theo thứ tự từ bật・tắt cài đặt đến driver; Khi đầu ra âm thanh tự chuyển — kiểm tra từ thiết bị mặc định và lựa chọn phía ứng dụng; Khi PC khởi động chậm — kiểm tra theo thứ tự từ ứng dụng khởi động cùng hệ thống đến clean boot
+Đọc thêm: [Khi máy quét không đọc được — kiểm tra theo thứ tự nguồn điện・kết nối・ứng dụng](/sns-affiliate-loop/vi/2026/12/15/scanner-wont-scan/); [Khi chuột bị gián đoạn・con trỏ nhảy — kiểm tra theo thứ tự từ kết nối và cài đặt](/sns-affiliate-loop/vi/2026/12/15/mouse-disconnects/); [Khi tai nghe chỉ nghe được một bên — kiểm tra từ cách cắm và cân bằng trái phải](/sns-affiliate-loop/vi/2026/12/15/headset-one-ear/); Khi cử chỉ trên touchpad không hoạt động — kiểm tra theo thứ tự từ bật・tắt cài đặt đến driver; [Khi đầu ra âm thanh tự chuyển — kiểm tra từ thiết bị mặc định và lựa chọn phía ứng dụng](/sns-affiliate-loop/vi/2026/12/15/audio-output-device-switch/); Khi PC khởi động chậm — kiểm tra theo thứ tự từ ứng dụng khởi động cùng hệ thống đến clean boot
 
 ## Tài liệu tham khảo
 

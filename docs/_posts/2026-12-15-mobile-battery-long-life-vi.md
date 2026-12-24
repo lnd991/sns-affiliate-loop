@@ -40,11 +40,11 @@ Apple giải thích rằng sự xuống cấp hóa học theo thời gian của 
 
 ## Cách đặt không để sinh nhiệt
 
-Cơ bản là không bỏ quên ở những nơi nóng kín như trong xe mùa hè, mép cửa sổ bị nắng chiếu, trên chăn hay túi xách. Khi thân máy nóng lên trong lúc sạc, tháo case và chuyển đến nơi thoáng gió. Nếu tiếp tục thao tác tải nặng trong khi sạc thì ấm lên, nên cho máy nghỉ. Trình tự xác nhận mùa nóng được tổng hợp trong phần đối sách nhiệt khi dùng pin dự phòng vào mùa hè.
+Cơ bản là không bỏ quên ở những nơi nóng kín như trong xe mùa hè, mép cửa sổ bị nắng chiếu, trên chăn hay túi xách. Khi thân máy nóng lên trong lúc sạc, tháo case và chuyển đến nơi thoáng gió. Nếu tiếp tục thao tác tải nặng trong khi sạc thì ấm lên, nên cho máy nghỉ. Trình tự xác nhận mùa nóng được tổng hợp trong phần [đối sách nhiệt khi dùng pin dự phòng vào mùa hè](/sns-affiliate-loop/vi/2026/12/15/mobile-battery-summer-heat/).
 
 ## Sạc vào "thời gian có thể theo dõi"
 
-Bộ Kinh tế, Thương mại và Công nghiệp hướng dẫn rằng pin tích điện lithium-ion có khi nóng lên hay phồng đột ngột do sạc quá mức hay bất thường bên trong, nên sạc trong môi trường có thể xác nhận tình trạng sản phẩm khi còn thức. Nếu cảm nhận nhiệt bất thường, tắt nguồn ngay và dừng sạc. Cáp và sạc dùng thứ tương thích với thiết bị, cắm đến tận cổng, và cả xem bụi. Các mục xác nhận khi chọn sản phẩm tham khảo phần xác nhận trước khi dùng pin dự phòng.
+Bộ Kinh tế, Thương mại và Công nghiệp hướng dẫn rằng pin tích điện lithium-ion có khi nóng lên hay phồng đột ngột do sạc quá mức hay bất thường bên trong, nên sạc trong môi trường có thể xác nhận tình trạng sản phẩm khi còn thức. Nếu cảm nhận nhiệt bất thường, tắt nguồn ngay và dừng sạc. Cáp và sạc dùng thứ tương thích với thiết bị, cắm đến tận cổng, và cả xem bụi. Các mục xác nhận khi chọn sản phẩm tham khảo phần [xác nhận trước khi dùng pin dự phòng](/sns-affiliate-loop/vi/2026/12/11/mobile-battery-checklist/).
 
 ## Bảo quản và mang đi khi không dùng
 
@@ -67,7 +67,7 @@ Nếu có phồng, biến dạng, mùi lạ, đổi màu, nhiệt bất thườn
 - Tránh nhiệt. Tránh nơi trên 35°C và ánh nắng trực tiếp, tháo case khi sạc
 - Sạc vào thời gian có thể theo dõi, cảm thấy nhiệt bất thường thì dừng ngay
 - Bảo quản dài hạn ở khoảng 50% nơi mát, sạc mỗi 6 tháng
-- Nếu có phồng, mùi lạ, biến dạng thì không dùng. Thời điểm thay tham khảo phần xác định thời điểm thay pin dự phòng
+- Nếu có phồng, mùi lạ, biến dạng thì không dùng. Thời điểm thay tham khảo [phần xác định thời điểm thay pin dự phòng](/sns-affiliate-loop/vi/2026/12/15/mobile-battery-replacement-timing/)
 
 Các bài đọc kèm: Cách dùng để giá đỡ máy tính bảng dùng được lâu — xem lại theo thứ tự tải, góc, mặt tiếp đất, đi dây, nơi đặt; Cách dùng để dây nguồn dùng được lâu — cách xử lý hằng ngày bảo vệ khỏi gãy, nhiệt, bụi.
 

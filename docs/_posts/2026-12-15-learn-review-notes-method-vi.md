@@ -51,7 +51,7 @@ Thay vì "khó quá", hãy viết dừng ở bài nào, thuật ngữ nào, trì
 | Chỗ vướng lặp lại | Bản ghi trừu tượng | Cụ thể hóa bài và trình tự |
 | Không có thời gian xem lại | Chưa đưa vào lịch trình | Đưa vào khung cố định mỗi tuần một lần |
 
-Ngày xem lại hãy đặt vào lịch trước. Việc kết hợp với kế hoạch học hãy tham khảo bài về kế hoạch học khi làm việc tại nhà, cách bắt đầu học hãy tham khảo bài về cách bắt đầu học tại nhà cũng được.
+Ngày xem lại hãy đặt vào lịch trước. Việc kết hợp với kế hoạch học hãy tham khảo bài [kế hoạch học khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-140-home-office-learning-plan/), cách bắt đầu học hãy tham khảo bài [cách bắt đầu học tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/) cũng được.
 
 ## Tóm tắt
 
@@ -62,6 +62,6 @@ Ngày xem lại hãy đặt vào lịch trước. Việc kết hợp với kế 
 
 ## Tài liệu tham khảo
 
-- Bộ Giáo dục, Văn hóa, Thể thao, Khoa học và Công nghệ Nhật Bản (MEXT), "Giới thiệu dễ hiểu về ý旨 và nội dung Chương trình học sửa đổi các năm 2017・2018・2019": [trang](https://www.mext.go.jp/a_menu/shotou/new-cs/1383986.htm) (đã kiểm tra: 2026-12-15)
+- Bộ Giáo dục, Văn hóa, Thể thao, Khoa học và Công nghệ Nhật Bản (MEXT), "Giới thiệu dễ hiểu về ý nghĩa và nội dung Chương trình học sửa đổi các năm 2017・2018・2019": [trang](https://www.mext.go.jp/a_menu/shotou/new-cs/1383986.htm) (đã kiểm tra: 2026-12-15)
 - Bộ Giáo dục, Văn hóa, Thể thao, Khoa học và Công nghệ Nhật Bản (MEXT), "Chương trình học 'Năng lực sống'": [trang](https://www.mext.go.jp/a_menu/shotou/new-cs/) (đã kiểm tra: 2026-12-15)
 - Viện Nghiên cứu Chính sách Giáo dục Quốc gia (NIER): [trang](https://www.nier.go.jp/) (đã kiểm tra: 2026-12-15)

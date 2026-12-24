@@ -92,7 +92,7 @@ Các mục ghi trên hóa đơn là sáu mục Cục Thuế Quốc gia Nhật B�
 - Số hiệu ghi kèm số gốc hay quản lý bằng số nhánh, để lại mối quan hệ với số cũ trong sổ theo dõi
 - Ghi rõ "phát hành lại" và số hiệu gốc, không ghi đè, lưu cả email gửi
 
-Kiến thức cơ bản về hóa đơn và chế độ invoice cũng tham khảo bài về hóa đơn và chế độ invoice.
+Kiến thức cơ bản về hóa đơn và chế độ invoice cũng tham khảo bài [bài về hóa đơn và chế độ invoice](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/).
 
 ## Tài liệu tham khảo
 
