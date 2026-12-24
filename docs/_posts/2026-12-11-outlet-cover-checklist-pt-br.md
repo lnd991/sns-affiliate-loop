@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Em ambientes com crianças ou animais de estimação, há vontade de tampar as entradas não utilizadas. Na tampa de tomada, fica mais fácil de escolher confirmando antes se a forma das entradas a cobrir e a facilidade de abrir e fechar combinam. Para a organização do entorno da fonte, veja também o guia das réguas de tomada; para a organização da fiação, veja o guia das canaletas.
+Em ambientes com crianças ou animais de estimação, há vontade de tampar as entradas não utilizadas. Na tampa de tomada, fica mais fácil de escolher confirmando antes se a forma das entradas a cobrir e a facilidade de abrir e fechar combinam. Para a organização do entorno da fonte, veja também [Antes de comprar uma régua de tomada](/sns-affiliate-loop/pt-br/2026/12/11/power-tap-checklist/); para a organização da fiação, veja [Antes de comprar canaletas](/sns-affiliate-loop/pt-br/2026/12/11/cable-cover-checklist/).
 
 ## Itens a confirmar antes da compra
 

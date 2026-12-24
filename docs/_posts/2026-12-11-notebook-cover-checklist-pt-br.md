@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao levar vários cadernos juntos, a capa e as folhas internas tendem a se danificar dentro da bolsa. Na capa de caderno, a facilidade de tirar e guardar depende de o número de cadernos e o tipo de fecho combinarem. Para a escolha do caderno em si, veja também o guia dos cadernos; para ajustes no transporte, veja o guia da bolsa para notebook.
+Ao levar vários cadernos juntos, a capa e as folhas internas tendem a se danificar dentro da bolsa. Na capa de caderno, a facilidade de tirar e guardar depende de o número de cadernos e o tipo de fecho combinarem. Para a escolha do caderno em si, veja também [Antes de comprar um caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/); para ajustes no transporte, veja [Antes de comprar uma bolsa para notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-bag-checklist/).
 
 ## Itens a confirmar antes da compra
 

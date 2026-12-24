@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao segurar documentos para não se moverem, pode valer a pena introduzir um peso de papel. Antes de escolher, é importante confirmar a faixa de documentos e o local de guarda. Para o método de encadernar documentos, veja também o guia dos fichários; para alinhar documentos, veja o guia do cortador de papel.
+Ao segurar documentos para não se moverem, pode valer a pena introduzir um peso de papel. Antes de escolher, é importante confirmar a faixa de documentos e o local de guarda. Para o método de encadernar documentos, veja também [Antes de comprar um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/); para alinhar documentos, veja [Antes de comprar um cortador de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/).
 
 ## Itens a confirmar antes da compra
 

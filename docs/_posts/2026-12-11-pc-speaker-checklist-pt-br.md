@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao ouvir o áudio do PC em um alto-falante, pode-se considerar a instalação de um alto-falante de PC. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Para os passos de verificação do áudio, veja também a verificação de áudio em reuniões online; para o uso do headset, veja a escolha de headset para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao ouvir o áudio do PC em um alto-falante, pode-se considerar a instalação de um alto-falante de PC. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Para os passos de verificação do áudio, veja também [Verificação de áudio em reuniões online](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/); para o uso do headset, veja [Escolha de headset para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

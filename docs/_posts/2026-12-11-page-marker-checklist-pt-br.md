@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-O marcador de página é uma ferramenta para inserir finamente a página desejada de um livro ou material e servir de marca. Antes de começar a usar, decidir em quais páginas ele será inserido e como armazená-lo quando não estiver em uso facilita não se perder. Ferramentas que marcam papel de forma semelhante podem ser verificadas também na confirmação antes de comprar um marcador de livro e na confirmação antes de comprar adesivos (sticky notes). Este artigo contém anúncios de afiliados (links de produtos).
+O marcador de página é uma ferramenta para inserir finamente a página desejada de um livro ou material e servir de marca. Antes de começar a usar, decidir em quais páginas ele será inserido e como armazená-lo quando não estiver em uso facilita não se perder. Ferramentas que marcam papel de forma semelhante podem ser verificadas também na [confirmação antes de comprar um marcador de livro](/sns-affiliate-loop/pt-br/2026/12/11/bookmark-checklist/) e na [confirmação antes de comprar adesivos](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20
 affiliate_advertiser: "Amazon"
 ---
 
-Ao manter aulas de conversação em inglês online nos intervalos do trabalho em casa, definir o horário das aulas e a rotina de preparação ajuda a continuar estudando sem atrapalhar o fluxo de trabalho. Aqui organizamos os itens a confirmar antes, durante e depois da aula. Para montar o tempo de estudo, veja o guia de plano de estudo para trabalho em casa; para o hábito de leitura e anotações, consulte também o guia de como continuar aprendendo com livros digitais. Este artigo contém anúncios de afiliados (links de produtos).
+Ao manter aulas de conversação em inglês online nos intervalos do trabalho em casa, definir o horário das aulas e a rotina de preparação ajuda a continuar estudando sem atrapalhar o fluxo de trabalho. Aqui organizamos os itens a confirmar antes, durante e depois da aula. Para montar o tempo de estudo, veja [Plano de estudo para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/); para o hábito de leitura e anotações, consulte também [Como continuar aprendendo com livros digitais](/sns-affiliate-loop/pt-br/2026/12/11/ebook-learning-habit/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## O que definir antes da aula
 
@@ -26,7 +26,7 @@ Primeiro, defina os itens a seguir.
 | Ambiente | É possível garantir um lugar silencioso e uma conexão estável |
 | Equipamentos | O funcionamento do microfone e do alto-falante (ou headset) foi confirmado |
 
-Para o procedimento de verificação de áudio, consulte também a checagem de áudio para reuniões online.
+Para o procedimento de verificação de áudio, consulte também [Verificação de áudio em reuniões online](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Verificação durante a aula
 

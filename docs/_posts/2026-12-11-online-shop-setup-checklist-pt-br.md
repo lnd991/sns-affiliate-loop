@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Ao vender produtos como atividade paralela, abrir uma loja online exige não apenas o cadastro de produtos, mas também preparativos para pagamento, envio e atendimento a dúvidas. Organizar os itens a confirmar antes da abertura ajuda a evitar problemas após começar a vender. Para a aquisição do domínio, consulte também o procedimento para obter domínio para o site do trabalho paralelo; para a contratação do servidor, consulte também os itens a confirmar antes de contratar um servidor de hospedagem para o site do trabalho paralelo. Este artigo contém anúncios de afiliados (links de produtos).
+Ao vender produtos como atividade paralela, abrir uma loja online exige não apenas o cadastro de produtos, mas também preparativos para pagamento, envio e atendimento a dúvidas. Organizar os itens a confirmar antes da abertura ajuda a evitar problemas após começar a vender. Para a aquisição do domínio, consulte também [Procedimento para obter domínio para o site do trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/11/domain-registration-checklist/); para a contratação do servidor, consulte também [Itens a confirmar antes de contratar um servidor de hospedagem para o site do trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/11/rental-server-contract-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da abertura
 
@@ -37,8 +37,6 @@ Após começar a vender, confirme se o fluxo do pedido até o envio ocorre confo
 - Antes da abertura, confirmar os produtos a vender, o cadastro de produtos, o método de pagamento, o método de envio, as informações exibidas na loja e as condições de preço
 - Após a abertura, confirmar se o fluxo do pedido até o envio ocorre conforme exibido
 - Revisar também o atendimento a dúvidas e o escopo de armazenamento dos dados pessoais
-
-Artigos relacionados: [Pedido em gráfica online — preparação dos dados do original e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/online-printing-checklist/), [Confirmação antes de usar contratos eletrônicos — como conduzir o trabalho contratual e itens a verificar](/sns-affiliate-loop/pt-br/2026/12/11/electronic-contract-checklist/), [O processo de revisão e correção de textos — itens de verificação para aprimorar textos de trabalho](/sns-affiliate-loop/pt-br/2026/12/11/proofreading-writing-checklist/)
 
 ## Referências
 

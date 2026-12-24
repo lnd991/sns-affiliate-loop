@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao enviar convites de encontros ou trâmites, o comportamento de quem recebe muda conforme a data e o endereço de resposta são fáceis de entender. No convite, definir a ordem do conteúdo a escrever reduz omissões. Para o texto de agradecimento, veja também o guia da carta de agradecimento; para o texto de envio, veja o guia da carta de remessa.
+Ao enviar convites de encontros ou trâmites, o comportamento de quem recebe muda conforme a data e o endereço de resposta são fáceis de entender. No convite, definir a ordem do conteúdo a escrever reduz omissões. Para o texto de agradecimento, veja também [Antes de escrever uma carta de agradecimento](/sns-affiliate-loop/pt-br/2026/12/11/thank-you-letter-checklist/); para o texto de envio, veja [Antes de escrever uma carta de remessa](/sns-affiliate-loop/pt-br/2026/12/11/cover-letter-checklist/).
 
 ## Itens a confirmar antes de escrever
 

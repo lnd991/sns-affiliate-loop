@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para usar em reuniões online e chamadas, pode-se considerar a compra de um microfone para PC. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para testar o som, veja a verificação de áudio em reuniões online; para os aparelhos usados junto, consulte o guia antes de comprar um fone de ouvido. Este artigo contém anúncios de afiliados (links de produtos).
+Para usar em reuniões online e chamadas, pode-se considerar a compra de um microfone para PC. Antes de escolher, é importante confirmar o local de instalação e o método de conexão. Para testar o som, veja [Verificação de áudio em reuniões online](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/); para os aparelhos usados junto, consulte [Antes de comprar um fone de ouvido](/sns-affiliate-loop/pt-br/2026/12/11/headphone-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -32,13 +32,13 @@ Antes de adotar, confirme os itens a seguir.
 
 Depois de adotar, coloque-o no local definido e confirme se ele se conecta aos aparelhos. Se o cabo atrapalhar, ajuste onde ele fica. Ao terminar o uso, guarde-o no local de armazenamento.
 
+Artigos relacionados: [Antes de comprar uma câmera de segurança — confirme o local e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/security-camera-checklist/), [Antes de comprar uma câmera de documentos — confirme o local e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/document-camera-checklist/), [Antes de comprar um projetor — confirme o local e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/projector-checklist/), [Antes de comprar um trackball — confirme o local e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/trackball-checklist/), [Antes de comprar uma luz de anel — confirme o local e o ajuste de brilho](/sns-affiliate-loop/pt-br/2026/12/11/ring-light-checklist/), [Antes de comprar um leitor de DVD externo — confirme o disco a ler e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/external-dvd-drive-checklist/)
+
 ## Resumo
 
 - Antes de adotar, confirme local de instalação, aparelhos conectados, método de conexão, organização do cabo, armazenamento e condições de preço
 - Depois de adotar, confirme se o local e o método de conexão seguem o procedimento
 - Se o cabo atrapalhar, ajuste onde ele fica
-
-Artigos relacionados: [Antes de comprar um gimbal para smartphone — confirme o aparelho e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-gimbal-checklist/), [Antes de comprar um fone de ouvido — confirme a facilidade de colocação e o armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/earphone-checklist/), [Antes de instalar o braço de microfone — local de fixação e informações do microfone](/sns-affiliate-loop/pt-br/2026/12/11/microphone-arm-checklist/)
 
 ## Referências
 

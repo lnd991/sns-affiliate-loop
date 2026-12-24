@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando se encomenda material impresso, como panfletos, às vezes se utiliza uma gráfica online. Antes de fazer o pedido, é importante preparar os dados do original e definir como conferir o resultado final. Para a impressão de cartões de Ano-Novo, veja também o procedimento de conferência para a impressão de cartões de Ano-Novo corporativos; para pedidos de cartões de visita, veja também o procedimento de pedido de cartões de visita corporativos. Este artigo contém anúncios de afiliados (links de produtos).
+Quando se encomenda material impresso, como panfletos, às vezes se utiliza uma gráfica online. Antes de fazer o pedido, é importante preparar os dados do original e definir como conferir o resultado final. Para a impressão de cartões de Ano-Novo, veja também [Procedimento de conferência para impressão de cartões de Ano-Novo corporativos](/sns-affiliate-loop/pt-br/2026/12/11/business-new-year-card-printing/); para pedidos de cartões de visita, veja também [Procedimento de pedido de cartões de visita corporativos](/sns-affiliate-loop/pt-br/2026/12/11/business-card-ordering-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do pedido
 

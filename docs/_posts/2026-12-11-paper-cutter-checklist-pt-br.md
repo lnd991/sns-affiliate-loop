@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao alinhar e cortar papel, você pode considerar a compra de uma guilhotina de papel. Antes de escolher, é importante confirmar o tipo de papel a cortar e o local de instalação. Para o descarte de documentos desnecessários, consulte também o guia de verificação antes de adquirir uma fragmentadora; para guardar documentos, o guia de verificação antes de adquirir uma caixa de documentos. Este artigo contém anúncios de afiliados (links de produtos).
+Ao alinhar e cortar papel, você pode considerar a compra de uma guilhotina de papel. Antes de escolher, é importante confirmar o tipo de papel a cortar e o local de instalação. Para o descarte de documentos desnecessários, consulte também [Verificação antes de adquirir uma fragmentadora](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/); para guardar documentos, [Verificação antes de adquirir uma caixa de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
