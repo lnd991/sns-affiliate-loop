@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao reunir e guardar correspondências e envelopes, pode valer a pena introduzir um organizador de correspondência. Antes de escolher, é importante confirmar a faixa de correspondências e o local de guarda. Para guardar documentos em pé, veja também o guia do suporte de arquivos; para guardar pequenos objetos, veja o guia das bandejas de mesa.
+Ao reunir e guardar correspondências e envelopes, pode valer a pena introduzir um organizador de correspondência. Antes de escolher, é importante confirmar a faixa de correspondências e o local de guarda. Para guardar documentos em pé, veja também o [guia do suporte de arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/); para guardar pequenos objetos, veja o [guia das bandejas de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/).
 
 ## Itens a confirmar antes da compra
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se você digita por muito tempo, o modo como a sequência de teclas se ajusta aos dedos muda o desgaste. O teclado fica mais fácil de escolher quando a disposição e o espaçamento das teclas são definidos primeiro. Para a versão sem fio, veja também o guia do teclado sem fio; para o apoio do pulso, veja o guia de tapete de mesa e apoio de pulso.
+Se você digita por muito tempo, o modo como a sequência de teclas se ajusta aos dedos muda o desgaste. O teclado fica mais fácil de escolher quando a disposição e o espaçamento das teclas são definidos primeiro. Para a versão sem fio, veja também [o guia do teclado sem fio](/sns-affiliate-loop/pt-br/2026/12/11/wireless-keyboard-checklist/); para o apoio do pulso, veja o [guia de tapete de mesa e apoio de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Itens a confirmar antes da compra
 
@@ -32,7 +32,7 @@ Antes de comprar, confirme os itens a seguir.
 
 Digite e veja se os dedos alcançam a tecla desejada e se o pulso não levanta. Se for difícil alcançar, revise se o espaçamento das teclas está adequado. Se o pulso levantar, ajuste a altura de colocação.
 
-Como artigo relacionado, também é possível confirmar o guia do teclado numérico — verificação da disposição das teclas e da conexão.
+Como artigo relacionado, também é possível confirmar o [guia do teclado numérico — verificação da disposição das teclas e da conexão](/sns-affiliate-loop/pt-br/2026/12/11/numeric-keypad-checklist/).
 
 ## Resumo
 

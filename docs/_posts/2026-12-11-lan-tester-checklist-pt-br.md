@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se você quer verificar a conexão de um cabo de LAN, pode considerar adquirir um testador de LAN. Antes de escolher, é importante confirmar o escopo dos cabos a verificar e a forma de conexão. Para o preparo dos cabos, consulte também o guia de verificação antes de comprar cabos de LAN; para organizar a parte de conexão, consulte também o guia de verificação antes de comprar um hub switch. Este artigo contém anúncios de afiliados (links de produtos).
+Se você quer verificar a conexão de um cabo de LAN, pode considerar adquirir um testador de LAN. Antes de escolher, é importante confirmar o escopo dos cabos a verificar e a forma de conexão. Para o preparo dos cabos, consulte também o [guia de verificação antes de comprar cabos de LAN](/sns-affiliate-loop/pt-br/2026/12/11/lan-cable-checklist/); para organizar a parte de conexão, consulte também o [guia de verificação antes de comprar um hub switch](/sns-affiliate-loop/pt-br/2026/12/11/switching-hub-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -37,8 +37,6 @@ Depois de adquirir, conecte ao cabo e confirme se o procedimento de verificaçã
 - Antes de comprar, confirme o escopo dos cabos, a forma de conexão, o local de instalação, o manuseio das pilhas, o armazenamento e as condições de preço
 - Depois de adquirir, conecte ao cabo e confirme se o procedimento de verificação avança
 - Se não for possível verificar, reveja a forma de conexão
-
-Artigos relacionados: [Antes de instalar o Wi-Fi em malha (mesh) — confirme o local de instalação e os aparelhos conectados](/sns-affiliate-loop/pt-br/2026/12/11/mesh-wifi-checklist/), [Antes de instalar um switch (hub) — confirme os dispositivos conectados e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/switching-hub-checklist/), [Confirmação antes de usar IP fixo e VPN dedicada — conexão remota à rede de casa](/sns-affiliate-loop/pt-br/2026/12/11/fixed-ip-vpn-checklist/)
 
 ## Referências
 

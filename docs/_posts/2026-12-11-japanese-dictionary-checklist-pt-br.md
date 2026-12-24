@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você encontra um kanji que não sabe ler ou uma palavra de significado vago, o dicionário de japonês permite consultar acompanhando a página com o dedo. Se você anotar antes as palavras que quer consultar e decidir se vai buscar pela ordem do gojūon (silabário) ou pelo radical do kanji, não hesitará na hora de escolher. Para uma finalidade semelhante em casa, veja também o guia do dicionário eletrônico; para marcar pistas de busca de palavras, veja o guia das tabulações de índice.
+Quando você encontra um kanji que não sabe ler ou uma palavra de significado vago, o dicionário de japonês permite consultar acompanhando a página com o dedo. Se você anotar antes as palavras que quer consultar e decidir se vai buscar pela ordem do gojūon (silabário) ou pelo radical do kanji, não hesitará na hora de escolher. Para uma finalidade semelhante em casa, veja também [o guia do dicionário eletrônico](/sns-affiliate-loop/pt-br/2026/12/11/electronic-dictionary-checklist/); para marcar pistas de busca de palavras, veja o [guia das tabulações de índice](/sns-affiliate-loop/pt-br/2026/12/11/index-tab-checklist/).
 
 ## Itens a confirmar antes da compra
 

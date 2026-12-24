@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao cobrir o teclado quando ele não é usado, pode-se considerar a aquisição de uma capa de teclado. Antes de escolher, é importante confirmar o tamanho e a forma de instalação. Consulte também o guia de mouse e teclado para trabalho em casa sobre a escolha de dispositivos de entrada e o guia de organização da mesa para trabalho em casa sobre a disposição dos itens na mesa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao cobrir o teclado quando ele não é usado, pode-se considerar a aquisição de uma capa de teclado. Antes de escolher, é importante confirmar o tamanho e a forma de instalação. Consulte também o [guia de mouse e teclado para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-088-home-office-input-devices/) sobre a escolha de dispositivos de entrada e o [guia de organização da mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/) sobre a disposição dos itens na mesa. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

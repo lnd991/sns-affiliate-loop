@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao colocar o teclado sob a mesa, você pode considerar a introdução de uma bandeja de teclado. Antes de escolher, é importante confirmar o local de instalação e a altura. Para a escolha dos dispositivos de entrada, veja também o guia de mouse e teclado para trabalho em casa; para verificar o ambiente da mesa, veja também a checklist para organizar o ambiente de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao colocar o teclado sob a mesa, você pode considerar a introdução de uma bandeja de teclado. Antes de escolher, é importante confirmar o local de instalação e a altura. Para a escolha dos dispositivos de entrada, veja também o [guia de mouse e teclado para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-088-home-office-input-devices/); para verificar o ambiente da mesa, veja também a [checklist para organizar o ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-067-home-desk-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

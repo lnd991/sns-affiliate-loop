@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao embrulhar presentes ou documentos, o papel kraft permite embrulhar com facilidade. Se você definir primeiro o tamanho dos itens a embrulhar e a espessura do papel, fica difícil de amassar. Para envelopes para embrulhar, veja também o guia dos envelopes; para guardar depois de embrulhar, veja o guia das caixas organizadoras.
+Ao embrulhar presentes ou documentos, o papel kraft permite embrulhar com facilidade. Se você definir primeiro o tamanho dos itens a embrulhar e a espessura do papel, fica difícil de amassar. Para envelopes para embrulhar, veja também o [guia dos envelopes](/sns-affiliate-loop/pt-br/2026/12/11/envelope-checklist/); para guardar depois de embrulhar, veja o [guia das caixas organizadoras](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/).
 
 ## Itens a confirmar antes da compra
 

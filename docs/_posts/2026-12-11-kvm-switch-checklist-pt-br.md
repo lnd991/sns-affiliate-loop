@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a instalação de um switch KVM, é importante confirmar antes os dispositivos que serão conectados e o método de comutação. Para saber como conectar periféricos, consulte também o guia de verificação antes de instalar um hub USB-C; para a conexão com a tela, consulte o guia de verificação antes de usar um cabo HDMI. Este artigo contém anúncios de afiliados (links de produtos).
+Ao considerar a instalação de um switch KVM, é importante confirmar antes os dispositivos que serão conectados e o método de comutação. Para saber como conectar periféricos, consulte também o [guia de verificação antes de instalar um hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/); para a conexão com a tela, consulte o [guia de verificação antes de usar um cabo HDMI](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-cable-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
