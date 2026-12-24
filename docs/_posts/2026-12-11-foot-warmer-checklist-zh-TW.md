@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/foot-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-203.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=foot%20warmer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

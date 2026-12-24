@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/estimate-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-403.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20sheet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-報價單是用一張文件傳達各品項明細與金額、收件對象以及有效期限的書類。先決定書寫項目，可以減少明細遺漏與忘記填寫期限的情況。有效期限要先決定是以發行日起算的天數書寫，還是直接寫期限日期。金額的表達方式可參考[請款單與發票制度](/sns-affiliate-loop/zh-tw/2026/12/09/invoice-practice/)，收到文件的整理可參考收據文件夾的選購前確認。
+報價單是用一張文件傳達各品項明細與金額、收件對象以及有效期限的書類。先決定書寫項目，可以減少明細遺漏與忘記填寫期限的情況。有效期限要先決定是以發行日起算的天數書寫，還是直接寫期限日期。金額的表達方式可參考[請款單與發票制度](/sns-affiliate-loop/zh-tw/2026/12/09/invoice-practice/)，收到文件的整理可參考[收據文件夾](/sns-affiliate-loop/zh-tw/2026/12/11/receipt-file-checklist/)的選購前確認。
 
 ## 製作前確認項目
 

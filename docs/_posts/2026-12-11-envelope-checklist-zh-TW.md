@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-366.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=envelope&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-挑選信封時，先確認要寄的文件是否能確實放入，就不必在封口後重新裝填。先列出想放入的文件種類與張數，決定是不摺放入還是摺疊放入，再與信封尺寸對照。整理文件的方法可參考透明文件夾的選購前確認，立起保存文件的方法可參考文件收納盒的選購前確認。
+挑選信封時，先確認要寄的文件是否能確實放入，就不必在封口後重新裝填。先列出想放入的文件種類與張數，決定是不摺放入還是摺疊放入，再與信封尺寸對照。整理文件的方法可參考[透明文件夾](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)的選購前確認，立起保存文件的方法可參考[文件收納盒](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)的選購前確認。
 
 ## 選購前確認項目
 

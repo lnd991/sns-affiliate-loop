@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/file-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-320.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=file%20box&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想把文件立起來收在桌邊時，可能會考慮購入文件盒。選購前，先確認要直立的文件範圍與盒子深度很重要。分類文件的方法可參考透明文件夾的選購前確認，立起閱讀文件的方法可參考[文件架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/file-stand-checklist/)。
+想把文件立起來收在桌邊時，可能會考慮購入文件盒。選購前，先確認要直立的文件範圍與盒子深度很重要。分類文件的方法可參考[透明文件夾](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)的選購前確認，立起閱讀文件的方法可參考[文件架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/file-stand-checklist/)。
 
 ## 選購前確認項目
 

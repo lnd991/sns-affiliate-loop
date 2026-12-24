@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/expense-sheet-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-433.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=expense%20sheet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-報銷代墊費用時，金額依據是否齊全會影響被退回的次數。費用報銷單若先決定收據的黏貼方式與合計的確認，會更容易填寫。收據的保存可參考收據文件夾的選購前確認，出差的記錄可參考出差報告單的選購前確認。
+報銷代墊費用時，金額依據是否齊全會影響被退回的次數。費用報銷單若先決定收據的黏貼方式與合計的確認，會更容易填寫。收據的保存可參考[收據文件夾](/sns-affiliate-loop/zh-tw/2026/12/11/receipt-file-checklist/)的選購前確認，出差的記錄可參考[出差報告單](/sns-affiliate-loop/zh-tw/2026/12/11/business-trip-report-checklist/)的選購前確認。
 
 ## 填寫前確認項目
 

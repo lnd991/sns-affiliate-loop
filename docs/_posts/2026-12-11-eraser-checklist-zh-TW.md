@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/eraser-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-297.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=eraser&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-修正文字或線條時，可能會考慮購入橡皮擦。選購前，先確認要修正的內容範圍與放置位置很重要。相關的確認可參考筆記本的選購前確認與螢光筆的選購前確認。
+修正文字或線條時，可能會考慮購入橡皮擦。選購前，先確認要修正的內容範圍與放置位置很重要。相關的確認可參考[筆記本](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)的選購前確認與螢光筆的選購前確認。
 
 ## 選購前確認項目
 

@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/electronic-memo-pad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-239.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20memo%20pad&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在考慮購入電子備忘板時，選購前先確認書寫位置與清除方式很重要。在桌面上書寫的方法可參考桌面白板的選購前確認，大畫面的作業可參考平板電腦的選購前確認。連同放置位置與尺寸一起確認，會更容易挑選。
+在考慮購入電子備忘板時，選購前先確認書寫位置與清除方式很重要。在桌面上書寫的方法可參考[桌面白板](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)的選購前確認，大畫面的作業可參考平板電腦的選購前確認。連同放置位置與尺寸一起確認，會更容易挑選。
 
 ## 選購前確認項目
 
