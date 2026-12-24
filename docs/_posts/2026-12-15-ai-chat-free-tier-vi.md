@@ -69,7 +69,7 @@ Có nâng lên gói trả phí hay không được quyết định dựa trên t
 - Hội thoại dài và tệp đính kèm lớn tiêu thụ nhiều, nên xử lý bằng hội thoại mới, yêu cầu ngắn và dùng đồng thời nhiều dịch vụ
 - Ngay cả ở giới hạn miễn phí, cũng xác nhận cài đặt sử dụng cho huấn luyện và thông tin nhập vào
 
-Đọc thêm: Nắm giới hạn miễn phí của viết mã AI — làm được gì và thiếu gì, Nắm giới hạn miễn phí của tạo ảnh AI — đọc theo 3 tầng tính năng, số lần, điều kiện, Nắm giới hạn miễn phí của biên bản họp AI — đọc tách biệt số phút, số lần, điều kiện
+Đọc thêm: Nắm giới hạn miễn phí của viết mã AI — làm được gì và thiếu gì, [Nắm giới hạn miễn phí của tạo ảnh AI — đọc theo 3 tầng tính năng, số lần, điều kiện](/sns-affiliate-loop/vi/2026/12/15/ai-image-free-tier/), [Nắm giới hạn miễn phí của biên bản họp AI — đọc tách biệt số phút, số lần, điều kiện](/sns-affiliate-loop/vi/2026/12/15/ai-minutes-free-tier/)
 
 ## Tài liệu tham khảo
 

@@ -69,7 +69,7 @@ C2PA cung cấp tiêu chuẩn kỹ thuật "Content Credentials" để ghi lại
 - Đầu ra: xem chữ, số, sự tương tự, sự lệch
 - Để lại nguồn gốc và bản ghi tạo ảnh, xác nhận lại quyền trước công bố
 
-Đọc thêm: Xác nhận để dùng dịch AI an toàn — xem tách biệt thông tin đưa vào, bản dịch ra, căn cứ để lại, Xác nhận để dùng biên bản họp AI an toàn — điểm cần xem trước khi đưa, sau khi có kết quả, trước khi chia sẻ
+Đọc thêm: [Xác nhận để dùng dịch AI an toàn — xem tách biệt thông tin đưa vào, bản dịch ra, căn cứ để lại](/sns-affiliate-loop/vi/2026/12/15/ai-translation-safety-check/), [Xác nhận để dùng biên bản họp AI an toàn — điểm cần xem trước khi đưa, sau khi có kết quả, trước khi chia sẻ](/sns-affiliate-loop/vi/2026/12/15/ai-minutes-safety-check/)
 
 ## Tài liệu tham khảo
 
