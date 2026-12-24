@@ -29,7 +29,7 @@ affiliate_advertiser: "Amazon"
 
 ## 将客户应对与居家办公环境相结合
 
-- **居家环境与应对**：将居家环境（也请参阅居家办公作业环境的[远程办公作业环境的综合设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/）)与客户应对相结合，构建信赖关系。
+- **居家环境与应对**：将居家环境（也请参阅居家办公作业环境的远程办公作业环境的综合设计与客户应对相结合，构建信赖关系。
 - **时间管理与应对**：将时间管理（也请参阅[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）与客户应对相结合，取得平衡。
 
 ## 联系记录表

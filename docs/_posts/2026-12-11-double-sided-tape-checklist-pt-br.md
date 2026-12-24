@@ -32,6 +32,8 @@ Antes de adotar, confirme os itens a seguir.
 
 Depois de adotar, cole de fato e verifique se é fácil de colar e se cabe no local de armazenamento. Se for difícil de colar, reveja a área do que será colado. Se o local de armazenamento não servir, ajuste o lugar onde guarda.
 
+Como artigos relacionados, você também pode conferir Confirmação antes de introduzir a fita adesiva transparente — o que colar e em que superfície, Antes de comprar uma etiquetadora — confirme o que será impresso e a fita e Antes de comprar a fita de proteção — confira a superfície e o período de colagem.
+
 ## Resumo
 
 - Antes de adotar, confirmar a área do que será colado, o local de armazenamento, como cortar, o tamanho, o manuseio após o uso e as condições de preço

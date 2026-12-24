@@ -23,7 +23,7 @@ affiliate_advertiser: "Amazon"
 
 ## 远程协作的实践
 
-- **定期会议**: 定期召开在线会议，共享进展和课题（另请参阅[线上会议的推进方法 — 会前准备、发言与会后跟进](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-107-home-office-communication/）)。
+- **定期会议**: 定期召开在线会议，共享进展和课题（另请参阅线上会议的推进方法 — 会前准备、发言与会后跟进。
 - **文件和文档共享**: 统一云存储和文档管理，使文件共享更顺畅（另请参阅[居家办公的数据管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-126-home-office-data/)）。
 - **任务管理**: 活用项目管理工具和任务管理工具，将任务和期限可视化（另请参阅[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）。
 

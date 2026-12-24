@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-桌面上的物品增多时，就会想加个架子，把东西纵向收纳起来。桌面置物架会根据放置物品的重量与安装方式是否匹配，改变桌子的使用便利性。桌面收纳还可参考[笔插的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-pot-checklist/)，屏幕高度可参考[显示器支架引入前确认](/zh-cn/2026/12/11/monitor-riser-checklist/)。本文章包含联盟广告（产品链接）。
+桌面上的物品增多时，就会想加个架子，把东西纵向收纳起来。桌面置物架会根据放置物品的重量与安装方式是否匹配，改变桌子的使用便利性。桌面收纳还可参考[笔插的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-pot-checklist/)，屏幕高度可参考[显示器支架引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-riser-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购入前确认事项
 

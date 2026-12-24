@@ -19,15 +19,15 @@ affiliate_advertiser: "Amazon"
 
 ## 經費認列的基本
 
-- **掌握經費**: 掌握居家工作使用的書桌、椅子、PC、周邊裝置、螢幕、照明、書籍、軟體等與事業相關的支出。購買前先以「能否作為經費使用」的觀點確認（參見[人體工學配件](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-112-home-office-ergonomics-accessories/)、[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-105-home-office-peripherals/)）相當重要。
+- **掌握經費**: 掌握居家工作使用的書桌、椅子、PC、周邊裝置、螢幕、照明、書籍、軟體等與事業相關的支出。購買前先以「能否作為經費使用」的觀點確認（參見[人體工學配件](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-105-home-office-peripherals/)）相當重要。
 - **收據的保存**: 對於業務相關的支出，整理並保存收據與付款記錄。沒有收據的支出可能不易作為經費認列。
 - **經費的分類**: 依模具費、差旅費、通訊費、消耗品費等稅務上的經費類別分別整理。也考慮使用會計軟體或試算表。
 
 ## 居家工作的支出管理
 
-- **書桌環境的支出**: 確認居家工作購買的PC、螢幕、椅子、書桌、配件（參見[人體工學配件](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-112-home-office-ergonomics-accessories/)）等是否為事業用途，判斷能否作為經費認列。
+- **書桌環境的支出**: 確認居家工作購買的PC、螢幕、椅子、書桌、配件（參見[人體工學配件](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）等是否為事業用途，判斷能否作為經費認列。
 - **家電與家具的購買**: 為改善業務的支出是否成為事業經費，依個人用途與事業用途的比例判斷。有時會被要求按比例分攤計算。
-- **通訊費**: 認列高價的通訊環境（參見[申辦家中光纖線路前確認的4個重點](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-068-home-internet-line/)）、網際網路線路與行動通訊中供事業使用的部分。
+- **通訊費**: 認列高價的通訊環境（參見[申辦家中光纖線路前確認的4個重點](/sns-affiliate-loop/zh-tw/2026/12/09/home-internet-line/)）、網際網路線路與行動通訊中供事業使用的部分。
 
 ## 請款程序的實務
 

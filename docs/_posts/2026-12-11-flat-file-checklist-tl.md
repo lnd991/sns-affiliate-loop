@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos isara ang pandali, tiyakin kung hindi gumagalaw o nahuhulog ang mga dokumento kapag binuhat ang gulugod. Kung bumabaluktot ang pabalat, hatiin ang bilang ng mga dokumentong tatalian at balikan kung walang pilit sa lapad ng gulugod. Kapag tiningnan din kung nababasa ang label sa gulugod habang nakatayo ito sa istante, mas madali itong hanapin sa hinaharap.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang [Letter File — Mga Kailangang Tingnan Bago Bumili: mga Dokumentong Ilalagay at mga Divider](/sns-affiliate-loop/tl/2026/12/11/letter-file-checklist/), [String File — Mga Kailangang Tingnan Bago Bumili: Panali at Pagpasok-Paglabas](/sns-affiliate-loop/tl/2026/12/11/string-file-checklist/), at [Pocket File — Mga Kailangang Tingnan Bago Gumamit: Bilang ng Poket at Paraan ng Pagkuha](/sns-affiliate-loop/tl/2026/12/11/pocket-file-checklist/).
+Bilang kaugnay na artikulo, maaari ring tingnan ang [Letter File — Mga Kailangang Tingnan Bago Bumili: mga Dokumentong Ilalagay at mga Divider](/sns-affiliate-loop/tl/2026/12/11/letter-file-checklist/), [String File — Mga Kailangang Tingnan Bago Bumili: Panali at Pagpasok-Paglabas](/sns-affiliate-loop/tl/2026/12/11/string-file-checklist/), at [Pocket File — Mga Kailangang Tingnan Bago Gumamit: Bilang ng Pocket at Paraan ng Pagkuha](/sns-affiliate-loop/tl/2026/12/11/pocket-file-checklist/).
 
 ## Buod
 

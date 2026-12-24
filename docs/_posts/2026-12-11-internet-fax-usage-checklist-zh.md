@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-使用传真发送和接收文件时，在居家办公中可以使用互联网FAX。在开始使用之前，确认获取号码的方法和接收数据的处理方式，有助于稳定运行。发票等文件的管理还可参考副业的发票与付款管理。本文章包含联盟广告（产品链接）。
+使用传真发送和接收文件时，在居家办公中可以使用互联网FAX。在开始使用之前，确认获取号码的方法和接收数据的处理方式，有助于稳定运行。发票等文件的管理还可参考[副业的发票与付款管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-134-home-office-invoicing/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前的确认事项
 

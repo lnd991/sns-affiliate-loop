@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 ## 客戶應對與居家環境的整合
 
 - **居家環境與應對**: 整合居家環境（參見[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）與客戶應對，建構信賴關係。
-- **時間管理與應對**: 整合時間管理（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-108-home-office-scheduling/)）與客戶應對，取得平衡。
+- **時間管理與應對**: 整合時間管理（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-108-home-office-scheduling/)）與客戶應對，取得平衡。
 
 ## 聯絡的記錄表
 

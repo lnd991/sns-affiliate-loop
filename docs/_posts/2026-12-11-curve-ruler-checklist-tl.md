@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-May mga pagkakataong iginuhit sa kamay ang kurba na hindi maiguhit sa tuwid na linya, tulad ng mapa at grap. Sa curve ruler, nagiging maayos ang pinagdugtungan ng mga linya kapag guhitan ang linya pagkatapos itakda ang posisyon ng pagdidikit. Para sa kasangkapang gumuhit ng tuwid na linya, makatutulong ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026-12-11/ruler-checklist/), at para sa kasangkapang sumusuri sa anggulo, ang [mga kailangang tingnan bago gumamit ng triangle ruler](/sns-affiliate-loop/tl/2026-12-11/triangle-ruler-checklist/).
+May mga pagkakataong iginuhit sa kamay ang kurba na hindi maiguhit sa tuwid na linya, tulad ng mapa at grap. Sa curve ruler, nagiging maayos ang pinagdugtungan ng mga linya kapag guhitan ang linya pagkatapos itakda ang posisyon ng pagdidikit. Para sa kasangkapang gumuhit ng tuwid na linya, makatutulong ang mga kailangang tingnan bago gumamit ng ruler, at para sa kasangkapang sumusuri sa anggulo, ang mga kailangang tingnan bago gumamit ng triangle ruler.
 
 ## Mga bagay na tingnan bago gumamit
 

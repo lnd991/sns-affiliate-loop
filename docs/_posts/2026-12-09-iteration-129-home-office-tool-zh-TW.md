@@ -25,14 +25,14 @@ affiliate_advertiser: "Amazon"
 
 ## 遠距工作用工具的活用方式
 
-- **協作**: 運用適合與團隊協作的工具（參見[居家工作的溝通工具](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-109-home-office-communication-tools/)）。
+- **協作**: 運用適合與團隊協作的工具（參見[居家工作的溝通工具](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-109-home-office-communication-tools/)）。
 - **檔案共用**: 整合檔案共用與文件管理，讓資訊的流動順暢。
-- **專案管理**: 運用專案管理工具，將任務與進度視覺化（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-108-home-office-scheduling/)）。
+- **專案管理**: 運用專案管理工具，將任務與進度視覺化（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-108-home-office-scheduling/)）。
 
 ## 居家環境與工具的整合
 
 - **居家環境與工具**: 整合居家環境（參見[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）與工具的運用，提高生產力。
-- **時間管理與工具**: 整合時間管理（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-108-home-office-scheduling/)）與工具的運用，提高生產力。
+- **時間管理與工具**: 整合時間管理（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-108-home-office-scheduling/)）與工具的運用，提高生產力。
 
 ## 總結
 
