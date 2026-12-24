@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Antes de comprar uma carga de caneta esferográfica — compatibilidade com o corpo e procedimento de troca"
-description: "Confirme o escopo da carga a trocar, a compatibilidade com o corpo, o comprimento da carga, o procedimento de troca, a forma de armazenamento e as condições de preço antes de comprar uma carga de caneta esferográfica."
+title: "Antes de comprar um refil de caneta esferográfica — compatibilidade com o corpo e procedimento de troca"
+description: "Confirme o escopo do refil a trocar, a compatibilidade com o corpo, o comprimento do refil, o procedimento de troca, a forma de armazenamento e as condições de preço antes de comprar um refil de caneta esferográfica."
 category: learn
 translation_key: ballpoint-refill-checklist
 lang: pt-BR
@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando a tinta fica fraca de tanto escrever, há a opção de trocar só a carga, sem trocar o corpo. Se a carga encaixa bem depende de o modelo do corpo e o comprimento da carga combinarem. Para escolher o corpo, consulte também o [guia da caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/); para reabastecer a tinta, o guia da tinta de caneta-tinteiro. Este artigo contém anúncios de afiliados (links de produtos).
+Quando a tinta fica fraca de tanto escrever, há a opção de trocar só o refil, sem trocar o corpo. Se o refil encaixa bem depende de o modelo do corpo e o comprimento do refil combinarem. Para escolher o corpo, consulte também o [guia da caneta esferográfica](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/); para reabastecer a tinta, o [guia da tinta de caneta-tinteiro](/sns-affiliate-loop/pt-br/2026/12/11/fountain-pen-ink-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -21,22 +21,22 @@ Antes de comprar, confirme os itens a seguir.
 
 | Item a confirmar | O que confirmar |
 | --- | --- |
-| Escopo da carga a trocar | O número do modelo da carga corresponde ao do corpo |
+| Escopo do refil a trocar | O número do modelo do refil corresponde ao do corpo |
 | Compatibilidade com o corpo | O modelo foi confirmado na tabela de compatibilidade |
-| Comprimento da carga | Dá para saber, pelas orientações, se o comprimento cabe no corpo |
+| Comprimento do refil | Dá para saber, pelas orientações, se o comprimento cabe no corpo |
 | Procedimento de troca | A ordem de desmontagem está clara |
 | Forma de armazenamento | Dá para guardar com a ponta para cima |
 | Condições de preço | Dá para entender como o preço é exibido e o valor total a pagar |
 
 ## Confirmação após a compra
 
-Depois de trocar, escreva e veja se a tinta sai e se a carga não fica solta. Se não sair, confirme se a carga está inserida até o fundo. Se ficar solta, confira novamente a compatibilidade com o corpo.
+Depois de trocar, escreva e veja se a tinta sai e se o refil não fica solto. Se não sair, confirme se o refil está inserido até o fundo. Se ficar solto, confira novamente a compatibilidade com o corpo.
 
 ## Resumo
 
-- Antes de comprar, confirme o número do modelo da carga, a compatibilidade com o corpo, o comprimento, o procedimento de troca, a forma de armazenamento e as condições de preço
-- Depois de trocar, escreva e veja se a tinta sai e se a carga não fica solta
-- Se não sair, confirme se a carga está inserida até o fundo
+- Antes de comprar, confirme o número do modelo do refil, a compatibilidade com o corpo, o comprimento, o procedimento de troca, a forma de armazenamento e as condições de preço
+- Depois de trocar, escreva e veja se a tinta sai e se o refil não fica solto
+- Se não sair, confirme se o refil está inserido até o fundo
 
 ## Referências
 

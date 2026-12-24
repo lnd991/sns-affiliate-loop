@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você guarda documentos encadernados, pode considerar adquirir um fichário. Antes de escolher, é importante confirmar o escopo e o tamanho dos documentos a arquivar. Para o armazenamento de documentos, veja também a verificação antes de adquirir uma caixa para documentos; para guardar documentos em pé, veja também a verificação antes de adquirir um suporte para arquivos. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você guarda documentos encadernados, pode considerar adquirir um fichário. Antes de escolher, é importante confirmar o escopo e o tamanho dos documentos a arquivar. Para o armazenamento de documentos, veja também a [verificação antes de adquirir uma caixa para documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/); para guardar documentos em pé, veja também a [verificação antes de adquirir um suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 
@@ -31,6 +31,8 @@ Antes de adquirir, confirme os itens a seguir.
 ## Verificação após a aquisição
 
 Depois de adquirir, encaderne os documentos e confirme se o fichário abre e fecha bem e se cabe no local de armazenamento. Se não couber, reveja o escopo dos documentos a arquivar. Se for difícil abrir e fechar, verifique novamente o modo de encadernação.
+
+Como artigo relacionado, você também pode conferir as configurações de calendário para compartilhar compromissos entre família e equipe.
 
 ## Resumo
 

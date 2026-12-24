@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao voltar de uma viagem a negócios, coloque lado a lado o itinerário e as despesas que tem em mãos, de modo a poder explicar os lugares por onde passou, as datas e os valores gastos. No relatório, quando o registro dos deslocamentos e o das despesas podem ser acompanhados na mesma ordem, fica mais fácil para quem lê conferir. Para o cálculo das despesas de viagem, consulte também o guia de verificação prévia da planilha de prestação de contas; para organizar os recibos, o guia de verificação prévia do arquivo de recibos. Este artigo contém anúncios de afiliados (links de produtos).
+Ao voltar de uma viagem a negócios, coloque lado a lado o itinerário e as despesas que tem em mãos, de modo a poder explicar os lugares por onde passou, as datas e os valores gastos. No relatório, quando o registro dos deslocamentos e o das despesas podem ser acompanhados na mesma ordem, fica mais fácil para quem lê conferir. Para o cálculo das despesas de viagem, consulte também o [guia de verificação prévia da planilha de prestação de contas](/sns-affiliate-loop/pt-br/2026/12/11/expense-sheet-checklist/); para organizar os recibos, o [guia de verificação prévia do arquivo de recibos](/sns-affiliate-loop/pt-br/2026/12/11/receipt-file-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de preparar
 
@@ -38,7 +38,7 @@ Depois de terminar, percorra cada dia do itinerário de cima para baixo e verifi
 - Antes de entregar, releia se os deslocamentos e as despesas de cada dia correspondem e a explicação dos itens sem recibo
 - Confirme o formato do destino e a ordem de aprovação antes de enviar
 
-Artigos relacionados: [Antes de começar o relatório diário — registros ao fim do dia e o que fica para depois](/sns-affiliate-loop/pt-br/2026/12/11/daily-report-checklist/), [Servidor de hospedagem para o site da atividade paralela — passos a confirmar antes do contrato](/sns-affiliate-loop/pt-br/2026/12/11/rental-server-contract-checklist/)
+Vale também ler: a nova proposta quando o orçamento não corresponde — alinhar as condições antes de negociar desconto
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Juntar documentos em caixas e guardá-los na estante ocupa menos espaço do que deixá-los planos. Na pasta-caixa, a facilidade de uso muda conforme as dimensões montadas combinam com o local de armazenamento. Para o modo de guardar em pé, consulte também a confirmação antes de introduzir a caixa de arquivo; para o modo de encadernar documentos, a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
+Juntar documentos em caixas e guardá-los na estante ocupa menos espaço do que deixá-los planos. Na pasta-caixa, a facilidade de uso muda conforme as dimensões montadas combinam com o local de armazenamento. Para o modo de guardar em pé, consulte também a [confirmação antes de introduzir a caixa de arquivo](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/); para o modo de encadernar documentos, a [confirmação antes de introduzir o fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,6 +37,8 @@ Depois de montar, veja se o fundo não fica levantado e se as laterais não se e
 - Antes de introduzir, confirme o escopo dos documentos, a montagem, o tamanho, o local de armazenamento, o modo de retirada e as condições de preço
 - Depois de introduzir, veja se o fundo não levanta e se as laterais não estufam demais
 - Quando estufar, reduza a quantidade guardada ou aumente o número de caixas para separar
+
+Vale também ler: a verificação sobre como nomear arquivos de trabalho e onde guardá-los — alinhar a nomes fáceis de encontrar depois
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&
 affiliate_advertiser: "Amazon"
 ---
 
-Ao começar a trabalhar como empresário individual, é necessário preparar as notificações relacionadas à abertura do negócio. Se, antes de apresentar, você confirmar os itens a preencher, o destino de apresentação e a forma de guardar o comprovante, o procedimento tende a correr melhor. Para saber como começar um trabalho paralelo em casa, consulte também como começar um trabalho paralelo em home office; para organizar a parte de cobranças, consulte também lançamento de despesas e procedimentos de cobrança para freelancers. Este artigo contém anúncios de afiliados (links de produtos).
+Ao começar a trabalhar como empresário individual, é necessário preparar as notificações relacionadas à abertura do negócio. Se, antes de apresentar, você confirmar os itens a preencher, o destino de apresentação e a forma de guardar o comprovante, o procedimento tende a correr melhor. Para saber como começar um trabalho paralelo em casa, consulte também [como começar um trabalho paralelo em home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-118-home-office-side-business/); para organizar a parte de cobranças, consulte também [lançamento de despesas e procedimentos de cobrança para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da apresentação
 

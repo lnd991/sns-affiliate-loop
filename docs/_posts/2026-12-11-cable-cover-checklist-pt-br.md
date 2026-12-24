@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BHPB9XKX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Passar os cabos ao longo da parede deixa o chão mais limpo e facilita a limpeza. No caso da canaleta para cabos, a facilidade de não descolar depende de o número de cabos a passar e o material da superfície de fixação combinarem. Para saber como agrupar os cabos, consulte também a [confirmação antes de introduzir a abraçadeira](/sns-affiliate-loop/pt-br/2026/12/11/cable-tie-checklist/); para a organização sob a mesa, consulte também a confirmação antes de introduzir a bandeja para cabos. Este artigo contém anúncios de afiliados (links de produtos).
+Passar os cabos ao longo da parede deixa o chão mais limpo e facilita a limpeza. No caso da canaleta para cabos, a facilidade de não descolar depende de o número de cabos a passar e o material da superfície de fixação combinarem. Para saber como agrupar os cabos, consulte também a [confirmação antes de introduzir a abraçadeira](/sns-affiliate-loop/pt-br/2026/12/11/cable-tie-checklist/); para a organização sob a mesa, consulte também a [confirmação antes de introduzir a bandeja para cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-tray-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,8 +37,6 @@ Depois de colar, passe os cabos e veja se não está descolando e se a tampa fec
 - Antes de introduzir, confirme o escopo dos cabos, a superfície de fixação, o comprimento, o modo de corte, o tratamento dos cantos e as condições de preço
 - Depois de colar, veja se não está descolando e se a tampa fecha
 - Se descolar, limpe a superfície e cole de novo
-
-Artigos relacionados: [Confirmação antes de introduzir o clipe para cabos — superfície de fixação e cabos a passar](/sns-affiliate-loop/pt-br/2026/12/11/cable-clip-checklist/), [Confirmação antes de introduzir a bandeja de cabos — modo de fixação e cabos a passar](/sns-affiliate-loop/pt-br/2026/12/11/cable-tray-checklist/), [Confirmação antes de introduzir o anel para cartões — cartões a agrupar e diâmetro](/sns-affiliate-loop/pt-br/2026/12/11/card-ring-checklist/)
 
 ## Referências
 

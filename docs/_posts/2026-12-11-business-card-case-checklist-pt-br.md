@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Antes de escolher um porta-cartões de visita, é importante confirmar os cartões que serão guardados e o local de armazenamento. Para o pedido de cartões de visita, veja também o guia de pedido de cartões de visita para trabalho; para guardar documentos, veja o guia de pasta para documentos. Este artigo contém anúncios de afiliados (links de produtos).
+Antes de escolher um porta-cartões de visita, é importante confirmar os cartões que serão guardados e o local de armazenamento. Para o pedido de cartões de visita, veja também o [guia de pedido de cartões de visita para trabalho](/sns-affiliate-loop/pt-br/2026/12/11/business-card-ordering-checklist/); para guardar documentos, veja o [guia de pasta para documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -37,8 +37,6 @@ Depois de colocar os cartões, confirme que eles cabem e que o porta-cartões en
 - Antes de comprar, confirme o escopo dos cartões, o tamanho, o local de armazenamento, como abrir e fechar, como retirar e as condições de preço
 - Após a colocação, confirme que os cartões cabem e que o porta-cartões entra no local de armazenamento
 - Se for difícil abrir, fechar ou retirar, reveja a ordem de inserção e a forma de colocação
-
-Artigos relacionados: [Confirmação antes de introduzir a pasta para cartões de visita — número de compartimentos e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/business-card-folder-checklist/), [Antes de preparar o orçamento — confirme os itens e a validade](/sns-affiliate-loop/pt-br/2026/12/11/estimate-sheet-checklist/), [Antes de comprar o envelope acolchoado — confirme o que será enviado e como fechar](/sns-affiliate-loop/pt-br/2026/12/11/cushion-envelope-checklist/)
 
 ## Referências
 

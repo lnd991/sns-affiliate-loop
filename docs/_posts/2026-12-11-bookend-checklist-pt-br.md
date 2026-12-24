@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao reorganizar livros na estante ou sobre a mesa, você pode considerar a compra de um aparador de livros. Antes de escolher, é importante confirmar o tamanho dos livros e o local onde eles serão colocados. Consulte também o guia de verificação antes de adquirir um suporte para livros e o guia de verificação antes de adquirir um organizador de arquivos. Este artigo contém anúncios de afiliados (links de produtos).
+Ao reorganizar livros na estante ou sobre a mesa, você pode considerar a compra de um aparador de livros. Antes de escolher, é importante confirmar o tamanho dos livros e o local onde eles serão colocados. Consulte também o [guia de verificação antes de adquirir um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/) e o [guia de verificação antes de adquirir um organizador de arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -32,13 +32,13 @@ Antes de adquirir, confirme os itens a seguir.
 
 Depois de instalar, confirme se os livros ficam inclinados ao serem colocados. Se inclinarem, reveja a forma de organizar os livros e a posição de instalação.
 
+Como artigo relacionado, você também pode conferir [Confirmação antes de introduzir a estante de livros — livros a colocar e local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/bookshelf-checklist/), [Antes de introduzir a lixeira de mesa — confirme o tamanho e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/desk-trash-bin-checklist/) e a confirmação antes de introduzir o aparador de livros da mesa — escolha conforme a quantidade de livros e o lugar.
+
 ## Resumo
 
 - Antes de adquirir, confirme o tamanho dos livros, o local de instalação, a estabilidade, o método de instalação, o método de armazenamento e as condições de preço
 - Após a instalação, confirme se os livros ficam inclinados ao serem colocados
 - Se inclinarem, reveja a forma de organizar os livros e a posição de instalação
-
-Artigos relacionados: [Antes de adotar um suporte para fones de ouvido — confirme o local de instalação e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/headphone-stand-checklist/), [Antes de instalar o desumidificador — confirme o local de instalação e o manuseio do tanque](/sns-affiliate-loop/pt-br/2026/12/11/dehumidifier-checklist/)
 
 ## Referências
 

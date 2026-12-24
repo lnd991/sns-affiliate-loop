@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Nos cartões de visita profissionais, um erro nas informações impressas ou um problema nos dados enviados obriga a refazer o pedido. Se você definir os itens a confirmar antes do pedido, a revisão e o prazo ficam mais fáceis de gerenciar. O procedimento para pedir materiais impressos também é tratado no guia de confirmação para pedir cartões de Ano-Novo impressos para o trabalho. Este artigo contém anúncios de afiliados (links de produtos).
+Nos cartões de visita profissionais, um erro nas informações impressas ou um problema nos dados enviados obriga a refazer o pedido. Se você definir os itens a confirmar antes do pedido, a revisão e o prazo ficam mais fáceis de gerenciar. O procedimento para pedir materiais impressos também é tratado no [guia de confirmação para pedir cartões de Ano-Novo impressos para o trabalho](/sns-affiliate-loop/pt-br/2026/12/11/business-new-year-card-printing/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do pedido
 
@@ -28,7 +28,7 @@ Antes de fazer o pedido, confirme os itens a seguir.
 | Quantidade e prazo | A quantidade necessária e o prazo calculado a partir da data de início de uso estão definidos |
 | Formato de envio | Você confirmou o formato de dados e o método de envio especificados pela gráfica |
 
-A grafia do domínio e dos contatos fica mais unificada se estiver alinhada ao conteúdo tratado no guia sobre registro de domínio para o site do trabalho paralelo.
+A grafia do domínio e dos contatos fica mais unificada se estiver alinhada ao conteúdo tratado no [guia sobre registro de domínio para o site do trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/11/domain-registration-checklist/).
 
 ## Confirmação dos dados enviados
 
@@ -37,6 +37,8 @@ Ao preparar os dados enviados, confirme os pontos a seguir. Para as letras e sí
 ## Revisão e confirmação do prazo
 
 Se houver dados de revisão para exibir, confirme caractere por caractere a grafia do nome, dos contatos e da empresa antes da impressão. Se forem necessárias correções, informe-as cedo, dentro do limite que não afete o prazo. Antes de usar os cartões recebidos, confirme as informações impressas e o acabamento. Como os contatos impressos no cartão podem corresponder a dados pessoais, tome cuidado ao armazená-los e descartá-los. Para entender como os dados pessoais são tratados, consulte também os materiais da Comissão de Proteção de Informações Pessoais do Japão.
+
+Como artigo relacionado, você também pode conferir [Pedido em gráfica online — preparação dos dados do original e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/online-printing-checklist/) e [Como solicitar serviços de entrada de dados — confirmar o escopo e conduzir o pedido](/sns-affiliate-loop/pt-br/2026/12/11/data-entry-outsourcing-checklist/).
 
 ## Resumo
 
