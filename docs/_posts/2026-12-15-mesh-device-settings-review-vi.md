@@ -39,11 +39,11 @@ Mesh Wi-Fi là cơ chế nhiều thiết bị vận hành như một mạng th�
 
 ## Quyết định thứ tự xem lại và ghi lại hiện trạng
 
-Trước khi vào màn hình quản lý, ghi ra node nào là máy gốc, node nào là máy con, mỗi node kết nối hữu tuyến hay vô tuyến, và phiên bản firmware đã đồng đều chưa. Cũng ghi lại SSID, mật khẩu, phạm vi DHCP, danh sách thiết bị đã cố định. Nếu ghi xuất cấu hình trước khi thay đổi thì có thể tách riêng nguyên nhân. Việc sắp xếp cấu hình của router đơn lẻ tham khảo phần xem lại cấu hình router, các mục xác nhận trước khi đưa vào sử dụng tham khảo phần kiểm tra trước khi lắp đặt mesh Wi-Fi.
+Trước khi vào màn hình quản lý, ghi ra node nào là máy gốc, node nào là máy con, mỗi node kết nối hữu tuyến hay vô tuyến, và phiên bản firmware đã đồng đều chưa. Cũng ghi lại SSID, mật khẩu, phạm vi DHCP, danh sách thiết bị đã cố định. Nếu ghi xuất cấu hình trước khi thay đổi thì có thể tách riêng nguyên nhân. Việc sắp xếp cấu hình của router đơn lẻ tham khảo phần [xem lại cấu hình router](/sns-affiliate-loop/vi/2026/12/15/router-settings-review/), các mục xác nhận trước khi đưa vào sử dụng tham khảo phần [kiểm tra trước khi lắp đặt mesh Wi-Fi](/sns-affiliate-loop/vi/2026/12/11/mesh-wifi-checklist/).
 
 ## Xác nhận vị trí node và backhaul
 
-Trong mesh, các node kết nối với nhau và tiếp sóng. Nếu đặt máy con quá xa máy gốc, dù sóng đến được thiết bị đầu cuối, đường truyền kết nối giữa các node (backhaul) trở nên mảnh và tốc độ không ra. Mỗi sàn một máy là chuẩn, giảm số lần vượt sàn và tường, và tránh gần lò vi sóng, kệ kim loại, bể cá. Nếu nhà có đi dây LAN, chuyển sang backhaul hữu tuyến sẽ giảm liên kết vô tuyến giữa các node. Cách tách riêng phòng không bắt được sóng được tổng hợp trong phần đối sách khi xuất hiện chỗ Wi-Fi không tới được.
+Trong mesh, các node kết nối với nhau và tiếp sóng. Nếu đặt máy con quá xa máy gốc, dù sóng đến được thiết bị đầu cuối, đường truyền kết nối giữa các node (backhaul) trở nên mảnh và tốc độ không ra. Mỗi sàn một máy là chuẩn, giảm số lần vượt sàn và tường, và tránh gần lò vi sóng, kệ kim loại, bể cá. Nếu nhà có đi dây LAN, chuyển sang backhaul hữu tuyến sẽ giảm liên kết vô tuyến giữa các node. Cách tách riêng phòng không bắt được sóng được tổng hợp trong phần [đối sách khi xuất hiện chỗ Wi-Fi không tới được](/sns-affiliate-loop/vi/2026/12/15/wifi-dead-zone/).
 
 ## Sắp xếp thiết kế SSID và băng tần
 

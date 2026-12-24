@@ -48,7 +48,7 @@ Với hợp đồng có tự động gia hạn, trong hồ sơ phải viết n�
 
 ## Chuẩn bị tư liệu xem lại trước khi gia hạn
 
-Biết thời hạn gia hạn rồi thì chuẩn bị tư liệu phán đoán tiếp tục hay không. Về chất lượng và tình trạng dùng tuyến hiện tại, Bộ Tổng vụ Nhật Bản cũng công bố thông tin về đo lường chất lượng dịch vụ kết nối Internet. Ghi lại cách kết nối vào khung giờ dùng cho công việc và trạng thái thiết bị thì dễ nghĩ gia hạn hay xem lại. Khi nghĩ tới đổi nhà cung cấp cũng vậy, trước hết xác định thời hạn gia hạn và thời hạn liên hệ của hợp đồng hiện tại, rồi quyết thứ tự để không trùng với ngày thông tuyến tuyến mới.
+Biết thời hạn gia hạn rồi thì chuẩn bị tư liệu phán đoán tiếp tục hay không. Về chất lượng và tình trạng dùng tuyến hiện tại, Bộ Tổng vụ Nhật Bản cũng công bố thông tin về đo lường chất lượng dịch vụ kết nối Internet. Ghi lại cách kết nối vào khung giờ dùng cho công việc và trạng thái thiết bị thì dễ nghĩ gia hạn hay xem lại. Khi nghĩ tới đổi nhà cung cấp cũng vậy, trước hết xác định thời hạn gia hạn và thời hạn liên hệ của hợp đồng hiện tại, rồi quyết thứ tự để không trùng với ngày kích hoạt dịch vụ mới.
 
 ## Mục xác nhận và chỗ xem
 
@@ -66,9 +66,9 @@ Biết thời hạn gia hạn rồi thì chuẩn bị tư liệu phán đoán ti
 - Ghi nhớ phương thức liên hệ và thời hạn khi không gia hạn, đưa vào lịch
 - Điểm điều kiện mơ hồ xác nhận với nhà cung cấp, để lại trả lời thành bản ghi
 
-Cơ bản chọn tuyến, hãy tham khảo bài [tuyến Internet ở nhà]; xem lại toàn bộ mạng trong nhà, hãy tham khảo bài mạng của văn phòng tại nhà.
+Cơ bản chọn tuyến, hãy tham khảo bài [tuyến Internet ở nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/); xem lại toàn bộ mạng trong nhà, hãy tham khảo bài [mạng của văn phòng tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-139-home-office-network/).
 
-Đọc thêm: Khi xác nhận lưu lượng truyền dữ liệu điện thoại thông minh — xem từ hiển thị của thiết bị và phân chia theo ứng dụng.
+Đọc thêm: [Khi xác nhận lưu lượng truyền dữ liệu điện thoại thông minh — xem từ hiển thị của thiết bị và phân chia theo ứng dụng](/sns-affiliate-loop/vi/2026/12/15/mobile-data-usage-check/)
 
 ## Tài liệu tham khảo
 

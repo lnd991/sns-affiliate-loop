@@ -70,7 +70,7 @@ Khi đã học đến đơn vị cuối, xác nhận trên trang chính thức �
 - Ghi lại nơi và lý do bị dừng, cuối tuần điều chỉnh kế hoạch
 - Cuối cùng xác nhận điều kiện hoàn thành và chỉ báo tiến độ trên trang chính thức
 
-Cách chọn khóa trước khi học hãy tham khảo bài về xác nhận trước khi đăng ký khóa học trực tuyến, việc tiếp tục lại khóa bị dừng hãy tham khảo bài về xác nhận khởi động lại khóa học trực tuyến, việc ghi thời gian học hãy tham khảo bài về xác nhận khi ghi lại thời gian học.
+Cách chọn khóa trước khi học hãy tham khảo bài về xác nhận trước khi đăng ký khóa học trực tuyến, việc tiếp tục lại khóa bị dừng hãy tham khảo bài [xác nhận khởi động lại khóa học trực tuyến](/sns-affiliate-loop/vi/2026/12/15/online-course-restart/), việc ghi thời gian học hãy tham khảo bài [xác nhận khi ghi lại thời gian học](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/).
 
 ## Tài liệu tham khảo
 

@@ -51,7 +51,7 @@ Bọc các từ ngữ của nguyên văn như trích dẫn, và viết cách di�
 | Còn điểm chưa hiểu | Để nguyên câu hỏi đã viết | Đánh dấu vào ngày ôn tập kế tiếp |
 | Không ôn tập nổi | Không có kế hoạch | Quyết trước ngày đọc lại |
 
-Về lịch ôn tập, ghi ngày kế tiếp vào cuối sổ. Cách dựng việc học khi làm việc tại nhà tham khảo cả phần kế hoạch học trong làm việc từ xa, còn cách chuẩn bị môi trường tham khảo phần cách bắt đầu học tại nhà.
+Về lịch ôn tập, ghi ngày kế tiếp vào cuối sổ. Cách dựng việc học khi làm việc tại nhà tham khảo cả phần [kế hoạch học trong làm việc từ xa](/sns-affiliate-loop/vi/2026/12/09/iteration-140-home-office-learning-plan/), còn cách chuẩn bị môi trường tham khảo phần [cách bắt đầu học tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-114-home-office-learning/).
 
 ## Tóm tắt
 
@@ -64,5 +64,5 @@ Các bài đọc kèm: Xác nhận khi dựng lại sổ từ vựng — sắp x
 
 ## Tài liệu tham khảo
 
-- Bộ Giáo dục, Văn hóa, Thể thao, Khoa học và Công nghệ Nhật Bản, "Giới thiệu dễ hiểu ý旨 và nội dung Chương trình giảng dạy sửa đổi năm 2017, 2018, 2019": [trang](https://www.mext.go.jp/a_menu/shotou/new-cs/1383986.htm) (đã kiểm tra: 2026-12-15)
+- Bộ Giáo dục, Văn hóa, Thể thao, Khoa học và Công nghệ Nhật Bản, "Giới thiệu dễ hiểu ý nghĩa và nội dung Chương trình giảng dạy sửa đổi năm 2017, 2018, 2019": [trang](https://www.mext.go.jp/a_menu/shotou/new-cs/1383986.htm) (đã kiểm tra: 2026-12-15)
 - Bộ Giáo dục, Văn hóa, Thể thao, Khoa học và Công nghệ Nhật Bản, "Chương trình giảng dạy 'Năng lực sống'": [trang](https://www.mext.go.jp/a_menu/shotou/new-cs/) (đã kiểm tra: 2026-12-15)

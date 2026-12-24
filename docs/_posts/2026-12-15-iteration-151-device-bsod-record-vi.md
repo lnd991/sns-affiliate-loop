@@ -75,7 +75,7 @@ Khi bản ghi đã đủ, phân loại theo các bước cơ bản Microsoft nê
 5. Áp dụng Windows Update
 6. Nếu không cải thiện, dùng tùy chọn khôi phục như Khôi phục hệ thống
 
-Theo phân tích của Microsoft, nguyên nhân lỗi dừng là driver của bên thứ ba khoảng 70%, phần cứng khoảng 10%, mã của Microsoft khoảng 5%, còn lại khoảng 15% là phần hư hỏng bộ nhớ không thể phân tích được. Tức là không nhất thiết xác định được nguyên nhân từ bản ghi. Việc kiểm tra cập nhật cũng tham khảo được bài bảo trì PC làm việc tại nhà.
+Theo phân tích của Microsoft, nguyên nhân lỗi dừng là driver của bên thứ ba khoảng 70%, phần cứng khoảng 10%, mã của Microsoft khoảng 5%, còn lại khoảng 15% là phần hư hỏng bộ nhớ không thể phân tích được. Tức là không nhất thiết xác định được nguyên nhân từ bản ghi. Việc kiểm tra cập nhật cũng tham khảo được bài [bảo trì PC làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Mẫu bản ghi nhớ
 
@@ -87,7 +87,7 @@ Nếu gộp các mục sau vào bản ghi nhớ, việc tìm kiếm và tham v�
 - Tên và nơi lưu tệp dump
 - Xử lý đã thử và triệu chứng sau đó
 
-Nếu cách tắt nguồn hay cách khởi động lại bất thường, hãy đồng thời kiểm tra nguồn điện và dây nối. Bài về nguồn điện và dây nối làm việc tại nhà có tóm tắt các mục kiểm tra. Ngoài ra, để bảo vệ dữ liệu làm việc, an toàn hơn khi chuyển dữ liệu theo trình tự trong bài sao lưu trong lúc triệu chứng đang ổn định.
+Nếu cách tắt nguồn hay cách khởi động lại bất thường, hãy đồng thời kiểm tra nguồn điện và dây nối. [Bài về nguồn điện và dây nối làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/) có tóm tắt các mục kiểm tra. Ngoài ra, để bảo vệ dữ liệu làm việc, an toàn hơn khi chuyển dữ liệu theo trình tự trong bài [sao lưu trong lúc triệu chứng đang ổn định](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/).
 
 ## Tóm tắt
 

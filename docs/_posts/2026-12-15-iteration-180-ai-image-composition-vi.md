@@ -79,7 +79,7 @@ Hướng dẫn của OpenAI nêu giới hạn của mô hình: bố cục nhạy
 - Lời chỉ vị trí có mơ hồ không (đổi "lệch phải" thành "1/3 phải của màn hình")
 - Chữ hay logo có thể chồng sau khi tạo bằng chỉnh sửa không
 
-Kiến thức cơ bản của prompt thường ngày là bài sáu điều kiểm tra trước khi viết prompt cho AI. Các mục kiểm tra tạo ảnh trong công việc là checklist dùng tạo ảnh AI trong công việc, còn mặt quyền và an toàn cũng tham khảo checklist an toàn trước khi tạo ảnh bằng AI.
+Kiến thức cơ bản của prompt thường ngày là [bài sáu điều kiểm tra trước khi viết prompt cho AI](/sns-affiliate-loop/vi/2026/12/12/ai-prompt-basics-checklist/). Các mục kiểm tra tạo ảnh trong công việc là checklist dùng tạo ảnh AI trong công việc, còn mặt quyền và an toàn cũng tham khảo [checklist an toàn trước khi tạo ảnh bằng AI](/sns-affiliate-loop/vi/2026/12/12/ai-image-generation-safety-checklist/).
 
 ## Tóm tắt
 

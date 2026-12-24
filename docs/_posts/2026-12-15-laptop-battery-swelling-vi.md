@@ -66,7 +66,7 @@ Thiết bị đã xong thay hay sửa, sạc theo hướng dẫn nhà sản xu�
 - Liên hệ sớm bộ phận hỗ trợ nhà sản xuất hay cửa hàng mua
 - Bỏ hay gửi trả theo hướng dẫn nhà sản xuất hay chính quyền địa phương
 
-Bảo dưỡng quanh PC tham khảo bài bảo trì PC làm việc tại nhà; cách xem PC cũ tham khảo bài PC cũ và Windows 11.
+Bảo dưỡng quanh PC tham khảo bài [bảo trì PC làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/); cách xem PC cũ tham khảo bài [PC cũ và Windows 11](/sns-affiliate-loop/vi/2026/12/09/iteration-066-used-pc-windows11/).
 
 ## Tài liệu tham khảo
 

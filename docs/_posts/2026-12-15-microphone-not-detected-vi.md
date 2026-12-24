@@ -49,7 +49,7 @@ Dùng bảng sau để phân loại trạng thái của mình.
 
 Trước tiên, xem micro có kết nối đúng không. Nếu đang dùng USB hub, rời hub ra, và cắm trực tiếp vào cổng USB khác của thân máy. Với jack 3,5mm, theo hướng dẫn của Microsoft, màu hồng là đầu vào micro, màu xanh lá là đầu ra âm thanh. Với adapter chuyển đổi USB-C, cũng xác nhận có hỗ trợ âm thanh hay không. Micro Bluetooth thì xem lại pairing và kết nối.
 
-Tiếp theo, xác nhận thiết bị vào của Windows. Trong "Settings"→"System"→"Sound"→"Input" chọn thiết bị, và xem giọng nói có phản ánh lên đồng hồ không qua Micro test. Cũng có khi chỉ việc micro khác đang được chọn là giải quyết. Việc tách nguyên nhân theo từng cách kết nối tham khảo cả phần trình tự xác nhận khi headset không được nhận diện.
+Tiếp theo, xác nhận thiết bị vào của Windows. Trong "Settings"→"System"→"Sound"→"Input" chọn thiết bị, và xem giọng nói có phản ánh lên đồng hồ không qua Micro test. Cũng có khi chỉ việc micro khác đang được chọn là giải quyết. Việc tách nguyên nhân theo từng cách kết nối tham khảo cả phần [trình tự xác nhận khi headset không được nhận diện](/sns-affiliate-loop/vi/2026/12/15/headset-not-detected/).
 
 ## Xác nhận quyền micro của Windows
 
@@ -65,13 +65,13 @@ Khi không có trong danh sách, cũng nghi quyền của Windows. Microsoft hư
 
 Dù Windows đã cấp quyền, nếu ứng dụng không có quyền thì không dùng được. Trong cấu hình ứng dụng họp, xem thiết bị vào đã là micro mong muốn chưa, và có bị mute không. Cũng tắt mute ở công tắc của headset và mute phía dịch vụ.
 
-Khi dùng dịch vụ họp qua trình duyệt, quyền theo từng trang cũng cần. Với Chrome, trong "Settings"→"Privacy and security"→"Site settings"→"Microphone", xác nhận quyền của trang đích và micro mặc định. Microsoft Edge cũng cần quyền theo từng trang ngoài quyền của Windows. Khi không phản ánh, khởi động lại trình duyệt hay PC. Cách suy nghĩ về thiết bị vào phía ứng dụng cũng được đề cập trong phần khi micro của headset không được sử dụng.
+Khi dùng dịch vụ họp qua trình duyệt, quyền theo từng trang cũng cần. Với Chrome, trong "Settings"→"Privacy and security"→"Site settings"→"Microphone", xác nhận quyền của trang đích và micro mặc định. Microsoft Edge cũng cần quyền theo từng trang ngoài quyền của Windows. Khi không phản ánh, khởi động lại trình duyệt hay PC. Cách suy nghĩ về thiết bị vào phía ứng dụng cũng được đề cập trong phần [khi micro của headset không được sử dụng](/sns-affiliate-loop/vi/2026/12/15/iteration-149-device-headset-mic-not-used/).
 
 ## Tách nguyên nhân bằng driver và máy khác
 
 Đến đây mà không hết thì cài lại driver. Mở rộng "Sound, video and game controllers" trong Device Manager, nhấp chuột phải thiết bị âm thanh và chọn "Uninstall device". Tích "Delete the driver software for this device" rồi thực hiện, và khởi động lại PC. Nếu không được cài lại, thực hiện "Action"→"Scan for hardware changes", và cập nhật mới bằng "Update driver".
 
-Vẫn không được thì thử micro đó ở máy khác. Nếu nhận diện ở máy khác thì lỗi phía PC, nếu không được ở máy nào thì lỗi phía micro. Trình bày trình tự đã thử và thông báo lỗi cho hỗ trợ của nhà sản xuất để tư vấn. Việc xác nhận trước khi thay mới tham khảo cả phần kiểm tra trước khi lắp micro PC.
+Vẫn không được thì thử micro đó ở máy khác. Nếu nhận diện ở máy khác thì lỗi phía PC, nếu không được ở máy nào thì lỗi phía micro. Trình bày trình tự đã thử và thông báo lỗi cho hỗ trợ của nhà sản xuất để tư vấn. Việc xác nhận trước khi thay mới tham khảo cả phần [kiểm tra trước khi lắp micro PC](/sns-affiliate-loop/vi/2026/12/11/pc-microphone-checklist/).
 
 ## Tóm tắt
 

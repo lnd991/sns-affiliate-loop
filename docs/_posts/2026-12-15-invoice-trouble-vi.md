@@ -47,13 +47,13 @@ Cùng "rắc rối hóa đơn" nhưng đối ứng đổi theo đối phương c
 
 ## Đối ứng theo từng triệu chứng
 
-Trường hợp không có tiền vào, đối chiếu lịch sử ngân hàng với số tiền・số hiệu・tên người chuyển của hóa đơn. Nếu tên công ty và tên người chuyển khác thì dù đã thanh toán cũng không nhận ra được, nên xác nhận cùng hạn thanh toán trong hợp đồng hay đơn hàng. Liên hệ đầu tiên thì email trình bày một dòng số hiệu hóa đơn・số tiền・hạn thanh toán・nơi chuyển và "khoảng bao giờ dự kiến thanh toán" là phù hợp. Các mục xác nhận trước cuộc gọi đòi tiền được tóm tắt trong bài [cuộc gọi đòi tiền]. Nếu chỉ truyền sự thật và nội dung yêu cầu thì các trao đổi sau cũng dễ để lại bản ghi.
+Trường hợp không có tiền vào, đối chiếu lịch sử ngân hàng với số tiền・số hiệu・tên người chuyển của hóa đơn. Nếu tên công ty và tên người chuyển khác thì dù đã thanh toán cũng không nhận ra được, nên xác nhận cùng hạn thanh toán trong hợp đồng hay đơn hàng. Liên hệ đầu tiên thì email trình bày một dòng số hiệu hóa đơn・số tiền・hạn thanh toán・nơi chuyển và "khoảng bao giờ dự kiến thanh toán" là phù hợp. Các mục xác nhận trước cuộc gọi đòi tiền được tóm tắt trong bài [cuộc gọi đòi tiền](/sns-affiliate-loop/vi/2026/12/15/payment-reminder-call/). Nếu chỉ truyền sự thật và nội dung yêu cầu thì các trao đổi sau cũng dễ để lại bản ghi.
 
 Nếu bị nói chưa đến, gửi lại PDF, xác nhận địa chỉ gửi có phải của người phụ trách không. Nếu gửi qua bưu điện thì tìm bản sao thông tin theo dõi. Gửi lại kèm số hiệu và ngày phát hành hóa đơn gốc, nêu rõ là "gửi lại cùng hóa đơn". Nếu phát hành lại với số mới thì không đối chiếu được xử lý tiền vào, gây rối loạn.
 
-Sai số tiền hay tên người nhận, thuế suất thì phát hành bản sửa, nêu rõ là hủy hiệu lực hóa đơn gốc. Nếu gửi thêm hóa đơn cùng nội dung trước khi đối chiếu tiền vào sẽ thành thanh toán trùng. Cách gửi và lưu bản sửa được sắp xếp trong bài [sai sót hóa đơn]. Nếu đã thanh toán thì trình bày ngày tiền vào và chi tiết, thống nhất là hoàn tiền hay bù trừ với lần yêu cầu tiếp theo.
+Sai số tiền hay tên người nhận, thuế suất thì phát hành bản sửa, nêu rõ là hủy hiệu lực hóa đơn gốc. Nếu gửi thêm hóa đơn cùng nội dung trước khi đối chiếu tiền vào sẽ thành thanh toán trùng. Cách gửi và lưu bản sửa được sắp xếp trong bài [sai sót hóa đơn](/sns-affiliate-loop/vi/2026/12/15/invoice-mistake/). Nếu đã thanh toán thì trình bày ngày tiền vào và chi tiết, thống nhất là hoàn tiền hay bù trừ với lần yêu cầu tiếp theo.
 
-Số đăng ký hay thuế suất có thể xác nhận trên trang đặc biệt chế độ invoice hay trang công bố của Cục Thuế Quốc gia Nhật Bản. Các mục xác nhận cơ bản cũng được xử lý trong [hóa đơn và chế độ invoice].
+Số đăng ký hay thuế suất có thể xác nhận trên trang đặc biệt chế độ invoice hay trang công bố của Cục Thuế Quốc gia Nhật Bản. Các mục xác nhận cơ bản cũng được xử lý trong [hóa đơn và chế độ invoice](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/).
 
 ## Trình tự khi vẫn không được thanh toán
 
@@ -77,7 +77,7 @@ Phương pháp phù hợp đổi theo số tiền và việc có chứng cứ, n
 - Gửi lại nêu rõ cùng số hiệu hóa đơn, đã thanh toán thì thương lượng hoàn tiền hay bù trừ
 - Nếu không giải quyết được, chuẩn bị bản ghi và nghĩ tới thủ tục Houterasu hay tòa án
 
-Đọc thêm: Đối ứng rắc rối báo giá — trình tự sắp xếp chi phí thêm・lệch đơn hàng・thỏa thuận bằng miệng; Đối ứng rắc rối biên lai — trình tự phân loại thiếu sót・ghi kép・lưu trữ・phát hành lại; Đối ứng rắc rối khấu trừ thuế — phân loại nộp trễ・chế độ đặc biệt về hạn nộp・không khớp số tiền; Đối ứng rắc rối hợp đồng — trình tự sắp xếp chậm thanh toán・lệch phạm vi・thay đổi một phía; Đối ứng rắc rối e-Tax — trình tự phân loại lỗi đăng nhập・gửi・chứng chỉ số; Đối ứng rắc rối phần mềm kế toán — từ phân loại triệu chứng đến bảo vệ dữ liệu, tham vấn.
+Đọc thêm: Đối ứng rắc rối báo giá — trình tự sắp xếp chi phí thêm・lệch đơn hàng・thỏa thuận bằng miệng; [Đối ứng rắc rối biên lai — trình tự phân loại thiếu sót・ghi kép・lưu trữ・phát hành lại](/sns-affiliate-loop/vi/2026/12/15/receipt-trouble/); Đối ứng rắc rối khấu trừ thuế — phân loại nộp trễ・chế độ đặc biệt về hạn nộp・không khớp số tiền; Đối ứng rắc rối hợp đồng — trình tự sắp xếp chậm thanh toán・lệch phạm vi・thay đổi một phía; Đối ứng rắc rối e-Tax — trình tự phân loại lỗi đăng nhập・gửi・chứng chỉ số; Đối ứng rắc rối phần mềm kế toán — từ phân loại triệu chứng đến bảo vệ dữ liệu, tham vấn.
 
 ## Tài liệu tham khảo
 
