@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-fan-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-211.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20fan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-炎熱時期在桌前工作時，可能會考慮購入桌上電風扇。選購前，先確認擺放位置與風向很重要。桌面周圍的機器可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，腳邊的機器可參考足部保暖器的選購前確認。
+炎熱時期在桌前工作時，可能會考慮購入桌上電風扇。選購前，先確認擺放位置與風向很重要。桌面周圍的機器可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，腳邊的機器可參考[足部保暖器](/sns-affiliate-loop/zh-tw/2026/12/11/foot-warmer-checklist/)的選購前確認。
 
 ## 選購前的確認項目
 

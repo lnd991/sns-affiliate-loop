@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cover%20letter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-寄送文件時，附上附函就能一眼看出寄了什麼。先確認收件者與隨附件是否相符，可以減少寄出後的錯誤。文件的包裝方式可參考信封的購買前確認，寄送前的文件整理可參考透明資料夾的購買前確認。
+寄送文件時，附上附函就能一眼看出寄了什麼。先確認收件者與隨附件是否相符，可以減少寄出後的錯誤。文件的包裝方式可參考[信封的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/envelope-checklist/)，寄送前的文件整理可參考[透明資料夾的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)。
 
 ## 購買前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 寫完後，清點隨附件並與清單核對。把收件者的地址與姓名與信封一起讀過。趕時間時，補上一句簡短的用途說明再寄出。
 
-相關文章：簽呈的購買前確認，也可一併參考。
+相關文章：[簽呈](/sns-affiliate-loop/zh-tw/2026/12/11/ringi-checklist/)的購買前確認，也可一併參考。
 
 ## 總結
 

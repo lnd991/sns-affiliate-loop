@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cutting-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-369.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cutting%20mat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-裁切紙張時，有墊材就不怕桌面受傷。切割墊會因刻度位置與作業大小是否相符，而影響使用便利性。裁切工具可參考美工刀的購買前確認，畫線工具可參考直尺的購買前確認。
+裁切紙張時，有墊材就不怕桌面受傷。切割墊會因刻度位置與作業大小是否相符，而影響使用便利性。裁切工具可參考[美工刀的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/utility-knife-checklist/)，畫線工具可參考[直尺的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/ruler-checklist/)。
 
 ## 購買前的確認項目
 

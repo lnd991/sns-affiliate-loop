@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-heater-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-387.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20heater&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-桌上型電暖器若在選購前先決定擺放位置與電源取得方式，到貨後安裝時就不會猶豫。先測量腳邊空間與插座位置，並在說明中確認溫度切換與定時器的使用方式。想調整腳的擺放方式，可參考腳踏墊的選購前確認；想比較腳部保暖方式，可參考足部保暖器的選購前確認。
+桌上型電暖器若在選購前先決定擺放位置與電源取得方式，到貨後安裝時就不會猶豫。先測量腳邊空間與插座位置，並在說明中確認溫度切換與定時器的使用方式。想調整腳的擺放方式，可參考[腳踏墊](/sns-affiliate-loop/zh-tw/2026/12/11/footrest-checklist/)的選購前確認；想比較腳部保暖方式，可參考[足部保暖器](/sns-affiliate-loop/zh-tw/2026/12/11/foot-warmer-checklist/)的選購前確認。
 
 ## 選購前的確認項目
 

@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-humidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-181.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20humidifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在家工作的桌面周圍，有時會考慮購入桌上加濕器。放置前，先確認擺放位置、加水方式與保養頻率很重要。照明配置可參考在家工作的照明，整體工作環境的規劃可參考在家工作的作業環境綜合設計。
+在家工作的桌面周圍，有時會考慮購入桌上加濕器。放置前，先確認擺放位置、加水方式與保養頻率很重要。照明配置可參考[在家工作](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-089-home-office-lighting/)的照明，整體工作環境的規劃可參考在家工作的[作業環境綜合設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)。
 
 ## 選購前的確認項目
 

@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-367.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cushion%20envelope&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-寄送易碎或較厚的物品時，先確認信封是否能包覆並保護內容物，會比較安心。緩衝信封袋會因裝入物品的大小、緩衝材厚度與封口方式是否相符，而影響使用便利性。信封的一般須知可參考信封的購買前確認，文件收納可參考文件收納盒的購買前確認。
+寄送易碎或較厚的物品時，先確認信封是否能包覆並保護內容物，會比較安心。緩衝信封袋會因裝入物品的大小、緩衝材厚度與封口方式是否相符，而影響使用便利性。信封的一般須知可參考[信封的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/envelope-checklist/)，文件收納可參考[文件收納盒的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)。
 
 ## 購買前的確認項目
 

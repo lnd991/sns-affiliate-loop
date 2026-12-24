@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-calendar-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-220.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calendar&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在工作桌上確認日期時，可能會考慮購入桌上月曆。選購前，先確認擺放位置與顯示大小很重要。確認時間的機器可參考[桌上時鐘選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-clock-checklist/)，桌面周圍的整理可參考在家工作的桌面整理。
+在工作桌上確認日期時，可能會考慮購入桌上月曆。選購前，先確認擺放位置與顯示大小很重要。確認時間的機器可參考[桌上時鐘選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-clock-checklist/)，桌面周圍的整理可參考在家工作的[桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)。
 
 ## 選購前的確認項目
 

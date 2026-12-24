@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cup-warmer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-234.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cup%20warmer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在桌上放置飲料時，可能會考慮購買加熱杯墊。選購前，先確認放置位置與電源取得方式很重要。桌面周圍的設備可參考桌上型加濕器的購買前確認，桌面上的配置可參考在家工作的桌面整理。
+在桌上放置飲料時，可能會考慮購買加熱杯墊。選購前，先確認放置位置與電源取得方式很重要。桌面周圍的設備可參考[桌上型加濕器的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)。
 
 ## 購買前的確認項目
 
