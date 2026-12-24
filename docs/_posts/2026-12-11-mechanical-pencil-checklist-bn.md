@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/mechanical-pencil-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-316.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=mechanical%20pencil&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 সূক্ষ্ম অক্ষর বা চিত্র আঁকার সময় মেকানিক্যাল পেন্সিল কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে সামঞ্জস্যপূর্ণ শিষের পুরুত্ব ও নকের পর শিষ বের হওয়ার পরিমাণ যাচাই করে নেওয়া গুরুত্বপূর্ণ। সাধারণ পেন্সিলের জন্য [পেন্সিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-checklist/), আর লেখার জায়গা প্রস্তুত করার জন্য নোটবুক কেনার আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

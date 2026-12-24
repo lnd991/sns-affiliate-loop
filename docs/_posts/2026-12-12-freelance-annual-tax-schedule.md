@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-457.svg
 translation_key: freelance-annual-tax-schedule
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 フリーランスや副業の税務は、申告の時期だけに集中すると、通知や納付の抜けが起きやすくなります。1年を「記録する→通知を確認する→申告・納付する」の繰り返しとして捉え、月ごとの予定に入れておくと動きやすくなります。制度の適用や金額の判断は、税務署や税理士などの専門家に確認してください。

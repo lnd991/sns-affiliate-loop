@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/flashcard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-331.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=flashcard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 把想记住的内容分到小卡片上，会更方便携带和回看。单词卡是否好用，取决于每张写多少内容以及装订方式是否固定。把内容整理到笔记本的方法，可参考笔记本购买前确认；做标记来回看的方法，可参考[荧光笔购买前确认](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。

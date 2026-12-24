@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/cover-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-412.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=cover%20letter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কাগজপত্র পাঠানোর সময় সৌজন্য পত্র থাকলে কী পাঠাচ্ছেন তা এক নজরে বোঝা যায়। প্রাপক ও সংযুক্তি মিলছে কিনা আগে যাচাই করলে পাঠানোর পরে ভুল বোঝাবুঝি কমে। কাগজ মোড়ানোর পদ্ধতির জন্য খাম তৈরির আগে যাচাই, আর পাঠানোর আগে কাগজ গোছানোর জন্য [ক্লিয়ার ফাইল তৈরির আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/clear-file-checklist/) দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-836.svg
 translation_key: freelance-tax-simulation-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 税額シミュレーションは、いくつかの数字を入れるだけで概算が出るため、手軽な反面、根拠のあいまいな数字を入れたまま進めると、実際の納付額と大きくずれることがあります。試算の前に一年分の売上と経費の見込みをまとめ、使えそうな控除を洗い出しておくと、結果をどう読むかが変わります。申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、経費の根拠になる書類は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、売上の土台になる請求書は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)で確認しておくと、試算に入れる数字の出どころがはっきりします。

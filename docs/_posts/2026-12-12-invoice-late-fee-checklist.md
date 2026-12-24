@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-638.svg
 translation_key: invoice-late-fee-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 支払期日を過ぎても入金がないとき、遅延損害金をいくら請求するか、いつ最初に連絡するか、どこまで記録を残すかは、その場で決めるとぶれます。連絡の前に契約書と請求書を広げ、事実を一枚のメモに整理しておくのが安全です。督促文の作り方は[入金督促の導入前チェック](/sns-affiliate-loop/2026/12/12/payment-reminder-checklist/)、契約の読み返しは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、取引先との取り決めの確認は[秘密保持契約の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-nda-checklist/)も参考にしてください。

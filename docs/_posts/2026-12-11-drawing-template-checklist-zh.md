@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/drawing-template-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-438.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=drawing%20template&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 图形模板是一种把书写工具穿进圆形、三角形、方形等孔洞，沿着边缘描出轮廓的工具。先把想画的图形列出来，并在纸上试一下所用笔的笔杆能否穿过孔洞、孔洞是否过大导致线条偏移，就更容易挑选。测量直线和角度的工具，也可参考三角尺的购入前确认和量角器的购入前确认。本文章包含联盟广告（产品链接）。

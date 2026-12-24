@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/oil-marker-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-314.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=oil%20marker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 为了在文件和工具上做标记，可能会考虑导入油性马克笔。选择之前，先确认标记对象的范围和放置位置很重要。相关的确认也可以参考[荧光笔的导入前确认](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)和[圆珠笔的导入前确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)。本文章包含联盟广告（产品链接）。

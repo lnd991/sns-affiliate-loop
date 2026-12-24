@@ -9,8 +9,8 @@ permalink: /bn/2026/12/18/dhaka-freelance-desk-daraz-guide/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-067b.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=dhaka%20freelance%20desk%20daraz%20guide&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ঢাকায় বাড়ি থেকে ফ্রিল্যান্স কাজ শুরু করার সময় প্রথমে অনেক সরঞ্জাম কেনার চেয়ে কাজের জায়গা ও প্রয়োজনীয় শর্ত লিখে নেওয়া ভালো। এই নিবন্ধে বাংলাদেশে ফ্রিল্যান্সিংয়ের জন্য ডেস্ক সাজানোর ধাপ এবং ডারাজ অফিস আকসেসরি বাছার আগে যা যাচাই করবেন তা সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

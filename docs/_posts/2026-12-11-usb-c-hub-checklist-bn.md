@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/usb-c-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-184.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20hub&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ল্যাপটপের পোর্ট কম থাকলে USB-C হাব দিয়ে সংযোগের জায়গা বাড়ানোর কথা ভাবা যায়। কেনার আগে সংযোগের ডিভাইস ও প্রয়োজনীয় পোর্ট, পাওয়ারের ব্যবস্থা যাচাই করে নেওয়া জরুরি। রাখার পদ্ধতি আবার দেখার জন্য ল্যাপটপ স্ট্যান্ড কেনার আগে যাচাই, আর পুরো পেরিফেরাল ডিভাইসের যাচাইয়ের জন্য বাড়ি থেকে কাজের পেরিফেরাল ডিভাইস দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

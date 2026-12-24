@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-072-telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=time%20tracking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 本文章包含联盟广告（产品链接）。

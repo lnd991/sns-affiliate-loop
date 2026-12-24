@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在家办公的经费，以“是否为业务所必需”来判断。不过，自家产生的费用往往混杂着生活和工作。本文依据日本国税厅的信息，整理PC、办公桌和通信费的处理方式。本文章包含联盟广告（产品链接）。

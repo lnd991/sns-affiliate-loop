@@ -7,8 +7,8 @@ translation_key: invoice-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52164.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書を送ったあとで、金額の桁違いや宛名の誤りに気づくと、つい同じ内容で作り直して送りたくなります。しかし、相手の入金照合が済む前に新しい請求書を送ると、支払いが二重になることがあります。国税庁のQ&Aでも、請求書の記載事項に誤りがあった場合の対応は、修正版の交付と保存まで含めて示されています。ここでは、気づいたときから修正版を出し終えるまでの順序を整理します。

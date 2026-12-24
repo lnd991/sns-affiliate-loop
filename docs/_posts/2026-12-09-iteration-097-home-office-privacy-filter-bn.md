@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-097-home-office-privacy-filter/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-097.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=privacy%20filter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ করার সময় স্ক্রিনে দেখানো গ্রাহকের তথ্য বা চ্যাটের বিষয়বস্তু পরিবারের সদস্য বা আগন্তুকের চোখে পড়তে পারে। প্রাইভেসি ফিল্টার হলো এমন একটি উপকরণ যা স্ক্রিনের সামনে থেকে দেখা গেলেও কাত হয়ে থেকে কঠিন করে তোলে। তবে শুধু ফিল্টার দিয়ে তথ্য ফাঁস প্রতিরোধ করা যায় না। এখানে বাছাইয়ের উপায় ও অন্যান্য ব্যবস্থা সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

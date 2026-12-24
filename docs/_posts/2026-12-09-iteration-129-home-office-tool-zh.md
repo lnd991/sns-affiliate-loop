@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-129-home-office-tool/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-129.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organizer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在家办公与副业的在家工作中，运用面向远程办公的工具，可以提高生产率和效率。本文提出远程办公工具的应用方法。本文章包含联盟广告（产品链接）。

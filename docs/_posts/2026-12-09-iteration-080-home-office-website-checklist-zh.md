@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-080-home-office-website-checklist/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-080.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 副业或个人事业开设主页时，不只看设计，先整理为了什么、传达给谁、传达什么，可以减少制作和运营时的被动应对。本文章包含联盟广告（产品链接）。

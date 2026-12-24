@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/file-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-219.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=file%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在桌面上将文件竖立整理时，可以考虑导入文件架。在选择之前，确认要放置文件的大小和摆放位置很重要。桌面周围的整理请参考在宅工作的桌面整理，竖立阅读的设备请参考[书立导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。

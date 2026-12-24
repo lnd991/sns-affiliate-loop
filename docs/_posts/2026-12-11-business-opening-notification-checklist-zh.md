@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/business-opening-notification-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-171.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 以个人事业主身份开始工作时，需要准备伴随开业的申报手续。在提交之前，确认要填写的项目、提交对象和副本保管方法，会让手续更容易推进。在家做副业的开始方法可参考[在家开始副业](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)，单据方面的整理可参考[自由职业者的费用记账与开票手续](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)。本文章包含联盟广告（产品链接）。

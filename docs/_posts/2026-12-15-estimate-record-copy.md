@@ -7,8 +7,8 @@ translation_key: estimate-record-copy
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52151.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 見積書は送って終わりではなく、追客、再見積もり、請求書との照合、金額の行き違いが起きたときの説明まで使い続けます。ところが控えは、送ったPDF、押印して返ってきた版、訂正後の版、元の計算表と、ばらばらに残りがちです。どれが最新で、どれが合意済みかを対応付けられる形で残す手順を整理します。

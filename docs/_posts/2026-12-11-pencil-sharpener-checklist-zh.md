@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/pencil-sharpener-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-317.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=pencil%20sharpener&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果削铅笔的机会较多，选择前确认要削的铅笔和放置位置，作业会更顺利。铅笔笔芯和笔杆的处理可参考[铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/)，擦除写错的工具可参考[橡皮的导入前确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/)。也一并确认放置位置是否容易积落笔屑。本文章包含联盟广告（产品链接）。

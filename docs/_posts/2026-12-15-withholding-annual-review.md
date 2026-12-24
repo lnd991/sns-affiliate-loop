@@ -7,8 +7,8 @@ translation_key: withholding-annual-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52158.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 源泉徴収は、毎月の請求書で一度計算したら終わりではありません。1年の終わりに、引かれた税・納めた税・残した記録をまとめて照合すると、翌年の請求や申告がぐっと楽になります。ここでは、フリーランスや副業の人が年1回行う見直しを、引かれる側と支払う側に分けて整理します。

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/12/floor-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-446.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=floor%20cushion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বহুক্ষণ বসে কাজ করার সময় আসনের উচ্চতা সামান্য আলাদা হলেও কোমর ও হাঁটুর অনুভূতি বদলে যায়। একটি বসার কুশন যোগ করলে আসন উঁচু হয়, তাই ডেস্কের সঙ্গে উচ্চতার সমন্বয় আগে দেখে নেওয়া ভালো। পায়ের নিচের অংশ গোছাতে চাইলে [ফুটরেস্ট আনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/footrest-checklist/), আর হাতের নিচের অবলম্বনের জন্য [ডেস্ক ম্যাট ও রিস্ট রেস্ট](/sns-affiliate-loop/bn/2026/12/09/iteration-093-home-office-wrist-rest/)ও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

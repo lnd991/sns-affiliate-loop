@@ -7,8 +7,8 @@ translation_key: tax-payment-method-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53028.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 税金の納付方法には、金融機関での納付のほか、インターネットを利用した納付など複数の手段があります。ただし、使える手段や準備の要否は税目や金額によって異なるため、記憶で決めず公式情報で確認します。本記事は手続の進め方だけを扱い、納期限や金額などの具体的な条件は扱いません。

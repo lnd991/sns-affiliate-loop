@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/trackball-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-263.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=trackball&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果您考虑在操作电脑时导入轨迹球，在选择之前，确认放置位置和连接方式很重要。还可参考无线指针导入前确认和 PC 麦克风导入前确认。请根据桌面的空间和连接环境，依次确认各项目。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/wireless-keyboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20keyboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果不想绕线管理键盘线缆，可以考虑导入无线键盘。在选择之前，确认连接方式和放置位置很重要。键盘托盘的摆放调整请参考键盘托盘导入前确认，键盘保护请参考[键盘盖导入前确认](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)。本文章包含联盟广告（产品链接）。

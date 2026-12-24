@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-141-home-office-hp/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-141.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在居家副业中，网站会成为信息的发布据点。这里整理从决定目的和对象开始构思构成、发布后进行复核的流程。本文章包含联盟广告（产品链接）。

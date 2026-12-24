@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-106-home-office-posture/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-106.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=posture&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 居家办公时如果肩颈僵硬或腰痛持续，原因可能在于桌子与椅子高度的组合。在更换工具之前，请依次确认椅子高度、桌子高度、显示器位置和手腕的放置方式。本文章包含联盟广告（产品链接）。
@@ -57,8 +57,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 将桌子调到手肘接近直角的高度
 - 屏幕与眼睛保持40厘米以上距离，将上端对齐视线高度
 - 手腕不悬空，每小时改变一次姿势
-
-相关文章: [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)
 
 ## 参考资料
 

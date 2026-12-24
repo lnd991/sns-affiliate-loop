@@ -7,8 +7,8 @@ translation_key: work-record-diary
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56039.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 作業の記録は、その場でメモしても、後から請求書や経費の根拠を聞かれたときに役立ちます。仕事の内容だけでなく、日時、成果物、相手との連絡をそろえておくと、振り返りやすくなります。ここでは、負担が少なく続けやすい記録の形を整理します。

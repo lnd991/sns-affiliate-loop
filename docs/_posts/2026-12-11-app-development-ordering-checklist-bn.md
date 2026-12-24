@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 সাইড বিজনেস বা ব্যবসার প্রচারের একটি উপায় হিসেবে অ্যাপের ডেভেলপমেন্ট বাইরের কারও কাছে দায়িত্ব দেওয়ার কথা ভাবা যায়। অর্ডার দেওয়ার আগে প্রয়োজনীয় ফিচার ও ব্যবহারের পরিবেশ, মেইনটেন্যান্সের পরিসর গুছিয়ে রাখা জরুরি। কাজ আউটসোর্স করার সাধারণ পদ্ধতির জন্য কাজ আউটসোর্স করার সময় যাচাইয়ের ধাপ দেখুন, আর সার্ভারের চুক্তির জন্য দেখুন [সাইড HP-এর রেন্টাল সার্ভার চুক্তির আগে যাচাইয়ের ধাপ](/sns-affiliate-loop/bn/2026/12/11/rental-server-contract-checklist/)। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/ups-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-254.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=ups&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বিদ্যুৎ বিচ্ছিন্ন হলেও যন্ত্রপাতি বন্ধ না হওয়ার কথা ভাবলে ইউপিএস (UPS) চালু করার কথা ভাবা যায়। বেছে নেওয়ার আগে সংযুক্ত করার ডিভাইস ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। বিদ্যুৎ ও সকেট সংক্রান্ত সাধারণ বিষয়ের জন্য বাড়ি থেকে কাজের বিদ্যুৎ ও সকেট দেখুন, আর বিদ্যুতের অন্য উৎস রাখার উপায়ের জন্য পোর্টেবল পাওয়ার স্টেশন চালু করার আগে যাচাইও দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

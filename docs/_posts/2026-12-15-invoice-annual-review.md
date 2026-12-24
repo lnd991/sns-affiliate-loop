@@ -7,8 +7,8 @@ translation_key: invoice-annual-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書は、一度ひな形を作ったら終わりではありません。消費税のインボイス制度、電子データの保存、取引先の担当者や支払条件は、年をまたぐうちに少しずつ変わります。年に一度、まとめて点検する日を決めておくと、細かい確認を毎月繰り返さずに済みます。ここでは、個人事業や副業で請求書を扱う人が、短時間で終えられる見直しの順序を整理します。

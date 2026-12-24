@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在远程办公、副业的居家作业中，业务数据容易增加。通过系统管理数据，可以保持工作的效率和质量。本文章包含联盟广告（产品链接）。

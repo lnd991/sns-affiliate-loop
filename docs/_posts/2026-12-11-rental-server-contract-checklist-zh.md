@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/rental-server-contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-153.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 开设副业主页时，除了取得域名，还应确认作为安装地点的租赁服务器的签约条件。主页本身的确认事项已整理在开设副业主页前要确认的事项中，域名取得流程已整理在副业主页的域名取得中。本文章包含联盟广告（产品链接）。

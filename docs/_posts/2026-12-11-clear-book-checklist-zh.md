@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=clear%20book&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 透明资料册把多个口袋装订在一册里，可以分开存放文件，携带文件较多时很好用。购买之前，确认放入文件的范围和口袋数量是否合适，可以避免之后重新更换。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)，将文件竖立收纳的方法可参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)。本文章包含联盟广告（产品链接）。

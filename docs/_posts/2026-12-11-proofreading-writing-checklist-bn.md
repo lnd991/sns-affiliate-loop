@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/proofreading-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-162.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কাজের লেখা লেখা শেষ হলে সম্পাদনা ও প্রুফরিডিং করলে ভুল ও দুর্বোধ্যতা এড়ানো যায়। যোগাযোগের কাজের লেখা হোক বা গ্রাহককে পাঠানো বার্তা হোক, একই যাচাইয়ের ধারা ব্যবহার করা যায়। প্রকাশের বিষয়বস্তুর পরিকল্পনার জন্য কনটেন্ট মার্কেটিংয়ের ধাপ, গ্রাহকসেবার জন্য বাড়ি থেকে কাজের গ্রাহকসেবা দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

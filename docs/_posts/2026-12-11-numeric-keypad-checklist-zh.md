@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/numeric-keypad-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-218.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=numeric%20keypad&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 数字输入工作较多时，有时会考虑购买数字小键盘。在选择之前，确认按键布局和连接方式很重要。关于金额确认，请参考[计算器购买前确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/)；关于输入设备的选择方法，请参考居家办公的鼠标和键盘。本文章包含联盟广告（产品链接）。

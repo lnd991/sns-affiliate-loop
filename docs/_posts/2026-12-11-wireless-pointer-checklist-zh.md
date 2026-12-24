@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/wireless-pointer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-236.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20pointer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 工作过程中，如果指针设备断开连接或电量不足，工作更容易中断。在选择之前，请事先确认连接方法和充电方式，这一点很重要。关于网络会议方面的确认，请参考Web会议的音频检查，关于摄像头的设置，请参考居家工作的网络摄像头。本文章包含联盟广告（产品链接）。

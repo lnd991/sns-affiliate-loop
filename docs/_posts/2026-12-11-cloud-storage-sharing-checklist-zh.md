@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cloud-storage-sharing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-154.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在远程办公中共享文件时，事先确认云存储的共享范围和权限设置，可以防止不必要的共享或误公开。这里整理使用前要确认的项目和运行中的确认步骤。本文章包含联盟广告（产品链接）。

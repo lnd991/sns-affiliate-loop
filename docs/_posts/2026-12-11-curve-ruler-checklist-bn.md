@@ -9,8 +9,8 @@ lang: bn
 permalink: /bn/2026/12/11/curve-ruler-checklist/
 image: /assets/img/post-437.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=curve%20ruler&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 মানচিত্র বা গ্রাফের মতো, সরলরেখায় আঁকা যায় না এমন বক্ররেখা হাতে আঁকার প্রয়োজন হয়। কার্ভ রুলার রাখার অবস্থান ঠিক করে তারপর রেখা টানলে জোড়ার জায়গা মসৃণ হয়। সরলরেখা আঁকার সরঞ্জামের জন্য রুলার ব্যবহারের আগে যাচাই, আর কোণ যাচাই করার সরঞ্জামের জন্য ত্রিভুজ রুলার ব্যবহারের আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

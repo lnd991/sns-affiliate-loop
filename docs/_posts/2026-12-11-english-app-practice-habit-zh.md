@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/english-app-practice-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-174.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 英语会话应用可以在工作间隙用短时间进行口语练习。为了坚持下去，预先确定练习时间段和复习方法非常重要。关于授课型学习，请参考在线英语会话的持续方法，关于听力学习，请参考[通过有声书学习的方法](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/)。本文章包含联盟广告（产品链接）。

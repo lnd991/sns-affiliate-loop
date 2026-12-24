@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/external-ssd-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-197.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20ssd&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果需要准备工作数据的保存位置，可以考虑购买外置SSD。在选择之前，请确认要连接的端子类型和要保存的数据范围。关于备份步骤，请参考PC备份与恢复，关于网络保存位置，请参考家用NAS购买前确认。本文章包含联盟广告（产品链接）。

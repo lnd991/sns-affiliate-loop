@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-126-home-office-data/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-126.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ ও সাইড জবে বাড়ি থেকে কাজের সময় কাজের ডেটা সহজে বেড়ে যায়। ডেটার পদ্ধতিগত ব্যবস্থাপনায় কাজের দক্ষতা ও গুণমান ধরে রাখা যায়। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

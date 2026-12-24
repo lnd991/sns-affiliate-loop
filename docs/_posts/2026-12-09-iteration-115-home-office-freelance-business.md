@@ -7,8 +7,8 @@ translation_key: iteration-115-home-office-freelance-business
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-115.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 在宅ワーク・副業で収入を得ているフリーランスにとって、経費計上と請求手続きは事業を守る重要な実務です。適切な経費計上と円滑な請求フローは、税務上の問題や事業運営上の混乱を防ぎます。在宅ワークでの経費管理と請求手続きの実務を提案します。

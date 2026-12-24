@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/laptop-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在桌面上使用笔记本电脑时，摆放方式不同，屏幕位置也会改变。在导入支架之前，请事先确认摆放方式的种类、高度和散热保障，这一点很重要。关于照明的布置，请参考居家工作的照明，关于作业环境整体的搭建，请参考居家工作的作业环境综合设计。本文章包含联盟广告（产品链接）。

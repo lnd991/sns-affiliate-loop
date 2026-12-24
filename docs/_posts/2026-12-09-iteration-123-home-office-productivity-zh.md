@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-123-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-123.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在远程办公和副业中，为了兼顾生产力与质量，工作本身的设计很重要。下面提出提高远程工作生产力与质量的方法。本文章包含联盟广告（产品链接）。

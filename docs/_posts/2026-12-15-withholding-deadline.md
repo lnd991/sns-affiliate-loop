@@ -7,8 +7,8 @@ translation_key: withholding-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52140.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 源泉徴収は、支払うたびに税を預かり、あとで国に納める仕組みです。預かった税の納期限は支払いのたびに動くため、「なんとなく月末」で覚えていると漏れやすくなります。ここでは期限を「毎月の納付」「納期の特例」「年次の確認」に分けて整理します。

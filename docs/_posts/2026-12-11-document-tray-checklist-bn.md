@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/document-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=document%20tray&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ডকুমেন্ট ট্রে প্রতিটি স্তরে আলাদা করে কাগজপত্র রাখা যায়, তাই রাখার কাগজপত্রের ধরন ও পরিমাণ আগে লিখে ফেললে স্তরের সংখ্যা ঠিক করা সহজ হয়। এক স্তরে কী রাখবেন তা ঠিক করার পরে, গভীরতা ও নড়াচড়া রোধক আছে কিনা মিলিয়ে বেছে নিন। সংরক্ষণের জায়গার সম্ভাব্য বিকল্প হিসেবে ড্রয়ারে গুছিয়ে রাখার আগে যাচাই, আর ডেস্কের ওপর রাখলে [ডেস্ক ট্রে বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-tray-checklist/)ও একসঙ্গে দেখে নিন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

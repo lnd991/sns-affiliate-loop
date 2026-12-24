@@ -7,8 +7,8 @@ translation_key: withholding-digitization
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52163.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 「源泉徴収」と聞くと、報酬から税を差し引く瞬間を思い浮かべがちですが、実務ではその前後の書類づくりと提出が大きな割合を占めます。年末調整の申告書、保険料控除証明書、法定調書、源泉徴収票。これらが少しずつ電子データへ移り、紙のやり取りを前提とした手順が変わりつつあります。ここでは、国税庁の案内で確認できる範囲で、何が電子化され、在宅ワークや副業をする人が何を準備すればよいかを整理します。

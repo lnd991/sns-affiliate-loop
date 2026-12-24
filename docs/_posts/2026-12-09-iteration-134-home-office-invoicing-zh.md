@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-134-home-office-invoicing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 开展副业后，随着交易增多，开具发票与确认收款的对应处理容易被搁置。过了到期日才发现未收款，不仅影响资金周转，也会影响与交易对方的关系。本文整理按每张发票追踪收款的方法，以及未收款时的联系流程。本文章包含联盟广告（产品链接）。

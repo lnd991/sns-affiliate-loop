@@ -7,8 +7,8 @@ translation_key: payment-reminder-call
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53021.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 入金期限を過ぎても入金が確認できないとき、すぐに電話をかけたくなりますが、準備なしだと「もう払ったはずだ」という食い違いのまま話が進みやすくなります。電話の前に、請求書・入金状況・連絡先・伝える要点の順で確認すると、事実に基づいた短い電話にできます。

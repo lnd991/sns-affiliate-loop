@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/payroll-outsourcing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-173.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 雇用员工时，工资核算的业务量可能会增加。如果要委托外部办理，请事先确认委托业务的范围和信息共享方式。关于开业准备的[报送开业届的流程](/sns-affiliate-loop/2026/12/11/business-opening-notification-checklist/)、关于费用整理的自由职业者费用入账与开票手续，也请一并参考。本文章包含联盟广告（产品链接）。

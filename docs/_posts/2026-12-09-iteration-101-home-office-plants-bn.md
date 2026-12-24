@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-101-home-office-plants/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-101.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ডেস্কে সবুজ থাকলে স্ক্রিন থেকে চোখ সরানোর সময় মন বদলাতে সহজ হয়। অন্যদিকে রাখার জায়গা বা পানি দেওয়ার ব্যবস্থাপনা ভুল হলে পাতার ক্ষতি হতে পারে, মাটি বা পানি দিয়ে ডেস্ক নোংরা হতে পারে। এখানে হোম অফিসের ডেস্কে গাছ রাখার সময় কীভাবে ভাববেন তা সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

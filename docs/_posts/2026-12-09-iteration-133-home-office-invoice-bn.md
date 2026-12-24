@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ ও সাইড জবের ক্ষেত্রে ইনভয়েস ব্যবস্থা ও খরচের হিসাব রাখা গুরুত্বপূর্ণ। করসংক্রান্ত যাচাইয়ের বিষয়গুলো নিচে সাজানো হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

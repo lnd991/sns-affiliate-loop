@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 不使用键盘时，可以考虑用键盘保护盖将其盖住。在选择之前，确认尺寸和安装方法很重要。输入设备的选择可参考在宅办公的鼠标和键盘，桌面布局可参考在宅办公的桌面整理。本文章包含联盟广告（产品链接）。

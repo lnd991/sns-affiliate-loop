@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-118-home-office-side-business/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-118.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ বা সাইড বিজনেস করে আয় করেন এমন মানুষ অনেক, কিন্তু নতুন করে সাইড বিজনেস শুরু করলে প্রস্তুতি ও পরিবেশ গড়ে তোলা জরুরি। বাড়ি থেকে সাইড বিজনেস শুরু করার প্রথম পদক্ষেপ ও প্রাথমিক প্রস্তুতির মূল বিষয়গুলো এখানে সাজানো হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

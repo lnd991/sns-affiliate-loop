@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-128-home-office-marketing/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-128.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=marketing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 居家办公和副业中的居家作业营销与获客，是副业成长不可或缺的一部分。本文提出扩大在家开始的副业的方法。本文章包含联盟广告（产品链接）。

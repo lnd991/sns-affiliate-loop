@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-091-home-office-chair/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-091.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=office%20chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 হোম ওয়ার্কে দীর্ঘ সময় বসে কাজ করা কোমরব্যথা, ঘাড়-কাঁধের টান ও রক্তসঞ্চালনের সমস্যার কারণ হতে পারে। উপযুক্ত ডেস্ক চেয়ার বেছে নিয়ে এরগোনমিকভাবে বসার অভ্যাস গড়লে শরীরের উপর চাপ কমে। এখানে শরীরের চাপ কমিয়ে কাজের দক্ষতা বাড়ানোর সরঞ্জাম ও পদ্ধতি সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

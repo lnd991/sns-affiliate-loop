@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/printer-ink-cost-management/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-148.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在家办公打印资料的机会并不少，但墨水是消耗品，一旦忘记购买，工作就会停滞。这里整理把握打印量、选择墨水时的确认项目，以及将成本可视化的步骤。本文章包含联盟广告（产品链接）。

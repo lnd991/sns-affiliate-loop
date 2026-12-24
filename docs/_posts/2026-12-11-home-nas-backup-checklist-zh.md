@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/home-nas-backup-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-158.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 家用NAS可以作为将备份数据置于同一网络上的保存目标来研讨。引入前确定要保存的数据范围和与另一保存目标的职责分工，更容易确保恢复手段。备份的基础请参考在家办公的PC备份与恢复，云侧的保存请参考[在家办公的文件共享](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)。本文章包含联盟广告（产品链接）。

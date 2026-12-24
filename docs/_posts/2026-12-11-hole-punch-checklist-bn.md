@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/hole-punch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-376.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=hole%20punch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কাগজপত্র ফাইলে বাঁধাইয়ের জন্য ছিদ্র করার পরিস্থিতি থাকে। পাঞ্চে ছিদ্রের অবস্থান ও ছিদ্র করার সংখ্যা কাগজপত্রের সঙ্গে মাপসই কিনা তার ওপর নির্ভর করে পরিষ্কারভাবে ছিদ্র হবে কিনা। বাঁধাইয়ের সরঞ্জামের জন্য রিং ফাইল ব্যবহার শুরু করার আগে যাচাই, ছিদ্র করা কাগজপত্র একসঙ্গে রাখার পদ্ধতির জন্য [বাইন্ডার ব্যবহার শুরু করার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

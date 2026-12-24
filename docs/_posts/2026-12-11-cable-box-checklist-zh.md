@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cable-box-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-287.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20box&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 需要整理桌面周围的电缆时，有时会考虑引入理线盒。选择之前，先确认装入电缆的范围和放置位置很重要。固定电缆的方法可参考[电缆固定架的导入前确认](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)，电源的接入方式可参考[电源接线板的引入前确认](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)。本文章包含联盟广告（产品链接）。

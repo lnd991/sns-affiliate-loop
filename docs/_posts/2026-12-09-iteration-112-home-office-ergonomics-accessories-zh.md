@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-112.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=ergonomics%20accessories&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 想打造工作环境时，各种工具都会映入眼帘。但工具越多并不意味着越舒适。先调整高度和位置，再用工具弥补仍不足的部分，这个顺序更切合实际。这里整理需要考虑的顺序和确认要点。本文章包含联盟广告（产品链接）。
@@ -58,8 +58,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 根据仍残留的负担来选择工具
 - 显示器支架确认承重，桌垫确认厚度，椅子确认调节范围
 - 以出现疼痛的部位为基准，决定配备顺序
-
-相关文章: [居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/), [居家办公的显示器支架与桌面周边人体工学 — 提升视觉舒适性与工作效率](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)
 
 ## 参考资料
 

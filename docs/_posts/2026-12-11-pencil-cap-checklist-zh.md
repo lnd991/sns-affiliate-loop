@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=pencil%20cap&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 把削好的铅笔放进笔袋时，笔芯可能会折断或弄脏。铅笔笔帽是否套得紧，会因铅笔的粗细是否匹配而不同。铅笔的选择方法可参考[铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/)，削笔工具可参考[铅笔削笔器的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)。本文章包含联盟广告（产品链接）。

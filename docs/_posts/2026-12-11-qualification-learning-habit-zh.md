@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/qualification-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-182.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果您想取得资格，选择以哪个资格为目标、如何安排持续学习的时间很重要。在报名之前，请先确认学习对象、收费条件和解约手续。技术类课程请参考[居家技术课程学习](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)，学习计划的制定请参考居家办公的学习计划。本文章包含联盟广告（产品链接）。

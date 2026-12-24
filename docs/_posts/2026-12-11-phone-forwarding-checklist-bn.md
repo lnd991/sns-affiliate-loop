@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/phone-forwarding-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-167.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ করার সময় কাজে মন দিলে অফিসের ফোনের উত্তর দিতে দেরি হয়ে যেতে পারে। কল ফরওয়ার্ডিং ব্যবহার করার ক্ষেত্রে ফরওয়ার্ডিং গন্তব্য, ফোন ধরার সময় ও বার্তা রেকর্ড করার পদ্ধতি আগে ঠিক করে নিলে ফোনের জবাব দিতে ভুল বাদ পড়ার ঝুঁকি কমে। গ্রাহকের সঙ্গে যোগাযোগ এগিয়ে নেওয়ার পদ্ধতির জন্য বাড়ি থেকে কাজের ক্লায়েন্ট যোগাযোগ, আর তারিখ সমন্বয়ের জন্য [তারিখ সমন্বয়ের পদ্ধতি](/sns-affiliate-loop/bn/2026/12/11/meeting-scheduling-checklist/)ও দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

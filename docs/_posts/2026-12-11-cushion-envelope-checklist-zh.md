@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/cushion-envelope-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-367.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cushion%20envelope&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 寄送易碎品或有厚度的物品时，先确认信封是否能包裹并保护内容物，会更安心。缓冲信封是否好用，取决于放入物品的尺寸、缓冲材料的厚度和封口方式是否合适。关于信封的一般事项，请参考信封的购买前确认；文件的保管，请参考[文件收纳盒的购买前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。

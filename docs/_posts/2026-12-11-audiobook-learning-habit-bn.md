@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/audiobook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-159.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=audiobook%20learning%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 অডিওবুক হলো চলাচলের সময় বা কাজের ফাঁকে বইয়ের বিষয়বস্তু শোনার একটি উপায়। শুধু শুনে শেষ না করে, শোনার সময় ও নোট নেওয়ার পদ্ধতি নির্ধারণ করে রাখলে বিষয়বস্তু কাজে লাগানো সহজ হয়। কাগজ বা ই-বুক পড়ার অভ্যাসের জন্য ই-বুক দিয়ে শেখা চালিয়ে যাওয়ার কৌশল, এবং শেখার পরিকল্পনার জন্য বাড়ি থেকে কাজের শেখার পরিকল্পনাও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

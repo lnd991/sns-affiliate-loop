@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/pencil-cap-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-390.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=pencil%20cap&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ধারালো করা পেনসিল পেনকেসে ঢোকার সময় শিস ভেঙে যেতে বা ময়লা হতে পারে। পেনসিল ক্যাপ পেনসিলের পুরুত্বের সাথে মিলে গেলেই আটকে থাকার মাত্রা ঠিক থাকে। পেনসিল বাছাইয়ের পদ্ধতি দেখুন [পেনসিল কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-checklist/), আর ধারালো করার সরঞ্জামের জন্য [পেনসিল শার্পনার কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/pencil-sharpener-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

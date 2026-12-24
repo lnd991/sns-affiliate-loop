@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20whiteboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ডেস্কে নোট বা সূচি গুছিয়ে রাখার ক্ষেত্রে ডেস্কের জন্য হোয়াইটবোর্ড আনার কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার জায়গা ও লেখার সরঞ্জাম যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কে জিনিস সাজানোর জন্য হোম ওয়ার্ক ডেস্ক গোছানোর ধাপ, লেখার পরিবেশ গোছানোর জন্য বুক স্ট্যান্ড আনার আগে যাচাই দেখতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

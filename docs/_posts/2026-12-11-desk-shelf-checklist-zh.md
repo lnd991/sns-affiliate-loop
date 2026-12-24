@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 桌面上的物品增多时，就会想加个架子，把东西纵向收纳起来。桌面置物架会根据放置物品的重量与安装方式是否匹配，改变桌子的使用便利性。桌面收纳还可参考[笔筒的购入前确认](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/)，屏幕高度可参考[显示器增高架的购入前确认](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)。本文章包含联盟广告（产品链接）。

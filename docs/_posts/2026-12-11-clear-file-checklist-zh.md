@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/clear-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-319.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=clear%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 需要把文档分开携带时，有时会考虑引入透明文件夹。选择之前，先确认装入文档的大小和口袋数量很重要。文档的装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)，把文档竖起来收纳的方法可参考[文件架的导入前确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。

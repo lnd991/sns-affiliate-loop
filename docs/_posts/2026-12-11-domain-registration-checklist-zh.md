@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 拥有副业或个人事业网站时，域名取得需要在早期阶段决定。取得本身很简单，但如果注册者信息的公开范围或续期期限管理不当，后续手续会很耗时。这里整理注册时和之后管理中需要确认的步骤。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在线会议中，表情和停顿方式与面对面交流不同，容易出现声音难以听清、不知道何时发言等问题。除了机材和工具的设置外，还需要在推进方式上下功夫。本文整理从会前准备到会后跟进的要点。本文章包含联盟广告（产品链接）。

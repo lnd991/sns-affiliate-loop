@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/portable-power-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-240.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=portable%20power&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বিদ্যুৎ বিভ্রাটের সময়ে বা বাইরে গিয়ে ডিভাইস চার্জ করার প্রয়োজন হলে পোর্টেবল পাওয়ার স্টেশন কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে চার্জ করার ডিভাইস ও রাখার জায়গা যাচাই করে নেওয়া গুরুত্বপূর্ণ। বিদ্যুৎ ও সকেটের ব্যবস্থাপনার জন্য বাড়ি থেকে কাজের বিদ্যুৎ ও সকেট, এবং বহনযোগ্য বিকল্পের জন্য মোবাইল ব্যাটারি কেনার আগে যাচাই দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

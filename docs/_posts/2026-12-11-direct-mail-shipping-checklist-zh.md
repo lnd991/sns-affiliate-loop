@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果要统一寄送介绍信等材料，可能需要将寄送业务委托给外部。在委托之前，确定寄送物品的种类、收件人数据的处理方式和寄送时期非常重要。关于邮件通知，请参考“邮件投递的使用前确认”；关于商品的保管与寄送，请参考“物流仓库的使用前确认”。本文章包含联盟广告（产品链接）。

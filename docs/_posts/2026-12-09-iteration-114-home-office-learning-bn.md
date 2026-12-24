@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজ বা ফ্রিল্যান্সিংয়ে নতুন দক্ষতা শেখা চালিয়ে যাওয়া হলো উন্নতির একটি উৎস। তবে শেখার অভ্যাস না থাকলে অনেক সময়ই তা স্বল্পমেয়াদি শেখার মধ্যেই সীমাবদ্ধ থেকে যায়। এখানে শেখার ধারাবাহিক অভ্যাস গড়ে তোলা এবং আত্মউন্নয়নকে কার্যকরভাবে এগিয়ে নেওয়ার পদ্ধতি তুলে ধরা হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

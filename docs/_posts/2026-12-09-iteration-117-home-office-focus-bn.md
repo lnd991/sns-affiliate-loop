@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-117-home-office-focus/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-117.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজে সরে আসার ফলে অফিসে থাকার সময়ের মতো ভৌত পরিবেশের কারণে মনোযোগ কমে যাওয়া আর নেই। তবে তার বদলে নিজের মনোযোগ নিয়ন্ত্রণ করা আরও গুরুত্বপূর্ণ হয়ে পড়ে। মনোযোগ বাড়াতে ও মাল্টিটাস্কিং রুখতে পরিবেশ গড়ার ও অভ্যাসের প্রস্তাব দেওয়া হলো। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

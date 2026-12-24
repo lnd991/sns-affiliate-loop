@@ -7,8 +7,8 @@ date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1210.svg
 translation_key: consumption-tax-taxable-status-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 消費税は、売上だけでなく、取引先の求め、インボイス登録、前年の売上などで扱いが変わります。年度ごとに条件を確認します。

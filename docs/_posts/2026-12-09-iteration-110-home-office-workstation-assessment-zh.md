@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-110-home-office-workstation-assessment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-110.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 作业环境并非整备一次就结束。椅子的坐感发生变化、增加显示器，或者因季节服装发生变化时，原本合适的设置就会变得不合适。这里整理定期检查时的确认项目。本文章包含联盟广告（产品链接）。
@@ -21,7 +21,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 桌子高度是否让肘部基本呈直角
 - 靠背是否支撑腰部
 - 扶手是否过高而导致耸肩
-- 是否 확보了站起身的空间
+- 是否确保了主人公的 standing space
 
 ## 显示器与照明
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 是否没有让手腕悬空长时间输入
 - 电缆是否没有在脚边缠绕
 
-腕托的使用方法（腕托的文章）、显示器的位置（显示器支臂的文章）也请参考。
+腕托的使用方法（[腕托的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-093-home-office-wrist-rest/)）、显示器的位置（[显示器支臂的文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)）也请参考。
 
 ## 检查频率
 
@@ -57,8 +57,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 以每天、每月1次、每3个月、每年1次的频率检查
 - 将数值作为参考，优先考虑身体的感受
 - 如果疼痛或麻木持续，应咨询医疗机构
-
-相关文章: [居家工作的网络摄像头与视频通话环境 — 以画质和音质赢得好印象](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/), [外围设备整理与 USB 集线器选购 — 减少桌面布线](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/), [人体工学配件 — 决定从什么开始配备](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [居家工作的网络摄像头与视频通话环境 — 以画质和音质赢得好印象](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/), [外围设备整理与 USB 集线器选购 — 减少桌面布线](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/), [人体工学配件 — 决定从什么开始配备](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)
 
 ## 参考资料
 

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=lan%20tester&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在检查LAN线缆是否连通时，可以考虑引入LAN测试仪。选购之前，确认要检查的线缆范围和连接方法很重要。线缆的准备请参考[LAN线缆引入前确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)，连接周边的整理也请参考[引入交换机前确认](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)。本文章包含联盟广告（产品链接）。

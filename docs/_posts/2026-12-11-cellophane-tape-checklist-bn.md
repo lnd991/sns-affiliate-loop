@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=cellophane%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কাগজের প্রান্ত আটকাতে বা কোনো জিনিস সাময়িকভাবে লাগাতে হলে সেলোফেন টেপ কেনার কথা ভাবতে পারেন। কেনার আগে টেপের প্রস্থ এবং যে পৃষ্ঠে লাগাবেন তার পরিধি যাচাই করে নেওয়া জরুরি। কাটার সরঞ্জামের জন্য টেপ কাটারের আগে যাচাই, আর লাগানোর পদ্ধতির জন্য দুই পাশে আঠালো টেপ কেনার আগে যাচাইও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-458.svg
 translation_key: freelance-business-bank-account
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 フリーランスや個人事業主として開業すると、「事業用の口座は必要か」「屋号を口座名義にできるのか」が気になります。結論から言えば、個人事業主に事業用口座の開設義務はありません。ただし、売上と生活費が同じ口座に混ざると、帳簿づけや資金繰りの把握が難しくなります。三菱UFJ銀行も、区分する義務はないとしたうえで、会計ソフトと連携すると私的な入出金まで帳簿に入り、「事業主借」「事業主貸」の仕訳が必要になると説明しています。

@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/logistics-warehouse-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-177.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 পণ্য বিক্রির ব্যবসায় বাড়িতে সংরক্ষণ বা চালান ভারী হয়ে উঠতে পারে। লজিস্টিক্স গুদাম ব্যবহারের কথা ভাবলে সংরক্ষণযোগ্য পণ্য, ইনবাউন্ড-আউটবাউন্ডের প্রবাহ ও চুক্তির শর্ত আগে যাচাই করে নেওয়া গুরুত্বপূর্ণ। দোকান খোলার জন্য অনলাইন শপ তৈরির যাচাইয়ের ধাপ, আর ঠিকানা সংক্রান্ত প্রস্তুতির জন্য ভার্চুয়াল অফিস ব্যবহারের আগে যাচাই দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

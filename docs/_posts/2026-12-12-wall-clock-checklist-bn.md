@@ -9,8 +9,8 @@ permalink: /bn/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=wall%20clock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 দেয়াল ঘড়ি থাকলে কাজের ফাঁকে মাথা তুলেই সময় বোঝা যায়, তাই ডেস্কের উপরে জায়গা বেশি রাখতে চাইলে এটি উপযুক্ত। তবে বসানোর উচ্চতা ও দিক আগে ঠিক না করলে আলো প্রতিফলিত হয়ে পড়তে অসুবিধা হতে পারে। হাতের কাছে সময় দেখার সরঞ্জামের জন্য [ডেস্ক ঘড়ি বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/desk-clock-checklist/), আর দিনের সময় সাজানোর জন্য [বাড়ি থেকে কাজের সময় ব্যবস্থাপনা](/sns-affiliate-loop/bn/2026/12/09/iteration-108-home-office-scheduling/)ও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

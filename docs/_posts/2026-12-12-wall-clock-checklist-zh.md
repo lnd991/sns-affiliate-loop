@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/12/wall-clock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-440.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=wall%20clock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 挂钟只需在工作时抬头便能知道时间，适合希望把桌面空间留宽的人。不过，如果不事先决定安装的高度和朝向，光线反射可能会让时间难以看清。想在手边看时间的工具，可参考[购买桌面时钟前确认](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)；安排一天的时间，也可参考[居家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)。本文章包含联盟广告（产品链接）。

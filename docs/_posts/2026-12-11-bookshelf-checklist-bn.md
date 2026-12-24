@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/bookshelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-283.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=bookshelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বই একসঙ্গে রাখার সময় বইয়ের তাক আনার কথা ভাবা হতে পারে। বেছে নেওয়ার আগে রাখা বইয়ের পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। বই খাড়া করার সরঞ্জামের জন্য [বুকএন্ড বসানোর আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/bookend-checklist/), নথি খাড়া করে রাখার সংরক্ষণের জন্য [ফাইল স্ট্যান্ড ব্যবহারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/file-stand-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

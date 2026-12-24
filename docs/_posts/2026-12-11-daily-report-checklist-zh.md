@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=daily%20report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在一天结束时留下简短的记录，第二天早上就更容易安排。日报如果能事先决定在什么时点写什么、什么留到第二天，就更容易持续。按周汇总的方法可参考周报的导入前确认，会议的记录可参考会议记录的导入前确认。本文章包含联盟广告（产品链接）。

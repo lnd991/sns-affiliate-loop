@@ -7,8 +7,8 @@ translation_key: accounting-software-migration
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52254.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 会計ソフトの乗り換えは、契約の手続きよりも「一年分の数字をそのまま引き継げるか」の確認が本番です。切り替え時期、書き出せるデータ、電子申告の対応、移行後の突き合わせを先に決めておくと、申告の直前に慌てずに済みます。

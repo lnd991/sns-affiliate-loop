@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/freelance-work-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-150.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ওয়েবসাইট তৈরি, ডিজাইন, লেখালেখি, ভিডিও তৈরি ইত্যাদি আউটসোর্স করার সময় অর্ডারের আগে প্রয়োজনীয়তা ও শর্তগুলো গুছিয়ে রাখলে ভুল বোঝাবুঝি এড়ানো যায়। এখানে অর্ডারের সময় যাচাই করার বিষয়গুলো এবং অনুরোধপত্রে যা লিখে রাখা উচিত তা সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

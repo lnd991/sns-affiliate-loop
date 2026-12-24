@@ -7,8 +7,8 @@ translation_key: estimate-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 見積書を出した後、あるいは受け取った後に「金額が違う」「聞いていない費用が入っている」「口頭で頼んだのに反映されていない」という行き違いが起きることがあります。金額だけで話し始めると、作業範囲や支払条件が置き去りになり、後から同じ議論を繰り返すことになります。ここでは、見積書にまつわるトラブルを症状ごとに分け、確認する書類と再合意の順序を整理します。

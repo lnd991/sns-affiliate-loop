@@ -7,8 +7,8 @@ translation_key: accounting-software-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52238.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 会計ソフトは、記帳から申告書の作成までを助けてくれますが、画面に表示される期限をそのまま信じると、思わぬ見落としが起きます。期限は年によって日付が動き、土日祝で翌日にずれ、納付は申告とは別の日になることがあるためです。ここでは、ソフトの表示と公式情報を役割分担させて期限を管理する手順を整理します。

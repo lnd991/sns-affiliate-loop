@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-068-home-internet-line/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-068.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 远程办公时，如果线路中断，工作也会中断。如果只看比较网站上的月费就做决定，开通日期和实际速度可能会与预期不符。申请前，请确认以下4点。本文章包含联盟广告（产品链接）。

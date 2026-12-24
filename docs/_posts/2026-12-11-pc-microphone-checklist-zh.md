@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/pc-microphone-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-256.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20microphone&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在网络会议或通话中使用时，可能会考虑引入PC麦克风。在选购之前，确认摆放位置和连接方法非常重要。关于试音方法，请参考网络会议音频检查，关于一同使用的设备，请参考[购买耳机前的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/)。本文章包含联盟广告（产品链接）。

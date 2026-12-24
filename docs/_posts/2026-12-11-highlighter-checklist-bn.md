@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=highlighter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কাগজপত্র বা নোটে চিহ্ন দেওয়ার সময় হাইলাইটার কেনার কথা ভাবা হতে পারে। কেনার আগে চিহ্ন দেওয়ার পরিধি ও রাখার জায়গা যাচাই করে নেওয়া জরুরি। সংশ্লিষ্ট যাচাইয়ের জন্য নোট কেনার আগে যাচাই ও স্টিকি নোট কেনার আগে যাচাই দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

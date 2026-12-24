@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-140-home-office-learning-plan/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-140.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 一边持续居家办公或从事副业，一边学习新技能，既要确保时间，也要讲究持续的方法。即使制定了学习目标，也常有人因忙碌而计划落空。这里整理不勉强也能持续的学习计划制定方法，以及记录和复盘的方法。本文章包含联盟广告（产品链接）。

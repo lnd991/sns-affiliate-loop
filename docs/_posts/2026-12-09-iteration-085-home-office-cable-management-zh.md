@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-085-home-office-cable-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-085.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在家工作中，电脑、显示器、打印机、扬声器等线缆会增加，桌面和脚边容易变得杂乱。缠绕的线缆不仅有损外观，也容易积聚灰尘，还可能成为绊脚的原因。这里整理在合理范围内整理线缆的思路。本文章包含联盟广告（产品链接）。

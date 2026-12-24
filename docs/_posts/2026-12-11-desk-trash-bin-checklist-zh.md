@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20trash%20bin&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 如果要收纳桌面周围的垃圾，可能考虑引入桌面垃圾桶。在选购之前，确认尺寸和放置位置很重要。桌面上的布局请参考居家办公的桌面整理，纸张的处理请参考碎纸机引入前确认。本文章包含联盟广告（产品链接）。

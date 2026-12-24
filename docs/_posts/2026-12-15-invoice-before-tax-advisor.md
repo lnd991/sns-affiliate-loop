@@ -7,8 +7,8 @@ translation_key: invoice-before-tax-advisor
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52169.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書のことで税務相談をしたくなっても、請求書の控え、領収書、入金の記録が散らばっていると、相談の場で「まず何から見ればいいか」を説明するうちに時間が過ぎてしまいがちです。目的・資料・数字・質問の4つを先に整えておけば、短い時間でも判断しやすくなります。ここでは、個人事業や副業で請求書を扱う人が、税理士や税務の相談窓口へ行く前の準備を整理します。

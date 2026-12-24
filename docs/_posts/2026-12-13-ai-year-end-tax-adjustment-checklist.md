@@ -8,8 +8,8 @@ image: /assets/img/post-50211-ai-year-end-tax-adjustment-checklist.svg
 translation_key: ai-year-end-tax-adjustment-checklist
 
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 年末調整は、1年間に払った保険料や税を会社に申告して、払いすぎた税を戻す手続きです。書類の金額と添付書類は必ず自分で照合し、分からない点は会社の担当者や税務署に確認してください。

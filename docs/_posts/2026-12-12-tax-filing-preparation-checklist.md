@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-585.svg
 translation_key: tax-filing-preparation-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 確定申告は、申告書を書き始めてから書類を探すと、抜けや二重の計上が起きやすくなります。作業に入る前に一年分の書類をそろえ、申告の方法と期限を決めておけば、当日は数字を確認するだけで済みます。書類の集め方は[確定申告の準備の確認](/sns-affiliate-loop/2026/12/11/tax-return-checklist/)、経費のまとめ方は[経費精算書の導入前確認](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)、開業まわりの手続きは[開業届の提出手順](/sns-affiliate-loop/2026/12/11/business-opening-notification-checklist/)も参考にしてください。期限の直前は窓口も通信も混み合うため、書類がそろった時点で一度通しで確認し、余裕をもって提出日を決めておきます。

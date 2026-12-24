@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/projector-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-266.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=projector&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 প্রজেক্টর বসানোর কথা ভাবলে, বেছে নেওয়ার আগে রাখার জায়গা ও সংযোগ পদ্ধতি যাচাই করে নেওয়া গুরুত্বপূর্ণ। পর্দার আশপাশের প্রস্তুতির জন্য মোবাইল ডিসপ্লে বসানোর আগে যাচাই, আর সংযোগের প্রস্তুতির জন্য HDMI কেবল বসানোর আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

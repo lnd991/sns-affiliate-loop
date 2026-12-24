@@ -7,8 +7,8 @@ translation_key: bank-transfer-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54034.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 振込は一度実行すると取り消しが難しく、宛先や金額の間違いはそのまま損失につながります。依頼画面に入力する前に、請求書などの元書類と、入力した内容を一項目ずつ照合します。急いでいるときほど、確認の順番を変えないことが大切です。

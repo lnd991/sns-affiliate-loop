@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=flash%20card&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在学习中使用记忆卡时，在选择之前先确认记忆范围和保管方法很重要。请根据记忆范围，同时确认尺寸和携带方式。作为查询方法，可参考[电子词典购买前确认](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)和[桌面白板购买前确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)。本文章包含联盟广告（产品链接）。

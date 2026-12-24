@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/iteration-143-work-start-check/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-143.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 本文章包含联盟广告（产品链接）。

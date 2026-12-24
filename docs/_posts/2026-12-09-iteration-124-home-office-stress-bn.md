@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-124-home-office-stress/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-124.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 হোম অফিস ও সাইড কাজে বাড়ি থেকে কাজের ক্ষেত্রে অফিসের তুলনায় স্ট্রেসের কারণ ভিন্ন হতে পারে। দীর্ঘসময় স্ক্রিনে কাজ, একাকিত্ব, অতিরিক্ত দায়িত্ববোধ, পরিবেশগত কারণ ইত্যাদি থেকে স্ট্রেস ও শরীর-মনের অসুস্থতা প্রতিরোধের জন্য ব্যবস্থাপনা ও সুস্থতা বৃদ্ধি প্রয়োজন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

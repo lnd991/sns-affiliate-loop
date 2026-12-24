@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/smartphone-tripod-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-208.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=smartphone%20tripod&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ছবি বা ভিডিও করার জন্য স্মার্টফোনের ট্রাইপড কেনার কথা ভাবা যায়। বেছে নেওয়ার আগে রাখার ধরন ও উচ্চতার সমন্বয় যাচাই করে নেওয়া গুরুত্বপূর্ণ। ডেস্কের উপরে রাখার জন্য [স্মার্টফোন স্ট্যান্ড কেনার আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/smartphone-stand-checklist/), আর ছবি তোলার পরিবেশের জন্য বাড়ি থেকে কাজের ওয়েবক্যামের কথাও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

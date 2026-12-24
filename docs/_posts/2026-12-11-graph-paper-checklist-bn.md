@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=graph%20paper&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 গ্রাফ পেপারের ঘরের ফাঁকই আঁকা চিত্র বা সারণির মাপের মানদণ্ড হয়ে যায়, তাই কী কতটা নিখুঁতভাবে লিখবেন তা আগে ঠিক করে নিলে পরে আবার লেখার ঝামেলা কমে। প্রথমে ঘরের ফাঁক মাপুন, তারপর খসড়ায় দেখে নিন যে লেখার বিষয় একটি ঘরে ধরে কিনা, কত ঘর লাগবে, তারপর বেছে নিলে নিশ্চিন্ত থাকতে পারবেন। গ্রিড ব্যবহারের ভাগাভাগির জন্য নোটবুক ব্যবহারের আগে যাচাই, আর মাপ পড়ার জন্য স্কেল ব্যবহারের আগে যাচাইও দেখুন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

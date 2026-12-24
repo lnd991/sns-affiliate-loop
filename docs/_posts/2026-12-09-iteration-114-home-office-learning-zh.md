@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-114-home-office-learning/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-114.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在远程办公或副业中持续学习新技能，是成长的源泉。但是，如果没有持续学习的习惯，往往只能以短期的学习告终。本文提出设计持续学习习惯、有效推进自我提升的方法。本文章包含联盟广告（产品链接）。
@@ -48,8 +48,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 用主动阅读和实践项目使知识牢固掌握
 - 用回顾与记录构建支撑学习持续的机制
 - 保持学习与休息、工作之间的平衡，使之成为可持续的习惯
-
-相关文章: [副业的信息收集与市场调研 — 调查顺序与信息甄别](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/), [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/), [副业的信息收集与市场调研 — 调查顺序与信息甄别](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/), [远程工作的信息管理与知识管理 — 将查阅过的内容转化为资产](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)
 
 ## 参考资料
 

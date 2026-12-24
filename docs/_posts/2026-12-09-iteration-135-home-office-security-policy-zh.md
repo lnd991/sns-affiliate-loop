@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-135-home-office-security-policy/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-135.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 居家工作时，由自己承担终端、数据和账号管理的场面会增加。这里按信息保护、访问管理和事件应对的顺序，整理想要确定的规则。本文章包含联盟广告（产品链接）。

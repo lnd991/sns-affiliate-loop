@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-593.svg
 translation_key: payment-reminder-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 入金が遅れたとき、感情的になってすぐ強い文面を送るより、事実を整理してから連絡したほうが回収につながりやすくなります。督促は「いつ・何を・いくら・どう払ってほしいか」を相手に正確に伝える作業です。まずは請求書の控えと契約の内容を手元に揃え、見積や契約の読み返しは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、請求の流れは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、文面の作り方は[ビジネスメールのテンプレート確認](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)を参考にしてください。

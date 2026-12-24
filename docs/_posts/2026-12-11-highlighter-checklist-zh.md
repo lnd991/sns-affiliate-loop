@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/highlighter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-294.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=highlighter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在文件或笔记本上做标记时，可能会考虑导入荧光笔。选择之前，先确认标记范围和放置位置很重要。相关的确认也可以参考[笔记本的导入前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)和[便签的导入前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/handheld-cleaner-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-223.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=handheld%20cleaner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在清理掉落在桌面周围的细小垃圾时，有时会考虑引入手持吸尘器。在选择之前，确认吸尘范围和放置位置很重要。桌面周围的整理请参考[居家工作的桌面整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)，纸类管理请参考[引入碎纸机前的确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/)。本文章包含联盟广告（产品链接）。

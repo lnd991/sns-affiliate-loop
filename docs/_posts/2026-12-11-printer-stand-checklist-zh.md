@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/printer-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 需要确保摆放打印机的位置时，有时会考虑引入打印机支架。在选择之前，确认要摆放的打印机大小和摆放位置非常重要。关于不再需要的文书的处理，请参考[碎纸机引入前确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/)，关于文书的保管，请参考[引入文件收纳盒前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。

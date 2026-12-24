@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=clear%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 想直接携带分发的资料时，有了透明资料夹，文件就不容易散开。由于要把多张文件汇总在一起，厚度和有无扣件会影响使用是否方便。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)，不占空间携带文件的方法可参考[文件收纳盒的导入前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。

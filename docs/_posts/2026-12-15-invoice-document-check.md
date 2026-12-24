@@ -7,8 +7,8 @@ translation_key: invoice-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52141.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 請求書は金額だけを確認して終わりにしがちですが、宛名の誤りや税率の区分漏れは、あとから気づきにくいまま残ります。とくに消費税のインボイス制度では、請求書に書かれた事項が仕入税額控除の前提になるため、受け取ったときと発行するときの両方で、見る項目を決めておくことが大切です。ここでは、国税庁の資料で確認できる内容をもとに、請求書を1枚ずつ点検する順序を整理します。

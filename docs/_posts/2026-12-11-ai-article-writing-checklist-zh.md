@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 即使使用 AI 文章创作工具制作草稿，发布前的确认步骤也需要由人来进行。尤其是数值和专有名词，要确认其依据；表示和条件的表达，要复核是否与实际内容不一致。关于发信内容的企划，请参考内容营销的推进方法；关于包含广告的文章的确认，请参考将联盟广告放入文章之前的标示、内容与合作关系确认。本文章包含联盟广告（产品链接）。

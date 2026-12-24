@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-105-home-office-peripherals/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-105.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=peripherals&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 鼠标、键盘、外接驱动器、相机等外围设备增多后，线缆也会增多。使用 USB 集线器可以把连接集中起来，但选购不当会出现速度达不到、无法充电等不便。这里整理整理步骤和集线器的确认要点。本文章包含联盟广告（产品链接）。
@@ -47,8 +47,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 集线器根据端口数量、种类、速度、供电能力和发热来选购
 - 还要确认连接设备一侧的规格
 - 用托盘和夹子整理布线，确保脚边安全
-
-相关文章: [工作站的复查 — 定期检查作业环境](/sns-affiliate-loop/2026/12/09/iteration-110-home-office-workstation-assessment/)
 
 ## 参考资料
 

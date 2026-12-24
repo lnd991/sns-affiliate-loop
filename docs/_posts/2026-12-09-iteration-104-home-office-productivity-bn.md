@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-104-home-office-productivity/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-104.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজে কাজ শুরু আর শেষের সীমারেখা প্রায়ই অস্পষ্ট হয়ে যায়। কাজ শুরুর ও শেষের ধরন ঠিক করে রাখলে মনোযোগ বদলানো সহজ হয় আর অযথা টেনে চলা সময় কমে। এখানে সহজে ধরে রাখা যায় এমন অভ্যাস সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

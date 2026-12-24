@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 台灯会根据需要照亮的手边和资料范围，改变摆放位置和选购方式。请先在桌面上确认想要照亮的范围，再看看放置灯具本体的位置是否有足够的空间。同样属于桌面照明，屏幕周边可参考[显示器灯条的购入前确认](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)，手边阅读则可参考[阅读灯的购入前确认](/sns-affiliate-loop/2026/12/11/book-light-checklist/)，用途各有分工。本文章包含联盟广告（产品链接）。

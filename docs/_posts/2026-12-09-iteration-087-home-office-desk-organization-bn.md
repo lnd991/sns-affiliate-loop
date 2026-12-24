@@ -9,8 +9,8 @@ permalink: /bn/2026/12/09/iteration-087-home-office-desk-organization/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-087.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 বাড়ি থেকে কাজে পিসি, মনিটর, স্টেশনারি, নথি ইত্যাদি সহজেই ডেস্কের উপরে ছড়িয়ে পড়ে। কাজের জায়গা সংকুচিত হলে নথি খোঁজার সময় বাড়ে, মনোযোগও সহজে ভেঙে যায়। এখানে ব্যবহারের হারকে ভিত্তি ধরে ডেস্কের উপরে গোছানোর পদ্ধতি সাজানো হয়েছে। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

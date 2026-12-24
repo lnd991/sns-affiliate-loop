@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/copy-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-372.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=copy%20paper&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 প্রিন্ট বা নোটের জন্য যে কাগজ ব্যবহার করবেন, তার ব্যবহার আগে ঠিক থাকলে বেছে নেওয়া সহজ হয়। কপি পেপারের ক্ষেত্রে কোন কাজে ব্যবহার করবেন আর কাগজের পুরুত্ব মানানসই কিনা তার ওপর পেছন থেকে লেখা ছাপ পড়া ও আটকে যাওয়ার প্রবণতা নির্ভর করে। প্রিন্ট করার যন্ত্রের যাচাইয়ের জন্য প্রিন্টার কেনার আগে যাচাই, লেখার কাগজ বেছে নেওয়ার জন্য নোটবুক কেনার আগে যাচাইও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

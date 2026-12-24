@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/11/switching-hub-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-246.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=switching%20hub&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 通过有线局域网连接的设备增多时，可能会考虑引入交换机。在选择之前，请确认要连接的设备数量和摆放位置。线缆的准备可参考[局域网线缆引入前确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)，连接周边的整理可参考[USB-C 集线器引入前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-120-home-office-finance/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-120.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=finance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 在居家办公、从事副业获得收入的情况下，收支管理和资金计划对于守护事业十分重要。这里提出建立副业经济基础、实现可持续经营的方法。本文章包含联盟广告（产品链接）。

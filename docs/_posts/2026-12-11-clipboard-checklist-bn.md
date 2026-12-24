@@ -9,8 +9,8 @@ permalink: /bn/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
 affiliate: true
-affiliate_link: "https://www.daraz.com.bd/"
-affiliate_advertiser: "Daraz Bangladesh"
+affiliate_link: "https://www.amazon.co.jp/s?k=clipboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 কাগজপত্র আটকিয়ে হাতে নিয়ে কাজ করতে হলে ক্লিপবোর্ড কেনার কথা ভাবতে পারেন। কেনার আগে আটকানোর কাগজপত্রের পরিধি ও আকার যাচাই করে নেওয়া জরুরি। কাগজপত্র সংরক্ষণের জন্য [ডকুমেন্ট কেসের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/document-case-checklist/), আর কাগজপত্র বাঁধাই করার পদ্ধতির জন্য [বাইন্ডারের আগে যাচাই](/sns-affiliate-loop/bn/2026/12/11/binder-checklist/)ও দেখে নিতে পারেন। এই নিবন্ধে অ্যাফিলিয়েট বিজ্ঞাপন (পণ্যের লিংক) রয়েছে।

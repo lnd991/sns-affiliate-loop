@@ -8,8 +8,8 @@ permalink: /2026/12/20/first-10000-yen-action-plan-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60181.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
+affiliate_advertiser: "DMMブックス"
 ---
 
 最初の目標は「月10万円」ではなく、**最初の1万円**です。1件の小さい案件を納品すれば、次はもっと取りやすくなります。この記事は、今週末の2日間で動き出すためのプランです。全体像は [ガイド](/sns-affiliate-loop/2026/12/20/foreigner-corporate-culture-remote-work/) へ。

@@ -9,8 +9,8 @@ permalink: /zh-cn/2026/12/09/iteration-066-used-pc-windows11/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 affiliate: true
-affiliate_link: "https://www.jd.com/"
-affiliate_advertiser: "京东 (JD.com)"
+affiliate_link: "https://www.amazon.co.jp/s?k=used%20pc%20windows%2011&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 二手PC即使是同一型号，能够使用的期限也会因OS的状态和支持情况而改变。在仅凭价格决定之前，请确认OS的期限和Windows 11的要求。本文章包含联盟广告（产品链接）。
