@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-在保存照片、文档等数据时，有时会考虑引入外置HDD。在选择之前，确认要保存的数据范围和连接方式很重要。关于外置存储的比较，请参考外置SSD引入前确认；关于电脑内数据的处理，请参考居家工作的PC备份。本文章包含联盟广告（产品链接）。
+在保存照片、文档等数据时，有时会考虑引入外置HDD。在选择之前，确认要保存的数据范围和连接方式很重要。关于外置存储的比较，请参考[购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/external-ssd-checklist/)；关于电脑内数据的处理，请参考[居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 引入前，请确认要保存的数据范围、连接方式、放置位置、线缆走线、保管方法和收费条件
 - 引入后，请确认是否能正确连接
 - 如果放不下或走线困难，请调整放置位置和布线
-
-相关文章: [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)
 
 ## 参考资料
 

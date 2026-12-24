@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=gadget%20pouch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-选择数码收纳包时，比起外观，应先确认放入的小物件与隔板是否合适。耳机、充电线、转换适配器等随身携带物品的数量与形状确定后，就更容易缩小隔板数量与口袋布局的范围。如果要捆扎线缆，请参考[扎带的导入前确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)；如果要随身携带充电备用电源，也请参考[移动电源的导入前确认](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)。本文章包含联盟广告（产品链接）。
+选择数码收纳包时，比起外观，应先确认放入的小物件与隔板是否合适。耳机、充电线、转换适配器等随身携带物品的数量与形状确定后，就更容易缩小隔板数量与口袋布局的范围。如果要捆扎线缆，请参考[扎带的导入前确认 — 要捆扎的电缆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-tie-checklist/)；如果要随身携带充电备用电源，也请参考[引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

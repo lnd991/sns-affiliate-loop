@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=flash%20card&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在学习中使用记忆卡时，在选择之前先确认记忆范围和保管方法很重要。请根据记忆范围，同时确认尺寸和携带方式。作为查询方法，可参考[电子词典购买前确认](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)和[桌面白板购买前确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)。本文章包含联盟广告（产品链接）。
+在学习中使用记忆卡时，在选择之前先确认记忆范围和保管方法很重要。请根据记忆范围，同时确认尺寸和携带方式。作为查询方法，可参考[电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-dictionary-checklist/)和[桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请确认能否按记忆范围使用，以及能否放入保管地点
 - 如果不好使用，请重新查看使用方法和保管方法
 
-相关文章: [曲线尺购买前确认 — 贴合方式与保养](/sns-affiliate-loop/2026/12/11/curve-ruler-checklist/), [购买沙漏前确认 — 计时长短与砂量观察方式](/sns-affiliate-loop/2026/12/12/hourglass-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/2026/12/11/protractor-checklist/), [曲线尺购买前确认 — 贴合方式与保养](/sns-affiliate-loop/2026/12/11/curve-ruler-checklist/), [购买沙漏前确认 — 计时长短与砂量观察方式](/sns-affiliate-loop/2026/12/12/hourglass-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/2026/12/11/protractor-checklist/), [曲线尺购买前确认 — 贴合方式与保养](/sns-affiliate-loop/2026/12/11/curve-ruler-checklist/), [购买沙漏前确认 — 计时长短与砂量观察方式](/sns-affiliate-loop/2026/12/12/hourglass-checklist/), [购买量角器前确认 — 刻度读法与对准中心的方法](/sns-affiliate-loop/2026/12/11/protractor-checklist/)
+相关文章: 资格考试当天携带物品与流程的确认 — 按考试须知在前一天备齐
 
 ## 参考资料
 
