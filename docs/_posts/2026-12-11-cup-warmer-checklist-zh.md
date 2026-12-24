@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cup%20warmer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您要在桌面上放着饮料，可能会考虑导入暖杯器。在选择之前，请确认放置位置和电源的接取方式。关于桌面周边的设备，请参考[桌面加湿器的导入前确认](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)，关于桌面上的摆放，请参考居家办公的桌面整理。本文章包含联盟广告（产品链接）。
+如果您要在桌面上放着饮料，可能会考虑导入暖杯器。在选择之前，请确认放置位置和电源的接取方式。关于桌面周边的设备，请参考[桌面加湿器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)，关于桌面上的摆放，请参考[居家办公的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认放置位置、电源的接取方式、适用的容器、线缆的走线方式、收纳方法和收费条件
 - 导入后，请确认能否放置杯子、线缆是否不会碍事
 - 如果放置位置不合适，请调整位置
-
-相关文章: [小型空气净化器导入前确认 — 放置位置与保养方式确认](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/), [购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/2026/12/11/desk-heater-checklist/), [小型空气净化器导入前确认 — 放置位置与保养方式确认](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/), [购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/2026/12/11/desk-heater-checklist/)
 
 ## 参考资料
 

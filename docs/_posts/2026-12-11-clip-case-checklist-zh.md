@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=clip%20case&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-集中放置夹子时，有时会考虑引入夹子盒。选择之前，先确认要放入的夹子范围和放置位置很重要。相关确认可参考[笔盒的导入前确认](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)和[桌面托盘购买前确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
+集中放置夹子时，有时会考虑引入夹子盒。选择之前，先确认要放入的夹子范围和放置位置很重要。相关确认可参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)和[桌面托盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认放入的夹子范围、放置位置、取出方法、尺寸、开合方法、价格条款
 - 导入后实际试着取出夹子，确认在放置的位置是否好用
 - 若难以取出，就重新审视要放入的夹子范围
-
-相关文章: [笔盒的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/2026/12/11/pen-case-checklist/), [抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/), [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/2026/12/11/letter-case-checklist/), [笔盒的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/2026/12/11/pen-case-checklist/), [抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/), [信件收纳盒的导入前确认 — 要放入的邮件与放置位置的确认](/sns-affiliate-loop/2026/12/11/letter-case-checklist/)
 
 ## 参考资料
 

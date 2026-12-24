@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=compass&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-画圆时，有时会考虑导入圆规。选择之前，先确认想要画的圆的大小以及在哪里使用很重要。相关的确认，可参考直尺的导入前确认和[自动铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/)。本文章包含联盟广告（产品链接）。
+画圆时，有时会考虑导入圆规。选择之前，先确认想要画的圆的大小以及在哪里使用很重要。相关的确认，可参考[直尺的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)和[自动铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/mechanical-pencil-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认所画圆的范围、放置位置、笔芯的处理、半径的调整方法、针的固定、价格条款
 - 导入后实际画一个圆，确认针不偏移、能保持圆心，以及半径刻度是否一致
 - 笔芯容易折断时，调整笔芯的伸出方式和立针的位置
-
-相关文章: [书签的导入前确认 — 夹入的书本与放置位置的确认](/sns-affiliate-loop/2026/12/11/bookmark-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/), [书签的导入前确认 — 夹入的书本与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookmark-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-sharpener-checklist/)
 
 ## 参考资料
 

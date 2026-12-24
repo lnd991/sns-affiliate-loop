@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloth%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-封纸箱、临时固定地面上的线缆时使用的布基胶带，事先确定好粘贴面的种类，以及用手撕还是用工具剪，可以减少重贴的次数。以布为基材的胶带虽然可以用手撕开，但切口容易变斜，因此要先确定剪切的方向和长度参考标准再使用。打包物品之前，可参考牛皮纸的导入前确认；邮寄时的容器，可参考信封的导入前确认。本文章包含联盟广告（产品链接）。
+封纸箱、临时固定地面上的线缆时使用的布基胶带，事先确定好粘贴面的种类，以及用手撕还是用工具剪，可以减少重贴的次数。以布为基材的胶带虽然可以用手撕开，但切口容易变斜，因此要先确定剪切的方向和长度参考标准再使用。打包物品之前，可参考[牛皮纸的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/kraft-paper-checklist/)；邮寄时的容器，可参考[信封的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/envelope-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 粘贴之后，用手指按压端头，查看是否翘起。用手剪开时，确认切口是否变斜，若变斜，下次改变撕开的方向。剥离时，为避免损伤表面，以较低角度慢慢拉。
 
+作为相关文章，还可以一并确认[遮蔽膜胶带的导入前确认 — 粘贴面与停留时间的确认](/sns-affiliate-loop/zh-cn/2026/12/11/masking-film-tape-checklist/)、[透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cellophane-tape-checklist/)、[液体胶水的导入前确认 — 涂布位置与干燥方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/liquid-glue-checklist/)、[打孔锥导入前确认 — 使用场景与尖端处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/awl-checklist/)。
+
 ## 总结
 
 - 导入前确认粘贴面的范围、胶带宽度、剪切方式、剥离方法、保管方法、价格条款
 - 粘贴之后，查看端头是否翘起、切口是否变斜
 - 剥离时，为避免损伤表面，以较低角度慢慢拉
-
-相关文章: [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/), [复印纸的导入前确认 — 用途与纸张厚度的确认](/sns-affiliate-loop/2026/12/11/copy-paper-checklist/), [复印纸的导入前确认 — 用途与纸张厚度的确认](/sns-affiliate-loop/2026/12/11/copy-paper-checklist/)
 
 ## 参考资料
 

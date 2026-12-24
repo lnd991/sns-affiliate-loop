@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=correction%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-擦除写错的字时，修改带的特点是无需等待干燥即可修正。胶带宽度与修改范围是否匹配，会影响是否容易超出范围。关于用墨水修正的方法，也可参考[修正液的购买前确认](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/)；关于书写工具，也可参考[圆珠笔的购买前确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)。本文章包含联盟广告（产品链接）。
+擦除写错的字时，修改带的特点是无需等待干燥即可修正。胶带宽度与修改范围是否匹配，会影响是否容易超出范围。关于用墨水修正的方法，也可参考[修正液的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/correction-fluid-checklist/)；关于书写工具，也可参考[圆珠笔的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认修改范围、胶带宽度、带头的使用、按压方法、保管方法和价格条款
 - 拉出试试，查看胶带是否浮起、文字是否被遮盖
 - 浮起时，将带头垂直对准后重新拉
-
-相关文章: [购买三角尺前确认 — 直角的对位与刻度的确认](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/), [购买绘图模板前确认 — 使用的图形与孔径](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/), [购买彩色铅笔前确认 — 使用颜色数量与笔芯硬度](/sns-affiliate-loop/2026/12/12/colored-pencil-checklist/)
 
 ## 参考资料
 

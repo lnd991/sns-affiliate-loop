@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cutting%20mat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-裁切纸张时，如果有垫子，就不必担心弄伤桌面，会更安心。切割垫的刻度位置与自己的作业尺寸是否匹配，会改变使用的便利性。关于切割工具，也可参考美工刀的购买前确认；关于划线工具，也可参考直尺的购买前确认。本文章包含联盟广告（产品链接）。
+裁切纸张时，如果有垫子，就不必担心弄伤桌面，会更安心。切割垫的刻度位置与自己的作业尺寸是否匹配，会改变使用的便利性。关于切割工具，也可参考[美工刀的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/utility-knife-checklist/)；关于划线工具，也可参考[直尺的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认切割对象、尺寸、刻度、厚度、保管方法和价格条款
 - 购买后查看切割痕迹是否集中在同一位置
 - 集中时，挪动作业位置
-
-相关文章: [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/2026/12/12/floor-cushion-checklist/), [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/), [键盘保护盖购买前确认 — 尺寸与安装方法](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/), [购买坐垫前确认 — 座面硬度与尺寸](/sns-affiliate-loop/zh-cn/2026/12/12/floor-cushion-checklist/), [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/), [键盘保护盖购买前确认 — 尺寸与安装方法](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-cover-checklist/)
 
 ## 参考资料
 

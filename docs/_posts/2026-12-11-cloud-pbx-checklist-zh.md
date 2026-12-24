@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-云PBX作为不受场所限制使用业务电话号码的机制而被使用。引入之前，确认使用的号码、分机范围和收发电话的流程很重要。电话接听方式可参考转接电话的使用步骤，客户应对记录可参考居家办公的客户应对。本文章包含联盟广告（产品链接）。
+云PBX作为不受场所限制使用业务电话号码的机制而被使用。引入之前，确认使用的号码、分机范围和收发电话的流程很重要。电话接听方式可参考[转接电话的使用步骤](/sns-affiliate-loop/zh-cn/2026/12/11/phone-forwarding-checklist/)，客户应对记录可参考[居家办公的客户应对](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 引入前，请确认使用的号码、分机范围、收发电话的流程、使用的终端、收费条件和解约步骤
 - 使用人员范围如有变化，请重新审视分机范围
 - 通话记录要在业务所需的范围内保管
-
-相关文章: [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/2026/12/11/online-shop-setup-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/2026/12/11/internet-fax-usage-checklist/), [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/online-shop-setup-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/proofreading-writing-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/internet-fax-usage-checklist/)
 
 ## 参考资料
 
