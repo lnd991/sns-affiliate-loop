@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-居家工作時，没有通勤與下班的界線，時間的使用方式交由自己決定。排太多行程不行，什麼都不決定也無法持續專注。本文整理一天的安排方式與減少妨礙專注因素的方法。本繁體中文版不包含日文版的聯盟行銷連結。
+居家工作時，沒有通勤與下班的界線，時間的使用方式交由自己決定。排太多行程不行，什麼都不決定也無法持續專注。本文整理一天的安排方式與減少妨礙專注因素的方法。
 
 ## 決定優先順序
 
@@ -40,13 +40,13 @@ affiliate_advertiser: "Catchy"
 - 用耳機或耳機麥克風隔絕周圍聲音
 - 有中斷事項進來時，先記在備忘，到段落時處理
 
-桌面的整理可參考[桌面整理的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，休息的方式也可參考伸展運動的文章。
+桌面的整理可參考[桌面整理的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，休息的方式也可參考[伸展運動的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-102-home-office-stretch/)。
 
 ## 記錄與檢視
 
 用一週的時間簡單記錄工作內容與時間。能看清預定與實績的差距、中斷次數、能夠專注的時段後，就能調整下一週的安排。為了避免記錄本身變成目的，負擔太大時就減少記錄項目。
 
-作為相關文章，也可以一併確認[居家工作的作業習慣 — 開始與結束的例行流程](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-104-home-office-productivity/)，以及居家工作的 PC 維護 — 灰塵、發熱與可用容量的管理。
+作為相關文章，也可以一併確認[居家工作的作業習慣 — 開始與結束的例行流程](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-104-home-office-productivity/)，以及[居家工作的 PC 維護 — 灰塵、發熱與可用容量的管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-100-home-office-pc-maintenance/)。
 
 ## 總結
 

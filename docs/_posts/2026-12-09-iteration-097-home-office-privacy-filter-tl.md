@@ -18,7 +18,7 @@ Sa work-from-home, maaaring makita ng pamilya o mga bisita ang impormasyon ng cu
 
 ## Paraan ng pagpili ng filter
 
-- **Laki ng screen**: Pumili ng produktong tumutugma sa laki ng ginagamit na monitor. Inihahandog ayon sa laki, tulad ng 13–15 inch para sa laptop na PC at 21–27 inch para sa external na monitor. Tiyakin muna ang model number bago pumili.
+- **Laki ng screen**: Pumili ng produktong tumutugma sa laki ng ginagamit na monitor. May mga produktong ayon sa laki, tulad ng 13–15 inch para sa laptop na PC at 21–27 inch para sa external na monitor. Tiyakin muna ang model number bago pumili.
 - **Direksyon na pinipigilan ang pagsisipyat**: May uri na pumipigil lamang sa kaliwa at kanan, at may uri na pumipigil sa itaas, ibaba, kaliwa, at kanan. Kung may daanan ang pamilya sa gilid, sapat na ang pagiging sagot sa kaliwa at kanan. Kung nababahala din sa tingin mula sa likod, isaalang-alang ang 4 na direksyon.
 - **Paraan ng pagkabit**: May magnet type, clip type, at adhesive type. Kung madalas magtatanggal at maglalagay, angkop ang magnet type o clip type; kung gagamitin nang naka-install, angkop ang adhesive type. Maaaring maiwan ang bakas ng pandikit sa adhesive type.
 - **Epekto sa liwanag**: Kapag nilagyan ng filter, maaaring maging madilim ang pagkakakita ng screen. Kung masyadong mababa ang transmission rate, nahihirapang basahin ang mga titik kaya tiyakin ang balanse sa nilalaman ng gawain.

@@ -59,6 +59,8 @@ Organizamos os trâmites administrativos e os pontos a confirmar ao trocar de fi
 
 Relacionado a isso, consulte também [energia elétrica e tomadas no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/) e [medidas de segurança da informação no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-075-home-office-security/).
 
+Como artigo relacionado, você também pode conferir o checklist de multa e penalidade de cancelamento na troca de linha.
+
 ## Resumo
 
 - Antes da troca, confirme por escrito o contrato e o procedimento de cancelamento

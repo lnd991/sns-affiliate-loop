@@ -47,7 +47,7 @@ Na tela de configuração do roteador, verifique na seguinte ordem.
 
 Ao usar Wi-Fi público, priorize a confirmação do ponto de acesso e da comunicação HTTPS, e revise também a desativação do compartilhamento de arquivos.
 
-Relacionado a isso, consulte também «Medidas de segurança da informação no trabalho em casa» e «Medidas contra phishing no trabalho em casa».
+Relacionado a isso, consulte também [medidas de segurança da informação no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-075-home-office-security/) e [medidas contra phishing no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-076-home-office-fraud/).
 
 ## Resumo
 

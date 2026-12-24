@@ -19,12 +19,12 @@ Iniaayos ang paraan ng pagpili ng suplay ng kuryente at saksakan para sa PC, mon
 ## Mga batayang kaalaman sa saksakan at kalkulasyon ng load
 
 - **Limitasyon ng 15A/20A circuit**: Ang karaniwang saksakan ng bahay sa Japan ay may hanggang 15A (mga 1,800W) o 20A (mga 2,400W). Kapag kinonekta ang PC, monitor, printer, speaker, at iba pa, maaaring umabot sa limitasyon nang hindi napapansin.
-- **Pagdaragdag ng saksakan at pagsanga**: Kapag mataas ang load ng circuit, isaalang-alang ang pagdaragdag sa bagong circuit (na may circuit breaker). Dahil may panganib na masagi ang batas sa DIY na pagdaragdag, inirerekomenda ang pagpapaubaya sa lisensyadong elektrisyen.
+- **Pagdaragdag ng saksakan at pagsanga**: Kapag mataas ang load ng circuit, isaalang-alang ang pagdaragdag sa bagong circuit (na may circuit breaker). Dahil may panganib na masagi ang batas sa DIY na pagdaragdag, inirerekomenda ang magpagawa sa lisensyadong elektrisyen.
 - **Surge protector at proteksyon sa labis na load**: Sa power tap, magbigay ng tampok na surge protector, at gumamit ng uri na bumabagsak ang circuit breaker sa oras ng labis na kuryente. Ang mga murang tap ay maaaring walang tampok na proteksyon sa labis na load.
 
 ## Mga punto ng ligtas na wiring
 
-- **Direksyon ng plug na may isang long pole**: Itugma nang tama ang mga pole ng plug (positibo at negatibo) at kumpirmahin kung hindi maluwag.
+- **Direksyon ng polarized plug**: Itugma nang tama ang mga pole ng plug (positibo at negatibo) at kumpirmahin kung hindi maluwag.
 - **Pagkagulo at pagkalagpal ng cord**: Kapag gumugulo ang cord sa sahig o sa mga muwebel, nagiging sanhi ito ng init. Ayusin gamit ang mga clip sa pagsasaayos ng cord o cable tray.
 - **Pagkakasunod ng mga kagamitan**: Ang mga kagamitang malakas ang kuryente (heater o malaking printer) ay direktang ikonekta sa saksakan, at ang maliliit na kagamitan sa tap. Ang pagsunud-sunod ng mga tap (pagkakaugnay ng multi-tap) ay ipinagbabawal dahil mataas ang panganib ng sunog.
 
@@ -36,7 +36,7 @@ Iniaayos ang paraan ng pagpili ng suplay ng kuryente at saksakan para sa PC, mon
 
 ## Pagtugon sa oras ng problema
 
-- **Kapag bumagsak ang circuit breaker**: Alisin lahat ng kagamitang maaaring sanhi mula sa saksakan, i-reset nang isang beses, at tiyakin ang load habang isahang kinokonekta ang mga kagamitan.
+- **Kapag bumagsak ang circuit breaker**: Alisin lahat ng kagamitang maaaring sanhi mula sa saksakan, i-reset nang isang beses, at tiyakin ang load habang isa-isang kinokonekta ang mga kagamitan.
 - **Amoy o deformasyon mula sa saksakan**: Alisin agad ang kagamitan mula sa saksakan at ipasuri sa lisensyadong elektrisyen. Ang sariling pagkukumpuni ay mapanganib.
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang [Paglipat ng Fiber Line at mga Prosesong Pampagawa sa Work-from-Home — Checklist sa Pagpapalit ng Provider](/sns-affiliate-loop/tl/2026/12/09/home-office-line-switch/) at [Pag-aayos ng mga Cable sa Work-from-Home — Mga Tip para Mapanatiling Ligtas ang Ibabaw ng Lamesa at ang Paa](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/).

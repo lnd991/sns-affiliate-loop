@@ -45,7 +45,7 @@ Bago mag-issue at bago iingat, suriin sa sumusunod na pagkakasunod.
 1. Tingnan kung walang nakaligtaang isulat ang pangalan o pangalan ng negosyo ng kausap at ang rehistradong numero
 2. Kumpirmahin kung tugma sa aktwal na transaksyon ang petsa at nilalaman ng transaksyon
 3. Sa bawat inilapat na tax rate, isulat nang hiwalay ang kabuuang kabayaran at ang halaga ng consumption tax
-4. Iingat ang kopya ng in-issued na invoice, at ingatan din nang magkasama ang mga natanggap na invoice
+4. Iingat ang kopya ng inisyung invoice, at ingatan din nang magkasama ang mga natanggap na invoice
 5. Sa pagbabawas at sa aplikasyon ng espesyal na probisyon, kumpirmahin sa impormasyon ng National Tax Agency ng Japan ayon sa anyo ng transaksyon
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang [Mga Titingnan Bago Magbuksas ng Website para sa Side Job — Checklist sa Pagbuo ng Homepage](/sns-affiliate-loop/tl/2026/12/09/home-office-website-checklist/) at [Mga Gastusin at Proseso ng Pagsingil ng Freelancer — Praktika sa Pangangalaga ng Kita](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/).

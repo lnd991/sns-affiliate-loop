@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/09/iteration-109-home-office-communication-tools/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-109.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-居家工作時，聯絡、會議、檔案共享、進度管理都透過工具進行。好用的工具很多，但若在目的模糊的狀態下導入，聯絡內容會分散在多個地方。本文整理依目的應確認的要點。本繁體中文版不包含日文版的聯盟行銷連結。
+居家工作時，聯絡、會議、檔案共享、進度管理都透過工具進行。好用的工具很多，但若在目的模糊的狀態下導入，聯絡內容會分散在多個地方。本文整理依目的應確認的要點。
 
 ## 視訊會議工具
 
@@ -50,7 +51,7 @@ affiliate_advertiser: "Amazon"
 
 會議的進行方式可參考[線上會議的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-107-home-office-communication/)，聲音環境也可參考[耳機麥克風的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)。
 
-作為相關文章，也可以一併確認居家工作的遠端工具活用 — 依目的的選擇方法與落地運用，以及居家工作的專注用 BGM 與白噪音的選擇方法。
+作為相關文章，也可以一併確認[居家工作的遠端工具活用 — 依目的的選擇方法與落地運用](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-129-home-office-tool/)，以及居家工作的專注用 BGM 與白噪音的選擇方法。
 
 ## 總結
 

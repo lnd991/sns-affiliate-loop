@@ -46,7 +46,7 @@ Não cancele a linha atual até a ativação e a confirmação da conexão da no
 - As condições de cancelamento da linha atual
 - O padrão de LAN do PC que vai usar
 
-Relacionado a isso, consulte também o artigo sobre troca de fibra óptica e procedimentos administrativos para trabalho em casa e o artigo sobre medidas de segurança da informação para trabalho em casa.
+Relacionado a isso, consulte também [a troca de fibra óptica e os procedimentos administrativos para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-082-home-office-line-switch/) e [as medidas de segurança da informação para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-075-home-office-security/).
 
 ## Resumo
 

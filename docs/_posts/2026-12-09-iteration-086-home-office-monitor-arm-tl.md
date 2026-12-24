@@ -18,7 +18,7 @@ Ang mahabang oras ng trabaho sa work-from-home ay madaling nagdudulot ng bigat s
 
 ## Paraan ng pagpili ng monitor arm
 
-- **Range ng galaw**: Tingnan kung may sapat na range ng galaw upang maitakbo nang malaya ang monitor sa loob ng saklaw ng abot ng braso. Habang mas malawak ang saklaw ng pagsasaayos na pataas, pababa, kaliwa at kanan, mas posibleng gumawa ng pinong pagsasaayos na angkop sa sariling posisyon.
+- **Range ng galaw**: Tingnan kung may sapat na range ng galaw upang mailipat nang malaya ang monitor sa loob ng saklaw ng abot ng braso. Habang mas malawak ang saklaw ng pagsasaayos na pataas, pababa, kaliwa at kanan, mas posibleng gumawa ng pinong pagsasaayos na angkop sa sariling posisyon.
 - **Kapasidad ng timbang**: Piliin ang arm na may load rating na tumutugma sa laki at timbang ng monitor. Para sa malaking monitor na klase 27-pulgada, kinakailangan ang makapangyarihang mekanismo ng pagsasaayos ng puwersa ng spring.
 - **Paraan ng pagkaka-install**: Unawain ang pagkakaiba ng clamp type at gas spring type, at piliin ang paraan ng pag-install na angkop sa kapal at hugis ng desk. Ang clamp type ay sumasakop sa kapal ng desk na mga 2-8cm, at ang gas spring type ay nakagagawa ng mas maayos na pagsasaayos ng anggulo.
 

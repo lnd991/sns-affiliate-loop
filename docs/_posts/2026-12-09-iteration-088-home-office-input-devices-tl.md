@@ -28,9 +28,9 @@ Kahit mataas ang functionality ng mouse, madaling mapagod kung hindi ito angkop 
 ## Paraan ng pagpili ng keyboard
 
 - **Presensya o kawalan ng numeric keypad**: Pumili batay sa dalas ng pag-input ng mga numero o sa kagustuhang paikliin ang distansya hanggang sa mouse.
-- **Key pitch at key stroke**: Tiyakin kung ang pagitan ng mga key at ang lalim ng pagpigat nito ay angkop sa bilis ng pag-input at sa bigat sa mga daliri.
+- **Key pitch at key stroke**: Tiyakin kung ang pagitan ng mga key at ang lalim ng paglubog nito ay angkop sa bilis ng pag-input at sa bigat sa mga daliri.
 - **Layout ng keyboard**: Magkaiba ang lokasyon ng mga simbolo sa Japanese layout at US layout. Ang pagpili sa layout na kinasanayan ay nakakabawas sa mga pagkakamali sa pag-input.
-- **Pag-adjust ng pagkakatihaya**: Kung maaayos ang anggulo ng keyboard, maiiwasan ang sobrang pagyuko ng pulso pataas.
+- **Pag-adjust ng pagkiling (tilt)**: Kung maaayos ang anggulo ng keyboard, maiiwasan ang sobrang pagyuko ng pulso pataas.
 
 Ang split keyboard at mga ergonomikong hugis ay maaaring tumagal bago masanayan. Sa halip na biglang magpalit sa panahon ng siksikan sa trabaho, subukan ito sa panahong may sapat na oras.
 

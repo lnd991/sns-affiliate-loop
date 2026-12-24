@@ -14,31 +14,31 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Sa work-from-home, dumadami ang mga cable ng PC, monitor, printer, speaker at iba pa, kaya madaling magulo ang ibabaw ng lamesa at ang lugar ng paa. Ang magugulong cable ay hindi lang nakakasira ng itsura — dumadami rin ang alikabok at nagiging dahilan ng pagatisod ng paa. Iniaayos dito ang mga kaisipan sa pag-aayos ng cable sa loob ng saklaw na kaya nang walang pilit.
+Sa work-from-home, dumadami ang mga cable ng PC, monitor, printer, speaker at iba pa, kaya madaling magulo ang ibabaw ng lamesa at ang lugar ng paa. Ang magugulong cable ay hindi lang nakakasira ng itsura — dumadami rin ang alikabok at nagiging dahilan ng pagkakasabit ng paa sa cable. Iniaayos dito ang mga kaisipan sa pag-aayos ng cable sa loob ng saklaw na kaya nang walang pilit.
 
-## Unahing itakda ang prayoridad
+## Unahin munang itakda ang prayoridad
 
-- **Mga cable ng kuryente**: Ang mga power cord ng PC, monitor, printer at iba pa ay makapal at mahaba, kaya unahing tuyuin ang ruta.
+- **Mga cable ng kuryente**: Ang mga power cord ng PC, monitor, printer at iba pa ay makapal at mahaba, kaya itakda muna ang ruta.
 - **Mga data cable**: Ang USB at LAN cable ay madalas ikabit at ikabit muli, kaya tiyakin ang habang naaabot at ang paghawak.
 - **Mga cable ng video at audio**: Sa mga cable ng monitor at speaker, iwasang mapwersa nang labis ang mga terminal.
 
-Kung piliting itago ang lahat nang sabay-sabay, lalo lang gagumonhili ang wiring. Mula sa mga kagamitang madalas gamitin, sunud-sunod na itakda ang kinakailangang haba at ang posisyon ng pag-ayos.
+Kung piliting itago ang lahat nang sabay-sabay, lalo lang magiging kumplikado ang wiring. Mula sa mga kagamitang madalas gamitin, sunud-sunod na itakda ang kinakailangang haba at ang posisyon ng pag-ayos.
 
 ## Mga batayan ng pag-ayos at pagruruta
 
 - **Mag-install ng cable tray sa ilalim ng lamesa**: Huwag hayaang dumausdos diretso sa sahig; isama sa likod ng lamesa.
-- **Ayusin gamit ang clip**: Isunod sa gilid ng lamesa o sa dingding upang hindi manumbalay ang cable.
+- **Ayusin gamit ang clip**: Isunod sa gilid ng lamesa o sa dingding upang hindi nakabitin pababa ang cable.
 - **Gamitin nang maluwag ang cable tie**: Kapag masyadong higpit, maaaring masira ang cable. Kapaki-pakinabang din ang velcro-type na band na maaaring gamiting muli.
 - **Maglagay ng label**: Gaya ng "PC", "monitor", "printer" — upang malaman kung saang kagamitan kumokonekta ang bawat cable.
 
-Ang mga cable ng kuryente at mga data cable ay ilayo hangga't maaari sa wiring. Kung talagang magkrus, huwag isama sa iisang bigkis at magbigay ng kaunting luwang.
+Ilayo ang mga cable ng kuryente at mga data cable sa isa't isa hangga't maaari sa wiring. Kung talagang magkrus, huwag isama sa iisang bigkis at magbigay ng kaunting luwang.
 
 ## Piliing gamitin ang mga gamit mula sa 100-yen shop
 
 - **Cable tray**: Angkop sa pagsasama-sama ng wiring sa ilalim ng lamesa.
 - **Cable clip**: Angkop sa pag-ayos na sumusunod sa gilid ng lamesa.
 - **Velcro-type na band**: Angkop sa mga cable na madalas ikabit at i-alis.
-- **Slit tube**: Ginagamit kapag gusto pong sama-samang protektahan ang maraming cable.
+- **Slit tube**: Ginagamit kapag gustong sama-samang protektahan ang maraming cable.
 - **Wire box**: Sama-samang tinatakpan ang power strip at mga plug, at napipigilan ang alikabok.
 
 Kung itatakda muna ang posisyon ng pagkaka-install bago bumili, mababawasan ang mga gamit na maling laki at ang mga matitira.
@@ -46,11 +46,11 @@ Kung itatakda muna ang posisyon ng pagkaka-install bago bumili, mababawasan ang 
 ## Kaligtasan at pagpapanatili
 
 - Huwag gamitin lampas sa rated capacity ng power strip
-- Huwag ikandong ang cable sa ilalim ng muwebles o hayaang magipit sa pinto
+- Huwag iipit ang cable sa ilalim ng muwebles o tapakan ng pinto
 - Huwag harangan ang exhaust ng mga kagamitang nag-iinit
 - Regular na punasan ang alikabok at tingnan kung may sira ang pabalot o may pag-iinit
 
-Kung may maramdamang hindi tama sa wiring, huwag sariling buksan ang kagamitan; isaalang-alang ang pagpapalit ng kagamitan o ng power strip. Kaugnay nito, makatutulong ding tingnan ang [pag-aayos ng mga peripheral](/sns-affiliate-loop/ne/2026/12/09/home-office-peripherals/) at ang pagsusuri ng suplay ng kuryente at saksakan.
+Kung may maramdamang hindi tama sa wiring, huwag buksan nang mag-isa ang kagamitan; isaalang-alang ang pagpapalit ng kagamitan o ng power strip. Kaugnay nito, makatutulong ding tingnan ang [pag-aayos ng mga peripheral](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/) at ang [pagsusuri ng suplay ng kuryente at saksakan](/sns-affiliate-loop/tl/2026/12/09/home-office-power/).
 
 ## Buod
 

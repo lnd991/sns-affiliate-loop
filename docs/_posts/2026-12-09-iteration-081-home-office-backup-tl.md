@@ -18,7 +18,7 @@ Upang protektahan ang data ng PC na ginagamit sa work-from-home, iniaayos dito a
 
 ## Mga uri at layunin ng backup
 
-- **File backup**: nag-iingat ng mga personal na data tulad ng dokumento, larawan, at video. Angkop upang protektahan ang data mula sa maling pagburá, impeksyon ng virus, at sira ng hardware.
+- **File backup**: nag-iingat ng mga personal na data tulad ng dokumento, larawan, at video. Angkop upang protektahan ang data mula sa maling pagbura, impeksyon ng virus, at sira ng hardware.
 - **System image**: nag-iingat nang buo ang mga system file ng Windows, ang mga naka-install na app, mga setting, at ang registry. Sa pisikal na sira ng hard disk o sa pagsira ng system, mababalik ang kapaligiran sa isang pag-recover.
 
 ## Mga hakbang sa pag-set up

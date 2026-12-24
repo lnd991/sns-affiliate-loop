@@ -21,7 +21,7 @@ Sa video call sa work-from-home, ang paraan ng pagkakakita ng mukha at ang linaw
 - **Bilang ng pixel at resolution**: Tiyakin kung may resolution na hindi bababa sa Full HD (1920×1080). Mas detalyadong naipapahayag ang ekspresyon ng mukha, at inaasahan din ang epekto ng pag-blur ng background.
 - **Tungkulin ng mikropono**: Tiyakin ang galing ng built-in na mikropono ng webcam at ang posibilidad ng sabayang paggamit sa external na mikropono. Kung may tungkulin sa noise cancellation, naibibigay ang tunog na madaling marinig ng kausap.
 - **Paraan ng pagkabit**: May paraan ng pagkabit na clamp type o stand type; tiyakin kung angkop sa kapal o hugis ng desk ang pagkabit. Karaniwang inikakabit sa itaas ng monitor.
-- **Tungkulin sa koreksyon**: Tiyakin kung may tungkulin sa awtomatikong pag-adjust ng liwanag at saturasyon. Dahil medyo maliwanag na lumilitaw kahit sa madilim na silid, nagiging madali ang pag-aayos ng kapaligiran ng ilaw.
+- **Tungkulin sa koreksyon**: Tiyakin kung may tungkulin sa awtomatikong pag-adjust ng liwanag at saturasyon. Mas maliwanag itong lumilitaw kahit sa madilim na silid, kaya nagiging madali ang pag-aayos ng kapaligiran ng ilaw.
 
 ## Paraan ng pag-aayos ng kalidad ng tunog
 

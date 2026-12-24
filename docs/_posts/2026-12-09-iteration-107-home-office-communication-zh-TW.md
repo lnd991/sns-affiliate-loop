@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/09/iteration-107-home-office-communication/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-107.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在線上會議中，表情與停頓的拿捏與面對面不同，會發生聲音聽不清楚、不知道何時該發言等問題。除了設備與工具的設定，還需要進行方式上的巧思。本文整理從準備到會後跟進的重點。本繁體中文版不包含日文版的聯盟行銷連結。
+在線上會議中，表情與停頓的拿捏與面對面不同，會發生聲音聽不清楚、不知道何時該發言等問題。除了設備與工具的設定，還需要進行方式上的巧思。本文整理從準備到會後跟進的重點。
 
 ## 會議前的準備
 

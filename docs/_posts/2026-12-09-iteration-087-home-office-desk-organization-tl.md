@@ -28,7 +28,7 @@ Una, tingnan ang lahat ng nasa ibabaw ng desk. Hatiin ang mga hindi ginagalaw, g
 
 - **Mga ginagamit araw-araw**: ilagay sa saklaw na naaabot ng kamay. Ngunit tiyaking hindi haharang sa harap ng keyboard.
 - **Mga paminsan-minsang gamitin**: itago sa drawer, sa loob ng desk, o sa estante.
-- **Mga halos hindi na ginagamit**: ilipat sa ibang lugar ng imbakan upang malabas kapag kinailangan.
+- **Mga halos hindi na ginagamit**: ilipat sa ibang lugar ng imbakan upang mailabas kapag kinailangan.
 
 Sa ibabaw ng desk, iwanan lamang ang mga kailangan sa kasalukuyang gawain. Kapag nagbago ang gawain, palitan ang mga gagamitin.
 
@@ -38,9 +38,9 @@ Sa ibabaw ng desk, iwanan lamang ang mga kailangan sa kasalukuyang gawain. Kapag
 - **File box**: Nakatayo ang mga dokumento sa imbakan, at nagagamit nang epektibo ang lalim.
 - **Pen holder**: Pinagsasama ang mga panulat at ruler upang hindi gumulong pahiga.
 - **Maliliit na case**: Hinihiwalay ang mga maliit na bagay gaya ng clip at cable.
-- **Label**: Kapag idikit upang makita ang laman, nababawasan ang oras ng paghahanap.
+- **Label**: Kapag idinikit upang makita ang laman, nababawasan ang oras ng paghahanap.
 
-Kapag hindi bumili muna ng mga gamit sa pag-iimbak kundi sumukat muna ng laki ng mga itatago bago pumili, hindi na kailangang madagdagan ng mga hindi kailangan. Ang pag-aayos ng drawer ay tinatalakay nang detalyado sa [artikulo sa pamamahala ng drawer](/sns-affiliate-loop/tl/2026/12/09/home-office-drawer-organization/), at ang pag-aayos ng mga peripheral ay sa [artikulo sa mga peripheral](/sns-affiliate-loop/ne/2026/12/09/home-office-peripherals/).
+Kapag hindi bumili muna ng mga gamit sa pag-iimbak kundi sumukat muna ng laki ng mga itatago bago pumili, hindi na kailangang madagdagan ng mga hindi kailangan. Ang pag-aayos ng drawer ay tinatalakay nang detalyado sa [artikulo sa pamamahala ng drawer](/sns-affiliate-loop/tl/2026/12/09/home-office-drawer-organization/), at ang pag-aayos ng mga peripheral ay sa [artikulo sa mga peripheral](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/).
 
 ## Panatilihin ang kaayusan
 

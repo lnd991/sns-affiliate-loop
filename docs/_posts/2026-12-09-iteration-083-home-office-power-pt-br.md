@@ -38,7 +38,7 @@ Organizo como escolher fontes de energia e tomadas para PC, monitor, impressora 
 - **Se o disjuntor desarmar**: desconecte da tomada todos os equipamentos que possam ser a causa, rearme o disjuntor uma vez e, em seguida, conecte os equipamentos um a um verificando a carga.
 - **Cheiro ou deformação na tomada**: desconecte imediatamente o equipamento da tomada e solicite inspeção a um eletricista habilitado. Consertar por conta própria é perigoso.
 
-Relacionado a isso, consulte também «Troca de linha de fibra óptica e procedimentos administrativos do trabalho em casa» e «Organização de cabos do trabalho em casa».
+Relacionado a isso, consulte também [troca de linha de fibra óptica e procedimentos administrativos do trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-082-home-office-line-switch/) e [organização de cabos do trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Resumo
 
@@ -46,8 +46,6 @@ Relacionado a isso, consulte também «Troca de linha de fibra óptica e procedi
 - Use filtros de linha com protetor contra surtos e proteção contra sobrecorrente, e evite encadear filtros
 - Respeite a capacidade nominal dos cabos de extensão e evite emaranhados e dobras nos cabos
 - Diante de anormalidades (cheiro, deformação, disjuntor desarmando), consulte imediatamente um especialista
-
-Artigos relacionados: [Organização de cabos no trabalho em casa — dicas para manter a mesa e o chão sob os pés seguros](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/), [Troca de fibra óptica no home office e trâmites administrativos — checklist para mudança de operadora](/sns-affiliate-loop/pt-br/2026/12/09/iteration-082-home-office-line-switch/)
 
 ## Referências
 

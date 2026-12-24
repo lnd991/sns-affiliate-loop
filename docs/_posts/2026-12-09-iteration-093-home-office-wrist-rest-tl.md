@@ -20,7 +20,7 @@ Kapag matagal nagta-type sa work-from-home, nabibigatan ang pulso at braso. Ang 
 
 - **Laki**: Tiyakin kung may sapat na espasyo kahit may nakalagay na keyboard at mouse.
 - **Kapal**: Kapag masyadong makapal, hindi matatag ang mouse; kapag masyadong manipis, kulang ang kalambutan. Gawing gabay ang humigit-kumulang 2–5mm at pumili ayon sa aktwal na kadalian ng paggamit.
-- **Materyal**: Ang gawa sa goma ay may gawing hindi madaling dumulas, at ang gawa sa tela ay may gawing malambot na pakiramdam sa kamay.
+- **Materyal**: Ang gawa sa goma ay hindi madaling dumulas, at ang gawa sa tela ay malambot sa pakiramdam ng kamay.
 - **Pang-antidulas sa likuran**: Tiyakin kung hindi gumagalaw sa ibabaw ng desk.
 - **Kadalian ng paglilinis**: Pumili ng materyal na madaling punasan ang dumi.
 

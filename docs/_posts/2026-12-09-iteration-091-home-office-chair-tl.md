@@ -33,7 +33,7 @@ Ang matagalang pag-upo sa trabaho sa work-from-home ay nagiging sanhi ng pananak
 ## Pagsasama sa kapaligiran ng desk
 
 - **Taas ng desk**: Tiyakin kung nagtutugma ang saklaw ng pag-adjust ng upuan at ang taas ng desk. Kung isasaalang-alang ang paggamit nang sabay sa standing desk, tiyakin kung makinis ang pagtaas at pagbaba ng mekanismo.
-- **Pamamahala ng kable**: Para hindi mabitin ng mga gulong ng upuan ang mga kable, ikabit ang mga kable sa paraang tinatalakay sa artikulo tungkol sa pag-aayos ng mga kable.
+- **Pamamahala ng kable**: Para hindi mabitin ng mga gulong ng upuan ang mga kable, ikabit ang mga kable sa paraang tinatalakay sa [artikulo tungkol sa pag-aayos ng mga kable](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/).
 - **Pagitan ng armrest at desk**: Tiyakin kung nakakakuha ng sapat na espasyo para sa gawain ayon sa lapad ng armrest at lalim ng desk.
 
 ## Buod

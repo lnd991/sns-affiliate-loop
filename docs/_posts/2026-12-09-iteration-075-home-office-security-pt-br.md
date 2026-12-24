@@ -51,7 +51,7 @@ As medidas são mais difíceis de esquecer quando verificadas na ordem das cinco
 
 Também verificamos a presença de software de segurança; se não houver, consideramos instalá-lo. A verificação não deve terminar uma vez só: criamos o hábito de refazer a checagem sempre que trocarmos equipamentos ou softwares.
 
-Em relação a isso, consulte também «Medidas contra phishing no trabalho remoto» e [como configurar a segurança do Wi-Fi de casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-073-home-wifi-security/).
+Em relação a isso, consulte também [medidas contra phishing no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-076-home-office-fraud/) e [como configurar a segurança do Wi-Fi de casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Resumo
 
@@ -59,8 +59,6 @@ Em relação a isso, consulte também «Medidas contra phishing no trabalho remo
 - Realizar o mínimo: gestão de senhas, links, softwares sem suporte, software de segurança, equipamentos antigos e divulgação de informações
 - Incluir medidas também para envio errado de e-mails, proteção de dados, backup e descarte
 - Nos dispositivos de teletrabalho, manter o software atualizado e adotar medidas contra malware
-
-Artigos relacionados: [Proteção contra phishing no trabalho em casa — medidas mínimas para se proteger](/sns-affiliate-loop/pt-br/2026/12/09/iteration-076-home-office-fraud/), [Escolha da conexão e Wi-Fi para o trabalho remoto — conciliar estabilidade e segurança](/sns-affiliate-loop/pt-br/2026/12/09/iteration-139-home-office-network/), [Uso de VPN no teletrabalho — procedimento a confirmar antes da conexão](/sns-affiliate-loop/pt-br/2026/12/11/vpn-for-remote-work-checklist/)
 
 ## Referências
 

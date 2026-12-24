@@ -34,12 +34,12 @@ Ang standing desk converter ay kasangkapan na inilalagay sa ibabaw ng kasalukuya
 
 ## Mga kailangang pansinin
 
-- Tiyaking hindi maging hindi matatag ang monitor o mga kable kapag itinaas ang taas
+- Tiyaking mananatiling matatag ang monitor o mga kable kapag itinaas ang taas
 - Ayusin ang mga kable sa paanan para hindi maitapak
 - Sa madulas na sahig, tiyaking hindi gumalaw ang kagamitan
 - Kapag naramdaman ang pagkahilo o kirot, umupo at magpahinga agad
 
-Naiiba ang epekto ng gawaing nakatayo ayon sa indibidwal. Ayon sa kalagayan ng katawan, walang problema kahit mas marami ang oras ng pag-upo. Bilang kaugnay na paksa, tingnan din ang taas ng desk at postura at ang [stretching](/sns-affiliate-loop/tl/2026/12/09/home-office-stretch/).
+Naiiba ang epekto ng gawaing nakatayo ayon sa indibidwal. Ayon sa kalagayan ng katawan, walang problema kahit mas marami ang oras ng pag-upo. Bilang kaugnay na paksa, tingnan din ang [taas ng desk at postura](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/) at ang [stretching](/sns-affiliate-loop/tl/2026/12/09/home-office-stretch/).
 
 ## Pagsusuri bago gamitin
 

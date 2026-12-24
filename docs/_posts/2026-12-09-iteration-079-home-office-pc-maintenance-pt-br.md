@@ -36,7 +36,9 @@ Para reduzir o impacto no trabalho, siga a ordem abaixo.
 3. Prepare meios de recuperação, como uma unidade de recuperação, para o caso de problemas
 4. Se estiver usando um SO com fim de suporte próximo, confirme antes os requisitos do destino da migração
 
-Relacionado, consulte também o guia de backup e recuperação do PC no home office e a verificação de requisitos do PC para edição de vídeo.
+Relacionado, consulte também [o guia de backup e recuperação do PC no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/) e [a verificação de requisitos do PC para edição de vídeo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-074-video-edit-pc/).
+
+Como artigos relacionados, você também pode conferir [notebook e desktop para trabalho em casa — como escolher por uso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-078-home-office-pc-choice/) e [manutenção do PC no home office — gestão de poeira, calor e espaço livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Resumo
 

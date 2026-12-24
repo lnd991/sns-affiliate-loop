@@ -49,7 +49,7 @@ Comprar só depois de decidir onde instalar evita erros de tamanho e itens sobra
 - Não obstrua as saídas de exaustão de equipamentos que esquentam
 - Limpe a poeira periodicamente e verifique se há danos na capa dos cabos ou aquecimento
 
-Se perceber algo anormal na fiação, não desmonte nada por conta própria: considere substituir o equipamento ou o filtro de linha. Como complemento, consulte também [Organização dos periféricos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e Verificação da fonte de energia e das tomadas.
+Se perceber algo anormal na fiação, não desmonte nada por conta própria: considere substituir o equipamento ou o filtro de linha. Como complemento, consulte também [Organização dos periféricos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e [verificação da fonte de energia e das tomadas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/).
 
 ## Resumo
 

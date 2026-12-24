@@ -46,7 +46,7 @@ Para mapanatili at mapabuti ang kalidad ng komunikasyon sa work-from-home, iniaa
 | Aytem | Titingnan | Tala |
 |------|----------|------|
 | Abiso bago magkansela | Ilang araw bago kailangan ng pakikipag-ugnayan | Hal. 30 araw bago |
-| Penalty sa pagkansela | Magkano ang babayaran sa pagkansela | 0 sa pagtatapos ng kontrata |
+| Penalty sa pagkansela | Magkano ang babayaran sa pagkansela | 0 yen sa pagtatapos ng kontrata |
 | Petsa ng aktibasyon ng bagong provider | Kailan magagamit ang linya | Posibleng maantala sa peak season |
 | Kung may fixed IP | Kung kailangan, ang dagdag na bayad at paraan ng setting | Business plan at iba pa |
 | Pagpapatuloy ng email ng provider | Magagamit pa ba ito, at may kinakailangang proseso ba | Paglilipat ng email address |

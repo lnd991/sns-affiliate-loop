@@ -39,7 +39,7 @@ Antes de escolher o modelo, liste o conteúdo do trabalho.
 3. Em ambos os casos, verifique se atende à situação de suporte do SO e aos requisitos de funcionamento
 4. Confirme as condições de garantia e devolução antes de decidir a compra
 
-Para assuntos relacionados, consulte também «Atualização e manutenção do PC para trabalho em casa» e «Mouse e teclado para trabalho em casa».
+Para assuntos relacionados, consulte também [atualização e manutenção do PC para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/) e [mouse e teclado para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Resumo
 

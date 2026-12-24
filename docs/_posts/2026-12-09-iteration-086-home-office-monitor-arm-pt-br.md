@@ -30,7 +30,9 @@ Trabalhar por longos períodos em casa tende a causar carga visual e postura des
 
 ## Integração com o gerenciamento de cabos
 
-- Ao instalar um braço de monitor, os cabos tendem a escorregar, por isso fixe-os com organizadores de cabos ou clipes. Combinado com os métodos abordados no artigo sobre organização de cabos, é possível manter um ambiente de mesa organizado.
+- Ao instalar um braço de monitor, os cabos tendem a escorregar, por isso fixe-os com organizadores de cabos ou clipes. Combinado com os métodos abordados no [artigo sobre organização de cabos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/), é possível manter um ambiente de mesa organizado.
+
+Como artigo relacionado, você também pode conferir [a cadeira de mesa e a ergonomia no trabalho em casa — conforto ao sentar e cuidados com o corpo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-091-home-office-chair/).
 
 ## Resumo
 
