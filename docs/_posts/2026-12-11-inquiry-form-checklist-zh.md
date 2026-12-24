@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在副业主页或工作介绍页面中，咨询表单被用作联系方式。在设置表单之前，决定收集的项目、个人信息的处理方式以及提交后的回复应对非常重要。主页开设前的确认请参考副业开设主页前需确认的事项，顾客应对的记录请参考居家工作的客户应对。本文章包含联盟广告（产品链接）。
+在副业主页或工作介绍页面中，咨询表单被用作联系方式。在设置表单之前，决定收集的项目、个人信息的处理方式以及提交后的回复应对非常重要。主页开设前的确认请参考[副业开设主页前需确认的事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)，顾客应对的记录请参考[居家工作的客户应对](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)。本文章包含联盟广告（产品链接）。
 
 ## 设置前确认事项
 

@@ -32,6 +32,8 @@ Antes de comprar, confirme os itens a seguir.
 
 Depois de instalar, coloque os itens e confirme se é fácil retirá-los e se cabem na gaveta. Se for difícil retirar, reveja o escopo dos itens. Se o tamanho não servir, ajuste o local.
 
+Como artigos relacionados, você também pode conferir Antes de comprar o organizador de correspondência — confira os itens e o local de guarda, Antes de comprar armazenamento sob o monitor — pequenos itens e altura e Antes de comprar armazenamento sob a mesa — interferência com as pernas e como abrir gavetas.
+
 ## Resumo
 
 - Antes de comprar, confirme o escopo dos itens, o local, o tamanho, o número de divisórias, como retirar e as condições de preço

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag gusto lang liwanagan ang libro o ang hinahawakan, magagamit ang clip light nang hindi kumukuha ng puwang sa paglalagayan. Mas madali itong gamitin kung tiyakin muna kung tugma ang kapal ng ipipitan at ang saklaw ng gustong liwanagan. Para sa ilaw sa buong mesa, makatutulong ang [mga kailangang tingnan bago gumamit ng desk light](/sns-affiliate-loop/tl/2026-12-11/desk-light-checklist/), at para sa ilaw sa paligid ng screen, ang [mga kailangang tingnan bago gumamit ng monitor light bar](/sns-affiliate-loop/tl/2026-12-11/monitor-light-bar-checklist/).
+Kapag gusto lang liwanagan ang libro o ang hinahawakan, magagamit ang clip light nang hindi kumukuha ng puwang sa paglalagayan. Mas madali itong gamitin kung tiyakin muna kung tugma ang kapal ng ipipitan at ang saklaw ng gustong liwanagan. Para sa ilaw sa buong mesa, makatutulong ang mga kailangang tingnan bago gumamit ng desk light, at para sa ilaw sa paligid ng screen, ang mga kailangang tingnan bago gumamit ng monitor light bar.
 
 ## Mga bagay na tingnan bago gumamit
 

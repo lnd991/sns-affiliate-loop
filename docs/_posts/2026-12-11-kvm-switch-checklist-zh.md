@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=kvm%20switch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-考虑引入KVM切换器时，在选择之前确认要连接的设备和切换方法很重要。周边设备的连接方法可参考USB-C集线器引入前确认，显示器的连接方法可参考HDMI线缆引入前确认。本文章包含联盟广告（产品链接）。
+考虑引入KVM切换器时，在选择之前确认要连接的设备和切换方法很重要。周边设备的连接方法可参考[USB-C集线器引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)，显示器的连接方法可参考[HDMI线缆引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-cable-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

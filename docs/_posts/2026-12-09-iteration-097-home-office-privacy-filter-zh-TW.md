@@ -41,7 +41,7 @@ affiliate_advertiser: "Catchy"
 - 畫面亮度調太高，反而更容易被偷看
 - 防窺片厚度可能讓筆電較難闔上
 
-畫面配置與照明請參考[書桌照明文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-089-home-office-lighting/)，網路面的對策請參考[Wi-Fi 安全性文章](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-073-home-wifi-security/)。
+畫面配置與照明請參考[書桌照明文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-089-home-office-lighting/)，網路面的對策請參考[Wi-Fi 安全性文章](/sns-affiliate-loop/zh-tw/2026/12/09/home-wifi-security/)。
 
 ## 總結
 

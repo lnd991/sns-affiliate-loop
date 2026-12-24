@@ -25,7 +25,7 @@ affiliate_advertiser: "Amazon"
 
 ## 資金規劃
 
-- **初期投資的估算**: 有計畫地確保開始副業所需的初期投資（器材、環境整備等）（參見[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-105-home-office-peripherals/)、[人體工學配件](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-112-home-office-ergonomics-accessories/)）。
+- **初期投資的估算**: 有計畫地確保開始副業所需的初期投資（器材、環境整備等）（參見[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-105-home-office-peripherals/)、[人體工學配件](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）。
 - **資金的結轉**: 規劃如何將副業收益結轉為資金（副業的投資、生活費、儲蓄）。
 - **節約與支出管理**: 管理副業的支出，刪減不必要的支出。
 

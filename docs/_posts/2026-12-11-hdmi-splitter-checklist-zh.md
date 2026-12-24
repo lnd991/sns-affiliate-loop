@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20splitter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-需要增加在画面上输出的设备时，可以考虑引入HDMI分配器。在选择之前，先确认要连接的设备和输出目标的数量很重要。线缆的准备可参考[HDMI线缆引入前确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)，设备切换方法可参考[KVM切换器引入前确认](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/)。本文章包含联盟广告（产品链接）。
+需要增加在画面上输出的设备时，可以考虑引入HDMI分配器。在选择之前，先确认要连接的设备和输出目标的数量很重要。线缆的准备可参考[HDMI线缆引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-cable-checklist/)，设备切换方法可参考[KVM切换器引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/kvm-switch-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

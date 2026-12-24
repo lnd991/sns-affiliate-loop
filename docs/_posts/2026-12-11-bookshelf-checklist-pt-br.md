@@ -38,7 +38,7 @@ Depois de introduzir, coloque os livros e confirme se cabem no local e se é fá
 - Depois de introduzir, coloque os livros e confirme se cabem no local e se é fácil retirá-los
 - Se não couberem, reveja o escopo dos livros a colocar
 
-Vale também ler: [as verificações antes de prevenir o tombamento e a queda de livros da estante — veja na ordem: lugar, empilhamento e fixação](/sns-affiliate-loop/pt-br/2026-12-15/bookshelf-tip-prevention/)
+Vale também ler: as verificações antes de prevenir o tombamento e a queda de livros da estante — veja na ordem: lugar, empilhamento e fixação
 
 ## Referências
 

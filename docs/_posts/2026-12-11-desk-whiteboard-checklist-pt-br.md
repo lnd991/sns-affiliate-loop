@@ -32,6 +32,8 @@ Antes de adquirir, confirme os itens a seguir.
 
 Depois de adquirir, confirme se cabe no local de colocação e se a posição é confortável para escrever. Se atrapalhar, ajuste o local. Se for difícil escrever, reveja o ângulo de colocação.
 
+Como artigo relacionado, você também pode conferir Antes de comprar um apagador de quadro branco — a superfície que apaga e a manutenção.
+
 ## Resumo
 
 - Antes de adquirir, confirme o local de colocação, o tamanho, o material de escrita, como apagar, como fixar e as condições de preço

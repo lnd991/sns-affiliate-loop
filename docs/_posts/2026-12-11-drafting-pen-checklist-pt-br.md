@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Como a caneta de desenho técnico é uma ferramenta que desenha linhas de diferentes espessuras, anote antes quais espessuras são necessárias, da linha fina à grossa. Muitas são recarregáveis e duram muito, então confirmar o tipo e o procedimento de recarga evita se desesperar se a linha falhar no meio. A base para traçar linhas retas é a régua, explicada em «O básico do desenho técnico é a régua»; para linhas paralelas, vale ler também «Linhas paralelas são o esquadro», o que facilita decidir a espessura. Este artigo contém anúncios de afiliados (links de produtos).
+Como a caneta de desenho técnico é uma ferramenta que desenha linhas de diferentes espessuras, anote antes quais espessuras são necessárias, da linha fina à grossa. Muitas são recarregáveis e duram muito, então confirmar o tipo e o procedimento de recarga evita se desesperar se a linha falhar no meio. A base para traçar linhas retas é a régua, explicada em O básico do desenho técnico é a régua; para linhas paralelas, vale ler também Linhas paralelas são o esquadro, o que facilita decidir a espessura. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

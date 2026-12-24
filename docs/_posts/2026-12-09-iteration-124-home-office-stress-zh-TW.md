@@ -25,21 +25,21 @@ affiliate_advertiser: "Amazon"
 
 ## 健康的提升
 
-- **休息與恢復**: 長時間工作後，進行適當的休息與恢復（參見[桌前工作間的伸展運動](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-102-home-office-stretch/)）。
+- **休息與恢復**: 長時間工作後，進行適當的休息與恢復（參見[桌前工作間的伸展運動](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-102-home-office-stretch/)）。
 - **運動與節律**: 透過定期的運動與身體活動，維持身心健康。
 - **正念**: 導入正念或冥想等技巧，管理壓力。
 
 ## 環境與健康
 
 - **環境的舒適性**: 認識到照明、噪音、溫度等作業環境會影響健康。確保舒適的環境。
-- **私人空間的確保**: 居家作業中私人空間容易不足。確保休息用的空間（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-113-home-office-work-life-balance/)）。
+- **私人空間的確保**: 居家作業中私人空間容易不足。確保休息用的空間（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-113-home-office-work-life-balance/)）。
 
 ## 居家環境與壓力管理的整合
 
 - **環境與壓力**: 整合居家環境（參見[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）與壓力管理，確保減輕壓力的環境。
 - **工作與健康**: 整合工作設計（參見[居家工作的生產力與品質](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-123-home-office-productivity/)）與健康，取得生產力與健康的平衡。
 
-作為相關文章，也可一併確認[維持居家工作的動力 — 保持意願的機制](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-136-home-office-motivation/)與[居家工作的品質管理 — 守護成果的標準與確認](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-125-home-office-quality/)。
+作為相關文章，也可一併確認[維持居家工作的動力 — 保持意願的機制](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-136-home-office-motivation/)與[居家工作的品質管理 — 守護成果的標準與確認](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-125-home-office-quality/)。
 
 ## 總結
 

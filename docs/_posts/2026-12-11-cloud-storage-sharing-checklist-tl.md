@@ -29,7 +29,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 | Backup | Napagpapasyahan na ba ang paghahati ng tungkulin sa pagitan ng mga file sa cloud at ng backup sa device |
 | Paghawak kapag matatapos na ang kontrata | Alam ba ang mga hakbang sa pagkuha o pagtanggal ng data kapag tinapos ang kontrata |
 
-Para sa backup sa device, makatutulong ang [Backup at Pag-recover ng PC sa Work-from-Home — Pagprotekta sa Data at Paghahanda sa Biglang Problema](/sns-affiliate-loop/tl/2026-12-09/home-office-backup/), at para sa pamamahala ng kabuuang data, ang [Pamamahala ng Data sa Work-from-Home — Pagsasaayos ng Pag-iimbak, Pagbabahagi, at Pagtatapon](/sns-affiliate-loop/tl/2026-12-09/home-office-data/).
+Para sa backup sa device, makatutulong ang Backup at Pag-recover ng PC sa Work-from-Home — Pagprotekta sa Data at Paghahanda sa Biglang Problema, at para sa pamamahala ng kabuuang data, ang Pamamahala ng Data sa Work-from-Home — Pagsasaayos ng Pag-iimbak, Pagbabahagi, at Pagtatapon.
 
 ## Pagsusuri habang ginagamit
 

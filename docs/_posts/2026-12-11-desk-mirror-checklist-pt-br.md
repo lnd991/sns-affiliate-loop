@@ -32,6 +32,8 @@ Antes de introduzir, confirme os itens a seguir.
 
 Depois de introduzir, confirme se é visível a partir da posição sentada e se o ângulo pode ser ajustado. Se a visibilidade for difícil, ajuste o local de instalação. Se ele tombar facilmente, reveja a forma de colocação.
 
+Como artigos relacionados, você também pode conferir Antes de comprar uma almofada de assento — confirme a firmeza e o tamanho e Antes de comprar um touchpad — local de instalação e área de operação.
+
 ## Resumo
 
 - Antes de introduzir, confirme local de instalação, tamanho, ajuste de ângulo, estabilidade, método de armazenamento e condições de preço

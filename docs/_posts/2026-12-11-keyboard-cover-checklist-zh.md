@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-不使用键盘时，可以考虑用键盘保护盖将其盖住。在选择之前，确认尺寸和安装方法很重要。输入设备的选择可参考在宅办公的鼠标和键盘，桌面布局可参考在宅办公的桌面整理。本文章包含联盟广告（产品链接）。
+不使用键盘时，可以考虑用键盘保护盖将其盖住。在选择之前，确认尺寸和安装方法很重要。输入设备的选择可参考[在宅办公的鼠标和键盘](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)，桌面布局可参考[在宅办公的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

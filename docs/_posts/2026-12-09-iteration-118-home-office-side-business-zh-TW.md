@@ -20,13 +20,13 @@ affiliate_advertiser: "Amazon"
 ## 開始副業前的準備
 
 - **副業的目的與目標**: 明確副業的目的（提高收入、累積經驗、習得技能等），設定目標金額。
-- **技能與資源的確認**: 檢討能發揮現有技能的副業方向，確認必要的器材（參見[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-105-home-office-peripherals/)、[人體工學配件](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-112-home-office-ergonomics-accessories/)）與經費的處理（參見[自由工作者的經費認列與請款程序](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)）。
+- **技能與資源的確認**: 檢討能發揮現有技能的副業方向，確認必要的器材（參見[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-105-home-office-peripherals/)、[人體工學配件](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）與經費的處理（參見[自由工作者的經費認列與請款程序](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)）。
 - **法律與稅務上的確認**: 開始副業時，確認依收入種類的稅務處理（屬事業所得或雜所得）。是否需要開業或申報，向專家確認。
 
 ## 居家環境的整備
 
-- **工作空間**: 確保副業用的工作空間，明確與本業的界線（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-113-home-office-work-life-balance/)）。整備專注的環境（參見[居家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)）。
-- **書桌與機器**: 準備副業需要的器材（參見[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-105-home-office-peripherals/)、[人體工學配件](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-112-home-office-ergonomics-accessories/)），整備能在本業與副業間分開使用的環境。
+- **工作空間**: 確保副業用的工作空間，明確與本業的界線（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-113-home-office-work-life-balance/)）。整備專注的環境（參見[居家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)）。
+- **書桌與機器**: 準備副業需要的器材（參見[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-105-home-office-peripherals/)、[人體工學配件](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-112-home-office-ergonomics-accessories/)），整備能在本業與副業間分開使用的環境。
 - **時間管理**: 有計畫地分配本業與副業的時間，確保副業用的時間區塊。
 
 ## 副業的開始方式
@@ -39,12 +39,12 @@ affiliate_advertiser: "Amazon"
 
 - **收益的管理**: 適切管理副業的收益與經費（參見[自由工作者的經費認列與請款程序](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)），進行稅務上的處理。
 - **規模的檢討**: 當接單量或知識累積後，檢討擴大規模、組成團隊等發展的選項。
-- **副業與本業的平衡**: 當副業負擔變大時，重新檢視時間分配與收益分配（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-113-home-office-work-life-balance/)）。
+- **副業與本業的平衡**: 當副業負擔變大時，重新檢視時間分配與收益分配（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-113-home-office-work-life-balance/)）。
 
 ## 總結
 
 - 明確副業的目的與目標，在準備階段擬定計畫
-- 為副業與本業整備居家環境（參見[人體工學配件](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-112-home-office-ergonomics-accessories/)、[居家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)）
+- 為副業與本業整備居家環境（參見[人體工學配件](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、[居家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)）
 - 徹底時間管理與經費管理（參見[自由工作者的經費認列與請款程序](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)）
 - 從小小的實績開始，階段性地擴大規模
 - 一邊保持副業與本業的平衡一邊持續
