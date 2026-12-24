@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-137-home-office-digital-detox/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-137.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -26,7 +27,7 @@ affiliate_advertiser: "Amazon"
 
 - **20-20-20規則**: 每20分鐘看20英尺（約6公尺）遠的地方20秒，減輕眼睛疲勞。
 - **藍光對策**: 夜間善用藍光濾除功能或色溫調整，減少對睡眠的影響。
-- **姿勢與休息**: 避免長時間的坐姿作業，定期起身伸展（參見「居家工作的壓力管理」）。
+- **姿勢與休息**: 避免長時間的坐姿作業，定期起身伸展（參見[居家工作的壓力管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-124-home-office-stress/)）。
 
 ## 充實離線活動
 

@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/ai-article-writing-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-161.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-即使使用 AI 文章生成工具製作草稿，公開前的確認步驟仍須由人進行。尤其數值與專有名詞要確認依據，標示或條件的表現要檢視是否與實際內容不符。發佈內容的企劃可參考內容行銷的進行方式，含廣告文章的確認可參考[在文章加入聯盟廣告前的標示、內容與合作確認](/sns-affiliate-loop/zh-tw/2026/12/10/iteration-142-affiliate-advertising-checklist/)。
+即使使用 AI 文章生成工具製作草稿，公開前的確認步驟仍須由人進行。尤其數值與專有名詞要確認依據，標示或條件的表現要檢視是否與實際內容不符。發佈內容的企劃可參考[居家副業的內容行銷](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-132-home-office-content-marketing/)，含廣告文章的確認可參考[在文章加入聯盟廣告前的標示、內容與合作確認](/sns-affiliate-loop/zh-tw/2026/12/10/iteration-142-affiliate-advertising-checklist/)。
 
 ## 公開前的確認項目
 
@@ -24,7 +25,7 @@ affiliate_advertiser: "Amazon"
 | --- | --- |
 | 出處 | 是否能確認主張依據的一手資料，並記錄確認日期 |
 | 數值 | 數值或統計是否照出處記載轉錄 |
-| 專有名詞 | 公司名、商品名、人名等表記是否有誤 |
+| 專有名詞 | 公司名、商品名、人名等等的寫法是否有誤 |
 | 條件的表現 | 費用、期間、條件等標示是否與實際內容不符 |
 | 斷定的表現 | 是否含有沒有依據的斷定、效果保證、排名主張 |
 | 文章的整理 | 順序是否讓讀者容易理解，是否有重複說明 |

@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-136-home-office-motivation/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-136.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -24,14 +25,14 @@ affiliate_advertiser: "Amazon"
 
 ## 居家作業中的動力維持
 
-- **定期回顧**: 定期回顧，實際感受成長（參見「居家工作的自我管理」）。
+- **定期回顧**: 定期回顧，實際感受成長（參見[居家工作的自我管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-130-home-office-self-management/)）。
 - **與夥伴的連結**: 與線上社群或夥伴連結，減輕孤獨感（參見[遠端團隊的協作](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-131-home-office-collaboration/)）。
-- **學習與成長**: 學習新技能，實際感受成長（參見「居家工作與副業的學習習慣」）。
+- **學習與成長**: 學習新技能，實際感受成長（參見[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)）。
 
 ## 居家環境與動力維持
 
-- **居家環境與動力**: 整合居家環境（參見「居家工作環境的整體設計」）與動力維持，確保容易作業的環境。
-- **壓力管理與動力**: 整合壓力管理（參見「居家工作的壓力管理」）與動力維持，兼顧身心健康與生產力。
+- **居家環境與動力**: 整合居家環境（參見[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）與動力維持，確保容易作業的環境。
+- **壓力管理與動力**: 整合壓力管理（參見[居家工作的壓力管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-124-home-office-stress/)）與動力維持，兼顧身心健康與生產力。
 
 ## 總結
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本厚生勞動省「副業・兼業」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日期: 2026-12-10)
+- 日本厚生勞動省「副業與兼職」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日期: 2026-12-10)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-10)

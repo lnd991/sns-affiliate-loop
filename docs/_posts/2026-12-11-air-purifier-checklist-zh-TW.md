@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/air-purifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-231.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=air%20purifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在桌面周邊考慮使用小型空氣清淨機時，選購前先確認擺放位置與保養方法很重要。相關確認可參考桌上型加濕器的選購前確認，以及在家工作的桌面整理。
+在桌面周邊考慮使用小型空氣清淨機時，選購前先確認擺放位置與保養方法很重要。相關確認可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，以及[居家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)。
 
 ## 選購前的確認項目
 

@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-131-home-office-collaboration/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-131.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -24,14 +25,14 @@ affiliate_advertiser: "Amazon"
 
 ## 遠端協作的實踐
 
-- **定期會議**: 定期舉行線上會議，共享進度與課題（參見「線上會議的進行方式」）。
-- **檔案與文件的共享**: 整合雲端儲存與文件管理，使檔案共享順暢（參見「居家工作的資料管理」）。
-- **任務管理**: 善用專案管理工具與任務管理工具，將任務與期限視覺化（參見「居家工作的時間管理」）。
+- **定期會議**: 定期舉行線上會議，共享進度與課題（參見[線上會議的進行方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-107-home-office-communication/)）。
+- **檔案與文件的共享**: 整合雲端儲存與文件管理，使檔案共享順暢（參見[居家工作的資料管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-126-home-office-data/)）。
+- **任務管理**: 善用專案管理工具與任務管理工具，將任務與期限視覺化（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-108-home-office-scheduling/)）。
 
 ## 居家環境與團隊協作的整合
 
-- **居家環境與協作**: 整合居家環境（參見「居家工作環境的整體設計」）與團隊協作，支援協作進行。
-- **時間管理與協作**: 整合時間管理（參見「居家工作的時間管理」）與協作，實現高效的協作。
+- **居家環境與協作**: 整合居家環境（參見[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）與團隊協作，支援協作進行。
+- **時間管理與協作**: 整合時間管理（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-108-home-office-scheduling/)）與協作，實現高效的協作。
 
 ## 總結
 

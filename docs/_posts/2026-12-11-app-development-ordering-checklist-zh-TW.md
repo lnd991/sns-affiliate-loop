@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/app-development-ordering-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-176.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-作為副業或事業的說明手段，有時會委外開發應用程式。發包前，整理必要功能、使用環境與維護範圍很重要。委外整體的進行方式可參考「委外工作時的確認步驟」，伺服器契約可參考「副業網站的租用伺服器簽約前確認步驟」。
+作為副業或事業的說明手段，有時會委外開發應用程式。發包前，整理必要功能、使用環境與維護範圍很重要。委外整體的進行方式可參考[將工作外包時的確認步驟](/sns-affiliate-loop/zh-tw/2026/12/11/freelance-work-ordering-checklist/)，伺服器契約可參考[副業網站的租用伺服器 — 簽約前確認的步驟](/sns-affiliate-loop/zh-tw/2026/12/11/rental-server-contract-checklist/)。
 
 ## 發包前的確認項目
 

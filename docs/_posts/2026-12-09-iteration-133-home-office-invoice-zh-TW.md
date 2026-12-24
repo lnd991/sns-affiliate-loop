@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-133-home-office-invoice/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -24,8 +25,8 @@ affiliate_advertiser: "Amazon"
 
 ## 費用的處理
 
-- **費用的記錄**：正確記錄費用並完成稅務處理（也可參考自由工作者的費用列報與請款流程）。
-- **資金計畫與費用**：將資金計畫（也可參考副業的收支管理與資金計畫）與費用整合，管理資金調度。
+- **費用的記錄**：正確記錄費用並完成稅務處理（也可參考[自由工作者的經費認列與請款程序](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)）。
+- **資金計畫與費用**：將資金計畫（也可參考[副業的收支管理與資金規劃](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-120-home-office-finance/)）與費用整合，管理資金調度。
 
 ## 居家作業與發票制度
 
