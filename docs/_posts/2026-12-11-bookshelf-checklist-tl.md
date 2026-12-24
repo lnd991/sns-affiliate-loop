@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magsasama-sama ng mga libro sa iisang lugar, maaaring isaalang-alang ang paggamit ng bookshelf. Bago pumili, mahalagang tiyakin ang saklaw ng ilalagyang mga libro at ang lugar ng paglalagyan. Para sa kasangkapang pumipigil sa pagkatagilid ng mga libro, tingnan din ang [Mga kailangang tingnan bago bumili ng bookend](/sns-affiliate-loop/tl/2026/12/11/bookend-checklist/), at para sa pag-iimbak ng mga dokumentong nakatayo, ang mga kailangang tingnan bago bumili ng file stand.
+Kapag magsasama-sama ng mga libro sa iisang lugar, maaaring isaalang-alang ang paggamit ng bookshelf. Bago pumili, mahalagang tiyakin ang saklaw ng ilalagyang mga libro at ang lugar ng paglalagyan. Para sa kasangkapang pumipigil sa pagkatagilid ng mga libro, tingnan din ang [Mga kailangang tingnan bago bumili ng bookend](/sns-affiliate-loop/tl/2026/12/11/bookend-checklist/), at para sa pag-iimbak ng mga dokumentong nakatayo, ang [mga kailangang tingnan bago bumili ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos i-setup, ilagay ang mga libro at tiyakin kung kasya sa lugar ng paglalagyan at kung madaling kunin. Kung hindi kasya, balikan ang saklaw ng ilalagyang mga libro. Kung hindi angkop ang lugar ng paglalagyan, ayusin ang lugar kung saan ito ilalagay.
 
-Basahin din: Mga kailangang tingnan upang maiwasan ang pagtatumba at pagkahulog ng bookshelf — tingnan ang lugar ng paglalagay, paraan ng pagpapatong, at pag-aayos nang sunud-sunod.
+Basahin din: [Mga kailangang tingnan upang maiwasan ang pagtatumba at pagkahulog ng bookshelf — tingnan ang lugar ng paglalagay, paraan ng pagpapatong, at pag-aayos nang sunud-sunod](/sns-affiliate-loop/tl/2026/12/15/bookshelf-tip-prevention/).
 
 ## Buod
 

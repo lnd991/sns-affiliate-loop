@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag itinatali at iniimbak ang mga dokumento, maaaring isaalang-alang ang paggamit ng binder. Bago pumili, mahalagang tiyakin ang saklaw at laki ng mga dokumentong itatali. Para sa pag-iimbak ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng document case, at para sa pag-iimbak nang nakatayo ang mga dokumento, ang mga kailangang tingnan bago bumili ng file stand.
+Kapag itinatali at iniimbak ang mga dokumento, maaaring isaalang-alang ang paggamit ng binder. Bago pumili, mahalagang tiyakin ang saklaw at laki ng mga dokumentong itatali. Para sa pag-iimbak ng mga dokumento, makatutulong ang [mga kailangang tingnan bago bumili ng document case](/sns-affiliate-loop/tl/2026/12/11/document-case-checklist/), at para sa pag-iimbak nang nakatayo ang mga dokumento, ang [mga kailangang tingnan bago bumili ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

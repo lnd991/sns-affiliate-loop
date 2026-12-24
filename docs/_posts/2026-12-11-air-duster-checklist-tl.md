@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang alikabok na naipon sa mga pagitan ng keyboard at sa mga butas ng bentilasyon ay minsan mahirap alisin sa pagpupunas lamang. Ang air duster, kapag tinukoy muna ang lugar na bubugahan ng hangin at ang direksyon ng nozzle bago gamitin, ay mas hindi kumakalat sa paligid. Para sa paggamit ng keyboard, makatutulong ang mga kailangang tingnan bago bumili ng keyboard cover, at para sa paglilinis sa palibot ng desk, ang mga kailangang tingnan bago bumili ng monitor cleaner.
+Ang alikabok na naipon sa mga pagitan ng keyboard at sa mga butas ng bentilasyon ay minsan mahirap alisin sa pagpupunas lamang. Ang air duster, kapag tinukoy muna ang lugar na bubugahan ng hangin at ang direksyon ng nozzle bago gamitin, ay mas hindi kumakalat sa paligid. Para sa paggamit ng keyboard, makatutulong ang [mga kailangang tingnan bago bumili ng keyboard cover](/sns-affiliate-loop/tl/2026/12/11/keyboard-cover-checklist/), at para sa paglilinis sa palibot ng desk, ang [mga kailangang tingnan bago bumili ng monitor cleaner](/sns-affiliate-loop/tl/2026/12/11/monitor-cleaner-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag bubuuin at isasama ang mga dokumento, maaaring isaalang-alang ang paggamit ng double clip. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong isasama at ang lugar ng paglalagyan. Para sa pag-iimbak ng mga clip, makatutulong ang mga kailangang tingnan bago bumili ng clip case, at para sa paraan ng pagsasama ng mga dokumento, ang mga kailangang tingnan bago bumili ng stapler.
+Kapag bubuuin at isasama ang mga dokumento, maaaring isaalang-alang ang paggamit ng double clip. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong isasama at ang lugar ng paglalagyan. Para sa pag-iimbak ng mga clip, makatutulong ang [mga kailangang tingnan bago bumili ng clip case](/sns-affiliate-loop/tl/2026/12/11/clip-case-checklist/), at para sa paraan ng pagsasama ng mga dokumento, ang [mga kailangang tingnan bago bumili ng stapler](/sns-affiliate-loop/tl/2026/12/11/stapler-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
