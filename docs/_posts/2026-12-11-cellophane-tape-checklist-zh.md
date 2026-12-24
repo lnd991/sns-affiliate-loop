@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cellophane%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在固定纸张边缘或临时粘贴物品时，可能会考虑导入透明胶带。选择之前，先确认胶带的宽度和粘贴面的范围很重要。剪切工具可参考胶带切割机的导入前确认，粘贴方法也可参考双面胶带的导入前确认。本文章包含联盟广告（产品链接）。
+在固定纸张边缘或临时粘贴物品时，可能会考虑导入透明胶带。选择之前，先确认胶带的宽度和粘贴面的范围很重要。剪切工具可参考[购买胶带切割器前确认 — 使用的胶带与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/tape-dispenser-checklist/)，粘贴方法也可参考[双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/double-sided-tape-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认胶带宽度、粘贴面的范围、粘胶面的处理、剪切方式、放置位置、保管方法
 - 导入后实际粘贴一下，确认端头是否容易找到、是否适合粘贴面
 - 端头不易分辨时，重新检查剪切的参考长度
-
-相关文章: [复印纸的导入前确认 — 用途与纸张厚度的确认](/sns-affiliate-loop/2026/12/11/copy-paper-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/2026/12/11/smart-home-device-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/2026/12/11/smart-home-device-checklist/), [智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/2026/12/11/smart-home-device-checklist/)
 
 ## 参考资料
 

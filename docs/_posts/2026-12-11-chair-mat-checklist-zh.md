@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20mat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您想保护椅子移动区域的地板，可以考虑购买椅垫。在选择之前，请确认尺寸和地板材质。本文章包含联盟广告（产品链接）。
+在配合椅子移动整理地面时，有时会考虑引入椅垫。在选择之前，确认尺寸和地板材质很重要。脚的放置方式可参考[使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)，椅子的选择可参考[居家办公的椅子 — 桌面环境的安全措施](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-077-home-office-chair/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 铺好椅垫后，移动椅子，确认椅子不会滚出椅垫。如果位置偏移，请调整位置。如果清洁困难，请重新考虑铺设方式。
 
+作为相关文章，还可以一并确认[副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-133-home-office-invoice/)。
+
 ## 总结
 
 - 购买前，请确认尺寸、地板材质、椅子的移动范围、摆放位置、清洁方法和价格条款
 - 安装后，请移动椅子，确认椅子不会滚出椅垫
 - 如果位置偏移，请调整位置
-
-相关文章: [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/2026/12/11/clip-light-checklist/), [购买厨房计时器前确认 — 计时范围与提示音的确认](/sns-affiliate-loop/2026/12/12/kitchen-timer-checklist/), [夹式灯购买前确认 — 夹持位置与照射范围](/sns-affiliate-loop/zh-cn/2026/12/11/clip-light-checklist/)
 
 ## 参考资料
 
