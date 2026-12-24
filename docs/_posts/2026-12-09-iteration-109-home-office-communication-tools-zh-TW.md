@@ -51,7 +51,7 @@ affiliate_advertiser: "Amazon"
 
 會議的進行方式可參考[線上會議的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-107-home-office-communication/)，聲音環境也可參考[耳機麥克風的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)。
 
-作為相關文章，也可以一併確認[居家工作的遠端工具活用 — 依目的的選擇方法與落地運用](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-129-home-office-tool/)，以及居家工作的專注用 BGM 與白噪音的選擇方法。
+作為相關文章，也可以一併確認[居家工作的遠端工具活用 — 依目的的選擇方式與落實](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-129-home-office-tool/)，以及居家工作的專注用 BGM 與白噪音的選擇方法。
 
 ## 總結
 
