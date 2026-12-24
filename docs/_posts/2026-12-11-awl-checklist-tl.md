@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang awl ay magagamit kapag bumubutas ng maliliit na butas sa papel o gumagawa ng tupi. Nakasalalay sa pagkatugma ng kapayatan ng dulo at ng balanse ng paraan ng paghawak kung madaling tumama sa target na posisyon. Para sa kasangkapang pambutas, makatutulong ang mga kailangang tingnan bago bumili ng hole punch, at para sa kasangkapang pamputol, ang mga kailangang tingnan bago bumili ng cutter knife.
+Ang awl ay magagamit kapag bumubutas ng maliliit na butas sa papel o gumagawa ng tupi. Nakasalalay sa pagkatugma ng kapayatan ng dulo at ng balanse ng paraan ng paghawak kung madaling tumama sa target na posisyon. Para sa kasangkapang pambutas, makatutulong ang [mga kailangang tingnan bago bumili ng hole punch](/sns-affiliate-loop/tl/2026/12/11/hole-punch-checklist/), at para sa kasangkapang pamputol, ang [mga kailangang tingnan bago bumili ng cutter knife](/sns-affiliate-loop/tl/2026/12/11/utility-knife-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -26,7 +26,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 | Paraan ng paghawak | Natiyak na ba kung hindi madulas kapag hinawakan |
 | Pag-handle sa dulo | Alam ba ang paraan na hindi itinatayo ang dulo kapag inilalagay |
 | Posisyon ng pagbutas | Napasyahan na ba ang ilalagay sa ilalim |
-| Paraan ng pag-iimbak | May takip ba o alam ba ang paraan ng pagsasarili |
+| Paraan ng pag-iimbak | May takip ba o alam ba kung paano ito iimbak |
 | Kundisyon ng presyo | Alam ba ang paraan ng pagpapakita ng presyo at ang aktwal na kabuuang halagang babayaran |
 
 ## Pagsusuri pagkatapos gamitin

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pumayat ang tinta matapos magsulat nang tuloy-tuloy, may paraan na palitan lamang ang refill nang hindi pinapalitan ang katawan. Nakasalalay sa pagkatugma ng modelo ng katawan at ng haba ng refill kung maayos itong kakasya. Para sa pagpili ng katawan, makatutulong ang mga kailangang tingnan bago bumili ng ballpoint pen, at para sa pagpapuno ng tinta, ang mga kailangang tingnan bago bumili ng fountain pen ink.
+Kapag pumayat ang tinta matapos magsulat nang tuloy-tuloy, may paraan na palitan lamang ang refill nang hindi pinapalitan ang katawan. Nakasalalay sa pagkatugma ng modelo ng katawan at ng haba ng refill kung maayos itong kakasya. Para sa pagpili ng katawan, makatutulong ang [mga kailangang tingnan bago bumili ng ballpoint pen](/sns-affiliate-loop/tl/2026/12/11/ballpoint-pen-checklist/), at para sa pagpapuno ng tinta, ang [mga kailangang tingnan bago bumili ng fountain pen ink](/sns-affiliate-loop/tl/2026/12/11/fountain-pen-ink-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag isaalang-alang ang paggamit ng maliit na air purifier sa palibot ng desk, mahalagang tiyakin muna ang lugar ng paglalagay at ang paraan ng pag-aalaga bago pumili. Bilang kaugnay na pagsusuri, makatutulong din ang mga kailangang tingnan bago bumili ng desk humidifier at ang pag-aayos ng desk para sa work-from-home.
+Kapag isaalang-alang ang paggamit ng maliit na air purifier sa palibot ng desk, mahalagang tiyakin muna ang lugar ng paglalagay at ang paraan ng pag-aalaga bago pumili. Bilang kaugnay na pagsusuri, makatutulong din ang [mga kailangang tingnan bago bumili ng desk humidifier](/sns-affiliate-loop/tl/2026/12/11/desk-humidifier-checklist/) at ang [pag-aayos ng desk para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/).
 
 ## Mga bagay na tingnan bago gumamit
 

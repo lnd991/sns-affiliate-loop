@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag nagkokonekta ng computer o mga peripheral device, maaaring isaalang-alang ang paggamit ng conversion adapter. Bago pumili, mahalagang tiyakin ang uri ng terminal na ikakabit at ang mga katugmang kagamitan. Para sa pagsusuri sa mga koneksyon, makatutulong ang mga kailangang tingnan bago bumili ng USB-C hub, at para sa koneksyon ng video, ang mga kailangang tingnan bago bumili ng HDMI cable.
+Kapag nagkokonekta ng computer o mga peripheral device, maaaring isaalang-alang ang paggamit ng conversion adapter. Bago pumili, mahalagang tiyakin ang uri ng terminal na ikakabit at ang mga katugmang kagamitan. Para sa pagsusuri sa mga koneksyon, makatutulong ang [mga kailangang tingnan bago bumili ng USB-C hub](/sns-affiliate-loop/tl/2026/12/11/usb-c-hub-checklist/), at para sa koneksyon ng video, ang [mga kailangang tingnan bago bumili ng HDMI cable](/sns-affiliate-loop/tl/2026/12/11/hdmi-cable-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

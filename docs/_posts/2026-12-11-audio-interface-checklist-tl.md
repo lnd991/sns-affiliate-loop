@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Bago bumili ng audio interface, isulat muna kung ano ang ikakabit. Sa palagay na ang mikropono at instrumento ay sa input terminal, at ang speaker at headphone ay sa output terminal ikakabit, mas madaling pumili kung titingnan muna kung sapat ang bilang at hugis ng mga terminal. Para sa pangunahing kaalaman sa input, makatutulong ang mga kailangang tingnan bago bumili ng PC microphone, at para sa pagsusuri sa tabi ng tainga, ang mga kailangang tingnan bago bumili ng earphone.
+Bago bumili ng audio interface, isulat muna kung ano ang ikakabit. Sa palagay na ang mikropono at instrumento ay sa input terminal, at ang speaker at headphone ay sa output terminal ikakabit, mas madaling pumili kung titingnan muna kung sapat ang bilang at hugis ng mga terminal. Para sa pangunahing kaalaman sa input, makatutulong ang [mga kailangang tingnan bago bumili ng PC microphone](/sns-affiliate-loop/tl/2026/12/11/pc-microphone-checklist/), at para sa pagsusuri sa tabi ng tainga, ang [mga kailangang tingnan bago bumili ng earphone](/sns-affiliate-loop/tl/2026/12/11/earphone-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magsusulat sa notebook o sa mga dokumento, maaaring isaalang-alang ang paggamit ng ballpen. Bago pumili, mahalagang tiyakin ang saklaw ng isusulat at ang lugar ng paglalagyan. Para sa paghahanda ng lugar na susulatan, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa pag-iimbak ng mga panulat, ang mga kailangang tingnan bago bumili ng pen case.
+Kapag magsusulat sa notebook o sa mga dokumento, maaaring isaalang-alang ang paggamit ng ballpen. Bago pumili, mahalagang tiyakin ang saklaw ng isusulat at ang lugar ng paglalagyan. Para sa paghahanda ng lugar na susulatan, makatutulong ang [mga kailangang tingnan bago bumili ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa pag-iimbak ng mga panulat, ang [mga kailangang tingnan bago bumili ng pen case](/sns-affiliate-loop/tl/2026/12/11/pen-case-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
