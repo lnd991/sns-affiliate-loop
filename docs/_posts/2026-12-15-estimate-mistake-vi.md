@@ -72,7 +72,7 @@ Báo giá là căn cứ thanh toán, nên cũng rà cả phần hiển thị thu
 
 Đính chính xong, không xóa bản cũ mà giữ lại, gom email gửi, phản hồi của đối phương và bản đính chính theo thứ tự ngày. Có bảng lịch sử (ngày, bản, điểm thay đổi, xác nhận của đối phương) thì khi có câu hỏi, trả lời ngay được số tiền trước và sau.
 
-Xác nhận trước khi gửi, hãy làm thành trình tự cố định. Tính tổng bằng bảng tính, soát thuế suất từng dòng bằng mắt, đối chiếu tên người nhận và số đăng ký với email gốc. Chỉ cần đọc to số tiền cũng giảm sai chép. Khi gửi lại hóa đơn, hãy tham khảo thêm bài khi được nhờ phát hành lại hóa đơn.
+Xác nhận trước khi gửi, hãy làm thành trình tự cố định. Tính tổng bằng bảng tính, soát thuế suất từng dòng bằng mắt, đối chiếu tên người nhận và số đăng ký với email gốc. Chỉ cần đọc to số tiền cũng giảm sai chép. Khi gửi lại hóa đơn, hãy tham khảo thêm bài [khi được nhờ phát hành lại hóa đơn](/sns-affiliate-loop/vi/2026/12/15/iteration-175-business-reissue-invoice/).
 
 Khi chưa thống nhất được vì giảm tiền công hay chưa thanh toán, có thể dùng các đầu mối tư vấn miễn phí như Freelance Trouble 110 (dự án do Bộ Y tế, Lao động và Phúc lợi Nhật Bản ủy thác).
 
@@ -83,7 +83,7 @@ Khi chưa thống nhất được vì giảm tiền công hay chưa thanh toán,
 - Bản đính chính đưa vào số bản, ngày phát hành, điểm thay đổi, một câu hủy hiệu lực bản trước
 - Lưu bản cũ, phòng tái phát bằng trình tự xác nhận trước khi gửi
 
-Đọc thêm: Cách sửa khi nhận ra sai sót trên biên lai — không viết lại, nhờ người phát hành đính chính.
+Đọc thêm: [Cách sửa khi nhận ra sai sót trên biên lai — không viết lại, nhờ người phát hành đính chính](/sns-affiliate-loop/vi/2026/12/15/receipt-mistake/).
 
 ## Tài liệu tham khảo
 

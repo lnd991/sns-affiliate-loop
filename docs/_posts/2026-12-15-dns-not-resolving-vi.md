@@ -66,9 +66,9 @@ Khi lấy địa chỉ IP ở chế độ tự động, thông thường máy ch
 - Xác nhận phản hồi máy chủ DNS bằng `nslookup`
 - Nếu xảy ra ở mọi thiết bị, xác nhận cài đặt phía router và khởi động lại
 
-Xác nhận bản thân đường truyền có thể tham khảo thêm bài cách chọn đường truyền Internet tại nhà, môi trường mạng toàn nhà thì tham khảo bài mạng home office khi làm việc tại nhà.
+Xác nhận bản thân đường truyền có thể tham khảo thêm bài [cách chọn đường truyền Internet tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/), môi trường mạng toàn nhà thì tham khảo bài [mạng home office khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-139-home-office-network/).
 
-Đọc thêm: Xác nhận khi không nối được VPN — tách bạch đường truyền, thông tin đăng nhập, cài đặt ứng dụng, liên hệ nội bộ theo thứ tự; Xác nhận khi đèn LAN cable không sáng — xem theo thứ tự cắm, cổng, cáp, cài đặt; Tách hiện tượng độ trễ remote desktop — xem theo thứ tự đường truyền, PC đối tác, tải hiển thị, thời điểm trong ngày; Khi không nối được bằng IPv6 — tách bạch đường truyền, router, thiết bị đầu cuối; Khi không thấy SSID 5GHz — xác nhận cả thiết bị đầu cuối và router.
+Đọc thêm: Xác nhận khi không nối được VPN — tách bạch đường truyền, thông tin đăng nhập, cài đặt ứng dụng, liên hệ nội bộ theo thứ tự; Xác nhận khi đèn LAN cable không sáng — xem theo thứ tự cắm, cổng, cáp, cài đặt; Tách hiện tượng độ trễ remote desktop — xem theo thứ tự đường truyền, PC đối tác, tải hiển thị, thời điểm trong ngày; Khi không nối được bằng IPv6 — tách bạch đường truyền, router, thiết bị đầu cuối; Khi không thấy SSID 5GHz — [xác nhận cả thiết bị đầu cuối và router](/sns-affiliate-loop/vi/2026/12/15/wifi-5ghz-invisible/).
 
 ## Tài liệu tham khảo
 

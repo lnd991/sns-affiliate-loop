@@ -74,7 +74,7 @@ Nếu trên hệ điều hành kết nối vẫn tiếp mà chỉ tụt trong cu
 - Thử cùng headset trên PC khác → Không đứt thì phía PC
 - So sánh qua hub và nối trực tiếp → Có chênh lệch thì hub
 
-Nếu đứt ở PC nào cũng vậy thì nghi thân headset, tham vấn nhà sản xuất. Nếu trên cùng PC cả thiết bị Bluetooth khác cũng đứt thì phía adapter hay driver. Khi không được nhận ra, hãy tham khảo bài [trình tự xác nhận khi headset không được nhận ra], khi tiếng bị trễ hãy tham khảo bài khi tiếng Bluetooth earphone bị trễ, cách chọn thiết bị hãy tham khảo bài chọn headset cho làm việc tại nhà.
+Nếu đứt ở PC nào cũng vậy thì nghi thân headset, tham vấn nhà sản xuất. Nếu trên cùng PC cả thiết bị Bluetooth khác cũng đứt thì phía adapter hay driver. Khi không được nhận ra, hãy tham khảo bài [trình tự xác nhận khi headset không được nhận ra](/sns-affiliate-loop/vi/2026/12/15/headset-not-detected/), khi tiếng bị trễ hãy tham khảo bài [khi tiếng Bluetooth earphone bị trễ](/sns-affiliate-loop/vi/2026/12/15/bluetooth-audio-delay/), cách chọn thiết bị hãy tham khảo bài [chọn headset cho làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/).
 
 ## Tóm tắt
 

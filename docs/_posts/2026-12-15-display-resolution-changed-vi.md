@@ -66,7 +66,7 @@ Cắm lại cáp, xác nhận chuyển đầu vào phía màn hình có khớp v
 - Xác nhận cắm lại cáp và chuyển đầu vào màn hình
 - Ngay sau cập nhật thì nghi driver, cuối cùng hỏi nhà sản xuất
 
-Bức tranh toàn cảnh chọn màn hình có thể tham khảo thêm bài danh mục kiểm tra trước khi mua màn hình, xác nhận khi màn hình tối không trở lại thì tham khảo bài xác nhận khi màn hình tối không trở lại được.
+Bức tranh toàn cảnh chọn màn hình có thể tham khảo thêm bài [danh mục kiểm tra trước khi mua màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-checklist/), xác nhận khi màn hình tối không trở lại thì tham khảo bài [xác nhận khi màn hình tối không trở lại](/sns-affiliate-loop/vi/2026/12/15/monitor-too-dark/) được.
 
 ## Tài liệu tham khảo
 

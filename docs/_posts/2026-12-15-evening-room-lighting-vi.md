@@ -66,7 +66,7 @@ Tùy vị trí đèn, bóng của chính mình có thể đổ vào chỗ làm. 
 - Buổi chiều tối cũng hạ độ sáng màn hình, hạn chế chói
 - Trước khi thay thiết bị chiếu sáng, xem lại vị trí và cách bóng đổ vào
 
-Về môi trường cả phòng, hãy tham khảo bài [dựng môi trường làm việc tại nhà], còn về quan hệ với tư thế hãy tham khảo bài [tư thế khi làm việc tại nhà].
+Về môi trường cả phòng, hãy tham khảo bài [dựng môi trường làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/), còn về quan hệ với tư thế hãy tham khảo bài [tư thế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 ## Tài liệu tham khảo
 

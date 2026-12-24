@@ -59,7 +59,7 @@ Thi cử thì cả lịch lẫn phạm vi đề không nhất thiết mỗi năm
 
 ## Thu lần đầu còn 10 phút
 
-Ngày đầu tái khởi động, bắt đầu với ý định xong trong 10 phút. Một trong các điều sau là đủ: đọc 1 trang tài liệu, giải 1 câu đề cũ, đọc lại sổ lần trước. Dù còn tiếp tục được mà xong thì ngày sau lực cản khi mở ra nhỏ đi. Cuối buổi, chỉ để lại một dòng "trang bắt đầu lần sau". Cách ghi sổ cũng là tham khảo trong bài [cách ghi sổ học tập].
+Ngày đầu tái khởi động, bắt đầu với ý định xong trong 10 phút. Một trong các điều sau là đủ: đọc 1 trang tài liệu, giải 1 câu đề cũ, đọc lại sổ lần trước. Dù còn tiếp tục được mà xong thì ngày sau lực cản khi mở ra nhỏ đi. Cuối buổi, chỉ để lại một dòng "trang bắt đầu lần sau". Cách ghi sổ cũng là tham khảo trong bài [cách ghi sổ học tập](/sns-affiliate-loop/vi/2026/12/15/learn-study-note-method/).
 
 ## Tạo khung cố định theo tuần và bản ghi 3 dòng
 
@@ -69,9 +69,9 @@ Cuỗi buổi, ghi 3 dòng: việc đã làm, điều hiểu được, việc l�
 
 ## Phán đoán có dùng thi lại hay khóa học
 
-Sau khi trượt một lần, chỉ lặp cùng cách học có khi khó tiến bộ. Trình tự xem lại kết quả và yêu cầu được tóm tắt trong bài [chuẩn bị thi lại chứng chỉ].
+Sau khi trượt một lần, chỉ lặp cùng cách học có khi khó tiến bộ. Trình tự xem lại kết quả và yêu cầu được tóm tắt trong bài chuẩn bị thi lại chứng chỉ.
 
-Khi phân vân tái khởi động tự học hay theo khóa, xác nhận không chỉ chi phí mà cả hạn học và điều kiện hoàn thành. Manabi DX do Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản và IPA vận hành có thể tìm khóa học về kỹ năng số. Khoản trợ cấp giáo dục đào tạo của Bộ Y tế, Lao động và Phúc lợi Nhật Bản là chế độ cấp một phần chi phí khi hoàn thành chương trình giáo dục đào tạo do Bộ trưởng Bộ Y tế, Lao động và Phúc lợi chỉ định, thủ tục làm tại Hello Work. Nếu bỏ giữa chừng thì không thuộc đối tượng, nên xem hạn và điều kiện hoàn thành trước. Nếu khóa học trực tuyến đang dừng, hãy tham khảo thêm bài [tái khởi động sau khi bỏ dở khóa học trực tuyến].
+Khi phân vân tái khởi động tự học hay theo khóa, xác nhận không chỉ chi phí mà cả hạn học và điều kiện hoàn thành. Manabi DX do Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản và IPA vận hành có thể tìm khóa học về kỹ năng số. Khoản trợ cấp giáo dục đào tạo của Bộ Y tế, Lao động và Phúc lợi Nhật Bản là chế độ cấp một phần chi phí khi hoàn thành chương trình giáo dục đào tạo do Bộ trưởng Bộ Y tế, Lao động và Phúc lợi chỉ định, thủ tục làm tại Hello Work. Nếu bỏ giữa chừng thì không thuộc đối tượng, nên xem hạn và điều kiện hoàn thành trước. Nếu khóa học trực tuyến đang dừng, hãy tham khảo thêm bài [tái khởi động sau khi bỏ dở khóa học trực tuyến](/sns-affiliate-loop/vi/2026/12/15/online-course-restart/).
 
 ## Tóm tắt
 

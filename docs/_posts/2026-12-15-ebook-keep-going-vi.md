@@ -52,7 +52,7 @@ Vị trí đọc bị lệch thì xem lại đồng bộ. Trong "Books" của Ap
 
 ## Cách mua không làm tăng đọc dở
 
-Nếu càng mua càng không đọc thì đổi cách mua. Đọc thử chương đầu, không hợp thì không mua. Quá 3 quyển dở thì ngừng mua mới. Nếu khu vực có mượn điện tử, biến thời hạn thư viện thành đồng minh. Cách chọn và ghi chú tham khảo bài khéo léo tiếp tục học bằng sách điện tử, thiết kế số lượng và thời gian tham khảo bài mẹo tiếp tục đọc sách, khi mở lại sau lâu ngày tham khảo bài tái khởi động sau khi bỏ dở việc đọc.
+Nếu càng mua càng không đọc thì đổi cách mua. Đọc thử chương đầu, không hợp thì không mua. Quá 3 quyển dở thì ngừng mua mới. Nếu khu vực có mượn điện tử, biến thời hạn thư viện thành đồng minh. Cách chọn và ghi chú tham khảo bài [khéo léo tiếp tục học bằng sách điện tử](/sns-affiliate-loop/vi/2026/12/11/ebook-learning-habit/), thiết kế số lượng và thời gian tham khảo bài [mẹo tiếp tục đọc sách](/sns-affiliate-loop/vi/2026/12/15/reading-keep-going/), khi mở lại sau lâu ngày tham khảo bài [tái khởi động sau khi bỏ dở việc đọc](/sns-affiliate-loop/vi/2026/12/15/reading-restart/).
 
 ## Bảng xem lại theo hiện tượng
 

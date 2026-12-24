@@ -36,7 +36,7 @@ Sách điện tử là cài ứng dụng rồi mua sách là đọc được nga
 
 ## Thu hẹp về một quyển để đọc gì
 
-Quyết mục đích bắt đầu sách điện tử trong một dòng. Nội dung là gì cũng được, như kiến thức dùng cho công việc, xác nhận thủ tục, tổng quan lĩnh vực quan tâm, nhưng đừng mua nhiều quyển ngay từ đầu, thu về 1 quyển thì dễ chọn. Quyển đã chọn, xem mục lục và có bản mẫu miễn phí hay không, xác nhận phạm vi muốn biết có chứa không, độ dài đọc hết được không. Cách quyết mục đích đọc và thời gian được tổng hợp trong bài xác nhận trước khi bắt đầu đọc sách.
+Quyết mục đích bắt đầu sách điện tử trong một dòng. Nội dung là gì cũng được, như kiến thức dùng cho công việc, xác nhận thủ tục, tổng quan lĩnh vực quan tâm, nhưng đừng mua nhiều quyển ngay từ đầu, thu về 1 quyển thì dễ chọn. Quyển đã chọn, xem mục lục và có bản mẫu miễn phí hay không, xác nhận phạm vi muốn biết có chứa không, độ dài đọc hết được không. Cách quyết mục đích đọc và thời gian được tổng hợp trong bài [xác nhận trước khi bắt đầu đọc sách](/sns-affiliate-loop/vi/2026/12/15/reading-before-start/).
 
 ## Quyết trước thiết bị đầu cuối và ứng dụng
 
@@ -57,7 +57,7 @@ Vì sách thường được lưu gắn với tài khoản, hãy quyết trướ
 
 ## Thuê bao thì đọc màn hình đăng ký
 
-Dùng dịch vụ đọc không giới hạn thì đọc điều kiện trước khi đăng ký. Xác nhận thời gian dùng thử miễn phí và phí sau khi hết, có hay không gia hạn tự động, cách hủy, có thuộc đối tượng đọc không giới hạn không. Trang đối sách giao dịch của Cơ quan Người tiêu dùng (Nhật Bản) cũng kêu gọi lưu ý rắc rối mua định kỳ và lưu ảnh chụp màn hình xác nhận cuối cùng. Lưu hiển thị màn hình đăng ký, ghi vào lịch ngày kết thúc dùng thử miễn phí thì tránh bị trừ phí ngoài ý muốn. Cách học với dịch vụ đọc không giới hạn cũng hữu ích là bài khéo léo tiếp tục học bằng sách điện tử.
+Dùng dịch vụ đọc không giới hạn thì đọc điều kiện trước khi đăng ký. Xác nhận thời gian dùng thử miễn phí và phí sau khi hết, có hay không gia hạn tự động, cách hủy, có thuộc đối tượng đọc không giới hạn không. Trang đối sách giao dịch của Cơ quan Người tiêu dùng (Nhật Bản) cũng kêu gọi lưu ý rắc rối mua định kỳ và lưu ảnh chụp màn hình xác nhận cuối cùng. Lưu hiển thị màn hình đăng ký, ghi vào lịch ngày kết thúc dùng thử miễn phí thì tránh bị trừ phí ngoài ý muốn. Cách học với dịch vụ đọc không giới hạn cũng hữu ích là bài [khéo léo tiếp tục học bằng sách điện tử](/sns-affiliate-loop/vi/2026/12/11/ebook-learning-habit/).
 
 ## Thử cách để lại ghi chú và đánh dấu
 
