@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao reembolsar despesas adiantadas, o número de devoluções muda conforme a comprovação dos valores esteja completa. A folha de despesas fica mais fácil de preencher se você decidir antes como colar os recibos e conferir o total. Para guardar recibos, consulte também a verificação prévia do arquivo de recibos; para registrar viagens, consulte também [verificação prévia do relatório de viagem de negócios](/sns-affiliate-loop/pt-br/2026/12/11/business-trip-report-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao reembolsar despesas adiantadas, o número de devoluções muda conforme a comprovação dos valores esteja completa. A folha de despesas fica mais fácil de preencher se você decidir antes como colar os recibos e conferir o total. Para guardar recibos, consulte também a [verificação prévia do arquivo de recibos](/sns-affiliate-loop/pt-br/2026/12/11/receipt-file-checklist/); para registrar viagens, consulte também [verificação prévia do relatório de viagem de negócios](/sns-affiliate-loop/pt-br/2026/12/11/business-trip-report-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de preencher
 

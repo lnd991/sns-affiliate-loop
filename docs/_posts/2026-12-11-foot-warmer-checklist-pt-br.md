@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao trabalhar na mesa em estações frias, você pode considerar a introdução de um aquecedor de pés. Antes de escolher, é importante confirmar o local de instalação e a forma de obter energia. Para a posição dos pés, veja também o guia de apoio para os pés; para equipamentos ao redor da mesa, veja também o guia de umidificador de mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao trabalhar na mesa em estações frias, você pode considerar a introdução de um aquecedor de pés. Antes de escolher, é importante confirmar o local de instalação e a forma de obter energia. Para a posição dos pés, veja também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/); para equipamentos ao redor da mesa, veja também o [guia de umidificador de mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,6 +37,12 @@ Depois de introduzir, confirme se ele pode ser colocado junto aos pés e se o ca
 - Antes de introduzir, confirme local de instalação, fonte de energia, tempo de uso indicado, organização dos cabos, método de armazenamento e condições de preço
 - Após a introdução, confirme se ele pode ser colocado junto aos pés e se o cabo não atrapalha
 - Se o local não for adequado, ajuste a posição
+
+## Artigos relacionados
+
+- [Confirmação antes de introduzir o aquecedor de caneca — local de colocação e fonte de energia](/sns-affiliate-loop/pt-br/2026/12/11/cup-warmer-checklist/)
+- [Confirmação antes de introduzir o aquecedor de mesa — local de colocação e fonte de energia](/sns-affiliate-loop/pt-br/2026/12/11/desk-heater-checklist/)
+- [Confirmação antes de introduzir dispositivos de casa inteligente — integração ao ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/11/smart-home-device-checklist/)
 
 ## Referências
 

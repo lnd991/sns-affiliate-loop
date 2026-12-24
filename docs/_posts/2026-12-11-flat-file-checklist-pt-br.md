@@ -38,6 +38,12 @@ Depois de fechar o mecanismo, verifique se os documentos não escorregam para fo
 - Depois de fechar o mecanismo, verifique se os documentos não escorregam para fora ao levantar a pasta
 - Se a capa empenar, divida os documentos em maços menores e reveja a largura da lombada
 
+## Artigos relacionados
+
+- [Confirmação antes de introduzir o arquivo de carta — documentos a guardar e divisórias](/sns-affiliate-loop/pt-br/2026/12/11/letter-file-checklist/)
+- [Confirmação antes de introduzir o arquivo com cordão — cordão e entrada/saída de documentos](/sns-affiliate-loop/pt-br/2026/12/11/string-file-checklist/)
+- [Confirmação antes de introduzir o arquivo de bolso — número de bolsos e forma de retirada](/sns-affiliate-loop/pt-br/2026/12/11/pocket-file-checklist/)
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

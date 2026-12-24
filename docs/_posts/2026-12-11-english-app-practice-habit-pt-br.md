@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=english%20app%20practice%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-Os aplicativos de conversação em inglês são usados para praticar a fala em intervalos curtos durante o trabalho. Para continuar, é importante definir o horário de prática e o método de revisão. Para aprender no formato de aulas, veja também o artigo sobre como continuar a conversação online em inglês; para aprender ouvindo, veja também [Como continuar aprendendo com audiolivros](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/). Este artigo contém anúncios de afiliados (links de produtos).
+Os aplicativos de conversação em inglês são usados para praticar a fala em intervalos curtos durante o trabalho. Para continuar, é importante definir o horário de prática e o método de revisão. Para aprender no formato de aulas, veja também o artigo [Como continuar a conversação online em inglês](/sns-affiliate-loop/pt-br/2026/12/11/online-english-conversation-habit/); para aprender ouvindo, veja também [Como continuar aprendendo com audiolivros](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de começar
 
@@ -38,7 +38,7 @@ Depois de praticar, registre brevemente os temas tratados e as expressões que c
 - Após a prática, registre os temas tratados e as expressões que chamaram sua atenção e use isso para escolher o próximo tema
 - Ajuste o tempo de prática ao fluxo do trabalho, reposicionando-o em um horário sem esforço excessivo
 
-Artigos relacionados: [Confirmação antes de introduzir a capa de livro — livros a envolver e colocação e remoção](/sns-affiliate-loop/pt-br/2026/12/11/book-cover-checklist/), [Formas de manter a conversação em inglês online — rotina de estudo nos intervalos do trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/11/online-english-conversation-habit/)
+Artigos relacionados: [Confirmação do método de registro do tempo de estudo — o registro mínimo para continuar](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/), Confirmação ao gravar e ouvir novamente a prática de fala
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar documentos em pé ao lado da mesa, pode-se considerar a introdução de uma caixa de arquivos. Antes de escolher, é importante confirmar o escopo dos documentos a manter em pé e a profundidade da caixa. Para o modo de separar documentos, consulte também a confirmação antes de introduzir a pasta transparente; para o modo de ler documentos em pé, a [confirmação antes de introduzir o suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
+Ao guardar documentos em pé ao lado da mesa, pode-se considerar a introdução de uma caixa de arquivos. Antes de escolher, é importante confirmar o escopo dos documentos a manter em pé e a profundidade da caixa. Para o modo de separar documentos, consulte também a [confirmação antes de introduzir a pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/); para o modo de ler documentos em pé, a [confirmação antes de introduzir o suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/) também ajuda. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -31,6 +31,12 @@ Antes de introduzir, confirme os itens a seguir.
 ## Confirmação após a introdução
 
 Depois de introduzir, coloque os documentos em pé e confirme se ficam sem cair e se é fácil retirá-los. Se caem com facilidade, ajuste a quantidade de documentos. Se for difícil de retirar, reveja o uso das divisórias.
+
+## Artigos relacionados
+
+- [Confirmação antes de introduzir o arquivo de caixa — montagem e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/box-file-checklist/)
+- [Confirmação antes de introduzir o arquivo de tubo — abertura e fechamento do tubo e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/pipe-file-checklist/)
+- [Confirmação antes de introduzir o índice de etiqueta — ordem de aplicação e altura de colagem](/sns-affiliate-loop/pt-br/2026/12/11/tack-index-checklist/)
 
 ## Resumo
 

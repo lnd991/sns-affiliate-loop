@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a introdução de um bloco de notas eletrônico, é importante confirmar antes de escolher onde você vai escrever e como apagar. Para escrever na mesa, consulte também a verificação antes de introduzir o quadro branco de mesa; para trabalhar em telas grandes, consulte também a verificação antes de introduzir o tablet. Confirmar também o local de colocação e o tamanho facilita a escolha. Este artigo contém anúncios de afiliados (links de produtos).
+Ao considerar a introdução de um bloco de notas eletrônico, é importante confirmar antes de escolher onde você vai escrever e como apagar. Para escrever na mesa, consulte também a [verificação antes de introduzir o quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/); para trabalhar em telas grandes, consulte também a [verificação antes de introduzir o tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/). Confirmar também o local de colocação e o tamanho facilita a escolha. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

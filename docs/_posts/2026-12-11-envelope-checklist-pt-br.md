@@ -32,6 +32,12 @@ Antes de pegar o envelope, confirme os itens a seguir na ordem.
 
 Antes de fechar, confirme se os cantos dos documentos não estão dobrados e se a aba de colagem não está sobrando. Depois de fechar, se o envelope tiver janela, verifique se o destinatário não está deslocado da posição da janela. Se errar ao escrever, na próxima vez defina antes a posição do destinatário e só então escreva.
 
+## Artigos relacionados
+
+- [Confirmação antes de introduzir o carimbo de borracha — como segurar a base e a manutenção](/sns-affiliate-loop/pt-br/2026/12/11/rubber-stamp-checklist/)
+- Confirmação antes de introduzir a carteira de documentos
+- [Confirmação antes de introduzir a PBX na nuvem — procedimento de confirmação do número e ramal](/sns-affiliate-loop/pt-br/2026/12/11/cloud-pbx-checklist/)
+
 ## Resumo
 
 - Antes de usar, confirme o escopo dos documentos, o tamanho, a aba de colagem, a presença de janela, como escrever e as condições de preço

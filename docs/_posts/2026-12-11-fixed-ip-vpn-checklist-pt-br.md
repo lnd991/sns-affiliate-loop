@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao se conectar remotamente aos equipamentos de casa, considera-se o uso de IP fixo ou VPN dedicada. Antes de contratar, é importante confirmar o equipamento de destino da conexão, a combinação com a linha e a forma de gerenciar as credenciais. Para a confirmação de uma VPN comum, consulte também o procedimento de confirmação para uso de VPN em trabalho remoto; para a introdução de um NAS em casa, consulte também a confirmação antes da introdução de NAS em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao se conectar remotamente aos equipamentos de casa, considera-se o uso de IP fixo ou VPN dedicada. Antes de contratar, é importante confirmar o equipamento de destino da conexão, a combinação com a linha e a forma de gerenciar as credenciais. Para a confirmação de uma VPN comum, consulte também o [procedimento de confirmação para uso de VPN em trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/11/vpn-for-remote-work-checklist/); para a introdução de um NAS em casa, consulte também a [confirmação antes da introdução de NAS em casa](/sns-affiliate-loop/pt-br/2026/12/11/home-nas-backup-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

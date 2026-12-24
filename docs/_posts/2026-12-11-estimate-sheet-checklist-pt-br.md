@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-O orçamento é um documento que comunica em uma única folha o detalhamento por item e os valores, o destinatário e a validade. Decidir antes os itens a escrever reduz a falta de detalhes e o esquecimento do prazo. Para a validade, decide-se se será escrita em dias contados a partir da data de emissão ou pela própria data-limite. Para a forma de representar valores, consulte também [fatura e sistema de invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/); para organizar os documentos recebidos, consulte também a verificação prévia do arquivo de recibos. Este artigo contém anúncios de afiliados (links de produtos).
+O orçamento é um documento que comunica em uma única folha o detalhamento por item e os valores, o destinatário e a validade. Decidir antes os itens a escrever reduz a falta de detalhes e o esquecimento do prazo. Para a validade, decide-se se será escrita em dias contados a partir da data de emissão ou pela própria data-limite. Para a forma de representar valores, consulte também [fatura e sistema de invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/); para organizar os documentos recebidos, consulte também a [verificação prévia do arquivo de recibos](/sns-affiliate-loop/pt-br/2026/12/11/receipt-file-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de preparar
 
@@ -37,6 +37,11 @@ Releia o nome da empresa e o tratamento do destinatário e verifique se a data e
 - Antes de escrever, confirme em uma lista o escopo dos itens, o detalhamento dos valores, a validade, o destinatário, o método de envio e as condições de preço
 - Antes de enviar, revise o preenchimento do destinatário e do prazo, a conferência de quantidade e preço unitário e o cálculo do total
 - Não reaproveite orçamentos vencidos: decida se será reemitido
+
+## Artigos relacionados
+
+- Como comunicar o prazo de validade do orçamento — alinhar prazo e condições por escrito
+- Confirmação do contato após o envio do orçamento — período de espera da resposta e próximo contato
 
 ## Referências
 

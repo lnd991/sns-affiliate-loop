@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao preparar um destino para salvar dados de trabalho, você pode considerar a instalação de um SSD externo. Antes de escolher, é importante confirmar o conector de conexão e o escopo dos dados a salvar. Para os procedimentos de backup, consulte também o guia de backup e recuperação do PC; para um destino de armazenamento em rede, consulte também o guia de verificação antes de instalar um NAS doméstico. Este artigo contém anúncios de afiliados (links de produtos).
+Ao preparar um destino para salvar dados de trabalho, você pode considerar a instalação de um SSD externo. Antes de escolher, é importante confirmar o conector de conexão e o escopo dos dados a salvar. Para os procedimentos de backup, consulte também o [guia de backup e recuperação do PC](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/); para um destino de armazenamento em rede, consulte também o [guia de verificação antes de instalar um NAS doméstico](/sns-affiliate-loop/pt-br/2026/12/11/home-nas-backup-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
@@ -38,7 +38,6 @@ Depois de instalar, confirme se ele funciona no aparelho conectado e se os dados
 - Após a instalação, confirme se ele funciona no aparelho conectado e se os dados a salvar cabem
 - Se a capacidade for insuficiente, revise o escopo dos dados a salvar
 
-Artigos relacionados: [Antes de adotar um HDD externo — confirme os dados a salvar e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/external-hdd-checklist/), [Antes de instalar a unidade de DVD externa — confirme os discos a ler e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/external-dvd-drive-checklist/), [Antes de instalar um divisor HDMI — confirme os aparelhos conectados e as saídas](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-splitter-checklist/)
 
 ## Referências
 
