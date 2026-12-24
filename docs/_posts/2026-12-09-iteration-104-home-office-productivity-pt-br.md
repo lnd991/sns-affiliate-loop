@@ -38,7 +38,7 @@ No home office, a divisão entre o início e o fim do expediente tende a ficar n
 
 ## Registro e revisão
 
-Registrar de forma simples o tempo e o conteúdo do trabalho mostra suas tendências. Pode ser em aplicativo ou à mão. A cada semana, confira a diferença entre planejado e realizado, a quantidade de interrupções e os horários em que conseguiu se concentrar, e ajuste a organização da semana seguinte. Sobre ideias de gestão do tempo, o artigo sobre planejamento também pode ajudar.
+Registrar de forma simples o tempo e o conteúdo do trabalho mostra suas tendências. Pode ser em aplicativo ou à mão. A cada semana, confira a diferença entre planejado e realizado, a quantidade de interrupções e os horários em que conseguiu se concentrar, e ajuste a organização da semana seguinte. Sobre ideias de gestão do tempo, o [artigo sobre planejamento](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/) também pode ajudar.
 
 ## Resumo
 

@@ -34,7 +34,7 @@ Se houver poucas gavetas, divida uma só com divisórias. Se você guardar tudo 
 
 - **Bandeja com divisórias**: indicada para classificar pequenos materiais de escritório e acessórios
 - **Suporte para arquivos**: guarda documentos em pé e aproveita bem a profundidade
-- **Estojo pequeno**: separa itens miúdos, como clipes e cabos
+- **Caixa organizadora pequena**: separa itens miúdos, como clipes e cabos
 - **Etiquetas adesivas**: identifique o conteúdo e reduza o tempo de procura
 
 Meça o tamanho do que vai guardar antes de comprar itens de armazenamento. Se comprar sem conferir as medidas internas da gaveta, pode acontecer de não caber.
@@ -46,7 +46,7 @@ Meça o tamanho do que vai guardar antes de comprar itens de armazenamento. Se c
 - A cada três meses, revise o conteúdo e descarte o que não é necessário
 - Antes de comprar algo novo, defina onde guardar
 
-Para a organização de toda a mesa, consulte também o artigo sobre organização da mesa, e para o cuidado com documentos, o [artigo sobre gestão de documentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/).
+Para a organização de toda a mesa, consulte também o [artigo sobre organização da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/), e para o cuidado com documentos, o [artigo sobre gestão de documentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/).
 
 ## Resumo
 

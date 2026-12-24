@@ -39,7 +39,7 @@ Mova os equipamentos sem uso para uma gaveta ou outro local de armazenamento. De
 - Afaste ao máximo o cabo de energia do cabo de dados
 - Enrole os cabos que sobram frouxamente e fixe-os
 
-Para detalhes sobre fiação, consulte também o artigo sobre organização de cabos, e para verificações relacionadas à energia, o artigo sobre energia e tomadas.
+Para detalhes sobre fiação, consulte também o [artigo sobre organização de cabos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/), e para verificações relacionadas à energia, o [artigo sobre energia e tomadas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/).
 
 ## Resumo
 

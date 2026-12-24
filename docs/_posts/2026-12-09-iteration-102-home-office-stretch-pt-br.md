@@ -42,7 +42,7 @@ Quando a mesma postura se prolonga no trabalho em casa, a tensão tende a se acu
 - Se sentir tontura ou instabilidade, sentar e descansar
 - Se os sintomas persistirem, procurar um serviço de saúde em vez de decidir por conta própria
 
-Se você quiser rever o próprio tempo prolongado sentado, consulte também «Conversor de mesa para trabalhar em pé» e «Altura da mesa e postura».
+Se você quiser rever o próprio tempo prolongado sentado, consulte também o [conversor de mesa para trabalho em pé](/sns-affiliate-loop/pt-br/2026/12/09/iteration-090-standing-desk-converter/) e a [altura da mesa e postura](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/).
 
 ## Resumo
 

@@ -39,7 +39,7 @@ Ter um pouco de verde na mesa ajuda a mudar o ânimo quando você desvia o olhar
 
 ## Não crie expectativas excessivas
 
-Às vezes se diz que as plantas têm efeito de purificação do ar, mas a qualidade do ar interno é muito influenciada pela ventilação e não se melhora apenas com plantas. Priorize a ventilação periódica e o controle da umidade e da temperatura. Para rever todo o ambiente da mesa, consulte também o artigo sobre organização da mesa, e para saber como fazer pausas, o artigo sobre alongamentos.
+Às vezes se diz que as plantas têm efeito de purificação do ar, mas a qualidade do ar interno é muito influenciada pela ventilação e não se melhora apenas com plantas. Priorize a ventilação periódica e o controle da umidade e da temperatura. Para rever todo o ambiente da mesa, consulte também o [artigo sobre organização da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/), e para saber como fazer pausas, o [artigo sobre alongamentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Resumo
 

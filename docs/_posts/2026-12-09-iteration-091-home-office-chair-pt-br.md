@@ -32,7 +32,7 @@ Passar longas horas sentado trabalhando em casa pode causar dor lombar, tensão 
 ## Combinação com o ambiente da mesa
 
 - **Altura da mesa**: Verifique se a faixa de ajuste da cadeira combina com a altura da mesa. Se considerar o uso conjunto com uma mesa de altura ajustável, verifique se o mecanismo de elevação sobe e desce suavemente.
-- **Organização de cabos**: Para que os rodízios da cadeira não prendam nos cabos, fixe os cabos com o método abordado no artigo sobre organização de cabos.
+- **Organização de cabos**: Para que os rodízios da cadeira não prendam nos cabos, fixe os cabos com o método abordado no [artigo sobre organização de cabos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/).
 - **Espaço entre os apoios de braço e a mesa**: Verifique se a largura dos apoios de braço e a profundidade da mesa garantem espaço de trabalho suficiente.
 
 ## Resumo
@@ -41,8 +41,6 @@ Passar longas horas sentado trabalhando em casa pode causar dor lombar, tensão 
 - Praticar uma postura ergonômica (joelhos a 90 graus, solas dos pés no chão, monitor na linha dos olhos)
 - Criar o hábito de mudar de postura periodicamente e usar apoio para os pés para favorecer a circulação
 - Combinar com o ambiente da mesa (altura, cabos, posição do monitor) para organizar um espaço de trabalho completo
-
-Artigos relacionados: [Braço de monitor no trabalho em casa e ergonomia ao redor da mesa — conforto visual e melhoria da eficiência](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/), [Conversor de mesa para trabalho em pé — alternar entre sentado e em pé sem esforço](/sns-affiliate-loop/pt-br/2026/12/09/iteration-090-standing-desk-converter/), [Altura da escrivaninha e postura ao sentar — ajustes para reduzir a carga nos ombros, costas e pulsos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/)
 
 ## Referências
 
