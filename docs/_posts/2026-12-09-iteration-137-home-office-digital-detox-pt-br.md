@@ -25,7 +25,7 @@ No trabalho em casa, seja no home office ou em atividades paralelas, o tempo dia
 
 - **Regra 20-20-20**: a cada 20 minutos, olhe por 20 segundos algo a 20 pés (cerca de 6 metros) de distância, o que reduz o cansaço dos olhos.
 - **Cuidados com a luz azul**: à noite, use funções de corte de luz azul ou ajuste da temperatura de cor para reduzir o impacto no sono.
-- **Postura e pausas**: evite longos períodos sentado e levante-se regularmente para alongar (veja também o gerenciamento de estresse no trabalho em casa).
+- **Postura e pausas**: evite longos períodos sentado e levante-se regularmente para alongar (veja também o [gerenciamento de estresse no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-124-home-office-stress/)).
 
 ## Valorizar as atividades offline
 

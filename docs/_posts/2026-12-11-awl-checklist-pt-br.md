@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A sovela pode ser usada para abrir pequenos furos no papel ou marcar dobras. O equilíbrio entre a finura da ponta e a forma de segurar muda a facilidade de acertar o ponto desejado. Para ferramentas de abrir furos, veja também a verificação antes da compra do perfurador; para ferramentas de corte, a verificação antes da compra do estilete. Este artigo contém anúncios de afiliados (links de produtos).
+A sovela pode ser usada para abrir pequenos furos no papel ou marcar dobras. O equilíbrio entre a finura da ponta e a forma de segurar muda a facilidade de acertar o ponto desejado. Para ferramentas de abrir furos, veja também a [verificação antes da compra do perfurador](/sns-affiliate-loop/pt-br/2026/12/11/hole-punch-checklist/); para ferramentas de corte, a [verificação antes da compra do estilete](/sns-affiliate-loop/pt-br/2026/12/11/utility-knife-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

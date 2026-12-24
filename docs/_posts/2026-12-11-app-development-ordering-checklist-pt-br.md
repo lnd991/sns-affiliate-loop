@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Como meio de divulgação de um trabalho paralelo ou de um negócio, pode-se solicitar o desenvolvimento de um aplicativo a terceiros. Antes de fazer o pedido, é importante organizar as funções necessárias, o ambiente de uso e o escopo de manutenção. Para o andamento geral da terceirização, consulte também o guia de confirmação ao terceirizar trabalhos; para a contratação de servidores, veja também o guia de confirmação antes de contratar um servidor de hospedagem para o site de trabalho paralelo. Este artigo contém anúncios de afiliados (links de produtos).
+Como meio de divulgação de um trabalho paralelo ou de um negócio, pode-se solicitar o desenvolvimento de um aplicativo a terceiros. Antes de fazer o pedido, é importante organizar as funções necessárias, o ambiente de uso e o escopo de manutenção. Para o andamento geral da terceirização, consulte também o [guia de confirmação ao terceirizar trabalhos](/sns-affiliate-loop/pt-br/2026/12/11/freelance-work-ordering-checklist/); para a contratação de servidores, veja também o [guia de confirmação antes de contratar um servidor de hospedagem para o site de trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/11/rental-server-contract-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do pedido
 

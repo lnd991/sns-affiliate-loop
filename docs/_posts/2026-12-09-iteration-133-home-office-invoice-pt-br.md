@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-No trabalho em home office do trabalho paralelo, o sistema de notas fiscais (invoice) e o tratamento das despesas são importantes. Apresento os pontos a confirmar na área tributária. Este artigo contém anúncios de afiliados (links de produtos).
+No trabalho paralelo feito em casa, o sistema de notas fiscais (invoice) e o tratamento das despesas são importantes. Apresento os pontos a confirmar na área tributária. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Fundamentos do sistema de notas fiscais (invoice)
 
@@ -23,8 +23,8 @@ No trabalho em home office do trabalho paralelo, o sistema de notas fiscais (inv
 
 ## Tratamento das despesas
 
-- **Registro das despesas**: Registre as despesas com exatidão e faça o tratamento tributário (veja também contabilização de despesas e procedimento de faturamento para freelancers).
-- **Planejamento financeiro e despesas**: Integre o planejamento financeiro (veja também gestão de entradas e saídas e planejamento financeiro do trabalho paralelo) às despesas e gerencie o fluxo de caixa.
+- **Registro das despesas**: Registre as despesas com exatidão e faça o tratamento tributário (veja também [contabilização de despesas e procedimento de faturamento para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/)).
+- **Planejamento financeiro e despesas**: Integre o planejamento financeiro (veja também [gestão de entradas e saídas e planejamento financeiro do trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-120-home-office-finance/)) às despesas e gerencie o fluxo de caixa.
 
 ## Trabalho em casa e o sistema de notas fiscais (invoice)
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ai%20article%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Mesmo ao criar um rascunho com uma ferramenta de criação de artigos por IA, o procedimento de confirmação antes da publicação precisa ser feito por uma pessoa. Em especial, confirme a base de números e nomes próprios e revise se as expressões sobre exibição e condições não divergem do conteúdo real. Para o planejamento do conteúdo a ser publicado, consulte também o guia de como conduzir o marketing de conteúdo; para a revisão de artigos que incluem anúncios, consulte também o guia de exibição, conteúdo e parceria antes de inserir anúncios de afiliados em um artigo. Este artigo contém anúncios de afiliados (links de produtos).
+Mesmo ao criar um rascunho com uma ferramenta de criação de artigos por IA, o procedimento de confirmação antes da publicação precisa ser feito por uma pessoa. Em especial, confirme a base de números e nomes próprios e revise se as expressões sobre exibição e condições não divergem do conteúdo real. Para o planejamento do conteúdo a ser publicado, consulte também o [guia de como conduzir o marketing de conteúdo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-132-home-office-content-marketing/); para a revisão de artigos que incluem anúncios, consulte também o [guia de exibição, conteúdo e parceria antes de inserir anúncios de afiliados em um artigo](/sns-affiliate-loop/pt-br/2026/12/10/iteration-142-affiliate-advertising-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a verificar antes da publicação
 

@@ -56,6 +56,8 @@ Se o recebimento não for confirmado após o prazo, entre em contato incluindo o
 - Antes de enviar, confira também se os dados da conta para depósito estão corretos
 - Registre na planilha a data do contato e defina quando será a próxima verificação
 
+Como artigo relacionado, você também pode conferir [O sistema de notas fiscais (invoice) e as despesas no trabalho paralelo — pontos a confirmar na área tributária](/sns-affiliate-loop/pt-br/2026/12/09/iteration-133-home-office-invoice/).
+
 ## Resumo
 
 - Padronize o formato e os itens da fatura

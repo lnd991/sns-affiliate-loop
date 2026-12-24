@@ -29,7 +29,7 @@ Na produção de conteúdo de um trabalho paralelo, mais do que o volume publica
 
 ## Integração do ambiente de casa com o marketing de conteúdo
 
-- **Ambiente de casa e produção de conteúdo**: integrar o ambiente de trabalho em casa (veja também o planejamento geral do ambiente de trabalho remoto) com o marketing de conteúdo para apoiar a produção.
+- **Ambiente de casa e produção de conteúdo**: integrar o ambiente de trabalho em casa (veja também [o planejamento geral do ambiente de trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) com o marketing de conteúdo para apoiar a produção.
 - **Gestão de tempo e produção de conteúdo**: integrar a gestão de tempo (veja também [gestão de tempo para trabalhar em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) com a produção de conteúdo para tornar a atividade sustentável.
 
 ## Estruturando temas e atualizações

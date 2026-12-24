@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a instalação de um purificador de ar compacto perto da mesa, é importante confirmar o local de instalação e os métodos de limpeza antes de escolher. Como verificações relacionadas, consulte também a verificação antes de instalar o umidificador de mesa e a organização da mesa para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao considerar a instalação de um purificador de ar compacto perto da mesa, é importante confirmar o local de instalação e os métodos de limpeza antes de escolher. Como verificações relacionadas, consulte também a [verificação antes de instalar o umidificador de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/) e a [organização da mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

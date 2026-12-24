@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A poeira acumulada nas frestas do teclado e nas saídas de ar pode ser difícil de remover apenas passando um pano. Com o soprador de ar, decidir onde soprar e a direção do bico antes de usar ajuda a evitar que a sujeira se espalhe ao redor. Para o manuseio do teclado, veja também a [verificação antes da compra da capa de teclado](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-cover-checklist/); para a limpeza ao redor da mesa, a verificação antes da compra do limpador de monitor. Este artigo contém anúncios de afiliados (links de produtos).
+A poeira acumulada nas frestas do teclado e nas saídas de ar pode ser difícil de remover apenas passando um pano. Com o soprador de ar, decidir onde soprar e a direção do bico antes de usar ajuda a evitar que a sujeira se espalhe ao redor. Para o manuseio do teclado, veja também a [verificação antes da compra da capa de teclado](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-cover-checklist/); para a limpeza ao redor da mesa, a [verificação antes da compra do limpador de monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-cleaner-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -31,6 +31,8 @@ Antes de comprar, confirme os itens a seguir.
 ## Após a instalação
 
 Ao terminar de usar, verifique se há sujeira acumulada por perto e limpe. Se a poeira voltar, passe o aspirador levemente antes de soprar. Se o bico se soltar, encaixe-o novamente antes de usar.
+
+Como artigo relacionado, você também pode conferir [Sovela antes da compra — confira os usos e o manuseio da ponta](/sns-affiliate-loop/pt-br/2026/12/11/awl-checklist/).
 
 ## Resumo
 

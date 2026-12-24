@@ -29,7 +29,7 @@ Para adquirir novas habilidades enquanto se continua o trabalho remoto ou a rend
 
 ## Preparação do ambiente de estudo
 
-- **Um lugar para se concentrar**: garanta um espaço dedicado ao estudo e prepare um ambiente de concentração (veja também o planejamento geral do ambiente de trabalho em casa).
+- **Um lugar para se concentrar**: garanta um espaço dedicado ao estudo e prepare um ambiente de concentração (veja também o [planejamento geral do ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)).
 - **Dispositivos e ferramentas**: prepare os dispositivos e softwares necessários para o estudo (veja também a [seleção e manutenção de dispositivos no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-138-home-office-device-maintenance/)).
 - **Registro e revisão**: registre e organize o conteúdo estudado para poder revisá-lo depois (veja também a [gestão da informação e do conhecimento no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-121-home-office-knowledge/) e a [gestão de dados no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/)).
 

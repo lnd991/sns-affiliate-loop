@@ -24,7 +24,7 @@ Ao trabalhar em casa, aumentam as situações em que você mesmo cuida da gestã
 ## Segurança no trabalho em casa
 
 - **Proteção de dados**: proteja adequadamente os dados tratados no trabalho em casa e evite vazamentos (consulte também [Gestão de dados no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/)).
-- **Segurança de rede**: garanta a segurança de rede (consulte também «Segurança de rede no trabalho em casa») e realize comunicações seguras.
+- **Segurança de rede**: garanta a segurança de rede (consulte também [Segurança de rede no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-116-home-office-network-security/)) e realize comunicações seguras.
 - **Segurança de dispositivos**: garanta a segurança dos dispositivos usados, com antivírus e atualizações.
 
 ## Conformidade e normas
@@ -49,8 +49,6 @@ Antes de colocar a política no papel, faça o levantamento na seguinte ordem.
 - Garantir a segurança de rede e de dispositivos
 - Garantir a conformidade com o cumprimento da lei e a elaboração de normas
 - Cooperar com especialistas para realizar uma operação segura
-
-Artigos relacionados: [Cadeira para trabalho em casa — medidas de segurança para o ambiente da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-077-home-office-chair/), [Antes de instalar dispositivos de casa inteligente — como integrá-los ao ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/11/smart-home-device-checklist/), [O sistema de notas fiscais (invoice) e as despesas no trabalho paralelo — pontos a confirmar na área tributária](/sns-affiliate-loop/pt-br/2026/12/09/iteration-133-home-office-invoice/)
 
 ## Referências
 

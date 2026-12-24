@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Antes de comprar uma interface de áudio, primeiro anote o que será conectado. Partindo da ideia de que microfone e instrumentos vão às entradas, e caixas de som e fones de ouvido às saídas, confirmar se a quantidade e o formato dos conectores são suficientes facilita a escolha. Para o básico sobre entrada, veja também a [verificação antes da compra do microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar perto dos ouvidos, a verificação antes da compra do fone de ouvido. Este artigo contém anúncios de afiliados (links de produtos).
+Antes de comprar uma interface de áudio, primeiro anote o que será conectado. Partindo da ideia de que microfone e instrumentos vão às entradas, e caixas de som e fones de ouvido às saídas, confirmar se a quantidade e o formato dos conectores são suficientes facilita a escolha. Para o básico sobre entrada, veja também a [verificação antes da compra do microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para verificar perto dos ouvidos, a [verificação antes da compra do fone de ouvido](/sns-affiliate-loop/pt-br/2026/12/11/earphone-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
