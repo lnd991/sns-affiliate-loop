@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar documentos em conjunto, você pode considerar a introdução de um estojo de documentos. Antes de escolher, é importante confirmar a variedade e o tamanho dos documentos que serão guardados. Para o armazenamento vertical de documentos, veja também o guia do suporte para arquivos; para lidar com documentos desnecessários, veja o guia da fragmentadora. Este artigo contém anúncios de afiliados (links de produtos).
+Ao guardar documentos em conjunto, você pode considerar a introdução de um estojo de documentos. Antes de escolher, é importante confirmar a variedade e o tamanho dos documentos que serão guardados. Para o armazenamento vertical de documentos, veja também [o guia do suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/); para lidar com documentos desnecessários, veja [o guia da fragmentadora](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,8 +37,6 @@ Depois de introduzir, coloque os documentos e confirme se consegue abrir e fecha
 - Antes de introduzir, confirme a variedade de documentos, o tamanho, o local de armazenamento, o número de divisórias, o método de abrir e fechar e as condições de preço
 - Após introduzir, coloque os documentos e confirme se consegue abrir e fechar e se cabe no local de armazenamento
 - Se não couber, reveja a variedade de documentos a guardar
-
-Artigos relacionados: [Antes de usar o envelope — confirme os documentos e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/envelope-checklist/), [Antes de instalar a bandeja de documentos — confirme os documentos e o número de níveis](/sns-affiliate-loop/pt-br/2026/12/11/document-tray-checklist/), [Antes de enviar uma carta de encaminhamento — confirme os anexos e o destinatário](/sns-affiliate-loop/pt-br/2026/12/11/cover-letter-checklist/)
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Como a bandeja de documentos permite separar os documentos por nível, anotar antes os tipos e a quantidade do que vai guardar facilita decidir o número de níveis. Depois de decidir o que vai em cada nível, compare a profundidade e a presença de antiderrapante ao escolher. Para locais de armazenamento, veja o guia do organizador de gavetas; se for colocar sobre a mesa, veja também o [guia da bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Como a bandeja de documentos permite separar os documentos por nível, anotar antes os tipos e a quantidade do que vai guardar facilita decidir o número de níveis. Depois de decidir o que vai em cada nível, compare a profundidade e a presença de antiderrapante ao escolher. Para locais de armazenamento, veja [o guia do organizador de gavetas](/sns-affiliate-loop/pt-br/2026/12/11/drawer-organizer-checklist/); se for colocar sobre a mesa, veja também o [guia da bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

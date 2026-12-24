@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer reunir pequenos objetos sobre a mesa, pode considerar a compra de uma bandeja de mesa. Antes de escolher, é importante confirmar o escopo dos objetos que vai colocar e o local onde ela ficará. Para a organização da mesa, veja também o guia de organização da mesa para trabalho em casa; para guardar materiais de escrita, veja o guia de porta-canetas. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você quer reunir pequenos objetos sobre a mesa, pode considerar a compra de uma bandeja de mesa. Antes de escolher, é importante confirmar o escopo dos objetos que vai colocar e o local onde ela ficará. Para a organização da mesa, veja também [o guia de organização da mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para guardar materiais de escrita, veja [o guia de porta-canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-holder-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

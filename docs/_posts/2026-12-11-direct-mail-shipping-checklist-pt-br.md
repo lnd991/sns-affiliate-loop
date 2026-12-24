@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Ao enviar cartas de convite etc. em grande quantidade, pode-se contratar um serviço externo de envio. Antes de fazer o pedido, é importante definir o tipo de material a enviar, o tratamento dos dados de destinatários e a época de envio. Para avisos por e-mail, veja também a confirmação antes de usar a distribuição de e-mail; para armazenamento e envio de produtos, veja também a confirmação antes de usar um armazém logístico. Este artigo contém anúncios de afiliados (links de produtos).
+Ao enviar cartas de convite etc. em grande quantidade, pode-se contratar um serviço externo de envio. Antes de fazer o pedido, é importante definir o tipo de material a enviar, o tratamento dos dados de destinatários e a época de envio. Para avisos por e-mail, veja também [a confirmação antes de usar a distribuição de e-mail](/sns-affiliate-loop/pt-br/2026/12/11/mail-delivery-checklist/); para armazenamento e envio de produtos, veja também [a confirmação antes de usar um armazém logístico](/sns-affiliate-loop/pt-br/2026/12/11/logistics-warehouse-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do pedido
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B62RDZF4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar o lixo ao redor da mesa, você pode considerar a introdução de uma lixeira de mesa. Antes de escolher, é importante confirmar o tamanho e o local de instalação. Para a organização sobre a mesa, veja também a organização de mesa para trabalho em casa; para o descarte de papéis, veja também a verificação antes de introduzir uma fragmentadora de papel. Este artigo contém anúncios de afiliados (links de produtos).
+Ao organizar o lixo ao redor da mesa, você pode considerar a introdução de uma lixeira de mesa. Antes de escolher, é importante confirmar o tamanho e o local de instalação. Para a organização sobre a mesa, veja também [a organização de mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para o descarte de papéis, veja também [a verificação antes de introduzir uma fragmentadora de papel](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,8 +37,6 @@ Depois de introduzir, confirme se ela cabe no local de instalação e se está e
 - Antes de introduzir, confirme tamanho, local de instalação, uso de sacos de lixo, presença de tampa, frequência de descarte e condições de preço
 - Após a introdução, confirme se cabe no local e se é uma posição fácil para descartar o lixo
 - Se atrapalhar, ajuste o local
-
-Artigos relacionados: [Antes de introduzir a divisória de mesa — confirme o local de instalação e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/desk-partition-checklist/), [Antes de introduzir o suporte para tablet — confirme o tamanho e o local de colocação](/sns-affiliate-loop/pt-br/2026/12/11/tablet-stand-checklist/), [Antes de instalar painéis acústicos de absorção sonora — confirme o local de instalação e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/sound-absorption-panel-checklist/)
 
 ## Referências
 

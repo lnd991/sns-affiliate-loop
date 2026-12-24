@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao colar objetos, pode-se considerar a adoção da fita dupla-face. Antes de escolher, é importante confirmar a área do que será colado e o local de armazenamento. Para o método de colar e marcar, consulte também a verificação antes de adotar a fita crepe; para o método de aplicar e colar, consulte também a [verificação antes de adotar o bastão de cola](/sns-affiliate-loop/pt-br/2026/12/11/glue-stick-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao colar objetos, pode-se considerar a adoção da fita dupla-face. Antes de escolher, é importante confirmar a área do que será colado e o local de armazenamento. Para o método de colar e marcar, consulte também [a verificação antes de adotar a fita crepe](/sns-affiliate-loop/pt-br/2026/12/11/masking-tape-checklist/); para o método de aplicar e colar, consulte também a [verificação antes de adotar o bastão de cola](/sns-affiliate-loop/pt-br/2026/12/11/glue-stick-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -32,7 +32,7 @@ Antes de adotar, confirme os itens a seguir.
 
 Depois de adotar, cole de fato e verifique se é fácil de colar e se cabe no local de armazenamento. Se for difícil de colar, reveja a área do que será colado. Se o local de armazenamento não servir, ajuste o lugar onde guarda.
 
-Como artigos relacionados, você também pode conferir Confirmação antes de introduzir a fita adesiva transparente — o que colar e em que superfície, Antes de comprar uma etiquetadora — confirme o que será impresso e a fita e Antes de comprar a fita de proteção — confira a superfície e o período de colagem.
+Como artigos relacionados, você também pode conferir [Confirmação antes de introduzir a fita adesiva transparente — o que colar e em que superfície](/sns-affiliate-loop/pt-br/2026/12/11/cellophane-tape-checklist/), [Antes de comprar uma etiquetadora — confirme o que será impresso e a fita](/sns-affiliate-loop/pt-br/2026/12/11/label-printer-checklist/) e [Antes de comprar a fita de proteção — confira a superfície e o período de colagem](/sns-affiliate-loop/pt-br/2026/12/11/masking-film-tape-checklist/).
 
 ## Resumo
 

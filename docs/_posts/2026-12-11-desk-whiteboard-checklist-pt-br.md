@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você organiza anotações e compromissos sobre a mesa, pode considerar adquirir um quadro branco de mesa. Antes de escolher, é importante confirmar o local onde vai colocá-lo e o material de escrita. Para a disposição sobre a mesa, veja também a organização da mesa para trabalho em casa; para organizar o ambiente de escrita, veja também a verificação antes de adquirir um suporte para livros. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você organiza anotações e compromissos sobre a mesa, pode considerar adquirir um quadro branco de mesa. Antes de escolher, é importante confirmar o local onde vai colocá-lo e o material de escrita. Para a disposição sobre a mesa, veja também [a organização da mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para organizar o ambiente de escrita, veja também [a verificação antes de adquirir um suporte para livros](/sns-affiliate-loop/pt-br/2026/12/11/book-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 
@@ -32,7 +32,7 @@ Antes de adquirir, confirme os itens a seguir.
 
 Depois de adquirir, confirme se cabe no local de colocação e se a posição é confortável para escrever. Se atrapalhar, ajuste o local. Se for difícil escrever, reveja o ângulo de colocação.
 
-Como artigo relacionado, você também pode conferir Antes de comprar um apagador de quadro branco — a superfície que apaga e a manutenção.
+Como artigo relacionado, você também pode conferir [Antes de comprar um apagador de quadro branco — a superfície que apaga e a manutenção](/sns-affiliate-loop/pt-br/2026/12/11/whiteboard-eraser-checklist/).
 
 ## Resumo
 
