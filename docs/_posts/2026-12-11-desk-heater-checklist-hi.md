@@ -38,9 +38,7 @@ affiliate_advertiser: "Amazon"
 - उपयोग की शुरुआत में तापमान कम से आज़माएँ, नियंत्रण भाग का डिस्प्ले और टाइमर की कार्यप्रणाली देखें
 - कॉर्ड उलझे तो रखने की जगह और वायरिंग पहले ठीक करें
 
-संबंधित लेख: [कप वार्मर अपनाने से पहले की पुष्टि — रखे जाने की जगह और बिजली की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/cup-warmer-checklist/), [घर से काम शुरू करने से पहले की जाँच — पाँच मिनट में बिजली, संचार और सामग्री की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/iteration-143-work-start-check/)
-
 ## संदर्भ
 
-- जापान उपभोक्ता मामलों की एजेंसी “उपहार और प्रदर्शन अधिनियम आदि”: [पृष्ठ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (जाँच तिथि: 2026-12-11)
-- जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय “टेलीवर्क के उचित शुरुआत और कार्यान्वयन को बढ़ावा देने के लिए दिशानिर्देश”: [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच तिथि: 2026-12-11)
+- जापान उपभोक्ता मामलों की एजेंसी “उचित लेबलिंग अधिनियम और संबंधित नियम”: [पृष्ठ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (जाँच तिथि: 2026-12-11)
+- जापान स्वास्थ्य, श्रम और कल्याण मंत्रालय “उपयुक्त टेलीवर्क की शुरुआत और कार्यान्वयन को बढ़ावा देने के लिए दिशानिर्देश”: [पृष्ठ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (जाँच तिथि: 2026-12-11)
