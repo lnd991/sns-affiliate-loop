@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/cable-tie-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-315.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cable%20tie&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-要束起桌下的線纜時，可能會考慮導入束線帶。選購前，先確認要整理的線纜範圍與長度選擇方式很重要。固定線纜的方法可參考[線纜固定器導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-holder-checklist/)，線纜的收納也可參考線纜收納盒導入前確認。
+要束起桌下的線纜時，可能會考慮導入束線帶。選購前，先確認要整理的線纜範圍與長度選擇方式很重要。固定線纜的方法可參考[線纜固定器導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-holder-checklist/)，線纜的收納也可參考[集線盒的導入前確認 — 要收納的線材與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-box-checklist/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，束起線纜，確認是否能在不過度束緊的情況下固定、是否放得進放置位置。若束得太緊，重新檢視束緊力度。若長度有餘，調整裁切位置。
 
-相關文章還可參考 滑鼠線架導入前確認 — 固定線纜與放置位置的確認、[卡片環導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/card-ring-checklist/)。
+相關文章還可參考[滑鼠固線器的選購前確認 — 固定的纜線與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/mouse-bungee-checklist/)、[卡片環導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/card-ring-checklist/)。
 
 ## 總結
 
@@ -45,5 +46,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

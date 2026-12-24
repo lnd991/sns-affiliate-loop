@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/clipboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-275.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=clipboard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-需要固定並處理文件時，可能會考慮購買寫字夾板。選購前，先確認要固定的文件範圍與尺寸很重要。文件的收納可參考文件收納盒的購買前確認，文件的裝訂方式可參考活頁夾的購買前確認。
+需要固定並處理文件時，可能會考慮購買寫字夾板。選購前，先確認要固定的文件範圍與尺寸很重要。文件的收納可參考[文件盒的選購前確認 — 放入文件與尺寸的確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)，文件的裝訂方式可參考[活頁夾的導入前確認 — 要裝訂的文件與尺寸確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-checklist/)。
 
 ## 購買前的確認項目
 

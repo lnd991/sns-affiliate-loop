@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/case-file-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-337.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=case%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-攜帶文件時，有時會想選擇能闔上、內容物不會散落的款式。手提檔案夾的易用性，取決於扣具種類與有無內隔板是否合適。整理較薄文件的方法可參考[透明文件套導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-holder-checklist/)，大量保存的方法也可參考 文件收納盒導入前確認。
+攜帶文件時，有時會想選擇能闔上、內容物不會散落的款式。手提檔案夾的易用性，取決於扣具種類與有無內隔板是否合適。整理較薄文件的方法可參考[透明文件套導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-holder-checklist/)，大量保存的方法也可參考[文件盒的選購前確認 — 放入文件與尺寸的確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

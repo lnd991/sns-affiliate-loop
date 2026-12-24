@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/cable-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-242.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cable%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-線纜在桌面上散亂時，可能會考慮導入線纜固定器。選購前，先確認要固定的線纜範圍與位置很重要。充電周邊的配置可參考[充電站導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/charging-station-checklist/)，線纜的選擇也可參考 USB-C 線纜導入前確認。
+線纜在桌面上散亂時，可能會考慮導入線纜固定器。選購前，先確認要固定的線纜範圍與位置很重要。充電周邊的配置可參考[充電站導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/charging-station-checklist/)，線纜的選擇也可參考[USB-C 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-cable-checklist/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，固定線纜，確認是否會位移、是否可拆卸。若會位移，調整固定位置。若數量不合，重新檢視要固定的線纜範圍。
 
-相關文章還可參考 滑鼠線架導入前確認 — 固定線纜與放置位置的確認、插座蓋導入前確認 — 覆蓋的插孔與開關的確認。
+相關文章還可參考[滑鼠固線器的選購前確認 — 固定的纜線與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/mouse-bungee-checklist/)、[插座蓋的選購前確認 — 覆蓋的插孔與開閉的確認](/sns-affiliate-loop/zh-tw/2026/12/11/outlet-cover-checklist/)。
 
 ## 總結
 
@@ -45,5 +46,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

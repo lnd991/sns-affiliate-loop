@@ -32,6 +32,8 @@ Antes de instalar, confirme os itens a seguir.
 
 Depois de instalar, coloque-o no local de instalação e confirme se ele consegue operar e se o tanque pode ser manuseado. Se o manuseio for difícil, ajuste o local de instalação. Se não conseguir operar, reveja o modo de operação.
 
+Como artigo relacionado, você também pode conferir [Sovela antes da compra — confira os usos e o manuseio da ponta](/sns-affiliate-loop/pt-br/2026/12/11/awl-checklist/).
+
 ## Resumo
 
 - Antes de instalar, confirme local de instalação, manuseio do tanque, modo de operação, alimentação elétrica, armazenamento e condições de preço

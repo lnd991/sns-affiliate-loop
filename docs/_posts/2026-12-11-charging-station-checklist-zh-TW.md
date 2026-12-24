@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-要一次為多台裝置充電時，可能會考慮導入充電站。選購前，先確認要充電的裝置與放置位置很重要。線纜充電可參考 USB-C 充電器導入前確認，放上即充可參考 無線充電器導入前確認。
+要一次為多台裝置充電時，可能會考慮導入充電站。選購前，先確認要充電的裝置與放置位置很重要。線纜充電可參考[USB-C 充電器的選購前確認 — 充電裝置與線材的確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-charger-checklist/)，放上即充可參考[無線充電器選購前確認 — 擺放位置與對應裝置確認](/sns-affiliate-loop/zh-tw/2026/12/11/wireless-charger-checklist/)。
 
 ## 導入前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Catchy"
 
 導入後，確認充電裝置是否放得下、是否開始充電。若放置位置不合，調整位置。若線纜妨礙作業，重新檢視線纜走線。
 
-相關文章還可參考 鍵盤軸潤滑站導入前確認、工作站檢視 — 定期檢查作業環境。
+相關文章還可參考 鍵盤軸潤滑站導入前確認、[工作站環境的重新檢視 — 定期檢查工作環境](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-110-home-office-workstation-assessment/)。
 
 ## 總結
 
@@ -46,5 +46,5 @@ affiliate_advertiser: "Catchy"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

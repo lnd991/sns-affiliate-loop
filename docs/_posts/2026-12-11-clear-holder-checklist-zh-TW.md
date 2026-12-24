@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/clear-holder-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-329.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=clear%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想直接攜帶發放的文件時，有透明文件套就不容易散落。由於會放入多張文件，厚度與有無扣具會影響易用性。若要一張張分開，可參考[透明資料夾導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)；若想不佔空間地攜帶文件，也可參考 文件收納盒導入前確認。
+想直接攜帶發放的文件時，有透明文件套就不容易散落。由於會放入多張文件，厚度與有無扣具會影響易用性。若要一張張分開，可參考[透明資料夾導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)；若想不佔空間地攜帶文件，也可參考[文件盒的選購前確認 — 放入文件與尺寸的確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

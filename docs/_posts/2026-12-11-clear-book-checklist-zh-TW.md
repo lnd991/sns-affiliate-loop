@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/clear-book-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-333.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=clear%20book&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-透明資料冊將多個內袋裝訂成一本，可將文件分門別類，攜帶大量文件時很好用。購買前先確認要放入的文件範圍與內袋數量是否相符，之後就不必再替換。若要一張張分開文件，可參考[透明資料夾導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)；若要立起收納文件，也可參考 文件收納盒導入前確認。
+透明資料冊將多個內袋裝訂成一本，可將文件分門別類，攜帶大量文件時很好用。購買前先確認要放入的文件範圍與內袋數量是否相符，之後就不必再替換。若要一張張分開文件，可參考[透明資料夾導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clear-file-checklist/)；若要立起收納文件，也可參考[文件盒的選購前確認 — 直立文件與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/file-box-checklist/)。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Há situações em que se desenha à mão uma curva que não se consegue com linha reta, como em mapas ou gráficos. Com a régua curva, ao definir a posição de encosto antes de traçar a linha, as emendas ficam mais suaves. Para o instrumento de traçar linhas retas, consulte também a verificação antes de adotar a régua; para o instrumento de conferir ângulos, consulte também a verificação antes de adotar o esquadro. Este artigo contém anúncios de afiliados (links de produtos).
+Há situações em que se desenha à mão uma curva que não se consegue com linha reta, como em mapas ou gráficos. Com a régua curva, ao definir a posição de encosto antes de traçar a linha, as emendas ficam mais suaves. Para o instrumento de traçar linhas retas, consulte também [Antes de comprar uma régua — confirme o que vai medir e o local de uso](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/); para o instrumento de conferir ângulos, consulte também [Antes de comprar um esquadro de desenho — confirme como apoiar o ângulo reto e ler as graduações](/sns-affiliate-loop/pt-br/2026/12/11/triangle-ruler-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,8 +37,6 @@ Depois de traçar a linha, observe se as emendas não ficaram em degraus. Se fic
 - Antes de adotar, confirmar o alcance das curvas, a ordem de encosto, os tipos de curva, a flexibilidade, o cuidado e as condições de preço
 - Depois de traçar, verificar se as emendas não ficaram em degraus
 - Se ficarem em degraus, mudar a posição de encosto e traçar de novo
-
-Artigos relacionados: [Antes de adotar o corretivo líquido — como aplicar e como secar](/sns-affiliate-loop/pt-br/2026/12/11/correction-fluid-checklist/), [Antes de adquirir a ampulheta — confirme o tempo medido e como observar a areia](/sns-affiliate-loop/pt-br/2026/12/12/hourglass-checklist/)
 
 ## Referências
 

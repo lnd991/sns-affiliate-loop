@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/cloud-pbx-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-190.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-雲端 PBX 可作為不受地點限制、使用業務電話號碼的機制。導入前，先確認要使用的號碼與分機範圍、來去電流程很重要。電話的接聽方式可參考轉接電話的使用步驟，客戶對應的記錄可參考在家工作的客戶對應。
+雲端 PBX 可作為不受地點限制、使用業務電話號碼的機制。導入前，先確認要使用的號碼與分機範圍、來去電流程很重要。電話的接聽方式可參考[轉接電話的使用步驟 — 業務電話的接聽方式與確認項目](/sns-affiliate-loop/zh-tw/2026/12/11/phone-forwarding-checklist/)，客戶對應的記錄可參考[居家工作的客戶應對 — 維持信賴的聯絡與記錄](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-127-home-office-client/)。
 
 ## 導入前的確認項目
 

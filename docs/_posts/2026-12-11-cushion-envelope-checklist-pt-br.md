@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao enviar itens frágeis ou com espessura, é mais tranquilo confirmar antes se o envelope consegue envolver e proteger o conteúdo. No caso do envelope acolchoado, a praticidade muda conforme o tamanho do que será colocado, a espessura do material de proteção e a forma de fechar estejam adequados. Para envelopes em geral, consulte também a verificação antes de comprar envelopes; para guardar documentos, consulte também a verificação antes de comprar a pasta para documentos. Este artigo contém anúncios de afiliados (links de produtos).
+Ao enviar itens frágeis ou com espessura, é mais tranquilo confirmar antes se o envelope consegue envolver e proteger o conteúdo. No caso do envelope acolchoado, a praticidade muda conforme o tamanho do que será colocado, a espessura do material de proteção e a forma de fechar estejam adequados. Para envelopes em geral, consulte também [Antes de usar o envelope — confirme os documentos e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/envelope-checklist/); para guardar documentos, consulte também [Antes de introduzir o estojo de documentos — confirme os documentos e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao cortar papel, é mais seguro ter uma base para não riscar a mesa. Na base de corte, a facilidade de uso muda conforme a posição da escala e o tamanho do seu trabalho combinam. Para o instrumento de corte, veja também o guia do estilete; para o instrumento de traçar linhas, veja também o guia da régua. Este artigo contém anúncios de afiliados (links de produtos).
+Ao cortar papel, é mais seguro ter uma base para não riscar a mesa. Na base de corte, a facilidade de uso muda conforme a posição da escala e o tamanho do seu trabalho combinam. Para o instrumento de corte, veja também [Antes de comprar um estilete — como estender a lâmina e manusear as lâminas de reposição](/sns-affiliate-loop/pt-br/2026/12/11/utility-knife-checklist/); para o instrumento de traçar linhas, veja também [Antes de comprar uma régua — confirme o que vai medir e o local de uso](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

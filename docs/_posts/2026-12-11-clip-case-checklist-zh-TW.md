@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/clip-case-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-301.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=clip%20case&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-要集中放置夾子時，可能會考慮導入夾子收納盒。選購前，先確認要放入的夾子範圍與放置位置很重要。相關的確認也可參考 筆袋導入前確認 與 桌面托盤導入前確認。
+要集中放置夾子時，可能會考慮導入夾子收納盒。選購前，先確認要放入的夾子範圍與放置位置很重要。相關的確認也可參考[筆袋的選購前確認 — 放入的文具與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/pen-case-checklist/)與[桌上托盤選購前確認 — 放置物品與大小的確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-tray-checklist/)。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/card-ring-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-328.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=card%20ring&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-要將卡片疊在一起攜帶時，穿在卡片環上整理是可行的方法。購買前，先確認想整理的卡片孔洞大小與環的直徑是否相符。若要收納夾子或小物，可參考[夾子收納盒導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clip-case-checklist/)；若要夾住紙張，則可參考 長尾夾導入前確認，整理方式不同。
+要將卡片疊在一起攜帶時，穿在卡片環上整理是可行的方法。購買前，先確認想整理的卡片孔洞大小與環的直徑是否相符。若要收納夾子或小物，可參考[夾子收納盒導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clip-case-checklist/)；若要夾住紙張，則可參考[長尾夾的導入前確認 — 要彙整的文件與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-clip-checklist/)，整理方式不同。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)
