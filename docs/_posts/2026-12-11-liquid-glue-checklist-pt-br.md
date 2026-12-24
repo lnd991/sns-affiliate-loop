@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Com a cola líquida, definir antes a área e a quantidade a aplicar com o pincel reduz transbordamento e secagem desigual. Confirme o material e o tamanho dos itens a colar e aplique aos poucos, sem estender demais a área. Ao usar um recipiente com pincel, veja também o guia da colaster; ao unir tábuas de madeira, leia junto o guia da cola para madeira, e fica fácil ver a diferença de aplicação.
+Com a cola líquida, definir antes a área e a quantidade a aplicar com o pincel reduz transbordamento e secagem desigual. Confirme o material e o tamanho dos itens a colar e aplique aos poucos, sem estender demais a área. Ao usar um recipiente com pincel, veja também o [guia da colaster](/sns-affiliate-loop/pt-br/2026/12/11/glue-stick-checklist/); ao unir tábuas de madeira, leia junto o [guia da cola para madeira](/sns-affiliate-loop/pt-br/2026/12/11/wood-glue-checklist/), e fica fácil ver a diferença de aplicação.
 
 ## Itens a confirmar antes da compra
 

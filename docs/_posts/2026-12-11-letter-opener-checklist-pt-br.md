@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao revisar o trabalho de abrir correspondências, pode valer a pena introduzir um abre-cartas. Antes de escolher, é importante confirmar a correspondência a abrir e o local de guarda. Para confirmações relacionadas, veja também os guias do cortador de papel e da fragmentadora.
+Ao revisar o trabalho de abrir correspondências, pode valer a pena introduzir um abre-cartas. Antes de escolher, é importante confirmar a correspondência a abrir e o local de guarda. Para confirmações relacionadas, veja também os [guias do cortador de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/) e da [fragmentadora](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/).
 
 ## Itens a confirmar antes da compra
 

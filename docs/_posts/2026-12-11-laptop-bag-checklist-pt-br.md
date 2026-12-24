@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao escolher a bolsa para o notebook que será transportado, defina primeiro o tamanho que acomoda o aparelho e se o transporte será no ombro ou na mão. A confirmação do tamanho pode ser feita no guia do notebook; lendo junto com o guia do suporte de notebook sobre como colocar no destino, fica mais fácil restringir as condições necessárias.
+Ao escolher a bolsa para o notebook que será transportado, defina primeiro o tamanho que acomoda o aparelho e se o transporte será no ombro ou na mão. A confirmação do tamanho pode ser feita no [guia do notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-checklist/); lendo junto com o [guia do suporte de notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-stand-checklist/) sobre como colocar no destino, fica mais fácil restringir as condições necessárias.
 
 ## Itens a confirmar antes da compra
 

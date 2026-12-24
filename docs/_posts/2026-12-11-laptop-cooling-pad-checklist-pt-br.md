@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao usar o notebook por longos períodos, você pode considerar adotar uma base de resfriamento. Antes de escolher, é importante confirmar a posição das saídas de ar do notebook e o local de instalação. Para conferir altura e forma de posicionamento, consulte também o guia de suporte para notebook; para a base do local de instalação, consulte também [o guia de tapete de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-mat-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao usar o notebook por longos períodos, você pode considerar adotar uma base de resfriamento. Antes de escolher, é importante confirmar a posição das saídas de ar do notebook e o local de instalação. Para conferir altura e forma de posicionamento, consulte também o [guia de suporte para notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-stand-checklist/); para a base do local de instalação, consulte também [o guia de tapete de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-mat-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da adoção
 
@@ -37,8 +37,6 @@ Depois de adotar, coloque o notebook e confirme se as saídas de ar não estão 
 - Antes de adotar, confirme a posição das saídas de ar, o local de instalação, a forma de alimentação, a estabilidade, a organização dos cabos e as condições de preço
 - Após adotar, confirme se as saídas de ar não estão obstruídas
 - Se ficar instável, ajuste o local de instalação
-
-Artigos relacionados: [Antes de introduzir o travamento para notebook — confirme a posição da conexão e o cabo](/sns-affiliate-loop/pt-br/2026/12/11/laptop-lock-checklist/), [Antes de instalar o cabo LAN — confirme o comprimento e a passagem do cabeamento](/sns-affiliate-loop/pt-br/2026/12/11/lan-cable-checklist/), [Interface de áudio antes da compra — confira as entradas e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/audio-interface-checklist/)
 
 ## Referências
 

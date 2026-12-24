@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao escolher um notebook, se você anotar antes para que vai usar e para onde vai transportar, fica mais fácil restringir as condições necessárias. A finalidade de uso muda o tamanho da tela e o tipo de portas, e a frequência de transporte muda a prioridade entre peso e método de carga. Para a colocação na mesa, veja também o guia do suporte de notebook; para a colocação em uso prolongado, veja o guia da base de resfriamento.
+Ao escolher um notebook, se você anotar antes para que vai usar e para onde vai transportar, fica mais fácil restringir as condições necessárias. A finalidade de uso muda o tamanho da tela e o tipo de portas, e a frequência de transporte muda a prioridade entre peso e método de carga. Para a colocação na mesa, veja também o [guia do suporte de notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-stand-checklist/); para a colocação em uso prolongado, veja o [guia da base de resfriamento](/sns-affiliate-loop/pt-br/2026/12/11/laptop-cooling-pad-checklist/).
 
 ## Itens a confirmar antes da compra
 

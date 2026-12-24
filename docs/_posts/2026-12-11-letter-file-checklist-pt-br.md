@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A pasta com presilhas prende os documentos entre capas rígidas e ganha espessura na lombada, por isso fica mais fácil de escolher quando você define os documentos a guardar e combina o número de divisões com a rigidez da capa. Ver até onde separar os documentos e se a espessura cabe na largura da lombada reduz o trabalho de trocar depois. Para guarda de uso semelhante, veja também os guias da caixa organizadora e da maleta de documentos.
+A pasta com presilhas prende os documentos entre capas rígidas e ganha espessura na lombada, por isso fica mais fácil de escolher quando você define os documentos a guardar e combina o número de divisões com a rigidez da capa. Ver até onde separar os documentos e se a espessura cabe na largura da lombada reduz o trabalho de trocar depois. Para guarda de uso semelhante, veja também os [guias da caixa organizadora](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/) e da [maleta de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/).
 
 ## Itens a confirmar antes da compra
 
