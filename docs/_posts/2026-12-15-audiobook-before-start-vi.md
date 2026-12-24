@@ -36,7 +36,7 @@ Nghĩ "muốn thử sách nói" rồi đăng ký nhưng không có thời gian n
 
 ## Quyết định mục đích và "thời gian nghe"
 
-Sách nói là cách theo dõi nội dung chỉ bằng tai mà không dùng mắt. Hợp với thời gian tay không rảnh như đi làm, việc nhà, đi bộ, ngược lại nghe trong khi đọc tài liệu thì nội dung dễ lọt. Trước hết quyết định 1 điều "nghe vào thời gian nào", chia mỗi lần 10–20 phút. Nếu tăng sách khi mục đích còn mơ hồ, dễ kết thúc chỉ ở mức đã nghe. Việc phân biệt với đọc sách tham khảo thêm Xác nhận trước khi bắt đầu đọc sách.
+Sách nói là cách theo dõi nội dung chỉ bằng tai mà không dùng mắt. Hợp với thời gian tay không rảnh như đi làm, việc nhà, đi bộ, ngược lại nghe trong khi đọc tài liệu thì nội dung dễ lọt. Trước hết quyết định 1 điều "nghe vào thời gian nào", chia mỗi lần 10–20 phút. Nếu tăng sách khi mục đích còn mơ hồ, dễ kết thúc chỉ ở mức đã nghe. Việc phân biệt với đọc sách tham khảo thêm [Xác nhận trước khi bắt đầu đọc sách](/sns-affiliate-loop/vi/2026/12/15/reading-before-start/).
 
 | Mục xác nhận | Nơi xem | Điều cần quyết định trước |
 | --- | --- | --- |
@@ -56,11 +56,11 @@ Phí xác nhận bằng trang giá và điều khoản sử dụng của trang c
 
 ## Sắp tai nghe và âm lượng
 
-Xác nhận cách kết nối tai nghe hay headphone (dây hay Bluetooth), sạc, cảm giác đeo. Khi nghe lâu, đừng tăng âm lượng đến tối đa, để mức nghe được âm thanh xung quanh. Tổ chức Y tế Thế giới (WHO) nêu phơi nhiễm âm lượng lớn là một yếu tố gây suy giảm thính lực, và hơn 1 tỷ người trẻ đang có nguy cơ suy giảm thính lực không hồi phục nhưng có thể tránh được do thói quen nghe không an toàn. Nghỉ vài phút mỗi giờ, dùng hẹn giờ trước khi ngủ, quyết định mốc nghỉ. Cách chọn tai nghe tham khảo thêm Xác nhận trước khi dùng headphone.
+Xác nhận cách kết nối tai nghe hay headphone (dây hay Bluetooth), sạc, cảm giác đeo. Khi nghe lâu, đừng tăng âm lượng đến tối đa, để mức nghe được âm thanh xung quanh. Tổ chức Y tế Thế giới (WHO) nêu phơi nhiễm âm lượng lớn là một yếu tố gây suy giảm thính lực, và hơn 1 tỷ người trẻ đang có nguy cơ suy giảm thính lực không hồi phục nhưng có thể tránh được do thói quen nghe không an toàn. Nghỉ vài phút mỗi giờ, dùng hẹn giờ trước khi ngủ, quyết định mốc nghỉ. Cách chọn tai nghe tham khảo thêm [Xác nhận trước khi dùng headphone](/sns-affiliate-loop/vi/2026/12/11/headphone-checklist/).
 
 ## Quyết định cách ghi chú và phạm vi chia sẻ
 
-Chỉ nghe thì nội dung không còn lại. Quyết định trước cách như ghi 1 dòng "điều dùng được" ở cuối chương, đánh dấu chỗ để ý, cần thì xác nhận bằng sách giấy. Ghi chú thay vì dài, hãy để dạng có thể xem lại sau và dùng cho công việc. Cách nghe và công ghi chú được tổng hợp trong bài Công sức học bằng sách nói.
+Chỉ nghe thì nội dung không còn lại. Quyết định trước cách như ghi 1 dòng "điều dùng được" ở cuối chương, đánh dấu chỗ để ý, cần thì xác nhận bằng sách giấy. Ghi chú thay vì dài, hãy để dạng có thể xem lại sau và dùng cho công việc. Cách nghe và công ghi chú được tổng hợp trong bài [Công sức học bằng sách nói](/sns-affiliate-loop/vi/2026/12/11/audiobook-learning-habit/).
 
 Cũng xác nhận cách xử lý âm thanh đã nghe. Tự nghe và ghi chú là phạm vi riêng tư, nhưng sao chép âm thanh để phát tán hay công bố bản chép lại là chuyện khác. Dù trích dẫn cũng ghi nguồn gốc, đừng vượt phạm vi. Băn khoăn thì xác nhận cơ bản ở [trang hướng dẫn tổng hợp về chính sách bản quyền của Cục Văn hóa (Nhật Bản)](https://www.bunka.go.jp/seisaku/chosakuken/).
 

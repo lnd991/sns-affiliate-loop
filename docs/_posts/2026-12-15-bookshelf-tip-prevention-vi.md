@@ -44,7 +44,7 @@ Trước hết, xác nhận kệ sách có đặt trên sàn cân bằng không,
 
 ## Cách xếp: đặt đồ nặng vào tầng dưới
 
-Nếu đặt sách hay thiết bị nặng vào tầng trên, trọng tâm cao nên dễ đổ. Đồ nặng để tầng dưới, bố trí không lệch trái phải. Theo từng vách tầng, cũng xác nhận dùng trong phạm vi tải trọng kệ sách hiển thị. Thói quen chỉ đặt đồ nhẹ ở tầng trên cũng giảm nguy hiểm khi rơi. Cách nghĩ tải trọng chung của rack chứa được sắp xếp trong bài [Xác nhận tải trọng rack chứa](/sns-affiliate-loop/vi/2026/12/15/bookshelf-load-limit/).
+Nếu đặt sách hay thiết bị nặng vào tầng trên, trọng tâm cao nên dễ đổ. Đồ nặng để tầng dưới, bố trí không lệch trái phải. Theo từng vách tầng, cũng xác nhận dùng trong phạm vi tải trọng kệ sách hiển thị. Thói quen chỉ đặt đồ nhẹ ở tầng trên cũng giảm nguy hiểm khi rơi. Cách nghĩ tải trọng chung của rack chứa được sắp xếp trong bài [Xác nhận tải trọng rack chứa](/sns-affiliate-loop/vi/2026/12/15/storage-rack-load-limit/).
 
 ## Cần cố định không: cân nhắc cố định vào tường hay tòa nhà
 
@@ -70,7 +70,7 @@ Sau động đất, xác nhận lệch vị trí kệ sách, tuột vách tầng
 - Cố định vào tường theo cấu trúc tòa nhà và chỉ dẫn nhà sản xuất, cần thì tham vấn thợ chuyên nghiệp
 - Sau động đất xác nhận lệch kệ và tình trạng dây nguồn, có bất thường thì đừng cố đẩy về
 
-Cùng lúc đó, Xác nhận tải trọng rack chứa và Xác nhận ngăn kéo trên bàn cũng là tài liệu tham khảo.
+Cùng lúc đó, [Xác nhận tải trọng rack chứa](/sns-affiliate-loop/vi/2026/12/15/storage-rack-load-limit/) và [Xác nhận ngăn kéo trên bàn](/sns-affiliate-loop/vi/2026/12/15/desk-drawer-stuck/) cũng là tài liệu tham khảo.
 
 ## Tài liệu tham khảo
 

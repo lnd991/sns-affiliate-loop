@@ -44,7 +44,7 @@ Cao quá thì chân không chạm sàn, dễ trượt ra trước ngồi, rời 
 
 Tiếp theo, xác nhận độ sâu mặt ngồi. OSHA lấy làm mốc mặt ngồi đỡ phần lớn đùi, mặt sau gối không chạm cạnh trước mặt ngồi. Ở trạng thái ngồi sâu vào lưng ghế, nếu có chút dư giữa mặt sau gối và đầu mặt ngồi là gần khớp.
 
-Sâu quá thì mặt sau gối bị ép cản trở máu lưu thông, hay ngồi nông lưng không được đỡ. Ngắn quá thì đùi không được đỡ, trọng lượng tập trung vào mông. Ghế mặt ngồi trượt trước sau thì điều chỉnh, không thì cũng có loại thay thế bằng vị trí trước sau của lưng ghế. Cài đặt chính ghế cũng được sắp xếp trong bài Ghế khi làm việc tại nhà.
+Sâu quá thì mặt sau gối bị ép cản trở máu lưu thông, hay ngồi nông lưng không được đỡ. Ngắn quá thì đùi không được đỡ, trọng lượng tập trung vào mông. Ghế mặt ngồi trượt trước sau thì điều chỉnh, không thì cũng có loại thay thế bằng vị trí trước sau của lưng ghế. Cài đặt chính ghế cũng được sắp xếp trong bài [Ghế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-077-home-office-chair/).
 
 ## Xác nhận độ nghiêng và điểm chạm cạnh trước
 
@@ -56,7 +56,7 @@ Trước hết cố định recline, thử ngồi ở mức mặt ngồi ngang h
 
 Đổi chiều cao mặt ngồi thì khoảng cách với bàn cũng đổi. Bàn cao quá thì vai nhấc lên, thấp quá thì lưng cong. Trong tài liệu OSHA, khi không thể hạ mặt ngồi để giữ vị trí bàn phím hay màn hình, được chỉ ra phương pháp đỡ chân bằng chỗ để chân.
 
-Ngược lại, bàn thấp gối không vào được thì nâng ghế dùng chung chỗ để chân, hay giảm đồ chứa dưới bàn để đảm bảo không gian chân. Sau khi điều chỉnh mặt ngồi, tiếp tục xác nhận bàn phím có ở vị trí khuỷu cong khoảng 90–120 độ bên cạnh cơ thể không, có nhìn thẳng màn hình được không. Kiểm tra toàn bộ bàn tham khảo bài Danh mục kiểm tra môi trường bàn làm việc.
+Ngược lại, bàn thấp gối không vào được thì nâng ghế dùng chung chỗ để chân, hay giảm đồ chứa dưới bàn để đảm bảo không gian chân. Sau khi điều chỉnh mặt ngồi, tiếp tục xác nhận bàn phím có ở vị trí khuỷu cong khoảng 90–120 độ bên cạnh cơ thể không, có nhìn thẳng màn hình được không. Kiểm tra toàn bộ bàn tham khảo bài [Danh mục kiểm tra môi trường bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Bảng xác nhận theo hiện tượng
 
@@ -67,7 +67,7 @@ Ngược lại, bàn thấp gối không vào được thì nâng ghế dùng ch
 | Lưng cong, mông đau | Độ nghiêng và độ cứng mặt ngồi | Căn mặt ngồi gần ngang, ngồi vị trí phần cứng không chạm |
 | Vai nhấc lên, cổ tay ngửa | Bàn và chỗ để chân | Căn bàn theo chiều cao ghế, hay đỡ chân bằng chỗ để chân |
 
-Nếu để ý âm hay tiếng kênh, đọc cùng Xác nhận tiếng kênh của ghế thì dễ tách vấn đề phía linh kiện và vấn đề cách ngồi.
+Nếu để ý âm hay tiếng kênh, đọc cùng [Xác nhận tiếng kênh của ghế](/sns-affiliate-loop/vi/2026/12/15/chair-squeak/) thì dễ tách vấn đề phía linh kiện và vấn đề cách ngồi.
 
 ## Tóm tắt
 

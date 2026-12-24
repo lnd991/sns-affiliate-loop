@@ -40,7 +40,7 @@ Hộp cáp gom dây điện lại cho gọn gàng, nhưng cũng là chỗ dễ t
 
 ## Lấy nội dung ra, chia theo loại
 
-Lấy hết ổ cắm nhiều ổ, bộ chuyển đổi AC, dây cáp khỏi hộp, trải ra chỗ phẳng. Dây nào nối với thiết bị nào, nếu ghi bằng nhãn hay ảnh trước khi rút thì khi trả lại khỏi bối rối. Dây cáp không dùng hay phích cắm còn cắm treo thì nhân dịp này tháo ra. Nhồi quá nhiều cản trở tản nhiệt, nên xem lại kích thước hộp và lượng chứa ở Xác nhận trước khi đưa hộp cáp vào sử dụng thì yên tâm.
+Lấy hết ổ cắm nhiều ổ, bộ chuyển đổi AC, dây cáp khỏi hộp, trải ra chỗ phẳng. Dây nào nối với thiết bị nào, nếu ghi bằng nhãn hay ảnh trước khi rút thì khi trả lại khỏi bối rối. Dây cáp không dùng hay phích cắm còn cắm treo thì nhân dịp này tháo ra. Nhồi quá nhiều cản trở tản nhiệt, nên xem lại kích thước hộp và lượng chứa ở [Xác nhận trước khi đưa hộp cáp vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/cable-box-checklist/) thì yên tâm.
 
 ## Hộp cơ bản là lau khô
 

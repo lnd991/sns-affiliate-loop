@@ -55,7 +55,7 @@ NITE nêu làm điểm kiểm tra thiết bị đấu dây: lấy bụi, ngừng
 
 ## Khi trả lại, đừng nhồi dây quá nhiều
 
-Lau dọn xong, trả cáp vào khay. Dây nguồn và dây dữ liệu tách hết mức có thể, phần dư đừng buộc chặt. NITE kêu gọi chú ý: đấu chân nhánh vượt công suất tiêu thụ tối đa có thể bốc cháy. Hướng dẫn thiết bị tiêu thụ điện lớn đừng dùng dây nối dài hết mức có thể. Có nắp cũng vậy, đừng nhồi cáp quá nhiều làm nắp nổi lên. Sắp xếp dây điện trình bày chi tiết trong bài Sắp xếp dây cáp khi làm việc tại nhà.
+Lau dọn xong, trả cáp vào khay. Dây nguồn và dây dữ liệu tách hết mức có thể, phần dư đừng buộc chặt. NITE kêu gọi chú ý: đấu chân nhánh vượt công suất tiêu thụ tối đa có thể bốc cháy. Hướng dẫn thiết bị tiêu thụ điện lớn đừng dùng dây nối dài hết mức có thể. Có nắp cũng vậy, đừng nhồi cáp quá nhiều làm nắp nổi lên. Sắp xếp dây điện trình bày chi tiết trong bài [Sắp xếp dây cáp khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Mốc kiểm tra
 

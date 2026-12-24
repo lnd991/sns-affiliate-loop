@@ -21,7 +21,7 @@ affiliate_advertiser: "Amazon"
 - 桌子高度是否让肘部基本呈直角
 - 靠背是否支撑腰部
 - 扶手是否过高而导致耸肩
-- 是否确保了主人公的 standing space
+- 是否确保了可以起身的空间
 
 ## 显示器与照明
 
