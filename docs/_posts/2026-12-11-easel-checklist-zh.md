@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=easel&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-想立起资料来展示时，有画架就不必用手拿着。放置物品的大小和设置场所的宽度是否匹配，是选择的关键。关于立起阅读的方法，可参考[书立的购买前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)；关于展示的巧思，也可参考名牌架的购买前确认。本文章包含联盟广告（产品链接）。
+想立起资料来展示时，有画架就不必用手拿着。放置物品的大小和设置场所的宽度是否匹配，是选择的关键。关于立起阅读的方法，可参考[书立的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)；关于展示的巧思，也可参考[名牌座购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/name-card-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认放置物品、设置场所、角度、高度、重量参考、价格条款
 - 购买后查看支脚是否晃动、是否会倒下
 - 晃动时，调整支脚展开的位置
-
-相关文章: [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/2026/12/11/cutting-mat-checklist/), [切割垫的购买前确认 — 刻度与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cutting-mat-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20sheet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-报价单是用一张纸传达每个品目的明细与金额、收件方以及有效期的文书。事先决定要写的项目，就能减少明细遗漏和忘记写期限的情况。有效期要事先决定好，是从开具日起按天数写，还是直接写截止日期。关于金额的表示方法，也可参考“发票与发票制度”；关于收到的文书整理，也可参考“收据文件的前期确认”。本文章包含联盟广告（产品链接）。
+报价单是用一张纸传达每个品目的明细与金额、收件方以及有效期的文书。事先决定要写的项目，就能减少明细遗漏和忘记写期限的情况。有效期要事先决定好，是从开具日起按天数写，还是直接写截止日期。关于金额的表示方法，也可参考[请求书与发票制度 — 自由职业者的实务清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-071-invoice-practice/)；关于收到的文书整理，也可参考[收据文件的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/receipt-file-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 制作前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 寄出之前，复查收件人与期限的填写、数量与单价的核对、合计的计算
 - 超过期限的报价单不要重复使用，决定是否重新开具
 
-相关文章: [经费报销单的前期确认 — 收据的粘贴方式与合计的确认](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/), [问候信的寄出前确认 — 写什么内容与何时寄出](/sns-affiliate-loop/zh-cn/2026/12/11/greeting-letter-checklist/), [引入打印机支架前的确认 — 要摆放的打印机与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/printer-stand-checklist/), [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/inquiry-form-checklist/)
+延伸阅读：《报价单有效期的传达方式 — 书面统一期限与条件》、《送出报价单后的联络确认 — 决定等待答复的期间与下次联络》。
 
 ## 参考资料
 

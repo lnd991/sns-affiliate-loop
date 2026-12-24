@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=document%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-文件托盘可以按层分开放置文件，因此先把要放置的文件种类和数量列出来，会更容易确定层数。先决定每层放什么，再对照深度和有无防滑来挑选。收纳位置的候选可参考抽屉收纳的购入前确认，放在桌面上时，也请一并确认桌面托盘的购入前确认。本文章包含联盟广告（产品链接）。
+文件托盘可以按层分开放置文件，因此先把要放置的文件种类和数量列出来，会更容易确定层数。先决定每层放什么，再对照深度和有无防滑来挑选。收纳位置的候选可参考[抽屉收纳的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/drawer-organizer-checklist/)，放在桌面上时，也请一并确认[桌面托盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购入前确认放置文件的范围、层数、每层深度、有无防滑、放置位置和价格条款
 - 购入后逐层放入文件，确认抽出上层时下层是否不会移动
 - 层深不够时移动文件，滑动时检查层底面和放置方式
-
-相关文章: [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/2026/12/11/clear-book-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/zh-cn/2026/12/11/document-file-checklist/), [透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-book-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)
 
 ## 参考资料
 

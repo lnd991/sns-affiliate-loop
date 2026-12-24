@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=document%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-把文件汇总成一册排在书架上，需要时更容易找到。文档文件册会因装订件的种类和文件的取出方式是否合适，而改变日常进出的便利性。确定要放入的文件量之后，请先确认开合装订件的步骤和插取文件的方向。相关的确认也整理在扁平文件册的购买前确认和[文件盒的购买前确认](/sns-affiliate-loop/2026/12/11/case-file-checklist/)中。本文章包含联盟广告（产品链接）。
+把文件汇总成一册排在书架上，需要时更容易找到。文档文件册会因装订件的种类和文件的取出方式是否合适，而改变日常进出的便利性。确定要放入的文件量之后，请先确认开合装订件的步骤和插取文件的方向。相关的确认也整理在[扁平文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/flat-file-checklist/)和[文件盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/case-file-checklist/)中。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认放入文件的范围、装订件、封面材质、取出方式、放置场所、价格条款
 - 放入文件之后，抽出一张，确认相邻的文件不会一起被带出
 - 难以抽出时，移动装订件的压住位置，或减少放入的张数
-
-相关文章: [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/), [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/2026/12/11/printer-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/zh-cn/2026/12/11/document-tray-checklist/), [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-holder-checklist/), [购买打印机前确认 — 摆放位置与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/printer-checklist/)
 
 ## 参考资料
 

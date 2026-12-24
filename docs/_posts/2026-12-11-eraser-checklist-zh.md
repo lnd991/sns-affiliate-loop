@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=eraser&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-修正文字或线条时，有时会考虑导入橡皮。选择前，确认要修正的内容范围和放置位置很重要。相关的确认可参考笔记本的导入前确认和荧光笔的导入前确认。本文章包含联盟广告（产品链接）。
+修正文字或线条时，有时会考虑导入橡皮。选择前，确认要修正的内容范围和放置位置很重要。相关的确认可参考[购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)和[荧光笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认要修正的内容范围、放置位置、用法、尺寸、保管方法和价格条款
 - 导入后实际擦除一下，确认在放置的位置是否好用
 - 难以擦除时，重新审视要修正的内容范围
-
-相关文章: [铅笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/), [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), [油性马克笔的导入前确认 — 标记对象与放置位置的确认](/sns-affiliate-loop/2026/12/11/oil-marker-checklist/), [铅笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/), [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-pen-checklist/), [油性马克笔的导入前确认 — 标记对象与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/oil-marker-checklist/)
 
 ## 参考资料
 

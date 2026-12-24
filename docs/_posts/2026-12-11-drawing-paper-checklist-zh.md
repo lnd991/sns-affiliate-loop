@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=drawing%20paper&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-绘画纸会因绘制内容和使用的画材而需要不同的厚度，因此先确定要画什么，选择起来会更容易。纸张的厚度也会影响叠涂和橡皮的使用方式，建议先试画，再决定需要的用量。关于纸张的透光与描摹方法，可参考描摹纸的购买前确认；关于颜色区分和标记方法，也可参考[荧光笔的购买前确认](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。
+绘画纸会因绘制内容和使用的画材而需要不同的厚度，因此先确定要画什么，选择起来会更容易。纸张的厚度也会影响叠涂和橡皮的使用方式，建议先试画，再决定需要的用量。关于纸张的透光与描摹方法，可参考[购买描图纸前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tracing-paper-checklist/)；关于颜色区分和标记方法，也可参考[荧光笔的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认绘制内容的范围、纸张厚度、纸张大小、使用的画材、保存方法、价格条款
 - 购买后等干燥后再查看纸张是否翘曲或透背
 - 如果有晕染或起皱，请重新考虑下次使用的纸张厚度与画材的组合
-
-相关文章: [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/), [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/), [购买速写本前确认 — 使用的画材与纸张厚度](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/)
 
 ## 参考资料
 
