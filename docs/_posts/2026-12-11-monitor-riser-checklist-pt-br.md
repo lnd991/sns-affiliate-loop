@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao ajustar a altura em que o monitor fica, você pode considerar a compra de uma base para monitor. Antes de escolher, é importante confirmar a altura e o local de instalação. Para a disposição ao redor da tela, veja também o guia de braço para monitor e ergonomia da mesa de trabalho em casa; para saber onde colocar o notebook, veja também o guia de stand para notebook. Este artigo contém anúncios de afiliados (links de produtos).
+Ao ajustar a altura em que o monitor fica, você pode considerar a compra de uma base para monitor. Antes de escolher, é importante confirmar a altura e o local de instalação. Para a disposição ao redor da tela, veja também [o guia de braço para monitor e ergonomia da mesa de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/); para saber onde colocar o notebook, veja também [o guia de stand para notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

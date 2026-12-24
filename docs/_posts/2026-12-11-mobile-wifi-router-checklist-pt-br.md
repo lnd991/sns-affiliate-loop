@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando é necessária uma conexão à internet fora de casa ou em movimento, pode-se considerar a contratação de um roteador Wi-Fi móvel. Antes de escolher, é importante confirmar o conteúdo do contrato e os locais de uso. Para recarregar dispositivos portáteis, consulte também o guia de verificação antes de comprar uma bateria portátil; para verificar dispositivos com tela, veja o [guia de verificação antes de comprar um tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Quando é necessária uma conexão à internet fora de casa ou em movimento, pode-se considerar a contratação de um roteador Wi-Fi móvel. Antes de escolher, é importante confirmar o conteúdo do contrato e os locais de uso. Para recarregar dispositivos portáteis, consulte também [o guia de verificação antes de comprar uma bateria portátil](/sns-affiliate-loop/pt-br/2026/12/11/mobile-battery-checklist/); para verificar dispositivos com tela, veja o [guia de verificação antes de comprar um tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da contratação
 

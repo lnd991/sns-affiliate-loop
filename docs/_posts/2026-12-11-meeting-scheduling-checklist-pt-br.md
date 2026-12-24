@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-No trabalho remoto, o ajuste de agenda de reuniões com clientes e pessoas envolvidas pode levar tempo. Se você definir com antecedência como apresentar datas candidatas e os passos de confirmação, é possível reduzir o número de trocas de mensagens. Para organizar o dia, veja também o guia de gestão de tempo no trabalho remoto; para o registro do atendimento a clientes, veja também o guia de atendimento a clientes no trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).
+No trabalho remoto, o ajuste de agenda de reuniões com clientes e pessoas envolvidas pode levar tempo. Se você definir com antecedência como apresentar datas candidatas e os passos de confirmação, é possível reduzir o número de trocas de mensagens. Para organizar o dia, veja também [o guia de gestão de tempo no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/); para o registro do atendimento a clientes, veja também [o guia de atendimento a clientes no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de apresentar candidatas
 

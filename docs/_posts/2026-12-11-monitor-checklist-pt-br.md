@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao escolher um monitor, não decida apenas pelo tamanho aparente; confirme primeiro se combina com o lugar e com os aparelhos a conectar. O tamanho da tela e o tipo de portas afetam diretamente a facilidade de trabalho e o encaminhamento dos cabos. Para levantar a altura, veja também o guia da base de monitor; para mover a posição, veja o guia do braço de monitor.
+Ao escolher um monitor, não decida apenas pelo tamanho aparente; confirme primeiro se combina com o lugar e com os aparelhos a conectar. O tamanho da tela e o tipo de portas afetam diretamente a facilidade de trabalho e o encaminhamento dos cabos. Para levantar a altura, veja também [o guia da base de monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-riser-checklist/); para mover a posição, veja [o guia do braço de monitor](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Itens a confirmar antes da compra
 
@@ -32,7 +32,7 @@ Antes de comprar, confirme os itens a seguir.
 
 Quando chegar, confira o comprimento dos cabos e a posição de conexão antes de ligar as portas. Ao aparecer a imagem, veja se a resolução pode ser escolhida nas configurações e se o tamanho das letras é legível. A altura e o ângulo do pé devem ser movidos aos poucos até a altura dos olhos sentado.
 
-Como artigos relacionados, também é possível confirmar o guia do smartwatch — verificação do tamanho da tela e do método de carga, e o guia do filtro de privacidade do monitor — como escolher para evitar olhadas na tela.
+Como artigos relacionados, também é possível confirmar [o guia do smartwatch — verificação do tamanho da tela e do método de carga](/sns-affiliate-loop/pt-br/2026/12/11/smartwatch-checklist/) e [o guia do filtro de privacidade do monitor — como escolher para evitar olhadas na tela](/sns-affiliate-loop/pt-br/2026/12/09/iteration-097-home-office-privacy-filter/).
 
 ## Resumo
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-O clipe de ímã prende documentos e pequenos objetos e é usado colado em superfícies metálicas. Antes de escolher, fica mais fácil confirmando a espessura do que se quer prender e se a superfície é metálica. Para o método de fixar apenas com o ímã, veja também o guia dos ímãs; para o método de apenas prender, veja o guia das presilhas.
+O clipe de ímã prende documentos e pequenos objetos e é usado colado em superfícies metálicas. Antes de escolher, fica mais fácil confirmando a espessura do que se quer prender e se a superfície é metálica. Para o método de fixar apenas com o ímã, veja também [o guia dos ímãs](/sns-affiliate-loop/pt-br/2026/12/11/magnet-checklist/); para o método de apenas prender, veja [o guia das presilhas](/sns-affiliate-loop/pt-br/2026/12/11/binder-clip-checklist/).
 
 ## Itens a confirmar antes da compra
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar introduzir um suporte de recados, confirme antes a faixa de recados a apoiar e o local de guarda. Para confirmações relacionadas, veja também os guias dos post-its e do quadro branco de mesa.
+Ao considerar introduzir um suporte de recados, confirme antes a faixa de recados a apoiar e o local de guarda. Para confirmações relacionadas, veja também [os guias dos post-its](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/) e [do quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/).
 
 ## Itens a confirmar antes da compra
 

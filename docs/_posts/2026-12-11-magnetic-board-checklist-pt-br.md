@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-No quadro magnético, definir antes o que se quer fixar facilita restringir a área necessária e o modo de instalação. Antes de decidir entre fixar na parede ou apoiar ao lado da mesa, confirme se o lugar suporta o quadro e se o uso compensa o peso dos itens a fixar. Para organização de uso semelhante, veja também os guias do quadro branco de mesa e dos ímãs.
+No quadro magnético, definir antes o que se quer fixar facilita restringir a área necessária e o modo de instalação. Antes de decidir entre fixar na parede ou apoiar ao lado da mesa, confirme se o lugar suporta o quadro e se o uso compensa o peso dos itens a fixar. Para organização de uso semelhante, veja também [os guias do quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/) e [dos ímãs](/sns-affiliate-loop/pt-br/2026/12/11/magnet-checklist/).
 
 ## Itens a confirmar antes da compra
 

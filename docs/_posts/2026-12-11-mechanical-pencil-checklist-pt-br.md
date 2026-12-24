@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao escrever letras pequenas ou desenhos, pode-se considerar a compra de uma lapiseira. Antes de escolher, é importante confirmar a espessura de grafite compatível e a quantidade que avança por clique. Para o lápis comum, veja também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para preparar o local de escrita, o guia do caderno. Este artigo contém anúncios de afiliados (links de produtos).
+Ao escrever letras pequenas ou desenhos, pode-se considerar a compra de uma lapiseira. Antes de escolher, é importante confirmar a espessura de grafite compatível e a quantidade que avança por clique. Para o lápis comum, veja também o [guia do lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-checklist/); para preparar o local de escrita, [o guia do caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -31,6 +31,8 @@ Antes de comprar, confirme os itens a seguir.
 ## Confirmação após a compra
 
 Depois de comprar, escreva de fato e confirme se a grafite avança sem emperrar e se o clipe cabe no bolso. Se emperrar com facilidade, reveja se a espessura da grafite é compatível com o corpo. Se sair demais, ajuste o número de cliques.
+
+Como artigos relacionados, também é possível confirmar [o guia da caneta de desenho técnico — espessura da linha e reposição de tinta](/sns-affiliate-loop/pt-br/2026/12/11/drafting-pen-checklist/).
 
 ## Resumo
 

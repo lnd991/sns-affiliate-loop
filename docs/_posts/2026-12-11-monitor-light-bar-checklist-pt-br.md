@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você for instalar uma barra de luz na parte superior do monitor, é importante confirmar antes a posição de instalação e o ajuste do brilho. Antes de instalar, verifique a compatibilidade com o monitor e a forma de obter energia. Para a disposição geral da iluminação, consulte também o guia de iluminação para trabalho em casa; para o ambiente dos pés, veja também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Quando você for instalar uma barra de luz na parte superior do monitor, é importante confirmar antes a posição de instalação e o ajuste do brilho. Antes de instalar, verifique a compatibilidade com o monitor e a forma de obter energia. Para a disposição geral da iluminação, consulte também [o guia de iluminação para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-089-home-office-lighting/); para o ambiente dos pés, veja também o [guia de apoio para os pés](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

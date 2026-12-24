@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-No trabalho remoto ou na divulgação de um negócio paralelo, você pode enviar avisos a leitores e clientes por e-mail. Antes de usar um serviço de envio de e-mails, é importante confirmar a origem da lista de destinatários, como o consentimento foi obtido e o procedimento de descadastro. Para planejar o conteúdo, veja também como conduzir o marketing de conteúdo; para registrar o atendimento a clientes, veja também o atendimento a clientes no trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).
+No trabalho remoto ou na divulgação de um negócio paralelo, você pode enviar avisos a leitores e clientes por e-mail. Antes de usar um serviço de envio de e-mails, é importante confirmar a origem da lista de destinatários, como o consentimento foi obtido e o procedimento de descadastro. Para planejar o conteúdo, veja também [como conduzir o marketing de conteúdo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-132-home-office-content-marketing/); para registrar o atendimento a clientes, veja também [o atendimento a clientes no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 
@@ -37,8 +37,6 @@ Depois de começar o envio, confirme se a lista de destinatários está dentro d
 - Antes de usar, confirme a finalidade do envio, a origem e o consentimento da lista de destinatários, a frequência de envio, o descadastro, o tratamento de dados pessoais e as condições de preço
 - Limite os destinatários ao escopo consentido, trate os dados com cuidado e reveja o envio se a origem da lista for duvidosa
 - Atenda aos pedidos de descadastro seguindo o procedimento informado
-
-Artigos relacionados: [Uso do fax pela internet — itens a confirmar antes do envio e recebimento](/sns-affiliate-loop/pt-br/2026/12/11/internet-fax-usage-checklist/)
 
 ## Referências
 

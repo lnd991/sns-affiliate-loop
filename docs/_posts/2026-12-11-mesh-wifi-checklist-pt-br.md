@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao rever o ambiente de comunicação em casa ou no trabalho, você pode considerar a instalação de Wi-Fi em malha. Antes de escolher, é importante confirmar o local de instalação e os aparelhos a conectar. Para conectar aparelhos periféricos, veja também o guia do hub de comutação; para meios de comunicação fora de casa, veja também o guia do [roteador Wi-Fi móvel](/sns-affiliate-loop/pt-br/2026/12/11/mobile-wifi-router-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao rever o ambiente de comunicação em casa ou no trabalho, você pode considerar a instalação de Wi-Fi em malha. Antes de escolher, é importante confirmar o local de instalação e os aparelhos a conectar. Para conectar aparelhos periféricos, veja também [o guia do hub de comutação](/sns-affiliate-loop/pt-br/2026/12/11/switching-hub-checklist/); para meios de comunicação fora de casa, veja também o guia do [roteador Wi-Fi móvel](/sns-affiliate-loop/pt-br/2026/12/11/mobile-wifi-router-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
@@ -38,7 +38,7 @@ Após instalar, confirme o local de instalação e os aparelhos conectados. Se a
 - Após instalar, confirme o local de instalação e os aparelhos conectados
 - Se algum aparelho não se conectar, ajuste o local de instalação e a quantidade de unidades
 
-Artigos relacionados: [Antes de comprar o testador de LAN — confirme os cabos a verificar e como conectar](/sns-affiliate-loop/pt-br/2026/12/11/lan-tester-checklist/)
+Leia também: Quando surgirem locais onde o Wi-Fi não chega — confirme a partir do local de instalação
 
 ## Referências
 

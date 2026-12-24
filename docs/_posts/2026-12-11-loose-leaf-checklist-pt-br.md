@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao usar substituindo as folhas do caderno, fica fácil reordenar e reescrever. Nas folhas soltas, a sensação ao virar a página muda conforme o espaçamento dos furos combina com a argola. Para a escolha do caderno como um todo, veja também o guia dos cadernos; para a caneta de anotação, veja o guia das canetas esferográficas.
+Ao usar substituindo as folhas do caderno, fica fácil reordenar e reescrever. Nas folhas soltas, a sensação ao virar a página muda conforme o espaçamento dos furos combina com a argola. Para a escolha do caderno como um todo, veja também [o guia dos cadernos](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/); para a caneta de anotação, veja [o guia das canetas esferográficas](/sns-affiliate-loop/pt-br/2026/12/11/ballpoint-pen-checklist/).
 
 ## Itens a confirmar antes da compra
 
