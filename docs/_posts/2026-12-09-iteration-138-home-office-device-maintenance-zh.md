@@ -18,19 +18,19 @@ affiliate_advertiser: "Amazon"
 ## 设备选定的标准
 
 - **根据用途进行选定**：根据居家工作的内容（事务、视频编辑、编程等），甄别所需的规格。
-- **利用二手和再利用产品**：为了在控制成本的同时确保品质，也将二手 PC 和再利用产品纳入选择范围（参见“在业务中使用二手 PC 之前”）。
+- **利用二手和再利用产品**：为了在控制成本的同时确保品质，也将二手 PC 和再利用产品纳入选择范围[将二手PC用于工作之前 — 确认Windows 11的要求与支持期限](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-066-used-pc-windows11/”）。
 - **可扩展性和可维修性**：确认是否可以增设内存和存储，以及是否容易获得维修配件。
 
 ## 维护与延长使用寿命
 
 - **定期清洁**：定期清洁键盘、鼠标、显示器、PC 内部的灰尘。
 - **软件更新**：使操作系统和应用程序保持最新，维持安全性和性能。
-- **备份**：定期备份重要数据，降低故障时的风险（参见“远程办公 PC 的备份与恢复”）。
+- **备份**：定期备份重要数据，降低故障时的风险（参见“远程办公 [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/”）。
 
 ## 与外围设备的配合
 
-- **显示器和外围设备**：整理显示器支架、键盘、鼠标等直接关系到作业效率的外围设备（参见[远程办公的显示器支架与桌面周围人机工学](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)、[外围设备的整理与 USB 集线器的选购方法](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)）。
-- **线缆管理**：整理线缆，注意不要误拔或损伤线缆（参见“远程办公的线缆整理”）。
+- **显示器和外围设备**：整理显示器支架、键盘、鼠标等直接关系到作业效率的外围设备（参见[远程办公的显示器支架与桌面周围人机工学](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)、[外围设备的整理与 USB 集线器的选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)）。
+- **线缆管理**：整理线缆，注意不要误拔或损伤线缆（参见“远程办公的[在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-085-home-office-cable-management/”）。
 - **电源管理**：关闭不必要的设备电源等，彻底进行电源管理。
 
 ## 总结
@@ -40,7 +40,6 @@ affiliate_advertiser: "Amazon"
 - 通过外围设备和线缆管理提高作业效率
 - 通过备份和电源管理降低风险
 
-相关文章: [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/), [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/), [远程办公中的文件共享 — 使用云存储前的确认步骤](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/), [远程办公的鼠标和键盘 — 减轻手腕与肩部负担的选择方法](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/), [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/), [远程办公中的文件共享 — 使用云存储前的确认步骤](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/), [远程办公的鼠标和键盘 — 减轻手腕与肩部负担的选择方法](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)
 
 ## 参考资料
 

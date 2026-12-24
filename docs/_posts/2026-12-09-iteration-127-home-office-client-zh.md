@@ -24,13 +24,13 @@ affiliate_advertiser: "Amazon"
 ## 居家办公中的客户应对
 
 - **定期报告**：进行定期的进度报告，维持与客户的关系。
-- **收集反馈**：收集客户的反馈，并反映到改进中（也请参阅副业信息收集与市场调查）。
+- **收集反馈**：收集客户的反馈，并反映到改进中（也请参阅[副业的信息收集与市场调研](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-119-home-office-research/)）。
 - **问题应对**：发生问题时，迅速且诚实地应对。
 
 ## 将客户应对与居家办公环境相结合
 
-- **居家环境与应对**：将居家环境（也请参阅居家办公作业环境的综合设计）与客户应对相结合，构建信赖关系。
-- **时间管理与应对**：将时间管理（也请参阅[居家办公的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)）与客户应对相结合，取得平衡。
+- **居家环境与应对**：将居家环境（也请参阅居家办公作业环境的[远程办公作业环境的综合设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/）)与客户应对相结合，构建信赖关系。
+- **时间管理与应对**：将时间管理（也请参阅[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）与客户应对相结合，取得平衡。
 
 ## 联系记录表
 
@@ -53,7 +53,6 @@ affiliate_advertiser: "Amazon"
 - 与居家环境和时间管理相结合
 - 构建信赖关系，维持长期关系
 
-相关文章: [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/2026/12/09/iteration-136-home-office-motivation/), [居家办公的专注力 — 避免多任务、营造专注环境](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/), [居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/), [居家办公的动力维持 — 保持意愿的机制](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-136-home-office-motivation/), [居家办公的专注力 — 避免多任务、营造专注环境](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-117-home-office-focus/), [居家办公的工作与生活平衡 — 区分工作和家庭时间](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-113-home-office-work-life-balance/)
 
 ## 参考资料
 

@@ -18,7 +18,7 @@ affiliate_advertiser: "Amazon"
 ## 线路选定的标准
 
 - **速度与稳定性**：确保视频会议和文件传输所需的速度，并重视连接的稳定性。
-- **运营商更换、线路转换**：当前线路不稳定时，考虑更换运营商或转换线路（[申请家庭光纤线路前确认的4个要点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、居家办公的光纤线路转换与事务手续也请参照）。
+- **运营商更换、线路转换**：当前线路不稳定时，考虑更换运营商或转换线路（[申请家庭光纤线路前确认的4个要点](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-068-home-internet-line/)、居家办公的[居家办公的光纤线路更换与事务手续 — 运营商变更清单](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-082-home-office-line-switch/)也请参照）。
 - **有线与无线的分开使用**：重要工作使用有线LAN，移动终端使用Wi-Fi，分开使用。
 
 ## Wi-Fi环境的整备
@@ -31,7 +31,7 @@ affiliate_advertiser: "Amazon"
 
 - **Wi-Fi密码**：设置强固的密码，并定期更换。
 - **访客网络**：为访客设备单独划分访客网络。
-- **固件更新**：将路由器的固件保持为最新版本，并做好漏洞对策（[居家办公的网络安全](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/)也请参照）。
+- **固件更新**：将路由器的固件保持为最新版本，并做好漏洞对策（[居家办公的网络安全](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-116-home-office-network-security/)也请参照）。
 
 ## 按症状排查
 
@@ -53,7 +53,6 @@ affiliate_advertiser: "Amazon"
 - 彻底做好安全对策与固件更新
 - 以稳定的连接守护居家作业的生产效率
 
-相关文章: [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/), [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/), [设置家庭Wi-Fi安全 — 五项对策要点](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/), [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/)
 
 ## 参考资料
 

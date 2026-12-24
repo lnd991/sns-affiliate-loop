@@ -23,14 +23,14 @@ affiliate_advertiser: "Amazon"
 
 ## 居家作业中的自我管理
 
-- **时间区块**：将作业时间分块，明确区分专注时间和休息时间（也请参照[居家工作的时间管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)）。
-- **任务可视化**：用待办事项清单或看板等方式将任务可视化，掌握进度（也请参照[居家工作的数据管理](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)）。
+- **时间区块**：将作业时间分块，明确区分专注时间和休息时间（也请参照[居家工作的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)）。
+- **任务可视化**：用待办事项清单或看板等方式将任务可视化，掌握进度（也请参照[居家工作的数据管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-126-home-office-data/)）。
 - **回顾与改善**：定期进行回顾，找出自我管理的改善点。
 
 ## 居家环境与自我管理的结合
 
-- **居家环境与自我管理**：将居家环境（也请参照居家工作的作业环境综合设计）和自我管理结合起来，支持自我管理。
-- **压力管理与自我管理**：将压力管理（也请参照居家工作的压力管理）和自我管理结合起来，兼顾身心健康与生产率。
+- **居家环境与自我管理**：将居家环境（也请参照居家工作的[远程办公作业环境的综合设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/）)和自我管理结合起来，支持自我管理。
+- **压力管理与自我管理**：将压力管理（也请参照居家工作的[远程办公的压力管理 — 保持身心健康的生活方式](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-124-home-office-stress/）)和自我管理结合起来，兼顾身心健康与生产率。
 
 ## 总结
 
@@ -40,7 +40,6 @@ affiliate_advertiser: "Amazon"
 - 与居家环境和压力管理结合起来
 - 以自我管理和持续力，实现可持续的居家工作
 
-相关文章: [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/), [居家工作的安全策略 — 终端、数据与账号规则](/sns-affiliate-loop/2026/12/09/iteration-135-home-office-security-policy/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/), [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/), [居家副业的内容营销 — 信息发布的构思](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/), [居家工作的质量管理 — 保障成果物的标准与确认](/sns-affiliate-loop/2026/12/09/iteration-125-home-office-quality/), [居家副业的内容营销 — 信息发布的构思](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/), [副业发票与付款管理 — 稳定回款流程](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)
 
 ## 参考资料
 

@@ -23,7 +23,7 @@ affiliate_advertiser: "Amazon"
 
 ## 收款管理的方法
 
-- **付款计划**：管理付款计划，规划资金周转（另请参阅[副业收支管理与资金计划](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)）。
+- **付款计划**：管理付款计划，规划资金周转（另请参阅[副业收支管理与资金计划](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-120-home-office-finance/)）。
 - **付款方式的选择**：选择付款方式，并考虑手续费和时间安排。
 - **收款确认**：确认收款，及早解决未收款项。
 
@@ -56,7 +56,7 @@ affiliate_advertiser: "Amazon"
 - 发送前先由我方核对收款账户信息是否有误
 - 在管理表中记录联系日期，并确定下次确认时间
 
-相关文章：[副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/) 也可一并查看。
+相关文章：[副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-133-home-office-invoice/) 也可一并查看。
 
 ## 总结
 
