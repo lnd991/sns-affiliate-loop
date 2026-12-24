@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/contract-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-406.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=contract&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-合約書是日後確認簽約內容的文件，因此在收起來之前，先確認「簽了什麼」與「如何保留」。檢視簽名欄與日期，並確認手邊是否有與對方那份不同的自己的副本。在決定保管的箱子或位置前，可參考文件收納箱的購買前確認與文件收納盒的購買前確認，了解文件的立放與收納方式。
+合約書是日後確認簽約內容的文件，因此在收起來之前，先確認「簽了什麼」與「如何保留」。檢視簽名欄與日期，並確認手邊是否有與對方那份不同的自己的副本。在決定保管的箱子或位置前，可參考[文件收納箱的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/file-box-checklist/)與[文件收納盒的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)，了解文件的立放與收納方式。
 
 ## 保管前的確認項目
 

@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/correction-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-384.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=correction%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-擦掉寫錯的字時，修正帶的特點是不必等待乾燥。帶寬與修正範圍是否相符，會影響不易超出範圍的程度。以墨水修正的方法可參考[修正液的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/correction-fluid-checklist/)，書寫工具可參考原子筆的購買前確認。
+擦掉寫錯的字時，修正帶的特點是不必等待乾燥。帶寬與修正範圍是否相符，會影響不易超出範圍的程度。以墨水修正的方法可參考[修正液的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/correction-fluid-checklist/)，書寫工具可參考[原子筆的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/ballpoint-pen-checklist/)。
 
 ## 購買前的確認項目
 

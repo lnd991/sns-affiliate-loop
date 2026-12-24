@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/daily-report-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-408.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=daily%20report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在一天結束時留下簡短的記錄，可以讓隔天早上的安排更容易決定。日報只要能先決定在什麼時間點寫什麼、要將什麼留到隔天，就比較容易持續下去。以週為單位整理的方法可參考週報的導入前確認，會議記錄可參考議事紀錄的導入前確認。
+在一天結束時留下簡短的記錄，可以讓隔天早上的安排更容易決定。日報只要能先決定在什麼時間點寫什麼、要將什麼留到隔天，就比較容易持續下去。以週為單位整理的方法可參考[週報的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/weekly-report-checklist/)，會議記錄可參考[議事紀錄的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/minutes-checklist/)。
 
 ## 下班前的確認項目
 

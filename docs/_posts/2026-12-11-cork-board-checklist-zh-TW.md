@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/cork-board-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-339.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cork%20board&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-把便條或行程表釘在牆上，看到的次數就會增加。軟木佈告板會因要固定的物品重量與圖釘種類是否相符，而影響使用感受。圖釘的選擇可參考圖釘的購買前確認，便條的運用可參考便利貼的購買前確認。
+把便條或行程表釘在牆上，看到的次數就會增加。軟木佈告板會因要固定的物品重量與圖釘種類是否相符，而影響使用感受。圖釘的選擇可參考[圖釘的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/push-pin-checklist/)，便條的運用可參考[便利貼的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)。
 
 ## 購買前的確認項目
 

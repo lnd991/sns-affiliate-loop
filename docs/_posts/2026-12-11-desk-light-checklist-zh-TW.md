@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-353.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-桌上檯燈會因要照亮手邊與資料到什麼程度，而改變擺放位置與選擇方式。先在桌面上確認想照亮的範圍，並查看放置燈具本體的位置是否有足夠空間。同樣是桌面照明，螢幕周圍可參考螢幕燈條的選購前確認，手邊閱讀可參考閱讀燈的選購前確認，用途各有不同。
+桌上檯燈會因要照亮手邊與資料到什麼程度，而改變擺放位置與選擇方式。先在桌面上確認想照亮的範圍，並查看放置燈具本體的位置是否有足夠空間。同樣是桌面照明，螢幕周圍可參考[螢幕燈條](/sns-affiliate-loop/zh-tw/2026/12/11/monitor-light-bar-checklist/)的選購前確認，手邊閱讀可參考[閱讀燈](/sns-affiliate-loop/zh-tw/2026/12/11/book-light-checklist/)的選購前確認，用途各有不同。
 
 ## 選購前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 安裝後，在實際工作中確認光線是否照到手邊與資料。切換調光與色溫，也重新檢視檯燈是否位於各操作都順手的位置。若電源線會被筆筒或文件勾到，先整理走線再使用。
 
-相關文章方面，也可以一併確認夾燈的選購前確認。
+相關文章方面，也可以一併確認[夾燈](/sns-affiliate-loop/zh-tw/2026/12/11/clip-light-checklist/)的選購前確認。
 
 ## 總結
 

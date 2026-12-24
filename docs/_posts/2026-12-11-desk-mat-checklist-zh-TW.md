@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-mat-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-185.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想整理桌面工作區時，可能會考慮購入桌墊。鋪設前，先確認桌面大小、桌墊尺寸與厚度很重要。桌面周圍的整理可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，重新檢視擺放方式可參考筆記型電腦支架的選購前確認。
+想整理桌面工作區時，可能會考慮購入桌墊。鋪設前，先確認桌面大小、桌墊尺寸與厚度很重要。桌面周圍的整理可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，重新檢視擺放方式可參考[筆記型電腦支架](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-stand-checklist/)的選購前確認。
 
 ## 選購前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 使用後，確認桌墊是否會滑動、工作是否順手。若尺寸不合，重新檢視鋪設範圍。若清潔頻率與工作不合，調整清潔方法。
 
-相關文章方面，也可以一併確認桌下減輕疲勞墊的選購前確認、砂紙的選購前確認 — 番數的選擇方式與垃圾處理。
+相關文章方面，也可以一併確認桌下減輕疲勞墊的選購前確認、[砂紙](/sns-affiliate-loop/zh-tw/2026/12/11/sandpaper-checklist/)的選購前確認 — 番數的選擇方式與垃圾處理。
 
 ## 總結
 

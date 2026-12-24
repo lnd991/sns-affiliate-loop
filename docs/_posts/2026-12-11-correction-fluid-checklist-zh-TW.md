@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/correction-fluid-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-385.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=correction%20fluid&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-塗掉寫錯的字時，修正液也適合細小範圍。先決定塗抹方式與乾燥方式，重新書寫時就較不易暈開。以膠帶修正的方法可參考[修正帶的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/correction-tape-checklist/)，書寫工具可參考原子筆的購買前確認。
+塗掉寫錯的字時，修正液也適合細小範圍。先決定塗抹方式與乾燥方式，重新書寫時就較不易暈開。以膠帶修正的方法可參考[修正帶的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/correction-tape-checklist/)，書寫工具可參考[原子筆的購買前確認](/sns-affiliate-loop/zh-tw/2026/12/11/ballpoint-pen-checklist/)。
 
 ## 購買前的確認項目
 

@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-clock-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-209.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20clock&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 使用後，確認從坐姿位置能否看見時間、時間是否準確。若不易看清，調整擺放位置。若容易傾倒，重新檢視放置方式。
 
-相關文章方面，也可以一併確認壁掛時鐘的選購前確認。
+相關文章方面，也可以一併確認[壁掛時鐘](/sns-affiliate-loop/zh-tw/2026/12/12/wall-clock-checklist/)的選購前確認。
 
 ## 總結
 

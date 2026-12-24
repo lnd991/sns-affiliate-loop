@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/dehumidifier-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-271.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=dehumidifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想降低室內濕度時，可能會考慮購入除濕機。選購前，先確認擺放位置與水箱的處理方式很重要。要提高濕度的家電可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，空氣相關的家電可參考小型空氣清淨機選購前確認。
+想降低室內濕度時，可能會考慮購入除濕機。選購前，先確認擺放位置與水箱的處理方式很重要。要提高濕度的家電可參考[桌上加濕器選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)，空氣相關的家電可參考[小型空氣清淨機選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/air-purifier-checklist/)。
 
 ## 選購前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 使用後，放在預定位置，確認能否運轉、能否處理水箱。若不易處理，調整擺放位置。若無法運轉，重新檢視運轉方式。
 
-相關文章方面，也可以一併確認錐子的選購前確認。
+相關文章方面，也可以一併確認[錐子](/sns-affiliate-loop/zh-tw/2026/12/11/awl-checklist/)的選購前確認。
 
 ## 總結
 
