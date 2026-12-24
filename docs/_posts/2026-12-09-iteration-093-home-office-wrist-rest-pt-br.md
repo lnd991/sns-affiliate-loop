@@ -47,7 +47,7 @@ Se você sobrepuser o tapete de mesa e o apoio de pulso, a altura pode ficar exc
 - Se o mouse escorregar demais sobre o tapete de mesa, use também um mouse pad
 - Lave a capa regularmente e remova a poeira
 
-Para assuntos relacionados, consulte também guias sobre escolha de mouse e teclado e sobre altura da mesa e postura.
+Para assuntos relacionados, consulte também [como escolher mouse e teclado](/sns-affiliate-loop/pt-br/2026/12/09/iteration-088-home-office-input-devices/) e [altura da mesa e postura](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/).
 
 ## Resumo
 

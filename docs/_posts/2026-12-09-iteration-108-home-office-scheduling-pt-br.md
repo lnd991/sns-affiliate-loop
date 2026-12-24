@@ -38,11 +38,13 @@ Como formas de dividir o tempo, há, por exemplo, trabalhar 25 minutos e descans
 - Reduzir o som ao redor com fones de ouvido ou headset
 - Quando houver uma interrupção, anotar e tratar no próximo intervalo
 
-Para organizar a mesa, consulte também o artigo sobre organização da mesa; para as pausas, consulte também o artigo sobre [alongamentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/).
+Para organizar a mesa, consulte também o [artigo sobre organização da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para as pausas, consulte também o artigo sobre [alongamentos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-102-home-office-stretch/).
 
 ## Registrar e revisar
 
 Por uma semana, registre de forma simples o conteúdo das tarefas e o tempo. Quando você enxerga a diferença entre o planejado e o realizado, o número de interrupções e os horários em que conseguiu se concentrar, pode ajustar a montagem da semana seguinte. Para que o registro em si não se torne o objetivo, reduza os itens se a carga for grande.
+
+Como artigos relacionados, você também pode conferir [Hábitos de trabalho no home office — rotina para começar e terminar](/sns-affiliate-loop/pt-br/2026/12/09/iteration-104-home-office-productivity/) e [Manutenção do PC no trabalho em casa — gestão de poeira, calor e espaço livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Resumo
 
@@ -50,8 +52,6 @@ Por uma semana, registre de forma simples o conteúdo das tarefas e o tempo. Qua
 - Colocar o trabalho de concentração pela manhã e os contatos e tarefas administrativas à tarde
 - Reduzir interrupções com notificações, mesa e comunicação à família
 - Registrar por uma semana e revisar a montagem a partir da diferença entre planejado e realizado
-
-Artigos relacionados: [Manutenção do PC no trabalho em casa — gestão de poeira, calor e espaço livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/)
 
 ## Referências
 

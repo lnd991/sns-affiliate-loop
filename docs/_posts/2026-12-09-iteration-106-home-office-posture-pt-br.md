@@ -36,7 +36,7 @@ Sentado na cadeira, a referência é a altura em que os cotovelos ficam em ângu
 - Mantenha uma distância confortável entre os olhos e a tela. Nas diretrizes do Ministério da Saúde, Trabalho e Bem-Estar do Japão, a referência é de 40 cm ou mais.
 - Ajuste para que a borda superior da tela fique na altura dos olhos ou um pouco abaixo.
 - Coloque a tela à frente, evitando olhá-la de lado por longos períodos.
-- Usar um braço para monitor facilita ajustar altura e distância. Consulte também o artigo sobre braço para monitor.
+- Usar um braço para monitor facilita ajustar altura e distância. Consulte também o [artigo sobre braço para monitor](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Pulsos e ombros
 
@@ -45,7 +45,7 @@ Sentado na cadeira, a referência é a altura em que os cotovelos ficam em ângu
 - Não pressione o pulso com força contra o descanso
 - Coloque o mouse ao lado do teclado e opere com os ombros abertos
 
-A escolha do descanso de pulso é tratada no [artigo sobre descanso de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); os dispositivos de entrada, no artigo sobre mouse e teclado.
+A escolha do descanso de pulso é tratada no [artigo sobre descanso de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); os dispositivos de entrada, no [artigo sobre mouse e teclado](/sns-affiliate-loop/pt-br/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Hábitos para mudar a postura
 

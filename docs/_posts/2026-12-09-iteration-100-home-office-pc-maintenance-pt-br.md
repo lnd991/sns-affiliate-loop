@@ -28,7 +28,7 @@ Ao usar o PC todos os dias no trabalho em casa, a poeira se acumula, a exaustão
 - **Espaço livre**: organize arquivos temporários e aplicativos que não usa. Se o espaço livre estiver extremamente reduzido, isso pode prejudicar atualizações e o trabalho.
 - **Aplicativos de inicialização**: no Gerenciador de Tarefas, verifique os aplicativos que iniciam automaticamente e desative os desnecessários.
 - **Antivírus**: mantenha as definições atualizadas e faça varreduras periódicas. Durante a varredura, o computador pode ficar mais lento.
-- **Backup**: salve os arquivos importantes em drive externo ou na nuvem. Para backup, veja também o artigo sobre backup.
+- **Backup**: salve os arquivos importantes em drive externo ou na nuvem. Para backup, veja também o [artigo sobre backup](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/).
 
 ## Atenção com calor e energia
 

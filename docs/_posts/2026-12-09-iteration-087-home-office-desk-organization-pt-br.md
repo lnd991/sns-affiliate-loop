@@ -36,7 +36,7 @@ Sobre a mesa, deixe apenas o que é necessário para a tarefa atual. Quando a ta
 - **Bandejas e cestos**: adequados para agrupar material de escritório e objetos pequenos.
 - **Caixas de arquivo**: guardam documentos em pé e aproveitam bem a profundidade.
 - **Porta-canetas**: agrupa canetas e réguas, evitando que rolem para os lados.
-- **Estojos divisórios**: separam itens miúdos, como clipes e cabos.
+- **Caixas organizadoras**: separam itens miúdos, como clipes e cabos.
 - **Etiquetas**: identificar o conteúdo reduz o tempo de busca.
 
 Em vez de comprar organizadores antes, meça o tamanho do que será guardado e depois escolha: assim você evita acumular itens desnecessários. A organização de gavetas é tratada em detalhe no [artigo sobre organização de gavetas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/), e a organização dos periféricos, no [artigo sobre periféricos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/).
@@ -46,9 +46,11 @@ Em vez de comprar organizadores antes, meça o tamanho do que será guardado e d
 - Ao terminar o trabalho, devolva o material e os documentos usados ao lugar de origem
 - Uma vez por semana, confira o que permanece sobre a mesa
 - Antes de comprar algo novo, defina onde vai guardá-lo
-- Separe os documentos em «não processado», «em andamento» e «arquivar»
+- Separe os documentos em «pendentes», «em andamento» e «arquivados»
 
 Não tente deixar tudo perfeitamente arrumado: priorize manter um estado que facilite começar a trabalhar.
+
+Como artigo relacionado, você também pode conferir [Cadeira de escritório e ergonomia no trabalho em casa — conforto ao sentar e cuidado com o corpo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-091-home-office-chair/).
 
 ## Resumo
 

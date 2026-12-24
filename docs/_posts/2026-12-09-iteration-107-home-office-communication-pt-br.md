@@ -36,7 +36,7 @@ Em reuniões online, as expressões faciais e o uso das pausas são diferentes d
 - **Compartilhe**: envie o material aos participantes e, se necessário, coloque no drive compartilhado.
 - **Marque a próxima data**: quando fizer sentido, defina a data ali mesmo e coloque na agenda.
 
-O ambiente de áudio da reunião é tratado no artigo sobre headsets, e a escolha das ferramentas que você usa, no artigo sobre ferramentas de comunicação.
+O ambiente de áudio da reunião é tratado no [artigo sobre headsets](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/), e a escolha das ferramentas que você usa, no [artigo sobre ferramentas de comunicação](/sns-affiliate-loop/pt-br/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Resumo
 

@@ -40,7 +40,7 @@ Teclados divididos ou de formato ergonômico podem exigir tempo até você se ac
 - O apoio de pulso deve sustentar de modo que o pulso não fique levantado, sem pressionar com força.
 - Coloque o mouse logo ao lado do teclado, numa posição em que você possa operar com os ombros abertos.
 
-Para saber como escolher o apoio de pulso, veja [o artigo sobre apoio de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); a altura da mesa e a postura são tratadas em detalhe no artigo sobre postura.
+Para saber como escolher o apoio de pulso, veja [o artigo sobre apoio de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); a altura da mesa e a postura são tratadas em detalhe no [artigo sobre postura](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/).
 
 ## Revisar as configurações
 
@@ -55,8 +55,6 @@ Para saber como escolher o apoio de pulso, veja [o artigo sobre apoio de pulso](
 - Ajuste a altura para que os cotovelos fiquem a cerca de 90 graus e não dobre demais o pulso para os lados
 - Use o apoio de pulso apenas para sustentar, sem pressionar com força
 - Se a dor ou o formigamento persistirem, consulte um especialista
-
-Artigos relacionados: [Notebook e desktop para trabalho em casa — como escolher por uso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-078-home-office-pc-choice/), [Fadiga ocular no trabalho em casa — corte de luz azul e como olhar para a tela](/sns-affiliate-loop/pt-br/2026/12/09/iteration-099-home-office-blue-light/), [Cadeira de escritório e ergonomia no trabalho em casa — conforto ao sentar e cuidado com o corpo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-091-home-office-chair/)
 
 ## Referências
 

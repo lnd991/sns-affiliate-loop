@@ -17,7 +17,7 @@ Nas reuniões online do trabalho em casa, a forma como a mensagem chega muda con
 
 ## Como escolher o headset
 
-- **Tipo de uso**: há modelos apoiados na cabeça (over-ear), modelos fechados que cobrem a orelha e modelos intra-auriculares leves. Para usar por longos períodos, verifique se a pressão lateral não é forte demais.
+- **Tipo de uso**: há modelos apoiados na cabeça (over-the-head), modelos fechados que cobrem a orelha e modelos intra-auriculares leves. Para usar por longos períodos, verifique se a pressão lateral não é forte demais.
 - **Microfone**: o microfone de haste, que pode ser aproximado da boca, capta melhor a voz, mas também capta os sons ao redor. Verifique a diretividade do microfone e se há redução de ruído.
 - **Forma de conexão**: o modelo com fio tem menor latência e é mais estável, enquanto o sem fio permite mais mobilidade. Para o sem fio, verifique o tempo de uso contínuo e o método de recarga.
 - **Conexão com vários dispositivos**: se você usa notebook e smartphone ao mesmo tempo, a presença de conexão multiponto é um critério de decisão.

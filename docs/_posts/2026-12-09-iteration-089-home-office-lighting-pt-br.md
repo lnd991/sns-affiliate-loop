@@ -44,7 +44,9 @@ Durante o dia, você pode aproveitar a luz natural da janela, mas quando ela inc
 
 Mesmo com a iluminação ajustada, o trabalho contínuo por longos períodos leva ao cansaço. A cada 20 minutos, faça pausas de cerca de 20 segundos olhando para longe; isso facilita relaxar a tensão dos olhos. Também é importante lembrar de piscar. Se o cansaço ou a dor nos olhos persistirem, não decida só com base na iluminação: procure um serviço de saúde.
 
-Para mais informações, consulte também os textos sobre luz azul e cuidados com os olhos e sobre altura da mesa e postura.
+Para mais informações, consulte também [corte de luz azul e cuidados com os olhos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-099-home-office-blue-light/) e [altura da mesa e postura](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/).
+
+Como artigo relacionado, você também pode conferir [Cadeira de escritório e ergonomia no trabalho em casa — conforto ao sentar e cuidado com o corpo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-091-home-office-chair/).
 
 ## Resumo
 
