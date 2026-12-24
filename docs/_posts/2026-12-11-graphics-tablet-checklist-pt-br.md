@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao usar uma mesa digitalizadora para desenhar ou digitar texto, é importante primeiro confirmar os dispositivos compatíveis e o método de conexão. Antes de escolher de acordo com o dispositivo que você vai usar, consulte também a confirmação antes de introduzir o tablet e a confirmação antes de introduzir a caneta stylus. Este artigo contém anúncios de afiliados (links de produtos).
+Ao usar uma mesa digitalizadora para desenhar ou digitar texto, é importante primeiro confirmar os dispositivos compatíveis e o método de conexão. Antes de escolher de acordo com o dispositivo que você vai usar, consulte também [a confirmação antes de introduzir o tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/) e [a confirmação antes de introduzir a caneta stylus](/sns-affiliate-loop/pt-br/2026/12/11/stylus-pen-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,8 +37,6 @@ Depois de introduzir, confirme se ele pode ser usado como dispositivo compatíve
 - Antes de introduzir, confirme dispositivos compatíveis, método de conexão, local de colocação, forma de retirar a caneta, organização do cabo e condições de preço
 - Após a introdução, confirme se ele pode ser usado como dispositivo compatível
 - Se a conexão não for estável, revise o método de conexão
-
-Artigos relacionados: [Antes de introduzir o teclado numérico — confirme a disposição das teclas e a conexão](/sns-affiliate-loop/pt-br/2026/12/11/numeric-keypad-checklist/)
 
 ## Referências
 

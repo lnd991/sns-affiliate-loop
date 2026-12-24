@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao marcar documentos e cadernos, você pode considerar a compra de um marca-texto. Antes de escolher, é importante confirmar a área a marcar e o local de guardar. Para verificações relacionadas, consulte também a confirmação antes de comprar um caderno e a confirmação antes de comprar adesivos (sticky notes). Este artigo contém anúncios de afiliados (links de produtos).
+Ao marcar documentos e cadernos, você pode considerar a compra de um marca-texto. Antes de escolher, é importante confirmar a área a marcar e o local de guardar. Para verificações relacionadas, consulte também [a confirmação antes de comprar um caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/) e [a confirmação antes de comprar adesivos (sticky notes)](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -37,8 +37,6 @@ Depois de comprar, marque de fato e confirme se é fácil de usar no local onde 
 - Antes de comprar, confirme a área a marcar, o uso das cores, o local de guardar, o tamanho, o método de armazenamento e as condições de preço
 - Depois de comprar, marque de fato e confirme se é fácil de usar no local onde ele fica
 - Se for difícil marcar, reveja a área a marcar
-
-Artigos relacionados: [Antes de comprar um marcador permanente — superfícies a marcar e local de guardar](/sns-affiliate-loop/pt-br/2026/12/11/oil-marker-checklist/)
 
 ## Referências
 

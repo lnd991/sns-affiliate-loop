@@ -38,7 +38,7 @@ Depois de adquirir, conecte ao aparelho e confirme se o som sai e se é possíve
 - Após adquirir, conecte ao aparelho e confirme se o som sai e se é possível usá-lo
 - Se não for possível conectar, reveja os aparelhos compatíveis e a forma de conexão
 
-Artigos relacionados: [Compartilhamento de arquivos no home office — passos de confirmação antes de usar armazenamento em nuvem](/sns-affiliate-loop/pt-br/2026/12/11/cloud-storage-sharing-checklist/), [Antes de usar um PC usado no trabalho — confirmar os requisitos e o prazo de suporte do Windows 11](/sns-affiliate-loop/pt-br/2026/12/09/iteration-066-used-pc-windows11/)
+Artigos relacionados: [Confirmação antes de introduzir o adaptador de conversão — conector de conexão e dispositivos compatíveis](/sns-affiliate-loop/pt-br/2026/12/11/adapter-checklist/), [Confirmação antes de introduzir a mesa digitalizadora — dispositivos compatíveis e método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/graphics-tablet-checklist/), [Confirmação antes de introduzir o divisor HDMI — dispositivos conectados e saídas](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-splitter-checklist/)
 
 ## Referências
 

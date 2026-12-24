@@ -17,7 +17,7 @@ Quando você terceiriza a criação de sites, design, redação, produção de v
 
 ## Confirmar as premissas da terceirização
 
-Primeiro, deixe claros o objetivo e o entregável do trabalho a ser solicitado. Sobre a criação e a melhoria de sites, consulte também [o que confirmar antes de criar um site para renda extra](/sns-affiliate-loop/pt-br/2026/12/09/iteration-141-home-office-hp/); sobre o planejamento do conteúdo a publicar, «Como conduzir o marketing de conteúdo» também pode servir de referência. A forma de proceder de quem recebe trabalhos como renda extra é tratada em «Como começar um trabalho paralelo».
+Primeiro, deixe claros o objetivo e o entregável do trabalho a ser solicitado. Sobre a criação e a melhoria de sites, consulte também [o que confirmar antes de criar um site para renda extra](/sns-affiliate-loop/pt-br/2026/12/09/iteration-141-home-office-hp/); sobre o planejamento do conteúdo a publicar, [Como conduzir o marketing de conteúdo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-132-home-office-content-marketing/) também pode servir de referência. A forma de proceder de quem recebe trabalhos como renda extra é tratada em [Como começar um trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-118-home-office-side-business/).
 
 ## Itens a organizar antes da solicitação
 
@@ -45,6 +45,8 @@ Quando a produção começar, confira os entregáveis em cada etapa e comunique 
 - Antes de solicitar, esclareça o objetivo e o entregável, e organize requisitos, prazo de entrega, condições de revisão, forma de contato e condições de custo
 - No texto do pedido, escreva as condições de forma concisa e confirme se não há divergência entre o que é exibido e as condições reais
 - Durante o andamento, confira em cada etapa e, para trabalho adicional, confirme o impacto no custo e no prazo antes de solicitar
+
+Leia também: Contato quando o prazo está atrasando — comunicar cedo e apresentar opções; Exibição ao cobrar imposto de consumo — classificação por alíquota e tratamento de centavos; Como comunicar a recusa de trabalho — conclusão, motivo, alternativa e agradecimento nesta ordem.
 
 ## Referências
 

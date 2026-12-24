@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao limpar pequenos detritos que caem ao redor da mesa, pode-se considerar a compra de um aspirador portátil. Antes de escolher, é importante confirmar a área de sucção e o local onde ele será guardado. Para organizar a mesa de trabalho, veja também o guia de organização de mesa para trabalho em casa; para a gestão de papéis, veja também a verificação antes de comprar um triturador de papel. Este artigo contém anúncios de afiliados (links de produtos).
+Ao limpar pequenos detritos que caem ao redor da mesa, pode-se considerar a compra de um aspirador portátil. Antes de escolher, é importante confirmar a área de sucção e o local onde ele será guardado. Para organizar a mesa de trabalho, veja também [o guia de organização de mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para a gestão de papéis, veja também [a verificação antes de comprar um triturador de papel](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
