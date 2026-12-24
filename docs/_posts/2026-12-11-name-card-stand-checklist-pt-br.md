@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Como o porta-crachá é do tipo em que se insere o crachá para apoiar, fica mais fácil de escolher medindo antes a espessura e o tamanho dos crachás. Confira, comparando com a descrição do produto, se a fenda de inserção tem folga e se o ângulo permite leitura da posição sentada. Para guardar os cartões de visita, veja o guia da pasta de cartões; para apoiar cartões, veja o guia do suporte de cartões.
+Como o porta-crachá é do tipo em que se insere o crachá para apoiar, fica mais fácil de escolher medindo antes a espessura e o tamanho dos crachás. Confira, comparando com a descrição do produto, se a fenda de inserção tem folga e se o ângulo permite leitura da posição sentada. Para guardar os cartões de visita, veja [Antes de comprar uma pasta de cartões de visita](/sns-affiliate-loop/pt-br/2026/12/11/business-card-folder-checklist/); para apoiar cartões, veja [Antes de comprar um suporte de cartões](/sns-affiliate-loop/pt-br/2026/12/11/card-stand-checklist/).
 
 ## Itens a confirmar antes da compra
 

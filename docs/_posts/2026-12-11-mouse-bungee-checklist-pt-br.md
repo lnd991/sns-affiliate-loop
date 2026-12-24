@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando o cabo do mouse engancha na mesa, cada movimento gera resistência. O mouse bungee é um acessório que fixa o cabo suspenso com um clipe e, colocado perto do mouse, faz o cabo acompanhar o movimento. Antes de comprar, fica mais fácil de escolher medindo antes a espessura do cabo a fixar e a posição do bungee. Para amarrar cabos, veja também o guia dos rolos de cabo; para a superfície do mouse, veja o guia do mousepad.
+Quando o cabo do mouse engancha na mesa, cada movimento gera resistência. O mouse bungee é um acessório que fixa o cabo suspenso com um clipe e, colocado perto do mouse, faz o cabo acompanhar o movimento. Antes de comprar, fica mais fácil de escolher medindo antes a espessura do cabo a fixar e a posição do bungee. Para amarrar cabos, veja também [Antes de comprar abraçadeiras de cabo](/sns-affiliate-loop/pt-br/2026/12/11/cable-tie-checklist/); para a superfície do mouse, veja [Antes de comprar um mousepad](/sns-affiliate-loop/pt-br/2026/12/11/mouse-pad-checklist/).
 
 ## Itens a confirmar antes da compra
 

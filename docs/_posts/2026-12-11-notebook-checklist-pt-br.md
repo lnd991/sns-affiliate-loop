@@ -32,13 +32,13 @@ Antes de comprar, confirme os itens a seguir.
 
 Depois de comprar, escreva e confirme se é fácil escrever e se cabe no local de armazenamento. Se for difícil escrever, reveja o escopo do conteúdo. Se o local de armazenamento não for adequado, ajuste o lugar onde guarda o caderno.
 
+Artigos relacionados: [Antes de comprar um caderno de anéis — confirme o que vai escrever e como abre](/sns-affiliate-loop/pt-br/2026/12/11/ring-notebook-checklist/), [Antes de comprar um planejador — confirme o que vai agendar e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/planner-checklist/), [Antes de comprar uma folha vermelha — confirme o que vai ocultar e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/red-sheet-checklist/), [Antes de comprar o gabarito de desenho — confirme as formas e o tamanho dos furos](/sns-affiliate-loop/pt-br/2026/12/11/drawing-template-checklist/), [Antes de comprar uma capa de caderno — confirme os cadernos a guardar e o fecho](/sns-affiliate-loop/pt-br/2026/12/11/notebook-cover-checklist/), [Antes de comprar um relógio de areia — confirme o tempo que mede e a quantidade de areia](/sns-affiliate-loop/pt-br/2026/12/12/hourglass-checklist/)
+
 ## Resumo
 
 - Antes de comprar, confirme o escopo do conteúdo, o tamanho, a encadernação, o local de armazenamento, como transportar e as condições de preço
 - Após a compra, escreva e confirme se é fácil escrever e se cabe no local de armazenamento
 - Se for difícil escrever, reveja o escopo do conteúdo
-
-Artigos relacionados: [Antes de comprar o gabarito de desenho — confirme as formas e o tamanho dos furos](/sns-affiliate-loop/pt-br/2026/12/11/drawing-template-checklist/), [Antes de adquirir cartões de memorização — confirme o conteúdo a memorizar e o armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/flash-card-checklist/), [Antes de comprar um esquadro de desenho — confirme como apoiar o ângulo reto e ler as graduações](/sns-affiliate-loop/pt-br/2026/12/11/triangle-ruler-checklist/)
 
 ## Referências
 
