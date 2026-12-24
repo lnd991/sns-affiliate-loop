@@ -34,7 +34,7 @@ Trước khi mua, kiểm tra các mục sau.
 
 Khi bắt đầu viết, thử cùng họa cụ ở mặt trước và mặt sau để xem độ thấm. Khi giấy bị gợn sóng với họa cụ dùng nước, hãy kẹp lại và phơi khô. Trang viết xong gấp lại đặt nơi phẳng để góc không bị gập.
 
-Bài liên quan có thể xem thêm: kiểm tra trước khi mua bìa sách — sách cần bọc và việc tháo lắp, kiểm tra trước khi mua đồng hồ bấm giây — đơn vị đo và cách lưu bản ghi.
+Bài liên quan có thể xem thêm: [kiểm tra trước khi mua bìa sách — sách cần bọc và việc tháo lắp](/sns-affiliate-loop/vi/2026/12/11/book-cover-checklist/), [kiểm tra trước khi mua đồng hồ bấm giây — đơn vị đo và cách lưu bản ghi](/sns-affiliate-loop/vi/2026/12/12/stopwatch-checklist/).
 
 ## Tóm tắt
 

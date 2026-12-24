@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Dùng bút chì màu để ghi chú phân loại hay tô màu hình vẽ giúp bạn phân biệt ý nghĩa bằng màu, khi xem lại sẽ dễ theo dõi nội dung. Nhiều màu quá cũng phân vân khi chọn, nên trước hết hãy quyết định màu sẽ dùng rồi mới sắm. Dụng cụ chuẩn ruột tham khảo bài kiểm tra trước khi mua gọt bút chì, dụng cụ viết lại tham khảo bài kiểm tra trước khi mua tẩy.
+Dùng bút chì màu để ghi chú phân loại hay tô màu hình vẽ giúp bạn phân biệt ý nghĩa bằng màu, khi xem lại sẽ dễ theo dõi nội dung. Nhiều màu quá cũng phân vân khi chọn, nên trước hết hãy quyết định màu sẽ dùng rồi mới sắm. Dụng cụ chuẩn ruột tham khảo [bài kiểm tra trước khi mua gọt bút chì](/sns-affiliate-loop/vi/2026/12/11/pencil-sharpener-checklist/), dụng cụ viết lại tham khảo [bài kiểm tra trước khi mua tẩy](/sns-affiliate-loop/vi/2026/12/11/eraser-checklist/).
 
 ## Các mục kiểm tra trước khi mua
 

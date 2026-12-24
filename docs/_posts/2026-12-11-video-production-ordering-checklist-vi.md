@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dùng video để giới thiệu hay giải thích công việc, bạn có thể nhờ bên ngoài sản xuất. Trước khi đặt, điều quan trọng là quyết định mục đích, tư liệu cần thiết, thời lượng và thời hạn. Về cách tiến hành chung khi thuê ngoài, hãy tham khảo bài quy trình xác nhận khi thuê ngoài công việc; về lập kế hoạch phát thông tin, bài cách tiến hành tiếp thị nội dung.
+Khi dùng video để giới thiệu hay giải thích công việc, bạn có thể nhờ bên ngoài sản xuất. Trước khi đặt, điều quan trọng là quyết định mục đích, tư liệu cần thiết, thời lượng và thời hạn. Về cách tiến hành chung khi thuê ngoài, hãy tham khảo [bài quy trình xác nhận khi thuê ngoài công việc](/sns-affiliate-loop/vi/2026/12/11/freelance-work-ordering-checklist/); về lập kế hoạch phát thông tin, [bài cách tiến hành tiếp thị nội dung](/sns-affiliate-loop/vi/2026/12/09/iteration-132-home-office-content-marketing/).
 
 ## Những điểm cần xác nhận trước khi đặt
 

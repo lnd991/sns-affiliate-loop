@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Khi đưa ảnh hoặc dữ liệu trong thẻ SD vào thiết bị, có trường hợp cân nhắc dùng đầu đọc thẻ SD. Trước khi chọn, điều quan trọng là xác nhận loại thẻ cần đọc và cách kết nối. Về chuẩn bị nơi lưu trữ, hãy tham khảo thêm bài Kiểm tra trước khi dùng SSD ngoài; về xác nhận thiết bị kết nối, hãy tham khảo thêm bài Kiểm tra trước khi dùng máy tính bảng.
+Khi đưa ảnh hoặc dữ liệu trong thẻ SD vào thiết bị, có trường hợp cân nhắc dùng đầu đọc thẻ SD. Trước khi chọn, điều quan trọng là xác nhận loại thẻ cần đọc và cách kết nối. Về chuẩn bị nơi lưu trữ, hãy tham khảo thêm bài [Kiểm tra trước khi dùng SSD ngoài](/sns-affiliate-loop/vi/2026/12/11/external-ssd-checklist/); về xác nhận thiết bị kết nối, hãy tham khảo thêm bài [Kiểm tra trước khi dùng máy tính bảng](/sns-affiliate-loop/vi/2026/12/11/tablet-checklist/).
 
 ## Mục cần kiểm tra trước khi dùng
 

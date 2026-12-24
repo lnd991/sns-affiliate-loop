@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi laptop có ít cổng, bạn có thể cân nhắc dùng hub USB-C để tăng nơi kết nối. Trước khi mua, điều quan trọng là xác nhận thiết bị kết nối, cổng cần thiết và cách lấy nguồn điện. Về xem lại cách đặt, hãy tham khảo bài kiểm tra trước khi mua giá đỡ laptop; về kiểm tra toàn bộ thiết bị ngoại vi, bài thiết bị ngoại vi khi làm việc tại nhà.
+Khi laptop có ít cổng, bạn có thể cân nhắc dùng hub USB-C để tăng nơi kết nối. Trước khi mua, điều quan trọng là xác nhận thiết bị kết nối, cổng cần thiết và cách lấy nguồn điện. Về xem lại cách đặt, hãy tham khảo [bài kiểm tra trước khi mua giá đỡ laptop](/sns-affiliate-loop/vi/2026/12/11/laptop-stand-checklist/); về kiểm tra toàn bộ thiết bị ngoại vi, [bài thiết bị ngoại vi khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

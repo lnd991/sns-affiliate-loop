@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=work%20manual&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Sổ tay nghiệp vụ không phải làm xong là hết; nó chỉ có ích khi được cập nhật ngay trong tay người sử dụng. Nếu quyết định trước sẽ đưa quy trình nào và ai phản ánh thay đổi ra sao thì sẽ giảm việc sửa về sau. Về cách liệt kê quy trình, hãy tham khảo bài «Kiểm tra trước khi làm tài liệu quy trình»; về cách chia sẻ với những người liên quan, hãy xem bài «Kiểm tra trước khi làm biên bản họp».
+Sổ tay nghiệp vụ không phải làm xong là hết; nó chỉ có ích khi được cập nhật ngay trong tay người sử dụng. Nếu quyết định trước sẽ đưa quy trình nào và ai phản ánh thay đổi ra sao thì sẽ giảm việc sửa về sau. Về cách liệt kê quy trình, hãy tham khảo bài [Kiểm tra trước khi làm tài liệu quy trình](/sns-affiliate-loop/vi/2026/12/11/procedure-checklist/); về cách chia sẻ với những người liên quan, hãy xem bài [Kiểm tra trước khi làm biên bản họp](/sns-affiliate-loop/vi/2026/12/11/minutes-checklist/).
 
 ## Những mục cần kiểm tra trước khi tạo
 

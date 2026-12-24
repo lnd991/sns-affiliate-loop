@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi sạc smartphone hay máy tính bảng, bạn có thể cân nhắc dùng bộ sạc USB-C. Trước khi chọn, điều quan trọng là xác nhận thiết bị cần sạc, cáp cần thiết và vị trí ổ cắm. Về sạc khi ra ngoài, hãy tham khảo bài kiểm tra trước khi mua pin dự phòng; về kiểm tra môi trường kết nối, bài kiểm tra trước khi mua hub USB-C.
+Khi sạc smartphone hay máy tính bảng, bạn có thể cân nhắc dùng bộ sạc USB-C. Trước khi chọn, điều quan trọng là xác nhận thiết bị cần sạc, cáp cần thiết và vị trí ổ cắm. Về sạc khi ra ngoài, hãy tham khảo [bài kiểm tra trước khi mua pin dự phòng](/sns-affiliate-loop/vi/2026/12/11/mobile-battery-checklist/); về kiểm tra môi trường kết nối, [bài kiểm tra trước khi mua hub USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-hub-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

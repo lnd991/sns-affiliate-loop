@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn che camera sau khi kết thúc cuộc gọi, bạn có thể cân nhắc dùng nắp che webcam. Trước khi chọn, điều quan trọng là kiểm tra cách gắn và cách đóng mở. Về kiểm tra quanh camera, hãy tham khảo thêm bài «Webcam khi làm việc tại nhà»; về xử lý thông tin, hãy xem bài «Biện pháp bảo mật thông tin khi làm việc tại nhà».
+Khi muốn che camera sau khi kết thúc cuộc gọi, bạn có thể cân nhắc dùng nắp che webcam. Trước khi chọn, điều quan trọng là kiểm tra cách gắn và cách đóng mở. Về kiểm tra quanh camera, hãy tham khảo thêm bài [«Webcam khi làm việc tại nhà»](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/); về xử lý thông tin, hãy xem bài [«Biện pháp bảo mật thông tin khi làm việc tại nhà»](/sns-affiliate-loop/vi/2026/12/09/iteration-075-home-office-security/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

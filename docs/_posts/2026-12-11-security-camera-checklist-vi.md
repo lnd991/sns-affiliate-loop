@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi cân nhắc dùng camera an ninh, điều quan trọng là xác nhận trước nơi đặt và cách kết nối trước khi chọn. Về webcam trong nhà, có thể xem bài kiểm tra trước khi dùng nắp che webcam; về camera dùng cho công việc, có thể tham khảo bài về webcam khi làm việc tại nhà.
+Khi cân nhắc dùng camera an ninh, điều quan trọng là xác nhận trước nơi đặt và cách kết nối trước khi chọn. Về webcam trong nhà, có thể xem [bài kiểm tra trước khi dùng nắp che webcam](/sns-affiliate-loop/vi/2026/12/11/webcam-cover-checklist/); về camera dùng cho công việc, có thể tham khảo [bài về webcam khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dùng USB để trao đổi hay lưu dữ liệu, điều quan trọng là xác nhận loại cổng kết nối và phạm vi dữ liệu cần lưu. Về xác nhận nơi lưu, hãy tham khảo bài kiểm tra trước khi mua SSD ngoài; về quy trình sao lưu, bài sao lưu và phục hồi PC.
+Khi dùng USB để trao đổi hay lưu dữ liệu, điều quan trọng là xác nhận loại cổng kết nối và phạm vi dữ liệu cần lưu. Về xác nhận nơi lưu, hãy tham khảo [bài kiểm tra trước khi mua SSD ngoài](/sns-affiliate-loop/vi/2026/12/11/external-ssd-checklist/); về quy trình sao lưu, [bài sao lưu và phục hồi PC](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

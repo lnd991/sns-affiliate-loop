@@ -13,7 +13,9 @@ affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes
 affiliate_advertiser: "Amazon"
 ---
 
-Khi ghi lại nội dung cuộc họp trực tuyến, nếu bạn quyết định trước cách ghi chú và cách xử lý bản ghi thì sau này sẽ dễ xem lại nội dung hơn. Về quy trình kiểm tra âm thanh, hãy tham khảo thêm bài «Kiểm tra âm thanh cuộc họp trực tuyến».
+Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
+
+Khi ghi lại nội dung cuộc họp trực tuyến, nếu bạn quyết định trước cách ghi chú và cách xử lý bản ghi thì sau này sẽ dễ xem lại nội dung hơn. Về quy trình kiểm tra âm thanh, hãy tham khảo thêm bài [«Kiểm tra âm thanh cuộc họp trực tuyến»](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
@@ -30,15 +32,13 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 ## Kiểm tra sau cuộc họp
 
-Sau khi cuộc họp kết thúc, hãy trích ra các quyết định, người phụ trách và thời hạn từ bản ghi rồi chia sẻ. Kết quả chép lời chỉ nên dùng sau khi kiểm tra xem có lỗi về danh từ riêng hay con số không. Về cách làm việc trong nhóm, hãy tham khảo thêm bài «Phối hợp nhóm khi làm việc tại nhà».
+Sau khi cuộc họp kết thúc, hãy trích ra các quyết định, người phụ trách và thời hạn từ bản ghi rồi chia sẻ. Kết quả chép lời chỉ nên dùng sau khi kiểm tra xem có lỗi về danh từ riêng hay con số không. Về cách làm việc trong nhóm, hãy tham khảo thêm bài [«Phối hợp nhóm khi làm việc tại nhà»](/sns-affiliate-loop/vi/2026/12/09/iteration-131-home-office-collaboration/).
 
 ## Tóm tắt
 
 - Nếu ghi âm, hãy hỏi trước người tham gia và quyết định mục đích cùng nơi lưu bản ghi
 - Sau cuộc họp, hãy trích ra quyết định, người phụ trách, thời hạn để chia sẻ và kiểm tra xem bản ghi có sai sót không
 - Xóa bản ghi không cần thiết vào thời điểm đã định và không mở rộng phạm vi lưu trữ
-
-Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 ## Tài liệu tham khảo
 

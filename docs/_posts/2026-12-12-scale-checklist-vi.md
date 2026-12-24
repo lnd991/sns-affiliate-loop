@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Cân trước khối lượng giấy tờ hay bưu kiện cần gửi sẽ bớt công dán thêm tem, phí gửi nhiều lần. Cân thay đổi độ tiện dụng tùy khối lượng cần cân và đơn vị hiển thị có khớp không, nên trước khi đặt hãy viết ra sẽ cân gì. Cách gom giấy tờ tham khảo bài kiểm tra trước khi mua phong bì, cách gửi đồ dễ vỡ tham khảo bài kiểm tra trước khi mua phong bì chống sốc.
+Cân trước khối lượng giấy tờ hay bưu kiện cần gửi sẽ bớt công dán thêm tem, phí gửi nhiều lần. Cân thay đổi độ tiện dụng tùy khối lượng cần cân và đơn vị hiển thị có khớp không, nên trước khi đặt hãy viết ra sẽ cân gì. Cách gom giấy tờ tham khảo [bài kiểm tra trước khi mua phong bì](/sns-affiliate-loop/vi/2026/12/11/envelope-checklist/), cách gửi đồ dễ vỡ tham khảo [bài kiểm tra trước khi mua phong bì chống sốc](/sns-affiliate-loop/vi/2026/12/11/cushion-envelope-checklist/).
 
 ## Các mục kiểm tra trước khi mua
 

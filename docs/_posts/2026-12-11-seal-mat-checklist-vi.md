@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=seal%20mat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi đóng dấu lên tài liệu, nếu mặt bàn cứng thì dấu in dễ bị nhạt. Với thảm đóng dấu, mức dễ đóng thay đổi tùy vào việc kích thước tài liệu cần đóng và độ dày của thảm có khớp không. Cách đóng dấu có thể xem bài kiểm tra trước khi dùng hộp mực dấu; việc bảo quản con dấu có thể tham khảo [bài kiểm tra trước khi dùng hộp đựng con dấu](/sns-affiliate-loop/vi/2026/12/11/seal-case-checklist/).
+Khi đóng dấu lên tài liệu, nếu mặt bàn cứng thì dấu in dễ bị nhạt. Với thảm đóng dấu, mức dễ đóng thay đổi tùy vào việc kích thước tài liệu cần đóng và độ dày của thảm có khớp không. Cách đóng dấu có thể xem [bài kiểm tra trước khi dùng hộp mực dấu](/sns-affiliate-loop/vi/2026/12/11/stamp-pad-checklist/); việc bảo quản con dấu có thể tham khảo [bài kiểm tra trước khi dùng hộp đựng con dấu](/sns-affiliate-loop/vi/2026/12/11/seal-case-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

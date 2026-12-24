@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi quyết định chia phiên làm việc và nghỉ, để sẵn một dụng cụ đo thời gian sẽ dễ chuyển đổi hơn. Với hẹn giờ nhà bếp, nếu xác nhận trước độ dài đo được và âm lượng khi báo thì không kén nơi dùng. Dụng cụ luôn xem giờ tham khảo bài kiểm tra trước khi mua đồng hồ để bàn, cách lắp phiên tham khảo bài quản lý thời gian khi làm việc tại nhà.
+Khi quyết định chia phiên làm việc và nghỉ, để sẵn một dụng cụ đo thời gian sẽ dễ chuyển đổi hơn. Với hẹn giờ nhà bếp, nếu xác nhận trước độ dài đo được và âm lượng khi báo thì không kén nơi dùng. Dụng cụ luôn xem giờ tham khảo [bài kiểm tra trước khi mua đồng hồ để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-clock-checklist/), cách lắp phiên tham khảo [bài quản lý thời gian khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-108-home-office-scheduling/).
 
 ## Các mục kiểm tra trước khi mua
 

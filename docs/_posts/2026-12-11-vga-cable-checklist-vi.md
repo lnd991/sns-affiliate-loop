@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi nối màn hình hay máy chiếu cũ, đôi khi cần cổng VGA. Việc đầu nối có cố định được bằng vít hay không giúp ngăn dây bị tuột hay mất hình. Về cáp đầu nối khác, hãy tham khảo bài kiểm tra trước khi mua cáp DisplayPort; với HDMI, bài kiểm tra trước khi mua cáp HDMI.
+Khi nối màn hình hay máy chiếu cũ, đôi khi cần cổng VGA. Việc đầu nối có cố định được bằng vít hay không giúp ngăn dây bị tuột hay mất hình. Về cáp đầu nối khác, hãy tham khảo [bài kiểm tra trước khi mua cáp DisplayPort](/sns-affiliate-loop/vi/2026/12/11/displayport-cable-checklist/); với HDMI, [bài kiểm tra trước khi mua cáp HDMI](/sns-affiliate-loop/vi/2026/12/11/hdmi-cable-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

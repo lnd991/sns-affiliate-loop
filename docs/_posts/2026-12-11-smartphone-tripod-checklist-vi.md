@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Vì mục đích quay phim hay ghi hình, có trường hợp cân nhắc dùng chân máy (tripod) cho điện thoại. Trước khi chọn, điều quan trọng là xác nhận cách đặt và điều chỉnh chiều cao. Về cách đặt trên bàn, hãy xem bài [Kiểm tra trước khi dùng giá đỡ điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-stand-checklist/); về môi trường quay, hãy tham khảo thêm bài Webcam khi làm việc tại nhà.
+Vì mục đích quay phim hay ghi hình, có trường hợp cân nhắc dùng chân máy (tripod) cho điện thoại. Trước khi chọn, điều quan trọng là xác nhận cách đặt và điều chỉnh chiều cao. Về cách đặt trên bàn, hãy xem bài [Kiểm tra trước khi dùng giá đỡ điện thoại](/sns-affiliate-loop/vi/2026/12/11/smartphone-stand-checklist/); về môi trường quay, hãy tham khảo thêm bài [Webcam khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-092-home-office-webcam/).
 
 ## Mục cần kiểm tra trước khi dùng
 

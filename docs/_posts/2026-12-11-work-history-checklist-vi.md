@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=work%20history&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bản lý lịch công tác là giấy tờ để truyền đạt những công việc đã làm. Việc người đọc có hiểu được hay không phụ thuộc vào thời gian và thành tích đã được sắp xếp rõ chưa. Về giấy tờ ghi thông tin cơ bản, hãy tham khảo bài «Kiểm tra trước khi dùng sơ yếu lý lịch»; về bảo quản giấy tờ nộp, hãy xem bài «Kiểm tra trước khi dùng hộp tài liệu».
+Bản lý lịch công tác là giấy tờ để truyền đạt những công việc đã làm. Việc người đọc có hiểu được hay không phụ thuộc vào thời gian và thành tích đã được sắp xếp rõ chưa. Về giấy tờ ghi thông tin cơ bản, hãy tham khảo bài [Kiểm tra trước khi dùng sơ yếu lý lịch](/sns-affiliate-loop/vi/2026/12/11/resume-checklist/); về bảo quản giấy tờ nộp, hãy xem bài [Kiểm tra trước khi dùng hộp tài liệu](/sns-affiliate-loop/vi/2026/12/11/file-box-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

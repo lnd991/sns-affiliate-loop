@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi đóng dấu, có thể cân nhắc mua hộp mực dấu. Trước khi chọn, điều quan trọng là xác nhận phạm vi con dấu sử dụng và nơi đặt. Bạn có thể tham khảo thêm [bài kiểm tra trước khi mua máy bấm kim](/sns-affiliate-loop/vi/2026/12/11/stapler-checklist/) và bài kiểm tra trước khi mua bìa còng.
+Khi đóng dấu, có thể cân nhắc mua hộp mực dấu. Trước khi chọn, điều quan trọng là xác nhận phạm vi con dấu sử dụng và nơi đặt. Bạn có thể tham khảo thêm [bài kiểm tra trước khi mua máy bấm kim](/sns-affiliate-loop/vi/2026/12/11/stapler-checklist/) và [bài kiểm tra trước khi mua bìa còng](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

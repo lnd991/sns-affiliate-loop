@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn cắt giấy thẳng, với dao rọc giấy độ tiện dụng thay đổi tùy theo cách đẩy lưỡi. Nếu quyết định trước đồ cần cắt có khớp với chiều dài lưỡi không, bạn sẽ ít phải dùng lực quá mức. Về tấm lót để cắt thẳng, hãy tham khảo bài kiểm tra trước khi mua thảm cắt; về dụng cụ kẻ đường, bài kiểm tra trước khi mua thước kẻ.
+Khi muốn cắt giấy thẳng, với dao rọc giấy độ tiện dụng thay đổi tùy theo cách đẩy lưỡi. Nếu quyết định trước đồ cần cắt có khớp với chiều dài lưỡi không, bạn sẽ ít phải dùng lực quá mức. Về tấm lót để cắt thẳng, hãy tham khảo [bài kiểm tra trước khi mua thảm cắt](/sns-affiliate-loop/vi/2026/12/11/cutting-mat-checklist/); về dụng cụ kẻ đường, [bài kiểm tra trước khi mua thước kẻ](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

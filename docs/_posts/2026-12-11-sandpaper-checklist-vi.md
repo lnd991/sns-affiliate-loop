@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=sandpaper&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Khi chỉnh sửa góc giấy hay gỗ, nếu quyết định trước phạm vi đồ cần mài và bắt đầu từ cỡ hạt nào thì sẽ không phải băn khoăn. Hãy chọn cỡ hạt theo thứ tự từ thô đến mịn, và nếu vừa lau bụi vừa áp giấy trong quá trình làm thì công việc sẽ dễ tiếp tục hơn. Đồ lót bên dưới có thể xem bài kiểm tra trước khi dùng thảm cắt; khi kẻ đường để xác định phạm vi, có thể tham khảo [bài kiểm tra trước khi dùng thước kẻ](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/).
+Khi chỉnh sửa góc giấy hay gỗ, nếu quyết định trước phạm vi đồ cần mài và bắt đầu từ cỡ hạt nào thì sẽ không phải băn khoăn. Hãy chọn cỡ hạt theo thứ tự từ thô đến mịn, và nếu vừa lau bụi vừa áp giấy trong quá trình làm thì công việc sẽ dễ tiếp tục hơn. Đồ lót bên dưới có thể xem [bài kiểm tra trước khi dùng thảm cắt](/sns-affiliate-loop/vi/2026/12/11/cutting-mat-checklist/); khi kẻ đường để xác định phạm vi, có thể tham khảo [bài kiểm tra trước khi dùng thước kẻ](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

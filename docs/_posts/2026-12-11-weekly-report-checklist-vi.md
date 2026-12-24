@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=weekly%20report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nhìn lại công việc một tuần, bạn sẽ thấy tuần tới nên ưu tiên điều gì. Với báo cáo tuần, thời gian viết dài hay ngắn phụ thuộc vào việc cách thu thập số liệu đã được quyết định chưa. Về ghi chép hằng ngày, hãy tham khảo bài «Kiểm tra trước khi áp dụng nhật báo công việc»; về chia sẻ bản ghi đã tổng hợp, hãy xem bài «Kiểm tra trước khi áp dụng báo cáo».
+Nhìn lại công việc một tuần, bạn sẽ thấy tuần tới nên ưu tiên điều gì. Với báo cáo tuần, thời gian viết dài hay ngắn phụ thuộc vào việc cách thu thập số liệu đã được quyết định chưa. Về ghi chép hằng ngày, hãy tham khảo bài [«Kiểm tra trước khi áp dụng nhật báo công việc»](/sns-affiliate-loop/vi/2026/12/11/daily-report-checklist/); về chia sẻ bản ghi đã tổng hợp, hãy xem bài [«Kiểm tra trước khi áp dụng báo cáo»](/sns-affiliate-loop/vi/2026/12/11/report-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 

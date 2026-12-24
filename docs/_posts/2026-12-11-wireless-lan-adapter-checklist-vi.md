@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20lan%20adapter&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Khi muốn kết nối PC để bàn hay laptop cũ với mạng không dây, có card mạng không dây thì bạn có thể kết nối mà không cần thêm dây. Với card mạng, việc dùng được hay không phụ thuộc vào chuẩn tương thích và chỗ cắm có hợp với thiết bị không. Về cài đặt phía router, hãy tham khảo bài «Kiểm tra trước khi dùng router Wi-Fi di động»; về sắp xếp dây, hãy xem bài «Kiểm tra trước khi dùng cáp LAN».
+Khi muốn kết nối PC để bàn hay laptop cũ với mạng không dây, có card mạng không dây thì bạn có thể kết nối mà không cần thêm dây. Với card mạng, việc dùng được hay không phụ thuộc vào chuẩn tương thích và chỗ cắm có hợp với thiết bị không. Về cài đặt phía router, hãy tham khảo bài [Kiểm tra trước khi dùng router Wi-Fi di động](/sns-affiliate-loop/vi/2026/12/11/mobile-wifi-router-checklist/); về sắp xếp dây, hãy xem bài [Kiểm tra trước khi dùng cáp LAN](/sns-affiliate-loop/vi/2026/12/11/lan-cable-checklist/).
 
 ## Những mục cần kiểm tra trước khi dùng
 
