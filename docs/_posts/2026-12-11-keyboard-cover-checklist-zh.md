@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 引入后，请安装并确认按键是否可见、能否拆卸
 - 如果尺寸不合适，请重新考虑摆放方式
 
-相关文章: [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/), [购买椅垫前确认 — 尺寸与地板材质](/sns-affiliate-loop/2026/12/11/chair-mat-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/), [购买桌面垫前确认 — 尺寸与厚度](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mat-checklist/), [购买椅垫前确认 — 尺寸与地板材质](/sns-affiliate-loop/zh-cn/2026/12/11/chair-mat-checklist/), [购买桌面置物架前确认 — 放置物品与安装方式](/sns-affiliate-loop/zh-cn/2026/12/11/desk-shelf-checklist/)
-
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

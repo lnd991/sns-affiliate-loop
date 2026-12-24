@@ -32,15 +32,13 @@ affiliate_advertiser: "Amazon"
 
 试着打字，查看手指能否够到目标按键、手腕是否没有悬空。不易够到时，重新确认键距是否合适。手腕悬空时，调整放置的高度。
 
-相关文章方面，[数字小键盘的导入前确认 — 按键配置与连接的确认](/sns-affiliate-loop/2026/12/11/numeric-keypad-checklist/)也请一并确认。
+相关文章方面，[数字小键盘的导入前确认 — 按键配置与连接的确认](/sns-affiliate-loop/zh-cn/2026/12/11/numeric-keypad-checklist/)也请一并确认。
 
 ## 总结
 
 - 导入前确认按键布局、键距、连接方式、手腕位置、放置位置、价格条款
 - 试着打字，查看手指能否够到、手腕是否没有悬空
 - 不易够到时，重新审视键距
-
-相关文章: [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/2026/12/11/laptop-bag-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/2026/12/11/gadget-pouch-checklist/), [笔记本电脑包的导入前确认 — 收纳尺寸与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-bag-checklist/), [数码收纳包的导入前确认 — 放入的小物件与隔板的确认](/sns-affiliate-loop/zh-cn/2026/12/11/gadget-pouch-checklist/), [笔记本电脑的导入前确认 — 使用用途与携带方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-checklist/)
 
 ## 参考资料
 

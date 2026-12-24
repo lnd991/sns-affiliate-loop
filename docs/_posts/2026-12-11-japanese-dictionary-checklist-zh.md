@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 收到后定下十来个词，从五十音顺序和部首两个方面都试着查一遍
 - 词条不易找到时挪动列并贴上便利贴，文字太小时改变桌子的高度和亮度
 
-相关文章: [电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/), [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/), [电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)
-
 ## 参考资料
 
 - 日本消费者厅“赠品表示法等相关规定”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)
