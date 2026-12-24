@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang mga business card na natanggap mula sa mga kliyente ay nais nakaayos upang madaling mahanap sa hinaharap. Kapag pumipili ng business card folder, bukod sa laki kung saan pumapasok ang mga business card at sa sapat na bilang ng mga hanay, magiging madali ang pagpapasya kung napagpasyahan na ang pagkakasunud-sunod ng pagdaragdag. Para sa paraan ng agarang pagkuha ng mga business card, tingnan din ang [Mga kailangang tingnan bago bumili ng business card case](/sns-affiliate-loop/tl/2026/12/11/business-card-case-checklist/), at para sa pag-iimbak ayon sa dokumento, ang mga kailangang tingnan bago bumili ng clear file.
+Ang mga business card na natanggap mula sa mga kliyente ay nais nakaayos upang madaling mahanap sa hinaharap. Kapag pumipili ng business card folder, bukod sa laki kung saan pumapasok ang mga business card at sa sapat na bilang ng mga hanay, magiging madali ang pagpapasya kung napagpasyahan na ang pagkakasunud-sunod ng pagdaragdag. Para sa paraan ng agarang pagkuha ng mga business card, tingnan din ang [Mga kailangang tingnan bago bumili ng business card case](/sns-affiliate-loop/tl/2026/12/11/business-card-case-checklist/), at para sa pag-iimbak ayon sa dokumento, ang [mga kailangang tingnan bago bumili ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

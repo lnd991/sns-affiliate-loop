@@ -29,7 +29,7 @@ Bago mag-order, tiyakin ang mga sumusunod.
 | Bilang at deadline ng paghahatid | Tugma ba ang kinakailangang bilang at ang deadline ng paghahatid na kinompyut pabalik mula sa panahon ng simula ng paggamit |
 | Format ng pagsusumite | Natiyak na ba ang format ng data at paraan ng pagsusumite na itinakda ng kumpanya ng paglilimbag |
 
-Kung itutugma ang pagbaybay ng domain at paraan ng pakikipag-ugnayan sa nilalamang tinatalakay sa pagkuha ng domain para sa side job na website, nagkakaroon ng pagkakaisa ang impormasyon.
+Kung itutugma ang pagbaybay ng domain at paraan ng pakikipag-ugnayan sa nilalamang tinatalakay sa [pagkuha ng domain para sa side job na website](/sns-affiliate-loop/tl/2026/12/11/domain-registration-checklist/), nagkakaroon ng pagkakaisa ang impormasyon.
 
 ## Pagsusuri ng data na isusumite
 

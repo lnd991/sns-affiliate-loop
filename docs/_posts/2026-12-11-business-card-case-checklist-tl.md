@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Bago pumili ng business card case, mahalagang tiyakin muna ang mga business card na ilalagay at ang lugar ng pag-iimbak. Para sa pag-order ng mga business card, makatutulong ang mga hakbang sa pag-order ng mga business card para sa trabaho, at para sa pag-iimbak ng mga dokumento, ang mga kailangang tingnan bago bumili ng document case.
+Bago pumili ng business card case, mahalagang tiyakin muna ang mga business card na ilalagay at ang lugar ng pag-iimbak. Para sa pag-order ng mga business card, makatutulong ang [mga hakbang sa pag-order ng business card para sa trabaho](/sns-affiliate-loop/tl/2026/12/11/business-card-ordering-checklist/), at para sa pag-iimbak ng mga dokumento, ang [mga bagay na titingnan bago gamitin ang document case](/sns-affiliate-loop/tl/2026/12/11/document-case-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

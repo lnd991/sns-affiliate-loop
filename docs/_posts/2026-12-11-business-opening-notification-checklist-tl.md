@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magsisimula ng trabaho bilang sole proprietor, kinakailangan ang paghahanda sa mga abiso kaugnay ng pagsisimula ng negosyo. Bago isumite, mas madaling ituloy ang mga proseso kung titingnan muna ang mga itatalang aytem, ang padadalhan ng pagsusumite, at ang paraan ng pag-iimbak ng kopya. Para sa pagsisimula ng side job sa bahay, makatutulong ang pagsisimula ng side job sa work-from-home, at para sa pagsasaayos ng mga invoice at bayaran, ang pagtatala ng gastos at proseso ng pagbabayad ng freelancer.
+Kapag magsisimula ng trabaho bilang sole proprietor, kinakailangan ang paghahanda sa mga abiso kaugnay ng pagsisimula ng negosyo. Bago isumite, mas madaling ituloy ang mga proseso kung titingnan muna ang mga itatalang aytem, ang padadalhan ng pagsusumite, at ang paraan ng pag-iimbak ng kopya. Para sa pagsisimula ng side job sa bahay, makatutulong ang [pagsisimula ng side job sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-side-business/), at para sa pagsasaayos ng mga invoice at bayaran, ang [pagtatala ng gastos at proseso ng pagbabayad ng freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/).
 
 ## Mga bagay na tingnan bago isumite
 
