@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag ipipit ang mga dokumento upang hawakan, maaaring isaalang-alang ang paggamit ng clipboard. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong ipipit at ang laki. Para sa pag-iimbak ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng document case, at para sa pagtatali ng mga dokumento, ang mga kailangang tingnan bago gumamit ng binder.
+Kapag ipipit ang mga dokumento upang hawakan, maaaring isaalang-alang ang paggamit ng clipboard. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong ipipit at ang laki. Para sa pag-iimbak ng mga dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng document case](/sns-affiliate-loop/tl/2026-12-11/document-case-checklist/), at para sa pagtatali ng mga dokumento, ang [mga kailangang tingnan bago gumamit ng binder](/sns-affiliate-loop/tl/2026-12-11/binder-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

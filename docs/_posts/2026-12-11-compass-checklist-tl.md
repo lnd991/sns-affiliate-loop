@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag bubuu ng bilog, maaaring isaalang-alang ang paggamit ng compass. Bago pumili, mahalagang tiyakin ang laki ng gustong buuin na bilog at kung saan ito gagamitin. Para sa mga kaugnay na pagsusuri, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng ruler at ang mga kailangang tingnan bago gumamit ng mechanical pencil.
+Kapag bubuu ng bilog, maaaring isaalang-alang ang paggamit ng compass. Bago pumili, mahalagang tiyakin ang laki ng gustong buuin na bilog at kung saan ito gagamitin. Para sa mga kaugnay na pagsusuri, makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026-12-11/ruler-checklist/) at ang [mga kailangang tingnan bago gumamit ng mechanical pencil](/sns-affiliate-loop/tl/2026-12-11/mechanical-pencil-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

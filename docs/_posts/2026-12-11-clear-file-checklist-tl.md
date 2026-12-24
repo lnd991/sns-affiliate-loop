@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag hihiwalayin at dadalhin ang mga dokumento, maaaring isaalang-alang ang paggamit ng clear file. Bago pumili, mahalagang tiyakin ang laki ng mga dokumentong isasama at ang bilang ng mga pocket. Para sa pagtatali ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng binder, at para sa pag-iimbak ng mga dokumento nang nakatayo, ang mga kailangang tingnan bago gumamit ng file stand.
+Kapag hihiwalayin at dadalhin ang mga dokumento, maaaring isaalang-alang ang paggamit ng clear file. Bago pumili, mahalagang tiyakin ang laki ng mga dokumentong isasama at ang bilang ng mga pocket. Para sa pagtatali ng mga dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng binder](/sns-affiliate-loop/tl/2026-12-11/binder-checklist/), at para sa pag-iimbak ng mga dokumento nang nakatayo, ang [mga kailangang tingnan bago gumamit ng file stand](/sns-affiliate-loop/tl/2026-12-11/file-stand-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
