@@ -48,7 +48,7 @@ Nếu quyết định sẵn ở đâu tích cái gì thì mỗi lần có thể 
 
 ## Trước khi dọn, xác nhận nguồn và đi dây
 
-Đầu tiên tắt nguồn PC và thiết bị ngoại vi, nếu cần thì rút phích cắm. Xung quanh ổ cắm và ổ đa chỗ, đừng chạm bằng tay hay vải ướt. Hiện tượng tracking — bụi tích giữa phích cắm và ổ cắm chứa ẩm rồi phát tia lửa và bốc cháy — cũng được NITE đưa vào poster cảnh báo. Nhân lúc rút cắm, xem cả vết xước vỏ bọc và tình trạng cắm quá sâu vào ổ đa chỗ. Cách gọn gàng đi dây hãy tham khảo thêm bài về sắp xếp cáp.
+Đầu tiên tắt nguồn PC và thiết bị ngoại vi, nếu cần thì rút phích cắm. Xung quanh ổ cắm và ổ đa chỗ, đừng chạm bằng tay hay vải ướt. Hiện tượng tracking — bụi tích giữa phích cắm và ổ cắm chứa ẩm rồi phát tia lửa và bốc cháy — cũng được NITE đưa vào poster cảnh báo. Nhân lúc rút cắm, xem cả vết xước vỏ bọc và tình trạng cắm quá sâu vào ổ đa chỗ. Cách gọn gàng đi dây hãy tham khảo thêm [bài về sắp xếp cáp](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Lấy bụi từ trên xuống bằng dụng cụ khô
 
@@ -60,7 +60,7 @@ Bụi ở cổng hút・thoát chỉ dừng ở mức hút bằng máy hút bụ
 
 ## Sàn và bánh xe chăm sóc theo chất liệu
 
-Cuối cùng là sàn và chân ghế. Sàn gỗ lấy cơ bản bằng lau khô; khi còn vết bẩn thì lau theo chỉ dẫn của vật liệu sàn. Thảm và tấm lót dùng máy hút bụi, định kỳ dời cả tấm lót. Tóc hay chỉ quấn vào bánh xe, đừng kéo ra mà dùng kéo cắt thì ít làm hỏng bánh xe. Độ ẩm, hãy để ý mức 30–60% tương đối mà OSHA lấy làm mốc. Tăng ẩm quá mức sẽ ngưng tụ và là nguyên nhân nấm mốc. Việc sắp xếp đồ được tổng hợp trong bài về dọn bàn làm việc, các mục kiểm tra được tổng hợp trong checklist môi trường bàn làm việc.
+Cuối cùng là sàn và chân ghế. Sàn gỗ lấy cơ bản bằng lau khô; khi còn vết bẩn thì lau theo chỉ dẫn của vật liệu sàn. Thảm và tấm lót dùng máy hút bụi, định kỳ dời cả tấm lót. Tóc hay chỉ quấn vào bánh xe, đừng kéo ra mà dùng kéo cắt thì ít làm hỏng bánh xe. Độ ẩm, hãy để ý mức 30–60% tương đối mà OSHA lấy làm mốc. Tăng ẩm quá mức sẽ ngưng tụ và là nguyên nhân nấm mốc. Việc sắp xếp đồ được tổng hợp trong [bài về dọn bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-087-home-office-desk-organization/), các mục kiểm tra được tổng hợp trong [checklist môi trường bàn làm việc](/sns-affiliate-loop/vi/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Xác nhận sau khi xong
 
@@ -75,7 +75,7 @@ Cuối cùng là sàn và chân ghế. Sàn gỗ lấy cơ bản bằng lau khô
 - Lau ướt chỉ trong phạm vi hướng dẫn; quanh ổ cắm xem ở trạng thái khô
 - Sàn mỗi tháng một lần, đi dây và phích cắm kiểm tra vào đầu mỗi mùa
 
-Đọc thêm: Dọn dẹp và chăm sóc khay cáp — thủ tục kiểm tra bụi và nhiệt; Dọn dẹp và chăm sóc giá đỡ màn hình — sắp xếp không làm hỏng mặt bàn, khe hở bên dưới, đi dây.
+Đọc thêm: [Dọn dẹp và chăm sóc khay cáp — thủ tục kiểm tra bụi và nhiệt](/sns-affiliate-loop/vi/2026/12/15/cable-tray-cleaning/); Dọn dẹp và chăm sóc giá đỡ màn hình — sắp xếp không làm hỏng mặt bàn, khe hở bên dưới, đi dây.
 
 ## Tài liệu tham khảo
 

@@ -57,7 +57,7 @@ Nếu đổi nhiều điều kiện cùng lúc thì không biết điều gì ph
 - Trong phòng sử dụng không cải thiện: bộ khuếch đại quá xa, hướng sai
 - Thỉnh thoảng bị ngắt: nhiễu từ lò vi sóng v.v., vị trí thấp
 
-Nếu phạm vi không mở rộng được, hãy xem lại cả sự kết hợp giữa các thiết bị. TP-Link giải thích rằng thiết bị không chắc tự chuyển sang điểm truy cập gần nhất, và nếu cần thì phải thay bằng thiết bị hỗ trợ mesh. Nếu chuyển sang mesh, hãy xác nhận số lượng thiết bị và vị trí đặt qua phần kiểm tra trước khi đưa mesh Wi-Fi vào sử dụng.
+Nếu phạm vi không mở rộng được, hãy xem lại cả sự kết hợp giữa các thiết bị. TP-Link giải thích rằng thiết bị không chắc tự chuyển sang điểm truy cập gần nhất, và nếu cần thì phải thay bằng thiết bị hỗ trợ mesh. Nếu chuyển sang mesh, hãy xác nhận số lượng thiết bị và vị trí đặt qua phần [kiểm tra trước khi đưa mesh Wi-Fi vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/mesh-wifi-checklist/).
 
 ## Tóm tắt
 

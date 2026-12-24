@@ -42,11 +42,11 @@ Nguyên nhân việc đọc dừng lại không chỉ vì sách không hay. Các
 
 Cuốn sách bắt đầu lại, chỉ chọn 1 cuốn từ đống chồng chờ đọc. Vì nếu đọc song song nhiều cuốn, dễ nửa vời cả. Tiêu chuẩn chọn là sách gần công việc hay sở thích hiện tại, thiệt hại ít dù bỏ dở giữa chừng. Mở mục lục, chỉ đọc 10 phút chương muốn đọc nhất cũng được. Đừng lấy việc đọc hết làm mục tiêu đầu tiên, lấy "chỉ chạm vào sách 10 phút" làm mục tiêu.
 
-Nếu sách giấy không hợp, sách điện tử hay sách nói cũng là lựa chọn. Trong bài Công sức tiếp tục học bằng sách điện tử sắp xếp cách chọn sách và cách để lại ghi chú. Bài Công sức học bằng sách nói nghe được khi di chuyển hay làm việc cũng thay thế cho ngày không lấy được thời gian đọc chữ.
+Nếu sách giấy không hợp, sách điện tử hay sách nói cũng là lựa chọn. Trong bài [Công sức tiếp tục học bằng sách điện tử](/sns-affiliate-loop/vi/2026/12/11/ebook-learning-habit/) sắp xếp cách chọn sách và cách để lại ghi chú. Bài [Công sức học bằng sách nói](/sns-affiliate-loop/vi/2026/12/11/audiobook-learning-habit/) nghe được khi di chuyển hay làm việc cũng thay thế cho ngày không lấy được thời gian đọc chữ.
 
 ## Quyết định trước thời gian đọc, cố định nơi đọc
 
-Thời gian đọc không phải "rảnh thì đọc" mà quyết định trước. Gắn vào trước sau thói quen đã có như sau buổi cà phê sáng, 5 phút đầu giờ nghỉ trưa, quãng ngắn trước khi ngủ thì dễ bắt đầu. Quyết định thời gian xong, đặt sách ở nơi đó, giảm công đến khi mở. Nếu ghi lại thời gian học, hãy ưu tiên hình thức tiếp nổi hơn chính xác. Trong bài Xác nhận cách ghi lại thời gian học cũng khuyến khích bản ghi tối tiểu chỉ để lại bắt đầu và kết thúc.
+Thời gian đọc không phải "rảnh thì đọc" mà quyết định trước. Gắn vào trước sau thói quen đã có như sau buổi cà phê sáng, 5 phút đầu giờ nghỉ trưa, quãng ngắn trước khi ngủ thì dễ bắt đầu. Quyết định thời gian xong, đặt sách ở nơi đó, giảm công đến khi mở. Nếu ghi lại thời gian học, hãy ưu tiên hình thức tiếp nổi hơn chính xác. Trong bài [Xác nhận cách ghi lại thời gian học](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/) cũng khuyến khích bản ghi tối tiểu chỉ để lại bắt đầu và kết thúc.
 
 | Điều quyết định | Ví dụ | Mục đích |
 | --- | --- | --- |

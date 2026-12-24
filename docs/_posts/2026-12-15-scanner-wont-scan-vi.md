@@ -70,9 +70,9 @@ Nếu đến đây vẫn không hết, thử ở cổng USB khác hay PC khác v
 - Xác nhận lựa chọn máy quét trong ứng dụng và cài đặt độ phân giải
 - Xem lại cách đặt bản gốc, ADF, vết bẩn kính; không hết thì liên hệ nhà sản xuất
 
-Chăm sóc quanh PC hãy tham khảo thêm bảo trì PC khi làm việc tại nhà, cách chọn thiết bị ngoại vi tham khảo chọn thiết bị ngoại vi khi làm việc tại nhà.
+Chăm sóc quanh PC hãy tham khảo thêm bảo trì PC khi làm việc tại nhà, cách chọn thiết bị ngoại vi tham khảo [chọn thiết bị ngoại vi khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/).
 
-Đọc thêm: Khi bản quét bị tối không đọc được — sửa từ cài đặt và cách đặt bản gốc; Khi máy in in chậm — xác nhận theo thứ tự hàng đợi, kết nối, cài đặt; Khi màn hình tối không trở lại được — xác nhận theo thứ tự từ cài đặt độ sáng và kết nối.
+Đọc thêm: Khi bản quét bị tối không đọc được — sửa từ cài đặt và cách đặt bản gốc; Khi máy in in chậm — xác nhận theo thứ tự hàng đợi, kết nối, cài đặt; [Khi màn hình tối không trở lại được — xác nhận theo thứ tự từ cài đặt độ sáng và kết nối](/sns-affiliate-loop/vi/2026/12/15/monitor-too-dark/).
 
 ## Tài liệu tham khảo
 

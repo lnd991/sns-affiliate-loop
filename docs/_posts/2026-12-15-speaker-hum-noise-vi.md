@@ -70,9 +70,9 @@ Nếu đến đây vẫn không hết, phân loại bằng loa khác hay PC khá
 - Khắc phục tình trạng chạy song song với cáp nguồn, tháo hub để so sánh
 - Xác nhận thiết bị đầu ra và driver, phân loại bằng thiết bị khác rồi mới liên hệ
 
-Môi trường nghe hãy tham khảo thêm chọn headset khi làm việc tại nhà, phân loại âm thanh tham khảo kiểm tra âm thanh họp trực tuyến.
+Môi trường nghe hãy tham khảo thêm [chọn headset khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/), phân loại âm thanh tham khảo [kiểm tra âm thanh họp trực tuyến](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
-Đọc thêm: Khi âm bị trễ trên tai nghe Bluetooth — xác nhận theo thứ tự từ chế độ kết nối và cài đặt âm thanh; Khi hình ảnh của mình trong họp trực tuyến bị lộn ngược — xác nhận theo thứ tự từ đặc tính xem trước đến cài đặt camera; Khi PC tự tắt máy — xác nhận theo thứ tự từ ứng phó khi có nhiệt và mùi bất thường.
+Đọc thêm: [Khi âm bị trễ trên tai nghe Bluetooth — xác nhận theo thứ tự từ chế độ kết nối và cài đặt âm thanh](/sns-affiliate-loop/vi/2026/12/15/bluetooth-audio-delay/); Khi hình ảnh của mình trong họp trực tuyến bị lộn ngược — xác nhận theo thứ tự từ đặc tính xem trước đến cài đặt camera; Khi PC tự tắt máy — xác nhận theo thứ tự từ ứng phó khi có nhiệt và mùi bất thường.
 
 ## Tài liệu tham khảo
 

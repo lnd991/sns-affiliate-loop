@@ -62,7 +62,7 @@ Nếu tinh chỉnh vị trí đặt mà vẫn còn chỗ không tới được, 
 - Nếu vẫn còn chỗ không tới được, cân nhắc bộ khuếch đại hay mesh Wi-Fi
 - Trước khi đổi cài đặt, trước hết xem lại chỗ đặt và vật xung quanh
 
-Tư duy che phủ bằng nhiều máy hãy tham khảo checklist mesh Wi-Fi, môi trường đường truyền cả nhà tham khảo mạng home office khi làm việc tại nhà.
+Tư duy che phủ bằng nhiều máy hãy tham khảo [checklist mesh Wi-Fi](/sns-affiliate-loop/vi/2026/12/11/mesh-wifi-checklist/), môi trường đường truyền cả nhà tham khảo [mạng home office khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-139-home-office-network/).
 
 ## Tài liệu tham khảo
 

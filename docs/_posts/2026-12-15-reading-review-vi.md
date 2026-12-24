@@ -54,7 +54,7 @@ Chỉ đọc thì tư duy nhanh bạc màu. Hãy dùng thử một lần trong k
 
 ## Mỗi tuần một lần, xem lại ngắn
 
-Như luyện tập giãn cách (spaced practice) mà The Learning Scientists giới thiệu, được cho rằng chạm vào vài lần cách quãng thời gian thì khắc sâu hơn ôn một lần. Cuối tuần, v.v., chỉ nhìn 5 phút ghi chú tuần này, chọn một thứ có vẻ dùng được trong tuần tới. Không cần xem lại tất cả. Nếu nhập ngày xem lại vào lịch thì không quên. Về thời điểm, chia vài lần cách quãng như hôm sau, một tuần sau, một tháng sau thì tiếp được thoải mái hơn ôn gộp một lúc, nên những tuần không đọc lại hết thì chỉ nhìn ghi chú một dòng cũng được. Cách viết sổ nhìn lại được xử lý chi tiết hơn trong bài cách tiếp tục sổ nhìn lại học tập.
+Như luyện tập giãn cách (spaced practice) mà The Learning Scientists giới thiệu, được cho rằng chạm vào vài lần cách quãng thời gian thì khắc sâu hơn ôn một lần. Cuối tuần, v.v., chỉ nhìn 5 phút ghi chú tuần này, chọn một thứ có vẻ dùng được trong tuần tới. Không cần xem lại tất cả. Nếu nhập ngày xem lại vào lịch thì không quên. Về thời điểm, chia vài lần cách quãng như hôm sau, một tuần sau, một tháng sau thì tiếp được thoải mái hơn ôn gộp một lúc, nên những tuần không đọc lại hết thì chỉ nhìn ghi chú một dòng cũng được. Cách viết sổ nhìn lại được xử lý chi tiết hơn trong bài [cách tiếp tục sổ nhìn lại học tập](/sns-affiliate-loop/vi/2026/12/15/learn-review-notes-method/).
 
 ## Cách sửa khi không tiếp nổi việc nhìn lại
 

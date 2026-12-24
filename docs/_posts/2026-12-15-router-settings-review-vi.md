@@ -78,7 +78,7 @@ Mốc xem lại là mỗi nửa năm một lần, cộng thêm ngay sau chuyển
 - Dọn dẹp các cài đặt không giải thích được như mở cổng, UPnP; giữ lại mục không đụng vào
 - Mỗi lần thay đổi một cái, làm tới khâu xác nhận kết nối và cập nhật ghi chép
 
-Đọc thêm: Xem lại cài đặt DNS — các mục kiểm tra phần phân giải tên tại nhà và cách quay về; Xem lại cài đặt VPN — kiểm tra lần lượt điểm kết nối, xác thực, phạm vi truyền, phân giải tên.
+Đọc thêm: [Xem lại cài đặt DNS — các mục kiểm tra phần phân giải tên tại nhà và cách quay về](/sns-affiliate-loop/vi/2026/12/15/dns-settings-review/); Xem lại cài đặt VPN — kiểm tra lần lượt điểm kết nối, xác thực, phạm vi truyền, phân giải tên.
 
 ## Tài liệu tham khảo
 

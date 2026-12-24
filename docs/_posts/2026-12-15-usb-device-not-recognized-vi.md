@@ -66,9 +66,9 @@ Nối cùng thiết bị vào PC khác và xem có nhận dạng không thì tá
 - Xác nhận dấu cảnh báo và mã lỗi trong Trình quản lý thiết bị
 - Nếu PC khác cũng không nhận dạng thì nghĩ đến hỏng phía thiết bị và liên hệ nhà sản xuất
 
-Chăm sóc quanh PC hãy tham khảo thêm bảo trì PC khi làm việc tại nhà, cách xem PC cũ tham khảo PC cũ và Windows 11.
+Chăm sóc quanh PC hãy tham khảo thêm [bảo trì PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/), cách xem PC cũ tham khảo [PC cũ và Windows 11](/sns-affiliate-loop/vi/2026/12/09/iteration-066-used-pc-windows11/).
 
-Đọc thêm: Xác nhận khi thiết bị bị ngắt qua hub USB — phân loại tháo hub và nối trực tiếp; Xác nhận khi điện thoại sạc chậm — tách bạch từ cáp・bộ sạc và nhiệt độ.
+Đọc thêm: Xác nhận khi thiết bị bị ngắt qua hub USB — phân loại tháo hub và nối trực tiếp; [Xác nhận khi điện thoại sạc chậm — tách bạch từ cáp・bộ sạc và nhiệt độ](/sns-affiliate-loop/vi/2026/12/15/smartphone-charging-slow/).
 
 ## Tài liệu tham khảo
 

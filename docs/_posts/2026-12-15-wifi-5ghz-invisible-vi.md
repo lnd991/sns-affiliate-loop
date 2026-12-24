@@ -68,7 +68,7 @@ Nếu đổi tên SSID hay mật khẩu, trên các thiết bị đang kết n�
 - Xác nhận phía router sóng vô tuyến 5GHz có bật không
 - Lại gần cập nhật danh sách, khởi động lại khi cần
 
-Việc xem lại toàn bộ cài đặt hãy tham khảo thêm xem lại cài đặt router, chỗ khó tới được tham khảo danh sách xác nhận mesh Wi-Fi, cài đặt an toàn Wi-Fi tại nhà tham khảo bảo mật Wi-Fi tại nhà.
+Việc xem lại toàn bộ cài đặt hãy tham khảo thêm [xem lại cài đặt router](/sns-affiliate-loop/vi/2026/12/15/router-settings-review/), chỗ khó tới được tham khảo [danh sách xác nhận mesh Wi-Fi](/sns-affiliate-loop/vi/2026/12/11/mesh-wifi-checklist/), cài đặt an toàn Wi-Fi tại nhà tham khảo [bảo mật Wi-Fi tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Tài liệu tham khảo
 

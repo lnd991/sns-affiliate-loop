@@ -56,7 +56,7 @@ Cũng xác nhận nơi lắp đặt. Xác nhận sàn có ngang không, trạng 
 
 Tải trọng là chuyện trọng lượng đè từ phía trên, nhưng rack cũng có thể bị đổ. Trong cảnh báo của NITE (Tổ chức Đánh giá Công nghệ Quốc gia Nhật Bản), các vụ tai nạn như trẻ em trèo lên tủ và bị đổ, hay tủ locker bị đổ trong động đất làm hỏng dây điện nguồn dẫn tới chập, được giới thiệu qua video tái hiện. Trang đó kêu gọi: đặt vật có nguy cơ đổ ở nơi tay trẻ nhỏ không với tới, cố định chắc chắn đồ nội thất, rút phích cắm các thiết bị điện không dùng.
 
-Khi lắp đặt, chuẩn bị sẵn phương pháp cố định phù hợp với rack như khớp cố định vào tường hay sàn, thiết bị nối ghép nội thất, đai chống động đất. Cách chọn kệ đặt nhiều sách hãy tham khảo kiểm tra trước khi đưa kệ sách vào sử dụng, tư duy về kệ trên bàn tham khảo kiểm tra trước khi đưa kệ bàn làm việc vào sử dụng.
+Khi lắp đặt, chuẩn bị sẵn phương pháp cố định phù hợp với rack như khớp cố định vào tường hay sàn, thiết bị nối ghép nội thất, đai chống động đất. Cách chọn kệ đặt nhiều sách hãy tham khảo [kiểm tra trước khi đưa kệ sách vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/bookshelf-checklist/), tư duy về kệ trên bàn tham khảo [kiểm tra trước khi đưa kệ bàn làm việc vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/desk-shelf-checklist/).
 
 ## Checklist trước khi mua, trước khi sử dụng
 

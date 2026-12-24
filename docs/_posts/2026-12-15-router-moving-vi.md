@@ -77,7 +77,7 @@ Với router tự mua, nếu kiểu máy xuất được cài đặt thì lưu t
 
 Sau thi công, đi dây lại từ trạng thái tắt nguồn của thiết bị đầu cuối đường truyền (ONU) và router, rồi bật nguồn lần lượt theo thứ tự. NTT Tây Nhật Bản hướng dẫn rằng việc thiết lập kết nối thiết bị do khách hàng tự thực hiện. Trước tiên xác nhận kiểm tra tốc độ và họp trực tuyến qua mạng có dây, sau đó bật Wi-Fi và nối từng thiết bị. Nếu thay thiết bị mới thì đăng ký lại từng cái một.
 
-Đường truyền ở nhà cũ không hủy cho tới khi hoàn tất thông tuyến và xác nhận kết nối ở nhà mới. Nếu không kết nối được, phân loại theo thứ tự: đi dây, khởi động lại router, cài đặt phía PC. Việc chọn đường truyền hãy tham khảo thêm các điểm cần xác nhận trước khi đăng ký đường quang, việc đổi nhà cung cấp tham khảo thủ tục hành chính khi đổi đường quang, vị trí đặt tham khảo kiểm tra vị trí đặt router Wi-Fi.
+Đường truyền ở nhà cũ không hủy cho tới khi hoàn tất thông tuyến và xác nhận kết nối ở nhà mới. Nếu không kết nối được, phân loại theo thứ tự: đi dây, khởi động lại router, cài đặt phía PC. Việc chọn đường truyền hãy tham khảo thêm [các điểm cần xác nhận trước khi đăng ký đường quang](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/), việc đổi nhà cung cấp tham khảo [thủ tục hành chính khi đổi đường quang](/sns-affiliate-loop/vi/2026/12/09/iteration-082-home-office-line-switch/), vị trí đặt tham khảo kiểm tra vị trí đặt router Wi-Fi.
 
 ## Tóm tắt
 
@@ -87,7 +87,7 @@ Sau thi công, đi dây lại từ trạng thái tắt nguồn của thiết b�
 - Ghi lại cài đặt và đi dây của router, xác nhận cả việc trả thiết bị thuê
 - Không hủy đường truyền cũ cho tới khi hoàn tất thông tuyến và xác nhận kết nối
 
-Đọc thêm: Thủ tục chuyển nhà đường quang — từ cách chọn chuyển dịch và mới・hủy đến xác nhận thông tuyến; Thủ tục chuyển nhà của nhà cung cấp — tách bạch xác nhận thay đổi nhà cung cấp, chuyển đổi, chuyển địa chỉ.
+Đọc thêm: [Thủ tục chuyển nhà đường quang — từ cách chọn chuyển dịch và mới・hủy đến xác nhận thông tuyến](/sns-affiliate-loop/vi/2026/12/15/fiber-line-moving/); Thủ tục chuyển nhà của nhà cung cấp — tách bạch xác nhận thay đổi nhà cung cấp, chuyển đổi, chuyển địa chỉ.
 
 ## Tài liệu tham khảo
 

@@ -65,7 +65,7 @@ Về thời hạn lưu trữ, hóa đơn và biên lai tạo hay nhận liên qu
 
 Khi bản thân là bên phát hành biên lai, hãy để dành bản ghi ngày, số tiền, tên người nhận, số phát hành để chuẩn bị cho yêu cầu phát hành lại. Cách ghi số tiền và số thuế tiêu dùng, việc có cần tem thuế hay không được xác nhận trong hướng dẫn về tem thuế của Cơ quan Thuế quốc gia.
 
-Khi chưa tự quyết được, hãy tham vấn quầy tiếp nhận của văn phòng thuế, Tổng đài thuế suất giảm nhẹ thuế tiêu dùng và hóa đơn (invoice), hay kế toán sư. Nếu chuẩn bị sẵn bản chụp biên lai, phần liên quan của sổ sách, email trao đổi với bên kia thì câu chuyện sẽ tiến triển nhanh. Về mối liên hệ với hóa đơn, tham khảo thêm bài về hóa đơn và chế độ hóa đơn (invoice).
+Khi chưa tự quyết được, hãy tham vấn quầy tiếp nhận của văn phòng thuế, Tổng đài thuế suất giảm nhẹ thuế tiêu dùng và hóa đơn (invoice), hay kế toán sư. Nếu chuẩn bị sẵn bản chụp biên lai, phần liên quan của sổ sách, email trao đổi với bên kia thì câu chuyện sẽ tiến triển nhanh. Về mối liên hệ với hóa đơn, tham khảo thêm bài [hóa đơn và chế độ hóa đơn (invoice)](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/).
 
 ## Tóm tắt
 

@@ -51,11 +51,11 @@ Tự tay thêm số tiền hay tên người nhận thì sau này không biết 
 
 ## Nhờ bên phát hành đính chính, phát hành lại
 
-Nói với cửa hàng hay đối tác ngày, số tiền, tên người nhận của biên lai, chỗ sai và nội dung đúng, rồi nhờ phát hành lại. Nếu qua email, viết ngắn gọn cụ thể như "Biên lai phát hành ngày X tháng Y phần tên người nhận bị bỏ trống. Nhờ phát hành lại với tên hiệu Z." Ngoài ra cũng lưu lại ngày giờ đã nhờ và câu trả lời. Nếu ghi sẵn số hiệu và tương ứng giao dịch thì việc đối chiếu sau này nhẹ nhàng. Quy trình phía hóa đơn được tổng hợp trong bài về phát hành lại hóa đơn.
+Nói với cửa hàng hay đối tác ngày, số tiền, tên người nhận của biên lai, chỗ sai và nội dung đúng, rồi nhờ phát hành lại. Nếu qua email, viết ngắn gọn cụ thể như "Biên lai phát hành ngày X tháng Y phần tên người nhận bị bỏ trống. Nhờ phát hành lại với tên hiệu Z." Ngoài ra cũng lưu lại ngày giờ đã nhờ và câu trả lời. Nếu ghi sẵn số hiệu và tương ứng giao dịch thì việc đối chiếu sau này nhẹ nhàng. Quy trình phía hóa đơn được tổng hợp trong bài [phát hành lại hóa đơn](/sns-affiliate-loop/vi/2026/12/15/iteration-175-business-reissue-invoice/).
 
 ## Xác nhận số đăng ký và hóa đơn giản lược
 
-Khi số đăng ký nghi vấn, có thể tìm trên trang công bố doanh nghiệp phát hành hóa đơn đủ điều kiện của Cơ quan Thuế quốc gia. Nếu không tìm thấy số, hãy phân biệt là viết nhầm hay bên phát hành chưa đăng ký rồi mới xác nhận với đối phương. Ở hóa đơn giản lược của cửa hàng bán lẻ, nhà hàng, taxi, v.v., được phép bỏ tên người nhận và chỉ ghi một trong hai, thuế suất hoặc số thuế. Điều quan trọng là đừng vội quyết định là thiếu sót chỉ vì không có tên người nhận. Cơ bản về hóa đơn tham khảo thêm bài về hóa đơn và chế độ hóa đơn (invoice).
+Khi số đăng ký nghi vấn, có thể tìm trên trang công bố doanh nghiệp phát hành hóa đơn đủ điều kiện của Cơ quan Thuế quốc gia. Nếu không tìm thấy số, hãy phân biệt là viết nhầm hay bên phát hành chưa đăng ký rồi mới xác nhận với đối phương. Ở hóa đơn giản lược của cửa hàng bán lẻ, nhà hàng, taxi, v.v., được phép bỏ tên người nhận và chỉ ghi một trong hai, thuế suất hoặc số thuế. Điều quan trọng là đừng vội quyết định là thiếu sót chỉ vì không có tên người nhận. Cơ bản về hóa đơn tham khảo thêm bài [hóa đơn và chế độ hóa đơn (invoice)](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/).
 
 ## Ghi chép thay thế khi không phát hành lại được và đối chiếu sổ sách
 

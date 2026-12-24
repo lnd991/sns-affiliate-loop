@@ -48,7 +48,7 @@ Bộ khuếch đại có hai kiểu cài đặt: kế thừa SSID giống router
 
 ## Dùng chung với chức năng mesh: xem các hạn chế của nhà sản xuất
 
-Nếu dùng trộn lẫn mesh Wi-Fi và bộ khuếch đại, trạng thái kết nối có thể mất ổn định. Trong thông tin xác nhận kết nối của chức năng lặp Aterm, NEC ghi rõ rằng việc dùng chung mạng mesh với bộ khuếch đại không dùng chức năng mesh không được bảo đảm hoạt động. Vì sự kết hợp giữa router chính và bộ khuếch đại thay đổi theo từng số kiểu máy, hãy xác nhận thông tin xác nhận kết nối của từng hãng. Nếu đang cân nhắc chuyển sang mesh, phần kiểm tra trước khi đưa mesh Wi-Fi vào sử dụng cũng hữu ích.
+Nếu dùng trộn lẫn mesh Wi-Fi và bộ khuếch đại, trạng thái kết nối có thể mất ổn định. Trong thông tin xác nhận kết nối của chức năng lặp Aterm, NEC ghi rõ rằng việc dùng chung mạng mesh với bộ khuếch đại không dùng chức năng mesh không được bảo đảm hoạt động. Vì sự kết hợp giữa router chính và bộ khuếch đại thay đổi theo từng số kiểu máy, hãy xác nhận thông tin xác nhận kết nối của từng hãng. Nếu đang cân nhắc chuyển sang mesh, phần [kiểm tra trước khi đưa mesh Wi-Fi vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/mesh-wifi-checklist/) cũng hữu ích.
 
 ## Xác nhận firmware và các hạn chế
 
@@ -70,7 +70,7 @@ Các lưu ý như cập nhật xong thì cài đặt bị khởi tạo lại, m�
 - Xem cường độ sóng với router chính và điều chỉnh vị trí đặt trước
 - Dùng chung với mesh: xác nhận theo từng số kiểu máy qua thông tin xác nhận kết nối và hạn chế của nhà sản xuất
 
-Đọc thêm: Xem lại cài đặt thiết bị mesh Wi-Fi — kiểm tra từ bố trí node đến roaming.
+Đọc thêm: [Xem lại cài đặt thiết bị mesh Wi-Fi — kiểm tra từ bố trí node đến roaming](/sns-affiliate-loop/vi/2026/12/15/mesh-device-settings-review/).
 
 ## Tài liệu tham khảo
 

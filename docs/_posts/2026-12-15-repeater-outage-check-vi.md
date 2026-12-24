@@ -72,7 +72,7 @@ Trên màn hình quản trị của bộ khuếch đại, xác nhận trạng th
 - Loại bỏ dần khả năng ở bên ngoài theo thứ tự: kết nối trực tiếp router chính, mạng có dây, thông tin lỗi
 - Nếu không hết lỗi, hãy kèm số kiểu máy, phiên bản firmware, thời điểm phát sinh và thủ tục đã thử để liên hệ tư vấn
 
-Đọc thêm: Quyết định vị trí đặt bộ khuếch đại — kiểm tra lần lượt khoảng cách với router chính, độ cao, vật cản.
+Đọc thêm: [Quyết định vị trí đặt bộ khuếch đại — kiểm tra lần lượt khoảng cách với router chính, độ cao, vật cản](/sns-affiliate-loop/vi/2026/12/15/repeater-placement/).
 
 ## Tài liệu tham khảo
 
