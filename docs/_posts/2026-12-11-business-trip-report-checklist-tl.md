@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Pagkatapos bumalik mula sa business trip, ipares ang itineraryo at ang mga gastos sa kamay upang maipaliwanag ang mga pinuntahan, mga petsa, at mga halagang ginastos. Mas madaling tiyakin ng mambabasa ang report kung ang rekord ng paglalakbay at rekord ng gastusin ay masusubaybayan sa parehong pagkakasunod. Para sa pagsasama-sama ng mga gastusin sa paglalakbay, makatutulong ang mga kailangang tingnan bago gumamit ng expense sheet, at para sa pagsasaayos ng mga resibo, ang mga kailangang tingnan bago gumamit ng receipt file.
+Pagkatapos bumalik mula sa business trip, ipares ang itineraryo at ang mga gastos sa kamay upang maipaliwanag ang mga pinuntahan, mga petsa, at mga halagang ginastos. Mas madaling tiyakin ng mambabasa ang report kung ang rekord ng paglalakbay at rekord ng gastusin ay masusubaybayan sa parehong pagkakasunod. Para sa pagsasama-sama ng mga gastusin sa paglalakbay, makatutulong ang [mga kailangang tingnan bago gumamit ng expense sheet](/sns-affiliate-loop/tl/2026/12/11/expense-sheet-checklist/), at para sa pagsasaayos ng mga resibo, ang [mga kailangang tingnan bago gumamit ng receipt file](/sns-affiliate-loop/tl/2026/12/11/receipt-file-checklist/).
 
 ## Mga bagay na tingnan bago gumawa
 

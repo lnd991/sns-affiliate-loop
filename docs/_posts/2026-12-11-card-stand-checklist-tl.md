@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag itatayo ang mga card upang ipakita, maaaring isaalang-alang ang paggamit ng card stand. Bago pumili, mahalagang tiyakin ang saklaw ng mga card na itatayo at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng book stand at ang mga kailangang tingnan bago gumamit ng file stand.
+Kapag itatayo ang mga card upang ipakita, maaaring isaalang-alang ang paggamit ng card stand. Bago pumili, mahalagang tiyakin ang saklaw ng mga card na itatayo at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong ang [mga kailangang tingnan bago gumamit ng book stand](/sns-affiliate-loop/tl/2026/12/11/book-stand-checklist/) at ang [mga kailangang tingnan bago gumamit ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
