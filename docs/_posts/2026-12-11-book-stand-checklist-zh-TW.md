@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/book-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=book%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-需要翻開書籍或資料工作時，可能會考慮導入閱讀架。選購之前，先確認放置資料的尺寸與桌面上的放置位置是很重要的。螢幕周遭的擺放方式可參考手機架的導入前確認，學習的方法可參考居家工作與副業的學習習慣。
+需要翻開書籍或資料工作時，可能會考慮導入閱讀架。選購之前，先確認放置資料的尺寸與桌面上的放置位置是很重要的。螢幕周遭的擺放方式可參考[手機架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/smartphone-stand-checklist/)，學習的方法可參考[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)。
 
 ## 導入前的確認項目
 

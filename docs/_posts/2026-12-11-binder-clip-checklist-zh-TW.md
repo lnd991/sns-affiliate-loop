@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/binder-clip-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-307.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=binder%20clip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-需要將文件整束彙整時，可能會考慮導入長尾夾。選購之前，先確認要彙整的文件範圍與放置位置是很重要的。夾子的收納可參考夾子收納盒的導入前確認，固定文件的方法可參考釘書機的導入前確認。
+需要將文件整束彙整時，可能會考慮導入長尾夾。選購之前，先確認要彙整的文件範圍與放置位置是很重要的。夾子的收納可參考[夾子收納盒的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/clip-case-checklist/)，固定文件的方法可參考[釘書機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stapler-checklist/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，夾住文件，確認是否容易彙整、是否放得進放置位置。若不易彙整，重新檢視要彙整的文件範圍。若不易拆下，重新檢視拆卸方式。
 
-另外，相關文章「迴紋針的導入前確認 — 要彙整的文件與放置位置確認」、「文鎮的導入前確認 — 要按住的文件與放置位置確認」也可一併參考。
+另外，相關文章[迴紋針的導入前確認 — 要彙整的文件與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/paper-clip-checklist/)、[文鎮的導入前確認 — 要按住的文件與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/paperweight-checklist/)也可一併參考。
 
 ## 總結
 

@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/ballpoint-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-295.svg
 sponsor_unit: "eqhaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ballpoint%20pen&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-在筆記本或文件上書寫時，可能會考慮使用原子筆。選購前，先確認書寫內容的範圍與放置位置很重要。書寫場所的準備可參考筆記本的選購前確認，文具收納可參考筆袋的選購前確認。
+在筆記本或文件上書寫時，可能會考慮使用原子筆。選購前，先確認書寫內容的範圍與放置位置很重要。書寫場所的準備可參考[筆記本的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)，文具收納可參考[筆袋的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pen-case-checklist/)。
 
 ## 選購前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 選購後，實際書寫，確認是否好寫、是否能放入放置位置。若不好寫，重新檢視書寫內容的範圍。若放置位置不適合，調整放置位置。
 
-相關文章也可一併確認製圖筆的選購前確認 — 線條粗細與墨水補充。
+相關文章也可一併確認[製圖筆的選購前確認 — 線條粗細與墨水補充](/sns-affiliate-loop/zh-tw/2026/12/11/drafting-pen-checklist/)。
 
 ## 總結
 

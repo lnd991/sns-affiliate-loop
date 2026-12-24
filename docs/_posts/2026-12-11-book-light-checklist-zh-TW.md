@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/book-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-227.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=book%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-考慮導入閱讀燈時，選購之前先確認安裝位置與亮度調整是很重要的。配合放置書本的位置，也可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。整體桌面照明的規劃，可參考居家工作的桌面照明。
+考慮導入閱讀燈時，選購之前先確認安裝位置與亮度調整是很重要的。配合放置書本的位置，也可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。整體桌面照明的規劃，可參考[居家工作的桌面照明](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-089-home-office-lighting/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，確認安裝位置是否穩固。確認調整亮度的方法，若不易看清，調整方向或放置位置。若線材會卡住，重新檢視線材的走法。
 
-另外，相關文章「夾燈的導入前確認 — 要夾住的位置與照射範圍確認」也可一併參考。
+另外，相關文章[夾燈的導入前確認 — 要夾住的位置與照射範圍確認](/sns-affiliate-loop/zh-tw/2026/12/11/clip-light-checklist/)也可一併參考。
 
 ## 總結
 
