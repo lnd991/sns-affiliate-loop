@@ -43,7 +43,7 @@ Antes de começar o trabalho, verifique a superfície de trabalho, o brilho do m
 
 As diretrizes exigem que o empregador realize exames de saúde para o trabalho com equipamentos de informática quando, por exemplo, tarefas com uso constante de monitor e teclado somam 4 horas ou mais por dia. Se esse for o seu caso, confirme com o empregador ou contratante. Se dores nos olhos ou nos ombros persistirem, não julgue por conta própria e procure um serviço de saúde.
 
-Para saber mais, consulte também os conteúdos sobre cadeira para trabalho em casa e concentração no trabalho em casa.
+Para saber mais, consulte também [a cadeira para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-077-home-office-chair/) e [a concentração no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/).
 
 ## Resumo
 

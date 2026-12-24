@@ -32,7 +32,7 @@ Kasama sa daloy pagkatapos ng aplikasyon ang konstruksyon sa pagbubukas ng linya
 
 Ang "hanggang 1Gbps" ng fiber optic line ay maximum na halaga ayon sa teknikal na pamantayan at hindi nagpapahiwatig ng aktwal na bilis ng komunikasyon. Nagbabago ang bilis ayon sa kakayahan ng device, sa permanenteng tumatakbong security software, sa siksikan ng linya, at iba pa.
 
-Suriin din ang mga kagamitang gagamitin. Kung hindi sumusuporta ang LAN port ng computer sa 1000BASE-T at hindi Category 5e o mas mataas ang LAN cable, hindi makaaabot ng bilis na lampas 100Mbps. Mas mabilis at matatag ang wired LAN kaysa Wi-Fi, kaya isama sa mga pagpipilian sa desk ang wired na koneksyon.
+Suriin din ang mga kagamitang gagamitin. Kung hindi sumusuporta ang LAN port ng computer sa 1000BASE-T o hindi Category 5e o mas mataas ang LAN cable, hindi rin makaaabot ng bilis na lampas 100Mbps. Mas mabilis at matatag ang wired LAN kaysa Wi-Fi, kaya isama sa mga pagpipilian sa desk ang wired na koneksyon.
 
 ## Ang pagkakasunod ng paglipat
 

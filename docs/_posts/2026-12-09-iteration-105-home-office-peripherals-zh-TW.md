@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-滑鼠、鍵盤、外接硬碟、攝影機等，周邊設備增加，線材也會增加。使用 USB 集線器可以整合連接，但選錯的話，會產生速度出不來、無法充電等不便。本文整理整理的步驟與集線器的確認要點。本繁體中文版不包含日文版的聯盟行銷連結。
+滑鼠、鍵盤、外接硬碟、攝影機等，周邊設備增加，線材也會增加。使用 USB 集線器可以整合連接，但選錯的話，會產生速度出不來、無法充電等不便。本文整理整理的步驟與集線器的確認要點。
 
 ## 周邊設備的整理步驟
 
@@ -41,7 +41,7 @@ affiliate_advertiser: "Catchy"
 - 電源線與資料線盡量分開
 - 剩餘的線材鬆鬆地束起固定
 
-配線的詳細可參考[線材整理的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-085-home-office-cable-management/)，電源周邊的確認也可參考電源與插座的文章。
+配線的詳細可參考[線材整理的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-085-home-office-cable-management/)，電源周邊的確認也可參考[電源與插座的文章](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-083-home-office-power/)。
 
 ## 總結
 

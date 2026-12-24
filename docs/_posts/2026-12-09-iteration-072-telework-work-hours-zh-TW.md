@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/telework-work-hours/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-072.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=time%20tracking&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

@@ -20,7 +20,7 @@ Sa work-from-home, humahaba ang oras ng pagtingin sa screen at madaling maramdam
 
 - **Porsyento ng pag-cut**: Naiiba ang pagpapakita ayon sa produkto. Dahil maaaring maging dilaw ang tingin sa kulay kapag malakas ang pag-cut, pumili ng mas mababa sa mga gawaing kailangan ang paghatol sa kulay.
 - **Uri ng lens**: May lens na walang grado at may uri na maaaring gawing lens na may grado. Kung regular na gumagamit ng salamin, tiyakin ang pagsasama sa nilalaman ng reseta.
-- **Pagkakangkop ng frame**: Tiyakin ang haba ng temple, ang pag-adjust ng nose pad, at ang bigat. Bigyang-halaga kung hindi madaling masaktan kahit isuot nang matagal.
+- **Pagkakaangkop ng frame**: Tiyakin ang haba ng temple, ang pag-adjust ng nose pad, at ang bigat. Bigyang-halaga kung hindi madaling masaktan kahit isuot nang matagal.
 - **Sitwasyon ng paggamit**: Naiiba ang kinakailangang lakas sa gawaing pan-screen bago matulog at sa gawaing pang-opisina sa araw. Huwag isipin na sapat ang isang piraso; piliin pagkatapos pasyahan ang paggamit.
 
 Hindi masasabi nang may katiyakan na pumipigil ang blue light cut sa pagkapagod ng mata. Huwag magtiwala nang labis sa epekto; pagsamahin sa mga sumusunod na kaugalian.
@@ -36,7 +36,7 @@ Hindi masasabi nang may katiyakan na pumipigil ang blue light cut sa pagkapagod 
 
 - Gamitin ang night mode ng OS o ang tungkulin ng night light, at babaan ang temperatura ng kulay sa gabi
 - I-adjust ang brightness ng screen ayon sa liwanag ng kapaligiran
-- Gawing anggulong hindi direktang nagsasalamin sa screen ang ilaw ng desk light
+- Gawing anggulo na hindi direktang sumasalamin sa screen ang ilaw ng desk light
 - Huwag labis na didilimin ang silid; paliitin ang pagkakaiba ng liwanag at dilim sa screen
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang [Desk Lighting para sa Work-from-Home — Liwanag at Lokasyon na Mabuti sa Mata](/sns-affiliate-loop/tl/2026/12/09/home-office-lighting/) at [Taas ng Desk at Posisyon sa Pag-upo — Mga Pagsasaayos na Nagbabawas ng Bigat sa Balikat, Baywang, at Pulso](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
@@ -47,7 +47,7 @@ Kung nagpapatuloy ang pananakit ng mata, pagkalabo, o pananakit ng ulo, huwag su
 
 ## Buod
 
-- Pumili ayon sa porsyento ng pag-cut, lens, pagkakangkop ng frame, at sitwasyon ng paggamit
+- Pumili ayon sa porsyento ng pag-cut, lens, pagkakaangkop ng frame, at sitwasyon ng paggamit
 - Huwag magtiwala nang labis sa epekto; gawing kaugalian ang pahinga tuwing 20 minuto at ang pagkurap
 - I-adjust ang distansya at taas sa screen, at ang pagkakaiba ng liwanag at dilim sa ilaw
 - Kung nagpapatuloy ang pananakit o pagkalabo, kumonsulta sa pasilidad medikal

@@ -18,7 +18,7 @@ Kahit pareho ang model number ng secondhand na PC, nagbabago ang panahong magaga
 
 ## Unang tingnan ang deadline ng supporta
 
-Ipinapabatid ng Microsoft na natapos noong Oktubre 14, 2025 ang supporta sa Windows 10. Hindi na ibinibigay ang mga karaniwang feature update at security update. May mga pagbubukod tulad ng extended security update, ngunit nagkakaiba ang sasakyan at mga kondisyon ayon sa uri ng paggamit. Kung gagamitin sa trabaho, isama sa mga kondisyon kung hanggang kailan matatanggap ng bibilhin na PC ang mga update.
+Ipinapabatid ng Microsoft na natapos noong Oktubre 14, 2025 ang supporta sa Windows 10. Hindi na ibinibigay ang mga karaniwang feature update at security update. May mga pagbubukod tulad ng extended security update, ngunit nagkakaiba ang saklaw at mga kondisyon ayon sa uri ng paggamit. Kung gagamitin sa trabaho, isama sa mga kondisyon kung hanggang kailan matatanggap ng bibilhin na PC ang mga update.
 
 ## Mga pinakamababang kinakailangan ng Windows 11
 

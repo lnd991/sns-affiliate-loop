@@ -27,7 +27,7 @@ Kahit sa PC para sa trabaho, kinakailangang suriin ang kalagayan ng supporta ng 
 
 ## Mga hakbang sa pagsusuri
 
-1. Ayon sa nilalaman ng trabaho, pumasya kung laptop PC o desktop PC
+1. Ayon sa nilalaman ng trabaho, magpasya kung laptop PC o desktop PC
 2. Suriin ang pagtatapos ng supporta ng OS at ang mga kinakailangan sa paggana
 3. Suriin nang magkakasama ang mga kondisyon ng warranty at pagbabalik bago bumili
 

@@ -19,7 +19,7 @@ Kapag matagal nakatitig sa monitor sa work-from-home, nagbabago ang paraan ng pa
 ## Liwanag at temperatura ng kulay
 
 - **Liwanag**: Tiyakin ang liwanag na madaling basahin ang mga titik, at paliitin ang pagkakaiba ng liwanag at dilim sa monitor.
-- **Temperatura ng kulay**: Sinasabing mas madaling gamitin ang bahagyang puting ilaw sa araw at ang ilaw na nakatuon sa mainit na kulay sa gabi. Palitan ito ayon sa oras ng paggawa.
+- **Temperatura ng kulay**: Sinasabing mas madaling gamitin ang bahagyang puting ilaw sa araw at ang ilaw na may mainit na kulay sa gabi. Palitan ito ayon sa oras ng paggawa.
 - **Tungkulin sa pag-adjust ng liwanag at kulay**: Kung maaayos ang liwanag at kulay, magagawa ang pagbabago ng kapaligiran sa umaga at sa gabi.
 
 Naiiba ang mga numerong ito ayon sa produkto kaya pinauuna ang aktwal na kadalian ng pagtingin sa ibabaw ng gawain.
@@ -43,7 +43,7 @@ Sa araw, magagamit ang likas na liwanag mula sa bintana, ngunit kapag diretso tu
 
 ## Pagpahinga ng mata
 
-Kahit naayos ang ilaw, ang matagal at tuloy-tuloy na gawain ay humahantong sa pagkapagod. Kung maglalagay ng pahinga na tumitingin sa malayo nang humigit-kumulang 20 segundo tuwing 20 minuto, mas madaling mapalitan ang tensyon ng mata. Mahalaga ring kamuhing isipan ang hindi pagbawas ng pagkurap. Kung nagpapatuloy ang pagkapagod o pananakit ng mata, huwag magpasya sa ilaw lamang; kumonsulta sa pasilidad medikal.
+Kahit naayos ang ilaw, ang matagal at tuloy-tuloy na gawain ay humahantong sa pagkapagod. Kung maglalagay ng pahinga na tumitingin sa malayo nang humigit-kumulang 20 segundo tuwing 20 minuto, mas madaling mapalitan ang tensyon ng mata. Mahalaga ring isipin ang hindi pagbawas ng pagkurap. Kung nagpapatuloy ang pagkapagod o pananakit ng mata, huwag magpasya sa ilaw lamang; kumonsulta sa pasilidad medikal.
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang [Pagkapagod ng Mata sa Work-from-Home — Blue Light Cut at Paraan ng Pagtingin sa Screen](/sns-affiliate-loop/tl/2026/12/09/home-office-blue-light/) at [Taas ng Desk at Posisyon sa Pag-upo — Mga Pagsasaayos na Nagbabawas ng Bigat sa Balikat, Baywang, at Pulso](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
 

@@ -42,7 +42,7 @@ Ang mga kontra-hakbang, kung susuriin sa pagkakasunod ng sumusunod na 5 na lugar
 
 | Lugar | Ang dapat suriin | Tugon kung may anomaliya |
 | --- | --- | --- |
-| Password | Kung hindi gumagamit ng madaling hulaang password | Palitan at itigil ang pagpapalit-palit |
+| Password | Kung hindi gumagamit ng madaling hulaang password | Palitan ito at itigil ang paggamit nang paulit-ulit (reuse) |
 | Link at email | Kung hindi binubuksan ang mga hindi kilalang link | Burahin nang hindi binubuksan at kumpirmahin sa opisyal na window |
 | Software | Kung hindi gumagamit ng mga software na tapos na ang supporta | I-update; kung hindi ma-update, itigil ang paggamit |
 | Kagamitan | Kung hindi iniwang nakatiwangwang ang mga lumang Wi-Fi equipment o mga hindi na ginagamit | Palitan; ang mga hindi kailangan, i-initialize at itapon |

@@ -18,7 +18,7 @@ Kapag magbubukas ng website para sa side job o indibidwal na negosyo, kung inaay
 
 ## Layunin at istruktura
 
-- Layunin: sa alin epektibo — paghila ng mamimili, pagpapakilala, pagbebenta, o pakikipag-ugnayan
+- Layunin: sa alin ang epektibo — paghila ng mamimili, pagpapakilala, pagbebenta, o pakikipag-ugnayan
 - Target: para kaninong impormasyon, produkto, o serbisyo
 - Istruktura: top page, impormasyon ng negosyo, produkto at serbisyo, pakikipag-ugnayan, at kung may privacy policy
 
@@ -44,11 +44,11 @@ Bilang kaugnay na artikulo, maaari ring tingnan ang [Invoice at ang Invoice Syst
 
 ## Buod
 
-- Unang pumasya ang layunin, target, at istruktura
+- Unang magpasya sa layunin, target, at istruktura
 - Kumpirmahin ang katumpakan ng impormasyon ng negosyo at mga kondisyon ng pagbebenta, at ang mga kailangan sa pagpapakita
 - Kumpirmahin ang pagkuha ng personal na impormasyon at privacy policy, ang pagpapanatili, at ang palatandaan ng karapatan at awtoridad ng paggamit
 
-Bilang karagdagang pagbabasa, makatutulong din ang mga titingnan bago i-renew ang kontrata — checklist ng mga kondisyon at paraan ng pakikipag-ugnayan, at ang mga titingnan sa paghahanda ng gabay sa pagkumpirma ng kabayaran.
+Bilang karagdagang pagbabasa, makatutulong din ang [mga titingnan bago i-renew ang kontrata — checklist ng mga kondisyon at paraan ng pakikipag-ugnayan](/sns-affiliate-loop/tl/2026/12/15/contract-renewal-check/), at ang mga titingnan sa paghahanda ng gabay sa pagkumpirma ng kabayaran.
 
 ## Mga Sanggunian
 

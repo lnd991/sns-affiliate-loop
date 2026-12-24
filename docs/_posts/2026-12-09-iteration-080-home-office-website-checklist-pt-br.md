@@ -39,13 +39,15 @@ Se você contratar a produção, confirme com antecedência os entregáveis (nú
 
 Antes de publicar, verifique contato, links quebrados, problemas de exibição e exibição em smartphones; depois de publicar, defina a atualização das informações e a manutenção. Mesmo ao produzir por conta própria, verifique a indicação de direitos e as permissões de uso e não reproduza textos, imagens ou materiais sem autorização.
 
-Relacionado a isso, consulte também prática de faturas e o sistema de invoice e [produção de site para trabalho paralelo e páginas de captação de clientes](/sns-affiliate-loop/pt-br/2026/12/09/iteration-141-home-office-hp/).
+Relacionado a isso, consulte também [faturas e o sistema de invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/) e [produção de site para trabalho paralelo e páginas de captação de clientes](/sns-affiliate-loop/pt-br/2026/12/09/iteration-141-home-office-hp/).
 
 ## Resumo
 
 - Definir antes objetivo, público-alvo e estrutura
 - Verificar a exatidão dos dados do negócio e das condições de venda e os requisitos de divulgação
 - Verificar a coleta de dados pessoais e a política de privacidade, a manutenção e a indicação de direitos e permissões de uso
+
+Vale também ler: [o que confirmar antes da renovação do contrato — checklist de condições e método de contato](/sns-affiliate-loop/pt-br/2026/12/15/contract-renewal-check/) e o que confirmar ao preparar o texto de confirmação de pagamento.
 
 ## Referências
 

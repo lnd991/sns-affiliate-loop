@@ -32,7 +32,7 @@ Suriin ang bilang ng mga video, ang deadline ng panonood, ang bilang at panahon 
 
 ## 4. Mga gastos sa labas ng ipinakitang presyo
 
-Suriin ang membership fee, gastos sa materyales, bayad sa pagsusulit para sa sertipikasyon, at ang gastos sa kinakailangang kagamitan at software. Sa installment, tiyakin ang kabuuang halaga at ang singilin nang hiwalay sa ipinakitang presyo. Sa mga course na buwanang bayad, tiyakin din ang pinakamaikling panahon ng paggamit at ang mga kondisyon ng renewal.
+Suriin ang membership fee, gastos sa materyales, bayad sa pagsusulit para sa sertipikasyon, at ang gastos sa kinakailangang kagamitan at software. Sa installment, tiyakin ang kabuuang halaga at ang bayad sa pagproseso nang hiwalay sa ipinakitang presyo. Sa mga course na buwanang bayad, tiyakin din ang pinakamaikling panahon ng paggamit at ang mga kondisyon ng renewal.
 
 ## 5. Pagpapakita ng track record at kinalabasan
 

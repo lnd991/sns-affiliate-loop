@@ -26,7 +26,7 @@ Pumili ng upuang matatag na maupuan at madaling ilipat. Kapag naaayos ang taas n
 
 ## 3. Display
 
-Ilagay ang display nang hindi bababa sa 40cm mula sa mata, at itugma ang tuktok ng screen sa taas ng mata. Iayos ang posisyon, anggulo, at liwanag (brightness). Sa trabahong pahalinhinan tumitingin sa mga dokumento, ilagay ang mga ito sa posisyong hindi napupuyat ang mata. Isa ring mabuting paraan ang pumili ng kagamitang maaaring iayos ang brightness at contrast.
+Ilagay ang display nang hindi bababa sa 40cm mula sa mata, at itugma ang tuktok ng screen sa taas ng mata. Iayos ang posisyon, anggulo, at liwanag (brightness). Sa trabahong pahalinhinan tumitingin sa mga dokumento, ilagay ang mga ito sa posisyong hindi mapapagod ang mata. Isa ring mabuting paraan ang pumili ng kagamitang maaaring iayos ang brightness at contrast.
 
 ## 4. Pag-iilaw
 
