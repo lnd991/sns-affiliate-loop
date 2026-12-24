@@ -52,7 +52,7 @@ Cách đếm số ký tự cũng khác nhau theo từng dịch vụ. Google đ�
 
 ## Ước lượng xem có đủ cho nhu cầu của mình không
 
-Trước tiên, đếm số ký tự của tài liệu thường dịch bằng bộ đếm ký tự của trình soạn thảo văn bản, rồi lấy số ký tự mỗi lần nhân số lần mỗi tháng. Nếu tài liệu 1 vạn ký tự dịch 5 lần mỗi tháng thì tổng là 5 vạn ký tự, đúng quy mô giới hạn tháng của bản DeepL miễn phí. Dịch tệp ngoài số ký tự còn tiêu cả giới hạn số lần. Khi gần chạm giới hạn, xử lý theo thứ tự: chia yêu cầu ngắn hơn, thu hẹp số ngôn ngữ cần dịch, kết hợp dùng dịch vụ khác. Việc giao việc gì cho công cụ nào được tổng hợp trong bài [Phân biệt cách dùng dịch AI](/sns-affiliate-loop/vi/2026/12/15/ai-translation-when-to-use/), còn khác biệt với giới hạn miễn phí của AI chat được tổng hợp trong bài Nắm giới hạn miễn phí của AI chat.
+Trước tiên, đếm số ký tự của tài liệu thường dịch bằng bộ đếm ký tự của trình soạn thảo văn bản, rồi lấy số ký tự mỗi lần nhân số lần mỗi tháng. Nếu tài liệu 1 vạn ký tự dịch 5 lần mỗi tháng thì tổng là 5 vạn ký tự, đúng quy mô giới hạn tháng của bản DeepL miễn phí. Dịch tệp ngoài số ký tự còn tiêu cả giới hạn số lần. Khi gần chạm giới hạn, xử lý theo thứ tự: chia yêu cầu ngắn hơn, thu hẹp số ngôn ngữ cần dịch, kết hợp dùng dịch vụ khác. Việc giao việc gì cho công cụ nào được tổng hợp trong bài [Phân biệt cách dùng dịch AI](/sns-affiliate-loop/vi/2026/12/15/ai-translation-when-to-use/), còn khác biệt với giới hạn miễn phí của AI chat được tổng hợp trong bài [Nắm giới hạn miễn phí của AI chat](/sns-affiliate-loop/vi/2026/12/15/ai-chat-free-tier/).
 
 ## Cách xử lý dữ liệu cần xác nhận trước khi dùng giới hạn miễn phí
 

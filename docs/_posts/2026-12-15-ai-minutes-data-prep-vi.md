@@ -79,7 +79,7 @@ Sau khi đưa, cả danh từ riêng và số liệu cũng người đối chi�
 - Che thông tin cá nhân, xác nhận sử dụng huấn luyện và thời gian lưu giữ của dịch vụ bên ngoài
 - Cuộc họp dài chia đoạn, chỉ thị điểm không rõ thì viết là không rõ
 
-Đọc thêm: Sắp xếp dữ liệu đưa vào dịch AI — thủ tục chuẩn bị văn bản gốc, thuật ngữ, ký hiệu
+Đọc thêm: [Sắp xếp dữ liệu đưa vào dịch AI — thủ tục chuẩn bị văn bản gốc, thuật ngữ, ký hiệu](/sns-affiliate-loop/vi/2026/12/15/ai-translation-data-prep/)
 
 ## Tài liệu tham khảo
 

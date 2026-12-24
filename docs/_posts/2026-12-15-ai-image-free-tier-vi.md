@@ -74,7 +74,7 @@ Nghĩ đến chuyển đổi là khi tần suất công việc dừng vì giới
 - Thu hẹp yêu cầu, chia hội thoại, lưu đầu ra để giảm tạo lãng phí
 - Cả cách xử lý đầu ra như nhãn (watermark) hay sử dụng thương mại cũng đưa vào các mục cần xác nhận
 
-Đọc thêm: Nắm giới hạn miễn phí của dịch AI — so sánh theo số chữ, tính năng, cách xử lý dữ liệu
+Đọc thêm: [Nắm giới hạn miễn phí của dịch AI — so sánh theo số chữ, tính năng, cách xử lý dữ liệu](/sns-affiliate-loop/vi/2026/12/15/ai-translation-free-tier/)
 
 ## Tài liệu tham khảo
 

@@ -60,7 +60,7 @@ Với văn bản gốc chứa thông tin mật hoặc thông tin cá nhân, xác
 - Số liệu, ngày tháng, đơn vị quay về bảng của văn bản gốc để đối chiếu
 - Xác nhận cách xử lý trước khi dán thông tin mật, văn bản quan trọng lấy thông tin sơ cấp làm căn cứ
 
-Ở giai đoạn bản nháp, hãy tham khảo thêm Bài kiểm tra khi viết bài bằng AI, còn việc xem lại sau khi hoàn chỉnh là Kiểm tra chỉnh sửa bài viết bằng AI.
+Ở giai đoạn bản nháp, hãy tham khảo thêm bài [Bài kiểm tra khi viết bài bằng AI](/sns-affiliate-loop/vi/2026/12/11/ai-article-writing-checklist/), còn việc xem lại sau khi hoàn chỉnh là Kiểm tra chỉnh sửa bài viết bằng AI.
 
 ## Tài liệu tham khảo
 

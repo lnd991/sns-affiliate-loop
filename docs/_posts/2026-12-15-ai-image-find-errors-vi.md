@@ -73,7 +73,7 @@ Ngoài lỗi, còn xác nhận xem có giống logo, sản phẩm, nhân vật c
 - Chữ và số phóng to và đối chiếu từng chữ một
 - Lỗi không sửa được thì đừng cố che bằng biên tập, mà làm lại hay chuyển sang công cụ làm hình
 
-Đọc thêm: Danh mục kiểm tra dùng tạo ảnh AI cho công việc, Cách dùng riêng tạo ảnh AI, Mẹo chỉ định bố cục khi tạo ảnh AI, Kiểm chứng đầu ra của tạo ảnh AI — xác nhận theo thứ tự mục đích, chữ, hình dạng, chỉ thị, nguồn gốc, Tìm lỗi trong bản dịch AI — ưu tiên đối chiếu đảo nghĩa, thiếu sót, con số với văn bản gốc, Tìm lỗi trong AI chat — trình tự xác nhận nghi ngờ câu trả lời nghe có vẻ hợp lý
+Đọc thêm: Danh mục kiểm tra dùng tạo ảnh AI cho công việc, Cách dùng riêng tạo ảnh AI, [Mẹo chỉ định bố cục khi tạo ảnh AI](/sns-affiliate-loop/vi/2026/12/15/iteration-180-ai-image-composition/), Kiểm chứng đầu ra của tạo ảnh AI — xác nhận theo thứ tự mục đích, chữ, hình dạng, chỉ thị, nguồn gốc, Tìm lỗi trong bản dịch AI — ưu tiên đối chiếu đảo nghĩa, thiếu sót, con số với văn bản gốc, Tìm lỗi trong AI chat — trình tự xác nhận nghi ngờ câu trả lời nghe có vẻ hợp lý
 
 ## Tài liệu tham khảo
 

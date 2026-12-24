@@ -36,7 +36,7 @@ Khi kết quả dịch AI không tự nhiên, nguyên nhân không chỉ ở ph�
 
 ## Quyết định trước mục đích và người đọc
 
-Viết ra một câu "dịch để làm gì". Nếu chỉ đọc tài liệu thì ý chính là đủ, nhưng thư gửi khách hàng hay văn bản hướng dẫn công bố cần độ chính xác dùng được nguyên trạng. Cách bù giải thích khác nhau giữa dành cho nội bộ và dành cho khách hàng. Cả văn phong, cách viết ngày tháng và tiền tệ, tên sản phẩm lúng túng dịch hay không, nếu quyết định ở giai đoạn này thì sửa giảm đi. Cách chọn công cụ theo từng mục đích được sắp xếp trong bài Cách dùng riêng dịch AI.
+Viết ra một câu "dịch để làm gì". Nếu chỉ đọc tài liệu thì ý chính là đủ, nhưng thư gửi khách hàng hay văn bản hướng dẫn công bố cần độ chính xác dùng được nguyên trạng. Cách bù giải thích khác nhau giữa dành cho nội bộ và dành cho khách hàng. Cả văn phong, cách viết ngày tháng và tiền tệ, tên sản phẩm lúng túng dịch hay không, nếu quyết định ở giai đoạn này thì sửa giảm đi. Cách chọn công cụ theo từng mục đích được sắp xếp trong bài [Cách dùng riêng dịch AI](/sns-affiliate-loop/vi/2026/12/15/ai-translation-when-to-use/).
 
 ## Loại khỏi văn bản gốc những thứ không cần dịch
 
@@ -75,7 +75,7 @@ Trước khi gửi, xác nhận các mục sau từ trên xuống.
 - Tạo trước bảng thuật ngữ và quy tắc cách viết, bảo vệ ký hiệu chèn bằng token tạm
 - Trước khi gửi xác nhận thông tin cá nhân, sau khi dịch đối chiếu cạnh văn bản gốc
 
-Việc sắp xếp dữ liệu chung trước khi đưa cho AI hãy tham khảo bài Sắp xếp dữ liệu đưa vào AI chat, xác nhận bản dịch hãy tham khảo bài Thủ tục xác nhận bản dịch AI.
+Việc sắp xếp dữ liệu chung trước khi đưa cho AI hãy tham khảo bài Sắp xếp dữ liệu đưa vào AI chat, xác nhận bản dịch hãy tham khảo bài [Thủ tục xác nhận bản dịch AI](/sns-affiliate-loop/vi/2026/12/15/ai-translation-review-check/).
 
 ## Tài liệu tham khảo
 

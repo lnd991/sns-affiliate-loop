@@ -67,7 +67,7 @@ Dù cả ảnh không có vấn đề, vẫn có thể còn sự không tự nhi
 
 ## Để lại nguồn gốc và bản ghi
 
-Cuối cùng, để lại bản ghi ảnh đó được tạo ra thế nào. Content Credentials của C2PA là tiêu chuẩn để chỉ ra nguồn gốc và lịch sử biên tập của nội dung, và ở công cụ hỗ trợ thì thông tin được nhúng vào ảnh. SynthID của Google được giải thích là chèn nhãn vô hình ngay từ lúc tạo, và được thiết kế chịu được sự biến đổi như cắt ghép hay nén. Tuy nhiên, vẫn có ảnh không có thông tin hay thông tin bị mất giữa chừng. Việc không tìm thấy nhãn không trở thành bằng chứng "không phải AI tạo ra", nên tự mình ghi chú prompt, tên mô hình, ngày, sửa đổi đã làm. Xác nhận trước công bố hãy tham khảo bài [Xác nhận để dùng tạo ảnh AI an toàn](/sns-affiliate-loop/vi/2026/12/15/ai-image-safety-check/), chỉ định bố cục hãy tham khảo thêm bài Mẹo chỉ định bố cục khi tạo ảnh AI.
+Cuối cùng, để lại bản ghi ảnh đó được tạo ra thế nào. Content Credentials của C2PA là tiêu chuẩn để chỉ ra nguồn gốc và lịch sử biên tập của nội dung, và ở công cụ hỗ trợ thì thông tin được nhúng vào ảnh. SynthID của Google được giải thích là chèn nhãn vô hình ngay từ lúc tạo, và được thiết kế chịu được sự biến đổi như cắt ghép hay nén. Tuy nhiên, vẫn có ảnh không có thông tin hay thông tin bị mất giữa chừng. Việc không tìm thấy nhãn không trở thành bằng chứng "không phải AI tạo ra", nên tự mình ghi chú prompt, tên mô hình, ngày, sửa đổi đã làm. Xác nhận trước công bố hãy tham khảo bài [Xác nhận để dùng tạo ảnh AI an toàn](/sns-affiliate-loop/vi/2026/12/15/ai-image-safety-check/), chỉ định bố cục hãy tham khảo thêm bài [Mẹo chỉ định bố cục khi tạo ảnh AI](/sns-affiliate-loop/vi/2026/12/15/iteration-180-ai-image-composition/).
 
 ## Tóm tắt
 

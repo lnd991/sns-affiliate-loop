@@ -36,7 +36,7 @@ Dịch AI thường trả lại văn bản tiếng Nhật nghe có vẻ tự nhi
 
 ## Trôi chảy không trở thành bằng chứng của tính đúng đắn
 
-Đầu ra của dịch AI nối câu có vẻ hợp lý từ các từ trước sau, nên dù bổ sung phần không có trong văn bản gốc hay ngược lại bỏ mất mệnh đề điều kiện thì vẫn hoàn thành trơn tru như tiếng Nhật. Càng tự nhiên theo cảm nhận người đọc thì càng dễ nhìn lọt lỗi. Vì vậy, đừng lặp lại việc đọc chỉ bản dịch, hãy tách riêng công việc tương ứng với văn bản gốc. Đến đâu người xác nhận theo từng mục đích được sắp xếp trong bài Cách dùng riêng dịch AI.
+Đầu ra của dịch AI nối câu có vẻ hợp lý từ các từ trước sau, nên dù bổ sung phần không có trong văn bản gốc hay ngược lại bỏ mất mệnh đề điều kiện thì vẫn hoàn thành trơn tru như tiếng Nhật. Càng tự nhiên theo cảm nhận người đọc thì càng dễ nhìn lọt lỗi. Vì vậy, đừng lặp lại việc đọc chỉ bản dịch, hãy tách riêng công việc tương ứng với văn bản gốc. Đến đâu người xác nhận theo từng mục đích được sắp xếp trong bài [Cách dùng riêng dịch AI](/sns-affiliate-loop/vi/2026/12/15/ai-translation-when-to-use/).
 
 ## Quyết định trước chỗ nhìn trước
 
