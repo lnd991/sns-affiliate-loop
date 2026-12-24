@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/cellophane-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-312.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cellophane%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-要固定紙張邊緣，或暫時黏貼物品時，可能會考慮導入透明膠帶。選購前，先確認膠帶寬度與黏貼面範圍很重要。裁切工具可參考 膠帶台導入前確認，黏貼方法也可參考 雙面膠帶導入前確認。
+要固定紙張邊緣，或暫時黏貼物品時，可能會考慮導入透明膠帶。選購前，先確認膠帶寬度與黏貼面範圍很重要。裁切工具可參考[膠帶台的導入前確認 — 使用的膠帶與放置場所的確認](/sns-affiliate-loop/zh-tw/2026/12/11/tape-dispenser-checklist/)，黏貼方法也可參考[雙面膠的選購前確認 — 黏貼物與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/double-sided-tape-checklist/)。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

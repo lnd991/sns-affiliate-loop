@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DKNX85CN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se você costuma deixar a bebida sobre a mesa, pode considerar usar um aquecedor de caneca. Antes de escolher, é importante confirmar o local de instalação e como obter energia. Para equipamentos ao redor da mesa, veja também o guia do umidificador de mesa; para a organização sobre a mesa, veja também o guia de organização da mesa de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Se você costuma deixar a bebida sobre a mesa, pode considerar usar um aquecedor de caneca. Antes de escolher, é importante confirmar o local de instalação e como obter energia. Para equipamentos ao redor da mesa, veja também [Antes de instalar o umidificador de mesa — onde colocar e como cuidar na mesa de trabalho](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/); para a organização sobre a mesa, veja também [Organização da mesa no trabalho em casa — armazenamento e disposição para manter a mesa livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao enviar documentos, uma carta de encaminhamento permite ver de imediato o que foi enviado. Confirmar antes se o destinatário e os anexos coincidem reduz trocas de correspondência depois do envio. Para saber como embalar os documentos, consulte também o guia de verificação prévia do envelope; para organizar os documentos antes do envio, o [guia de verificação prévia da pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao enviar documentos, uma carta de encaminhamento permite ver de imediato o que foi enviado. Confirmar antes se o destinatário e os anexos coincidem reduz trocas de correspondência depois do envio. Para saber como embalar os documentos, consulte também [Antes de usar o envelope — confirme os documentos e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/envelope-checklist/); para organizar os documentos antes do envio, o [guia de verificação prévia da pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de escrever
 
@@ -32,13 +32,13 @@ Antes de escrever, confirme os itens a seguir.
 
 Depois de terminar, conte os anexos e compare com a lista. Confira o endereço e o nome do destinatário com o envelope. Se for urgente, acrescente uma frase curta com o assunto antes de enviar.
 
+Como artigo relacionado, você também pode conferir [Verificação antes de usar o documento de aprovação interna — confirme o aprovador e os anexos](/sns-affiliate-loop/pt-br/2026/12/11/ringi-checklist/).
+
 ## Resumo
 
 - Antes de escrever, confirme o escopo dos itens, o destinatário, os anexos, a data, o método de envio e o custo
 - Antes de enviar, compare o número de anexos e o destinatário com o envelope
 - Se for urgente, acrescente uma frase curta com o assunto
-
-Artigos relacionados: [Antes de enviar a carta de saudação — confirme o conteúdo e a época de envio](/sns-affiliate-loop/pt-br/2026/12/11/greeting-letter-checklist/), [Antes de usar um armazém logístico — como conduzir o armazenamento e o envio](/sns-affiliate-loop/pt-br/2026/12/11/logistics-warehouse-checklist/), [Antes de guardar contratos — confirme as assinaturas e o método de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/contract-checklist/)
 
 ## Referências
 

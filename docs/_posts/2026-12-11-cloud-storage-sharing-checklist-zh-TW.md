@@ -30,7 +30,7 @@ affiliate_advertiser: "Catchy"
 | 備份 | 雲端上的檔案與終端側備份的角色分工是否已決定 |
 | 契約終止時的處理 | 終止契約時，資料的取回或刪除步驟是否清楚 |
 
-終端側的備份可參考在家工作的 PC 備份與復原，資料的整體管理可參考在家工作的資料管理。
+終端側的備份可參考[居家工作的資料備份 — 不失敗的 5 個規則](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-backup/)，資料的整體管理可參考[居家工作的資料管理 — 保存、共用與銷毀的整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-126-home-office-data/)。
 
 ## 運用中的確認
 

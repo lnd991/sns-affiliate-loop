@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Com o aquecedor de mesa, decidir antes o local de instalação e a tomada de energia evita dúvidas na montagem quando ele chegar. Meça o espaço para os pés e a posição da tomada, e confira também nas informações como trocar a temperatura e usar o timer. Para ajustar a posição dos pés, consulte também a verificação antes de comprar o apoio para os pés; para comparar formas de aquecer os pés, consulte também a verificação antes de comprar o aquecedor de pés. Este artigo contém anúncios de afiliados (links de produtos).
+Com o aquecedor de mesa, decidir antes o local de instalação e a tomada de energia evita dúvidas na montagem quando ele chegar. Meça o espaço para os pés e a posição da tomada, e confira também nas informações como trocar a temperatura e usar o timer. Para ajustar a posição dos pés, consulte também [Confirmação antes de introduzir o apoio para os pés — como escolher altura e ângulo](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/); para comparar formas de aquecer os pés, consulte também [Antes de introduzir o aquecedor de pés — confirme o local e a fonte de energia](/sns-affiliate-loop/pt-br/2026/12/11/foot-warmer-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -37,8 +37,6 @@ Ao começar a usar, teste na temperatura mais baixa e verifique se o calor nos p
 - Antes da compra, confirme o local de instalação, a tomada de energia, a troca de temperatura, a presença de timer, o método de limpeza e as condições de preço
 - Ao começar a usar, teste em temperatura mais baixa e observe o visor do controle e o funcionamento do timer
 - Se o cabo enroscar, corrija primeiro o local de instalação e a passagem do cabo
-
-Artigos relacionados: [Antes de comprar um cavalete de apoio — confirme o que vai apoiar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/easel-checklist/), [Atendimento a clientes no home office — comunicação e registros que mantêm a confiança](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/)
 
 ## Referências
 

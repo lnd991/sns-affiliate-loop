@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/compass-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-318.svg
 sponsor_unit: "eqhaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=compass&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-繪製圓形時，可能會考慮購買圓規。選購前，先確認想畫的圓的大小與使用場所很重要。相關確認可參考直尺的購買前確認與自動鉛筆的購買前確認。
+繪製圓形時，可能會考慮購買圓規。選購前，先確認想畫的圓的大小與使用場所很重要。相關確認可參考[直尺的導入前確認 — 要測量的物品與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/ruler-checklist/)與[自動鉛筆的選購前確認 — 筆芯粗細與出芯方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/mechanical-pencil-checklist/)。
 
 ## 購買前的確認項目
 

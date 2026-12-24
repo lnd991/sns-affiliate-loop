@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-No trabalho em casa, é comum considerar a instalação de um umidificador de mesa. Antes de colocá-lo, é importante confirmar onde vai ficar, como abastecer com água e com que frequência fazer a manutenção. Para a disposição da iluminação, consulte também o guia de iluminação para trabalho em casa; para montar o ambiente de trabalho como um todo, consulte também o guia de design geral do ambiente de trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+No trabalho em casa, é comum considerar a instalação de um umidificador de mesa. Antes de colocá-lo, é importante confirmar onde vai ficar, como abastecer com água e com que frequência fazer a manutenção. Para a disposição da iluminação, consulte também [Iluminação da mesa no home office — brilho e posição que poupam os olhos](/sns-affiliate-loop/pt-br/2026-12-09-iteration-089-home-office-lighting/); para montar o ambiente de trabalho como um todo, consulte também [Design integrado do ambiente de trabalho em casa — um lugar que concilia concentração e criatividade](/sns-affiliate-loop/pt-br/2026-12-09-iteration-122-home-office-environment/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
@@ -37,6 +37,8 @@ Depois de instalar, confirme se não aparecem gotas de água ao redor do local o
 - Antes de instalar, confirme local de instalação, método de abastecimento, manutenção, ruído de operação, tamanho e condições de preço
 - Depois de instalar, confirme se não aparecem gotas de água ao redor do local
 - Se a frequência de manutenção não se encaixar no trabalho, reveja o local e o modo de uso
+
+Leia também: Ideias de lugar para documentos na mesa — defina onde guardar, a ordem de retirada e as condições de guarda
 
 ## Referências
 

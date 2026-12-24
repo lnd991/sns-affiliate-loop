@@ -32,13 +32,13 @@ Antes de adotar, confirme os itens a seguir.
 
 Depois de aplicar e secar, observe se a letra não está transparecendo e se não borra ao escrever por cima. Se transparecer, aplique em camadas finas. Se borrar, espere secar antes de escrever.
 
+Como artigo relacionado, você também pode conferir [Antes de adotar a régua curva — como encostar e como cuidar](/sns-affiliate-loop/pt-br/2026/12/11/curve-ruler-checklist/).
+
 ## Resumo
 
 - Antes de adotar, confirmar a área a corrigir, como aplicar, como secar, o cuidado com o pincel, o armazenamento e as condições de preço
 - Aplicar, secar e verificar se a letra não transparece e não borra
 - Se transparecer, aplicar em camadas finas
-
-Artigos relacionados: [Antes de adquirir os cartões de vocabulário — confirme o conteúdo a escrever e a forma de encadernar](/sns-affiliate-loop/pt-br/2026/12/11/flashcard-checklist/)
 
 ## Referências
 

@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/cloth-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-422.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cloth%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-用來封紙箱、暫時固定地上電纜的布膠帶，先決定黏貼面的種類，以及用手撕還是用工具裁切，就能減少重貼的次數。以布為基材的膠帶可以手撕，但切口容易歪斜，因此先決定裁切方向與長度基準再使用。打包前可參考牛皮紙的購買前確認，寄送用的容器可參考信封的購買前確認。
+用來封紙箱、暫時固定地上電纜的布膠帶，先決定黏貼面的種類，以及用手撕還是用工具裁切，就能減少重貼的次數。以布為基材的膠帶可以手撕，但切口容易歪斜，因此先決定裁切方向與長度基準再使用。打包前可參考[牛皮紙的導入前確認 — 包裝對象與裁切方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/kraft-paper-checklist/)，寄送用的容器可參考[信封的選購前確認 — 放入文件與尺寸的確認](/sns-affiliate-loop/zh-tw/2026/12/11/envelope-checklist/)。
 
 ## 購買前的確認項目
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 貼上後，用手指按住邊緣，檢查是否浮起。手撕時確認切口是否歪斜，若歪斜，下次改變撕的方向。撕除時，為了不傷及表面，以低角度慢慢拉。
 
-相關文章：養護膠帶的購買前確認、玻璃紙膠帶的購買前確認、膠水的購買前確認、錐子的購買前確認，也可一併參考。
+相關文章：[養生膠帶的選購前確認 — 黏貼面與黏貼期間的確認](/sns-affiliate-loop/zh-tw/2026/12/11/masking-film-tape-checklist/)、[透明膠帶導入前確認 — 黏貼物與黏貼面的確認](/sns-affiliate-loop/zh-tw/2026/12/11/cellophane-tape-checklist/)、[膠水的選購前確認 — 塗抹範圍與乾燥方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/liquid-glue-checklist/)、[錐子的選購前確認 — 使用場合與尖端處理的確認](/sns-affiliate-loop/zh-tw/2026/12/11/awl-checklist/)，也可一併參考。
 
 ## 總結
 

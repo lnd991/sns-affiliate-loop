@@ -38,6 +38,8 @@ Depois de guardar, cole na caixa ou no estojo que contém o contrato uma etiquet
 - Depois de guardar, registre o lugar na etiqueta e no índice e abra para conferir se os anexos estão no mesmo conjunto
 - Alinhe as vias em papel e eletrônica com o mesmo nome e defina qual é o original
 
+Leia também: Confirmação do prazo de guarda e da organização dos recibos — separar e guardar por tipo, Confirmação de como registrar o diário de trabalho — deixar os registros diários em um formato utilizável depois, Confirmação do método de guarda de recibos em papel — organização por data e prazo de conservação
+
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

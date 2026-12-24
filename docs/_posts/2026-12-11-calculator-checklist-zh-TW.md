@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/calculator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-214.svg
 sponsor_unit: "easyfactor300affiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=calculator&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-確認金額時，可能會使用計算機。選購前，先確認按鍵配置與顯示的可讀性很重要。文件相關的確認可參考 [請款單與發票制度](/sns-affiliate-loop/zh-tw/2026/12/09/invoice-practice/)，桌面上的配置也可參考 在家工作的桌面整理。
+確認金額時，可能會使用計算機。選購前，先確認按鍵配置與顯示的可讀性很重要。文件相關的確認可參考 [請款單與發票制度](/sns-affiliate-loop/zh-tw/2026/12/09/invoice-practice/)，桌面上的配置也可參考[居家工作的桌面整理 — 維持桌面整潔的收納與配置](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

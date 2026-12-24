@@ -32,13 +32,13 @@ Depois de decidir a disposição da mesa, confirme os itens a seguir em ordem.
 
 Depois de instalar, confirme no trabalho real se a luz chega às mãos e aos documentos. Alterne a regulagem de brilho e a temperatura de cor e reveja se a luminária está numa posição em que essas operações são fáceis. Se o cabo de alimentação enroscar no porta-canetas ou nos documentos, organize a passagem do cabo antes de usar.
 
+Como artigo relacionado, você também pode conferir [Antes de adotar a luminária de clipe — onde prender e que área iluminar](/sns-affiliate-loop/pt-br/2026/12/11/clip-light-checklist/).
+
 ## Resumo
 
 - Antes de instalar, confirme a área iluminada, o local de instalação, o método de regulagem do brilho, a troca de temperatura de cor, a alimentação e as condições de preço
 - Após a instalação, confirme se a luz chega às mãos e aos documentos e se as operações de brilho e temperatura de cor são fáceis
 - Se o cabo enroscar, organize a passagem antes de usar
-
-Artigos relacionados: [Antes de comprar o ventilador de mesa — confirme o local de instalação e a direção do vento](/sns-affiliate-loop/pt-br/2026/12/11/desk-fan-checklist/), [Antes de instalar a prateleira de mesa — confirme o que vai guardar e o método de instalação](/sns-affiliate-loop/pt-br/2026/12/11/desk-shelf-checklist/), [Antes de comprar o calendário de mesa — confirme o local e a legibilidade](/sns-affiliate-loop/pt-br/2026/12/11/desk-calendar-checklist/)
 
 ## Referências
 

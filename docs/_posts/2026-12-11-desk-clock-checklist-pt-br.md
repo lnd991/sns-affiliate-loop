@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao conferir as horas sobre a mesa, pode-se considerar a aquisição de um relógio de mesa. Antes de escolher, é importante confirmar o local de instalação e a visibilidade do visor. Para a organização sobre a mesa, veja também a organização da mesa para trabalho em casa; para o local de colocar anotações, veja também a [confirmação antes de adquirir um quadro branco para mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao conferir as horas sobre a mesa, pode-se considerar a aquisição de um relógio de mesa. Antes de escolher, é importante confirmar o local de instalação e a visibilidade do visor. Para a organização sobre a mesa, veja também [Organização da mesa no trabalho em casa — armazenamento e disposição para manter a mesa livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para o local de colocar anotações, veja também [Antes de adquirir um quadro branco de mesa — confirme o local e o material de escrita](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 
@@ -32,13 +32,13 @@ Antes de adquirir, confirme os itens a seguir.
 
 Depois de adquirir, confirme se as horas são visíveis da posição em que se senta e se o horário está correto. Se for difícil de ver, ajuste o local de instalação. Se ele tombar com facilidade, reveja a forma de colocação.
 
+Como artigo relacionado, você também pode conferir [Antes de instalar o relógio de parede — confirme a posição e o visor](/sns-affiliate-loop/pt-br/2026/12/12/wall-clock-checklist/).
+
 ## Resumo
 
 - Antes de adquirir, confirme o local de instalação, a visibilidade do visor, a forma de alimentação, o ajuste de hora, a estabilidade e as condições de preço
 - Após adquirir, confirme se as horas são visíveis da posição em que se senta e se o horário está correto
 - Se for difícil de ver, ajuste o local de instalação
-
-Artigos relacionados: [Antes de instalar o relógio de parede — confirme a posição e o visor](/sns-affiliate-loop/pt-br/2026/12/12/wall-clock-checklist/)
 
 ## Referências
 

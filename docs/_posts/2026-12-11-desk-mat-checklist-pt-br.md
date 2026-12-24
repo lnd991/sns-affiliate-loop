@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C16R4SGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar a superfície de trabalho da mesa, pode-se considerar a instalação de um tapete de mesa. Antes de colocá-lo, é importante confirmar a largura da mesa, o tamanho e a espessura do tapete. Para organizar o espaço ao redor da mesa, veja também a verificação antes de instalar o umidificador de mesa; para revisar a disposição, veja a verificação antes de instalar o suporte para notebook. Este artigo contém anúncios de afiliados (links de produtos).
+Ao organizar a superfície de trabalho da mesa, pode-se considerar a instalação de um tapete de mesa. Antes de colocá-lo, é importante confirmar a largura da mesa, o tamanho e a espessura do tapete. Para organizar o espaço ao redor da mesa, veja também [Antes de instalar o umidificador de mesa — onde colocar e como cuidar na mesa de trabalho](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/); para revisar a disposição, veja [Antes de comprar o suporte para notebook — confirme o formato de apoio e a altura](/sns-affiliate-loop/pt-br/2026-12-11/laptop-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
@@ -31,6 +31,8 @@ Antes de instalar, confirme os itens a seguir.
 ## Após a instalação
 
 Depois de instalar, confirme se o tapete não desliza e se o trabalho fica mais fácil. Se o tamanho não for adequado, reveja a área de colocação. Se a frequência de limpeza não se encaixar nas tarefas, ajuste o método de limpeza.
+
+Como artigos relacionados, você também pode conferir Confirmação antes de introduzir o tapete anti-fadiga sob a mesa e [Antes de comprar lixa — como escolher a granulação e o manejo do pó](/sns-affiliate-loop/pt-br/2026/12/11/sandpaper-checklist/).
 
 ## Resumo
 

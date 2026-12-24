@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Registrar brevemente no fim do dia ajuda a definir o planejamento da manhã seguinte. O relatório diário dura mais quando se decide em que momento escrever o quê e o que fica para depois. Para saber como reunir por semana, consulte também o guia de verificação prévia do relatório semanal; para o registro de reuniões, o guia de verificação prévia da ata. Este artigo contém anúncios de afiliados (links de produtos).
+Registrar brevemente no fim do dia ajuda a definir o planejamento da manhã seguinte. O relatório diário dura mais quando se decide em que momento escrever o quê e o que fica para depois. Para saber como reunir por semana, consulte também [Verificação antes de elaborar o relatório semanal — números a reunir e conferência antes de compartilhar](/sns-affiliate-loop/pt-br/2026/12/11/weekly-report-checklist/); para o registro de reuniões, [Antes de escrever a ata de reunião — confira os itens e a verificação antes de compartilhar](/sns-affiliate-loop/pt-br/2026/12/11/minutes-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de terminar o expediente
 

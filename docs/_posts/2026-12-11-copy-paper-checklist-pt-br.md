@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para o papel usado em impressão ou anotações, escolher fica mais fácil quando o uso está definido. No papel sulfite, a compatibilidade entre a situação de uso e a espessura do papel altera a facilidade de transparência no verso e de atolamento. Para a confirmação do equipamento de impressão, consulte também a confirmação antes de introduzir a impressora, e para a escolha do papel de escrita, a confirmação antes de introduzir o caderno. Este artigo contém anúncios de afiliados (links de produtos).
+Para o papel usado em impressão ou anotações, escolher fica mais fácil quando o uso está definido. No papel sulfite, a compatibilidade entre a situação de uso e a espessura do papel altera a facilidade de transparência no verso e de atolamento. Para a confirmação do equipamento de impressão, consulte também [a confirmação antes de instalar a impressora](/sns-affiliate-loop/pt-br/2026-12-11/printer-checklist/), e para a escolha do papel de escrita, [a confirmação antes de comprar um caderno](/sns-affiliate-loop/pt-br/2026-12-11/notebook-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

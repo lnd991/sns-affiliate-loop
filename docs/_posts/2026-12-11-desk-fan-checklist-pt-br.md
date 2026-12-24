@@ -38,8 +38,6 @@ Depois de introduzi-lo, confirme se ele cabe sobre a mesa e se a direção do ve
 - Após a instalação, confirme se cabe sobre a mesa e se a direção do vento pode ser ajustada
 - Se o local ou a direção não forem adequados, ajuste a posição e a orientação
 
-Artigos relacionados: [Antes de comprar o aquecedor de mesa — confirme o local de instalação e a fonte de energia](/sns-affiliate-loop/pt-br/2026/12/11/desk-heater-checklist/), [Antes de usar o aquecedor de caneca — confirme o local de instalação e a fonte de energia](/sns-affiliate-loop/pt-br/2026/12/11/cup-warmer-checklist/), [Antes de instalar a luminária de mesa — confirme a área iluminada e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/desk-light-checklist/)
-
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc. e normas relacionadas»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

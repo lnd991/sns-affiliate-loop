@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/cable-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-352.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=cable%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-若要整理桌下線纜，先決定托盤要安裝在哪裡、如何安裝，會更容易選購。確認固定在桌板背面的方式，以及穿線線纜的粗細與數量後，再比較尺寸。桌面周邊的收納可參考線纜收納盒導入前確認，束起線纜的方法可參考[束線帶導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-tie-checklist/)。
+若要整理桌下線纜，先決定托盤要安裝在哪裡、如何安裝，會更容易選購。確認固定在桌板背面的方式，以及穿線線纜的粗細與數量後，再比較尺寸。桌面周邊的收納可參考[集線盒的導入前確認 — 要收納的線材與放置位置確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-box-checklist/)，束起線纜的方法可參考[束線帶導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-tie-checklist/)。
 
 ## 導入前的確認項目
 
@@ -43,5 +44,5 @@ affiliate_advertiser: "Amazon"
 
 ## 參考資料
 
-- 日本消費者廳「景品表示法」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
+- 日本消費者廳「景品表示法等」: [頁面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日期: 2026-12-11)
 - 日本厚生勞動省「推動適切導入與實施遠距工作的指引」: [頁面](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日期: 2026-12-11)

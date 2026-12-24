@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/clip-light-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-361.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=clip%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-只想照亮書本或手邊時，夾式檯燈不佔空間。先確認夾取處的厚度與照明範圍是否相符，使用起來會更順手。整體桌面的照明可參考桌面檯燈的購買前確認，螢幕周圍的照明可參考螢幕燈條的購買前確認。
+只想照亮書本或手邊時，夾式檯燈不佔空間。先確認夾取處的厚度與照明範圍是否相符，使用起來會更順手。整體桌面的照明可參考[桌上檯燈選購前確認 — 照射範圍與擺放位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-light-checklist/)，螢幕周圍的照明可參考[螢幕掛燈的選購前確認 — 設置位置與亮度的調整](/sns-affiliate-loop/zh-tw/2026/12/11/monitor-light-bar-checklist/)。
 
 ## 購買前的確認項目
 
