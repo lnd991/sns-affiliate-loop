@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-O PBX em nuvem é usado como um mecanismo que permite usar o número do telefone comercial independentemente do local. Antes de introduzi-lo, é importante confirmar os números a usar, o alcance dos ramais e o fluxo de chamadas recebidas e feitas. Para saber como receber ligações, consulte também o procedimento de uso do desvio de chamadas; para o registro do atendimento ao cliente, consulte também o atendimento a clientes em trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).
+O PBX em nuvem é usado como um mecanismo que permite usar o número do telefone comercial independentemente do local. Antes de introduzi-lo, é importante confirmar os números a usar, o alcance dos ramais e o fluxo de chamadas recebidas e feitas. Para saber como receber ligações, consulte também o [procedimento de uso do desvio de chamadas](/sns-affiliate-loop/pt-br/2026/12/11/phone-forwarding-checklist/); para o registro do atendimento ao cliente, consulte também o [atendimento a clientes no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

@@ -28,7 +28,7 @@ Antes de começar a usar, confirme os itens a seguir.
 | Backup | Se estão definidos os papéis entre os arquivos na nuvem e o backup no dispositivo |
 | Tratamento ao encerrar o contrato | Se está claro o procedimento para retirar ou excluir os dados quando o contrato for encerrado |
 
-Para o backup no dispositivo, consulte também o guia de backup e recuperação do PC no home office; para a gestão de todos os dados, consulte também [o guia de gestão de dados no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/).
+Para o backup no dispositivo, consulte também o [guia de backup e recuperação do PC no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/); para a gestão de todos os dados, consulte também [o guia de gestão de dados no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-126-home-office-data/).
 
 ## Verificação durante a operação
 
@@ -39,6 +39,8 @@ Quando a operação começar, revise as configurações de compartilhamento semp
 - Antes do uso, confirme o escopo de compartilhamento, as permissões, a configuração de publicação, o local de armazenamento, os papéis em relação ao backup e o tratamento ao encerrar o contrato
 - Quando mudarem as pessoas com quem você compartilha ou o responsável, revise as configurações e decida o escopo de compartilhamento conforme o tipo de informação
 - Use juntos os arquivos na nuvem e o backup no dispositivo, garantindo meios de recuperação
+
+Leitura complementar: Como transferir arquivos entre smartphone e PC — uso adequado de USB, nuvem e compartilhamento de curto alcance
 
 ## Referências
 

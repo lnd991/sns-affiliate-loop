@@ -32,6 +32,8 @@ Antes de introduzir, confirme os itens a seguir.
 
 Depois de introduzir, agrupe os cabos e verifique se dá para fixá-los sem apertar demais e se cabem no local de colocação. Se apertar demais, reveja a força de aperto. Se sobrar comprimento, ajuste a posição de corte.
 
+Como artigos relacionados, você também pode conferir [Antes de comprar o suporte do cabo do mouse — confira o cabo a fixar e o local](/sns-affiliate-loop/pt-br/2026/12/11/mouse-bungee-checklist/) e [Confirmação antes de introduzir o anel para cartões — cartões a agrupar e diâmetro](/sns-affiliate-loop/pt-br/2026/12/11/card-ring-checklist/).
+
 ## Resumo
 
 - Antes de introduzir, confirme o escopo dos cabos, como escolher o comprimento, o local de colocação, o modo de apertar, o modo de cortar e as condições de preço

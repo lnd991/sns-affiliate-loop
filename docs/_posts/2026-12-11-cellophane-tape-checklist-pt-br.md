@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando se quer prender a ponta de um papel ou colar algo temporariamente, pode-se considerar introduzir fita adesiva transparente. Antes de escolher, é importante confirmar a largura da fita e a área da superfície de colagem. Para a ferramenta de corte, consulte também a confirmação antes de introduzir o cortador de fita; para o modo de colar, consulte também a confirmação antes de introduzir a fita dupla-face. Este artigo contém anúncios de afiliados (links de produtos).
+Quando se quer prender a ponta de um papel ou colar algo temporariamente, pode-se considerar introduzir fita adesiva transparente. Antes de escolher, é importante confirmar a largura da fita e a área da superfície de colagem. Para a ferramenta de corte, consulte também [Antes de comprar um dispensador de fita — a fita a usar e onde colocar](/sns-affiliate-loop/pt-br/2026/12/11/tape-dispenser-checklist/); para o modo de colar, consulte também [Antes de adotar a fita dupla-face — confirmar o que colar e onde guardar](/sns-affiliate-loop/pt-br/2026/12/11/double-sided-tape-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -37,8 +37,6 @@ Depois de introduzir, cole de fato e confirme se a ponta é fácil de encontrar 
 - Antes de introduzir, confirme a largura da fita, a área da superfície de colagem, o cuidado com o lado adesivo, o modo de cortar, o local de armazenamento e o método de armazenamento
 - Depois de introduzir, cole de fato e confirme se a ponta é fácil de encontrar e se combina com a superfície de colagem
 - Se a ponta for difícil de identificar, reveja a referência do modo de cortar
-
-Artigos relacionados: [Confirmação antes de introduzir a fita gomada — superfície de colagem e modo de cortar](/sns-affiliate-loop/pt-br/2026/12/11/cloth-tape-checklist/)
 
 ## Referências
 

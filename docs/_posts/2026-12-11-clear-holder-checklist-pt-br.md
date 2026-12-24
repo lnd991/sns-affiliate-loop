@@ -38,8 +38,6 @@ Depois de inserir os documentos e fechar, verifique se o fecho fecha corretament
 - Depois de introduzir, verifique se o fecho fecha e se os documentos não se dobram dentro da bolsa
 - Quando o fecho estiver frouxo, reduza o número de folhas inseridas
 
-Artigos relacionados: [Confirmação antes de introduzir o perfurador — posição dos furos e tratamento dos resíduos](/sns-affiliate-loop/pt-br/2026/12/11/hole-punch-checklist/), [Como contratar um serviço de envio de mala direta — confirmação do material a enviar e passo a passo](/sns-affiliate-loop/pt-br/2026/12/11/direct-mail-shipping-checklist/), [Antes de comprar a pasta suspensa — posição das abas e combinação com a gaveta](/sns-affiliate-loop/pt-br/2026/12/11/hanging-file-checklist/)
-
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

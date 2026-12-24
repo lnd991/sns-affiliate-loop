@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao levar documentos com você, às vezes se quer escolher algo que feche para o conteúdo não se espalhar. No caso da pasta com fecho, a praticidade depende de o tipo de fecho e a presença ou não de divisórias internas combinarem com o uso. Para agrupar documentos finos, consulte também a confirmação antes de introduzir a pasta transparente; para guardar muitos documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao levar documentos com você, às vezes se quer escolher algo que feche para o conteúdo não se espalhar. No caso da pasta com fecho, a praticidade depende de o tipo de fecho e a presença ou não de divisórias internas combinarem com o uso. Para agrupar documentos finos, consulte também a [confirmação antes de introduzir a pasta transparente](/sns-affiliate-loop/pt-br/2026/12/11/clear-holder-checklist/); para guardar muitos documentos, consulte também a [confirmação antes de introduzir o estojo de documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

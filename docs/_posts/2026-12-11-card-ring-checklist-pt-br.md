@@ -21,7 +21,7 @@ Antes de passar os cartões, confirme os itens a seguir, em ordem.
 
 | Item a confirmar | O que confirmar |
 | --- | --- |
-| Escopo dos cartões a agrupar | Os tipos e a espessura dos cartões que deseja agrupar (cartões de visita, cartões de membro etc.) foram listados? |
+| Escopo dos cartões a agrupar | Os tipos e a espessura dos cartões que deseja agrupar (cartões de visita, cartões de associação etc.) foram listados? |
 | Diâmetro | Comparar o diâmetro interno do anel com o diâmetro dos furos dos cartões e verificar se não fica apertado ao passar |
 | Quantidade | Contar os cartões a agrupar e confirmar se o anel ainda fecha quando a espessura aumenta |
 | Facilidade de abrir e fechar | Abrir e fechar de verdade para ver a força necessária e se não sobra folga ao fechar |

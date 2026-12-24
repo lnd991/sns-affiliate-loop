@@ -32,13 +32,13 @@ Antes de introduzir, confirme os itens a seguir.
 
 Depois de introduzir, coloque os documentos e confirme se é fácil de colocar e tirar e se é fácil encontrar pelos índices. Se for difícil de inserir, reveja se o tamanho dos documentos combina com o bolso. Se for difícil de encontrar, ajuste como fazer os índices.
 
+Como artigos relacionados, você também pode conferir [Antes de comprar a pasta de bolsos — confira o número de bolsos e a retirada](/sns-affiliate-loop/pt-br/2026/12/11/pocket-file-checklist/), [Antes de comprar a pasta com presilhas — confira os documentos e as divisões](/sns-affiliate-loop/pt-br/2026/12/11/letter-file-checklist/) e [Antes de comprar a pasta suspensa — posição das abas e combinação com a gaveta](/sns-affiliate-loop/pt-br/2026/12/11/hanging-file-checklist/).
+
 ## Resumo
 
 - Antes de introduzir, confirme o tamanho dos documentos, o número de bolsos, como fazer os índices, o modo de retirada, o local de armazenamento e as condições de preço
 - Depois de introduzir, coloque os documentos e confirme se é fácil de colocar e tirar e se é fácil encontrar pelos índices
 - Se for difícil de encontrar, ajuste como fazer os índices
-
-Artigos relacionados: [Confirmação antes de introduzir a prancheta — documentos a prender e tamanho](/sns-affiliate-loop/pt-br/2026/12/11/clipboard-checklist/), [Confirmação antes de introduzir a pasta transparente com fecho — espessura dos documentos e modo de transporte](/sns-affiliate-loop/pt-br/2026/12/11/clear-holder-checklist/), [Confirmação antes de introduzir a pasta-caixa — montagem e local de armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/box-file-checklist/)
 
 ## Referências
 
