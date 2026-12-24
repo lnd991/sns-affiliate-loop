@@ -38,8 +38,6 @@ Depois de introduzir, prenda os documentos e confirme se dá para prendê-los e 
 - Depois de introduzir, prenda os documentos e confirme se dá para prendê-los e retirá-los
 - Se for difícil prender, reveja o escopo dos documentos a prender
 
-Artigos relacionados: [Confirmação antes de introduzir o fichário de anéis — diâmetro dos anéis e furos](/sns-affiliate-loop/pt-br/2026/12/11/ring-file-checklist/)
-
 ## Referências
 
 - Agência de Assuntos do Consumidor do Japão, «Lei de Prêmios e Representações etc.»: [Página](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (verificado em: 2026-12-11)

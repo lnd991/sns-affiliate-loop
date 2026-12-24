@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A fita gomada, usada para fechar caixas de papelão ou prender provisoriamente cabos estendidos no chão, reduz as reaplicações quando se decide de antemão o tipo de superfície de colagem e se o corte será feito à mão ou com ferramenta. A fita com base de tecido pode ser rasgada à mão, mas a borda cortada tende a ficar inclinada; por isso, define-se a direção do corte e a referência de comprimento antes de usar. Antes de organizar volumes, consulte também a confirmação antes de introduzir o papel kraft, e para o recipiente de envio, a confirmação antes de introduzir o envelope. Este artigo contém anúncios de afiliados (links de produtos).
+A fita gomada, usada para fechar caixas de papelão ou prender provisoriamente cabos estendidos no chão, reduz as reaplicações quando se decide de antemão o tipo de superfície de colagem e se o corte será feito à mão ou com ferramenta. A fita com base de tecido pode ser rasgada à mão, mas a borda cortada tende a ficar inclinada; por isso, define-se a direção do corte e a referência de comprimento antes de usar. Antes de organizar volumes, consulte também [Antes de comprar o papel kraft — confira o que embrulhar e como cortar](/sns-affiliate-loop/pt-br/2026/12/11/kraft-paper-checklist/), e para o recipiente de envio, [Antes de usar o envelope — confirme os documentos e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/envelope-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
@@ -32,13 +32,13 @@ Antes de comprar, define-se em ordem os itens a seguir.
 
 Depois de colar, pressiona-se a borda com o dedo para ver se não está levantada. Quando cortada à mão, confirma-se se a borda não ficou inclinada; se estiver, muda-se a direção de rasgar na próxima vez. Ao descolar, puxa-se devagar e em ângulo baixo, para não danificar a superfície.
 
+Como artigos relacionados, você também pode conferir [Antes de comprar a fita de proteção — confira a superfície e o período de colagem](/sns-affiliate-loop/pt-br/2026/12/11/masking-film-tape-checklist/), [Confirmação antes de introduzir a fita adesiva transparente — o que colar e em que superfície](/sns-affiliate-loop/pt-br/2026/12/11/cellophane-tape-checklist/), [Antes de comprar a cola líquida — confira a área de aplicação e a secagem](/sns-affiliate-loop/pt-br/2026/12/11/liquid-glue-checklist/) e [Sovela antes da compra — confira os usos e o manuseio da ponta](/sns-affiliate-loop/pt-br/2026/12/11/awl-checklist/).
+
 ## Resumo
 
 - Antes de introduzir, confirmar a área da superfície de colagem, a largura da fita, o modo de cortar, como descolar, o método de armazenamento e as condições de preço
 - Depois de colar, verificar se a borda está levantada e se o corte ficou inclinado
 - Ao descolar, puxar devagar e em ângulo baixo, para não danificar a superfície
-
-Artigos relacionados: [Confirmação antes de introduzir a fita adesiva transparente — o que colar e em que superfície](/sns-affiliate-loop/pt-br/2026/12/11/cellophane-tape-checklist/), [Confirmação antes de introduzir o quadro de cortiça — o que fixar e cuidado com a superfície](/sns-affiliate-loop/pt-br/2026/12/11/cork-board-checklist/), [Confirmação antes de introduzir o papel sulfite — uso e espessura do papel](/sns-affiliate-loop/pt-br/2026/12/11/copy-paper-checklist/)
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao carregar vários aparelhos de uma vez, você pode considerar a instalação de uma estação de carregamento. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para carregamento por cabo, veja também o guia do carregador USB-C; para carregamento por indução, veja também o guia da [base de carregamento por indução](/sns-affiliate-loop/pt-br/2026/12/11/wireless-charger-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao carregar vários aparelhos de uma vez, você pode considerar a instalação de uma estação de carregamento. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para carregamento por cabo, veja também o [guia do carregador USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-charger-checklist/); para carregamento por indução, veja também o guia da [base de carregamento por indução](/sns-affiliate-loop/pt-br/2026/12/11/wireless-charger-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
@@ -32,13 +32,13 @@ Antes de instalar, confirme os itens a seguir.
 
 Após instalar, confirme se os aparelhos a carregar cabem e se o carregamento começa. Se o local não for adequado, ajuste a posição. Se os cabos atrapalharem, reveja a organização.
 
+Como artigos relacionados, você também pode conferir a confirmação antes de introduzir a estação de lubrificação de switches e [Revisão da estação de trabalho — inspecionar periodicamente o ambiente de trabalho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-110-home-office-workstation-assessment/).
+
 ## Resumo
 
 - Antes de instalar, confirme os aparelhos a carregar, o local de instalação, a forma de obter energia, a organização dos cabos, o carregamento simultâneo e as condições de preço
 - Após instalar, confirme se os aparelhos a carregar cabem e se o carregamento começa
 - Se o local não for adequado, ajuste a posição
-
-Artigos relacionados: [Antes de instalar um UPS — confirme os dispositivos a conectar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/ups-checklist/), [Antes de adotar uma base de resfriamento para notebook — confirme as saídas de ar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/laptop-cooling-pad-checklist/), [Antes de introduzir o ring light — confirme o local de instalação e como ajustar o brilho](/sns-affiliate-loop/pt-br/2026/12/11/ring-light-checklist/), [Revisão da estação de trabalho — inspecionar periodicamente o ambiente de trabalho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-110-home-office-workstation-assessment/)
 
 ## Referências
 

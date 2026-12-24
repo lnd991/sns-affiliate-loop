@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao ajustar o piso para acompanhar o movimento da cadeira, você pode considerar a compra de um tapete de cadeira. Antes de escolher, é importante confirmar o tamanho e o material do piso. Para a posição dos pés, veja também o guia de apoio para os pés; para a escolha da cadeira, veja o guia de cadeira para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao ajustar o piso para acompanhar o movimento da cadeira, você pode considerar a compra de um tapete de cadeira. Antes de escolher, é importante confirmar o tamanho e o material do piso. Para a posição dos pés, veja também a [confirmação antes de introduzir o apoio para os pés — como escolher altura e ângulo](/sns-affiliate-loop/pt-br/2026/12/11/footrest-checklist/); para a escolha da cadeira, veja também [Cadeira para trabalho em casa — medidas de segurança para o ambiente da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-077-home-office-chair/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -32,13 +32,13 @@ Antes de comprar, confirme os itens a seguir.
 
 Depois de colocar o tapete, mova a cadeira e confirme que ela não sai do tapete. Se ele escorregar, ajuste a posição. Se a limpeza for difícil, reveja a forma de colocação.
 
+Como artigos relacionados, você também pode conferir [O sistema de notas fiscais (invoice) e as despesas no trabalho paralelo — pontos a confirmar na área tributária](/sns-affiliate-loop/pt-br/2026/12/09/iteration-133-home-office-invoice/).
+
 ## Resumo
 
 - Antes de comprar, confirme tamanho, material do piso, movimento da cadeira, local de instalação, método de limpeza e condições de preço
 - Após a instalação, mova a cadeira e confirme que ela não sai do tapete
 - Se escorregar, ajuste a posição
-
-Artigos relacionados: [Antes de comprar uma etiquetadora — confirme o que será impresso e a fita](/sns-affiliate-loop/pt-br/2026/12/11/label-printer-checklist/), [Antes de comprar o termo-higrômetro — confirme o local de colocação e como ler o visor](/sns-affiliate-loop/pt-br/2026/12/11/thermo-hygrometer-checklist/), [Antes de adquirir o timer de cozinha — confirme o tempo máximo e o som](/sns-affiliate-loop/pt-br/2026/12/12/kitchen-timer-checklist/), [Soprador de ar antes da compra — confira onde soprar e o manuseio do bico](/sns-affiliate-loop/pt-br/2026/12/11/air-duster-checklist/), [Sovela antes da compra — confira os usos e o manuseio da ponta](/sns-affiliate-loop/pt-br/2026/12/11/awl-checklist/)
 
 ## Referências
 

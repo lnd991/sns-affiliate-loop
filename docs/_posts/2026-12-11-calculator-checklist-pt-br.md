@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Na conferência de valores, às vezes se usa uma calculadora. Antes de escolher, é importante confirmar a disposição das teclas e a visibilidade do visor. Para a conferência de documentos, consulte também a prática de faturas e o sistema de notas fiscais; para a organização sobre a mesa, consulte também a organização da mesa de trabalho em home office. Este artigo contém anúncios de afiliados (links de produtos).
+Na conferência de valores, às vezes se usa uma calculadora. Antes de escolher, é importante confirmar a disposição das teclas e a visibilidade do visor. Para a conferência de documentos, consulte também [Faturas e o sistema de invoice — checklist prático para freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/); para a organização sobre a mesa, consulte também a [organização da mesa no trabalho em casa — armazenamento e disposição para manter a mesa livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -37,8 +37,6 @@ Depois de comprar, calcule valores reais e confirme as teclas e o visor. Se algu
 - Antes de comprar, confirme a disposição das teclas, a visibilidade do visor, a alimentação, o local de colocação, o número de dígitos e as condições de preço
 - Após a compra, calcule valores reais e confirme as teclas e o visor
 - Se o visor for difícil de ver, reveja o ângulo de inclinação
-
-Artigos relacionados: [Antes de comprar uma balança — confirme o peso do que vai pesar e a unidade exibida](/sns-affiliate-loop/pt-br/2026/12/12/scale-checklist/)
 
 ## Referências
 

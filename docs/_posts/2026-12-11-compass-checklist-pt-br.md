@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao desenhar círculos, pode-se considerar introduzir um compasso. Antes de escolher, é importante confirmar o tamanho do círculo que se quer desenhar e onde ele será usado. Para confirmações relacionadas, consulte também a confirmação antes de introduzir a régua e a [confirmação antes de introduzir a lapiseira](/sns-affiliate-loop/pt-br/2026/12/11/mechanical-pencil-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao desenhar círculos, pode-se considerar introduzir um compasso. Antes de escolher, é importante confirmar o tamanho do círculo que se quer desenhar e onde ele será usado. Para confirmações relacionadas, consulte também a [confirmação antes de introduzir a régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/) e a [confirmação antes de introduzir a lapiseira](/sns-affiliate-loop/pt-br/2026/12/11/mechanical-pencil-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
