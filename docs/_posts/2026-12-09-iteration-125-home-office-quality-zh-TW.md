@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-125-home-office-quality/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-125.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -31,7 +32,7 @@ affiliate_advertiser: "Amazon"
 ## 居家環境與品質管理
 
 - **環境與品質**: 整合居家環境（參見[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)）與品質管理，整備確保品質的環境。
-- **時間與品質**: 整合時間管理（參見「居家工作的時間管理」）與品質管理，進行不造成負擔的品質確保。
+- **時間與品質**: 整合時間管理（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-108-home-office-scheduling/)）與品質管理，進行不造成負擔的品質確保。
 
 ## 總結
 

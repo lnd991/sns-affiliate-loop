@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-122-home-office-environment/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-122.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=environment&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -19,14 +20,14 @@ affiliate_advertiser: "Amazon"
 ## 環境設計的基本原則
 
 - **功能的分離**: 檢討依功能區分環境，例如專注工作、創意工作、管理工作。混雜在一個場所時，切換成本會升高（參見[居家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)）。
-- **場所的確保**: 確保休息或創造用的場所，讓專注與創造的切換順暢（參見「居家工作的工作與生活平衡」）。
+- **場所的確保**: 確保休息或創造用的場所，讓專注與創造的切換順暢（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-113-home-office-work-life-balance/)）。
 - **空間上的調整**: 依工作內容進行空間上的調整，例如必要的面積、照明、噪音對策。
 
 ## 專注環境的設計
 
-- **書桌的最小化**: 將專注工作用的書桌最小化，只配置必要的物品（參見「周邊裝置的整理與USB集線器的選擇方式」「人體工學配件」）。
+- **書桌的最小化**: 將專注工作用的書桌最小化，只配置必要的物品（參見[周邊裝置的整理與USB集線器的選擇方式](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-105-home-office-peripherals/)、[人體工學配件](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-112-home-office-ergonomics-accessories/)）。
 - **通知的分離**: 整備阻斷專注時段通知的機制（參見[居家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)）。
-- **視覺上的分離**: 檢討在專注工作與創意工作上以視覺區分環境（參見「居家工作的工作與生活平衡」）。
+- **視覺上的分離**: 檢討在專注工作與創意工作上以視覺區分環境（參見[居家工作的工作與生活平衡](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-113-home-office-work-life-balance/)）。
 
 ## 創造環境的設計
 

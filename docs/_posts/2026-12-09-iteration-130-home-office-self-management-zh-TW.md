@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/09/iteration-130-home-office-self-management/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-130.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -24,7 +25,7 @@ affiliate_advertiser: "Amazon"
 
 ## 居家作業中的自我管理
 
-- **時間區塊**: 將工作時間區塊化，明確區分專注時間與休息時間（參見「居家工作的時間管理」）。
+- **時間區塊**: 將工作時間區塊化，明確區分專注時間與休息時間（參見[居家工作的時間管理](/sns-affiliate-loop/zh-tw/2026-12-09-iteration-108-home-office-scheduling/)）。
 - **任務的視覺化**: 以待辦清單或看板等將任務視覺化，掌握進度（參見[居家工作的資料管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-126-home-office-data/)）。
 - **回顧與改善**: 定期回顧，確定自我管理的改善點。
 
