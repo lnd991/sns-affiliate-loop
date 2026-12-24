@@ -70,7 +70,7 @@ Nếu đổi tổ hợp mà vẫn chậm, ghi lại số kiểu máy của thi�
 - Xác nhận chỗ cắm cổng kết nối và vị trí sạc không dây
 - Khi thân máy nóng, sạc có thể chậm lại nên chờ nhiệt độ trở lại bình thường
 
-Việc xem lại thiết bị ngoại vi hãy tham khảo thêm chọn thiết bị ngoại vi khi làm việc tại nhà, việc xác nhận quanh PC tham khảo bảo trì PC khi làm việc tại nhà.
+Việc xem lại thiết bị ngoại vi hãy tham khảo thêm [chọn thiết bị ngoại vi khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/), việc xác nhận quanh PC tham khảo [bảo trì PC khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Tài liệu tham khảo
 

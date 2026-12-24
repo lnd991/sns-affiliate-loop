@@ -57,7 +57,7 @@ Khi quyết định xong cách lưu, chỉnh về dạng tìm được. Đưa ng
 
 ## Gắn kết với sổ sách, hóa đơn
 
-Biên lai không đứng riêng mà tương ứng với bản ghi sổ sách. Nếu ghi chú tên file biên lai hay số hóa đơn vào một dòng bút toán, có thể truy ngược căn cứ số tiền. Cũng tổ chức bản sao hóa đơn đã phát hành, đừng lẫn với biên lai nhận được. Quy trình phát hành lại hóa đơn được xử lý trong bài về phát hành lại hóa đơn.
+Biên lai không đứng riêng mà tương ứng với bản ghi sổ sách. Nếu ghi chú tên file biên lai hay số hóa đơn vào một dòng bút toán, có thể truy ngược căn cứ số tiền. Cũng tổ chức bản sao hóa đơn đã phát hành, đừng lẫn với biên lai nhận được. Quy trình phát hành lại hóa đơn được xử lý trong bài [phát hành lại hóa đơn](/sns-affiliate-loop/vi/2026/12/15/iteration-175-business-reissue-invoice/).
 
 | Mục | Cần xác nhận |
 | --- | --- |
@@ -67,7 +67,7 @@ Biên lai không đứng riêng mà tương ứng với bản ghi sổ sách. N�
 | Tương ứng với sổ sách | Có gắn kết được bút toán với tên file không |
 | Sao lưu | Có lưu thêm một bản ở nơi khác không |
 
-Thời hạn lưu giữ khác nhau theo loại giấy tờ và phân loại kê khai, nên hãy xác nhận trong bài về thời hạn lưu giữ biên lai, đừng xóa sớm. Phạm vi tính được chi phí tham khảo bài về chi phí khi làm việc tại nhà.
+Thời hạn lưu giữ khác nhau theo loại giấy tờ và phân loại kê khai, nên hãy xác nhận trong bài về thời hạn lưu giữ biên lai, đừng xóa sớm. Phạm vi tính được chi phí tham khảo bài [chi phí khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-070-home-office-expenses/).
 
 ## Tóm tắt
 
@@ -76,7 +76,7 @@ Thời hạn lưu giữ khác nhau theo loại giấy tờ và phân loại kê 
 - Thống nhất tên file và thư mục nông, tương ứng với sổ sách
 - Xác nhận thời hạn lưu giữ và sao lưu
 
-Các bài đọc kèm: Số hóa hợp đồng — tách sắp xếp hợp đồng điện tử, lưu bản scan, lưu giao dịch điện tử; Số hóa khấu trừ thuế tại nguồn — sắp xếp nộp điện tử điều chỉnh cuối năm, chứng từ điều chỉnh pháp định, phiếu khấu trừ thuế tại nguồn.
+Các bài đọc kèm: [Số hóa hợp đồng](/sns-affiliate-loop/vi/2026/12/15/contract-digitization/) — tách sắp xếp hợp đồng điện tử, lưu bản scan, lưu giao dịch điện tử; Số hóa khấu trừ thuế tại nguồn — sắp xếp nộp điện tử điều chỉnh cuối năm, chứng từ điều chỉnh pháp định, phiếu khấu trừ thuế tại nguồn.
 
 ## Tài liệu tham khảo
 

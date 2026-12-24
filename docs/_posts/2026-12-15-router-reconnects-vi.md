@@ -71,9 +71,9 @@ Cuối cùng là phía router. Hướng dẫn dành cho Wi-Fi tại nhà của B
 - Xác nhận có nhận được địa chỉ IP không, kiểm tra trùng DHCP và thời hạn thuê
 - Nếu vẫn tiếp tục, đưa firmware và cài đặt mã hóa lên bản mới
 
-Cài đặt chung của Wi-Fi tại nhà hãy tham khảo thêm cài đặt bảo mật Wi-Fi tại nhà.
+Cài đặt chung của Wi-Fi tại nhà hãy tham khảo thêm [cài đặt bảo mật Wi-Fi tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-073-home-wifi-security/).
 
-Đọc thêm: Khi tối Wi-Fi có vẻ chậm — thứ tự xác nhận trong cùng điều kiện.
+Đọc thêm: [Khi tối Wi-Fi có vẻ chậm — thứ tự xác nhận trong cùng điều kiện](/sns-affiliate-loop/vi/2026/12/15/wifi-slow-at-night/).
 
 ## Tài liệu tham khảo
 

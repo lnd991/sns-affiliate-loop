@@ -75,7 +75,7 @@ Nếu không có lỗi phía đường truyền, kết nối trực tiếp cũng
 - Xem thông tin lỗi của nhà cung cấp rồi thu hẹp vị trí nguyên nhân bằng so sánh kết nối trực tiếp
 - Khởi động lại thì xác nhận kết quả từng lần; nếu không hết thì kèm số kiểu máy và diễn biến để liên hệ
 
-Đọc thêm: Kiểm tra xem LAN có dây có bị lỗi hay không — phân loại lần lượt cáp, cổng, đường truyền; Kiểm tra xem đường quang có bị lỗi hay không — phân loại bằng đèn báo ONU và thông tin thi công, hỏng hóc; Kiểm tra xem VPN có bị lỗi hay không — thứ tự phân loại và các mục cần ghi lại; Kiểm tra xem bộ khuếch đại Wi-Fi có bị lỗi hay không — phân loại lần lượt router chính, bộ khuếch đại, đường truyền; Kiểm tra xem ONU có bị lỗi hay không — kiểm tra lần lượt nguồn, đèn báo, cáp; Kiểm tra xem thiết bị mesh Wi-Fi có bị lỗi hay không — thủ tục tách bạch máy con offline và ngừng đường truyền.
+Đọc thêm: Kiểm tra xem LAN có dây có bị lỗi hay không — phân loại lần lượt cáp, cổng, đường truyền; Kiểm tra xem đường quang có bị lỗi hay không — phân loại bằng đèn báo ONU và thông tin thi công, hỏng hóc; Kiểm tra xem VPN có bị lỗi hay không — thứ tự phân loại và các mục cần ghi lại; [Kiểm tra xem bộ khuếch đại Wi-Fi có bị lỗi hay không — phân loại lần lượt router chính, bộ khuếch đại, đường truyền](/sns-affiliate-loop/vi/2026/12/15/repeater-outage-check/); Kiểm tra xem ONU có bị lỗi hay không — kiểm tra lần lượt nguồn, đèn báo, cáp; Kiểm tra xem thiết bị mesh Wi-Fi có bị lỗi hay không — thủ tục tách bạch máy con offline và ngừng đường truyền.
 
 ## Tài liệu tham khảo
 
