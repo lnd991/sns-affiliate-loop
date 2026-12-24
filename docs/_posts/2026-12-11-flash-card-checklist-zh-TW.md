@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/flash-card-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-274.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=flash%20card&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想用背誦卡學習時，選購前先確認記憶範圍與保管方法很重要。配合記憶範圍，也請一併確認尺寸與攜帶方式。查詢方式可參考[電子辭典的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/electronic-dictionary-checklist/)與桌面白板的選購前確認。
+想用背誦卡學習時，選購前先確認記憶範圍與保管方法很重要。配合記憶範圍，也請一併確認尺寸與攜帶方式。查詢方式可參考[電子辭典的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/electronic-dictionary-checklist/)與[桌面白板](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)的選購前確認。
 
 ## 選購前確認項目
 

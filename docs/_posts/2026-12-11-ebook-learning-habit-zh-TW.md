@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/ebook-learning-habit/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-146.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -18,7 +19,7 @@ affiliate_advertiser: "Amazon"
 
 ## 選書方式
 
-首先，決定一個與目前工作直接相關的主題。查看目錄，確認是否包含自己想知道範圍、長度是否能讀完，再進行選擇。把廣泛閱讀話題書的時期，與為了解決一個實務課題而閱讀的時期分開，選書時就不容易迷惘。學習計畫本身可參考在家工作的學習計畫。
+首先，決定一個與目前工作直接相關的主題。查看目錄，確認是否包含自己想知道範圍、長度是否能讀完，再進行選擇。把廣泛閱讀話題書的時期，與為了解決一個實務課題而閱讀的時期分開，選書時就不容易迷惘。學習計畫本身可參考[在家工作的學習計畫](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-140-home-office-learning-plan/)。
 
 ## 筆記的留存方式
 

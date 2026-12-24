@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/electronic-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-224.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20dictionary&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-學習或工作需要查詞時，可能會考慮購入電子辭典。選購前，先確認查詢詞彙的範圍與放置位置很重要。學習的進行方式可參考居家工作與副業的學習習慣，擺放環境的整理可參考書架的選購前確認。
+學習或工作需要查詞時，可能會考慮購入電子辭典。選購前，先確認查詢詞彙的範圍與放置位置很重要。學習的進行方式可參考[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)，擺放環境的整理可參考[書架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/。
 
 ## 選購前確認項目
 
