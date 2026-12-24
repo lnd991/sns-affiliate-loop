@@ -25,14 +25,14 @@ No trabalho em casa, inclusive no home office e em atividades paralelas, o uso d
 
 ## Como aproveitar as ferramentas para trabalho remoto
 
-- **Colaboração**: use ferramentas adequadas à colaboração com a equipe (veja também o guia de ferramentas de comunicação no home office).
+- **Colaboração**: use ferramentas adequadas à colaboração com a equipe (veja também o [guia de ferramentas de comunicação no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-109-home-office-communication-tools/)).
 - **Compartilhamento de arquivos**: integre o compartilhamento de arquivos e a gestão de documentos para tornar o fluxo de informação mais fluido.
-- **Gestão de projetos**: use ferramentas de gestão de projetos para visualizar tarefas e progresso (veja também o guia de gestão do tempo no home office).
+- **Gestão de projetos**: use ferramentas de gestão de projetos para visualizar tarefas e progresso (veja também o [guia de gestão do tempo no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)).
 
 ## Integração do ambiente doméstico com as ferramentas
 
-- **Ambiente doméstico e ferramentas**: integre o ambiente de trabalho em casa (veja também o guia de projeto geral do ambiente de trabalho em casa) ao uso das ferramentas para aumentar a produtividade.
-- **Gestão do tempo e ferramentas**: integre a gestão do tempo (veja também o guia de gestão do tempo no home office) ao uso das ferramentas para aumentar a produtividade.
+- **Ambiente doméstico e ferramentas**: integre o ambiente de trabalho em casa (veja também o [guia de projeto geral do ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) ao uso das ferramentas para aumentar a produtividade.
+- **Gestão do tempo e ferramentas**: integre a gestão do tempo (veja também o [guia de gestão do tempo no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) ao uso das ferramentas para aumentar a produtividade.
 
 ## Resumo
 
@@ -41,8 +41,6 @@ No trabalho em casa, inclusive no home office e em atividades paralelas, o uso d
 - Aproveite colaboração, compartilhamento de arquivos e gestão de projetos
 - Integre ao ambiente doméstico e à gestão do tempo
 - Aumente a produtividade com o uso das ferramentas
-
-Artigos relacionados: [Produtividade e qualidade no home office — como estruturar o trabalho para gerar resultados](/sns-affiliate-loop/pt-br/2026/12/09/iteration-123-home-office-productivity/), [Colaboração em equipes remotas — regras de comunicação, compartilhamento e reuniões](/sns-affiliate-loop/pt-br/2026/12/09/iteration-131-home-office-collaboration/), [Manter a motivação no home office — mecanismos para preservar o ânimo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-136-home-office-motivation/)
 
 ## Referências
 

@@ -30,12 +30,14 @@ No trabalho em casa, seja no home office ou no trabalho remoto de um segundo emp
 ## Ambiente e bem-estar
 
 - **Conforto do ambiente**: reconheça que o ambiente de trabalho, como iluminação, ruído e temperatura, afeta o bem-estar. Garanta um ambiente confortável.
-- **Garantia de espaço privado**: no trabalho em casa, o espaço privado tende a faltar. Garanta um espaço para descanso (veja também o equilíbrio entre vida profissional e pessoal no trabalho em casa).
+- **Garantia de espaço privado**: no trabalho em casa, o espaço privado tende a faltar. Garanta um espaço para descanso (veja também o [equilíbrio entre vida profissional e pessoal no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Integração do ambiente doméstico e da gestão do estresse
 
-- **Ambiente e estresse**: integre o ambiente de trabalho em casa (veja também o design geral do ambiente de trabalho em casa) à gestão do estresse e garanta um ambiente para a redução do estresse.
-- **Trabalho e bem-estar**: integre o design do trabalho (veja também produtividade e qualidade no trabalho em casa) ao bem-estar, equilibrando produtividade e saúde.
+- **Ambiente e estresse**: integre o ambiente de trabalho em casa (veja também o [design geral do ambiente de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) à gestão do estresse e garanta um ambiente para a redução do estresse.
+- **Trabalho e bem-estar**: integre o design do trabalho (veja também [produtividade e qualidade no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-123-home-office-productivity/)) ao bem-estar, equilibrando produtividade e saúde.
+
+Como artigos relacionados, você também pode conferir [Manter a motivação no home office — mecanismos para preservar o ânimo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-136-home-office-motivation/) e [Gestão da qualidade no trabalho em casa — critérios e verificações que protegem os resultados](/sns-affiliate-loop/pt-br/2026/12/09/iteration-125-home-office-quality/).
 
 ## Resumo
 
@@ -44,8 +46,6 @@ No trabalho em casa, seja no home office ou no trabalho remoto de um segundo emp
 - Garantir o ambiente de trabalho e o espaço privado
 - Integrar ambiente e design do trabalho
 - Manter o equilíbrio entre produtividade, qualidade e bem-estar
-
-Artigos relacionados: [Gestão da qualidade no trabalho em casa — critérios e verificações que protegem os resultados](/sns-affiliate-loop/pt-br/2026/12/09/iteration-125-home-office-quality/), [Política de segurança no trabalho em casa — regras para dispositivos, dados e contas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-135-home-office-security-policy/), [Checagem antes de começar o trabalho remoto — energia, conexão e materiais em 5 minutos](/sns-affiliate-loop/pt-br/2026/12/11/iteration-143-work-start-check/)
 
 ## Referências
 

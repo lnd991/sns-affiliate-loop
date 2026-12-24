@@ -38,7 +38,7 @@ O ambiente de trabalho não fica pronto depois de uma única organização. Quan
 - Os punhos não ficam suspensos por longos períodos durante a digitação?
 - Os cabos não estão emaranhados sob os pés?
 
-Para o uso do apoio de pulso, consulte o artigo sobre apoio de pulso; para a posição do monitor, consulte também o artigo sobre braço para monitor.
+Para o uso do apoio de pulso, consulte o [artigo sobre apoio de pulso](/sns-affiliate-loop/pt-br/2026/12/09/iteration-093-home-office-wrist-rest/); para a posição do monitor, consulte também o [artigo sobre braço para monitor](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Frequência da inspeção
 

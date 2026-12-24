@@ -24,13 +24,13 @@ Ao atender clientes em home office, os registros de contatos e confirmações fi
 ## Atendimento a clientes no trabalho em home office
 
 - **Relatórios periódicos**: faça relatórios periódicos de progresso e mantenha a relação com o cliente.
-- **Coleta de feedback**: colete o feedback dos clientes e reflita-o nas melhorias (veja também a coleta de informações e pesquisa de mercado para trabalho secundário).
+- **Coleta de feedback**: colete o feedback dos clientes e reflita-o nas melhorias (veja também a [coleta de informações e pesquisa de mercado para trabalho secundário](/sns-affiliate-loop/pt-br/2026/12/09/iteration-119-home-office-research/)).
 - **Tratamento de problemas**: quando surgir um problema, responda com rapidez e integridade.
 
 ## Integração do atendimento ao cliente com o ambiente de home office
 
-- **Ambiente de home office e atendimento**: integre o ambiente de home office (veja também o design geral do ambiente de trabalho em home office) com o atendimento a clientes e construa uma relação de confiança.
-- **Gestão de tempo e atendimento**: integre a gestão de tempo (veja também a gestão de tempo no home office) com o atendimento a clientes e busque equilíbrio.
+- **Ambiente de home office e atendimento**: integre o ambiente de home office (veja também o [design geral do ambiente de trabalho em home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)) com o atendimento a clientes e construa uma relação de confiança.
+- **Gestão de tempo e atendimento**: integre a gestão de tempo (veja também a [gestão de tempo no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-108-home-office-scheduling/)) com o atendimento a clientes e busque equilíbrio.
 
 ## Tabela de registros de contato
 

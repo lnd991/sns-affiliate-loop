@@ -17,7 +17,7 @@ Com a migração para o trabalho em casa, deixou de existir a contenção da con
 
 ## Criar um ambiente para a concentração
 
-- **Minimizar a mesa**: deixe na mesa apenas o que for usar ao mesmo tempo e guarde o resto (veja também [Organização de periféricos e escolha de hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e acessórios de ergonomia). Quanto menos coisas sobre a mesa, menos a atenção se torna dispersa.
+- **Minimizar a mesa**: deixe na mesa apenas o que for usar ao mesmo tempo e guarde o resto (veja também [Organização de periféricos e escolha de hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/) e os [acessórios de ergonomia](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Quanto menos coisas sobre a mesa, menos a atenção se torna dispersa.
 - **Separar as notificações**: nos períodos de concentração, bloqueie temporariamente as notificações e garanta tempo para o trabalho focado. Organize os tipos e a frequência das notificações.
 - **Separação visual**: separar visualmente o ambiente de trabalho do pessoal torna a transição para a concentração mais suave (veja também [Equilíbrio entre vida profissional e pessoal no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
@@ -46,6 +46,8 @@ Com a migração para o trabalho em casa, deixou de existir a contenção da con
 - Bloqueie o tempo de concentração e verifique o ambiente antes de começar
 - Evite a multitarefa e apoie a concentração dividindo em fases
 - Aumente a concentração continuamente com descanso e revisão após cada sessão
+
+O passo a passo para escolher aplicativos de timer e bloqueador de distrações também pode ser consultado em «Como escolher aplicativos para proteger a concentração».
 
 ## Referências
 

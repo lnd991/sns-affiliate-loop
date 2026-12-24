@@ -23,14 +23,14 @@ As informações e os conhecimentos tratados no home office e no trabalho parale
 
 ## Métodos de gestão de conhecimento
 
-- **Notas de estudo**: Registre o conteúdo estudado em cadernos ou documentos e acumule-o como conhecimento. Guarde como registro o conteúdo tratado no artigo sobre hábitos de estudo.
+- **Notas de estudo**: Registre o conteúdo estudado em cadernos ou documentos e acumule-o como conhecimento. Guarde como registro o conteúdo tratado no [artigo sobre hábitos de estudo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/).
 - **Compartilhamento de conhecimento**: Compartilhar o conhecimento aprendido e as descobertas do trabalho com a equipe ou a comunidade leva à reutilização e à criação de novas ideias.
 - **Sistematização**: Organize o conhecimento de forma sistemática e em um formato reutilizável. Use-o como checklists ou modelos.
 
 ## Ambiente de home office e gestão de conhecimento
 
-- **Ambiente de concentração**: A gestão de conhecimento, combinada com o trabalho em um ambiente de concentração (veja também o artigo sobre concentração no home office), permite um processamento mais profundo.
-- **Gestão de tempo**: Reserve tempo para a gestão de conhecimento e busque conciliar o trabalho principal com o trabalho paralelo (veja também o artigo sobre gestão de receitas e despesas e planejamento financeiro do trabalho paralelo).
+- **Ambiente de concentração**: A gestão de conhecimento, combinada com o trabalho em um ambiente de concentração (veja também o [artigo sobre concentração no home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/)), permite um processamento mais profundo.
+- **Gestão de tempo**: Reserve tempo para a gestão de conhecimento e busque conciliar o trabalho principal com o trabalho paralelo (veja também o [artigo sobre gestão de receitas e despesas e planejamento financeiro do trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Resumo
 

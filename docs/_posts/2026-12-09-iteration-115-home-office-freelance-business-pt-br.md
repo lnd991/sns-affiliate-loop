@@ -17,13 +17,13 @@ Para freelancers que obtêm renda com trabalho em casa ou atividades paralelas, 
 
 ## Noções básicas de contabilização de despesas
 
-- **Levantamento das despesas**: Identifique os gastos relacionados ao negócio, como mesa, cadeira, PC, periféricos, monitor, iluminação, livros e software usados no trabalho em casa. Antes da compra, é importante o ponto de vista de confirmar «se pode ser usado como despesa» (veja também acessórios ergonômicos e [organização de periféricos e escolha de hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/)).
+- **Levantamento das despesas**: Identifique os gastos relacionados ao negócio, como mesa, cadeira, PC, periféricos, monitor, iluminação, livros e software usados no trabalho em casa. Antes da compra, é importante o ponto de vista de confirmar «se pode ser usado como despesa» (veja também os [acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) e a [organização de periféricos e escolha de hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/)).
 - **Conservação de recibos**: Para gastos relacionados ao trabalho, organize e conserve recibos e registros de pagamento. Gastos sem recibo podem ser difíceis de registrar como despesa.
 - **Classificação das despesas**: Organize separando pelas categorias fiscais de despesa, como custos de moldes, despesas de viagem, comunicação e materiais de consumo. Considere também o uso de software de contabilidade ou planilhas.
 
 ## Gestão de gastos no trabalho em casa
 
-- **Gastos com o ambiente de mesa**: Confirme se PC, monitor, cadeira, mesa e acessórios comprados para o trabalho em casa (veja também acessórios ergonômicos) são destinados ao negócio e julgue se podem ser registrados como despesa.
+- **Gastos com o ambiente de mesa**: Confirme se PC, monitor, cadeira, mesa e acessórios comprados para o trabalho em casa (veja também os [acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) são destinados ao negócio e julgue se podem ser registrados como despesa.
 - **Compra de eletrodomésticos e móveis**: Se o gasto para melhorar o trabalho se torna despesa do negócio é julgado pela proporção de uso pessoal e profissional. Pode ser exigido cálculo de rateio.
 - **Despesas de comunicação**: Registre a parte de uso profissional de conexões de alto custo ([4 pontos a confirmar antes de contratar a fibra óptica residencial](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/)), linhas de internet e comunicação móvel.
 

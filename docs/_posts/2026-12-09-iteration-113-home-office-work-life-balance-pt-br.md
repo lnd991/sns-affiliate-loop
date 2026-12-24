@@ -36,7 +36,7 @@ Com a consolidação do trabalho em casa, a fronteira entre trabalho e vida pess
 ## Conciliar o trabalho principal e o secundário
 
 - **Orçamento de tempo**: quando há trabalho principal e secundário, estime o orçamento de tempo com antecedência e estabeleça uma rotina de troca.
-- **Limitar o horário do trabalho secundário**: restrinja aos dias de folga e ao tempo livre, para que ele não invada o horário do trabalho principal. Considere também separar o ambiente de trabalho (veja também acessórios de ergonomia) entre o secundário e o principal.
+- **Limitar o horário do trabalho secundário**: restrinja aos dias de folga e ao tempo livre, para que ele não invada o horário do trabalho principal. Considere também separar o ambiente de trabalho (veja também os [acessórios de ergonomia](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) entre o secundário e o principal.
 - **Momento de revisão**: reveja periodicamente a distribuição de tempo entre trabalho, trabalho secundário e vida pessoal e, se a carga estiver desequilibrada, ajuste.
 
 ## Resumo

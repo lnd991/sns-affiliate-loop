@@ -29,14 +29,14 @@ Ao começar o trabalho remoto ou um trabalho paralelo, a coleta de informação 
 
 ## Integração da pesquisa com o aprendizado
 
-- **Ciclo entre aprendizado e pesquisa**: refletir nos temas de estudo os desafios e necessidades encontrados na pesquisa e aprender as habilidades necessárias (veja também o guia de hábitos de aprendizado para trabalho remoto e trabalho paralelo).
-- **Prática e feedback**: com base na pesquisa e no plano, fazer uma prática pequena (teste), obter feedback e atualizar o plano (veja também o guia para começar um trabalho paralelo em casa).
+- **Ciclo entre aprendizado e pesquisa**: refletir nos temas de estudo os desafios e necessidades encontrados na pesquisa e aprender as habilidades necessárias (veja também o [guia de hábitos de aprendizado para trabalho remoto e trabalho paralelo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/)).
+- **Prática e feedback**: com base na pesquisa e no plano, fazer uma prática pequena (teste), obter feedback e atualizar o plano (veja também o [guia para começar um trabalho paralelo em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-118-home-office-side-business/)).
 - **Pesquisa contínua**: continuar coletando informações e pesquisando conforme as mudanças do mercado e das necessidades.
 
 ## Relação entre o ambiente de casa e a pesquisa
 
-- **Ambiente para a pesquisa**: preparar um ambiente de concentração (veja também o guia de concentração no trabalho remoto) e garantir um espaço onde possa se concentrar na pesquisa e no estudo.
-- **Gestão de tempo**: reservar de forma planejada tempo para pesquisa e estudo e conciliar com o trabalho principal e o paralelo (veja também o guia de equilíbrio entre vida pessoal e trabalho no trabalho remoto).
+- **Ambiente para a pesquisa**: preparar um ambiente de concentração (veja também o [guia de concentração no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/)) e garantir um espaço onde possa se concentrar na pesquisa e no estudo.
+- **Gestão de tempo**: reservar de forma planejada tempo para pesquisa e estudo e conciliar com o trabalho principal e o paralelo (veja também o [guia de equilíbrio entre vida pessoal e trabalho no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Resumo
 
@@ -44,7 +44,7 @@ Ao começar o trabalho remoto ou um trabalho paralelo, a coleta de informação 
 - Definir o objetivo da pesquisa, identificar as fontes e organizar os dados
 - Refletir os resultados da pesquisa nos temas de estudo e atualizar o plano com prática e feedback
 - Acompanhar as mudanças do mercado com pesquisa e aprendizado contínuos
-- Executar combinando o ambiente de casa (veja também acessórios de ergonomia e concentração no trabalho remoto) e a gestão de tempo (veja também equilíbrio entre vida pessoal e trabalho e como começar um trabalho paralelo em casa)
+- Executar combinando o ambiente de casa (veja também os [acessórios de ergonomia](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/) e a [concentração no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/)) e a gestão de tempo (veja também o [equilíbrio entre vida pessoal e trabalho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-113-home-office-work-life-balance/) e o [como começar um trabalho paralelo em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-118-home-office-side-business/))
 
 ## Referências
 

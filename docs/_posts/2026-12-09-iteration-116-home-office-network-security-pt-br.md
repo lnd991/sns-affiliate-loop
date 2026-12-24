@@ -36,7 +36,7 @@ Com a consolidação do trabalho em casa, o ambiente de rede doméstico passa a 
 
 ## Revisão da rede doméstica
 
-- **Revisão da conexão**: Considere reforçar a conexão de acordo com o volume de trabalho (veja também os 4 pontos a confirmar antes de contratar uma conexão de fibra óptica residencial). Garanta banda suficiente e estabilidade.
+- **Revisão da conexão**: Considere reforçar a conexão de acordo com o volume de trabalho (veja também [os 4 pontos a confirmar antes de contratar uma conexão de fibra óptica residencial](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/)). Garanta banda suficiente e estabilidade.
 - **Ambiente móvel**: Use dispositivos móveis e smartphones para aumentar a flexibilidade do ambiente de rede.
 - **Revisão periódica**: Revise periodicamente a configuração da rede e as medidas de segurança para lidar com novas ameaças.
 
@@ -46,7 +46,7 @@ Com a consolidação do trabalho em casa, o ambiente de rede doméstico passa a 
 - Faça o isolamento da rede de convidados e a atualização de firmware
 - Use VPN para garantir a criptografia dos dados de trabalho e o acesso remoto
 - Reforce a proteção dos dados com backup periódico e gestão de acesso
-- Use a conexão (veja também os 4 pontos a confirmar antes de contratar uma conexão de fibra óptica residencial) e o ambiente móvel para manter uma rede doméstica segura
+- Use a conexão (veja também [os 4 pontos a confirmar antes de contratar uma conexão de fibra óptica residencial](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/)) e o ambiente móvel para manter uma rede doméstica segura
 
 ## Referências
 
