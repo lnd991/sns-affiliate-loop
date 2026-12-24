@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=binder%20clip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在把文件束在一起整理时，有时会考虑引入双夹。选择之前，先确认要整理的文件范围和放置位置很重要。夹子的收纳可参考夹子盒的导入前确认，固定文件的方法也可参考订书机的导入前确认。本文章包含联盟广告（产品链接）。
+在把文件束在一起整理时，有时会考虑引入双夹。选择之前，先确认要整理的文件范围和放置位置很重要。夹子的收纳可参考[夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/)，固定文件的方法也可参考[订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/stapler-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 引入之后，夹住文件，确认是否容易整理、能否放进放置位置。若难以整理，就重新审视要整理的文件范围。若难以取下，就重新审视取下方法。
 
+作为相关文章，也可以参考[购买回形针前确认 — 整理的文件与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/paper-clip-checklist/)、[镇纸的导入前确认 — 压住文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/paperweight-checklist/)。
+
 ## 总结
 
 - 导入前确认文件范围、放置位置、使用方法、尺寸、取下方法和价格条款
 - 导入后夹住文件，确认是否容易整理、能否放进放置位置
 - 若难以整理，就重新审视要整理的文件范围
-
-相关文章: [订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/stapler-checklist/), [购买回形针前确认 — 整理的文件与放置位置](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/), [平板支架导入前确认 — 大小与放置位置的确认](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/), [引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/handheld-cleaner-checklist/), [打孔锥导入前确认 — 使用场景与尖端处理的确认](/sns-affiliate-loop/2026/12/11/awl-checklist/), [订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/stapler-checklist/), [扎带的导入前确认 — 要捆扎的电缆与放置位置的确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/), [购买回形针前确认 — 整理的文件与放置位置](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/), [订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/stapler-checklist/), [扎带的导入前确认 — 要捆扎的电缆与放置位置的确认](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/), [购买回形针前确认 — 整理的文件与放置位置](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/)
 
 ## 参考资料
 

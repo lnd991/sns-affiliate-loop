@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-副业或业务的宣传手段有时会涉及将应用开发委托给外部机构。委托前，整理好必要功能、使用环境和维护范围非常重要。外包整体的推进方法可参考委托外包工作时的确认流程，服务器签约也可参考[副业主页租赁服务器签约前的确认流程](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)。本文章包含联盟广告（产品链接）。
+副业或业务的宣传手段有时会涉及将应用开发委托给外部机构。委托前，整理好必要功能、使用环境和维护范围非常重要。外包整体的推进方法可参考[委托外包工作前的确认流程 — 整理要求、工期与修改条件](/sns-affiliate-loop/zh-cn/2026/12/11/freelance-work-ordering-checklist/)，服务器签约也可参考[副业主页租赁服务器签约前的确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/rental-server-contract-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 委托前确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 委托前确认必要功能、使用环境、数据的处理、界面引导、维护范围和收费条件
 - 功能的新增或变更，请在委托前确认范围和收费条件
 - 同时重新审视发布后的咨询应对流程
-
-相关文章: [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/), [使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/mail-delivery-checklist/), [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/2026/12/11/phone-forwarding-checklist/), [数据录入代行委托流程 — 业务范围确认与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/data-entry-outsourcing-checklist/), [使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/mail-delivery-checklist/), [电话转接的使用步骤 — 业务电话的接听方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/phone-forwarding-checklist/)
 
 ## 参考资料
 

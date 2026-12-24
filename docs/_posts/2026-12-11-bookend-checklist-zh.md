@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=bookend&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在书架或办公桌上重新整理图书摆放时，可以考虑引入书挡。在选择之前，确认所放图书的尺寸和摆放位置很重要。也请参考书立的引入前确认和文件架的引入前确认。本文章包含联盟广告（产品链接）。
+在书架或办公桌上重新整理图书摆放时，可以考虑引入书挡。在选择之前，确认所放图书的尺寸和摆放位置很重要。也请参考[书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)和[导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 引入后，请在放上图书时确认是否有倾斜。如果出现倾斜，请重新考虑所放图书的排列方式和安装位置。
 
+作为相关文章，也可以参考[书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookshelf-checklist/)、[桌面垃圾桶引入前确认 — 尺寸与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/desk-trash-bin-checklist/)、《桌面书挡的导入前确认 — 按书本数量与摆放位置的选购方法》。
+
 ## 总结
 
 - 引入前，请确认所放图书的尺寸、摆放位置、稳定性、安装方法、收纳方法和价格条款
 - 引入后，请确认放上图书时是否有倾斜
 - 如果出现倾斜，请重新考虑所放图书的排列方式和安装位置
-
-相关文章: [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/), [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/), [显示器支架引入前确认 — 高度与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-riser-checklist/), [书架的导入前确认 — 所放书籍与摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookshelf-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)
 
 ## 参考资料
 

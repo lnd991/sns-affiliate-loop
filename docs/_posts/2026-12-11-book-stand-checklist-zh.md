@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=book%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-打开书籍或资料进行作业时，可能会考虑导入书立。在选择之前，确认要放置的资料的大小和桌面上的放置位置很重要。屏幕周围的摆放方式还可参考智能手机支架导入前确认，学习的推进方式还可参考居家办公与副业的学习习惯。本文章包含联盟广告（产品链接）。
+打开书籍或资料进行作业时，可能会考虑导入书立。在选择之前，确认要放置的资料的大小和桌面上的放置位置很重要。屏幕周围的摆放方式还可参考[智能手机支架导入前确认 — 放置方式与充电的取放](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)，学习的推进方式还可参考[远程办公与副业的学习习惯 — 如何安排持续学习的时间](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-114-home-office-learning/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认放置资料、放置位置、角度调整、稳定性、页面的处理和费用条件
 - 导入后，请放置资料并确认角度和稳定性
 - 如果容易倒下，请调整放置位置
-
-相关文章: [导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/), [导入文件架前确认 — 要放置的文件与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/), [使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)
 
 ## 参考资料
 

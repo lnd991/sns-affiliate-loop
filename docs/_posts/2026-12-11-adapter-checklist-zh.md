@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=usb%20adapter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-连接电脑或周边设备时，有时会考虑导入转换适配器。在选择之前，确认要连接的端子种类和对应设备非常重要。关于连接周边的确认，也可以参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)，视频连接可以参考[HDMI 线缆的导入前确认](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)。本文章包含联盟广告（产品链接）。
+连接电脑或周边设备时，有时会考虑导入转换适配器。在选择之前，确认要连接的端子种类和对应设备非常重要。关于连接周边的确认，也可以参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)，视频连接可以参考[HDMI 线缆的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-cable-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认要连接的端子种类、对应设备、连接方法、尺寸、保管方法和价格条款
 - 导入后，请确认是否正确连接到了连接目标的端子
 - 如果难以连接，请重新插接并重新检查连接方法
-
-相关文章: [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/), [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/2026/12/11/hdmi-splitter-checklist/), [USB-C 集线器导入前确认 — 连接设备与接口的确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/headphone-checklist/), [购买外置SSD前确认 — 连接端子与保存范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/external-ssd-checklist/)
 
 ## 参考资料
 

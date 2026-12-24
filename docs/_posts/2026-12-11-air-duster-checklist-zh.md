@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=air%20duster&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-键盘的缝隙和通风口里堆积的灰尘，有时只靠擦拭很难清除。使用气吹时，先确定要吹的位置和喷嘴的方向，就不容易让灰尘飞散到周围。关于键盘的处理，也可以参考[键盘保护盖的导入前确认](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)，桌面周围的清洁可以参考显示器清洁剂的导入前确认。本文章包含联盟广告（产品链接）。
+键盘的缝隙和通风口里堆积的灰尘，有时只靠擦拭很难清除。使用气吹时，先确定要吹的位置和喷嘴的方向，就不容易让灰尘飞散到周围。关于键盘的处理，也可以参考[键盘保护盖的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/keyboard-cover-checklist/)，桌面周围的清洁可以参考[显示器清洁剂的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/monitor-cleaner-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 使用完毕后，擦掉附近堆积的灰尘。如果灰尘又回来了，可以在吹之前先用吸尘器轻轻清理一下。喷嘴脱落时，请重新插好后使用。
 
+作为相关文章，也可以参考[打孔锥导入前确认 — 使用场景与尖端处理的确认](/sns-affiliate-loop/zh-cn/2026/12/11/awl-checklist/)。
+
 ## 总结
 
 - 导入前，请确认要吹的位置、喷嘴、喷射方向、灰尘的处理、保管方法和价格条款
 - 导入后，擦掉附近堆积的灰尘
 - 灰尘再次回来时，请在吹之前先用吸尘器轻轻清理
-
-相关文章: [电子备忘板导入前确认 — 书写位置与擦除方式的确认](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/), [电子备忘板导入前确认 — 书写位置与擦除方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/), [电缆固定架导入前确认 — 要固定的电缆与位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/cable-holder-checklist/)
 
 ## 参考资料
 

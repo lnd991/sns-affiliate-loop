@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=air%20purifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果考虑在桌面周围导入小型空气净化器，在选购之前，请确认放置位置和保养方法非常重要。相关确认请参考[桌面加湿器导入前确认](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)和在宅办公的桌面整理。本文章包含联盟广告（产品链接）。
+如果考虑在桌面周围导入小型空气净化器，在选购之前，请确认放置位置和保养方法非常重要。相关确认请参考[桌面加湿器导入前确认 — 桌面周围的放置位置与保养](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)和[居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认放置位置、保养方法、电源的取法、滤网的更换、电缆的走线和收费条件
 - 导入后，请确认放置的位置是否不碍事，以及保养的步骤
 - 如果放置位置不合适，请调整位置；如果保养步骤难以理解，请重新查看说明
-
-相关文章: [桌面加湿器导入前确认 — 桌面周围的放置位置与保养](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/), [桌面加湿器导入前确认 — 桌面周围的放置位置与保养](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)
 
 ## 参考资料
 

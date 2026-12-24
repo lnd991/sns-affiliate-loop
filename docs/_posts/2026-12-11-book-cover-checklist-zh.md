@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=book%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-想要保护随身携带的书本封面时，有书皮就不容易受损。要包裹的书本尺寸与书皮的尺寸是否合适，会影响装上的难易程度。把书立起来阅读的方法可参考[读书架的导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)，标记阅读位置的方法可参考[页标的导入前确认](/sns-affiliate-loop/2026/12/11/page-marker-checklist/)。本文章包含联盟广告（产品链接）。
+想要保护随身携带的书本封面时，有书皮就不容易受损。要包裹的书本尺寸与书皮的尺寸是否合适，会影响装上的难易程度。把书立起来阅读的方法可参考[书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)，标记阅读位置的方法可参考[页面标记的导入前确认 — 夹入页面与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/page-marker-checklist/)。本文包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认包裹的书本范围、尺寸、装取、纸张质地、保管方法和价格条款
 - 装上之后打开书本，看看是否容易翻页、是否会脱落
 - 若感觉发硬，就改变插入的位置
-
-相关文章: [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/2026/12/11/japanese-dictionary-checklist/), [圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/), [铅笔笔帽导入前确认 — 尺寸与套紧程度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-cap-checklist/), [国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/japanese-dictionary-checklist/), [圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-refill-checklist/)
 
 ## 参考资料
 
