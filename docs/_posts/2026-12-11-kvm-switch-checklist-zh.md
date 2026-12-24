@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认显示情况和操作情况
 - 若未显示，请调整连接顺序和操作位置
 
-相关文章: [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/2026/12/11/hdmi-splitter-checklist/), [引入UPS前确认事项 — 连接的设备与放置位置](/sns-affiliate-loop/2026/12/11/ups-checklist/), [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/2026/12/11/hdmi-splitter-checklist/), [引入UPS前确认事项 — 连接的设备与放置位置](/sns-affiliate-loop/2026/12/11/ups-checklist/), [引入HDMI分配器前的确认事项 — 连接设备与输出目标的确认](/sns-affiliate-loop/2026/12/11/hdmi-splitter-checklist/), [引入UPS前确认事项 — 连接的设备与放置位置](/sns-affiliate-loop/2026/12/11/ups-checklist/)
-
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

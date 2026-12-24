@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 导入后，请确认能否放在摆放位置上，以及线缆是否会妨碍工作。如果尺寸不合适，请重新考虑摆放位置。如果没有收纳场所，请调整摆放位置。
 
+相关文章方面，[卓上镜子导入前确认 — 摆放位置与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-mirror-checklist/)、[触控板导入前确认 — 摆放位置与操作范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/trackpad-checklist/)也请一并确认。
+
 ## 总结
 
 - 导入前，请确认摆放位置、尺寸、稳定性说明、线缆走线、收纳方法和费用条件
 - 导入后，请确认能否放在摆放位置上，以及线缆是否会妨碍工作
 - 如果尺寸不合适，请重新考虑摆放位置
-
-相关文章: [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/), [桌面风扇导入前确认 — 摆放位置与风向确认](/sns-affiliate-loop/2026/12/11/desk-fan-checklist/), [耳机支架的导入前确认 — 挂载位置与线缆走线的确认](/sns-affiliate-loop/2026/12/11/headset-stand-checklist/), [桌面白板引入前确认 — 摆放位置与书写工具的确认](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)
 
 ## 参考资料
 

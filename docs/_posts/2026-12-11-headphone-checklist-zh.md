@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 导入后，请连接到设备，确认是否有声音、能否佩戴。如果无法连接，请重新考虑兼容设备和连接方式。如果收纳场所不合适，请调整摆放位置。
 
+相关文章方面，[转换适配器导入前确认 — 要连接的端子与对应设备的确认](/sns-affiliate-loop/zh-cn/2026/12/11/adapter-checklist/)、[图形数位板导入前确认 — 对应设备与连接方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/graphics-tablet-checklist/)、[HDMI分配器导入前确认 — 连接设备与输出目标的确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-splitter-checklist/)也请一并确认。
+
 ## 总结
 
 - 导入前，请确认佩戴方式、兼容设备、连接方式、线缆走线、收纳方法和费用条件
 - 导入后，请连接到设备，确认是否有声音、能否佩戴
 - 如果无法连接，请重新考虑兼容设备和连接方式
-
-相关文章: [转换适配器导入前确认 — 要连接的端子与对应设备的确认](/sns-affiliate-loop/2026/12/11/adapter-checklist/), [耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/2026/12/11/earphone-checklist/), [耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/2026/12/11/earphone-checklist/), [耳机购买前确认 — 佩戴便利性与收纳确认](/sns-affiliate-loop/2026/12/11/earphone-checklist/)
 
 ## 参考资料
 
