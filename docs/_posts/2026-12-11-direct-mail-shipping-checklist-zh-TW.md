@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/direct-mail-shipping-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-178.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

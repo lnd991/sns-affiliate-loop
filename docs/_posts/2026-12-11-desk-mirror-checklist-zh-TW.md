@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-mirror-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-222.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mirror&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-通話前想確認儀容時，可能會考慮購入桌上鏡。選購前，先確認擺放位置與大小很重要。攝影機周圍的確認可參考在家工作的網路攝影機，桌面上的配置可參考在家工作的桌面整理。
+通話前想確認儀容時，可能會考慮購入桌上鏡。選購前，先確認擺放位置與大小很重要。攝影機周圍的確認可參考[在家工作的網路攝影機](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-092-home-office-webcam/)、桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)。
 
 ## 選購前的確認項目
 

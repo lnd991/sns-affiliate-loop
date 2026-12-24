@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/document-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-338.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=document%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-文件盤可以分層放置文件，因此先寫出要放置的文件種類與數量，會更容易決定層數。決定每一層要放什麼之後，再對照深度與有無防滑來選擇。收納場所的候選可參考[抽屜收納盒的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/drawer-organizer-checklist/)，放在桌上的情況也可一併確認桌上托盤的選購前確認。
+文件盤可以分層放置文件，因此先寫出要放置的文件種類與數量，會更容易決定層數。決定每一層要放什麼之後，再對照深度與有無防滑來選擇。收納場所的候選可參考[抽屜收納盒的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/drawer-organizer-checklist/)，放在桌上的情況也可一併確認[桌上托盤的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-tray-checklist/)。
 
 ## 選購前的確認項目
 

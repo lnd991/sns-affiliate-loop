@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-trash-bin-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-204.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20trash%20bin&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想集中桌面周圍的垃圾時，可能會考慮購入桌上型垃圾桶。選購前，先確認大小與擺放位置很重要。桌面上的配置可參考在家工作的桌面整理，紙類的處理可參考碎紙機的選購前確認。
+想集中桌面周圍的垃圾時，可能會考慮購入桌上型垃圾桶。選購前，先確認大小與擺放位置很重要。桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)、紙類的處理可參考碎紙機的選購前確認。
 
 ## 選購前的確認項目
 

@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/domain-registration-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-145.svg
-sponsor_unit: "easyfactor300affiliate: true"
+sponsor_unit: "easyfactor300"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -35,7 +36,7 @@ JP 網域名稱的註冊，是透過指定事業者辦理的機制。關於註�
 
 ## 防止更新與失效的管理
 
-網域不是取得就結束。超過更新期限可能無法使用，因此要記下期限並管理。即使設定了自動更新，也要定期確認付款手段的有效期限與註冊資訊是否有變更。考慮轉移（移管）時，事先確認目前的註冊資訊與聯絡方式是否為最新、是否需要鎖定等手續。網站本身的準備可參考副業開設網站前要確認的事項，製作的進行方式可參考副業的網站製作與集客頁面。
+網域不是取得就結束。超過更新期限可能無法使用，因此要記下期限並管理。即使設定了自動更新，也要定期確認付款手段的有效期限與註冊資訊是否有變更。考慮轉移（移管）時，事先確認目前的註冊資訊與聯絡方式是否為最新、是否需要鎖定等手續。網站本身的準備可參考[副業開設網站前要確認](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-080-home-office-website-checklist/)的事項，製作的進行方式可參考副業的[網站製作與集客頁面](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-141-home-office-hp/)。
 
 ## 總結
 

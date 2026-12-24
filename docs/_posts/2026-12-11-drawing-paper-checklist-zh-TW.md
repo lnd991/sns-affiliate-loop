@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/drawing-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-374.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=drawing%20paper&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

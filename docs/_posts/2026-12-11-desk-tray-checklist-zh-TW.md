@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-237.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想將小物集中放在桌面上時，可能會考慮購入桌上托盤。選購前，先確認放置物品的範圍與擺放位置很重要。桌面上的配置可參考在家工作的桌面整理，文具的收納可參考筆筒的選購前確認。
+想將小物集中放在桌面上時，可能會考慮購入桌上托盤。選購前，先確認放置物品的範圍與擺放位置很重要。桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，文具的收納可參考筆筒的選購前確認。
 
 ## 選購前的確認項目
 
