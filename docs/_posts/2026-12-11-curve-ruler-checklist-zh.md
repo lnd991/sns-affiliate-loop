@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=curve%20ruler&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-像地图或图表那样，有时需要手绘无法用直线画出的曲线。使用曲线尺时，先确定贴合位置再画线，接缝会更平滑。画直线的工具请参考直线尺的购买前确认，确认角度的工具请参考三角尺的购买前确认。本文章包含联盟广告（产品链接）。
+像地图或图表那样，有时需要手绘无法用直线画出的曲线。使用曲线尺时，先确定贴合位置再画线，接缝会更平滑。画直线的工具请参考[直线尺的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)，确认角度的工具请参考[三角尺的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/triangle-ruler-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认曲线范围、贴合顺序、曲线种类、柔韧性、保养和价格条款
 - 画线之后，检查接缝处是否出现台阶
 - 出现台阶时，改变贴合位置重新画
-
-相关文章: [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/), [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/2026/12/11/flash-card-checklist/), [购买秒表前确认 — 计时单位与记录方式](/sns-affiliate-loop/2026/12/12/stopwatch-checklist/), [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/), [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/2026/12/11/flash-card-checklist/), [购买秒表前确认 — 计时单位与记录方式](/sns-affiliate-loop/2026/12/12/stopwatch-checklist/), [修正液购买前确认 — 涂抹方式与干燥方式](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/), [购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/2026/12/11/flash-card-checklist/), [购买秒表前确认 — 计时单位与记录方式](/sns-affiliate-loop/2026/12/12/stopwatch-checklist/)
 
 ## 参考资料
 

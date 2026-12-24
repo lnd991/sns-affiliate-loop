@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=copy%20paper&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-用于打印或记笔记的纸，用途确定后更容易选择。复印纸会因使用场景与纸张厚度是否匹配，而影响透印和卡纸的难易程度。打印设备的确认，可参考[打印机的导入前确认](/sns-affiliate-loop/2026/12/11/printer-checklist/)；书写用纸的选择，可参考[笔记本的导入前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
+用于打印或记笔记的纸，用途确定后更容易选择。复印纸会因使用场景与纸张厚度是否匹配，而影响透印和卡纸的难易程度。打印设备的确认，可参考[打印机的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/printer-checklist/)；书写用纸的选择，可参考[笔记本的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认用途、纸张厚度、与打印的适配性、保管方法、放置位置、价格条款
 - 开封后，确认边缘是否翘起
 - 卡纸时，重新检查纸张厚度是否适合设备
-
-相关文章: [牛皮纸的导入前确认 — 包裹物与裁剪方式的确认](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/), [透明胶带的导入前确认 — 粘贴物与粘贴面的确认](/sns-affiliate-loop/2026/12/11/cellophane-tape-checklist/), [软木板的导入前确认 — 所固定物品与表面打理的确认](/sns-affiliate-loop/2026/12/11/cork-board-checklist/)
 
 ## 参考资料
 

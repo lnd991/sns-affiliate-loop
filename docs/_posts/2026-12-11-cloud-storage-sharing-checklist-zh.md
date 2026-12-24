@@ -28,7 +28,7 @@ affiliate_advertiser: "Amazon"
 | 备份 | 云端文件与终端侧备份的作用分工是否已经确定 |
 | 合同结束时的处理 | 合同结束时，是否清楚数据的导出或删除步骤 |
 
-关于终端侧的备份，请参考远程办公的电脑备份与恢复；关于数据的整体管理，请参考远程办公的数据管理。
+关于终端侧的备份，请参考[远程办公的电脑备份与恢复](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)；关于数据的整体管理，请参考[远程办公的数据管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-126-home-office-data/)。
 
 ## 运行中的确认
 
@@ -40,7 +40,7 @@ affiliate_advertiser: "Amazon"
 - 共享对象或负责人变更时，重新审视设置，并根据信息的种类决定共享范围
 - 并用云端文件和终端侧备份，确保恢复手段
 
-相关文章: [整理书桌抽屉 — 按使用频率决定收纳的规则](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/), [整理书桌抽屉 — 按使用频率决定收纳的规则](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)
+相关文章: 在手机与电脑之间传输文件的方法 — USB、云存储与近距共享的区分使用
 
 ## 参考资料
 

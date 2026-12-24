@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=clear%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-需要把文档分开携带时，有时会考虑引入透明文件夹。选择之前，先确认装入文档的大小和口袋数量很重要。文档的装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)，把文档竖起来收纳的方法可参考[文件架的导入前确认](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
+需要把文档分开携带时，有时会考虑引入透明文件夹。选择之前，先确认装入文档的大小和口袋数量很重要。文档的装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)，把文档竖起来收纳的方法可参考[文件架的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 引入之后，装入文档，确认是否便于取放、是否便于通过索引查找。如果不易装入，就重新审视文档大小是否与口袋匹配。如果不易查找，就调整索引的标注方式。
 
+作为相关文章，还可以一并确认[口袋文件夹的导入前确认 — 口袋数量与取出方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pocket-file-checklist/)、[信件文件夹的导入前确认 — 装入的文件、隔页与书脊宽度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-file-checklist/)、[悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/zh-cn/2026/12/11/hanging-file-checklist/)。
+
 ## 总结
 
 - 导入前确认文档大小、口袋数量、索引标注方式、取出方式、放置位置、价格条款
 - 导入后装入文档，确认是否便于取放、是否便于通过索引查找
 - 如果不易查找，就调整索引的标注方式
-
-相关文章: [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/2026/12/11/ring-file-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/2026/12/11/document-file-checklist/), [悬挂文件夹的导入前确认 — 标签位置与抽屉的组合](/sns-affiliate-loop/2026/12/11/hanging-file-checklist/), [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/2026/12/11/document-file-checklist/), [透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/2026/12/11/clear-book-checklist/), [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [文档文件册购买前确认 — 装订件与取出方式](/sns-affiliate-loop/2026/12/11/document-file-checklist/), [透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cover%20letter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-寄送文件时，如果有附函，就能一眼看出寄了什么。先确认收件人和随附物是否一致，可以减少寄出后的差错。包裹文件的方法可参考[信封的导入前确认](/sns-affiliate-loop/2026/12/11/envelope-checklist/)，寄送前文件的整理可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)。本文章包含联盟广告（产品链接）。
+寄送文件时，如果有附函，就能一眼看出寄了什么。先确认收件人和随附物是否一致，可以减少寄出后的差错。包裹文件的方法可参考[信封的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/envelope-checklist/)，寄送前文件的整理可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 写完后，数一数随附物，并与清单对照。将收件人的地址和姓名与信封对照阅读。如果紧急，先用简短的一句话补充事由再寄送。
 
+作为相关文章，还可以一并确认[审批申请书的导入前确认 — 审批人与附件的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ringi-checklist/)。
+
 ## 总结
 
 - 写之前，确认项目范围、收件人、随附物、日期、寄送方法、费用
 - 寄送前，将随附物的数量和收件人与信封对照
 - 如果紧急，用简短的一句话补充事由
-
-相关文章: [出差报告书的导入前确认 — 行程与经费的核对](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/), [日报的导入前确认 — 下班时的记录与结转事项的写法](/sns-affiliate-loop/2026/12/11/daily-report-checklist/)
 
 ## 参考资料
 

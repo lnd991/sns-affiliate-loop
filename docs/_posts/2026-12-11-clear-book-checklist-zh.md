@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=clear%20book&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-透明资料册把多个口袋装订在一册里，可以分开存放文件，携带文件较多时很好用。购买之前，确认放入文件的范围和口袋数量是否合适，可以避免之后重新更换。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)，将文件竖立收纳的方法可参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)。本文章包含联盟广告（产品链接）。
+透明资料册把多个口袋装订在一册里，可以分开存放文件，携带文件较多时很好用。购买之前，确认放入文件的范围和口袋数量是否合适，可以避免之后重新更换。将文件逐张分开的方法可参考[透明文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-file-checklist/)，将文件竖立收纳的方法可参考[文件盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认放入文件的范围、口袋数量、单个口袋的厚度、封面的硬度、放置位置、价格条款
 - 导入后确认是否方便从口袋取放、封面是否容易闭合
 - 担心翘起或偏移时，重新检查一个口袋放入的量和分类方式
-
-相关文章: [透明资料夹的导入前确认 — 文件厚度与携带方式的确认](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [名片册的导入前确认 — 口袋层数与保管位置的确认](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/2026/12/11/document-case-checklist/), [购买文件托盘前确认 — 放置的文件与层数](/sns-affiliate-loop/2026/12/11/document-tray-checklist/), [引入文件收纳盒前确认事项 — 放入的文件与尺寸](/sns-affiliate-loop/2026/12/11/document-case-checklist/)
 
 ## 参考资料
 

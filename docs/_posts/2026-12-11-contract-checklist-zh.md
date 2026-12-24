@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=contract&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-合同书是为了日后确认所缔结内容的文件，所以在收起之前，先确认“签署了什么”和“如何保留”。重新检查签名栏和日期，确认除交给对方的那份之外，自己手头是否有副本。在决定保管的箱子或场所之前，可参考[文件盒的导入前确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/)与[引入文件收纳盒前确认事项](/sns-affiliate-loop/2026/12/11/document-case-checklist/)，了解文件的竖放和收纳方法。本文章包含联盟广告（产品链接）。
+合同书是为了日后确认所缔结内容的文件，所以在收起之前，先确认“签署了什么”和“如何保留”。重新检查签名栏和日期，确认除交给对方的那份之外，自己手头是否有副本。在决定保管的箱子或场所之前，可参考[文件盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-box-checklist/)与[引入文件收纳盒前确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)，了解文件的竖放和收纳方法。本文章包含联盟广告（产品链接）。
 
 ## 保管前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 保管后，用标签和目录记录场所，打开确认附件是否在同一组中
 - 纸质与电子副本用相同名称对齐，事先确定以哪一份为原件
 
-相关文章: [使用物流仓库前确认 — 保管与发货的处理方式](/sns-affiliate-loop/2026/12/11/logistics-warehouse-checklist/), [日程调整的推进方法 — 会议候选日期的提出方式与确认项目](/sns-affiliate-loop/zh-cn/2026/12/11/meeting-scheduling-checklist/)
+相关文章: 收据的保管期间与整理的确认 — 按种类分开留存、留存工作记录的方法确认 — 让日常记录日后能用、纸质收据保管方法的确认 — 按日期顺序整理与保存期间的确认
 
 ## 参考资料
 
