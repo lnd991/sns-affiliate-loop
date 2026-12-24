@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-whiteboard-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-207.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20whiteboard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想在桌面上整理便條與預定事項時，可能會考慮購入桌上白板。選購前，先確認放置位置與書寫工具很重要。桌面上的配置可參考在家工作的桌面整理，書寫環境的整理可參考書本支架的選購前確認。
+想在桌面上整理便條與預定事項時，可能會考慮購入桌上白板。選購前，先確認放置位置與書寫工具很重要。桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，書寫環境的整理可參考書本支架的選購前確認。
 
 ## 選購前的確認項目
 

@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-shelf-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-360.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

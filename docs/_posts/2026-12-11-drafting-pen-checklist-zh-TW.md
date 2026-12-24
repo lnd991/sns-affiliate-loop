@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/drafting-pen-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-439.svg
-sponsor_unit: "eqhaffiliate: true"
+sponsor_unit: "eqh"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=drafting%20pen&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

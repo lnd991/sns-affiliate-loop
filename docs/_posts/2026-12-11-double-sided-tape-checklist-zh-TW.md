@@ -8,7 +8,8 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/double-sided-tape-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-308.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=double%20sided%20tape&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
@@ -33,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，實際黏貼，確認是否容易貼、是否能放入放置位置。不易黏貼時，重新檢討黏貼物的範圍。放置位置不合時，調整放置的位置。
 
-相關文章還可一併確認：玻璃紙膠帶的選購前確認 — 黏貼物與黏貼面的確認、標籤機的選購前確認 — 列印對象與膠帶的確認、[養生膠帶的選購前確認 — 黏貼面與黏貼期間的確認](/sns-affiliate-loop/zh-tw/2026/12/11/masking-film-tape-checklist/)。
+相關文章還可一併確認：玻璃紙膠帶的選購前確認 — 黏貼物與黏貼面的確認、標籤機的選購前確認 — 列印對象與膠帶的確認、養生膠帶的選購前確認 — 黏貼面與黏貼期間的確認。
 
 ## 總結
 

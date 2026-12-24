@@ -8,13 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/desk-partition-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-233.svg
-sponsor_unit: "fhvaffiliate: true"
+sponsor_unit: "fhv"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20partition&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-想區隔桌面周圍時，可能會考慮購入桌上隔板。選購前，先確認擺放位置與大小很重要。工作環境的區隔方式可參考在家工作的專注力，桌面上的配置可參考在家工作的桌面整理。
+想區隔桌面周圍時，可能會考慮購入桌上隔板。選購前，先確認擺放位置與大小很重要。工作環境的區隔方式可參考[在家工作的專注力](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-117-home-office-focus/)，桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)。
 
 ## 選購前的確認項目
 

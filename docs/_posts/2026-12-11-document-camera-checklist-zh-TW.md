@@ -8,14 +8,14 @@ lang: zh-TW
 permalink: /zh-tw/2026/12/11/document-camera-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-272.svg
-sponsor_unit: "dxaffiliate: true"
+sponsor_unit: "dx"
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+7IATF6+52IU+60H7M"
 affiliate_advertiser: "Catchy"
 
 ---
 
-要把書類或物品顯示在畫面上時，可能會考慮導入實物投影機。選購前，先確認放置位置與連接方式是很重要的事。連接機器的選擇方式可參考在家工作的網路攝影機，讀取書類的準備可參考掃描器的選購前確認。
+要把書類或物品顯示在畫面上時，可能會考慮導入實物投影機。選購前，先確認放置位置與連接方式是很重要的事。連接機器的選擇方式可參考[在家工作的網路攝影機](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-092-home-office-webcam/)，讀取書類的準備可參考掃描器的選購前確認。
 
 ## 選購前的確認項目
 
