@@ -49,7 +49,7 @@ affiliate_advertiser: "京东 (JD.com)"
 - 不要遮挡发热设备的排气口
 - 定期擦除灰尘，确认包覆层是否破损、是否异常发热
 
-如果感觉布线有异常，不要自行拆解，请考虑更换设备或电源插排。相关内容还请参考“外围设备的整理”和[电源与插座的确认](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)。
+如果感觉布线有异常，不要自行拆解，请考虑更换设备或电源插排。相关内容还请参考[外围设备整理与 USB 集线器选购](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)和[电源与插座的确认](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-083-home-office-power/)。
 
 ## 总结
 

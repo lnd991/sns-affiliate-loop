@@ -38,7 +38,7 @@ affiliate_advertiser: "京东 (JD.com)"
 3. **从文件历史记录恢复**
    - 从“设置”→“更新和安全”→“备份”→“文件历史记录”中点击“还原个人文件”，从保存位置选择所需文件进行还原。
 
-另请参考[居家办公电脑的更新与维护](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)和[桌面抽屉整理](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)。
+另请参考[居家办公电脑的更新与维护](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-079-home-office-pc-maintenance/)和[桌面抽屉整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-103-home-office-drawer-organization/)。
 
 ## 总结
 
@@ -46,8 +46,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 保存目标使用外部设备，与电脑本体分离
 - 尽早创建启动修复光盘
 - 设置定期确认和创建的计划
-
-相关文章: [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/), [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/), [远程办公电脑维护 — 灰尘、发热与可用容量的管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-100-home-office-pc-maintenance/), [居家办公时眼睛疲劳 — 防蓝光眼镜与屏幕观看方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-099-home-office-blue-light/)
 
 ## 参考资料
 

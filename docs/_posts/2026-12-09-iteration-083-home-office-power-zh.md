@@ -18,7 +18,7 @@ affiliate_advertiser: "京东 (JD.com)"
 ## 插座的基础知识与负载计算
 
 - **15A/20A 回路的上限**：一般日本家庭插座的上限为 15A（约 1,800W）或 20A（约 2,400W）。连接 PC、显示器、打印机、扬声器等时，可能在不知不觉中达到上限。
-- **插座的增设与分支**：回路负载较高时，考虑增设新的回路（带断路器）。自行增设存在违反电气法则的风险，建议委托电气工事士。
+- **插座的增设与分支**：回路负载较高时，考虑增设新的回路（带断路器）。自行增设存在违反电气法规的风险，建议委托有资质的电工。
 - **浪涌保护器与过载保护**：让插座排带浪涌保护功能，使用在过电流时断路器跳闸的类型。便宜的插排可能没有过载保护功能。
 
 ## 安全布线的要点
@@ -36,9 +36,9 @@ affiliate_advertiser: "京东 (JD.com)"
 ## 故障时的应对
 
 - **断路器跳闸时**：拔掉所有可能成为原因的设备的插头，重置一次，然后逐个连接设备，同时确认负载。
-- **插座有异味或变形**：立即拔掉设备插头，委托电气工事士进行检查。自行修理很危险。
+- **插座有异味或变形**：立即拔掉设备插头，委托电工进行检查。自行修理很危险。
 
-另外，请参考[居家办公的光纤线路更换与事务手续](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/)和[居家工作的线缆整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)。
+另外，请参考[居家办公的光纤线路更换与事务手续](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-082-home-office-line-switch/)和[居家工作的线缆整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-085-home-office-cable-management/)。
 
 ## 总结
 
@@ -46,8 +46,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 使用带浪涌保护器和过电流保护功能的插排，避免插排互连
 - 遵守延长线的额定值，防止电线缠绕、悬垂
 - 如有异常（异味、变形、断路器跳闸），立即咨询专家
-
-相关文章: [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/), [在家工作的线缆整理 — 保持桌面和脚边安全的技巧](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)
 
 ## 参考资料
 

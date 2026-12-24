@@ -57,7 +57,9 @@ affiliate_advertiser: "京东 (JD.com)"
 - **设置承接遗忘**：无法把路由器设置（Wi-Fi 名称与密码）承接到新提供商，不得不从初始设置重新做起。事前请通过屏幕截图或记录的方式，留存当前路由器的设置。
 - **IP 地址变更导致的连接故障**：如果曾使用固定 IP，VPN 或公司内部系统将无法连接。原因是 IP 变更的通知遗漏或设置不完善。运营商变更手续完成后，务必进行连接测试。
 
-另外，请参考[居家工作的电源与插座](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)和[居家办公的信息安全对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)。
+另外，请参考[居家工作的电源与插座](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-083-home-office-power/)和[居家办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)。
+
+相关文章还可一并参阅《线路更换的违约金・解约金清单》。
 
 ## 总结
 
@@ -65,8 +67,6 @@ affiliate_advertiser: "京东 (JD.com)"
 - 倒推开通日之前的日程，避免影响业务
 - 不要忘记网络设置的承接与书面资料的保管
 - 使用合同内容确认清单，防患于未然
-
-相关文章: [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/), [居家办公的网络安全 — VPN与家庭线路的保护方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-116-home-office-network-security/), [居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/zh-cn/2026/12/11/vpn-for-remote-work-checklist/), [居家办公的网络钓鱼对策 — 应掌握的最低限度的对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-076-home-office-fraud/)
 
 ## 参考资料
 
