@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20ssd&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果需要准备工作数据的保存位置，可以考虑购买外置SSD。在选择之前，请确认要连接的端子类型和要保存的数据范围。关于备份步骤，请参考PC备份与恢复，关于网络保存位置，请参考家用NAS购买前确认。本文章包含联盟广告（产品链接）。
+如果需要准备工作数据的保存位置，可以考虑购买外置SSD。在选择之前，请确认要连接的端子类型和要保存的数据范围。关于备份步骤，请参考[居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)，关于网络保存位置，请参考[家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/zh-cn/2026/12/11/home-nas-backup-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前，请确认连接端子、要保存的数据范围、容量判断、放置位置、线缆整理和价格条款
 - 购买后，请确认是否能在所连接的设备上使用，以及要保存的数据能否存入
 - 如果容量不足，请重新考虑要保存的数据范围
-
-相关文章: [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/), [USB 闪存盘使用前确认 — 连接接口与保存范围确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/), [购买外置DVD光驱前确认 — 读取的光盘与连接方式](/sns-affiliate-loop/zh-cn/2026/12/11/external-dvd-drive-checklist/), [家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/zh-cn/2026/12/11/home-nas-backup-checklist/)
 
 ## 参考资料
 

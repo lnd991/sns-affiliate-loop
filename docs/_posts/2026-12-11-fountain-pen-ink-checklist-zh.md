@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=fountain%20pen%20ink&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-选择钢笔墨水时，先确认所用墨水的范围以及如何从瓶中补充，会更安心。清洗笔尖的步骤和保管方式也一并确定下来。替芯的思路可参考[圆珠笔替芯导入前确认](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)，补充墨水的方法可参考[印泥的导入前确认](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)。本文章包含联盟广告（产品链接）。
+选择钢笔墨水时，先确认所用墨水的范围以及如何从瓶中补充，会更安心。清洗笔尖的步骤和保管方式也一并确定下来。替芯的思路可参考[圆珠笔替芯导入前确认 — 与笔身的适配和更换步骤](/sns-affiliate-loop/zh-cn/2026/12/11/ballpoint-refill-checklist/)，补充墨水的方法可参考[购买印泥前的确认 — 补充是否容易与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/seal-ink-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 补充之后，先试写，看看有没有断墨或洇墨。颜色方面，在白纸上画一条短线，与样本并排对比，确认是否接近预期的颜色。书写手感较重时，用水轻轻清洗，充分干燥后再次补充。
 
+作为相关文章，还可以同时确认[制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/zh-cn/2026/12/11/drafting-pen-checklist/)。
+
 ## 总结
 
 - 导入前确认所用墨水的范围、补充方法、颜色样本、清洗方法、保管方法和价格条款
 - 补充后试写，对比断墨、洇墨和颜色与样本
 - 书写手感较重时，清洗并干燥后再重新补充
-
-相关文章: [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/), [制图笔的导入前确认 — 线条粗细与墨水补充](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/)
 
 ## 参考资料
 

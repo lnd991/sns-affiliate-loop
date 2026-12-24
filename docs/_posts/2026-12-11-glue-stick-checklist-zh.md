@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=glue%20stick&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-粘合纸张时，有时会考虑购买固体胶。在选择之前，先确认粘贴对象和放置位置很重要。关于用粘贴做标记的方法，也可参考[美纹纸胶带的购买前确认](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)；关于粘贴便签的方法，也可参考[便利贴的购买前确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。
+粘合纸张时，有时会考虑购买固体胶。在选择之前，先确认粘贴对象和放置位置很重要。关于用粘贴做标记的方法，也可参考[购买美纹纸胶带前确认 — 粘贴位置与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/masking-tape-checklist/)；关于粘贴便签的方法，也可参考[便签的导入前确认 — 粘贴位置与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认粘贴范围、放置位置、使用方法、尺寸、保管方法和价格条款
 - 购买后实际粘贴，确认是否容易粘贴、能否放入放置位置
 - 如果不易粘贴，请重新审视粘贴范围
-
-相关文章: [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/2026/12/11/scissors-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/2026/12/11/ruler-checklist/), [购买剪刀前确认 — 剪切对象与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/scissors-checklist/), [双面胶购买前确认 — 粘贴物与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/double-sided-tape-checklist/), [购买直尺前确认 — 测量对象与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/ruler-checklist/)
 
 ## 参考资料
 

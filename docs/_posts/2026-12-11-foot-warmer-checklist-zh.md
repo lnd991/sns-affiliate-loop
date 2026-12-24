@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=foot%20warmer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-天气变冷时在桌前工作，可能会考虑选用足温器。在选择之前，确认摆放位置和供电方式很重要。脚的摆放方式可参考搁脚凳的选用前确认，桌边设备可参考桌面加湿器的选用前确认。本文章包含联盟广告（产品链接）。
+天气变冷时在桌前工作，可能会考虑选用足温器。在选择之前，确认摆放位置和供电方式很重要。脚的摆放方式可参考[使用脚踏板前的确认 — 高度与角度的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/footrest-checklist/)，桌边设备可参考[桌面加湿器导入前确认 — 桌面周围的放置位置与保养](/sns-affiliate-loop/zh-cn/2026/12/11/desk-humidifier-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 选用前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 选用后，请确认是否能放在脚边，以及线缆是否会造成妨碍。如果摆放位置不合适，请调整位置。如果没有收纳场所，请重新考虑摆放位置。
 
+作为相关文章，还可以同时确认[暖杯器导入前确认 — 放置位置与电源的确认](/sns-affiliate-loop/zh-cn/2026/12/11/cup-warmer-checklist/)、[购买桌面取暖器前确认 — 放置位置与电源](/sns-affiliate-loop/zh-cn/2026/12/11/desk-heater-checklist/)、[智能家居设备导入前确认 — 如何纳入居家办公环境](/sns-affiliate-loop/zh-cn/2026/12/11/smart-home-device-checklist/)。
+
 ## 总结
 
 - 选用前，请确认摆放位置、供电方式、使用时间说明、线缆走线、收纳方式和价格条款
 - 选用后，请确认是否能放在脚边，以及线缆是否会造成妨碍
 - 如果摆放位置不合适，请调整位置
-
-相关文章: [耳机支架导入前确认 — 摆放位置与尺寸的确认](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/), [购买除湿机前确认 — 摆放位置与水箱处理](/sns-affiliate-loop/2026/12/11/dehumidifier-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/), [导入笔记本电脑支架前确认 — 摆放方式与高度确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/), [引入电源接线板前的确认 — 确认要插的设备与摆放位置](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=greeting%20letter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-问候信是把季节性的用语和对对方的敬意浓缩成简短文字寄出的文书。在动笔之前，先决定要写什么、何时寄出，文字内容与时机就能相互契合。关于文面的组织，也可参考[“感谢信的前期确认”](/sns-affiliate-loop/2026/12/11/thank-you-letter-checklist/)；关于通知的要素，也可参考[“通知信的前期确认”](/sns-affiliate-loop/2026/12/11/notice-letter-checklist/)。本文章包含联盟广告（产品链接）。
+问候信是把季节性的用语和对对方的敬意浓缩成简短文字寄出的文书。在动笔之前，先决定要写什么、何时寄出，文字内容与时机就能相互契合。关于文面的组织，也可参考[“撰写感谢信前确认 — 内容与寄出时机的确认”](/sns-affiliate-loop/zh-cn/2026/12/11/thank-you-letter-checklist/)；关于通知的要素，也可参考[“通知信的撰写前确认 — 日期时间与回复联系方式的确认”](/sns-affiliate-loop/zh-cn/2026/12/11/notice-letter-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 制作前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 写之前，用一览表确认内容范围、收件人写法、寄出时机、是否印刷、寄送方式和费用条件
 - 寄出之前，核对日期与时令用词、正文与信封的收件人、随附物
 - 为了不错过时令时机，先定下寄出日期再完成文面
-
-相关文章: [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/)
 
 ## 参考资料
 

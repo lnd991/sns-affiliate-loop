@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如需远程连接家中的设备，可以考虑使用固定IP或专用VPN。在申请之前，请确认连接目标设备与线路的组合、认证信息的管理方法非常重要。一般VPN的确认请参考在宅办公时VPN使用的确认手续，家庭NAS的导入请参考家庭NAS导入前确认。本文章包含联盟广告（产品链接）。
+如需远程连接家中的设备，可以考虑使用固定IP或专用VPN。在申请之前，请确认连接目标设备与线路的组合、认证信息的管理方法非常重要。一般VPN的确认请参考[居家办公的VPN利用 — 连接前确认的步骤](/sns-affiliate-loop/zh-cn/2026/12/11/vpn-for-remote-work-checklist/)，家庭NAS的导入请参考[家用NAS引入前确认 — 作为备份保存目标的研讨步骤](/sns-affiliate-loop/zh-cn/2026/12/11/home-nas-backup-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 使用前，请确认连接目标设备、是否需要常时连接、与线路的组合、认证信息的管理、公开范围和收费条件
 - 请将可以连接的对象控制在业务所需的范围内，并确定认证信息的保管场所
 - 变更线路或设备时，请一并确认连接方式
-
-相关文章: [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/), [申请家庭光纤前需要确认的4点 — 提供区域、总费用、施工、实际速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)
 
 ## 参考资料
 

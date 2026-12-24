@@ -17,7 +17,7 @@ affiliate_advertiser: "Amazon"
 
 ## 确认外包的前提
 
-首先，明确委托工作的目的和成果物。关于主页的制作与改善，请参考[副业建站前需要确认的事项](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)；关于内容传播的策划，请参考[内容营销的推进方法](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)。副业作为接单方的推进方法在[副业入门方法](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)中进行了说明。
+首先，明确委托工作的目的和成果物。关于主页的制作与改善，请参考[副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-141-home-office-hp/)；关于内容传播的策划，请参考[居家副业的内容营销 — 信息发布的构思](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-132-home-office-content-marketing/)。副业作为接单方的推进方法在[在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-118-home-office-side-business/)中进行了说明。
 
 ## 下单前需要整理的项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 ## 进行过程中的确认
 
-制作开始后，在各个节点确认成果物，并在期限内传达是否需要修改。如果发生追加作业，应先确认对费用和工期的影响，再提出委托。关于交易和记录的整理，请参考[自由职业者的经费计入与开票手续](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)。
+制作开始后，在各个节点确认成果物，并在期限内传达是否需要修改。如果发生追加作业，应先确认对费用和工期的影响，再提出委托。关于交易和记录的整理，请参考[自由职业者的费用记账与开票手续 — 保护收入的实务](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/)。
 
 ## 总结
 
@@ -46,7 +46,7 @@ affiliate_advertiser: "Amazon"
 - 委托文中简洁地写明条件，确认标示内容与实际条件是否不一致
 - 进行过程中在各个节点确认，追加作业应先确认对费用和工期的影响再委托
 
-相关文章: [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/), [在文章中加入联盟广告前的标示、内容与合作条件确认](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/), [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/), [DM寄送代办的委托流程 — 寄送物品的确认与推进方法](/sns-affiliate-loop/2026/12/11/direct-mail-shipping-checklist/), [工资核算外包的订购流程 — 确认业务范围与推进方法](/sns-affiliate-loop/2026/12/11/payroll-outsourcing-checklist/), [工作用年贺状印刷的确认流程 — 委托前整理收件人、文案与交期](/sns-affiliate-loop/zh-cn/2026/12/11/business-new-year-card-printing/), [DM寄送代办的委托流程 — 寄送物品的确认与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/direct-mail-shipping-checklist/), [工资核算外包的订购流程 — 确认业务范围与推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/payroll-outsourcing-checklist/)
+相关文章: 工期可能延误时的沟通 — 尽早传达并提出选项的步骤、请求消费税时的标示 — 按税率区分与尾数处理、婉拒工作时传达的方式 — 按结论、理由、替代方案、感谢的顺序写
 
 ## 参考资料
 

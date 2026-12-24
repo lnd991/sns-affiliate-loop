@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=flashcard&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-把想记住的内容分到小卡片上，会更方便携带和回看。单词卡是否好用，取决于每张写多少内容以及装订方式是否固定。把内容整理到笔记本的方法，可参考笔记本购买前确认；做标记来回看的方法，可参考[荧光笔购买前确认](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。
+把想记住的内容分到小卡片上，会更方便携带和回看。单词卡是否好用，取决于每张写多少内容以及装订方式是否固定。把内容整理到笔记本的方法，可参考[购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)；做标记来回看的方法，可参考[荧光笔的导入前确认 — 标记范围与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 翻动卡片，看看能否按装订的顺序放回。如果难以放回，请在装订前排列并确认顺序。如果书写空间太挤，请减少每张写的内容量。
 
+作为相关文章，还可以同时确认[购买记忆卡前确认 — 记忆范围与保管方法](/sns-affiliate-loop/zh-cn/2026/12/11/flash-card-checklist/)、[国语辞典的导入前确认 — 要查的词与查阅方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/japanese-dictionary-checklist/)。
+
 ## 总结
 
 - 购买前，请确认书写内容、张数、装订方式、正反面用法、摆放位置和价格条款
 - 购买后，请翻动卡片，确认能否按装订的顺序放回
 - 如果难以放回，请在装订前确认顺序
-
-相关文章: [购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/2026/12/11/notebook-checklist/), [购买笔记本前确认 — 书写内容与尺寸](/sns-affiliate-loop/2026/12/11/notebook-checklist/)
 
 ## 参考资料
 

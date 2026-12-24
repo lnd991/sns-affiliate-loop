@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=flat%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要按较厚的文件束保管文件，先查看扁平文件夹的装订件与封面硬度，会更容易选择。扁平的装订件是在文件叠放的状态下夹住的，因此请先确定装订的文件厚度与范围，再寻找合适的产品。相关的确认事项也整理在[活页夹的导入前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)与[透明资料册的导入前确认](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)中。本文章包含联盟广告（产品链接）。
+如果要按较厚的文件束保管文件，先查看扁平文件夹的装订件与封面硬度，会更容易选择。扁平的装订件是在文件叠放的状态下夹住的，因此请先确定装订的文件厚度与范围，再寻找合适的产品。相关的确认事项也整理在[活页夹选用前确认 — 装订文件与尺寸确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)与[透明资料册的导入前确认 — 放入文件与口袋的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clear-book-checklist/)中。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 合上装订件后，请确认提起书脊时文件是否会滑落。如果封面翘起，请分开装订的张数，重新检查书脊宽度是否吃力。也请确认在书架上竖放时能否看清书脊上的标示，这样之后更容易查找。
 
+作为相关文章，还可以同时确认[信件文件夹的导入前确认 — 装入的文件、隔页与书脊宽度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-file-checklist/)、[购买绑绳文件夹前的确认 — 绳子与文件进出的确认](/sns-affiliate-loop/zh-cn/2026/12/11/string-file-checklist/)、[口袋文件夹的导入前确认 — 口袋数量与取出方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pocket-file-checklist/)。
+
 ## 总结
 
 - 导入前确认装订的文件范围、装订件、封面硬度、书脊宽度、放置位置、价格条款
 - 合上装订件后，确认提起时文件是否会滑落
 - 封面翘起时，分开装订的张数并重新检查书脊宽度
-
-相关文章: [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/2026/12/11/ring-file-checklist/), [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/), [环形文件夹的导入前确认 — 环径与打孔的确认](/sns-affiliate-loop/2026/12/11/ring-file-checklist/), [文件盒的导入前确认 — 竖放的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/file-box-checklist/), [写字板的导入前确认 — 夹持文件与尺寸的确认](/sns-affiliate-loop/2026/12/11/clipboard-checklist/)
 
 ## 参考资料
 

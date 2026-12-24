@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=graphics%20tablet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在进行绘画作业或文字输入作业时使用平板，首先确认兼容设备和连接方式很重要。在根据要使用的设备进行选择之前，请同时确认[平板电脑引入前确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/)和[手写笔引入前确认](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/)。本文章包含联盟广告（产品链接）。
+在进行绘画作业或文字输入作业时使用平板，首先确认兼容设备和连接方式很重要。在根据要使用的设备进行选择之前，请同时确认[引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)和[引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/zh-cn/2026/12/11/stylus-pen-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 引入前，请确认兼容设备、连接方式、摆放位置、笔的取放方式、理线方法和价格条款
 - 引入后，请确认是否可以作为兼容设备使用
 - 如果连接不稳定，请重新检查连接方式
-
-相关文章: [引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/), [引入触控笔前确认 — 兼容设备与充电的确认](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/), [引入平板电脑前确认 — 尺寸与连接确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/), [耳机导入前确认 — 佩戴方式与兼容设备的确认](/sns-affiliate-loop/2026/12/11/headphone-checklist/)
 
 ## 参考资料
 

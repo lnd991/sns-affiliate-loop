@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20cable&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-连接设备和显示器时，HDMI线缆的接口种类和长度会影响使用便利性。在选择之前，确认要连接的设备与摆放位置之间的距离很重要。关于其他线缆，请参考[USB-C线缆安装前确认](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)；关于连接环境的确认，请参考[USB-C集线器安装前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。
+连接设备和显示器时，HDMI线缆的接口种类和长度会影响使用便利性。在选择之前，确认要连接的设备与摆放位置之间的距离很重要。关于其他线缆，请参考[USB-C 线缆导入前确认 — 长度与接口的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-cable-checklist/)；关于连接环境的确认，请参考[USB-C 集线器导入前确认 — 连接设备与接口的确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 安装前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 安装前，请确认要连接的设备、接口种类、所需长度、布线方式、保管方法和价格条款
 - 安装后，请确认要连接的设备和画面是否可以使用，以及线缆长度是否足够
 - 如果长度不合适，请重新考虑摆放位置
-
-相关文章: [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/), [USB-C 线缆导入前确认 — 长度与接口的选择方法](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/), [购买 DisplayPort 线缆前确认 — 接口形状与长度](/sns-affiliate-loop/zh-cn/2026/12/11/displayport-cable-checklist/), [笔记本电脑锁导入前确认 — 接口位置与线缆确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-lock-checklist/), [USB-C 线缆导入前确认 — 长度与接口的选择方法](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-cable-checklist/)
 
 ## 参考资料
 
