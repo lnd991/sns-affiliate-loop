@@ -69,7 +69,7 @@ Nếu không hết dù đã cập nhật driver, trong Device Manager nhấp chu
 - Bluetooth ghép nối lại, xác nhận quyền mic và điểm vào của ứng dụng
 - Nếu PC nào cũng không nhận ra thì nghi phía thiết bị, liên hệ nhà sản xuất
 
-Cách chọn headset, hãy tham khảo bài [chọn headset cho làm việc tại nhà]; phân loại kết nối USB hãy tham khảo bài khi thiết bị USB không nhận; xác nhận âm thanh trước cuộc họp hãy tham khảo bài kiểm tra âm thanh họp web.
+Cách chọn headset, hãy tham khảo bài [chọn headset cho làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/); phân loại kết nối USB hãy tham khảo bài [khi thiết bị USB không nhận](/sns-affiliate-loop/vi/2026/12/15/usb-device-not-recognized/); xác nhận âm thanh trước cuộc họp hãy tham khảo bài [kiểm tra âm thanh họp web](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Tài liệu tham khảo
 

@@ -55,7 +55,7 @@ Chỉ định DNS không chỉ ở một nơi. Có nhiều tầng: giá trị ro
 - VPN, trình duyệt, cài đặt thiết bị đầu cuối có ghi đè DNS không
 - Bao gồm thiết bị của gia đình, có cùng hiện tượng không
 
-Các mục kiểm tra phía router được xử lý trong bài xem lại cài đặt router, cài đặt phía Wi-Fi được xử lý trong bài xem lại cài đặt Wi-Fi.
+Các mục kiểm tra phía router được xử lý trong bài [xem lại cài đặt router](/sns-affiliate-loop/vi/2026/12/15/router-settings-review/), cài đặt phía Wi-Fi được xử lý trong bài xem lại cài đặt Wi-Fi.
 
 ## Quyết nơi nhìn từ hiện tượng
 

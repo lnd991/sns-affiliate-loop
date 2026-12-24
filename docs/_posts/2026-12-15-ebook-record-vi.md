@@ -65,7 +65,7 @@ Trong trợ giúp của Rakuten Kobo giải thích rằng ghi chú của sách m
 - 1 đánh dấu có vẻ dùng nhất
 - Thứ thử lần sau, hay thứ điều tra
 
-Không cần chép hết. 1 dòng ở tay có thể xếp cạnh ứng dụng hay sổ giấy khác mà xem lại. Phân vân định dạng thì tham khảo bài cách để lại bản ghi đọc sách, muốn tăng mục thì tham khảo bài danh mục kiểm tra làm ghi chú đọc sách bằng AI là hữu ích.
+Không cần chép hết. 1 dòng ở tay có thể xếp cạnh ứng dụng hay sổ giấy khác mà xem lại. Phân vân định dạng thì tham khảo bài [cách để lại bản ghi đọc sách](/sns-affiliate-loop/vi/2026/12/15/reading-record/), muốn tăng mục thì tham khảo bài danh mục kiểm tra làm ghi chú đọc sách bằng AI là hữu ích.
 
 ## Bản ghi mua và mượn để riêng
 
@@ -73,7 +73,7 @@ Khác với đánh dấu, cũng để lại bản ghi sách mua・sách mượn.
 
 ## Mỗi tháng một lần, mở bản ghi ra
 
-Bản ghi đã ghi ra, không mở thì chỉ là tệp. Mỗi tháng một lần, chỉ 5 phút mở sổ, chọn một thứ có vẻ dùng. Cùng một ghi chú, sau 1 tháng chỗ dính lại đổi. Đánh dấu dòng gây chú ý thì thành cửa vào lần xem lại sau. Bản thân cách học cũng có thể tham khảo bài khéo léo tiếp tục học bằng sách điện tử.
+Bản ghi đã ghi ra, không mở thì chỉ là tệp. Mỗi tháng một lần, chỉ 5 phút mở sổ, chọn một thứ có vẻ dùng. Cùng một ghi chú, sau 1 tháng chỗ dính lại đổi. Đánh dấu dòng gây chú ý thì thành cửa vào lần xem lại sau. Bản thân cách học cũng có thể tham khảo bài [khéo léo tiếp tục học bằng sách điện tử](/sns-affiliate-loop/vi/2026/12/11/ebook-learning-habit/).
 
 ## Tóm tắt
 

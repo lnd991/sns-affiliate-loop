@@ -66,7 +66,7 @@ Thử cùng tai nghe trên điện thoại hay PC khác thì phân biệt đư�
 - Bluetooth ghép nối lại, xác nhận trạng thái kết nối trái phải
 - Nếu tái hiện trên thiết bị khác thì nghĩ đứt dây hay hỏng thân máy, liên hệ nhà sản xuất
 
-Cách chọn tai nghe, hãy tham khảo bài [chọn headset cho làm việc tại nhà]; xác nhận tiếng cuộc họp hãy tham khảo bài kiểm tra âm thanh họp web.
+Cách chọn tai nghe, hãy tham khảo bài [chọn headset cho làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-098-home-office-headset/); xác nhận tiếng cuộc họp hãy tham khảo bài [kiểm tra âm thanh họp web](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Tài liệu tham khảo
 

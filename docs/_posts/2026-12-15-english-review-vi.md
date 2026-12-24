@@ -54,7 +54,7 @@ Cuỗi buổi học, chỉ viết 1 dòng theo dạng sau.
 
 `ngày / việc đã làm / 1 điều làm được / 1 chỗ vấp`
 
-Ví dụ là "12/15 đọc to 10 phút / đọc được câu ví dụ thì hiện tại hoàn thành / tự đặt câu thì dùng thành quá khứ". Không cần viết dài; kèm số trang hay số câu của tài liệu thì lần sau quay lại được đúng chỗ. Với speaking, ngoài bản ghi, nếu ghi âm ngắn cùng đoạn văn và nghe lại thì sau này so sánh được sự thay đổi về phát âm và cách lấy nhịp. Khi muốn biết cách ghi bản ghi chi tiết, bài kiểm tra khi ghi lại thời gian học cũng là tham khảo.
+Ví dụ là "12/15 đọc to 10 phút / đọc được câu ví dụ thì hiện tại hoàn thành / tự đặt câu thì dùng thành quá khứ". Không cần viết dài; kèm số trang hay số câu của tài liệu thì lần sau quay lại được đúng chỗ. Với speaking, ngoài bản ghi, nếu ghi âm ngắn cùng đoạn văn và nghe lại thì sau này so sánh được sự thay đổi về phát âm và cách lấy nhịp. Khi muốn biết cách ghi bản ghi chi tiết, bài [kiểm tra khi ghi lại thời gian học](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/) cũng là tham khảo.
 
 ## Phân loại lý do dừng thành 3 loại
 
@@ -81,7 +81,7 @@ Mẹo là để ở dạng tự mình đánh giá được đã xong hay chưa. 
 
 Khác với việc nhìn lại mỗi lần, mỗi tháng một lần xác nhận sơ bộ vị trí tiếng Anh hiện tại. Khung tham chiếu chung của ngôn ngữ Châu Âu (CEFR) biểu thị năng lực ngôn ngữ bằng 6 cấp A1–C2, mỗi cấp được định nghĩa bằng mô tả "điều làm được". Trên trang chính thức cũng công bố bảng tự đánh giá để sắp xếp kỹ năng của mình.
 
-Là mốc bằng tiếng Nhật, danh sách "Can-do Eiken" của Eiken dùng được. Cái này, dựa trên tư tưởng của CEFR và Chương trình giảng dạy, chỉ ra năng lực tiếng Anh theo kỹ năng được yêu cầu ở từng cấp, dùng để đặt mục tiêu khi đối chiếu với năng lực tiếng Anh hiện tại. Cả hai đều không trùng hoàn toàn với điểm thi, nên điều quan trọng là không coi kết quả thấp là thất bại, và dùng sự mất cân đối theo kỹ năng làm gợi ý cho việc học tiếp theo. Việc xác nhận vị trí hiện tại này cũng hữu ích khi quyết định có đổi tài liệu hay không. Trong bài [cách chọn tài liệu tiếng Anh] có tóm tắt trình tự thu hẹp tài liệu từ mục đích và vị trí hiện tại.
+Là mốc bằng tiếng Nhật, danh sách "Can-do Eiken" của Eiken dùng được. Cái này, dựa trên tư tưởng của CEFR và Chương trình giảng dạy, chỉ ra năng lực tiếng Anh theo kỹ năng được yêu cầu ở từng cấp, dùng để đặt mục tiêu khi đối chiếu với năng lực tiếng Anh hiện tại. Cả hai đều không trùng hoàn toàn với điểm thi, nên điều quan trọng là không coi kết quả thấp là thất bại, và dùng sự mất cân đối theo kỹ năng làm gợi ý cho việc học tiếp theo. Việc xác nhận vị trí hiện tại này cũng hữu ích khi quyết định có đổi tài liệu hay không. Trong bài cách chọn tài liệu tiếng Anh có tóm tắt trình tự thu hẹp tài liệu từ mục đích và vị trí hiện tại.
 
 ## Tóm tắt
 

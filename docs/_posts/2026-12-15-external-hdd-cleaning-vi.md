@@ -40,7 +40,7 @@ Hướng dẫn sử dụng của I-O Data nhắc rằng trước khi mang thân 
 
 ## Bụi thì bắt đầu bằng lau khô vải mềm
 
-Khi lau bẩn, lau khô bằng vải mềm. Bụi trên bề mặt lấy như phủ nhẹ, không chà bằng lực. Xung quanh cổng hút thải khí là chỗ bụi dễ đọng. Buffalo giải thích rằng nếu bịt cổng hút thải khí thì không thể làm mát bên trong, trở thành nguyên nhân hỏng hóc và rút ngắn tuổi thọ. Đừng đặt đồ lên trên, giữ khoảng trống quanh máy, chỉ lấy sạch bụi bên ngoài. Chống bụi quanh bàn được tóm tắt trong bài dọn dẹp và chăm sóc dưới bàn, chăm sóc thân PC tóm tắt trong bài về bảo trì PC.
+Khi lau bẩn, lau khô bằng vải mềm. Bụi trên bề mặt lấy như phủ nhẹ, không chà bằng lực. Xung quanh cổng hút thải khí là chỗ bụi dễ đọng. Buffalo giải thích rằng nếu bịt cổng hút thải khí thì không thể làm mát bên trong, trở thành nguyên nhân hỏng hóc và rút ngắn tuổi thọ. Đừng đặt đồ lên trên, giữ khoảng trống quanh máy, chỉ lấy sạch bụi bên ngoài. Chống bụi quanh bàn được tóm tắt trong bài [dọn dẹp và chăm sóc dưới bàn](/sns-affiliate-loop/vi/2026/12/15/under-desk-cleaning/), chăm sóc thân PC tóm tắt trong bài [về bảo trì PC](/sns-affiliate-loop/vi/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Bẩn nhiều thì dung dịch tẩy trung tính pha loãng
 
@@ -61,7 +61,7 @@ Buffalo khuyên tránh nơi bị ánh nắng trực tiếp hay nơi nhiệt dễ
 
 ## Khi có tiếng kêu lạ hay trục trặc, ưu tiên backup hơn vệ sinh
 
-Tiếng kêu kít kít, cót cót có thể không phải bụi mà là dấu hiệu hỏng bên trong. Buffalo cũng khuyên khi có tiếng kêu lạ, kiểm tra tình trạng bằng phần mềm chẩn đoán và chuẩn bị HDD ngoài mới v.v. Đừng định sửa bằng vệ sinh; trước hết hãy tham khảo bài [về backup] để di tản dữ liệu.
+Tiếng kêu kít kít, cót cót có thể không phải bụi mà là dấu hiệu hỏng bên trong. Buffalo cũng khuyên khi có tiếng kêu lạ, kiểm tra tình trạng bằng phần mềm chẩn đoán và chuẩn bị HDD ngoài mới v.v. Đừng định sửa bằng vệ sinh; trước hết hãy tham khảo bài [về backup](/sns-affiliate-loop/vi/2026/12/09/iteration-081-home-office-backup/) để di tản dữ liệu.
 
 ## Tóm tắt
 

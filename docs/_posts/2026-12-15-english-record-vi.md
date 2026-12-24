@@ -74,7 +74,7 @@ Cuối tuần chỉ 15 phút, đọc lại bản ghi của tuần đó. Xem khô
 - Cố định định dạng và nơi lưu vào một nơi, sao lưu mỗi tháng một lần
 - Nhìn lại mỗi tuần 15 phút, quyết định "điều đổi tiếp theo" thay vì tổng số
 
-Đọc thêm: Cách để lại bản ghi khóa học trực tuyến — gom chứng chỉ hoàn thành, biên lai và ghi chú học tập vào một nơi; Cách để lại bản ghi biên tập video — cách tạo ghi chú công việc có thể tái hiện và sửa lại sau.
+Đọc thêm: [Cách để lại bản ghi khóa học trực tuyến — gom chứng chỉ hoàn thành, biên lai và ghi chú học tập vào một nơi](/sns-affiliate-loop/vi/2026/12/15/online-course-record/); Cách để lại bản ghi biên tập video — cách tạo ghi chú công việc có thể tái hiện và sửa lại sau.
 
 ## Tài liệu tham khảo
 
