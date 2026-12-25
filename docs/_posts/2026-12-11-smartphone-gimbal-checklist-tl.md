@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag gumagamit ng cellphone sa pagkuha ng larawan o video o sa live streaming, maaaring isaalang-alang ang paglagay ng gimbal para sa cellphone. Bago pumili, mahalagang tiyakin ang laki ng cellphone na ikakabit at ang paraan ng koneksyon. Para sa paraan ng pag-shoot na nakapirmi, tingnan din ang pagkumpirma bago maglagay ng tripod para sa cellphone, at para sa kapaligiran ng pag-shoot gamit ang computer, ang webcam sa work-from-home.
+Kapag gumagamit ng cellphone sa pagkuha ng larawan o video o sa live streaming, maaaring isaalang-alang ang paglagay ng gimbal para sa cellphone. Bago pumili, mahalagang tiyakin ang laki ng cellphone na ikakabit at ang paraan ng koneksyon. Para sa paraan ng pag-shoot na nakapirmi, tingnan din ang [pagkumpirma bago maglagay ng tripod para sa cellphone](/sns-affiliate-loop/tl/2026/12/11/smartphone-tripod-checklist/), at para sa kapaligiran ng pag-shoot gamit ang computer, ang [webcam sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-webcam/).
 
 ## Mga Bagay na Titingnan Bago Maglagay
 

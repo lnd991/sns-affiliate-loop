@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pamamahalaan ang mga iskedyul, maaaring isaalang-alang ang paggamit ng planner. Bago pumili, mahalagang tiyakin ang mga isusulat na iskedyul at ang laki. Para sa paraan ng pagtiyak ng mga petsa, makatutulong ang mga kailangang tingnan bago bumili ng desk calendar, at para sa pagtiyak sa papel na susulatan, ang mga kailangang tingnan bago bumili ng notebook.
+Kapag pamamahalaan ang mga iskedyul, maaaring isaalang-alang ang paggamit ng planner. Bago pumili, mahalagang tiyakin ang mga isusulat na iskedyul at ang laki. Para sa paraan ng pagtiyak ng mga petsa, makatutulong ang [mga kailangang tingnan bago bumili ng desk calendar](/sns-affiliate-loop/tl/2026/12/11/desk-calendar-checklist/), at para sa pagtiyak sa papel na susulatan, ang [mga kailangang tingnan bago bumili ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

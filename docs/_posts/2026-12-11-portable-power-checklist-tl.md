@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag nagcha-charge ng mga kagamitan sa oras ng pagkawala ng kuryente o sa labas, maaaring isaalang-alang ang paggamit ng portable power station. Bago pumili, mahalagang tiyakin ang mga kagamitang icha-charge at ang lugar ng paglalagay. Para sa pagsasaayos ng mga bagay na de-kuryente, makatutulong ang mga outlet at kuryente para sa work-from-home, at para sa mga portable na opsyon, ang pagsusuri bago gumamit ng mobile battery.
+Kapag nagcha-charge ng mga kagamitan sa oras ng pagkawala ng kuryente o sa labas, maaaring isaalang-alang ang paggamit ng portable power station. Bago pumili, mahalagang tiyakin ang mga kagamitang icha-charge at ang lugar ng paglalagay. Para sa pagsasaayos ng mga bagay na de-kuryente, makatutulong ang [mga outlet at kuryente para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-power/), at para sa mga portable na opsyon, ang [pagsusuri bago gumamit ng mobile battery](/sns-affiliate-loop/tl/2026/12/11/mobile-battery-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

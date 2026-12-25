@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Kapag kailangan ng koneksyon sa internet sa labas o habang naglalakbay, maaaring isaalang-alang ang paggamit ng mobile Wi-Fi router. Bago pumili, mahalagang tiyakin ang nilalaman ng kontrata at ang lugar ng paggamit. Para sa pag-charge ng kasangkapang dinadala, makatutulong ang mga kailangang tingnan bago gumamit ng mobile battery, at para sa pagsusuri ng kasangkapang may screen, ang mga kailangang tingnan bago gumamit ng tablet.
+Kapag kailangan ng koneksyon sa internet sa labas o habang naglalakbay, maaaring isaalang-alang ang paggamit ng mobile Wi-Fi router. Bago pumili, mahalagang tiyakin ang nilalaman ng kontrata at ang lugar ng paggamit. Para sa pag-charge ng kasangkapang dinadala, makatutulong ang [mga kailangang tingnan bago gumamit ng mobile battery](/sns-affiliate-loop/tl/2026/12/11/mobile-battery-checklist/), at para sa pagsusuri ng kasangkapang may screen, ang [mga kailangang tingnan bago gumamit ng tablet](/sns-affiliate-loop/tl/2026/12/11/tablet-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

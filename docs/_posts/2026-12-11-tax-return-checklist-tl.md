@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa paghahanda para sa final tax return, kung pangangalapin lamang ang mga dokumento kapag naisip, madaling may maiwang kulang o dobleng tala. Mas madaling ituloy kung unang kukumpletuhin ang mga dokumento sa loob ng isang taon, itutugma sa tala ng kita at mga gastusin, at saka papasyahan ang lugar ng sama-samang pag-iimbak. Para sa pagsasaayos ng mga resibo, makatutulong ang mga kailangang tingnan bago gumamit ng receipt file, at para sa paghawak sa mga invoice, ang invoice at invoice system.
+Sa paghahanda para sa final tax return, kung pangangalapin lamang ang mga dokumento kapag naisip, madaling may maiwang kulang o dobleng tala. Mas madaling ituloy kung unang kukumpletuhin ang mga dokumento sa loob ng isang taon, itutugma sa tala ng kita at mga gastusin, at saka papasyahan ang lugar ng sama-samang pag-iimbak. Para sa pagsasaayos ng mga resibo, makatutulong ang [mga kailangang tingnan bago gumamit ng receipt file](/sns-affiliate-loop/tl/2026/12/11/receipt-file-checklist/), at para sa paghawak sa mga invoice, ang [invoice at invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/).
 
 ## Mga bagay na tiyakin sa paghahanda
 

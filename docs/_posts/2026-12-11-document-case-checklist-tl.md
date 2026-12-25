@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magsasama-sama at mag-iimbak ng mga dokumento, maaaring isaalang-alang ang paggamit ng document case. Bago pumili, mahalagang tiyakin ang saklaw ng ilalagay na mga dokumento at ang laki. Para sa patayong pag-iimbak ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng file stand, at para sa paghawak sa mga dokumentong hindi na kailangan, ang mga kailangang tingnan bago bumili ng shredder.
+Kapag magsasama-sama at mag-iimbak ng mga dokumento, maaaring isaalang-alang ang paggamit ng document case. Bago pumili, mahalagang tiyakin ang saklaw ng ilalagay na mga dokumento at ang laki. Para sa patayong pag-iimbak ng mga dokumento, makatutulong ang [mga kailangang tingnan bago bumili ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/), at para sa paghawak sa mga dokumentong hindi na kailangan, ang [mga kailangang tingnan bago bumili ng shredder](/sns-affiliate-loop/tl/2026/12/11/shredder-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

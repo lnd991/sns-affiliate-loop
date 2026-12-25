@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag mag-oorder ng mga nakalimbag na bagay tulad ng flyer, maaaring gumamit ng online printing. Bago mag-order, mahalagang napasyahan ang paghahanda ng data ng orihinal at ang paraan ng pagsusuri ng resulta. Para sa paglimbag ng New Year card, makatutulong ang mga hakbang sa pagsusuri ng paglimbag ng New Year card para sa trabaho, at para sa pag-order ng business card, ang mga hakbang sa pag-order ng business card para sa trabaho.
+Kapag mag-oorder ng mga nakalimbag na bagay tulad ng flyer, maaaring gumamit ng online printing. Bago mag-order, mahalagang napasyahan ang paghahanda ng data ng orihinal at ang paraan ng pagsusuri ng resulta. Para sa paglimbag ng New Year card, makatutulong ang [mga hakbang sa pagsusuri ng paglimbag ng New Year card para sa trabaho](/sns-affiliate-loop/tl/2026/12/11/business-new-year-card-printing/), at para sa pag-order ng business card, ang [mga hakbang sa pag-order ng business card para sa trabaho](/sns-affiliate-loop/tl/2026/12/11/business-card-ordering-checklist/).
 
 ## Mga bagay na tingnan bago mag-order
 

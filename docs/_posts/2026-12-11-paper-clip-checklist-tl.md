@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag bubundahin ang manipis na mga dokumento, maaaring isaalang-alang ang paggamit ng paper clip. Bago pumili, mahalagang tiyakin ang uri ng hugis at ang bilang ng dokumentong ikakabit. Para sa mas malaking klip, makatutulong ang mga kailangang tingnan bago bumili ng binder clip, at para sa pag-iimbak ng mga klip, ang clip case.
+Kapag bubundahin ang manipis na mga dokumento, maaaring isaalang-alang ang paggamit ng paper clip. Bago pumili, mahalagang tiyakin ang uri ng hugis at ang bilang ng dokumentong ikakabit. Para sa mas malaking klip, makatutulong ang [mga kailangang tingnan bago bumili ng binder clip](/sns-affiliate-loop/tl/2026/12/11/binder-clip-checklist/), at para sa pag-iimbak ng mga klip, ang [clip case](/sns-affiliate-loop/tl/2026/12/11/clip-case-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

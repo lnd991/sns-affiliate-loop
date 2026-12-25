@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magpuputol ng mga papel na nakaayos, maaaring isaalang-alang ang paggamit ng paper cutter. Bago pumili, mahalagang tiyakin ang saklaw ng puputulin na papel at ang lugar ng paglalagay. Para sa paghawak sa mga dokumentong hindi na kailangan, makatutulong ang mga kailangang tingnan bago bumili ng shredder, at para sa pag-iimbak ng mga dokumento, ang document case.
+Kapag magpuputol ng mga papel na nakaayos, maaaring isaalang-alang ang paggamit ng paper cutter. Bago pumili, mahalagang tiyakin ang saklaw ng puputulin na papel at ang lugar ng paglalagay. Para sa paghawak sa mga dokumentong hindi na kailangan, makatutulong ang [mga kailangang tingnan bago bumili ng shredder](/sns-affiliate-loop/tl/2026/12/11/shredder-checklist/), at para sa pag-iimbak ng mga dokumento, ang [document case](/sns-affiliate-loop/tl/2026/12/11/document-case-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nagbubukas ng side job na website, kasama ng pagkuha ng domain, tiyakin muna ang mga kundisyon ng kontrata ng rental server kung saan ito ilalagay. Ang mga bagay na titingnan sa mismong website ay nakaayos sa artikulong mga kailangang kumpirmahin bago magbukas ng website para sa side job, at ang mga hakbang ng pagkuha ng domain ay sa pagkuha ng domain para sa side job na website.
+Kapag nagbubukas ng side job na website, kasama ng pagkuha ng domain, tiyakin muna ang mga kundisyon ng kontrata ng rental server kung saan ito ilalagay. Ang mga bagay na titingnan sa mismong website ay nakaayos sa artikulong [mga kailangang kumpirmahin bago magbukas ng website para sa side job](/sns-affiliate-loop/tl/2026/12/09/home-office-website-checklist/), at ang mga hakbang ng pagkuha ng domain ay sa [pagkuha ng domain para sa side job na website](/sns-affiliate-loop/tl/2026/12/11/domain-registration-checklist/).
 
 ## Mga Bagay na Titingnan Bago ang Kontrata
 
@@ -33,7 +33,7 @@ Bago mag-apply, tingnan ang mga sumusunod na aytem sa gabay ng negosyante.
 
 Kapag natapos ang kontrata, kumpirmahing lumalabas ang website at naaabot ito gamit ang sariling domain. Kung maglalagay ng contact form o email address, subukan nang aktwal ang pagpapadala at pagtanggap. Itala ang takdang panahon ng pag-renew upang hindi makalimutan.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga hakbang sa paggamit ng Internet FAX — mga aytem na titingnan bago ang pagpapadala at pagtanggap, at ang paghahanda ng paraan ng pagbawi sa two-step verification — mga hakbang na paghahanda sa pagkawala o pagpapalit ng cellphone.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [mga hakbang sa paggamit ng Internet FAX — mga aytem na titingnan bago ang pagpapadala at pagtanggap](/sns-affiliate-loop/tl/2026/12/11/internet-fax-usage-checklist/), at ang paghahanda ng paraan ng pagbawi sa two-step verification — mga hakbang na paghahanda sa pagkawala o pagpapalit ng cellphone.
 
 ## Buod
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag gagamitin ang USB memory para sa pagpapasa at pag-iimbak ng data, mahalagang tiyakin ang uri ng terminal na ikokonekta at ang saklaw ng datang iimbak. Para sa pagsusuri sa lugar ng pag-iimbak, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng external SSD, at para sa mga hakbang sa backup, ang PC backup at pagbabalik.
+Kapag gagamitin ang USB memory para sa pagpapasa at pag-iimbak ng data, mahalagang tiyakin ang uri ng terminal na ikokonekta at ang saklaw ng datang iimbak. Para sa pagsusuri sa lugar ng pag-iimbak, makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng external SSD](/sns-affiliate-loop/tl/2026/12/11/external-ssd-checklist/), at para sa mga hakbang sa backup, ang [PC backup at pagbabalik](/sns-affiliate-loop/tl/2026/12/09/home-office-backup/).
 
 ## Mga bagay na tingnan bago gumamit
 

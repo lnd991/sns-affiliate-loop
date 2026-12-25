@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magsusulat ng maliliit na letra o guhit, maaaring isaalang-alang ang paggamit ng mechanical pencil. Bago pumili, mahalagang tiyakin ang kapal ng lead na sinusuportahan at ang daming nailalabas sa bawat pindot. Para sa ordinaryong lapis, maaari ring tingnan ang pagsusuri bago gumamit ng pencil, at para sa paghahanda ng lugar na pagsusulatan, ang pagsusuri bago gumamit ng notebook.
+Kapag magsusulat ng maliliit na letra o guhit, maaaring isaalang-alang ang paggamit ng mechanical pencil. Bago pumili, mahalagang tiyakin ang kapal ng lead na sinusuportahan at ang daming nailalabas sa bawat pindot. Para sa ordinaryong lapis, maaari ring tingnan ang [pagsusuri bago gumamit ng pencil](/sns-affiliate-loop/tl/2026/12/11/pencil-checklist/), at para sa paghahanda ng lugar na pagsusulatan, ang [pagsusuri bago gumamit ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

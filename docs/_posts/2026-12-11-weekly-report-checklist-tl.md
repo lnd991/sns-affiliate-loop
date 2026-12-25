@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag binalikan ang isang linggo ng trabaho, makikita kung ano ang uunahin sa susunod na linggo. Sa lingguhang ulat, nagbabago ang haba ng oras ng pagsulat ayon sa natutukoy ba ang paraan ng pagkulekta ng mga numero. Para sa pang-araw-araw na tala, makatutulong ang pagsusuri bago gumawa ng daily report, at para sa pagbabahagi ng naisama nang tala, ang pagsusuri bago gumawa ng report.
+Kapag binalikan ang isang linggo ng trabaho, makikita kung ano ang uunahin sa susunod na linggo. Sa lingguhang ulat, nagbabago ang haba ng oras ng pagsulat ayon sa natutukoy ba ang paraan ng pagkulekta ng mga numero. Para sa pang-araw-araw na tala, makatutulong ang [pagsusuri bago gumawa ng daily report](/sns-affiliate-loop/tl/2026/12/11/daily-report-checklist/), at para sa pagbabahagi ng naisama nang tala, ang [pagsusuri bago gumawa ng report](/sns-affiliate-loop/tl/2026/12/11/report-checklist/).
 
 ## Mga bagay na tingnan bago magsulat
 

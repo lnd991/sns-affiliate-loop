@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nais ipakita nang nakatayo ang mga sanggunian, hindi na kailangang hawakan nang kamay kung may easel. Ang pagtugma ng laki ng mga ilalagay na bagay at ng lawak ng lugar ng pagtatayo ang magiging pamantayan sa pagpili. Para sa paraan ng pagbabasa nang nakatayo, makatutulong ang mga kailangang tingnan bago bumili ng book stand, at para sa pag-iisip sa pagpapakita, ang mga kailangang tingnan bago bumili ng name card stand.
+Kapag nais ipakita nang nakatayo ang mga sanggunian, hindi na kailangang hawakan nang kamay kung may easel. Ang pagtugma ng laki ng mga ilalagay na bagay at ng lawak ng lugar ng pagtatayo ang magiging pamantayan sa pagpili. Para sa paraan ng pagbabasa nang nakatayo, makatutulong ang [mga kailangang tingnan bago bumili ng book stand](/sns-affiliate-loop/tl/2026/12/11/book-stand-checklist/), at para sa pag-iisip sa pagpapakita, ang [mga kailangang tingnan bago bumili ng name card stand](/sns-affiliate-loop/tl/2026/12/11/name-card-stand-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag maraming pagkakataong tumatak, humihina ang kulay ng shuniku (pulang seal ink). Sa seal ink, nakasalalay sa kadalian ng pagpuno at sa paraan ng pagsara ng takip ang kung magagamit ito nang matagal. Para sa base kung saan magtatatak, makatutulong ang mga kailangang tingnan bago gumamit ng seal mat, at para sa pag-iimbak ng mga tatak, ang [mga kailangang tingnan bago gumamit ng seal case](/sns-affiliate-loop/tl/2026/12/11/seal-case-checklist/).
+Kapag maraming pagkakataong tumatak, humihina ang kulay ng shuniku (pulang seal ink). Sa seal ink, nakasalalay sa kadalian ng pagpuno at sa paraan ng pagsara ng takip ang kung magagamit ito nang matagal. Para sa base kung saan magtatatak, makatutulong ang [mga kailangang tingnan bago gumamit ng seal mat](/sns-affiliate-loop/tl/2026/12/11/seal-mat-checklist/), at para sa pag-iimbak ng mga tatak, ang [mga kailangang tingnan bago gumamit ng seal case](/sns-affiliate-loop/tl/2026/12/11/seal-case-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Buksan ang takip at subukang tumatak, at tingnan kung hindi manipis ang marka ng tatak. Kapag manipis, magpuno muli ayon sa gabay. Kapag kumapit ang tinta sa paligid, punasin muna bago isara ang takip.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago gumamit ng staple refill — laki ng mga staples at pag-iimbak.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [mga kailangang tingnan bago gumamit ng staple refill — laki ng mga staples at pag-iimbak](/sns-affiliate-loop/tl/2026/12/11/staple-refill-checklist/).
 
 ## Buod
 

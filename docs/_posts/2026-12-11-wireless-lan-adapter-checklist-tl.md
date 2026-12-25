@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Kapag gusto ikonekta sa wireless ang desktop PC o lumang laptop, kapag may wireless LAN adapter, makakakonekta nang hindi nadadagdagan ang mga kable. Sa adapter, nagbabago kung magagamit ba ito ayon sa tugma ng sinusuportahang standard at ng lugar ng pagkakasaksak sa kagamitan. Para sa setting sa bahagi ng router, makatutulong ang pagsusuri bago gumamit ng mobile Wi-Fi router, at para sa pagsasaayos ng mga kable, ang pagsusuri bago gumamit ng LAN cable.
+Kapag gusto ikonekta sa wireless ang desktop PC o lumang laptop, kapag may wireless LAN adapter, makakakonekta nang hindi nadadagdagan ang mga kable. Sa adapter, nagbabago kung magagamit ba ito ayon sa tugma ng sinusuportahang standard at ng lugar ng pagkakasaksak sa kagamitan. Para sa setting sa bahagi ng router, makatutulong ang [pagsusuri bago gumamit ng mobile Wi-Fi router](/sns-affiliate-loop/tl/2026/12/11/mobile-wifi-router-checklist/), at para sa pagsasaayos ng mga kable, ang [pagsusuri bago gumamit ng LAN cable](/sns-affiliate-loop/tl/2026/12/11/lan-cable-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

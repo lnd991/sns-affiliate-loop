@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag isinaalang-alang ang paggamit ng external DVD drive, mahalagang tiyakin nang maaga ang uri ng disk na babasahin at ang paraan ng koneksyon. Para sa paghahanda sa mga kagamitan sa koneksyon, makatutulong ang mga kailangang tingnan bago gumamit ng USB memory, at para sa pagsasaayos ng mga kagamitan sa pagbasa, ang mga kailangang tingnan bago gumamit ng SD card reader.
+Kapag isinaalang-alang ang paggamit ng external DVD drive, mahalagang tiyakin nang maaga ang uri ng disk na babasahin at ang paraan ng koneksyon. Para sa paghahanda sa mga kagamitan sa koneksyon, makatutulong ang [mga kailangang tingnan bago gumamit ng USB memory](/sns-affiliate-loop/tl/2026/12/11/usb-memory-checklist/), at para sa pagsasaayos ng mga kagamitan sa pagbasa, ang [mga kailangang tingnan bago gumamit ng SD card reader](/sns-affiliate-loop/tl/2026/12/11/sd-card-reader-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

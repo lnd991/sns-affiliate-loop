@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag isasama ang mga kagamitan sa pagsulat, maaaring isaalang-alang ang paggamit ng pen case. Bago pumili, mahalagang tiyakin ang saklaw ng mga kagamitang ilalagay at ang lugar ng paglalagay. Para sa pag-iimbak nang nakatayo, makatutulong ang [mga kailangang tingnan bago bumili ng pen holder](/sns-affiliate-loop/tl/2026/12/11/pen-holder-checklist/), at para sa lagayan ng maliliit na bagay, ang desk tray.
+Kapag isasama ang mga kagamitan sa pagsulat, maaaring isaalang-alang ang paggamit ng pen case. Bago pumili, mahalagang tiyakin ang saklaw ng mga kagamitang ilalagay at ang lugar ng paglalagay. Para sa pag-iimbak nang nakatayo, makatutulong ang [mga kailangang tingnan bago bumili ng pen holder](/sns-affiliate-loop/tl/2026/12/11/pen-holder-checklist/), at para sa lagayan ng maliliit na bagay, ang [desk tray](/sns-affiliate-loop/tl/2026/12/11/desk-tray-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

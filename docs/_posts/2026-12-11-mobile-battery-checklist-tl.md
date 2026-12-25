@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag gagamit ng smartphone o tablet sa labas, maaaring isaalang-alang ang paggamit ng mobile battery. Bago pumili, mahalagang tiyakin ang paraan ng pagbasa ng kapasidad, ang port na gagamitin sa pag-charge, at ang kadalian ng pagdala. Para sa pagsusuri ng kapaligiran ng koneksyon, maaari ring tingnan ang pagsusuri bago gumamit ng USB-C hub, at para sa pagsasaayos ng pagkakalagay, ang pagsusuri bago gumamit ng smartphone stand.
+Kapag gagamit ng smartphone o tablet sa labas, maaaring isaalang-alang ang paggamit ng mobile battery. Bago pumili, mahalagang tiyakin ang paraan ng pagbasa ng kapasidad, ang port na gagamitin sa pag-charge, at ang kadalian ng pagdala. Para sa pagsusuri ng kapaligiran ng koneksyon, maaari ring tingnan ang [pagsusuri bago gumamit ng USB-C hub](/sns-affiliate-loop/tl/2026/12/11/usb-c-hub-checklist/), at para sa pagsasaayos ng pagkakalagay, ang [pagsusuri bago gumamit ng smartphone stand](/sns-affiliate-loop/tl/2026/12/11/smartphone-stand-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Sa paghahanda sa pag-shoot o pag-stream, maaaring isaalang-alang ang paggamit ng ring light. Bago pumili, mahalagang tiyakin ang lugar ng paglalagay at ang paraan ng pag-adjust ng liwanag. Para sa paghahanda ng camera, makatutulong ang webcam para sa work-from-home, at para sa paraan ng pagpapirmi, ang mga kailangang tingnan bago gumamit ng tripod para sa smartphone.
+Sa paghahanda sa pag-shoot o pag-stream, maaaring isaalang-alang ang paggamit ng ring light. Bago pumili, mahalagang tiyakin ang lugar ng paglalagay at ang paraan ng pag-adjust ng liwanag. Para sa paghahanda ng camera, makatutulong ang [webcam para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-webcam/), at para sa paraan ng pagpapirmi, ang [mga kailangang tingnan bago gumamit ng tripod para sa smartphone](/sns-affiliate-loop/tl/2026/12/11/smartphone-tripod-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

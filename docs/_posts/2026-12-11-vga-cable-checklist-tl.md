@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag nagkokonekta ng lumang monitor o projector, maaaring kailanganin ang VGA terminal. Ang pagkakabit ng terminal sa pamamagitan ng turnilyo ay nakakatulong upang maiwasan ang pagkakalagot ng kable o ang pagkawala ng video. Para sa mga kable ng ibang terminal, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng DisplayPort cable, at para sa HDMI, ang mga kailangang tingnan bago gumamit ng HDMI cable.
+Kapag nagkokonekta ng lumang monitor o projector, maaaring kailanganin ang VGA terminal. Ang pagkakabit ng terminal sa pamamagitan ng turnilyo ay nakakatulong upang maiwasan ang pagkakalagot ng kable o ang pagkawala ng video. Para sa mga kable ng ibang terminal, makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng DisplayPort cable](/sns-affiliate-loop/tl/2026/12/11/displayport-cable-checklist/), at para sa HDMI, ang [mga kailangang tingnan bago gumamit ng HDMI cable](/sns-affiliate-loop/tl/2026/12/11/hdmi-cable-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa mga kagamitang panturo, minsan ang mga pariralang nais tandaan ay isinusulat sa pulang teksto at itinatago sa pamamagitan ng pagpatong ng pulang sheet. Bago bumili, kapag tinukoy muna kung anong saklaw ang nais itago at tiniyak kung angkop ang laki ng sheet sa mga kagamitang hawak, mas madali ang pagpili. Para sa mekanismo ng pagtatago ng teksto, makatutulong ang mga titingnan bago bumili ng word card; para sa paggamit ng kulay sa pagmamarka, ang mga titingnan bago bumili ng highlighter.
+Sa mga kagamitang panturo, minsan ang mga pariralang nais tandaan ay isinusulat sa pulang teksto at itinatago sa pamamagitan ng pagpatong ng pulang sheet. Bago bumili, kapag tinukoy muna kung anong saklaw ang nais itago at tiniyak kung angkop ang laki ng sheet sa mga kagamitang hawak, mas madali ang pagpili. Para sa mekanismo ng pagtatago ng teksto, makatutulong ang [mga titingnan bago bumili ng word card](/sns-affiliate-loop/tl/2026/12/11/flashcard-checklist/); para sa paggamit ng kulay sa pagmamarka, ang [mga titingnan bago bumili ng highlighter](/sns-affiliate-loop/tl/2026/12/11/highlighter-checklist/).
 
 ## Mga bagay na tingnan bago bumili
 

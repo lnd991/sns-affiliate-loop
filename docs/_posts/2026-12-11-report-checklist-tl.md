@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag ibinubuod nang maikli at ipinapahayag ang resulta ng pananaliksik, kapag tiyak ang istruktura ng report, hindi nalilito ang mambabasa. Kapag napagpasyahan nang una kung ilalagay muna ang konklusyon at ang batayan pagkatapos, mas madaling isulat ang ulat. Para sa tala ng pulong, makatutulong ang mga kailangang tingnan bago magsulat ng minutes, at para sa anyo ng mungkahi, ang mga kailangang tingnan bago magsulat ng proposal.
+Kapag ibinubuod nang maikli at ipinapahayag ang resulta ng pananaliksik, kapag tiyak ang istruktura ng report, hindi nalilito ang mambabasa. Kapag napagpasyahan nang una kung ilalagay muna ang konklusyon at ang batayan pagkatapos, mas madaling isulat ang ulat. Para sa tala ng pulong, makatutulong ang [mga kailangang tingnan bago magsulat ng minutes](/sns-affiliate-loop/tl/2026/12/11/minutes-checklist/), at para sa anyo ng mungkahi, ang [mga kailangang tingnan bago magsulat ng proposal](/sns-affiliate-loop/tl/2026/12/11/proposal-checklist/).
 
 ## Mga bagay na tingnan bago magsulat
 

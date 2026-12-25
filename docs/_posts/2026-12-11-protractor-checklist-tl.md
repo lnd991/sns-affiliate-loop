@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa protractor, iniaayos ang gitna sa tuktok ng anggulong nais sukatin, at nag-iiba ang paraan ng pagbasa depende sa kung aling gilid ang tumatapat sa 0-degree na skala. Unang pasyarin ang saklaw ng anggulong susukatin; upang hindi malito, isulat sa guhit kung semikircle o buong bilog ang gagamitin, at kung aling skala — ang panloob o panlabas. Para sa kasangkapang gumuguhit ng tuwid na linya, kapaki-pakinabang din ang mga titingnan bago bumili ng ruler, at para sa papel na pinaguguhitan ng drafts, ang mga titingnan bago bumili ng graph paper.
+Sa protractor, iniaayos ang gitna sa tuktok ng anggulong nais sukatin, at nag-iiba ang paraan ng pagbasa depende sa kung aling gilid ang tumatapat sa 0-degree na skala. Unang pasyarin ang saklaw ng anggulong susukatin; upang hindi malito, isulat sa guhit kung semikircle o buong bilog ang gagamitin, at kung aling skala — ang panloob o panlabas. Para sa kasangkapang gumuguhit ng tuwid na linya, kapaki-pakinabang din ang [mga titingnan bago bumili ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/), at para sa papel na pinaguguhitan ng drafts, ang [mga titingnan bago bumili ng graph paper](/sns-affiliate-loop/tl/2026/12/11/graph-paper-checklist/).
 
 ## Mga bagay na tingnan bago bumili
 

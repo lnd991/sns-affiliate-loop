@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nagpapadala ng abiso sa pagtitipon o proseso, nakasalalay sa kung malinaw ang petsa at oras at ang paroroonan ng sagot ang galaw ng tatanggap. Kapag napasyahan ang pagkakasunud-sunod ng isusulat sa notice letter, kaunti lang ang maiwang kulang. Para sa teksto ng pasasalamat, makatutulong ang mga kailangang tingnan bago sumulat ng thank you letter, at para sa teksto ng pagpapadala, ang mga kailangang tingnan bago sumulat ng cover letter.
+Kapag nagpapadala ng abiso sa pagtitipon o proseso, nakasalalay sa kung malinaw ang petsa at oras at ang paroroonan ng sagot ang galaw ng tatanggap. Kapag napasyahan ang pagkakasunud-sunod ng isusulat sa notice letter, kaunti lang ang maiwang kulang. Para sa teksto ng pasasalamat, makatutulong ang [mga kailangang tingnan bago sumulat ng thank you letter](/sns-affiliate-loop/tl/2026/12/11/thank-you-letter-checklist/), at para sa teksto ng pagpapadala, ang [mga kailangang tingnan bago sumulat ng cover letter](/sns-affiliate-loop/tl/2026/12/11/cover-letter-checklist/).
 
 ## Mga bagay na tingnan bago sumulat
 

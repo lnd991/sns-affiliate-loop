@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag nagpapapasok ng mga larawan o data sa loob ng SD card sa isang kagamitan, maaaring isaalang-alang ang paglagay ng SD card reader. Bago pumili, mahalagang tiyakin ang uri ng card na babasahin at ang paraan ng koneksyon. Para sa paghahanda ng lugar ng pag-iimbak, tingnan din ang pagkumpirma bago maglagay ng external SSD, at para sa pag-beripika sa kagamitang ikakabit, ang pagkumpirma bago maglagay ng tablet.
+Kapag nagpapapasok ng mga larawan o data sa loob ng SD card sa isang kagamitan, maaaring isaalang-alang ang paglagay ng SD card reader. Bago pumili, mahalagang tiyakin ang uri ng card na babasahin at ang paraan ng koneksyon. Para sa paghahanda ng lugar ng pag-iimbak, tingnan din ang [pagkumpirma bago maglagay ng external SSD](/sns-affiliate-loop/tl/2026/12/11/external-ssd-checklist/), at para sa pag-beripika sa kagamitang ikakabit, ang [pagkumpirma bago maglagay ng tablet](/sns-affiliate-loop/tl/2026/12/11/tablet-checklist/).
 
 ## Mga Bagay na Titingnan Bago Maglagay
 

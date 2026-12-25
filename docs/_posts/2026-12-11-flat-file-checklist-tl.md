@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kung isasama ang mga dokumento nang nakabundos at may kapal, mas madaling pumili kung titingnan muna ang pandali at ang tigas ng pabalat ng flat file. Ang patag na pandali ay humahawak sa mga dokumento habang nakapatong-patong, kaya't itakda muna ang kapal at saklaw ng mga dokumentong tatalian bago maghanap ng angkop. Ipinapayo din ang mga kailangang tingnan bago bumili ng binder at ng clear book para sa mga kaugnay na pagsusuri.
+Kung isasama ang mga dokumento nang nakabundos at may kapal, mas madaling pumili kung titingnan muna ang pandali at ang tigas ng pabalat ng flat file. Ang patag na pandali ay humahawak sa mga dokumento habang nakapatong-patong, kaya't itakda muna ang kapal at saklaw ng mga dokumentong tatalian bago maghanap ng angkop. Ipinapayo din ang [mga kailangang tingnan bago bumili ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/) at ng [clear book](/sns-affiliate-loop/tl/2026/12/11/clear-book-checklist/) para sa mga kaugnay na pagsusuri.
 
 ## Mga bagay na tingnan bago gumamit
 

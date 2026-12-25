@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag sasamahin at isasapi ang mga dokumento, maaaring isaalang-alang ang paggamit ng stapler. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong isasapi at ang lugar ng paglalagay. Para sa paraan ng pagtatali ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng binder, at para sa paraan ng pagsasaayos ng mga dokumento, ang mga kailangang tingnan bago gumamit ng paper cutter.
+Kapag sasamahin at isasapi ang mga dokumento, maaaring isaalang-alang ang paggamit ng stapler. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong isasapi at ang lugar ng paglalagay. Para sa paraan ng pagtatali ng mga dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/), at para sa paraan ng pagsasaayos ng mga dokumento, ang [mga kailangang tingnan bago gumamit ng paper cutter](/sns-affiliate-loop/tl/2026/12/11/paper-cutter-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, isapi ang mga dokumento at tiyakin kung tugma ang posisyon ng pagsasapi at kung kasya ito sa lugar ng paglalagay. Kung hindi tugma ang posisyon, balikan ang paraan ng paggamit. Kung hindi tugma ang lugar ng paglalagay, ayusin ang lalagyahan.
 
-Bilang mga kaugnay na artikulo, maaari ring sabayang tingnan ang mga kailangang tingnan bago gumamit ng paperweight — mga dokumentong sasapinan at lugar ng paglalagay, at ang mga kailangang tingnan bago gumamit ng paper clip — mga dokumentong isasama at lugar ng paglalagay.
+Bilang mga kaugnay na artikulo, maaari ring sabayang tingnan ang [mga kailangang tingnan bago gumamit ng paperweight — mga dokumentong sasapinan at lugar ng paglalagay](/sns-affiliate-loop/tl/2026/12/11/paperweight-checklist/), at ang [mga kailangang tingnan bago gumamit ng paper clip — mga dokumentong isasama at lugar ng paglalagay](/sns-affiliate-loop/tl/2026/12/11/paper-clip-checklist/).
 
 ## Buod
 

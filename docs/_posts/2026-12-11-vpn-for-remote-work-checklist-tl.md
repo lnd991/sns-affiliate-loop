@@ -31,7 +31,7 @@ Bago kumonekta, tiyakin ang mga sumusunod.
 | Awtomatikong koneksyon | Nakatakda ba na awtomatikong gagana ang VPN kapag nakakonekta sa Wi-Fi |
 | Bilis ng komunikasyon | Walang hadlang ba sa pulong o paglipat ng file kapag naka-konekta ang VPN at kapag nakadiskonekta |
 
-Kapag gumagamit ng pampublikong Wi-Fi, kumpirmahing tama ang access point na kakonektahan at gumamit din ng HTTPS na komunikasyon. Para sa mismong setting ng Wi-Fi, makatutulong din ang pag-set up ng seguridad ng home Wi-Fi.
+Kapag gumagamit ng pampublikong Wi-Fi, kumpirmahing tama ang access point na kakonektahan at gumamit din ng HTTPS na komunikasyon. Para sa mismong setting ng Wi-Fi, makatutulong din ang [pag-set up ng seguridad ng home Wi-Fi](/sns-affiliate-loop/tl/2026/12/09/home-wifi-security/).
 
 ## Pagsisiyasat kapag may problema
 
@@ -42,7 +42,7 @@ Ang mga sintomas tulad ng hindi makakonekta, bumabagal, o napuputol ay susuriin 
 3. Palitan ang linya (hal. home line at mobile line) at kumpirmahing magbabago ba ang sintomas
 4. Sa mahahalagang gawain tulad ng pulong, unahin ang katatagan ng koneksyon at kung kinakailangan, lumipat sa wired na koneksyon o sa pagtatrabaho mula sa tahanan
 
-Para sa kabuuang mga hakbang sa network, makatutulong ang seguridad ng network sa work-from-home, at para sa pinakamababang mga hakbang, ang mga hakbang sa seguridad ng impormasyon sa work-from-home.
+Para sa kabuuang mga hakbang sa network, makatutulong ang [seguridad ng network sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-network-security/), at para sa pinakamababang mga hakbang, ang [mga hakbang sa seguridad ng impormasyon sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-security/).
 
 ## Buod
 

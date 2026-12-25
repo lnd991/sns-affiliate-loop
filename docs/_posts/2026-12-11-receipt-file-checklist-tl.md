@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang mga resibo, kapag iniwan lamang pagkatapos matanggap, ay hindi na malalaman kung para sa anong panahon. Bago isama sa file, kapag pinasya muna kung aling mga resibo ang pananatilihin at kung paano hahatiin, mas madali itong hanapin sa hinaharap. Para sa paghahawak sa mga invoice, makatutulong ang invoice at invoice system; para sa pagpili ng file box, ang mga titingnan bago bumili ng file box.
+Ang mga resibo, kapag iniwan lamang pagkatapos matanggap, ay hindi na malalaman kung para sa anong panahon. Bago isama sa file, kapag pinasya muna kung aling mga resibo ang pananatilihin at kung paano hahatiin, mas madali itong hanapin sa hinaharap. Para sa paghahawak sa mga invoice, makatutulong ang [invoice at invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/); para sa pagpili ng file box, ang [mga titingnan bago bumili ng file box](/sns-affiliate-loop/tl/2026/12/11/file-box-checklist/).
 
 ## Mga bagay na tingnan bago bumili
 
@@ -33,7 +33,7 @@ Bago bumili ng file, isulat ang mga sumusunod na anim na bagay at ihanda ang sag
 
 Pagkatapos mailagay lahat, piliin ang ilang resibo at tiyakin kung walang resibong tumatawid sa iba't ibang buwan na nahahalo sa parehong divider. Kung nalilito sa paghahanap, muling isulat ang pamagat ng mga divider o baguhin ang pagkakasunud-sunod ng pagkuha mula sa ayon sa buwan patungo sa ayon sa petsa. Kapag puno na at nahirapang isara, bago ilipat sa ibang lugar ang mga lumampas sa panahon ng pag-iimbak, balikan isa-isa kung talagang hindi na kailangan.
 
-Bilang mga kaugnay na artikulo, maaari ring sabayang tingnan ang mga titingnan bago bumili ng letter file, ang [mga titingnan bago bumili ng project file — paghahati ng mga proyekto at paraan ng pagdala](/sns-affiliate-loop/tl/2026/12/11/project-file-checklist/), ang mga titingnan bago bumili ng timbangan, ang mga titingnan bago mag-attach ng file sa email, at ang mga titingnan kapag nawawala ang resibo ng gastusin.
+Bilang mga kaugnay na artikulo, maaari ring sabayang tingnan ang [mga titingnan bago bumili ng letter file](/sns-affiliate-loop/tl/2026/12/11/letter-file-checklist/), ang [mga titingnan bago bumili ng project file — paghahati ng mga proyekto at paraan ng pagdala](/sns-affiliate-loop/tl/2026/12/11/project-file-checklist/), ang [mga titingnan bago bumili ng timbangan](/sns-affiliate-loop/tl/2026/12/12/scale-checklist/), ang mga titingnan bago mag-attach ng file sa email, at ang mga titingnan kapag nawawala ang resibo ng gastusin.
 
 ## Buod
 

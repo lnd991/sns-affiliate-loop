@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag may mga empleyado, maaaring dumami ang gawain sa kalkulasyon ng sahod. Kapag ipagkakatiwala ito sa labas, mahalagang unang tiyakin ang saklaw ng gagawin at ang paraan ng pagbabahagi ng impormasyon. Para sa paghahanda sa pagsisimula ng negosyo, makatutulong ang mga hakbang sa pagsusumite ng business opening notification, at para sa pagsasaayos ng mga gastos, ang pagtatala ng mga gastos at proseso ng billing ng mga freelancer.
+Kapag may mga empleyado, maaaring dumami ang gawain sa kalkulasyon ng sahod. Kapag ipagkakatiwala ito sa labas, mahalagang unang tiyakin ang saklaw ng gagawin at ang paraan ng pagbabahagi ng impormasyon. Para sa paghahanda sa pagsisimula ng negosyo, makatutulong ang [mga hakbang sa pagsusumite ng business opening notification](/sns-affiliate-loop/tl/2026/12/11/business-opening-notification-checklist/), at para sa pagsasaayos ng mga gastos, ang [pagtatala ng mga gastos at proseso ng billing ng mga freelancer](/sns-affiliate-loop/tl/2026/12/09/home-office-freelance-business/).
 
 ## Mga bagay na tingnan bago mag-order
 

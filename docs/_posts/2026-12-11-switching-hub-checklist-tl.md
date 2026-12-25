@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Kapag dumami ang mga kagamitang ikinakabit sa pamamagitan ng wired LAN, maaaring isaalang-alang ang paglagay ng switching hub. Bago pumili, mahalagang tiyakin ang bilang ng ikakabit na kagamitan at ang lugar ng paglalagay. Para sa paghahanda ng cable, makatutulong ang pagkumpirma bago maglagay ng LAN cable, at para sa paglilinis sa paligid ng koneksyon, ang pagkumpirma bago maglagay ng USB-C hub.
+Kapag dumami ang mga kagamitang ikinakabit sa pamamagitan ng wired LAN, maaaring isaalang-alang ang paglagay ng switching hub. Bago pumili, mahalagang tiyakin ang bilang ng ikakabit na kagamitan at ang lugar ng paglalagay. Para sa paghahanda ng cable, makatutulong ang [pagkumpirma bago maglagay ng LAN cable](/sns-affiliate-loop/tl/2026/12/11/lan-cable-checklist/), at para sa paglilinis sa paligid ng koneksyon, ang [pagkumpirma bago maglagay ng USB-C hub](/sns-affiliate-loop/tl/2026/12/11/usb-c-hub-checklist/).
 
 ## Mga Bagay na Titingnan Bago Maglagay
 
@@ -33,7 +33,7 @@ Bago maglagay, tingnan ang mga sumusunod na aytem.
 
 Pagkatapos maglagay, ikabit ang mga kagamitan at kumpirmahin kung nagkokonekta ito at kung kasya ito sa lugar ng paglalagay. Kung hindi nagkokonekta, suriin muli ang paraan ng pagkakakonekta. Kung nakahahadlang ang mga cable, ayusin ang pag-aayos ng mga ito.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang pagkumpirma bago maglagay ng LAN tester at ang pagkumpirma bago maglagay ng wireless LAN adapter.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [pagkumpirma bago maglagay ng LAN tester](/sns-affiliate-loop/tl/2026/12/11/lan-tester-checklist/) at ang [pagkumpirma bago maglagay ng wireless LAN adapter](/sns-affiliate-loop/tl/2026/12/11/wireless-lan-adapter-checklist/).
 
 ## Buod
 

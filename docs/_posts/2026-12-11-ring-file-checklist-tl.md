@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kung madalas tingnan ang mga dokumento habang nakabukas, angkop ang anyong ibinibigkis ng ring. Sa ring file, nakasalalay sa kaangkupan ng diametro ng ring at ng posisyon ng mga butas sa mga dokumento ang kadalian ng pagpahina ng mga pahina. Para sa paraan ng pag-iimbak ng mga dokumento bago magbutas, makatutulong ang mga kailangang tingnan bago gumamit ng document file, at para sa paraan ng pagbibigkis, ang mga kailangang tingnan bago gumamit ng binder.
+Kung madalas tingnan ang mga dokumento habang nakabukas, angkop ang anyong ibinibigkis ng ring. Sa ring file, nakasalalay sa kaangkupan ng diametro ng ring at ng posisyon ng mga butas sa mga dokumento ang kadalian ng pagpahina ng mga pahina. Para sa paraan ng pag-iimbak ng mga dokumento bago magbutas, makatutulong ang [mga kailangang tingnan bago gumamit ng document file](/sns-affiliate-loop/tl/2026/12/11/document-file-checklist/), at para sa paraan ng pagbibigkis, ang [mga kailangang tingnan bago gumamit ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

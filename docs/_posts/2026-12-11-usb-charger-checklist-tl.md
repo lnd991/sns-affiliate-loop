@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag magchacharge ng smartphone o tablet, maaaring isaalang-alang ang paggamit ng USB-C charger. Bago pumili, mahalagang tiyakin ang mga kagamitang ichacharge, ang kinakailangang cable, at ang posisyon ng outlet. Para sa pag-charge sa labas, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng mobile battery, at para sa pagsusuri sa kapaligiran ng koneksyon, ang mga kailangang tingnan bago gumamit ng USB-C hub.
+Kapag magchacharge ng smartphone o tablet, maaaring isaalang-alang ang paggamit ng USB-C charger. Bago pumili, mahalagang tiyakin ang mga kagamitang ichacharge, ang kinakailangang cable, at ang posisyon ng outlet. Para sa pag-charge sa labas, makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng mobile battery](/sns-affiliate-loop/tl/2026/12/11/mobile-battery-checklist/), at para sa pagsusuri sa kapaligiran ng koneksyon, ang [mga kailangang tingnan bago gumamit ng USB-C hub](/sns-affiliate-loop/tl/2026/12/11/usb-c-hub-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

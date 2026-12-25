@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nagbubukas ng makakapal na sangguniang materyales, nagiging maikli ang oras ng paghahanap kung alam kung nasaan ang bawat kabanata. Sa tack index, nagbabago ang kadalian ng pagbukas ng mga pahina ayon sa kung maayos ang pagkakasunod ng paglalagay at ang taas nito. Para sa paraan ng paghahati ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng index tab, at para sa paraan ng pagtatali, ang mga kailangang tingnan bago gumamit ng binder.
+Kapag nagbubukas ng makakapal na sangguniang materyales, nagiging maikli ang oras ng paghahanap kung alam kung nasaan ang bawat kabanata. Sa tack index, nagbabago ang kadalian ng pagbukas ng mga pahina ayon sa kung maayos ang pagkakasunod ng paglalagay at ang taas nito. Para sa paraan ng paghahati ng mga dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng index tab](/sns-affiliate-loop/tl/2026/12/11/index-tab-checklist/), at para sa paraan ng pagtatali, ang [mga kailangang tingnan bago gumamit ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -39,7 +39,7 @@ Ang pagpapakita ng natitirang ink ay gabay lamang at hindi tiyak na katumbas ng 
 
 ## Pagtatala ng gastos
 
-Upang maging nakikita ang gastusin sa ink, itala ang buwan ng pagbili at ang halaga. Kapag iniwan kasama ang bilang ng mga nai-print, matatantiya ang gabay ng gastos sa pag-print kada buwan. Para sa pagsasaayos ng kabuuang mga peripheral device, makatutulong ang pagsasaayos ng mga peripheral device at paraan ng pagpili ng USB hub.
+Upang maging nakikita ang gastusin sa ink, itala ang buwan ng pagbili at ang halaga. Kapag iniwan kasama ang bilang ng mga nai-print, matatantiya ang gabay ng gastos sa pag-print kada buwan. Para sa pagsasaayos ng kabuuang mga peripheral device, makatutulong ang [pagsasaayos ng mga peripheral device at paraan ng pagpili ng USB hub](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/).
 
 Bilang kaugnay na artikulo, maaari ring tingnan ang [Pagpapanatili ng PC sa Work-from-Home — Pamamahala ng Alikabok, Init, at Bakanteng Kapasidad](/sns-affiliate-loop/tl/2026/12/09/iteration-100-home-office-pc-maintenance/) at [Mga Gawi sa Paggawa sa Work-from-Home — Rutina ng Pagsisimula at Pagtatapos](/sns-affiliate-loop/tl/2026/12/09/home-office-productivity/).
 

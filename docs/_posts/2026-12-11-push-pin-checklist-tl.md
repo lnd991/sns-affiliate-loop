@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag ikinakabit ang papel o card, maaaring isaalang-alang ang paggamit ng push pin. Bago pumili, mahalagang tiyakin ang mga bagay na ikakabit at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong din ang mga titingnan bago bumili ng whiteboard para sa desk at ang mga titingnan bago bumili ng sticky notes.
+Kapag ikinakabit ang papel o card, maaaring isaalang-alang ang paggamit ng push pin. Bago pumili, mahalagang tiyakin ang mga bagay na ikakabit at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong din ang [mga titingnan bago bumili ng whiteboard para sa desk](/sns-affiliate-loop/tl/2026/12/11/desk-whiteboard-checklist/) at ang [mga titingnan bago bumili ng sticky notes](/sns-affiliate-loop/tl/2026/12/11/sticky-notes-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

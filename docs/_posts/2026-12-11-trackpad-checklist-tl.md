@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag gustong magpatakbo gamit ang galaw ng daliri sa halip na mouse, ang trackpad ang isa sa mga pagpipilian. Nababago ang pagkapagod ayon sa lawak ng ibabaw na pagdadausdusan ng daliri at sa pagkatugma ng taas ng pagkakalagay sa kamay. Para sa pagpili ng mouse, makatutulong ding tingnan ang mouse at keyboard para sa work-from-home, at para sa kaayusan ng mesa, ang mga kailangang tingnan bago gumamit ng keyboard tray.
+Kapag gustong magpatakbo gamit ang galaw ng daliri sa halip na mouse, ang trackpad ang isa sa mga pagpipilian. Nababago ang pagkapagod ayon sa lawak ng ibabaw na pagdadausdusan ng daliri at sa pagkatugma ng taas ng pagkakalagay sa kamay. Para sa pagpili ng mouse, makatutulong ding tingnan ang [mouse at keyboard para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-input-devices/), at para sa kaayusan ng mesa, ang [mga kailangang tingnan bago gumamit ng keyboard tray](/sns-affiliate-loop/tl/2026/12/11/keyboard-tray-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

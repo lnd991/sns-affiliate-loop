@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Dahil ang name card stand ay hugis na itinatayo ang name plate sa pamamagitan ng pagsoksok, mas madaling pumili kung susukatin muna ang kapal at laki ng isusoksok na name plate. Tiyakin, kasabay ng pagsusuri sa gabay, kung may sapat na kaluwagan sa lapad ng butas ng pagsoksok at kung anggulo itong nababasa mula sa kinuupuang posisyon. Para sa pagsusuri sa bahagi ng pag-iimbak ng business card, nakabuod ang mga kailangang tingnan bago gumamit ng business card folder, at para sa entablado ng nakatayong card, ang mga kailangang tingnan bago bumili ng card stand.
+Dahil ang name card stand ay hugis na itinatayo ang name plate sa pamamagitan ng pagsoksok, mas madaling pumili kung susukatin muna ang kapal at laki ng isusoksok na name plate. Tiyakin, kasabay ng pagsusuri sa gabay, kung may sapat na kaluwagan sa lapad ng butas ng pagsoksok at kung anggulo itong nababasa mula sa kinuupuang posisyon. Para sa pagsusuri sa bahagi ng pag-iimbak ng business card, nakabuod ang [mga kailangang tingnan bago gumamit ng business card folder](/sns-affiliate-loop/tl/2026/12/11/business-card-folder-checklist/), at para sa entablado ng nakatayong card, ang [mga kailangang tingnan bago bumili ng card stand](/sns-affiliate-loop/tl/2026/12/11/card-stand-checklist/).
 
 ## Mga bagay na tingnan bago bumili
 
