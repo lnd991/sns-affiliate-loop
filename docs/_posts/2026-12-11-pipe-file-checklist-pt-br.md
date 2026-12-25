@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Na pasta de alavanca, os documentos são inseridos e depois a alavanca é fechada para reunir; fica mais fácil de escolher confirmando antes a facilidade de abrir e fechar e o local de guarda. Antes de comprar, vale ver se a alavanca fecha até o fim sem parar no meio e se os furos dos documentos alinham com a posição da ferragem. Para confirmações relacionadas, veja também os guias do fichário e da pasta plana.
+Na pasta de alavanca, os documentos são inseridos e depois a alavanca é fechada para reunir; fica mais fácil de escolher confirmando antes a facilidade de abrir e fechar e o local de guarda. Antes de comprar, vale ver se a alavanca fecha até o fim sem parar no meio e se os furos dos documentos alinham com a posição da ferragem. Para confirmações relacionadas, veja também [o guia do fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/) e [o guia da pasta plana](/sns-affiliate-loop/pt-br/2026/12/11/flat-file-checklist/).
 
 ## Itens a confirmar antes da compra
 

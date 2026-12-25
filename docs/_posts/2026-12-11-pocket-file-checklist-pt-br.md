@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A pasta de bolsos é um acessório que guarda um documento por bolso, para permitir retirar de imediato a folha necessária. Antes de comprar, se você conferir se o número de bolsos basta para os documentos a separar e em que sentido os documentos saem, não ficará em dúvida ao começar a usar. Para reunir e encadernar documentos, veja também o guia do arquivo com bolsas; para separar e levar folha a folha, veja o guia da pasta com furos.
+A pasta de bolsos é um acessório que guarda um documento por bolso, para permitir retirar de imediato a folha necessária. Antes de comprar, se você conferir se o número de bolsos basta para os documentos a separar e em que sentido os documentos saem, não ficará em dúvida ao começar a usar. Para reunir e encadernar documentos, veja também [o guia do arquivo com bolsas](/sns-affiliate-loop/pt-br/2026/12/11/clear-book-checklist/); para separar e levar folha a folha, veja [o guia da pasta com furos](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/).
 
 ## Itens a confirmar antes da compra
 

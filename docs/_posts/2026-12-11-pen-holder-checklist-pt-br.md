@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao organizar materiais de escrita na mesa, você pode considerar a compra de um porta-canetas. Antes de escolher, é importante confirmar o escopo dos objetos que pretende guardar e o local onde vai colocá-lo. Para o layout na mesa, veja também o guia de organização da mesa para trabalho em casa; para guardar documentos, veja também o guia do suporte para arquivos. Este artigo contém anúncios de afiliados (links de produtos).
+Ao organizar materiais de escrita na mesa, você pode considerar a compra de um porta-canetas. Antes de escolher, é importante confirmar o escopo dos objetos que pretende guardar e o local onde vai colocá-lo. Para o layout na mesa, veja também [o guia de organização da mesa para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); para guardar documentos, veja também [o guia do suporte para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -37,8 +37,6 @@ Depois de adquirir, coloque os materiais de escrita e confirme se é fácil reti
 - Antes de comprar, confirme o escopo dos objetos, o local de colocação, o tamanho, a estabilidade, o método de armazenamento e as condições de preço
 - Após a introdução, coloque os materiais de escrita e confirme se é fácil retirá-los
 - Se ele tombar com facilidade, ajuste o local de colocação
-
-Artigos relacionados: [Antes de comprar a tesoura — confirme o que vai cortar e onde guardar](/sns-affiliate-loop/pt-br/2026/12/11/scissors-checklist/), [Antes de comprar a base de corte — a escala e o tamanho](/sns-affiliate-loop/pt-br/2026/12/11/cutting-mat-checklist/)
 
 ## Referências
 

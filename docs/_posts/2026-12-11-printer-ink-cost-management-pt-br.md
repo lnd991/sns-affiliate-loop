@@ -38,13 +38,15 @@ A indicação do nível de tinta é apenas uma referência e não necessariament
 
 ## Registro de custos
 
-Para visualizar o gasto com tinta, registre o mês e o valor da compra. Mantendo esses dados junto com o número de folhas impressas, é possível ter uma referência do custo de impressão por mês. Para a organização dos periféricos em geral, consulte também organização de periféricos e como escolher um hub USB.
+Para visualizar o gasto com tinta, registre o mês e o valor da compra. Mantendo esses dados junto com o número de folhas impressas, é possível ter uma referência do custo de impressão por mês. Para a organização dos periféricos em geral, consulte também [organização de periféricos e como escolher um hub USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Resumo
 
 - Acompanhe o volume de impressão por finalidade e tenha uma referência da tinta necessária
 - Ao escolher a tinta, verifique modelo compatível, exibição do preço, condições de frete e condições de garantia e devolução
 - Trate a indicação de nível como referência e, antes de impressões importantes, verifique e prepare uma reserva
+
+Artigos relacionados: [Manutenção do PC no trabalho em casa — gestão de poeira, calor e espaço livre](/sns-affiliate-loop/pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/), [Hábitos de trabalho no home office — rotina para começar e terminar](/sns-affiliate-loop/pt-br/2026/12/09/iteration-104-home-office-productivity/)
 
 ## Referências
 

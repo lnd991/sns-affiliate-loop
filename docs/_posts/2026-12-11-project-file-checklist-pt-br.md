@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando os documentos aumentam por caso, fica difícil saber o que está onde. Na pasta de projetos, a facilidade de organização depende de o número de divisões e o modo de transporte combinarem. Para levar documentos reunidos, veja também o guia da pasta tipo maleta; para guardar separado, veja o guia do arquivo com bolsas.
+Quando os documentos aumentam por caso, fica difícil saber o que está onde. Na pasta de projetos, a facilidade de organização depende de o número de divisões e o modo de transporte combinarem. Para levar documentos reunidos, veja também [o guia da pasta tipo maleta](/sns-affiliate-loop/pt-br/2026/12/11/case-file-checklist/); para guardar separado, veja [o guia do arquivo com bolsas](/sns-affiliate-loop/pt-br/2026/12/11/clear-book-checklist/).
 
 ## Itens a confirmar antes da compra
 

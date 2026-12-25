@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você se concentra no trabalho em home office, a resposta às ligações comerciais pode ficar para depois. Ao usar o desvio de chamadas, definir antes o destino do desvio, o horário de atendimento e o método de registro dos recados ajuda a evitar falhas no atendimento telefônico. Para saber como conduzir o atendimento ao cliente, consulte também o atendimento a clientes em trabalho remoto; para ajustar datas, consulte também o procedimento de agendamento de reuniões. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você se concentra no trabalho em home office, a resposta às ligações comerciais pode ficar para depois. Ao usar o desvio de chamadas, definir antes o destino do desvio, o horário de atendimento e o método de registro dos recados ajuda a evitar falhas no atendimento telefônico. Para saber como conduzir o atendimento ao cliente, consulte também [o atendimento a clientes em trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/); para ajustar datas, consulte também [o procedimento de agendamento de reuniões](/sns-affiliate-loop/pt-br/2026/12/11/meeting-scheduling-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 
@@ -37,8 +37,6 @@ Depois de começar a usar, confirme se o registro dos recados está sendo usado 
 - Antes de usar, confirme a finalidade de uso, o destino do desvio, o horário de atendimento, o registro de recados, o tratamento de informações pessoais e as condições de preço
 - Registre nos recados o nome do interlocutor, o assunto e o contato para retorno, e use-os para retornar a ligação
 - Revise o horário de atendimento e o tratamento das anotações de recados conforme o fluxo do trabalho
-
-Artigos relacionados: [Procedimento para pedir cartões de visita profissionais — confirme as informações impressas e os dados enviados](/sns-affiliate-loop/pt-br/2026/12/11/business-card-ordering-checklist/), [Como encomendar o desenvolvimento de um aplicativo — organização das funções necessárias e itens a confirmar](/sns-affiliate-loop/pt-br/2026/12/11/app-development-ordering-checklist/), [Antes de usar o envio de e-mails — como conduzir a newsletter e o que confirmar](/sns-affiliate-loop/pt-br/2026/12/11/mail-delivery-checklist/)
 
 ## Referências
 
