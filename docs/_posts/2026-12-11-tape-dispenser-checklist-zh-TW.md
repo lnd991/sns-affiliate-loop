@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-日常使用膠帶時，有時會考慮導入膠帶台。選購前，先確認使用膠帶的範圍與放置場所是很重要的。整理文件的工具可參考活頁夾的導入前確認，黏貼便條的工具可參考[便利貼的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)。
+日常使用膠帶時，有時會考慮導入膠帶台。選購前，先確認使用膠帶的範圍與放置場所是很重要的。整理文件的工具可參考[活頁夾的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-checklist/)，黏貼便條的工具可參考[便利貼的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)。
 
 ## 導入前的確認項目
 

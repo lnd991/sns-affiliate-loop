@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在事業介紹或說明中使用影片時，可能會將製作委外。發包前先確定目的、所需素材、長度與交期很重要。委外整體的進行方式可參考將工作委外時的確認步驟，內容發布的企劃可參考內容行銷的進行方式。
+在事業介紹或說明中使用影片時，可能會將製作委外。發包前先確定目的、所需素材、長度與交期很重要。委外整體的進行方式可參考[將工作委外時的確認步驟](/sns-affiliate-loop/zh-tw/2026/12/11/freelance-work-ordering-checklist/)，內容發布的企劃可參考[內容行銷的進行方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-132-home-office-content-marketing/)。
 
 ## 發包前的確認項目
 

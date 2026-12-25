@@ -67,7 +67,7 @@ affiliate_advertiser: "Catchy"
 - 儘早聯絡製造商或購買商店的支援
 - 處分與寄回遵循製造商或自治體的說明
 
-PC 周邊的保養可參考「居家工作 PC 的維護」，二手 PC 的看法可參考「二手 PC 與 Windows 11」。
+PC 周邊的保養可參考「[居家工作 PC 的維護](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-pc-maintenance/)」，二手 PC 的看法可參考「[二手 PC 與 Windows 11](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-066-used-pc-windows11/)」。
 
 ## 參考資料
 

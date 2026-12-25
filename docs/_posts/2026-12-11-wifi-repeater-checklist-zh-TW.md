@@ -15,7 +15,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-要重新檢視住家或職場的無線通訊範圍時，可能會考慮導入 Wi-Fi 中繼器。選購前，先確認擺放位置與要連線的裝置很重要。也可一併參考 Mesh Wi-Fi 的選購前確認與行動 Wi-Fi 路由器的選購前確認。
+要重新檢視住家或職場的無線通訊範圍時，可能會考慮導入 Wi-Fi 中繼器。選購前，先確認擺放位置與要連線的裝置很重要。也可一併參考 [Mesh Wi-Fi 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mesh-wifi-checklist/)與[行動 Wi-Fi 路由器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mobile-wifi-router-checklist/)。
 
 ## 選購前確認項目
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-連接舊螢幕或投影機時，可能需要 VGA 端子。端子是否能以螺絲固定，有助於防止線材脫落或畫面消失。其他端子的線材可參考 DisplayPort 線材的選購前確認，HDMI 可參考 HDMI 線材的選購前確認。
+連接舊螢幕或投影機時，可能需要 VGA 端子。端子是否能以螺絲固定，有助於防止線材脫落或畫面消失。其他端子的線材可參考 [DisplayPort 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/displayport-cable-checklist/)，HDMI 可參考 [HDMI 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)。
 
 ## 選購前的確認項目
 

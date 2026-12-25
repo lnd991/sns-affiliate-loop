@@ -62,7 +62,7 @@ affiliate_advertiser: "Amazon"
 - 統計與回顧每週1次，用來調整下週的預定
 - 無法持續就減少記錄，優先持續而非準確
 
-學習的開始方式可參考「居家工作與副業的學習習慣」，計畫的訂定方式可參考「在家工作的學習計畫」。
+學習的開始方式可參考「[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)」，計畫的訂定方式可參考「[在家工作的學習計畫](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-140-home-office-learning-plan/)」。
 
 ## 參考資料
 

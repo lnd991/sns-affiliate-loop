@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-要打造手機放著就能充電的環境時，確認對應裝置與擺放位置很重要。選購前，先確認要充電的裝置與電源取得方式。線材充電可參考 USB-C 充電器的選購前確認，外出用充電可參考行動電源的選購前確認。
+要打造手機放著就能充電的環境時，確認對應裝置與擺放位置很重要。選購前，先確認要充電的裝置與電源取得方式。線材充電可參考 [USB-C 充電器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-charger-checklist/)，外出用充電可參考[行動電源的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mobile-battery-checklist/)。
 
 ## 選購前確認項目
 

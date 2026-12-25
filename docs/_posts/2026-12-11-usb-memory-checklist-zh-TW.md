@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-使用 USB 隨身碟傳遞或保存資料時，先確認要連接的端子種類與要保存的資料範圍很重要。保存位置的確認可參考外接 SSD 的選購前確認，備份步驟可參考 PC 備份與復原。
+使用 USB 隨身碟傳遞或保存資料時，先確認要連接的端子種類與要保存的資料範圍很重要。保存位置的確認可參考[外接 SSD 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/external-ssd-checklist/)，備份步驟可參考[PC 備份與復原](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-backup/)。
 
 ## 選購前的確認項目
 

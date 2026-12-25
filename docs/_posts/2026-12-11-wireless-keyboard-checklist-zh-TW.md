@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-不想整理鍵盤線材時，可能會考慮無線鍵盤。選購前，先確認連線方式與擺放位置很重要。擺放方式的調整可參考鍵盤托盤的選購前確認，鍵盤的保護可參考鍵盤保護膜的選購前確認。
+不想整理鍵盤線材時，可能會考慮無線鍵盤。選購前，先確認連線方式與擺放位置很重要。擺放方式的調整可參考[鍵盤托盤的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/keyboard-tray-checklist/)，鍵盤的保護可參考[鍵盤保護膜的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/keyboard-cover-checklist/)。
 
 ## 選購前確認項目
 

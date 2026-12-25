@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-要放著平板工作或觀看時，有時會考慮導入平板支架。選購前，先確認平板尺寸與放置場所是很重要的。小型裝置的放置方式可參考手機支架的導入前確認，資料的放置方式可參考閱讀架的導入前確認。
+要放著平板工作或觀看時，有時會考慮導入平板支架。選購前，先確認平板尺寸與放置場所是很重要的。小型裝置的放置方式可參考[手機支架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/smartphone-stand-checklist/)，資料的放置方式可參考[閱讀架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，放上平板，確認角度與穩定性。容易傾倒時，調整放置場所。充電線纜造成妨礙時，重新檢視走線。
 
-相關文章還可一併參考：便條支架的導入前確認 — 立起便條與放置場所的確認、桌上型垃圾桶選購前確認 — 大小與擺放位置的確認、耳麥架的選購前確認 — 吊掛位置與線材的確認。
+相關文章還可一併參考：[便條支架的導入前確認 — 立起便條與放置場所的確認](/sns-affiliate-loop/zh-tw/2026/12/11/memo-stand-checklist/)、[桌上型垃圾桶選購前確認 — 大小與擺放位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-trash-bin-checklist/)、[耳麥架的選購前確認 — 吊掛位置與線材的確認](/sns-affiliate-loop/zh-tw/2026/12/11/headset-stand-checklist/)。
 
 ## 總結
 

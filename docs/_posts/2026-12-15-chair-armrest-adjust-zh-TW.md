@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 前後位置選在前臂整體有支撐的範圍
 - 調整後使用幾天，觀察肩膀與手臂疲勞的變化
 
-整體姿勢的重新檢視，也可參考「桌面高度與坐姿」；作業環境整體，也可參考「居家工作環境的整體設計」。
+整體姿勢的重新檢視，也可參考「[桌面高度與坐姿](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-106-home-office-posture/)」；作業環境整體，也可參考「[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)」。
 
 ## 參考資料
 

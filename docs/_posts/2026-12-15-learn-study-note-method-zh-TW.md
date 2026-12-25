@@ -51,7 +51,7 @@ affiliate_advertiser: "Amazon"
 | 不懂的地方留下來 | 疑問寫著就放著 | 在下一次複習日加上記號 |
 | 複習無法持續 | 沒有計畫 | 先決定回顧的日子 |
 
-複習的預定，在筆記的最後寫上下次的日期。在宅學習的架構可參考「在家工作的學習計畫」，環境的整備可參考「居家工作與副業的學習習慣」。
+複習的預定，在筆記的最後寫上下次的日期。在宅學習的架構可參考「[在家工作的學習計畫](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-140-home-office-learning-plan/)」，環境的整備可參考「[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)」。
 
 ## 總結
 

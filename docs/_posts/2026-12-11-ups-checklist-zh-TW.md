@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-為了停電時也不讓裝置停止運作，可能會考慮選購 UPS。選購前先確認要連接的裝置與放置位置很重要。電源周邊的一般確認可參考在家工作的電源與插座，其他電源的放置方式可參考行動電源的選購前確認。
+為了停電時也不讓裝置停止運作，可能會考慮選購 UPS。選購前先確認要連接的裝置與放置位置很重要。電源周邊的一般確認可參考[在家工作的電源與插座](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-083-home-office-power/)，其他電源的放置方式可參考[行動電源的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/portable-power-checklist/)。
 
 ## 選購前的確認項目
 

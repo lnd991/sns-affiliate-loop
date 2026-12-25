@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 對齊貼在正面中央，避開會摩擦的邊緣與手指勾到的地方
 - 讓隔板的區塊與標籤範圍一致，決定內容增加時的放法
 
-抽屜不易移動時，可參考[書桌抽屜開合不良的確認](/sns-affiliate-loop/zh-tw/2026/12/15/desk-drawer-stuck/)；抽屜整體的整理，也可參考「書桌抽屜整理」。
+抽屜不易移動時，可參考[書桌抽屜開合不良的確認](/sns-affiliate-loop/zh-tw/2026/12/15/desk-drawer-stuck/)；抽屜整體的整理，也可參考「[書桌抽屜整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-103-home-office-drawer-organization/)」。
 
 ## 參考資料
 

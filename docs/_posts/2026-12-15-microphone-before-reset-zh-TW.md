@@ -37,7 +37,7 @@ affiliate_advertiser: "Catchy"
 
 ## 先知道初始化會消失什麼
 
-「麥克風的初始化」不只一種。有 Windows 的音效設定、隱私權限、會議應用程式、瀏覽器的網站權限、驅動程式、耳機麥克風等設備本體的設定。層不同，要修的地方也不同。Microsoft 的疑難排解也分成音效強化、預設設備、音訊服務、驅動程式等階段。設備本體的初始化整理在「耳機麥克風初始化設定前要確認的事」。
+「麥克風的初始化」不只一種。有 Windows 的音效設定、隱私權限、會議應用程式、瀏覽器的網站權限、驅動程式、耳機麥克風等設備本體的設定。層不同，要修的地方也不同。Microsoft 的疑難排解也分成音效強化、預設設備、音訊服務、驅動程式等階段。設備本體的初始化整理在「[耳機麥克風初始化設定前要確認的事](/sns-affiliate-loop/zh-tw/2026/12/15/headset-before-reset/)」。
 
 ## 備忘症狀與使用的應用程式
 
@@ -69,7 +69,7 @@ affiliate_advertiser: "Catchy"
 
 不佳的狀況持續時，重新啟動「Windows Audio」與「Windows Audio Endpoint Builder」等服務。更新之後變差時，也可以選擇驅動程式的回復。
 
-初始化之後，依序重新設定輸入設備、音量、音效強化、應用程式的麥克風、網站的權限，用測試錄音確認。修不好時，用「[麥克風無法辨識時的確認順序](/sns-affiliate-loop/zh-tw/2026/12/15/microphone-not-detected/)」或「視訊會議的音訊檢查」切分原因。
+初始化之後，依序重新設定輸入設備、音量、音效強化、應用程式的麥克風、網站的權限，用測試錄音確認。修不好時，用「[麥克風無法辨識時的確認順序](/sns-affiliate-loop/zh-tw/2026/12/15/microphone-not-detected/)」或「[視訊會議的音訊檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)」切分原因。
 
 ## 總結
 
@@ -77,7 +77,7 @@ affiliate_advertiser: "Catchy"
 - 初始化之前備忘症狀，確認靜音、預設的輸入設備、權限、音效強化
 - 記錄想還原的設定之後再初始化，把設定的重新輸入與測試錄音當成一組進行
 
-延伸閱讀：「螢幕初始化設定前要確認的事」
+延伸閱讀：「[螢幕初始化設定前要確認的事](/sns-affiliate-loop/zh-tw/2026/12/15/monitor-before-reset/)」
 
 ## 參考資料
 

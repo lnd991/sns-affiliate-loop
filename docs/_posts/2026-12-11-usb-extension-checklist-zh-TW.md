@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-PC 主機放在桌子深處時，每次插 USB 裝置都得伸手。USB 延長線的易用性，會因端子形狀與長度是否合適而不同。要插入的裝置挑選方式可參考 USB 集線器的挑選方式，資料保存位置可參考 [USB 隨身碟的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-memory-checklist/)。
+PC 主機放在桌子深處時，每次插 USB 裝置都得伸手。USB 延長線的易用性，會因端子形狀與長度是否合適而不同。要插入的裝置挑選方式可參考 [USB 集線器的挑選方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-105-home-office-peripherals/)，資料保存位置可參考 [USB 隨身碟的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-memory-checklist/)。
 
 ## 選購前的確認項目
 

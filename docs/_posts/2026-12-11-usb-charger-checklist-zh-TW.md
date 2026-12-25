@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-為智慧型手機或平板電腦充電時，可能會考慮選購 USB-C 充電器。選購前先確認要充電的裝置、所需線材與插座位置很重要。外出用的充電可參考行動電源的選購前確認，連接環境的確認可參考 [USB-C 集線器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-hub-checklist/)。
+為智慧型手機或平板電腦充電時，可能會考慮選購 USB-C 充電器。選購前先確認要充電的裝置、所需線材與插座位置很重要。外出用的充電可參考[行動電源的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mobile-battery-checklist/)，連接環境的確認可參考 [USB-C 集線器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-hub-checklist/)。
 
 ## 選購前的確認項目
 

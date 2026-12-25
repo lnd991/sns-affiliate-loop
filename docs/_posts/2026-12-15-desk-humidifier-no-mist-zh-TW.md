@@ -70,7 +70,7 @@ affiliate_advertiser: "Amazon"
 - 濾網與出霧口的髒污，遵循各機種的保養步驟清潔
 - 修不好時不要勉強拆解，記下型號向製造商商量
 
-此外，也可參考「居家工作環境的整體設計」與「桌面配置的重新檢視」。
+此外，也可參考「[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)」與「[桌面配置的重新檢視](/sns-affiliate-loop/zh-tw/2026/12/15/desk-top-layout/)」。
 
 想一起閱讀:「加濕器水箱滑膩對策的確認 — 從換水與按說明書保養檢視」。
 

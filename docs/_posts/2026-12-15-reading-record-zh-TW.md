@@ -72,7 +72,7 @@ affiliate_advertiser: "Amazon"
 
 ## 決定媒體，無法持續時變輕
 
-紙本筆記或應用程式，選能持續的那邊。想搜尋就數位，想用手寫記住就紙本，配合目的。從圖書館借的書，把歸還期限也寫進筆記就不會忘。文部科學省的[圖書館的振興](https://www.mext.go.jp/a_menu/shougai/tosho/)頁面，彙整了圖書館相關的法令與調查研究資訊。想每讀完一冊就寫卻來不及時，減少到讀過的範圍與一行。持續閱讀本身的訣竅是[持續閱讀的訣竅](/sns-affiliate-loop/zh-tw/2026/12/15/reading-keep-going/)、停止之後的重新開始是[從閱讀挫折重新開始](/sns-affiliate-loop/zh-tw/2026/12/15/reading-restart/)，所花時間的記錄也請參考「學習時間記錄方式的確認 — 為了持續的最小記錄」。
+紙本筆記或應用程式，選能持續的那邊。想搜尋就數位，想用手寫記住就紙本，配合目的。從圖書館借的書，把歸還期限也寫進筆記就不會忘。文部科學省的[圖書館的振興](https://www.mext.go.jp/a_menu/shougai/tosho/)頁面，彙整了圖書館相關的法令與調查研究資訊。想每讀完一冊就寫卻來不及時，減少到讀過的範圍與一行。持續閱讀本身的訣竅是[持續閱讀的訣竅](/sns-affiliate-loop/zh-tw/2026/12/15/reading-keep-going/)、停止之後的重新開始是[從閱讀挫折重新開始](/sns-affiliate-loop/zh-tw/2026/12/15/reading-restart/)，所花時間的記錄也請參考「[學習時間記錄方式的確認 — 為了持續的最小記錄](/sns-affiliate-loop/zh-tw/2026/12/15/learn-study-time-recording/)」。
 
 ## 總結
 
