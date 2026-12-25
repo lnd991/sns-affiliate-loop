@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/11/laminator-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-265.svg
 sponsor_unit: "dxaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=laminator&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
