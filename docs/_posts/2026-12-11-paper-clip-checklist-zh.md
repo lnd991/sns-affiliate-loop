@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=paper%20clip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-整理较薄的文件束时，可能会考虑购买回形针。选择之前，确认形状的种类和夹入文件的张数很重要。较大的夹子可参考[购买长尾夹前确认](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/)，夹子的收纳可参考[购买夹子盒前确认](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)。本文章包含联盟广告（产品链接）。
+整理较薄的文件束时，可能会考虑购买回形针。选择之前，确认形状的种类和夹入文件的张数很重要。较大的夹子可参考[购买长尾夹前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-clip-checklist/)，夹子的收纳可参考[购买夹子盒前确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 购买前确认形状种类、文件张数、插入方向、取下时的弯折方式、缠绕的处理、保管方法
 - 购买后实际夹到文件上，确认文件是否错位、是否缠绕
 - 如果容易错位，请调整张数的大致标准
-
-相关文章: [双夹的导入前确认 — 整理的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/), [购买固体胶前确认 — 粘贴对象与放置位置](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/), [双夹的导入前确认 — 整理的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-clip-checklist/), [购买固体胶前确认 — 粘贴对象与放置位置](/sns-affiliate-loop/zh-cn/2026/12/11/glue-stick-checklist/)
 
 ## 参考资料
 

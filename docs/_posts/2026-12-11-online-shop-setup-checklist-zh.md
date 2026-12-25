@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-如果从事副业销售商品，开设网店不仅需要登记商品，还需要准备结算、配送和咨询应对。开设前整理好确认事项，可以防止销售开始后出现问题。域名取得请参考副业网站的域名取得步骤，服务器签约请参考副业网站的租用服务器签约前确认步骤。本文章包含联盟广告（产品链接）。
+如果从事副业销售商品，开设网店不仅需要登记商品，还需要准备结算、配送和咨询应对。开设前整理好确认事项，可以防止销售开始后出现问题。域名取得请参考[副业网站的域名取得步骤](/sns-affiliate-loop/zh-cn/2026/12/11/domain-registration-checklist/)，服务器签约请参考[副业网站的租用服务器签约前确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/rental-server-contract-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 开设前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 开设前，请确认销售的商品、商品登记、结算方式、配送方式、店铺显示和收费条件
 - 开设后，请确认从下单到发货的流程是否按显示内容进行
 - 同时复核咨询应对方法和个人信息的保管范围
-
-相关文章: [引入云PBX前的确认事项 — 号码与分机的确认步骤](/sns-affiliate-loop/2026/12/11/cloud-pbx-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/), [在线印刷的下单步骤 — 原稿数据的准备与确认事项](/sns-affiliate-loop/2026/12/11/online-printing-checklist/), [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/2026/12/11/inquiry-form-checklist/), [在家开始副业 — 开业准备与第一步](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), [引入云PBX前的确认事项 — 号码与分机的确认步骤](/sns-affiliate-loop/2026/12/11/cloud-pbx-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/), [在线印刷的下单步骤 — 原稿数据的准备与确认事项](/sns-affiliate-loop/2026/12/11/online-printing-checklist/), [引入云PBX前的确认事项 — 号码与分机的确认步骤](/sns-affiliate-loop/2026/12/11/cloud-pbx-checklist/), [文章的推敲与校对步骤 — 整理工作文章的确认事项](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/), [在线印刷的下单步骤 — 原稿数据的准备与确认事项](/sns-affiliate-loop/2026/12/11/online-printing-checklist/)
 
 ## 参考资料
 

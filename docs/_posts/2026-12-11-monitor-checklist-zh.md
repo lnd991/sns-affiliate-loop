@@ -34,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 到货后，在连接接口之前，确认线缆长度和插入位置。画面显示出来后，检查能否在设置中选择屏幕分辨率、文字大小是否易看。支架的高度和角度，应配合坐下时的视线高度一点点调整。
 
-相关文章方面，也可以一并查看智能手表的购买前确认（屏幕尺寸与充电方式的确认）以及[显示器防窥滤片 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-097-home-office-privacy-filter/)。
+相关文章方面，也可以一并查看[智能手表的购买前确认（屏幕尺寸与充电方式的确认）](/sns-affiliate-loop/zh-cn/2026/12/11/smartwatch-checklist/)以及[显示器防窥滤片 — 防止屏幕被窥视的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-097-home-office-privacy-filter/)。
 
 ## 总结
 

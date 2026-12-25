@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在家办公时专注于工作，可能会推迟应答业务电话。使用电话转接时，如事先决定转接目的地、受理时间和留言记录方法，可以防止电话应对出现遗漏。关于客户应对的推进方式，可参考“居家办公的客户应对”，日程调整的推进方式可参考[日程调整的推进方法](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)。本文章包含联盟广告（产品链接）。
+在家办公时专注于工作，可能会推迟应答业务电话。使用电话转接时，如事先决定转接目的地、受理时间和留言记录方法，可以防止电话应对出现遗漏。关于客户应对的推进方式，可参考[居家办公的客户应对](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)，日程调整的推进方式可参考[日程调整的推进方法](/sns-affiliate-loop/zh-cn/2026/12/11/meeting-scheduling-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 使用前，请确认使用目的、转接目的地、受理时间、留言记录、个人信息的处理和费用条件
 - 留言时记录对方姓名、事项和回拨联系方式，并用于回拨联系
 - 应根据业务流程，重新考虑受理时间和留言备忘录的处理方式
-
-相关文章: [电子合同的使用前确认 — 合同业务的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/electronic-contract-checklist/), [使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/mail-delivery-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/2026/12/11/internet-fax-usage-checklist/), [使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/mail-delivery-checklist/), [使用邮件发送服务前的确认 — 电子邮件杂志发送的推进方式与确认项目](/sns-affiliate-loop/2026/12/11/mail-delivery-checklist/)
 
 ## 参考资料
 

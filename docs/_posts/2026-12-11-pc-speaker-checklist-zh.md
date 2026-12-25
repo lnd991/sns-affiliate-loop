@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pc%20speaker&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-通过扬声器收听电脑声音时，可以考虑导入 PC 扬声器。在选择之前，确认连接方式和放置位置很重要。音频确认步骤可参考 Web 会议音频检查，耳机方面可参考居家办公耳机选择。本文章包含联盟广告（产品链接）。
+通过扬声器收听电脑声音时，可以考虑导入 PC 扬声器。在选择之前，确认连接方式和放置位置很重要。音频确认步骤可参考[Web 会议音频检查](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/)，耳机方面可参考[居家办公耳机选择](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-098-home-office-headset/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前，请确认连接方式、放置位置、音量调节、电源获取方式、线缆走线和收费条件
 - 导入后，请确认电脑声音是否能发出，以及音量是否可以调节
 - 如果放置位置不合适，请调整位置
-
-相关文章: [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/scanner-checklist/), [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/), [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/scanner-checklist/), [无线键盘导入前的确认 — 连接方式与放置位置的确认](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/), [导入便携显示器前确认 — 连接方式与摆放位置的确认](/sns-affiliate-loop/2026/12/11/portable-monitor-checklist/)
 
 ## 参考资料
 

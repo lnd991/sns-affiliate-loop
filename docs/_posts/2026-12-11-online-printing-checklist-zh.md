@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-下单印刷传单等印刷品时，可能会使用在线印刷。下单之前，确定原稿数据的准备方式和成品确认方法很重要。新年贺卡的印刷，可参考工作用新年贺卡印刷的确认步骤，名片的下单可参考工作用名片的下单步骤。本文章包含联盟广告（产品链接）。
+下单印刷传单等印刷品时，可能会使用在线印刷。下单之前，确定原稿数据的准备方式和成品确认方法很重要。新年贺卡的印刷，可参考[工作用新年贺卡印刷的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/business-new-year-card-printing/)，名片的下单可参考[工作用名片的下单步骤](/sns-affiliate-loop/zh-cn/2026/12/11/business-card-ordering-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 下单前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 下单前，请确认原稿数据、成品、份数、交期、校样确认和收费条件
 - 交货后，请确认成品尺寸和内容是否符合指定要求
 - 原稿数据和下单内容要为下次下单妥善保管
-
-相关文章: [视频制作委托流程 — 目的与素材准备、确认事项](/sns-affiliate-loop/2026/12/11/video-production-ordering-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/2026/12/11/internet-fax-usage-checklist/), [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/2026/12/11/inquiry-form-checklist/), [视频制作委托流程 — 目的与素材准备、确认事项](/sns-affiliate-loop/2026/12/11/video-production-ordering-checklist/), [互联网FAX的使用步骤 — 发送和接收前确认事项](/sns-affiliate-loop/2026/12/11/internet-fax-usage-checklist/), [咨询表单的准备 — 项目与个人信息确认步骤](/sns-affiliate-loop/2026/12/11/inquiry-form-checklist/)
 
 ## 参考资料
 

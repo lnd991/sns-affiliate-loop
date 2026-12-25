@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认在使用场所设备是否能连接，并确认充电方法
 - 如果放置位置有困难，请重新考虑保管方法
 
-相关文章: [引入 Mesh Wi-Fi 前的确认 — 放置位置与连接设备的确认](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/), [LAN测试仪引入前确认 — 确认要检查的线缆与连接方法](/sns-affiliate-loop/2026/12/11/lan-tester-checklist/), [引入交换机前确认 — 确认连接设备与摆放位置](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/), [LAN测试仪引入前确认 — 确认要检查的线缆与连接方法](/sns-affiliate-loop/2026/12/11/lan-tester-checklist/), [LAN测试仪引入前确认 — 确认要检查的线缆与连接方法](/sns-affiliate-loop/2026/12/11/lan-tester-checklist/)
-
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

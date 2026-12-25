@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pencil&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-书写草稿或笔记时，有时会考虑导入铅笔。选择之前，确认书写内容的范围和放置位置非常重要。书写场所的准备可参考笔记本的导入前确认，做标记的工具可参考荧光笔的导入前确认。本文章包含联盟广告（产品链接）。
+书写草稿或笔记时，有时会考虑导入铅笔。选择之前，确认书写内容的范围和放置位置非常重要。书写场所的准备可参考[笔记本的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)，做标记的工具可参考[荧光笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -32,13 +32,13 @@ affiliate_advertiser: "Amazon"
 
 导入后，实际书写，确认是否好写、是否能放入放置位置。如果难写，重新审视书写内容的范围。如果放置位置不合适，调整放置的位置。
 
+相关文章，[圆环笔记本的导入前确认 — 写作内容与打开方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-notebook-checklist/)、[圆规的导入前确认 — 画圆与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/compass-checklist/)、[画纸的导入前确认 — 画图内容与纸张厚度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-paper-checklist/)、[曲线定规的导入前确认 — 对准方法与保养的确认](/sns-affiliate-loop/zh-cn/2026/12/11/curve-ruler-checklist/)也可以一并确认。
+
 ## 总结
 
 - 导入前确认书写内容的范围、放置位置、削笔方法、尺寸、保管方法和价格条款
 - 导入后实际书写，确认是否好写、是否能放入放置位置
 - 如果难写，重新审视书写内容的范围
-
-相关文章: [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/), [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/), [电子词典导入前确认 — 查询的词语与放置位置](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/), [圆珠笔导入前确认 — 书写内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), [橡皮导入前确认 — 要修正的内容与放置位置的确认](/sns-affiliate-loop/2026/12/11/eraser-checklist/), [铅笔削笔器导入前确认 — 削的铅笔与放置位置的确认](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)
 
 ## 参考资料
 

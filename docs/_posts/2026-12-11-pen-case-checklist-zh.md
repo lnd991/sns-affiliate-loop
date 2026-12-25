@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pen%20case&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-若要集中放置书写工具，可能会考虑导入笔盒。选择之前，先确认放入的书写工具范围和放置位置很重要。立着收纳的方法可参考[引入笔筒前的确认事项](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)，小物件的放置处可参考[桌面托盘购买前确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
+若要集中放置书写工具，可能会考虑导入笔盒。选择之前，先确认放入的书写工具范围和放置位置很重要。立着收纳的方法可参考[引入笔筒前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)，小物件的放置处可参考[桌面托盘购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-tray-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认书写工具的范围、放置位置、大小、开合方法、携带方式和价格条款
 - 导入后放入书写工具，确认是否容易取出、能否开合
 - 若不易取出，重新审视放入的书写工具范围
-
-相关文章: [笔插的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/), [夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), [抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/), [笔插的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-pot-checklist/), [夹子盒的导入前确认 — 放入的夹子与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/clip-case-checklist/), [抽屉收纳的导入前确认 — 放入的小物件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/drawer-organizer-checklist/)
 
 ## 参考资料
 
