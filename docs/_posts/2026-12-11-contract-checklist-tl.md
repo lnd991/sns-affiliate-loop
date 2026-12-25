@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang kontrata ay dokumentong ginagamit upang mapatunayan sa hinaharap ang nilagdaang nilalaman, kaya't bago ito itago, tiyakin ang "saan pumirma" at "paano ito itatago". Balikan ang lugar ng pirma at ang petsa, at tiyakin kung nasa kamay ang sariling kopya na hiwalay sa kopyang ibinigay sa kabilang partido. Bago piliin ang kahon o lugar ng pag-iimbak, makatutulong ang mga kailangang tingnan bago gumamit ng file box at ang mga kailangang tingnan bago gumamit ng document case para sa paraan ng pagpatayo at pag-iimbak ng mga dokumento.
+Ang kontrata ay dokumentong ginagamit upang mapatunayan sa hinaharap ang nilagdaang nilalaman, kaya't bago ito itago, tiyakin ang "saan pumirma" at "paano ito itatago". Balikan ang lugar ng pirma at ang petsa, at tiyakin kung nasa kamay ang sariling kopya na hiwalay sa kopyang ibinigay sa kabilang partido. Bago piliin ang kahon o lugar ng pag-iimbak, makatutulong ang [mga kailangang tingnan bago gumamit ng file box](/sns-affiliate-loop/tl/2026/12/11/file-box-checklist/) at ang [mga kailangang tingnan bago gumamit ng document case](/sns-affiliate-loop/tl/2026/12/11/document-case-checklist/) para sa paraan ng pagpatayo at pag-iimbak ng mga dokumento.
 
 ## Mga bagay na tingnan bago itago
 

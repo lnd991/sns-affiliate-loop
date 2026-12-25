@@ -31,7 +31,7 @@ Sa side job sa bahay, ang website ay nagiging pangunahing lugar ng pagpapadala n
 ## Gawaing bahay at operasyon ng website
 
 - **Paggawang kaugalian ang pag-update**: Regular na i-update ang nilalaman at magsikap para hindi maging website na iniwan lamang.
-- **Seguridad**: Magsagawa ng pinakamababang mga hakbang sa seguridad, tulad ng suporta sa SSL at backup (tingnan din ang patakaran sa seguridad sa work-from-home).
+- **Seguridad**: Magsagawa ng pinakamababang mga hakbang sa seguridad, tulad ng suporta sa SSL at backup (tingnan din ang [patakaran sa seguridad sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-security-policy/)).
 - **Pagsusuri at pagpapabuti**: Tiyakin ang kilos ng mga bisita at unti-unting pagandahin ang pahina.
 
 ## Mga hakbang sa pagrepaso pagkatapos i-publish

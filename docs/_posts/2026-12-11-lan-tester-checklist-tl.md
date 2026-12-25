@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Kapag susuriin ang pagkakakonekta ng LAN cable, maaaring isaalang-alang ang paggamit ng LAN tester. Bago pumili, mahalagang tiyakin ang saklaw ng mga cableng susuriin at ang paraan ng pagkonekta. Para sa paghahanda ng mga kable, makatutulong ang [mga kailangang tingnan bago bumili ng LAN cable](/sns-affiliate-loop/tl/2026/12/11/lan-cable-checklist/), at para sa pagsasaayos sa paligid ng mga koneksyon, ang mga kailangang tingnan bago bumili ng switching hub.
+Kapag susuriin ang pagkakakonekta ng LAN cable, maaaring isaalang-alang ang paggamit ng LAN tester. Bago pumili, mahalagang tiyakin ang saklaw ng mga cableng susuriin at ang paraan ng pagkonekta. Para sa paghahanda ng mga kable, makatutulong ang [mga kailangang tingnan bago bumili ng LAN cable](/sns-affiliate-loop/tl/2026/12/11/lan-cable-checklist/), at para sa pagsasaayos sa paligid ng mga koneksyon, ang [mga kailangang tingnan bago bumili ng switching hub](/sns-affiliate-loop/tl/2026/12/11/switching-hub-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
