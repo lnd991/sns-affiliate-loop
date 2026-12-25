@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag hinahati ang nilalamang tandaan sa maliliit na card, mas madali itong dalhin at balikan. Sa word card, nagbabago ang kadalian ng paggamit ayon sa nakatakdang dami ng isusulat sa bawat card at sa paraan ng pagtali. Para sa paraan ng pagsasama-sama sa notebook, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa paraan ng pagbabalik-tanaw gamit ang mga marka, ang mga kailangang tingnan bago bumili ng highlighter.
+Kapag hinahati ang nilalamang tandaan sa maliliit na card, mas madali itong dalhin at balikan. Sa word card, nagbabago ang kadalian ng paggamit ayon sa nakatakdang dami ng isusulat sa bawat card at sa paraan ng pagtali. Para sa paraan ng pagsasama-sama sa notebook, makatutulong ang [mga kailangang tingnan bago bumili ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa paraan ng pagbabalik-tanaw gamit ang mga marka, ang [mga kailangang tingnan bago bumili ng highlighter](/sns-affiliate-loop/tl/2026/12/11/highlighter-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

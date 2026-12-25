@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nais maglagay ng mga marka sa gilid ng mga dokumento o notebook upang paikliin ang oras ng paghahanap, ang paggamit ng index ay isa sa mga kandidato. Kung isusulat muna bago bumili kung aling mga pahina o dokumento ang bibigyan ng pamagat at sa anong posisyon ididikit ang tab, mas madaling pumili. Para sa pagsusuri bago isama-sama ang mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng clear file, at para sa pagsasaayos ng mga dokumentong naitali, ang mga kailangang tingnan bago bumili ng binder. Upang mabawasan ang pagsisikap na alisin pagkatapos idikit, iguhit muna sa papel nang isang beses ang posisyon at tiyakin ito.
+Kapag nais maglagay ng mga marka sa gilid ng mga dokumento o notebook upang paikliin ang oras ng paghahanap, ang paggamit ng index ay isa sa mga kandidato. Kung isusulat muna bago bumili kung aling mga pahina o dokumento ang bibigyan ng pamagat at sa anong posisyon ididikit ang tab, mas madaling pumili. Para sa pagsusuri bago isama-sama ang mga dokumento, makatutulong ang [mga kailangang tingnan bago bumili ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/), at para sa pagsasaayos ng mga dokumentong naitali, ang [mga kailangang tingnan bago bumili ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/). Upang mabawasan ang pagsisikap na alisin pagkatapos idikit, iguhit muna sa papel nang isang beses ang posisyon at tiyakin ito.
 
 ## Mga bagay na tingnan bago gumamit
 

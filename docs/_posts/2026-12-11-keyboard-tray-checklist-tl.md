@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag ilalagay ang keyboard sa ibabang bahagi ng mesa, maaaring isaalang-alang ang paggamit ng keyboard tray. Bago pumili, mahalagang tiyakin ang lugar ng pag-install at ang taas. Para sa pagpili ng mga input device, makatutulong ang mouse at keyboard para sa work-from-home, at para sa pagsusuri ng kapaligiran ng mesa, ang checklist sa pagsasaayos ng kapaligiran ng desk para sa work-from-home.
+Kapag ilalagay ang keyboard sa ibabang bahagi ng mesa, maaaring isaalang-alang ang paggamit ng keyboard tray. Bago pumili, mahalagang tiyakin ang lugar ng pag-install at ang taas. Para sa pagpili ng mga input device, makatutulong ang [mouse at keyboard para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-088-home-office-input-devices/), at para sa pagsusuri ng kapaligiran ng mesa, ang [checklist sa pagsasaayos ng kapaligiran ng desk para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

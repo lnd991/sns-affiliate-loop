@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nagdudikit ng mga papel, maaaring isaalang-alang ang paggamit ng glue stick. Bago pumili, mahalagang tiyakin ang saklaw ng ididikit at ang lugar ng paglalagyan. Para sa paraan ng pagdidikit at paglalagay ng marka, makatutulong ang mga kailangang tingnan bago bumili ng masking tape, at para sa mga memo na didikitin, ang mga kailangang tingnan bago bumili ng sticky notes.
+Kapag nagdudikit ng mga papel, maaaring isaalang-alang ang paggamit ng glue stick. Bago pumili, mahalagang tiyakin ang saklaw ng ididikit at ang lugar ng paglalagyan. Para sa paraan ng pagdidikit at paglalagay ng marka, makatutulong ang [mga kailangang tingnan bago bumili ng masking tape](/sns-affiliate-loop/tl/2026/12/11/masking-tape-checklist/), at para sa mga memo na didikitin, ang [mga kailangang tingnan bago bumili ng sticky notes](/sns-affiliate-loop/tl/2026/12/11/sticky-notes-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

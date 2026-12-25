@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa graph paper, ang pagitan ng mga guhit ng sukat ang siyang direktang magsisilbing batayan ng mga dimensyon ng mga guhit at talahanayan, kaya kung pagpapasyahan muna ang ano at gaano kalapit ang isusulat bago magsimula, mababawasan ang pagsisikap na muling isulat ito pagkatapos. Magandang sukatin muna ang pagitan ng mga grid, at tiyakin sa draft kung kasya ba sa isang kuwadro ang isusulat at ilang kuwadro ang gagamitin bago pumili, upang maging panatag. Para sa paggamit ng mga grid, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa pagbasa ng mga dimensyon, ang mga kailangang tingnan bago bumili ng ruler.
+Sa graph paper, ang pagitan ng mga guhit ng sukat ang siyang direktang magsisilbing batayan ng mga dimensyon ng mga guhit at talahanayan, kaya kung pagpapasyahan muna ang ano at gaano kalapit ang isusulat bago magsimula, mababawasan ang pagsisikap na muling isulat ito pagkatapos. Magandang sukatin muna ang pagitan ng mga grid, at tiyakin sa draft kung kasya ba sa isang kuwadro ang isusulat at ilang kuwadro ang gagamitin bago pumili, upang maging panatag. Para sa paggamit ng mga grid, makatutulong ang [mga kailangang tingnan bago bumili ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa pagbasa ng mga dimensyon, ang [mga kailangang tingnan bago bumili ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

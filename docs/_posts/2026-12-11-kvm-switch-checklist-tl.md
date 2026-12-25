@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag isasaalang-alang ang paggamit ng KVM switch, mahalagang tiyakin ang mga kagamitang ikokonekta at ang paraan ng pag-switch bago pumili. Para sa pagkonekta ng mga peripheral, makatutulong ang mga kailangang tingnan bago bumili ng USB-C hub, at para sa pagkonekta sa screen, ang mga kailangang tingnan bago bumili ng HDMI cable.
+Kapag isasaalang-alang ang paggamit ng KVM switch, mahalagang tiyakin ang mga kagamitang ikokonekta at ang paraan ng pag-switch bago pumili. Para sa pagkonekta ng mga peripheral, makatutulong ang [mga kailangang tingnan bago bumili ng USB-C hub](/sns-affiliate-loop/tl/2026/12/11/usb-c-hub-checklist/), at para sa pagkonekta sa screen, ang [mga kailangang tingnan bago bumili ng HDMI cable](/sns-affiliate-loop/tl/2026/12/11/hdmi-cable-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

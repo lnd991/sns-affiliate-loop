@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nakasalubong ang kanji na hindi mabasa o salitang malabo ang kahulugan, maisasagawa ang paghahanap sa Japanese dictionary habang dinadadaliran ng daliri ang pahina. Kung isusulat muna ang mga salitang nais hanapin at pagpapasyahan kung alin sa ayos ng gojūon (limampung tunog) o sa radikal ng kanji ang gagamiting paghahanapan, hindi na malilito sa pagpili. Para sa katulad na gamit sa sariling mesa, makatutulong ang mga kailangang tingnan bago bumili ng electronic dictionary, at para sa paglagay ng mga gabay sa paghahanap ng mga salita, ang mga kailangang tingnan bago bumili ng index tab.
+Kapag nakasalubong ang kanji na hindi mabasa o salitang malabo ang kahulugan, maisasagawa ang paghahanap sa Japanese dictionary habang dinadadaliran ng daliri ang pahina. Kung isusulat muna ang mga salitang nais hanapin at pagpapasyahan kung alin sa ayos ng gojūon (limampung tunog) o sa radikal ng kanji ang gagamiting paghahanapan, hindi na malilito sa pagpili. Para sa katulad na gamit sa sariling mesa, makatutulong ang [mga kailangang tingnan bago bumili ng electronic dictionary](/sns-affiliate-loop/tl/2026/12/11/electronic-dictionary-checklist/), at para sa paglagay ng mga gabay sa paghahanap ng mga salita, ang [mga kailangang tingnan bago bumili ng index tab](/sns-affiliate-loop/tl/2026/12/11/index-tab-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

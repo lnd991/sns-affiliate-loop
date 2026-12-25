@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag babalutan ng film ang mga dokumento, maaaring isaalang-alang ang paggamit ng laminator. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong lilaminahin at ang lugar ng paglalagay. Para sa pag-iimbak ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng document case, at para sa paghahanda ng mga business card para sa trabaho, ang mga hakbang sa pag-order ng business card.
+Kapag babalutan ng film ang mga dokumento, maaaring isaalang-alang ang paggamit ng laminator. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong lilaminahin at ang lugar ng paglalagay. Para sa pag-iimbak ng mga dokumento, makatutulong ang [mga kailangang tingnan bago bumili ng document case](/sns-affiliate-loop/tl/2026/12/11/document-case-checklist/), at para sa paghahanda ng mga business card para sa trabaho, ang [mga hakbang sa pag-order ng business card](/sns-affiliate-loop/tl/2026/12/11/business-card-ordering-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
