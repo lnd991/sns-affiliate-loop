@@ -68,7 +68,7 @@ Nếu đến đây chưa cải thiện, hãy khởi động lại router rồi t
 - Thử ngừng đồng bộ, cập nhật, tải xuống dồn vào buổi tối
 - So sánh với mạng có dây, tách bạch lỗi ở Wi-Fi hay đường truyền
 
-Việc xác nhận bản thân đường truyền hãy tham khảo [cách chọn đường truyền Internet tại nhà](/vi/2026/12/09/iteration-068-home-internet-line/), chỗ sóng khó tới tham khảo danh sách xác nhận mesh Wi-Fi, hiện tượng ngắt quãng tham khảo khi router lặp lại việc kết nối.
+Việc xác nhận bản thân đường truyền hãy tham khảo [cách chọn đường truyền Internet tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/), chỗ sóng khó tới tham khảo danh sách xác nhận mesh Wi-Fi, hiện tượng ngắt quãng tham khảo khi router lặp lại việc kết nối.
 
 ## Tài liệu tham khảo
 
