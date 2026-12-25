@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pen%20pot&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果要在桌面上立着使用书写工具，笔插会是一个候选。购买前，先确认放入的书写工具范围和放置位置。同样是收纳书写工具，若要一起携带，可参考[笔盒的导入前确认](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)；若只是浅浅立放，可参考[引入笔筒前的确认事项](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)，用途各有不同。本文章包含联盟广告（产品链接）。
+如果要在桌面上立着使用书写工具，笔插会是一个候选。购买前，先确认放入的书写工具范围和放置位置。同样是收纳书写工具，若要一起携带，可参考[笔盒的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/)；若只是浅浅立放，可参考[引入笔筒前的确认事项](/sns-affiliate-loop/zh-cn/2026/12/11/pen-holder-checklist/)，用途各有不同。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认放入的书写工具范围、放置位置、深度、大小、是否容易倾倒的确认方法和价格条款
 - 导入后放入较长的物品看是否到达底部，用较高的物品看是否倾斜
 - 若出现倾斜或不易取出，调整放入物品的长度和支数
-
-相关文章: [笔盒的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/2026/12/11/pen-case-checklist/), [订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/2026/12/11/stapler-checklist/), [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/2026/12/11/card-stand-checklist/), [笔盒的导入前确认 — 放入的书写工具与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pen-case-checklist/), [订书机的导入前确认 — 装订的文件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/stapler-checklist/), [卡片座的导入前确认 — 要立起的卡片与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/card-stand-checklist/)
 
 ## 参考资料
 

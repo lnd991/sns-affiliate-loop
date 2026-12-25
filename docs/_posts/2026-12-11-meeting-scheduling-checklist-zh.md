@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-在居家办公时，与客户或相关方协调会议日程可能需要花费时间。提前决定候选日期时间的提出方式和确认步骤，可以减少来回沟通的次数。关于一天的安排，可参考居家办公的时间管理，关于客户应对的记录，可参考居家办公的客户应对。本文章包含联盟广告（产品链接）。
+在居家办公时，与客户或相关方协调会议日程可能需要花费时间。提前决定候选日期时间的提出方式和确认步骤，可以减少来回沟通的次数。关于一天的安排，可参考[居家办公的时间管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-108-home-office-scheduling/)，关于客户应对的记录，可参考[居家办公的客户应对](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)。本文章包含联盟广告（产品链接）。
 
 ## 提出候选日期前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 提出前，请确认目的和所需时长、候选日期时间、前后留白、回复期限、共享范围和变更联系
 - 明确回复期限，并将确定的日期时间通知参加者确认
 - 变更或取消时，请尽早联系，并提出新的候选日期时间
-
-相关文章: [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/), [副业网站制作与引流页面 — 信息发布据点的打造方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-141-home-office-hp/)
 
 ## 参考资料
 

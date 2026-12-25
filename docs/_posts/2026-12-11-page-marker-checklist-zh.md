@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=page%20marker&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-页面标记是夹在书籍或资料的目标页面中、作为记号的一种薄片工具。开始使用之前，先确定要夹在哪些页面，以及不用时如何保管，就不容易犹豫。同样用于纸质记号的工具，也可以在书签的导入前确认和便签的导入前确认中了解。本文章包含联盟广告（产品链接）。
+页面标记是夹在书籍或资料的目标页面中、作为记号的一种薄片工具。开始使用之前，先确定要夹在哪些页面，以及不用时如何保管，就不容易犹豫。同样用于纸质记号的工具，也可以在[书签的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/bookmark-checklist/)和[便签的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)中了解。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 导入前确认夹入页面的范围、尺寸、贴合程度、有无书写、保管方法和价格条款
 - 导入后翻开做过记号的页面，确认能否马上回到目标页面
 - 贴合较弱时，重新审视夹入位置或页面范围，并在保管前确认有无污渍或折痕
-
-相关文章: [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/), [书皮的导入前确认 — 包裹的书本与装取的确认](/sns-affiliate-loop/2026/12/11/book-cover-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/), [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/), [荧光笔的导入前确认 — 标记范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/highlighter-checklist/), [便签的导入前确认 — 粘贴位置与大小的确认](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/), [钢笔墨水的导入前确认 — 补充方法与保管的确认](/sns-affiliate-loop/zh-cn/2026/12/11/fountain-pen-ink-checklist/), [荧光笔的导入前确认 — 标记范围与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/highlighter-checklist/), [便签的导入前确认 — 粘贴位置与大小的确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)
 
 ## 参考资料
 

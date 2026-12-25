@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pen%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-把书写工具集中放在桌面上时，可以考虑引入笔筒。在选择之前，先确认存放物品的范围和放置位置很重要。桌面布局可参考居家办公的桌面整理，文件收纳可参考文件架引入前确认。本文章包含联盟广告（产品链接）。
+把书写工具集中放在桌面上时，可以考虑引入笔筒。在选择之前，先确认存放物品的范围和放置位置很重要。桌面布局可参考[居家办公的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)，文件收纳可参考[文件架引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/file-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 引入前，请确认存放物品范围、放置位置、尺寸、稳定性、收纳方法和价格条款
 - 引入后，请放入书写工具，确认是否容易取出
 - 若容易倒下，请调整放置位置
-
-相关文章: [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/), [桌面托盘购买前确认 — 摆放物品与尺寸确认](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/), [副业发票制度与经费 — 税务确认事项](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/)
 
 ## 参考资料
 

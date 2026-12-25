@@ -38,8 +38,6 @@ affiliate_advertiser: "Amazon"
 - 导入后安装麦克风，确认位置是否合适，以及线缆能否妥善布线
 - 如果安装困难，请重新考虑安装方法
 
-相关文章: [PC麦克风引入前的确认 — 摆放位置与连接方法的确认](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/), [PC麦克风引入前的确认 — 摆放位置与连接方法的确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-microphone-checklist/), [网络会议的笔记与记录 — 使用语音记录器前的确认步骤](/sns-affiliate-loop/zh-cn/2026/12/11/voice-recorder-meeting-notes-checklist/)
-
 ## 参考资料
 
 - 日本消费者厅“公平标示法及相关规则”: [页面](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (确认日期: 2026-12-11)

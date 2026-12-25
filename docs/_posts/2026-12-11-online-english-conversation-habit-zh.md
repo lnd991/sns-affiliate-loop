@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20
 affiliate_advertiser: "Amazon"
 ---
 
-在远程办公的间隙持续在线英语会话时，事先决定上课的时间段和准备步骤，就更容易在不打乱工作节奏的情况下坚持学习。这里整理上课前、上课中和上课后要确认的项目。关于学习时间的安排，请参考远程办公的学习计划；关于阅读和记笔记的习惯，请参考持续用电子书坚持学习的诀窍。本文章包含联盟广告（产品链接）。
+在远程办公的间隙持续在线英语会话时，事先决定上课的时间段和准备步骤，就更容易在不打乱工作节奏的情况下坚持学习。这里整理上课前、上课中和上课后要确认的项目。关于学习时间的安排，请参考[远程办公的学习计划](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-140-home-office-learning-plan/)；关于阅读和记笔记的习惯，请参考[持续用电子书坚持学习的诀窍](/sns-affiliate-loop/zh-cn/2026/12/11/ebook-learning-habit/)。本文章包含联盟广告（产品链接）。
 
 ## 上课前决定的事项
 
@@ -26,7 +26,7 @@ affiliate_advertiser: "Amazon"
 | 环境 | 是否能确保安静的场所和稳定的通信环境 |
 | 设备 | 是否确认了麦克风和扬声器（或耳机）的动作 |
 
-关于声音的确认步骤，请参考网络会议的声音检查。
+关于声音的确认步骤，请参考[网络会议的声音检查](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/)。
 
 ## 上课中的确认
 
@@ -41,8 +41,6 @@ affiliate_advertiser: "Amazon"
 - 事先决定目的、上课时间段、环境和设备，在上课前确认声音的动作
 - 上课中确认听力和发言的状态，并记录不懂的表达
 - 上课后回顾记录下来的表达，并决定下次上课时要使用的说法
-
-相关文章: [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/), [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/), [通过有声书学习的诀窍 — 居家办公间隙的收听方法与笔记](/sns-affiliate-loop/2026/12/11/audiobook-learning-habit/), [居家办公的学习计划 — 如何组织持续提升技能](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/), [使用英语会话应用进行口语练习 — 坚持练习的确认步骤](/sns-affiliate-loop/2026/12/11/english-app-practice-habit/)
 
 ## 参考资料
 

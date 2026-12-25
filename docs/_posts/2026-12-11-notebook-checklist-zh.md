@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=notebook&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在纸上书写整理时，可能会考虑购买笔记本。在选择之前，重要的是先确认书写内容的范围和尺寸。用电子设备书写的方法可参考[电子备忘板购买前确认](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/)，装订文件的方法可参考[活页夹购买前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
+在纸上书写整理时，可能会考虑购买笔记本。在选择之前，重要的是先确认书写内容的范围和尺寸。用电子设备书写的方法可参考[电子备忘板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/electronic-memo-pad-checklist/)，装订文件的方法可参考[活页夹购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 
 购买后，试着书写，确认是否好写、是否能放进摆放位置。如果不好写，重新审视书写内容的范围。如果摆放位置不合适，调整放置的位置。
 
-相关文章: [购买活页笔记本前确认 — 书写内容与翻开方式的确认](/sns-affiliate-loop/2026/12/11/ring-notebook-checklist/)、[购买手账前确认 — 记录安排与尺寸的确认](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[购买遮盖卡前确认 — 遮盖范围与尺寸的确认](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)、[购买绘图模板前确认 — 使用的图形与孔径尺寸的确认](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/)、[购买笔记本套前确认 — 收纳册数与搭扣的确认](/sns-affiliate-loop/2026/12/11/notebook-cover-checklist/)、[购买沙漏前确认 — 可计量的时间与沙量的看法](/sns-affiliate-loop/2026/12/12/hourglass-checklist/)。
+相关文章: [购买活页笔记本前确认 — 书写内容与翻开方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/ring-notebook-checklist/)、[购买手账前确认 — 记录安排与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/planner-checklist/)、[购买遮盖卡前确认 — 遮盖范围与尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/red-sheet-checklist/)、[购买绘图模板前确认 — 使用的图形与孔径尺寸的确认](/sns-affiliate-loop/zh-cn/2026/12/11/drawing-template-checklist/)、[购买笔记本套前确认 — 收纳册数与搭扣的确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-cover-checklist/)、[购买沙漏前确认 — 可计量的时间与沙量的看法](/sns-affiliate-loop/zh-cn/2026/12/12/hourglass-checklist/)。
 
 ## 总结
 

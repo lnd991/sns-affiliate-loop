@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pencil%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-铅笔延长器是插入变短的铅笔、在补充长度的同时使用的工具。使用前先确认插入的铅笔粗细和长度是否匹配、握持时是否顺手，可以减少使用过程中的晃动。铅笔本身的选择方法可参考[铅笔的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-checklist/)，保护笔芯的工具可参考[铅笔笔帽的导入前确认](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/)。本文章包含联盟广告（产品链接）。
+铅笔延长器是插入变短的铅笔、在补充长度的同时使用的工具。使用前先确认插入的铅笔粗细和长度是否匹配、握持时是否顺手，可以减少使用过程中的晃动。铅笔本身的选择方法可参考[铅笔的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-checklist/)，保护笔芯的工具可参考[铅笔笔帽的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-cap-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 
@@ -37,8 +37,6 @@ affiliate_advertiser: "Amazon"
 - 插入之前，确认铅笔的粗细和形状、套紧程度、全长、易握性、保管方法和价格条款
 - 插入书写，观察是否晃动、长度是否合适
 - 难握时，改变插入深度或铅笔的粗细
-
-相关文章: [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/), [自动铅笔导入前确认 — 笔芯粗细与出芯方式的确认](/sns-affiliate-loop/zh-cn/2026/12/11/mechanical-pencil-checklist/)
 
 ## 参考资料
 
