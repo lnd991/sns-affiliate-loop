@@ -1,0 +1,60 @@
+# 翻訳不可・文化的概念の共通用語集
+# 日本語原文・英語訳・補足説明を定義し、各言語UIファイルから参照する
+# untranslatable: true の場合、原語（日本語または英語）を併記し補足を表示する
+
+glossary:
+  - id: wabi_sabi
+    ja: わびさび
+    en: wabi-sabi
+    untranslatable: true
+    note: "Imperfect beauty and acceptance of transience. Japanese aesthetic concept."
+    context: "Used in interior design and lifestyle articles."
+
+  - id: komorebi
+    ja: 木漏れ日
+    en: komorebi
+    untranslatable: true
+    note: "Sunlight filtering through gaps in tree leaves."
+    context: "Used in desk environment and natural light articles."
+
+  - id: mottainai
+    ja: もったいない
+    en: mottainai
+    untranslatable: true
+    note: "Sense of regret over waste; respect for objects and resources."
+    context: "Used in sustainability and minimalism articles."
+
+  - id: ikigai
+    ja: 生きがい
+    en: ikigai
+    untranslatable: true
+    note: "A reason for being; purpose and meaning in life."
+    context: "Used in work-life and career articles."
+
+  - id: omotenashi
+    ja: おもてなし
+    en: omotenashi
+    untranslatable: true
+    note: "Japanese hospitality; wholehearted service without expectation of return."
+    context: "Used in service and customer experience articles."
+
+  - id: shinrin_yoku
+    ja: 森林浴
+    en: forest bathing
+    untranslatable: false
+    note: "Immersing oneself in a forest atmosphere for health benefits."
+    context: "Used in health and nature articles."
+
+  - id: kintsugi
+    ja: 金継ぎ
+    en: kintsugi
+    untranslatable: true
+    note: "Repairing broken pottery with lacquer mixed with powdered gold."
+    context: "Used in repair and sustainability articles."
+
+  - id: mono_no_aware
+    ja: もののあわれ
+    en: mono no aware
+    untranslatable: true
+    note: "Pathos of things; gentle sadness at the transience of beauty."
+    context: "Used in philosophy and essay articles."

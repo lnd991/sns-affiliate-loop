@@ -25,6 +25,7 @@ footer_menu_aria: Footer menu
 back_to_top_aria: Back to top
 language_suggestion: You are viewing this page in English.
 language_switch_label: Switch language
+glossary_title: Translation notes
 categories:
   - key: desk
     label: Desk setup
@@ -40,3 +41,45 @@ categories:
     label: AI tools
   - key: market
     label: Market & Data
+
+glossary:
+  - id: wabi_sabi
+    ja: わびさび
+    en: wabi-sabi
+    untranslatable: true
+    note: "Imperfect beauty and acceptance of transience. Japanese aesthetic concept."
+  - id: komorebi
+    ja: 木漏れ日
+    en: komorebi
+    untranslatable: true
+    note: "Sunlight filtering through gaps in tree leaves."
+  - id: mottainai
+    ja: もったいない
+    en: mottainai
+    untranslatable: true
+    note: "Sense of regret over waste; respect for objects and resources."
+  - id: ikigai
+    ja: 生きがい
+    en: ikigai
+    untranslatable: true
+    note: "A reason for being; purpose and meaning in life."
+  - id: omotenashi
+    ja: おもてなし
+    en: omotenashi
+    untranslatable: true
+    note: "Japanese hospitality; wholehearted service without expectation of return."
+  - id: shinrin_yoku
+    ja: 森林浴
+    en: forest bathing
+    untranslatable: false
+    note: "Immersing oneself in a forest atmosphere for health benefits."
+  - id: kintsugi
+    ja: 金継ぎ
+    en: kintsugi
+    untranslatable: true
+    note: "Repairing broken pottery with lacquer mixed with powdered gold."
+  - id: mono_no_aware
+    ja: もののあわれ
+    en: mono no aware
+    untranslatable: true
+    note: "Pathos of things; gentle sadness at the transience of beauty."
