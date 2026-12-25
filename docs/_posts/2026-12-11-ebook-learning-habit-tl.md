@@ -18,7 +18,7 @@ Para sa pag-aaral sa mga pahinga ng work-from-home, maginhawa ang mga ebook. Ngu
 
 ## Paraan ng pagpili ng libro
 
-Una, pumili ng isang tema na direktang kaugnay ng kasalukuyang trabaho. Tingnan ang talaan ng nilalaman at beripikahin kung kasama ang saklaw na nais malaman at kung kayang tapusin ang haba bago pumili. Kapag hinihiwalay ang panahon ng malawakang pagbabasa ng mga librong paksa at ang panahon ng pagbabasa upang lutasin ang isang isyu sa praktikal na gawain, mas madaling pumili ng libro. Para sa mismong plano ng pag-aaral, makatutulong ang plano ng pag-aaral para sa work-from-home.
+Una, pumili ng isang tema na direktang kaugnay ng kasalukuyang trabaho. Tingnan ang talaan ng nilalaman at beripikahin kung kasama ang saklaw na nais malaman at kung kayang tapusin ang haba bago pumili. Kapag hinihiwalay ang panahon ng malawakang pagbabasa ng mga librong paksa at ang panahon ng pagbabasa upang lutasin ang isang isyu sa praktikal na gawain, mas madaling pumili ng libro. Para sa mismong plano ng pag-aaral, makatutulong ang [plano ng pag-aaral para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-learning-plan/).
 
 ## Paraan ng pag-iwan ng mga tala
 
@@ -30,7 +30,7 @@ Ang nilalaman ng nabasa ay magagamit sa hinaharap kung iiwan sa mga sumusunod na
 | Paraan ng paglalapat sa trabaho | Sa anong bahagi ng sariling gawain magagamit |
 | Susunod na beripikahin | Mga puntos na hindi nalaman sa nilalaman ng libro lang |
 
-Isama ang mga tala sa isang lugar bawat libro at iugnay sa rekord ng pag-aaral. Ang paraan ng pagsasaayos ng kaalaman ay tinatalakay din sa pamamahala ng impormasyon at kaalaman para sa work-from-home.
+Isama ang mga tala sa isang lugar bawat libro at iugnay sa rekord ng pag-aaral. Ang paraan ng pagsasaayos ng kaalaman ay tinatalakay din sa [pamamahala ng impormasyon at kaalaman para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-knowledge/).
 
 ## Mga dapat tiyakin kapag gumagamit ng subscription
 
@@ -44,7 +44,7 @@ Dahil magkakaiba ang mga kondisyong ipinapakita bawat operator, beripikahin ang 
 
 ## Mga paraan upang maging gawain ang pagbabasa
 
-Ang oras ng pagbabasa ay ilalagay sa lugar na maaaring isama sa daloy ng araw-araw, tulad ng mga boundary ng trabaho o oras ng paglipat. Para sa paraan ng paglikha ng oras ng pagsisimula ng pag-aaral, makatutulong ang mga gawiang pag-aaral para sa work-from-home at side job. Kapag bumabalik-balik batay sa kung nagamit ba sa trabaho ang mga tala sa halip na bilang ng mga natapos na libro, tumataas ang katumpakan ng pagpili ng libro.
+Ang oras ng pagbabasa ay ilalagay sa lugar na maaaring isama sa daloy ng araw-araw, tulad ng mga boundary ng trabaho o oras ng paglipat. Para sa paraan ng paglikha ng oras ng pagsisimula ng pag-aaral, makatutulong ang [mga gawiang pag-aaral para sa work-from-home at side job](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/). Kapag bumabalik-balik batay sa kung nagamit ba sa trabaho ang mga tala sa halip na bilang ng mga natapos na libro, tumataas ang katumpakan ng pagpili ng libro.
 
 ## Buod
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pinagsasama ang mga dokumento sa isang file at inilalagay sa shelf, mas madaling hanapin ang mga ito kapag kailangan. Sa document file, nakasalalay sa uri ng pangkabit at sa paraan ng pagkuha ng mga dokumento kung gaano kadali ang pang-araw-araw na paglalagay at pagkuha. Kapag napagpasyahan na ang dami ng ilalagay na mga dokumento, unang tiyakin ang mga hakbang sa pagbubukas at pagsasara ng pangkabit at ang direksiyon ng paglalabas at pagpasok ng mga dokumento. Ang mga kaugnay na pagsusuri ay nakabuod din sa mga kailangang tingnan bago bumili ng flat file at ng case file.
+Kapag pinagsasama ang mga dokumento sa isang file at inilalagay sa shelf, mas madaling hanapin ang mga ito kapag kailangan. Sa document file, nakasalalay sa uri ng pangkabit at sa paraan ng pagkuha ng mga dokumento kung gaano kadali ang pang-araw-araw na paglalagay at pagkuha. Kapag napagpasyahan na ang dami ng ilalagay na mga dokumento, unang tiyakin ang mga hakbang sa pagbubukas at pagsasara ng pangkabit at ang direksiyon ng paglalabas at pagpasok ng mga dokumento. Ang mga kaugnay na pagsusuri ay nakabuod din sa mga kailangang tingnan bago bumili ng [flat file](/sns-affiliate-loop/tl/2026/12/11/flat-file-checklist/) at ng [case file](/sns-affiliate-loop/tl/2026/12/11/case-file-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

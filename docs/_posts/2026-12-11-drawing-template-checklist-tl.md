@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang shape template ay kasangkapan na ipinapasok ang kagamitan sa pagsusulat sa mga butas tulad ng bilog, tatsulok, at kuwadrado, at sinusundan ang gilid upang iguhit ang kontura. Mas madaling pumili kung isulat muna ang mga hugging nais iguhit at subukan sa papel kung dadaan ba ang katawan ng pen sa butas, o kung napakalaki ng butas at nanginginig ang linya. Para sa mga kasangkapan sa pagsukat ng deretsang linya at anggulo, makatutulong ang mga kailangang tingnan bago bumili ng triangle ruler at ng protractor.
+Ang shape template ay kasangkapan na ipinapasok ang kagamitan sa pagsusulat sa mga butas tulad ng bilog, tatsulok, at kuwadrado, at sinusundan ang gilid upang iguhit ang kontura. Mas madaling pumili kung isulat muna ang mga hugging nais iguhit at subukan sa papel kung dadaan ba ang katawan ng pen sa butas, o kung napakalaki ng butas at nanginginig ang linya. Para sa mga kasangkapan sa pagsukat ng deretsang linya at anggulo, makatutulong ang mga kailangang tingnan bago bumili ng [triangle ruler](/sns-affiliate-loop/tl/2026/12/11/triangle-ruler-checklist/) at ng [protractor](/sns-affiliate-loop/tl/2026/12/11/protractor-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
