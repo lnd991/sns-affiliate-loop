@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pipili ng envelope, hindi na kailangang muling ilagay ang mga dokumento pagkatapos isoli kung tiyakin muna kung maayos na papasok ang mga ito. Itala ang uri at bilang ng mga dokumentong nais ilagay, pasyahan kung ilalagay nang hindi ifoflda o ifoflda, at pagkatapos ay ikumpara sa sukat ng envelope. Para sa paraan ng pagsasama-sama ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng clear file, at para sa paraan ng pag-iimbak ng mga dokumentong nakatayo, ang mga kailangang tingnan bago gumamit ng document case.
+Kapag pipili ng envelope, hindi na kailangang muling ilagay ang mga dokumento pagkatapos isoli kung tiyakin muna kung maayos na papasok ang mga ito. Itala ang uri at bilang ng mga dokumentong nais ilagay, pasyahan kung ilalagay nang hindi ifoflda o ifoflda, at pagkatapos ay ikumpara sa sukat ng envelope. Para sa paraan ng pagsasama-sama ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng [clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/), at para sa paraan ng pag-iimbak ng mga dokumentong nakatayo, ang mga kailangang tingnan bago gumamit ng [document case](/sns-affiliate-loop/tl/2026/12/11/document-case-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -33,7 +33,7 @@ Bago bukasan ang envelope, tiyakin ang mga sumusunod nang sunud-sunod.
 
 Bago isoli, tiyakin kung hindi mayupi ang mga sulok ng dokumento at kung hindi lumalampas ang gilid ng pandikit. Pagkatapos isoli, kung may bintana, tingnan kung hindi lumihis mula sa posisyon ng bintana ang pangalan ng tatanggap. Kapag may pagkakamali sa pagsulat, sa susunod, pasyahan muna ang posisyon ng pangalan bago magsulat.
 
-Bilang kaugnay na artikulo, maaari ring tiyakin ang mga kailangang tingnan bago gumamit ng rubber stamp — pagtiyak sa paghawak sa base at sa pag-aalaga, ang mga kailangang tingnan bago gumamit ng document wallet, at ang mga hakbang sa pagsusuri bago gumamit ng cloud PBX — pagtiyak sa numero at extension.
+Bilang kaugnay na artikulo, maaari ring tiyakin ang mga kailangang tingnan bago gumamit ng [rubber stamp](/sns-affiliate-loop/tl/2026/12/11/rubber-stamp-checklist/) — pagtiyak sa paghawak sa base at sa pag-aalaga, ang mga kailangang tingnan bago gumamit ng document wallet, at ang mga hakbang sa pagsusuri bago gumamit ng [cloud PBX](/sns-affiliate-loop/tl/2026/12/11/cloud-pbx-checklist/) — pagtiyak sa numero at extension.
 
 ## Buod
 

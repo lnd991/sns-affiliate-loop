@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang drafting pen ay kasangkapan para sa pagguhit ng magkakaibang linya, kaya isulat muna kung anong kapal, mula sa manipis hanggang sa makapal, ang kinakailangan. Dahil marami ang nagpupuno ng tinta upang mahabang panahong gamitin, hindi na mag-aalala kapag humina ang linya sa gitna kung tinitiyak ang uri at ang mga hakbang sa pagpuno. Para sa basehan ng pagguhit ng deretsang linya, makatutulong ang mga kailangang tingnan bago bumili ng ruler, at kapag gaguhit ng parallel na linya, ang mga kailangang tingnan bago bumili ng triangle ruler; mas madaling pasyahan ang pagpili ng kapal.
+Ang drafting pen ay kasangkapan para sa pagguhit ng magkakaibang linya, kaya isulat muna kung anong kapal, mula sa manipis hanggang sa makapal, ang kinakailangan. Dahil marami ang nagpupuno ng tinta upang mahabang panahong gamitin, hindi na mag-aalala kapag humina ang linya sa gitna kung tinitiyak ang uri at ang mga hakbang sa pagpuno. Para sa basehan ng pagguhit ng deretsang linya, makatutulong ang mga kailangang tingnan bago bumili ng [ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/), at kapag gaguhit ng parallel na linya, ang mga kailangang tingnan bago bumili ng [triangle ruler](/sns-affiliate-loop/tl/2026/12/11/triangle-ruler-checklist/); mas madaling pasyahan ang pagpili ng kapal.
 
 ## Mga bagay na tingnan bago gumamit
 

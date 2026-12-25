@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa drawing paper, nagbabago ang kailangang kapal ayon sa nilalaman ng pagguhit at sa mga art materials na gagamitin, kaya mas madaling pumili kung mapapasyahan muna kung ano ang iguguhit. Nakaaapekto rin ang kapal ng papel sa pagpapatong ng kulay at sa paggamit ng eraser, kaya ligtas na pasyahan ang kailangang dami pagkatapos magsanay na gumuhit. Para sa paraan ng pagtatagos at pagkopya ng papel, makatutulong ang mga kailangang tingnan bago bumili ng tracing paper, at para sa pagbabahagi ng mga kulay at paglalagay ng marka, ang mga kailangang tingnan bago bumili ng highlighter.
+Sa drawing paper, nagbabago ang kailangang kapal ayon sa nilalaman ng pagguhit at sa mga art materials na gagamitin, kaya mas madaling pumili kung mapapasyahan muna kung ano ang iguguhit. Nakaaapekto rin ang kapal ng papel sa pagpapatong ng kulay at sa paggamit ng eraser, kaya ligtas na pasyahan ang kailangang dami pagkatapos magsanay na gumuhit. Para sa paraan ng pagtatagos at pagkopya ng papel, makatutulong ang mga kailangang tingnan bago bumili ng [tracing paper](/sns-affiliate-loop/tl/2026/12/11/tracing-paper-checklist/), at para sa pagbabahagi ng mga kulay at paglalagay ng marka, ang mga kailangang tingnan bago bumili ng [highlighter](/sns-affiliate-loop/tl/2026/12/11/highlighter-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

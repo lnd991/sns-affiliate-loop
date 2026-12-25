@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag iwiwasto ang mga letra o linya, maaaring isaalang-alang ang paggamit ng eraser. Bago pumili, mahalagang tiyakin ang saklaw ng iwawasto at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng notebook at ang mga kailangang tingnan bago gumamit ng highlighter.
+Kapag iwiwasto ang mga letra o linya, maaaring isaalang-alang ang paggamit ng eraser. Bago pumili, mahalagang tiyakin ang saklaw ng iwawasto at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago gumamit ng [notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/) at ang mga kailangang tingnan bago gumamit ng [highlighter](/sns-affiliate-loop/tl/2026/12/11/highlighter-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
