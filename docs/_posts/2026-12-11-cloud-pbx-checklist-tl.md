@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang cloud PBX ay ginagamit bilang sistema na nagpapahintulot na magamit sa anumang lugar ang mga numero ng telepono para sa negosyo. Bago ito i-install, mahalagang tiyakin ang gagamiting numero, saklaw ng mga extension, at daloy ng papasok at papalabas na tawag. Para sa paraan ng pagtanggap ng mga tawag, makatutulong ang Call Forwarding — Mga Hakbang sa Paggamit: Paraan ng Pagsagot sa mga Tawag sa Negosyo at mga Bagay na Titingnan, at para sa tala ng pakikipag-ugnayan sa mga kliyente, ang Pagharap sa mga Kliente sa Work-from-Home — Komunikasyon at Tala na Nagpapanatili ng Tiwala.
+Ang cloud PBX ay ginagamit bilang sistema na nagpapahintulot na magamit sa anumang lugar ang mga numero ng telepono para sa negosyo. Bago ito i-install, mahalagang tiyakin ang gagamiting numero, saklaw ng mga extension, at daloy ng papasok at papalabas na tawag. Para sa paraan ng pagtanggap ng mga tawag, makatutulong ang [Call Forwarding — Mga Hakbang sa Paggamit: Paraan ng Pagsagot sa mga Tawag sa Negosyo at mga Bagay na Titingnan](/sns-affiliate-loop/tl/2026/12/11/phone-forwarding-checklist/), at para sa tala ng pakikipag-ugnayan sa mga kliyente, ang [Pagharap sa mga Kliente sa Work-from-Home — Komunikasyon at Tala na Nagpapanatili ng Tiwala](/sns-affiliate-loop/tl/2026/12/09/home-office-client/).
 
 ## Mga bagay na tingnan bago gumamit
 

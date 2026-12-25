@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nagpapadala ng mga dokumento, makikita agad kung ano ang naipadala kapag may kasamang cover letter. Kung tiyakin muna kung tugma ang tatanggap at ang mga nakalakip na bagay, mas mababawasan ang hindi pagkakaintindihan pagkatapos ipadala. Para sa paraan ng pagbalot ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng envelope, at para sa pag-aayos ng mga dokumento bago ipadala, ang mga kailangang tingnan bago gumamit ng clear file.
+Kapag nagpapadala ng mga dokumento, makikita agad kung ano ang naipadala kapag may kasamang cover letter. Kung tiyakin muna kung tugma ang tatanggap at ang mga nakalakip na bagay, mas mababawasan ang hindi pagkakaintindihan pagkatapos ipadala. Para sa paraan ng pagbalot ng mga dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng envelope](/sns-affiliate-loop/tl/2026/12/11/envelope-checklist/), at para sa pag-aayos ng mga dokumento bago ipadala, ang [mga kailangang tingnan bago gumamit ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

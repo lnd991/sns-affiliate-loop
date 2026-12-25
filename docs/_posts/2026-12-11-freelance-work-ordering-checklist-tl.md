@@ -18,7 +18,7 @@ Kapag ipinagagawa ang paggawa ng website, disenyo, pagsusulat, paggawa ng video,
 
 ## Pagsusuri sa mga batayan ng outsourcing
 
-Una, linawin ang layunin ng gawaing io-order at ang mga resultang inaasahan. Para sa paggawa o pagpapabuti ng homepage, makatutulong ang mga kailangang tingnan bago gumawa ng homepage para sa side job; para sa pagpaplano ng nilalaman ng paglalathala, ang [paraan ng pagpapatuloy ng content marketing](/sns-affiliate-loop/tl/2026/12/09/home-office-content-marketing/). Ang paraan ng pagpapatuloy sa panig ng tumatanggap ng gawain bilang side job ay tinalakay sa [artikulo tungkol sa pagsisimula ng side job](/sns-affiliate-loop/tl/2026/12/09/home-office-side-business/).
+Una, linawin ang layunin ng gawaing io-order at ang mga resultang inaasahan. Para sa paggawa o pagpapabuti ng homepage, makatutulong ang [mga kailangang tingnan bago gumawa ng homepage para sa side job](/sns-affiliate-loop/tl/2026/12/09/home-office-hp/); para sa pagpaplano ng nilalaman ng paglalathala, ang [paraan ng pagpapatuloy ng content marketing](/sns-affiliate-loop/tl/2026/12/09/home-office-content-marketing/). Ang paraan ng pagpapatuloy sa panig ng tumatanggap ng gawain bilang side job ay tinalakay sa [artikulo tungkol sa pagsisimula ng side job](/sns-affiliate-loop/tl/2026/12/09/home-office-side-business/).
 
 ## Mga bagay na aayusin bago mag-order
 
