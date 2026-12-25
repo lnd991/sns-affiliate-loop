@@ -139,26 +139,14 @@ layout: null
     {% if ja_total_pages < 1 %}{% assign ja_total_pages = 1 %}{% endif %}
 
     <ul class="post-list fade-in" id="topic-posts">
-      {% if paginator.page == 1 or paginator.page == nil %}
-      {% comment %}トップは各カテゴリの最新記事を1件ずつ表示する。{% endcomment %}
-      {% for category in site.data.editorial.categories %}
-      {% unless category.legacy %}
-      {% assign category_posts = ja_posts | where: "category", category.key %}
-      {% if category_posts.first %}{% include post-card.html post=category_posts.first %}{% endif %}
-      {% endunless %}
-      {% endfor %}
-      {% else %}
-      {% comment %}2ページ目以降は日本語記事のアーカイブを表示する。paginator は全言語が対象（約1400ページ）で、言語で絞ると空ページが生じるため、日本語記事から直接範囲を指定する。{% endcomment %}
-      {% assign page_offset = paginator.page | minus: 1 | times: ja_per_page %}
-      {% for post in ja_posts offset: page_offset limit: ja_per_page %}
+      {% for post in ja_posts %}
       {% include post-card.html post=post %}
       {% endfor %}
-      {% endif %}
 
       <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
     </ul>
 
-    {% assign ad_variant = paginator.page | modulo: 7 %}
+    {% assign ad_variant = ja_posts.size | modulo: 7 %}
     <aside class="inline-sponsor" aria-label="広告">
       <span class="sponsor-kicker">広告</span>
       {% case ad_variant %}
@@ -172,52 +160,159 @@ layout: null
       {% endcase %}
     </aside>
 
-    {% if ja_total_pages > 1 and paginator.page <= ja_total_pages %}
-    <nav class="pagination" aria-label="記事ページ">
-      {% assign total_pages = ja_total_pages %}
-      {% assign current_page = paginator.page %}
-      {% assign prev_page = current_page | minus: 1 %}
-      {% assign next_page = current_page | plus: 1 %}
-      {% if prev_page >= 1 %}
-      {% if prev_page == 1 %}
-      <a class="pagination-prev" href="{{ site.baseurl }}/" rel="prev">← 前のページ</a>
-      {% else %}
-      <a class="pagination-prev" href="{{ site.baseurl }}/page{{ prev_page }}/" rel="prev">← 前のページ</a>
-      {% endif %}
-      {% else %}
-      <span class="pagination-disabled">← 前のページ</span>
-      {% endif %}
-      <span class="pagination-pages">
-        {% assign window_start = current_page | minus: 2 %}
-        {% if window_start < 1 %}{% assign window_start = 1 %}{% endif %}
-        {% assign window_end = current_page | plus: 2 %}
-        {% if window_end > total_pages %}{% assign window_end = total_pages %}{% endif %}
-        {% if window_start > 1 %}
-        <a class="page-num" href="{{ site.baseurl }}/">1</a>
-        {% if window_start > 2 %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
-        {% endif %}
-        {% for page_num in (window_start..window_end) %}
-        {% if page_num == current_page %}
+    {% if ja_total_pages > 1 %}
+    <nav class="pagination" id="lang-pagination" aria-label="記事ページ">
+      <a class="pagination-prev pagination-disabled" id="lang-page-prev" href="{{ page.url | relative_url }}" rel="prev" aria-disabled="true">← 前のページ</a>
+      <span class="pagination-pages" id="lang-page-numbers">
+        {% assign lang_window_end = ja_total_pages %}
+        {% assign lang_window_cap = 5 %}
+        {% if lang_window_end > lang_window_cap %}{% assign lang_window_end = lang_window_cap %}{% endif %}
+        {% for page_num in (1..lang_window_end) %}
+        {% if page_num == 1 %}
         <span class="page-num current" aria-current="page">{{ page_num }}</span>
-        {% elsif page_num == 1 %}
-        <a class="page-num" href="{{ site.baseurl }}/">{{ page_num }}</a>
         {% else %}
-        <a class="page-num" href="{{ site.baseurl }}/page{{ page_num }}/">{{ page_num }}</a>
+        <a class="page-num" href="{{ page.url | relative_url }}?page={{ page_num }}">{{ page_num }}</a>
         {% endif %}
         {% endfor %}
-        {% if window_end < total_pages %}
-        {% assign last_page_gap_check = total_pages | minus: 1 %}
-        {% if window_end < last_page_gap_check %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
-        <a class="page-num" href="{{ site.baseurl }}/page{{ total_pages }}/">{{ total_pages }}</a>
+        {% if lang_window_end < ja_total_pages %}
+        {% assign lang_last_gap_check = ja_total_pages | minus: 1 %}
+        {% if lang_window_end < lang_last_gap_check %}<span class="page-ellipsis" aria-hidden="true">…</span>{% endif %}
+        <a class="page-num" href="{{ page.url | relative_url }}?page={{ ja_total_pages }}">{{ ja_total_pages }}</a>
         {% endif %}
       </span>
-      {% if next_page <= total_pages %}
-      <a class="pagination-next" href="{{ site.baseurl }}/page{{ next_page }}/" rel="next">次のページ →</a>
-      {% else %}
-      <span class="pagination-disabled">次のページ →</span>
-      {% endif %}
+      <span class="visually-hidden" id="lang-page-status" aria-live="polite"></span>
+      <a class="pagination-next" id="lang-page-next" href="{{ page.url | relative_url }}?page=2" rel="next">次のページ →</a>
     </nav>
     {% endif %}
+    <script>
+    (function () {
+      var perPage = {{ ja_per_page }};
+      var pageBase = {{ page.url | relative_url | jsonify }};
+      var list = document.getElementById('topic-posts');
+      var nav = document.getElementById('lang-pagination');
+      if (!list) return;
+      var items = Array.prototype.filter.call(list.children, function (el) { return el.tagName === 'LI'; });
+      var totalPages = Math.max(1, Math.ceil(items.length / perPage));
+      if (!nav || totalPages <= 1) return;
+      var prevEl = document.getElementById('lang-page-prev');
+      var nextEl = document.getElementById('lang-page-next');
+      var numbersEl = document.getElementById('lang-page-numbers');
+      var statusEl = document.getElementById('lang-page-status');
+      function clampPage(p) {
+        if (isNaN(p) || p < 1) return 1;
+        return Math.min(p, totalPages);
+      }
+      function pageFromUrl() {
+        var value = parseInt(new URLSearchParams(window.location.search).get('page'), 10);
+        return clampPage(value);
+      }
+      function urlFor(p) {
+        return p <= 1 ? pageBase : pageBase + '?page=' + p;
+      }
+      function setNavState(el, currentPage, isPrev) {
+        if (!el) return;
+        var disabled = isPrev ? currentPage <= 1 : currentPage >= totalPages;
+        var target = isPrev ? currentPage - 1 : currentPage + 1;
+        el.classList.toggle('pagination-disabled', disabled);
+        if (disabled) {
+          el.setAttribute('aria-disabled', 'true');
+          el.setAttribute('tabindex', '-1');
+          el.removeAttribute('href');
+        } else {
+          el.removeAttribute('aria-disabled');
+          el.removeAttribute('tabindex');
+          el.href = urlFor(target);
+        }
+      }
+      function renderNumbers(page) {
+        if (!numbersEl) return;
+        while (numbersEl.firstChild) numbersEl.removeChild(numbersEl.firstChild);
+        var windowStart = Math.max(1, page - 2);
+        var windowEnd = Math.min(totalPages, page + 2);
+        function addLink(num, label) {
+          var a = document.createElement('a');
+          a.className = 'page-num';
+          a.href = urlFor(num);
+          a.textContent = label;
+          a.dataset.page = num;
+          numbersEl.appendChild(a);
+        }
+        function addCurrent(num) {
+          var s = document.createElement('span');
+          s.className = 'page-num current';
+          s.setAttribute('aria-current', 'page');
+          s.textContent = num;
+          numbersEl.appendChild(s);
+        }
+        function addEllipsis() {
+          var s = document.createElement('span');
+          s.className = 'page-ellipsis';
+          s.setAttribute('aria-hidden', 'true');
+          s.textContent = '…';
+          numbersEl.appendChild(s);
+        }
+        if (windowStart > 1) {
+          addLink(1, '1');
+          if (windowStart > 2) addEllipsis();
+        }
+        for (var n = windowStart; n <= windowEnd; n++) {
+          if (n === page) addCurrent(n);
+          else addLink(n, n);
+        }
+        if (windowEnd < totalPages) {
+          if (windowEnd < totalPages - 1) addEllipsis();
+          addLink(totalPages, totalPages);
+        }
+      }
+      function render(page, push) {
+        page = clampPage(page);
+        var start = (page - 1) * perPage;
+        var end = start + perPage;
+        items.forEach(function (item, i) {
+          item.style.display = (i >= start && i < end) ? '' : 'none';
+        });
+        setNavState(prevEl, page, true);
+        setNavState(nextEl, page, false);
+        if (statusEl) {
+          statusEl.textContent = page + ' / ' + totalPages + ' ページ（' + items.length + ' 件中）';
+        }
+        renderNumbers(page);
+        if (push) {
+          var url = urlFor(page);
+          if (window.location.pathname + window.location.search !== url) {
+            window.history.pushState({ langPage: page }, '', url);
+          }
+        }
+        return page;
+      }
+      function go(page) {
+        var current = render(page, true);
+        list.focus({ preventScroll: true });
+        list.scrollIntoView({ block: 'start' });
+        return current;
+      }
+      nav.addEventListener('click', function (event) {
+        var target = event.target;
+        var anchor = null;
+        while (target && target !== nav) {
+          if (target.tagName === 'A') { anchor = target; break; }
+          target = target.parentNode;
+        }
+        if (!anchor) return;
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (anchor.getAttribute('aria-disabled') === 'true') { event.preventDefault(); return; }
+        var page;
+        if (anchor === prevEl) page = pageFromUrl() - 1;
+        else if (anchor === nextEl) page = pageFromUrl() + 1;
+        else if (anchor.dataset && anchor.dataset.page) page = parseInt(anchor.dataset.page, 10);
+        else return;
+        event.preventDefault();
+        go(page);
+      });
+      window.addEventListener('popstate', function () { render(pageFromUrl(), false); });
+      render(pageFromUrl(), false);
+    }());
+    </script>
 
     <section class="guide-banner fade-in" aria-labelledby="guide-banner-title">
       <h2 id="guide-banner-title">在宅ワーク環境づくりガイド</h2>
