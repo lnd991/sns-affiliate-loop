@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-要用護貝膜包覆文件時，可能會考慮導入護貝機。選購之前，先確認要護貝的文件範圍與放置位置是很重要的。文件保管可參考文件收納匣的導入前確認，工作用名片的準備可參考工作用名片的訂購步驟。
+要用護貝膜包覆文件時，可能會考慮導入護貝機。選購之前，先確認要護貝的文件範圍與放置位置是很重要的。文件保管可參考[文件收納匣的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/document-case-checklist/)，工作用名片的準備可參考[工作用名片的訂購步驟](/sns-affiliate-loop/zh-tw/2026/12/11/business-card-ordering-checklist/)。
 
 ## 導入前的確認項目
 

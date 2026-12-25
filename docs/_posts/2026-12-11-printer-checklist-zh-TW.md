@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-需要列印文件時，有時會考慮導入印表機。在挑選之前，先確認放置位置與連接方式是很重要的。放置位置的準備可參考[印表機支架導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/printer-stand-checklist/)，紙張相關作業也可參考護貝機的導入前確認。
+需要列印文件時，有時會考慮導入印表機。在挑選之前，先確認放置位置與連接方式是很重要的。放置位置的準備可參考[印表機支架導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/printer-stand-checklist/)，紙張相關作業也可參考[護貝機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laminator-checklist/)。
 
 ## 導入前的確認項目
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-考慮導入投影機時，在挑選之前先確認放置位置與連接方式是很重要的。畫面周圍的準備可參考行動螢幕的導入前確認，連接周圍的準備可參考 HDMI 線材的導入前確認。
+考慮導入投影機時，在挑選之前先確認放置位置與連接方式是很重要的。畫面周圍的準備可參考[行動螢幕的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/portable-monitor-checklist/)，連接周圍的準備可參考 [HDMI 線材的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)。
 
 ## 導入前的確認項目
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-準備作業資料的保存地點時，可能會考慮購入外接 SSD。選購前，先確認要連接的端子與要保存的資料範圍很重要。備份的步驟可參考 PC 備份與復原，網路保存地點可參考[自宅 NAS](/sns-affiliate-loop/zh-tw/2026/12/11/home-nas-backup-checklist/) 的選購前確認。
+準備作業資料的保存地點時，可能會考慮購入外接 SSD。選購前，先確認要連接的端子與要保存的資料範圍很重要。備份的步驟可參考[PC 備份與復原](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-backup/)，網路保存地點可參考[自宅 NAS](/sns-affiliate-loop/zh-tw/2026/12/11/home-nas-backup-checklist/) 的選購前確認。
 
 ## 選購前確認項目
 

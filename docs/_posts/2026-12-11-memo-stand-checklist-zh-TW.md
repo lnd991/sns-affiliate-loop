@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-考慮選購便條座時，先確認可直立的便條範圍與放置位置。相關的確認也可參考便利貼的選購前確認與桌上型白板的選購前確認。
+考慮選購便條座時，先確認可直立的便條範圍與放置位置。相關的確認也可參考[便利貼的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)與[桌上型白板的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)。
 
 ## 選購前的確認項目
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-想集中放置文具時，可能會考慮選購筆袋。選購前，先確認放入的文具範圍與放置位置很重要。直立收納的方法可參考[筆筒的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pen-holder-checklist/)，小物的放置位置可參考桌面托盤的選購前確認。
+想集中放置文具時，可能會考慮選購筆袋。選購前，先確認放入的文具範圍與放置位置很重要。直立收納的方法可參考[筆筒的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pen-holder-checklist/)，小物的放置位置可參考[桌面托盤的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-tray-checklist/)。
 
 ## 選購前的確認項目
 

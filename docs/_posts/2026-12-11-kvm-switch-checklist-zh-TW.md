@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-考慮導入 KVM 切換器時，選購之前先確認要連接的設備與切換方式是很重要的。周邊設備的接法可參考 USB-C 集線器的導入前確認，連接到畫面的方式可參考 HDMI 線材的導入前確認。
+考慮導入 KVM 切換器時，選購之前先確認要連接的設備與切換方式是很重要的。周邊設備的接法可參考 [USB-C 集線器的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-hub-checklist/)，連接到畫面的方式可參考 [HDMI 線材的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)。
 
 ## 導入前的確認項目
 

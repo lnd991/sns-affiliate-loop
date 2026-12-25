@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-為了在文件或工具上做記號，可能會考慮購入油性麥克筆。選購前，先確認標記物品的範圍與放置位置很重要。相關的確認可參考螢光筆的選購前確認與原子筆的選購前確認。
+為了在文件或工具上做記號，可能會考慮購入油性麥克筆。選購前，先確認標記物品的範圍與放置位置很重要。相關的確認可參考[螢光筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/highlighter-checklist/)與[原子筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/ballpoint-pen-checklist/)。
 
 ## 選購前的確認項目
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-耳麥若一直放在桌上，線材容易纏繞。有了架子就能掛著，放置位置也會固定。耳麥的選擇可參考居家辦公的耳麥選擇，線材整理可參考線材收納盒的選購前確認。
+耳麥若一直放在桌上，線材容易纏繞。有了架子就能掛著，放置位置也會固定。耳麥的選擇可參考[居家辦公的耳麥選擇](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)，線材整理可參考[線材收納盒的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/cable-box-checklist/)。
 
 ## 選購前的確認項目
 

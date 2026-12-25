@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-將麥克風放在桌面上時，可能會考慮選購麥克風懸臂。選購前，先確認安裝位置與適用的麥克風是很重要的。麥克風本體的確認可參考 PC 麥克風的選購前確認，整體音訊的確認可參考 Web 會議的音訊檢查。
+將麥克風放在桌面上時，可能會考慮選購麥克風懸臂。選購前，先確認安裝位置與適用的麥克風是很重要的。麥克風本體的確認可參考[PC 麥克風的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pc-microphone-checklist/)，整體音訊的確認可參考[Web 會議的音訊檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)。
 
 ## 選購前的確認項目
 

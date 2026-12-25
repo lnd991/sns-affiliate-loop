@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-考慮導入監視攝影機時，選購之前先確認安裝位置與連接方式很重要。室內網路攝影機周邊可參考網路攝影機遮蓋的導入前確認；工作用的攝影機可參考在家工作的網路攝影機。
+考慮導入監視攝影機時，選購之前先確認安裝位置與連接方式很重要。室內網路攝影機周邊可參考[網路攝影機遮蓋的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/webcam-cover-checklist/)；工作用的攝影機可參考[在家工作的網路攝影機](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-092-home-office-webcam/)。
 
 ## 導入前的確認項目
 

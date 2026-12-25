@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-以紙本書寫整理時，可能會考慮購入筆記本。選購前，先確認書寫內容的範圍與尺寸很重要。以電子設備書寫的方法可參考電子備忘板的選購前確認，整理文件的方法可參考資料夾的選購前確認。
+以紙本書寫整理時，可能會考慮購入筆記本。選購前，先確認書寫內容的範圍與尺寸很重要。以電子設備書寫的方法可參考[電子備忘板的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/electronic-memo-pad-checklist/)，整理文件的方法可參考[資料夾的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-checklist/)。
 
 ## 選購前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 購入後，實際書寫，確認是否好寫、是否能放入放置位置。若不好寫，重新檢視書寫內容的範圍。若放置位置不適合，調整放置位置。
 
-相關文章方面，也可一併確認環裝筆記本的選購前確認 — 書寫內容與翻開方式、手帳的選購前確認 — 書寫預定與尺寸、紅色遮字板的選購前確認 — 遮蓋範圍與尺寸、製圖模板的選購前確認 — 使用的圖形與孔洞尺寸、[筆記本套的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-cover-checklist/) — 收納冊數與扣具、沙漏的選購前確認 — 可計時的時間與沙子量的看法。
+相關文章方面，也可一併確認[環裝筆記本的選購前確認 — 書寫內容與翻開方式](/sns-affiliate-loop/zh-tw/2026/12/11/ring-notebook-checklist/)、[手帳的選購前確認 — 書寫預定與尺寸](/sns-affiliate-loop/zh-tw/2026/12/11/planner-checklist/)、[紅色遮字板的選購前確認 — 遮蓋範圍與尺寸](/sns-affiliate-loop/zh-tw/2026/12/11/red-sheet-checklist/)、[製圖模板的選購前確認 — 使用的圖形與孔洞尺寸](/sns-affiliate-loop/zh-tw/2026/12/11/drawing-template-checklist/)、[筆記本套的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-cover-checklist/) — 收納冊數與扣具、[沙漏的選購前確認 — 可計時的時間與沙子量的看法](/sns-affiliate-loop/zh-tw/2026/12/12/hourglass-checklist/)。
 
 ## 總結
 

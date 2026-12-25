@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在考慮購入電子備忘板時，選購前先確認書寫位置與清除方式很重要。在桌面上書寫的方法可參考[桌面白板](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)的選購前確認，大畫面的作業可參考平板電腦的選購前確認。連同放置位置與尺寸一起確認，會更容易挑選。
+在考慮購入電子備忘板時，選購前先確認書寫位置與清除方式很重要。在桌面上書寫的方法可參考[桌面白板](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)的選購前確認，大畫面的作業可參考[平板電腦的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/tablet-checklist/)。連同放置位置與尺寸一起確認，會更容易挑選。
 
 ## 選購前確認項目
 

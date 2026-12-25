@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-連接裝置與顯示器時，HDMI 線材的端子種類與長度會影響使用便利性。選購前，先確認要連接的裝置與放置位置之間的距離很重要。其他線材可參考 USB-C 線材的選購前確認，連接環境的確認可參考 USB-C 集線器的選購前確認。
+連接裝置與顯示器時，HDMI 線材的端子種類與長度會影響使用便利性。選購前，先確認要連接的裝置與放置位置之間的距離很重要。其他線材可參考 [USB-C 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-cable-checklist/)，連接環境的確認可參考 [USB-C 集線器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-hub-checklist/)。
 
 ## 選購前的確認項目
 

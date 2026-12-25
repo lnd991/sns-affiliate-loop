@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-學習或工作需要查詞時，可能會考慮購入電子辭典。選購前，先確認查詢詞彙的範圍與放置位置很重要。學習的進行方式可參考[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)，擺放環境的整理可參考[書架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/。
+學習或工作需要查詞時，可能會考慮購入電子辭典。選購前，先確認查詢詞彙的範圍與放置位置很重要。學習的進行方式可參考[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)，擺放環境的整理可參考[書架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。
 
 ## 選購前確認項目
 

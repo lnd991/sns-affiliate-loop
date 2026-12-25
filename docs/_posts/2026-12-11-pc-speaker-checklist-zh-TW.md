@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-用喇叭聆聽 PC 聲音時，可能會考慮選購 PC 喇叭。選購前，先確認連接方式與放置位置很重要。聲音的確認步驟可參考網路會議的聲音檢查，耳麥的選用可參考在家工作的耳麥選擇。
+用喇叭聆聽 PC 聲音時，可能會考慮選購 PC 喇叭。選購前，先確認連接方式與放置位置很重要。聲音的確認步驟可參考[網路會議的聲音檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)，耳麥的選用可參考[在家工作的耳麥選擇](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)。
 
 ## 選購前的確認項目
 

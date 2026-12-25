@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在文件或筆記上做記號時，可能會考慮導入螢光筆。選購之前，先確認標記範圍與放置位置是很重要的。相關的確認也可參考筆記本的導入前確認與便利貼的導入前確認。
+在文件或筆記上做記號時，可能會考慮導入螢光筆。選購之前，先確認標記範圍與放置位置是很重要的。相關的確認也可參考[筆記本的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)與[便利貼的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)。
 
 ## 導入前的確認項目
 

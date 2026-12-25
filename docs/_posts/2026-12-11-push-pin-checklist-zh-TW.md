@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-固定紙張或卡片時，有時會考慮導入圖釘。挑選前，先確認要固定的物品與放置位置是很重要的。相關確認也可參考桌上型白板的導入前確認與便利貼的導入前確認。
+固定紙張或卡片時，有時會考慮導入圖釘。挑選前，先確認要固定的物品與放置位置是很重要的。相關確認也可參考[桌上型白板的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)與[便利貼的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)。
 
 ## 導入前的確認項目
 

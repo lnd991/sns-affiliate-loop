@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在文件上蓋章時，若桌面太硬，印跡容易模糊。押印墊好不好蓋，取決於要蓋章的文件大小與墊子厚度是否合適。蓋章的方法可參考印台的導入前確認；印章的保管可參考[印章盒的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/seal-case-checklist/)。
+在文件上蓋章時，若桌面太硬，印跡容易模糊。押印墊好不好蓋，取決於要蓋章的文件大小與墊子厚度是否合適。蓋章的方法可參考[印台的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stamp-pad-checklist/)；印章的保管可參考[印章盒的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/seal-case-checklist/)。
 
 ## 導入前的確認項目
 

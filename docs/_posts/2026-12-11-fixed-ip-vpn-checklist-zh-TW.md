@@ -15,7 +15,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-需要從外部連線到自宅的機器時，會考慮使用固定 IP 或專用 VPN。申辦前，先確認連線目標的機器與線路的組合、驗證資訊的管理方法很重要。一般 VPN 的確認可參考居家工作使用 VPN 時的確認步驟，自宅 NAS 的購入可參考自宅 NAS 的選購前確認。
+需要從外部連線到自宅的機器時，會考慮使用固定 IP 或專用 VPN。申辦前，先確認連線目標的機器與線路的組合、驗證資訊的管理方法很重要。一般 VPN 的確認可參考[居家工作使用 VPN 時的確認步驟](/sns-affiliate-loop/zh-tw/2026/12/11/vpn-for-remote-work-checklist/)，自宅 NAS 的購入可參考[自宅 NAS 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/home-nas-backup-checklist/)。
 
 ## 使用前確認項目
 

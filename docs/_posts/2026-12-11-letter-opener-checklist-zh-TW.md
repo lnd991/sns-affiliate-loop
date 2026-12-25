@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-想重新檢視拆郵件的作業時，可能會考慮購入拆信刀。選購前，先確認要拆的郵件與擺放位置很重要。相關的確認可參考裁紙機的選購前確認與碎紙機的選購前確認。
+想重新檢視拆郵件的作業時，可能會考慮購入拆信刀。選購前，先確認要拆的郵件與擺放位置很重要。相關的確認可參考[裁紙機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/paper-cutter-checklist/)與[碎紙機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/shredder-checklist/)。
 
 ## 選購前的確認項目
 

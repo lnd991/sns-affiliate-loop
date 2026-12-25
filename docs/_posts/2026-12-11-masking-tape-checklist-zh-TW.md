@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-臨時固定便條或文件時，可能會考慮選購紙膠帶。選購前，先確認黏貼位置與尺寸是很重要的。相關的確認也可參考便利貼的選購前確認與筆記本的選購前確認。
+臨時固定便條或文件時，可能會考慮選購紙膠帶。選購前，先確認黏貼位置與尺寸是很重要的。相關的確認也可參考[便利貼的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/sticky-notes-checklist/)與[筆記本的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)。
 
 ## 選購前的確認項目
 

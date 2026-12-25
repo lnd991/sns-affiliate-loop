@@ -15,7 +15,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-重新檢視住家或職場的通訊環境時，可能會考慮選購 Mesh Wi-Fi。選購前，先確認放置位置與連接的設備是很重要的。周邊設備的連接方式可參考交換器的選購前確認，外出時的連線方式可參考[Mobile Wi-Fi 路由器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mobile-wifi-router-checklist/)。
+重新檢視住家或職場的通訊環境時，可能會考慮選購 Mesh Wi-Fi。選購前，先確認放置位置與連接的設備是很重要的。周邊設備的連接方式可參考[交換器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/switching-hub-checklist/)，外出時的連線方式可參考[Mobile Wi-Fi 路由器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mobile-wifi-router-checklist/)。
 
 ## 選購前的確認項目
 

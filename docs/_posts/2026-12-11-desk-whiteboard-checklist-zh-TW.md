@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-想在桌面上整理便條與預定事項時，可能會考慮購入桌上白板。選購前，先確認放置位置與書寫工具很重要。桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，書寫環境的整理可參考書本支架的選購前確認。
+想在桌面上整理便條與預定事項時，可能會考慮購入桌上白板。選購前，先確認放置位置與書寫工具很重要。桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，書寫環境的整理可參考[書本支架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/book-stand-checklist/)。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 使用後，確認是否放得進放置位置、是否位於好書寫的位置。若會妨礙作業，調整放置位置。若不好書寫，重新檢視放置角度。
 
-相關文章方面，也可以一併確認白板擦的選購前確認。
+相關文章方面，也可以一併確認[白板擦的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/whiteboard-eraser-checklist/)。
 
 ## 總結
 

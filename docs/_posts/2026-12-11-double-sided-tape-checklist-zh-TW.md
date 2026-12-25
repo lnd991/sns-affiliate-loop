@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-要把物品黏合時，可能會考慮導入雙面膠。選購前，先確認黏貼物的範圍與放置位置是很重要的事。貼上做記號的方法可參考紙膠帶的選購前確認，塗抹後黏貼的方法可參考口紅膠的選購前確認。
+要把物品黏合時，可能會考慮導入雙面膠。選購前，先確認黏貼物的範圍與放置位置是很重要的事。貼上做記號的方法可參考[紙膠帶的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/masking-tape-checklist/)，塗抹後黏貼的方法可參考[口紅膠的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/glue-stick-checklist/)。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，實際黏貼，確認是否容易貼、是否能放入放置位置。不易黏貼時，重新檢討黏貼物的範圍。放置位置不合時，調整放置的位置。
 
-相關文章還可一併確認：玻璃紙膠帶的選購前確認 — 黏貼物與黏貼面的確認、標籤機的選購前確認 — 列印對象與膠帶的確認、養生膠帶的選購前確認 — 黏貼面與黏貼期間的確認。
+相關文章還可一併確認：[玻璃紙膠帶的選購前確認 — 黏貼物與黏貼面的確認](/sns-affiliate-loop/zh-tw/2026/12/11/cellophane-tape-checklist/)、[標籤機的選購前確認 — 列印對象與膠帶的確認](/sns-affiliate-loop/zh-tw/2026/12/11/label-printer-checklist/)、[養生膠帶的選購前確認 — 黏貼面與黏貼期間的確認](/sns-affiliate-loop/zh-tw/2026/12/11/masking-film-tape-checklist/)。
 
 ## 總結
 

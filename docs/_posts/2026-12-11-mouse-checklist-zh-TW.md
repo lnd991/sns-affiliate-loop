@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-每天使用的滑鼠，是否適合手的大小，會改變疲勞的程度。選購時，若能一併確認點擊聲與連接方式，購買後的使用感受也更容易想像。輸入設備整體的考量可參考在家工作的滑鼠與鍵盤，調整滑動的方法可參考[滑鼠墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mouse-pad-checklist/)。
+每天使用的滑鼠，是否適合手的大小，會改變疲勞的程度。選購時，若能一併確認點擊聲與連接方式，購買後的使用感受也更容易想像。輸入設備整體的考量可參考[在家工作的滑鼠與鍵盤](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-088-home-office-input-devices/)，調整滑動的方法可參考[滑鼠墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mouse-pad-checklist/)。
 
 ## 選購前的確認項目
 

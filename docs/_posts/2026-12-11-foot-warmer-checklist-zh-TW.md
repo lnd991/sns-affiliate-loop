@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在寒冷季節於書桌前工作時，可能會考慮使用足暖器。選購前，先確認擺放位置與電源取得方式很重要。腳的擺放方式可參考[腳踏墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/footrest-checklist/)，書桌周邊的設備也可參考桌上加濕器的選購前確認。
+在寒冷季節於書桌前工作時，可能會考慮使用足暖器。選購前，先確認擺放位置與電源取得方式很重要。腳的擺放方式可參考[腳踏墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/footrest-checklist/)，書桌周邊的設備也可參考[桌上加濕器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-humidifier-checklist/)。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 使用後，確認是否能放在腳邊、電線是否不會造成妨礙。若擺放位置不適合，調整位置。若沒有收納空間，重新檢視擺放位置。
 
-相關文章還有：杯用保溫器的選購前確認 — 擺放位置與電源的確認、桌上暖器的選購前確認 — 擺放位置與電源的確認、智慧家庭設備的選購前確認 — 如何導入居家辦公環境。
+相關文章還有：[杯用保溫器的選購前確認 — 擺放位置與電源的確認](/sns-affiliate-loop/zh-tw/2026/12/11/cup-warmer-checklist/)、[桌上暖器的選購前確認 — 擺放位置與電源的確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-heater-checklist/)、[智慧家庭設備的選購前確認 — 如何導入居家辦公環境](/sns-affiliate-loop/zh-tw/2026/12/11/smart-home-device-checklist/)。
 
 ## 總結
 

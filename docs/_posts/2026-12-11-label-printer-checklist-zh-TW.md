@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-製作標籤來整理時，可能會考慮導入標籤機。選購之前，先確認要列印的物品與膠帶種類是很重要的。[桌面周邊的整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization)可參考[](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization)，紙類整理可參考碎紙機的導入前確認。
+製作標籤來整理時，可能會考慮導入標籤機。選購之前，先確認要列印的物品與膠帶種類是很重要的。桌面周邊的整理可參考[居家辦公的書桌整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，紙類整理可參考[碎紙機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/shredder-checklist/)。
 
 ## 導入前的確認項目
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-若經常削鉛筆，選購前先確認要削的鉛筆與放置位置，可讓作業更順利。鉛筆筆芯與筆桿的處理可參考[鉛筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pencil-checklist/)，消除寫錯內容的工具可參考橡皮擦的選購前確認。也一併查看放置位置是否容易掉落削屑。
+若經常削鉛筆，選購前先確認要削的鉛筆與放置位置，可讓作業更順利。鉛筆筆芯與筆桿的處理可參考[鉛筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pencil-checklist/)，消除寫錯內容的工具可參考[橡皮擦的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/eraser-checklist/)。也一併查看放置位置是否容易掉落削屑。
 
 ## 選購前的確認項目
 

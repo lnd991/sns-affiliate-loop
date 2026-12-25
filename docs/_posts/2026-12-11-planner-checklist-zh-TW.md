@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-管理預定時，可能會考慮選購排程手帳。選購前，先確認要寫的預定與尺寸很重要。日期的確認方式可參考桌曆的選購前確認，書寫紙張的確認可參考筆記本的選購前確認。
+管理預定時，可能會考慮選購排程手帳。選購前，先確認要寫的預定與尺寸很重要。日期的確認方式可參考[桌曆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-calendar-checklist/)，書寫紙張的確認可參考[筆記本的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)。
 
 ## 選購前的確認項目
 

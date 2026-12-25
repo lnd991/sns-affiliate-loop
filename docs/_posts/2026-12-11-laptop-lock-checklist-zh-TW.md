@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-決定筆電放置位置時，可能會考慮購入筆電鎖。選購前，先確認連接孔的位置與線材長度很重要。在家工作的資訊安全對策與[筆電支架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-stand-checklist/)也可參考。
+決定筆電放置位置時，可能會考慮購入筆電鎖。選購前，先確認連接孔的位置與線材長度很重要。[在家工作的資訊安全對策](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-security/)與[筆電支架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/laptop-stand-checklist/)也可參考。
 
 ## 選購前的確認項目
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-磁鐵夾用來夾住文件或小物，再吸附在金屬面上。選購前，先確認要固定物品的厚度與吸附面是否為金屬，會更容易挑選。只用磁鐵固定的方式可參考[磁鐵的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnet-checklist/)，只用夾的方式可參考長尾夾的選購前確認。
+磁鐵夾用來夾住文件或小物，再吸附在金屬面上。選購前，先確認要固定物品的厚度與吸附面是否為金屬，會更容易挑選。只用磁鐵固定的方式可參考[磁鐵的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnet-checklist/)，只用夾的方式可參考[長尾夾的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-clip-checklist/)。
 
 ## 選購前的確認項目
 
