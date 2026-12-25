@@ -34,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 使用後，確認從坐姿位置是否看得見、能否調整角度。若不易看見，調整擺放位置。若容易傾倒，重新檢視放置方式。
 
-相關文章方面，也可以一併確認坐墊的選購前確認、觸控板的選購前確認 — 擺放位置與操作範圍的確認。
+相關文章方面，也可以一併確認[坐墊的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/12/floor-cushion-checklist/)、[觸控板的選購前確認 — 擺放位置與操作範圍的確認](/sns-affiliate-loop/zh-tw/2026/12/11/trackpad-checklist/)。
 
 ## 總結
 

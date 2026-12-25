@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-數字輸入作業較多時，可能會考慮購入數字鍵盤。選購前，先確認按鍵配置與連接方式很重要。金額的確認可參考計算機的選購前確認，輸入設備的選擇可參考在家工作的滑鼠與鍵盤。
+數字輸入作業較多時，可能會考慮購入數字鍵盤。選購前，先確認按鍵配置與連接方式很重要。金額的確認可參考[計算機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/calculator-checklist/)，輸入設備的選擇可參考[在家工作的滑鼠與鍵盤](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-088-home-office-input-devices/)。
 
 ## 選購前的確認項目
 

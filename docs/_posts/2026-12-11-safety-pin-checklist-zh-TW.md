@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-為了固定文件或小物，可能會考慮導入安全別針。選購之前，先確認要固定的物品範圍與放置位置很重要。相關的確認可參考圖釘的導入前確認與遮蔽膠帶的導入前確認。
+為了固定文件或小物，可能會考慮導入安全別針。選購之前，先確認要固定的物品範圍與放置位置很重要。相關的確認可參考[圖釘的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/push-pin-checklist/)與[遮蔽膠帶的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/masking-tape-checklist/)。
 
 ## 導入前的確認項目
 

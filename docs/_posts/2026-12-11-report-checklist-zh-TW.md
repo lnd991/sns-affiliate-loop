@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-將調查結果簡短彙整傳達時，若報告書的結構已定，讀者就不會迷惘。先決定結論放前面，還是依據放後面，就會更容易撰寫。會議記錄可參考會議紀錄的導入前確認，提案的形式可參考[提案書導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/proposal-checklist/)。
+將調查結果簡短彙整傳達時，若報告書的結構已定，讀者就不會迷惘。先決定結論放前面，還是依據放後面，就會更容易撰寫。會議記錄可參考[會議紀錄的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/minutes-checklist/)，提案的形式可參考[提案書導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/proposal-checklist/)。
 
 ## 導入前的確認項目
 

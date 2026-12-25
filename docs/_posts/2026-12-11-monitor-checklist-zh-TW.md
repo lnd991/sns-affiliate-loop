@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-選擇螢幕時，不要只看外觀大小，先確認是否符合放置位置與連接的設備。畫面尺寸與端子種類，直接影響作業的便利性與纜線的配置。想提高高度時可參考[螢幕架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/monitor-riser-checklist/)，想調整位置時可參考螢幕懸臂的選購前確認。
+選擇螢幕時，不要只看外觀大小，先確認是否符合放置位置與連接的設備。畫面尺寸與端子種類，直接影響作業的便利性與纜線的配置。想提高高度時可參考[螢幕架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/monitor-riser-checklist/)，想調整位置時可參考[螢幕懸臂的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-086-home-office-monitor-arm/)。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Catchy"
 
 到貨後，在連接端子前，先確認纜線長度與插入位置。畫面顯示後，查看解析度是否能在設定中選擇、文字大小是否易於觀看。底座的高度與角度，配合坐下時的視線高度一點一點調整。
 
-相關文章也可一併參考智慧手錶的選購前確認 — 畫面尺寸與充電方法的確認，以及螢幕防窺片 — 防止畫面被窺視的選擇方式。
+相關文章也可一併參考[智慧手錶的選購前確認 — 畫面尺寸與充電方法的確認](/sns-affiliate-loop/zh-tw/2026/12/11/smartwatch-checklist/)，以及[螢幕防窺片 — 防止畫面被窺視的選擇方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-097-home-office-privacy-filter/)。
 
 ## 總結
 

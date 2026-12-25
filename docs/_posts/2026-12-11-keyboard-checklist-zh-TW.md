@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-若要長時間輸入文字，按鍵排列是否合手會改變疲勞程度。鍵盤先決定排列與按鍵間距，會比較容易挑選。無線鍵盤的選法可參考無線鍵盤的導入前確認，手腕的支撐可參考[桌面墊與腕托](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-093-home-office-wrist-rest/)。
+若要長時間輸入文字，按鍵排列是否合手會改變疲勞程度。鍵盤先決定排列與按鍵間距，會比較容易挑選。無線鍵盤的選法可參考[無線鍵盤的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/wireless-keyboard-checklist/)，手腕的支撐可參考[桌面墊與腕托](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-093-home-office-wrist-rest/)。
 
 ## 導入前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Catchy"
 
 試打看看，手指能否到達目標按鍵、手腕是否懸空。不易到達時，重新檢視按鍵間距是否合適。手腕懸空時，調整放置高度。
 
-相關文章：數字鍵盤的導入前確認 — 按鍵配置與連接的確認，也可一併確認。
+相關文章：[數字鍵盤的導入前確認 — 按鍵配置與連接的確認](/sns-affiliate-loop/zh-tw/2026/12/11/numeric-keypad-checklist/)，也可一併確認。
 
 ## 總結
 

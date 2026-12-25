@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-用磁鐵固定紙張或小物時，先確認要固定的物品與吸附面兩者，會更容易挑選。要確認想固定的物品是否為可吸附磁鐵的材質，以及吸附面是否為金屬，這點很重要。相關的確認可參考圖釘的選購前確認與桌上白板的選購前確認。
+用磁鐵固定紙張或小物時，先確認要固定的物品與吸附面兩者，會更容易挑選。要確認想固定的物品是否為可吸附磁鐵的材質，以及吸附面是否為金屬，這點很重要。相關的確認可參考[圖釘的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/push-pin-checklist/)與[桌上白板的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)。
 
 ## 選購前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 選購後，實際放上吸附面，確認固定的物品是否不會偏移並能被支撐。會偏移時，重新檢視吸附面的狀態與放置位置。取下時，不要拉固定物，而是按住磁鐵側滑動。
 
-相關文章：[磁鐵夾的選購前確認 — 固定物品與吸附面的確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnetic-clip-checklist/)、[磁鐵板的選購前確認 — 固定物品與安裝方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnetic-board-checklist/)、軟木佈告板的選購前確認 — 固定物品與表面保養的確認，也可一併確認。
+相關文章：[磁鐵夾的選購前確認 — 固定物品與吸附面的確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnetic-clip-checklist/)、[磁鐵板的選購前確認 — 固定物品與安裝方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/magnetic-board-checklist/)、[軟木佈告板的選購前確認 — 固定物品與表面保養的確認](/sns-affiliate-loop/zh-tw/2026/12/11/cork-board-checklist/)，也可一併確認。
 
 ## 總結
 

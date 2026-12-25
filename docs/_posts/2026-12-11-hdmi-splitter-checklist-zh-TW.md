@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-想增加輸出畫面的裝置時，可能會考慮使用 HDMI 分配器。選購前，先確認要連接的裝置與輸出端數量很重要。線材的準備可參考[HDMI 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)，裝置的切換方式可參考 KVM 切換器的選購前確認。
+想增加輸出畫面的裝置時，可能會考慮使用 HDMI 分配器。選購前，先確認要連接的裝置與輸出端數量很重要。線材的準備可參考[HDMI 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)，裝置的切換方式可參考 [KVM 切換器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/kvm-switch-checklist/)。
 
 ## 選購前的確認項目
 

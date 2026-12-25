@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-把想記住的內容分成小卡片，會更容易攜帶與回顧。單字卡的好用程度，取決於一張卡片的書寫量與裝訂方式是否已決定。用筆記本整理的方法可參考筆記本的選購前確認，做記號回顧的方法可參考螢光筆的選購前確認。
+把想記住的內容分成小卡片，會更容易攜帶與回顧。單字卡的好用程度，取決於一張卡片的書寫量與裝訂方式是否已決定。用筆記本整理的方法可參考[筆記本的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)，做記號回顧的方法可參考[螢光筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/highlighter-checklist/)。
 
 ## 選購前確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 翻翻卡片，看看是否能依裝訂的順序放回。若不易放回，裝訂前先排列確認順序。若書寫空間擁擠，減少一張卡片的書寫量。
 
-相關文章：[背誦卡的選購前確認 — 記憶範圍與保管方法的確認](/sns-affiliate-loop/zh-tw/2026/12/11/flash-card-checklist/)、國語辭典的選購前確認 — 查詢詞彙與查閱方式的確認，也可一併確認。
+相關文章：[背誦卡的選購前確認 — 記憶範圍與保管方法的確認](/sns-affiliate-loop/zh-tw/2026/12/11/flash-card-checklist/)、[國語辭典的選購前確認 — 查詢詞彙與查閱方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/japanese-dictionary-checklist/)，也可一併確認。
 
 ## 總結
 

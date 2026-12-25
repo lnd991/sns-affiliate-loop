@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-英語會話 App 常被用在工作的空檔，以短時間練習口說。為了能持續，先決定練習的時段與複習方法很重要。以課程形式學習可參考持續線上英語會話的訣竅，聽力學習可參考[用有聲書學習](/sns-affiliate-loop/zh-tw/2026/12/11/audiobook-learning-habit/)的訣竅。
+英語會話 App 常被用在工作的空檔，以短時間練習口說。為了能持續，先決定練習的時段與複習方法很重要。以課程形式學習可參考[持續線上英語會話的訣竅](/sns-affiliate-loop/zh-tw/2026/12/11/online-english-conversation-habit/)，聽力學習可參考[用有聲書學習](/sns-affiliate-loop/zh-tw/2026/12/11/audiobook-learning-habit/)的訣竅。
 
 ## 開始前確認項目
 
@@ -42,7 +42,7 @@ affiliate_advertiser: "Amazon"
 
 本文包含聯盟廣告（產品連結）。
 
-延伸閱讀：學習時間的記錄方法確認 — 為了持續的最少記錄、錄下口說練習後重聽時的確認
+延伸閱讀：[學習時間的記錄方法確認 — 為了持續的最少記錄](/sns-affiliate-loop/zh-tw/2026/12/15/learn-study-time-recording/)、錄下口說練習後重聽時的確認
 
 ## 參考資料
 

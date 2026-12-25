@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-在準備拍攝或直播時，可能會考慮導入環形燈。選購之前，先確認放置位置與亮度調整方式很重要。相機的準備可參考在家工作的網路攝影機；固定方式可參考手機三腳架的導入前確認。
+在準備拍攝或直播時，可能會考慮導入環形燈。選購之前，先確認放置位置與亮度調整方式很重要。相機的準備可參考[在家工作的網路攝影機](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-092-home-office-webcam/)；固定方式可參考[手機三腳架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/smartphone-tripod-checklist/)。
 
 ## 導入前的確認項目
 

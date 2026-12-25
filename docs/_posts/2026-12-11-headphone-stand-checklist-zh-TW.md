@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在書桌上使用耳機時，可能會考慮使用耳機架。選購前，先確認放置位置與尺寸很重要。耳機的處理可參考居家辦公的耳麥選擇，書桌周邊的設備可參考 PC 喇叭的選購前確認。
+在書桌上使用耳機時，可能會考慮使用耳機架。選購前，先確認放置位置與尺寸很重要。耳機的處理可參考[居家辦公的耳麥選擇](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)，書桌周邊的設備可參考 [PC 喇叭的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pc-speaker-checklist/)。
 
 ## 選購前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 購買後，確認是否能放在放置位置，以及線材是否不會造成妨礙。若尺寸不合，重新檢視放置位置。若沒有收納空間，調整放置位置。
 
-相關文章還有：桌上鏡的選購前確認 — 放置位置與尺寸的確認、[觸控板的選購前確認 — 放置位置與操作範圍的確認](/sns-affiliate-loop/zh-tw/2026/12/11/trackpad-checklist/)。
+相關文章還有：[桌上鏡的選購前確認 — 放置位置與尺寸的確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-mirror-checklist/)、[觸控板的選購前確認 — 放置位置與操作範圍的確認](/sns-affiliate-loop/zh-tw/2026/12/11/trackpad-checklist/)。
 
 ## 總結
 

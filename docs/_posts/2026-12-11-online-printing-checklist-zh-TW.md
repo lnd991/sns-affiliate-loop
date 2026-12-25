@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-要下單傳單等印刷品時，可能會使用網路印刷。下單前，先決定原稿資料的準備與成品確認方法很重要。賀年卡的印刷可參考商用賀年卡印刷的確認步驟，名片的下單可參考商用名片的下單步驟。
+要下單傳單等印刷品時，可能會使用網路印刷。下單前，先決定原稿資料的準備與成品確認方法很重要。賀年卡的印刷可參考[商用賀年卡印刷的確認步驟](/sns-affiliate-loop/zh-tw/2026/12/11/business-new-year-card-printing/)，名片的下單可參考[商用名片的下單步驟](/sns-affiliate-loop/zh-tw/2026/12/11/business-card-ordering-checklist/)。
 
 ## 下單前的確認項目
 

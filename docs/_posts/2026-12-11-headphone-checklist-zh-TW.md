@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-在線上會議或播放音樂時聽聲音，可能會考慮使用頭戴式耳機。選購前，先確認配戴方式與對應裝置很重要。放置位置的確認可參考[耳機架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/headphone-stand-checklist/)，聲音輸出方式可參考 PC 喇叭的選購前確認。
+在線上會議或播放音樂時聽聲音，可能會考慮使用頭戴式耳機。選購前，先確認配戴方式與對應裝置很重要。放置位置的確認可參考[耳機架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/headphone-stand-checklist/)，聲音輸出方式可參考 [PC 喇叭的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pc-speaker-checklist/)。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Catchy"
 
 購買後，連接裝置，確認是否能發出聲音、是否能配戴。若無法連接，重新檢視對應裝置與連接方式。若保存地點不合，調整放置位置。
 
-相關文章還有：轉接頭的選購前確認 — 要連接的端子與對應裝置的確認、[繪圖板的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/graphics-tablet-checklist/)、[HDMI 分配器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-splitter-checklist/)。
+相關文章還有：[轉接頭的選購前確認 — 要連接的端子與對應裝置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/adapter-checklist/)、[繪圖板的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/graphics-tablet-checklist/)、[HDMI 分配器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-splitter-checklist/)。
 
 ## 總結
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在桌面上集中整理文具時，可能會考慮選購筆筒。選購前，先確認放置物品的範圍與放置位置很重要。桌面上的配置可參考在家工作的桌面整理，文件收納可參考文件架的選購前確認。
+在桌面上集中整理文具時，可能會考慮選購筆筒。選購前，先確認放置物品的範圍與放置位置很重要。桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，文件收納可參考[文件架的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/file-stand-checklist/)。
 
 ## 選購前的確認項目
 

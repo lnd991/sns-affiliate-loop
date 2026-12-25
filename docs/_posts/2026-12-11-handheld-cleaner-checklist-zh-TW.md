@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-清理掉落在書桌周邊的細小垃圾時，可能會考慮使用手持吸塵器。選購前，先確認吸塵範圍與放置位置很重要。書桌周邊的整理可參考居家辦公的書桌整理，紙類管理可參考碎紙機的選購前確認。
+清理掉落在書桌周邊的細小垃圾時，可能會考慮使用手持吸塵器。選購前，先確認吸塵範圍與放置位置很重要。書桌周邊的整理可參考[居家辦公的書桌整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，紙類管理可參考[碎紙機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/shredder-checklist/)。
 
 ## 選購前的確認項目
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-以取得證照為目標時，先決定要以哪張證照為對象、如何安排持續學習的時間是很重要的。報名前，先確認學習對象、價格條件與解約步驟。技術類課程可參考在宅的技術課程學習，學習計畫的編排可參考在宅工作的學習計畫。
+以取得證照為目標時，先決定要以哪張證照為對象、如何安排持續學習的時間是很重要的。報名前，先確認學習對象、價格條件與解約步驟。技術類課程可參考[在宅的技術課程學習](/sns-affiliate-loop/zh-tw/2026/12/11/technical-course-learning-habit/)，學習計畫的編排可參考[在宅工作的學習計畫](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-140-home-office-learning-plan/)。
 
 ## 開始前的確認項目
 

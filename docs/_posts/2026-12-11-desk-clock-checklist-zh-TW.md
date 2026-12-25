@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在桌面上確認時間時，可能會考慮購入桌上時鐘。選購前，先確認擺放位置與顯示可見度很重要。桌面上的配置可參考在家工作的桌面整理，便條的放置位置可參考[桌上白板選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)。
+在桌面上確認時間時，可能會考慮購入桌上時鐘。選購前，先確認擺放位置與顯示可見度很重要。桌面上的配置可參考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)，便條的放置位置可參考[桌上白板選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)。
 
 ## 選購前的確認項目
 

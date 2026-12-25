@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-測量物品時，可能會考慮導入直尺。選購之前，先確認要測量的物品範圍與放置位置很重要。相關的確認可參考裁切機的導入前確認與筆記本的導入前確認。
+測量物品時，可能會考慮導入直尺。選購之前，先確認要測量的物品範圍與放置位置很重要。相關的確認可參考[裁切機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/paper-cutter-checklist/)與[筆記本的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，實際測量，確認在放置的位置是否好用。若不易測量，重新檢視要測量的物品範圍。若不好放置，調整使用方法。
 
-相關文章：[橡皮筋的導入前確認 — 要捆綁的物品與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/rubber-band-checklist/)、[安全別針的導入前確認 — 要固定的物品與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/safety-pin-checklist/)、開信刀的導入前確認 — 要拆開的郵件與放置位置的確認，也可一併參考。
+相關文章：[橡皮筋的導入前確認 — 要捆綁的物品與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/rubber-band-checklist/)、[安全別針的導入前確認 — 要固定的物品與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/safety-pin-checklist/)、[開信刀的導入前確認 — 要拆開的郵件與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/letter-opener-checklist/)，也可一併參考。
 
 ## 總結
 

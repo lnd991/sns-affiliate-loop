@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-在桌面上使用筆電時，擺放方式會改變螢幕的位置。選購支架前，先確認擺放方式的種類、高度與散熱空間很重要。照明的配置可參考在家工作的照明，整體工作環境的規劃可參考在家工作的作業環境整體設計。
+在桌面上使用筆電時，擺放方式會改變螢幕的位置。選購支架前，先確認擺放方式的種類、高度與散熱空間很重要。照明的配置可參考[在家工作的照明](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-089-home-office-lighting/)，整體工作環境的規劃可參考[在家工作的作業環境整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)。
 
 ## 選購前的確認項目
 

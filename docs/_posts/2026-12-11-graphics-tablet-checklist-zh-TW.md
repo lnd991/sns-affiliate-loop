@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-在繪圖或文字輸入作業中使用繪圖板時，先確認對應的裝置與連接方式很重要。在依使用裝置選購前，也請一併確認平板電腦的選購前確認與觸控筆的選購前確認。
+在繪圖或文字輸入作業中使用繪圖板時，先確認對應的裝置與連接方式很重要。在依使用裝置選購前，也請一併確認[平板電腦的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/tablet-checklist/)與[觸控筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stylus-pen-checklist/)。
 
 ## 選購前的確認項目
 

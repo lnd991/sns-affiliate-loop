@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-銷售商品的業務中，在家自行保管或出貨有時會成為負擔。考慮使用物流倉庫時，先確認要保管的商品、進出庫流程與契約條件很重要。店鋪的開設可參考網路商店開設的確認步驟，地址相關的準備可參考虛擬辦公室的使用前確認。
+銷售商品的業務中，在家自行保管或出貨有時會成為負擔。考慮使用物流倉庫時，先確認要保管的商品、進出庫流程與契約條件很重要。店鋪的開設可參考[網路商店開設的確認步驟](/sns-affiliate-loop/zh-tw/2026/12/11/online-shop-setup-checklist/)，地址相關的準備可參考[虛擬辦公室的使用前確認](/sns-affiliate-loop/zh-tw/2026/12/11/virtual-office-address-checklist/)。
 
 ## 使用前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 開始使用後，確認進出庫流程是否符合訂單流程。要保管的商品種類或數量有變動時，在使用前確認條件。配送地址資訊只在業務必要範圍內處理，並重新檢視不再需要的資訊的處理方式。
 
-相關文章：[電子契約的使用前確認 — 契約業務的進行方式與確認項目](/sns-affiliate-loop/zh-tw/2026/12/11/electronic-contract-checklist/)、出租空間的使用前確認 — 小型聚會的場地選擇、網路會議的錄影、錄音與逐字稿的保存與刪除，也可一併確認。
+相關文章：[電子契約的使用前確認 — 契約業務的進行方式與確認項目](/sns-affiliate-loop/zh-tw/2026/12/11/electronic-contract-checklist/)、[出租空間的使用前確認 — 小型聚會的場地選擇](/sns-affiliate-loop/zh-tw/2026/12/11/rental-space-checklist/)、網路會議的錄影、錄音與逐字稿的保存與刪除，也可一併確認。
 
 ## 總結
 

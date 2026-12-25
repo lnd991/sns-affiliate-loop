@@ -15,7 +15,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-確認 LAN 線的連接狀況時，可能會考慮購入 LAN 測試器。選購前，先確認可測試線材的範圍與連接方式很重要。線材的準備可參考[LAN 線的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/lan-cable-checklist/)，連接周邊的整理可參考網路交換器的選購前確認。
+確認 LAN 線的連接狀況時，可能會考慮購入 LAN 測試器。選購前，先確認可測試線材的範圍與連接方式很重要。線材的準備可參考[LAN 線的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/lan-cable-checklist/)，連接周邊的整理可參考[網路交換器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/switching-hub-checklist/)。
 
 ## 選購前的確認項目
 

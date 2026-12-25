@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-要在抽屜裡分隔小物時，可能會考慮導入抽屜收納盒。選購前，先確認要放入的小物範圍與放置位置是很重要的事。放置小物的方法可參考[桌上托盤](/sns-affiliate-loop/zh-tw/2026/12/11/desk-tray-checklist/)的選購前確認，文具的收納可參考筆袋的選購前確認。
+要在抽屜裡分隔小物時，可能會考慮導入抽屜收納盒。選購前，先確認要放入的小物範圍與放置位置是很重要的事。放置小物的方法可參考[桌上托盤](/sns-affiliate-loop/zh-tw/2026/12/11/desk-tray-checklist/)的選購前確認，文具的收納可參考[筆袋的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pen-case-checklist/)。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，放入小物，確認是否容易取出、是否能放入抽屜。難以取出時，重新檢討放入的小物範圍。尺寸不合時，調整放入的位置。
 
-相關文章還可一併確認：信件匣的選購前確認 — 放入郵件與放置位置的確認、螢幕下收納的選購前確認 — 放入小物與高度的確認、桌下收納的選購前確認 — 與桌腳的干涉及抽出方式的確認。
+相關文章還可一併確認：[信件匣的選購前確認 — 放入郵件與放置位置的確認](/sns-affiliate-loop/zh-tw/2026/12/11/letter-case-checklist/)、[螢幕下收納的選購前確認 — 放入小物與高度的確認](/sns-affiliate-loop/zh-tw/2026/12/11/under-monitor-storage-checklist/)、[桌下收納的選購前確認 — 與桌腳的干涉及抽出方式的確認](/sns-affiliate-loop/zh-tw/2026/12/11/under-desk-storage-checklist/)。
 
 ## 總結
 

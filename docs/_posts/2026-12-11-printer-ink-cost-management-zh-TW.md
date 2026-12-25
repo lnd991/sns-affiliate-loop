@@ -40,9 +40,9 @@ affiliate_advertiser: "Catchy"
 
 ## 成本記錄
 
-若要讓墨水費清楚可見，記錄購買的月份與金額。與列印張數一起保存，就能掌握每月列印成本的大致基準。周邊設備的整體整理也可參考周邊設備的整理與 USB 集線器的挑選方式。
+若要讓墨水費清楚可見，記錄購買的月份與金額。與列印張數一起保存，就能掌握每月列印成本的大致基準。周邊設備的整體整理也可參考[周邊設備的整理與 USB 集線器的挑選方式](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-105-home-office-peripherals/)。
 
-相關文章也可一併參考在宅工作的 PC 維護 — 灰塵、熱與可用空間的管理，以及在宅工作的作業習慣 — 開始與結束的例行流程。
+相關文章也可一併參考[在宅工作的 PC 維護 — 灰塵、熱與可用空間的管理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-100-home-office-pc-maintenance/)，以及[在宅工作的作業習慣 — 開始與結束的例行流程](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-104-home-office-productivity/)。
 
 ## 總結
 

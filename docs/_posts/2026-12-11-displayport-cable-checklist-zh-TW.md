@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-連接螢幕與 PC 時，端子形狀是否相符會決定畫面能否顯示。DisplayPort 線材先確認端子形狀與線材長度是否符合設置場所，會比較安心。其他端子的線材可參考 HDMI 線材的選購前確認，較舊的螢幕可參考 VGA 線材的選購前確認。
+連接螢幕與 PC 時，端子形狀是否相符會決定畫面能否顯示。DisplayPort 線材先確認端子形狀與線材長度是否符合設置場所，會比較安心。其他端子的線材可參考[HDMI 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/hdmi-cable-checklist/)，較舊的螢幕可參考[VGA 線材的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/vga-cable-checklist/)。
 
 ## 選購前的確認項目
 

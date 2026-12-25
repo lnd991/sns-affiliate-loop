@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-雇用員工時，薪資計算的工作量可能會增加。若委託外部處理，先確認對象業務的範圍與資訊共享方式很重要。開業準備可參考開業申報的提交步驟，費用相關整理可參考自由工作者的費用列報與請款手續。
+雇用員工時，薪資計算的工作量可能會增加。若委託外部處理，先確認對象業務的範圍與資訊共享方式很重要。開業準備可參考[開業申報的提交步驟](/sns-affiliate-loop/zh-tw/2026/12/11/business-opening-notification-checklist/)，費用相關整理可參考[自由工作者的費用列報與請款手續](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-115-home-office-freelance-business/)。
 
 ## 委託前的確認項目
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-以有線方式連接設備時，LAN 線的長度與配線路徑會影響使用便利性。選購前，先確認要連接的設備與擺放位置之間的距離很重要。線路相關的確認可參考在家工作的線路選定與 Wi-Fi，其他線材可參考 USB-C 線的選購前確認。
+以有線方式連接設備時，LAN 線的長度與配線路徑會影響使用便利性。選購前，先確認要連接的設備與擺放位置之間的距離很重要。線路相關的確認可參考[在家工作的線路選定與 Wi-Fi](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-139-home-office-network/)，其他線材可參考 [USB-C 線的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/usb-c-cable-checklist/)。
 
 ## 選購前的確認項目
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-要壓住文件不使其移動時，可能會考慮購入紙鎮。選購前，先確認壓住的文件範圍與放置位置很重要。裝訂文件的方法可參考資料夾的選購前確認，整齊文件的方法可參考[裁切機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/paper-cutter-checklist/)。
+要壓住文件不使其移動時，可能會考慮購入紙鎮。選購前，先確認壓住的文件範圍與放置位置很重要。裝訂文件的方法可參考[資料夾的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-checklist/)，整齊文件的方法可參考[裁切機的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/paper-cutter-checklist/)。
 
 ## 選購前的確認項目
 
