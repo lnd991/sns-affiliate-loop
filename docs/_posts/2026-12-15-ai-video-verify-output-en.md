@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-video-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52248.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20video%20verify%20output&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI video generation runs dozens of frames per second even in a short clip. Each frame may look natural, yet a finger can multiply mid-video, or the letters on a background sign can change into other letters. Before making and publishing or delivering a video in remote work or a side job, here's the procedure for checking the output not by "does it look clean" but by "does it contain what you want to convey in a usable form."

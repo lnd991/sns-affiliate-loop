@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/parttime-mobility-data/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60035.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=parttime%20mobility%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The "flow" of the job market moves at different speeds by segment. Using the MHLW's Employment Trend Survey (Reiwa 7), we check the difference between part-time and general workers in hiring and separations.

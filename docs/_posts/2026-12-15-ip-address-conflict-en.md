@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ip-address-conflict/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53012.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ip%20address%20conflict&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A "duplicate IP address" message tells you that another device on the network is using the same IP address. Before rewriting settings immediately, check which device holds that number, and resolve the overlap between static settings and automatic assignment.

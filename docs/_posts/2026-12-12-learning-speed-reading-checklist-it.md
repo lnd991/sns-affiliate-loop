@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-speed-reading-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-930.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20speed%20reading&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La lettura veloce si considera non solo come aumentare la velocità con cui si seguono le lettere, ma insieme a quanto contenuto si riesce a conservare. Iniziando l'esercizio con uno scopo ambiguo si tende a finire in uno stato in cui si crede di aver letto veloce ma non si sa spiegare il contenuto. Come creare pause nello studio è in [punti da verificare prima di iniziare lo studio con la tecnica del pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/), e come conservare ciò che si è letto in [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/). Inserire pause frequenti tra una parte e l'altra è indispensabile anche per mantenere la concentrazione.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wrist-rest-mouse-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-624.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2520%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wrist%20rest%20mouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you move a mouse for a long time at home, you tend to operate with your wrist raised or hit the corner of the desk. A wrist rest is a small stand that supports your wrist, but if its height or firmness does not match the mouse, it lifts your arm instead and makes operation harder. Before buying, measuring dimensions with your desk, mouse and mouse pad combination makes the decision easier. For the desk surface, see [Desk mat: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for support on the keyboard side, see [Keyboard wrist rest: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/) as well.

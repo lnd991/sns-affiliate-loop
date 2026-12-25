@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/invoice-before-tax-advisor/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52169.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20before%20tax%20advisor&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you want tax advice about invoices, but your invoice copies, receipts and payment records are scattered, you tend to spend the consultation time just explaining what to look at first. Organizing four things in advance — purpose, documents, numbers, questions — makes it easier to get a decision even in a short session. Here is how to prepare before going to a tax accountant (zeirishi) or a tax consultation desk when you handle invoices as a sole proprietor or on the side.

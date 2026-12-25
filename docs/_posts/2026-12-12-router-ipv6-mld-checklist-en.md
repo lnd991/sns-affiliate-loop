@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1037.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In IPv6, multicast is also used for address resolution, router discovery and DHCPv6 exchanges. MLD (Multicast Listener Discovery) is the mechanism by which devices tell routers and switches "I want to receive this group," and corresponds to IGMP in IPv4. Enabling MLD snooping makes switches forward multicast only to the necessary ports, but a misconfiguration can break IPv6 itself. For the IPv4-side thinking, see [IGMP snooping checks](/sns-affiliate-loop/en/2026/12/12/router-igmp-snooping-checklist/); for router advertisement settings, [IPv6 router advertisement checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/); and for wired device layout, [network switch selection](/sns-affiliate-loop/en/2026/12/12/network-switch-selection-checklist/).

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-study-assistant-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1248.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20study%20assistant&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Asisten belajar AI sangat memudahkan pintu masuk belajar, karena ia langsung menjelaskan istilah yang tidak dipahami atau membuat soal latihan. Di sisi lain, jika Anda hanya membaca jawaban yang muncul dan merasa "sudah paham", kemampuan mengingat sendiri tidak akan tumbuh. Pertama, kuasai dasar pengulangan dengan mengerjakan sendiri dalam [butir pemeriksaan sebelum memulai self-testing (mengingat kembali untuk memastikan ulang)](/sns-affiliate-loop/id/2026/12/12/learning-self-testing-checklist/), pegang pola menyusun pertanyaan seperti dalam [hal yang perlu dipastikan sebelum belajar dengan dialog ala Sokrates](/sns-affiliate-loop/id/2026/12/12/learning-socratic-questioning-checklist/), dan pastikan pemahaman dengan niat menjelaskan dalam [butir-butir sebelum memulai belajar cara Feynman](/sns-affiliate-loop/id/2026/12/12/learning-feynman-technique-checklist/); dengan begitu interaksi dengan AI lebih mudah berubah menjadi belajar.

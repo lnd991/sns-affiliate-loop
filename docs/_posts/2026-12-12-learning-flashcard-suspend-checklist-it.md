@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-suspend-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1051.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20suspend&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Continuando con le flashcard, compaiono schede che al momento non si vuole ripassare o il cui contenuto è diventato vecchio. Se ogni volta le si elimina, quando serviranno di nuovo bisognerà rifarle. La sospensione (suspended) è una funzione che esclude la scheda dalle domande di ripasso senza cancellarla. Spesso è tra le impostazioni dell'app, e se non si decide come usarla aumentano anche le schede sospese e dimenticate. Per le differenze tra app fai riferimento a [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), per organizzare le schede quando aumentano ai [punti da verificare prima di iniziare a ordinare il mazzo di flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-deck-organization-checklist/), e per gli intervalli di ripasso a [verifiche prima di iniziare il programma di ripasso delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-review-schedule-checklist/).

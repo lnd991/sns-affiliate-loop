@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-audio-interface-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-756.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25AA%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%2595%25E3%2582%25A7%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20audio%20interface&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When recording a microphone or instrument into a PC, a USB audio interface is the device that gathers the audio inputs. But choosing without deciding the microphone type and the software you will use leads to trouble like mismatched cables, quiet voice, or delayed monitoring. First check the basics of the microphone you will use in [What to check before buying a microphone for remote work](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/), how to fix it in [What to check before choosing a microphone arm](/sns-affiliate-loop/en/2026/12/12/microphone-arm-selection-checklist/), and how to use it in meetings in [What to check before buying a speakerphone for web meetings](/sns-affiliate-loop/en/2026/12/12/webcam-speakerphone-checklist/), and the required connectors and features narrow down.

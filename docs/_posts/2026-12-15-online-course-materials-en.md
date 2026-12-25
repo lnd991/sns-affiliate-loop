@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/online-course-materials/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52126.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20course%20materials&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even when you say online course, the materials that reach you aren't only video. Readings, exercise files, templates, audio, subtitles, quizzes and more - their form and volume differ from course to course. If you check before signing up and while taking the course what there is, in what form, and until when you can use it, you're less likely to find yourself partway through thinking "this isn't the material I expected." Here is a procedure for checking in the order of content, format, and terms of use.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-portfolio-project-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-698.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20portfolio%20project&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When making a video work, deciding what to make before gathering material and opening the editing software reduces hesitation. For the order of learning, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for gathering material, [choosing video editing practice material](/sns-affiliate-loop/en/2026/12/12/video-editing-practice-material-checklist/); and for finishing settings, [video editing export settings](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).

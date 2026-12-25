@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-speed-reading-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-930.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20speed%20reading&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Speed reading is not just about raising the speed of following text; think of it together with how much of what you read you can keep. If you start practicing with a vague purpose, you tend to feel you read fast while being unable to explain the content. How to structure study is covered in [what to check before starting Pomodoro-style study](/sns-affiliate-loop/en/2026/12/12/learning-pomodoro-checklist/), and how to keep what you read in [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/). Taking frequent short breaks in between is also essential for staying focused.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-annual-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52155.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20annual%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Because a quotation is recreated for each project, it is easy to keep using the same template and unit prices for years. But the work content, material and software costs, how consumption tax is handled, and a client's contact person all change gradually over a year. Setting a date once a year and checking everything together reduces the time you spend hesitating over each quotation and helps you notice mismatches in amounts and terms sooner. Here we organize a review order that solopreneurs and side-job workers who issue quotations can keep up without strain.

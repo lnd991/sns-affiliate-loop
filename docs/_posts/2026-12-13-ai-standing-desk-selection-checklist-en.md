@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-standing-desk-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50207-ai-standing-desk-selection-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20standing%20desk%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A sit-stand desk suits people who want to gradually increase the time they spend standing. AI can help organize the candidates, but measure the height that fits your build yourself, and if you have pain in your back or legs, consult a doctor or specialist.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-read-aloud-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-970.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20read%20aloud&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La lettura ad alta voce è uno studio che verifica a voce la pronuncia delle parole e le pause delle frasi, che la lettura silenziosa tende a saltare. Iniziando senza decidere lo scopo, l'unico obiettivo diventa leggere veloce, e non si capisce più dove correggere. Come esercizi simili, fai riferimento anche allo [shadowing in inglese: come iniziare](/sns-affiliate-loop/it/2026/12/12/english-shadowing-checklist/) per seguire i suoni dell'inglese, e a [verifiche prima di imparare con note audio](/sns-affiliate-loop/it/2026/12/12/learning-audio-notes-checklist/) per usare la registrazione nello studio.

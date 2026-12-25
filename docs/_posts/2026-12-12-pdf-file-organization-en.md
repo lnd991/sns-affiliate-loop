@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/pdf-file-organization/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-878.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pdf%20file%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Work PDFs pile up on the assumption that you will look for them later. If you decide the rules for names and locations first, you won't hesitate whether you are saving them or attaching them to email.

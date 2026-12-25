@@ -9,8 +9,8 @@ translation_key: pc-backup-drive-checklist
 lang: ru
 permalink: /ru/2026/12/12/pc-backup-drive-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591HDD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20backup%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Чтобы защитить данные ПК, нужно определить место, куда писать резервные копии. Если выбирать только по объёму, разъём может не подойти или первая копия займёт много времени. Если выписать, что, куда и как часто сохранять, решение не будет расплываться. О принципах резервного копирования читайте в [Резервное копирование и восстановление ПК при удалённой работе](/sns-affiliate-loop/ru/2026/12/09/iteration-081-home-office-backup/), о выборе самого диска — в [Проверке перед покупкой внешнего HDD](/sns-affiliate-loop/ru/2026/12/11/external-hdd-checklist/), о разъёмах подключения — в [Проверке перед покупкой хаба USB-C](/sns-affiliate-loop/ru/2026/12/11/usb-c-hub-checklist/).

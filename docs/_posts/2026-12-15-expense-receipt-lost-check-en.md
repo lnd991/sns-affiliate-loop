@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/expense-receipt-lost-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54033.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20receipt%20lost%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When an expense receipt is missing, don't panic: try the search methods in order. Paper receipts may still be in your wallet or bag, and electronic receipts may have arrived by email. In case nothing turns up, gather alternative records at the same time.

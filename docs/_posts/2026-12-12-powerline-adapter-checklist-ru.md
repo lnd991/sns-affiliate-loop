@@ -9,8 +9,8 @@ translation_key: powerline-adapter-checklist
 lang: ru
 permalink: /ru/2026/12/12/powerline-adapter-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPLC%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=powerline%20adapter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Хочется провести проводную сеть в комнату, куда плохо доходит Wi-Fi, но сверлить стены не хочется. В таком случае кандидатом становится адаптер PLC (Powerline Communication), который передаёт данные по электропроводке дома. Но электропроводка в каждом здании своя, поэтому возможность использования зависит от устройства электросети жилья. До покупки прочитайте «Проверку перед добавлением Wi-Fi ретранслятора», [Проверку перед размещением узла mesh Wi-Fi](/sns-affiliate-loop/ru/2026/12/12/mesh-wifi-placement-checklist/) и [Проверку перед составлением схемы домашней сети](/sns-affiliate-loop/ru/2026/12/12/home-network-diagram-checklist/), и решайте, сравнив варианты: расширение беспроводной сети, проводное подключение и упорядочивание схемы.

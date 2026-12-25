@@ -9,8 +9,8 @@ translation_key: noise-cancelling-earplugs-checklist
 lang: ru
 permalink: /ru/2026/12/12/noise-cancelling-earplugs-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%25B3%25E6%25A0%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=noise%20cancelling%20earplugs&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда хочется приглушить голоса и шум работы, иногда рассматривают звукоизолирующие беруши — они легче наушников и не занимают места. Если выбирать только по цифре шумоподавления, можно купить неподходящие вашим ушам беруши: звук будет проникать, а при долгом ношении появится боль. Поэтому сначала определите посадку и сценарий использования. О разнице с наушниками читайте в [Проверке перед покупкой наушников](/sns-affiliate-loop/ru/2026/12/11/headphone-checklist/), о посадке вкладышей — в [Проверке перед покупкой вкладышей](/sns-affiliate-loop/ru/2026/12/11/earphone-checklist/).

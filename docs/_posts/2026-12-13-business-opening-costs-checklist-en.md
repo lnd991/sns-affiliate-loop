@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/business-opening-costs-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1225.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C8KSFM+4FX8+BWVTE"
-affiliate_advertiser: "GVA 会社設立"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20costs&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Starting a business is a time when money goes out all at once. If you don't prepare everything at once and instead split things into "essential," "nice to have," and "can wait," cash flow gets easier.

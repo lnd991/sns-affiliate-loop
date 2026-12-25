@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/monitor-riser-drawer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-529.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20riser%20drawer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You want the monitor a little higher, or to stow the keyboard and small items under the screen. A monitor riser with a drawer underneath is a candidate for that. Because the structure puts the monitor on top and storage in the drawer below, it secures height and storage at once. But if load capacity or inner dimensions do not fit, the monitor on it becomes unstable or the drawer will not close. Decide before buying what you will put on and what you will stow, and measure dimensions and weight before choosing, to reduce mistakes. If you only care about monitor height see the [monitor riser checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), for organizing small items on the desk the [desk organizer checklist](/sns-affiliate-loop/en/2026/12/12/desk-organizer-checklist/), and for thinking about drawer storage itself the [drawer organizer checklist](/sns-affiliate-loop/en/2026/12/11/drawer-organizer-checklist/).

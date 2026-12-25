@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-wireguard-keepalive-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1136.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20wireguard%20keepalive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 WireGuard basically sends no packets when there is no traffic. So when a NAT or stateful firewall sits in between, its translation entries can expire during idle periods, and you can no longer reconnect from outside. `PersistentKeepalive` compensates for this. First get the overall settings from [the WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), the NAT concept from [the NAT66 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-nat66-checklist/), and the assumptions for connecting from outside from [the road warrior checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/).

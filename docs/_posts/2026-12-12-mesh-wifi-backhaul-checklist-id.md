@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/mesh-wifi-backhaul-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-709.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20wifi%20backhaul&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dalam Wi-Fi mesh, jalur komunikasi yang menghubungkan unit utama dan unit anak disebut backhaul. Kalau bagian yang menghubungkan unit anak dengan unit utama ini sempit, kecepatan bisa tidak keluar meskipun sinyal terlihat kuat di dekat unit anak. Gambaran keseluruhan konfigurasinya dijelaskan di [pemeriksaan sebelum memasang Wi-Fi mesh](/sns-affiliate-loop/id/2026/12/11/mesh-wifi-checklist/), penempatan unit anak di [pemeriksaan sebelum menempatkan unit anak Wi-Fi mesh](/sns-affiliate-loop/id/2026/12/12/mesh-wifi-placement-checklist/), dan hubungan antarperangkat di [pemeriksaan sebelum membuat diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/). Di sini, fokus pada backhaul dan hal yang perlu ditentukan sebelum membeli.

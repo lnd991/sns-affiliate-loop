@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-resume-application-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1424.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B1%25A5%25E6%25AD%25B4%25E6%259B%25B8%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20resume%20application&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI is good at turning notes about your work history into readable sentences. On the other hand, it adds grander phrasing than the reality or invents vague numbers. Nail down the facts first, and use AI for polishing.

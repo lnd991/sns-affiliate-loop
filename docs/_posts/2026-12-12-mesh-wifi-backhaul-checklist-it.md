@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/mesh-wifi-backhaul-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-709.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20wifi%20backhaul&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nel Wi-Fi mesh il percorso di comunicazione tra unità principale e secondarie si chiama backhaul. Se questo tratto è stretto, la velocità può non arrivare anche quando vicino all'unità secondaria il segnale sembra forte. Il quadro generale della configurazione è riassunto in [Controlli prima di introdurre il Wi-Fi mesh](/sns-affiliate-loop/it/2026/12/11/mesh-wifi-checklist/), il luogo dove mettere le unità secondarie in [Checklist da verificare prima di collocare le unità secondarie del Wi-Fi mesh](/sns-affiliate-loop/it/2026/12/12/mesh-wifi-placement-checklist/), il collegamento dei dispositivi in [Verifica prima di creare lo schema della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/). Qui ci limitiamo al backhaul e verifichiamo cosa decidere prima dell'acquisto.

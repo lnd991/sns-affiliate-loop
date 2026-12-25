@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-credit-check-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9093.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20credit%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Checking creditworthiness is the work of estimating whether you can collect the money you sold for. AI can help organize public information and list questions, but whether to extend credit should be decided by a person based on the amount and risk, consulting an expert when necessary.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-brainstorming-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1010.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20brainstorming&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat menentukan "apa yang akan dipelajari", jika tema yang muncul hanya dijajarkan apa adanya, Anda tidak bisa memutuskan mana yang dikerjakan lebih dahulu. Brainstorming adalah pekerjaan memperluas kandidat, tetapi jika dari awal Anda merancang sampai tahap merapikan pertanyaan, mengklasifikasi, mempersempit, dan menentukan urutan penelusuran setelah diperluas, Anda tidak akan mudah bingung nanti. Cara menuliskan isi kepala, cara merapikan kandidat yang muncul berdasarkan hubungannya, dan cara mengubah hal yang ingin dipelajari menjadi bentuk pertanyaan juga dapat dirujuk di [pemeriksaan sebelum memulai belajar brain dump](/sns-affiliate-loop/id/2026/12/12/learning-brain-dump-checklist/), [pemeriksaan sebelum memulai belajar merapikan dengan peta konsep](/sns-affiliate-loop/id/2026/12/12/learning-concept-map-checklist/), dan [pemeriksaan sebelum belajar membuat soal sendiri](/sns-affiliate-loop/id/2026/12/12/learning-question-generation-checklist/).

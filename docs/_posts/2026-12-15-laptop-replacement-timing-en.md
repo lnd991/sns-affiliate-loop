@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/laptop-replacement-timing/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52030.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20replacement%20timing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When replacing a laptop, it's easier to decide if, rather than waiting until it breaks, you separate the useful lifespan from the problems a new machine would actually solve. Replacing while "it just feels slow" can throw away problems that settings or part swaps could have fixed. Here is the order: record the symptoms, check the support end date, compare with repair, and prepare for migration afterward.

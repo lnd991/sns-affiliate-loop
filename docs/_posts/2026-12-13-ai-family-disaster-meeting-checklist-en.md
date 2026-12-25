@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-family-disaster-meeting-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50024.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20family%20disaster%20meeting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Disaster preparation is not only about gathering gear; it matters that the family talks in advance about "what to do when it happens." AI can organize the agenda and point out missing angles. However, decide the actual evacuation sites and contacts through your municipality's information and family discussion.

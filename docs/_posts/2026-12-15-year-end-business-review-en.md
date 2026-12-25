@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/year-end-business-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56028.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20business%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The year end is a chance to line up the year's income and expenses and find missing documents or contract items to confirm. Beyond preparing your tax return, tidying up so next year's invoicing and bookkeeping are easier makes the new year's work smoother. Here is the order for the stocktake.

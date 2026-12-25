@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/mic-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-496.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mic%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you use a microphone for calls or recording, fixing it to a stand instead of holding it frees both hands and makes it easier to keep a steady distance from your mouth. A stand is, however, a tool for supporting the microphone. If you do not first check that it fits your desk and your microphone, you run into problems like not being able to attach it, or it wobbling every time you use it. For the microphone itself see the [PC microphone checklist](/sns-affiliate-loop/en/2026/12/11/pc-microphone-checklist/); if you are considering an arm type, the [microphone arm checklist](/sns-affiliate-loop/en/2026/12/11/microphone-arm-checklist/); and for headphones, the [headphone stand checklist](/sns-affiliate-loop/en/2026/12/11/headphone-stand-checklist/) is also useful. Check the following points before you decide to buy.

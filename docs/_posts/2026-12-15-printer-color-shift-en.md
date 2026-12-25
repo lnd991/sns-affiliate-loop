@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/printer-color-shift/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53004.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20color%20shift&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When only the printout looks off in color, or characters come out faded here and there, the cause may not be a printer fault alone: paper settings or remaining ink can also be involved. Start with a test print to see which color or area is affected.

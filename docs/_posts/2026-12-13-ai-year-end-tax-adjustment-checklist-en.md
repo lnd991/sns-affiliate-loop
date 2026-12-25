@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-year-end-tax-adjustment-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50211-ai-year-end-tax-adjustment-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20year%20end%20tax%20adjustment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The year-end tax adjustment (nenmatsu chosei) is the procedure of reporting to your employer the insurance premiums and taxes you paid during the year so that overpaid tax is refunded. Always cross-check the amounts on the forms against the attached certificates yourself, and ask your company's person in charge or the tax office about anything unclear.

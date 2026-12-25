@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-process-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50006.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20process&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ci sono procedure vicine da memorizzare: configurazioni, creazione di fatture, esportazione di video. Se si passa all'IA il manuale, crea subito schede che chiedono l'ordine, ma se si memorizza così com'è il risultato diventa una memorizzazione inutilizzabile nel lavoro reale. Prima, se si fissa come dividere i passaggi in [Punti da verificare prima di creare flashcard per memorizzare procedure e processi](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-process-sequence-checklist/) e gli indizi dell'ordine in [Punti da verificare prima di creare flashcard per memorizzare l'ordine](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-ordering-checklist/), le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'ordine di verifica delle risposte dell'IA.

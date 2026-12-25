@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-question-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1244.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20question&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard sono uno strumento in cui si scrive la domanda sul davanti e la risposta sul retro, ma se il contenuto si impara davvero dipende molto dalla forma della domanda. Con domande ampie come «spiega ...», ogni volta che si guarda la risposta affiora una spiegazione diversa e non si capisce più se si è risposto correttamente. Al contrario, se la domanda è troppo ristretta, ci si limita a imparare a memoria la risposta senza saper spiegare il motivo. Prima di iniziare a crearle, se si fissa il principio di una domanda per scheda nei [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), si prende spunto dall'ordine con cui approfondire le domande in [cosa verificare prima di imparare con il metodo socratico](/sns-affiliate-loop/it/2026/12/12/learning-socratic-questioning-checklist/), e si decidono gli intervalli di ripasso in [cosa confermare prima di iniziare un ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/), si riduce il lavoro di rifare le schede in seguito.

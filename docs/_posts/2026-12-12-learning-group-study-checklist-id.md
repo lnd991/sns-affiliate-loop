@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-group-study-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-780.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20group%20study&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Keunggulan belajar kelompok adalah peserta dapat saling menjelaskan bagian yang sulit diselesaikan sendiri. Namun, jika dimulai dengan tujuan dan cara menjalankan yang kabur, waktu bisa habis hanya untuk obrolan dan mengatur jadwal, atau peserta terpecah antara yang berbicara dan yang hanya mendengar. Dengan menuliskan item yang diperiksa sebelum mulai, Anda tidak mudah merasa «ternyata tidak seperti yang saya bayangkan». Jika masih mencari tempat bergabung, lihat [Cara memilih komunitas belajar](/sns-affiliate-loop/id/2026/12/12/learning-community-selection-checklist/); jika ingin saling menunjukkan karya atau tugas, lihat [Hal yang perlu diperiksa sebelum memulai tinjauan sejawat](/sns-affiliate-loop/id/2026/12/12/learning-peer-review-checklist/); dan untuk membangun mekanisme melanjutkan, lihat [Hal yang perlu diperiksa sebelum membangun mekanisme agar belajar terus berlanjut](/sns-affiliate-loop/id/2026/12/12/learning-accountability-checklist/).

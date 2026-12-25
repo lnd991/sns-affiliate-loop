@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mouse-scroll-jump/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54003.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20scroll%20jump&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the screen jumps far after you turn the wheel just a little, you lose the place you were reading. The cause can be a setting that's too large, an unstable battery or connection, or dirt around the wheel. Check them in order starting from settings.

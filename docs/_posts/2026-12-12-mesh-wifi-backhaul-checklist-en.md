@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/mesh-wifi-backhaul-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-709.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20wifi%20backhaul&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In mesh Wi-Fi, the communication path connecting the main unit and the satellites is called the backhaul. If this section, where satellites exchange data with the main unit, is narrow, you may not get full speed even when the signal looks strong near the satellite. The overall setup is covered in the [mesh Wi-Fi setup checklist](/sns-affiliate-loop/en/2026/12/11/mesh-wifi-checklist/), satellite placement in the [checklist for placing mesh Wi-Fi satellites](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/), and how devices connect in the [home network diagram checklist](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/). Here we focus on the backhaul and the decisions to make before buying.

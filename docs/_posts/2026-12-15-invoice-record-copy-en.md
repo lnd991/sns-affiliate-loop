@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/invoice-record-copy/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52150.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20record%20copy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An invoice isn't finished when it's sent. When you check the basis of an amount, match a payment, or are asked to reissue, what you rely on is the copy in your hands. If copies are scattered, mix-ups happen: creating the same invoice twice, or dunning one that's already been paid. Here we organize copies in the order: gather, name, match, protect.

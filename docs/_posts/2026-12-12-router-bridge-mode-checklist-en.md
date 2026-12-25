@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-bridge-mode-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1011.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20bridge%20mode&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you want to add Wi-Fi under an existing router or ONU, using the extra device in bridge (AP) mode extends the signal without doubling the network. But you may lose access to the admin screen the moment you switch, so recording things beforehand matters. For thinking about where to place the unit, see [Mesh Wi-Fi placement checklist](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/); for organizing addresses, see [Home network IP address planning checks](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/); and for basic admin screen operation, see [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/).

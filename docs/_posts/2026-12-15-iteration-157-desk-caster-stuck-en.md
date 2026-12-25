@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-157-desk-caster-stuck/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51013.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20caster%20stuck&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Chair casters are small parts, but when they roll poorly, every small movement while seated takes effort. Forcing them can damage the floor or wear down the wheels. Before buying a new chair or casters, split the cause into four: floor compatibility, debris wrapped around them, stoppers, and stem seating or damage. Checking in order shows what can be fixed.

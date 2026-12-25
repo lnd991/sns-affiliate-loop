@@ -9,8 +9,8 @@ translation_key: podcast-learning-checklist
 lang: ru
 permalink: /ru/2026/12/12/podcast-learning-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=podcast%20learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Подкасты учат на слух в дороге или во время домашних дел, поэтому начать почти ничего не стоит. С другой стороны, если только слушать фоном, останется ощущение «я это слышал», а содержание потом не вспомнится. Если заранее решить, чему учиться и что делать после прослушивания, те же часы дадут больше. Чтобы улучшить понимание английского на слух, читайте в [Как завести привычку слушать английский](/sns-affiliate-loop/ru/2026/12/12/english-listening-habit-checklist/), о сохранении изученного — в [Как вести заметки в онлайн-учёбе](/sns-affiliate-loop/ru/2026/12/12/online-learning-note-taking-checklist/), о плане учёбы — в [Как организовать подготовку к квалификации](/sns-affiliate-loop/ru/2026/12/11/qualification-learning-habit/).

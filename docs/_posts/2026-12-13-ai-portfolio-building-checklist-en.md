@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-portfolio-building-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1419.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E"
-affiliate_advertiser: "ロリポップ！AIホームページ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20portfolio%20building&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A portfolio is material that tells a prospective client what it will be like to work with you. AI helps with organizing text and suggesting structure, but be careful about exaggerating your accomplishments or exposing customer information.

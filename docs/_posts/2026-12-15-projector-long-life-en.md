@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/projector-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52201.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=projector%20long%20life&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A projector keeps producing heat while it is on. Trouble is more often a combination of heat, dust, oil smoke and placement than a fault in the unit itself. Based on cautions that can be confirmed in official guidance, here is how to place and care for it for a long life. Your own model's manual takes precedence.

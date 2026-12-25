@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-sentence-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9057.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20sentence&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le schede con frasi di esempio sono un metodo per memorizzare non la parola e il significato in corrispondenza uno a uno, ma insieme a come la parola si usa nella frase. L'IA è comoda perché produce in poco tempo molte frasi di esempio, ma mescola tranquillamente espressioni innaturali o frasi in cui la parola da memorizzare non si può dedurre dal contesto. Prima di crearle, se si fissano le basi degli spazi vuoti e della traduzione in [Verifica introduttiva su come creare flashcard per memorizzare con frasi di esempio](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-sentence-checklist/) e la corrispondenza tra esempio e definizione in [Verifica introduttiva delle flashcard che usano esempi](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-example-checklist/), si capisce dove dubitare dell'output dell'IA. L'atteggiamento di non memorizzare così come sono le risposte dell'IA è trattato anche in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

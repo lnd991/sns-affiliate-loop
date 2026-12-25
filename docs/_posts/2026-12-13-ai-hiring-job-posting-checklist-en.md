@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-hiring-job-posting-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9065.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20hiring%20job%20posting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A job posting is the first document applicants use to judge "whether this job suits me." AI can polish the text and point out gaps, but make the working conditions accurate and consistent with the actual employment.

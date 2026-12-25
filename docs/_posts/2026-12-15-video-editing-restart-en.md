@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/video-editing-restart/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52122.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20restart&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Video editing is learning with many features to remember, and the longer the first piece you make, the easier it is to stall midway. After giving up, "starting over from scratch" tends to stop you at the same place again. Here we organize the procedure for getting the flow back from a short finished piece when you restart video editing.

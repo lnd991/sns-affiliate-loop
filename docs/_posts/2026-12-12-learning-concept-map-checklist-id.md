@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-concept-map-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-806.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20concept%20map&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Peta konsep adalah cara menyimpan isi yang dipelajari bukan hanya sebagai kata, tetapi sebagai diagram sampai hubungan antar kata. Tulis tema pusat di tengah kertas atau layar, lalu hubungkan kata-kata terkait dengan garis. Jika mulai tanpa menentukan prosedur, semakin banyak garis semakin sulit dibaca, dan membuat diagram itu sendiri menjadi tujuan. Jika merapikan catatan kuliah, [pemeriksaan sebelum belajar cara mencatat pembelajaran online](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); jika memilih tempat menulis, [pemeriksaan sebelum memilih aplikasi catatan](/sns-affiliate-loop/id/2026/12/12/note-app-selection-checklist/); untuk tips melanjutkan belajar, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/) juga dapat dirujuk.

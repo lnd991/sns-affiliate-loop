@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-matching-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1378.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20matching&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika AI diberi daftar istilah dan definisi, ia langsung membuat pasangan format mencocokkan. Namun, jika pasangan yang keluar dipakai apa adanya, kiri-kanan tidak satu lawan satu, ada dua jawaban yang sama, atau tercampur penjelasan yang tidak ada di materi asli. Sebelumnya, kuasai dasar penyusunan pasangan di [Hal yang perlu dicek sebelum mulai membuat flashcard format mencocokkan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-matching-checklist/), lihat cara mempersempit calon di [Hal yang perlu dicek sebelum mulai membuat flashcard pilihan ganda](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-multiple-choice-checklist/), dan gunakan dengan asumsi Anda sendiri yang memastikan keluaran seperti di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka pembuatan ulang berkurang.

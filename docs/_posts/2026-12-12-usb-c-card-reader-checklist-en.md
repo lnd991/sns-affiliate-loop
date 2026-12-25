@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-c-card-reader-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-782.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20card%20reader&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Moving data from SD or microSD cards to a PC, such as camera photos, smartphone videos, or document PDFs, happens often. A USB-C card reader is a small tool that fits in your palm, but the experience changes with the card types you want to read, the speed figures, the connector shape, and how power is handled. Realizing after buying that "the card doesn't fit", "it's slower than expected", or "it doesn't match the PC's port" costs you a return or a repurchase.

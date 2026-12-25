@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-c-to-rs232-adapter-case-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50153-usb-c-to-rs232-adapter-case-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20to%20rs232%20adapter%20case&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 RS-232 devices are used in work-from-home tasks too: router console operation, logging from instruments, PLC maintenance and so on. USB-C to RS-232 adapters are often small cases holding a conversion board and connectors, and even when they look the same, the case material, screws, cable retention and isolation handling differ. For communication settings, see [USB-C to RS-232 cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for isolation, [USB-C to RS-232 isolated adapter](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-isolation-checklist/); for power, check together with [USB-C to RS-232 adapter power](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-power-checklist/).

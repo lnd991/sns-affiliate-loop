@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-study-playlist-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-985.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20study%20playlist&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда растёт число материалов для изучения: видеоуроки, подкасты, статьи, легко сомневаться, «с чего начать». Учебный плейлист — механизм, который выстраивает материалы в один поток, чтобы при каждом открытии не думать, что делать дальше. Перед созданием определите рамку доступного времени по [Что проверить перед составлением учебного расписания](/sns-affiliate-loop/ru/2026/12/12/learning-schedule-planning-checklist/), а если много материалов только для слуха, прочитайте и «Как начать обучение через подкасты», если учитесь видеомонтажу — «Как выбирать учебные ресурсы по видеомонтажу»: узнаете о нюансах по типам материалов.

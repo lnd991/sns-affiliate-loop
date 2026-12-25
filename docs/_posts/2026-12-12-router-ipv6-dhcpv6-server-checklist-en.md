@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-dhcpv6-server-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1314.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20dhcpv6%20server&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 DHCPv6 server settings are split across screens for the pool, RA flags, lease time, reservations and DNS distribution, so a change you intend in one place can end up contradicting another setting. The overall role of DHCPv6 is organized in [the checklist before configuring DHCPv6 on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dhcpv6-checklist/), fixed assignments in [the checks before configuring a DHCP reservation](/sns-affiliate-loop/en/2026/12/12/router-dhcp-reservation-checklist/), and DNS distribution via RA in [the checklist before handing out DNS with IPv6 RA](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ra-dns-checklist/).

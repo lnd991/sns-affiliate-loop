@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-flashcard-suspend-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1051.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20suspend&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 As you keep up with flashcards, cards appear that you do not want to review right now, or whose content has gone out of date. If you delete them every time, you end up remaking them when you need them later. Suspension is a feature that takes a card out of the review queue without deleting it. It is often part of an app's settings, and if you do not decide how to use it, the number of cards left suspended and forgotten grows. For differences between apps' features, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); for cleaning up when cards multiply, see [what to check before organizing flashcard decks](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-deck-organization-checklist/); and for review intervals, see [what to check before starting a review schedule](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-review-schedule-checklist/).

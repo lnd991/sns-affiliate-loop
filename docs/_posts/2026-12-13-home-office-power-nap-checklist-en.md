@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/home-office-power-nap-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1219.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%259E%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20power%20nap&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Feeling sleepy after lunch is natural. Sleeping long affects your night sleep, so when working from home aim for "short, at a fixed time, easy to wake from."

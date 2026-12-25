@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-top-condensation/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52069.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20top%20condensation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A work-from-home desk is a place where cold things and moisture-producing things — the window, wall, laptop, charger — gather on the same surface. Condensation does not only form on window glass; on the desk top too, water collects under mats or stands and in other hard-to-see places. Left alone it causes mold, so check in the order of identifying the place, drying it, and returning to a layout where it does not recur.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-copyright-work-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1406.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
-affiliate_advertiser: "文賢"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20copyright%20work&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you use text or images made with generative AI for work, you need to check copyright. The Agency for Cultural Affairs compiled its thinking on AI and copyright in March 2024, and published a checklist and guidance in July 2024. It is easier to organize things if you consider the material you input and the deliverable you output separately.

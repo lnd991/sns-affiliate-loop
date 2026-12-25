@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-typing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1390.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20typing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA può creare in poco tempo decine di schede, ma in proporzione si mescolano differenze di grafia ed errori solo plausibili. Nel formato da compilare, poiché si digita da soli la risposta, una differenza di grafia diventa direttamente una risposta errata. Per le basi del formato da compilare consulta [Verifica introduttiva delle flashcard da compilare](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-typing-checklist/), per le domande di ortografia [Verifica introduttiva delle flashcard per memorizzare l'ortografia](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-spelling-checklist/), per come verificare le risposte dell'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

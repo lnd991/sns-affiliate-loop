@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-172-business-invoice-sending/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51028.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20invoice%20sending&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Invoices are documents where you can concentrate on creating them, yet management of "did I send it," "when did I send it," "did it arrive" easily falls through. Especially when working from home, the result of mailing or sending email is hard to see, and without deciding when to check, you notice only after the payment due date. Here's how to choose the sending method, when to send, and what to do when it doesn't arrive.

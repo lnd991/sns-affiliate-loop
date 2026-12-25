@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-financial-statements-reading-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9063.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20financial%20statements%20reading&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Financial statements show the state of a company or your own business in numbers. AI can explain terms and point out things that look odd, but it makes transcription mistakes and misreadings, so check against the original documents.

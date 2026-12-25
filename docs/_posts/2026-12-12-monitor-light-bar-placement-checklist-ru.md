@@ -9,8 +9,8 @@ translation_key: monitor-light-bar-placement-checklist
 lang: ru
 permalink: /ru/2026/12/12/monitor-light-bar-placement-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20light%20bar%20placement&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Световая панель для монитора — это лампа, которая ставится сверху на экран. Как выбрать яркость и цветовую температуру, собрано в статье [Перед установкой световой панели для монитора — расположение и настройка яркости](/sns-affiliate-loop/ru/2026/12/11/monitor-light-bar-checklist/), а здесь пойдём по порядку: толщина монитора, пересечение с камерой, направление света, отражения, устойчивость зажима, цена. О том, как это выглядит в веб-конференции, читайте в «Как организовать освещение для веб-конференции», о местном свете — в [Проверка перед покупкой лампочки для настольной лампы](/sns-affiliate-loop/ru/2026/12/12/desk-lamp-bulb-checklist/).

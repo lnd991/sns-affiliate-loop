@@ -9,8 +9,8 @@ permalink: /en/2026/12/16/household-budget-environment-investment/
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2112.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=household%20budget%20environment%20investment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even if wages rise, if household spending is rising too, there is no room left for environment investment. Here, using wage-earner household data from the Statistics Bureau's "Family Income and Expenditure Survey Report" (September 2026, published November 10, 2026), we check spending movements and organize how to think about spending on your work environment.

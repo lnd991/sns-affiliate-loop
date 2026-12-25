@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50085-learning-ai-flashcard-suspend-reason-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20suspend%20reason&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika meminta AI, flashcard bertambah puluhan dalam waktu singkat. Karena itu, kartu yang tetap gagal meski diulang dan kartu yang isinya usang juga mudah tercampur. Operasi menghentikannya selesai dalam beberapa klik, tetapi jika alasannya tidak ditinggalkan, beberapa minggu kemudian Anda sendiri tidak akan tahu «mengapa dihentikan». Untuk dasar penghentian, lihat [Hal yang perlu dicek saat menilai flashcard yang dihentikan sementara dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-suspend-checklist/); untuk penanganan kartu sulit, [Pemeriksaan sebelum menangani leech (kartu sulit) flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-leech-checklist/); untuk cara menjalankan ulangan, [Daftar periksa sebelum memulai jadwal ulangan flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/).

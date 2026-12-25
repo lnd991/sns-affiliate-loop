@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-study-environment-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-862.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20study%20environment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Penyebab tidak bisa konsentrasi saat belajar lebih sering ada pada lingkungan daripada lemahnya kemauan. Jika meja berantakan atau kursi tidak cocok sehingga Anda terus mengubah posisi, perhatian Anda terpakai untuk menyesuaikan lingkungan, bukan untuk belajar. Jika Anda meninjau tempat kerja sebelum mulai belajar, interupsi setelah mulai akan berkurang. Untuk pencahayaan sekitar meja, lihat juga [pemeriksaan sebelum memakai lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); untuk bagian pinggang kursi, [pemeriksaan sebelum memakai penopang pinggang kursi](/sns-affiliate-loop/id/2026/12/12/chair-lumbar-support-checklist/); dan untuk cara membagi waktu belajar, [hal yang perlu diperiksa untuk belajar ala Pomodoro](/sns-affiliate-loop/id/2026/12/12/learning-pomodoro-checklist/).

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-handwriting-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1442.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20handwriting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA è brava a rifinire in stile manoscritto caratteri e illustrazioni specificati. Tuttavia, proprio perché l'aspetto è naturale, ha il difetto che errori di scrittura o simboli deformati si notano poco. Prima di iniziare, se si fissano in [Verifiche prima di creare flashcard a mano](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-handwriting-checklist/) la distinzione tra manoscritto e digitale, si decide in [Verifiche prima di creare flashcard manoscritte · con illustrazioni](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-drawing-checklist/) la divisione dei ruoli tra figure e testo e si acquista l'abitudine di verificare l'output con [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), ci si accorge degli errori prima di memorizzare contenuti sbagliati.

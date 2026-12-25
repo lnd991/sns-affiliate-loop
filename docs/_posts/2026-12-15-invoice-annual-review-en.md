@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/invoice-annual-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52154.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20annual%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An invoice isn't finished once you make a template. Over the years, things change little by little: the consumption tax invoice system, electronic storage, the contacts at your clients, payment terms. If you pick one day a year for a full check, you can skip repeating tiny checks every month. Here's the review order so that sole proprietors and side-job workers handling invoices can finish it quickly.

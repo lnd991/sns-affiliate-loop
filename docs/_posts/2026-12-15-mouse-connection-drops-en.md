@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mouse-connection-drops/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56036.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20connection%20drops&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The mouse suddenly stops. It stays disconnected. It drops only after waking from sleep. The same "connection drops" can have different causes. Before buying a replacement, narrow it down from how it drops and how it connects.

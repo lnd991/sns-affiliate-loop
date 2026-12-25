@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/paid-leave-usage-data/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2125.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=paid%20leave%20usage%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Working from home and designing time off are directly connected. Whether the issue is "I want to work from home because I can't take time off" or "I want to manage my own time while working from home," national leave data provides the baseline. Here we use figures from the Ministry of Health, Labour and Welfare's 2025 (Reiwa 7) Comprehensive Survey of Working Conditions (published December 9, 2026) to check where holidays and paid leave stand now.

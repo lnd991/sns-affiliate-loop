@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/onu-outage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52222.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=onu%20outage%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The ONU (optical network unit) is the entry device that terminates the fiber cable and gathers your home internet and Hikari Denwa phone service. NTT West also explains that the ONU and home gateway are devices it provides. When the connection drops, you want to blame the ONU, but the cause can be the power, a cable, the line side, or something after the router. Here is the order for checking whether the ONU itself has failed.

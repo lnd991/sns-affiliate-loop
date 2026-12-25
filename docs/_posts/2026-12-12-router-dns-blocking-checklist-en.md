@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-dns-blocking-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-988.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20dns%20blocking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 DNS filtering is a mechanism where the router stops connections to specified categories or sites at the stage of resolving domain names. Unlike per-app restrictions, it applies at once to every device connected by Wi-Fi or cable. Convenient as that is, it can block sites you need for work, or leave you stuck not knowing how to lift it. Before configuring, write out the purpose and how to revert. For the basics of DNS, read [Router DNS settings checks](/sns-affiliate-loop/en/2026/12/12/router-dns-settings-checklist/) too, along with [Access restriction checks](/sns-affiliate-loop/en/2026/12/12/router-access-schedule-checklist/) for time-based limits and [Home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) for whole-home safety.

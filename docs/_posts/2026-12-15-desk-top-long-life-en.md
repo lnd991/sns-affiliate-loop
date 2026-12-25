@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-top-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52052.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20top%20long%20life&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A desk top wears a little every day through cleaning and moving. Reducing the causes first, rather than repairing, saves both effort and cost. Here we separate the factors involved into five and organize them in the order of daily habits and a monthly inspection.

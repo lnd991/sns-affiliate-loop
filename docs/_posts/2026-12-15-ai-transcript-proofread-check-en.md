@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-transcript-proofread-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54043.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20transcript%20proofread%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An AI transcript is handy as a draft that produces readable text quickly, but left as-is it keeps typos and mishearings. YouTube help also says a manually checked transcript is more accurate than automatic captions. Fix it in the order: re-listen → proper nouns → tidy spoken language → confirm speakers.

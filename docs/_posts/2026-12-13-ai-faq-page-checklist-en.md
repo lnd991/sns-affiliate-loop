@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-faq-page-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1437.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20faq%20page&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An FAQ is a page that reduces inquiries and lets customers solve things themselves. AI helps organize questions and draft answers, but prices, deadlines and conditions go out of date easily, so check them against official information.

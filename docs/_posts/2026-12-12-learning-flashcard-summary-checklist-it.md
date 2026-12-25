@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-summary-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1163.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20summary&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le schede riassuntive concentrano in una scheda il contenuto di un capitolo o di una sezione. Usate insieme alle singole schede di termini, rendono più facile seguire il flusso del ripasso, ma se si stipano troppi punti chiave diventano «schede da leggere soltanto» e non un esercizio di rievocazione. Prima di crearle, se verifichi le basi di una domanda per scheda nei [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), come scegliere i punti chiave in [verifiche prima di iniziare a studiare la scrittura di riassunti](/sns-affiliate-loop/it/2026/12/12/learning-summary-writing-checklist/), e il momento della revisione in [verifiche prima di rivedere gli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-review-checklist/), i punti di questo articolo si collegano.

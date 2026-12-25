@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/web-meeting-lighting-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-596.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=web%20meeting%20lighting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In a web meeting, how your face looks matters as much as what you say. Before adding lighting, check the window position and the room lights, and write out what is bright and what is dark within the camera's view, and you can narrow down what you need. For color temperature around the desk, see [the pre-purchase check for desk lights](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for where to put the camera, [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); and for presentations with screen sharing, [the pre-purchase check for presentation preparation](/sns-affiliate-loop/en/2026/12/12/presentation-preparation-checklist/).

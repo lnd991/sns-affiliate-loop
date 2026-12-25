@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-language-exchange-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1333.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B5A6IA+428Q+62U36"
-affiliate_advertiser: "キャンブリー"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20language%20exchange&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Usando l'IA come interlocutore per le lingue, si può parlare quante volte si vuole senza preoccuparsi della disponibilità dell'altra persona. Tuttavia, se le istruzioni restano vaghe, si finisce con una conversazione «ci siamo capiti più o meno» e non si capisce cosa si è imparato. Se si combinano l'esercizio per abituarsi ai suoni dell'inglese in [Verifica introduttiva su come iniziare lo shadowing in inglese](/sns-affiliate-loop/it/2026/12/12/english-shadowing-checklist/), l'esercizio di ascoltare e ripetere in [Verifica introduttiva dell'apprendimento ascoltando e ripetendo](/sns-affiliate-loop/it/2026/12/12/learning-listen-and-repeat-checklist/) e l'organizzazione generale dello studio in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), è più facile collegare la conversazione alla registrazione e al ripasso.

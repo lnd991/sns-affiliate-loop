@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-group-study-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-780.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20group%20study&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lo studio di gruppo ha il vantaggio di potersi spiegare a vicenda i punti in cui ci si blocca da soli. Però, se si inizia con scopo e modalità di svolgimento vaghi, il tempo passa solo tra chiacchiere e coordinamento delle date, oppure si divide tra chi parla e chi ascolta e basta. Scrivendo prima i punti da verificare, è più difficile che in seguito si pensi «non era come immaginavo». Se sei nella fase di ricerca di un gruppo, fai riferimento a [come scegliere una comunità di apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-community-selection-checklist/), se volete mostrarvi a vicenda lavori e compiti a [punti da verificare prima di iniziare la revisione tra pari nello studio](/sns-affiliate-loop/it/2026/12/12/learning-peer-review-checklist/), e per creare un sistema per continuare a [punti da verificare prima di creare un sistema per continuare a studiare](/sns-affiliate-loop/it/2026/12/12/learning-accountability-checklist/).

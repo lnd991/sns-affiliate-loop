@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52160.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When people hear "digitizing quotations," they may imagine turning them into PDFs and sending them by email. A quotation, though, is reissued several times as amounts and terms change, and the accepted version becomes the basis for the invoice. Unless you organize creation, sending, storage and handoff to invoicing separately, "the version I think is latest" and "the version the other party agreed to" get mixed up. For people handling quotations while working from home or on a side job, here is the order to organize it.

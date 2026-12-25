@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/learning-note-index-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1224.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20note%20index&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Notes are useful when you write them, but a few months later you tend to wonder "where was that part?" An index shortens the time for review and reference.

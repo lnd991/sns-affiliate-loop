@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-stats-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9053.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20stats&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Layar statistik aplikasi flashcard menampilkan tingkat jawaban benar dan jumlah ulangan, tetapi jika diserahkan ke AI dengan arti angka yang salah tangkap, AI bisa mengembalikan analisis yang kalimatnya rapi tetapi dasarnya meleset. Karena AI menjelaskan dengan lancar, ia tampak yakin bahkan ketika premisnya salah; karena itu pemeriksaan sebelum menyerahkan penting. Untuk dasar statistik, lihat [Hal yang perlu dicek sebelum mulai melihat statistik belajar flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-stats-checklist/); untuk penanganan kartu sulit, [Pemeriksaan sebelum menangani leech (kartu sulit) flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-leech-checklist/); untuk cara berinteraksi dengan AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/monitor-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-497.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A monitor stand is a tool for raising the screen by putting it on a platform. Just-plonk-on-the-desk types are easy to mount, but a heavy screen wobbles, or it sticks out if the desktop is narrow. Matching the measured values of your screen and desk before buying reduces redoing things after installation. For height adjustment on the desk see the [monitor riser checklist](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/), for fixing with an arm the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), and for brightness around the screen the [monitor light bar checklist](/sns-affiliate-loop/en/2026/12/11/monitor-light-bar-checklist/).

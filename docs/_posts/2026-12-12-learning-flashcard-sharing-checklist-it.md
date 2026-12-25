@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-sharing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1031.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard create da soli, se passate a compagni di studio o famiglia, risparmiano a vicenda il lavoro di rifarle. Però il modo di condividerle varia da app ad app, e se si consegnano senza decidere la portata e la gestione degli aggiornamenti, il mazzo dell'altra persona cambia da solo o si perdono i dati originali. Prima di consegnarle, se verifichi le funzioni di condivisione ed esportazione in [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), e il modo di dividere i mazzi nei [punti da verificare prima di iniziare a ordinare il mazzo di flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-deck-organization-checklist/), l'unità da consegnare diventa chiara. Qui di seguito si riassumono i punti da verificare, divisi tra prima e dopo la consegna.

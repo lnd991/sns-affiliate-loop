@@ -9,8 +9,8 @@ permalink: /en/2026/12/21/remote-worker-tax-calendar/
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60839.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=remote%20worker%20tax%20calendar&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With money paperwork, forgetting a deadline costs you. Keep the flow of the year in a calendar. For exact dates, check the [National Tax Agency](https://www.nta.go.jp/) or your municipality's guidance.

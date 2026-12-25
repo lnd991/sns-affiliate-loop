@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-spaced-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50064-learning-ai-flashcard-spaced-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20spaced&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA, solo passandole il materiale, crea in gran quantità flashcard e propone anche gli intervalli di ripasso. Tuttavia, gli intervalli proposti non guardano il tuo tasso di risposte corrette: sono solo un riferimento generale. Le basi della ripetizione dilazionata sono in [Checklist da verificare prima di iniziare il ripasso dilazionato](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/), e come costruire il programma di ripasso in [Checklist da verificare prima di iniziare un programma di ripasso delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-review-schedule-checklist/). Anche le basi del rapporto con l'assistente di studio IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) sono utili.

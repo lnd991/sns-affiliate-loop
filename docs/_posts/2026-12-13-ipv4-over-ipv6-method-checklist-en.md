@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ipv4-over-ipv6-method-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1231.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=ipv4%20over%20ipv6%20method&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 There is more than one way to connect over IPv6. Depending on the method, whether IPv4 sites work, whether setup is automatic or manual, and what equipment is supported all change.

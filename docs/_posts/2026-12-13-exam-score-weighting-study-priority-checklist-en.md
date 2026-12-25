@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/exam-score-weighting-study-priority-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1241.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=exam%20score%20weighting%20study%20priority&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even with the same hour of study, a high-scoring field and a low-scoring field have different effects on passing. That said, deciding by score weight alone leaves gaps in the basics.

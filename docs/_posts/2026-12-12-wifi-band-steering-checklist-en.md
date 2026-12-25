@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-band-steering-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-672.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20band%20steering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Band steering is the feature that puts the 2.4GHz and 5GHz bands of your home Wi-Fi under the same SSID and assigns devices to them automatically. Before enabling it, narrow down the cause of the slowness with [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); if you want stable meetings, also see [the QoS (prioritization) check](/sns-affiliate-loop/en/2026/12/12/wifi-qos-setting-checklist/); and if you are thinking of replacing your router, see [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/) as well.

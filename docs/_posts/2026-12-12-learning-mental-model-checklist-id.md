@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-mental-model-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-888.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20mental%20model&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Belajar sebagai model mental berarti memahami sebagai rangkaian mekanisme «apa memengaruhi apa dan mengapa demikian», bukan menghafal istilah dan prosedur satu per satu. Jika ditangkap sebagai mekanisme, bahkan pada soal yang baru pertama kali dilihat Anda lebih mudah memutuskan bagian pengetahuan yang dihafal mana yang dipakai. Sebelum mulai, jika Anda memahami bentuk latihan penjelasan di [Hal yang perlu diperiksa sebelum memulai elaborative rehearsal (tinjauan ulang dengan menjelaskan memakai kata sendiri)](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/), dan menentukan cara menyimpan hubungan dalam diagram di [Pemeriksaan sebelum mulai belajar yang ditata dengan peta pikiran](/sns-affiliate-loop/id/2026/12/12/learning-concept-map-checklist/), celah dalam pemahaman lebih mudah ditemukan. Jika ingin penjelasan Anda didengarkan orang lain, lihat juga [Hal yang perlu diperiksa sebelum memulai belajar ala Feynman](/sns-affiliate-loop/id/2026/12/12/learning-feynman-technique-checklist/).

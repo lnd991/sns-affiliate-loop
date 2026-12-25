@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/nas-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-704.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNAS%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=nas%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat data untuk bekerja dari rumah bertambah, menyimpannya hanya di satu PC terasa tidak aman. NAS (network attached storage) bisa dipakai sebagai tujuan penyimpanan bersama oleh beberapa perangkat di rumah, sehingga menjadi wadah untuk cadangan dan berbagi. Tulis dulu apa yang disimpan dan siapa yang mengaksesnya dari mana, baru persempit pilihan. Untuk cara berpikir tujuan cadangan, lihat [pemeriksaan sebelum memasang NAS di rumah](/sns-affiliate-loop/id/2026/12/11/home-nas-backup-checklist/); untuk hubungan antarperangkat, [pemeriksaan sebelum membuat diagram jaringan rumah](/sns-affiliate-loop/id/2026/12/12/home-network-diagram-checklist/); untuk drive tunggal, lihat juga [pemeriksaan sebelum memakai drive untuk cadangan PC](/sns-affiliate-loop/id/2026/12/12/pc-backup-drive-checklist/).

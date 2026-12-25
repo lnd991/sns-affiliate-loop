@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-coding-free-tier/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52195.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20coding%20free%20tier&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A "free plan" for AI coding tools doesn't mean the same thing everywhere. There are differences like code completion available but agents limited, or chat available but only automatic model selection. Here, based on what can be confirmed on the official pages of GitHub Copilot, OpenAI Codex, Claude and Gemini Code Assist, we organize how to read a free tier and what to do when it runs short. Usage counts and prices are as of December 2026 and may change.

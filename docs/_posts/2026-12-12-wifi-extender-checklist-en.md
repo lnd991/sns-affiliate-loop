@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-extender-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-644.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20extender&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When Wi-Fi drops or video stops every time you move rooms, you consider buying an extender. An extender receives the router's signal and transmits it again. If you get the combination with the router or the placement wrong, it may connect but be slow, so decide what to check before buying. For choosing the extender itself, see [Wi-Fi repeater: what to check before installing](/sns-affiliate-loop/en/2026/12/11/wifi-repeater-checklist/); for where to put the router, see [Home Wi-Fi router placement: what to check](/sns-affiliate-loop/en/2026/12/12/home-wifi-router-placement-checklist/); and if you are torn between mesh Wi-Fi, read [Checklist before placing mesh Wi-Fi satellites](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/) as well.

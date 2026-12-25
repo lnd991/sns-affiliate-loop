@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-6to4-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1278.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%206to4&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 6to4 is an early transition method for carrying IPv6 over an IPv4 line. These days native IPv6 is available on many lines, so check whether you have it first and use 6to4 only if you have a reason. For tunnels in general, see the [IPv6 tunnel connection checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-tunnel-checklist/); for leaving it to the upstream device, see [IPv6 passthrough checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-passthrough-checklist/); and for defending your home, see [Home network security checks](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).

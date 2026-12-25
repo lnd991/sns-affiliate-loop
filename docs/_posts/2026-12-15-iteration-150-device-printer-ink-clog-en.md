@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-150-device-printer-ink-clog/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51006.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20printer%20ink%20clog&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You go to print a work document and the text is faint, a color is missing, or the page comes out blank — printer trouble tends to surface right before you need it. Here, assuming a home inkjet printer, is the order you can check yourself before replacing or repairing it. Note that laser printers use toner rather than ink, so the places to check differ.

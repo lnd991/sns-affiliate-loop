@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/startup-closure-rate-data/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2121.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=startup%20closure%20rate%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When considering going independent or opening a business, how many companies are born each year and how many quit shows how fast the market turns over. Here we read the entry and exit data using figures from the Small and Medium Enterprise Agency's 2026 White Paper on Small and Medium Enterprises (FY 2025 trends).

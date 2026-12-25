@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-listener-query-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9024.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20listener%20query&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In IPv6 multicast, the router (querier) asks "who is receiving which group," and devices answer with reports. That query is the MLDv2 Listener Query (ICMPv6 type 130), and there are general queries asking everyone and specific queries targeting a group or source. Here we organize query types, source specification, the S flag, how to check, and how to restore. For basic terms, read [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for the querying role, [the checklist for checking the IPv6 MLD querier](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-querier-checklist/); for response time, [the checklist for checking the IPv6 MLD maximum response time](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-max-response-checklist/); for retransmission count, [the checklist for checking the IPv6 MLD robustness variable](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-robustness-checklist/); and for version determination, [the checklist for checking the IPv6 MLD version](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-version-checklist/).

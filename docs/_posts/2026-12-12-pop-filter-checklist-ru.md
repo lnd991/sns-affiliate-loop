@@ -9,8 +9,8 @@ translation_key: pop-filter-checklist
 lang: ru
 permalink: /ru/2026/12/12/pop-filter-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259D%25E3%2583%2583%25E3%2583%2597%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pop%20filter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда микрофон используют для записи или веб-встреч, дыхание улавливается микрофоном и звуки «п», «б» выходят слишком громкими. Поп-фильтр — сетчатая насадка между ртом и микрофоном, которая смягчает такие взрывные звуки. Если до покупки проверить совместимость с микрофоном и способ крепления, вы не окажетесь в ситуации «пришло, а надеть нельзя». Об инструментах для микрофона читайте в [Проверке перед покупкой микрофонной стойки](/sns-affiliate-loop/ru/2026/12/11/microphone-arm-checklist/), об общем звуке — в [Проверке перед покупкой наушников](/sns-affiliate-loop/ru/2026/12/11/headphone-checklist/).

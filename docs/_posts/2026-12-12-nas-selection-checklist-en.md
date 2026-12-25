@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/nas-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-704.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNAS%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=nas%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 As work-from-home data grows, leaving it all on one PC feels risky. A NAS (network-attached storage) lets several devices at home use the same storage, so it can serve as a place for backups and sharing. Start by writing out what you will store and who will use it from where, then narrow candidates. For thinking about backup destinations see the [home NAS backup checklist](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/), for how devices connect the [home network diagram checklist](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), and for drives on their own the [PC backup drive checklist](/sns-affiliate-loop/en/2026/12/12/pc-backup-drive-checklist/).

@@ -9,8 +9,8 @@ translation_key: mobile-tethering-checklist
 lang: ru
 permalink: /ru/2026/12/12/mobile-tethering-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20tethering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Раздача интернета (тетеринг) делит линию смартфона с ПК и другими устройствами. Настроить её просто, но если упустить из виду трафик, батарею и безопасность, можно незаметно израсходовать слишком много или получить нестабильное соединение.

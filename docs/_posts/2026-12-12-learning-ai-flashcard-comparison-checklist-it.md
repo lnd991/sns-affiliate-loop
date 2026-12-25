@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-comparison-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50003.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20comparison&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si chiede all'IA «trasforma in scheda la differenza tra A e B», escono subito confronti plausibili. Tuttavia, se i punti di vista sono mescolati, se si allineano solo lunghe differenze, o se si aggiungono differenze non presenti nel materiale originale, si memorizza in forma sbagliata. Prima fissa le basi degli assi di confronto in [Verifica introduttiva delle flashcard per imparare confrontando](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-comparison-checklist/), il modo di allineare righe e colonne in [Verifiche sulle flashcard in formato tabella](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-table-checklist/) e l'ordine per verificare le risposte dell'IA in [Verifiche prima di usare un assistente di studio IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/): così non memorizzi le schede ottenute così come sono.

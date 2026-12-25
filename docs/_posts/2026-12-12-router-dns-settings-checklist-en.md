@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-dns-settings-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-885.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20dns%20settings&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 DNS, which looks up the destination address from a website's name, can be switched all at once in the router settings. Convenient as that is, changing the values affects every device in the home, so decide the purpose and how to restore before working. For a basic review of the admin screen, see [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for measuring speed after the change, see [Home network speed test checklist](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/). If you keep admin passwords, reading [Password manager checks](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/) too gives peace of mind.

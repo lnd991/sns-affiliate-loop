@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/learn-note-photo-organizing/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55018.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20note%20photo%20organizing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Paper notes, kept as photos, can be impossible to find even when they "should be there." They only have meaning once they are readable, searchable and reviewable. Check in order: preparing before shooting, then saving names, then reviewing.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-habit-stacking-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-906.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20habit%20stacking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Untuk melanjutkan belajar, lebih stabil membuat tempat untuk belajar di dalam alur harian daripada mengandalkan semangat. Habit stacking (menumpuk kebiasaan), yaitu meletakkan belajar kecil tepat setelah kebiasaan yang sudah ada, adalah salah satu caranya. Namun, jika dimulai tanpa menentukan kebiasaan yang ditempeli dan pemicunya, pada hari sibuk alurnya rusak dan Anda tidak bisa kembali. Jika Anda menata cara pencatatan dan tinjauan ulang di [Hal yang perlu diperiksa sebelum membangun mekanisme agar belajar terus berlanjut](/sns-affiliate-loop/id/2026/12/12/learning-accountability-checklist/), dan menentukan durasi satu sesi di [Hal yang perlu diperiksa sebelum memulai belajar ala Pomodoro](/sns-affiliate-loop/id/2026/12/12/learning-pomodoro-checklist/), akan lebih mudah dikombinasikan. Jika ingin menentukan dari rentang waktu, lihat juga [Hal yang perlu diperiksa sebelum menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/).

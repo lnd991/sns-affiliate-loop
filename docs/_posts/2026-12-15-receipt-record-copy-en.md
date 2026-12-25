@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-record-copy/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52152.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20record%20copy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With receipts, it helps at tax-return time not only to know where the original is, but to trace what transaction an amount was recorded as. But if the copies you kept are scattered across folders, or the thermal paper has faded, they are useless when you need them. Here we organize how to keep copies for day-to-day checking, separately from where the originals are stored.

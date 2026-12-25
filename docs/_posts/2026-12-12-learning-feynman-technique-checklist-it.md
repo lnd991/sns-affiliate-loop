@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-feynman-technique-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-813.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20feynman%20technique&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il metodo Feynman è un modo di verificare la comprensione spiegando un tema da imparare «come se lo si insegnasse a qualcuno». Provando a spiegare, emergono i punti in cui ci si blocca o le parti memorizzate in modo ambiguo, quindi è più facile notare i buchi che con la sola rilettura. Prima di iniziare, fissando la forma base della spiegazione con [i punti da verificare prima di iniziare la rielaborazione (ripasso spiegando con parole proprie)](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/), e se si fa ascoltare la spiegazione a qualcuno, preparando il modo di chiedere con i [punti da verificare prima di iniziare la revisione tra pari](/sns-affiliate-loop/it/2026/12/12/learning-peer-review-checklist/), i commenti che si ricevono diventano concreti.

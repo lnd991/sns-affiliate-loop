@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-spelling-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1069.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20spelling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kartu flash untuk menghafal ejaan dibuat agar menjadi latihan mengingat ejaan sendiri dari arti atau bunyinya. Jika hanya memilih jawaban dari pilihan, kemampuan menulis ejaan yang benar sulit terbentuk, jadi tetapkan terlebih dahulu apa yang ditanyakan. Untuk cara dasar membuat kartu, rujuk [Item pemeriksaan sebelum membuat kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/); untuk tempat penyimpanan, rujuk [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); dan untuk menghubungkan bunyi dengan ejaan, rujuk [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-pronunciation-checklist/).

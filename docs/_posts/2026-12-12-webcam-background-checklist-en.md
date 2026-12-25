@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/webcam-background-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-660.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B0%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20background&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you set a virtual background or blur because the background bothers you, the outline of your hair or glasses can drop out, or the PC fan can suddenly spin up. Before changing settings, checking the actual area the camera sees and the conditions of the app you use saves panic during the meeting. For choosing a camera, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for face brightness, [the pre-purchase check for setting up web meeting lighting](/sns-affiliate-loop/en/2026/12/12/web-meeting-lighting-checklist/); and for fill light, [the pre-purchase check for choosing a ring light for a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-ring-light-checklist/).

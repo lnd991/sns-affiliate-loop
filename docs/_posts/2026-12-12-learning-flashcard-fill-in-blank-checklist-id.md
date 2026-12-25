@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-fill-in-blank-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1175.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20fill%20in%20blank&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kartu isian rumpang (fill-in-the-blank) adalah latihan mengingat kata yang masuk dengan membuat sebagian kalimat pendek atau pertanyaan menjadi rumpang. Berbeda dengan kartu depan-belakang yang hanya menanyakan istilah, Anda bisa menghafal sekaligus cara pemakaian dan syaratnya dalam kalimat. Namun, jika posisi rumpang atau cara menyisakan konteks salah, jawaban bisa diketahui hanya dari konteksnya, atau sebaliknya petunjuknya kurang sehingga tidak bisa dijawab. Sebelum mulai membuat, jika Anda menguasai dasar rumpang dalam [item pemeriksaan sebelum mulai membuat kartu isian rumpang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/) dan menentukan interval pengulangan dalam [hal yang perlu diperiksa sebelum memulai pengulangan ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/), usaha membuat ulang nanti berkurang. Prinsip satu kartu satu pertanyaan juga dapat dirujuk di [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/).

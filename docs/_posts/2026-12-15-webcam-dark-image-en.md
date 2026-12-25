@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/webcam-dark-image/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53009.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%E3%82%AB%E3%83%A1%E3%83%A9%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20dark%20image&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When only your face comes out dark on the webcam, the direction the light comes from, rather than the camera's capability, is often the cause. First look at the light's position, then check the image on the app side.

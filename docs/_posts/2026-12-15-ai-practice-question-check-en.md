@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-practice-question-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55020.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20practice%20question%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Practice questions made by AI can look well-formed yet have wrong answers. When the explanations are written just as naturally, mistakes become even harder to notice. Before use, check in the order of scope, conditions in the question text, sources for the answers, and records of mistakes.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-mind-palace-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-935.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20mind%20palace&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Informasi yang berurutan seperti daftar belanja atau daftar istilah lebih mudah diingat dengan metode meletakkannya di «tempat» di dalam kepala lalu menelusurinya (istana ingatan, metode loci). Bayangkan Anda berjalan di jalur yang familiar di dalam rumah, lalu meletakkan isi yang ingin dihafal di titik-titik seperti pintu masuk, koridor, dan atas meja. Tidak perlu alat khusus, tetapi jika Anda menentukan tempat saja sementara isi yang dihafal masih kabur, Anda bisa menelusuri tempatnya tanpa bisa mengeluarkan isinya. Pertama, bagi informasi yang ingin dihafal menjadi unit pendek dengan [Daftar periksa mnemonik (teknik mengingat)](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), lalu kombinasikan dengan [Daftar periksa tinjauan ulang berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/) dan tentukan hari untuk mengingat; dengan begitu lebih mudah dilanjutkan. Untuk menata pikiran sebelum menghafal, [Pemeriksaan sebelum memulai belajar dengan metode brain dump](/sns-affiliate-loop/id/2026/12/12/learning-brain-dump-checklist/) juga berguna.

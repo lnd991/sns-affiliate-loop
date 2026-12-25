@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-pattern-recognition-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-979.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20pattern%20recognition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pada bidang yang bentuknya muncul berulang-ulang seperti soal matematika, tata bahasa Inggris, atau prosedur penyuntingan video, menangkapnya sebagai pola «dalam kondisi ini hasilnya begini» lebih mudah diterapkan pada soal yang baru dilihat daripada menghafal satu per satu. Belajar dengan pengenalan pola berarti menemukan bentuk yang sama dari beberapa contoh, merumuskannya sebagai aturan dalam kata-kata, lalu memverifikasinya dengan contoh yang tidak cocok. Sebelum memulai, kuasai latihan menangkap «apa memengaruhi apa» di [Pemeriksaan sebelum belajar sebagai model mental](/sns-affiliate-loop/id/2026/12/12/learning-mental-model-checklist/), dan metode membagi informasi menjadi kelompok di [Pemeriksaan sebelum belajar dengan chunking](/sns-affiliate-loop/id/2026/12/12/learning-chunking-checklist/); dengan begitu Anda lebih mudah menentukan unit polanya. Saat menguji aturan yang ditemukan, cara membuat soal di [Hal yang perlu diperiksa sebelum memulai tinjauan ulang ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/) juga dapat dijadikan acuan.

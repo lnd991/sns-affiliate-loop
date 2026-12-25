@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-sharing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1031.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kartu flash yang Anda buat sendiri, jika diberikan kepada teman belajar atau keluarga, akan menghemat usaha membuat ulang satu sama lain. Namun, cara berbagi berbeda-beda tergantung aplikasi; jika menyerahkannya tanpa menetapkan cakupan dan penanganan pembaruan, dek penerima bisa berubah sendiri atau data asli hilang. Sebelum menyerahkan, jika Anda memastikan fungsi berbagi dan ekspor dengan [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/), dan cara membagi dek dengan [Item pemeriksaan sebelum memulai penataan dek kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-deck-organization-checklist/), satuan yang diserahkan akan menjadi jelas. Berikut kami rangkum item pemeriksaan, dibagi sebelum dan sesudah diserahkan.

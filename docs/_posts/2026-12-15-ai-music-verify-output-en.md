@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-music-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52249.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20music%20verify%20output&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI music generation returns a plausible song in seconds, which makes it a tool whose mistakes rarely show up as "unpleasant sound." Even with clipping or misaligned lyrics, it still sounds like a song. Before using it as video material or background music for streaming, here is the order for checking it.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-desk-mat-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50174-ai-desk-mat-selection-checklist.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20desk%20mat%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A desk mat helps protect the desk from scratches, smooth the mouse movement and protect the floor. It is a small item, but the wrong size or material makes it awkward, so measure where it will go before choosing.

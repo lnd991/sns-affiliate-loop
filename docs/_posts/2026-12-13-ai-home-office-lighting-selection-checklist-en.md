@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-home-office-lighting-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50185-ai-home-office-lighting-selection-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20home%20office%20lighting%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With lighting, both seeing the screen easily and not tiring your eyes matter. Too bright or too dark is a strain, so adjust it to the time of day and the work, and consult a doctor if eye problems continue.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/contract-mistake/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52167.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=contract%20mistake&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A contract may turn out to contain a mistake after it has been signed or sealed. A digit in an amount, the corporate name of the addressee, the contract date, a single word describing the scope of work — the parts you skim over tend to matter later. If you quietly correct only your copy, it diverges from the other party's version and you can no longer tell "which content was agreed." Here is the order from the moment you notice to the point you store the corrected version.

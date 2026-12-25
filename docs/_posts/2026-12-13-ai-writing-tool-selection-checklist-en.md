@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-writing-tool-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1434.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20writing%20tool%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI writing tools are better or worse suited to different uses: drafting, proofreading, summarizing, replying to email, and so on. If you choose by price or looks alone, you may later find that "the data handling doesn't fit" or "the output couldn't be used as-is." Before adopting one, check in the following order.

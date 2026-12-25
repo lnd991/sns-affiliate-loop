@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-cloze-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1352.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20cloze&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI langsung mengerjakan tugas mengubah sebagian kalimat yang Anda berikan menjadi kartu isian. Namun, jika rumpang yang dihasilkan langsung dihafal, mudah tercampur kartu yang konteksnya terlalu banyak dihapus sehingga tidak bisa dijawab, atau kartu ambigu yang bisa diisi beberapa kata. Sebelum mulai membuat, kuasai dasar-dasar rumpang di [Hal yang perlu dicek sebelum mulai membuat kartu isian](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/), dan bandingkan dengan [Hal yang perlu dicek sebelum membuat flashcard isian (fill-in-the-blank)](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-fill-in-blank-checklist/), maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda perbaiki sendiri menjadi jelas. Penting juga menggunakannya dengan prinsip tidak menelan jawaban AI mentah-mentah, seperti di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).

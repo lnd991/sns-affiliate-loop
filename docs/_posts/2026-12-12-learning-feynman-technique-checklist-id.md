@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-feynman-technique-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-813.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20feynman%20technique&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Belajar cara Feynman adalah metode memastikan pemahaman dengan menjelaskan tema yang ingin dihafal «seolah-olah mengajarkannya kepada orang lain». Ketika mencoba menjelaskan, bagian yang kata-katanya tersendat atau bagian yang dihafal masih kabur akan muncul, sehingga celah lebih mudah terlihat daripada hanya membaca ulang. Sebelum mulai, kuasai bentuk dasar penjelasan dalam [hal yang perlu diperiksa sebelum memulai elaborative rehearsal (pengulangan dengan menjelaskan pakai kata sendiri)](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/); jika penjelasan akan didengar orang lain, rapikan cara memintanya dalam [item pemeriksaan sebelum memulai saling meninjau belajar](/sns-affiliate-loop/id/2026/12/12/learning-peer-review-checklist/), agar masukan yang diterima lebih konkret.

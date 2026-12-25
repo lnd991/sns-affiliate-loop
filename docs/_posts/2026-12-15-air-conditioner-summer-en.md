@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/air-conditioner-summer/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52064.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=air%20conditioner%20summer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Summer remote work often turns into agonizing over "turn it on or tough it out." But enduring it and keeping working is not a matter of concentration; it risks heatstroke. The Ministry of the Environment also calls for using it properly, including at night and while sleeping, without worrying about the electricity bill. Lowering the set temperature while it's not cooling well just raises the bill and makes you too cold. Here is the order: measure, maintain, adjust the airflow, decide how to use it.

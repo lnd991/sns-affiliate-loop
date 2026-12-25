@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/work-record-diary/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56039.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20record%20diary&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Work records, even noted on the spot, help when you're later asked for the basis of an invoice or expense. Keeping not just what you did but also the date, deliverables and communications with the other party makes review easier. Here is a form of record that is low-effort and easy to keep up.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-152-device-keyboard-wet/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51008.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=device%20keyboard%20wet&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you spill a drink on your desk and it reaches the keyboard, you first want to wipe it with a cloth. But what you should do first is cut the power, not wipe. Apple advises shutting down the system immediately and disconnecting from all power sources if liquid is detected. Here's what to do from the moment of the spill until you use it again.

@@ -9,8 +9,8 @@ translation_key: nas-selection-checklist
 lang: ru
 permalink: /ru/2026/12/12/nas-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNAS%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=nas%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда данных для удалённой работы становится больше, хранить их на одном ПК тревожно. NAS (сетевое хранилище) даёт нескольким устройствам дома общий адрес хранения и служит приёмником для резервных копий и обмена файлами. Сначала выпишите, что хранить и кто откуда будет пользоваться, и только потом сужайте список кандидатов. О принципах резервного копирования читайте в [Проверке перед покупкой домашнего NAS](/sns-affiliate-loop/ru/2026/12/11/home-nas-backup-checklist/), о связях устройств — в [Проверке перед составлением схемы домашней сети](/sns-affiliate-loop/ru/2026/12/12/home-network-diagram-checklist/), о самом диске — в [Проверке перед покупкой диска для резервного копирования ПК](/sns-affiliate-loop/ru/2026/12/12/pc-backup-drive-checklist/).

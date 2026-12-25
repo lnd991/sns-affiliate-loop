@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-nat66-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1080.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20nat66&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6 was designed around the premise that each device has its own address, so unlike IPv4 there are few situations where a router translates addresses. But when switching or combining lines, you may want to keep internal addresses and swap only the outside. NAT66 is a candidate for that. [The IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers the full set of IPv6 settings, [the IPv6 firewall checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/) covers allow rules, and [the home network security checklist](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/) covers overall safety settings.

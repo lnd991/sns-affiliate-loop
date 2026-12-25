@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-c-to-rs232-shield-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50114-usb-c-to-rs232-shield-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20to%20rs232%20shield&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 RS-232 equipment is used in work from home too: router console operation, PLC maintenance, logging from measuring instruments, and more. A USB-C to RS-232 adapter seems to work if the signal lines (TX, RX) and GND match, but how the shield and ground are handled changes communication stability. For the basics of the cable type, see the [guide to choosing a USB-C to RS-232 cable](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for comparison with isolated models, see the [pre-purchase checklist for USB-C to RS-232 isolated adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-isolation-checklist/); for GND pin positions, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/).

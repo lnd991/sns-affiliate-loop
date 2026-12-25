@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/focus-before-start/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52120.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus%20before%20start&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You sit down to focus but haven't decided where to start. Your phone distracts you and you open it. You sit for a long time while sleepy and nothing gets done. These states come less from weak will than from insufficient preparation before starting. Deciding the four points — task, time, notifications and body — in the few minutes before you start reduces the number of times you get lost along the way.

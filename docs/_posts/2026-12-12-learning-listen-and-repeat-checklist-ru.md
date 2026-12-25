@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-listen-and-repeat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-974.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20listen%20and%20repeat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В обучении с прослушиванием и повторением одного и того же фрагмента, по мере того как проходишь короткий отрезок туда-сюда много раз, постепенно прибавляется звуков, которые слышишь и можешь произнести. Но если начать, не определив материал и число раз, это станет просто фоновым прослушиванием, и трудно понять, стал ли лучше. Если начинаете с привыкания к звукам английского, см. [Проверка перед началом привычки слушать английский](/sns-affiliate-loop/ru/2026/12/12/english-listening-habit-checklist/), для практики говорить вместе с аудио — [Проверка перед началом шэдоуинга на английском](/sns-affiliate-loop/ru/2026/12/12/english-shadowing-checklist/), а о том, как сохранять пройденное, — «Как вести заметки при онлайн-обучении».

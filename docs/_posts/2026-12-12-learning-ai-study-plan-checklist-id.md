@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-study-plan-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1317.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C4ER76+5VEK+5YRHE"
-affiliate_advertiser: "DMM 生成AI CAMP"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20study%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI dapat menghasilkan rencana belajar yang terlihat masuk akal dalam beberapa detik, tetapi jika informasi yang diberikan sedikit, hasilnya cenderung berupa tabel yang "bisa berlaku di mana saja tetapi tidak cocok untuk saya". Kualitas rencana hampir sepenuhnya ditentukan oleh kondisi yang Anda tetapkan sebelum meminta. Pertama, kuasai dasar perencanaan dalam [butir-butir sebelum menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/), pastikan cara memasukkan pengulangan dalam [daftar periksa sebelum memulai pengulangan berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/), dan tentukan cara bergaul dengan AI bersama [hal yang perlu dipastikan sebelum menggunakan asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), agar lebih tenang.

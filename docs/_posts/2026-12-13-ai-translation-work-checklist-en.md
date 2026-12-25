@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-translation-work-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1324.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20work&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The quality of AI translation depends on how it is ordered and how the deliverable is checked. Checking the linguistic finish is summarized in [the pre-use review checklist for AI translation](/sns-affiliate-loop/en/2026/12/12/ai-translation-review-checklist/); this article focuses on ordering, delivery and managing confidential information.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-visual-aids-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1014.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20visual%20aids&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il diagramma è uno strumento di studio che rende visibili con la forma relazioni e flussi difficili da cogliere con il solo testo. Tuttavia non basta rappresentare tutto in figura per renderlo più chiaro: più elementi si aggiungono, più le linee si intrecciano e il diagramma diventa illeggibile in seguito. Se si stabiliscono le regole prima di iniziare, il ciclo «disegnare, verificare, rivedere, conservare» resta uguale ogni volta. Per organizzare le relazioni fai riferimento a [Cosa verificare prima di iniziare a organizzare lo studio con una mappa concettuale](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/), se pensi mentre scrivi a [Cosa verificare prima di iniziare lo studio con la lavagna bianca](/sns-affiliate-loop/it/2026/12/12/learning-whiteboard-study-checklist/), e per come prendere appunti prima di fissarli in un diagramma a [Cosa verificare prima di iniziare a prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/).

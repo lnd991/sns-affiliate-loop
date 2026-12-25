@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-shortcut-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-605.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20shortcut&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Video editing can be done with the mouse alone, but if you repeat the same operations, shortcuts change how long it takes. For a plan when starting to learn, see the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for the software, [choosing video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/); and if you are worried about performance, the [PC for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/).

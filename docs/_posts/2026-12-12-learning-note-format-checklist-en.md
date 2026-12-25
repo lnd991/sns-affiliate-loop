@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-note-format-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-987.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2520%25E6%2596%25B9%25E7%259C%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20note%20format&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you decide the format of your study notes first, you don't hesitate each time over "how should I arrange this", and you can find the part you want quickly when reading them back later. Conversely, if the format changes from page to page, the notes tend to become unsearchable even though the content is there. If you get the basics of taking notes from [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/), where to save them from [what to check before choosing a note app](/sns-affiliate-loop/en/2026/12/12/note-app-selection-checklist/), and how to prepare them for rereading from [what to check before reviewing study notes](/sns-affiliate-loop/en/2026/12/12/learning-note-review-checklist/), it becomes easier to judge the format.

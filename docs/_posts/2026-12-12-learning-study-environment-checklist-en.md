@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-study-environment-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-862.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20study%20environment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The cause of being unable to focus on study is often the environment rather than weak willpower. When things are scattered on the desk, or the chair does not fit and you keep changing posture, your attention goes to adjusting the environment rather than to studying. Reviewing your workspace before you start reduces interruptions after you begin. For lighting around the desk, see also [what to check before buying a desk light](/sns-affiliate-loop/en/2026/12/11/desk-light-checklist/); for lower back support on the chair, [what to check before a chair lumbar support](/sns-affiliate-loop/en/2026/12/12/chair-lumbar-support-checklist/); and for structuring study time, [what to check for Pomodoro-style study](/sns-affiliate-loop/en/2026/12/12/learning-pomodoro-checklist/).

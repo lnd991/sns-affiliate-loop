@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-focus-time-design-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50025.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20focus%20time%20design&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, meetings and tasks blur together in the same place. AI can organize your schedule and break work down, but how people focus differs, so try it for a week and adjust it to fit you.

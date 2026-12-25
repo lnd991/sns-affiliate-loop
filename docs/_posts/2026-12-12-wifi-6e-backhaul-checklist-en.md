@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-6e-backhaul-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1006.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%206e%20backhaul&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The link between a mesh Wi-Fi main unit and a satellite unit is called the backhaul. Wi-Fi 6E extends Wi-Fi 6 into the 6GHz band, and using this band for backhaul makes it easier to secure a wide channel with less congestion, while it is weaker against distance and obstacles. For checking devices before replacing, see [the pre-replacement check for Wi-Fi 6E/7](/sns-affiliate-loop/en/2026/12/12/wifi-6e-compatibility-checklist/); for where to place satellite units, [the check before placing a mesh Wi-Fi satellite](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/); and for the difference between wireless and wired, [the mesh Wi-Fi backhaul check](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-backhaul-checklist/).

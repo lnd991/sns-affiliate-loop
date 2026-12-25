@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-retention-period/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56016.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20retention%20period&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A receipt is right there when you receive it, yet later you may not be able to find it. For income and expense documents, it matters not only to arrange them by date but to split them by type and decide a storage place. Here we organize how to check retention periods and how to tidy documents, based on National Tax Agency guidance.

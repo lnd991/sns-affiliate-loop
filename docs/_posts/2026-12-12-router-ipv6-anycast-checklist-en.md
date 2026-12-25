@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-anycast-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1298.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20anycast&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6 addresses have three uses: unicast, multicast and anycast. Anycast is the mechanism of assigning the same address to several devices and delivering to the one whose route is nearest; at home you come into contact with it indirectly through public DNS and CDNs. Here we organize the differences worth understanding before touching settings, and how to check them. [IPv6 multicast routing checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/), [Router IPv6 settings checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) and [Home network troubleshooting checks](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/) are also worth a look.

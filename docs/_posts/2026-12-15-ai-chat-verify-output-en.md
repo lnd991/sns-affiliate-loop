@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-chat-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52176.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20chat%20verify%20output&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An AI chat answer doesn't show its mistakes as awkward prose. Its grammar is usually correct, it sounds confident, and even its tables look tidy. OpenAI describes hallucination as "plausible but false text." The practical approach is to change how you verify depending on the type of output. Here is how to verify an answer you will use in a work draft or document before you use it.

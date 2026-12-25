@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-flashcard-audio-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1083.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20audio&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Карточки со звуком позволяют повторять произношение слов и примеров на слух, поэтому запоминаются легче, чем карточки только с текстом. Но если просто вставить звук, можно переходить дальше, не разобравшись, или накопить одинаковые записи. Если заранее решить, где использовать звук и что делать, когда не разобрать, потом будет меньше работы по исправлению. Основные функции приложений разобраны в [статье о выборе приложения для карточек](/sns-affiliate-loop/ru/2026/12/12/learning-flashcard-app-checklist/), сочетать с тренировкой произношения поможет [памятка о начале практики английского произношения](/sns-affiliate-loop/ru/2026/12/12/english-pronunciation-checklist/), а о работе с голосовыми заметками читайте в [памятке о том, что проверить перед учёбой с аудиозаметками](/sns-affiliate-loop/ru/2026/12/12/learning-audio-notes-checklist/).

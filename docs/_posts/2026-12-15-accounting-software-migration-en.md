@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/accounting-software-migration/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52254.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=accounting%20software%20migration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Switching accounting software is less about the contract paperwork and more about confirming "can I carry a full year of figures over as they are?" If you decide the timing, the data you can export, electronic filing support, and post-migration reconciliation beforehand, you won't panic right before filing.

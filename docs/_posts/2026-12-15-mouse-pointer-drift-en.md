@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mouse-pointer-drift/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53002.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20pointer%20drift&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the cursor creeps along even though you let go, the sensor surface or a setting is a likely suspect. Before concluding it's broken, do the light checks in order: placement, power and connection, mouse settings.

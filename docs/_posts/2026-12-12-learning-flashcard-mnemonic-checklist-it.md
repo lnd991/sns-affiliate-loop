@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-mnemonic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1123.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20mnemonic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Informazioni con pochi legami di significato, come termini e nomi propri, si memorizzano più facilmente collegandole a mnemotecniche o scene. Tuttavia, le carte che usano la mnemotecnica, quanto più la mnemotecnica è divertente tanto più facile è che il contenuto sfugga, e se non si usano dopo averle create non danno effetto. Prima fissiamo le basi della mnemotecnica con [la checklist da verificare prima di iniziare la mnemotecnica](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/), e insieme al «una domanda per carta» di [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) decidiamo il ruolo di una carta. Per il ripasso, come nella [checklist di verifica dell'esercizio di richiamo](/sns-affiliate-loop/it/2026/12/12/learning-retrieval-practice-checklist/), si parte dal presupposto di prendersi un tempo per ricordare prima di guardare la risposta.

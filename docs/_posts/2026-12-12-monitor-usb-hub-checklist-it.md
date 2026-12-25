@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/monitor-usb-hub-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-656.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E3%2583%258F%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20usb%20hub&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Avere porte USB sul retro del monitor evita di tenere un hub sulla scrivania. Però non tutte le porte si possono usare allo stesso modo: possono convivere porte solo per l'alimentazione e porte con velocità diverse. Elencare i dispositivi da collegare e confrontare manuale ed etichette delle porte. Per gli hub USB in generale consulta anche [Cosa verificare prima di scegliere un hub USB](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/), per le basi delle porte [Controlli prima di installare un hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/), per il monitor stesso [Verifiche prima di acquistare un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/).

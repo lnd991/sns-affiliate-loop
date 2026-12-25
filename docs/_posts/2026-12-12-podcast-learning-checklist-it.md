@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/podcast-learning-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-612.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=podcast%20learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 I podcast si possono ascoltare mentre si va al lavoro o si fanno faccende, quindi richiedono quasi nessuna preparazione per iniziare. D'altra parte, ascoltandoli distrattamente si finisce con la sensazione di aver imparato senza aver imparato davvero, e spesso non si ricorda il contenuto in seguito. Decidere prima cosa si vuole imparare e cosa fare dopo l'ascolto cambia quanto si assimila a parità di tempo. Per migliorare la comprensione orale dell'inglese vedi anche [Come iniziare un'abitudine di ascolto dell'inglese](/sns-affiliate-loop/it/2026/12/12/english-listening-habit-checklist/), per i trucchi per conservare i contenuti appresi [Come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), per un piano per continuare a studiare [Come portare avanti lo studio per le certificazioni](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/).

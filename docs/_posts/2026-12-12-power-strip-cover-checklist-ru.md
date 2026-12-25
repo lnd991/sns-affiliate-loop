@@ -9,8 +9,8 @@ translation_key: power-strip-cover-checklist
 lang: ru
 permalink: /ru/2026/12/12/power-strip-cover-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E6%25BA%2590%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2520%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если удлинитель лежит под столом, на нём копится пыль и он выглядит неаккуратно. Кожух это упорядочивает, но если размеры не совпадут, розетками нельзя будет пользоваться, а если закрыть без учёта теплоотвода, удлинитель нагреется. Сначала разберитесь в выборе самого удлинителя в [Проверке перед покупкой удлинителя](/sns-affiliate-loop/ru/2026/12/11/power-tap-checklist/), а если хотите собрать проводку — прочитайте [Проверку перед покупкой короба для кабелей](/sns-affiliate-loop/ru/2026/12/12/desk-cable-box-checklist/) и [Проверку перед покупкой держателя для кабелей](/sns-affiliate-loop/ru/2026/12/11/cable-holder-checklist/).

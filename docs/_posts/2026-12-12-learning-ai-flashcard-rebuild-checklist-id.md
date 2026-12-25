@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-rebuild-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50091-learning-ai-flashcard-rebuild-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20rebuild&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika meminta AI merapikan flashcard, Anda bisa menulis ulang pertanyaan dan jawaban dalam waktu singkat. Namun, membuat ulang juga berarti «menambah kartu baru». Jika kartu asli dihapus, catatan ulangan yang sudah menumpuk bisa ikut hilang. Untuk dasar pembuatannya, lihat [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/); untuk cara meminta ke AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/); untuk penanganan kartu yang sering gagal, [Pemeriksaan sebelum menangani leech (kartu sulit) flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-leech-checklist/).

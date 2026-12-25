@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-video-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52245.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20video%20safety%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI video generation can make a few seconds of footage from a short instruction, so it has become an easy tool to use in remote work and side jobs. On the other hand, there are things to check in the material you hand over, the instructions, the finished footage, and how you publish it. We organize the points to check before and after generation into four parts: material, instructions, output, publishing. Since screens and features differ by service, we deal with the ideas that can be judged in common.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/year-end-greeting-send-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55016.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20greeting%20send%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Year-end greeting emails are short, which makes wrong recipients and date errors stand out. Don't stop when it's written; review it item by item before sending. Checking in the order recipients and subject, body greeting, holiday period, signature lets you tailor it to the other person.

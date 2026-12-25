@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-wireguard-server-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1160.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DFFZZM+3JTE+15OK2A"
-affiliate_advertiser: "MillenVPN専用サーバー"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20wireguard%20server&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 To connect devices to your internal network from outside the home, you may run a WireGuard server. Deciding "where to put it", "how to protect the keys", and "how to get back if something fails" before configuring saves confusion. The underlying thinking is in [What to check before using WireGuard over IPv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), how to write the endpoint in [What to check before changing the WireGuard endpoint](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-endpoint-checklist/), and deciding whether to open the entrance in [What to check before setting up port forwarding](/sns-affiliate-loop/en/2026/12/12/port-forwarding-basics-checklist/).

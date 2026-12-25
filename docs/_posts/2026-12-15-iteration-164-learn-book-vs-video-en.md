@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-164-learn-book-vs-video/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51020.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20book%20vs%20video&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You read a book but your hands won't move; you watch a video but can't explain it. In those moments, before questioning the material's quality, check whether your purpose and the type of material match. When learning for home work or a side job, don't pit books against video courses: work backward from what you want to be able to do, and the choice gets less confusing.

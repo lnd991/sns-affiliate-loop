@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/fiber-line-slow-speed/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52090.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20line%20slow%20speed&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You switched to an optical line, yet videos stall and meeting screens look blurry. Before rushing to replace the router or devices, separate two things: "how much speed are you actually getting" and "where is it bottlenecked." Optical lines are best-effort services; the maximum speed and the measured value are not the same.

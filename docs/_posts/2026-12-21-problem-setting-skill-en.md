@@ -9,8 +9,8 @@ permalink: /en/2026/12/21/problem-setting-skill/
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60818.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=problem%20setting%20skill&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI is good at answering "a question that has been given." Put another way, if the question is off, it is fast at being wrong. Problem-setting skill is a core skill that remains with people in the AI era.

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-study-plan-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1317.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C4ER76+5VEK+5YRHE"
-affiliate_advertiser: "DMM 生成AI CAMP"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20study%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ИИ за секунды выдаёт правдоподобный план учёбы, но при малом объёме информации получается таблица, «подходящая везде и не подходящая вам». Качество плана почти полностью определяется условиями, решёнными до запроса. Сначала закрепите основы планирования по материалу о том, что проверить перед составлением расписания учёбы, уточните, как встроить повторение, по чек-листу перед началом интервального повторения и вместе с материалом [Что проверить перед использованием ИИ-ассистента в учёбе](/sns-affiliate-loop/ru/2026/12/12/learning-ai-study-assistant-checklist/) решите, как обращаться с ИИ: так спокойнее.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/exam-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52114.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=exam%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A study record for a certification exam is not a diary to prove you studied. It is material for deciding what to study next. When records don't continue, it is often because there are too many items, or because you never look back at what you recorded. Here, so it works on paper, in a spreadsheet or in an app, we organize how to narrow the items and connect the reason for a mistake to the next action.

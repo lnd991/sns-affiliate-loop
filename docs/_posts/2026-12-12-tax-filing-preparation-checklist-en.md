@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/tax-filing-preparation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-585.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=tax%20filing%20preparation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With a tax return, if you start writing the form and then look for documents, omissions and double counting happen easily. If you gather a year's documents and decide the filing method and deadline before starting, on the day you only need to check the numbers. How to collect documents is in [What to check for tax return preparation](/sns-affiliate-loop/en/2026/12/11/tax-return-checklist/), how to organize expenses in [What to check before buying an expense report sheet](/sns-affiliate-loop/en/2026/12/11/expense-sheet-checklist/), and procedures around starting a business in [How to file a business opening notification](/sns-affiliate-loop/en/2026/12/11/business-opening-notification-checklist/). Near the deadline both counters and communications get crowded, so once the documents are ready, do a full pass and decide the submission date with margin.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/password-manager-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-571.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=password%20manager&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, the number of places you log in grows: work email, cloud storage, billing systems and more. Reusing the same password means a leak at one site spreads to other services, so a password manager is often considered as a way to reduce the effort of storing and entering passwords. Before deciding to introduce one, reading [Security key checks](/sns-affiliate-loop/en/2026/12/11/security-key-checklist/) and the [smartphone security settings checklist](/sns-affiliate-loop/en/2026/12/12/smartphone-security-settings-checklist/) gives you the overall picture of authentication and makes the decision easier. For how to take copies of stored data, the thinking in [Home NAS backup](/sns-affiliate-loop/en/2026/12/11/home-nas-backup-checklist/) is also useful.

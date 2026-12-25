@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-flashcard-story-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1342.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20story&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ИИ, получив последовательность терминов, оформит её в короткую историю. Но если заучивать готовый рассказ как есть, примешиваются детали, которых нет в исходнике, или элементы для запоминания тонут в истории. Сначала определите каркас истории в материале «Пункты проверки перед созданием флеш-карточек для запоминания через истории» и сократите единицу запоминания в материале «Чек-лист проверки мнемоники»: указания ИИ станут конкретнее. Об использовании ИИ-ассистента для учёбы в целом см. и материал «Что проверить перед использованием ИИ-ассистента для учёбы».

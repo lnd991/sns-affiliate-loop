@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-coding-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52180.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20coding%20verify%20output&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Code written by AI often "just runs." The syntax passes, the screen displays, no error appears. But running, doing what you asked, and being safe are separate checks. OWASP lists insufficient validation before passing AI output to downstream systems as "Improper Output Handling," and plausible misinformation and overtrust in it as "Misinformation." Here, for people fixing small sites or tools in remote work or side jobs, is the order for checking generated code before publishing it.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/printer-dust-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-549.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20dust%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Left in place, a printer collects dust on its top and paper output slot. A dust cover is a tool that covers the body, but one that doesn't fit the model can cause paper jams, and covering the vents traps heat. First organize placement and connection with [Printer checks](/sns-affiliate-loop/en/2026/12/11/printer-checklist/), and decide the range you want to cover with reference to [Keyboard dust cover checks](/sns-affiliate-loop/en/2026/12/12/keyboard-dust-cover-checklist/) and the [monitor dust cover checks](/sns-affiliate-loop/en/2026/12/12/monitor-dust-cover-checklist/), and it becomes easier to choose.

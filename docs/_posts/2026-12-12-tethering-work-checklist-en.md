@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/tethering-work-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-871.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+affiliate_link: "https://www.amazon.co.jp/s?k=tethering%20work&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tethering connects a computer and other devices to the internet using a smartphone as the access point. It is convenient on the go or as a fallback when the line goes down, but for work, check price, data allowance, connection method, battery, and security first. For setting up your home line see [Four points to check before ordering fiber at home](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/), and for Wi-Fi security [Setting up security for your home Wi-Fi](/sns-affiliate-loop/en/2026/12/09/iteration-073-home-wifi-security/).

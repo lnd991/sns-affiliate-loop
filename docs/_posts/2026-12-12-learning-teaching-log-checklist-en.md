@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-teaching-log-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-910.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20teaching%20log&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Teaching someone makes the places where your understanding is shallow clear. But the feeling right after teaching, "huh, I couldn't explain that well", fades within hours, and without records you step into the same hole again and again. If you picture practice explaining as if teaching, like [what to check before starting Feynman-style learning](/sns-affiliate-loop/en/2026/12/12/learning-feynman-technique-checklist/), align the purpose with the person reviewing you in [what to check before starting peer review of learning](/sns-affiliate-loop/en/2026/12/12/learning-peer-review-checklist/), and keep what you taught along with its relationships in the manner of [what to check before studying with concept maps](/sns-affiliate-loop/en/2026/12/12/learning-concept-map-checklist/), the experience of teaching connects to the next study.

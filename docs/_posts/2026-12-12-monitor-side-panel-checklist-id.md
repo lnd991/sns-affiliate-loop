@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/monitor-side-panel-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-521.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2520%25E7%259B%25AE%25E9%259A%25A0%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20side%20panel&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Memasang panel penyimpanan kecil di samping monitor menambah tempat untuk pena, sticky note, earphone, dan lain-lain, sehingga meja lebih lapang. Namun, kalau ukurannya menutupi layar atau pemasangannya tidak cocok, panel justru mengganggu. Sebelum memakai, tuliskan barang yang ingin diletakkan di monitor dan bentuk monitornya; keputusan akan lebih mudah.

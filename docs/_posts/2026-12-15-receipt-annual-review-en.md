@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-annual-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52156.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20annual%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even if you look at receipts every month, laying out a whole year reveals gaps and overlaps. Here is a procedure for picking one fixed day a year — before you start preparing your tax return, or at year end — to gather a year's worth, match them against your books and statements, and decide what to keep and what to discard.

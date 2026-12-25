@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-pattern-recognition-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-979.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20pattern%20recognition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In fields where the same shape repeats, like math problems, English grammar, or video editing steps, catching it as a pattern ("when these conditions hold, it becomes this") makes it easier to apply to problems you have never seen than memorizing one by one. Learning through pattern recognition means finding the common shape across several examples, putting it into words as a rule, and checking it with examples that do not fit. Before starting, practicing catching "what affects what" in [what to check before learning with mental models](/sns-affiliate-loop/en/2026/12/12/learning-mental-model-checklist/) and grasping how to group information in [what to check before learning by chunking](/sns-affiliate-loop/en/2026/12/12/learning-chunking-checklist/) makes it easier to decide the unit of a pattern. When testing the rules you find, see also how questions are made in [what to check before starting quiz-style review](/sns-affiliate-loop/en/2026/12/12/learning-quiz-method-checklist/).

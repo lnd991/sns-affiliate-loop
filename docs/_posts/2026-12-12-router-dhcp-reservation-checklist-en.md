@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-dhcp-reservation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-915.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20dhcp%20reservation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When using a NAS, printer or work PC while working from home, the IP address can change on every restart and shared folders or print destinations go missing. A DHCP reservation assigns the same address to a device's MAC address every time, and its advantage is that you can fix the address without touching the device. Before starting, organize things by checking [Home network IP address planning](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/) for the big picture, [Checklist for reviewing initial router settings](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/) for where to begin, and the [NAS selection checks](/sns-affiliate-loop/en/2026/12/12/nas-selection-checklist/) for choosing a model.

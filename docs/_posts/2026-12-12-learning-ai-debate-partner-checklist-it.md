@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-debate-partner-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1285.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20debate%20partner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Usando l'AI come partner di dibattito, ti dà obiezioni o punti di vista diversi a cui non avresti pensato da solo, e diventa un interlocutore per allenare il pensiero. Tuttavia, se ti limiti a chiedere vagamente «cosa ne pensi?», ricevi un consenso plausibile e finisce lì. Esercitati su come porre le domande con [cosa verificare prima di imparare con il dialogo socratico](/sns-affiliate-loop/it/2026/12/12/learning-socratic-questioning-checklist/), gestisci le critiche ricevute seguendo [punti da verificare prima di iniziare la revisione reciproca tra studenti](/sns-affiliate-loop/it/2026/12/12/learning-peer-review-checklist/), e registra le conversazioni e i riassunti con la procedura di [cosa verificare prima di usare un assistente AI per lo studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/): il dibattito non resta fine a se stesso.

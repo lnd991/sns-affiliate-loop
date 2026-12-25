@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/email-cc-decision-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55014.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A1%E3%83%BC%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=email%20cc%20decision%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 CC can cause trouble later if you forget someone, or create confusion in replies if you add too many. Before lining up names, decide what you want each person to do. Organize in the order: those who need to act go in To, those who need the history go in CC, and those who need neither are left out.

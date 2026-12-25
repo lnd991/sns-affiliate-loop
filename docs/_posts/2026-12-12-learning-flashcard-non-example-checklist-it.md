@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-non-example-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1169.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20non%20example&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard che usano controesempi (esempi che non si applicano) aiutano a chiarire il confine di un termine attraverso situazioni in cui si capisce «questo è diverso». Memorizzando solo esempi corretti, è facile sbagliare giudizio quando cambia una condizione. Decidendo prima di creare per quale condizione quel controesempio è fuori, non aumentano le carte ambigue. La base delle carte che usano esempi è nei [controlli prima di creare flashcard che usano esempi](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-example-checklist/), e come scrivere le definizioni è riassunto nei [controlli prima di creare flashcard che chiedono definizioni](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-definition-checklist/). Se la si vuole combinare con l'esercizio di spiegazione, è utile anche [la checklist di verifica della rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/keyboard-connection-drops/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52007.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20connection%20drops&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 While you work, the keyboard suddenly stops responding, then comes back a few seconds later. After a while it drops again. With this "connects and disconnects" symptom, the likely cause is different from when the keyboard isn't recognized at all. Microsoft's support information also walks through checking connection, batteries, radio, power saving and drivers in order. Here we narrow it down from the least burdensome checks while recording how it drops.

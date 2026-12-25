@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/purchase-order-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54027.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=purchase%20order%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A purchase order (PO) is the document that consolidates the conditions of the party ordering the work into one place. If the scope, deadline or amount differs from what was agreed verbally, you get the later mismatch of "I never heard that". Before sending, check it against the estimate and your meeting notes.

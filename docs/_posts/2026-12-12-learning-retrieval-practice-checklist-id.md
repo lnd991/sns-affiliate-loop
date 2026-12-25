@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-retrieval-practice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-877.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20retrieval%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Hanya membaca ulang isi yang dihafal membuat Anda mudah merasa paham, padahal saat mencoba mengingatnya jawaban tidak muncul. Tinjauan ulang dengan menyembunyikan jawaban, bertanya kepada diri sendiri, lalu memeriksa jawaban setelah mengingatnya, dikenal sebagai cara yang mudah melekat dalam ingatan. Namun, jika dimulai tanpa menetapkan cara membuat soal dan kapan melihat jawaban, Anda cenderung langsung membuka jawaban, atau mengulang soal yang salah dengan cara yang sama. Menetapkan hal berikut sebelum memulai memudahkan penyesuaian dengan membandingkan catatan nanti. Jika ingin merapikan bentuk soal, [item pemeriksaan sebelum memulai tinjauan ulang ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/); untuk jeda tinjauan ulang, [daftar periksa sebelum memulai tinjauan ulang dengan jeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/); dan untuk cara mengubah soal menjadi kartu, [item pemeriksaan sebelum mulai membuat kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/).

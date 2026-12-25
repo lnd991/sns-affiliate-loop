@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/accounting-software-trouble/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52243.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=accounting%20software%20trouble&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Accounting software trouble found at closing time or right before a tax return tends to make you panic and click around. The important thing first is to record "what happened" and protect your data before trying to fix it. Here we organize the order: isolate the symptom, check official information, then consult support or a specialist.

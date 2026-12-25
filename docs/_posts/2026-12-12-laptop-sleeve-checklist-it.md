@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/laptop-sleeve-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-480.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%2520%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20sleeve&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Per trasportare il notebook in borsa a volte si usa una custodia, per proteggerlo da graffi e urti. Se le dimensioni non sono giuste è scomodo inserirlo ed estrarlo, o al contrario è largo e si muove dentro: decidi prima il dispositivo da riporre e come lo trasporterai. Per come posizionare il PC vedi il [supporto per notebook: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/11/laptop-stand-checklist/), e per riporre piccoli oggetti la [pochette per gadget: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/11/gadget-pouch-checklist/).

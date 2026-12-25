@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-deck-sharing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9044.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20deck%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika materi diserahkan ke AI dan dek dibuat, dalam waktu singkat tersusun puluhan kartu. Namun, jika langsung dibagikan kepada orang lain, bisa ada informasi diri sendiri atau pihak ketiga yang tercampur, sumber kutipan yang hilang, atau format yang tidak terbaca di aplikasi penerima. Dasar-dasar berbagi ada di [Enam hal yang perlu dicek sebelum membagikan flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-sharing-checklist/), dan cara membagi dek bisa dipahami di [Hal yang perlu dicek sebelum mulai merapikan dek flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-deck-organization-checklist/). Untuk sikap memastikan keluaran AI, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/). Di sini kami membatasi pembahasan pada situasi menyerahkan dek buatan AI.

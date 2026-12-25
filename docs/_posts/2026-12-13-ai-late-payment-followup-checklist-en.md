@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-late-payment-followup-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50193-ai-late-payment-followup-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20late%20payment%20followup&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Late payments are handled with records and procedure rather than emotion. AI can draft reminder messages and organize the timeline, but contractual claims and legal decisions need the contract and a specialist's confirmation.

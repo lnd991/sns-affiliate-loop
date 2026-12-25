@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-review-schedule-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1039.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20review%20schedule&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard, man mano che aumentano di numero, rendono più difficile decidere «cosa ripassare oggi». Al momento di scegliere l'app, verifica [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/); il modo di pensare al ripasso è riassunto nella [lista di controllo da verificare prima di iniziare il ripasso a intervalli](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/). Se lo si combina con un formato in cui ci si interroga come in un quiz, anche [cosa confermare prima di iniziare un ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/) è d'aiuto.

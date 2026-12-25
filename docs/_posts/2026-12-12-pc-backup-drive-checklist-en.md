@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/pc-backup-drive-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-568.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591HDD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20backup%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 To protect your PC data, you need to decide where the backups will be written. If you choose based only on capacity, you may find the ports don't match or the first copy takes a long time. Writing out what, where and how often you will save before choosing keeps your decision steady. For backup thinking, see [PC backup and recovery for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/); for choosing the drive itself, see [External HDD checks](/sns-affiliate-loop/en/2026/12/11/external-hdd-checklist/); and for ports, see [USB-C hub checks](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/).

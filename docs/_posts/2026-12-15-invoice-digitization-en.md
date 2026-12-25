@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/invoice-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52159.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When people hear "digitizing invoices," they tend to think only of making a PDF and emailing it. In practice there are the tasks of creating, sending, receiving, storing, and matching against payments, and what to check differs at each stage. In home work or side jobs you're both the issuer and the receiver, so separating the stages keeps you from getting lost.

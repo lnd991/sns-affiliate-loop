@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/contract-stamp-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53022.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=contract%20stamp%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Once a contract is sealed, mistakes in the content become hard to fix. Checking, before sealing, in the order of the document's content and parties, whether stamp duty is required, the date and signature fields, and where to keep the copy reduces worry about later corrections or loss. Whether stamp duty is required is judged by the substance of the document, so proceed while confirming with official information.

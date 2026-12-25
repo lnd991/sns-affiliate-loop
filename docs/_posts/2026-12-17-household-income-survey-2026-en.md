@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/household-income-survey-2026/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2123.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=household%20income%20survey%202026&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When evaluating your own household finances, the impression changes depending on whether you look at the "average" or the "median". Here, using figures from the Ministry of Health, Labour and Welfare's "2025 Comprehensive Survey of Living Conditions" (2024 income, published 2026), we check where household income stands.

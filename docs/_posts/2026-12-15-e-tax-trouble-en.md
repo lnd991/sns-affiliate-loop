@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/e-tax-trouble/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52244.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=e%20tax%20trouble&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Where the cause of an e-Tax problem lies — "input," "card," "communication" or "software" — changes how you handle it. Noting the on-screen message and organizing at which stage it appeared before investigating saves you from going the long way around. Here we summarize the order of narrowing things down, based on National Tax Agency guidance.

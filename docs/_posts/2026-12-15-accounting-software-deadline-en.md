@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/accounting-software-deadline/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52238.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=accounting%20software%20deadline&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Accounting software helps from bookkeeping to preparing tax returns, but trusting the deadlines shown on screen can lead to unexpected oversights. Deadlines move from year to year, shift to the next day when they fall on a weekend or holiday, and payment can fall on a different day from filing. Here we organize a procedure that divides the roles: the software for reminders, official information for the basis of each deadline.

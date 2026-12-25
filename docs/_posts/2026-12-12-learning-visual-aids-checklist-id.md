@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-visual-aids-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1014.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20visual%20aids&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Diagram adalah alat belajar untuk membuat hubungan atau alur yang sulit ditangkap hanya dari teks terlihat secara visual. Namun, tidak semua hal menjadi lebih mudah dipahami hanya karena digambar. Semakin banyak elemen, semakin rumit garisnya, dan diagram cenderung sulit dibaca di kemudian hari. Kalau aturannya ditentukan sebelum mulai, alur "menggambar, memastikan, meninjau ulang, menyimpan" dalam satu sesi belajar akan sama setiap kali. Jika dipakai untuk merapikan hubungan, lihat juga [pemeriksaan sebelum memulai belajar dengan peta konsep](/sns-affiliate-loop/id/2026/12/12/learning-concept-map-checklist/); jika Anda berpikir sambil menuliskan sesuatu, lihat [pemeriksaan sebelum memulai belajar dengan papan tulis](/sns-affiliate-loop/id/2026/12/12/learning-whiteboard-study-checklist/); dan untuk cara mencatat sebelum dijadikan diagram, lihat [pemeriksaan sebelum memulai cara mencatat dalam belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/).

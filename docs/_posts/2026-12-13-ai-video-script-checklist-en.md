@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-video-script-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1440.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20video%20script&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI can quickly draft video structures and spoken wording. However, it may mix in factual errors, unnatural phrasing, or directions to use copyrighted material. Have a person check before shooting.

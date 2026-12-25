@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-oral-exam-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1313.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20oral%20exam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'esame orale non valuta se si conosce la risposta, ma se si riesce a parlare in modo coerente in poco tempo su ciò che viene chiesto. Se è l'AI a porre le domande, si può ripetere anche da soli; ma se non si dà un programma, le domande restano superficiali su tutto il materiale, e se non si misura il tempo non si acquisisce il ritmo dell'esame reale. Conviene verificare la progettazione della pratica insieme ai [punti da controllare prima di iniziare la preparazione a un esame orale o a un colloquio](/sns-affiliate-loop/it/2026/12/12/learning-oral-exam-checklist/), alle [basi per usare l'AI come assistente di studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) e agli [elementi da verificare prima di iniziare il self-testing (ripasso attivo)](/sns-affiliate-loop/it/2026/12/12/learning-self-testing-checklist/): così l'interazione non resta valida solo per quella volta.

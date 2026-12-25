@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-parcel-delivery-management-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50197-ai-parcel-delivery-management-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%85%E9%85%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20parcel%20delivery%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 While working from home, the intercom rings during a meeting, or a family member's parcel gets mixed in with yours. Keeping expected deliveries in one place and using doorstep delivery or a delivery box safely makes receiving them easier.

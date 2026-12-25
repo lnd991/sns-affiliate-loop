@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-multicast-routing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1294.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20multicast%20routing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6 multicast stays within the switch for link-local traffic like ff02::, with no need to cross routers. But when you want to deliver video across VLANs or subnets, or relay device discovery to a distant segment, you need multicast routing on the router. Here we organize items to check before and after configuration, together with [the IPv6 MLD checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), [the IGMP/MLD proxy checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-igmp-proxy-checklist/), and [the IGMP snooping checks](/sns-affiliate-loop/en/2026/12/12/router-igmp-snooping-checklist/).

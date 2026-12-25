@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-dual-stack-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1334.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20dual%20stack&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Being able to use IPv4 and IPv6 at the same time is called "dual stack." When your home line supports IPv6, PCs and smartphones usually hold both addresses. But having both doesn't always mean stability: when only one side fails, you get the confusing symptom of "some sites connect, others don't." For IPv6 itself, see [the checklist before changing IPv6 settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/); for name resolution, [the checklist before changing IPv6 DNS settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/); and for general isolation, [the home network troubleshooting checklist](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).

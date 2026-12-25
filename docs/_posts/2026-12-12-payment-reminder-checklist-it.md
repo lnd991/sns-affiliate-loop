@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/payment-reminder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-593.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=payment%20reminder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando un pagamento tarda, piuttosto che reagire d'impulso inviando subito un testo duro, è più probabile ottenere il pagamento se si contatta dopo aver messo in ordine i fatti. Il sollecito serve a comunicare con precisione all'altra parte «quando, cosa, quanto e come si desidera essere pagati». Prima si preparano copia della fattura e contenuto del contratto: per rileggere preventivo e contratto vedi [Cosa verificare prima di conservare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per il flusso di fatturazione [Fattura e sistema Invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/), per come scrivere il testo [Cosa verificare nei modelli di e-mail di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/).

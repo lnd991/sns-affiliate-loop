@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-flashcard-definition-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50014-learning-ai-flashcard-definition.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20definition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ИИ сразу превращает термин и его объяснение в карточку. Но если заучивать готовое определение как есть, легко получить смесь длинного объяснения с набитыми условиями и определения, слегка расходящегося с похожим термином. Перед началом работы закрепите основы определений в материале «Проверка перед введением флеш-карточек с вопросами на определения» и посмотрите, как писать границы, в материале «Проверка перед введением флеш-карточек с не-примерами» — так станет ясно, что отдать ИИ, а что исправлять самому. Как и в материале «Что проверить перед использованием ИИ-ассистента для учёбы», важна установка не принимать ответы на веру.

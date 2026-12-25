@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/learn-output-writing-method/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54045.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20output%20writing%20method&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Writing what you learned in your own words reveals the parts you only thought you understood. The Ministry of Education, Culture, Sports, Science and Technology's course of study also values expressing and applying what was learned. Write in the order purpose → key points → paraphrase → re-read, and return the parts you can't write to your next study session, and learning deepens.

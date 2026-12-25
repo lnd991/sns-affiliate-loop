@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-accountability-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-717.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20accountability&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La causa per cui non si continua a studiare non è solo la debolezza di volontà. Se non sono decisi il modo di tenere il registro, le scadenze, la persona a cui riferire, le ricompense e come recuperare quando si è in ritardo, basta un imprevisto per non riuscire più a tornare al ritmo. È più facile costruire il sistema pensando non ad aggiungere impegno, ma a preparare in anticipo una forma che si possa mantenere. Per impostare il piano di studio vedi [punti da verificare prima di costruire un programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/), per scegliere i compagni [come scegliere una comunità di apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-community-selection-checklist/), e per la disposizione mentale [punti da verificare sul mindset di apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-mindset-checklist/).

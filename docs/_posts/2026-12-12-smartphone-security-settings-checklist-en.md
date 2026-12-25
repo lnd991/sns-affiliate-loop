@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/smartphone-security-settings-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-474.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=smartphone%20security%20settings&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In remote work, a smartphone becomes the entrance for checking email, two-factor authentication, chat, and approving invoices. To avoid trouble when it is lost or looked at, check the settings item by item. The following is a checklist based on public materials from the Ministry of Internal Affairs and Communications and IPA (Information-technology Promotion Agency).

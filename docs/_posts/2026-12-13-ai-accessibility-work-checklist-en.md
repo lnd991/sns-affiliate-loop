@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-accessibility-work-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1399.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20accessibility%20work&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI tools can greatly help with work depending on how they are used, for example with screen reading, captions and voice input. On the other hand, some screens cannot be operated or some displays are hard to read aloud. Before purchase or contract, check with actual operation. As a guide for checking, refer to the W3C WCAG 2.2 criteria (A and AA).

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-habit-stacking-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-906.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20habit%20stacking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Per continuare a studiare, è più stabile creare un posto per lo studio nel flusso quotidiano che affidarsi alla forza di volontà. L'«aggregazione di abitudini», che mette un piccolo studio subito dopo un'abitudine già esistente, è uno dei metodi. Però, se si inizia senza decidere l'abitudine e il segnale a cui agganciarsi, nei giorni pieni il flusso si rompe e non si torna più. Prima, se sistemi il metodo di registrazione e revisione in [punti da verificare prima di creare un sistema per continuare a studiare](/sns-affiliate-loop/it/2026/12/12/learning-accountability-checklist/), e decidi la durata di una sessione in [punti da verificare prima di iniziare lo studio con la tecnica del pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/), diventa più facile combinarli. Se preferisci partire dalla fascia oraria, fai riferimento anche a [punti da verificare prima di impostare il programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/).

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/laptop-battery-care-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-583.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%2520%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20battery%20care&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ноутбук часто используют подключённым к сети, и состояние батареи откладывается на потом. Литий-ионные аккумуляторы быстрее изнашиваются от жары и от долгого пребывания при крайне высоком или низком заряде, поэтому перед пересмотром обращения проверьте привычки зарядки, место и настройки питания. Об основах зарядки читайте в «проверке перед покупкой: привычки зарядки смартфона», о подходе к отводу тепла — в [проверке перед покупкой вентилятора для подставки ноутбука](/sns-affiliate-loop/ru/2026/12/12/laptop-stand-fan-checklist/), о зарядных устройствах — в [проверке перед покупкой зарядного устройства USB-C](/sns-affiliate-loop/ru/2026/12/11/usb-charger-checklist/).

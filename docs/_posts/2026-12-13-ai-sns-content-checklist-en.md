@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-sns-content-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1425.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20sns%20content&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI can produce ideas and text for social media posts in a short time. But there is a risk that wrong information or inappropriate expressions spread as they are. A person should check before posting.

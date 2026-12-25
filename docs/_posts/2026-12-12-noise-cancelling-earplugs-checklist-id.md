@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/noise-cancelling-earplugs-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-477.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%25B3%25E6%25A0%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=noise%20cancelling%20earplugs&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat ingin meredam suara orang atau suara pekerjaan agar bisa fokus, earplug peredam suara kadang dipertimbangkan karena lebih ringan dan tidak memakan tempat dibanding headphone. Jika memilih hanya dari angka peredaman, earplug bisa tidak pas di telinga Anda sehingga suara bocor, atau terasa sakit saat dipakai lama, jadi tentukan dulu kenyamanan pakai dan situasi pemakaiannya. Untuk perbedaan dengan headphone, lihat [pemeriksaan sebelum memakai headphone](/sns-affiliate-loop/id/2026/12/11/headphone-checklist/); untuk kenyamanan earbud, lihat juga [pemeriksaan sebelum memakai earphone](/sns-affiliate-loop/id/2026/12/11/earphone-checklist/).

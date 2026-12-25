@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-self-explanation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1187.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20self%20explanation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika hanya menulis jawaban di sisi belakang kartu, Anda tahu benar atau salah, tetapi «mengapa begitu» tidak tertinggal. Jika Anda menambahkan pertanyaan di sisi depan, jawaban di sisi belakang, dan kolom untuk menulis penjelasan dengan kata-kata sendiri, Anda tidak hanya memastikan apakah sudah menghafal, tetapi juga dapat menguji apakah bisa menjelaskan. Artikel ini merangkum hal-hal yang ingin diperiksa sebelum mulai membuat kartu yang menggunakan penjelasan diri. Pertama, dengan [Daftar periksa elaborasi](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/), jika Anda menetapkan bagaimana mengubah kata-kata materi yang ingin dihafal, kolom penjelasan akan lebih jarang dibiarkan kosong. Untuk latihan merangkum penjelasan secara singkat, [Daftar periksa metode Feynman](/sns-affiliate-loop/id/2026/12/12/learning-feynman-technique-checklist/) dapat menjadi acuan. Jika bentuk dasar kartu sudah disiapkan terlebih dahulu dengan [Item pemeriksaan sebelum membuat kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), Anda tidak akan kesulitan ketika menambah kolom nanti.

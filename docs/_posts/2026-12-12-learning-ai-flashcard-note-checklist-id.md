@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-note-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9005.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20note&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI bisa merangkum contoh penggunaan, latar belakang, dan tips menghafal menjadi catatan tambahan dalam waktu singkat hanya dengan menyerahkan sisi depan dan belakang kartu. Namun, jika catatan yang dihasilkan ditempel apa adanya, yang dihafal per kartu bertambah dan jumlah yang dibaca setiap ulangan membengkak. Bisa juga tercampur penjelasan yang tidak tertulis di materi asli, atau jawabannya sendiri tertulis di catatan sehingga Anda membaca petunjuk sebelum sempat mengingat. Pertama kuasai dasar menulis manual di [Pemeriksaan sebelum menambahkan catatan tambahan pada flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-note-checklist/), dan baca bersamaan [Hal yang perlu dicek sebelum meringkas catatan belajar dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-note-summarizing-checklist/) serta [Pemeriksaan sebelum memulai tinjauan catatan belajar](/sns-affiliate-loop/id/2026/12/12/learning-note-review-checklist/), maka batas antara bagian yang diserahkan dan bagian yang Anda pastikan sendiri menjadi jelas.

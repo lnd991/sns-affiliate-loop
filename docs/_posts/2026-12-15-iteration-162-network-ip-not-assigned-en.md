@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-162-network-ip-not-assigned/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51018.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=network%20ip%20not%20assigned&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Trying to join a web meeting during home work, you see "No internet," and the connection details show an address starting with 169.254. Microsoft's support information also explains that 169.254.x.x means "Windows could not get an IP address from the router." Deciding the checking order in advance, before replacing equipment, makes isolating the cause faster.

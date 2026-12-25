@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/vpn-connection-fails/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53019.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=vpn%20connection%20fails&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you can't connect to a VPN, it may be that the company's connection target is down, or it may be a problem with your home connection or login information. Separate the settings you may change yourself from those you should follow your organization's guidance on, and isolate in order while recording what you tried.

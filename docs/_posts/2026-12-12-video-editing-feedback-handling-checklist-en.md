@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-feedback-handling-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-701.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20feedback%20handling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Revision requests often arrive as a short line. Even a note like "fix this" can mean different things to different people: which cut, which time position, which part of the picture or audio. If you start working right away, you may think you fixed it but end up off the intent, or deliver an old version. Pause for a moment when you receive it, and line up the checks before starting work. For rules on storing the whole project, see [the pre-purchase check for video editing project management](/sns-affiliate-loop/en/2026/12/12/video-editing-project-management-checklist/); for meeting records, [the check items for online meeting notes](/sns-affiliate-loop/en/2026/12/12/client-meeting-notes-checklist/); and for exporting before delivery, [video editing export settings](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).

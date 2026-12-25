@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-pomodoro-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-766.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259D%25E3%2583%25A2%25E3%2583%2589%25E3%2583%25BC%25E3%2583%25AD%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20pomodoro&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La tecnica del pomodoro, che alterna un periodo di concentrazione e una breve pausa, è nota come metodo per creare pause nello studio. Però avere solo un timer non basta per continuare: se non si decidono la durata di una sessione, come trascorrere la pausa e cosa fare quando si viene interrotti, la pausa si allunga o si smette quando la concentrazione cala a metà. Se prima decidi la cornice di studio in [punti da verificare prima di impostare il programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/), e sistemi registrazioni e scadenze in [punti da verificare prima di creare un sistema per continuare a studiare](/sns-affiliate-loop/it/2026/12/12/learning-accountability-checklist/), è più facile combinarli. Se inserisci il ripasso in mezzo, fai riferimento anche alla [lista di controllo sul ripasso a intervalli](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/).

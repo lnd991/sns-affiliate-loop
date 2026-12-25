@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/video-editing-materials/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52127.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20materials&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 There are many video editing materials to choose from: books, video courses, schools, official tutorials. Yet after buying you may notice "the subtitles episode is thin" or "the practice footage can't be used." Rather than trying to cover everything with one material, it is easier to understand if you fill in the missing parts stage by stage of editing. Here we organize the order of what to check, split into before choosing and after buying.

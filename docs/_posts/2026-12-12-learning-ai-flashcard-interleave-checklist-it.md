@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-interleave-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50045-learning-ai-flashcard-interleave-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20interleave&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si chiede all'IA «crea flashcard mescolando queste 2 unità», in poco tempo si ottengono molte schede. Tuttavia l'interleaving non è solo affiancare unità diverse. È esercizio di mescolare cose simili e facili da confondere, e ogni volta decidere «quale usare». Se si mescola senza decidere lo scopo, l'IA produce tranquillamente domande con molti indizi o sequenze raggruppate per unità. Per l'idea dell'interleaving consulta [Punti da verificare prima di iniziare l'apprendimento intervallato (interleaving)](/sns-affiliate-loop/it/2026/12/12/learning-interleaving-checklist/), per come mescolare i formati [Checklist da verificare prima di iniziare a usare i mazzi misti](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-mixed-deck-checklist/), per l'atteggiamento di verificare le risposte dell'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

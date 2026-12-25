@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-question-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1244.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20question&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kartu flash hanyalah alat dengan pertanyaan di sisi depan dan jawaban di sisi belakang, tetapi apakah isinya bisa dihafal sangat bergantung pada bentuk pertanyaannya. Dengan pertanyaan luas seperti «jelaskan tentang ...», setiap kali melihat jawaban akan muncul penjelasan yang berbeda, sehingga kita tidak tahu apakah jawaban kita benar. Sebaliknya, jika pertanyaan terlalu sempit, kita hanya menghafal jawabannya tanpa bisa menjelaskan alasannya. Sebelum mulai membuat, pahami prinsip satu pertanyaan per kartu pada [item pemeriksaan sebelum mulai membuat kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), jadikan [hal yang perlu diperiksa sebelum belajar dengan tanya jawab Sokratik](/sns-affiliate-loop/id/2026/12/12/learning-socratic-questioning-checklist/) sebagai acuan urutan memperdalam pertanyaan, dan tentukan jeda tinjauan ulang dengan [hal yang perlu diperiksa sebelum memulai tinjauan ulang ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/). Dengan begitu, pekerjaan membuat ulang kartu nanti akan berkurang.

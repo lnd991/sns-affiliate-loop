@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-mind-palace-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-935.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20mind%20palace&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le informazioni con un ordine, come una lista della spesa o un elenco di termini, si ricordano più facilmente con il metodo di collocarle in «luoghi» mentali e ripercorrerli (palazzo della memoria, metodo dei loci). È come camminare lungo un percorso familiare in casa: si immaginano punti come l'ingresso, il corridoio, la scrivania e vi si colloca il contenuto da imparare. Non servono strumenti speciali, ma se si decide solo il luogo con contenuti vaghi, può succedere che si riesca a percorrere il percorso senza che il contenuto venga fuori. Anzitutto, se si dividono le informazioni da imparare in unità brevi con la [lista di controllo sulle tecniche mnemoniche](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/), e si combinano con la [lista di controllo sul ripasso a intervalli](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/) per decidere i giorni della rievocazione, diventa più facile continuare. Per riordinare la mente prima di imparare è utile anche la [lista di controllo sul brain dump](/sns-affiliate-loop/it/2026/12/12/learning-brain-dump-checklist/).

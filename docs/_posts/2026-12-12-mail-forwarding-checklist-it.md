@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/mail-forwarding-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-863.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Con un trasloco o un cambio di base per il lavoro da casa, se la posta continua ad arrivare al vecchio indirizzo si rischia di non ricevere fatture, avvisi di pagamento, rinnovi di carte e documenti dai fornitori. L'ordine più sicuro è chiedere subito l'inoltro a Japan Post e poi completare uno per uno i cambi di indirizzo dei vari servizi.

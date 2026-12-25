@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-deadline/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52138.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20deadline&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Receiving a receipt is not the end of it. Electronic receipts are only available for a certain period, and paper receipts have deadlines for reissue, recording, filing and retention. Remembering them all together makes you miss some, so separate them by type in a list.

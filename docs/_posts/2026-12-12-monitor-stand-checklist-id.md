@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/monitor-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-497.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Stand monitor adalah alat untuk menaikkan ketinggian dengan meletakkan layar di atas penopang. Model yang cukup diletakkan di meja mudah dipasang, tetapi kalau layarnya berat bisa goyah, atau kalau permukaan meja sempit bisa keluar. Mencocokkan hasil pengukuran layar dan meja sebelum membeli akan mengurangi pengulangan setelah pemasangan. Untuk penyesuaian ketinggian di atas meja, lihat [pemeriksaan sebelum memakai penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk fiksasi dengan lengan, lihat [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/); dan untuk pencahayaan sekitar layar, lihat juga [pemeriksaan sebelum memakai light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/).

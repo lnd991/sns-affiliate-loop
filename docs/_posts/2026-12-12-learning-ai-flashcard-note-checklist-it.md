@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-note-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9005.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20note&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA, solo passandole fronte e retro della scheda, riassume in poco tempo in una nota supplementare esempi d'uso, contesto e trucchi per memorizzare. Tuttavia, se si incolla così com'è la nota ottenuta, aumenta ciò che si impara con una sola scheda e la quantità da leggere si gonfia a ogni ripasso. A volte si mescolano spiegazioni non scritte nel materiale originale, o la risposta stessa finisce nella nota e si legge l'indizio prima di richiamarla. Prima si fissano le basi del lavoro manuale in [Verifiche prima di aggiungere note supplementari alle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-note-checklist/), e se si leggono affiancati [Voci da verificare prima di riassumere appunti di studio con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-note-summarizing-checklist/) e [Verifica introduttiva della revisione degli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-review-checklist/), si separa la parte da affidare e quella da verificare da soli.

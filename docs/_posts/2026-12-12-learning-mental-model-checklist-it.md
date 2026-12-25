@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-mental-model-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-888.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20mental%20model&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Imparare come modello mentale significa non memorizzare uno per uno termini e procedure, ma capire come meccanismo di collegamenti: «cosa influenza cosa e perché succede così». Se si afferra per meccanismi, anche davanti a un problema mai visto è più facile decidere quale parte della conoscenza memorizzata usare. Prima di iniziare, se fissi la forma dell'esercizio di spiegazione in [punti da verificare prima dell'esercizio di elaborazione (ripasso spiegando con parole proprie)](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/), e decidi come lasciare le relazioni in uno schema in [verifiche prima di iniziare a organizzare lo studio con le mappe concettuali](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/), è più facile trovare le lacune nella comprensione. Se spieghi a qualcuno, fai riferimento anche a [punti da verificare prima di iniziare lo studio con il metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/).

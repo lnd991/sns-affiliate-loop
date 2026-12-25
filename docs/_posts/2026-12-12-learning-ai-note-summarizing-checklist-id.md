@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-note-summarizing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1262.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20note%20summarizing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Meringkas catatan adalah salah satu pekerjaan yang paling cepat diselesaikan AI. Namun jebakan terbesarnya adalah membaca ringkasan yang keluar lalu «merasa sudah paham»; ringkasan bukan pekerjaan menyalin secara singkat, tetapi belajar memilih poin penting dan menyusunnya kembali dengan kata sendiri. Langkah «batasi cakupan lalu tulis dengan kata sendiri» yang dibahas di [Pemeriksaan sebelum memulai belajar menulis ringkasan](/sns-affiliate-loop/id/2026/12/12/learning-summary-writing-checklist/) tetap diperlukan bahkan saat diserahkan ke AI. Untuk cara memakai asisten belajar AI, lihat [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/); untuk merapikan catatan, [Hal yang perlu dicek sebelum menyeragamkan format catatan belajar](/sns-affiliate-loop/id/2026/12/12/learning-note-format-checklist/).

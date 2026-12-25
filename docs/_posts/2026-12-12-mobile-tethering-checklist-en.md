@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/mobile-tethering-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-739.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
-affiliate_advertiser: "即モバ"
+affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20tethering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tethering shares your smartphone's connection with a PC or other device. The setup itself is simple, but if you overlook data usage, battery and security, you can burn through your plan without noticing or end up with an unstable connection.

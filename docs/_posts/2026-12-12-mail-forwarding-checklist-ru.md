@@ -9,8 +9,8 @@ translation_key: mail-forwarding-checklist
 lang: ru
 permalink: /ru/2026/12/12/mail-forwarding-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mail%20forwarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 При переезде или смене базы для удалённой работы, если почта продолжает приходить на старый адрес, можно не получить счета, квитанции на оплату, уведомления о продлении карты, документы от контрагентов. Надёжный порядок такой: сначала оформить переадресацию в Japan Post, затем по одному завершить смену адреса во всех сервисах.

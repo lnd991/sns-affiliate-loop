@@ -9,8 +9,8 @@ permalink: /en/2026/12/16/free-cloud-storage-checklist/
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2104.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A4%96%E4%BB%98%E3%81%91HDD%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=free%20cloud%20storage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cloud storage can serve both as a place to keep files and as a place to share them with others. Many services are free to start, so using different ones for different purposes is reassuring. Here are the items to check when using free cloud storage.

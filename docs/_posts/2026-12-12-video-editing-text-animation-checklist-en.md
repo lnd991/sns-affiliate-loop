@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-text-animation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-640.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20text%20animation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Animating telops (text shown on screen) draws the eye to topic changes or words you want to emphasize. On the other hand, if you keep adding motion without deciding what it means, the screen gets busy and the important text becomes harder to read. If you write out "when conveying what do I want to animate" before starting, later review becomes easy. To organize how to learn editing, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for subtitle basics, [the video editing subtitles checklist](/sns-affiliate-loop/en/2026/12/12/video-editing-subtitles-checklist/); and for cautions before export, [the video editing export settings check](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).

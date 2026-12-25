@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-paperwork-tray/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53018.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20paperwork%20tray&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Clutter on your desk is not only a shortage of storage supplies. When papers you need today and papers on hold form the same pile, you spend time searching every day. If you decide the location, the order items come out, and the conditions for keeping things up front, the way piles form changes.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-brain-dump-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-825.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20brain%20dump&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Brain dump adalah metode belajar dengan menuliskan hal yang diingat tentang suatu tema ke kertas atau layar tanpa melihat bahan ajar. Dengan menulis, bagian yang dikira sudah dipahami dan bagian yang ternyata terlewat terpisah dengan jelas. Jika ingin mengaitkan isi tulisan dengan diagram, [cara memulai belajar merapikan dengan peta konsep](/sns-affiliate-loop/id/2026/12/12/learning-concept-map-checklist/); jika ingin menjelaskan ulang bagian yang terlewat dengan kata sendiri, [butir-butir sebelum memulai elaborative rehearsal](/sns-affiliate-loop/id/2026/12/12/learning-elaboration-checklist/); jika ingin menyimpan dan meninjau kembali catatan yang ditulis, [pemeriksaan sebelum belajar cara mencatat pembelajaran online](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/) juga dapat dirujuk.

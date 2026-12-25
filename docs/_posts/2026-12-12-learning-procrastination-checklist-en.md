@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-procrastination-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-919.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20procrastination&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Procrastination is not just a matter of motivation: it happens when one of starting method, environment, or records is not meshing. Adding measures on impulse only adds steps and makes it harder to start, so it is more realistic to tell the reasons apart first and then change one at a time. The length of one study session is organized in [what to check before starting Pomodoro-style study](/sns-affiliate-loop/en/2026/12/12/learning-pomodoro-checklist/), fitting it into your daily flow in [what to check before starting study through habit stacking](/sns-affiliate-loop/en/2026/12/12/learning-habit-stacking-checklist/), and directing your mindset in [what to check before keeping up study motivation](/sns-affiliate-loop/en/2026/12/12/learning-motivation-checklist/).

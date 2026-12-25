@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desktop-pc-noise-reduction/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56004.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%86%B7%E5%8D%B4%E3%83%95%E3%82%A1%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desktop%20pc%20noise%20reduction&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a desktop PC's noise bothers you, separating the sound types and sources before rushing to replace fans or the case makes it easier to predict what will help. Here is the procedure for reviewing settings, airflow and placement in that order. If you hear rubbing or abnormal noise, the troubleshooting in [When a PC fan makes an abnormal noise](/sns-affiliate-loop/en/2026/12/15/pc-fan-noise/) is also useful.

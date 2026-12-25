@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/webcam-background-tidy/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56031.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%E3%82%AB%E3%83%A1%E3%83%A9%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20background%20tidy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you start an online meeting, the things around you can show up larger than expected. To tidy the background, checking the camera framing first and narrowing what is visible is an easy measure to start with.

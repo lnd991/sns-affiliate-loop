@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/exam-materials/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52129.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=exam%20materials&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When choosing materials, the exam organizer's published scope and past questions are more reliable than a cover saying "pass with this one book." Materials have different roles, and you don't need all of them. Here is the order for buying only what you need, using official information as the standard. How to narrow down the certification itself is summarized in [Choosing a certification for relearning](/sns-affiliate-loop/en/2026/12/15/iteration-165-learn-certificate-choice/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-nd-proxy-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1033.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20nd%20proxy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The IPv6 ND proxy (Neighbor Discovery proxy) is a feature to consider when you want home devices to use the address assigned from upstream as-is. When the ONT hands out only one prefix and prefix delegation (PD) is unavailable, it is an option for passing IPv6 without NAT. Because it is tightly coupled with RA and PD, first sort out what you are changing. For router advertisements see [the IPv6 RA checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/), for address distribution [the prefix delegation (PD) checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-prefix-delegation-checklist/), and for double routers [the bridge mode checks](/sns-affiliate-loop/en/2026/12/12/router-bridge-mode-checklist/).

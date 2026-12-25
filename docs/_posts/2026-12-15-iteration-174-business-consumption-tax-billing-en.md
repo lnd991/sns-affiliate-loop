@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-174-business-consumption-tax-billing/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51030.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20consumption%20tax%20billing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Consumption tax on an invoice isn't just "multiply the total by 10%." There are cases where 8% and 10% mix, where fractions below 1 yen appear, and where how to display changes depending on whether the client is a consumer or a business. Here's the checking order when creating an invoice, following primary National Tax Agency sources.

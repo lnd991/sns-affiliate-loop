@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-hop-by-hop-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1363.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20hop%20by%20hop&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even on a home LAN, firewalls sometimes "block all at once" IPv6 extension headers. The one that comes first is the Hop-by-Hop option. It rarely appears in ordinary web browsing, but some mechanisms such as multicast depend on it. Before changing settings, also see [the checklist for checking the IPv6 hop limit](/sns-affiliate-loop/en/2026/12/12/router-ipv6-hop-limit-checklist/) for path considerations, [the checklist for checking IPv6 ICMP filtering](/sns-affiliate-loop/en/2026/12/12/router-ipv6-icmp-filter-checklist/) for ICMPv6 handling, and [the checklist for checking the IPv6 flow label](/sns-affiliate-loop/en/2026/12/12/router-ipv6-flow-label-checklist/) for another header field.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/smartphone-before-disposal/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52028.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=smartphone%20before%20disposal&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A smartphone holds not only photos and contacts, but SMS verification codes, authenticator apps, electronic money and even email logins. If you reset it first, you may not be able to pass two-factor authentication on the next device and could get locked out of services. Proceed in the order of migrating authentication, backing up data, removing accounts and erasing.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/elderly-household-data/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2138.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=elderly%20household%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When thinking about the long-term design of remote work, the household structure of the parent generation is a picture of your own future. Here, based on the Ministry of Health, Labour and Welfare's "2025 Comprehensive Survey of Living Conditions" (as of June 3, 2025), we read the number and structure of elderly households.

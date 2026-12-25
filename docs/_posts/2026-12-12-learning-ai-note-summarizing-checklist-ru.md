@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-note-summarizing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1262.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20note%20summarizing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Резюмирование заметок — одна из задач, с которой ИИ справляется быстрее всего. Но самая большая ловушка — прочитать полученное резюме и решить «понял»: резюме это не работа коротко списать, а учёба, где выбирают главное и пересобирают своими словами. Порядок «ограничить диапазон и написать своими словами», рассмотренный в материале «Проверка перед введением учёбы по написанию резюме», нужен и когда поручают ИИ. Об использовании ИИ-ассистента для учёбы в материале «Что проверить перед использованием ИИ-ассистента для учёбы», об упорядочивании заметок в материале «Проверка перед унификацией формата учебных заметок».

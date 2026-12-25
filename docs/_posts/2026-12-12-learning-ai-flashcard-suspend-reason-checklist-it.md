@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50085-learning-ai-flashcard-suspend-reason-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20suspend%20reason&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Chiedendo all'IA, le flashcard aumentano di decine in poco tempo. In proporzione si mescolano facilmente schede che si sbagliano nonostante ripetuti ripassi o schede con contenuto invecchiato. L'operazione di fermarle finisce in pochi clic, ma se non si lascia il motivo, dopo qualche settimana anche da soli non si capisce più «perché le ho fermate». Le basi della sospensione sono in [Verifiche quando si valuta con l'IA quali flashcard sospendere](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-suspend-checklist/), il trattamento delle schede difficili in [Verifiche prima di trattare le schede «leech» (schede difficili)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-leech-checklist/), come gestire il ripasso in [Checklist da verificare prima di iniziare un programma di ripasso delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-review-schedule-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-service-contract-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1336.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%25B0%25E9%2591%2591%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20service%20contract&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI services have different terms depending on whether it is a free individual plan or a corporate contract. If you use one for work, check "how data is handled" and "who signs the contract" before features.

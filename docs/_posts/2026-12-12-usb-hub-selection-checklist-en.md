@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-hub-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-604.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E3%2583%258F%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20hub%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When your laptop runs out of ports while working from home, you want to add connection points with a USB hub. But choosing by port count alone causes mismatches: connected devices not working, no charging, no display, slow transfer. First write out the devices you want to connect and the laptop's ports, decide what to prioritize, and then narrow the candidates. For port basics, see the [pre-purchase check for USB-C hubs](/sns-affiliate-loop/en/2026/12/11/usb-c-hub-checklist/); for choosing cables, the [pre-purchase check for USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/); and for charging, the [pre-purchase check for USB-C chargers](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/).

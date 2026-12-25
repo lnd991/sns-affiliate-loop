@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/iot-device-security-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60082.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=iot%20device%20security&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Convenient as they are, IoT devices are the slowest equipment on a network to be updated. Isolation and inventory keep the risk small.

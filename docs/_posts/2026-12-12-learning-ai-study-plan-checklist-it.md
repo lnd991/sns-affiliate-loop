@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-study-plan-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1317.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C4ER76+5VEK+5YRHE"
-affiliate_advertiser: "DMM 生成AI CAMP"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20study%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'AI produce in pochi secondi un piano di studio verosimile, ma con poche informazioni passate tende a produrre una tabella «valida ovunque ma non adatta a me». La qualità del piano dipende quasi tutta dalle condizioni decise prima di fare la richiesta. Prima si fissano le basi del piano con i [punti da verificare prima di costruire un programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/), si verifica come inserire il ripasso con la [checklist da controllare prima di iniziare il ripasso dilazionato](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/), e insieme ai [punti da verificare prima di usare l'AI come assistente di studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) si decide il rapporto con l'AI: così si sta più tranquilli.

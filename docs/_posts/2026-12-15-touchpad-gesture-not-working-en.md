@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/touchpad-gesture-not-working/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54004.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=touchpad%20gesture%20not%20working&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When two-finger scrolling or three-finger swipes stop working, moving the pointer alone is not enough to get work done. The cause may be that the gestures themselves are off, or a setting that disables the touchpad when a mouse is connected. Check settings in order.

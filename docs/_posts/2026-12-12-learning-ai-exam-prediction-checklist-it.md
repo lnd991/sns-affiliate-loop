@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-exam-prediction-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1276.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20exam%20prediction&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'AI può riordinare in poco tempo le tendenze delle prove passate, ma non conosce le domande dell'esame reale. È più sicuro usare le previsioni che emergono non «per indovinare» ma come ipotesi «per individuare i propri punti deboli». Per l'impostazione complessiva della preparazione consulta anche [punti da verificare prima di iniziare la preparazione all'esame](/sns-affiliate-loop/it/2026/12/12/learning-exam-strategy-checklist/), per organizzare i tuoi punti forti e deboli [punti da verificare quando valuti da solo le tue competenze](/sns-affiliate-loop/it/2026/12/12/learning-skill-assessment-checklist/), e per l'uso generale degli strumenti AI per lo studio [cosa verificare prima di usare un assistente AI per lo studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

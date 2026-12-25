@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/withholding-digitization/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52163.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=withholding%20digitization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Hearing "withholding", people tend to picture the moment tax is deducted from a payment, but in practice the paperwork before and after takes up a large share. Year-end adjustment forms, insurance premium deduction certificates, statutory records, withholding slips. These are gradually moving to electronic data, and procedures built around paper exchange are changing. Here, within what NTA guidance confirms, we organize what has been digitized and what remote workers and side-job workers should prepare.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1288.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika flashcard bertambah, ada situasi di mana meminta AI «tinjau tumpukan ini» lebih cepat daripada membaca ulang satu per satu. Namun, jika usulan perbaikan yang keluar langsung diterapkan, pertanyaannya bisa berubah menyimpang dari maksud asli, atau jawaban yang salah tetap tersisa dalam kalimat yang rapi. Untuk cara menjalankan ulangan, lihat [Daftar periksa sebelum memulai jadwal ulangan flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/); untuk penanganan kartu sulit, [Pemeriksaan sebelum menangani leech (kartu sulit) flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-leech-checklist/); untuk cara berinteraksi dengan AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/). Prosedur saat membuat kartu baru dirangkum di [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/).

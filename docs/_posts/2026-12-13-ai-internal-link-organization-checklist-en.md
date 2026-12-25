@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-internal-link-organization-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9067.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20internal%20link%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Internal links are a mechanism that makes it easier for readers to move to the next article. AI is useful for finding relationships between articles, but a person should check whether the link target actually exists and whether the content matches.

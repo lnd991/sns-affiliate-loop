@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-email-reply-draft-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52034.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20email%20reply%20draft%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI can draft an email reply, but the responsibility for sending it remains yours. Unpromised delivery dates or amounts slip into the text, or the recipient's name gets mixed up. Fix the requirements as bullet points first, use the draft for formatting, and close with your own words at the end.

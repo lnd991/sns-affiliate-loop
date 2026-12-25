@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/pdf-reading-workflow-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-740.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pdf%20reading%20workflow&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il PDF è comodo da distribuire, ma nei materiali lunghi è un formato in cui «dove ho letto» e «cosa ho annotato» si disperdono facilmente. Si decidono in anticipo l'ordine prima della lettura e la registrazione dopo.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-spaced-repetition-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-754.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20spaced%20repetition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even what you learned once fades with time. Recalling at the point you are about to forget makes it stick, so spaced review feels more efficient than reading the same content repeatedly. Before starting, if you organize what to write on cards in [what to check before buying word cards](/sns-affiliate-loop/en/2026/12/11/flashcard-checklist/) and put review days into your schedule in [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/), it is less likely to stop partway.

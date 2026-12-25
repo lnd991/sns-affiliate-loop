@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/scanner-dust-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-545.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=scanner%20dust%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A scanner collects dust even when unused. Dust on the glass surface or in the gaps of the paper feed tray especially causes scan streaks and paper jams. A dust cover is a tool to cover the unit, but covering the tray shape or blocking vents makes it hard to use. Before putting one on, write out your model's shape and how it sits. For choosing the scanner itself see [What to check before buying a scanner](/sns-affiliate-loop/en/2026/12/11/scanner-checklist/), for cleaning dust [What to check before buying an air duster](/sns-affiliate-loop/en/2026/12/11/air-duster-checklist/), and for covering other devices [What to check before buying a monitor dust cover](/sns-affiliate-loop/en/2026/12/12/monitor-dust-cover-checklist/).

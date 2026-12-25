@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/monitor-privacy-filter-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-508.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2590%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20privacy%20filter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kalau bekerja di ruang bersama di rumah atau di kafe, tempat layar terlihat orang lain, filter antiintip monitor kadang perlu dipertimbangkan. Memeriksa ukuran layar dan cara pemasangan sebelum memilih akan mengurangi "tidak cocok" setelah dibeli. Untuk perlengkapan sekitar monitor, lihat [pemeriksaan sebelum memakai light bar monitor](/sns-affiliate-loop/id/2026/12/11/monitor-light-bar-checklist/); untuk kecerahan seluruh meja, lihat [pemeriksaan sebelum memakai lampu meja](/sns-affiliate-loop/id/2026/12/11/desk-light-checklist/); dan untuk penanganan kamera, lihat juga [pemeriksaan sebelum memakai penutup webcam](/sns-affiliate-loop/id/2026/12/11/webcam-cover-checklist/).

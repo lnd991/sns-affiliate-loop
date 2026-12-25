@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-music-safety-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52246.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20music%20safety%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI music generation can produce a draft song from a short instruction, so it has become easier to use for video background music or creative side work. On the other hand, the audio and voices you input, commercial use of the output, and rights notices after release depend on the service and plan. Checking in the following order before you start reduces trouble later.

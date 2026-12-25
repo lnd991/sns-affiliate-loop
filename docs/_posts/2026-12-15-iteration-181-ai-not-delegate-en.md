@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-181-ai-not-delegate/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51037.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20not%20delegate&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI suits drafting, summarizing, organizing and preparing material for comparison, but not every task can be handed over. Deciding whether to delegate is easier if you judge by "what happens if it fails" rather than by how smart the AI is. Here are the criteria to separate before delegating, when using AI for home work or side jobs.

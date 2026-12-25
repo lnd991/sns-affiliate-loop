@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/power-strip-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-525.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E6%25BA%2590%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2520%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A power strip under the desk collects dust easily and looks messy. A cover tidies it up, but if the dimensions don't fit you can't use the outlets, and covering it without considering heat dissipation makes the strip get hot. First see [Power tap checks](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/) for choosing the strip itself; if you want to gather the wiring, see [Desk cable box checks](/sns-affiliate-loop/en/2026/12/12/desk-cable-box-checklist/); and for cable organization, see [Cable holder checks](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/).

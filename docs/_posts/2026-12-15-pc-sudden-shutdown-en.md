@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/pc-sudden-shutdown/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54008.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20sudden%20shutdown&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the power drops during work, you not only lose unsaved data; it may also point to a hardware fault. Causes range widely, from power supply issues to heat, drivers, and updates, so it matters to isolate them step by step. However, if the PC itself is abnormally hot, smells burnt, or the battery is swollen, stop using it before continuing to investigate.

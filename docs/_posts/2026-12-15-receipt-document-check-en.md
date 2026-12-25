@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-document-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52143.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20document%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You tend to feel safe once you have a receipt, but lining them up for a tax return reveals missing dates, misread amounts and line items you cannot understand. Some things cannot be fixed by asking the shop later, so check each one on the day you receive it, or once a month in a batch. Here we organize a check order for receipts and register slips, based on what National Tax Agency guidance confirms.

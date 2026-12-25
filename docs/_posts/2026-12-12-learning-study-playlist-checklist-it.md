@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-study-playlist-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-985.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20study%20playlist&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando aumentano i materiali da imparare, come videolezioni, podcast e articoli, si tende a esitare su «da quale iniziare». La playlist di studio è un meccanismo che dispone i materiali in un unico flusso, così non si pensa ogni volta a cosa fare dopo. Prima di crearla, se decidi la cornice del tempo disponibile con [come impostare il programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/), e se ci sono molti materiali da imparare solo con le orecchie leggi anche [come iniziare a imparare con i podcast](/sns-affiliate-loop/it/2026/12/12/podcast-learning-checklist/), e se impari il montaggio video [come scegliere le risorse per lo studio del montaggio video](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/), capirai le attenzioni per tipo di materiale.

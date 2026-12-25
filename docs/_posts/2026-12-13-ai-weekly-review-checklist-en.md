@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-weekly-review-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1431.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20weekly%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Reviewing at the end of the week makes it easier to set next week's priorities. AI can help organize records and pose questions, but do the evaluation and decisions yourself.

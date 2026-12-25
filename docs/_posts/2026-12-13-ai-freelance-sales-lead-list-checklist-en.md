@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-freelance-sales-lead-list-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50027.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%90%8D%E5%88%BA%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20freelance%20sales%20lead%20list&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With a sales lead list, checking each lead one by one leads to better results than just increasing the number. AI can organize fields and make research more efficient, but check the accuracy of contacts and whether the person is appropriate to contact yourself.

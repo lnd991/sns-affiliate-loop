@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-learning-log-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-694.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20learning%20log&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With video editing, the more operations you learn, the harder it becomes to remember "how I did that before." Keeping a learning log helps you avoid repeating the same stumbling blocks and makes your practice progress visible. For the overall structure of learning, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for how to summarize notes, see [Taking notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/16/internet-usage-telework-foundation/
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2111.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20usage%20telework%20foundation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Remote work rests on "the network at home". Here, using the Ministry of Internal Affairs and Communications' "Communications Usage Trend Survey" (Reiwa 7 (2025) survey, published 2026), we check how well that foundation is in place.

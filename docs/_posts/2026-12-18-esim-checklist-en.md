@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/esim-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60080.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=esim&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An eSIM is a mechanism for "switching lines without swapping a physical SIM." It is highly valuable as a backup when your main line fails.

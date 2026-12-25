@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/keyboard-wrist-rest-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-484.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20wrist%20rest&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда при наборе запястье разгибается или упирается в край стола, задумываются о подставке под запястье. Но если высота не подходит, на запястье ложится лишняя нагрузка, поэтому размеры важнее внешнего вида. О положении клавиатуры читайте в [проверке перед покупкой лотка для клавиатуры](/sns-affiliate-loop/ru/2026/12/11/keyboard-tray-checklist/), об условиях на столе — в [проверке перед покупкой коврика для стола](/sns-affiliate-loop/ru/2026/12/11/desk-mat-checklist/).

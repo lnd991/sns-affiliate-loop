@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-pomodoro-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-766.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259D%25E3%2583%25A2%25E3%2583%2589%25E3%2583%25BC%25E3%2583%25AD%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20pomodoro&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The Pomodoro method, focusing for a fixed time then taking a short break, is well known as a way to structure study. But a timer alone won't keep you going. Without deciding the length of one set, how to spend breaks, and how to handle interruptions, breaks drag on, or you quit when focus slips partway. If you first fix the frame of your study with [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/), and set up records and deadlines with [what to check before building a system to keep learning](/sns-affiliate-loop/en/2026/12/12/learning-accountability-checklist/), it becomes easier to combine. If you weave review in between, see also [what to check before starting spaced review](/sns-affiliate-loop/en/2026/12/12/learning-spaced-repetition-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/withholding-annual-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52158.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=withholding%20annual%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Withholding tax isn't something you calculate once on a monthly invoice and forget. At the end of the year, matching the tax withheld, the tax paid and the records you kept makes next year's invoicing and filing much easier. Here is the once-a-year review for freelancers and side-job workers, split into the withheld side and the paying side.

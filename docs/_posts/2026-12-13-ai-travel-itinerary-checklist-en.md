@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-travel-itinerary-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50041.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2597%2585%25E8%25A1%258C%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20travel%20itinerary&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A travel itinerary is a memo so you don't wonder "what next?" on the day. AI helps with schedule ideas and pointing out missing items, but check opening hours, prices and booking conditions on official sites or with the place you booked.

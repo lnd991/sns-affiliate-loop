@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-read-aloud-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-970.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20read%20aloud&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Чтение вслух — обучение, при котором проверяешь голосом произношение слов и границы предложений, которые при молчаливом чтении проскакиваешь. Если начать, не определив цель, целью станет только быстрое чтение, и непонятно, что исправлять. Похожие упражнения: [Проверка перед началом шэдоуинга на английском](/sns-affiliate-loop/ru/2026/12/12/english-shadowing-checklist/), где следуешь за звуками английского, и «Что проверить перед началом обучения с аудиозаметками», где запись используется для обучения.

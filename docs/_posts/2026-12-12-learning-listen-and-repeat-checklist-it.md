@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-listen-and-repeat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-974.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20listen%20and%20repeat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nello studio in cui si ascolta un audio e si ripete la stessa parte, tornando più volte su un breve segmento, si aumentano poco alla volta i suoni che si riescono a sentire e a pronunciare. Però, iniziando senza decidere materiale e numero di volte, diventa solo tempo di ascolto passivo e non si capisce nemmeno se si è migliorati. Se vuoi iniziare ad abituarti ai suoni dell'inglese, fai riferimento a [verifiche prima di iniziare l'abitudine di ascolto in inglese](/sns-affiliate-loop/it/2026/12/12/english-listening-habit-checklist/); per l'esercizio di sovrapporsi alla voce a [verifiche prima di iniziare lo shadowing in inglese](/sns-affiliate-loop/it/2026/12/12/english-shadowing-checklist/); per come conservare ciò che si è esercitato a [come prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/).

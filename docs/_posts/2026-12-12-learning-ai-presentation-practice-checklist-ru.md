@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-presentation-practice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1326.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20presentation%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ИИ удобно просить выступить в роли слушателя или задавать вопросы на презентации. Но если попросить просто «проверь мою презентацию», вернутся замечания, подходящие к любой ситуации, и собственные задачи не прояснятся. Если сначала закрепить цель и слушателей по чек-листу подготовки к презентации и привести материалы в порядок по чек-листу создания слайдов для презентации с ИИ, на практике останется меньше пунктов для проверки. Если беспокоит темп речи или труднопроизносимые слова, пригодится подход «записать и переслушать» из материала [Проверка перед началом практики английского произношения](/sns-affiliate-loop/ru/2026/12/12/english-pronunciation-checklist/).

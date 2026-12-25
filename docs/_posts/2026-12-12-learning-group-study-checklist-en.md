@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-group-study-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-780.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20group%20study&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The advantage of group study is that members can explain to each other the parts they get stuck on alone. But if you start without clarifying the purpose or how the sessions will run, time passes just with small talk and scheduling, or the group splits into people who talk and people who only listen. Writing out the items to confirm beforehand makes it less likely that you later think "this is not what I expected". If you are still looking for a group, see [how to choose a learning community](/sns-affiliate-loop/en/2026/12/12/learning-community-selection-checklist/); if you plan to show each other your work or assignments, see [what to check before starting peer review of learning](/sns-affiliate-loop/en/2026/12/12/learning-peer-review-checklist/); and for building a structure to keep going, see [what to check before building a system to keep learning](/sns-affiliate-loop/en/2026/12/12/learning-accountability-checklist/).

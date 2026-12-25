@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-concept-explanation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1274.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20concept%20explanation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI возвращает объяснение понятия в одном и том же виде, с достоинствами и недостатками. Даже удобное и связное объяснение может ошибаться в деталях или просто пересказывать термин другими словами. Перед тем как просить объяснение, освежите основы общения с AI в «Что проверить перед использованием AI-ассистента для учёбы», а вместе с «Что проверить перед началом уточняющего повторения (пересказ своими словами)» и «Что проверить перед началом обучения по методу Фейнмана» продумайте порядок «объяснить заново»: так не останется одного чтения.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/self-employment-structure-labor-data/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2115.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=self%20employment%20structure%20labor%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When considering side work or going independent, demographic figures answering "are more people thinking the same way?" can inform your decision. Here we read the change in self-employed workers and employees from the Statistics Bureau's Labour Force Survey (basic tabulation) for October 2026 (published at the end of November 2026).

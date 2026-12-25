@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-basic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50129-learning-ai-flashcard-basic-checklist.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6258457%2Fk239aoubs00826%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20basic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI cukup diberi materi dan dalam waktu singkat membuat kartu dasar dengan pertanyaan di sisi depan dan jawaban di sisi belakang. Namun, jika langsung dihafal, bisa ada kartu yang berisi beberapa pertanyaan sekaligus, jawaban yang terlalu panjang, atau penjelasan yang tidak ada di materi. Sebelum mulai membuat, pahami prinsip satu kartu satu pertanyaan di [Hal yang perlu dicek sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/) dan cara menyaring materi asal di [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/), agar jumlah kartu yang harus diperbaiki nanti berkurang. Sikap untuk tidak langsung percaya pada jawaban AI juga bisa Anda lihat di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).

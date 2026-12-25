@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/wired-lan-slow-speed/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52088.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wired%20lan%20slow%20speed&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wired LAN tends to be more stable than wireless, but you may still feel "it's slow even though the cable is plugged in". If you replace equipment without separating whether the whole internet is slow or only the segment between PC and router is slow, you lose sight of the cause. First standardize how you measure, then check in order: link speed, cable, PC settings, and the line's ceiling.

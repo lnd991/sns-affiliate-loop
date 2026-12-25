@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-suspend-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1051.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20suspend&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ketika terus menggunakan kartu flash, muncul kartu yang tidak ingin ditinjau ulang sekarang atau kartu yang isinya sudah usang. Jika setiap kali dihapus, Anda harus membuatnya ulang ketika nanti dibutuhkan. Jeda (suspended) adalah fitur untuk mengeluarkan kartu dari soal tinjauan ulang tanpa menghapusnya. Fitur ini sering termasuk dalam item pengaturan aplikasi, dan jika cara penggunaannya tidak ditetapkan, kartu yang dijeda lalu terlupakan akan bertambah. Untuk perbedaan fungsi antar aplikasi, rujuk [Cara memilih aplikasi kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); untuk penataan ketika kartu bertambah, rujuk [Item pemeriksaan sebelum memulai penataan dek kartu flash](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-deck-organization-checklist/); untuk jeda tinjauan ulang, rujuk [Pemeriksaan sebelum memulai jadwal tinjauan ulang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-review-schedule-checklist/).

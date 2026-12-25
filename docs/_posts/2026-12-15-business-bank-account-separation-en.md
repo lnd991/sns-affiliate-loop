@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/business-bank-account-separation/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52025.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20bank%20account%20separation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When business income and personal payments mix in a personal account, the work of separating expenses from living costs increases later. Separating a business account makes both confirming deposits and organizing expenses easier. Here we organize how to decide the purpose before separating the account, and the steps for switching.

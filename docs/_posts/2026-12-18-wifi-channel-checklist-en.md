@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/wifi-channel-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60077.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20channel&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In apartment buildings, your Wi-Fi overlaps with neighbors' on the same channels, and speed suffers. Avoid congestion by using bands and channels appropriately.

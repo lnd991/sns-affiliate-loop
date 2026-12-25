@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-ndp-cache-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1048.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20ndp%20cache&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6 communication relies on Neighbor Discovery (NDP), which resolves the actual MAC address from a destination IPv6 address, and on a cache that remembers the results temporarily. When something cannot connect, or only a particular device is unreachable, looking at the cache gives clues about whether the cause is on the host or the router side. [The router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers IPv6 settings overall, [the IPv6 router advertisement (RA) checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/) covers RA handling, and [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/) covers troubleshooting.

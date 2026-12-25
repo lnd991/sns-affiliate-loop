@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-ssm-asm-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50034-router-ipv6-mld-ssm-asm-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20ssm%20asm&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In MLDv2, when ASM (Any-Source Multicast) and SSM (Source-Specific Multicast) are mixed, the mode and forwarding path change per group. The key point is to check the address range, record type and presence of a rendezvous point (RP) per group so they don't get crossed.

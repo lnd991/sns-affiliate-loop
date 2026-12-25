@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-summary-verify-output/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52250.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20summary%20verify%20output&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI summaries are fluent and easy to read, so you tend to read them before the original. But a summary is not "a shortened text" — it is a set of claims AI chose and rephrased. Used as-is, it can mix in conclusions not in the original or assertions with conditions dropped. Splitting verification into "was anything added?", "was anything substituted?", "was anything dropped?" makes clear where to check. Here is the procedure before using a summary at work.

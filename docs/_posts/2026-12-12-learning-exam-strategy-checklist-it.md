@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-exam-strategy-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-774.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20exam%20strategy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nella preparazione a un esame, se si inizia a pensare «come procedere» dopo aver raccolto i materiali, si tende a bloccarsi sopraffatti dall'ampiezza del programma. Decidendo prima fino a dove fare cosa e come trattare gli errori, si riduce il tempo in cui ci si perde a ogni studio. Per come scegliere la certificazione stessa, [come procedere nello studio per un esame di certificazione](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/); per come ritagliare il tempo di studio, [i punti da verificare prima di costruire un programma di studio](/sns-affiliate-loop/it/2026/12/12/learning-schedule-planning-checklist/); e per come verificare ciò che si è imparato, [i punti da verificare prima di iniziare il ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/).

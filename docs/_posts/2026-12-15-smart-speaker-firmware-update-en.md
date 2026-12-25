@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/smart-speaker-firmware-update/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52211.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=smart%20speaker%20firmware%20update&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Smart speakers update their firmware without you noticing. Google speakers and displays automatically download updates over the air (OTA) when they become available, and HomePod also installs them automatically if it is on default settings. Based on the official guidance, here is the order for checking before and after an update.

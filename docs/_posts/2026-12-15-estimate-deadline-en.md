@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-deadline/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52137.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20deadline&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A quotation is not finished when sent; deadlines follow: validity, waiting for a reply, ordering, delivery, inspection and payment. As projects multiply, you lose track of "how long was that one good for?" Here is the flow of gathering the deadlines into one table, counting back from the dates, and placing them on your schedule.

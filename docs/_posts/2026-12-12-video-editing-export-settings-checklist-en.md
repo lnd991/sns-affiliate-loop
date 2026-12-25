@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-export-settings-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-617.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C3TBLE+1UTA+25EKCY"
-affiliate_advertiser: "GOM Mix"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20export%20settings&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 It is safer to decide export settings at the stage when you decide how the video will be used, rather than choosing in a hurry after editing. For the overall picture when starting to learn, see [the video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for the finished color, see [video editing color adjustment](/sns-affiliate-loop/en/2026/12/12/video-editing-color-grading-checklist/) as well. If you check the audio format and how to think about loudness in the software's official help before exporting, you reduce failures where "only the audio is too quiet" after export.

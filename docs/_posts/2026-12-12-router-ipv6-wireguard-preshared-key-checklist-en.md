@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-wireguard-preshared-key-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1143.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20wireguard%20preshared%20key&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 WireGuard is a VPN that encrypts traffic with a public key and a private key. The pre-shared key (PSK) is an optional 32-byte key you can add on top; communication works without it, but adding one layers another level of protection onto the key exchange. The basic setup is organized in [What to check before using WireGuard over IPv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/). For storing the PSK, the approach in [What to check before adopting a password manager](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/) is a useful reference.

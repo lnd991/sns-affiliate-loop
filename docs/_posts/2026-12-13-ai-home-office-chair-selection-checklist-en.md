@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-home-office-chair-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50182-ai-home-office-chair-selection-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4Z7HV6+5XOI+5YRHE"
-affiliate_advertiser: "LiberNovo"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20home%20office%20chair%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You use a chair for hours every day, so fitting your body matters more than looks. AI can organize candidates and make questions, but check the fit by actually sitting, and consult a doctor or specialist if pain continues.

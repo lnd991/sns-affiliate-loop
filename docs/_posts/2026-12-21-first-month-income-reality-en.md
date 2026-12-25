@@ -9,8 +9,8 @@ permalink: /en/2026/12/21/first-month-income-reality/
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60798.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=first%20month%20income%20reality&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In the first month of starting to "earn from home", income is smaller than you expect. One account records a first month of a few hundred yen against a target of 10,000 yen a month. Here are the realities common in the first month and how to recover.

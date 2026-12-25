@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-spaced-repetition-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-754.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20spaced%20repetition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Однажды выученное со временем забывается. Если вспоминать в момент, когда почти забыл, оно лучше остаётся в памяти, поэтому повторение с промежутками ощущается эффективнее, чем многократное подряд чтение того же. Перед началом повторений упорядочьте, что писать на карточках, по [Что проверить перед покупкой карточек для слов](/sns-affiliate-loop/ru/2026/12/11/flashcard-checklist/), а дни повторения внесите в план по [Что проверить перед составлением учебного расписания](/sns-affiliate-loop/ru/2026/12/12/learning-schedule-planning-checklist/): тогда меньше шансов остановиться на полпути.

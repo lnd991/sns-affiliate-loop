@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/standing-desk-height-adjust/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54014.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20height%20adjust&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A standing desk is not about being able to change height for its own sake; what matters is keeping an effortless posture both seated and standing. It can fit when you sit but not when you stand. Check in the order of seated, standing, saving settings, and combining with your chair.

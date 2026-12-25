@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-skill-assessment-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-914.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20skill%20assessment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saying "assess my study skills" tends to mean vaguely assigning a score, but the purpose is not ranking; it is deciding what to learn next. For where to set your goals before assessing, see [what to check before setting study goals](/sns-affiliate-loop/en/2026/12/12/learning-goal-setting-checklist/); for keeping track of stumbling points, see [what to check before starting a learning error log](/sns-affiliate-loop/en/2026/12/12/learning-error-log-checklist/); and for reviewing at checkpoints, see [what to check before reviewing study milestones](/sns-affiliate-loop/en/2026/12/12/learning-milestone-review-checklist/).

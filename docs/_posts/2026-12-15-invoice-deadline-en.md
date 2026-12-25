@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/invoice-deadline/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52136.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20deadline&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Several deadlines overlap within a single invoice: the issue deadline your client wants, the payment due date set by contract, your payment-check date, the day you start reminding, and how long you keep the document. Managing by remembering just one of them makes it easy to miss another. Here's how to split deadlines by type into one list, and what to do when something is late.

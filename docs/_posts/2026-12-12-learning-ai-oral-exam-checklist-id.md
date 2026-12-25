@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-oral-exam-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1313.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20oral%20exam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ujian lisan menilai bukan apakah Anda mengetahui jawaban, melainkan apakah Anda dapat berbicara secara runtut dalam waktu singkat terhadap apa yang ditanyakan. Jika AI diminta mengajukan pertanyaan, Anda bisa mengulanginya sendirian, tetapi jika cakupan tidak diberikan, soal-soal dangkal dari seluruh materi akan berjajar, dan jika waktu tidak diukur, kecepatan seperti ujian sesungguhnya tidak akan terbentuk. Rancangan latihan sebaiknya diperiksa bersama [butir-butir yang perlu diperhatikan sebelum memulai persiapan ujian lisan dan wawancara](/sns-affiliate-loop/id/2026/12/12/learning-oral-exam-checklist/), [dasar cara memanfaatkan asisten belajar AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), serta [butir pemeriksaan sebelum memulai self-testing (mengingat kembali untuk memastikan ulang)](/sns-affiliate-loop/id/2026/12/12/learning-self-testing-checklist/), agar interaksi tidak berhenti pada saat itu saja.

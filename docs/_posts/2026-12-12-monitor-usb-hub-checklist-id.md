@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/monitor-usb-hub-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-656.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E3%2583%258F%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20usb%20hub&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kalau ada terminal USB di belakang monitor, Anda tidak perlu meletakkan hub di atas meja. Namun, tidak semua terminal bisa dipakai dengan cara yang sama; kadang ada terminal khusus daya dan terminal dengan kecepatan berbeda yang bercampur. Tuliskan perangkat yang ingin disambungkan, lalu cocokkan dengan buku petunjuk dan label terminal sebelum memutuskan. Untuk hub USB secara umum, lihat pemeriksaan sebelum memilih hub USB; untuk dasar-dasar terminal, lihat [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/); dan untuk monitor itu sendiri, lihat juga [pemeriksaan sebelum memilih monitor eksternal](/sns-affiliate-loop/id/2026/12/12/external-monitor-selection-checklist/).

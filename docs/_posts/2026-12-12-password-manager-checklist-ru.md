@@ -9,8 +9,8 @@ translation_key: password-manager-checklist
 lang: ru
 permalink: /ru/2026/12/12/password-manager-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=password%20manager&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В удалённой работе мест для входа становится всё больше: рабочая почта, облачное хранилище, система выставления счетов. Если использовать один пароль повторно, утечка в одном месте распространится и на другие сервисы, поэтому как средство уменьшить хлопоты хранения и ввода рассматривают приложение для управления паролями. Прежде чем внедрять, прочитайте [Проверку перед покупкой ключа безопасности](/sns-affiliate-loop/ru/2026/12/11/security-key-checklist/) и Чек-лист безопасных настроек рабочего смартфона, чтобы охватить картину аутентификации целиком — так легче решить. О том, как делать копии сохранённых данных, полезно прочитать в статье [Резервное копирование домашнего NAS](/sns-affiliate-loop/ru/2026/12/11/home-nas-backup-checklist/).

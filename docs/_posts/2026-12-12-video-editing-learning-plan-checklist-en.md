@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-learning-plan-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-565.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+60WN6"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20learning%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When learning video editing, it is easier to keep going if you first write out "what you want to be able to make" and "when you will practice," rather than installing software and fiddling with it aimlessly. For checking the PC you will use, see [the PC for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/); if you are unsure about signing up for a school, see [the pre-purchase check for video editing schools](/sns-affiliate-loop/en/2026/12/09/iteration-069-video-school-checklist/); and for structuring your study time, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/).

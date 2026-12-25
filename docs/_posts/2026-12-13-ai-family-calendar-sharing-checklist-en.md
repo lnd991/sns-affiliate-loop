@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-family-calendar-sharing-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50177-ai-family-calendar-sharing-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20family%20calendar%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the schedule is split across each family member's smartphone and paper, it is easy to forget pickups and deadlines. AI can help organize events and compose confirmation messages, but the family should decide how personal information is handled and how far it is shared.

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-flashcard-ordering-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1370.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда передаёшь ИИ инструкцию или хронологию, он сразу создаёт флеш-карточки о порядке. Но если использовать готовые вопросы как есть, бывает два и больше ответов, запоминаются только номера или смешиваются похожие последовательности. Сначала закрепите основы карточек порядка в материале «Что проверить перед созданием флеш-карточек для запоминания порядка» и как делить процедуры в материале «Что проверить перед созданием флеш-карточек для запоминания процедур и процессов»: указания ИИ станут конкретнее. О порядке проверки ответов ИИ см. и материал «Что проверить перед использованием ИИ-ассистента для учёбы».

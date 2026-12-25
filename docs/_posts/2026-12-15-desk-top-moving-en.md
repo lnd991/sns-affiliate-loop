@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-top-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52074.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20top%20moving&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The desk top is often the last thing left when packing for a move. It is large, heavy and easily damaged at the corners, and one careless handling can leave warping or chips. If you decide the plan in the order of measure, disassemble, wrap, carry and reassemble before moving it out, the work is shorter and the top suffers less. For the overall packing plan, see [Checklist for organizing moving procedures with AI](/sns-affiliate-loop/en/2026/12/13/ai-moving-checklist/) as well.
