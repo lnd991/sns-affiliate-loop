@@ -21,6 +21,7 @@
 - **アップロード順**: YouTube → TikTok → Instagram（TT/IGは実ブラウザ）。投稿したら在庫から除外
 - **縦型は3分以内**: YouTubeのショート上限。超過すると通常動画扱いになるため、`build_guide_batch.py` は180秒超で警告し、マニフェストに `over_short_limit: true` を記録する（2026-12-23追加）
 - 記事は**新しい順**に動画化する（2026-12-23 ユーザー指示）
+- **エンディングのモーション（2026-12-25 ユーザー指示・次回制作から）**: 動画の最後でキャラクターが手を振る（wave）または一礼（bow）する感じにすること。現在は静止表示のエンディングカードのみのため、制作前に Remotion 側（`PresenterMascot.tsx`）へ wave/bow モーションを追加し、最終シーンの presenter overlay に適用すること
 
 
 ## en パリティ完全化 完遂（2026-12-21 00:46・W1〜W3担当セッション）
@@ -330,6 +331,61 @@
 - 2026-12-23の残りクオータでトップページのリクエストを試行したが「割り当て量を超えています」＝**クオータはプロパティではなくアカウント単位**。推し活分のリクエストは次回リセット（本日17時頃）から開始する
 - 推し活の登録順序: トップ → トピック5件 → 記事70件（サイトマップ順）
 
+## SEO / GSC インデックス登録状況（2026-12-24）
+
+### 推し活サイト（oshi-katsu-guide）: リクエスト11件実施・完了確認済み
+- トピック5件（/ticket/ /live/ /goods/ /record/ /budget/）＋記事6件を「インデックス登録をリクエスト済み」（優先クロールキュー追加）で確認
+- リクエストした記事6件（サイトマップ順）:
+  1. /record/2026/12/22/why-keep-attendance-records.html
+  2. /budget/2026/12/22/why-fan-budget-matters.html
+  3. /live/2026/12/22/venue-types-and-seating-explained.html
+  4. /budget/2026/12/22/trip-cost-breakdown-explained.html
+  5. /ticket/2026/12/22/ticket-reception-types-explained.html
+  6. /ticket/2026/12/22/ticket-faq.html
+- トップページは 2026-12-23 にインデックス済み確認済み（サイトマップ送信後の自動クロール）
+- **残り記事64件は次回クオータリセット後にサイトマップ7番目（/goods/2026/12/22/goods-storage-types-compared.html）から継続**
+- クオータ枯渇判定の注意点: 「リクエスト済み」バナーの表示が遅れることがある（12〜40秒）。`t.includes('リクエスト済み')` を約40秒待ってから判定すること。即時判定では取りこぼす
+- GSCのUI仕様メモ: 完了判定は全文検索で「リクエスト済み」「優先クロール キュー」（innerのslice(0,4000)ではバナーが見切れる）。「割り当て」はクオータ超過エラー
+
+### Loop Blog 主要カテゴリのインデックス確認（2026-12-24）
+- **日本語主要カテゴリ8件＋カテゴリ一覧すべてインデックス済みを確認**（URL検査・リクエスト不要）:
+  - /categories/（一覧）・/categories/ai/・/categories/apps/・/categories/business/・/categories/desk/・/categories/device/・/categories/learn/・/categories/market/・/categories/network/
+- Loop Blogのインデックス登録済みページ数: 2026-12-22時点25 → 12-24時点で大幅増（インデックス済み43・未登録17がサマリーに表示）
+
+### 推し活の残りキュー
+- **【2026-12-25 ユーザー指示で方針変更】インデックス登録のリクエスト対象は「カテゴリ・トップページ等」のみ。記事レベルのリクエストは停止**
+- 推し活サイトはカテゴリレベル（トップ＋トピック5件）が完了済み＝**推し活の手動リクエストは完結**。残り記事53件（/live/2026/12/21/venue-meal-break-checklist.html から）は**リクエストしない**（サイトマップ＋内部リンク＋IndexNow/Bing/Yandex/Naverでカバー）
+- 記事17本（12-24の6件＋12-25の11件）はすでにリクエスト済み（取り消し不可だが問題なし）
+- **今後のキュー: Loop Blog外国語カテゴリ52件のみ**（ar・fr・pt-br・ru・id・de・it・ur・bn・am各5件＋tr・ko各1件。起点は /ar/categories/desk/）
+
+## SEO / GSC インデックス登録状況（2026-12-25）
+
+### 推し活サイト: リクエスト11件実施・12件目でクオータ超過
+- 「インデックス登録をリクエスト済み」（優先クロールキュー追加）を確認した記事11件（サイトマップ順）:
+  1. /record/2026/12/22/seasonal-rhythm-of-fan-activity.html
+  2. /record/2026/12/22/oshi-katsu-glossary.html
+  3. /goods/2026/12/22/goods-storage-types-compared.html
+  4. /live/2026/12/22/first-venue-day-flow.html
+  5. /goods/2026/12/22/enjoy-goods-long-term.html
+  6. /record/2026/12/22/before-starting-oshikatsu.html
+  7. /ticket/2026/12/21/yearly-ticket-schedule-checklist.html
+  8. /record/2026/12/21/year-end-review-checklist.html
+  9. /ticket/2026/12/21/winner-email-safety-checklist.html
+  10. /live/2026/12/21/waiting-time-checklist.html
+  11. /live/2026/12/21/venue-rules-checklist.html
+- 12件目 /live/2026/12/21/venue-meal-break-checklist.html で「割り当て量を超えています」（1日の割り当て超過）→ 停止
+- **クオータは日11件で確定**（12件目で超過確認。プロパティ・アカウント共通）
+- 累計リクエスト: トピック5件＋記事17件（12-24の6件＋12-25の11件）。トップはインデックス済み
+- 残り: 記事53件（/live/2026/12/21/venue-meal-break-checklist.html から）＋ Loop Blog外国語カテゴリ52件
+- GSC操作メモ（安定フロー）: 検索comboboxへ click→fill→Enter→7秒待ち→未インデックス確認→evalでaria-label「インデックス登録をリクエスト」の[role=button]をクリック→20秒待ち→全文検索で「リクエスト済み」判定。「リクエスト済み」ダイアログはEscapeで閉じる（「表示しない」は押さない）
+
+## GA4 内部トラフィック除外設定（2026-12-23 完了）
+
+- Loop Blog GA4プロパティ（`G-K4MZLQ3E15`・property 566463703・アカウント 417873227）で自分のアクセス除外を設定済み
+- 方法: Googleタグ（GTM）設定 →「内部トラフィックの定義」にルール「**自宅**」（パラメータ `internal`）を作成、IPは **14.11.33.0/24**（CIDR）。自宅IPの末尾変動に耐性を持たせるため /24 に広げてある
+- データフィルタ「Internal Traffic」（除外・`traffic_type=internal` 完全一致）を**テスト→有効**に切り替え済み（適用は今後のデータのみ・遡及不可）
+- 注意: ISPが別 /24 ブロックを再割り当てした場合はルール要更新。推し活サイトには GA4 タグ未設置なので対象外
+
 ## 2026-12-23 動画制作の正規パイプライン（重要・全セッション共通）
 
 - 動画は OpenMontage の正規パイプラインで作る。コンポジションは **ExplainerVertical**（`OpenMontage\remotion-composer\src\Root.tsx` id="ExplainerVertical"、1080×1920・30fps）。**横型 Explainer（1920×1080）で作ると不合格**（2026-12-23 ユーザー指摘）。
@@ -344,3 +400,35 @@
 - 関連スクリプト: `build_guide_batch.py`・`render_queue.py`・`build_guide_short_1.py`・`variation.py`・`gen_videos_from_articles.py`
 - 独自の横型 Remotion 実験（LongArticle）は 2026-12-23 に不採用・削除済み。
 - 2026-12-23 時点: 動画は作成せず（ユーザー指示で中止）。
+
+## 2026-12-24 セッション確認事項（AIモデル・プロバイダー動作確認）
+
+### 動作確認済みモデル（本セッションで使用）
+- **nemotron-3.5-super-vl:free**（openkiloプロバイダー）: 動作中。現在このモデルで応答中。別枠で利用可能。
+- **nemotron-3.5-lightning:free**（openkilo）: 12/20時点で動作確認済み。別枠で利用可能。
+- **nemotron-3-ultra-550b-a55b:free**（openkilo）: 12/20時点で動作確認済み。
+- **nemotron-3-nano-omni-30b-a3b-reasoning:free**（openkilo）: 12/20時点で動作確認済み。
+- **flint-v1.1:free**（openkilo）: 12/20時点で動作確認済み。
+- **openrouter/free**（openkilo）: 12/20時点で動作確認済み。
+- **kilo-auto/free**（openkilo）: 12/20時点で動作確認済み。
+- **fable / haiku / sonnet / opus**（free-claude-codeプロバイダー）: 12/20時点で全4モデル動作確認済み。
+
+### 使えない・不明なモデル
+- **opencodeプロバイダー（全モデル）**: 12/20時点で全モデル429で利用不可（共有プールブロック中）。12/24 現在の動作は未確認。使えない可能性あり。
+- **SubQ無料枠（共有プール）**: 12/19に429発生、12/20 9:00 JSTにリセット。12/24 現在の残容量は未確認。
+
+### 注意
+- `opencode` プロバイダーは共有プールブロック中のため、モデル更新・切り替えは openkilo または free-claude-code を優先すること。
+- どのプロバイダーを使用しているかは、セッション開始時に必ず確認すること。
+
+以上、AIモデル情報の更新。
+
+### 翻訳不可語句の共通用語集（glossary）実装（2026-12-26）
+- **docs/_data/glossary.yml** を新規作成: わびさび、木漏れ日、もったいない、生きがい、おもてなし、森林浴、金継ぎ、もののあわれ の8語句を登録（ja/en/note/untranslatable フラグ付き）
+- **docs/_data/ui/ja.yml, en.yml**: glossary セクション（言語別訳＋note）と `glossary_title`（翻訳に関する補足 / Translation notes）を追加
+- **docs/_layouts/post.html**: 記事末尾に glossary 表示セクションを追加。フォールバック順は「表示言語の ui/<lang>.yml → en.yml → ja.yml」の3段階
+- **docs/assets/style.css**: glossary 表示スタイルを追加
+- コミット `ad9fb4131` でプッシュ済み
+- **運用ルール**: 他言語（tl, ne, zh-TW など）は個別追加不要。現地語訳を用意できたら ui/<lang>.yml に glossary セクションを追加すれば自動優先表示。追加しなくても en/ja にフォールバックして壊れない
+- **レビューでの活用**: 記事レビュー時に「翻訳困難な語句が無理に訳されていないか」をチェックし、見つけたら glossary.yml に追加していく（用語集が育つサイクル）
+- **ja.yml に ai カテゴリ追加済み**: 12/26 に `ai: AI活用` を追加し、en.yml とキー数を揃えた（コミット 442042f00）
