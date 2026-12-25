@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=portable%20power&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在停电时或外出时需要为设备充电的情况下，可以考虑导入便携式电源。在选择之前，请确认要充电的设备和存放位置。关于电源周边的整理方法，请参考居家办公的电源与插座；关于便携式选项，请参考移动电源导入前确认。本文章包含联盟广告（产品链接）。
+在停电时或外出时需要为设备充电的情况下，可以考虑导入便携式电源。在选择之前，请确认要充电的设备和存放位置。关于电源周边的整理方法，请参考[居家办公的电源与插座](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-083-home-office-power/)；关于便携式选项，请参考[移动电源导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认是否能够充电
 - 如有问题，请调整存放位置和线缆走线
 
-相关文章: [LAN线缆导入前确认 — 长度与布线确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/), [引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/), [LAN线缆导入前确认 — 长度与布线确认](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/), [引入移动电源前确认 — 容量与端子的选择方法](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)
+
 
 ## 参考资料
 

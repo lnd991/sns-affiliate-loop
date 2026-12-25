@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=printer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-打印文件时，可能会考虑购买打印机。在选择之前，重要的是先确认摆放位置和连接方式。摆放位置的准备可参考[打印机支架购买前确认](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/)，与纸张相关的工作可参考[塑封机购买前确认](/sns-affiliate-loop/2026/12/11/laminator-checklist/)。本文章包含联盟广告（产品链接）。
+打印文件时，可能会考虑购买打印机。在选择之前，重要的是先确认摆放位置和连接方式。摆放位置的准备可参考[打印机支架购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/printer-stand-checklist/)，与纸张相关的工作可参考[塑封机购买前确認](/sns-affiliate-loop/zh-cn/2026/12/11/laminator-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后连接设备，确认能否打印、是否能放进摆放位置
 - 如果无法打印，重新审视连接方式和纸张种类
 
-相关文章: [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/), [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/), [计算器购买前确认 — 按键布局与显示确认](/sns-affiliate-loop/2026/12/11/calculator-checklist/), [购买缓冲信封前确认 — 放入物品与封口方式](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/), [购买秤前确认 — 称量物的重量与显示单位](/sns-affiliate-loop/2026/12/12/scale-checklist/)
+
 
 ## 参考资料
 

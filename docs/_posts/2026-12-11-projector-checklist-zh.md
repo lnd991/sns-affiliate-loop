@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=projector&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您考虑引入投影仪，在选购之前确认放置位置和连接方式很重要。画面方面的准备请参考移动显示器引入前确认，连接方面的准备请参考 HDMI 线缆引入前确认。本文章包含联盟广告（产品链接）。
+如果您考虑引入投影仪，在选购之前确认放置位置和连接方式很重要。画面方面的准备请参考[移动显示器引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/portable-monitor-checklist/)，连接方面的准备请参考 [HDMI 线缆引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/hdmi-cable-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请确认安装位置、连接方式和电源接法
 - 如果不合适，请重新考虑放置位置或连接步骤
 
-相关文章: [轨迹球导入前确认 — 放置位置与连接方式的确认](/sns-affiliate-loop/2026/12/11/trackball-checklist/), [智能手机云台引入前确认 — 确认要安装的智能手机与连接方式](/sns-affiliate-loop/2026/12/11/smartphone-gimbal-checklist/), [外置HDD引入前确认 — 要保存的数据与连接方式](/sns-affiliate-loop/2026/12/11/external-hdd-checklist/), [轨迹球导入前确认 — 放置位置与连接方式的确认](/sns-affiliate-loop/2026/12/11/trackball-checklist/), [PC麦克风引入前的确认 — 摆放位置与连接方法的确认](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), [智能手机云台引入前确认 — 确认要安装的智能手机与连接方式](/sns-affiliate-loop/2026/12/11/smartphone-gimbal-checklist/), [外置HDD引入前确认 — 要保存的数据与连接方式](/sns-affiliate-loop/2026/12/11/external-hdd-checklist/), [轨迹球导入前确认 — 放置位置与连接方式的确认](/sns-affiliate-loop/2026/12/11/trackball-checklist/), [PC麦克风引入前的确认 — 摆放位置与连接方法的确认](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), [智能手机云台引入前确认 — 确认要安装的智能手机与连接方式](/sns-affiliate-loop/2026/12/11/smartphone-gimbal-checklist/)
+
 
 ## 参考资料
 

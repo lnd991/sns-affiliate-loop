@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ring%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您在为拍摄或直播做准备，可能会考虑导入环形灯。在选择之前，请确认放置位置和亮度调节方式。相机的准备，请参考在宅办公网络摄像头；固定方法方面，请参考智能手机三脚架导入前确认。本文章包含联盟广告（产品链接）。
+如果您在为拍摄或直播做准备，可能会考虑导入环形灯。在选择之前，请确认放置位置和亮度调节方式。相机的准备，请参考[在宅办公网络摄像头](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/)；固定方法方面，请参考[智能手机三脚架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-tripod-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 
