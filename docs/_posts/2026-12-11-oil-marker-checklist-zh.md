@@ -1,4 +1,4 @@
----
+﻿---
 layout: post
 title: "油性马克笔的导入前确认 — 标记对象与放置位置的确认"
 description: "在导入油性马克笔之前，梳理标记对象的范围、放置位置、用法、尺寸、保管方法和价格条款的确认步骤。"
@@ -38,7 +38,6 @@ affiliate_advertiser: "Amazon"
 - 导入后实际做一次标记，确认在放置的位置上是否好用
 - 难以标记时，重新审视标记对象的范围和用法
 
-相关文章: [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/), [报名视频剪辑培训前要确认的5项 — 标示、退货、解约与额外费用](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)
 
 ## 参考资料
 
