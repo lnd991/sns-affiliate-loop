@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag mahabang oras nagtatrabaho sa lamesa, maaaring isaalang-alang ang paggamit ng footrest para maayos ang paglalagay ng mga paa. Bago ito ilagay, mahalagang tiyakin ang taas ng upuan, ang paglalagay ng mga paa, at ang paraan ng pag-ayos ng anggulo. Para sa pagpili ng upuan, makatutulong ang [mga upuan para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-077-home-office-chair/), at para sa pagsasaayos ng posisyon, ang [mga artikulo tungkol sa posisyon sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-106-home-office-posture/).
+Kapag mahabang oras nagtatrabaho sa lamesa, maaaring isaalang-alang ang paggamit ng footrest para maayos ang paglalagay ng mga paa. Bago ito ilagay, mahalagang tiyakin ang taas ng upuan, ang paglalagay ng mga paa, at ang paraan ng pag-ayos ng anggulo. Para sa pagpili ng upuan, makatutulong ang [mga upuan para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-chair/), at para sa pagsasaayos ng posisyon, ang [mga artikulo tungkol sa posisyon sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
 
 ## Mga bagay na tingnan bago gumamit
 

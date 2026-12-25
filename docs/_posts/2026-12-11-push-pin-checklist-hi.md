@@ -11,6 +11,7 @@ image: /assets/img/post-309.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=push%20pin&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+---
 
 काग़ज़ या कार्ड लगाने के मामले में पुश पिन अपनाने पर विचार किया जाता है। चुनने से पहले लगाई जाने वाली वस्तु और रखने की जगह पुष्टि कर लेना ज़रूरी है। मिलती-जुलती पुष्टि [डेस्क व्हाइटबोर्ड लगाने से पहले पुष्टि](/sns-affiliate-loop/hi/2026/12/11/desk-whiteboard-checklist/) और [स्टिकी नोट्स लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/sticky-notes-checklist/) में भी देखें। 
 

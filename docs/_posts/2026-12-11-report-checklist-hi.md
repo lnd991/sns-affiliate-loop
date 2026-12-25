@@ -11,6 +11,7 @@ image: /assets/img/post-405.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=report&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+---
 
 जाँचे हुए नतीजे को छोटा करके बताने के समय रिपोर्ट का ढाँचा तय है तो पढ़ने वाला भ्रमित नहीं होता। निष्कर्ष पहले रखना है या आधार बाद में रखना है, पहले तय कर लें तो लिखना आसान हो जाता है। बैठक का रिकॉर्ड [मीटिंग मिनट्स लिखने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/minutes-checklist/), और प्रस्ताव का रूप [प्रस्ताव पत्र लिखने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/proposal-checklist/) में भी देखें। 
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang magnet clip ay ginagamit sa pamamagitan ng pag-ipit sa mga dokumento o maliliit na bagay at pagdikit sa ibabaw na bakal. Bago pumili, mas madaling pumili kung titingnan muna ang kapal ng bagay na iikakabit at kung bakal ang ibabaw na didikitan. Para sa paraan ng pagdikit gamit ang magnet lamang, maaari ring tingnan ang [pagsusuri bago gumamit ng magnet](/sns-affiliate-loop/tl/2026/12/11/magnet-checklist/); para sa paraan ng pag-ipit lamang, ang pagsusuri bago gumamit ng binder clip.
+Ang magnet clip ay ginagamit sa pamamagitan ng pag-ipit sa mga dokumento o maliliit na bagay at pagdikit sa ibabaw na bakal. Bago pumili, mas madaling pumili kung titingnan muna ang kapal ng bagay na iikakabit at kung bakal ang ibabaw na didikitan. Para sa paraan ng pagdikit gamit ang magnet lamang, maaari ring tingnan ang [pagsusuri bago gumamit ng magnet](/sns-affiliate-loop/tl/2026/12/11/magnet-checklist/); para sa paraan ng pag-ipit lamang, ang [pagsusuri bago gumamit ng binder clip](/sns-affiliate-loop/tl/2026/12/11/binder-clip-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -31,7 +31,7 @@ Bago ito gamitin, tiyakin ang sumusunod na anim na bagay gamit ang aktwal na bag
 
 ## Pagsusuri pagkatapos gamitin
 
-Pagkatapos gamitin, ipitin ang bagay na gusto mong ikabit, idikit sa ibabaw na bakal, at tingnan kung hindi gumagalaw ang bagay na nakapit. Kung hindi tugma ang kapal na ipipitin at nakatagilid ito, suriin muli ang dami o kapal ng bagay na iikakabit. Kapag aalisin, idiin ang bahagi ng clip, hindi ang dokumento, at iplaywid ito kasunod ng ibabaw na didikitan.
+Pagkatapos gamitin, ipitin ang bagay na gusto mong ikabit, idikit sa ibabaw na bakal, at tingnan kung hindi gumagalaw ang bagay na nakapit. Kung hindi tugma ang kapal na ipipitin at nakatagilid ito, suriin muli ang dami o kapal ng bagay na iikakabit. Kapag aalisin, idiin ang bahagi ng clip, hindi ang dokumento, at idulas ito patungo sa gilid kasunod ng ibabaw na didikitan.
 
 ## Buod
 

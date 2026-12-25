@@ -11,6 +11,7 @@ image: /assets/img/post-400.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=resume&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+---
 
 आवेदन के दस्तावेज़ जुटाते समय रिज़्यूमे के बिंदु छूटे हों तो जमा करने के बाद समझ में आता है। लिखे जाने वाले बिंदु और फ़ोटो की सँभाल पहले तय कर रखें तो दोबारा लिखना कम होता है। कार्य-अनुभव विस्तार से लिखने वाला दस्तावेज़ [कार्य-अनुभव विवरण लिखने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/work-history-checklist/) में, और आवेदन दस्तावेज़ों का रख-रखाव [क्लियर फ़ाइल लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/clear-file-checklist/) में भी देखें। 
 
