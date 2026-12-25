@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang work history document ay dokumento para ihatid ang mga trabahong pinagdaanan. Nagbabago kung mauunawaan ito ng mambabasa ayon sa naisasaayos ba ang mga panahon at mga nagawa. Para sa dokumentong naglalaman ng pangunahing impormasyon, makatutulong ang pagsusuri bago gumawa ng resume, at para sa pag-iimbak ng mga dokumentong isusumite, ang pagsusuri bago gumamit ng file box.
+Ang work history document ay dokumento para ihatid ang mga trabahong pinagdaanan. Nagbabago kung mauunawaan ito ng mambabasa ayon sa naisasaayos ba ang mga panahon at mga nagawa. Para sa dokumentong naglalaman ng pangunahing impormasyon, makatutulong ang [pagsusuri bago gumawa ng resume](/sns-affiliate-loop/tl/2026/12/11/resume-checklist/), at para sa pag-iimbak ng mga dokumentong isusumite, ang [pagsusuri bago gumamit ng file box](/sns-affiliate-loop/tl/2026/12/11/file-box-checklist/).
 
 ## Mga bagay na tingnan bago magsulat
 

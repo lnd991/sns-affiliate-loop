@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag dumami ang isusulat sa whiteboard, maaaring isaalang-alang ang paggamit ng marker. Bago pumili, mahalagang kumpirmahin kung ano ang isusulat at kung paano ito buburahin. Para sa paghahanda ng ibabaw ng board, makatutulong ang pagsusuri bago gumamit ng desk whiteboard, at para sa paghawak sa mga isinulat na hindi natatanggal, ang pagsusuri bago gumamit ng oil-based marker.
+Kapag dumami ang isusulat sa whiteboard, maaaring isaalang-alang ang paggamit ng marker. Bago pumili, mahalagang kumpirmahin kung ano ang isusulat at kung paano ito buburahin. Para sa paghahanda ng ibabaw ng board, makatutulong ang [pagsusuri bago gumamit ng desk whiteboard](/sns-affiliate-loop/tl/2026/12/11/desk-whiteboard-checklist/), at para sa paghawak sa mga isinulat na hindi natatanggal, ang [pagsusuri bago gumamit ng oil-based marker](/sns-affiliate-loop/tl/2026/12/11/oil-marker-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

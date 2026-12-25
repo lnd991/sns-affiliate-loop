@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa pipe file, pagkatapos ipasok ang mga dokumento ay isasara ang pipe upang mabuo ang talian, kaya kapag tiniyakin muna ang kadalian ng pagbukas at pagsara at ang lugar ng paglalagay, mas madaling pumili. Ang mga bagay na tinitingnan bago bumili ay kung isinasara ang pipe hanggang dulo nang hindi humihinto sa gitna, at kung naihanay sa posisyon ng metal ang mga butas ng dokumento. Ang mga kaugnay na pagtiyak ay binuo din sa mga kailangang tingnan bago bumili ng binder at ng flat file.
+Sa pipe file, pagkatapos ipasok ang mga dokumento ay isasara ang pipe upang mabuo ang talian, kaya kapag tiniyakin muna ang kadalian ng pagbukas at pagsara at ang lugar ng paglalagay, mas madaling pumili. Ang mga bagay na tinitingnan bago bumili ay kung isinasara ang pipe hanggang dulo nang hindi humihinto sa gitna, at kung naihanay sa posisyon ng metal ang mga butas ng dokumento. Ang mga kaugnay na pagtiyak ay binuo din sa [mga kailangang tingnan bago bumili ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/) at ng [flat file](/sns-affiliate-loop/tl/2026/12/11/flat-file-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

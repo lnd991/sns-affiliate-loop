@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-May mga pagkakataong nais pagsamahin ang mga dokumentong para sa pag-iimbak nang hindi binubuksan at isinara. Sa string file, nagbabago ang kadaliang hindi masira ang mga dokumento ayon sa kung tugma ang paghawak sa panali at ang direksyon ng pagpasok-paglabas. Para sa anyong may pang-ipit, makatutulong ang mga kailangang tingnan bago gumamit ng case file, at para sa paraan ng paghahati-hati ng mga dokumento nang detalyado, ang mga kailangang tingnan bago gumamit ng index tab.
+May mga pagkakataong nais pagsamahin ang mga dokumentong para sa pag-iimbak nang hindi binubuksan at isinara. Sa string file, nagbabago ang kadaliang hindi masira ang mga dokumento ayon sa kung tugma ang paghawak sa panali at ang direksyon ng pagpasok-paglabas. Para sa anyong may pang-ipit, makatutulong ang [mga kailangang tingnan bago gumamit ng case file](/sns-affiliate-loop/tl/2026/12/11/case-file-checklist/), at para sa paraan ng paghahati-hati ng mga dokumento nang detalyado, ang [mga kailangang tingnan bago gumamit ng index tab](/sns-affiliate-loop/tl/2026/12/11/index-tab-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

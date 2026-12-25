@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag paghihiwalayin ang mga maliliit na bagay sa loob ng drawer, maaaring isaalang-alang ang paggamit ng drawer organizer. Bago pumili, mahalagang tiyakin ang saklaw ng mga maliliit na bagay na ilalagay at ang lugar ng paglalagay. Para sa paraan ng paglalagay ng mga maliliit na bagay, makatutulong ang mga kailangang tingnan bago bumili ng desk tray, at para sa pag-iimbak ng mga kagamitan sa pagsusulat, ang mga kailangang tingnan bago bumili ng pen case.
+Kapag paghihiwalayin ang mga maliliit na bagay sa loob ng drawer, maaaring isaalang-alang ang paggamit ng drawer organizer. Bago pumili, mahalagang tiyakin ang saklaw ng mga maliliit na bagay na ilalagay at ang lugar ng paglalagay. Para sa paraan ng paglalagay ng mga maliliit na bagay, makatutulong ang [mga kailangang tingnan bago bumili ng desk tray](/sns-affiliate-loop/tl/2026/12/11/desk-tray-checklist/), at para sa pag-iimbak ng mga kagamitan sa pagsusulat, ang [mga kailangang tingnan bago bumili ng pen case](/sns-affiliate-loop/tl/2026/12/11/pen-case-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

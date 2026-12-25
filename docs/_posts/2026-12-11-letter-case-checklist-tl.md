@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag sabay-sabay na ilalagay ang mga koreo at sobre, maaaring isaalang-alang ang paggamit ng letter case. Bago pumili, mahalagang tiyakin ang saklaw ng mga koreong ilalagay at ang lugar ng paglalagay. Para sa pagsasaayos ng mga dokumento nang patayo, makatutulong ang mga kailangang tingnan bago bumili ng file stand, at para sa lagayan ng mga maliliit na bagay, ang mga kailangang tingnan bago bumili ng desk tray.
+Kapag sabay-sabay na ilalagay ang mga koreo at sobre, maaaring isaalang-alang ang paggamit ng letter case. Bago pumili, mahalagang tiyakin ang saklaw ng mga koreong ilalagay at ang lugar ng paglalagay. Para sa pagsasaayos ng mga dokumento nang patayo, makatutulong ang [mga kailangang tingnan bago bumili ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/), at para sa lagayan ng mga maliliit na bagay, ang [mga kailangang tingnan bago bumili ng desk tray](/sns-affiliate-loop/tl/2026/12/11/desk-tray-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

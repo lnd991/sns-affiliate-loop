@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magsusulat ng draft o tala, maaaring isaalang-alang ang paggamit ng lapis. Bago pumili, mahalagang tiyakin ang saklaw ng isusulat at ang lugar ng paglalagay. Para sa paghahanda ng lugar na pagsusulatan, makatutulong ang mga kailangang tingnan bago bumili ng notebook, at para sa kasangkapan sa paglalagay ng marka, ang mga kailangang tingnan bago bumili ng highlighter.
+Kapag magsusulat ng draft o tala, maaaring isaalang-alang ang paggamit ng lapis. Bago pumili, mahalagang tiyakin ang saklaw ng isusulat at ang lugar ng paglalagay. Para sa paghahanda ng lugar na pagsusulatan, makatutulong ang [mga kailangang tingnan bago bumili ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa kasangkapan sa paglalagay ng marka, ang [mga kailangang tingnan bago bumili ng highlighter](/sns-affiliate-loop/tl/2026/12/11/highlighter-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

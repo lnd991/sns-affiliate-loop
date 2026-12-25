@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pinapantay ang mga gilid ng papel o kahoy, kapag napagpasyahan nang una ang saklaw ng mga bagay na iispiruhan at kung aling grit ang sisimulan, hindi ka malilito. Piliin ang grit sa pagkakasunod-sunod na nagpapatuloy mula sa magaspang papunta sa pinong pinino, at kapag dinidikitan habang inaalis ang dumi sa gitna ng trabaho, mas madaling ituloy ang gawain. Para sa bagay na ilalagay sa ilalim, makatutulong ang mga kailangang tingnan bago gumamit ng cutting mat, at para sa pagguhit ng linya para itakda ang saklaw, ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/).
+Kapag pinapantay ang mga gilid ng papel o kahoy, kapag napagpasyahan nang una ang saklaw ng mga bagay na iispiruhan at kung aling grit ang sisimulan, hindi ka malilito. Piliin ang grit sa pagkakasunod-sunod na nagpapatuloy mula sa magaspang papunta sa pinong pinino, at kapag dinidikitan habang inaalis ang dumi sa gitna ng trabaho, mas madaling ituloy ang gawain. Para sa bagay na ilalagay sa ilalim, makatutulong ang [mga kailangang tingnan bago gumamit ng cutting mat](/sns-affiliate-loop/tl/2026/12/11/cutting-mat-checklist/), at para sa pagguhit ng linya para itakda ang saklaw, ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

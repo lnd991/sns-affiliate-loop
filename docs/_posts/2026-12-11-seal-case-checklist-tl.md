@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nag-iimbak ng mga tatak (hanko), maaaring isaalang-alang ang paggamit ng seal case. Bago pumili, mahalagang tiyakin ang saklaw ng mga tatak na iiimbak at ang lugar ng paglalagay. Para sa paraan ng pagsasama-sama ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng stapler, at para sa paraan ng pagbibigkis ng mga dokumento, ang mga kailangang tingnan bago gumamit ng binder.
+Kapag nag-iimbak ng mga tatak (hanko), maaaring isaalang-alang ang paggamit ng seal case. Bago pumili, mahalagang tiyakin ang saklaw ng mga tatak na iiimbak at ang lugar ng paglalagay. Para sa paraan ng pagsasama-sama ng mga dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng stapler](/sns-affiliate-loop/tl/2026/12/11/stapler-checklist/), at para sa paraan ng pagbibigkis ng mga dokumento, ang [mga kailangang tingnan bago gumamit ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

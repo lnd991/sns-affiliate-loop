@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag gustong hindi matigil ang mga kagamitan kahit may pagkawala ng kuryente, maaaring isaalang-alang ang paggamit ng UPS. Bago pumili, mahalagang tiyakin ang mga kagamitang ikokonekta at ang lugar ng paglalagyan. Para sa pangkalahatang pagsusuri sa paligid ng power supply, makatutulong ding tingnan ang power at outlet para sa work-from-home, at para sa ibang paraan ng pagkakaroon ng pinagkukunan ng kuryente, ang mga kailangang tingnan bago gumamit ng portable power.
+Kapag gustong hindi matigil ang mga kagamitan kahit may pagkawala ng kuryente, maaaring isaalang-alang ang paggamit ng UPS. Bago pumili, mahalagang tiyakin ang mga kagamitang ikokonekta at ang lugar ng paglalagyan. Para sa pangkalahatang pagsusuri sa paligid ng power supply, makatutulong ding tingnan ang [power at outlet para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-power/), at para sa ibang paraan ng pagkakaroon ng pinagkukunan ng kuryente, ang [mga kailangang tingnan bago gumamit ng portable power](/sns-affiliate-loop/tl/2026/12/11/portable-power-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

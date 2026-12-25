@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag nag-uugnay ng monitor at PC, nakasalalay sa pagkatugma ng hugis ng terminal kung magpapakita ang larawan. Sa DisplayPort cable, magiging panatag kung tiyakin muna kung angkop sa lugar ng pag-install ang hugis ng terminal at ang haba ng cable. Para sa cable ng ibang uri ng terminal, makatutulong ang mga kailangang tingnan bago gumamit ng HDMI cable, at para sa lumang monitor, ang mga kailangang tingnan bago gumamit ng VGA cable.
+Kapag nag-uugnay ng monitor at PC, nakasalalay sa pagkatugma ng hugis ng terminal kung magpapakita ang larawan. Sa DisplayPort cable, magiging panatag kung tiyakin muna kung angkop sa lugar ng pag-install ang hugis ng terminal at ang haba ng cable. Para sa cable ng ibang uri ng terminal, makatutulong ang [mga kailangang tingnan bago gumamit ng HDMI cable](/sns-affiliate-loop/tl/2026/12/11/hdmi-cable-checklist/), at para sa lumang monitor, ang [mga kailangang tingnan bago gumamit ng VGA cable](/sns-affiliate-loop/tl/2026/12/11/vga-cable-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

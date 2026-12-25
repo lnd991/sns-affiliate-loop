@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag isinaalang-alang ang paggamit ng projector, mahalagang tiyakin muna ang lugar ng paglalagay at ang paraan ng pagkonekta bago pumili. Para sa paghahanda sa paligid ng screen, makatutulong ang mga kailangang tingnan bago gumamit ng portable monitor, at para sa paghahanda sa mga kagamitang ikokonekta, ang mga kailangang tingnan bago gumamit ng HDMI cable.
+Kapag isinaalang-alang ang paggamit ng projector, mahalagang tiyakin muna ang lugar ng paglalagay at ang paraan ng pagkonekta bago pumili. Para sa paghahanda sa paligid ng screen, makatutulong ang [mga kailangang tingnan bago gumamit ng portable monitor](/sns-affiliate-loop/tl/2026/12/11/portable-monitor-checklist/), at para sa paghahanda sa mga kagamitang ikokonekta, ang [mga kailangang tingnan bago gumamit ng HDMI cable](/sns-affiliate-loop/tl/2026/12/11/hdmi-cable-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

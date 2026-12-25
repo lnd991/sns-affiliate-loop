@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag itinatayo ang mga dokumento at isinasama sa gilid ng mesa, maaaring isaalang-alang ang paggamit ng file box. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong itatayo at ang lalim ng box. Para sa paraan ng paghahati ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng clear file, at para sa paraan ng pagbabasa ng mga dokumentong itinatayo, ang [mga kailangang tingnan bago bumili ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/).
+Kapag itinatayo ang mga dokumento at isinasama sa gilid ng mesa, maaaring isaalang-alang ang paggamit ng file box. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong itatayo at ang lalim ng box. Para sa paraan ng paghahati ng mga dokumento, makatutulong ang [mga kailangang tingnan bago bumili ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/), at para sa paraan ng pagbabasa ng mga dokumentong itinatayo, ang [mga kailangang tingnan bago bumili ng file stand](/sns-affiliate-loop/tl/2026/12/11/file-stand-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

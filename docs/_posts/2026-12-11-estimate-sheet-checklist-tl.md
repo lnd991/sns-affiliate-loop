@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang estimate sheet ay dokumentong nagpapahayag sa isang pahina ng pagkakahati at halaga kada aytem, ang tatanggap, at ang bisa nito. Kapag napagpasyahan nang maaga ang mga aytem na isusulat, nababawasan ang pagkakaligtaan sa pagkakahati at sa pagsulat ng bisa. Tungkol sa bisa, pasyahan muna kung isusulat bilang bilang ng mga araw mula sa petsa ng pag-isyu o bilang mismong petsa ng pagtatapos. Para sa paraan ng pagpapakita ng mga halaga, makatutulong ang [invoice at ang invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/), at para sa pagsasaayos ng mga dokumentong dumating, ang mga kailangang tingnan bago gumamit ng receipt file.
+Ang estimate sheet ay dokumentong nagpapahayag sa isang pahina ng pagkakahati at halaga kada aytem, ang tatanggap, at ang bisa nito. Kapag napagpasyahan nang maaga ang mga aytem na isusulat, nababawasan ang pagkakaligtaan sa pagkakahati at sa pagsulat ng bisa. Tungkol sa bisa, pasyahan muna kung isusulat bilang bilang ng mga araw mula sa petsa ng pag-isyu o bilang mismong petsa ng pagtatapos. Para sa paraan ng pagpapakita ng mga halaga, makatutulong ang [invoice at ang invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/), at para sa pagsasaayos ng mga dokumentong dumating, ang [mga kailangang tingnan bago gumamit ng receipt file](/sns-affiliate-loop/tl/2026/12/11/receipt-file-checklist/).
 
 ## Mga bagay na tingnan bago gumawa
 

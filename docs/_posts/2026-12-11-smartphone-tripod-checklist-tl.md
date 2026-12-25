@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Para sa pag-shoot o pag-record, maaaring isaalang-alang ang paglagay ng tripod para sa cellphone. Bago pumili, mahalagang tiyakin ang paraan ng paglalagay at ang pagsasaayos ng taas. Para sa paglalagay sa ibabaw ng mesa, makatutulong ang pagkumpirma bago maglagay ng phone stand, at para sa kapaligiran ng pag-shoot, ang web camera sa work-from-home.
+Para sa pag-shoot o pag-record, maaaring isaalang-alang ang paglagay ng tripod para sa cellphone. Bago pumili, mahalagang tiyakin ang paraan ng paglalagay at ang pagsasaayos ng taas. Para sa paglalagay sa ibabaw ng mesa, makatutulong ang [pagkumpirma bago maglagay ng phone stand](/sns-affiliate-loop/tl/2026/12/11/smartphone-stand-checklist/), at para sa kapaligiran ng pag-shoot, ang [web camera sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-webcam/).
 
 ## Mga Bagay na Titingnan Bago Maglagay
 

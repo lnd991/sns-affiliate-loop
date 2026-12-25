@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pipigilin ang mga dokumento upang hindi gumalaw, maaaring isaalang-alang ang paggamit ng paperweight. Bago pumili, mahalagang tiyakin ang saklaw ng dokumentong pipigilin at ang lugar ng paglalagay. Para sa paraan ng pagtatali ng mga dokumento, makatutulong ang mga kailangang tingnan bago bumili ng binder, at para sa pagsasaayos ng mga dokumento, ang [mga kailangang tingnan bago bumili ng paper cutter](/sns-affiliate-loop/tl/2026/12/11/paper-cutter-checklist/).
+Kapag pipigilin ang mga dokumento upang hindi gumalaw, maaaring isaalang-alang ang paggamit ng paperweight. Bago pumili, mahalagang tiyakin ang saklaw ng dokumentong pipigilin at ang lugar ng paglalagay. Para sa paraan ng pagtatali ng mga dokumento, makatutulong ang [mga kailangang tingnan bago bumili ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/), at para sa pagsasaayos ng mga dokumento, ang [mga kailangang tingnan bago bumili ng paper cutter](/sns-affiliate-loop/tl/2026/12/11/paper-cutter-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

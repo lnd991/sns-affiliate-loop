@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Pagkatapos ng pulong, mas madaling balikan sa susunod kapag naitala sa mga salita ang mga napagpasyahan. Ang halaga ng minutes ng pulong ay nakasalalay kung mababasa rito ang mga napagpasyahan at ang mga susunod na gawain. Para sa paghahanda sa pulong, maaari ring tingnan ang pagsusuri bago gumamit ng notebook, at para sa pagsasaayos ng mga nakasulat na tala, ang pagsusuri bago gumamit ng index tab.
+Pagkatapos ng pulong, mas madaling balikan sa susunod kapag naitala sa mga salita ang mga napagpasyahan. Ang halaga ng minutes ng pulong ay nakasalalay kung mababasa rito ang mga napagpasyahan at ang mga susunod na gawain. Para sa paghahanda sa pulong, maaari ring tingnan ang [pagsusuri bago gumamit ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa pagsasaayos ng mga nakasulat na tala, ang [pagsusuri bago gumamit ng index tab](/sns-affiliate-loop/tl/2026/12/11/index-tab-checklist/).
 
 ## Mga bagay na tingnan bago magsulat
 

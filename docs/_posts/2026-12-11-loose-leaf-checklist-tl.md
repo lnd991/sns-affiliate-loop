@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag ginagamit ito habang pinalalit ang mga pahina, mas madaling magpalipat-lipat ng pagkakasunod-sunod at muling sumulat. Nag-iiba ang pakiramdam sa pag-ikot ng mga pahina ng loose leaf depende kung tugma sa binder ang laki ng butas. Para sa pagpili ng buong notebook, maaari ring tingnan ang pagsusuri bago gumamit ng notebook, at para sa panulat sa pagsusulat, ang pagsusuri bago gumamit ng ballpoint pen.
+Kapag ginagamit ito habang pinalalit ang mga pahina, mas madaling magpalipat-lipat ng pagkakasunod-sunod at muling sumulat. Nag-iiba ang pakiramdam sa pag-ikot ng mga pahina ng loose leaf depende kung tugma sa binder ang laki ng butas. Para sa pagpili ng buong notebook, maaari ring tingnan ang [pagsusuri bago gumamit ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa panulat sa pagsusulat, ang [pagsusuri bago gumamit ng ballpoint pen](/sns-affiliate-loop/tl/2026/12/11/ballpoint-pen-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

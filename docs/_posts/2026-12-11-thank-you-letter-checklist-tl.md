@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang thank-you letter ay isang sulat para tiyak na maalala kung ano ang ginawa para sa iyo at maiparating nang hindi nalalate ang pasasalamat sa pangyayaring iyon. Kapag isinusulat muna ang mga pangyayaring pasasalamatan, ang paraan ng pagsulat ng pangalan ng tatanggap, at ang panahon ng pagpapadala bago magsimula, magtutugma ang nilalaman at ang paghahanda sa pagpapadala. Para sa pagbuo ng mensahe ng pagbati, makatutulong ang mga kailangang tingnan bago gumamit ng greeting letter, at para sa paghawak sa mga dokumentong isasama, ang mga kailangang tingnan bago gumamit ng cover letter.
+Ang thank-you letter ay isang sulat para tiyak na maalala kung ano ang ginawa para sa iyo at maiparating nang hindi nalalate ang pasasalamat sa pangyayaring iyon. Kapag isinusulat muna ang mga pangyayaring pasasalamatan, ang paraan ng pagsulat ng pangalan ng tatanggap, at ang panahon ng pagpapadala bago magsimula, magtutugma ang nilalaman at ang paghahanda sa pagpapadala. Para sa pagbuo ng mensahe ng pagbati, makatutulong ang [mga kailangang tingnan bago gumamit ng greeting letter](/sns-affiliate-loop/tl/2026/12/11/greeting-letter-checklist/), at para sa paghawak sa mga dokumentong isasama, ang [mga kailangang tingnan bago gumamit ng cover letter](/sns-affiliate-loop/tl/2026/12/11/cover-letter-checklist/).
 
 ## Mga bagay na tingnan bago sumulat
 

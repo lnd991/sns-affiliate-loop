@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa pagguhit ng mga hugis, ang pagkatuwid ng pagguhit ng right angle at parallel lines ay nakasalalay sa paraan ng paglapat ng kagamitan. Sa triangle ruler, nababago ang kadalian ng paggamit ayon sa pagiging malinaw ng scale at sa pagkatugma ng anggulo kapag pinagsama ang dalawang piraso. Para sa kagamitang sumusukat nang tuwid, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng ruler, at para sa pagsukat ng anggulo, ang mga kailangang tingnan bago gumamit ng protractor.
+Sa pagguhit ng mga hugis, ang pagkatuwid ng pagguhit ng right angle at parallel lines ay nakasalalay sa paraan ng paglapat ng kagamitan. Sa triangle ruler, nababago ang kadalian ng paggamit ayon sa pagiging malinaw ng scale at sa pagkatugma ng anggulo kapag pinagsama ang dalawang piraso. Para sa kagamitang sumusukat nang tuwid, makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/), at para sa pagsukat ng anggulo, ang [mga kailangang tingnan bago gumamit ng protractor](/sns-affiliate-loop/tl/2026/12/11/protractor-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gumuhit ng linya, ilapat ang ruler at tiyakin kung hindi nakalihis ang right angle. Kapag yumuyuko ang parallel lines, palitan ang paraan ng paglapat ng dalawang piraso. Kapag mahirap makita ang scale, baguhin ang direksyon ng ilaw bago ito basahin.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago gumamit ng curve ruler — pagtiyak sa paraan ng paglapat at paglilinis.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [mga kailangang tingnan bago gumamit ng curve ruler — pagtiyak sa paraan ng paglapat at paglilinis](/sns-affiliate-loop/tl/2026/12/11/curve-ruler-checklist/).
 
 ## Buod
 

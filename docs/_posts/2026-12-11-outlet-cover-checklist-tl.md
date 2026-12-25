@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa kapaligiran na may mga bata o alagang hayop, nais takpan ang mga saksakan na hindi ginagamit. Mas madaling pumili ng outlet cover kung titingnan muna kung angkop ang hugis ng saksakan na tatakipan at ang kadalian ng pagbubukas-pagsasara. Para sa pagsasaayos ng paligid ng suplay ng kuryente, maaari ring tingnan ang pagsusuri bago gumamit ng power tap, at para sa pagsasaayos ng mga kable, ang pagsusuri bago gumamit ng cable cover.
+Sa kapaligiran na may mga bata o alagang hayop, nais takpan ang mga saksakan na hindi ginagamit. Mas madaling pumili ng outlet cover kung titingnan muna kung angkop ang hugis ng saksakan na tatakipan at ang kadalian ng pagbubukas-pagsasara. Para sa pagsasaayos ng paligid ng suplay ng kuryente, maaari ring tingnan ang [pagsusuri bago gumamit ng power tap](/sns-affiliate-loop/tl/2026/12/11/power-tap-checklist/), at para sa pagsasaayos ng mga kable, ang [pagsusuri bago gumamit ng cable cover](/sns-affiliate-loop/tl/2026/12/11/cable-cover-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag isinusulong ang reimbursement ng mga gastusing inunang sagot mula sa sariling bulsa, nagbabago ang bilang ng mga pagbabalik ayon sa pagkakabuo ng batayan ng mga halaga. Ang expense sheet ay nagiging madaling isulat kung napapasyahan nang maaga ang paraan ng pagdikit ng mga resibo at ang pagsusuri ng kabuuan. Para sa pag-iimbak ng mga resibo, makatutulong ang mga kailangang tingnan bago gumamit ng receipt file, at para sa tala ng mga biyahe sa trabaho, ang mga kailangang tingnan bago gumawa ng business trip report.
+Kapag isinusulong ang reimbursement ng mga gastusing inunang sagot mula sa sariling bulsa, nagbabago ang bilang ng mga pagbabalik ayon sa pagkakabuo ng batayan ng mga halaga. Ang expense sheet ay nagiging madaling isulat kung napapasyahan nang maaga ang paraan ng pagdikit ng mga resibo at ang pagsusuri ng kabuuan. Para sa pag-iimbak ng mga resibo, makatutulong ang [mga kailangang tingnan bago gumamit ng receipt file](/sns-affiliate-loop/tl/2026/12/11/receipt-file-checklist/), at para sa tala ng mga biyahe sa trabaho, ang [mga kailangang tingnan bago gumawa ng business trip report](/sns-affiliate-loop/tl/2026/12/11/business-trip-report-checklist/).
 
 ## Mga bagay na tingnan bago gumawa
 

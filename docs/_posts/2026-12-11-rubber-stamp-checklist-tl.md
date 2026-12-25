@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag paulit-ulit na nagtatatak ng parehong marka sa mga dokumento, nababawasan ang abala kapag may rubber stamp. Nakasalalay sa kadalian ng paghawak sa base at sa pagpuno ng tinta ang kadalian ng pagtatatak. Para sa base kung saan magtatatak, makatutulong ang mga kailangang tingnan bago gumamit ng seal mat, at para sa paghawak ng tinta, ang [mga kailangang tingnan bago gumamit ng seal ink](/sns-affiliate-loop/tl/2026/12/11/seal-ink-checklist/).
+Kapag paulit-ulit na nagtatatak ng parehong marka sa mga dokumento, nababawasan ang abala kapag may rubber stamp. Nakasalalay sa kadalian ng paghawak sa base at sa pagpuno ng tinta ang kadalian ng pagtatatak. Para sa base kung saan magtatatak, makatutulong ang [mga kailangang tingnan bago gumamit ng seal mat](/sns-affiliate-loop/tl/2026/12/11/seal-mat-checklist/), at para sa paghawak ng tinta, ang [mga kailangang tingnan bago gumamit ng seal ink](/sns-affiliate-loop/tl/2026/12/11/seal-ink-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

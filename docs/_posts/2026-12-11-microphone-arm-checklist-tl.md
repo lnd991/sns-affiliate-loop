@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag inilalagay ang microphone sa ibabaw ng mesa, maaaring isaalang-alang ang paggamit ng microphone arm. Bago pumili, mahalagang tiyakin ang lugar ng pag-install at ang sinusuportahang microphone. Para sa pagsusuri ng mismong microphone, maaari ring tingnan ang pagsusuri bago gumamit ng PC microphone, at para sa pagsusuri ng kabuuang audio, ang pagsusuri ng audio sa web meeting.
+Kapag inilalagay ang microphone sa ibabaw ng mesa, maaaring isaalang-alang ang paggamit ng microphone arm. Bago pumili, mahalagang tiyakin ang lugar ng pag-install at ang sinusuportahang microphone. Para sa pagsusuri ng mismong microphone, maaari ring tingnan ang [pagsusuri bago gumamit ng PC microphone](/sns-affiliate-loop/tl/2026/12/11/pc-microphone-checklist/), at para sa pagsusuri ng kabuuang audio, ang [pagsusuri ng audio sa web meeting](/sns-affiliate-loop/tl/2026/12/11/web-meeting-audio-check/).
 
 ## Mga bagay na tingnan bago gumamit
 

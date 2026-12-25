@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag gagamit ng light bar na ikakabit sa itaas ng monitor, mahalagang tiyakin nang maaga ang posisyon ng paglalagay at ang pag-ayos ng liwanag. Bago ikabit, tiyakin ang pagtatambal sa monitor at ang paraan ng pagkuha ng kuryente. Para sa kabuuang ayos ng ilaw, makatutulong ang ilaw para sa work-from-home, at para sa kapaligiran ng mga paa, ang mga kailangang tingnan bago gumamit ng footrest.
+Kapag gagamit ng light bar na ikakabit sa itaas ng monitor, mahalagang tiyakin nang maaga ang posisyon ng paglalagay at ang pag-ayos ng liwanag. Bago ikabit, tiyakin ang pagtatambal sa monitor at ang paraan ng pagkuha ng kuryente. Para sa kabuuang ayos ng ilaw, makatutulong ang [ilaw para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-lighting/), at para sa kapaligiran ng mga paa, ang [mga kailangang tingnan bago gumamit ng footrest](/sns-affiliate-loop/tl/2026/12/11/footrest-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

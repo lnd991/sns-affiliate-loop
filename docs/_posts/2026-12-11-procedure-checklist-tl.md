@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag paulit-ulit na ginagawa ang parehong gawain, nakatutulong ang pagtatala nito sa isang procedure manual upang madaling maulit ang parehong resulta kahit magpalit ang tagapagpatupad. Bago magsimulang magsulat, kung napagpasyahan muna kung hanggang saang gawain bubuuin bilang iisang set ng mga hakbang at kung saan isisingit ang mga sandali ng pagsusuri, mababawasan ang pagsisikap na ayusin ito pagkatapos. Para sa pagsasaayos ng pang-araw-araw na tala, makatutulong ang mga kailangang tingnan bago gumawa ng daily report, at para sa pagbuo ng pagkakasunod-sunod ng mga ibabahagi, ang mga kailangang tingnan bago gumawa ng report.
+Kapag paulit-ulit na ginagawa ang parehong gawain, nakatutulong ang pagtatala nito sa isang procedure manual upang madaling maulit ang parehong resulta kahit magpalit ang tagapagpatupad. Bago magsimulang magsulat, kung napagpasyahan muna kung hanggang saang gawain bubuuin bilang iisang set ng mga hakbang at kung saan isisingit ang mga sandali ng pagsusuri, mababawasan ang pagsisikap na ayusin ito pagkatapos. Para sa pagsasaayos ng pang-araw-araw na tala, makatutulong ang [mga kailangang tingnan bago gumawa ng daily report](/sns-affiliate-loop/tl/2026/12/11/daily-report-checklist/), at para sa pagbuo ng pagkakasunod-sunod ng mga ibabahagi, ang [mga kailangang tingnan bago gumawa ng report](/sns-affiliate-loop/tl/2026/12/11/report-checklist/).
 
 ## Mga bagay na tingnan bago gumawa
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa sales report, nagbabago ang paraan ng pagbasa depende sa kung aling mga numero ang isasama sa total at kung kanino at paano ito ibabahagi. Bago mag-total, kapag nakaayos na ang saklaw ng mga sasamahin at ang paghahati ng panahon, mas hindi magkakalayo ang mga numero pagkatapos. Para sa mga lingguhang numero, makatutulong ang mga kailangang tingnan bago gumawa ng weekly report, at para sa paraan ng paghahatid ng mga pinagsama-samang nilalaman, ang [mga kailangang tingnan bago magsulat ng report](/sns-affiliate-loop/tl/2026/12/11/report-checklist/).
+Sa sales report, nagbabago ang paraan ng pagbasa depende sa kung aling mga numero ang isasama sa total at kung kanino at paano ito ibabahagi. Bago mag-total, kapag nakaayos na ang saklaw ng mga sasamahin at ang paghahati ng panahon, mas hindi magkakalayo ang mga numero pagkatapos. Para sa mga lingguhang numero, makatutulong ang [mga kailangang tingnan bago gumawa ng weekly report](/sns-affiliate-loop/tl/2026/12/11/weekly-report-checklist/), at para sa paraan ng paghahatid ng mga pinagsama-samang nilalaman, ang [mga kailangang tingnan bago magsulat ng report](/sns-affiliate-loop/tl/2026/12/11/report-checklist/).
 
 ## Mga bagay na tingnan bago mag-total
 

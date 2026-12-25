@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag naghahanda ng kapaligiran kung saan sapat nang ilapat ang smartphone upang mag-charge, mahalaga ang pagkumpirma sa mga katugmang kagamitan at sa lugar ng paglalagay. Bago ito gamitin, kumpirmahin muna ang mga kagamitang tsachargehan at ang paraan ng pagkuha ng kuryente. Para sa charging gamit ang cable, makatutulong ang pagsusuri bago gumamit ng USB-C charger, at para sa charging habang nasa labas, ang pagsusuri bago gumamit ng power bank.
+Kapag naghahanda ng kapaligiran kung saan sapat nang ilapat ang smartphone upang mag-charge, mahalaga ang pagkumpirma sa mga katugmang kagamitan at sa lugar ng paglalagay. Bago ito gamitin, kumpirmahin muna ang mga kagamitang tsachargehan at ang paraan ng pagkuha ng kuryente. Para sa charging gamit ang cable, makatutulong ang [pagsusuri bago gumamit ng USB-C charger](/sns-affiliate-loop/tl/2026/12/11/usb-charger-checklist/), at para sa charging habang nasa labas, ang [pagsusuri bago gumamit ng power bank](/sns-affiliate-loop/tl/2026/12/11/mobile-battery-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

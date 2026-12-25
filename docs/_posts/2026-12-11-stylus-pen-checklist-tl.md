@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag gumagawa ng memo o trabaho gamit ang tablet, maaaring isaalang-alang ang paggamit ng stylus pen. Bago pumili, mahalagang tiyakin ang gabay sa katugmang kagamitan at ang paraan ng charging. Para sa paghahanda ng tablet, makatutulong ang pagkumpirma bago gumamit ng tablet, at para sa pag-aayos ng lugar ng paglalagay, ang pagkumpirma bago maglagay ng book stand.
+Kapag gumagawa ng memo o trabaho gamit ang tablet, maaaring isaalang-alang ang paggamit ng stylus pen. Bago pumili, mahalagang tiyakin ang gabay sa katugmang kagamitan at ang paraan ng charging. Para sa paghahanda ng tablet, makatutulong ang [pagkumpirma bago gumamit ng tablet](/sns-affiliate-loop/tl/2026/12/11/tablet-checklist/), at para sa pag-aayos ng lugar ng paglalagay, ang [pagkumpirma bago maglagay ng book stand](/sns-affiliate-loop/tl/2026/12/11/book-stand-checklist/).
 
 ## Mga Bagay na Titingnan Bago Gumamit
 

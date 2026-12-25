@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag isasaalang-alang ang paggamit ng trackball sa pagpapatakbo ng computer, mahalagang tiyakin muna ang lugar ng paglalagyan at ang paraan ng koneksyon bago pumili. Makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng wireless pointer at ng PC microphone. Sundan ang mga bagay na titingnan nang sunud-sunod ayon sa espasyo sa ibabaw ng desk at sa kapaligiran ng koneksyon.
+Kapag isasaalang-alang ang paggamit ng trackball sa pagpapatakbo ng computer, mahalagang tiyakin muna ang lugar ng paglalagyan at ang paraan ng koneksyon bago pumili. Makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng wireless pointer](/sns-affiliate-loop/tl/2026/12/11/wireless-pointer-checklist/) at ng [PC microphone](/sns-affiliate-loop/tl/2026/12/11/pc-microphone-checklist/). Sundan ang mga bagay na titingnan nang sunud-sunod ayon sa espasyo sa ibabaw ng desk at sa kapaligiran ng koneksyon.
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, tiyakin kung kasya ito sa lugar ng paglalagyan. Ikonekta muli ito sa pamamagitan ng mga hakbang na malinaw sa gabay sa koneksyon. Kung hindi angkop ang lugar ng paglalagyan, ayusin ang kaayusan sa ibabaw ng desk.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang mga kailangang tingnan bago gumamit ng smartphone gimbal — pagtiyak sa smartphone na kakabitin at sa paraan ng koneksyon.
+Bilang kaugnay na artikulo, maaari ring tingnan ang [mga kailangang tingnan bago gumamit ng smartphone gimbal — pagtiyak sa smartphone na kakabitin at sa paraan ng koneksyon](/sns-affiliate-loop/tl/2026/12/11/smartphone-gimbal-checklist/).
 
 ## Buod
 

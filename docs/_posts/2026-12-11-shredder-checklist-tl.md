@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag hina-hawak sa bahay ang mga dokumentong hindi na kailangan, maaaring isaalang-alang ang paglagay ng shredder. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong puputulin at ang lugar ng paglalagay. Para sa paghawak sa impormasyon, tingnan din ang mga hakbang sa seguridad ng impormasyon sa work-from-home, at para sa pagkakaayos sa ibabaw ng mesa, ang pagsasaayos ng mesa sa work-from-home.
+Kapag hina-hawak sa bahay ang mga dokumentong hindi na kailangan, maaaring isaalang-alang ang paglagay ng shredder. Bago pumili, mahalagang tiyakin ang saklaw ng mga dokumentong puputulin at ang lugar ng paglalagay. Para sa paghawak sa impormasyon, tingnan din ang [mga hakbang sa seguridad ng impormasyon sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-security/), at para sa pagkakaayos sa ibabaw ng mesa, ang [pagsasaayos ng mesa sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/).
 
 ## Mga Bagay na Titingnan Bago Maglagay
 

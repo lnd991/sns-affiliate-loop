@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag dumadami ang mga dokumento bawat proyekto, madaling hindi malaman kung nasaan ang bawat isa. Sa project file, nakasalalay sa kung tugma ang bilang ng mga divider at ang paraan ng pagdala ang kaginhawaan ng pagsasaayos. Para sa pagsasama-samang pagdala ng mga dokumento, makatutulong ang mga kailangang tingnan bago gumamit ng case file, at para sa pag-iimbak nang hiwa-hiwalay, ang mga kailangang tingnan bago gumamit ng clear book.
+Kapag dumadami ang mga dokumento bawat proyekto, madaling hindi malaman kung nasaan ang bawat isa. Sa project file, nakasalalay sa kung tugma ang bilang ng mga divider at ang paraan ng pagdala ang kaginhawaan ng pagsasaayos. Para sa pagsasama-samang pagdala ng mga dokumento, makatutulong ang [mga kailangang tingnan bago gumamit ng case file](/sns-affiliate-loop/tl/2026/12/11/case-file-checklist/), at para sa pag-iimbak nang hiwa-hiwalay, ang [mga kailangang tingnan bago gumamit ng clear book](/sns-affiliate-loop/tl/2026/12/11/clear-book-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

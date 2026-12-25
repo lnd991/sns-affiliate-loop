@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag gusto nang putulin ang papel nang tuwid, nababago ang kadalian ng paggamit ng utility knife ayon sa paraan ng paglabas ng talim. Kapag napasyahan muna kung tumutugma ang puputulin sa haba ng talim, nababawasan ang pilit na pwersa. Para sa pang-ilalim kapag pumuputol nang tuwid, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng cutting mat, at para sa kagamitan sa pagguhit ng linya, ang mga kailangang tingnan bago gumamit ng ruler.
+Kapag gusto nang putulin ang papel nang tuwid, nababago ang kadalian ng paggamit ng utility knife ayon sa paraan ng paglabas ng talim. Kapag napasyahan muna kung tumutugma ang puputulin sa haba ng talim, nababawasan ang pilit na pwersa. Para sa pang-ilalim kapag pumuputol nang tuwid, makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng cutting mat](/sns-affiliate-loop/tl/2026/12/11/cutting-mat-checklist/), at para sa kagamitan sa pagguhit ng linya, ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

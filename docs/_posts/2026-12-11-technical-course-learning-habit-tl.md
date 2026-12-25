@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nag-aaral ng technical course o correspondence course sa pagitan ng mga gawain sa work-from-home, hindi madaling huminto sa gitna kung titiyakin muna ang panahon ng pag-aaral at ang paraan ng pagsulong sa mga materyales. Iniaayos dito ang mga bagay na titingnan bago mag-aral at ang paraan ng pagtatala habang pinagpapatuloy ito. Para sa pagbuo ng oras ng pag-aaral, makatutulong din ang learning plan para sa work-from-home.
+Kapag nag-aaral ng technical course o correspondence course sa pagitan ng mga gawain sa work-from-home, hindi madaling huminto sa gitna kung titiyakin muna ang panahon ng pag-aaral at ang paraan ng pagsulong sa mga materyales. Iniaayos dito ang mga bagay na titingnan bago mag-aral at ang paraan ng pagtatala habang pinagpapatuloy ito. Para sa pagbuo ng oras ng pag-aaral, makatutulong din ang [learning plan para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-learning-plan/).
 
 ## Mga bagay na tingnan bago mag-aral
 

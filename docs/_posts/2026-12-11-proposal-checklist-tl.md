@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang proposal ay dokumentong nagpapahayag, sa makitid na espasyo ng papel, kung paano nauunawaan ang mga isyu ng kausap at kung aling panukala ang gagamitin upang lutasin ito. Bago magsimulang magsulat, kung napagpasyahan kung ano ang isasama at anong pagkakasunod-sunod ang itatalaga, magtutugma ang mga paninindigan at ang mga batayan. Para sa pagtiyak sa mga nakaligtaang bahagi, makatutulong ang mga kailangang tingnan bago gumawa ng estimate sheet, at para sa muling pagbasa pagkatapos isulat, ang mga kailangang tingnan bago gumawa ng report.
+Ang proposal ay dokumentong nagpapahayag, sa makitid na espasyo ng papel, kung paano nauunawaan ang mga isyu ng kausap at kung aling panukala ang gagamitin upang lutasin ito. Bago magsimulang magsulat, kung napagpasyahan kung ano ang isasama at anong pagkakasunod-sunod ang itatalaga, magtutugma ang mga paninindigan at ang mga batayan. Para sa pagtiyak sa mga nakaligtaang bahagi, makatutulong ang [mga kailangang tingnan bago gumawa ng estimate sheet](/sns-affiliate-loop/tl/2026/12/11/estimate-sheet-checklist/), at para sa muling pagbasa pagkatapos isulat, ang [mga kailangang tingnan bago gumawa ng report](/sns-affiliate-loop/tl/2026/12/11/report-checklist/).
 
 ## Mga bagay na tingnan bago gumawa
 

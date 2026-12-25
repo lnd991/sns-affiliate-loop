@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang laking kailangan ng tracing paper ay nagbabago ayon sa gamit na paggaya ng mga hugis o teksto sa ilalim. Bago ito gamitin, kapag sinusukat muna ang saklaw ng gagayahin at ang laki ng papel, nababawasan ang mga pagkakamali tulad ng pagkakulang sa gitna o pagkalampas. Para sa pagtatantya ng daming gagayahin, makatutulong ding tingnan ang mga kailangang tingnan bago gumamit ng notebook, at para sa kagamitan sa pagguhit ng linya, ang mga kailangang tingnan bago gumamit ng ruler.
+Ang laking kailangan ng tracing paper ay nagbabago ayon sa gamit na paggaya ng mga hugis o teksto sa ilalim. Bago ito gamitin, kapag sinusukat muna ang saklaw ng gagayahin at ang laki ng papel, nababawasan ang mga pagkakamali tulad ng pagkakulang sa gitna o pagkalampas. Para sa pagtatantya ng daming gagayahin, makatutulong ding tingnan ang [mga kailangang tingnan bago gumamit ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa kagamitan sa pagguhit ng linya, ang [mga kailangang tingnan bago gumamit ng ruler](/sns-affiliate-loop/tl/2026/12/11/ruler-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

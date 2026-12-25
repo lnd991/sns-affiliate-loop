@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang pocket file ay isang kasangkapan na nagpapahintulot na agad makuha ang kailangang dokumento sa pamamagitan ng paglalagay ng bawat dokumento nang tig-iisa sa bawat pocket. Kung bago bumili ay titiyakin kung sapat ang bilang ng mga pocket sa bilang ng mga dokumentong gustong ihiwalay, at kung anong orientasyon lalabas ang mga dokumento, hindi na maguguluhan kapag nagsimula nang gamitin. Para sa paraan ng pagsasama-sama at pagtatali ng mga dokumento, makatutulong ang pagsusuri bago gumamit ng clear book, at para sa paraan ng pagdala nang hiwa-hiwalay bawat isa, ang pagsusuri bago gumamit ng clear file.
+Ang pocket file ay isang kasangkapan na nagpapahintulot na agad makuha ang kailangang dokumento sa pamamagitan ng paglalagay ng bawat dokumento nang tig-iisa sa bawat pocket. Kung bago bumili ay titiyakin kung sapat ang bilang ng mga pocket sa bilang ng mga dokumentong gustong ihiwalay, at kung anong orientasyon lalabas ang mga dokumento, hindi na maguguluhan kapag nagsimula nang gamitin. Para sa paraan ng pagsasama-sama at pagtatali ng mga dokumento, makatutulong ang [pagsusuri bago gumamit ng clear book](/sns-affiliate-loop/tl/2026/12/11/clear-book-checklist/), at para sa paraan ng pagdala nang hiwa-hiwalay bawat isa, ang [pagsusuri bago gumamit ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

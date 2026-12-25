@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nagbebenta ng mga produkto bilang side job, ang pagbubukas ng online shop ay nangangailangan hindi lamang ng pagrehistro ng produkto kundi pati ng paghahanda sa pagbabayad, paghahatid, at pagtugon sa mga katanungan. Kung iniaayos ang mga bagay na titingnan bago magbukas, maiiwasan ang mga problema pagkatapos magsimula ang pagbebenta. Para sa pagkuha ng domain, makatutulong ang mga hakbang sa pagkuha ng domain para sa side job website, at para sa kontrata ng server, ang mga bagay na titingnan bago mag-contract ng rental server para sa side job website.
+Kapag nagbebenta ng mga produkto bilang side job, ang pagbubukas ng online shop ay nangangailangan hindi lamang ng pagrehistro ng produkto kundi pati ng paghahanda sa pagbabayad, paghahatid, at pagtugon sa mga katanungan. Kung iniaayos ang mga bagay na titingnan bago magbukas, maiiwasan ang mga problema pagkatapos magsimula ang pagbebenta. Para sa pagkuha ng domain, makatutulong ang [mga hakbang sa pagkuha ng domain para sa side job website](/sns-affiliate-loop/tl/2026/12/11/domain-registration-checklist/), at para sa kontrata ng server, ang [mga bagay na titingnan bago mag-contract ng rental server para sa side job website](/sns-affiliate-loop/tl/2026/12/11/rental-server-contract-checklist/).
 
 ## Mga bagay na tingnan bago magbukas
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag isinaalang-alang ang paggamit ng sticky notes, mahalagang tiyakin muna bago pumili ang lugar ng pagdidikit at ang laki. Kapag isinaalang-alang din ang kailangang bilang ng mga pahina at ang paraan ng pag-iimbak ayon sa lugar ng pagdidikit at laki, mas madali itong gamitin pagkatapos. Makatutulong din ang mga kailangang tingnan bago gumamit ng whiteboard para sa desk at ang mga kailangang tingnan bago gumamit ng notebook.
+Kapag isinaalang-alang ang paggamit ng sticky notes, mahalagang tiyakin muna bago pumili ang lugar ng pagdidikit at ang laki. Kapag isinaalang-alang din ang kailangang bilang ng mga pahina at ang paraan ng pag-iimbak ayon sa lugar ng pagdidikit at laki, mas madali itong gamitin pagkatapos. Makatutulong din ang [mga kailangang tingnan bago gumamit ng whiteboard para sa desk](/sns-affiliate-loop/tl/2026/12/11/desk-whiteboard-checklist/) at ang [mga kailangang tingnan bago gumamit ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
@@ -33,7 +33,7 @@ Bago ito gamitin, tiyakin ang mga sumusunod.
 
 Pagkatapos gamitin, tiyakin ang lugar ng pagdidikit at ang laki. Kung hindi tugma sa lugar ng pagdidikit, ayusin ang lugar ng pagdidikit. Kung kaunti na lang ang natitira, tiyakin ang bilang ng mga pahina.
 
-Bilang mga kaugnay na artikulo, maaari ring sabayang tingnan ang mga kailangang tingnan bago gumamit ng red sheet — saklaw ng itatago at laki, ang mga kailangang tingnan bago gumamit ng planner — mga isusulat na iskedyul at laki, ang mga kailangang tingnan bago gumamit ng colored pencil — bilang ng mga kulay at tigas ng lead, ang mga kailangang tingnan bago gumamit ng drawing template — mga hugis na gagamitin at laki ng butas, ang mga kailangang tingnan bago gumamit ng hourglass — panahong matatantiya at paraan ng pagbasa ng dami ng buhangin, at ang mga kailangang tingnan bago gumawa ng video storyboard — pagpapasya muna sa layunin at sa grain ng hati ng mga cut.
+Bilang mga kaugnay na artikulo, maaari ring sabayang tingnan ang [mga kailangang tingnan bago gumamit ng red sheet — saklaw ng itatago at laki](/sns-affiliate-loop/tl/2026/12/11/red-sheet-checklist/), ang [mga kailangang tingnan bago gumamit ng planner — mga isusulat na iskedyul at laki](/sns-affiliate-loop/tl/2026/12/11/planner-checklist/), ang [mga kailangang tingnan bago gumamit ng colored pencil — bilang ng mga kulay at tigas ng lead](/sns-affiliate-loop/tl/2026/12/12/colored-pencil-checklist/), ang [mga kailangang tingnan bago gumamit ng drawing template — mga hugis na gagamitin at laki ng butas](/sns-affiliate-loop/tl/2026/12/11/drawing-template-checklist/), ang [mga kailangang tingnan bago gumamit ng hourglass — panahong matatantiya at paraan ng pagbasa ng dami ng buhangin](/sns-affiliate-loop/tl/2026/12/12/hourglass-checklist/), at ang mga kailangang tingnan bago gumawa ng video storyboard — pagpapasya muna sa layunin at sa grain ng hati ng mga cut.
 
 ## Buod
 

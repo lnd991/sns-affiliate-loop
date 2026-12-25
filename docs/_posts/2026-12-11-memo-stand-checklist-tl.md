@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag isinaalang-alang ang paggamit ng memo stand, tiyakin muna bago pumili ang saklaw ng mga memong itatayo at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, maaari ring tingnan ang pagsusuri bago gumamit ng sticky notes at ang pagsusuri bago gumamit ng desk whiteboard.
+Kapag isinaalang-alang ang paggamit ng memo stand, tiyakin muna bago pumili ang saklaw ng mga memong itatayo at ang lugar ng paglalagay. Para sa mga kaugnay na pagsusuri, maaari ring tingnan ang [pagsusuri bago gumamit ng sticky notes](/sns-affiliate-loop/tl/2026/12/11/sticky-notes-checklist/) at ang [pagsusuri bago gumamit ng desk whiteboard](/sns-affiliate-loop/tl/2026/12/11/desk-whiteboard-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

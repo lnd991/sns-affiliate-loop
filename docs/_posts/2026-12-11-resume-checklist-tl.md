@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag naghahanda ng mga dokumento para sa aplikasyon, kapag may kulang na item sa resume, mapapansin mo ito pagkatapos isumite. Kapag napagpasyahan nang una ang mga isusulat na item at ang paghawak sa litrato, mababawasan ang muling pagsulat. Para sa dokumentong detalyadong naglalahad ng karanasan sa trabaho, makatutulong ang mga kailangang tingnan bago magsulat ng work history document, at para sa pag-iimbak ng mga dokumento ng aplikasyon, ang mga kailangang tingnan bago gumamit ng clear file.
+Kapag naghahanda ng mga dokumento para sa aplikasyon, kapag may kulang na item sa resume, mapapansin mo ito pagkatapos isumite. Kapag napagpasyahan nang una ang mga isusulat na item at ang paghawak sa litrato, mababawasan ang muling pagsulat. Para sa dokumentong detalyadong naglalahad ng karanasan sa trabaho, makatutulong ang [mga kailangang tingnan bago magsulat ng work history document](/sns-affiliate-loop/tl/2026/12/11/work-history-checklist/), at para sa pag-iimbak ng mga dokumento ng aplikasyon, ang [mga kailangang tingnan bago gumamit ng clear file](/sns-affiliate-loop/tl/2026/12/11/clear-file-checklist/).
 
 ## Mga bagay na tingnan bago magsulat
 
