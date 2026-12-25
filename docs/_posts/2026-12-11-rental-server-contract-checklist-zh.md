@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-开设副业主页时，除了取得域名，还应确认作为安装地点的租赁服务器的签约条件。主页本身的确认事项已整理在开设副业主页前要确认的事项中，域名取得流程已整理在副业主页的域名取得中。本文章包含联盟广告（产品链接）。
+开设副业主页时，除了取得域名，还应确认作为安装地点的租赁服务器的签约条件。主页本身的确认事项已整理在[开设副业主页前要确认的事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)中，域名取得流程已整理在[副业主页的域名取得](/sns-affiliate-loop/zh-cn/2026/12/11/domain-registration-checklist/)中。本文章包含联盟广告（产品链接）。
 
 ## 签约前确认项目
 
@@ -31,6 +31,8 @@ affiliate_advertiser: "Amazon"
 ## 发布后确认
 
 签约完成后，请确认主页能够显示、且可通过自有域名访问。如设置咨询表单或电子邮件地址，请实际测试发送和接收。续约期限要记录下来，以免遗忘。
+
+作为参考，也可以确认[互联网传真的使用步骤 — 发送接收前要确认的项目](/sns-affiliate-loop/zh-cn/2026/12/11/internet-fax-usage-checklist/)、准备两步验证的恢复手段 — 应对智能手机丢失、机型更换的步骤，也可以一并确认。
 
 ## 总结
 

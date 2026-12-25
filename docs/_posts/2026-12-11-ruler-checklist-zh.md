@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ruler&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-测量物品时，可能会考虑购买直尺。在选择之前，重要的是先确认测量对象的范围和摆放位置。相关的确认可参考[裁纸机购买前确认](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)和[笔记本购买前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
+测量物品时，可能会考虑购买直尺。在选择之前，重要的是先确认测量对象的范围和摆放位置。相关的确认可参考[裁纸机购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和[笔记本购买前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

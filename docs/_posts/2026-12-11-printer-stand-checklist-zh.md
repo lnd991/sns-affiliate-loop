@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=printer%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-需要确保摆放打印机的位置时，有时会考虑引入打印机支架。在选择之前，确认要摆放的打印机大小和摆放位置非常重要。关于不再需要的文书的处理，请参考[碎纸机引入前确认](/sns-affiliate-loop/2026/12/11/shredder-checklist/)，关于文书的保管，请参考[引入文件收纳盒前确认](/sns-affiliate-loop/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
+需要确保摆放打印机的位置时，有时会考虑引入打印机支架。在选择之前，确认要摆放的打印机大小和摆放位置非常重要。关于不再需要的文书的处理，请参考[碎纸机引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/shredder-checklist/)，关于文书的保管，请参考[引入文件收纳盒前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-case-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 引入后，请摆放打印机，确认是否能放入摆放位置，以及是否不会移位
 - 如果会移位，请调整摆放位置
 
-相关文章: [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/), [报价单的前期确认 — 要写的项目与有效期的确认](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/), [引入裁纸机前确认 — 所裁用纸与摆放位置](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)
+
 
 ## 参考资料
 

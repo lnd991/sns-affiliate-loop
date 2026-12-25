@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ring%20file&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果经常需要打开文档一边查看，用环装订的形式更合适。环形文件夹是否便于翻页，取决于环径和打孔位置是否与文档匹配。打孔前如何保管文档，可参考文档文件夹的导入前确认；装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
+如果经常需要打开文档一边查看，用环装订的形式更合适。环形文件夹是否便于翻页，取决于环径和打孔位置是否与文档匹配。打孔前如何保管文档，可参考[文档文件夹的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/document-file-checklist/)；装订方法可参考[活页夹的选用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/binder-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

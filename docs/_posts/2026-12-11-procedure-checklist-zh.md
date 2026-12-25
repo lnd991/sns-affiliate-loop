@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-如果多次重复同样的作业，把它写成操作手册，即使负责人更换，也更容易复现相同的结果。开始撰写前，先确定把多大范围的作业作为一个流程、检查点放在哪里，可以减少日后修改的工夫。日常记录的整理可参考[日报购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/)；报告的结构可参考[报告购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/report-checklist/)。本英文版不包含日文版的联盟链接。
+如果多次重复同样的作业，把它写成操作手册，即使负责人更换，也更容易复现相同的结果。开始撰写前，先确定把多大范围的作业作为一个流程、检查点放在哪里，可以减少日后修改的工夫。日常记录的整理可参考[日报购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/daily-report-checklist/)；报告的结构可参考[报告购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/report-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 撰写前的确认项目
 

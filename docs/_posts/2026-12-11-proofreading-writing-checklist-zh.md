@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-工作文章在写完后进行推敲和校对，可以防止错误和难读之处。发送业务的文章也好，给客户的联络也好，都可以使用相同的确认流程。关于发送内容的策划，请参考内容营销的推进方法，关于客户应对，请参考在家工作的客户应对。本文章包含联盟广告（产品链接）。
+工作文章在写完后进行推敲和校对，可以防止错误和难读之处。发送业务的文章也好，给客户的联络也好，都可以使用相同的确认流程。关于发送内容的策划，请参考[内容营销的推进方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-132-home-office-content-marketing/)，关于客户应对，请参考[在家工作的客户应対](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)。本文章包含联盟广告（产品链接）。
 
 ## 校对的确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 将事实关系的确认与文章的确认分开进行，修正后通读
 - 面向客户的文章，最后确认顺序是否能传达给对方
 
-相关文章: [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/2026/12/11/online-shop-setup-checklist/), [AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/), [委托外包工作前的确认流程 — 整理要求、工期与修改条件](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/), [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/2026/12/11/online-shop-setup-checklist/), [AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/), [委托外包工作前的确认流程 — 整理要求、工期与修改条件](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/), [开设网店的确认步骤 — 开始销售商品前的确认事项](/sns-affiliate-loop/2026/12/11/online-shop-setup-checklist/), [AI 文章创作工具的确认步骤 — 草稿的出处确认与事实核查](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/), [委托外包工作前的确认流程 — 整理要求、工期与修改条件](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/)
+
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-作为与客户会面或集中工作的场所，有时会使用租赁办公室或出租会议室。在申请之前确认用途和利用条件，可以避免使用当天的麻烦。关于客户应对的推进方法，请参考在家办公的客户应对，关于记录的整理，请参考自由职业者的经费核算与开票手续。本文章包含联盟广告（产品链接）。
+作为与客户会面或集中工作的场所，有时会使用租赁办公室或出租会议室。在申请之前确认用途和利用条件，可以避免使用当天的麻烦。关于客户应对的推进方法，请参考[在家办公的客户应对](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)，关于记录的整理，请参考[自由职业者的经费核算与开票手续](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/)。本文章包含联盟广告（产品链接）。
 
 ## 利用前的确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 地址是否可以使用，应确认运营商的条件，不要超范围指引
 - 利用后确认设备和利用时间，并留下记录
 
-相关文章: [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/), [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/), [远程办公的劳动时间管理与防止长时间劳动](/sns-affiliate-loop/2026/12/09/iteration-072-telework-work-hours/), [使用租赁空间前确认 — 小型聚会场地选择](/sns-affiliate-loop/2026/12/11/rental-space-checklist/), [使用虚拟办公室前确认 — 地址标注与邮件转发确认步骤](/sns-affiliate-loop/2026/12/11/virtual-office-address-checklist/), [远程办公的劳动时间管理与防止长时间劳动](/sns-affiliate-loop/2026/12/09/iteration-072-telework-work-hours/)
+
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=portable%20monitor&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果在作业时想将笔记本电脑的屏幕横向扩展，可以考虑导入便携显示器。在选择之前，确认连接方式和摆放位置很重要。笔记本电脑的摆放方式请参考[笔记本电脑支架导入前确认](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)，屏幕周围的布置请参考[在宅工作的显示器支臂与桌面周边人体工学](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)。本文章包含联盟广告（产品链接）。
+如果在作业时想将笔记本电脑的屏幕横向扩展，可以考虑导入便携显示器。在选择之前，确认连接方式和摆放位置很重要。笔记本电脑的摆放方式请参考[笔记本电脑支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)，屏幕周围的布置请参考[在宅工作的显示器支臂与桌面周边人体工学](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-086-home-office-monitor-arm/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请确认屏幕是否能够显示，以及线缆的长度是否充足
 - 如果摆放位置不合适，请调整位置
 
-相关文章: [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/), [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/2026/12/11/audio-interface-checklist/), [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/2026/12/11/scanner-checklist/), [PC 扬声器导入前确认 — 连接方式与放置位置确认](/sns-affiliate-loop/zh-cn/2026/12/11/pc-speaker-checklist/), [音频接口导入前确认 — 输入端子和摆放位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/audio-interface-checklist/), [扫描仪导入前确认 — 连接方法与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/scanner-checklist/)
+
 
 ## 参考资料
 

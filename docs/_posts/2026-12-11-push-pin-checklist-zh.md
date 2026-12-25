@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-在固定纸张或卡片时，可能会考虑引入图钉。选择之前，先确认要钉什么、钉在哪里很重要。相关确认：[桌面白板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)和[便利贴购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)。本英文版不包含日文版的联盟链接。
+在固定纸张或卡片时，可能会考虑引入图钉。选择之前，先确认要钉什么、钉在哪里很重要。相关确认：[桌面白板购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/desk-whiteboard-checklist/)和[便利贴购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/sticky-notes-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 购买前的确认项目
 

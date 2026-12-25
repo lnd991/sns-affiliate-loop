@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20space&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-作为小型聚会或会议场所，有时可以使用租赁空间。在预订之前确认人数、使用时间和设备，会让当天的准备更顺利。会议室的使用请参考“租赁办公室与会议室使用前确认”，地址方面的准备请参考“虚拟办公室使用前确认”。本文章包含联盟广告（产品链接）。
+作为小型聚会或会议场所，有时可以使用租赁空间。在预订之前确认人数、使用时间和设备，会让当天的准备更顺利。会议室的使用请参考[租赁办公室与会议室使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/rental-office-meeting-checklist/)，地址方面的准备请参考[虚拟办公室使用前确认](/sns-affiliate-loop/zh-cn/2026/12/11/virtual-office-address-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认事项
 

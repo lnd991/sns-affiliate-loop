@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-如果您想取得资格，选择以哪个资格为目标、如何安排持续学习的时间很重要。在报名之前，请先确认学习对象、收费条件和解约手续。技术类课程请参考[居家技术课程学习](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)，学习计划的制定请参考居家办公的学习计划。本文章包含联盟广告（产品链接）。
+如果您想取得资格，选择以哪个资格为目标、如何安排持续学习的时间很重要。在报名之前，请先确认学习对象、收费条件和解约手续。技术类课程请参考[居家技术课程学习](/sns-affiliate-loop/zh-cn/2026/12/11/technical-course-learning-habit/)，学习计划的制定请参考[居家办公的学习计划](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-140-home-office-learning-plan/)。本文章包含联盟广告（产品链接）。
 
 ## 开始前的确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 学习后，请记录已完成的范围，并据此选择下一次的学习范围
 - 学习对象发生变化时，请确认教材范围后再切换
 
-相关文章: [在家学习技术课程 — 持续学习函授课程的步骤与确认事项](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/), [在家学习技术课程 — 持续学习函授课程的步骤与确认事项](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)
+
 
 ## 参考资料
 
