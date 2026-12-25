@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-不使用鍵盤時要覆蓋的話，可能會考慮導入鍵盤保護罩。選購之前，先確認尺寸與安裝方式是很重要的。輸入裝置的選法可參考在家工作的滑鼠與鍵盤，桌面上的配置可參考在家工作的桌面整理。
+不使用鍵盤時要覆蓋的話，可能會考慮導入鍵盤保護罩。選購之前，先確認尺寸與安裝方式是很重要的。輸入裝置の選法可参考[在家工作的滑鼠與鍵盤](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-088-home-office-input-devices/)，桌面上的配置可参考[在家工作的桌面整理](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-087-home-office-desk-organization/)。
 
 ## 導入前的確認項目
 

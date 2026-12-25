@@ -9,6 +9,7 @@ permalink: /zh-tw/2026/12/11/laptop-stand-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-183.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 

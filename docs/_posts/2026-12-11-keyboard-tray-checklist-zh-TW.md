@@ -9,12 +9,13 @@ permalink: /zh-tw/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
 sponsor_unit: "fhvaffiliate: true"
+affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 
 ---
 
-要把鍵盤放在桌面下方時，可能會考慮導入鍵盤托盤。選購之前，先確認安裝位置與高度是很重要的。輸入裝置的選法可參考在家工作的滑鼠與鍵盤，桌面環境的確認可參考整理在家工作桌面環境的檢查清單。
+要把鍵盤放在桌面下方時，可能會考慮導入鍵盤托盤。選購之前，先確認安裝位置與高度是很重要的。輸入裝置的選法可參考[在家工作的滑鼠與鍵盤](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-088-home-office-input-devices/)，桌面環境的確認可參考[整理在家工作桌面環境的檢查清單](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-067-home-desk-checklist/)。
 
 ## 導入前的確認項目
 
