@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag naghahanda ng lugar ng pag-iimbak para sa datos ng trabaho, maaaring isaalang-alang ang paggamit ng external SSD. Bago pumili, mahalagang tiyakin ang port ng koneksyon at ang saklaw ng datos na iimbak. Para sa mga hakbang sa backup, makatutulong ang [PC backup at pagbabalik (recovery)](/sns-affiliate-loop/tl/2026/12/09/iteration-081-home-office-backup/), at para sa network storage, ang [mga kailangang tingnan bago bumili ng NAS para sa tahanan](/sns-affiliate-loop/tl/2026/12/11/home-nas-backup-checklist/).
+Kapag naghahanda ng lugar ng pag-iimbak para sa datos ng trabaho, maaaring isaalang-alang ang paggamit ng external SSD. Bago pumili, mahalagang tiyakin ang port ng koneksyon at ang saklaw ng datos na iimbak. Para sa mga hakbang sa backup, makatutulong ang [PC backup at pagbabalik (recovery)](/sns-affiliate-loop/tl/2026/12/09/home-office-backup/), at para sa network storage, ang [mga kailangang tingnan bago bumili ng NAS para sa tahanan](/sns-affiliate-loop/tl/2026/12/11/home-nas-backup-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

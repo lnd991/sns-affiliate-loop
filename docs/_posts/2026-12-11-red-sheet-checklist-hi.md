@@ -11,6 +11,7 @@ image: /assets/img/post-370.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=red%20sheet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+---
 
 अध्ययन सामग्री में याद करने चाहे शब्द लाल अक्षरों में लिखकर, लाल शीट ऊपर रखकर छिपाया जाता है। अपनाने से पहले किस दायरे को छिपाना है और शीट का आकार हाथ की अध्ययन सामग्री से मेल खाता है या नहीं, जाँच लें तो चुनना आसान हो जाता है। अक्षर छिपाने की व्यवस्था [शब्द कार्ड खरीदने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/flashcard-checklist/), और रंग से निशान लगाने का तरीका [हाइलाइटर लेने से पहले की पुष्टि](/sns-affiliate-loop/hi/2026/12/11/highlighter-checklist/) में भी देखें। 
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pansamantalang ididikit ang mga tala o dokumento, maaaring isaalang-alang ang paggamit ng masking tape. Bago pumili, mahalagang tiyakin ang lugar na didikitan at ang laki. Para sa mga kaugnay na pagsusuri, maaari ring tingnan ang pagsusuri bago gumamit ng sticky notes at ang pagsusuri bago gumamit ng notebook.
+Kapag pansamantalang ididikit ang mga tala o dokumento, maaaring isaalang-alang ang paggamit ng masking tape. Bago pumili, mahalagang tiyakin ang lugar na didikitan at ang laki. Para sa mga kaugnay na pagsusuri, maaari ring tingnan ang [pagsusuri bago gumamit ng sticky notes](/sns-affiliate-loop/tl/2026/12/11/sticky-notes-checklist/) at ang [pagsusuri bago gumamit ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

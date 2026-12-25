@@ -30,7 +30,7 @@ Isagawa ang susunod na 5 aytem sa parehong pagkakasunod sa bawat pagkakataon. Ka
 
 ## Pagsusuri sa kuryente at charge
 
-Una, suriin ang paligid ng suplay ng kuryente. Sa laptop, hindi lang tingnan ang natitirang baterya; tiyakin din kung mahigpit ang koneksyon ng charging cable. Sa desktop PC at monitor, bukod sa pagkapagana ng display, tingnan din kung may naiipit ang cable sa paa ng mesa o sa drawer. Sa mga kagamitang maaaring uminit, tiyakin din nang sabay kung walang nakapatong na bagay sa paligid ng intake vent. Ang pagsusuri sa paligid ng kuryente ay tinatalakay din sa artikulong "[Pagsusuri sa Suplay ng Kuryente at Saksakan](/sns-affiliate-loop/tl/2026/12/09/iteration-083-home-office-power/)."
+Una, suriin ang paligid ng suplay ng kuryente. Sa laptop, hindi lang tingnan ang natitirang baterya; tiyakin din kung mahigpit ang koneksyon ng charging cable. Sa desktop PC at monitor, bukod sa pagkapagana ng display, tingnan din kung may naiipit ang cable sa paa ng mesa o sa drawer. Sa mga kagamitang maaaring uminit, tiyakin din nang sabay kung walang nakapatong na bagay sa paligid ng intake vent. Ang pagsusuri sa paligid ng kuryente ay tinatalakay din sa artikulong "[Pagsusuri sa Suplay ng Kuryente at Saksakan](/sns-affiliate-loop/tl/2026/12/09/home-office-power/)."
 
 ## Pagsusuri sa komunikasyon at mga tool
 
@@ -38,11 +38,11 @@ Susunod, ang komunikasyon. Bukod sa pagkakakonekta, tiyakin kung gumagana ang mg
 
 ## Paghahanda ng mga dokumento at ng lugar ng trabaho
 
-Tiyakin din kung mabubuksan agad ang mga dokumentong gagamitin sa trabaho. Sa mga file sa shared folder o sa cloud, kung magpasya ng isang paraan ng pagbubuksan upang mahahanap ang mga ito ayon sa petsa o pangalan ng proyekto sa halip na mga pantanging pangalan, mababawasan ang oras ng paghahanap. Sa mesa, iwan lamang ang mga gagamitin ngayon at ayusin ang mga natira kahapon. Ang puwesto ng screen, taas ng upuan, at ilaw ng silid, ayusin nang isang beses lang sa pagsisimula. Kapag isinama ang mga paraan ng ayos na tinatalakay sa artikulo tungkol sa [pag-aayos ng desk](/sns-affiliate-loop/tl/2026/12/09/iteration-087-home-office-desk-organization/), magiging matatag ang paghahanda tuwing umaga.
+Tiyakin din kung mabubuksan agad ang mga dokumentong gagamitin sa trabaho. Sa mga file sa shared folder o sa cloud, kung magpasya ng isang paraan ng pagbubuksan upang mahahanap ang mga ito ayon sa petsa o pangalan ng proyekto sa halip na mga pantanging pangalan, mababawasan ang oras ng paghahanap. Sa mesa, iwan lamang ang mga gagamitin ngayon at ayusin ang mga natira kahapon. Ang puwesto ng screen, taas ng upuan, at ilaw ng silid, ayusin nang isang beses lang sa pagsisimula. Kapag isinama ang mga paraan ng ayos na tinatalakay sa artikulo tungkol sa [pag-aayos ng desk](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/), magiging matatag ang paghahanda tuwing umaga.
 
 ## Mga paraan upang ipagpatuloy ang check
 
-Ang mga aytem ng pagsusuri ay ilagay nang nakapirmi sa mga lugar na nakikita ng mata, tulad ng memo sa papel o sticky note sa gilid ng screen. Kapag dumami ang mga aytem, hatiin sa mga titingnan araw-araw at sa mga sapat na sa isang beses kada linggo. Halimbawa, ang pag-update ng software ay ilipat sa pagsusuri na isang beses kada linggo sa halip na araw-araw, at panatilihin lamang sa mga pang-araw-araw na aytem ang pangunahing pagsusuri sa kuryente at komunikasyon. Ang mga aytem na may hindi tama, kapag maikling tinala ang sanhi at lunas sa loob ng araw na iyon, mas mabilis ang pagtukoy kapag inulit ang parehong depekto. Magagamit din nang sabay ang "[Checklist sa Pagsusuri ng Kapaligiran ng Desk](/sns-affiliate-loop/tl/2026/12/09/iteration-067-home-desk-checklist/)" bilang pagsusuri sa panahon ng pagse-setup.
+Ang mga aytem ng pagsusuri ay ilagay nang nakapirmi sa mga lugar na nakikita ng mata, tulad ng memo sa papel o sticky note sa gilid ng screen. Kapag dumami ang mga aytem, hatiin sa mga titingnan araw-araw at sa mga sapat na sa isang beses kada linggo. Halimbawa, ang pag-update ng software ay ilipat sa pagsusuri na isang beses kada linggo sa halip na araw-araw, at panatilihin lamang sa mga pang-araw-araw na aytem ang pangunahing pagsusuri sa kuryente at komunikasyon. Ang mga aytem na may hindi tama, kapag maikling tinala ang sanhi at lunas sa loob ng araw na iyon, mas mabilis ang pagtukoy kapag inulit ang parehong depekto. Magagamit din nang sabay ang "[Checklist sa Pagsusuri ng Kapaligiran ng Desk](/sns-affiliate-loop/tl/2026/12/09/home-desk-checklist/)" bilang pagsusuri sa panahon ng pagse-setup.
 
 ## Buod
 
