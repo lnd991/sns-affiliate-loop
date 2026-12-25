@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao fazer rascunhos ou anotações, pode-se considerar a compra de lápis. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também o guia do caderno; para ferramentas de marcar, o guia do marca-texto. Este artigo contém anúncios de afiliados (links de produtos).
+Ao fazer rascunhos ou anotações, pode-se considerar a compra de lápis. Antes de escolher, é importante confirmar o escopo do que vai escrever e o local onde guardar. Para preparar o local de escrita, consulte também [o guia do caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/); para ferramentas de marcar, [o guia do marca-texto](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 
@@ -37,6 +37,8 @@ Depois de comprar, escreva de fato e confirme se é confortável escrever e se c
 - Antes de comprar, confirme o escopo do que vai escrever, o local de armazenamento, como apontar, o tamanho, a forma de armazenamento e as condições de preço
 - Depois de comprar, escreva de fato e confirme se é confortável escrever e se cabe no local
 - Se for difícil escrever, reveja o escopo do que vai escrever
+
+Artigos relacionados: [Antes de comprar o caderno de argolas — confira o conteúdo e a abertura](/sns-affiliate-loop/pt-br/2026/12/11/ring-notebook-checklist/), [Confirmação antes de introduzir o compasso — círculos a desenhar e local de uso](/sns-affiliate-loop/pt-br/2026/12/11/compass-checklist/), [Antes de comprar papel de desenho — confirme o que vai desenhar e a espessura do papel](/sns-affiliate-loop/pt-br/2026/12/11/drawing-paper-checklist/), [Antes de adotar a régua curva — como encostar e como cuidar](/sns-affiliate-loop/pt-br/2026/12/11/curve-ruler-checklist/)
 
 ## Referências
 

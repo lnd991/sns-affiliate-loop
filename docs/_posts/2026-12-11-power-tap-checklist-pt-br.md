@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao usar um filtro de linha ao redor da mesa, é importante primeiro confirmar os aparelhos a conectar e o local de instalação antes de escolher. Organizar os tipos e a quantidade de aparelhos a conectar e o espaço disponível no local de instalação facilita a escolha. Para o planejamento geral da fiação, consulte também o guia sobre energia elétrica e tomadas no trabalho em casa; para outros assuntos relacionados à energia, consulte também o [guia de confirmação antes de instalar uma estação de energia portátil](/sns-affiliate-loop/pt-br/2026/12/11/portable-power-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao usar um filtro de linha ao redor da mesa, é importante primeiro confirmar os aparelhos a conectar e o local de instalação antes de escolher. Organizar os tipos e a quantidade de aparelhos a conectar e o espaço disponível no local de instalação facilita a escolha. Para o planejamento geral da fiação, consulte também [o guia sobre energia elétrica e tomadas no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/); para outros assuntos relacionados à energia, consulte também o [guia de confirmação antes de instalar uma estação de energia portátil](/sns-affiliate-loop/pt-br/2026/12/11/portable-power-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

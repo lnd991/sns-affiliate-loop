@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para carregar aparelhos durante quedas de energia ou fora de casa, pode-se considerar a introdução de uma estação de energia portátil. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para organizar a parte elétrica, veja também o guia de energia e tomadas para home office; para opções portáteis, veja também a verificação prévia de power banks. Este artigo contém anúncios de afiliados (links de produtos).
+Para carregar aparelhos durante quedas de energia ou fora de casa, pode-se considerar a introdução de uma estação de energia portátil. Antes de escolher, é importante confirmar os aparelhos a carregar e o local de instalação. Para organizar a parte elétrica, veja também [o guia de energia e tomadas para home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/); para opções portáteis, veja também [a verificação prévia de power banks](/sns-affiliate-loop/pt-br/2026/12/11/mobile-battery-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a verificar antes de introduzir
 
@@ -37,8 +37,6 @@ Após introduzir, confirme se os aparelhos a carregar podem realmente ser carreg
 - Antes de introduzir, verifique os aparelhos a carregar, o local de instalação, a forma de carregar, a organização dos cabos, o armazenamento e as condições de preço
 - Após a introdução, confirme se é possível carregar
 - Se houver problemas, ajuste o local de instalação e a organização dos cabos
-
-Artigos relacionados: [Antes de instalar a estação de carregamento — confirme os aparelhos a carregar e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/charging-station-checklist/), [Antes de comprar um monitor portátil — confirme a conexão e o local de instalação](/sns-affiliate-loop/pt-br/2026/12/11/portable-monitor-checklist/), [Antes de introduzir o apontador sem fio — confirme a conexão e o carregamento](/sns-affiliate-loop/pt-br/2026/12/11/wireless-pointer-checklist/), [Confirmação antes de adotar um carregador USB-C — aparelhos a carregar e cabos](/sns-affiliate-loop/pt-br/2026/12/11/usb-charger-checklist/), [Notas e registros de reuniões online — procedimento de verificação antes de usar um gravador de voz](/sns-affiliate-loop/pt-br/2026/12/11/voice-recorder-meeting-notes-checklist/), [Hábitos de trabalho no home office — rotina para começar e terminar](/sns-affiliate-loop/pt-br/2026/12/09/iteration-104-home-office-productivity/)
 
 ## Referências
 

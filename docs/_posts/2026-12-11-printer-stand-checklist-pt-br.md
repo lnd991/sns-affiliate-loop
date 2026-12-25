@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao reservar um lugar para colocar a impressora, você pode considerar a instalação de um suporte para impressora. Antes de escolher, é importante confirmar o tamanho da impressora e o local de instalação. Para o descarte de documentos desnecessários, veja também o guia antes de comprar um triturador de papel; para guardar documentos, veja também o guia antes de comprar uma caixa para documentos. Este artigo contém anúncios de afiliados (links de produtos).
+Ao reservar um lugar para colocar a impressora, você pode considerar a instalação de um suporte para impressora. Antes de escolher, é importante confirmar o tamanho da impressora e o local de instalação. Para o descarte de documentos desnecessários, veja também [o guia antes de comprar um triturador de papel](/sns-affiliate-loop/pt-br/2026/12/11/shredder-checklist/); para guardar documentos, veja também [o guia antes de comprar uma caixa para documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-case-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 
@@ -37,8 +37,6 @@ Depois de instalar, coloque a impressora e confirme se ela cabe no espaço e se 
 - Antes de instalar, confirme o tamanho da impressora, o local de instalação, a montagem, o número de prateleiras, a estabilidade e as condições de preço
 - Após a instalação, coloque a impressora e confirme se ela cabe no espaço e se não se desloca
 - Se deslizar, ajuste o local de instalação
-
-Artigos relacionados: [Antes de instalar a impressora — confirme o local e o método de conexão](/sns-affiliate-loop/pt-br/2026/12/11/printer-checklist/)
 
 ## Referências
 

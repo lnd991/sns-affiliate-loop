@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para gerenciar planos, pode valer a pena introduzir uma agenda. Antes de escolher, é importante confirmar os planos a anotar e o tamanho. Para o método de conferir datas, veja também o guia do calendário de mesa; para conferir o papel de anotação, veja o guia dos cadernos.
+Para gerenciar planos, pode valer a pena introduzir uma agenda. Antes de escolher, é importante confirmar os planos a anotar e o tamanho. Para o método de conferir datas, veja também [o guia do calendário de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-calendar-checklist/); para conferir o papel de anotação, veja [o guia dos cadernos](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/).
 
 ## Itens a confirmar antes da compra
 

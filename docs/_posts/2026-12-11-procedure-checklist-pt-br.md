@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E9%A0%86%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Se a mesma tarefa se repete muitas vezes, deixar um manual de procedimentos facilita reproduzir o mesmo resultado mesmo com troca de responsável. Antes de começar a escrever, definir até que tarefa será um único procedimento e onde inserir os pontos de verificação reduz o trabalho de corrigir depois. Para organizar os registros diários, veja também o guia do relatório diário; para montar a ordem de comunicação, veja o guia do relatório.
+Se a mesma tarefa se repete muitas vezes, deixar um manual de procedimentos facilita reproduzir o mesmo resultado mesmo com troca de responsável. Antes de começar a escrever, definir até que tarefa será um único procedimento e onde inserir os pontos de verificação reduz o trabalho de corrigir depois. Para organizar os registros diários, veja também [o guia do relatório diário](/sns-affiliate-loop/pt-br/2026/12/11/daily-report-checklist/); para montar a ordem de comunicação, veja [o guia do relatório](/sns-affiliate-loop/pt-br/2026/12/11/report-checklist/).
 
 ## Itens a confirmar antes de escrever
 

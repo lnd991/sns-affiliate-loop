@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D1K8H4F5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao ampliar a tela do notebook para o lado durante o trabalho, você pode considerar a compra de um monitor portátil. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Para a posição do notebook, veja também o [guia de suporte para notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-stand-checklist/); para a disposição ao redor da tela, veja também o artigo sobre braço de monitor e ergonomia do espaço de trabalho em home office. Este artigo contém anúncios de afiliados (links de produtos).
+Ao ampliar a tela do notebook para o lado durante o trabalho, você pode considerar a compra de um monitor portátil. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Para a posição do notebook, veja também o [guia de suporte para notebook](/sns-affiliate-loop/pt-br/2026/12/11/laptop-stand-checklist/); para a disposição ao redor da tela, veja também [o artigo sobre braço de monitor e ergonomia do espaço de trabalho em home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

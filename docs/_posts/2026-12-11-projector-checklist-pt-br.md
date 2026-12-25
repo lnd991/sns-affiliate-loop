@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a introdução de um projetor, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para os preparativos em torno da tela, consulte também a confirmação antes de introduzir o monitor móvel; para os preparativos de conexão, consulte também a confirmação antes de introduzir o cabo HDMI. Este artigo contém anúncios de afiliados (links de produtos).
+Ao considerar a introdução de um projetor, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para os preparativos em torno da tela, consulte também [a confirmação antes de introduzir o monitor móvel](/sns-affiliate-loop/pt-br/2026/12/11/portable-monitor-checklist/); para os preparativos de conexão, consulte também [a confirmação antes de introduzir o cabo HDMI](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-cable-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 
