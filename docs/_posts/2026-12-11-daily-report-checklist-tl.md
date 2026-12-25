@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nag-iwan ng maikling tala sa dulo ng araw, mas madaling itakda ang mga hakbang sa susunod na umaga. Ang daily report ay tumatagal kung napagpapasyahan nang maaga kung saang punto isusulat ang bawat bagay at kung ano ang dadalhin sa susunod na araw. Para sa paraan ng pagsasama-sama kada linggo, makatutulong ang mga kailangang tingnan bago gumamit ng weekly report, at para sa tala ng mga pulong, ang mga kailangang tingnan bago gumamit ng minutes.
+Kapag nag-iwan ng maikling tala sa dulo ng araw, mas madaling itakda ang mga hakbang sa susunod na umaga. Ang daily report ay tumatagal kung napagpapasyahan nang maaga kung saang punto isusulat ang bawat bagay at kung ano ang dadalhin sa susunod na araw. Para sa paraan ng pagsasama-sama kada linggo, makatutulong ang [mga kailangang tingnan bago gumamit ng weekly report](/sns-affiliate-loop/tl/2026/12/11/weekly-report-checklist/), at para sa tala ng mga pulong, ang [mga kailangang tingnan bago gumamit ng minutes](/sns-affiliate-loop/tl/2026/12/11/minutes-checklist/).
 
 ## Mga aytem na tiyakin bago matapos ang trabaho
 
