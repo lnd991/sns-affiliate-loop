@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-retrieval-practice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-877.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20retrieval%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Rileggendo solo ciò che si è imparato è facile convincersi di aver capito, ma quando si prova a ricordare può non venire fuori. Il ripasso che nasconde la risposta, si interroga e poi la verifica è noto come un metodo che lascia traccia nella memoria. Però, iniziando senza decidere come creare le domande e quando guardare la risposta, si tende ad aprire subito la risposta o a ripetere gli esercizi sbagliati nello stesso modo. Se prima di iniziare si decidono i punti seguenti, è più facile confrontare le registrazioni e regolare. Se vuoi sistemare la forma delle domande fai riferimento a [cosa confermare prima di iniziare un ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/), per gli intervalli di ripasso alla [lista di controllo sul ripasso a intervalli](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/), per come trasformare gli esercizi in schede a [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/).

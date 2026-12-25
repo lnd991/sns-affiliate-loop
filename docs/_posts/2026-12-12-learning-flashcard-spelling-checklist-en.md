@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-flashcard-spelling-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1069.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20spelling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Build spelling flashcards so that they become practice in recalling the spelling yourself from the meaning or the sound. If a card only asks you to pick the answer from options, you barely train the ability to write the correct spelling, so decide first what the card is asking. For the basics of making cards, see [what to check before creating flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-creation-checklist/); for where to store them, see [how to choose a flashcard app](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-app-checklist/); and for connecting sounds with spelling, see [what to check before starting English pronunciation practice](/sns-affiliate-loop/en/2026/12/12/english-pronunciation-checklist/).

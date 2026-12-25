@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/standing-desk-habit-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-603.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2598%2587%25E9%2599%258D%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20habit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you want more standing work time, deciding the height that fits your body and when to switch before rushing to buy a tall desk makes it easier to keep going. For switching to a standing desk see [What to check before buying a standing desk converter](/sns-affiliate-loop/en/2026/12/12/standing-desk-converter-checklist/), for foot support [What to check before choosing a footrest](/sns-affiliate-loop/en/2026/12/12/footrest-selection-checklist/), and for screen height [What to check before adjusting monitor height](/sns-affiliate-loop/en/2026/12/12/monitor-height-adjustment-checklist/).

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-concept-map-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-806.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20concept%20map&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Una mappa concettuale è un modo di conservare ciò che si è imparato non solo come parole, ma come schema che include anche le relazioni tra le parole. Si scrive il tema centrale al centro del foglio o dello schermo e si collegano con linee i termini correlati. Se si inizia senza decidere la procedura, più aumentano le linee più diventa difficile da leggere, e la mappa stessa finisce per diventare lo scopo. Per organizzare gli appunti delle lezioni, [i controlli prima di prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/); per scegliere dove scrivere, [i controlli prima di scegliere un'app per appunti](/sns-affiliate-loop/it/2026/12/12/note-app-selection-checklist/); e per i consigli su come continuare a studiare, [come procedere nello studio per un esame di certificazione](/sns-affiliate-loop/it/2026/12/11/qualification-learning-habit/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/tablet-stand-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52203.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=tablet%20stand%20long%20life&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A tablet stand is a tool that supports the tablet's weight every day and sets the screen angle. If you keep using it by only reaching over when you change the angle, strain builds up without you noticing the wear on the hinge or non-slip pads. Before replacing it, reviewing the five points of load, angle, contact surface, cabling and placement in order makes it easier to isolate the cause.

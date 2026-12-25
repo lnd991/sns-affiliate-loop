@@ -9,8 +9,8 @@ permalink: /en/2026/12/16/wage-price-environment-investment-timing/
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2110.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wage%20price%20environment%20investment%20timing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Investing in your work environment, such as desk, chair, PC and line, changes satisfaction for the same outlay depending on "when you spend". Here, using the Ministry of Health, Labour and Welfare's "Monthly Labour Survey" (September 2026 final, published November 25, 2026) and the Ministry of Internal Affairs and Communications' "Consumer Price Index" (October 2026, published November 20), we organize a procedure for thinking about the timing of environment investment.

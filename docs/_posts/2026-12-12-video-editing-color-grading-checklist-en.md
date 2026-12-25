@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-color-grading-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-613.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20color%20grading&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Before moving brightness and color by feel, it is easier not to get lost if you decide on a "viewing environment" and a "correction order" for color adjustment. For a plan when you are just starting to learn, see the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for operating efficiency, [video editing shortcuts](/sns-affiliate-loop/en/2026/12/12/video-editing-shortcut-checklist/); and for how the screen looks, [monitor color adjustment](/sns-affiliate-loop/en/2026/12/12/monitor-calibration-checklist/).

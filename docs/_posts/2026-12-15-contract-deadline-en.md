@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/contract-deadline/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52139.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=contract%20deadline&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A contract's management begins when it is signed. Renewal dates, deadlines for giving notice of cancellation, payment dates, tax filing dates and document retention periods each follow a different counting method. If you copy only the dates into a calendar, the "what to do how many days before" part gets lost, and you end up noticing things the day before the deadline. Here we organize the process from extracting deadlines out of contracts, putting them into a list, and counting back to place them on your schedule.

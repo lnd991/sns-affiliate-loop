@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/desk-top-load-limit/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52057.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20top%20load%20limit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Deciding whether to put a monitor arm, printer or speakers on your desk based only on whether there is space is risky. The desk top has a maximum weight it can support, and both how to read the rating and how to total the weight of what you place differ by product. Here we go in order from finding the numbers in the manual to checking the total, the unevenness and the margin.

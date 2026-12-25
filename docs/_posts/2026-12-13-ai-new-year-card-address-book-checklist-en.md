@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-new-year-card-address-book-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50194-ai-new-year-card-address-book-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B9%B4%E8%B3%80%E7%8A%B6%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20new%20year%20card%20address%20book&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An address book goes a little out of date every year. Reviewing it once before sending prevents wrong addressees and cards sent to people you shouldn't send to. AI can help you build an organizing procedure, but don't put names or addresses themselves into it.

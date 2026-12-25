@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/qos-setting-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60084.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=qos%20setting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When family video streaming overlaps with your meetings, only the meeting drops. We organize a design that makes the meeting top priority with QoS.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/headset-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52039.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A headset goes on your head and ears, so sweat, sebum, cosmetics and dust tend to collect on the ear pads, the mesh and around the microphone. Ear pads made of synthetic leather or mesh are delicate, and the wrong detergent or alcohol can cause more damage than the dirt. Based on official guidance from Logitech (Logicool), Apple and Sony, here is an order that won't break it, plus the points the makers disagree on.

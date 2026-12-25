@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-matching-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1378.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20matching&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si passa all'IA un elenco di termini e definizioni, crea subito le coppie in formato abbinamento. Tuttavia, se si usano così come sono le coppie ottenute, a volte il lato sinistro e destro non sono in corrispondenza uno a uno, ci sono due risposte uguali, o si mescolano spiegazioni non presenti nel materiale originale. Prima, se si fissano le basi della creazione delle coppie in [Punti da verificare prima di iniziare a creare flashcard in formato abbinamento (matching)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-matching-checklist/), si prende come riferimento il modo di restringere le candidate in [Punti da verificare prima di iniziare a creare flashcard a scelta multipla](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-multiple-choice-checklist/) e le si usa con la premessa di verificare da soli l'output come in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), si rifà di meno.

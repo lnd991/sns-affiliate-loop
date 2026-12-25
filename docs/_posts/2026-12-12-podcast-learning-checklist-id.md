@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/podcast-learning-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-612.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=podcast%20learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Podcast bisa dipelajari hanya dengan telinga saat perjalanan atau sambil mengerjakan pekerjaan rumah, sehingga hampir tidak ada repot sebelum mulai. Di sisi lain, jika hanya didengarkan sambil lalu, sering kali berakhir dalam keadaan "merasa sudah mendengar" dan isinya tidak bisa diingat lagi nanti. Jika Anda menentukan lebih dulu apa yang ingin dipelajari dan apa yang dilakukan setelah mendengar, hasil dari waktu yang sama pun berbeda. Jika ingin meningkatkan kemampuan mendengar bahasa Inggris, lihat [cara memulai kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-listening-habit-checklist/); untuk tips menyimpan yang dipelajari, lihat [cara mencatat saat belajar online](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); untuk rencana melanjutkan belajar, lihat juga [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/).

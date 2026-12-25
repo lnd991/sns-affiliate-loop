@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-online-course-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50195-ai-online-course-selection-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20online%20course%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An online course is a strong ally if it matches your goals and content, but signing up without checking the price and contract terms leads to trouble. AI can help organize a comparison, but the final decision to enroll is yours.

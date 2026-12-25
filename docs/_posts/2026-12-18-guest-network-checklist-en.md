@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/guest-network-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60078.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=guest%20network&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you hand over the Wi-Fi password, that device joins your work network. With a guest network, you design which lines may pass through and which lines to separate.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-study-playlist-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-985.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20study%20playlist&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ketika materi yang ingin dipelajari bertambah, seperti kursus video, podcast, dan artikel, Anda cenderung bingung «mana yang dikerjakan dulu». Daftar putar belajar adalah cara menyusun materi dalam satu alur sehingga Anda tidak perlu memikirkan apa yang berikutnya setiap kali membukanya. Sebelum membuatnya, jika Anda juga membaca [cara menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/) untuk menentukan kerangka waktu yang tersedia, [cara memulai belajar lewat podcast](/sns-affiliate-loop/id/2026/12/12/podcast-learning-checklist/) jika banyak materi yang dipelajari hanya dengan telinga, dan cara memilih sumber belajar penyuntingan video jika Anda belajar menyunting video, Anda akan memahami catatan penting untuk setiap jenis materi.

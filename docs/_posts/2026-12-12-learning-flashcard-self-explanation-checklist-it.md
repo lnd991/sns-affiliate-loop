@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-self-explanation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1187.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20self%20explanation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se sul retro della scheda si scrive solo la risposta, si distingue il giusto dallo sbagliato ma non resta il «perché è così». Aggiungendo alla domanda sul davanti, alla risposta sul retro e a uno spazio per la spiegazione con parole proprie, non ci si limita a verificare se si è memorizzato: si può provare se si è in grado di spiegare. In questo articolo si riordinano i punti da verificare prima di iniziare a creare schede che usano l'auto-spiegazione. Anzitutto, se nella [lista di controllo sull'elaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/) si decide come riformulare il contenuto da imparare, lo spazio della spiegazione difficilmente resterà vuoto. Per esercitarsi a riassumere brevemente la spiegazione è utile la [lista di controllo sul metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/). Se prima si sistema la forma di base della scheda nei [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), non ci saranno problemi quando in seguito si aggiungono campi.

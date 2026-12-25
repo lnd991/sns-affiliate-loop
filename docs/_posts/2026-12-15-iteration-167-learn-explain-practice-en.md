@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-167-learn-explain-practice/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51023.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20explain%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You read the material and feel you "got it," yet when you try to explain it to someone, the words won't come. Explaining requires recalling the content, putting it into your own words, and rearranging it into a logical order, which exposes the parts where your understanding is vague. Here's how to practice explaining, both with another person and alone.

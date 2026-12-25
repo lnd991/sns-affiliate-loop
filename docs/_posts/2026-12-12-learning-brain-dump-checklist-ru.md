@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-brain-dump-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-825.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20brain%20dump&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 «Мозговой дамп» — это метод учёбы, при котором по теме выписывают на бумагу или экран всё, что помните, не глядя в учебные материалы. При выписывании чётко разделяется то, что казалось понятым, и то, что на самом деле пропущено. Если хотите связать написанное в схему, смотрите [Что проверить перед началом учёбы с концепт-картами](/sns-affiliate-loop/ru/2026/12/12/learning-concept-map-checklist/), если хотите заново объяснить пропущенное своими словами — [Что проверить перед началом элаборативного повторения](/sns-affiliate-loop/ru/2026/12/12/learning-elaboration-checklist/), а если хотите сохранить выписанные заметки и возвращаться к ним, пригодится материал о том, как вести записи при онлайн-учёбе.

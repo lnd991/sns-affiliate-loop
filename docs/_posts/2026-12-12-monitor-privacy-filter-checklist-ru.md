@@ -9,8 +9,8 @@ translation_key: monitor-privacy-filter-checklist
 lang: ru
 permalink: /ru/2026/12/12/monitor-privacy-filter-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2590%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20privacy%20filter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если работаете там, где экран видят другие, — в общей комнате дома или в кафе, — стоит рассмотреть защитный фильтр от подглядывания. Если до покупки проверить размер экрана и способ крепления, меньше будет разочарований «не подошло». Об окружении монитора читайте в статье [Перед установкой световой панели для монитора — расположение и настройка яркости](/sns-affiliate-loop/ru/2026/12/11/monitor-light-bar-checklist/), об освещении стола — [Перед установкой настольной лампы — проверьте зону освещения и место установки](/sns-affiliate-loop/ru/2026/12/11/desk-light-checklist/), о камере — [Проверка перед покупкой шторки для веб-камеры — крепление и открывание-закрывание](/sns-affiliate-loop/ru/2026/12/11/webcam-cover-checklist/).

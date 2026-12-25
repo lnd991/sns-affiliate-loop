@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-flashcard-rebuild-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50091-learning-ai-flashcard-rebuild-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20rebuild&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда просишь ИИ упорядочить флеш-карточки, вопрос и ответ переписываются за короткое время. Но пересоздание — это ещё и «добавление новых карточек». Если удалить исходную карточку, вместе с ней можно потерять накопленную историю повторений. Основы создания см. в материале «Пункты проверки при создании флеш-карточек с помощью ИИ», как обращаться к ИИ в материале «Что проверить перед использованием ИИ-ассистента для учёбы», а обращение с карточками, которые проваливаете много раз, в материале «Проверка перед работой с пиявками (трудными карточками)».

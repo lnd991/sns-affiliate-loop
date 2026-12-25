@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-sync-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9034.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20sync&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si fa creare all'IA un mazzo di flashcard, la stessa domanda esce più volte con formulazioni leggermente diverse, o resta la scheda precedente al momento di rifarla. In questo stato, iniziando a usarle da più dispositivi, non solo aumentano i duplicati: le risposte corrette su un lato o le schede eliminate tornano a ogni sincronizzazione. Prima, se si fissano le basi in [Checklist da verificare prima di iniziare a sincronizzare le flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-sync-checklist/) e i mezzi di sincronizzazione ed esportazione in [Come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), si restringe ciò che resta da decidere qui.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-deck-sharing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9044.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20deck%20sharing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si dà all'IA il materiale e si fa creare un mazzo, in poco tempo si mettono insieme decine di schede. Tuttavia, se lo si distribuisce così come è, possono esserci informazioni proprie o di terzi, fonti sparite, o un formato che l'app dell'altra persona non riesce a leggere. Le basi della condivisione sono in [6 punti da verificare prima di condividere le flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-sharing-checklist/), e come dividere i mazzi si fissa in [Verifiche prima di iniziare a organizzare i mazzi di flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-deck-organization-checklist/). Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'atteggiamento di verificare l'output dell'IA. Qui ci si limita alle situazioni in cui si consegna un mazzo creato con l'IA.

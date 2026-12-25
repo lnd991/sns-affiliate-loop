@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/backup-internet-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60085.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=backup%20internet&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, "the line going down means work stops." Design redundancy that does not depend on the main line, starting from the types of backup lines.

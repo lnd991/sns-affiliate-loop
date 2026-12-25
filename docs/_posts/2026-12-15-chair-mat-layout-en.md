@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/chair-mat-layout/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52043.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%81%E3%82%A7%E3%82%A2%E3%83%9E%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20mat%20layout&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 We tend to think a chair mat is done once laid. But when the chair or desk position changes, misalignments appear: the edge hits your feet, the chair goes off and scratches the floor, or you trip at the edge. Here is the procedure for reviewing placement before buying a replacement.

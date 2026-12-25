@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/cable-fall-prevention/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52020.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20fall%20prevention&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Accidents where a cable snags and a smartphone or mug falls can be reduced with wiring ideas. The key is to give cables "slack" and to "fix" them.

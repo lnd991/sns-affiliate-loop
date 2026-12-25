@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/laptop-battery-care-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-583.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%2520%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20battery%20care&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il notebook si usa spesso collegato all'alimentazione, e lo stato della batteria tende a passare in secondo piano. Le batterie agli ioni di litio si degradano più facilmente con il calore e con stati di carica estremamente alti o bassi prolungati: prima di rivedere il modo di trattarle, controlla abitudini di ricarica, luogo e impostazioni di alimentazione. Per le basi della ricarica vedi [abitudini di ricarica dello smartphone: controlli prima dell'acquisto](/sns-affiliate-loop/2026/12/12/smartphone-battery-charging-checklist/), per la dissipazione del calore la [ventola per supporto da notebook: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/laptop-stand-fan-checklist/), e per il caricatore il [caricatore USB-C: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/11/usb-charger-checklist/).

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-note-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-944.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20note%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Semakin banyak catatan yang dibuat, semakin sulit mengetahui bagian mana yang harus dibaca saat meninjaunya. Meninjau ulang bukan «menulis ulang dengan rapi», melainkan pekerjaan menata menjadi bentuk yang bisa dipakai untuk belajar dan tinjauan ulang berikutnya. Jika lebih dulu Anda menguasai aturan cara mencatat di [Pemeriksaan sebelum mencatat untuk belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/), cara memilih tempat penyimpanan di [Pemeriksaan sebelum memilih aplikasi buku catatan](/sns-affiliate-loop/id/2026/12/12/note-app-selection-checklist/), dan cara mencatat kesalahan di [Hal yang perlu diperiksa sebelum memulai log kesalahan belajar](/sns-affiliate-loop/id/2026/12/12/learning-error-log-checklist/), maka prasyarat untuk meninjau ulang sudah siap.

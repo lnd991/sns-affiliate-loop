@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-procrastination-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-919.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20procrastination&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il rinvio non nasce solo dalla mancanza di volontà: succede quando uno tra come iniziare, ambiente e registrazioni non si incastra. Aggiungendo contromisure estemporanee le procedure aumentano e diventa più difficile iniziare, perciò è realistico prima distinguere i motivi e poi cambiare una cosa alla volta. La durata di una sessione di studio è organizzata in [punti da verificare prima di iniziare lo studio con la tecnica del pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/), l'inserimento nel flusso quotidiano in [punti da verificare prima di iniziare a studiare con l'aggregazione di abitudini](/sns-affiliate-loop/it/2026/12/12/learning-habit-stacking-checklist/), e come orientare l'atteggiamento in [punti da verificare prima di mantenere la motivazione nello studio](/sns-affiliate-loop/it/2026/12/12/learning-motivation-checklist/).

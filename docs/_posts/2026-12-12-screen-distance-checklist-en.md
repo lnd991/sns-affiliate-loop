@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/screen-distance-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-868.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=screen%20distance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 At a home desk, no one inspects the layout like at an office. It is easy to miss a screen that is too close or too high, and it shows up later as neck and shoulder stiffness or eye strain. Here we summarize the procedure to measure and fix distance, height, and angle in that order. This is general information about the work environment, and is not a substitute for diagnosis or treatment.

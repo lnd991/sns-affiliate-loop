@@ -9,8 +9,8 @@ translation_key: microphone-noise-reduction-checklist
 lang: ru
 permalink: /ru/2026/12/12/microphone-noise-reduction-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=microphone%20noise%20reduction&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Шум микрофона чаще исходит не от самого микрофона, а от кабеля, питания, настроек, размещения и комнаты. Прежде чем что-то менять, определите, какой это шум, и устраняйте по одному.

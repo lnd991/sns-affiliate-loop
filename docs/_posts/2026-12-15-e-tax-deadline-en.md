@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/e-tax-deadline/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52239.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=e%20tax%20deadline&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With e-Tax, it feels as if documents can be sent at any time. Taxes, though, have a filing deadline and a payment deadline, and the timing and number of times differ by procedure. Instead of remembering just the dates, separating "what the deadline is for" into a list reduces oversights.

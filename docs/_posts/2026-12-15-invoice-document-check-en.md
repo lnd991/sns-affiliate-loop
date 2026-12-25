@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/invoice-document-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52141.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20document%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 People tend to check only the amount on an invoice and call it done, but wrong addressees or missing tax-rate splits linger unnoticed. Under the consumption tax invoice system in particular, what's written on the invoice is the basis for input tax credit, so it matters to decide what to check both when receiving and when issuing. Here is the order for checking invoices one by one, based on what can be confirmed in National Tax Agency materials.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-photo-editing-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9077.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20photo%20editing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Product photos and profile pictures can have their brightness and background tidied up with AI. Be careful, though, with retouching that makes things look different from reality, or with editing other people's photos. Keep the originals and check everything before publishing.

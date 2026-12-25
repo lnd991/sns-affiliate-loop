@@ -9,8 +9,8 @@ permalink: /en/2026/12/16/video-design-free-apps-checklist/
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2106.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20design%20free%20apps&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Documents and simple videos can be made with free apps that have templates and automatic captions. The important thing is to choose the type that fits what you want to make. Here are the items to check when choosing free design and video editing apps.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-mcq-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50141-learning-ai-flashcard-mcq-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20mcq&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika AI diberi daftar istilah dan penjelasan, ia langsung membuat kartu dengan pilihan jawaban. Namun, jika pertanyaan yang dihasilkan langsung dihafal, bisa ada dua jawaban benar, bisa dieliminasi hanya dengan pilihan yang jelas aneh, atau dasar jawaban benar tidak sesuai dengan materi asli. Jika Anda memahami dasar pilihan di [Hal yang perlu dicek sebelum mulai membuat flashcard pilihan ganda](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-multiple-choice-checklist/), dan cara merapikan instruksi ke AI di [Hal yang perlu dicek saat membuat flashcard dengan AI](/sns-affiliate-loop/id/2026/12/12/learning-ai-flashcard-generation-checklist/), hal yang perlu diperiksa di sini bisa dipersempit. Penting juga menggunakannya dengan prinsip tidak menelan jawaban AI mentah-mentah, seperti di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).

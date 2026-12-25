@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-dns64-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1072.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20dns64&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 On an IPv6-only line you cannot reach sites that have only an IPv4 address. That is where DNS64, which fills in name resolution, and NAT64, which translates the traffic, come in. If you understand before configuring what is translated and what isn't, you won't panic when only some apps fail to connect. For IPv6 itself, see [the checklist before changing IPv6 settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/); for how DNS is handed out, [the checklist before changing IPv6 DNS settings on your router](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/); and for isolating troubles, [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/).

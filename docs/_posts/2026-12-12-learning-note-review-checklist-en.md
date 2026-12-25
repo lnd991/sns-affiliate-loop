@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-note-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-944.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20note%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The more notes you take, the harder it gets to know where to read when you look back. Reviewing is not "rewriting them neatly" but the work of shaping them into something usable for the next study and review. If you first settle the rules for taking notes in [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/), how to choose where to save them in [what to check before choosing a note app](/sns-affiliate-loop/en/2026/12/12/note-app-selection-checklist/), and how to record mistakes in [what to check before starting a learning error log](/sns-affiliate-loop/en/2026/12/12/learning-error-log-checklist/), the groundwork for reviewing is in place.

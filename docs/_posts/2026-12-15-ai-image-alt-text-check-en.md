@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-image-alt-text-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54042.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20alt%20text%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When having AI write image descriptions, what matters more than polished prose is checking "is any important information missing?" and "does it claim things that aren't in the image?" Microsoft's accessibility help also describes ways to convey image and audio information in text. Proceed in the order: purpose → generate → match → adjust.

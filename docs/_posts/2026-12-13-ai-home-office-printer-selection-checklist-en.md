@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-home-office-printer-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50187-ai-home-office-printer-selection-checklist.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/PXTYqV"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20home%20office%20printer%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With printers, ink and paper costs can pile up beyond the price of the unit. When working from home, deciding first what you print and where it goes makes choosing easier, and you can set up Wi-Fi safely.

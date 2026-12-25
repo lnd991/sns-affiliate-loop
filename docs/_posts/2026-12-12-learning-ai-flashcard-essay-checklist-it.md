@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-essay-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50162-learning-ai-flashcard-essay-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20essay&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le domande a risposta aperta non hanno una sola risposta corretta come quelle a scelta multipla. Poiché il punteggio cambia in base a cosa e quanto si scrive, anche quando si fa creare all'IA una bozza o la si fa valutare, decidere prima ambito e criteri influenza la qualità della risposta. Le basi per usare l'IA nello studio sono in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), e come creare domanda-risposta in [Verifiche quando si creano flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-generation-checklist/). Qui ci si limita alle risposte aperte e si verificano dall'alto i seguenti 6 punti.

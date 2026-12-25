@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/hotspot-tethering-checklist/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60083.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
-affiliate_advertiser: "フレッツ光"
+affiliate_link: "https://www.amazon.co.jp/s?k=hotspot%20tethering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Tethering is a "handy spare line." Knowing rough figures for data volume and speed lets you use it with confidence in an emergency.

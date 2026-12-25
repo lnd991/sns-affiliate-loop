@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/podcast-learning-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-612.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=podcast%20learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Podcasts let you learn by ear alone during commutes and chores, so there is almost no setup before you start. On the other hand, just letting them play ends in a feeling of having listened without being able to recall the content later. Deciding in advance what you want to learn and what you will do after listening changes how much sticks in the same amount of time. If you want to improve English listening, see [Starting an English listening habit](/sns-affiliate-loop/en/2026/12/12/english-listening-habit-checklist/); for tips on keeping what you learn, see [Online learning note-taking](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/); and for a plan to keep studying, see [Qualification study habits](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/).

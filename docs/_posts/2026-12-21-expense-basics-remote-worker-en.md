@@ -9,8 +9,8 @@ permalink: /en/2026/12/21/expense-basics-remote-worker/
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60794.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=expense%20basics%20remote%20worker&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 "Money spent for the business" is an expense. <u>Not everything can be an expense</u>, so let's cover the basics. For individual decisions, check with the [National Tax Agency](https://www.nta.go.jp/) or a tax accountant.

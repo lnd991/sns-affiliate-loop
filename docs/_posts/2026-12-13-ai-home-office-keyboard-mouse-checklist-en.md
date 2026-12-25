@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-home-office-keyboard-mouse-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50184-ai-home-office-keyboard-mouse-checklist.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20home%20office%20keyboard%20mouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A keyboard and mouse are tools you touch for hours every day. Fitting your hands matters more than looks, so try them in person if you can, and consult a doctor or specialist if pain continues.

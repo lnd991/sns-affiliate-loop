@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-syslog-server-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1015.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20syslog%20server&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Router logs are often lost on reboot or after a fixed period, and may be gone when you later want to investigate a problem or a suspicious connection. Sending them to an external device via syslog lets you keep records longer, but starting without preparing the destination or deciding retention can lead to running out of space or leaving personal information lying around. First decide what to look at with [Checklist before starting to review router logs](/sns-affiliate-loop/en/2026/12/12/router-log-review-checklist/), organize the admin screen settings with [Checklist for checking initial settings in the router admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/), and decide what to keep together with [Checklist before starting to monitor your home network](/sns-affiliate-loop/en/2026/12/12/home-network-security-monitoring-checklist/).

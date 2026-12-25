@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-flashcard-suspend-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1051.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20suspend&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда повторяешь флэш-карточки, появляются такие, которые сейчас не хочется повторять, или устаревшие по содержанию. Если каждый раз их удалять, позже придётся создавать заново. Приостановка (suspended) — функция, которая исключает карточку из выдачи на повторение, не удаляя её. Она часто входит в настройки приложения, и если не определить, как ею пользоваться, станет больше карточек, оставленных приостановленными и забытых. Различия функций приложений см. в «Как выбрать приложение для флэш-карточек», наведение порядка при росте карточек — в «Что проверить перед наведением порядка в колодах флэш-карточек», интервалы повторения — в [Чек-лист перед началом расписания повторений флэш-карточек](/sns-affiliate-loop/ru/2026/12/12/learning-flashcard-review-schedule-checklist/).

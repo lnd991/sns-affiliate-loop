@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/internet-contract-penalty-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1222.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=internet%20contract%20penalty&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Whether switching pays off isn't decided by the monthly difference alone. When cancellation fees, remaining installation costs, device payments, and campaign clawbacks pile up, it can change by tens of thousands of yen.

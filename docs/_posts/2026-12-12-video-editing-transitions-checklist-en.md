@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-transitions-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-634.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20transitions&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When joining cuts in a video, adding transitions such as fades and slides makes scene changes easier to understand. On the other hand, proceeding without deciding where and how long they go often leaves you in a state where you "do not know what was added where" or "the whole thing feels restless." Writing out the scenes and rules before starting makes review after editing easier. For the order of learning editing basics, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for balance with audio, [the video editing audio adjustment check](/sns-affiliate-loop/en/2026/12/12/video-editing-audio-mixing-checklist/); and for checks before export, [the video editing export settings check](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).

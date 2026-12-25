@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-freelance-consumption-tax-registration-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50180-ai-freelance-consumption-tax-registration-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20freelance%20consumption%20tax%20registration&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 How consumption tax applies to you changes with your sales and your relationships with clients. Thresholds and rules are amended from time to time, so treat AI's explanation as reference and confirm the final answer with National Tax Agency guidance, the tax office or a tax accountant.

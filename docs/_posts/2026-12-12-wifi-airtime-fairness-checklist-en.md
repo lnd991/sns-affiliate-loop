@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-airtime-fairness-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-949.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20airtime%20fairness&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you are on a web meeting at home while a family member watches video, the audio may suddenly cut out. If things feel slow even though the line has capacity to spare, the cause may be that the Wi-Fi airwaves are shared among several devices. This article organizes the idea of airtime, the time a device uses the airwaves, and the items to check before changing settings. For narrowing down the cause, see [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); for how to take measurements, see [Pre-measurement checklist for home network speed tests](/sns-affiliate-loop/en/2026/12/12/home-network-speed-test-checklist/); and for how this differs from prioritization settings, see [Wi-Fi QoS (prioritization) pre-installation check](/sns-affiliate-loop/en/2026/12/12/wifi-qos-setting-checklist/). Reading them together makes it easier to narrow down which settings to change.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/unemployment-long-term-data/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2135.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=unemployment%20long%20term%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The unemployment rate is the most basic figure when discussing the employment environment. Here we read the last ten years from the annual data of the Statistics Bureau's Labour Force Survey (basic tabulation). It can serve as basic data on how much room the market has when considering side work or a job change.

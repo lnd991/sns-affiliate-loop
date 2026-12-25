@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/typing-practice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-574.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=typing%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Touch typing is practice for being able to type without looking at the keys. Deciding what you are aiming for, how much time you can take, and which materials you will use before starting makes it harder to get lost along the way. For choosing a keyboard see [What to check before buying a keyboard](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/), for wrist strain [What to check before buying a keyboard palm rest](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/), and for tips on keeping up learning [How to proceed with qualification study](/sns-affiliate-loop/en/2026/12/11/qualification-learning-habit/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/video-editing-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52132.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Video editing doesn't end with exporting; it only becomes learning when you review the result. But "vaguely re-watching" won't narrow down what to fix. Here we organize the procedure for reviewing one piece stage by stage.

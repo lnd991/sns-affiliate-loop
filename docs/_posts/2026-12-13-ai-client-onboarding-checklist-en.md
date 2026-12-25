@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-client-onboarding-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1404.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CIP5PU+5UY6+5YJRM"
-affiliate_advertiser: "freee予約"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20client%20onboarding&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Trust in new client onboarding is decided in the first exchange. AI can be used to check for missing hearing items and to polish explanatory text. Handling customer information and the final check should be done by people.

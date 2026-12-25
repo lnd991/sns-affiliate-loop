@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-ssm-checksum-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50168-router-ipv6-mld-ssm-checksum-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20ssm%20checksum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Symptoms such as multicast video stopping after a few minutes or devices not appearing in the router's group list can be caused by an invalid MLDv2 message checksum. For MLDv2 basics, see [MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [MLD check items](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), and [MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/).

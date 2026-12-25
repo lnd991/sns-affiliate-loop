@@ -9,8 +9,8 @@ translation_key: monitor-arm-cable-cover-checklist
 lang: ru
 permalink: /ru/2026/12/12/monitor-arm-cable-cover-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20arm%20cable%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 С монитор-кронштейном под экраном становится свободнее, но кабели питания и видео, проложенные вдоль подвижной части кронштейна, остаются открытыми и цепляются при каждом движении. Кабельный канал — деталь, которая укладывает провода вдоль кронштейна и одновременно решает вопросы внешнего вида и защиты от натяжения. Но если внутренние размеры не совпадают, кабели не влезут или крышка не закроется. Как выбирать сам кронштейн, читайте в статье [Монитор-кронштейн: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/monitor-arm-checklist/), о выборе кабелей — «Кабель для монитора: что проверить перед покупкой», о порядке проводов на столе — [Проверка перед покупкой набора для управления кабелями](/sns-affiliate-loop/ru/2026/12/12/desk-cable-management-kit-checklist/).

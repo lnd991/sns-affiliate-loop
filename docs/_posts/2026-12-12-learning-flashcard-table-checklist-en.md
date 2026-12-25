@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-flashcard-table-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1147.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20table&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 As terms multiply, lining up one-question cards makes the relationships between similar items harder to see. Table-style cards, which arrange information in rows and columns, have the advantage that several items can be compared from the same viewpoint. Before making them, confirming how to narrow the axes to compare in [what to check before making comparison flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-comparison-checklist/), the direction of question and answer in [what to check before making cause-and-effect flashcards](/sns-affiliate-loop/en/2026/12/12/learning-flashcard-cause-effect-checklist/), and how to organize relationships between items in [what to check before studying with concept maps](/sns-affiliate-loop/en/2026/12/12/learning-concept-map-checklist/) keeps the table design steady.

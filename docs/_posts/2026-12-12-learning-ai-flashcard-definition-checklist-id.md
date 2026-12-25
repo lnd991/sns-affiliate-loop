@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-definition-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50014-learning-ai-flashcard-definition.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20definition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI langsung mengubah istilah dan penjelasannya menjadi bentuk kartu. Namun, jika definisi yang dihasilkan langsung dihafal, mudah tercampur penjelasan panjang yang menjejalkan terlalu banyak kondisi, atau definisi yang sedikit melenceng dari istilah serupa. Sebelum mulai membuat, kuasai dasar definisi di [Pemeriksaan sebelum memakai flashcard untuk menanyakan definisi](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-definition-checklist/), dan lihat cara menulis batas di [Pemeriksaan sebelum memakai flashcard dengan non-contoh](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-non-example-checklist/), maka batas antara bagian yang diserahkan ke AI dan bagian yang Anda perbaiki sendiri menjadi jelas. Seperti di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), prinsip tidak menelan jawaban mentah-mentah juga penting.

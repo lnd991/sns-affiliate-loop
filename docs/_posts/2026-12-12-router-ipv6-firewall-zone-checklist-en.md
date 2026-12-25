@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-firewall-zone-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1188.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20firewall%20zone&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With IPv6, address translation by NAT decreases, and devices such as PCs and smartphones may each hold a global address. Because addresses reach devices directly, the firewall's role of deciding which network can communicate with which grows larger. A zone is a group of interfaces treated the same way, and rules decide whether communication can pass between zones. For the thinking behind the IPv6 entrance, see [checks before changing your router's IPv6 firewall settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/); for reading rules, [the checklist before changing router firewall rules](/sns-affiliate-loop/en/2026/12/12/router-firewall-rules-checklist/); and for whole-home safety settings, [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).

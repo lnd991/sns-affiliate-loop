@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/printer-printing-slow/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54023.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/PXTYqV"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20printing%20slow&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When pressing print takes a long time to produce a page, the cause may not be the printer alone: stuck print jobs, the connection, settings and app-side factors can all stack up. Rather than suspecting parts or the printer right away, narrow down where the waiting happens, in order.

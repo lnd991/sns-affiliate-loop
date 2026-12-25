@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-ssm-query-version-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50050-router-ipv6-mld-ssm-query-version-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20ssm%20query%20version&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When SSM (source-specific multicast) video doesn't arrive, the cause may be "an MLDv1 device on the same link" rather than the app or the path. An MLDv2 host that receives an MLDv1 query enters compatibility mode and switches to reports that don't carry source lists. Here we cover the differences between the versions, how records are handled in compatibility mode, why SSM needs v2, and checking and rollback. For version basics, see [the checklist for checking the IPv6 MLD version](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-version-checklist/); for reading queries, [the checklist for checking SSM when you receive an MLDv2 query](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-query-checklist/); and for SSM basics, [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-requirements-definition-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50038.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20requirements%20definition&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Requirements definition is the work of deciding "what to build." If it proceeds while vague, "that's not what I meant" increases after it is built. AI can point out gaps and organize wording, but the client and the users are the ones who decide.

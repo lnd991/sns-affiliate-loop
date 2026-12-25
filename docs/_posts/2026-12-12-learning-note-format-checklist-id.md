@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-note-format-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-987.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2520%25E6%2596%25B9%25E7%259C%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20note%20format&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika format buku catatan belajar ditentukan lebih dulu, Anda tidak akan bingung «bagaimana menatanya» setiap kali menulis, dan saat membaca ulang nanti pun bagian yang dicari bisa langsung ditemukan. Sebaliknya, jika format berubah-ubah di setiap kesempatan, isinya mungkin tetap ada tetapi catatan menjadi sulit dicari. Dasar cara mencatat dapat dilihat di [Pemeriksaan sebelum mencatat untuk belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/), tempat penyimpanan di [Pemeriksaan sebelum memilih aplikasi buku catatan](/sns-affiliate-loop/id/2026/12/12/note-app-selection-checklist/), dan cara menyiapkan agar mudah dibaca ulang di [Pemeriksaan sebelum meninjau ulang buku catatan belajar](/sns-affiliate-loop/id/2026/12/12/learning-note-review-checklist/); dengan begitu, keputusan tentang format akan lebih mudah.

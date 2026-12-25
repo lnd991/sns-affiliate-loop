@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/laptop-stand-height/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53016.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20stand%20height&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A laptop stand reduces the strain of looking down at the screen, but if the height is wrong the keyboard ends up far away, or your neck gets tired instead. Adjust not only the screen height but also where the external keyboard and mouse go, as one set.

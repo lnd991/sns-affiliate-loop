@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/chair-seat-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52053.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20seat%20long%20life&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you spend most of the day seated during remote work, the chair seat slowly changes shape. Rather than replacing it after it sags and hurts, maintaining it while you can still sit comfortably lets you use the same chair longer. Here we separate the causes of seat damage and organize the order for reviewing them.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-173-business-post-opening-procedures/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51029.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20post%20opening%20procedures&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Filing the opening notification doesn't end the procedures. After the notification that you've started a business as a sole proprietor, procedures with deadlines follow. The blue return approval application and the pension/health insurance switches in particular have short deadlines, and missing them makes corrections a hassle later. Here we organize them so you can check from the earliest deadline, counting from your business start date and, if you left a job, your last day of employment.

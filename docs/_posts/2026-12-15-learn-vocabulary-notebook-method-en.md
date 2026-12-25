@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/learn-vocabulary-notebook-method/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55017.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20vocabulary%20notebook%20method&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 For a vocabulary notebook, what matters more than how many times you copy a word is whether you can recall it when reviewing later. If you rebuild it with a mismatched meaning, attach an example sentence to the wrong sense, or memorize a translation with no source, review gets harder. Line things up in this order: the word's form, meaning and example, source, and learned marks.

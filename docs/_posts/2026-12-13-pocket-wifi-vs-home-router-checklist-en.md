@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/pocket-wifi-vs-home-router-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1215.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pocket%20wifi%20vs%20home%20router&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Both are "devices that provide Wi-Fi," but which suits you depends on use. Decide first how often you carry it and how much time and how many devices you use at home.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/online-storage-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-592.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20storage%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nel lavoro da casa aumentano le occasioni di usare l'archiviazione online per scambiare materiali o spostarli tra dispositivi. Se si stipula un contratto guardando solo capacità e prezzo, può capitare che le impostazioni dei permessi di condivisione non siano adatte o che non si riescano ad aprire i file fuori rete, e poi si deve cambiare il modo di lavorare. Prima si annota cosa salvare, con chi condividerlo e da quale dispositivo aprirlo, poi si restringono i candidati. Per le impostazioni di condivisione vedi anche [Cosa verificare prima di condividere file su cloud](/sns-affiliate-loop/it/2026/12/11/cloud-storage-sharing-checklist/); per come pensare la destinazione del backup, [Cosa verificare prima di scegliere un disco per il backup del PC](/sns-affiliate-loop/it/2026/12/12/pc-backup-drive-checklist/); per dove salvare le foto, [Cosa verificare prima di organizzare le foto dello smartphone](/sns-affiliate-loop/it/2026/12/12/photo-organizing-checklist/).

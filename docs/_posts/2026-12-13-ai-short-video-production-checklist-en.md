@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-short-video-production-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50205-ai-short-video-production-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20short%20video%20production&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Short videos are easier to make when you narrow it to one purpose. AI is handy for drafting scripts and captions, but before publishing, check the facts, the rights and the people shown yourself.

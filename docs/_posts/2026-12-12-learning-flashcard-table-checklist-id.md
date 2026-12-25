@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-table-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1147.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20table&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ketika istilah semakin banyak, menyusun kartu satu pertanyaan per kartu saja membuat hubungan antar butir yang serupa sulit terlihat. Keunggulan kartu berformat tabel yang menyusun informasi dalam baris dan kolom adalah kita dapat membandingkan beberapa butir dari sudut pandang yang sama. Sebelum membuatnya, jika Anda memeriksa cara mempersempit sumbu perbandingan di [Pemeriksaan sebelum mulai kartu flash untuk menghafal dengan membandingkan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-comparison-checklist/), arah pertanyaan dan jawaban di [Pemeriksaan sebelum mulai kartu flash untuk menghafal hubungan sebab-akibat](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cause-effect-checklist/), serta cara menata hubungan antar butir di [Pemeriksaan sebelum mulai belajar yang ditata dengan peta pikiran](/sns-affiliate-loop/id/2026/12/12/learning-concept-map-checklist/), desain tabel Anda tidak akan goyah.

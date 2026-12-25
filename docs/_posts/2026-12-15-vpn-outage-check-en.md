@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/vpn-outage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52079.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=vpn%20outage%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the VPN suddenly stops connecting, you want to change settings. But if you check whether it's an outage first, you can avoid touching things you don't need to. The evidence is threefold: the connection without the VPN, reproduction on another device or connection, and the provider's or employer's outage information. For a work VPN, your organization's guidance takes top priority.

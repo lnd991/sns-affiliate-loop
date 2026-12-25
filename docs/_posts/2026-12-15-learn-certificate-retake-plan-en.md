@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/learn-certificate-retake-plan/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53039.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20certificate%20retake%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Retaking a certification exam after failing doesn't improve much if you just repeat the same studying. Here is the order: review the conditions in the official guide, identify weaknesses from your score, and rebuild the study plan. Always confirm the specific exam name and rules on the organizer's official page.

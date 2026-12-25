@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/powerline-adapter-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-693.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPLC%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=powerline%20adapter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si vuole portare un cavo in una stanza dove il Wi-Fi arriva male, ma evitando di forare i muri. In questi casi un candidato è l'adattatore PLC (comunicazione su linea elettrica), che invia dati usando l'impianto delle prese di casa. Però l'impianto elettrico è diviso per edificio, quindi la possibilità di usarlo dipende dalla configurazione elettrica dell'abitazione. Prima di introdurlo è bene leggere anche [Cosa verificare prima di aggiungere un ripetitore Wi-Fi](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/), [Cosa verificare prima di posizionare un'unità secondaria mesh Wi-Fi](/sns-affiliate-loop/it/2026/12/12/mesh-wifi-placement-checklist/) e [Cosa verificare prima di disegnare lo schema della rete domestica](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/), confrontando le opzioni: estendere il wireless, passare al cavo o riordinare la configurazione.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-document-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52142.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20document%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 It is tempting to approve a quotation by looking only at the amount, but a wrong addressee or a gap in the scope of work shows up later as an extra charge or a mismatch in deliverables. Especially for freelancers and side jobs, where the quotation becomes the basis for the order as-is, deciding which items to read at the point you receive it gives peace of mind. Here is the order for checking a quotation one by one before ordering or approving.

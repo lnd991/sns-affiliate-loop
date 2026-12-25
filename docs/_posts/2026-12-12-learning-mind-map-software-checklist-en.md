@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-mind-map-software-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1019.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20mind%20map%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A mind map is a way of branching words out from one theme and keeping the spread of your thinking in a single diagram. Many tools can be tried for free, so choosing by looks alone can lead to discovering after you start that "I can't find a node once there are many", "I can't open it on another device", or "I can't export it". Deciding first what you will record and which devices you will use keeps your criteria steady. For the basics of building diagrams, see [what to check before studying with concept maps](/sns-affiliate-loop/en/2026/12/12/learning-concept-map-checklist/), and for where to keep drafts and notes, see [what to check before choosing a note app](/sns-affiliate-loop/en/2026/12/12/note-app-selection-checklist/).

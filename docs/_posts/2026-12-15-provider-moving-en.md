@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/provider-moving/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52098.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=provider%20moving&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even a simple phrase like "moving your provider" covers three situations in practice: switching providers, moving from FLET'S Hikari to Collabo Hikari, and moving house. The desks and the need for installation work differ, so if you do not decide first which one it is, it is easy to get the cancellation and application order wrong.

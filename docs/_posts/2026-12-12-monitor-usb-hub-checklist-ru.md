@@ -9,8 +9,8 @@ translation_key: monitor-usb-hub-checklist
 lang: ru
 permalink: /ru/2026/12/12/monitor-usb-hub-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E3%2583%258F%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20usb%20hub&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Если на задней панели монитора есть USB-порты, можно не держать хаб на столе. Но не все порты одинаково пригодны: бывают порты только для питания и порты с разной скоростью. Выпишите устройства, которые хотите подключить, и сверьтесь с инструкцией и маркировкой портов. Об общих вопросах USB-хабов читайте в «Как выбирать USB-хаб: что проверить перед покупкой», об основах разъёмов — в [Перед покупкой USB-C-хаба — проверьте подключаемые устройства и разъёмы](/sns-affiliate-loop/ru/2026/12/11/usb-c-hub-checklist/), о самом мониторе — в [Проверка перед покупкой внешнего монитора](/sns-affiliate-loop/ru/2026/12/12/external-monitor-selection-checklist/).

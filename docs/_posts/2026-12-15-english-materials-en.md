@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/english-materials/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52128.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20materials&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 There are many kinds of English materials — books, apps, video courses, exam prep — and any of them can look like a good choice. But if you keep adding them without criteria, you stop partway through each one and are left with nothing but spent money and time. Here we organize what to decide before buying materials, and the procedure for trying free ones first and narrowing down.

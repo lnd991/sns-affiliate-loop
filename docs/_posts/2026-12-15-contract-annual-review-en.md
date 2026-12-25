@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/contract-annual-review/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52157.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=contract%20annual%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Contracts tend to be read once when signed and then left on a shelf or in a folder. Lining up a year's worth reveals services still in use on auto-renewal, contracts for finished deals, and outdated contacts or payment terms. Here is the procedure for reviewing them all together once a year, on the same day.

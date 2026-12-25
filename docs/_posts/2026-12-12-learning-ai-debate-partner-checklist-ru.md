@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-debate-partner-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1285.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20debate%20partner&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI в роли партнёра по дискуссии выдаёт возражения и точки зрения, которые одному не придумать, и тренирует мышление. Но если просто расплывчато спросить «что думаешь?», вернётся правдоподобное согласие, и всё закончится. Потренируйте постановку вопросов по «Что проверить перед обучением сократическому диалогу», разберите полученные замечания по «Что проверить перед началом взаимного рецензирования в учёбе», а записи и конспекты беседы сохраняйте по порядку из «Что проверить перед использованием AI-ассистента для учёбы»: тогда дискуссия не останется одноразовой.

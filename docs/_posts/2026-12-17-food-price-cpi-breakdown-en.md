@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/food-price-cpi-breakdown/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2126.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=food%20price%20cpi%20breakdown&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In remote work, food and communications costs are at the core of living costs. Here, using figures from the Ministry of Internal Affairs and Communications' "Consumer Price Index" (2025 base, Reiwa 8 (2026) October, published November 20, 2026), we read the breakdown of prices.

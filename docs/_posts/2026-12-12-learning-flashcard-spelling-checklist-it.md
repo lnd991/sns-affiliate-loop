@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-spelling-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1069.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20spelling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard per imparare l'ortografia si creano in modo che, vedendo il significato o il suono, si ricordi da soli la grafia. Se ci si limita a scegliere la risposta tra le opzioni, è difficile acquisire la capacità di scrivere l'ortografia corretta, perciò si decide prima cosa viene chiesto. Per la forma di base delle schede fai riferimento a [punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), per dove conservarle a [come scegliere l'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/), e per collegare suono e grafia a [verifiche prima di iniziare a esercitarsi sulla pronuncia inglese](/sns-affiliate-loop/it/2026/12/12/english-pronunciation-checklist/).

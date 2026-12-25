@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-before-tax-advisor/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52170.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20before%20tax%20advisor&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you are unsure how to handle receipts, the conversation goes faster if you sort out what you are actually stuck on first, rather than bringing the whole pile to a tax accountant. Can it be treated as an expense? Is this storage method acceptable? What happens with consumption tax? The documents you need change with the question, so first get your records into a state you can explain.

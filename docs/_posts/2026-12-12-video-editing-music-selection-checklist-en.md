@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-music-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-648.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20music%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Background music for a video not only sets the mood of the work but also helps mark scene changes and understand the content. On the other hand, using a song you like as-is can lead to a copyright complaint after publication. If you write out "what it is for," "what impression you want" and "whether the sound source is usable" before choosing, both the selection and the checks go smoothly. For shaping the audio, see [the video editing audio adjustment check](/sns-affiliate-loop/en/2026/12/12/video-editing-audio-mixing-checklist/); for handling footage material, [the B-roll check](/sns-affiliate-loop/en/2026/12/12/video-editing-broll-checklist/); and for the order of learning, [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/).

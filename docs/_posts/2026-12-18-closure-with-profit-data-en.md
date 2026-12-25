@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/closure-with-profit-data/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60048.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=closure%20with%20profit%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Companies do not leave only because of losses. With the 2026 White Paper on Small and Medium Enterprises, we check the figures for suspensions, closures, and dissolutions and their relationship to owner age.

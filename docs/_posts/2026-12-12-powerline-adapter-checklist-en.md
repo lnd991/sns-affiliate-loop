@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/powerline-adapter-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-693.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPLC%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=powerline%20adapter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You want a wired connection in a room where Wi-Fi barely reaches, but you'd rather not drill holes in the wall. In that case a PLC (powerline communication) adapter, which sends data over the electrical wiring of the house, is a candidate. However, electrical wiring is divided per building, so whether it works depends on how your home's power distribution is set up. Before introducing one, read the [Wi-Fi extender checks](/sns-affiliate-loop/en/2026/12/12/wifi-extender-checklist/), [Mesh Wi-Fi placement checks](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/) and [Home network diagram checks](/sns-affiliate-loop/en/2026/12/12/home-network-diagram-checklist/), and line up the options of extending wireless, going wired, or organizing your setup before deciding.

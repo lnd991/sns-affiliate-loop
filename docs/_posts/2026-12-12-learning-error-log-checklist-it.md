@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-error-log-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-893.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20error%20log&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Annotare un errore non serve se poi, rileggendolo, non si capisce «perché si è sbagliato»: si ripete lo stesso inciampo. Il registro degli errori non è un atto d'accusa, ma una registrazione per trovare la causa e trasformarla nella pratica successiva. Decidendo prima cosa lasciare, come classificare e quando rileggere, la registrazione porta all'azione. Per gli intervalli di ripasso, [i punti da verificare prima di iniziare l'esercizio di richiamo](/sns-affiliate-loop/it/2026/12/12/learning-retrieval-practice-checklist/); per l'abitudine di riflessione, [i punti da verificare prima di iniziare un diario di riflessione sullo studio](/sns-affiliate-loop/it/2026/12/12/learning-reflection-journal-checklist/); e per la revisione a tappe, [i punti da verificare prima di rivedere le tappe di apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-milestone-review-checklist/).

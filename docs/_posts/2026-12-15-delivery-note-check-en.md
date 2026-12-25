@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/delivery-note-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54026.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=delivery%20note%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A delivery note is the document that tells the client "what, how many and at what price" you delivered. If the quantity or amount is off, the invoice is more likely to come back or trigger an inquiry. Before sending it, check it in order while comparing it with your copies of the purchase order and quotation.

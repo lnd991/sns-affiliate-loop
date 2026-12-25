@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-car-cost-management-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50019.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%A4%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20car%20cost%20management&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cars cost more than you expect: insurance, taxes, parking, fuel and repairs. AI can be used for classifying costs and drafting comparisons, but confirm contracts and tax judgments with the insurance company, dealer or a public agency.

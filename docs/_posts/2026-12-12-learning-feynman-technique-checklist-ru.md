@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-feynman-technique-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-813.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20feynman%20technique&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Учёба по методу Фейнмана — это способ проверить понимание, «объясняя тему так, будто учишь другого». Когда пытаешься объяснить, наружу выходят места, где запинаешься, и то, что запомнил смутно; поэтому пробелы заметить легче, чем при простом перечитывании. Перед началом закрепите базовую форму объяснения по памятке [«Что проверить перед началом элаборации (повторения с объяснением своими словами)»](/sns-affiliate-loop/ru/2026/12/12/learning-elaboration-checklist/), а если объяснение будет слушать человек, упорядочите, как просить, по пунктам проверки перед началом взаимной проверки учёбы: тогда замечания станут конкретнее.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-exam-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50049-learning-ai-flashcard-exam-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20exam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA può creare in poco tempo molte domande-risposta e domande a scelta multipla, ma può anche mescolare contenuti fuori dall'ambito dell'esame o risposte corrette solo apparentemente plausibili ma errate. È sicuro usarla con la premessa di verificare una per una le schede, senza fermarsi alla creazione. Per la forma delle domande consulta [Voci da verificare prima di creare flashcard con domande studiate](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-question-checklist/), per l'uso generale degli strumenti di studio IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), per l'organizzazione complessiva della preparazione [Voci da verificare prima di iniziare la preparazione all'esame](/sns-affiliate-loop/it/2026/12/12/learning-exam-strategy-checklist/).

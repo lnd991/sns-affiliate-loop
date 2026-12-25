@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/password-manager-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-571.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=password%20manager&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nel lavoro da casa aumentano i luoghi in cui si effettua l'accesso: e-mail di lavoro, archiviazione cloud, sistemi di fatturazione. Riusare la stessa password fa sì che una fuga in un punto si estenda agli altri servizi; per questo si valuta un'app di gestione delle password, che riduce la fatica di conservarle e digitarle. Prima di decidere, leggere [Cosa verificare prima di scegliere una chiave di sicurezza](/sns-affiliate-loop/it/2026/12/11/security-key-checklist/) e [la checklist per le impostazioni di sicurezza dello smartphone di lavoro](/sns-affiliate-loop/2026/12/12/smartphone-security-settings-checklist/) aiuta a farsi un quadro dell'autenticazione complessiva. Per come fare copie dei dati conservati può essere utile anche il modo di pensare di [Backup del NAS domestico](/sns-affiliate-loop/it/2026/12/11/home-nas-backup-checklist/).

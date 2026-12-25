@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-184-ai-check-table-numbers/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51040.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20check%20table%20numbers&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When AI outputs numbers in table form, the tidy look makes you want to use them as-is. But generative AI can produce mistakes together with natural-sounding prose: totals that don't match the breakdown, missing rows, yen confused with thousands of yen. Unlike text, numbers can't be verified just by "reading it and feeling no discomfort." Here is the order of verification to run before using an AI-made table for work.

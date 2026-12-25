@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-c-to-usb-a-cable-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-710.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20to%20usb%20a%20cable&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you want to power a device with a USB-C port from a USB-A port or exchange data with it, you need a cable whose two ends use different standards. A USB-C→USB-A cable is normally used with the USB-C end plugged into the device and the USB-A end into a charger or computer. Start by writing out the combination of devices and ports you will connect. For USB-C cables in general, see the [pre-purchase check for USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/); for the charger side, the [pre-purchase check for USB-C chargers](/sns-affiliate-loop/en/2026/12/11/usb-charger-checklist/).

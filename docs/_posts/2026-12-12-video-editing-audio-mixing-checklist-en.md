@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-audio-mixing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-620.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20audio%20mixing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A video's impression changes a lot with sound, not just with the visuals. Problems like voice that is too quiet, background music that is too loud, or leftover air-conditioner noise are more work to fix if you notice them at the end of editing. If you decide before starting audio adjustment "which loudness to use as the reference" and "on what environment you will compare," you will not hesitate during the work. For preparing video editing software, see the [pre-purchase check for video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/); for how to proceed with learning, the [checklist for a video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); and for recording gear, [choosing a microphone](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/).

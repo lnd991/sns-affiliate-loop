@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-procrastination-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-919.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20procrastination&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kebiasaan menunda bukan hanya soal semangat, tetapi terjadi ketika cara memulai, lingkungan, atau pencatatan tidak saling selaras. Jika penanganan ditambahkan berdasarkan ide yang muncul tiba-tiba, langkah justru bertambah dan semakin sulit dimulai, jadi lebih realistis mengenali dulu alasannya lalu mengubah satu hal setiap kali. Panjang satu sesi belajar dibahas pada [item pemeriksaan sebelum memulai belajar dengan metode Pomodoro](/sns-affiliate-loop/id/2026/12/12/learning-pomodoro-checklist/); cara memasukkan ke rutinitas harian pada [item pemeriksaan sebelum memulai belajar dengan menumpuk kebiasaan](/sns-affiliate-loop/id/2026/12/12/learning-habit-stacking-checklist/); dan cara mengarahkan suasana hati pada [item pemeriksaan sebelum menjaga motivasi belajar](/sns-affiliate-loop/id/2026/12/12/learning-motivation-checklist/).

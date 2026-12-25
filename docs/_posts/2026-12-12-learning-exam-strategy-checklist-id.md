@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-exam-strategy-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-774.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20exam%20strategy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dalam persiapan ujian, jika Anda mulai memikirkan «bagaimana melanjutkan» setelah materi terkumpul, Anda cenderung kewalahan oleh luasnya cakupan dan tangan berhenti. Jika Anda menentukan lebih dahulu apa yang dikerjakan sampai mana dan bagaimana menangani kesalahan, waktu yang bingung di setiap sesi belajar berkurang. Untuk memilih sertifikasi itu sendiri, [cara menjalani belajar sertifikasi](/sns-affiliate-loop/id/2026/12/11/qualification-learning-habit/); untuk cara mengambil slot waktu belajar, [hal yang perlu diperiksa sebelum menyusun jadwal belajar](/sns-affiliate-loop/id/2026/12/12/learning-schedule-planning-checklist/); untuk cara memastikan isi yang dihafal, [hal yang perlu diperiksa sebelum memulai pengulangan ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/) juga dapat dirujuk.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/rate-card-document-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52242.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=rate%20card%20document%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A rate card is the document you refer to as the basis for amounts every time you estimate or invoice. If you add rows every time the work grows, hourly rates and per-project rates end up in the same table, or tax-included and tax-excluded rows sit side by side, and the estimate or invoice stops matching. Checking units, tax, scope and version before you send it to someone, and before you use it for your own estimate, saves you from discovering a price mismatch later.

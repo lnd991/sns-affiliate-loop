@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/keyboard-shortcut-learning/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-861.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20shortcut%20learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Con le scorciatoie da tastiera, cercare di imparare a memoria un intero elenco non funziona. È più realistico impararle una alla volta partendo dalle operazioni che ripeti molte volte nel lavoro quotidiano. Qui, prendendo come esempio il lavoro alla scrivania in smart working, riassumiamo come sceglierle, in che ordine esercitarle, come creare un prontuario e come verificare le differenze tra sistemi operativi e applicazioni.

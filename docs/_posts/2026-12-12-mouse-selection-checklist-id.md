@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/mouse-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-616.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat bekerja dari rumah, mouse dipegang hampir selama keyboard. Kalau memilih yang tidak cocok, pergelangan tangan dan jari akan terus terbebani setiap hari. Pertama, siapkan lingkungan input di [pemeriksaan sebelum memakai keyboard](/sns-affiliate-loop/id/2026/12/11/keyboard-checklist/); membaca juga [pemeriksaan sebelum memilih tata letak keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-layout-selection-checklist/) dan [pemeriksaan sebelum memakai sandaran pergelangan keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-wrist-rest-checklist/) akan memudahkan Anda menentukan posisi tangan di atas meja secara keseluruhan.

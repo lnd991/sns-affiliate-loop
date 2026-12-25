@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/pc-backup-drive-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-568.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591HDD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=pc%20backup%20drive&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Untuk melindungi data PC, tempat menulis cadangan harus ditentukan. Jika memilih hanya dengan melihat kapasitas, port bisa tidak cocok, atau salinan pertama memakan waktu lama. Jika Anda menuliskan apa yang disimpan, ke mana, dan seberapa sering, lalu memilih, keputusan tidak goyah. Untuk cara berpikir cadangan, lihat [cadangan dan pemulihan PC untuk bekerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-081-home-office-backup/); untuk memilih drive tunggal, lihat [pemeriksaan sebelum memakai HDD eksternal](/sns-affiliate-loop/id/2026/12/11/external-hdd-checklist/); untuk port koneksi, lihat juga [pemeriksaan sebelum memakai hub USB-C](/sns-affiliate-loop/id/2026/12/11/usb-c-hub-checklist/).

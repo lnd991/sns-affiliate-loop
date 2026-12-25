@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-followup-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54032.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20followup%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Follow-up after sending a quotation, if too early, is taken as a reminder; if too late, the project drops out of consideration. Recording the send date and how long you wait lets you decide the timing from records rather than feelings. Keep the message short and limited to what you need confirmed.

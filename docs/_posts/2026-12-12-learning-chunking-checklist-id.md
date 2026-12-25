@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-chunking-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-939.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20chunking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pernahkah Anda mengalami bahwa nomor telepon atau kalimat bahasa Inggris lebih mudah diingat jika dipecah menjadi kelompok beberapa karakter, bukan satu karakter demi satu karakter? Chunking adalah metode membagi informasi yang terpisah-pisah menjadi kelompok bermakna dan mengurangi jumlah yang ditangani sekaligus agar mudah diingat. Ingatan manusia dianggap memiliki batas pada "jumlah kelompok" yang bisa dipertahankan dalam waktu singkat, dan mengurangi jumlah kelompok dianggap lebih efektif daripada menambah elemen di dalamnya. Sebelum mulai, jika Anda menentukan hari pengulangan dengan [daftar periksa sebelum memulai pengulangan berjeda](/sns-affiliate-loop/id/2026/12/12/learning-spaced-repetition-checklist/), dan menguasai cara membuat petunjuk yang mudah diingat dengan [daftar periksa sebelum memulai mnemonic](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), kelompok yang dihafal akan lebih mudah bertahan lama. Jika ingin memahami sebagai mekanisme, [pemeriksaan sebelum belajar sebagai model mental](/sns-affiliate-loop/id/2026/12/12/learning-mental-model-checklist/) juga dapat dirujuk.

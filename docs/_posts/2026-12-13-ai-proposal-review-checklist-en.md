@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-proposal-review-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50035.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20proposal%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A proposal is a document that helps the reader decide "I can entrust this to them." AI can point out gaps and shorten sentences, but you should check the amounts, deadlines and track record facts yourself.

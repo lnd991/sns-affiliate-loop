@@ -9,8 +9,8 @@ translation_key: payment-reminder-checklist
 lang: ru
 permalink: /ru/2026/12/12/payment-reminder-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=payment%20reminder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда оплата задерживается, спокойнее вначале разложить факты и только потом писать, чем сразу отправлять резкий текст на эмоциях, — так скорее получится взыскать долг. Напоминание — это работа точно донести до контрагента: «когда, что, сколько и как вы просите оплатить». Сначала соберите под рукой копию счёта и условия договора: о перечитывании сметы и договора читайте в [Проверке перед хранением договора](/sns-affiliate-loop/ru/2026/12/11/contract-checklist/), о выставлении счетов — в [Счетах и системе invoice](/sns-affiliate-loop/ru/2026/12/09/iteration-071-invoice-practice/), о составлении текстов — в [Проверке шаблонов деловых писем](/sns-affiliate-loop/ru/2026/12/12/business-email-template-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/textbook-reading-order-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54039.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=textbook%20reading%20order%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You don't always read a textbook from the first page in order. Looking at the table of contents and learning goals, confirming prerequisite knowledge and deciding the range to read reduces the places where you get stuck. The Ministry of Education, Culture, Sports, Science and Technology's curriculum guidelines pages also show the relationship between what is learned and the abilities reached. Decide the order as contents → prerequisites → range → check.

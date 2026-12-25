@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-home-renovation-quote-comparison-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50028.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B7%A5%E5%85%B7%E3%82%BB%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20home%20renovation%20quote%20comparison&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Renovation quotes are written differently by each contractor, even for the same work. AI can help organize the line items and build comparison tables, but for whether the prices are reasonable and whether to sign, check with multiple contractors and official consultation desks.

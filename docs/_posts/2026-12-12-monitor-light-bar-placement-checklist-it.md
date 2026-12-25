@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/monitor-light-bar-placement-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-642.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20light%20bar%20placement&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La light bar è un'illuminazione da appoggiare sopra lo schermo. Come scegliere luminosità e temperatura colore è riassunto in [Controlli prima di introdurre una light bar per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/): qui vediamo in ordine spessore del monitor, interferenza con la fotocamera, direzione della luce, riflessi, stabilità del morsetto e prezzo. Per come si vede nelle riunioni online consulta anche [Come sistemare l'illuminazione per le riunioni online](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/), per la luce vicina [Controlli prima di acquistare una lampadina per lampada da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-lamp-bulb-checklist/).

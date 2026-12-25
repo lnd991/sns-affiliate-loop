@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/webcam-mic-windscreen-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-989.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%2520%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2583%2589%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20mic%20windscreen&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you use a microphone in a web meeting or for recording, plosive sounds on "p" and "b" from your breath, or a "booming" sound from air conditioner airflow, can get picked up. A windscreen is a sponge or fur cover over the tip of the microphone that softens these wind and breath noises. Checking before buying whether it fits your microphone avoids the failure of not being able to attach it after it arrives. For microphone basics, see [the pre-purchase check for home-office microphones](/sns-affiliate-loop/en/2026/12/12/microphone-selection-checklist/); for mounting, [the pre-purchase check for choosing a microphone arm](/sns-affiliate-loop/en/2026/12/12/microphone-arm-selection-checklist/); and for gear that picks up several people in a meeting, [the pre-purchase check for speakerphones](/sns-affiliate-loop/en/2026/12/12/webcam-speakerphone-checklist/).

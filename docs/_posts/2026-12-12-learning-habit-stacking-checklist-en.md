@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-habit-stacking-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-906.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20habit%20stacking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 To keep studying, creating a place for it in your daily flow is more stable than relying on willpower. Habit stacking, placing a small study task right after an existing habit, is one way to do that. But if you start without deciding the habit to attach to and the cue, the flow breaks on busy days and you cannot get back. If you first set up how to record and review with [what to check before building a system to keep learning](/sns-affiliate-loop/en/2026/12/12/learning-accountability-checklist/), and decide the length of one session with [what to check before starting Pomodoro-style study](/sns-affiliate-loop/en/2026/12/12/learning-pomodoro-checklist/), it becomes easier to combine. If you want to decide by time of day, see also [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/).

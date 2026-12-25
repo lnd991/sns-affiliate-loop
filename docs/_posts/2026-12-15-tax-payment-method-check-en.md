@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/tax-payment-method-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53028.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=tax%20payment%20method%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 There are several ways to pay taxes, including paying at a financial institution and paying online. However, which methods you can use and whether preparation is needed differ by tax type and amount, so don't decide from memory; check official information. This article deals only with how to proceed with the procedure, and does not cover specific conditions such as payment deadlines or amounts.

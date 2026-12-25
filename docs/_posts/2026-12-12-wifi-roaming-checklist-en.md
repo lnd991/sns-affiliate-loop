@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-roaming-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-820.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20roaming&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When Wi-Fi drops every time you move rooms, or an online meeting pauses for a moment, suspect the behavior of "roaming", where the device switches between multiple access points (APs). Before touching settings, organize the coverage with [Checklist before placing mesh Wi-Fi satellites](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/); if you use an extender, see [What to check before buying a Wi-Fi extender](/sns-affiliate-loop/en/2026/12/12/wifi-extender-checklist/); and for per-band settings, read [Wi-Fi channel width: what to check before changing it](/sns-affiliate-loop/en/2026/12/12/wifi-channel-width-checklist/) as well.

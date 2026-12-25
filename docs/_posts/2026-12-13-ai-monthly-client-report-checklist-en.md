@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-monthly-client-report-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9072.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20monthly%20client%20report&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A monthly report is a document that shares progress on the work with the client. AI can help organize the text and draft comparisons, but check numbers and facts against the original records.

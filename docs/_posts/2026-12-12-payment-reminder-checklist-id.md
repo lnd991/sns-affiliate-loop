@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/payment-reminder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-593.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=payment%20reminder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Saat pembayaran terlambat, menghubungi setelah fakta dirapikan biasanya lebih membantu proses penagihan daripada langsung mengirim pesan keras karena emosi. Menagih adalah pekerjaan menyampaikan dengan tepat kepada lawan bicara: "kapan, apa, berapa, dan bagaimana Anda ingin dibayar". Pertama, siapkan salinan faktur dan isi kontrak di tangan; untuk membaca ulang penawaran dan kontrak, lihat [pemeriksaan sebelum menyimpan kontrak](/sns-affiliate-loop/id/2026/12/11/contract-checklist/); untuk alur penagihan, lihat [faktur dan sistem invoice](/sns-affiliate-loop/id/2026/12/09/iteration-071-invoice-practice/); untuk cara menyusun pesan, lihat [pemeriksaan template email bisnis](/sns-affiliate-loop/id/2026/12/12/business-email-template-checklist/).

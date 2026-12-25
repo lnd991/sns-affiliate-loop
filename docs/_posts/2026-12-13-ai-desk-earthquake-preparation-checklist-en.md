@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-desk-earthquake-preparation-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50173-ai-desk-earthquake-preparation-checklist.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20desk%20earthquake%20preparation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Around a work-from-home desk there are things that can fall or topple: monitors, printers, bookshelves, wiring and more. Work through the anchoring a little at a time before a big earthquake, and consult the building manager or a specialist shop about anything unclear.

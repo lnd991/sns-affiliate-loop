@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-script-writing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-671.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20script%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you just line up lines in the order you thought of them, the script may run short at recording time, or what you say may overlap with the text on screen. Before writing, decide "who, what, and for how long" you are communicating, and prepare the read-through and storage method as well, and later revisions decrease. If you are just starting to learn video editing, the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for adding subtitles and telops, [video editing subtitles](/sns-affiliate-loop/en/2026/12/12/video-editing-subtitles-checklist/); and for preparing to speak in public, [presentation preparation](/sns-affiliate-loop/en/2026/12/12/presentation-preparation-checklist/) are also worth reading.

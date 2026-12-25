@@ -9,8 +9,8 @@ permalink: /en/2026/12/14/ai-sole-proprietor-business-succession-checklist/
 date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50219-ai-sole-proprietor-business-succession-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20sole%20proprietor%20business%20succession&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Succession of a sole proprietorship depends on whether you will keep the business going or close it. Even when handing over to family or employees, you need to check contracts, debts and licenses one by one, so consult a specialist early.

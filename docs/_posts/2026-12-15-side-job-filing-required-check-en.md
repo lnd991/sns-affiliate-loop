@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/side-job-filing-required-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56027.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=side%20job%20filing%20required%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When an employee earns income from a side job, whether a tax return is required changes depending on the type and amount of income, how the salary is received, and so on. Before jumping to a conclusion, it matters to gather a year's income and expenses and check against official guidance whether your case applies. Here we organize how to research this for a decision.

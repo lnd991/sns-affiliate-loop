@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/past-exam-timing-practice/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54040.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=past%20exam%20timing%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Doing past exam questions without timing yourself won't give you the feel of the real thing. Practice with a time limit, target times for each question, and time left for review, and you'll learn to allocate time on exam day. Go in the order: set up → solve → review → reflect.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/printer-paper-jam/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56020.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/PXTYqV"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20paper%20jam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a printer jams, pulling the paper by force can leave scraps inside and cause it to jam again. The basics are to turn the power off first and open the covers following the manual. Once the jam is cleared, reviewing how the paper is loaded helps prevent repeats.

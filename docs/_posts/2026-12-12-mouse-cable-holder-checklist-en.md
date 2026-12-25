@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/mouse-cable-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1004.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20cable%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a mouse cable sags on the desk, it snags every time you move, making it hard to stop at the intended position. A cable holder is a tool that supports the cable at the edge of the desk or mousepad and keeps it where it does not get in the way of your hand. But if the thickness or the fixed position does not fit, the cable slips off or, conversely, pulls tight. Before buying, check the mouse's connection type and cable with the [mouse selection checklist](/sns-affiliate-loop/en/2026/12/12/mouse-selection-checklist/), and sorting out how it differs from a [mouse bungee](/sns-affiliate-loop/en/2026/12/12/desk-mouse-bungee-checklist/) makes it easier to judge which you need. For fine differences in how cables are held, the [keyboard cable clip checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-cable-clip-checklist/) is also useful.

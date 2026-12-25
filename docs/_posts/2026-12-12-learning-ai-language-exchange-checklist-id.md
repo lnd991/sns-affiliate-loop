@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-language-exchange-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1333.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B5A6IA+428Q+62U36"
-affiliate_advertiser: "キャンブリー"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20language%20exchange&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika AI dijadikan lawan bicara bahasa, Anda bisa berbicara berkali-kali tanpa mengkhawatirkan kondisi lawan. Namun, jika instruksinya tetap ambigu, percakapan berakhir dengan «kira-kira bisa dimengerti», dan tidak jelas apa yang dipelajari. Untuk latihan membiasakan diri dengan bunyi bahasa Inggris, lihat [Pemeriksaan sebelum memulai cara memulai shadowing bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-shadowing-checklist/); untuk latihan mendengar dan mengulang, [Pemeriksaan sebelum memulai belajar mendengar dan mengulang](/sns-affiliate-loop/id/2026/12/12/learning-listen-and-repeat-checklist/); untuk keseluruhan belajar, gabungkan dengan [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka percakapan lebih mudah dihubungkan ke catatan dan ulangan.

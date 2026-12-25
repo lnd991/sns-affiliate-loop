@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-multiple-choice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1091.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20multiple%20choice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard a scelta multipla sono un formato in cui si pone una domanda davanti e si sceglie la risposta tra alcune opzioni. Da un lato è facile registrare i propri dubbi mentre si ricorda, dall'altro se si sbaglia a creare le opzioni, si indovina solo per esclusione o non resta il motivo per cui si è caduti in un distrattore confondibile. Prima di iniziare, organizzando la forma delle domande con [i punti da verificare prima di iniziare il ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/), fissando come dividere i ruoli delle carte con [i punti da verificare prima di iniziare a creare carte cloze](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-cloze-checklist/), e verificando il principio «una domanda per carta» con [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), si riduce il lavoro di rifacimento.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-email-drafting-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1408.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20email%20drafting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Having AI draft your email replies saves time. However, the recipient, amounts, dates and promises must be checked by a person. Before sending, check in the following order.

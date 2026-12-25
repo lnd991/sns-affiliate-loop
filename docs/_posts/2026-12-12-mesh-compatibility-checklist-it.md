@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/mesh-compatibility-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-718.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5Wi-Fi%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20compatibility&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il Wi-Fi mesh si usa combinando unità principale e secondarie, quindi quando si aggiungono dispositivi in seguito è importante non dare per scontato che «se sono dello stesso produttore va bene». Il luogo dove mettere le unità secondarie è riassunto in [Checklist da verificare prima di collocare le unità secondarie del Wi-Fi mesh](/sns-affiliate-loop/it/2026/12/12/mesh-wifi-placement-checklist/), il collegamento tra unità in [Checklist per verificare il backhaul del Wi-Fi mesh](/sns-affiliate-loop/it/2026/12/12/mesh-wifi-backhaul-checklist/), la scelta del router in sé in [Checklist prima di sostituire il router Wi-Fi di casa](/sns-affiliate-loop/2026/12/12/router-selection-checklist/). Qui raccogliamo i punti da verificare limitandoci ai casi in cui si combinano più dispositivi.

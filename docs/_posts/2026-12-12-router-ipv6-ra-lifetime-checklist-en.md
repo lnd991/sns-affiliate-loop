@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-ra-lifetime-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1266.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20ra%20lifetime&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 IPv6 router advertisements (RA) contain several "lifetimes." Changing them changes at once how long the addresses and default router of smartphones and work PCs remain valid. [The RA checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-radvd-checklist/) covers RA items overall, and [the SLAAC checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/) covers automatic address generation.

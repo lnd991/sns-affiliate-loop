@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-cloze-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1352.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20cloze&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA svolge subito il lavoro di nascondere una parte di una frase data e trasformarla in una scheda cloze. Tuttavia, se si memorizzano gli spazi vuoti così come sono, si mescolano facilmente schede in cui il contesto è stato cancellato troppo e non si riesce a rispondere, o schede ambigue in cui entrano più parole. Prima di iniziare, se si fissano le basi degli spazi vuoti in [Verifiche prima di iniziare a creare schede cloze](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-cloze-checklist/) e le si confronta con [Verifiche prima di creare flashcard con spazi da riempire (fill-in-the-blank)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-fill-in-blank-checklist/), si separa la parte da lasciare all'IA e quella da correggere da soli. È importante anche usarle con la premessa di non accettare ciecamente le risposte, come in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

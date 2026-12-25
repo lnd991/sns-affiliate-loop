@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-teamwork-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-722.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20teamwork&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Video editing is a process-heavy job even for one person, but splitting shooting, editing, telops and review reduces waiting time. On the other hand, if you have not decided who is doing what and which file is the latest, you get duplicated work and overwritten files. The shortcut is to discuss the rules and leave them in a memo before starting to split the work. For the overall schedule of editing, see [video editing project management](/sns-affiliate-loop/en/2026/12/12/video-editing-project-management-checklist/); for how to route revision requests, [video editing feedback handling](/sns-affiliate-loop/en/2026/12/12/video-editing-feedback-handling-checklist/); and for exporting after handover, [video editing export settings](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).

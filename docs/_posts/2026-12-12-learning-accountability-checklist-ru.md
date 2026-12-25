@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-accountability-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-717.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20accountability&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Причина, по которой учёба не продолжается, не только в слабой воле. Если не определены способ вести записи, сроки, кому отчитываться, награды и что делать при опоздании, после первого же сбоя трудно вернуться. Если думать о системе не как о добавлении старания, а как о заранее подготовленной форме, которую можно продолжать, собрать её проще. О составлении учебного плана читайте в «Что проверить перед составлением учебного расписания», о выборе товарищей — в «Как выбрать учебное сообщество», о настрое — в «Что проверить в учебном мышлении».

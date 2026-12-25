@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/note-app-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-594.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=note%20app%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Molte app per gli appunti si possono provare gratuitamente, e a volte ci si accorge solo dopo aver iniziato che «non si aprono su un altro dispositivo» o «non si riesce a esportare». Se si decide prima cosa conservare (appunti di lezioni, note di lettura, verbali di lavoro), il criterio di scelta non vacilla. Per le regole su come prendere appunti nello studio online vedi anche [Cosa verificare prima di prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/), per la distinzione dai quaderni di carta [Cosa verificare prima di scegliere un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), per i trucchi per ricordare [Cosa verificare prima di scegliere delle flashcard](/sns-affiliate-loop/it/2026/12/11/flashcard-checklist/).

@@ -7,8 +7,8 @@ translation_key: learning-ai-exam-prediction-checklist
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1276.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20exam%20prediction&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: id
 permalink: /id/2026/12/12/learning-ai-exam-prediction-checklist/
 ---

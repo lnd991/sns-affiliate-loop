@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-ssm-address-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50145-router-ipv6-mld-ssm-address-selection-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20ssm%20address%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 MLDv2 reports (ICMPv6 type 143) contain a value called "source address" in two places. The source address in the IPv6 header is the receiving device's own address, while the Source Address inside a multicast address record is the sender (S) you want to receive in SSM. If the former isn't link-local, the router discards the whole report, so the SSM join never arrives and playback fails. For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for reading SSM records, [the checklist for checking MLDv2 SSM](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/); and for router-to-router forwarding, reading [IPv6 multicast routing checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/) alongside makes the distinction easier.

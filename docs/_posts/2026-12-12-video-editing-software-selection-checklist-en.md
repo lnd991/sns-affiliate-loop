@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-software-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-577.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20software%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you start video editing, the first thing you wonder is which software to choose. Before comparing by number of features, decide what you will make, on what environment it will run, and where you will deliver it, and the options narrow considerably. For PC requirements, see [the requirements check for a PC used for video editing](/sns-affiliate-loop/en/2026/12/09/iteration-074-video-edit-pc/); for how to start learning, [the pre-application check for a video editing school](/sns-affiliate-loop/en/2026/12/09/iteration-069-video-school-checklist/); and for the flow of delivering the finished video, [the pre-purchase check for ordering video production](/sns-affiliate-loop/en/2026/12/11/video-production-ordering-checklist/).

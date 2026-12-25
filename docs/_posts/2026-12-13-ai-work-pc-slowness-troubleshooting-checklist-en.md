@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-work-pc-slowness-troubleshooting-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50209-ai-work-pc-slowness-troubleshooting-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20work%20pc%20slowness%20troubleshooting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The cause of slowness is not always old hardware; it can be free disk space or software running at the same time. Change one thing at a time and record the result, and you will see what helped. If strange behavior continues, consult a security service or an expert.

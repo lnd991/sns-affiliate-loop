@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-hometown-tax-donation-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50191-ai-hometown-tax-donation-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20hometown%20tax%20donation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Hometown tax donation (furusato nozei) is a system where you can choose the municipality you donate to. Don't choose only by the return gift; look at how your donation is used and how easy the paperwork is for you. The deduction limit and conditions differ by income, so check the official information from the National Tax Agency or your municipality in the end.

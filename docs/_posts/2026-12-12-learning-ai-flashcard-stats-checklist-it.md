@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-stats-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9053.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20stats&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nella schermata delle statistiche dell'app di flashcard si allineano tasso di risposte corrette e numero di ripassi, ma se si passano all'IA fraintendendo il significato dei numeri, torna un'analisi con basi sbagliate anche se il testo è ben scritto. L'IA, proprio perché spiega in modo fluente, sembra sicura anche con premesse errate: la verifica prima di passarle è importante. Per le basi delle statistiche consulta [Verifiche prima di iniziare a guardare le statistiche di studio delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-stats-checklist/), per il trattamento delle schede difficili [Verifiche prima di trattare le schede «leech» (schede difficili)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-leech-checklist/), per il rapporto con l'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

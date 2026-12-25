@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-home-maintenance-record-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50012.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B7%25A5%25E5%2585%25B7%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20home%20maintenance%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you cannot remember when you did what about a problem in the house, it becomes hard to judge warranties or the next repair. AI can help make inspection lists and draft questions for contractors, but do not fix dangerous spots yourself; consult a professional.

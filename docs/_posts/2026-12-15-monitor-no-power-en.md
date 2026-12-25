@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/monitor-no-power/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52008.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20no%20power&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a monitor won't power on, it isn't necessarily a fault in the monitor itself; often the power cable is loose or the input selection doesn't match. First look at the power light's state and replug the cable. Check the connection side, not the screen itself, from the least burdensome items.

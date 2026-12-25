@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/chair-seat-load-limit/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52058.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20seat%20load%20limit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A chair is a tool that entrusts your whole body weight to it for many hours of the day. Changes like a sagging seat, creaking, or wobbling legs may be signs that the balance between load capacity and how you use it has broken down. Load capacity isn't "the weight it can bear until it breaks," but the manufacturer's guide to the upper limit for use. Here we organize the procedure for finding the label on your chair and matching it against your weight and how you sit.

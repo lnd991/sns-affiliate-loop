@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/fiber-line-security-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52095.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20line%20security%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When people hear "optical line security" they tend to worry about the line itself, but what you can inspect day to day is the in-home equipment after the ONU (optical network unit), the connection credentials, and the contract. Optical lines mainly use PON (passive optical network), where one fiber is shared by multiple households; the ITU-T G.984 series defines GPON, one such specification. The more the line is shared, the more you need to manage your own home-side entry point and account yourself. Here are the items to check from the top down.

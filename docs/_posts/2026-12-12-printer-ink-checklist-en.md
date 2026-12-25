@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/printer-ink-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-608.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When printing documents while working from home, running out of ink stops the work. Before buying, note the printer's model number, the documents you print often, and the color and part number of the ink you are using. For ink costs, see [Printer ink cost management](/sns-affiliate-loop/en/2026/12/11/printer-ink-cost-management/); for the printer itself, see [Printer checks](/sns-affiliate-loop/en/2026/12/11/printer-checklist/); and for digitizing documents, see [Document scanner app checks](/sns-affiliate-loop/en/2026/12/12/document-scanner-app-checklist/).

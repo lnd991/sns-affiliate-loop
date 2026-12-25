@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/storage-rack-long-life/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52056.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=storage%20rack%20long%20life&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A storage rack mixes wooden shelves, a metal frame and casters in one product. By inspecting looseness, weight and moisture as well as removing dirt, you can use it for a long time without replacing it. Here daily care and a monthly check are organized in the order of wiping, tightening, supporting and drying.

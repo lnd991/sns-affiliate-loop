@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-mental-model-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-888.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20mental%20model&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Learning with mental models means understanding not by memorizing terms and procedures one by one, but as the connected mechanism of what affects what and why it turns out that way. Catching things as mechanisms makes it easier to judge, even on a problem you have never seen, which part of your knowledge to use. Before you start, if you grasp the shape of explanation practice in [what to check before starting elaborative rehearsal (review by explaining in your own words)](/sns-affiliate-loop/en/2026/12/12/learning-elaboration-checklist/) and decide how to keep relationships in diagrams in [what to check before studying with concept maps](/sns-affiliate-loop/en/2026/12/12/learning-concept-map-checklist/), you will find gaps in your understanding more easily. If you have someone listen to your explanations, see also [what to check before starting Feynman-style learning](/sns-affiliate-loop/en/2026/12/12/learning-feynman-technique-checklist/).

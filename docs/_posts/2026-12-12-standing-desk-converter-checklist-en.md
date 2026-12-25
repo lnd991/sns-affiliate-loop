@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/standing-desk-converter-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-478.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2598%2587%25E9%2599%258D%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20converter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When sitting work tires your shoulders or back, a standing desk converter is sometimes considered as a way to add standing work without replacing your current desk. Deciding the weight of what goes on it and the height you use when standing before buying reduces the need to choose again later. For desk organization see [What to check before buying a desk shelf](/sns-affiliate-loop/en/2026/12/11/desk-shelf-checklist/), and for screen height [What to check before buying a monitor riser](/sns-affiliate-loop/en/2026/12/11/monitor-riser-checklist/).

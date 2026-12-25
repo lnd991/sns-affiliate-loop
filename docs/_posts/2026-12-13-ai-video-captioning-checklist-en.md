@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-video-captioning-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1354.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20video%20captioning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI can turn a video's audio into text and draft captions. However, misheard words and timing shifts remain. Decide the whole flow, including a human check before publishing.

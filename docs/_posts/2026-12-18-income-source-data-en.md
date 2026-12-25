@@ -9,8 +9,8 @@ permalink: /en/2026/12/18/income-source-data/
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60043.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=income%20source%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The ratio of income "earned by working" to income "received as a pension" varies widely by household type. Using the MHLW's Comprehensive Survey of Living Conditions (2025 survey), we check the share of each income type.

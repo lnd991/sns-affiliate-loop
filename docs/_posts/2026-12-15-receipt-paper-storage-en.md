@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/receipt-paper-storage/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53030.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=receipt%20paper%20storage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A paper receipt is a small slip when you get it, but after a few months it becomes hard to find. Working in the order of checking on receipt, organizing by date, matching with the books, and confirming storage location and retention period keeps you calm at filing time. Retention periods differ by filing category, so check official information as you go.

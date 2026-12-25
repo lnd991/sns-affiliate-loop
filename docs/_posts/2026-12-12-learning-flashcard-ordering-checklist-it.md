@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-ordering-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1099.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20ordering&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ci sono situazioni in cui si vuole memorizzare l'ordine stesso: cronologie storiche, procedure di lavoro, sequenza di articoli. In questi casi, facendo di ogni elemento una carta indipendente, a volte capita di riuscire a dire ciascuno ma di bloccarsi sul «quale viene dopo». Per le carte che memorizzano l'ordine il punto di partenza è inserire nella domanda il legame prima-dopo. Come creare raggruppamenti per memorizzare lunghe sequenze con [i controlli prima di iniziare a studiare con il chunking](/sns-affiliate-loop/it/2026/12/12/learning-chunking-checklist/), la forma del self-test con [i punti da verificare prima di iniziare il ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/), e gli intervalli di ripasso con la [checklist da verificare prima di iniziare il ripasso dilazionato](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/), le carte create continuano più facilmente.

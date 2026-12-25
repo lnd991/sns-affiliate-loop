@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-dad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9046.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20dad&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In IPv6, duplicate address detection (DAD) runs before an address is used, checking "is the same address already in use elsewhere?" If DAD stops, addresses aren't assigned, or communication stays unstable because of duplicates, so it is worth checking whenever you change multicast settings. MLD basics are in [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/), the neighbor table in [the checklist for checking the IPv6 NDP cache](/sns-affiliate-loop/en/2026/12/12/router-ipv6-ndp-cache-checklist/), and address autogeneration in [the checklist to confirm before enabling SLAAC](/sns-affiliate-loop/en/2026/12/12/router-ipv6-slaac-checklist/).

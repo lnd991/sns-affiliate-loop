@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-regulatory-domain-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1017.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20regulatory%20domain&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The router settings screen has items such as "region", "area" or "country". You see them when moving, replacing equipment, or introducing an imported or used device, but this is not merely a display setting. It concerns the very conditions under which radio waves are emitted. If you cannot find where the setting is, see [Checklist for reviewing initial router settings in the admin screen](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); if the 6GHz band will not connect, see [Wi-Fi 6GHz: what to check when it will not connect](/sns-affiliate-loop/en/2026/12/12/wifi-6ghz-troubleshooting-checklist/); and for the relationship with channel width, read [Wi-Fi channel width: what to check before changing it](/sns-affiliate-loop/en/2026/12/12/wifi-channel-width-checklist/) as well.

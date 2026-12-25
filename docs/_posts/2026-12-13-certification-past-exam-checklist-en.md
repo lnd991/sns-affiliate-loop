@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/certification-past-exam-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1209.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CZDANM+3T6C+60WN6"
-affiliate_advertiser: "SEO検定"
+affiliate_link: "https://www.amazon.co.jp/s?k=certification%20past%20exam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Past questions are study material for seeing "why you got it wrong" more than "what score you got." Deciding how many times to solve and how to handle mistakes up front makes it harder to repeat the same error on the same question.

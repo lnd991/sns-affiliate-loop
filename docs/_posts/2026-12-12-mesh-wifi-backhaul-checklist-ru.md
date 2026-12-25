@@ -9,8 +9,8 @@ translation_key: mesh-wifi-backhaul-checklist
 lang: ru
 permalink: /ru/2026/12/12/mesh-wifi-backhaul-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20wifi%20backhaul&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В меш-Wi-Fi путь связи между основным и дополнительным узлами называют бэкхолом. Если этот участок узкий, у дополнительного узла сигнал может выглядеть сильным, а скорости не будет. Общая картина построения описана в статье [Перед установкой Mesh Wi-Fi — проверьте место размещения и подключаемые устройства](/sns-affiliate-loop/ru/2026/12/11/mesh-wifi-checklist/), место для дополнительного узла — в «Что проверить перед установкой дополнительного узла меш-Wi-Fi», а связи устройств — в [Проверка перед составлением схемы домашней сети](/sns-affiliate-loop/ru/2026/12/12/home-network-diagram-checklist/). Здесь мы ограничимся бэкхолом и проверим то, что стоит решить до покупки.

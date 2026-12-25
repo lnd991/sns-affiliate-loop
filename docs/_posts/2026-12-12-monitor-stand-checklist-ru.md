@@ -9,8 +9,8 @@ translation_key: monitor-stand-checklist
 lang: ru
 permalink: /ru/2026/12/12/monitor-stand-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Подставка для монитора — приспособление, на которое ставится экран, чтобы поднять его. Варианты, просто ставящиеся на стол, легко устанавливать, но при тяжёлом экране они шатаются, а на узкой столешнице выступают за край. Если до покупки сверить фактический вес экрана и размеры стола, меньше придётся переделывать. О регулировке высоты на столе читайте в статье [Проверка перед покупкой подставки для монитора — высота и место установки](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/), о креплении кронштейном — [Монитор-кронштейн: что проверить перед покупкой](/sns-affiliate-loop/ru/2026/12/12/monitor-arm-checklist/), об освещении вокруг экрана — [Перед установкой световой панели для монитора — расположение и настройка яркости](/sns-affiliate-loop/ru/2026/12/11/monitor-light-bar-checklist/).

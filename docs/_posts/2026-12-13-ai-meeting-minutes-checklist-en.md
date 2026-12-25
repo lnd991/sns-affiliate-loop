@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-meeting-minutes-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1310.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM"
-affiliate_advertiser: "Notta"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20meeting%20minutes&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI transcription and summarization can produce a record of a meeting in a short time. However, recordings and remarks can contain personal or confidential information. Check the following items before, during and after the meeting.

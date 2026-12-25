@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/humidifier-tank-slime-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55009.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8A%A0%E6%B9%BF%E5%99%A8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=humidifier%20tank%20slime%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 If you keep topping up the water without ever emptying it, slime tends to appear in the tank and the water supply. Washing the wrong way can damage parts too, so before washing in the sink, unplug the unit and check the care instructions in your model's manual. Panasonic's humidifier support also lets you check the manual for each model number.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-154-desk-surface-repair/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51010.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20surface%20repair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A home-work desk accumulates damage from daily use. Scratches on the top aren't just cosmetic: splinters can catch your hand, and peeling can spread. On the other hand, trying to restore everything perfectly can damage the surface even more. Here's how to identify the type of damage and draw the line between what you can do yourself and what you should take to the maker.

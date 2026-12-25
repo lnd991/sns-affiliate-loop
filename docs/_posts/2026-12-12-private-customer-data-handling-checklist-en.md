@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/private-customer-data-handling-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-471.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%258D%25B5%25E4%25BB%2598%25E3%2581%258D%25E6%259B%25B8%25E5%25BA%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=private%20customer%20data%20handling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When working from home, customer and personal information easily spreads across PCs, smartphones, paper and the cloud. Unlike an office, home is a space shared with family and visitors, so it matters to decide in advance where information is kept and who can touch it. Here we go through everything from before you start the work to after an incident happens.

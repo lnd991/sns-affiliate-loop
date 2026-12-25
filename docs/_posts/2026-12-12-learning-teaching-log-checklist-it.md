@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-teaching-log-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-910.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20teaching%20log&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si insegna a qualcuno, emergono con chiarezza i punti in cui la propria comprensione è superficiale. Però la sensazione di «ah, non sono riuscito a spiegarlo bene» provata subito dopo si attenua in poche ore, e senza un registro si ricade più volte nello stesso errore. Innanzitutto immagina l'esercizio di spiegare presupponendo di dover insegnare, come in [Cosa verificare prima di iniziare lo studio con il metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/); allinea le finalità di chi riceve la spiegazione con [Cosa verificare prima di iniziare una revisione reciproca dell'apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-peer-review-checklist/); e se conservi i contenuti insegnati insieme alle relazioni, secondo l'impostazione di [Cosa verificare prima di iniziare a organizzare lo studio con una mappa concettuale](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/), l'esperienza di insegnamento si collegherà allo studio successivo.

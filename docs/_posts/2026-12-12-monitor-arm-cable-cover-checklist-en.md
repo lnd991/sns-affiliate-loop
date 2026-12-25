@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/monitor-arm-cable-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-865.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20arm%20cable%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A monitor arm clears the space under the screen, but power and video cables routed along its moving parts stay exposed and can snag every time you move it. A cable cover is a part that bundles the wiring along the arm, aiming at both looks and strain relief. If the inner dimensions do not fit, though, the cables will not go in or the lid will not close. For choosing the arm itself see the [monitor arm checklist](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/), for the cables themselves the [monitor cable checklist](/sns-affiliate-loop/en/2026/12/12/monitor-cable-checklist/), and for tidying wiring on the desk the [desk cable management kit checklist](/sns-affiliate-loop/en/2026/12/12/desk-cable-management-kit-checklist/).

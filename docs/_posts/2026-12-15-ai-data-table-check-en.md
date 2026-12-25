@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-data-table-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52033.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20data%20table%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The tidier a table looks, the harder its numerical mistakes are to notice. When you have AI build one, fix the source data first, decide what the columns mean and their units, and then verify the totals and ratios yourself. For the numbers in the table, adopt only what has been recalculated from the source data, not what the generation produced.

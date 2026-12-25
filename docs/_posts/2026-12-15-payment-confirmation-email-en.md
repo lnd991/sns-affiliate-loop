@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/payment-confirmation-email/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52021.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=payment%20confirmation%20email&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Small gaps become extra work later: payment arrived but no notice sent, or the amount doesn't match the invoice. As a rule, send the payment confirmation after you've seen the amount in the passbook or on screen and matched it against the invoice. If you decide the check items in advance instead of writing a fresh message every time, the same text serves both your message to the other party and your own records.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-brainstorming-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1010.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20brainstorming&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si decide «cosa imparare», elencare così come vengono i temi pensati non basta a decidere da quale iniziare. Il brainstorming è un lavoro per ampliare i candidati, ma se si progetta in una volta anche il seguito - sistemare le domande, classificare, restringere e decidere l'ordine di ricerca - è più difficile perdersi dopo. Per il metodo di scrivere ciò che si ha in testa, [i controlli prima di iniziare il brain dump](/sns-affiliate-loop/it/2026/12/12/learning-brain-dump-checklist/); per organizzare i candidati emersi in base alle relazioni, [come iniziare a studiare organizzando con le mappe concettuali](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/); e per trasformare ciò che si vuole imparare in domande, [i controlli prima di iniziare a studiare creando problemi da soli](/sns-affiliate-loop/it/2026/12/12/learning-question-generation-checklist/).

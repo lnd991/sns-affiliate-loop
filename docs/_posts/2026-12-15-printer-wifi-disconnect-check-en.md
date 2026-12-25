@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/printer-wifi-disconnect-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-55005.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/PXTYqV"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20wifi%20disconnect%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a printer that printed fine yesterday suddenly cannot be found, it is natural to worry that the Wi-Fi has failed. In practice the cause is often that the printer's Wi-Fi is off, that it is connected to a different network than the PC, or that a single restart fixes it. Check in order.

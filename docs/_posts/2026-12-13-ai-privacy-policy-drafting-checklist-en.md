@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-privacy-policy-drafting-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1421.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20privacy%20policy%20drafting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A privacy policy is a document that shows users how you handle their personal information. AI can point out missing items and tidy up a draft, but the final content needs to be checked by an expert, in line with the Act on the Protection of Personal Information and how you actually operate.

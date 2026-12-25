@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/mouse-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-616.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Nel lavoro da casa si tocca il mouse a lungo quanto la tastiera. Scegliendone uno non adatto, si usa ogni giorno con un carico su polsi e dita. Prima riordinare l'ambiente di input con [Controlli prima di acquistare una tastiera](/sns-affiliate-loop/it/2026/12/11/keyboard-checklist/): leggere insieme anche [Cosa verificare prima di scegliere la disposizione della tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-layout-selection-checklist/) e [Cosa verificare prima di introdurre un poggiapolsi per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/) aiuta a decidere in un colpo la posizione delle mani sulla scrivania.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-channel-scan-app-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-652.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20channel%20scan%20app&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a video call drops or video stalls while working from home, a channel scan app visualizes which channels the surrounding Wi-Fi is crowded on. The app is only a measuring tool, though; installing it does not make your connection faster. First read [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/) to narrow down the cause, check [the home Wi-Fi router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/) before replacing equipment, and if your setup spans rooms, consider it together with [Checklist before placing mesh Wi-Fi satellites](/sns-affiliate-loop/en/2026/12/12/mesh-wifi-placement-checklist/) to clarify what you need to measure.

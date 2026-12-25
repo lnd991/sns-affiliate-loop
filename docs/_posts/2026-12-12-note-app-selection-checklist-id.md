@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/note-app-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-594.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=note%20app%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Banyak aplikasi catatan bisa dicoba gratis, dan baru setelah mulai dipakai Anda sadar bahwa catatan tidak bisa dibuka di perangkat lain atau tidak bisa diekspor. Jika Anda menentukan lebih dulu apa yang ingin disimpan (catatan kuliah, catatan bacaan, risalah rapat kerja, dan sebagainya), kriteria pemilihan tidak goyah. Untuk aturan mencatat, lihat [pemeriksaan sebelum mencatat saat belajar online](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/); untuk pembagian dengan buku catatan kertas, lihat [pemeriksaan sebelum memakai buku catatan](/sns-affiliate-loop/id/2026/12/11/notebook-checklist/); untuk cara mengulang hafalan, lihat juga [pemeriksaan sebelum memakai kartu kata](/sns-affiliate-loop/id/2026/12/11/flashcard-checklist/).

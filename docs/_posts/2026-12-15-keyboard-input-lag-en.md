@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/keyboard-input-lag/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52001.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20input%20lag&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When typing lags or the same character repeats on its own, the cause isn't necessarily a broken keyboard. An unstable connection, key repeat settings, interference or a low battery are common reasons. Check them in order from the least burdensome.

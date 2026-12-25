@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/power-strip-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-525.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E6%25BA%2590%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2520%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika strip stopkontak diletakkan di bawah meja, debu mudah menumpuk dan tampilannya berantakan. Penutup membuatnya rapi, tetapi jika dimensinya tidak cocok, colokan tidak bisa dipakai; dan jika ditutup tanpa memikirkan pembuangan panas, strip bisa menjadi panas. Pertama, pahami cara memilih strip itu sendiri di [pemeriksaan sebelum memakai strip stopkontak](/sns-affiliate-loop/id/2026/12/11/power-tap-checklist/); jika ingin merapikan kabel, lihat [pemeriksaan sebelum memakai kotak kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-box-checklist/); untuk penataan kabel, lihat juga [pemeriksaan sebelum memakai pemegang kabel](/sns-affiliate-loop/id/2026/12/11/cable-holder-checklist/).

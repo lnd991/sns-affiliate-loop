@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-outsourcing-vendor-selection-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1447.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CY6FG2+5LPO+5ZMCI"
-affiliate_advertiser: "発注ナビ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20outsourcing%20vendor%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Outsourcing can reduce your work, but it can also increase communication and quality checks. AI can help build comparison tables and organize questions, but decisions about contracts and payments should be made by people.

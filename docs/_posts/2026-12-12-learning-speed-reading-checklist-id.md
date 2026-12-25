@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-speed-reading-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-930.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20speed%20reading&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Membaca cepat bukan hanya soal menaikkan kecepatan menyusuri huruf; pikirkan bersama seberapa banyak isi yang bisa Anda pertahankan. Jika Anda mulai berlatih dengan tujuan yang kabur, Anda cenderung merasa sudah membaca cepat tetapi tidak bisa menjelaskan isinya. Cara membagi sesi belajar dirapikan dalam [hal yang perlu diperiksa sebelum memulai belajar ala Pomodoro](/sns-affiliate-loop/id/2026/12/12/learning-pomodoro-checklist/), dan cara menyimpan isi yang dibaca dalam [pemeriksaan sebelum mengambil catatan belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/). Menyisipkan istirahat singkat di sela-sela juga penting untuk menjaga konsentrasi.

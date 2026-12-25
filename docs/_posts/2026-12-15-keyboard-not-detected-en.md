@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/keyboard-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52002.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20not%20detected&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 You open your PC in the morning and the keyboard doesn't respond; you type but the screen doesn't change. At times like that, the cause isn't necessarily a broken keyboard. Often something has stalled: the USB connection, the battery, wireless pairing, or the driver. Here is the order for narrowing it down from the least burdensome checks.

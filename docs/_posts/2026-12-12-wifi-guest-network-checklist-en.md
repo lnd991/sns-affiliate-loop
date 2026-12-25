@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-guest-network-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-636.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20guest%20network&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a visitor comes during remote work, you may wonder whether it is okay to give them your home Wi-Fi as is. Your work PC and network devices are on the same line, so deciding in advance what you are okay showing them saves you from panicking later. For the router's safety settings, see [the home network security pre-setup check](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/); for choosing new equipment, see [the router replacement checklist](/sns-affiliate-loop/en/2026/12/12/router-selection-checklist/); and for password management, see [Password manager: what to check before installing](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/).

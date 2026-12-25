@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-hop-limit-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1052.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20hop%20limit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you use a VPN or remote connection while working from home, you may find that "the LAN works but the internet doesn't" or "only a specific server doesn't connect." One cause is the IPv6 hop limit. For path size, see [the checklist for checking IPv6 MTU/MSS](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-checklist/); for the order of isolation, [the checklist before isolating home network trouble](/sns-affiliate-loop/en/2026/12/12/home-network-troubleshooting-checklist/); and to look at latency together, [the pre-checks for measuring and reading home network latency (ping values)](/sns-affiliate-loop/en/2026/12/12/home-network-latency-checklist/).

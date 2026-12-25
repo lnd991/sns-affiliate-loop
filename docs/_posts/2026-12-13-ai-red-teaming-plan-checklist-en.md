@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-red-teaming-plan-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9082.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20red%20teaming%20plan&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Red-teaming is the work of thinking ahead about "where will this fail" and "what will the people who oppose it say" regarding your own plan. AI is good at pointing out things you overlooked, but in the end you decide yourself.

@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-interleave-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50045-learning-ai-flashcard-interleave-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20interleave&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika meminta AI «buatkan flashcard yang mencampur dua unit ini», dalam waktu singkat tercipta banyak kartu. Namun belajar bergantian bukan sekadar menyejajarkan unit yang berbeda. Ini latihan mencampur hal yang mirip dan mudah tertukar, lalu setiap kali memutuskan «yang mana yang dipakai». Jika mencampur tanpa menentukan tujuan, AI dengan tenang mengeluarkan soal dengan banyak petunjuk atau susunan yang mengelompok per unit. Untuk gagasan belajar bergantian, lihat [Hal yang perlu dicek sebelum memulai interleaving](/sns-affiliate-loop/id/2026/12/12/learning-interleaving-checklist/); untuk mencampur format, [Daftar periksa sebelum mulai memakai dek campuran](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-mixed-deck-checklist/); untuk sikap memastikan jawaban AI, [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).

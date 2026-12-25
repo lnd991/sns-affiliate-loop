@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-presentation-practice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1326.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20presentation%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'AI è un interlocutore comodo a cui chiedere di fare da pubblico o da intervistatore per una presentazione. Tuttavia, chiedendo solo «correggi la presentazione», si ricevono impressioni valide per qualsiasi situazione e i propri problemi restano. Fissando prima obiettivo e pubblico con la [checklist per preparare una presentazione](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/), e sistemando i materiali con la [checklist per creare slide di presentazione con l'AI](/sns-affiliate-loop/2026/12/13/ai-presentation-slides-checklist/), si restringono i punti da osservare durante la pratica. Se preoccupano la velocità di parlata o le parole difficili da pronunciare, anche l'idea di registrare e riascoltare dei [controlli introduttivi per iniziare la pratica della pronuncia inglese](/sns-affiliate-loop/it/2026/12/12/english-pronunciation-checklist/) può essere d'aiuto.

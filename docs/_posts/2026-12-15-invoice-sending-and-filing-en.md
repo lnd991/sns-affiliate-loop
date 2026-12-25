@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/invoice-sending-and-filing/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52027.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20sending%20and%20filing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An invoice isn't done once it's created. Management only works when you check the contents and send it, store a copy, and match it against the payment. Especially for invoices issued as a registered business, checking the required entries matters. Here is the flow from before sending to payment confirmation.

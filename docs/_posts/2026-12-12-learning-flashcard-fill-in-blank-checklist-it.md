@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-fill-in-blank-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1175.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20fill%20in%20blank&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le carte con spazi (fill-in-the-blank) sono un esercizio che consiste nel mettere a vuoto una parte di una frase o domanda breve e ricordare la parola che vi entra. A differenza delle carte davanti-retro che chiedono solo il termine, si memorizzano insieme uso nella frase e condizioni. Tuttavia, se si sbagliano posizione dello spazio o modo di lasciare il contesto, la risposta si capisce dal solo contesto o, al contrario, con indizi insufficienti non si riesce a rispondere. Prima di iniziare, fissando le basi degli spazi con [i punti da verificare prima di iniziare a creare carte cloze](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-cloze-checklist/), e decidendo gli intervalli di ripasso con i [punti da verificare prima di iniziare il ripasso a quiz](/sns-affiliate-loop/it/2026/12/12/learning-quiz-method-checklist/), si riduce il lavoro di rifacimento. Anche [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) sono un buon riferimento per il principio «una domanda per carta».

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-ssm-source-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50019-router-ipv6-mld-ssm-source-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20ssm%20source&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When video does not play with SSM (Source-Specific Multicast), the join to the group itself may be working while only the "specified source" is out of sync with the actual source. Here we focus on how to read the source specification and on checks for when the source address changes. Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/), [the checklist for managing MLDv2 SSM channel (S,G) state](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-channel-checklist/), and [the IPv6 multicast routing check](/sns-affiliate-loop/en/2026/12/12/router-ipv6-multicast-routing-checklist/) will help connect the pieces.

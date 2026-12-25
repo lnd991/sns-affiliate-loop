@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-patent-idea-organization-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50032.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20patent%20idea%20organization&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Organizing an idea makes it easier to decide whether to file, and speeds up conversations with professionals. AI can help refine wording and draft comparisons, but whether something is patentable should be checked against Japan Patent Office information and with professionals such as patent attorneys.

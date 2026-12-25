@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-c-to-rs232-adapter-screw-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50164-usb-c-to-rs232-adapter-screw-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20to%20rs232%20adapter%20screw&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 RS-232 equipment on your desk, such as for router console work or logging from measuring instruments, is fixed with the screws on either side of the DB9 connector. If the standard or length doesn't match, the screw won't engage, can loosen, or can damage the other side. Here we summarize the order of checks before buying and before mounting. For choosing the whole cable, see the [pre-purchase checklist for USB-C to RS-232 cables](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-cable-checklist/); for housing and installation, see the [housing and installation checklist for USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-adapter-case-checklist/); for signal direction, see the [guide to reading the pinout on USB-C to RS-232 adapters](/sns-affiliate-loop/en/2026/12/12/usb-c-to-rs232-pinout-checklist/).

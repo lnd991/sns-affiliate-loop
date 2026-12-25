@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1374.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20image%20occlusion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kartu penutup gambar (image occlusion) adalah kartu yang menyembunyikan sebagian diagram atau foto dan meminta Anda menjawab nama atau posisi bagian yang tersembunyi. Dengan AI, pembuatan diagram asal, draf label, dan penyaringan calon bagian yang disembunyikan menjadi lebih cepat. Namun, gambar atau huruf keluaran AI bisa terlihat meyakinkan padahal jumlah atau arahnya berbeda. Jika langsung dihafal, Anda menghafal bentuk yang salah. Sebelum mulai membuat, kuasai dasar penyembunyian di [Hal yang perlu dicek sebelum membuat kartu isian gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-occlusion-checklist/), tentukan informasi yang ditinggalkan di [Pemeriksaan sebelum membuat diagram flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-diagram-checklist/), dan biasakan memverifikasi keluaran di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka jumlah kartu yang harus dibuat ulang berkurang.

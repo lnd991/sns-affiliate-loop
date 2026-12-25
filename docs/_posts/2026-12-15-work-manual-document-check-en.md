@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/work-manual-document-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52241.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=work%20manual%20document%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A work manual's readers don't necessarily share the assumptions the writer has. Right after writing, you unconsciously fill in missing explanations, so before distribution, read with the eyes of a first-time reader and check in order: version, steps, figures, terms, sharing scope. Here is the check procedure for finishing a manual as a document.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wrist-rest-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-485.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wrist%20rest&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you use a mouse for a long time at home, your wrist tends to hit the corner of the desk or you operate it with your wrist bent back. A wrist cushion is a small stand placed to ease that burden, but if the height or firmness does not fit, your wrist is lifted instead and the mouse becomes harder to operate. Before buying, measuring your desk and mouse height and the range in which you move the mouse makes the choice easier. For desk-area layout, see [Desk mat: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); for keyboard positioning, see [Keyboard tray: pre-purchase checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-tray-checklist/) as well.

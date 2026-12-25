@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-flashcard-essay-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50162-learning-ai-flashcard-essay-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20essay&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 У заданий с развёрнутым ответом нет единственно верного ответа, как у выбора. От того, что и насколько полно написано, меняются баллы, поэтому и когда просишь ИИ сделать черновик или оценить, качество ответа зависит от того, определены ли круг и критерии заранее. Основы использования ИИ в учёбе описаны в материале «Что проверить перед использованием ИИ-ассистента для учёбы», а как делать вопросы-ответы, в материале «Проверка при создании флеш-карточек с помощью ИИ». Здесь сосредоточимся на развёрнутых ответах и проверим шесть пунктов сверху вниз.

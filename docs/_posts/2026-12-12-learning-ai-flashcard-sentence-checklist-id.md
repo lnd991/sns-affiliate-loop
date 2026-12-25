@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-sentence-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9057.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20sentence&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kartu contoh kalimat adalah cara menghafal bukan dengan satu lawan satu antara kata dan makna, tetapi bersama bagaimana kata itu dipakai dalam kalimat. AI praktis karena mengeluarkan banyak contoh kalimat dalam waktu singkat, tetapi dengan tenang ia juga mencampur ungkapan yang tidak wajar atau kalimat yang tidak bisa menebak kata yang ingin dihafal dari konteksnya. Sebelum membuat, kuasai dasar rumpang dan terjemahan di [Pemeriksaan sebelum membuat flashcard untuk menghafal lewat contoh kalimat](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-sentence-checklist/), dan pahami hubungan contoh dengan definisi di [Pemeriksaan sebelum memakai flashcard dengan contoh](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-example-checklist/), maka Anda tahu di mana harus mencurigai keluaran AI. Sikap untuk tidak langsung menghafal jawaban AI juga dibahas di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).

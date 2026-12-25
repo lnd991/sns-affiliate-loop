@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-oral-exam-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1007.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20oral%20exam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In oral and interview-style exams, the result depends not only on how much you know but on how you structure your answer after hearing the question. Deciding the scope to prepare before you start narrows what to revisit in practice. For structuring what you say, see [what to check before preparing a presentation](/sns-affiliate-loop/en/2026/12/12/presentation-preparation-checklist/); for practicing explanations, see [what to check before starting Feynman-style learning](/sns-affiliate-loop/en/2026/12/12/learning-feynman-technique-checklist/); and for online exams, see [setting up for an online interview](/sns-affiliate-loop/en/2026/12/12/online-interview-preparation/) as well.

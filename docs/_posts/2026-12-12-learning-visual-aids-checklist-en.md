@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-visual-aids-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1014.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20visual%20aids&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Diagrams are a study tool for making relationships and flows that are hard to grasp from text alone visible in shape. But not everything becomes clearer as a diagram. As elements increase, the lines get complicated, and it tends to become unreadable later. Deciding rules before you start makes the flow "draw, check, review, keep" the same every session. If you use them to organize relationships, see [what to check before studying with concept maps](/sns-affiliate-loop/en/2026/12/12/learning-concept-map-checklist/); if you think while writing things out, see [what to check before whiteboard study](/sns-affiliate-loop/en/2026/12/12/learning-whiteboard-study-checklist/); and for how to take notes before turning them into diagrams, see [what to check before taking online learning notes](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/).

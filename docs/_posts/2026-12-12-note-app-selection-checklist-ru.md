@@ -9,8 +9,8 @@ translation_key: note-app-selection-checklist
 lang: ru
 permalink: /ru/2026/12/12/note-app-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=note%20app%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Многие приложения для заметок можно попробовать бесплатно, а потом выясняется: «на другом устройстве не открыть» или «не экспортировать». Если заранее решить, что именно вы хотите сохранять — конспекты лекций, записи о книгах, протоколы встреч, — критерии выбора не будут расплываться. О правилах ведения заметок читайте в [Проверке перед ведением заметок в онлайн-учёбе](/sns-affiliate-loop/ru/2026/12/12/online-learning-note-taking-checklist/), о разделении с бумажными тетрадями — в [Проверке перед покупкой блокнота](/sns-affiliate-loop/ru/2026/12/11/notebook-checklist/), о повторении — в [Проверке перед покупкой карточек для запоминания](/sns-affiliate-loop/ru/2026/12/11/flashcard-checklist/).

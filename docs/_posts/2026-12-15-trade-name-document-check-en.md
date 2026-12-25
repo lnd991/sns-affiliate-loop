@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/trade-name-document-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52240.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=trade%20name%20document%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A trade name is the business alias a sole proprietor can use like a company name. However, the legal entity is the proprietor themselves, so documents tend to mix "trade name only", "trade name and personal name", and "personal name only". To avoid confusion when matching payments or applying for accounts, take stock of how names are written once and align them.

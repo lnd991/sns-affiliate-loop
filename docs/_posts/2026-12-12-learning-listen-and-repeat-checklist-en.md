@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-listen-and-repeat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-974.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20listen%20and%20repeat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In listen-and-repeat practice, going back and forth over short segments gradually increases the sounds you can catch and pronounce. But if you start without deciding the material or the number of listens, it becomes just time spent hearing audio in the background, and it gets hard to tell whether you improved. If you are starting by getting used to English sounds, see [what to check before starting an English listening habit](/sns-affiliate-loop/en/2026/12/12/english-listening-habit-checklist/); for practice layering your voice over the audio, see [what to check before starting English shadowing](/sns-affiliate-loop/en/2026/12/12/english-shadowing-checklist/); and for how to keep what you practiced, see [how to take notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/).

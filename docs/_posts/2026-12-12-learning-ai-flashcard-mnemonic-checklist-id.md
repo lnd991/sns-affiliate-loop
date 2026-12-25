@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-mnemonic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50028-learning-ai-flashcard-mnemonic-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20mnemonic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI bisa mengeluarkan banyak jembatan keledai atau adegan hanya dari istilah dan maknanya, jadi cocok untuk draf pembuatan kartu mnemonik. Namun, meski tampak lancar dan mudah dihafal, kadang tidak terhubung dengan informasi asli, atau hanya jembatan keledainya yang tersisa dan jawabannya tidak muncul. Pertama kuasai dasar membuat secara manual di [Daftar periksa sebelum membuat flashcard yang memakai mnemonik](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-mnemonic-checklist/), dan perpendek unit yang dihafal di [Daftar periksa sebelum memulai mnemonik](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), maka instruksi ke AI menjadi konkret. Untuk penggunaan asisten belajar AI secara keseluruhan, lihat juga [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/).

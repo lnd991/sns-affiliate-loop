@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-165-learn-certificate-choice/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51021.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learn%20certificate%20choice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you start thinking about reskilling, the number of certificates is huge and course and material ads catch your eye too, so it's easy to get stuck on where to begin. A certificate costs study time and money even after you get it, so rather than deciding on impulse, checking purpose → official information → cost → time makes you less likely to quit midway. Here are the checks to finish before you sign up.

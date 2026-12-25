@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-language-learning-support/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53038.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20language%20learning%20support&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI is handy as a partner for language-learning corrections and example sentences, but an expression can look natural while its grammar or nuance is off. Here is the procedure for not taking corrections at face value and verifying them with textbooks and dictionaries.

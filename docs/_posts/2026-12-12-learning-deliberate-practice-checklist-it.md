@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-deliberate-practice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-884.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20deliberate%20practice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si ripete più volte lo stesso lavoro senza sentire miglioramenti, forse conviene rivedere il contenuto della pratica più che la quantità. La pratica deliberata è un modo di procedere che individua le parti che non funzionano, affronta un compito solo un po' più difficile e riprova verificando subito il risultato. Se si vuole prima preparare un ambiente concentrato, [i punti da verificare prima di iniziare lo studio con il metodo Pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/); se si vuole fissare più a lungo ciò che si è imparato, [la checklist da controllare prima di iniziare il ripasso dilazionato](/sns-affiliate-loop/it/2026/12/12/learning-spaced-repetition-checklist/); e se si vogliono rivedere periodicamente i risultati, [i punti da verificare prima di rivedere le tappe di apprendimento](/sns-affiliate-loop/it/2026/12/12/learning-milestone-review-checklist/).

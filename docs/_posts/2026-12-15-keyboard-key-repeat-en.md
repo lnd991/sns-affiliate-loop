@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/keyboard-key-repeat/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53001.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20key%20repeat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a character you pressed once continues like "aaa," you can narrow it down without assuming the key is broken. Where to look differs depending on whether it repeats only while held or continues after release. Try the light checks first.

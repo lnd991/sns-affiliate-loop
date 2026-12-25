@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mouse-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56029.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A mouse you touch every day for remote work slowly collects finger grease and dust. Even when the surface gets sticky, spraying alcohol on it right away isn't safe. Logitech's guidance explicitly says not to apply cleaning liquid directly to the device and not to use strong solvents like bleach or acetone. Here is the order: preparation before wiping, how to wipe, checking crevices, and a function check.

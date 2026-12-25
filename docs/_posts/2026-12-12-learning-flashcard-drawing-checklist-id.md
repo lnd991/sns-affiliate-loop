@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-drawing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1087.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20drawing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Keunggulan flashcard dengan gambar atau ilustrasi tulisan tangan adalah Anda bisa menggambar sendiri bentuk atau alur yang ingin dihafal tanpa menghabiskan waktu mencari foto. Namun, jika terlalu banyak waktu dihabiskan untuk menggambar, pengulangan yang menjadi inti justru tidak sempat dilakukan. Sebelum mulai membuat, jika Anda menguasai prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), memastikan pembagian peran gambar dan teks dalam [item pemeriksaan sebelum membuat flashcard dengan gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-checklist/), dan merujuk cara menggambar diagram pada [pemeriksaan sebelum memakai ilustrasi belajar](/sns-affiliate-loop/id/2026/12/12/learning-visual-aids-checklist/), usaha menggambar ulang nanti berkurang.

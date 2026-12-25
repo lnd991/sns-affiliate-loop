@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-oral-exam-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1007.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20oral%20exam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Negli esami orali o in forma di colloquio il risultato cambia non solo per la quantità di conoscenza, ma per come si costruisce la risposta dopo aver ascoltato la domanda. Se prima di prepararsi si decide l'ambito da coprire, i punti da rivedere durante l'esercizio si restringono. Per la struttura del discorso fai riferimento a [verifiche prima di preparare una presentazione](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/), per l'esercizio di spiegazione a [punti da verificare prima di iniziare lo studio con il metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/), e se è online anche alla [preparazione dell'ambiente per un colloquio online](/sns-affiliate-loop/it/2026/12/12/online-interview-preparation/).

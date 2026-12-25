@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-record-copy/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52151.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20record%20copy&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A quotation is not finished when sent: you keep using it for follow-up, re-quoting, reconciling with the invoice, and explaining when amounts diverge. Copies, though, tend to end up scattered: the PDF you sent, the stamped version returned, the corrected version, the original calculation sheet. Here is the procedure for keeping them in a form where you can tell which is latest and which is agreed.

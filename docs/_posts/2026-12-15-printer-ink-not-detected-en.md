@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/printer-ink-not-detected/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54010.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
-affiliate_advertiser: "インク革命.com"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20not%20detected&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you replace an ink cartridge and the printer says it is "not recognized" or "cannot supply ink", you cannot keep printing. Causes range from poor seating to the wrong model number to the display on the printer itself. Check in this order: power and display, reseating, model number and ink level, then the printer itself. Procedures differ by model, so in the end the manual for your printer takes precedence.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/14/ai-library-research-checklist/
 date: 2026-12-14 00:00:00 +0900
 image: /assets/img/post-50213-ai-library-research-checklist.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20library%20research&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI is a gateway to research, but a library helps you verify the books and materials behind it. Start by putting what you want to find out into one sentence, and keep the bibliographic information of your sources.

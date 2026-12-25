@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-flowchart-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1155.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20flowchart&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pengetahuan seperti «jika muncul error, kembalikan» atau «jika input kosong, pindah ke layar konfirmasi», yang tindakan berikutnya berubah tergantung syarat, masih menyisakan bagian yang mudah terlewat jika hanya dengan tanya-jawab depan-belakang. Flashcard tipe diagram alir menelusuri cabang keputusan dalam bentuk diagram, sehingga Anda bisa memastikan sekaligus jalur mana yang ditempuh pada syarat mana. Cara membagi keseluruhan langkah dapat dirujuk di [hal yang perlu diperiksa sebelum membuat flashcard untuk menghafal langkah atau proses](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-process-sequence-checklist/); jika merapikan keterkaitan kata, [pemeriksaan sebelum mulai belajar merapikan dengan peta konsep](/sns-affiliate-loop/id/2026/12/12/learning-concept-map-checklist/); untuk ide cara menghafal, [daftar periksa sebelum membuat flashcard yang memakai mnemonic](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-mnemonic-checklist/) juga dapat dirujuk.

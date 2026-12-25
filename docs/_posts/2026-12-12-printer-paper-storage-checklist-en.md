@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/printer-paper-storage-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-544.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=printer%20paper%20storage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 As you print more at home, where and how you store paper changes how well printing goes. Leaving a pack open and upright, or stacking it by the window, makes paper curl or jam during feeding. For choosing paper itself, see [Copy paper checks](/sns-affiliate-loop/en/2026/12/11/copy-paper-checklist/); for checking the printer, see [Printer checks](/sns-affiliate-loop/en/2026/12/11/printer-checklist/); and for where to put printed documents, see [Document tray checks](/sns-affiliate-loop/en/2026/12/11/document-tray-checklist/).

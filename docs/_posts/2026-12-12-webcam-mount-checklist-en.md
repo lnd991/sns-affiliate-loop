@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/webcam-mount-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-621.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20mount&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A webcam's image changes a lot depending on where it sits. Placed directly on the desk, your face is seen from below; clipped to the monitor, it gets closer to your eye line as you look at the screen, but if the mounting method and size do not match, it can slide down under its weight or scratch the top edge of the monitor. Before buying, write out your monitor and desk dimensions and the camera's shape and weight, and compare them with the product information. For choosing the camera itself, see [the pre-purchase check for choosing a webcam](/sns-affiliate-loop/en/2026/12/12/webcam-selection-checklist/); for arm-side conditions, [the pre-purchase check for monitor arms](/sns-affiliate-loop/en/2026/12/12/monitor-arm-checklist/); and for how it looks and lighting, [the pre-purchase check for setting up web meeting lighting](/sns-affiliate-loop/en/2026/12/12/web-meeting-lighting-checklist/).

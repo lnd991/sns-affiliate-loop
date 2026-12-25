@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/etax-home-filing-data/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2117.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=etax%20home%20filing%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you start a side job or outsourcing in remote work, preparing your tax return becomes the center of your work from year end through February–March. Here, using figures from the NTA's "On the state of income tax, consumption tax and gift tax returns for Reiwa 7" (press release, published 2026), we read how filing methods have changed.

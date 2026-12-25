@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/video-course-record/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52234.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20course%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With video courses, you can feel like you understand while watching, but a few days later only "where it explained what" tends to remain. Video flows past, so the only thing you can use later is the record you kept yourself. Here we organize how to keep records, while watching and after finishing, in a way you can sustain without strain.

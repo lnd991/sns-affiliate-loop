@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-side-business-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1321.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20side%20business&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI can shorten side-business work from taking orders to delivery and bookkeeping. On the other hand, if you use it without checking the contract, rights and data handling, it can become a problem later. Check each use case.

@@ -9,8 +9,8 @@ translation_key: monitor-riser-drawer-checklist
 lang: ru
 permalink: /ru/2026/12/12/monitor-riser-drawer-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20riser%20drawer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Хочется поднять монитор повыше и убрать клавиатуру с мелочами под экран. В таком случае подойдёт подставка под монитор с ящиком под столешницей. Монитор ставится сверху, вещи убираются в ящик снизу, поэтому высота и хранение обеспечиваются одновременно. Но если не совпадают нагрузка или внутренние размеры, монитор стоит неустойчиво или ящик не закрывается. Если до покупки решить «что поставлю, что уберу» и измерить размеры и вес, ошибок будет меньше. Если важна только высота, прочитайте [Проверка перед покупкой подставки для монитора — высота и место установки](/sns-affiliate-loop/ru/2026/12/11/monitor-riser-checklist/); о порядке мелочей на столе — [Проверка перед покупкой настольного лотка-органайзера](/sns-affiliate-loop/ru/2026/12/12/desk-organizer-checklist/); о том, как подходить к хранению в ящиках, — [Органайзер для ящика: проверка перед покупкой — какие мелочи класть и где разместить](/sns-affiliate-loop/ru/2026/12/11/drawer-organizer-checklist/).

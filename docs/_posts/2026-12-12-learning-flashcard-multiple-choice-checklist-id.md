@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-multiple-choice-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1091.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20multiple%20choice&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Flashcard pilihan ganda adalah format yang menampilkan pertanyaan di depan, lalu memilih jawaban dari beberapa pilihan. Format ini mudah untuk mencatat kebimbangan Anda sambil mengingat; di sisi lain, jika cara membuat pilihannya salah, Anda bisa benar hanya dengan eliminasi, atau tidak tersisa alasan mengapa terjebak pada pengecoh yang membingungkan. Sebelum mulai membuat, jika Anda merapikan bentuk penyusunan soal dalam [hal yang perlu diperiksa sebelum memulai pengulangan ala kuis](/sns-affiliate-loop/id/2026/12/12/learning-quiz-method-checklist/), menguasai cara membagi peran kartu dalam [item pemeriksaan sebelum mulai membuat kartu isian rumpang](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-cloze-checklist/), dan memastikan prinsip satu kartu satu pertanyaan dalam [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/), usaha membuat ulang nanti berkurang.

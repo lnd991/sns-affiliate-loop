@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/mouse-cable-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1004.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20cable%20holder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kalau kabel mouse melengkung di atas meja, kabel tersangkut setiap kali mouse digerakkan dan sulit berhenti di posisi yang diinginkan. Pemegang kabel adalah alat untuk menopang kabel di tepi meja atau mouse pad dan menjaganya di posisi yang tidak mengganggu gerakan tangan. Namun, kalau ketebalan atau posisi fiksasinya tidak cocok, kabel bisa tergelincir jatuh atau justru tertarik kencang. Sebelum membeli, pastikan cara koneksi dan kabel mouse itu sendiri di [pemeriksaan sebelum memilih mouse](/sns-affiliate-loop/id/2026/12/12/mouse-selection-checklist/), dan rapikan perbedaan perannya dengan [pemeriksaan sebelum memakai bungee mouse](/sns-affiliate-loop/id/2026/12/12/desk-mouse-bungee-checklist/) agar lebih mudah memutuskan mana yang diperlukan. Untuk perbedaan detail cara mengikatnya, lihat juga [pemeriksaan sebelum memakai klip kabel keyboard](/sns-affiliate-loop/id/2026/12/12/keyboard-cable-clip-checklist/).

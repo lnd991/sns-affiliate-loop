@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-table-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1147.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20table&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando i termini aumentano, limitarsi a disporre schede con una domanda per scheda rende difficile vedere le relazioni tra elementi simili. Le schede in forma di tabella, che dispongono le informazioni in righe e colonne, hanno il vantaggio di poter confrontare più elementi con lo stesso sguardo. Prima di crearle, se verifichi come restringere gli assi di confronto in [verifiche prima di creare flashcard da imparare per confronto](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-comparison-checklist/), la direzione di domande e risposte in [verifiche prima di creare flashcard da imparare per causalità](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-cause-effect-checklist/), e come organizzare le relazioni tra elementi in [verifiche prima di organizzare lo studio con le mappe concettuali](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/), la progettazione della tabella non vacilla.

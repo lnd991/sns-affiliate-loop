@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/keyboard-cleaning/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52037.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20cleaning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A keyboard is a place where dust, crumbs and finger grease collect easily. On the other hand, cleaning it the wrong way can cause bigger trouble than the dirt: broken keys, liquid seeping inside. Here, based on guidance from Apple and Logitech, we organize the order and cautions for cleaning without damage.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-story-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1342.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20story&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA, se le si passa una sequenza di termini, la trasforma in una breve storia. Tuttavia, se si memorizza così com'è il racconto ottenuto, si mescolano impostazioni non presenti nel contenuto originale, o gli elementi da memorizzare si seppelliscono nella storia. Prima, se si decide la struttura del racconto in [Voci da verificare prima di creare flashcard che imparano con storie](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-story-checklist/) e si accorciano le unità da memorizzare in [Checklist di verifica prima di iniziare la mnemotecnica (mnemonica)](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/), le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'uso generale dell'assistente di studio IA.

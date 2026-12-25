@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/router-slow-speed/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52086.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20slow%20speed&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A router box says "1200" or "3000", yet a speed test doesn't reach that number. This isn't necessarily a failure. It's often because the displayed number and the actual internet speed are different things. Here we organize the order for checking when the router isn't delivering speed.

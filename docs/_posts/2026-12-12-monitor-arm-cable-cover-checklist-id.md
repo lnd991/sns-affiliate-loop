@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/monitor-arm-cable-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-865.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20arm%20cable%20cover&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dengan lengan monitor, bagian bawah layar menjadi lebih lapang, tetapi kabel daya dan kabel video yang mengikuti bagian bergerak lengan menjadi terbuka dan bisa tersangkut setiap kali digerakkan. Penutup kabel adalah komponen yang merapikan kabel mengikuti lengan sekaligus menjaga tampilan dan mencegah kabel tertarik. Namun, kalau ukuran bagian dalamnya tidak cocok, kabel tidak bisa masuk atau tutupnya tidak bisa ditutup. Cara memilih lengan itu sendiri ada di [pemeriksaan sebelum memakai lengan monitor](/sns-affiliate-loop/id/2026/12/12/monitor-arm-checklist/), cara memilih kabelnya di [pemeriksaan sebelum memakai kabel monitor](/sns-affiliate-loop/id/2026/12/12/monitor-cable-checklist/), dan untuk merapikan kabel meja, lihat juga [pemeriksaan sebelum memakai kit pengelolaan kabel meja](/sns-affiliate-loop/id/2026/12/12/desk-cable-management-kit-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-inquiry-form-improvement-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1446.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20inquiry%20form%20improvement&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An inquiry form is the first point of contact for the other person. If there are too many fields, or it is unclear how to fill them in, people give up halfway. AI can help improve the wording and organize the fields, but be sure to actually submit the form and check it.

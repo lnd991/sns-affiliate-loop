@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/mesh-compatibility-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-718.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5Wi-Fi%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20compatibility&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fi mesh dipakai dengan menggabungkan unit utama dan unit anak, jadi saat menambah perangkat nanti, penting untuk tidak menganggap "kalau mereknya sama pasti aman". Penempatan unit anak dijelaskan di [pemeriksaan sebelum menempatkan unit anak Wi-Fi mesh](/sns-affiliate-loop/id/2026/12/12/mesh-wifi-placement-checklist/), cara menyambungkan unit utama dan anak di [pemeriksaan backhaul Wi-Fi mesh](/sns-affiliate-loop/id/2026/12/12/mesh-wifi-backhaul-checklist/), dan cara memilih router itu sendiri di daftar periksa sebelum mengganti router Wi-Fi rumah. Di sini, poin-poin pemeriksaan dirangkum khusus untuk situasi menggabungkan beberapa perangkat.

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/keyboard-keycap-puller-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-913.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2597%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20keycap%20puller&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда нужно снять колпачки для чистки или сменить их цвет, первым делом нужен съёмник. Он захватывает колпачок и вытягивает его, но в зависимости от формы переключателя и способа захвата меняются подходящие клавиши и риск царапин. Перед покупкой проверьте по инструкции, можно ли снять одну клавишу на вашей клавиатуре и на что обратить внимание. О чистке клавиатуры читайте в [проверке перед покупкой набора для чистки клавиатуры](/sns-affiliate-loop/ru/2026/12/12/keyboard-cleaning-kit-checklist/), о пыли в щелях — в [проверке перед покупкой щётки для клавиатуры](/sns-affiliate-loop/ru/2026/12/12/keyboard-brush-checklist/), о выборе переключателей — в [проверке перед выбором переключателей для клавиатуры](/sns-affiliate-loop/ru/2026/12/12/keyboard-switch-selection-checklist/).

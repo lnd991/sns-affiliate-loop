@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/video-editing-keep-going/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52107.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20keep%20going&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Video editing is a skill where continuing is harder than starting. The more features you learn, the more you feel "not enough yet," and when work or chores pile up, weeks pass without opening the timeline. Stop relying on motivation; if you decide the amount per session, the time, and the records to keep in advance, you can come back even after a gap.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/noise-cancelling-earplugs-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-477.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%25B3%25E6%25A0%2593%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=noise%20cancelling%20earplugs&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When you want to mute voices or work noise and focus, you may consider noise-reducing earplugs, which are lighter and take less space than headphones. Choosing by the attenuation number alone can mean poor fit and leakage, or pain after long use, so decide comfort and situations of use first. For differences from headphones see the [headphone checklist](/sns-affiliate-loop/en/2026/12/11/headphone-checklist/), and for how earbuds feel the [earphone checklist](/sns-affiliate-loop/en/2026/12/11/earphone-checklist/).

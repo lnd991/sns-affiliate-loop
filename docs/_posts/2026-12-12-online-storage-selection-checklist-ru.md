@@ -9,8 +9,8 @@ translation_key: online-storage-selection-checklist
 lang: ru
 permalink: /ru/2026/12/12/online-storage-selection-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
-affiliate_advertiser: "XServerドライブ"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20storage%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В удалённой работе онлайн-хранилище всё чаще нужно для передачи материалов и переезда между устройствами. Если заключать договор, глядя только на объём и цену, можно получить неудобные права доступа или не открыть файл без сети и потом менять весь порядок работы. Сначала выпишите, что хранить, с кем делиться и на каком устройстве открывать, и только потом сужайте список кандидатов. О настройке зоны доступа читайте в [Проверке перед общим доступом к облачному хранилищу](/sns-affiliate-loop/ru/2026/12/11/cloud-storage-sharing-checklist/), о принципах резервного копирования — в [Проверке перед покупкой диска для резервного копирования ПК](/sns-affiliate-loop/ru/2026/12/12/pc-backup-drive-checklist/), о хранении фотографий — в [Проверке перед упорядочиванием фотографий на смартфоне](/sns-affiliate-loop/ru/2026/12/12/photo-organizing-checklist/).

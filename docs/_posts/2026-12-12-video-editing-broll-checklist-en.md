@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-broll-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-631.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20broll&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 B-roll is supplementary footage inserted over the video of the person speaking or over a screen. Short clips of hands operating something, a product as a whole, or the place being explained fill in what words alone struggle to convey. However, if you gather material on impulse and then arrange it, you tend to get stuck checking usage terms or adjusting audio levels. Decide the order of work with the [video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/) before you start editing, and pin down your loudness reference with the [audio adjustment check](/sns-affiliate-loop/en/2026/12/12/video-editing-audio-mixing-checklist/), so you can focus only on the B-roll work. If you have not decided which software to use, the [pre-purchase check for video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/) is also worth reading.

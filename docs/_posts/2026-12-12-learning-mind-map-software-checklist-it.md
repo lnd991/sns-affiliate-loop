@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-mind-map-software-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1019.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20mind%20map%20software&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La mappa mentale è un metodo per ramificare parole da un tema e lasciare su un foglio l'espansione dei pensieri. Molti software si possono provare gratis, perciò scegliendoli solo dall'aspetto capita di accorgersi dopo aver iniziato che «con troppi nodi non si trova più nulla», «non si apre su un altro dispositivo», «non si riesce a esportare». Se si decide prima cosa registrare e su quali dispositivi usarlo, il criterio di scelta non vacilla. Per le basi di come costruire una mappa fai riferimento a [verifiche prima di iniziare a organizzare lo studio con le mappe concettuali](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/), per dove mettere bozze e appunti anche a [come scegliere un'app per appunti](/sns-affiliate-loop/it/2026/12/12/note-app-selection-checklist/).

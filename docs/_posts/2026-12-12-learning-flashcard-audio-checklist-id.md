@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-audio-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1083.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20audio&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Flashcard beraudio memungkinkan Anda mengulang sambil memastikan pelafalan kata atau kalimat contoh dengan telinga, sehingga merupakan cara belajar yang lebih mudah diingat daripada kartu teks saja. Namun, jika audio hanya ditempel, Anda bisa lanjut tanpa benar-benar mendengarnya, atau rekaman yang sama bertambah. Jika sebelum membuat Anda menentukan di mana audio dipakai dan apa yang dilakukan ketika tidak terdengar jelas, usaha memperbaikinya nanti berkurang. Untuk fitur dasar aplikasi kartu, [cara memilih aplikasi flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-app-checklist/); jika dikombinasikan dengan latihan pelafalan, [pemeriksaan sebelum mulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-pronunciation-checklist/); untuk penanganan memo suara, [pemeriksaan sebelum belajar dengan catatan audio](/sns-affiliate-loop/id/2026/12/12/learning-audio-notes-checklist/) juga dapat dirujuk.

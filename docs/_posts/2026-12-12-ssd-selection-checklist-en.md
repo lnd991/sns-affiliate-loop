@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/ssd-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-581.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSSD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ssd%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An external SSD can be used for storing photos and videos, carrying work files, and backing up a PC. Even at the same capacity, connection types and speed figures differ, and choosing without a purpose leads later to mismatches like "transfer is slower than expected" or "the cable doesn't fit". First write out what you will store and where you will carry it, and then narrow the candidates. If you are choosing for backup, [What to check before buying a drive for PC backups](/sns-affiliate-loop/en/2026/12/12/pc-backup-drive-checklist/) is useful, and if you want large capacity cheaply, [What to check before buying an external HDD](/sns-affiliate-loop/en/2026/12/11/external-hdd-checklist/). How to choose the cable itself can be checked in [What to check before buying a USB-C cable](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/).

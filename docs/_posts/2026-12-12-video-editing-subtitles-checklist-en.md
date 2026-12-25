@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-subtitles-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-623.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20subtitles&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Subtitles not only provide information for people who cannot hear the audio, but also help people watching where sound is not allowed and people who want to grasp the content quickly. Deciding first "who it is for and why it is shown" changes the accuracy and workload required. If you are just starting to learn video editing, see the [video editing learning plan](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); if you want fewer operations, [video editing shortcuts](/sns-affiliate-loop/en/2026/12/12/video-editing-shortcut-checklist/); and for the software, [choosing video editing software](/sns-affiliate-loop/en/2026/12/12/video-editing-software-selection-checklist/).

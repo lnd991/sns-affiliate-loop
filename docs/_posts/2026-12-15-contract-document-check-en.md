@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/contract-document-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52144.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=contract%20document%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Contracts matter not only before signing or sealing but also at the moment you receive them. If you read only the main text, you easily miss a missing attachment or a mismatched amount. Here we lay out the whole document set on the desk and cross-check it in the order of pages, numbers, required disclosures and versions.

@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-mock-exam-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1302.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20mock%20exam&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Пробный экзамен становится практикой только когда решаешь его в условиях, близких к реальным. ИИ за короткое время готовит задания, но без указания диапазона смешает общие знания, без определения формата смешает развёрнутые и выборные. В форме, где ответ виден во время решения, это не тест, а перечитывание. Если на основе диапазона и ориентира времени, определённых в материале «Как строить всю подготовку к экзамену», сочетать с материалом «Как проводить самопроверку», легче сохранить качество практики.

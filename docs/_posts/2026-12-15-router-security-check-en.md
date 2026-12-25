@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/router-security-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52091.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20security%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Your router is the "entrance" through which your home's PCs, smartphones, and smart appliances all pass. If you have used it for years with the settings from when it was installed, the admin password may still be the default, or ports you opened for an old game console may still be open. A security check is not a task of changing everything at once; it is a task of looking at "how things stand now" in order from the items with the biggest impact, and changing only what is needed.

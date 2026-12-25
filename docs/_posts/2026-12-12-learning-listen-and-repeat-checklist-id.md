@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-listen-and-repeat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-974.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20listen%20and%20repeat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Belajar dengan mendengar audio dan mengulang bagian yang sama membuat bunyi yang dapat didengar dan diucapkan sedikit bertambah seiring Anda bolak-balik pada segmen pendek. Namun, jika dimulai tanpa menentukan materi dan jumlah pengulangan, waktunya hanya menjadi mendengarkan sambil lalu dan sulit diketahui apakah Anda berkembang. Jika ingin mulai dari membiasakan diri dengan bunyi bahasa Inggris, lihat [Pemeriksaan sebelum membangun kebiasaan mendengarkan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-listening-habit-checklist/); untuk latihan menimpa suara, lihat [Pemeriksaan sebelum memulai shadowing bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-shadowing-checklist/); dan untuk cara menyimpan isi latihan, lihat [Cara mencatat dalam belajar daring](/sns-affiliate-loop/id/2026/12/12/online-learning-note-taking-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/learning-milestone-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-839.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20milestone%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Study goes on for a long time, and without deciding checkpoints, you lose track of how far you have come and what to do next. If you decide a milestone not just by deadline but also by "what being able to do counts as achieving it", your judgment will not waver at each review. For making plans, see [what to check before building a study schedule](/sns-affiliate-loop/en/2026/12/12/learning-schedule-planning-checklist/); for making review a habit, see [what to check before starting study reflection](/sns-affiliate-loop/en/2026/12/12/learning-mindset-checklist/); and for keeping records, see [what to check before starting a study reflection journal](/sns-affiliate-loop/en/2026/12/12/learning-reflection-journal-checklist/).

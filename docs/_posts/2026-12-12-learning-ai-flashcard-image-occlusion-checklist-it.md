@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1374.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20image%20occlusion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le schede con immagine a buco (image occlusion) nascondono una parte di figure o foto e chiedono il nome o la posizione della parte nascosta. Con l'IA diventano più veloci anche la creazione della figura di partenza, la bozza delle etichette e l'individuazione delle candidate da nascondere. Tuttavia, le immagini e i caratteri prodotti dall'IA spesso sembrano giusti ma hanno numero o orientamento diversi. Se li si memorizza così come sono, si memorizza la forma sbagliata. Prima di iniziare, se si fissano in [Voci da verificare prima di creare schede con immagine a buco](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-image-occlusion-checklist/) le basi del modo di nascondere, si decide in [Verifiche prima di creare diagrammi per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-diagram-checklist/) quali informazioni lasciare nella figura e si acquista l'abitudine di verificare l'output con [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), diminuiscono le schede da rifare.

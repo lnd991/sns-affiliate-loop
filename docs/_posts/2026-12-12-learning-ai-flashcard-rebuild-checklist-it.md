@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-rebuild-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50091-learning-ai-flashcard-rebuild-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20rebuild&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si chiede all'IA di riordinare le flashcard, riscrive domande e risposte in poco tempo. Tuttavia, rifare è anche «aumentare le schede nuove». Se si eliminano le schede originali si rischia di perdere anche la cronologia di ripasso accumulata. Per le basi della creazione consulta [Voci da verificare quando si creano flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-generation-checklist/), per come chiedere all'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), per il trattamento delle schede che si sbagliano ripetutamente [Verifiche prima di trattare le schede «leech» (schede difficili)](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-leech-checklist/).

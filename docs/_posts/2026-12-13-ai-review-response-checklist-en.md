@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-review-response-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9083.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20review%20response&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Replies to reviews are read not only by the person who wrote them but also by people who will buy later. AI can help polish the wording, but a person should verify the facts and decide what you can actually promise.

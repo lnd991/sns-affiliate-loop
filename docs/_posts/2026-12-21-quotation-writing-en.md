@@ -9,8 +9,8 @@ permalink: /en/2026/12/21/quotation-writing/
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60820.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=quotation%20writing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A quotation is not "a notice of the amount" but a document that agrees on the scope of the work. Here is how to write one.

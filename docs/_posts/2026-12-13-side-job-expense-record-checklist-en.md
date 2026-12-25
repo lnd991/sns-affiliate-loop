@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/side-job-expense-record-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1235.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=side%20job%20expense%20record&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Side-job expenses are limited to what was directly necessary to earn the side-job income. If you use the same wallet and bank account as for personal life, you won't be able to explain it later.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/mouse-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-616.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20selection&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Working from home, you spend as much time on the mouse as on the keyboard. Choose one that does not fit, and you will use it every day with strain on your wrist and fingers. First set up your input environment with the [keyboard checklist](/sns-affiliate-loop/en/2026/12/11/keyboard-checklist/); reading the [keyboard layout selection checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-layout-selection-checklist/) and the [keyboard wrist rest checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/) as well makes it easier to decide your hand positions on the desk together.

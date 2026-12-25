@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/bank-transfer-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54034.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=bank%20transfer%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Once a bank transfer is executed it's hard to cancel, and a mistake in the recipient or amount turns directly into a loss. Before entering anything on the request screen, match the source documents such as invoices against what you entered, item by item. The more rushed you are, the more important it is not to change the order of checking.

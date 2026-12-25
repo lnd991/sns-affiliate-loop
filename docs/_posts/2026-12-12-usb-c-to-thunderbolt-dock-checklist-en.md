@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/usb-c-to-thunderbolt-dock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1247.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FThunderbolt%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20to%20thunderbolt%20dock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A Thunderbolt/USB4 dock is a candidate when you want to consolidate a monitor, wired LAN, external storage, and charging into a single USB-C port on a laptop. Even with the same connector shape, the standard generation, charging capability, and number of supported displays differ by product, and the features you can use change with the combination of the PC-side port. Before buying, write out your PC's ports and the devices you want to connect. For general dock checkpoints, see the pre-purchase checklist for [choosing a docking station](/sns-affiliate-loop/en/2026/12/12/docking-station-selection-checklist/); for USB connection basics, see the pre-purchase checklist for [choosing a USB hub](/sns-affiliate-loop/en/2026/12/12/usb-hub-selection-checklist/); for connecting multiple screens, see the pre-purchase checklist for [monitor daisy-chain connections](/sns-affiliate-loop/en/2026/12/12/monitor-daisy-chain-checklist/); for cables, see the pre-purchase checklist for [USB-C cables](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/).

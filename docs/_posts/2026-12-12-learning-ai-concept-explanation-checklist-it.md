@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-concept-explanation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1274.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20concept%20explanation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'AI restituisce spiegazioni dei concetti con la stessa forma per pregi e difetti. Anche una spiegazione scorrevole e coerente può avere dettagli sbagliati, o essere solo un termine riscritto in un altro modo. Prima di ricevere la spiegazione, riprendi le basi del rapporto con l'AI da [cosa verificare prima di usare un assistente AI per lo studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) e combina la procedura di «rispiegare» di [punti da verificare prima di iniziare la ripetizione elaborativa (ripassare spiegando con parole proprie)](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/) e [punti da verificare prima di iniziare lo studio con il metodo Feynman](/sns-affiliate-loop/it/2026/12/12/learning-feynman-technique-checklist/): è più difficile fermarsi alla sola lettura.

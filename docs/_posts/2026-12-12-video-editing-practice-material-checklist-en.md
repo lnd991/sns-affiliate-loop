@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-practice-material-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-690.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20practice%20material&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 For practice material, the shortcut is to judge first whether it will be usable for editing practice later, rather than collecting a lot of it. Decide the order of learning in [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/), and for combining it with teaching material, see [choosing video editing learning resources](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-resources-checklist/). When gathering footage to insert into the main edit, [the B-roll check](/sns-affiliate-loop/en/2026/12/12/video-editing-broll-checklist/) also helps.

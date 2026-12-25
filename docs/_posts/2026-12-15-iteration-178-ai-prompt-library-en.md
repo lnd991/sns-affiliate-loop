@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-178-ai-prompt-library/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51034.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt%20library&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 "I saved a prompt that worked, but the result was different the next time I used it." That's not rare. Generative AI outputs don't repeat exactly, and updates to models or tools change the response to the same instruction. Rather than saving one success as a "usable template," you need a system: verify reproducibility before saving, then review each time you use it. Here's how to grow the instructions you often use for home work or side jobs into something reusable.

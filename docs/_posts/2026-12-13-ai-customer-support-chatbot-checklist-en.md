@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-customer-support-chatbot-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1329.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20customer%20support%20chatbot&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An AI chatbot can automate first-line responses to inquiries and reception. However, wrong guidance damages trust with customers. Before introducing one, decide what you will delegate and what you will not.

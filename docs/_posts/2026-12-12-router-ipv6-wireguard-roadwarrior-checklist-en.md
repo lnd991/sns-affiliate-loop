@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1120.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20wireguard%20roadwarrior&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Using WireGuard to connect from a laptop or smartphone on the go to devices at home is sometimes called a road warrior setup. Because the connecting address is not fixed, it helps to keep the difference in roles in mind: the home side "listens", and the outside device "specifies where to connect". The basics of WireGuard are covered in [What to check before using WireGuard over IPv6](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), opening the entrance in [What to check before changing a router's IPv6 firewall settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/), and key storage in [What to check before adopting a password manager](/sns-affiliate-loop/en/2026/12/12/password-manager-checklist/).

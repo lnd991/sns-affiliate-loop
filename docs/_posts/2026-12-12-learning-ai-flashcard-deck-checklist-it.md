@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-deck-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1297.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20deck&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si chiede all'IA «crea schede da questo materiale», in poco tempo si ottiene un mazzo. Tuttavia, se l'ambito è troppo ampio o si mescolano schede con lo stesso contenuto, l'efficienza della ripetizione cala. Se si verificano insieme come dividere i mazzi in [Verifiche prima di iniziare a organizzare i mazzi di flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-deck-organization-checklist/), come creare scheda per scheda in [Verifiche prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/) e come rapportarsi all'IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), diminuiscono le schede da correggere dopo.

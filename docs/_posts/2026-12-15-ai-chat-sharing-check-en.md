@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-chat-sharing-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53036.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20chat%20sharing%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 More and more often we share AI conversations by link or quote them in documents. Convenient as that is, conversations can contain personal or internal information, or unverified answers. Here is the procedure for checking the content and the visibility in order before sharing.

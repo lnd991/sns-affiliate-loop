@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-note-summarizing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1262.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20note%20summarizing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il riassunto degli appunti è uno dei lavori che l'IA svolge più rapidamente. Tuttavia la trappola più grande è leggere il riassunto ottenuto e «credere di aver capito»: il riassunto non è un lavoro di copiare breve, ma studio in cui si scelgono i punti essenziali e li si ricompone con parole proprie. La procedura «delimitare l'ambito e scrivere con parole proprie» trattata in [Verifica introduttiva dello studio scrivendo riassunti](/sns-affiliate-loop/it/2026/12/12/learning-summary-writing-checklist/) resta necessaria anche quando la si affida all'IA. Come usare l'assistente di studio IA in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/), e come sistemare gli appunti consulta anche [Verifiche prima di uniformare il formato degli appunti di studio](/sns-affiliate-loop/it/2026/12/12/learning-note-format-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-food-loss-reduction-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-50026.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E4%BF%9D%E5%AD%98%E5%AE%B9%E5%99%A8%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20food%20loss%20reduction&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Food waste comes from buying too much, failed storage, cooking too much and expired food. AI can organize stock and suggest menus, but judge spoiled food and handle allergies yourself.

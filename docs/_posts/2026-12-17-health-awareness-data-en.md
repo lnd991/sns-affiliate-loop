@@ -9,8 +9,8 @@ permalink: /en/2026/12/17/health-awareness-data/
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2139.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=health%20awareness%20data&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Remote work means longer sitting time, and physical complaints are left to your own management. Here, based on the Ministry of Health, Labour and Welfare's "2025 Comprehensive Survey of Living Conditions" (health questionnaire), we read data on subjective symptoms and mental state.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-drawing-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1087.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20drawing&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard con disegni a mano o illustrazioni hanno il vantaggio di poter disegnare da soli forme o flussi da imparare, senza il tempo di cercare una foto. Tuttavia, se si passa troppo tempo a disegnare, non resta tempo per il ripasso essenziale. Prima di iniziare, fissando il principio «una domanda per carta» con [i punti da verificare prima di iniziare a creare flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-creation-checklist/), verificando la divisione dei ruoli tra immagine e testo con [i punti da verificare prima di creare flashcard con immagini](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-image-checklist/), e prendendo come riferimento come disegnare i diagrammi da [i controlli introduttivi su come usare i diagrammi nello studio](/sns-affiliate-loop/it/2026/12/12/learning-visual-aids-checklist/), si riduce il lavoro di ridisegno.

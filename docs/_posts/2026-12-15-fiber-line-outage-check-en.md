@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/fiber-line-outage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52080.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20line%20outage%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the optical line stops, it's hard to tell whether the cable is bad or the provider is down, and people tend to fiddle with everything. The connection has layers: ONU (optical network unit), router, carrier, provider. If you record the symptom and check in the order of lamps, official information, and a direct-connection comparison, you can separate where to act from where to wait.

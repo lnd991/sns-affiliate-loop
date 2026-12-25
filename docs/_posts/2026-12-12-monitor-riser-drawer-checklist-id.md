@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/monitor-riser-drawer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-529.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20riser%20drawer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ingin monitor sedikit lebih tinggi, ingin keyboard dan barang kecil disimpan di bawah layar. Saat itulah baki monitor dengan laci di bawah permukaan menjadi kandidat. Strukturnya meletakkan monitor di atas baki dan menyimpan barang di laci bawah, sehingga ketinggian dan penyimpanan bisa didapat sekaligus. Namun, kalau beban maksimum atau ukuran dalamnya tidak cocok, monitor yang diletakkan bisa menjadi tidak stabil atau lacinya tidak bisa ditutup. Sebelum memakai, tentukan "apa yang diletakkan dan apa yang disimpan", ukur dimensi dan berat, lalu pilih; kegagalannya akan berkurang. Kalau hanya memikirkan ketinggian monitor, lihat [pemeriksaan sebelum memakai penopang monitor](/sns-affiliate-loop/id/2026/12/11/monitor-riser-checklist/); untuk merapikan barang kecil di atas meja, lihat [pemeriksaan sebelum memakai baki pengatur meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); dan untuk konsep penyimpanan laci itu sendiri, lihat juga [pemeriksaan sebelum memakai pengatur laci](/sns-affiliate-loop/id/2026/12/11/drawer-organizer-checklist/).

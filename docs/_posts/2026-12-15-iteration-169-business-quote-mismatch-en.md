@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-169-business-quote-mismatch/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51025.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=business%20quote%20mismatch&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the client says "it doesn't fit our budget" or "that's more than I expected" after you send an estimate, you want to just lower the price. But discounting without checking what's mismatched leaves the scope the same while only the rate drops, leading later to disagreements over extra billing or changes to deliverables. Here's how to separate what the mismatch really is, then build a re-proposal with aligned terms.

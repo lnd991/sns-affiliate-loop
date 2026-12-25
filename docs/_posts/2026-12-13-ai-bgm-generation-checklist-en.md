@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-bgm-generation-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9090.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20bgm%20generation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 BGM greatly changes the impression of a video. AI can make it, but you need to check the conditions for commercial use and whether it resembles an existing song. Check the terms of service before publishing.

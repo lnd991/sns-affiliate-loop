@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/plant-winter/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52066.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%A6%B3%E8%91%89%E6%A4%8D%E7%89%A9%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=plant%20winter&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In winter, houseplants weaken when cold combines with overwatering and dryness from heating. Continuing the same care as in summer puts stress on plants that are growing slowly. After separating the causes, check placement, watering, dryness and condensation, and how to let the plant rest, in that order.

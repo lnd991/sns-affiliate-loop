@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-handwriting-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1442.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20handwriting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI pandai menyelesaikan huruf atau ilustrasi yang ditentukan dalam gaya tulisan tangan. Namun, karena tampilannya terlihat alami, ada kelemahan: salah ketik atau simbol yang rusak sulit disadari. Sebelum mulai membuat, pahami pembagian penggunaan tulisan tangan dan digital di [Hal yang perlu dicek sebelum membuat flashcard dengan tulisan tangan](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-handwriting-checklist/), tentukan pembagian peran gambar dan huruf di [Hal yang perlu dicek sebelum membuat flashcard tulisan tangan/bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-drawing-checklist/), dan biasakan memverifikasi keluaran di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka Anda bisa menyadari kesalahan sebelum menghafal isi yang salah.

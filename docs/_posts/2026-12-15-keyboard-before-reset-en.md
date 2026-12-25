@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/keyboard-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56008.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20before%20reset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 "Keys don't respond," "shortcuts don't work," "typing is slow." When a keyboard misbehaves, resetting the settings looks like an easy fix. But a reset isn't an undo: it replaces everything with factory values. Key assignments, repeat speed, accessibility settings and even onboard profiles change. Here is what to check before resetting.

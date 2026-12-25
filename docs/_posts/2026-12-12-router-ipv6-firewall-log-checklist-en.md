@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-firewall-log-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1245.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20firewall%20log&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The IPv6 firewall is the place that decides whether communication entering devices from outside is let through or stopped. The logs keep a record of those decisions. But home router logs have short retention and may disappear on reboot, so decide first what to look at and how to keep it. The overall settings are covered in [checks before changing your router's IPv6 firewall settings](/sns-affiliate-loop/en/2026/12/12/router-ipv6-firewall-checklist/), how to keep logs in [the pre-introduction checklist for reviewing router logs](/sns-affiliate-loop/en/2026/12/12/router-log-review-checklist/), and whole-home safety settings in [the checklist to confirm before introducing home network security settings](/sns-affiliate-loop/en/2026/12/12/home-network-security-checklist/).

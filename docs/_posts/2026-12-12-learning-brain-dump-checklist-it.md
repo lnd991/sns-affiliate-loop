@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-brain-dump-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-825.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20brain%20dump&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Il brain dump è un metodo di studio che consiste nello scrivere su carta o schermo ciò che si ricorda di un tema, senza guardare i materiali. Scrivendolo, si separano chiaramente le parti che si credeva di aver capito e quelle che in realtà mancano. Se si vogliono collegare con uno schema i contenuti scritti, [come iniziare a studiare organizzando con le mappe concettuali](/sns-affiliate-loop/it/2026/12/12/learning-concept-map-checklist/); se si vogliono rispiegare con parole proprie le parti mancanti, [i punti da verificare prima di iniziare la rielaborazione](/sns-affiliate-loop/it/2026/12/12/learning-elaboration-checklist/); e se si vogliono conservare e rileggere gli appunti scritti, [i controlli prima di iniziare a prendere appunti nello studio online](/sns-affiliate-loop/it/2026/12/12/online-learning-note-taking-checklist/).

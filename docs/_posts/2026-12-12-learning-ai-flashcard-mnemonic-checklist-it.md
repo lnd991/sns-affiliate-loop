@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-mnemonic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50028-learning-ai-flashcard-mnemonic-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20mnemonic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'IA, solo passandole termini e significati, produce molti giochi di parole e scenari, quindi è adatta alla bozza di schede di mnemotecnica. Tuttavia, anche se fluenti e apparentemente facili da ricordare, possono non essere collegati alle informazioni originali, o restare solo i giochi di parole senza che emerga la risposta. Prima si fissano le basi del lavoro manuale in [Checklist di verifica prima di creare flashcard che usano la mnemotecnica](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-mnemonic-checklist/), e se si accorciano le unità da memorizzare in [Checklist di verifica prima di iniziare la mnemotecnica (mnemonica)](/sns-affiliate-loop/it/2026/12/12/learning-mnemonic-checklist/) le istruzioni all'IA diventano più concrete. Anche [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/) è utile per l'uso generale dell'assistente di studio IA.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/under-desk-mount-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-513.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=under%20desk%20mount&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 An under-desk mount attaches a tray or device to the underside of the desktop to free up space on top. Realizing after installing that "the top is too thin to hold it" or "it hits my knees when I sit" makes repositioning a big chore. Screws especially cannot be undone once holes are drilled. Before installing, measure the desktop and where you will use it. For organizing cables see [What to check before buying a cable holder](/sns-affiliate-loop/en/2026/12/11/cable-holder-checklist/), for power [What to check before buying a power strip](/sns-affiliate-loop/en/2026/12/11/power-tap-checklist/), and for wiring under the desk [What to check before buying a desk cable box](/sns-affiliate-loop/en/2026/12/12/desk-cable-box-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-trouble/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52146.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20trouble&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 After you send a quotation, or after you receive one, mismatches can occur: "the amount is different," "there's a cost I never heard about," "I asked for it orally but it isn't reflected." Once you start arguing only about the amount, scope of work and payment terms get left behind, and you end up repeating the same discussion later. Here we split quotation-related trouble by symptom and organize the documents to check and the order of re-agreement.

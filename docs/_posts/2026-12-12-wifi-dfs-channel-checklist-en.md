@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/wifi-dfs-channel-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-940.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20dfs%20channel&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wi-Fi in the 5GHz band sometimes drops suddenly at a fixed time of day and comes back on a different channel after a while. It may not be a failure: DFS (Dynamic Frequency Selection) may have detected a radar wave and moved off the channel. Before touching settings, first narrow down other causes with [Wi-Fi interference check](/sns-affiliate-loop/en/2026/12/12/wifi-interference-check-checklist/); if you plan to widen the bandwidth, see [Wi-Fi channel width: what to check before changing it](/sns-affiliate-loop/en/2026/12/12/wifi-channel-width-checklist/); and if you switch between multiple devices, read [Wi-Fi roaming: what to check before configuring it](/sns-affiliate-loop/en/2026/12/12/wifi-roaming-checklist/) as well.

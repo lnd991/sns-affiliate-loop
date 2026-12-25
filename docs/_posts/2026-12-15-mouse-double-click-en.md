@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mouse-double-click/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-54013.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20double%20click&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 What you meant as a single press sometimes opens a folder or selects text. It isn't necessarily a broken mouse: the speed setting at which two clicks count as a double click, how you rest your finger, and the connection state may be involved. Check from the settings, and suspect the device itself last.

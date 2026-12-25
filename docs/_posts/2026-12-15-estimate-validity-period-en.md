@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/estimate-validity-period/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53026.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20validity%20period&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A quotation's amount stops matching over time as material and labor costs change. Stating the validity period in writing also tells the other party by when they should reply. Organize it in the order of where to put the date, how to write the assumptions, and how to get in touch as it approaches.

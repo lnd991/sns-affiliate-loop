@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-thumbnail-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-643.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20thumbnail&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A thumbnail is the first point of contact that conveys a video's content in a listing screen. Whether people open it depends not only on the video itself but on what comes across when it is shown small. If you write out in one line "to whom, what do I want to convey at a glance" before making it, you will not over-add text or color. For the whole flow of video editing, see [the video editing learning plan check](/sns-affiliate-loop/en/2026/12/12/video-editing-learning-plan-checklist/); for showing text, [the video editing telop animation check](/sns-affiliate-loop/en/2026/12/12/video-editing-text-animation-checklist/); and for export basics, [the video editing export settings check](/sns-affiliate-loop/en/2026/12/12/video-editing-export-settings-checklist/).

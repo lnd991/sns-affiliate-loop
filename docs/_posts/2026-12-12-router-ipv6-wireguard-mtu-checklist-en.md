@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-wireguard-mtu-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1132.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20wireguard%20mtu&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 WireGuard is a UDP VPN that encrypts and wraps packets, so the usable size inside the tunnel shrinks. When the wrapped packet exceeds the path MTU, the handshake and small pings may work while only web page loading or file transfers stall. Also see the [WireGuard over IPv6 checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-checklist/), the [IPv6 MTU and MSS checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mtu-checklist/), and the [WireGuard split tunnel checks](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/).

@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/iteration-161-network-provider-outage/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51017.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=network%20provider%20outage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the internet drops while you're working from home, you want to know first whether the cause is your own equipment or an outside outage. Causes split between the router, the line operator and the provider, so here's the checking order and how to read official information.

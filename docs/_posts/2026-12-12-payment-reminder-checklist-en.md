@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/payment-reminder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-593.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate_link: "https://www.amazon.co.jp/s?k=payment%20reminder&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When a payment is late, contacting the client after organizing the facts is more likely to lead to collection than sending a harsh message in the heat of the moment. A reminder is the work of accurately telling the other party when, what, how much, and how you want to be paid. First have the invoice copy and the contract details at hand. For rereading quotes and contracts, see [Contract checklist](/sns-affiliate-loop/en/2026/12/11/contract-checklist/); for the invoicing flow, see [Invoices and the invoice system](/sns-affiliate-loop/en/2026/12/09/iteration-071-invoice-practice/); and for drafting wording, see [Business email template checks](/sns-affiliate-loop/en/2026/12/12/business-email-template-checklist/).

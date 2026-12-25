@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mesh-device-outage-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52224.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mesh%20device%20outage%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When mesh Wi-Fi shows "satellite offline" or "can't connect to the network," you first want to suspect a device failure. In reality, though, the cause splits into several: the satellite's power or placement, the distance to the main unit, an outage at your internet provider, a service outage in the app. Here we organize the order for checking whether it's a device fault, while distinguishing "just one unit" from "the whole house." App names and menus differ by maker, so translate the operations to the official help for your device.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-chat-work-safety-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1250.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20chat%20work%20safety&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI chat is convenient for drafting text, summarizing and research. On the other hand, what you input may be stored or used by the service. In remote work you often handle information from your employer or clients, so check how data is handled before using it.

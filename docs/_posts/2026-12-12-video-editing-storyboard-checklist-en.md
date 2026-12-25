@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/video-editing-storyboard-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-678.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=video%20editing%20storyboard&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Video editing is a task where you get lost easily after lining up material on the timeline. If you make one storyboard before shooting or editing, you can trace later why each cut exists. If you are starting to learn video editing, see [the pre-application check for a video editing school](/sns-affiliate-loop/en/2026/12/09/iteration-069-video-school-checklist/); for how to proceed with learning, [the home-office learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/) is also worth reading. If you draw on paper, choosing paper thickness in the [pre-purchase check for sketchbooks](/sns-affiliate-loop/en/2026/12/12/sketchbook-checklist/) makes it easier to draw.

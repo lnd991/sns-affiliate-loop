@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-prefix-delegation-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-999.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20prefix%20delegation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In IPv6, the provider assigns a block of addresses (a prefix) per line, and the router divides it among the networks in the home. This mechanism is called prefix delegation (PD). Changing PD can change every IPv6 address in the house at once, so deciding the purpose and how to revert beforehand is important. [The router IPv6 settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-settings-checklist/) covers IPv6 settings overall, [home network IP planning](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/) covers address design inside the home, and [the IPv6 DNS settings checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-dns-checklist/) covers how DNS is distributed.

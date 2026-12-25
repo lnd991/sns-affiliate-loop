@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/keyboard-keycap-puller-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-913.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2597%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20keycap%20puller&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando si tolgono i copritasti per pulire o per cambiare la combinazione di colori, il primo strumento necessario è l'estrattore per copritasti. È un attrezzo che afferra il copritasto e lo tira via, ma a seconda della forma dello switch e del tipo di presa cambiano i tasti utilizzabili e la facilità di graffiarli. Prima di comprare, controlla sul manuale se puoi togliere un tasto dalla tua tastiera e a cosa devi fare attenzione. Per la pulizia della tastiera vedi il [kit di pulizia per tastiera: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-cleaning-kit-checklist/), per la polvere negli interstizi la [spazzola per tastiera: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-brush-checklist/), e per la scelta degli switch la [scelta dello switch della tastiera: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/keyboard-switch-selection-checklist/).

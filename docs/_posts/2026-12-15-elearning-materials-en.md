@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/elearning-materials/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52130.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
-affiliate_advertiser: "いつでも書店"
+affiliate_link: "https://www.amazon.co.jp/s?k=elearning%20materials&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 E-learning has the advantage of being openable at any time and rewatchable as often as you like. On the other hand, the more material there is, the more easily you end up "just watching it" or losing track of how far you got. When choosing, look less at the title or hours and more at whether it is built so you can go through it to the end and review it.

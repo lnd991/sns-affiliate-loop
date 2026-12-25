@@ -9,8 +9,8 @@ translation_key: mic-stand-checklist
 lang: ru
 permalink: /ru/2026/12/12/mic-stand-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A4%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=mic%20stand&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В разговоре или при записи, если закрепить микрофон на стойке, а не держать в руке, обе руки свободны и легче сохранять расстояние до рта. Но стойка — это всего лишь опора для микрофона. Если заранее не проверить, подходит ли она вашему столу и микрофону, появятся проблемы: не закрепится, будет шататься при каждом использовании. Что проверить в самом микрофоне, читайте в статье [Перед внедрением микрофона для ПК — проверьте место установки и способ подключения](/sns-affiliate-loop/ru/2026/12/11/pc-microphone-checklist/), если рассматриваете пантограф — [Перед покупкой микрофонного кронштейна — место крепления и совместимость с микрофоном](/sns-affiliate-loop/ru/2026/12/11/microphone-arm-checklist/), а о наушниках — [Перед покупкой подставки для наушников — место установки и размер](/sns-affiliate-loop/ru/2026/12/11/headphone-stand-checklist/). Перед покупкой проверьте следующее.

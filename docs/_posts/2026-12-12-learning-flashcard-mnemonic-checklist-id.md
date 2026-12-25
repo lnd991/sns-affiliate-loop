@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-flashcard-mnemonic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1123.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20mnemonic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Informasi yang hubungan maknanya tipis seperti istilah atau nama orang lebih mudah dihafal jika dikaitkan dengan jembatan keledai atau adegan. Namun, kartu yang memakai mnemonic semakin lucu jembatan keledainya, semakin mudah isinya terlewat, dan tidak akan berefek jika hanya dibuat sekali. Pertama, kuasai dasar jembatan keledai dalam [daftar periksa sebelum memulai mnemonic](/sns-affiliate-loop/id/2026/12/12/learning-mnemonic-checklist/), lalu tentukan peran satu kartu bersama prinsip «satu kartu satu pertanyaan» dari [item pemeriksaan sebelum mulai membuat flashcard](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-creation-checklist/). Untuk pengulangan, seperti pada [daftar periksa latihan mengingat](/sns-affiliate-loop/id/2026/12/12/learning-retrieval-practice-checklist/), prasyaratnya adalah mengambil waktu mengingat sebelum melihat jawaban.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-invoice-creation-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1414.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25AB%258B%25E6%25B1%2582%25E6%259B%25B8%2520%25E7%2594%25A8%25E7%25B4%2599%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20invoice%20creation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 For invoice issuance procedures and tax calculations, check the existing articles and official information. This article focuses on information management and verification when you have AI draft an invoice.

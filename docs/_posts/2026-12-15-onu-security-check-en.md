@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/onu-security-check/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52228.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=onu%20security%20check&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The ONU (network termination device) is the entry device connecting fiber to your home network. NTT West's activation guide explains that the ONU is provided by the carrier along with the line installation, and the setup differs by contract: a standalone ONU, an integrated home gateway, and so on. It's not a device you configure entirely yourself like a router, but if you check separately the places you can touch, the settings screen, and the connection details, you won't mix up what you may change with what to leave to the carrier.

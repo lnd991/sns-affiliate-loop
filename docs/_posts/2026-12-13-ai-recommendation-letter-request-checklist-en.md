@@ -9,8 +9,8 @@ permalink: /en/2026/12/13/ai-recommendation-letter-request-checklist/
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-9081.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20recommendation%20letter%20request&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A recommendation letter is a third party's assessment that you cannot write yourself. AI can help with the request email, organizing the materials and drafting, but the final content is what the recommender confirms and signs in their own words.

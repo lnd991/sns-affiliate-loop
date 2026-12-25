@@ -9,8 +9,8 @@ permalink: /id/2026/12/12/learning-ai-flashcard-occlusion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50120-learning-ai-flashcard-occlusion-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20occlusion&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Jika AI diminta membuat sketsa lalu sebagian ditutup untuk kartu menjawab nama atau posisi, persiapan diagram sampai penyaringan calon bagian yang ditutup bisa selesai dalam waktu singkat. Namun, pekerjaan ini juga mudah meninggalkan posisi tutup yang bergeser, keadaan di mana jawaban bisa diketahui dari tempat lain, atau gambar yang arah dan jumlahnya berbeda dari diagram asli. Sebelum mulai membuat, kuasai dasar di [Hal yang perlu dicek sebelum membuat kartu isian gambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-occlusion-checklist/), penanganan gambar di [Hal yang perlu dicek sebelum membuat flashcard bergambar](/sns-affiliate-loop/id/2026/12/12/learning-flashcard-image-checklist/), dan verifikasi keluaran di [Hal yang perlu dicek sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/), maka jumlah kartu yang harus dibuat ulang berkurang.

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-error-log-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50055-learning-ai-flashcard-error-log-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20error%20log&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si trasformano così come sono in schede i problemi sbagliati, si memorizza solo «la risposta corretta è questa» e la volta dopo si inciampa nello stesso punto. Quando si fa creare all'IA schede dal registro degli errori, il punto di partenza è passare insieme non solo cosa si è sbagliato ma anche perché. Per la forma della registrazione consulta [Voci da verificare prima di iniziare il registro degli errori di studio](/sns-affiliate-loop/it/2026/12/12/learning-error-log-checklist/), per come gestire la ripetizione [Checklist da verificare prima di iniziare un programma di ripasso delle flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-review-schedule-checklist/), per come chiedere all'IA [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

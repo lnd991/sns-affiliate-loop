@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-igmp-snooping-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-971.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20igmp%20snooping&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Multicast is communication that delivers from one sender to several devices at once, such as video streaming or device discovery. IGMP snooping is a feature where the switch listens for messages indicating who wants to receive and sends multicast only to the necessary ports. Enabling it blindly can actually make devices undiscoverable, so write out the scope of impact before changing anything. For entering the router settings screen, see [Router admin settings checks](/sns-affiliate-loop/en/2026/12/12/router-admin-settings-checklist/); for traffic priority, see the [Wi-Fi QoS settings checks](/sns-affiliate-loop/en/2026/12/12/wifi-qos-setting-checklist/); and for your wired device layout, see [Network switch selection](/sns-affiliate-loop/en/2026/12/12/network-switch-selection-checklist/).

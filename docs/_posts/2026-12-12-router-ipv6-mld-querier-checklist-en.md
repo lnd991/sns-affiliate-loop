@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-querier-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1386.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20querier&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 In IPv6 multicast, you need a device that periodically asks whether any devices still want to receive. That role is the MLD querier, and only in combination with a switch that has snooping enabled is join information maintained correctly. Here we organize the querier's role, whether the router or the switch serves it, election when there are several, its relationship with snooping, how to check, and how to restore. For basic terms, see [the checklist for checking IPv6 MLD](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-checklist/); for switch-side settings, [the checklist before enabling IPv6 MLD snooping](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-snooping-checklist/); and for IPv4-side thinking, [the checklist before enabling IGMP snooping](/sns-affiliate-loop/en/2026/12/12/router-igmp-snooping-checklist/).

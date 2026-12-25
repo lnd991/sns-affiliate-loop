@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-flashcard-audio-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1083.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20flashcard%20audio&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le flashcard con audio permettono di ripetere la pronuncia di parole e frasi d'esempio verificandola a orecchio, quindi è un metodo che rimane in memoria più facilmente delle sole carte scritte. Tuttavia, limitandosi ad attaccare l'audio, si può passare oltre senza capire, o si creano registrazioni uguali. Decidendo prima dove usare l'audio e cosa fare quando non si capisce, si riducono le correzioni successive. Per le funzioni base di un'app per carte, [come scegliere un'app per flashcard](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-app-checklist/); se la si combina con la pratica della pronuncia, [i controlli introduttivi per iniziare la pratica della pronuncia inglese](/sns-affiliate-loop/it/2026/12/12/english-pronunciation-checklist/); e per come trattare le note audio, anche [i controlli prima di imparare con le note vocali](/sns-affiliate-loop/it/2026/12/12/learning-audio-notes-checklist/).

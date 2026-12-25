@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-wireguard-allowedips-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1148.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20wireguard%20allowedips&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When connecting to your home from outside or another site, AllowedIPs is the WireGuard setting that trips people up. It holds not just "the peer you want to reach" but "which traffic goes through the tunnel," so a mistake means either no connection, or unintended traffic entering the tunnel. [Split tunnel](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/) covers the approach, connecting from outside is covered in [the road warrior setup](/sns-affiliate-loop/en/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/), and the home-side addresses in [IP address planning](/sns-affiliate-loop/en/2026/12/12/home-network-ip-planning-checklist/).

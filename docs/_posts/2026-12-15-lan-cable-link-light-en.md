@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/lan-cable-link-light/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53013.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=lan%20cable%20link%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the wired LAN light is dark, it's not rare that the cable is simply half-unplugged. But it can also be the wrong port, a broken cable, or the PC-side setting being disabled. Start from the plug and stack up the least burdensome checks.

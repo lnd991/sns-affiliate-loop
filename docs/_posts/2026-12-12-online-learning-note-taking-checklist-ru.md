@@ -9,8 +9,8 @@ translation_key: online-learning-note-taking-checklist
 lang: ru
 permalink: /ru/2026/12/12/online-learning-note-taking-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%25B3%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E5%25AD%25A6%25E7%25BF%2592%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=online%20learning%20note%20taking&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 В онлайн-учёбе видео лекций и раздаточные материалы остаются под рукой, поэтому можно обойтись и без заметок. Но потом часто не вспомнить, что было главным. Если заранее определить правила ведения, вы не будете теряться при каждой учёбе и легче повторите материал. Об инструментах читайте в [Проверке перед покупкой блокнота](/sns-affiliate-loop/ru/2026/12/11/notebook-checklist/), о повторении — в [Проверке перед покупкой карточек для запоминания](/sns-affiliate-loop/ru/2026/12/11/flashcard-checklist/), а о том, как не бросать учёбу, — в [Как организовать подготовку к квалификации](/sns-affiliate-loop/ru/2026/12/11/qualification-learning-habit/).

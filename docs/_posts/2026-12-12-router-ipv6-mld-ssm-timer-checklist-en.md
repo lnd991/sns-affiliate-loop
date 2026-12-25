@@ -9,8 +9,8 @@ permalink: /en/2026/12/12/router-ipv6-mld-ssm-timer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50086-router-ipv6-mld-ssm-timer-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=router%20ipv6%20mld%20ssm%20timer&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Symptoms such as the previous video lingering after switching channels in SSM, or (S,G) taking a long time to disappear after you stop watching, look different depending on which of the two MLDv2 timers is in effect. Reading this together with [the MLDv2 SSM checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-checklist/) for the basics, [the MLDv2 SSM (S,G) state checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-state-checklist/) for how state is created and removed, and [the MLDv2 Robustness Variable and SSM state retention checklist](/sns-affiliate-loop/en/2026/12/12/router-ipv6-mld-ssm-robustness-checklist/) for details on the Robustness Variable will help connect the pieces.

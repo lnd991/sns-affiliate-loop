@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-ai-flashcard-mcq-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50141-learning-ai-flashcard-mcq-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20mcq&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Когда передаёшь ИИ список терминов и объяснений, он сразу делает карточки с вариантами. Но если заучивать готовые вопросы как есть, бывает два верных ответа, можно отсеять по явно странным вариантам или обоснование верного ответа расходится с исходником. Сначала закрепите основы вариантов в материале «Что проверить перед созданием флеш-карточек с выбором ответа» и как готовить указания ИИ в материале «Пункты проверки при создании флеш-карточек с помощью ИИ»: тогда пункты проверки здесь сузятся. Важна и установка не принимать ответы на веру, как в материале «Что проверить перед использованием ИИ-ассистента для учёбы».

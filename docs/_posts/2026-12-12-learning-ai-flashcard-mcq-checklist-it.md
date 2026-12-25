@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-ai-flashcard-mcq-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50141-learning-ai-flashcard-mcq-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20ai%20flashcard%20mcq&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Se si passa all'IA un elenco di termini e spiegazioni, crea subito schede con opzioni. Tuttavia, se si memorizzano così come sono le domande ottenute, ci sono due risposte corrette, si riesce a eliminare grazie a opzioni palesemente assurde, o la base della risposta corretta non coincide con il materiale originale. Prima, se si fissano le basi delle opzioni in [Punti da verificare prima di iniziare a creare flashcard a scelta multipla](/sns-affiliate-loop/it/2026/12/12/learning-flashcard-multiple-choice-checklist/) e si fissa come preparare le istruzioni all'IA in [Voci da verificare quando si creano flashcard con l'IA](/sns-affiliate-loop/it/2026/12/12/learning-ai-flashcard-generation-checklist/), si restringono i punti da verificare qui. È importante anche usarle con la premessa di non accettare ciecamente le risposte, come in [Verifiche prima di usare un assistente di studio IA nello studio](/sns-affiliate-loop/it/2026/12/12/learning-ai-study-assistant-checklist/).

@@ -9,8 +9,8 @@ permalink: /it/2026/12/12/learning-study-environment-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-862.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20study%20environment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Spesso la causa per cui non ci si concentra nello studio è l'ambiente più che la debolezza di volontà. Se sulla scrivania c'è disordine o se la sedia non calza e si continua a cambiare postura, l'attenzione va alla regolazione dell'ambiente invece che allo studio. Rivedere il posto di lavoro prima di iniziare riduce le interruzioni dopo. Per l'illuminazione intorno alla scrivania fai riferimento a [verifiche prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per la zona lombare della sedia a [verifiche prima di introdurre un supporto lombare per la sedia](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), per come scandire il tempo di studio a [cosa verificare per lo studio con la tecnica del pomodoro](/sns-affiliate-loop/it/2026/12/12/learning-pomodoro-checklist/).

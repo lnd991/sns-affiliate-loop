@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/mouse-before-reset/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56011.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=mouse%20before%20reset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 When the mouse starts behaving oddly, the first idea is resetting the settings. But a reset erases pointer speed, button assignments and wheel lines, and restoring them takes effort. If the cause is the battery or the connection, resetting won't change the symptom. Based on official support information, here is what to check before resetting, and in what order.

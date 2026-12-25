@@ -9,8 +9,8 @@ permalink: /ru/2026/12/12/learning-study-environment-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-862.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20study%20environment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Причина неспособности сосредоточиться чаще в среде, чем в слабой воле. Если на столе разбросанные вещи или стул не подходит и вы постоянно меняете позу, внимание уходит не на обучение, а на подстройку среды. Если пересмотреть рабочее место до начала, меньше прерываний после. Об освещении вокруг стола см. [Перед установкой настольной лампы — проверьте зону освещения и место установки](/sns-affiliate-loop/ru/2026/12/11/desk-light-checklist/), о пояснице кресла — [Что проверить перед покупкой поясничной поддержки для кресла](/sns-affiliate-loop/ru/2026/12/12/chair-lumbar-support-checklist/), о делении учебного времени — [Что проверить перед началом обучения по методу помидора](/sns-affiliate-loop/ru/2026/12/12/learning-pomodoro-checklist/).
