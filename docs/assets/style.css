@@ -1578,3 +1578,29 @@ article.post .back,
 .category-index-more { margin-top: auto; font-size: 0.85rem; color: var(--accent); }
 .topic-index-link { margin: -18px 0 30px; font-size: 0.9rem; }
 .topic-index-link a { color: var(--accent); }
+
+/* 翻訳不可語句の補足（glossary） */
+.glossary {
+  margin: 36px 0;
+  padding: 18px 20px;
+  background: rgba(59, 130, 246, 0.06);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 8px;
+}
+.glossary h2 {
+  font-size: 1rem;
+  margin: 0 0 12px;
+  color: var(--accent);
+}
+.glossary ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.glossary li {
+  margin: 6px 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.glossary-en { color: var(--muted); }
+.glossary-note { color: var(--muted); }

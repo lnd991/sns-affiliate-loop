@@ -27,6 +27,7 @@ footer_menu_aria: フッターメニュー
 back_to_top_aria: ページ上部へ戻る
 language_suggestion: このページは日本語で表示されています。
 language_switch_label: 言語を切り替える
+glossary_title: 翻訳に関する補足
 categories:
   - key: desk
     label: デスク環境
@@ -42,3 +43,45 @@ categories:
     label: AI活用
   - key: market
     label: 市場・データ
+
+glossary:
+  - id: wabi_sabi
+    ja: わびさび
+    en: wabi-sabi
+    untranslatable: true
+    note: "不完全美と移ろいを受け入れる日本の美的感覚。インテリア・ライフスタイル記事で使用。"
+  - id: komorebi
+    ja: 木漏れ日
+    en: komorebi
+    untranslatable: true
+    note: "木々の隙間から差し込む陽光。デスク環境・自然光記事で使用。"
+  - id: mottainai
+    ja: もったいない
+    en: mottainai
+    untranslatable: true
+    note: "無駄にしてしまったものへの惜しみ。資源・物を大切にする心。サステナビリティ記事で使用。"
+  - id: ikigai
+    ja: 生きがい
+    en: ikigai
+    untranslatable: true
+    note: "生きる意味・目的。ワークライフやキャリア記事で使用。"
+  - id: omotenashi
+    ja: おもてなし
+    en: omotenashi
+    untranslatable: true
+    note: "見返りを求めない心尽くしの接客。サービス・顧客体験記事で使用。"
+  - id: shinrin_yoku
+    ja: 森林浴
+    en: forest bathing
+    untranslatable: false
+    note: "森の中に身を置いて健康効果を得ること。健康・自然記事で使用。"
+  - id: kintsugi
+    ja: 金継ぎ
+    en: kintsugi
+    untranslatable: true
+    note: "壊れた陶器を金で繋ぎ直す日本の修復技術。リペア・サステナビリティ記事で使用。"
+  - id: mono_no_aware
+    ja: もののあわれ
+    en: mono no aware
+    untranslatable: true
+    note: "移ろいゆくものへの哀愁と美の情感。哲学・エッセイ記事で使用。"

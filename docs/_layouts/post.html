@@ -281,6 +281,43 @@
 
       {{ refs_html }}
 
+      {% comment %}翻訳不可語句の補足（glossary）。言語別 → en → ja の順でフォールバック。{% endcomment %}
+      {% if site.data.glossary.glossary %}
+      {% assign glossary_terms = site.data.glossary.glossary | where: "untranslatable", true %}
+      {% if glossary_terms.size > 0 %}
+      <aside class="glossary" aria-label="翻訳に関する補足">
+        <h2>{{ ui.glossary_title | default: site.data.ui.ja.glossary_title | default: "翻訳に関する補足" }}</h2>
+        <ul>
+        {% for term in glossary_terms %}
+          {% assign term_entry = nil %}
+          {% if site.data.ui[page_lang] and site.data.ui[page_lang].glossary %}
+            {% assign term_entry = site.data.ui[page_lang].glossary | where: "id", term.id | first %}
+          {% endif %}
+          {% unless term_entry %}
+            {% if site.data.ui.en and site.data.ui.en.glossary %}
+              {% assign en_entry = site.data.ui.en.glossary | where: "id", term.id | first %}
+              {% if en_entry %}{% assign term_entry = en_entry %}{% endif %}
+            {% endif %}
+          {% endunless %}
+          {% unless term_entry %}
+            {% if site.data.ui.ja and site.data.ui.ja.glossary %}
+              {% assign ja_entry = site.data.ui.ja.glossary | where: "id", term.id | first %}
+              {% if ja_entry %}{% assign term_entry = ja_entry %}{% endif %}
+            {% endif %}
+          {% endunless %}
+          <li>
+            <strong>{{ term.ja }}</strong>
+            {% if term_entry %}
+              {% if term_entry.en %}<span class="glossary-en"> / {{ term_entry.en }}</span>{% endif %}
+              {% if term_entry.note %}<span class="glossary-note"> — {{ term_entry.note }}</span>{% endif %}
+            {% endif %}
+          </li>
+        {% endfor %}
+        </ul>
+      </aside>
+      {% endif %}
+      {% endif %}
+
       {% comment %}表示広告は忍者AdMax手動ユニット（728x90）。Google AdSenseのサイト承認待ちの間は代替としてこちらを利用する（2026-12-13決定）。承認完了時はこのブロックを adsense-unit.html に戻す（AdSense設定は _config.yml に温存）。全言語の広告対象記事に表示する（2026-12-17変更）。{% endcomment %}
       {% if has_ad %}
       {% unless page.url contains 'affiliate-advertising-checklist' %}
