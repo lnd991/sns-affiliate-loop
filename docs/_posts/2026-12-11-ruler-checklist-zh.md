@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ruler&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-测量物品时，可能会考虑购买直尺。在选择之前，重要的是先确认测量对象的范围和摆放位置。相关的确认可参考[裁纸机购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和[笔记本购买前确认](/sns-affiliate-loop/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
+测量物品时，可能会考虑购买直尺。在选择之前，重要的是先确认测量对象的范围和摆放位置。相关的确认可参考[裁纸机购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/paper-cutter-checklist/)和[笔记本购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/notebook-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后实际测量，确认在放置的位置是否好用
 - 如果难以测量，重新审视测量对象的范围
 
-相关文章: [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/), [购买台灯前确认 — 照亮范围与摆放位置](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)
+相关文章: [橡皮筋的导入前确认 — 要捆扎的物品与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/rubber-band-checklist/), [安全别针的导入前确认 — 要固定的物品与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/safety-pin-checklist/), [开信刀的导入前确认 — 拆开邮件与放置位置的确认](/sns-affiliate-loop/zh-cn/2026/12/11/letter-opener-checklist/)
 
 ## 参考资料
 
