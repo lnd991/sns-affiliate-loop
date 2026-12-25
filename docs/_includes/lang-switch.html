@@ -10,7 +10,7 @@ present, completeSwitcher has nothing left to add (and the links work
 without JavaScript).
 {% endcomment %}
 {% assign current_lang = page.lang | default: site.lang | default: "ja" %}
-{% assign static_path = page.url %}
+{% assign static_path = page.url | split: "?" | first %}
 {% if static_path == "/index.html" %}{% assign static_path = "/" %}{% endif %}
 {% assign first_seg = static_path | remove_first: "/" | split: "/" | first %}
 {% for loc in site.data.locales %}
