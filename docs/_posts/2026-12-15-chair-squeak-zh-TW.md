@@ -66,9 +66,9 @@ affiliate_advertiser: "Amazon"
 - 清除腳輪纏繞，矯正根部的鬆動
 - 修不好時懷疑零件摩擦，向製造商洽詢
 
-椅子與姿勢的關係，也可參考「桌面高度與坐姿」；房間整體的環境，也可參考「居家工作環境的整體設計」。
+椅子與姿勢的關係，也可參考「[桌面高度與坐姿](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-106-home-office-posture/)」；房間整體的環境，也可參考「[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)」。
 
-想一起閱讀:「桌上型加濕器沒有噴霧時的確認 — 依電源、水路、濾網的順序檢視」、「為抽屜內容物貼標籤時的確認 — 從內容分類與張貼位置開始」、「為觀葉植物換盆時的確認 — 從根系盤結、時期、盆器與土壤檢視」。
+想一起閱讀:「[桌上型加濕器沒有噴霧時的確認 — 依電源、水路、濾網的順序檢視](/sns-affiliate-loop/zh-tw/2026/12/15/desk-humidifier-no-mist/)」、「[為抽屜內容物貼標籤時的確認 — 從內容分類與張貼位置開始](/sns-affiliate-loop/zh-tw/2026/12/15/desk-drawer-labeling/)」、「為觀葉植物換盆時的確認 — 從根系盤結、時期、盆器與土壤檢視」。
 
 ## 參考資料
 

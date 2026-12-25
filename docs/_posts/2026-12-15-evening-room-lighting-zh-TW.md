@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 傍晚把畫面亮度也調低，抑制刺眼
 - 更換燈具之前，先重新檢視位置與影子的進入方式
 
-房間整體的環境可參考「遠距工作的環境建置」，與姿勢的關係可參考「遠距工作的姿勢」。
+房間整體的環境可參考「[遠距工作的環境建置](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)」，與姿勢的關係可參考「[遠距工作的姿勢](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-106-home-office-posture/)」。
 
 ## 參考資料
 

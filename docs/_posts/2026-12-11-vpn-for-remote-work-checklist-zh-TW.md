@@ -32,7 +32,7 @@ affiliate_advertiser: "Comu"
 | 自動連線 | 是否設定為連上 Wi-Fi 時自動啟用 VPN |
 | 通訊速度 | VPN 連線時與斷開時，是否會影響會議或檔案傳輸 |
 
-使用公共 Wi-Fi 時，確認要連線的存取點是否正確，並搭配 HTTPS 通訊。Wi-Fi 本身的設定也可參考設定居家 Wi-Fi 的安全性。
+使用公共 Wi-Fi 時，確認要連線的存取點是否正確，並搭配 HTTPS 通訊。Wi-Fi 本身的設定也可參考[設定居家 Wi-Fi 的安全性](/sns-affiliate-loop/zh-tw/2026/12/09/home-wifi-security/)。
 
 ## 發生問題時的排查
 
@@ -43,7 +43,7 @@ affiliate_advertiser: "Comu"
 3. 更換線路（例如家用線路與行動網路），確認症狀是否改變
 4. 在會議等重要作業中，優先確保連線穩定，必要時改為有線連線或從家中作業
 
-整體網路的防護措施可參考居家工作的網路安全，最低限度的措施可參考居家工作的資訊安全對策。
+整體網路的防護措施可參考[居家工作的網路安全](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-116-home-office-network-security/)，最低限度的措施可參考[居家工作的資訊安全對策](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-security/)。
 
 ## 總結
 

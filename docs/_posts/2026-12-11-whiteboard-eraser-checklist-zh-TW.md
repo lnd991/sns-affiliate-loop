@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-寫在板上的字擦掉後若還淡淡殘留，下一次書寫就會變得難以辨識。板擦的順手程度，取決於擦拭面材質與握把形狀是否合適。白板的準備可參考桌上型白板的選購前確認，書寫工具可參考[白板筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/whiteboard-marker-checklist/)。
+寫在板上的字擦掉後若還淡淡殘留，下一次書寫就會變得難以辨識。板擦的順手程度，取決於擦拭面材質與握把形狀是否合適。白板的準備可參考[桌上型白板的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)，書寫工具可參考[白板筆的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/whiteboard-marker-checklist/)。
 
 ## 選購前確認項目
 

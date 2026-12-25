@@ -67,9 +67,9 @@ affiliate_advertiser: "Comu"
 - 裝置顯示與業者顯示的測量不同，與業者的顯示對照
 - 嘗試節約對策時，把適用前後的明細用相同期間比較
 
-夜間變慢時的切分可參考「夜間 Wi-Fi 變慢時的確認」，看不到頻段時可參考「5GHz 看不到時的確認」，線路選擇的基本可參考「住家網際網路線路的申請前確認」。
+夜間變慢時的切分可參考「[夜間 Wi-Fi 變慢時的確認](/sns-affiliate-loop/zh-tw/2026/12/15/wifi-slow-at-night/)」，看不到頻段時可參考「[5GHz 看不到時的確認](/sns-affiliate-loop/zh-tw/2026/12/15/wifi-5ghz-invisible/)」，線路選擇的基本可參考「[住家網際網路線路的申請前確認](/sns-affiliate-loop/zh-tw/2026/12/09/home-internet-line/)」。
 
-延伸閱讀：「確認線路合約更新時期時 — 從合約文件與會員專區依序觀看」、「關閉智慧型手機 Wi-Fi 自動連線時的確認 — 從已儲存的網路與設定來看」
+延伸閱讀：「[確認線路合約更新時期時 — 從合約文件與會員專區依序觀看](/sns-affiliate-loop/zh-tw/2026/12/15/internet-contract-renewal-check/)」、「關閉智慧型手機 Wi-Fi 自動連線時的確認 — 從已儲存的網路與設定來看」
 
 ## 參考資料
 

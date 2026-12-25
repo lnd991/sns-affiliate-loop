@@ -70,7 +70,7 @@ affiliate_advertiser: "Amazon"
 - 設備改成不拖動、抬起放置的動作
 - 尺寸不合時從配置重新檢視，黏著固定先確認材質再選
 
-此外，也可參考「桌面配置的重新檢視」、「椅墊的配置確認」與「居家工作環境的整體設計」。
+此外，也可參考「[桌面配置的重新檢視](/sns-affiliate-loop/zh-tw/2026/12/15/desk-top-layout/)」、「椅墊的配置確認」與「[居家工作環境的整體設計](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-122-home-office-environment/)」。
 
 ## 參考資料
 

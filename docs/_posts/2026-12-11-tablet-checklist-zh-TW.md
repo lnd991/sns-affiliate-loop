@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-要用平板瀏覽或輸入時，有時會考慮導入。選購前，先確認尺寸與連接方式是很重要的。放置方式可參考[平板支架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/tablet-stand-checklist/)，小型裝置的放置方式可參考手機支架的導入前確認。
+要用平板瀏覽或輸入時，有時會考慮導入。選購前，先確認尺寸與連接方式是很重要的。放置方式可參考[平板支架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/tablet-stand-checklist/)，小型裝置的放置方式可參考[手機支架的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/smartphone-stand-checklist/)。
 
 ## 導入前的確認項目
 

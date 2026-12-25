@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-蓋印時，有時會考慮導入印台。選購前，先確認使用印章的範圍與放置場所是很重要的。相關的確認也可參考[釘書機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stapler-checklist/)與活頁夾的導入前確認。
+蓋印時，有時會考慮導入印台。選購前，先確認使用印章的範圍與放置場所是很重要的。相關的確認也可參考[釘書機的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/stapler-checklist/)與[活頁夾的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/binder-checklist/)。
 
 ## 導入前的確認項目
 

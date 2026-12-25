@@ -51,7 +51,7 @@ affiliate_advertiser: "Amazon"
 | 卡關反覆出現 | 記錄太抽象 | 把問題與步驟具體化 |
 | 沒有回顧的時間 | 沒排進行程 | 放進每週一次的固定時段 |
 
-回顧的日子先排進行事曆。與學習計畫的搭配可參考「在家工作的學習計畫」，學習的開始方式可參考「居家工作與副業的學習習慣」。
+回顧的日子先排進行事曆。與學習計畫的搭配可參考「[在家工作的學習計畫](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-140-home-office-learning-plan/)」，學習的開始方式可參考「[居家工作與副業的學習習慣](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-114-home-office-learning/)」。
 
 ## 總結
 

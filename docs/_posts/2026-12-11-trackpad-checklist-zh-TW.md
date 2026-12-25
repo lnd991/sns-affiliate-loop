@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-想以手指移動取代滑鼠操作時，觸控板是選項之一。手指滑動的面積與放置高度是否貼合手部，會影響疲勞程度。滑鼠的挑選方式可參考在家工作的滑鼠與鍵盤，桌面配置可參考鍵盤托盤的選購前確認。
+想以手指移動取代滑鼠操作時，觸控板是選項之一。手指滑動的面積與放置高度是否貼合手部，會影響疲勞程度。滑鼠的挑選方式可參考[在家工作的滑鼠與鍵盤](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-088-home-office-input-devices/)，桌面配置可參考[鍵盤托盤的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/keyboard-tray-checklist/)。
 
 ## 選購前的確認項目
 

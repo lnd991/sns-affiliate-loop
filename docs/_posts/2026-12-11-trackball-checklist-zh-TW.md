@@ -15,7 +15,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-在考慮為電腦操作選購軌跡球時，選購前先確認放置位置與連接方式很重要。相關的無線指標裝置選購前確認與 PC 麥克風選購前確認也請參考。請配合桌面空間與連接環境，依序確認各項目。
+在考慮為電腦操作選購軌跡球時，選購前先確認放置位置與連接方式很重要。相關的[無線指標裝置選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/wireless-pointer-checklist/)與[PC 麥克風選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pc-microphone-checklist/)也請參考。請配合桌面空間與連接環境，依序確認各項目。
 
 ## 選購前的確認項目
 
@@ -34,7 +34,7 @@ affiliate_advertiser: "Catchy"
 
 選購後，確認是否能收納於放置位置。依照說明中可了解的連接方式重新連接。若放置位置不合適，調整桌面上的配置。
 
-相關文章也可一併確認智慧型手機穩定器的選購前確認。
+相關文章也可一併確認[智慧型手機穩定器的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/smartphone-gimbal-checklist/)。
 
 ## 總結
 

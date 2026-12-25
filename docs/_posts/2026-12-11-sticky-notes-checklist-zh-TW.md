@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-導入便利貼時，選購前先確認黏貼位置與尺寸是很重要的。配合黏貼位置與尺寸，一併考慮需要的張數與保管方式，導入後會更好用。同時也可參考桌上白板選購前確認與筆記本的導入前確認。
+導入便利貼時，選購前先確認黏貼位置與尺寸是很重要的。配合黏貼位置與尺寸，一併考慮需要的張數與保管方式，導入後會更好用。同時也可參考[桌上白板選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/desk-whiteboard-checklist/)與[筆記本的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/notebook-checklist/)。
 
 ## 導入前的確認項目
 
@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 導入後，確認黏貼位置與尺寸。與黏貼位置不合時，調整黏貼位置。剩餘不多時，確認張數。
 
-相關文章還可一併參考：紅色遮蓋片的導入前確認 — 遮蓋範圍與尺寸的確認、手帳的導入前確認 — 書寫的預定與尺寸的確認、色鉛筆的導入前確認 — 使用色數與筆芯硬度的確認、圖形模板的選購前確認 — 使用圖形與孔徑大小的確認、沙漏的導入前確認 — 可計量的時間與沙子量的判讀、影片分鏡製作的導入前確認 — 先決定目的與鏡頭切分的粒度。
+相關文章還可一併參考：[紅色遮蓋片的導入前確認 — 遮蓋範圍與尺寸的確認](/sns-affiliate-loop/zh-tw/2026/12/11/red-sheet-checklist/)、[手帳的導入前確認 — 書寫的預定與尺寸的確認](/sns-affiliate-loop/zh-tw/2026/12/11/planner-checklist/)、[色鉛筆的導入前確認 — 使用色數與筆芯硬度的確認](/sns-affiliate-loop/zh-tw/2026/12/12/colored-pencil-checklist/)、[圖形模板的選購前確認 — 使用圖形與孔徑大小的確認](/sns-affiliate-loop/zh-tw/2026/12/11/drawing-template-checklist/)、[沙漏的導入前確認 — 可計量的時間與沙子量的判讀](/sns-affiliate-loop/zh-tw/2026/12/12/hourglass-checklist/)、影片分鏡製作的導入前確認 — 先決定目的與鏡頭切分的粒度。
 
 ## 總結
 
