@@ -77,7 +77,7 @@ Ang back translation na isinasaling pabalik sa orihinal na wika ang parehong pan
 - Itala ang mga mali nang paghihiwalay sa "pagbabaligtad, pagkakawala, pagdaragdag, terminolohiya, at anyo"
 - Gamitin ang back translation bilang katulong sa pagtuklas, at gawin sa orihinal ang huling pagpapasya
 
-Ang paghahanda bago ibigay ang orihinal na teksto ay tingnan sa checklist ng pagkumpirma bago gumamit ng AI translation.
+Ang paghahanda bago ibigay ang orihinal na teksto ay tingnan sa [checklist ng pagkumpirma bago gumamit ng AI translation](/sns-affiliate-loop/tl/2026/12/12/ai-translation-review-checklist/).
 
 Mga kaugnay na artikulo: pagtukoy ng mga mali sa AI Minutes — hakbang sa pagtutugma ng orihinal ang mga napagpasyahan, numero, pangalan, at negasyon.
 

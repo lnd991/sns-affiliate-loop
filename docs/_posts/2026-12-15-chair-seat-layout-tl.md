@@ -44,7 +44,7 @@ Kapag masyadong mataas, hindi sumasapit ang paa sa sahig at madaling dumulas pah
 
 Susunod, kumpirmahin ang lalim ng seat. Ginagawang batayan ng OSHA na sinusuportahan ng seat ang karamihan ng hita at hindi dumadampi ang likod ng tuhod sa front edge ng seat. Kapag nakaupo nang malalim sa backrest at may bahagyang kaluwagan sa likod ng tuhod at gilid ng seat, halos tama ito.
 
-Kapag labis na mahaba ang lalim, pipigin ang likod ng tuhod at mahahadlangang daloy ng dugo, o mauupo nang mababaw at hindi masusuportahan ang likod. Kapag labis na maikli, hindi masusuportahan ang hita at matitipon ang timbang sa puwit. Sa mga upuang nag-slide ang seat paharap-palikod, i-adjust; sa ibang kaso, may mga uri na nakakapalit ang posisyon ng harap-likod ng backrest. Ang pag-set up ng mismong upuan ay iniaayos din sa artikulo tungkol sa mga upuan para sa work-from-home.
+Kapag labis na mahaba ang lalim, pipigin ang likod ng tuhod at mahahadlangang daloy ng dugo, o mauupo nang mababaw at hindi masusuportahan ang likod. Kapag labis na maikli, hindi masusuportahan ang hita at matitipon ang timbang sa puwit. Sa mga upuang nag-slide ang seat paharap-palikod, i-adjust; sa ibang kaso, may mga uri na nakakapalit ang posisyon ng harap-likod ng backrest. Ang pag-set up ng mismong upuan ay iniaayos din sa [artikulo tungkol sa mga upuan para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-chair/).
 
 ## Kumpirmahin ang tagilid at pagkadampi ng front edge
 
@@ -56,7 +56,7 @@ Una, i-lock ang recline at umupo kung pahalang ang seat o hanggang bahagyang nak
 
 Kapag binago ang taas ng seat, nagbabago rin ang distansya sa mesa. Kapag labis na mataas ang mesa, tataas ang balikat; kapag mababa, gagulong ang likod. Sa mga dokumento ng OSHA, ipinapakita ang paraan ng pagsuporta sa mga paa gamit ang footrest kapag hindi mabababa ang seat upang mapanatili ang posisyon ng keyboard at monitor.
 
-Sa kabaliktaran, kapag mababa ang mesa at hindi pumapasok ang tuhod, itaas ang upuan at gumamit ng footrest, o bawasan ang mga nakaimbak sa ilalim ng mesa upang masiguro ang espasyo ng mga binti. Pagkatapos i-adjust ang seat, magpatuloy sa pagkumpirma kung nasa posisyon ang keyboard kung saan yumuyuko ang siko sa gilid ng katawan sa humigit-kumulang 90 hanggang 120 degree, at kung matitingnan nang tuwid ang screen. Para sa pagsusuri ng buong desk, kapaki-pakinabang ang checklist ng kapaligiran ng desk.
+Sa kabaliktaran, kapag mababa ang mesa at hindi pumapasok ang tuhod, itaas ang upuan at gumamit ng footrest, o bawasan ang mga nakaimbak sa ilalim ng mesa upang masiguro ang espasyo ng mga binti. Pagkatapos i-adjust ang seat, magpatuloy sa pagkumpirma kung nasa posisyon ang keyboard kung saan yumuyuko ang siko sa gilid ng katawan sa humigit-kumulang 90 hanggang 120 degree, at kung matitingnan nang tuwid ang screen. Para sa pagsusuri ng buong desk, kapaki-pakinabang ang [checklist ng kapaligiran ng desk](/sns-affiliate-loop/tl/2026/12/09/home-desk-checklist/).
 
 ## Talahanayan ng pagkumpirma ayon sa sintomas
 

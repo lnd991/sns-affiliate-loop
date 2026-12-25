@@ -44,7 +44,7 @@ Kapag nagbabasa ng mga artikulo sa ibang bansa, manwal, at orihinal na teksto ng
 
 ## Ang mga pangungusap na ipapahayag ay gawing draft na salin, at tapusin ng tao
 
-Ang mga pangungusap na babasahin ng kapwa tulad ng email, chat, pasasalamat, at pag-aayos ng iskedyul ay hindi ipadala nang diretso ang salin ng AI kundi gagamitin bilang draft na salin. Dahil mahusay ang AI sa pagsasaayos ng gramatika, ngunit madalas manatili ang pagkakaiba sa paggamit ng honorific, antas ng kabaitan, at kultural na pagpapahayag. Kapag isinaling pabalik sa kabilang wika nang isang beses at kumpirmahin kung tugma ang kahulugan, at basahin nang malakas bago ipadala, mas madaling mapansin ang di-likas. Ang paraan ng pagbibigay ng orihinal na teksto at pagkakasunod ng pagkumpirma ay tinipon sa checklist ng pagkumpirma bago gumamit ng AI translation.
+Ang mga pangungusap na babasahin ng kapwa tulad ng email, chat, pasasalamat, at pag-aayos ng iskedyul ay hindi ipadala nang diretso ang salin ng AI kundi gagamitin bilang draft na salin. Dahil mahusay ang AI sa pagsasaayos ng gramatika, ngunit madalas manatili ang pagkakaiba sa paggamit ng honorific, antas ng kabaitan, at kultural na pagpapahayag. Kapag isinaling pabalik sa kabilang wika nang isang beses at kumpirmahin kung tugma ang kahulugan, at basahin nang malakas bago ipadala, mas madaling mapansin ang di-likas. Ang paraan ng pagbibigay ng orihinal na teksto at pagkakasunod ng pagkumpirma ay tinipon sa [checklist ng pagkumpirma bago gumamit ng AI translation](/sns-affiliate-loop/tl/2026/12/12/ai-translation-review-checklist/).
 
 ## Ang kontrata, aplikasyon, at inilalathalang dokumento ay ipasa sa tao
 

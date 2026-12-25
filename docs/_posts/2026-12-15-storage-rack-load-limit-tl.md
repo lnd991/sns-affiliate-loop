@@ -56,7 +56,7 @@ Kumpirmahin din ang lugar ng paglalagay. Tiyakin kung pahalang ang sahig, kung t
 
 Ang load capacity ay kuwento ng bigat na bumababa mula sa itaas, ngunit maaari ring matumba ang rack. Sa pagbibigay-alam ng NITE (National Institute of Technology and Evaluation), ipinapakilala sa video ng muling paggawa ang mga aksidente ng pagtatumba ng bata na umaakyat sa lalagyan ng damit, at ang aksidente na umabot sa short circuit dahil sira ang power cord ng locker na natumba sa lindol. Pinapaalala ng parehong site na ilagay ang mga bagay na matutumba sa lugar na hindi maabot ng kamay ng sanggol at maliit na bata, siguraduhing i-ayos ang muwebles, at hugutin ang saksakan ng mga hindi ginagamit na produktong de-kuryente.
 
-Ihanda sa oras ng paglalagay ang paraan ng pag-ayos na angkop sa rack, tulad ng metal fitting ng pag-ayos sa dingding o sahig, kagamitan ng pagkabit ng muwebles, o seismic belt. Ang pagpili ng istante na madalas maglagay ng libro ay sumangguni din sa pagkumpirma bago ang paggamit ng bookshelf, at ang pag-iisip sa istante sa itaas ng desk ay sa pagkumpirma bago ang paggamit ng desk shelf.
+Ihanda sa oras ng paglalagay ang paraan ng pag-ayos na angkop sa rack, tulad ng metal fitting ng pag-ayos sa dingding o sahig, kagamitan ng pagkabit ng muwebles, o seismic belt. Ang pagpili ng istante na madalas maglagay ng libro ay sumangguni din sa [pagkumpirma bago ang paggamit ng bookshelf](/sns-affiliate-loop/tl/2026/12/11/bookshelf-checklist/), at ang pag-iisip sa istante sa itaas ng desk ay sa [pagkumpirma bago ang paggamit ng desk shelf](/sns-affiliate-loop/tl/2026/12/11/desk-shelf-checklist/).
 
 ## Checklist bago bumili at bago gamitin
 

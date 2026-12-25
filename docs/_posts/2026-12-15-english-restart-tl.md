@@ -70,13 +70,13 @@ Kapag naghalo ng isa sa output tulad ng pagbibigkas o pagsulat bukod sa input, m
 
 Ang oras, sa halip na kunin nang sama-sama sa mga araw na may gana, ay ilagay ang 10 minuto sa parehong bahagi ng araw araw-araw. Kapag inilagay pagkatapos lamang ng mayroon nang gawi, hindi madaling makalimutan.
 
-Para sa mga masamong araw, pasyahan din ang "lugar ng pagbabalik" na "hanggang dito lamang ang minimum". Alinman sa pagsagot ng isang tanong lamang, pakikinig ng audio na 1 minuto lamang, o pagkumpirma ng 3 salita. Kahit magpahinga ng isang araw, gawin lamang ang kalahati kinabukasan, para hindi sunod-sunod na dalawang araw ang walang laman. Kapag nais gawing gawi ang listening, tukuyin ang pagkumpirma bago ang pagpapakilala ng paraan ng pagsisimula ng gawi sa pakikinig ng Ingles, at kapag nais ipagpatuloy ang pagsasanay sa pagsasalita gamit ang application, tukuyin din ang pagsasanay sa pagsasalita sa English conversation application.
+Para sa mga masamong araw, pasyahan din ang "lugar ng pagbabalik" na "hanggang dito lamang ang minimum". Alinman sa pagsagot ng isang tanong lamang, pakikinig ng audio na 1 minuto lamang, o pagkumpirma ng 3 salita. Kahit magpahinga ng isang araw, gawin lamang ang kalahati kinabukasan, para hindi sunod-sunod na dalawang araw ang walang laman. Kapag nais gawing gawi ang listening, tukuyin ang pagkumpirma bago ang pagpapakilala ng paraan ng pagsisimula ng gawi sa pakikinig ng Ingles, at kapag nais ipagpatuloy ang pagsasanay sa pagsasalita gamit ang application, tukuyin din ang [pagsasanay sa pagsasalita sa English conversation application](/sns-affiliate-loop/tl/2026/12/11/english-app-practice-habit/).
 
 ## Maikli ang tala; i-adjust isang beses kada linggo lamang
 
 Ang itatala ay lamang ang petsa, ginawa, isang bagay na nagawang gawin, isang lugar na nai-stuck, at isang susunod na gagawin. Kapag susulat ng mahaba, hindi tatagal, kaya sapat na ang isang linya.
 
-Isang beses kada linggo, balikan, at palitan lamang ang isa sa mga sumusunod. Dagdagan ang dami, palitan ang materyal, o palitan ang bahagi ng oras. Kapag binilugan sa isa, mapagpapasyahan sa kalaunan kung ano ang epektibo. Kapag nag-aaral sa online course, magagamit din sa parehong paraan ang mga hakbang sa pagbabalik mula sa pagkabigo sa online course.
+Isang beses kada linggo, balikan, at palitan lamang ang isa sa mga sumusunod. Dagdagan ang dami, palitan ang materyal, o palitan ang bahagi ng oras. Kapag binilugan sa isa, mapagpapasyahan sa kalaunan kung ano ang epektibo. Kapag nag-aaral sa online course, magagamit din sa parehong paraan ang [mga hakbang sa pagbabalik mula sa pagkabigo sa online course](/sns-affiliate-loop/tl/2026/12/15/online-course-restart/).
 
 ## Gamitin ang pagsusulit at sertipiko bilang pasahan
 
@@ -92,7 +92,7 @@ Nagpapakilala ang Eiken Foundation of Japan ng maraming pagsusulit bukod sa Eike
 - Iwan ang tala sa isang linya, at i-adjust isang beses kada linggo lamang ang isa sa dami, materyal, o bahagi ng oras
 - Gamitin ang pagsusulit bilang pasahan, at mag-apply pagkatapos pasyahan ang deadline
 
-Basahin din: pagbabalik mula sa pagkabigo sa pagbabasa — magbasa muli mula sa isang aklat at 10 minuto.
+Basahin din: [pagbabalik mula sa pagkabigo sa pagbabasa — magbasa muli mula sa isang aklat at 10 minuto](/sns-affiliate-loop/tl/2026/12/15/reading-restart/).
 
 ## Mga Sanggunian
 

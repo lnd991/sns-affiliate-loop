@@ -54,7 +54,7 @@ Kapag nabasa lamang, mabilis nawawala ang mga kaisipan. Sa maliit na sitwasyon t
 
 ## Nang isang beses sa linggo, paikliin ang pagbabalik-basa
 
-Tulad ng spaced practice na ipinapakilala ng The Learning Scientists, sinasabing mas tumitibay kaysa isang beses na review kapag may pagitan at ilang beses nakadama. Sa katapusan ng linggo atbp., tingnan ng 5 minuto lamang ang memo ng linggong ito, at pumili ng isa na posibleng gamitin sa susunod na linggo. Hindi kailangang suriin ang lahat. Kapag nilagay sa kalendaryo ang araw ng pagbabalik-basa, hindi makakalimutan. Ang timing, kapag hinati sa ilang beses na may pagitan tulad ng kinabukasan · pagkatapos ng 1 linggo · pagkatapos ng 1 buwan, mas kayang ipagpatuloy nang walang pilit kaysa pagsama-samahin nang isang beses, kaya sa linggong hindi mabasa lahat, pwedeng tingnan lamang ang memong isang linya. Ang paraan ng pagsulat ng review note ay detalyadong hina-hawakan din sa paraan ng pagpapatuloy ng review note ng pag-aaral.
+Tulad ng spaced practice na ipinapakilala ng The Learning Scientists, sinasabing mas tumitibay kaysa isang beses na review kapag may pagitan at ilang beses nakadama. Sa katapusan ng linggo atbp., tingnan ng 5 minuto lamang ang memo ng linggong ito, at pumili ng isa na posibleng gamitin sa susunod na linggo. Hindi kailangang suriin ang lahat. Kapag nilagay sa kalendaryo ang araw ng pagbabalik-basa, hindi makakalimutan. Ang timing, kapag hinati sa ilang beses na may pagitan tulad ng kinabukasan · pagkatapos ng 1 linggo · pagkatapos ng 1 buwan, mas kayang ipagpatuloy nang walang pilit kaysa pagsama-samahin nang isang beses, kaya sa linggong hindi mabasa lahat, pwedeng tingnan lamang ang memong isang linya. Ang paraan ng pagsulat ng review note ay detalyadong hina-hawakan din sa [paraan ng pagpapatuloy ng review note ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-review-notes-method/).
 
 ## Paraan ng pagwasto kapag hindi nagpapatuloy ang pagbabalik-tanaw
 
@@ -72,7 +72,7 @@ Tulad ng spaced practice na ipinapakilala ng The Learning Scientists, sinasabing
 - Kahit maliit, kapag ginamit nang isang beses, natitira bilang sariling karanasan
 - Nang isang beses sa linggo, paikliin ang pagbabalik-basa at pumili ng susunod na isa
 
-Kaugnay na pagbabasa: paraan ng pagbabalik-tanaw sa online na kurso — paikliin ang pag-ikot ng pag-alala, paggamit, at pagbabalik-basa.
+Kaugnay na pagbabasa: [paraan ng pagbabalik-tanaw sa online na kurso — paikliin ang pag-ikot ng pag-alala, paggamit, at pagbabalik-basa](/sns-affiliate-loop/tl/2026/12/15/online-course-review/).
 
 ## Mga Sanggunian
 

@@ -62,7 +62,7 @@ Sa katapusan ng linggo, ilabas ang kabuuan ng linggong iyon at ang hati bawat su
 - Ang pagbubuod at pagsusuri ay isang beses kada linggo, gamitin sa pagsasaayos ng iskedyul sa susunod na linggo
 - Kung hindi tuloy, bawasan ang tala, at unahin ang pagpapatuloy kaysa sa katumpakan
 
-Para sa paraan ng pagsisimula ng pag-aaral, ang paghahanap ng pagkatuto sa work-from-home, at para sa paggawa ng plano, ang learning plan para sa work-from-home — mga sanggunian din.
+Para sa paraan ng pagsisimula ng pag-aaral, ang [paghahanap ng pagkatuto sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/), at para sa paggawa ng plano, ang [learning plan para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-learning-plan/) — mga sanggunian din.
 
 ## Mga Sanggunian
 

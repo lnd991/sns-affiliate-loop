@@ -56,7 +56,7 @@ Sa kabaliktaran, ang mga imaheng gusto nang mabasa nang tumpak ang teksto, ang d
 
 ## Ang diagram at teksto ay gawin sa ibang kasangkapan
 
-Ang diagram ng mga hakbang at graph ay gawin sa graph feature ng spreadsheet, kasangkapang pang-hugis, o talahanayan ng Markdown, at ang teksto ay madaling itama kung ilalagay sa labas ng imahe. Ang AI image generation ay gamitin bilang draft na naglalabas ng proposal ng kulay at atmospera ng icon, at ang huling diagram ay binubuo sa ibang kasangkapan — ang ganitong paghahati ang makatotohanan. Ang mga tip sa pagtukoy ng komposisyon sa salita ay tinipon sa mga tip sa pagtuturo ng komposisyon sa AI image generation.
+Ang diagram ng mga hakbang at graph ay gawin sa graph feature ng spreadsheet, kasangkapang pang-hugis, o talahanayan ng Markdown, at ang teksto ay madaling itama kung ilalagay sa labas ng imahe. Ang AI image generation ay gamitin bilang draft na naglalabas ng proposal ng kulay at atmospera ng icon, at ang huling diagram ay binubuo sa ibang kasangkapan — ang ganitong paghahati ang makatotohanan. Ang mga tip sa pagtukoy ng komposisyon sa salita ay tinipon sa [mga tip sa pagtuturo ng komposisyon sa AI image generation](/sns-affiliate-loop/tl/2026/12/15/ai-image-composition/).
 
 ## Kapag magpapakita ng aktwal, piliin ang litrato
 
@@ -64,7 +64,7 @@ Ang ibabaw ng mesa, terminal ng kagamitan, packaging, at display ng screen ay gu
 
 ## Pagkumpirma bago ilathala at paraan ng pagsubok kapag nag-aalinlangan
 
-Bago ilathala, kumpirmahin ang karapatan at personal na impormasyon. Inilathala ng Agency for Cultural Affairs ng Japan ang pag-iisip tungkol sa AI at copyright at ang checklist nito. Naglabas ang Personal Information Protection Commission ng babala tungkol sa paggamit ng mga generative AI na serbisyo, at kapag gagamitin ang litrato ng tao o impormasyon ng customer bilang materyal, kinakailangan ding kumpirmahin ang mga tuntunin ng pinaglalagyang serbisyo. Ang mga aytem na susuriin bago gamitin sa trabaho ay tinipon sa checklist para sa paggamit ng AI image generation sa trabaho, at ang pagkumpirma ng karapatan bago ilathala ay sa safety checklist bago gumawa ng imahe sa AI.
+Bago ilathala, kumpirmahin ang karapatan at personal na impormasyon. Inilathala ng Agency for Cultural Affairs ng Japan ang pag-iisip tungkol sa AI at copyright at ang checklist nito. Naglabas ang Personal Information Protection Commission ng babala tungkol sa paggamit ng mga generative AI na serbisyo, at kapag gagamitin ang litrato ng tao o impormasyon ng customer bilang materyal, kinakailangan ding kumpirmahin ang mga tuntunin ng pinaglalagyang serbisyo. Ang mga aytem na susuriin bago gamitin sa trabaho ay tinipon sa checklist para sa paggamit ng AI image generation sa trabaho, at ang pagkumpirma ng karapatan bago ilathala ay sa [safety checklist bago gumawa ng imahe sa AI](/sns-affiliate-loop/tl/2026/12/12/ai-image-generation-safety-checklist/).
 
 Kapag nag-aalinlangan, inirerekomenda ang maliit na pagsubok: subukan muna ang isang imahe sa AI, at ang teksto at numero ay ilagay pagkatapos sa ibang kasangkapan.
 

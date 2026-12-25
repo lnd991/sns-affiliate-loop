@@ -53,7 +53,7 @@ Susunod, pasyahan ang lugar ng pagbasa. Nagbabago ang kailangang ilaw at paraan 
 
 ## Kumpirmahin bago pumili ng libro
 
-Kapag napasyahan ang gustong basahin, kumpirmahin ang paraan ng pagkuha. Bago bumili, tingnan kung mayroon sa pampublikong aklatan at kung may electronic na bersyon, nababawasan ang gastos. Ang sistema at pamantayan ng pagpapatakbo ng aklatan ay nakaipon kasama ang mga kaugnay na batas sa pahina ng pagsusulong ng aklatan ng Ministry of Education, Culture, Sports, Science and Technology ng Japan. Kapag naghahanap ayon sa pamagat o pangalan ng may-akda, maginhawa ang National Diet Library Search ng Japan. Kapag gusto kumpirmahin ang detalyadong bibliographic na impormasyon, makatutulong din ang paraan ng pagtatabi ng tala ng pagbabasa.
+Kapag napasyahan ang gustong basahin, kumpirmahin ang paraan ng pagkuha. Bago bumili, tingnan kung mayroon sa pampublikong aklatan at kung may electronic na bersyon, nababawasan ang gastos. Ang sistema at pamantayan ng pagpapatakbo ng aklatan ay nakaipon kasama ang mga kaugnay na batas sa pahina ng pagsusulong ng aklatan ng Ministry of Education, Culture, Sports, Science and Technology ng Japan. Kapag naghahanap ayon sa pamagat o pangalan ng may-akda, maginhawa ang National Diet Library Search ng Japan. Kapag gusto kumpirmahin ang detalyadong bibliographic na impormasyon, makatutulong din ang [paraan ng pagtatabi ng tala ng pagbabasa](/sns-affiliate-loop/tl/2026/12/15/reading-record/).
 
 Kapag pumipili ng libro, tingnan ang taon ng unang edisyon at edisyon nang magkasama. Ang mga technical book at paliwanag ng sistema ay maaaring may rebisyon, at kapag bumasa ng lumang edisyon, maaaring naiiba ang nilalaman. Tingnan muna ang talaan ng nilalaman at index, at tiyakin kung nasa loob ang gustong malaman bago magsimulang bumasa.
 
@@ -61,7 +61,7 @@ Kapag pumipili ng libro, tingnan ang taon ng unang edisyon at edisyon nang magka
 
 Kapag kukuha ng memo habang bumabasa, itadhana muna ang tuntunin. Kapag kinokopya nang buo ang teksto ng iba, ilagay ang pangalan ng may-akda, pamagat, at pahina. Ang saklaw ng pagkopya at pamamahagi ng libro ay hindi pasyahan mag-isa; kumpirmahin sa komprehensibong pahina ng pagpapakilala ng mga patakaran sa copyright ng Agency for Cultural Affairs ng Japan. Iba ang paghawak ng pansariling memo at ng teksto na ilalathala sa SNS o trabaho.
 
-Ang memo ay hindi kailangang mahaba. Kahit iwan nang isang linya bawat kabanata ang "magagamit" at "hindi kailangan", makatutulong mamaya sa pagbabalik-basa. Sa ebook, iba ang lugar na natitira ang memo bawat device, kaya pasyahan din ang paraan ng pagsasama-sama pagkatapos matapos ang pagbabasa. Ang paraan ng pagkatuto sa ebook ay ibinubuod sa mga paraan ng pagpapatuloy ng pagkatuto sa ebook.
+Ang memo ay hindi kailangang mahaba. Kahit iwan nang isang linya bawat kabanata ang "magagamit" at "hindi kailangan", makatutulong mamaya sa pagbabalik-basa. Sa ebook, iba ang lugar na natitira ang memo bawat device, kaya pasyahan din ang paraan ng pagsasama-sama pagkatapos matapos ang pagbabasa. Ang paraan ng pagkatuto sa ebook ay ibinubuod sa [mga paraan ng pagpapatuloy ng pagkatuto sa ebook](/sns-affiliate-loop/tl/2026/12/11/ebook-learning-habit/).
 
 ## Buod
 

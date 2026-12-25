@@ -40,7 +40,7 @@ Ang manual ng I-O DATA ay nagbibigay-diin na patayin ang kuryente at alisin ang 
 
 ## Ang alikabok ay magsimula sa dry wipe ng malambot na tela
 
-Kapag tatanggalin ang dumi, punasan nang dry gamit ang malambot na tela. Ang alikabok sa ibabaw ay alisin na parang hinahampas nang magaan, at hindi kinaskas nang may pwersa. Ang paligid ng air intake at exhaust port ay lugar na madaling nag-iipon ng alikabok. Ipinapaliwanag ng Buffalo na kapag nabara ang intake at exhaust port, hindi ma-cool ang loob, at nagiging sanhi ng sira o pagpapaikli ng haba ng buhay. Huwag maglagay ng mga bagay sa itaas, iwanang may espasyo sa paligid, at alisin lamang ang alikabok sa labas. Ang mga hakbang sa alikabok sa paligid ng desk ay nakatipon sa paglilinis at pag-aalaga sa ilalim ng desk, at ang pag-aalaga ng PC ay sa artikulo ng PC maintenance.
+Kapag tatanggalin ang dumi, punasan nang dry gamit ang malambot na tela. Ang alikabok sa ibabaw ay alisin na parang hinahampas nang magaan, at hindi kinaskas nang may pwersa. Ang paligid ng air intake at exhaust port ay lugar na madaling nag-iipon ng alikabok. Ipinapaliwanag ng Buffalo na kapag nabara ang intake at exhaust port, hindi ma-cool ang loob, at nagiging sanhi ng sira o pagpapaikli ng haba ng buhay. Huwag maglagay ng mga bagay sa itaas, iwanang may espasyo sa paligid, at alisin lamang ang alikabok sa labas. Ang mga hakbang sa alikabok sa paligid ng desk ay nakatipon sa [paglilinis at pag-aalaga sa ilalim ng desk](/sns-affiliate-loop/tl/2026/12/15/under-desk-cleaning/), at ang pag-aalaga ng PC ay sa [artikulo ng PC maintenance](/sns-affiliate-loop/tl/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Kapag mabigat ang dumi, diluted neutral detergent
 
@@ -61,7 +61,7 @@ Inirerekomenda ng Buffalo na iwasan ang lugar na tinatamaan ng direktang sikat n
 
 ## Kapag may kakaibang tunog o hindi maayos, bago ang paglilinis, ang backup
 
-Ang mga kakaibang tunog tulad ng kari-kari o kachikachi ay maaaring senyales ng sira sa loob, hindi alikabok. Nagrerekomenda din ang Buffalo na kapag may kakaibang tunog, suriin ang kalagayan gamit ang diagnostic software, at ihanda ang bagong external HDD at iba pang tugon. Sa halip na aayusin sa paglilinis, una, tingnan ang artikulo ng backup at ilikas ang data.
+Ang mga kakaibang tunog tulad ng kari-kari o kachikachi ay maaaring senyales ng sira sa loob, hindi alikabok. Nagrerekomenda din ang Buffalo na kapag may kakaibang tunog, suriin ang kalagayan gamit ang diagnostic software, at ihanda ang bagong external HDD at iba pang tugon. Sa halip na aayusin sa paglilinis, una, tingnan ang [artikulo ng backup](/sns-affiliate-loop/tl/2026/12/09/home-office-backup/) at ilikas ang data.
 
 ## Buod
 

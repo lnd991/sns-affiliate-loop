@@ -44,7 +44,7 @@ Ang batayan ay hindi pag-iwan sa mga lugar na naiipon ang init, tulad ng loob ng
 
 ## Ang charging ay sa "panahong kayang bantayan"
 
-Inaabisuhan ng Ministry of Economy, Trade and Industry na ang lithium-ion storage battery ay maaaring biglang mag-init o magnaga dahil sa sobrang charge o abnormal sa loob, kaya mag-charge sa kapaligiran na makakumpirma ng kalagayan ng produkto habang gising. Kapag nadama ang abnormal na init, agad na patayin ang kuryente at ihinto ang charging. Ang cable at charger ay gumamit ng tugma sa device, isaksak hanggang sa terminal, at tingnan din ang alikabok. Makatutulong ang mga item na kumpirmahin sa pagpili ng produkto sa pagkumpirma bago ang paggamit ng mobile battery.
+Inaabisuhan ng Ministry of Economy, Trade and Industry na ang lithium-ion storage battery ay maaaring biglang mag-init o magnaga dahil sa sobrang charge o abnormal sa loob, kaya mag-charge sa kapaligiran na makakumpirma ng kalagayan ng produkto habang gising. Kapag nadama ang abnormal na init, agad na patayin ang kuryente at ihinto ang charging. Ang cable at charger ay gumamit ng tugma sa device, isaksak hanggang sa terminal, at tingnan din ang alikabok. Makatutulong ang mga item na kumpirmahin sa pagpili ng produkto sa [pagkumpirma bago ang paggamit ng mobile battery](/sns-affiliate-loop/tl/2026/12/11/mobile-battery-checklist/).
 
 ## Imbakan at pagdadala kapag hindi ginagamit
 

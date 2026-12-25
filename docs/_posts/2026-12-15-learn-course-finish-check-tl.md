@@ -70,7 +70,7 @@ Kapag umusad hanggang sa huling unit, kumpirmahin sa opisyal na pahina ang kundi
 - Itala ang humintong lugar at dahilan, at isaayos ang plano sa katapusan ng linggo
 - Sa dulo, kumpirmahin sa opisyal na pahina ang kundisyon ng pagtatapos at pagpapakita ng pag-usad
 
-Para sa pagpili bago ang pag-aaral, ang pagkumpirma bago ang aplikasyon ng online na kurso; para sa pagbabalik ng humintong kurso, ang pagkumpirma ng pag-restart ng online na kurso; at para sa pagtatala ng oras ng pag-aaral, ang pagkumpirma kapag nagtatala ng oras ng pag-aaral — mga sanggunian din.
+Para sa pagpili bago ang pag-aaral, ang pagkumpirma bago ang aplikasyon ng online na kurso; para sa pagbabalik ng humintong kurso, ang [pagkumpirma ng pag-restart ng online na kurso](/sns-affiliate-loop/tl/2026/12/15/online-course-restart/); at para sa pagtatala ng oras ng pag-aaral, ang [pagkumpirma kapag nagtatala ng oras ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-study-time-recording/) — mga sanggunian din.
 
 ## Mga Sanggunian
 

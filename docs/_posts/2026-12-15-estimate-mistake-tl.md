@@ -72,7 +72,7 @@ Ang estimate na pinagmumulan ng pagbabayad ay sisiyasatin din ang pagpapakita ng
 
 Pagkatapos magwasto, huwag burahin ang lumang bersyon, at isama sa pagkakasunod ng petsa ang naipadalang email, ang pagbabalik-loob ng kabila, at ang binagong bersyon. Kapag may talahanayan ng kasaysayan (petsa, bersyon, mga pagbabago, kumpirmasyon ng kabila), agad masasagot sa pagtatanong ang mga halaga bago at pagkatapos.
 
-Ang pagkumpirma bago magpadala ay gawing nakatakdang mga hakbang. Isama sa spreadsheet ang kabuuan, tingnan ng mata ang tax rate kada linya, at itugma sa orihinal na email ang pangalan ng padadalhan at registration number. Kahit basahin nang malakas ang halaga, bumababa ang mali sa paglipat. Kapag muli ilalabas ang invoice, tukuyin din ang kapag hiniling ang muling paglalathala ng invoice.
+Ang pagkumpirma bago magpadala ay gawing nakatakdang mga hakbang. Isama sa spreadsheet ang kabuuan, tingnan ng mata ang tax rate kada linya, at itugma sa orihinal na email ang pangalan ng padadalhan at registration number. Kahit basahin nang malakas ang halaga, bumababa ang mali sa paglipat. Kapag muli ilalabas ang invoice, tukuyin din ang [kapag hiniling ang muling paglalathala ng invoice](/sns-affiliate-loop/tl/2026/12/15/business-reissue-invoice/).
 
 Kapag hindi maipagkasunduo sa pagbabawas ng bayad o hindi pagbabayad, magagamit ang mga libreng consultation desk tulad ng Freelance Trouble 110 (proyektong ipinagkatiwala ng Ministry of Health, Labour and Welfare ng Japan).
 
@@ -83,7 +83,7 @@ Kapag hindi maipagkasunduo sa pagbabawas ng bayad o hindi pagbabayad, magagamit 
 - Sa binagong bersyon, isama ang numero ng bersyon, petsa ng paglalathala, mga pagbabago, at pangungusap ng pag-iwalang-bisa ng nakaraang bersyon
 - I-save ang lumang bersyon, at pigilan ang muling pagkakamali sa nakatakdang hakbang ng pagkumpirma bago magpadala
 
-Basahin din: paraan ng pagwawasto kapag napansin ang mali sa resibo — hindi muling isusulat; hihingin sa naglathala ang pagwawasto.
+Basahin din: [paraan ng pagwawasto kapag napansin ang mali sa resibo — hindi muling isusulat; hihingin sa naglathala ang pagwawasto](/sns-affiliate-loop/tl/2026/12/15/receipt-mistake/).
 
 ## Mga Sanggunian
 

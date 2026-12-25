@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag unang tinimbang ang bigat ng mga dokumento o paketeng ipapadala, nababawasan ang abala ng paulit-ulit na pagdagdag ng selyo o bayad sa pagpapadala. Ang timbangan ay nagbabago ang kadalian ng paggamit ayon sa pagtutugma ng bigat ng bagay na titimbangin at ang yunit ng pagpapakita, kaya isulat muna ang mga titimbangin bago ito ilagay. Para sa paraan ng pagbuo ng mga dokumento, makatutulong ang pagkumpirma bago gumamit ng sobre, at para sa paraan ng pagpapadala ng marupok na bagay, ang pagkumpirma bago gumamit ng cushion envelope.
+Kapag unang tinimbang ang bigat ng mga dokumento o paketeng ipapadala, nababawasan ang abala ng paulit-ulit na pagdagdag ng selyo o bayad sa pagpapadala. Ang timbangan ay nagbabago ang kadalian ng paggamit ayon sa pagtutugma ng bigat ng bagay na titimbangin at ang yunit ng pagpapakita, kaya isulat muna ang mga titimbangin bago ito ilagay. Para sa paraan ng pagbuo ng mga dokumento, makatutulong ang [pagkumpirma bago gumamit ng sobre](/sns-affiliate-loop/tl/2026/12/11/envelope-checklist/), at para sa paraan ng pagpapadala ng marupok na bagay, ang [pagkumpirma bago gumamit ng cushion envelope](/sns-affiliate-loop/tl/2026/12/11/cushion-envelope-checklist/).
 
 ## Mga Bagay na Titingnan Bago Gumamit
 

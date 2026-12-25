@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kung gaano katagal ang isang gawain o learning block ay mahirap malaman hanggang sa matapos ito. Sa stopwatch, masusukat nang direkta mula sa pagsisimula hanggang sa paghinto, at maiiwan din ang lap sa bawat seksyon, kaya maaaring balikan sa huli ang pagitan ng tantiya at aktwal na resulta. Kapag gagamitin ang nasukat na oras sa pagbuo ng gawi, madaling makapagpasya sa gamit ng tala kapag binasa ito kasama ang gawi sa pag-aaral sa work-from-home at side job at ang pamamahala ng oras sa work-from-home.
+Kung gaano katagal ang isang gawain o learning block ay mahirap malaman hanggang sa matapos ito. Sa stopwatch, masusukat nang direkta mula sa pagsisimula hanggang sa paghinto, at maiiwan din ang lap sa bawat seksyon, kaya maaaring balikan sa huli ang pagitan ng tantiya at aktwal na resulta. Kapag gagamitin ang nasukat na oras sa pagbuo ng gawi, madaling makapagpasya sa gamit ng tala kapag binasa ito kasama ang [gawi sa pag-aaral sa work-from-home at side job](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/) at ang [pamamahala ng oras sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/).
 
 ## Mga Bagay na Titingnan Bago Maglagay
 

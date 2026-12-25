@@ -13,7 +13,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pinagpapasyahan kung ilang minuto ang hati ng konsentrasyon, kung gagawing gabay ang haba hanggang sa maubos ang buhangin ng hourglass, makikita ang natitirang oras hindi sa numero kundi sa paraan ng pagliit ng buhangin. Ang hourglass ay hindi gumagamit ng baterya o tunog, at kapag binaliktad ay mauulit ang parehong haba, kaya sa paglalagay lamang ng isa sa ibabaw ng desk ay nagiging senyales na ng paghahati. Para sa paksa ng pagsasaayos ng kapaligiran sa trabaho, makatutulong ang digital detox sa work-from-home, at para sa pagbuo ng oras sa isang araw, ang time management sa work-from-home.
+Kapag pinagpapasyahan kung ilang minuto ang hati ng konsentrasyon, kung gagawing gabay ang haba hanggang sa maubos ang buhangin ng hourglass, makikita ang natitirang oras hindi sa numero kundi sa paraan ng pagliit ng buhangin. Ang hourglass ay hindi gumagamit ng baterya o tunog, at kapag binaliktad ay mauulit ang parehong haba, kaya sa paglalagay lamang ng isa sa ibabaw ng desk ay nagiging senyales na ng paghahati. Para sa paksa ng pagsasaayos ng kapaligiran sa trabaho, makatutulong ang [digital detox sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-digital-detox/), at para sa pagbuo ng oras sa isang araw, ang [time management sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-scheduling/).
 
 ## Mga bagay na tingnan bago bumili
 

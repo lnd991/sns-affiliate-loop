@@ -36,7 +36,7 @@ Ang e-book, kapag nag-install ng application at bumili ng aklat, ay mababasa aga
 
 ## Bilugan sa isa ang babasahin
 
-Pasyahin sa isang linya ang layunin ng pagsisimula ng e-book. Ang nilalaman ay maaaring anuman, tulad ng kaalamang gagamitin sa trabaho, pagkumpirma ng mga hakbang, o pangkalahatang-ideya ng larangang interesado, ngunit huwag bumili ng maraming aklat sa simula pa lamang; kapag binilugan muna sa isang aklat, madaling pumili. Sa piniling aklat, tingnan ang nilalaman at ang mayroon o wala ng libreng sample, at kumpirmahin kung kasama ang saklaw na nais malaman at kung haba na kayang tapusin ang pagbabasa. Ang paraan ng pagpapasya sa layunin at oras ng pagbabasa ay nakatipon sa pagkumpirma bago magsimula ng pagbabasa.
+Pasyahin sa isang linya ang layunin ng pagsisimula ng e-book. Ang nilalaman ay maaaring anuman, tulad ng kaalamang gagamitin sa trabaho, pagkumpirma ng mga hakbang, o pangkalahatang-ideya ng larangang interesado, ngunit huwag bumili ng maraming aklat sa simula pa lamang; kapag binilugan muna sa isang aklat, madaling pumili. Sa piniling aklat, tingnan ang nilalaman at ang mayroon o wala ng libreng sample, at kumpirmahin kung kasama ang saklaw na nais malaman at kung haba na kayang tapusin ang pagbabasa. Ang paraan ng pagpapasya sa layunin at oras ng pagbabasa ay nakatipon sa [pagkumpirma bago magsimula ng pagbabasa](/sns-affiliate-loop/tl/2026/12/15/reading-before-start/).
 
 ## Unang pasyahin ang device at application
 
@@ -57,11 +57,11 @@ Dahil madalas nakaimbak ang mga aklat naka-ugnay sa account, pasyahin muna sa is
 
 ## Basahin ang screen ng aplikasyon sa subscription
 
-Kapag gagamit ng serbisyong unlimited reading, basahin ang mga kundisyon bago mag-apply. Kumpirmahin ang panahon ng libreng pagsubok at ang singil pagkatapos, ang mayroon o wala ng awtomatikong pag-renew, ang paraan ng pagkansela, at kung kasama ba sa unlimited reading. Sa pahina ng transaksyon ng Consumer Affairs Agency ng Japan din, hinihikayat ang pag-iingat sa mga problema sa regular na pagbili at ang pag-iimbak ng screenshot ng huling screen ng pagkumpirma. Kapag inimbak ang pagpapakita ng screen ng aplikasyon at itinala sa kalendaryo ang petsa ng pagtatapos ng libreng panahon, maiiwasan ang hindi sinasadyang singil. Ang paraan ng pag-aaral sa serbisyong unlimited reading ay maaari ring gamitin bilang sanggunian ang mga kaya sa pagpapatuloy ng pag-aaral gamit ang e-book.
+Kapag gagamit ng serbisyong unlimited reading, basahin ang mga kundisyon bago mag-apply. Kumpirmahin ang panahon ng libreng pagsubok at ang singil pagkatapos, ang mayroon o wala ng awtomatikong pag-renew, ang paraan ng pagkansela, at kung kasama ba sa unlimited reading. Sa pahina ng transaksyon ng Consumer Affairs Agency ng Japan din, hinihikayat ang pag-iingat sa mga problema sa regular na pagbili at ang pag-iimbak ng screenshot ng huling screen ng pagkumpirma. Kapag inimbak ang pagpapakita ng screen ng aplikasyon at itinala sa kalendaryo ang petsa ng pagtatapos ng libreng panahon, maiiwasan ang hindi sinasadyang singil. Ang paraan ng pag-aaral sa serbisyong unlimited reading ay maaari ring gamitin bilang sanggunian ang [mga kaya sa pagpapatuloy ng pag-aaral gamit ang e-book](/sns-affiliate-loop/tl/2026/12/11/ebook-learning-habit/).
 
 ## Subukan ang paraan ng pag-iiwan ng memo at highlight
 
-Sa e-book, madalas naiiwan sa loob ng application ang mga guhit na hinila at mga memo, at may mga kasong hindi maililipat sa ibang application. Bago magsimula, subukan ang paghihiwalay ng kulay ng highlight, ang pag-export ng memo, at ang saklaw ng pag-quote. Sa mga naiwang memo, pasyahin ang paraan ng pagsasama-sama sa isang lugar pagkatapos magbasa. Ang paraan ng pagsasama-sama ay tukuyin sa pagkumpirma ng paraan ng paggawa ng study note.
+Sa e-book, madalas naiiwan sa loob ng application ang mga guhit na hinila at mga memo, at may mga kasong hindi maililipat sa ibang application. Bago magsimula, subukan ang paghihiwalay ng kulay ng highlight, ang pag-export ng memo, at ang saklaw ng pag-quote. Sa mga naiwang memo, pasyahin ang paraan ng pagsasama-sama sa isang lugar pagkatapos magbasa. Ang paraan ng pagsasama-sama ay tukuyin sa [pagkumpirma ng paraan ng paggawa ng study note](/sns-affiliate-loop/tl/2026/12/15/learn-study-note-method/).
 
 ## Kumpirmahin ang paghawak ng biniling mga aklat at ang copyright
 

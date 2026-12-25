@@ -13,7 +13,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag mahahabang oras ang ginugol sa bahay, ang pagsasara ng hangin, katuyuan, at alikabok ay dahan-dahang nakakaapekto sa konsentrasyon sa trabaho. Bago bumili ng mga kagamitan sa air quality, kung una pang mapagpapasyahan ang "gusto bang mag-bentilasyon, ayusin ang kahalumigmigan, o bawasan ang alikabok", nababawasan ang mga walang kuwentang bibilhin. Para sa pagbaba ng kahalumigmigan, makatutulong ang mga kailangang tingnan bago bumili ng dehumidifier; kapag nababahala sa katuyuan, ang mga kailangang tingnan bago bumili ng desk humidifier; at para sa paglaban sa alikabok, ang mga kailangang tingnan bago bumili ng maliit na air purifier.
+Kapag mahahabang oras ang ginugol sa bahay, ang pagsasara ng hangin, katuyuan, at alikabok ay dahan-dahang nakakaapekto sa konsentrasyon sa trabaho. Bago bumili ng mga kagamitan sa air quality, kung una pang mapagpapasyahan ang "gusto bang mag-bentilasyon, ayusin ang kahalumigmigan, o bawasan ang alikabok", nababawasan ang mga walang kuwentang bibilhin. Para sa pagbaba ng kahalumigmigan, makatutulong ang [mga kailangang tingnan bago bumili ng dehumidifier](/sns-affiliate-loop/tl/2026/12/11/dehumidifier-checklist/); kapag nababahala sa katuyuan, ang [mga kailangang tingnan bago bumili ng desk humidifier](/sns-affiliate-loop/tl/2026/12/11/desk-humidifier-checklist/); at para sa paglaban sa alikabok, ang [mga kailangang tingnan bago bumili ng maliit na air purifier](/sns-affiliate-loop/tl/2026/12/11/air-purifier-checklist/).
 
 ## Mga bagay na tingnan bago bumili
 

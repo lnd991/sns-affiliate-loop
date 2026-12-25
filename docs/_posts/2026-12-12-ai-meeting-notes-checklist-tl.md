@@ -86,7 +86,7 @@ Ang mga binagong bahagi ay idagdag nang hindi binubura ang orihinal na pangungus
 - Itugma ang mga pangalan at numero sa orihinal, at burahin ang personal na impormasyon at impormasyon ng pagpapatunay bago ibahagi
 - Gawing listahan ang pagsusuri muli bago ibahagi, at iwanan ang mga pagwawasto na may petsa at bersyon
 
-Bilang karagdagang basahin, makatutulong din ang mga hakbang sa pagtiyak ng saling-wika ng AI — pagwawasto ng mga termino, numero, at wakas ng pangungusap sa tabi ng orihinal — at ang mga titingnan kapag gumagawa ng paglalarawan ng imahe gamit ang AI.
+Bilang karagdagang basahin, makatutulong din ang [mga hakbang sa pagtiyak ng saling-wika ng AI — pagwawasto ng mga termino, numero, at wakas ng pangungusap sa tabi ng orihinal](/sns-affiliate-loop/tl/2026/12/15/ai-translation-review-check/) — at ang mga titingnan kapag gumagawa ng paglalarawan ng imahe gamit ang AI.
 
 ## Mga Sanggunian
 

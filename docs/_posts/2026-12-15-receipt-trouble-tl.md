@@ -49,7 +49,7 @@ Kahit iisang "suliranin ng resibo", nagbabago ang tugon kung kakulangan ng dokum
 
 Kahit walang laman ang pangalan sa address, hindi agad ito tiyak na kakulangan. Sa simplified invoice ng mga negosyong retail, kainan, taxi at iba pa, kinikilala ang paglalaggit ng pangalan sa address at ang pagsulat lamang ng isa sa tax rate o halaga ng buwis (National Tax Agency ng Japan). Unang tingnan ang uri ng negosyo at ang pormat, at pasyahan kung karaniwang invoice o simplified invoice.
 
-Kapag kahina-hinala ang registration number, sa site ng paglathala ng qualified invoice issuer, hanapin ang numerong 13 digit maliban sa T. Kapag hindi mahanap, ihiwalay muna kung mali ang pagkakopya ng numero o walang rehistrasyon ang tagapag-isyu bago itanong sa tagapag-isyu. Ang detalye ng paraan ng pagwawasto ay tinipon sa pagwawasto kapag napansin ang mali sa resibo.
+Kapag kahina-hinala ang registration number, sa site ng paglathala ng qualified invoice issuer, hanapin ang numerong 13 digit maliban sa T. Kapag hindi mahanap, ihiwalay muna kung mali ang pagkakopya ng numero o walang rehistrasyon ang tagapag-isyu bago itanong sa tagapag-isyu. Ang detalye ng paraan ng pagwawasto ay tinipon sa [pagwawasto kapag napansin ang mali sa resibo](/sns-affiliate-loop/tl/2026/12/15/receipt-mistake/).
 
 ## Ang hindi pagkakatugma ng halaga at dalawang pagtatala, itugma ang mga tala
 
@@ -57,7 +57,7 @@ Kapag hindi tugma ang halaga, isahan ang resibo, statement ng card, bankbook, at
 
 ## Kumpirmahin ang electronic na data at ang panahon ng pag-iimbak
 
-Ang mga resibong natanggap sa pamamagitan ng attach sa email o download, hinihingi ng Electronic Bookkeeping Act na itabi hindi lamang bilang pinintang papel kundi bilang electronic na data. Lagyan ng pangalan ng maintindihan ang petsa ng transaksyon at ang kabila, at kapag hinati ang folder, nagiging madali ang paghahanap. Ang mga tiyak na kinakailangan ay iniaayos sa digitalisasyon ng resibo.
+Ang mga resibong natanggap sa pamamagitan ng attach sa email o download, hinihingi ng Electronic Bookkeeping Act na itabi hindi lamang bilang pinintang papel kundi bilang electronic na data. Lagyan ng pangalan ng maintindihan ang petsa ng transaksyon at ang kabila, at kapag hinati ang folder, nagiging madali ang paghahanap. Ang mga tiyak na kinakailangan ay iniaayos sa [digitalisasyon ng resibo](/sns-affiliate-loop/tl/2026/12/15/receipt-digitization/).
 
 Sa panahon ng pag-iimbak, ang invoice at resibong ginawa o natanggap kaugnay ng negosyo ay sinasabing 5 taon, at ang statutory na libro ay 7 taon (National Tax Agency ng Japan No.2080). Para hindi itapon o burahin bago lumampas ang takda, ihiwalay bawat folder ng taon.
 
@@ -65,7 +65,7 @@ Sa panahon ng pag-iimbak, ang invoice at resibong ginawa o natanggap kaugnay ng 
 
 Kapag ikaw ang panig na mag-iisyu ng resibo, para handa sa kahilingan ng muling pag-isyu, iwan ang kopya ng petsa · halaga · pangalan sa address · numero ng pag-isyu. Ang paraan ng pagsulat ng halaga at halaga ng consumption tax, at ang kung kinakailangan ba ang revenue stamp, kumpirmahin sa gabay sa stamp tax ng National Tax Agency ng Japan.
 
-Kapag hindi mapasyahan, kumonsulta sa bintana ng tax office, sa reduced tax rate · invoice call center ng consumption tax, o sa tax accountant. Kapag nakuha ang kopya ng resibo, ang kaugnay na bahagi ng libro, at ang email sa kabila, mabilis ang usapan. Ang kaugnayan sa invoice ay sumangguni din sa invoice at invoice system.
+Kapag hindi mapasyahan, kumonsulta sa bintana ng tax office, sa reduced tax rate · invoice call center ng consumption tax, o sa tax accountant. Kapag nakuha ang kopya ng resibo, ang kaugnay na bahagi ng libro, at ang email sa kabila, mabilis ang usapan. Ang kaugnayan sa invoice ay sumangguni din sa [invoice at invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/).
 
 ## Buod
 

@@ -38,13 +38,13 @@ Ang desk light ay madaling pasyahin sa "lugar na mailalagayan". Ngunit kahit par
 
 Sa kalagayan na naka-off ang monitor o may madilim na background, tingnan kung saan lumilitaw ang ilaw ng light. Sa Computer Workstations eTool ng Occupational Safety and Health Administration ng Estados Unidos (OSHA), ipinapakita na ilagay ang ibabaw ng display sa 90 degrees laban sa bintana o pinagmumulan ng ilaw, at ilagay ang task lighting sa posisyong hindi nagninilag ang ilaw sa screen. Kapag sinubukan sa pagkakasunod na bahagyang i-tagilid ang head ng light, ilipat sa harap o gilid, at bahagyang ibaba ang direksyon ng monitor, mas madaling ihambing ang mga pagbabago.
 
-Ang alikabok ng screen din ay nagpapadami ng pagpapakita, kaya punasin muna bago baguhin ang kaayusan. Sa parehong dokumento, itinuturo din na kapag nasa likod ng screen ang pinagmumulan ng ilaw, mahirap makita ang screen dahil sa pagkakaiba ng liwanag. Ang posisyon ng mismong monitor ay mas malalim na tinatalakay sa artikulo tungkol sa pagsusuri muli ng kaayusan ng top board ng desk.
+Ang alikabok ng screen din ay nagpapadami ng pagpapakita, kaya punasin muna bago baguhin ang kaayusan. Sa parehong dokumento, itinuturo din na kapag nasa likod ng screen ang pinagmumulan ng ilaw, mahirap makita ang screen dahil sa pagkakaiba ng liwanag. Ang posisyon ng mismong monitor ay mas malalim na tinatalakay sa [artikulo tungkol sa pagsusuri muli ng kaayusan ng top board ng desk](/sns-affiliate-loop/tl/2026/12/15/desk-top-layout/).
 
 ## Pasyahin ang kaliwa-kanan sa anino ng kamay
 
 Susunod, sa posture ng pagsusulat sa papel o pag-type ng keyboard, tingnan kung bumabagsak ang anino sa kamay. Kapag inilagay ang light sa parehong gilid ng ginagamit na kamay, maaaring magpatong ang anino ng kamay sa mga teksto. Una, ilipat ang light sa kaliwa at kanan, at ihambing ang kapal at paraan ng pagpasok ng anino. Kapag makapal ang anino, subukan sa pagkakasunod na bahagyang itaas ang light, ilayo sa kamay, at gumamit ng cover na naghahati-hati ng ilaw.
 
-Kumpirmahin din kung pinapaliit ng paa ng istand ang lugar ng paglalagay ng keyboard at mouse. Kapag makitid ang top board, ang mga kandidato ay pagpapalit sa clamp type o monitor light bar, ngunit ang mga kumpirmahin bago bumili ay tinipon sa mga kailangang kumpirmahin bago gumamit ng desk light.
+Kumpirmahin din kung pinapaliit ng paa ng istand ang lugar ng paglalagay ng keyboard at mouse. Kapag makitid ang top board, ang mga kandidato ay pagpapalit sa clamp type o monitor light bar, ngunit ang mga kumpirmahin bago bumili ay tinipon sa [mga kailangang kumpirmahin bago gumamit ng desk light](/sns-affiliate-loop/tl/2026/12/11/desk-light-checklist/).
 
 ## Itugma ang taas at anggulo
 
@@ -56,7 +56,7 @@ Sa clamp type, kumpirmahin din kung angkop sa kapal ng top board, at kung gumaga
 
 Kapag maliwanag lamang ang kamay at madilim ang paligid, madaling mapagod ang mata. Ang dokumento ng OSHA din ay nagsasabing ang malaking pagkakaiba ng liwanag ng screen, work surface, at paligid ay humahantong sa pagod at sakit ng ulo, at hinihikayat ang paggamit ng diffuse light na maayos ang distribusyon. Ang dingding at top board ay mas mahirap mag-nilag sa mga kulay na walang kintab, at sinasabing mas kaunti ang pandilat kung paghihiwalayin ang maraming mahinang light kaysa maglagay ng isang malakas na light.
 
-Pagsamahan ang liwanag ng kisame, at sa gabi, bahagyang ibaba rin ang liwanag ng screen. Para sa pagkakatugma sa kabuuan ng silid, kapaki-pakinabang din ang kasipagan sa kadiliman ng silid sa hapon at lighting.
+Pagsamahan ang liwanag ng kisame, at sa gabi, bahagyang ibaba rin ang liwanag ng screen. Para sa pagkakatugma sa kabuuan ng silid, kapaki-pakinabang din ang [kasipagan sa kadiliman ng silid sa hapon at lighting](/sns-affiliate-loop/tl/2026/12/15/evening-room-lighting/).
 
 ## Mga kumpirmahin pagkatapos magbago
 
@@ -77,7 +77,7 @@ Pagsamahan ang liwanag ng kisame, at sa gabi, bahagyang ibaba rin ang liwanag ng
 
 Para sa pagsusuri ng buong working environment, magagamit din ang checklist para sa pagkumpirma ng working environment sa mga gabay sa telework ng Ministry of Health, Labour and Welfare ng Japan.
 
-Basahin din: pagsusuri muli ng kaayusan ng monitor arm — kumpirmahin sa pagkakasunod ang taas, distansya, at pagkahadlang ng screen
+Basahin din: [pagsusuri muli ng kaayusan ng monitor arm — kumpirmahin sa pagkakasunod ang taas, distansya, at pagkahadlang ng screen](/sns-affiliate-loop/tl/2026/12/15/monitor-arm-layout/)
 
 ## Mga Sanggunian
 

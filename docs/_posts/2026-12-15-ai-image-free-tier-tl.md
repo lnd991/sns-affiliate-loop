@@ -61,7 +61,7 @@ Dahil magkakaiba ang paraan ng pagbilang ng limitasyon sa bawat serbisyo, hindi 
 
 ## Suriin din ang paghawak ng output bilang bahagi ng libreng tier
 
-Kahit ang mga imaheng ginawa nang libre, ang kundisyon ng paglalathala at komersyal na paggamit ay kinakailangang kumpirmahin nang hiwalay. Sa pahina ng paggawa ng imahe ng Gemini, ipinaliliwanag na ang mga imaheng ginawa ay may hindi nakikitang watermark na SynthID. Dahil ito ay mekanismong nakikilala ang AI-generated, hindi ito tatangkaing tanggalin kundi gagamitin nang tapat. Ang kung pinapayagan ba ang komersyal na paggamit at ang pagpapakita ng credit ay kumpirmahin ang mga tuntunin ng bawat serbisyo, tulad ng pagsusuri ng komersyal na paggamit ng mga imaheng ginawa ng AI. Ang pagpili ng gamit sa bawat uri ng imahe ay iniaayos sa pagpili kung kailan gagamitin ang AI image generation.
+Kahit ang mga imaheng ginawa nang libre, ang kundisyon ng paglalathala at komersyal na paggamit ay kinakailangang kumpirmahin nang hiwalay. Sa pahina ng paggawa ng imahe ng Gemini, ipinaliliwanag na ang mga imaheng ginawa ay may hindi nakikitang watermark na SynthID. Dahil ito ay mekanismong nakikilala ang AI-generated, hindi ito tatangkaing tanggalin kundi gagamitin nang tapat. Ang kung pinapayagan ba ang komersyal na paggamit at ang pagpapakita ng credit ay kumpirmahin ang mga tuntunin ng bawat serbisyo, tulad ng pagsusuri ng komersyal na paggamit ng mga imaheng ginawa ng AI. Ang pagpili ng gamit sa bawat uri ng imahe ay iniaayos sa [pagpili kung kailan gagamitin ang AI image generation](/sns-affiliate-loop/tl/2026/12/15/ai-image-when-to-use/).
 
 ## Pagpapasya kung lilipat ba sa bayad na plano
 
@@ -74,7 +74,7 @@ Ang pag-iisip ng paglipat ay kapag mataas ang dalas na natitigil ang trabaho dah
 - Piliin ang mga kahilingan, paghiwalayin ang mga usapan, i-save ang mga output, at bawasan ang walang kwentang paggawa
 - Kasama sa mga aytem na susuriin ang paghawak ng output, tulad ng watermark at komersyal na paggamit
 
-Mga kaugnay na artikulo: Pag-unawa sa Libreng Tier ng AI Translation — paghahambing ayon sa bilang ng karakter, tampok, at paghawak ng data.
+Mga kaugnay na artikulo: [Pag-unawa sa Libreng Tier ng AI Translation — paghahambing ayon sa bilang ng karakter, tampok, at paghawak ng data](/sns-affiliate-loop/tl/2026/12/15/ai-translation-free-tier/).
 
 ## Mga Sanggunian
 

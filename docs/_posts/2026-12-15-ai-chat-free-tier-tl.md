@@ -69,7 +69,7 @@ Ang pagpapasya kung aangatin ba ang bayad na plano ay nakabatay sa dalas na nati
 - Ang mahahabang usapan at malalaking attachment ay malaki ang pagkonsumo, kaya harapin ito sa bagong usapan, maikling kahilingan, at sabayang paggamit ng iba pang serbisyo
 - Kahit sa libreng tier, kumpirmahin ang setting sa paggamit sa pag-aaral at ang impormasyong iinput
 
-Mga kaugnay na artikulo: Pag-unawa sa Libreng Tier ng AI Coding — ano ang kayang gawin at ano ang kulang; [Pag-unawa sa Libreng Tier ng AI Image Generation — Pagbasa sa Tatlong Layer na Tampok, Bilang, at Kundisyon](/sns-affiliate-loop/tl/2026/12/15/ai-image-free-tier/); at Pag-unawa sa Libreng Tier ng AI Minutes — pagbasa nang paghihiwalay sa minuto, bilang, at kundisyon.
+Mga kaugnay na artikulo: Pag-unawa sa Libreng Tier ng AI Coding — ano ang kayang gawin at ano ang kulang; [Pag-unawa sa Libreng Tier ng AI Image Generation — Pagbasa sa Tatlong Layer na Tampok, Bilang, at Kundisyon](/sns-affiliate-loop/tl/2026/12/15/ai-image-free-tier/); at [Pag-unawa sa Libreng Tier ng AI Minutes — pagbasa nang paghihiwalay sa minuto, bilang, at kundisyon](/sns-affiliate-loop/tl/2026/12/15/ai-minutes-free-tier/).
 
 ## Mga Sanggunian
 

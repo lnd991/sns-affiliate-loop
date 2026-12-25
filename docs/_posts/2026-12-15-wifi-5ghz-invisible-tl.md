@@ -68,7 +68,7 @@ Kapag binago ang pangalan ng SSID o password, sa nakakonektang terminal, burahin
 - Kumpirmahin sa panig ng router kung naka-enable ang 5GHz na wireless
 - Ilapit at i-update ang listahan, at mag-restart kung kinakailangan
 
-Ang pagsusuri muli sa kabuuang setting ay sumangguni din sa pagsusuri muli ng setting ng router, at ang hindi pagdating ng signal ay sa checklist ng mesh Wi-Fi. Ang ligtas na setting ng home Wi-Fi ay sumangguni din sa seguridad ng home Wi-Fi.
+Ang pagsusuri muli sa kabuuang setting ay sumangguni din sa [pagsusuri muli ng setting ng router](/sns-affiliate-loop/tl/2026/12/15/router-settings-review/), at ang hindi pagdating ng signal ay sa [checklist ng mesh Wi-Fi](/sns-affiliate-loop/tl/2026/12/11/mesh-wifi-checklist/). Ang ligtas na setting ng home Wi-Fi ay sumangguni din sa [seguridad ng home Wi-Fi](/sns-affiliate-loop/tl/2026/12/09/home-wifi-security/).
 
 ## Mga Sanggunian
 

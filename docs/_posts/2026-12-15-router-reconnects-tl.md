@@ -44,7 +44,7 @@ Sa laptop na Windows atbp., para sa pagtitipid ng kuryente, maaaring mamatay ang
 
 ## Suriin muli ang signal at channel
 
-Susunod ay signal. Inirerekomenda ng Apple ang setting na pagsasama ng SSID ng bawat band sa iisang pangalan, channel na awtomatiko, at lapad ng 2.4GHz band sa 20MHz. Madali ang interference ng 2.4GHz band sa microwave at mga kagamitan ng Bluetooth, at maaaring maging parehong channel ng router ng kapitbahay. Ginagabayan din ng Microsoft ang paraan ng pagbabago ng channel para mabawasan ang interference. Dahil umaapekto rin ang distansya, dingding, at metal na muwebles, ang pagkumpirmahin ng lugar ng paglalagay ay sumangguni din sa mga paraan sa mga lugar na hindi naaabot ng Wi-Fi.
+Susunod ay signal. Inirerekomenda ng Apple ang setting na pagsasama ng SSID ng bawat band sa iisang pangalan, channel na awtomatiko, at lapad ng 2.4GHz band sa 20MHz. Madali ang interference ng 2.4GHz band sa microwave at mga kagamitan ng Bluetooth, at maaaring maging parehong channel ng router ng kapitbahay. Ginagabayan din ng Microsoft ang paraan ng pagbabago ng channel para mabawasan ang interference. Dahil umaapekto rin ang distansya, dingding, at metal na muwebles, ang pagkumpirmahin ng lugar ng paglalagay ay sumangguni din sa [mga paraan sa mga lugar na hindi naaabot ng Wi-Fi](/sns-affiliate-loop/tl/2026/12/15/wifi-dead-zone/).
 
 ## Kumpirmahin kung nakuha ang IP address
 
@@ -71,9 +71,9 @@ Panghuli ay panig ng router. Ang binabanggit ng gabay ng Ministry of Internal Af
 - Kumpirmahin kung nakuha ang IP address, at suriin ang pagdodoble ng DHCP at lease
 - Kapag nagpatuloy pa rin, gawing pinakabago ang firmware at setting ng encryption
 
-Ang setting ng kabuuang Wi-Fi sa tahanan ay sumangguni din sa setting ng seguridad ng home Wi-Fi.
+Ang setting ng kabuuang Wi-Fi sa tahanan ay sumangguni din sa [setting ng seguridad ng home Wi-Fi](/sns-affiliate-loop/tl/2026/12/09/home-wifi-security/).
 
-Basahin din: kapag pakiramdam ay mabagal lang ang Wi-Fi sa gabi — pagkakasunod ng pagkumpirmahin sa parehong kondisyon.
+Basahin din: [kapag pakiramdam ay mabagal lang ang Wi-Fi sa gabi — pagkakasunod ng pagkumpirmahin sa parehong kondisyon](/sns-affiliate-loop/tl/2026/12/15/wifi-slow-at-night/).
 
 ## Mga Sanggunian
 

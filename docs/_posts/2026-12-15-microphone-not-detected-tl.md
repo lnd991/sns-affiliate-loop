@@ -49,7 +49,7 @@ Sa sumusunod na talahanayan, hatiin ang sariling kalagayan.
 
 Una, tingnan kung tama ang koneksyon ng mikropono. Kapag gumagamit ng USB hub, tanggalin ang hub at ikonekta nang direkta sa ibang USB port ng mismong PC. Sa 3.5mm terminal, ayon sa gabay ng Microsoft, pink ang input ng mikropono at berde ang audio output. Sa USB-C na adapter, kumpirmahin din kung sinusuportahan ang audio. Sa Bluetooth na mikropono, suriin muli ang pairing at koneksyon.
 
-Susunod, kumpirmahin ang input sa gilid ng Windows. Piliin ang device sa "Settings" → "System" → "Sound" → "Input", at tingnan sa test ng mikropono kung nasasalamin sa meter ang boses. May mga kasong nalulutas sa napili lang pala ang ibang mikropono. Para sa paghihiwalay ng dahilan bawat paraan ng koneksyon, makatutulong din ang pagkakasunod ng pagkumpirma kapag hindi nakikilala ang headset.
+Susunod, kumpirmahin ang input sa gilid ng Windows. Piliin ang device sa "Settings" → "System" → "Sound" → "Input", at tingnan sa test ng mikropono kung nasasalamin sa meter ang boses. May mga kasong nalulutas sa napili lang pala ang ibang mikropono. Para sa paghihiwalay ng dahilan bawat paraan ng koneksyon, makatutulong din ang [pagkakasunod ng pagkumpirma kapag hindi nakikilala ang headset](/sns-affiliate-loop/tl/2026/12/15/headset-not-detected/).
 
 ## Kumpirmahin ang pahintulot sa mikropono ng Windows
 
@@ -65,13 +65,13 @@ Dahil hindi lumalabas sa listahan ang mga desktop app, kinokontrol sa "Payagan a
 
 Kahit pinapayagan sa gilid ng Windows, hindi magagamit kapag walang pahintulot sa gilid ng app. Sa setting ng meeting app, tingnan kung ang input ay ang nais na mikropono, at kung hindi naka-mute. Alisin din ang mute switch ng headset at ang mute sa gilid ng service.
 
-Kapag ginagamit ang meeting service sa browser, kinakailangan din ang pahintulot bawat site. Sa Chrome, kumpirmahin sa "Settings" → "Privacy and security" → "Site settings" → "Microphone" ang pahintulot ng target site at ang default na mikropono. Sa Microsoft Edge din, bukod sa pahintulot ng Windows, kinakailangan ang pahintulot bawat site. Kapag hindi tumatagos, i-restart ang browser o PC. Nahawakan din sa pag-iisip ng input sa gilid ng app kapag hindi ginagamit ang mikropono ng headset.
+Kapag ginagamit ang meeting service sa browser, kinakailangan din ang pahintulot bawat site. Sa Chrome, kumpirmahin sa "Settings" → "Privacy and security" → "Site settings" → "Microphone" ang pahintulot ng target site at ang default na mikropono. Sa Microsoft Edge din, bukod sa pahintulot ng Windows, kinakailangan ang pahintulot bawat site. Kapag hindi tumatagos, i-restart ang browser o PC. Nahawakan din sa pag-iisip ng input sa gilid ng app [kapag hindi ginagamit ang mikropono ng headset](/sns-affiliate-loop/tl/2026/12/15/device-headset-mic-not-used/).
 
 ## Ihiwalay ang dahilan sa driver at ibang PC
 
 Kung hindi gumagaling hanggang dito, muling i-install ang driver. I-expand ang "Sound, video and game controllers" sa Device Manager, i-right-click ang audio device, at piliin ang "Uninstall device". Isaklaw ang "Delete the driver software for this device" at isagawa, at i-restart ang PC. Kapag hindi muling na-install, isagawa ang "Action" → "Scan for hardware changes", at i-update sa "Update driver".
 
-Kung hindi pa rin, subukan ang parehong mikropono sa ibang PC. Kapag nakilala sa ibang PC, nasa gilid ng PC; kapag hindi sa anumang PC, problema sa gilid ng mikropono. Ipaalam sa support ng manufacturer ang mga nasubukang hakbang at ang pagpapakita ng error para makapagkonsulta. Para sa pagkumpirma bago palitan, makatutulong din ang pagkumpirma bago ang paggamit ng PC microphone.
+Kung hindi pa rin, subukan ang parehong mikropono sa ibang PC. Kapag nakilala sa ibang PC, nasa gilid ng PC; kapag hindi sa anumang PC, problema sa gilid ng mikropono. Ipaalam sa support ng manufacturer ang mga nasubukang hakbang at ang pagpapakita ng error para makapagkonsulta. Para sa pagkumpirma bago palitan, makatutulong din ang [pagkumpirma bago ang paggamit ng PC microphone](/sns-affiliate-loop/tl/2026/12/11/pc-microphone-checklist/).
 
 ## Buod
 

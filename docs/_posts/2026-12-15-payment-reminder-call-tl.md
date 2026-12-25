@@ -66,7 +66,7 @@ Pagkatapos ng tawag, iwan ang petsa at oras ng tawag, pangalan ng kabila, napagk
 - Sabihin bilang mga katotohanan ang 4: halaga, petsa ng singil, bilang ng singil, at bank account
 - Pagkatapos ng tawag, itala ang nilalaman ng pangako at susunod na araw ng kumpirmasyon, at ibahagi din sa email
 
-Ang mga hakbang ng pag-isyu ng invoice ay makatutulong sa checklist ng pag-isyu ng invoice, at ang pag-aayos sa paligid ng singilin ay makatutulong din sa paghawak ng invoice sa work-from-home.
+Ang mga hakbang ng pag-isyu ng invoice ay makatutulong sa checklist ng pag-isyu ng invoice, at ang pag-aayos sa paligid ng singilin ay makatutulong din sa [paghawak ng invoice sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-invoicing/).
 
 Kaugnay na pagbabasa: mga kailangang kumpirmahin bago magpalit ng accounting software.
 

@@ -44,7 +44,7 @@ Ang naalalang nilalaman ay gamitin nang isang beses sa pagsasanay o maliit na ou
 
 ## Paliitin ang tala sa 3 linya
 
-Pasyahan sa 3 linya: "ginawa ngayon · naunawaan · gagawin susunod". Kapag mahaba ang isusulat, hindi magpapatuloy, kaya ilagay lamang nang kasama ang mga terminong nadapa at bilang ng tanong. Ang format ay ibinubuod sa paraan ng pagpapatuloy ng review note ng pag-aaral.
+Pasyahan sa 3 linya: "ginawa ngayon · naunawaan · gagawin susunod". Kapag mahaba ang isusulat, hindi magpapatuloy, kaya ilagay lamang nang kasama ang mga terminong nadapa at bilang ng tanong. Ang format ay ibinubuod sa [paraan ng pagpapatuloy ng review note ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-review-notes-method/).
 
 ## Balikan pagkatapos ng 1 linggo
 
@@ -52,7 +52,7 @@ Sa susunod na linggo ng pag-aaral, isama sa kalendaryo ang slot na 30 minuto, at
 
 ## Kumpirmahin ang kundisyon ng pagtatapos
 
-Ang pagkakaroon ng pagsusulit o takdang-aralin sa pagtatapos ay kumpirmahin sa pahina ng pangkalahatang-ideya ng kurso. Ang Educational Training Benefit ng Ministry of Health, Labour and Welfare ng Japan ay sistema na nagbabayad ng bahagi ng gastos kapag natapos ang tinukoy na edukasyong pagsasanay, at ang aplikasyon ay tinatanggap sa Hello Work. Kung ang kurso ay kasama sa Benepisyo ay mahahanap sa "Educational Training Course Search System" ng Ministry of Health, Labour and Welfare; ang Specialist Practice Educational Training ay binabayaran nang kada 6 na buwan habang nag-aaral, at ang Specific General at General Educational Training ay pagkatapos ng pagtatapos. Dahil hindi magiging target kung itinigil sa gitna, ang maagang pagpuno sa mga kahinaan ay humahantong din sa pagtatapos. Para sa pagkumpirmahin hanggang matapos, sumangguni din sa pagkumpirmahin hanggang matapos ang online na kurso.
+Ang pagkakaroon ng pagsusulit o takdang-aralin sa pagtatapos ay kumpirmahin sa pahina ng pangkalahatang-ideya ng kurso. Ang Educational Training Benefit ng Ministry of Health, Labour and Welfare ng Japan ay sistema na nagbabayad ng bahagi ng gastos kapag natapos ang tinukoy na edukasyong pagsasanay, at ang aplikasyon ay tinatanggap sa Hello Work. Kung ang kurso ay kasama sa Benepisyo ay mahahanap sa "Educational Training Course Search System" ng Ministry of Health, Labour and Welfare; ang Specialist Practice Educational Training ay binabayaran nang kada 6 na buwan habang nag-aaral, at ang Specific General at General Educational Training ay pagkatapos ng pagtatapos. Dahil hindi magiging target kung itinigil sa gitna, ang maagang pagpuno sa mga kahinaan ay humahantong din sa pagtatapos. Para sa pagkumpirmahin hanggang matapos, sumangguni din sa [pagkumpirmahin hanggang matapos ang online na kurso](/sns-affiliate-loop/tl/2026/12/15/learn-course-finish-check/).
 
 | Sintomas | Karaniwang sanhi | Paraan ng pagwasto |
 | --- | --- | --- |
@@ -70,7 +70,7 @@ Ang pagkakaroon ng pagsusulit o takdang-aralin sa pagtatapos ay kumpirmahin sa p
 
 Ang estruktura para ipagpatuloy ang kurso ay ibinubuod sa [mga tip sa pagpapatuloy ng online na kurso](/sns-affiliate-loop/tl/2026/12/15/online-course-keep-going/).
 
-Kaugnay na pagbabasa: paraan ng pagbabalik-tanaw sa pagbabasa — paikliin ang pag-ikot ng pag-alala, paggamit, at pagbabalik-basa.
+Kaugnay na pagbabasa: [paraan ng pagbabalik-tanaw sa pagbabasa — paikliin ang pag-ikot ng pag-alala, paggamit, at pagbabalik-basa](/sns-affiliate-loop/tl/2026/12/15/reading-review/).
 
 ## Mga Sanggunian
 

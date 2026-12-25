@@ -77,7 +77,7 @@ Sa mga kursorong tumatanggap ng pampublikong suporta, maaaring maging kundisyon 
 
 Sa unang araw ng pagbabalik, pasyahan na 10 minuto lamang at buksan ang kurso. Sapat na ang isa: panoorin ang isang seksyon, basahin muli ang memo noong nakaraan, o lutasin ang isang pagsasanay. Kahit mukhang makakayang ipagpatuloy, kapag tinapos doon, lumiliit ang pagtutol sa pagbukas kinabukasan.
 
-Sa katapusan ng bawat beses, iwan sa isang linya ang susunod na simulaang posisyon. Kapag iniwang ang pangalan ng kurso, napanoorin na saklaw, oras, susunod na simulaang posisyon, at mga terminong nadapa, sa susunod ay magbabalik nang hindi nag-aalinlangan. Ang paraan ng pagsasaayos ng note ay sumangguni din sa artikulo ng paraan ng paggawa ng study note.
+Sa katapusan ng bawat beses, iwan sa isang linya ang susunod na simulaang posisyon. Kapag iniwang ang pangalan ng kurso, napanoorin na saklaw, oras, susunod na simulaang posisyon, at mga terminong nadapa, sa susunod ay magbabalik nang hindi nag-aalinlangan. Ang paraan ng pagsasaayos ng note ay sumangguni din sa [artikulo ng paraan ng paggawa ng study note](/sns-affiliate-loop/tl/2026/12/15/learn-study-note-method/).
 
 ## Buod
 
@@ -86,7 +86,7 @@ Sa katapusan ng bawat beses, iwan sa isang linya ang susunod na simulaang posisy
 - Isama sa kalendaryo ang maikling nakapirming slot, at kumpirmahin ang deadline at kundisyon ng pagtatapos
 - Sa unang araw, 10 minuto lamang, at sa dulo iwan ang susunod na simulaang posisyon
 
-Kaugnay na pagbabasa: pagbabalik mula sa pagkabigo sa pagsusulit ng sertipikasyon — mga hakbang ng maliit na pagsisimula muli pagkatapos huminto ang pag-aaral, pagbabalik mula sa pagkabigo sa video editing — mga hakbang ng pagbabalik ng daloy mula sa 1 minutong tapos na gawa, at pagkumpirmahin hanggang matapos ang online na kurso.
+Kaugnay na pagbabasa: [pagbabalik mula sa pagkabigo sa pagsusulit ng sertipikasyon — mga hakbang ng maliit na pagsisimula muli pagkatapos huminto ang pag-aaral](/sns-affiliate-loop/tl/2026/12/15/exam-restart/), pagbabalik mula sa pagkabigo sa video editing — mga hakbang ng pagbabalik ng daloy mula sa 1 minutong tapos na gawa, at [pagkumpirmahin hanggang matapos ang online na kurso](/sns-affiliate-loop/tl/2026/12/15/learn-course-finish-check/).
 
 ## Mga Sanggunian
 

@@ -36,7 +36,7 @@ Kapag gumamit ng AI sa paggawa ng tala ng pulong, maaaring mag-draft sa maikling
 
 ## Hatiin ayon sa dahilan ng pananatili
 
-Ang tungkulin ng minutes ay hindi lamang kopya ng usapan. Nagbabago ang kinakailangang kawastuhan ayon sa layunin tulad ng pagbabahagi ng mga napagpasyahan, pananatili ng kung sino ang gagawa ng ano, at pagkumpirma ng batayan pagkatapos. Unang pagpasyahan kung "sapat na bang mabasa ang mga napagpasyahan" o "kinakailangan bang panatilihin ang mga pahayag nang diretso". Sa una, angkop ang paraan ng pagdaragdag ng pagkumpirma ng tao sa buod ng AI; sa huli, gamitin ang AI bilang draft at panatilihin nang hiwalay ang orihinal na audio o opisyal na tala. Ang mga batayan ng isusulat na aytem ay iniaayos sa pagkumpirma bago ipakilala ang minutes.
+Ang tungkulin ng minutes ay hindi lamang kopya ng usapan. Nagbabago ang kinakailangang kawastuhan ayon sa layunin tulad ng pagbabahagi ng mga napagpasyahan, pananatili ng kung sino ang gagawa ng ano, at pagkumpirma ng batayan pagkatapos. Unang pagpasyahan kung "sapat na bang mabasa ang mga napagpasyahan" o "kinakailangan bang panatilihin ang mga pahayag nang diretso". Sa una, angkop ang paraan ng pagdaragdag ng pagkumpirma ng tao sa buod ng AI; sa huli, gamitin ang AI bilang draft at panatilihin nang hiwalay ang orihinal na audio o opisyal na tala. Ang mga batayan ng isusulat na aytem ay iniaayos sa [pagkumpirma bago ipakilala ang minutes](/sns-affiliate-loop/tl/2026/12/11/minutes-checklist/).
 
 ## Mga pulong na angkop at hindi angkop ang AI Minutes
 

@@ -77,7 +77,7 @@ Sa sariling router, kung kaya mag-export ng setting ang modelo, kunan ng kopya a
 
 Pagkatapos ng construction, ikonekta muli ang wiring mula sa kalagayang naka-off ang power ng line termination unit at router, at i-on ang power sa pagkakasunod. Ginagabayan ng NTT West na ang pag-set up ng koneksyon ng kagamitan ay isasagawa ng mismong customer. Una, kumpirmahin ang speed test at Web meeting sa wired, pagkatapos paganahin ang Wi-Fi at ikonekta ang bawat terminal. Kapag nagpalit ng terminal, muling magrehistro isa-isa.
 
-Ang linya sa lumang tirahan ay hindi kakanselahin hanggang matapos ang pagbukas at pagkumpirma ng koneksyon sa bagong tirahan. Kapag hindi kumokonekta, ihiwalay ang dahilan sa pagkakasunod ng wiring, pag-restart ng router, at setting sa panig ng PC. Ang pagpili ng linya ay sumangguni din sa mga bagay na kumpirmahin bago mag-apply ng fiber line, ang pagpapalit ng linya ay sa mga pamamaraan ng pagpapalit ng fiber line, at ang lugar ng paglalagay ay sa tsek ng lugar ng paglalagay ng Wi-Fi router.
+Ang linya sa lumang tirahan ay hindi kakanselahin hanggang matapos ang pagbukas at pagkumpirma ng koneksyon sa bagong tirahan. Kapag hindi kumokonekta, ihiwalay ang dahilan sa pagkakasunod ng wiring, pag-restart ng router, at setting sa panig ng PC. Ang pagpili ng linya ay sumangguni din sa [mga bagay na kumpirmahin bago mag-apply ng fiber line](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/), ang pagpapalit ng linya ay sa [mga pamamaraan ng pagpapalit ng fiber line](/sns-affiliate-loop/tl/2026/12/09/home-office-line-switch/), at ang lugar ng paglalagay ay sa tsek ng lugar ng paglalagay ng Wi-Fi router.
 
 ## Buod
 
@@ -87,7 +87,7 @@ Ang linya sa lumang tirahan ay hindi kakanselahin hanggang matapos ang pagbukas 
 - Kunan ng kopya ang setting at wiring ng router, at kumpirmahin din ang pagbabalik ng rental na kagamitan
 - Huwag kanselahin ang lumang linya hanggang matapos ang pagbukas at pagkumpirma ng koneksyon
 
-Basahin din: pamamaraan ng paglipat ng fiber line — mula sa pagpili ng paglipat at bagong kontrata · pagkansela hanggang sa pagkumpirma ng pagbukas; at pamamaraan ng paglipat ng provider — paghihiwalay ng pagkumpirmahin ng pagbabago ng operator · paglilipat · paglipat ng address.
+Basahin din: [pamamaraan ng paglipat ng fiber line — mula sa pagpili ng paglipat at bagong kontrata · pagkansela hanggang sa pagkumpirma ng pagbukas](/sns-affiliate-loop/tl/2026/12/15/fiber-line-moving/); at pamamaraan ng paglipat ng provider — paghihiwalay ng pagkumpirmahin ng pagbabago ng operator · paglilipat · paglipat ng address.
 
 ## Mga Sanggunian
 

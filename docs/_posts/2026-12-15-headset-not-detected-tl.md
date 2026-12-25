@@ -69,7 +69,7 @@ Kapag hindi gumagana kahit in-update ang driver, i-right-click ang audio device 
 - Sa Bluetooth, mag-pair muli, at kumpirmahin ang pahintulot sa mikropono ng app at ang input
 - Kapag hindi nakikilala sa anumang PC, paghihinalaan ang device at tanungin ang gumawa
 
-Para sa pagpili ng headset, ang pagpili ng headset para sa work-from-home; para sa paghihiwalay ng problema sa USB connection, ang pagkumpirma kapag hindi nakikilala ang USB device; at para sa pagkumpirma ng tunog bago ang meeting, ang pagkumpirma ng audio sa Web meeting — mga sanggunian din.
+Para sa pagpili ng headset, ang [pagpili ng headset para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-headset/); para sa paghihiwalay ng problema sa USB connection, ang [pagkumpirma kapag hindi nakikilala ang USB device](/sns-affiliate-loop/tl/2026/12/15/usb-device-not-recognized/); at para sa pagkumpirma ng tunog bago ang meeting, ang [pagkumpirma ng audio sa Web meeting](/sns-affiliate-loop/tl/2026/12/11/web-meeting-audio-check/) — mga sanggunian din.
 
 ## Mga Sanggunian
 

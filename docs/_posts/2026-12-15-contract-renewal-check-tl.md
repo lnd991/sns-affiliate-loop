@@ -64,9 +64,9 @@ Kapag hindi magre-renew o gustong suriin muli ang mga kundisyon, sabihin nang si
 - Ipadala ang pakikipag-ugnayan sa itinakdang paraan, at iimbak ang petsa ng pagpapadala at sagot
 - Kapag hindi magre-renew, sabihin nang maaga kasama ang paglilipat ng gawain at pag-settle ng mga gastos
 
-Bilang mga kaugnay na artikulo, kapaki-pakinabang din ang mga titingnan bago maglabas ng invoice, at ang pagkumpirma ng praktika ng billing sa work-from-home.
+Bilang mga kaugnay na artikulo, kapaki-pakinabang din ang mga titingnan bago maglabas ng invoice, at ang [pagkumpirma ng praktika ng billing sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-invoicing/).
 
-Basahin din: mga kumpirmahin bago mag-stamp ang kontrata, at mga kumpirmahin bago tumawag sa payment reminder.
+Basahin din: mga kumpirmahin bago mag-stamp ang kontrata, at [mga kumpirmahin bago tumawag sa payment reminder](/sns-affiliate-loop/tl/2026/12/15/payment-reminder-call/).
 
 ## Mga Sanggunian
 

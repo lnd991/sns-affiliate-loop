@@ -70,7 +70,7 @@ Kapag nanatiling mabagal kahit pinalitan ang kombinasyon, magmemo ng model numbe
 - Kumpirmahin ang pagkakapasok ng terminal at ang posisyon ng wireless charging
 - Kapag mainit ang katawan, maaaring matagalan ang charging, kaya hintayin hanggang bumalik ang temperatura
 
-Ang pagsusuri muli ng peripheral ay sumangguni din sa pagpili ng peripheral para sa work-from-home, at ang pagkumpirmahin sa paligid ng PC ay sa pagpapanatili ng PC sa work-from-home.
+Ang pagsusuri muli ng peripheral ay sumangguni din sa [pagpili ng peripheral para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/), at ang pagkumpirmahin sa paligid ng PC ay sa [pagpapanatili ng PC sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-pc-maintenance/).
 
 ## Mga Sanggunian
 

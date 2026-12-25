@@ -54,7 +54,7 @@ Kahit magpatuloy ang mga araw na hindi nabasa nang isang linggo, huwag pasyahan 
 - Kapag hindi tugma, laktawan ang kabanata o palitan ng ibang libro
 - Sa mabigat na araw ng teksto, lumipat sa audiobook
 
-Ang pagkatuto sa audiobook na makikinig habang naglalakbay ay naghahalili sa araw na hindi masundan ang teksto.
+Ang [pagkatuto sa audiobook na makikinig habang naglalakbay](/sns-affiliate-loop/tl/2026/12/11/audiobook-learning-habit/) ay naghahalili sa araw na hindi masundan ang teksto.
 
 ## Sapat na ang tala sa isang linya
 
@@ -66,7 +66,7 @@ Ang tala ay gagamitin lamang bilang pasukan ng pagpapatuloy. Sa halip na buod, m
 | Posibleng magamit | "unang ilabas ang tinatayang halaga" | Mauugnay sa trabaho ang nilalaman |
 | Susunod na babasahin | "bukas, 5 minuto lamang" | Bumababa ang hadlang ng muling pagsisimula |
 
-Ang oras ng pag-aaral, mas inuuna ang kayang ipagpatuloy kaysa katumpakan. Sa pagkumpirmahin kapag nagtatala ng oras ng pag-aaral, inirerekomenda ang pinakamaliit na tala na nag-iwan lamang ng simula at katapusan.
+Ang oras ng pag-aaral, mas inuuna ang kayang ipagpatuloy kaysa katumpakan. Sa [pagkumpirmahin kapag nagtatala ng oras ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-study-time-recording/), inirerekomenda ang pinakamaliit na tala na nag-iwan lamang ng simula at katapusan.
 
 ## Buod
 
@@ -77,7 +77,7 @@ Ang oras ng pag-aaral, mas inuuna ang kayang ipagpatuloy kaysa katumpakan. Sa pa
 
 Ang pana-panahong review at pagsasanay ng pag-alala at paggamit ay nakatutulong din sa pagtitibay ng kaalaman. Ipagpatuloy sa bilis na tugma sa iyo.
 
-Kaugnay na pagbabasa: mga tip sa pagpapatuloy ng ebook — ayingosin ang posisyon ng pagbasa at setting ng display, at mga tip sa pagpapatuloy ng video course — estruktura ng panonood na hindi natatapos sa panonood lamang.
+Kaugnay na pagbabasa: [mga tip sa pagpapatuloy ng ebook — ayingosin ang posisyon ng pagbasa at setting ng display](/sns-affiliate-loop/tl/2026/12/15/ebook-keep-going/), at mga tip sa pagpapatuloy ng video course — estruktura ng panonood na hindi natatapos sa panonood lamang.
 
 ## Mga Sanggunian
 

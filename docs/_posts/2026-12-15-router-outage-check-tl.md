@@ -75,7 +75,7 @@ Kung walang abala sa panig ng linya, hindi umaangat kahit sa direktang koneksyon
 - Pagkatapos tingnan ang impormasyon ng abala ng operator, liitin ang lugar ng sanhi sa paghahambing sa direkta
 - Sa restart, kumpirmahin ang resulta bawat beses; kapag hindi gumaling, kumonsulta kasama ang model number at kasaysayan
 
-Basahin din: pagkumpirma kung sira ang wired LAN — paghihiwalay ng cable, port, at linya sa pagkakasunod; pagkumpirma kung sira ang fiber line — paghihiwalay gamit ang lamp ng ONU at impormasyon ng construction at sira; pagkumpirma kung sira ang VPN — pagkakasunod ng paghihiwalay ng dahilan at mga item na itatala; pagkumpirma kung sira ang repeater — paghihiwalay ng parent unit, repeater, at linya sa pagkakasunod; pagkumpirma kung sira ang ONU — pagsusuri ng power, lamp, at cable sa pagkakasunod; pagkumpirma kung sira ang mga kagamitan ng mesh Wi-Fi — paraan ng paghihiwalay ng offline na child unit at paghinto ng linya.
+Basahin din: pagkumpirma kung sira ang wired LAN — paghihiwalay ng cable, port, at linya sa pagkakasunod; pagkumpirma kung sira ang fiber line — paghihiwalay gamit ang lamp ng ONU at impormasyon ng construction at sira; pagkumpirma kung sira ang VPN — pagkakasunod ng paghihiwalay ng dahilan at mga item na itatala; [pagkumpirma kung sira ang repeater — paghihiwalay ng parent unit, repeater, at linya sa pagkakasunod](/sns-affiliate-loop/tl/2026/12/15/repeater-outage-check/); pagkumpirma kung sira ang ONU — pagsusuri ng power, lamp, at cable sa pagkakasunod; pagkumpirma kung sira ang mga kagamitan ng mesh Wi-Fi — paraan ng paghihiwalay ng offline na child unit at paghinto ng linya.
 
 ## Mga Sanggunian
 

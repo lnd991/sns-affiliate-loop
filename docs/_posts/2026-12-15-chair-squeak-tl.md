@@ -66,7 +66,7 @@ Kapag nanatili ang tunog kahit hinigpitan muli, hanapin ang lugar kung saan nagk
 - Alisin ang nakabalot sa caster, at ayusin ang kalagan sa ugat
 - Kapag hindi gumaling, isiping pagkiskis ng mga bahagi at magtanong sa manufacturer
 
-Para sa kaugnayan ng upuan at posture, kapaki-pakinabang din ang posture sa work-from-home, at para sa kapaligiran ng buong silid, ang pagbuo ng kapaligiran sa work-from-home.
+Para sa kaugnayan ng upuan at posture, kapaki-pakinabang din ang [posture sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/), at para sa kapaligiran ng buong silid, ang [pagbuo ng kapaligiran sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/).
 
 Basahin din: [Mga kumpirmahin kapag walang lumalabas na hamog sa desk humidifier — tingnan sa pagkakasunod ng kuryente, tubig, at filter](/sns-affiliate-loop/tl/2026/12/15/desk-humidifier-no-mist/), [Mga kumpirmahin sa paglalagay ng label sa laman ng drawer — tingnan mula sa pag-uuri ng laman at posisyon ng pagdidikit](/sns-affiliate-loop/tl/2026/12/15/desk-drawer-labeling/), at mga kumpirmahin sa pagrepot ng mga halaman.
 

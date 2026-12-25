@@ -75,7 +75,7 @@ Kapag kumpleto ang mga tala, ihiwalay ang dahilan ayon sa mga batayang hakbang n
 5. I-apply ang Windows Update
 6. Kapag hindi umulos, gamitin ang mga recovery option tulad ng system restore
 
-Sa pagsusuri ng Microsoft, mga 70% ng dahilan ng stop error ay third-party driver, mga 10% ay hardware, mga 5% ay code ng Microsoft, at ang natitirang mga 15% ay hindi maisusuri dahil sa pagkasira ng memorya. Ibig sabihin, hindi laging matutukoy ang dahilan mula sa tala. Ang pagkumpirma ng update ay makatutulong din sa artikulo ng PC maintenance para sa work-from-home.
+Sa pagsusuri ng Microsoft, mga 70% ng dahilan ng stop error ay third-party driver, mga 10% ay hardware, mga 5% ay code ng Microsoft, at ang natitirang mga 15% ay hindi maisusuri dahil sa pagkasira ng memorya. Ibig sabihin, hindi laging matutukoy ang dahilan mula sa tala. Ang pagkumpirma ng update ay makatutulong din sa [artikulo ng PC maintenance para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-pc-maintenance/).
 
 ## Template ng tala
 
@@ -87,7 +87,7 @@ Kapag isinasama sa tala ang mga sumusunod na item, gumagap ang paghahanap at kon
 - Pangalan ng dump file at lugar ng pag-iimbak
 - Mga nasubukang paraan at ang sintomas pagkatapos
 
-Kapag hindi natural ang paraan ng pagpatay ng kuryente o ang paraan ng pag-restart, isagawa nang sabay ang pagkumpirma ng kuryente at wiring. Ang mga item ng pagkumpirma ay nakatipon sa artikulo ng kuryente at wiring para sa work-from-home. Bukod pa rito, para protektahan ang data ng trabaho, ligtas kung inililipat sa pamamaraan ng artikulo ng backup habang panatag pa ang sintomas.
+Kapag hindi natural ang paraan ng pagpatay ng kuryente o ang paraan ng pag-restart, isagawa nang sabay ang pagkumpirma ng kuryente at wiring. Ang mga item ng pagkumpirma ay nakatipon sa [artikulo ng kuryente at wiring para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-power/). Bukod pa rito, para protektahan ang data ng trabaho, ligtas kung inililipat sa pamamaraan ng [artikulo ng backup](/sns-affiliate-loop/tl/2026/12/09/home-office-backup/) habang panatag pa ang sintomas.
 
 ## Buod
 

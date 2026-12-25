@@ -39,7 +39,7 @@ Bagaman nakabit na ang monitor arm, napakataas ng screen, napakalapit, o kapag g
 
 ## Pasyahan muna ang posisyon ng pag-upo
 
-Umupo nang malalim sa upuan, ipatong ang mga talampakan sa sahig, at ilagay ang keyboard sa taas na maging halos tuwid na anggulo ang siko. Kapag hindi napasya ito, kahit itugma ang taas ng monitor, magugulo ang posisyon pagkatapos at muling uulitin ang parehong pagsasaayos. Ang pag-iisip sa paraan ng pag-upo ay iniaayos din sa artikulo ng posture para sa work-from-home. Kapag napasya ang posisyon ng pag-upo, habang nananatili sa posisyong iyon, tingnan ang screen at sukatin ang taas ng linya ng mata — ito ang punto ng pagsisimula.
+Umupo nang malalim sa upuan, ipatong ang mga talampakan sa sahig, at ilagay ang keyboard sa taas na maging halos tuwid na anggulo ang siko. Kapag hindi napasya ito, kahit itugma ang taas ng monitor, magugulo ang posisyon pagkatapos at muling uulitin ang parehong pagsasaayos. Ang pag-iisip sa paraan ng pag-upo ay iniaayos din sa [artikulo ng posture para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/). Kapag napasya ang posisyon ng pag-upo, habang nananatili sa posisyong iyon, tingnan ang screen at sukatin ang taas ng linya ng mata — ito ang punto ng pagsisimula.
 
 ## Itugma ang itaas na gilid ng screen sa taas ng mata
 
@@ -55,7 +55,7 @@ Gagalawin ang arm at titingnan kung tumatama sa dingding, istante, printer, at i
 
 ## Suriin muli ang cable at bahagi ng pagkakabit
 
-Kapag ginagalaw ang arm, hinihila ang cable nang higit sa inaakala. Gamitin ang daanan ng wiring sa loob ng arm, at pagkatapos iwanang mabilog ang sobra sa pinakamalaking saklaw ng paggalaw, ikabit nang magkasanib. Kapag naglagay ng label tulad ng sa artikulo ng pag-aayos ng cable, hindi maliligaw pagkatapos kapag pinapalitan. Panghuli, kumpirmahin ang bahagi ng clamp. Kapag humihina kahit higpitan pa, suriin muli ang kapal at lakas ng top board at ang posisyon ng pagkakapit. Dahil maaaring maipit ang top board kapag sobrang higpit, gamitin ang kasamang cushion o back plate ayon sa manual, at huwag pilitin ang sobrang higpit.
+Kapag ginagalaw ang arm, hinihila ang cable nang higit sa inaakala. Gamitin ang daanan ng wiring sa loob ng arm, at pagkatapos iwanang mabilog ang sobra sa pinakamalaking saklaw ng paggalaw, ikabit nang magkasanib. Kapag naglagay ng label tulad ng sa [artikulo ng pag-aayos ng cable](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/), hindi maliligaw pagkatapos kapag pinapalitan. Panghuli, kumpirmahin ang bahagi ng clamp. Kapag humihina kahit higpitan pa, suriin muli ang kapal at lakas ng top board at ang posisyon ng pagkakapit. Dahil maaaring maipit ang top board kapag sobrang higpit, gamitin ang kasamang cushion o back plate ayon sa manual, at huwag pilitin ang sobrang higpit.
 
 ## Checklist ng pagsusuri muli
 
@@ -67,7 +67,7 @@ Kapag ginagalaw ang arm, hinihila ang cable nang higit sa inaakala. Gamitin ang 
 | Umiindayog ang screen | Bahagi ng pagkakabit | Kumpirmahin ang kalag ng clamp at ang kalagayan ng top board |
 | Hinihila ang cable | Wiring | Iwanang mabilog ang sobra sa saklaw ng paggalaw, at ikabit muli |
 
-Dahil magkaiba ang pagpapasan at tugma na laki bawat arm, walang numerong ipinapakita sa artikulong ito. Kumpirmahin ang manual ng produktong hawak. Makatutulong din ang artikulo ng monitor arm para sa pagpili mismo ng arm.
+Dahil magkaiba ang pagpapasan at tugma na laki bawat arm, walang numerong ipinapakita sa artikulong ito. Kumpirmahin ang manual ng produktong hawak. Makatutulong din ang [artikulo ng monitor arm](/sns-affiliate-loop/tl/2026/12/09/home-office-monitor-arm/) para sa pagpili mismo ng arm.
 
 ## Buod
 
@@ -76,7 +76,7 @@ Dahil magkaiba ang pagpapasan at tugma na laki bawat arm, walang numerong ipinap
 - Ang distansya ay kumpirmahin sa bahagyang unat na braso, at kapag napakalapit, galawin ang upuan o arm
 - Iwanang mabilog ang sobra ng cable, at ikabit ang clamp sa saklaw na hindi masasaktan ang top board
 
-Bilang kaugnay na artikulo, ang [pagsusuri muli sa kaayusan ng monitor stand — pagkumpirma sa pagkakasunod ng taas, distansya, at katatagan](/sns-affiliate-loop/tl/2026/12/15/monitor-stand-layout/), ang pagsusuri muli sa kaayusan ng keyboard tray — pagkumpirma sa pagkakasunod ng taas, anggulo, lapad, at paanan, at ang pagsasaayos ng kaayusan ng bookshelf — pag-ayos sa pagkakasunod ng kadaling kunin, bigat, at daanan — mga sanggunian din.
+Bilang kaugnay na artikulo, ang [pagsusuri muli sa kaayusan ng monitor stand — pagkumpirma sa pagkakasunod ng taas, distansya, at katatagan](/sns-affiliate-loop/tl/2026/12/15/monitor-stand-layout/), ang [pagsusuri muli sa kaayusan ng keyboard tray — pagkumpirma sa pagkakasunod ng taas, anggulo, lapad, at paanan](/sns-affiliate-loop/tl/2026/12/15/keyboard-tray-layout/), at ang [pagsasaayos ng kaayusan ng bookshelf — pag-ayos sa pagkakasunod ng kadaling kunin, bigat, at daanan](/sns-affiliate-loop/tl/2026/12/15/bookshelf-layout/) — mga sanggunian din.
 
 ## Mga Sanggunian
 

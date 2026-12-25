@@ -74,7 +74,7 @@ Sa katapusan ng linggo, sa loob lamang ng 15 minuto, basahin muli ang tala ng li
 - Pigilin sa isa ang format at lugar ng pag-iimbak, at kumuha ng backup isang beses sa buwan
 - Ang pagsusuri muli ay isang beses kada linggo sa loob ng 15 minuto; pasyahin ang "susunod na papalitan" sa halip na kabuuan
 
-Basahin din: paraan ng pag-iiwan ng tala ng online course — pagsasama-sama ng certificate, resibo, at study note sa isang lugar; paraan ng pag-iiwan ng tala ng video editing — paraan ng paggawa ng work memo na maaaring muling gawin at itama sa kalaunan.
+Basahin din: [paraan ng pag-iiwan ng tala ng online course — pagsasama-sama ng certificate, resibo, at study note sa isang lugar](/sns-affiliate-loop/tl/2026/12/15/online-course-record/); paraan ng pag-iiwan ng tala ng video editing — paraan ng paggawa ng work memo na maaaring muling gawin at itama sa kalaunan.
 
 ## Mga Sanggunian
 

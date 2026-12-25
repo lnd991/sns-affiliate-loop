@@ -54,7 +54,7 @@ Sa wakas ng pag-aaral, isulat lamang nang isang linya sa sumusunod na anyo.
 
 `Petsa / Ginawa / Isang nagawa / Isang lugar na nai-stuck`
 
-Ang halimbawa ay "12/15 pagbabasa nang malakas 10 minuto / nabasa ang halimbawang pangungusap ng present perfect / ginawang past tense kapag gumagawa ng sariling pangungusap". Hindi kinakailangang sumulat nang mahaba, at kapag nagdagdag ng page number ng materyal o bilang ng tanong, maaaring bumalik sa parehong lugar sa susunod. Sa pagsasalita, bukod sa tala, kapag nire-record nang maikli ang parehong pangungusap at muling pakikinggan, maihahambing sa kalaunan ang pagbabago ng pagbigkas at paraan ng paghinto. Kapag nais malaman nang detalyado ang paraan ng pagtatala, kapaki-pakinabang din ang pagkumpirma kapag nagtatala ng oras ng pag-aaral.
+Ang halimbawa ay "12/15 pagbabasa nang malakas 10 minuto / nabasa ang halimbawang pangungusap ng present perfect / ginawang past tense kapag gumagawa ng sariling pangungusap". Hindi kinakailangang sumulat nang mahaba, at kapag nagdagdag ng page number ng materyal o bilang ng tanong, maaaring bumalik sa parehong lugar sa susunod. Sa pagsasalita, bukod sa tala, kapag nire-record nang maikli ang parehong pangungusap at muling pakikinggan, maihahambing sa kalaunan ang pagbabago ng pagbigkas at paraan ng paghinto. Kapag nais malaman nang detalyado ang paraan ng pagtatala, kapaki-pakinabang din ang [pagkumpirma kapag nagtatala ng oras ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-study-time-recording/).
 
 ## Uriin sa 3 ang dahilan ng pagtigil
 

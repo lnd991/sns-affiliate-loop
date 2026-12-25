@@ -55,7 +55,7 @@ Huwag baguhin lahat nang sabay-sabay; kumpirmahin sa sumusunod na pagkakasunod.
 - Kung hindi nag-o-overwrite sa DNS ang setting ng VPN, browser, o device
 - Kung pareho ang sintomas, kabilang ang mga device ng pamilya
 
-Ang mga item sa pagsisiyasat sa gilid ng router ay tinatalakay sa artikulo tungkol sa pagsusuri muli ng setting ng router, at ang setting sa gilid ng Wi-Fi ay sa artikulo tungkol sa pagsusuri muli ng setting ng Wi-Fi.
+Ang mga item sa pagsisiyasat sa gilid ng router ay tinatalakay sa [artikulo tungkol sa pagsusuri muli ng setting ng router](/sns-affiliate-loop/tl/2026/12/15/router-settings-review/), at ang setting sa gilid ng Wi-Fi ay sa artikulo tungkol sa pagsusuri muli ng setting ng Wi-Fi.
 
 ## Pasyahin ang titingnan mula sa sintomas
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag ibubuod sa larawan ang mga natutunan, nagiging madali ang pagsasaayos kapag may kuwadernang maaaring punan sa isang libro nang hindi pinapansin ang pagkakasunod-sunod. Ang sketchbook ay nagbabago ang ginhawa ng pagsusulat ayon sa pagtutugma ng gagamiting art materials at ang kapal ng papel, kaya pagpasyahan ito nang maaga. Para sa kasangkapang inilalagay sa ilalim ng papel, makatutulong ang pagkumpirma bago gumamit ng writing board, at para sa kasangkapang humahawak sa natapusang papel, ang pagkumpirma bago gumamit ng clipboard.
+Kapag ibubuod sa larawan ang mga natutunan, nagiging madali ang pagsasaayos kapag may kuwadernang maaaring punan sa isang libro nang hindi pinapansin ang pagkakasunod-sunod. Ang sketchbook ay nagbabago ang ginhawa ng pagsusulat ayon sa pagtutugma ng gagamiting art materials at ang kapal ng papel, kaya pagpasyahan ito nang maaga. Para sa kasangkapang inilalagay sa ilalim ng papel, makatutulong ang [pagkumpirma bago gumamit ng writing board](/sns-affiliate-loop/tl/2026/12/11/writing-board-checklist/), at para sa kasangkapang humahawak sa natapusang papel, ang [pagkumpirma bago gumamit ng clipboard](/sns-affiliate-loop/tl/2026/12/11/clipboard-checklist/).
 
 ## Mga Bagay na Titingnan Bago Gumamit
 
@@ -33,7 +33,7 @@ Bago gumamit, tingnan ang mga sumusunod na aytem.
 
 Kapag nagsimulang magsulat, subukang magsulat sa magkabilang panig gamit ang parehong art material at tingnan ang pagtatagos nito. Kapag nagsisigungo ang papel sa art material na gumagamit ng tubig, ikipit ito at patuyuin. Ang mga natapos nang pahina ay isara muna bago ilagay sa patag na lugar upang hindi maipilipit ang mga sulok.
 
-Bilang kaugnay na artikulo, maaari ring tingnan ang pagkumpirma bago gumamit ng book cover, at ang [Pagkumpirma Bago Maglagay ng Stopwatch — Yunit ng Pagsukat at Paraan ng Pagtatala ng Record](/sns-affiliate-loop/tl/2026/12/12/stopwatch-checklist/).
+Bilang kaugnay na artikulo, maaari ring tingnan ang [pagkumpirma bago gumamit ng book cover](/sns-affiliate-loop/tl/2026/12/11/book-cover-checklist/), at ang [Pagkumpirma Bago Maglagay ng Stopwatch — Yunit ng Pagsukat at Paraan ng Pagtatala ng Record](/sns-affiliate-loop/tl/2026/12/12/stopwatch-checklist/).
 
 ## Buod
 

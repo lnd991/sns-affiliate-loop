@@ -40,7 +40,7 @@ Una, i-off ang switch ng power strip at tanggalin ang plug sa outlet. Nananawaga
 
 ## Ilabas ang nilalaman at ihiwalay ayon sa uri
 
-Ilabas lahat ng power strip, AC adapter, at kable mula sa kahon at ikalat sa patag na lugar. Kung aling kable ang kumokonekta sa aling kagamitan, kapag itinala gamit ang label o litrato bago tanggalin, hindi malilito sa pagbabalik. Ang mga hindi ginagamit na kable at mga plug na naiwanang naka-unplug ay tanggalin sa pagkakataong ito. Ang sobrang pagpapasiksik ay humahadlang sa paglabas ng init, kaya ang laki ng kahon at dami ng iimbak ay panatag na suriin muli sa mga kailangang kumpirmahin bago gamitin ang cable box.
+Ilabas lahat ng power strip, AC adapter, at kable mula sa kahon at ikalat sa patag na lugar. Kung aling kable ang kumokonekta sa aling kagamitan, kapag itinala gamit ang label o litrato bago tanggalin, hindi malilito sa pagbabalik. Ang mga hindi ginagamit na kable at mga plug na naiwanang naka-unplug ay tanggalin sa pagkakataong ito. Ang sobrang pagpapasiksik ay humahadlang sa paglabas ng init, kaya ang laki ng kahon at dami ng iimbak ay panatag na suriin muli sa [mga kailangang kumpirmahin bago gamitin ang cable box](/sns-affiliate-loop/tl/2026/12/11/cable-box-checklist/).
 
 ## Ang batayan sa kahon ay dry wiping
 
@@ -63,7 +63,7 @@ Ang alikabok na naipon sa pagitan ng mga talim ng plug ay inaalis gamit ang tuyo
 
 ## Paraan ng paglalagay at timing na hindi nag-iipon ng alikabok
 
-Huwag direktang ilagay ang kahon sa sahig; ilagay sa lugar na mababa ang kahalumigmigan. Iwasan ang paglalagay sa mga lugar na madaling mag-condensation tulad ng paligid ng tubig o gilid ng bintana, o sa paraang haharang ang exhaust ng mga kagamitang nag-iinit. Kapag gusto bawasan ang mismong mga kable, tulad ng ipinapakilala sa pag-oorganisa ng mga kable sa work-from-home, madaling pamahalaan kapag inayos nang sunod-sunod mula sa mga madalas gamiting kagamitan.
+Huwag direktang ilagay ang kahon sa sahig; ilagay sa lugar na mababa ang kahalumigmigan. Iwasan ang paglalagay sa mga lugar na madaling mag-condensation tulad ng paligid ng tubig o gilid ng bintana, o sa paraang haharang ang exhaust ng mga kagamitang nag-iinit. Kapag gusto bawasan ang mismong mga kable, tulad ng ipinapakilala sa [pag-oorganisa ng mga kable sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/), madaling pamahalaan kapag inayos nang sunod-sunod mula sa mga madalas gamiting kagamitan.
 
 Ang timing ng paglilinis ay madaling ipagpatuloy kapag itinakda sa mga bantas na napansin ang alikabok, tulad ng kapag nagpalit ng kagamitan, sa pagbabago ng panahon, o kapag binuksan ang kahon. Ang regular na pagtingin sa nilalaman ay humahantong din sa mas maagang pagkakita ng abnormalidad ng plug.
 

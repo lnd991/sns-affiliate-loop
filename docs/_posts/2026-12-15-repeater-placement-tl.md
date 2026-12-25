@@ -37,7 +37,7 @@ Ang repeater ay kagamitan na muling nagpapadala ng signal ng parent unit. Kapag 
 
 ## Ilagay ang repeater sa "pagitan ng parent unit at ng silid na gagamitin"
 
-Ginagabayan ng TP-Link na mainam ilagay ang repeater sa midpoint ng router at ng gagamiting terminal. Ngunit kinakailangang nasa loob ito ng saklaw na umaabot ang signal ng parent unit. Sa tabi ng parent unit, manipis ang kahulugan; sa malalim na bahagi ng silid na hindi naaabot, hindi kumokonekta. Unang pasyahan ang silid na gagamitin at ang parent unit, at hanapin ang pagitan nila. Sa mga kandidatong lugar, kumpirmahin din kung nabubuksan ang Web page sa pamamagitan ng pagkonekta ng smartphone atbp. sa SSID ng parent unit. Kapag nabuksan, nasa loob ito ng saklaw ng parent unit. Nagbibigay ang TP-Link ng gabay para sa kasong halos walang hadlang at maganda ang signal ng parent unit: mga 12m para sa repeater na panlabas ang antenna, at mga 10m kung nakapaloob. Gamitin ang mga numero bilang gabay, at pasyahan sa aktwal na paraan ng koneksyon. Ang paghihiwalay ng dahilan sa mga lugar na hindi naaabot ay hinahawakan sa mga paraan kapag may nabuong lugar na hindi naaabot ng Wi-Fi.
+Ginagabayan ng TP-Link na mainam ilagay ang repeater sa midpoint ng router at ng gagamiting terminal. Ngunit kinakailangang nasa loob ito ng saklaw na umaabot ang signal ng parent unit. Sa tabi ng parent unit, manipis ang kahulugan; sa malalim na bahagi ng silid na hindi naaabot, hindi kumokonekta. Unang pasyahan ang silid na gagamitin at ang parent unit, at hanapin ang pagitan nila. Sa mga kandidatong lugar, kumpirmahin din kung nabubuksan ang Web page sa pamamagitan ng pagkonekta ng smartphone atbp. sa SSID ng parent unit. Kapag nabuksan, nasa loob ito ng saklaw ng parent unit. Nagbibigay ang TP-Link ng gabay para sa kasong halos walang hadlang at maganda ang signal ng parent unit: mga 12m para sa repeater na panlabas ang antenna, at mga 10m kung nakapaloob. Gamitin ang mga numero bilang gabay, at pasyahan sa aktwal na paraan ng koneksyon. Ang paghihiwalay ng dahilan sa mga lugar na hindi naaabot ay hinahawakan sa [mga paraan kapag may nabuong lugar na hindi naaabot ng Wi-Fi](/sns-affiliate-loop/tl/2026/12/15/wifi-dead-zone/).
 
 ## Iguhit ang taas at direksyon
 
@@ -57,7 +57,7 @@ Kapag pagsabay-sabay na pinalitan ang maraming kondisyon, hindi malalaman kung a
 - Hindi umaangat sa silid na gagamitin: masyadong malayo ang repeater, iba ang direksyon
 - Paminsan-minsang pumipihit: interference ng microwave atbp., mababang lugar
 
-Kapag hindi lumalawak ang saklaw, balikan din ang kombinasyon ng mga kagamitan. Ipinapaliwanag ng TP-Link na hindi tiyak na awtomatikong lumilipat ang terminal sa malapit na access point, at kung kinakailangan, kinakailangan ang pagpapalit sa mesh-capable na kagamitan. Kung gagawing mesh, kumpirmahin ang bilang ng unit at lugar ng paglalagay sa pagkumpirma bago ang paggamit ng mesh Wi-Fi.
+Kapag hindi lumalawak ang saklaw, balikan din ang kombinasyon ng mga kagamitan. Ipinapaliwanag ng TP-Link na hindi tiyak na awtomatikong lumilipat ang terminal sa malapit na access point, at kung kinakailangan, kinakailangan ang pagpapalit sa mesh-capable na kagamitan. Kung gagawing mesh, kumpirmahin ang bilang ng unit at lugar ng paglalagay sa [pagkumpirma bago ang paggamit ng mesh Wi-Fi](/sns-affiliate-loop/tl/2026/12/11/mesh-wifi-checklist/).
 
 ## Buod
 

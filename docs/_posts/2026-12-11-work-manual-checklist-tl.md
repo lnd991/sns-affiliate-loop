@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang work manual ay hindi natatapos sa paggawa lamang; ito ay naging kapaki-pakinabang lamang kapag ina-update sa kamay ng gumagamit. Bago magsimulang magsulat, babawasan ang mga pagwawasto pagkatapos kung napagpasyahan kung hanggang saang hakbang ang isasama at kung sino at paano magpapakita ng mga pagbabago. Para sa paraan ng paglilista ng mga hakbang, makatutulong ang pagsusuri bago gumawa ng procedure document, at para sa paraan ng pagbabahagi sa mga kaugnay na tao, ang pagsusuri bago gumawa ng minutes.
+Ang work manual ay hindi natatapos sa paggawa lamang; ito ay naging kapaki-pakinabang lamang kapag ina-update sa kamay ng gumagamit. Bago magsimulang magsulat, babawasan ang mga pagwawasto pagkatapos kung napagpasyahan kung hanggang saang hakbang ang isasama at kung sino at paano magpapakita ng mga pagbabago. Para sa paraan ng paglilista ng mga hakbang, makatutulong ang [pagsusuri bago gumawa ng procedure document](/sns-affiliate-loop/tl/2026/12/11/procedure-checklist/), at para sa paraan ng pagbabahagi sa mga kaugnay na tao, ang [pagsusuri bago gumawa ng minutes](/sns-affiliate-loop/tl/2026/12/11/minutes-checklist/).
 
 ## Mga bagay na tingnan bago gumawa
 

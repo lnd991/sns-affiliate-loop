@@ -66,7 +66,7 @@ Kapag gumagamit ng divider o tray, itugma ang pagkahati ng divider at saklaw ng 
 - Idikit nang nakahanay sa gitna ng harapan at iwasan ang mga gilid na nagkakaruskos at mga lugar kung saan nadadampi ang daliri
 - Itugma ang bawat bahagi ng divider at saklaw ng label, at pasyahin ang paraan ng paglalagay kapag dumami ang laman
 
-Kapag mahirap gumalaw ang drawer, kapaki-pakinabang din ang [pagkumpirma kapag naipit ang drawer](/sns-affiliate-loop/tl/2026/12/15/desk-drawer-stuck/), at para sa pagsasaayos ng buong drawer, ang pag-oorganisa ng drawer sa work-from-home.
+Kapag mahirap gumalaw ang drawer, kapaki-pakinabang din ang [pagkumpirma kapag naipit ang drawer](/sns-affiliate-loop/tl/2026/12/15/desk-drawer-stuck/), at para sa pagsasaayos ng buong drawer, ang [pag-oorganisa ng drawer sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-drawer-organization/).
 
 ## Mga Sanggunian
 

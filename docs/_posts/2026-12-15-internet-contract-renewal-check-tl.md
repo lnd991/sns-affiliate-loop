@@ -66,9 +66,9 @@ Kapag malaman na ang panahon ng pag-renew, ihanda ang mga materyales para husgah
 - Itala ang paraan ng pakikipag-ugnayan at deadline kapag hindi mag-renew, at ilagay sa kalendaryo
 - Kumpirmahin sa operator ang mga malabong punto ng kundisyon, at iwan sa tala ang sagot
 
-Ang batayan ng pagpili ng linya ay ang home internet line, at ang pagsusuri muli ng buong network sa loob ng tahanan ay ang network ng home office — mga sanggunian din.
+Ang batayan ng pagpili ng linya ay ang [home internet line](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/), at ang pagsusuri muli ng buong network sa loob ng tahanan ay ang [network ng home office](/sns-affiliate-loop/tl/2026/12/09/home-office-network/) — mga sanggunian din.
 
-Basahin din: pagkumpirma ng data usage ng smartphone — pagtingin mula sa display ng device at breakdown bawat app.
+Basahin din: [pagkumpirma ng data usage ng smartphone — pagtingin mula sa display ng device at breakdown bawat app](/sns-affiliate-loop/tl/2026/12/15/mobile-data-usage-check/).
 
 ## Mga Sanggunian
 

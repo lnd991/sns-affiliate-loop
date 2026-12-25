@@ -51,7 +51,7 @@ Sa halip na "mahirap", isulat kung saang problema, anong termino, at saang hakba
 | Inuulit ang pagkabigo | Abstrakto ang tala | Gawing konkreto ang problema at hakbang |
 | Walang oras para balikan | Wala sa iskedyul | Isama sa nakatakdang lingguhan |
 
-Ilagay muna sa kalendaryo ang araw ng pagbabalik-tanaw. Para sa pagsasama sa plano ng pag-aaral, makatutulong ang learning plan para sa work-from-home, at para sa paraan ng pagsisimula ng pag-aaral, ang paraan ng pagsisimula ng home learning.
+Ilagay muna sa kalendaryo ang araw ng pagbabalik-tanaw. Para sa pagsasama sa plano ng pag-aaral, makatutulong ang [learning plan para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-learning-plan/), at para sa paraan ng pagsisimula ng pag-aaral, ang [paraan ng pagsisimula ng home learning](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/).
 
 ## Buod
 

@@ -66,9 +66,9 @@ Ang pagpapakita ng device at ng carrier ay hindi laging tiyak na magkatugma. Ini
 - Dahil magkaiba ang pagsukat ng pagpapakita ng device at ng carrier, itugma sa pagpapakita ng carrier
 - Kapag susubukan ang paraan ng pagtitipid, ihambing ang hatian bago at pagkatapos sa parehong panahon
 
-Para sa paghihiwalay ng dahilan kapag bumagal sa gabi, ang pagkumpirma kapag mabagal ang Wi-Fi sa gabi; kapag hindi nakikita ang band, ang pagkumpirma kapag hindi nakikita ang 5GHz; at para sa batayan ng pagpili ng linya, ang internet line sa tahanan — mga sanggunian din.
+Para sa paghihiwalay ng dahilan kapag bumagal sa gabi, ang [pagkumpirma kapag mabagal ang Wi-Fi sa gabi](/sns-affiliate-loop/tl/2026/12/15/wifi-slow-at-night/); kapag hindi nakikita ang band, ang [pagkumpirma kapag hindi nakikita ang 5GHz](/sns-affiliate-loop/tl/2026/12/15/wifi-5ghz-invisible/); at para sa batayan ng pagpili ng linya, ang [internet line sa tahanan](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/) — mga sanggunian din.
 
-Bilang kaugnay na artikulo, ang pagkumpirma ng panahon ng pag-renew ng kontrata ng linya — pagtingin sa pagkakasunod mula sa kontratang papel at My Page — at ang pagkumpirma kapag pinapatay ang awtomatikong koneksyon sa Wi-Fi ng smartphone — mga sanggunian din.
+Bilang kaugnay na artikulo, ang [pagkumpirma ng panahon ng pag-renew ng kontrata ng linya — pagtingin sa pagkakasunod mula sa kontratang papel at My Page](/sns-affiliate-loop/tl/2026/12/15/internet-contract-renewal-check/) — at ang pagkumpirma kapag pinapatay ang awtomatikong koneksyon sa Wi-Fi ng smartphone — mga sanggunian din.
 
 ## Mga Sanggunian
 

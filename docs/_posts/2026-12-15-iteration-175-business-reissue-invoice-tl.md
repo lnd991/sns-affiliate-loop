@@ -92,7 +92,7 @@ Ang mga nakasulat sa invoice ay ang anim na item na ipinakita ng National Tax Ag
 - Ang numero ay pamahalaan sa pagsama ng orihinal na numero o branch number, at iwan sa ledger ang kaugnayan sa lumang numero
 - Isulat nang malinaw ang "muling pag-isyu" at ang orihinal na numero, huwag i-overwrite, at iimbak din ang email ng pagpapadala
 
-Ang mga batayan ng invoice at invoice system ay magsisilbing sanggunian din ang artikulo ng invoice at invoice system.
+Ang mga batayan ng invoice at invoice system ay magsisilbing sanggunian din ang [artikulo ng invoice at invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/).
 
 ## Mga Sanggunian
 

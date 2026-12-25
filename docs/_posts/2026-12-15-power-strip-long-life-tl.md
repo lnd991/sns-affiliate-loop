@@ -44,7 +44,7 @@ Ang PC at monitor ay medyo maliit ang power consumption, at ang dryer, electric 
 
 Ang "pagkabit" ng ibang strip sa strip, sa halip na madagdagan ang butas, nagpupunto ng bigat sa isang lugar. Mahirap malaman kung aling strip ang nakakaapekto na rating, at humahantong sa pagkakaligtaan ng sobrang init. Kapag kulang ang butas, huwag dagdagan sa pagkabit; gumamit nang hiwalay ng mga pader na outlet o suriin muli ang mga ikakonekta.
 
-Dahil ang power cable ay makapal at madaling uminit, kapag unang itadhana ang ruta tulad ng pag-aayos ng cable sa work-from-home, mababawasan ang mga kakaibang koneksyon.
+Dahil ang power cable ay makapal at madaling uminit, kapag unang itadhana ang ruta tulad ng [pag-aayos ng cable sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/), mababawasan ang mga kakaibang koneksyon.
 
 ## Protektahan ang slot mula sa alikabok at kahalumigmigan
 
@@ -78,7 +78,7 @@ Kapag ang panig ng pader na outlet ay nangayari o naging itim ang kulay, kinakai
 - Alisin ang alikabok at kahalumigmigan; huwag tapakan at huwag isama nang mahigpit ang cable
 - Kapag may init, pagkabago ng hugis, amoy nasunog, o pagkaluwag, palitan
 
-Ang pagpili at pag-iisip sa kabuuan ng outlet ay makatutulong sa power at outlet sa work-from-home, at ang kontra sa ingay ng mga peripheral ay makatutulong din sa ingay at hum ng speaker.
+Ang pagpili at pag-iisip sa kabuuan ng outlet ay makatutulong sa [power at outlet sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-power/), at ang kontra sa ingay ng mga peripheral ay makatutulong din sa [ingay at hum ng speaker](/sns-affiliate-loop/tl/2026/12/15/speaker-hum-noise/).
 
 ## Mga Sanggunian
 
