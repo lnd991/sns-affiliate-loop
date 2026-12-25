@@ -13,7 +13,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa mahahabang oras ng pag-upo, mababago ang pakiramdam ng baywang at tuhod sa kaunting pagkakaiba lamang ng taas ng kinuupuan. Kapag nagdagdag ng isang floor cushion, tataas ang kinuupuan, kaya nararapat na unang tingnan ang kombinasyon ng taas kasama ang desk. Para sa pagsasaayos ng mga paa, makatutulong ang mga kailangang tingnan bago bumili ng footrest, at para sa suporta sa kamay, ang desk mat at wrist rest.
+Sa mahahabang oras ng pag-upo, mababago ang pakiramdam ng baywang at tuhod sa kaunting pagkakaiba lamang ng taas ng kinuupuan. Kapag nagdagdag ng isang floor cushion, tataas ang kinuupuan, kaya nararapat na unang tingnan ang kombinasyon ng taas kasama ang desk. Para sa pagsasaayos ng mga paa, makatutulong ang [mga kailangang tingnan bago bumili ng footrest](/sns-affiliate-loop/tl/2026/12/11/footrest-checklist/), at para sa suporta sa kamay, ang [desk mat at wrist rest](/sns-affiliate-loop/tl/2026/12/09/home-office-wrist-rest/).
 
 ## Mga bagay na tingnan bago bumili
 

@@ -48,7 +48,7 @@ Ang palm rest at ang gilid ng tray ay mga lugar na madaling makapuno ang dumi ng
 
 ## Suriin muli ang mga pinapatong at cable
 
-Sa tray, ilalagay ang keyboard at mouse, at minsan ang mga dokumento, ngunit huwag palakihin ang mga lagi nang pinapatong. Kapag nadagdagan ang bigat, nagpapasangawa ang rail ng drawer at ang spring ng pag-aayos ng anggulo. Ang cable ay gawin sa haba at daan na hindi hihila kapag gumagalaw ang tray, at gumamit ng pang-iwas sa pagkakabitaw. Tandaan din na kapag dumagdag ang kapal ng mouse pad o wrist rest, makikipot ang espasyo sa top board at madaling maipit ang mga daliri. Kapag nalilito pa sa mismong paraan ng pagpili ng tray, ang mga kumpirmahin bago ang pagpapakilala ng keyboard tray ay iniaayos ang mga item ng pagkumpirma ng lugar ng pagkabit at taas.
+Sa tray, ilalagay ang keyboard at mouse, at minsan ang mga dokumento, ngunit huwag palakihin ang mga lagi nang pinapatong. Kapag nadagdagan ang bigat, nagpapasangawa ang rail ng drawer at ang spring ng pag-aayos ng anggulo. Ang cable ay gawin sa haba at daan na hindi hihila kapag gumagalaw ang tray, at gumamit ng pang-iwas sa pagkakabitaw. Tandaan din na kapag dumagdag ang kapal ng mouse pad o wrist rest, makikipot ang espasyo sa top board at madaling maipit ang mga daliri. Kapag nalilito pa sa mismong paraan ng pagpili ng tray, ang [mga kumpirmahin bago ang pagpapakilala ng keyboard tray](/sns-affiliate-loop/tl/2026/12/11/keyboard-tray-checklist/) ay iniaayos ang mga item ng pagkumpirma ng lugar ng pagkabit at taas.
 
 ## Mga item ng pagsisiyasat at gabay sa pagsusuri muli
 
@@ -60,9 +60,9 @@ Sa tray, ilalagay ang keyboard at mouse, at minsan ang mga dokumento, ngunit huw
 | Rail at drawer | Bigat, pagkalagut-lagut | Huwag labis na dagdagan ang mga pinapatong |
 | Cable | Pagkahila, pagkakaipit | Gawin sa haba na may kapahingahan kahit gumagalaw |
 
-Kahit inayos, kapag nagpapatuloy ang pagkalagut-lagut o ang sintomas ng pagbagsak nang mag-isa, ituring na haba ng buhay ng bahagi. Magtanong sa manual o support ng gumawa na ibigay ang model number, kumpirmahin ang paghawak ng warranty, at pagkatapos ay palitan. Ang buong work environment ay masusuri sa checklist ng pagsasaayos ng desk environment para sa work-from-home.
+Kahit inayos, kapag nagpapatuloy ang pagkalagut-lagut o ang sintomas ng pagbagsak nang mag-isa, ituring na haba ng buhay ng bahagi. Magtanong sa manual o support ng gumawa na ibigay ang model number, kumpirmahin ang paghawak ng warranty, at pagkatapos ay palitan. Ang buong work environment ay masusuri sa [checklist ng pagsasaayos ng desk environment para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-desk-checklist/).
 
-Basahin din: pag-aalaga para pahabain ang buhay ng bookshelf — pagsisiyasat sa pagkakasunod ng alikabok, kahalumigmigan, bigat, at luwag.
+Basahin din: [pag-aalaga para pahabain ang buhay ng bookshelf — pagsisiyasat sa pagkakasunod ng alikabok, kahalumigmigan, bigat, at luwag](/sns-affiliate-loop/tl/2026/12/15/bookshelf-long-life/).
 
 ## Mga Sanggunian
 

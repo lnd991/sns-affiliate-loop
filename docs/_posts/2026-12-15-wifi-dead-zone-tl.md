@@ -62,7 +62,7 @@ Kapag may natirang hindi naabot kahit pinag-isipan ang lugar ng paglalagay, isaa
 - Kapag may natirang hindi naabot pa rin, isaalang-alang ang repeater o mesh Wi-Fi
 - Bago baguhin ang setting, una suriin muli ang lugar ng paglalagay at mga bagay sa paligid
 
-Ang ideya ng pagtakip sa maraming unit ay sumangguni sa checklist ng mesh Wi-Fi, at ang kapaligiran ng linya ng buong bahay ay sumangguni din sa home office network ng work-from-home.
+Ang ideya ng pagtakip sa maraming unit ay sumangguni sa [checklist ng mesh Wi-Fi](/sns-affiliate-loop/tl/2026/12/11/mesh-wifi-checklist/), at ang kapaligiran ng linya ng buong bahay ay sumangguni din sa [home office network ng work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-network/).
 
 ## Mga Sanggunian
 

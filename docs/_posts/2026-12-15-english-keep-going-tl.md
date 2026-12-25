@@ -56,7 +56,7 @@ Kapag pare-pareho lamang ang pagsasanay, bumababa ang damhin ng paglaki. I-combi
 
 ## Iwan ang "nagawang gawin" gamit ang talang isang linya
 
-Sa wakas ng bawat pagkakataon, isulat sa isang linya ang petsa, ginawa, at isang bagay na nagawang gawin. Sapat na ang maliliit na pagbabago tulad ng "naintindihan ang pangungusap na hindi naintindihan noong nakaraang linggo". Kapag may tala, kapag naramdamang hindi lumalaki, maaaring balikan ang aktwal na nag-ipon. Ang paraan ng pagtatala ay nakatipon sa pagkumpirma kapag nagtatala ng oras ng pag-aaral. Isa ring ideya ang paggamit, isang beses sa ilang buwan, ng mga dokumentong nakikita sa listahan ang mga kayang gawin, tulad ng Eiken Can-do List, sa pagkumpirma ng kasalukuyang posisyon.
+Sa wakas ng bawat pagkakataon, isulat sa isang linya ang petsa, ginawa, at isang bagay na nagawang gawin. Sapat na ang maliliit na pagbabago tulad ng "naintindihan ang pangungusap na hindi naintindihan noong nakaraang linggo". Kapag may tala, kapag naramdamang hindi lumalaki, maaaring balikan ang aktwal na nag-ipon. Ang paraan ng pagtatala ay nakatipon sa [pagkumpirma kapag nagtatala ng oras ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-study-time-recording/). Isa ring ideya ang paggamit, isang beses sa ilang buwan, ng mga dokumentong nakikita sa listahan ang mga kayang gawin, tulad ng Eiken Can-do List, sa pagkumpirma ng kasalukuyang posisyon.
 
 ## Kapag naputol, huwag bumalik sa zero
 

@@ -48,7 +48,7 @@ Kapag napasyahan kung saan at ano ang naiipon, kaya kumpirmahin sa parehong hakb
 
 ## Bago maglinis, kumpirmahin ang kuryente at wiring
 
-Una, i-off ang kuryente ng PC at peripheral, at kung kinakailangan, hugutin ang plug. Sa paligid ng saksakan at tap, huwag hawakan gamit ang basang kamay o tela. Ang alikabok na naiipon sa pagitan ng plug at saksakan na naglalaman ng kahalumigmigan at nagliyab sa spark, ang tracking phenomenon, ay tinatalakay din sa poster ng pagbibigay-alam ng NITE. Sa pagkakataong hinugot, tingnan din ang pilat ng pabalat at ang labis na pagkakapasok sa tap. Ang paraan ng pagsasaayos ng wiring ay makatutulong din sa artikulo ng pagsasaayos ng cable.
+Una, i-off ang kuryente ng PC at peripheral, at kung kinakailangan, hugutin ang plug. Sa paligid ng saksakan at tap, huwag hawakan gamit ang basang kamay o tela. Ang alikabok na naiipon sa pagitan ng plug at saksakan na naglalaman ng kahalumigmigan at nagliyab sa spark, ang tracking phenomenon, ay tinatalakay din sa poster ng pagbibigay-alam ng NITE. Sa pagkakataong hinugot, tingnan din ang pilat ng pabalat at ang labis na pagkakapasok sa tap. Ang paraan ng pagsasaayos ng wiring ay makatutulong din sa [artikulo ng pagsasaayos ng cable](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/).
 
 ## Ang alikabok, alisin mula sa itaas pababa gamit ang tuyong kagamitan
 
@@ -60,7 +60,7 @@ Ang alikabok ng inlet at exhaust, panatilihin sa antas ng pagsipsip lamang gamit
 
 ## Ang sahig at caster, alagaan ayon sa materyal
 
-Panghuli ay ang sahig at ang paa ng upuan. Ang flooring ay batayan ang pagpupunas na tuyo, at kapag may natirang dumi, punasan ayon sa pagpapakita ng materyal ng sahig. Ang carpet at rag ay gumamit ng vacuum, at regular ding alisin ang rag. Ang buhok at sinulid na bumalot sa caster, sa halip na hilahin, gupitin gamit ang gunting at hindi madaling masira ang gulong. Sa kahalumigmigan, isipin ang relative humidity na 30–60% na gabay ng OSHA. Kapag labis ang pagpapahalumigmig, nagkakakondensasyon at nagiging sanhi ng amag. Ang pagsasaayos ng mga bagay ay tinipon sa artikulo ng pagsasaayos ng desk, at ang mga item ng pagsusuri ay sa checklist ng kapaligiran ng desk.
+Panghuli ay ang sahig at ang paa ng upuan. Ang flooring ay batayan ang pagpupunas na tuyo, at kapag may natirang dumi, punasan ayon sa pagpapakita ng materyal ng sahig. Ang carpet at rag ay gumamit ng vacuum, at regular ding alisin ang rag. Ang buhok at sinulid na bumalot sa caster, sa halip na hilahin, gupitin gamit ang gunting at hindi madaling masira ang gulong. Sa kahalumigmigan, isipin ang relative humidity na 30–60% na gabay ng OSHA. Kapag labis ang pagpapahalumigmig, nagkakakondensasyon at nagiging sanhi ng amag. Ang pagsasaayos ng mga bagay ay tinipon sa [artikulo ng pagsasaayos ng desk](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/), at ang mga item ng pagsusuri ay sa [checklist ng kapaligiran ng desk](/sns-affiliate-loop/tl/2026/12/09/home-desk-checklist/).
 
 ## Pagkumpirmahin pagkatapos
 
@@ -75,7 +75,7 @@ Panghuli ay ang sahig at ang paa ng upuan. Ang flooring ay batayan ang pagpupuna
 - Ang pagpupunas ng basa ay sa saklaw lamang ng manwal, at ang paligid ng saksakan ay tingnan sa tuyong kalagayan
 - Ang sahig ay isang beses kada buwan, at ang wiring at plug ay suriin sa pagbabago ng season
 
-Basahin din: paglilinis at pag-aalaga ng cable tray — mga hakbang ng tsek ng alikabok at init; at paglilinis at pag-aalaga ng monitor stand — pagsasaayos nang hindi nasisira ang top ng mesa, ang puwang sa ilalim, at ang wiring.
+Basahin din: [paglilinis at pag-aalaga ng cable tray — mga hakbang ng tsek ng alikabok at init](/sns-affiliate-loop/tl/2026/12/15/cable-tray-cleaning/); at paglilinis at pag-aalaga ng monitor stand — pagsasaayos nang hindi nasisira ang top ng mesa, ang puwang sa ilalim, at ang wiring.
 
 ## Mga Sanggunian
 

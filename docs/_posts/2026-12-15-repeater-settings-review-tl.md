@@ -40,7 +40,7 @@ Mag-login sa administration screen, at magmemo ng SSID ng repeater, SSID ng pare
 
 ## Kumpirmahin ang kalagayan ng koneksyon sa parent unit
 
-Ang batayan ay ilagay ang repeater sa midpoint ng parent unit at terminal. Kapag inilagay sa tabi ng parent unit, maninipis ang kahulugan ng relay; kapag inilagay sa lugar na mahina ang signal, magiging hindi matatag ang koneksyon mismo ng repeater. Sa administration screen, madalas ipakita ang lakas ng signal sa parent unit at ang link speed, at kapag mababa ang numero, palitan ang lugar ng paglalagay at ihambing. Ang paghihiwalay ng dahilan kung aling silid ang hindi naaabot ng signal ay hinahawakan sa mga paraan kapag may nabuong lugar na hindi naaabot ng Wi-Fi.
+Ang batayan ay ilagay ang repeater sa midpoint ng parent unit at terminal. Kapag inilagay sa tabi ng parent unit, maninipis ang kahulugan ng relay; kapag inilagay sa lugar na mahina ang signal, magiging hindi matatag ang koneksyon mismo ng repeater. Sa administration screen, madalas ipakita ang lakas ng signal sa parent unit at ang link speed, at kapag mababa ang numero, palitan ang lugar ng paglalagay at ihambing. Ang paghihiwalay ng dahilan kung aling silid ang hindi naaabot ng signal ay hinahawakan sa [mga paraan kapag may nabuong lugar na hindi naaabot ng Wi-Fi](/sns-affiliate-loop/tl/2026/12/15/wifi-dead-zone/).
 
 ## Iguhit ang setting ng SSID at encryption
 
@@ -48,7 +48,7 @@ May setting ang repeater na nagmamana ng parehong SSID ng parent unit, at settin
 
 ## Sa pagsasabay na paggamit sa tampok ng mesh, tingnan ang mga limitasyon ng manufacturer
 
-Kapag pinaghalo ang paggamit ng mesh Wi-Fi at repeater, maaaring maging hindi matatag ang paraan ng koneksyon. Sa impormasyon ng pagkumpirmahin ng koneksyon ng repeater function ng NEC Aterm, malinaw na nakasulat na hindi ginagarantiya ang paggana sa pagsasabay na paggamit ng mesh network at repeater na hindi gumagamit ng tampok ng mesh. Dahil nagbabago ang suporta ng kombinasyon ng parent unit at repeater bawat model number, kumpirmahin ang impormasyon ng pagkumpirmahin ng koneksyon ng bawat kumpanya. Kung pinag-iisipan ang paggawa ng mesh, makatutulong din ang pagkumpirma bago ang paggamit ng mesh Wi-Fi.
+Kapag pinaghalo ang paggamit ng mesh Wi-Fi at repeater, maaaring maging hindi matatag ang paraan ng koneksyon. Sa impormasyon ng pagkumpirmahin ng koneksyon ng repeater function ng NEC Aterm, malinaw na nakasulat na hindi ginagarantiya ang paggana sa pagsasabay na paggamit ng mesh network at repeater na hindi gumagamit ng tampok ng mesh. Dahil nagbabago ang suporta ng kombinasyon ng parent unit at repeater bawat model number, kumpirmahin ang impormasyon ng pagkumpirmahin ng koneksyon ng bawat kumpanya. Kung pinag-iisipan ang paggawa ng mesh, makatutulong din ang [pagkumpirma bago ang paggamit ng mesh Wi-Fi](/sns-affiliate-loop/tl/2026/12/11/mesh-wifi-checklist/).
 
 ## Kumpirmahin ang firmware at mga limitasyon
 
@@ -70,7 +70,7 @@ Nakasulat sa gabay ng manufacturer ang mga pansin tulad ng pag-initialize ng set
 - Tingnan ang lakas ng signal sa parent unit, at ayusin muna ang lugar ng paglalagay
 - Ang pagsasabay sa mesh, kumpirmahin bawat model number sa impormasyon ng pagkumpirmahin ng koneksyon at mga limitasyon ng manufacturer
 
-Basahin din: pagsusuri muli ng setting ng mga kagamitan ng mesh Wi-Fi — pagsusuri mula sa pagkakalagay ng node hanggang sa roaming.
+Basahin din: [pagsusuri muli ng setting ng mga kagamitan ng mesh Wi-Fi — pagsusuri mula sa pagkakalagay ng node hanggang sa roaming](/sns-affiliate-loop/tl/2026/12/15/mesh-device-settings-review/).
 
 ## Mga Sanggunian
 

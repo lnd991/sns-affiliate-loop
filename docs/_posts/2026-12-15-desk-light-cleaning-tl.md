@@ -51,7 +51,7 @@ Ang cover at diffuser ay punasin gamit ang tela na nilagyan ng tubig at higpit n
 
 ## Suriin din ang mga gumagalaw na bahagi, clamp, at kable
 
-Sa ganang paglilinis, kumpirmahin din ang mga bahaging hindi karaniwang tinitingnan. Tingnan kung lumuwag ang mga turnilyo ng kasukasan ng arm o clamp, kung gumagalaw habang nakaipit, at kung may sira o pilat ng pagkabali ang kable, deformasyon ng plug. Kapag may abnormalidad, ihinto ang paggamit at makipag-usap sa manufacturer. Kapag magbabago ang kaayusan ng desk, kumpirmahin din sa artikulo tungkol sa desk lighting ang pag-iisip sa liwanag at pandilat.
+Sa ganang paglilinis, kumpirmahin din ang mga bahaging hindi karaniwang tinitingnan. Tingnan kung lumuwag ang mga turnilyo ng kasukasan ng arm o clamp, kung gumagalaw habang nakaipit, at kung may sira o pilat ng pagkabali ang kable, deformasyon ng plug. Kapag may abnormalidad, ihinto ang paggamit at makipag-usap sa manufacturer. Kapag magbabago ang kaayusan ng desk, kumpirmahin din sa [artikulo tungkol sa desk lighting](/sns-affiliate-loop/tl/2026/12/09/home-office-lighting/) ang pag-iisip sa liwanag at pandilat.
 
 ## Mga pag-aalagang hindi dapat gawin
 
@@ -71,7 +71,7 @@ Sa mga uri na maaaring palitan ang bulb na lamp, gumamit ng lamp na angkop sa fi
 - Huwag direktang maglagay ng tubig o detergent, at ang mga solvent ay gamitin lamang kung nakasulat sa manual
 - Ang abnormalidad ng kable at clamp ay kumpirmahin sa ganang paglilinis, at kapag mayroon, ihinto ang paggamit
 
-Ang manual ay may nakasulat na paraan ng pag-aalaga at mga pinagbabawal bawat fixture. Dahil ang mga hakbang na ipinakilala dito ay pangkalahatang pag-iisip, unahin muna ang manual sa kamay. Ang paligid ng desk ay kumpirmahin sa checklist ng home desk, at ang mga peripheral maliban sa lighting ay kumpirmahin sa artikulo tungkol sa mga ergonomics accessory.
+Ang manual ay may nakasulat na paraan ng pag-aalaga at mga pinagbabawal bawat fixture. Dahil ang mga hakbang na ipinakilala dito ay pangkalahatang pag-iisip, unahin muna ang manual sa kamay. Ang paligid ng desk ay kumpirmahin sa [checklist ng home desk](/sns-affiliate-loop/tl/2026/12/09/home-desk-checklist/), at ang mga peripheral maliban sa lighting ay kumpirmahin sa [artikulo tungkol sa mga ergonomics accessory](/sns-affiliate-loop/tl/2026/12/09/home-office-ergonomics-accessories/).
 
 ## Mga Sanggunian
 

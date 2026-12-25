@@ -51,7 +51,7 @@ Ang mga pariralang mula sa orihinal ay ikulong bilang quote, at sa gilid nito is
 | May natitirang hindi maunawaan | Nakasulat lamang ang tanong | Maglagay ng tanda sa susunod na araw ng review |
 | Hindi nagpapatuloy ang review | Walang plano | Pasyahan muna ang araw ng pagbabalik-tanaw |
 
-Sa dulo ng notes, isulat ang susunod na petsa bilang iskedyul ng review. Para sa pagbuo ng home learning, makatutulong ang learning plan para sa work-from-home, at para sa pagsasaayos ng kapaligiran, ang paraan ng pagsisimula ng home learning.
+Sa dulo ng notes, isulat ang susunod na petsa bilang iskedyul ng review. Para sa pagbuo ng home learning, makatutulong ang [learning plan para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-learning-plan/), at para sa pagsasaayos ng kapaligiran, ang [paraan ng pagsisimula ng home learning](/sns-affiliate-loop/tl/2026/12/09/home-office-learning/).
 
 ## Buod
 

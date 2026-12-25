@@ -36,7 +36,7 @@ Ang salin ng AI translation, kahit mukhang natural, ay maaaring mabaligtad ang k
 
 ## Unang pagpasyahan ang pamantayan ng "pagpasa"
 
-Unang pagpasyahan ang pamantayan ng pagtatasa. Bago tingnan ang salin, sabihin sa salita kung sino ang mambabasa ng dokumento, ano ang mangyayari kapag nagkamali, at hanggang saang mali ang papayagan. Ang mga dokumentong kaugnay ng kontrata, medikal, at kaligtasan ay hindi papasa kahit isang mabigat na mali, at ang gabay na email ay hanggang ilang magagaan na mali — gumuhit ng ganitong linya. Kapag napagpasyahan ang pamantayan pagkatapos, gumagalaw ang linya ayon sa impresyon ng salin. Ang paraan ng pagbibigay ng orihinal na teksto ay iniaayos sa checklist ng pagkumpirma bago gumamit ng AI translation.
+Unang pagpasyahan ang pamantayan ng pagtatasa. Bago tingnan ang salin, sabihin sa salita kung sino ang mambabasa ng dokumento, ano ang mangyayari kapag nagkamali, at hanggang saang mali ang papayagan. Ang mga dokumentong kaugnay ng kontrata, medikal, at kaligtasan ay hindi papasa kahit isang mabigat na mali, at ang gabay na email ay hanggang ilang magagaan na mali — gumuhit ng ganitong linya. Kapag napagpasyahan ang pamantayan pagkatapos, gumagalaw ang linya ayon sa impresyon ng salin. Ang paraan ng pagbibigay ng orihinal na teksto ay iniaayos sa [checklist ng pagkumpirma bago gumamit ng AI translation](/sns-affiliate-loop/tl/2026/12/12/ai-translation-review-checklist/).
 
 ## Uriin at bilangin ang mga mali
 

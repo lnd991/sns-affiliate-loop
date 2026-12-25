@@ -48,11 +48,11 @@ Kapag itinindig ang likod na paa ng keyboard, maaaring mag-type habang nakatagil
 
 ## Siguruhin ang lapad na nakapapatong ang keyboard at mouse sa parehong ibabaw
 
-Kapag maliit ang tray, ang mouse ay malalagay sa malayong posisyon sa top board, lalayo ang siko sa katawan, at gagana habang nakataas ang braso. Hinihingi ng OSHA ang lapad na kayang maglagay ng maraming input device sa tray; kumpirmahin kung nakapapatong ang keyboard at mouse, o kahit man lang napagpapasahan ang lugar ng mouse. Kapag tumatama ang armrest sa top board at hindi napagpapasahan ang posisyon, madaling itugma ang posisyon sa tray. Ang taas ng armrest ay makukumpirmahin sa pagsasaayos ng armrest ng upuan.
+Kapag maliit ang tray, ang mouse ay malalagay sa malayong posisyon sa top board, lalayo ang siko sa katawan, at gagana habang nakataas ang braso. Hinihingi ng OSHA ang lapad na kayang maglagay ng maraming input device sa tray; kumpirmahin kung nakapapatong ang keyboard at mouse, o kahit man lang napagpapasahan ang lugar ng mouse. Kapag tumatama ang armrest sa top board at hindi napagpapasahan ang posisyon, madaling itugma ang posisyon sa tray. Ang taas ng armrest ay makukumpirmahin sa [pagsasaayos ng armrest ng upuan](/sns-affiliate-loop/tl/2026/12/15/chair-armrest-adjust/).
 
 ## Kumpirmahin ang hadlang at espasyo ng paa
 
-Kapag binakasan ang tray, makikipot ang ilalim ng top board. Sa desk na materyal ng OSHA, ipinapakita ang pagtiyak ng espasyo ng paa sa pangkalahatan sa mga 50–72cm na taas, at hindi paglalagay ng sobrang mga nakaimbak. Tingnan kung tumatama ang hita o tuhod sa tray o sa mga bracket ng pagkabit, at kung maaaring magpalit ng tugon ng binti habang nakaupo. Bukod pa rito, pihitin na hindi maipit ang wiring sa saklaw ng pagtaas at pagbaba ng tray. Ang paglalagay ng mga bagay sa top board ay madaling iniaayos kung isipin kasama ang pagsusuri muli ng kaayusan ng top board ng desk.
+Kapag binakasan ang tray, makikipot ang ilalim ng top board. Sa desk na materyal ng OSHA, ipinapakita ang pagtiyak ng espasyo ng paa sa pangkalahatan sa mga 50–72cm na taas, at hindi paglalagay ng sobrang mga nakaimbak. Tingnan kung tumatama ang hita o tuhod sa tray o sa mga bracket ng pagkabit, at kung maaaring magpalit ng tugon ng binti habang nakaupo. Bukod pa rito, pihitin na hindi maipit ang wiring sa saklaw ng pagtaas at pagbaba ng tray. Ang paglalagay ng mga bagay sa top board ay madaling iniaayos kung isipin kasama ang [pagsusuri muli ng kaayusan ng top board ng desk](/sns-affiliate-loop/tl/2026/12/15/desk-top-layout/).
 
 | Pinag-iisipan | Lugar na titingnan | Kumpirmahin |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Kapag binakasan ang tray, makikipot ang ilalim ng top board. Sa desk na materyal
 - Siguruhin ang lapad na nakapapatong ang keyboard at mouse sa parehong ibabaw
 - Pagkatapos magkabit, kumpirmahin habang nakaupo ang hadlang sa paligid ng tuhod at wiring
 
-Ang buong mga item ng pagsisiyasat ng work environment ay nakatipon sa checklist ng desk environment para sa work-from-home. Kapag nagpapatuloy ang kirot, kumonsulta sa medikal na institusyon nang hindi sariling nahuhusgahan.
+Ang buong mga item ng pagsisiyasat ng work environment ay nakatipon sa [checklist ng desk environment para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-desk-checklist/). Kapag nagpapatuloy ang kirot, kumonsulta sa medikal na institusyon nang hindi sariling nahuhusgahan.
 
 Basahin din: paglilinis at pag-aalaga ng keyboard tray — kumpirmahin sa pagkakasunod ng alikabok, rail, at taas; [pagpapahaba ng buhay ng keyboard tray — pagsisiyasat sa pagkakasunod ng pagkakabit, mga gumagalaw na bahagi, at paglilinis](/sns-affiliate-loop/tl/2026/12/15/keyboard-tray-long-life/)
 

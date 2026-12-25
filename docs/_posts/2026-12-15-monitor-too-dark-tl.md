@@ -68,9 +68,9 @@ Kapag mananatiling madilim kahit hanggang saan, ihiwalay ang dahilan sa ibang PC
 - Kumpirmahin ang menu at preset mismo ng monitor, at ang pagpalit ng input
 - Suriin muli ang cable at kuryente, at kapag hindi gumaling, ihiwalay ang dahilan sa ibang device
 
-Para sa mga batayan ng pagpili ng monitor, makatutulong din ang pre-introduction check ng monitor, at kapag lubos na madilim at hindi lumalabas, ang pagkumpirma kapag hindi nakikilala ang monitor — mga sanggunian din.
+Para sa mga batayan ng pagpili ng monitor, makatutulong din ang [pre-introduction check ng monitor](/sns-affiliate-loop/tl/2026/12/11/monitor-checklist/), at kapag lubos na madilim at hindi lumalabas, ang pagkumpirma kapag hindi nakikilala ang monitor — mga sanggunian din.
 
-Bilang kaugnay na artikulo, ang pagkumpirma kapag nagbabago mag-isa ang resolution ng screen — pagkumpirma sa pagkakasunod mula sa setting at koneksyon, at ang pagkumpirma kapag walang tunog mula sa builtin speaker ng monitor — pagkumpirma mula sa output destination at koneksyon — mga sanggunian din.
+Bilang kaugnay na artikulo, ang [pagkumpirma kapag nagbabago mag-isa ang resolution ng screen — pagkumpirma sa pagkakasunod mula sa setting at koneksyon](/sns-affiliate-loop/tl/2026/12/15/display-resolution-changed/), at ang pagkumpirma kapag walang tunog mula sa builtin speaker ng monitor — pagkumpirma mula sa output destination at koneksyon — mga sanggunian din.
 
 ## Mga Sanggunian
 

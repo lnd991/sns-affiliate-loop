@@ -73,7 +73,7 @@ Bukod sa mga mali, kumpirmahin kung hindi ito katulad ng umiiral na logo, produk
 - Ang teksto at numero ay palakihin at itugma nang titik-titik
 - Ang mga maling hindi maitama ay hindi itago nang pilit sa pag-edit, kundi gumawa muli o lumipat sa kasangkapan sa paggawa ng diagram
 
-Mga kaugnay na artikulo: Checklist sa Paggamit ng AI Image Generation sa Trabaho; pagpili kung kailan gagamitin ang AI image generation; mga tip sa pagtuturo ng komposisyon sa AI image generation; [Pagberipika ng Output ng AI Image Generation — Pagsusuri sa Pagkakasunod ng Layunin, Teksto, Hugis, Pagtuturo, at Pinagmulan](/sns-affiliate-loop/tl/2026/12/15/ai-image-verify-output/); pagtukoy ng mga mali sa AI translation — pagtugma sa orihinal na teksto na inuuna ang baligtad, nawawala, at numero; at pagtukoy ng mga mali sa AI chat — mga hakbang sa pagsusuri na pinaghihinalaan ang tila makatwirang sagot.
+Mga kaugnay na artikulo: Checklist sa Paggamit ng AI Image Generation sa Trabaho; [pagpili kung kailan gagamitin ang AI image generation](/sns-affiliate-loop/tl/2026/12/15/ai-image-when-to-use/); [mga tip sa pagtuturo ng komposisyon sa AI image generation](/sns-affiliate-loop/tl/2026/12/15/ai-image-composition/); [Pagberipika ng Output ng AI Image Generation — Pagsusuri sa Pagkakasunod ng Layunin, Teksto, Hugis, Pagtuturo, at Pinagmulan](/sns-affiliate-loop/tl/2026/12/15/ai-image-verify-output/); [pagtukoy ng mga mali sa AI translation — pagtugma sa orihinal na teksto na inuuna ang baligtad, nawawala, at numero](/sns-affiliate-loop/tl/2026/12/15/ai-translation-find-errors/); at pagtukoy ng mga mali sa AI chat — mga hakbang sa pagsusuri na pinaghihinalaan ang tila makatwirang sagot.
 
 ## Mga Sanggunian
 

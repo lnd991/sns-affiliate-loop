@@ -64,7 +64,7 @@ Kapag may mode na ipinagmamalaki ang earphone na mababang latency o setting ng n
 - I-unlock ang pairing at muling ikonekta, at suriing muli ang charging at distansya
 - Kumpirmahin ang setting sa panig ng app at pag-update ng driver, at konsultahin ang manufacturer kung hindi maayos
 
-Kapag may paghahalo ng noise, tingnan ang speaker hum at noise, at ang paraan ng pagdinig ng buong pulong ay tingnan din ang audio check ng web meeting.
+Kapag may paghahalo ng noise, tingnan ang [speaker hum at noise](/sns-affiliate-loop/tl/2026/12/15/speaker-hum-noise/), at ang paraan ng pagdinig ng buong pulong ay tingnan din ang [audio check ng web meeting](/sns-affiliate-loop/tl/2026/12/11/web-meeting-audio-check/).
 
 ## Mga Sanggunian
 

@@ -63,7 +63,7 @@ Ang timestamp ay teknolohiyang nagpapatunay na umiral ang datos sa isang oras at
 
 ## Kapag nag-scan ng kontratang papel
 
-Kapag ginawang datos ang kontratang papel, huwag agad itapon ang orihinal. Ang na-scan na file, kumpirmahin ang resolution, oryentasyon, at pagkakamiss ng mga pahina; kung nais maghanap ng mga teksto, gawing PDF na may OCR. Tulad ng paggawang datos ng mga resibo, mahalagang pasyahin nang maaga kung alin sa papel o datos ang orihinal. Para sa mga hakbang, kapaki-pakinabang ding tingnan ang digitalization ng mga resibo.
+Kapag ginawang datos ang kontratang papel, huwag agad itapon ang orihinal. Ang na-scan na file, kumpirmahin ang resolution, oryentasyon, at pagkakamiss ng mga pahina; kung nais maghanap ng mga teksto, gawing PDF na may OCR. Tulad ng paggawang datos ng mga resibo, mahalagang pasyahin nang maaga kung alin sa papel o datos ang orihinal. Para sa mga hakbang, kapaki-pakinabang ding tingnan ang [digitalization ng mga resibo](/sns-affiliate-loop/tl/2026/12/15/receipt-digitization/).
 
 Sa mga kinakailangan sa pag-iimbak sa ilalim ng buwis, ipinaliliwanag ng Q&A ng National Tax Agency ang mga kinakailangan tungkol sa mga dato ng elektronikong transaksyon mula sa pananaw ng "pagsisiguro ng katotohanan" at "pagsisiguro ng pagiging nakikita". Ang katotohanan ay timestamp at kasaysayan ng pagwawasto at pagtanggal; ang pagiging nakikita ay pagkakaroon ng display o printer at mga tampok ng paghahanap. Ang mga kinakailangang kailangan sa sariling kategorya ng pagdedeklara ay kumpirmahin sa opisyal na impormasyon.
 
@@ -71,7 +71,7 @@ Sa mga kinakailangan sa pag-iimbak sa ilalim ng buwis, ipinaliliwanag ng Q&A ng 
 
 Ang dahilan ng mahirap hanapin sa digitalization ay ang pagkakaiba-iba ng pangalan kaysa sa mga kinakailangan sa pag-iimbak. Pasyahin ang patakaran na pagsunud-sunurin ang petsa, kapareho, pangalan ng kontrata, at kalagayan, tulad ng "2026-12-15_Pangalan ng Kapareho_Kontrata ng Pagpapatupad ng Gawain_Bersyon ng Pagpipirmahan.pdf". Huwag isulat nang panibago ang bersyon; iwan ang mga binagong bersyon bilang hiwalay na file. Ang lugar ng pag-iimbak ay ilagay sa kapwa cloud at lokal na drive, at regular na kumpirmahin kung maibabalik.
 
-Ang mga pagkumpirma sa pag-iimbak ng kontratang papel ay tinipon sa mga kumpirmahin bago iimbak ang kontrata.
+Ang mga pagkumpirma sa pag-iimbak ng kontratang papel ay tinipon sa [mga kumpirmahin bago iimbak ang kontrata](/sns-affiliate-loop/tl/2026/12/11/contract-checklist/).
 
 ## Pamahalaan ang pag-update at takdang-araw gamit ang talahanayan
 

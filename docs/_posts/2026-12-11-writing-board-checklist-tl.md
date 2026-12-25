@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag nagsusulat habang nakabukas ang notebook, mas madaling makarating ang presyon ng panulat kung may matigas na ibabaw sa ilalim. Sa writing board, nagbabago ang pakiramdam sa pagsulat ayon sa tugma ng laki at tigas ng papel na isusulatan. Para sa paraan ng pagpili ng papel, makatutulong ang pagsusuri bago gumamit ng notebook, at para sa kasangkapan sa pagsulat, ang pagsusuri bago gumamit ng ballpoint pen.
+Kapag nagsusulat habang nakabukas ang notebook, mas madaling makarating ang presyon ng panulat kung may matigas na ibabaw sa ilalim. Sa writing board, nagbabago ang pakiramdam sa pagsulat ayon sa tugma ng laki at tigas ng papel na isusulatan. Para sa paraan ng pagpili ng papel, makatutulong ang [pagsusuri bago gumamit ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/), at para sa kasangkapan sa pagsulat, ang [pagsusuri bago gumamit ng ballpoint pen](/sns-affiliate-loop/tl/2026/12/11/ballpoint-pen-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

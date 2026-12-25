@@ -78,7 +78,7 @@ Ang gabay sa dalas ng pagsusuri muli ay isang beses kada kalahating taon, dagdag
 - Iayos ang mga setting na hindi maipaliwanag tulad ng pagbukas ng port at UPnP, at iwan ang mga item na hindi hahawakan
 - Ang pagbabago ay isa-isa, hanggang sa pagkumpirmahin ng koneksyon at update ng tala
 
-Basahin din: pagsusuri muli ng setting ng DNS — mga item ng pagsusuri ng pagresolba ng pangalan sa tahanan at paraan ng pagbabalik; at pagsusuri muli ng setting ng VPN — pagsusuri sa pagkakasunod ng kinokonektahan, authentication, saklaw ng komunikasyon, at pagresolba ng pangalan.
+Basahin din: [pagsusuri muli ng setting ng DNS — mga item ng pagsusuri ng pagresolba ng pangalan sa tahanan at paraan ng pagbabalik](/sns-affiliate-loop/tl/2026/12/15/dns-settings-review/); at pagsusuri muli ng setting ng VPN — pagsusuri sa pagkakasunod ng kinokonektahan, authentication, saklaw ng komunikasyon, at pagresolba ng pangalan.
 
 ## Mga Sanggunian
 

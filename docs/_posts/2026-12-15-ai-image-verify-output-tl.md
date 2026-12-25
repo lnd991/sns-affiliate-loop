@@ -39,7 +39,7 @@ Ang mga imaheng ginawa sa AI image generation, kahit maayos ang anyo sa unang ti
 
 ## Unang pagpasyahan ang anong imaheng ipararating
 
-Ang pamantayan ng pagberipika ay gagawin bago tingnan ang imahe. Ang "cute na ilustrasyon" ay sapat na sa pagtutugma ng impresyon, ngunit ang "diagram na nagpapakita ng tatlong hakbang" ay kinakailangang tingnan hanggang sa kung tama ang bilang, pagkakasunod, at label ng mga elemento. Kapag naisulat sa isang linya ang layunin at ang kundisyon ng pagpasa, hindi nalilito sa kasunod na pagkumpirma. Ang pagpapasya sa anong imahe dapat gamitin ang AI ay iniaayos sa pagpili kung kailan gagamitin ang AI image generation.
+Ang pamantayan ng pagberipika ay gagawin bago tingnan ang imahe. Ang "cute na ilustrasyon" ay sapat na sa pagtutugma ng impresyon, ngunit ang "diagram na nagpapakita ng tatlong hakbang" ay kinakailangang tingnan hanggang sa kung tama ang bilang, pagkakasunod, at label ng mga elemento. Kapag naisulat sa isang linya ang layunin at ang kundisyon ng pagpasa, hindi nalilito sa kasunod na pagkumpirma. Ang pagpapasya sa anong imahe dapat gamitin ang AI ay iniaayos sa [pagpili kung kailan gagamitin ang AI image generation](/sns-affiliate-loop/tl/2026/12/15/ai-image-when-to-use/).
 
 ## Basahin ang teksto at numero nang isa-isa
 
@@ -67,7 +67,7 @@ Kahit walang problema sa kabuuang imahe, maaaring may natitirang di-likas sa mga
 
 ## Iwanan ang pinagmulan at record
 
-Sa huli, iwanan ang record ng kung paano ginawa ang imahe. Ang Content Credentials ng C2PA ay pamantayan para sa pagpapakita ng pinagmulan at kasaysayan ng pag-edit ng nilalaman, at sa mga sumusuportang kasangkapan, naka-embed ang impormasyon sa imahe. Ipinaliliwanag na ang SynthID ng Google ay naglalagay ng hindi nakikitang watermark sa panahon ng paggawa at dinisenyo na kayang tiisin ang mga pagbabago tulad ng pagputol at compression. Gayunpaman, may mga imaheng walang nakalagay na impormasyon o nawala sa gitna. Ang pagkakawala ng nakitang watermark ay hindi katibayan ng "hindi AI-generated", kaya magmemo din ang sarili ng prompt, pangalan ng modelo, petsa, at mga pagwawastong ginawa. Ang pagkumpirma bago ilathala ay makatutulong sa [Pagsusuri para sa Ligtas na Paggamit ng AI Image Generation — Pagsusuri sa Pagkakasunod ng Input, Pagtuturo, Output, at Pinagmulan](/sns-affiliate-loop/tl/2026/12/15/ai-image-safety-check/), at ang pagtuturo ng komposisyon ay sa mga tip sa pagtuturo ng komposisyon sa AI image generation.
+Sa huli, iwanan ang record ng kung paano ginawa ang imahe. Ang Content Credentials ng C2PA ay pamantayan para sa pagpapakita ng pinagmulan at kasaysayan ng pag-edit ng nilalaman, at sa mga sumusuportang kasangkapan, naka-embed ang impormasyon sa imahe. Ipinaliliwanag na ang SynthID ng Google ay naglalagay ng hindi nakikitang watermark sa panahon ng paggawa at dinisenyo na kayang tiisin ang mga pagbabago tulad ng pagputol at compression. Gayunpaman, may mga imaheng walang nakalagay na impormasyon o nawala sa gitna. Ang pagkakawala ng nakitang watermark ay hindi katibayan ng "hindi AI-generated", kaya magmemo din ang sarili ng prompt, pangalan ng modelo, petsa, at mga pagwawastong ginawa. Ang pagkumpirma bago ilathala ay makatutulong sa [Pagsusuri para sa Ligtas na Paggamit ng AI Image Generation — Pagsusuri sa Pagkakasunod ng Input, Pagtuturo, Output, at Pinagmulan](/sns-affiliate-loop/tl/2026/12/15/ai-image-safety-check/), at ang pagtuturo ng komposisyon ay sa [mga tip sa pagtuturo ng komposisyon sa AI image generation](/sns-affiliate-loop/tl/2026/12/15/ai-image-composition/).
 
 ## Buod
 
@@ -75,7 +75,7 @@ Sa huli, iwanan ang record ng kung paano ginawa ang imahe. Ang Content Credentia
 - Ang teksto, numero, at mga nabibilang na hugis ay palakihin at itugma nang isa-isa
 - Gawing iisang pangkat ang pagtutugma sa pagtuturo, di-likas na gilid, at record ng pinagmulan hanggang dulo
 
-Mga kaugnay na artikulo: [Pagtukoy ng mga Mali sa AI Image Generation — Pagsusuri sa Pagkakasunod ng Bilang, Teksto, Liwanag, at Kahulugan](/sns-affiliate-loop/tl/2026/12/15/ai-image-find-errors/); pagberipika ng output ng AI coding — mga hakbang sa pagsusuri nang paghihiwalay sa gumagana, tama, at ligtas; at pagberipika ng output ng AI translation — mga hakbang sa pagsusuri na nagsisimula sa pamantayan ng pagpasa at pag-uuri ng mga mali.
+Mga kaugnay na artikulo: [Pagtukoy ng mga Mali sa AI Image Generation — Pagsusuri sa Pagkakasunod ng Bilang, Teksto, Liwanag, at Kahulugan](/sns-affiliate-loop/tl/2026/12/15/ai-image-find-errors/); pagberipika ng output ng AI coding — mga hakbang sa pagsusuri nang paghihiwalay sa gumagana, tama, at ligtas; at [pagberipika ng output ng AI translation — mga hakbang sa pagsusuri na nagsisimula sa pamantayan ng pagpasa at pag-uuri ng mga mali](/sns-affiliate-loop/tl/2026/12/15/ai-translation-verify-output/).
 
 ## Mga Sanggunian
 

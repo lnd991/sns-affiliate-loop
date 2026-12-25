@@ -59,7 +59,7 @@ Ang pagsusulit, hindi laging pareho kada taon ang iskedyul at saklaw ng mga tano
 
 ## Bawasin sa 10 minuto ang unang pagkakataon
 
-Sa unang araw ng muling pagsisimula, magsimula sa pakay na matapos sa loob ng 10 minuto. Sapat na ang isa — magbasa ng isang pahina ng materyal, sumagot ng isang tanong ng nakaraang pagsusulit, o basahin muli ang note noong nakaraan. Kahit tila kayang ipagpatuloy, kapag natapos, bumababa ang pagkabalitang buksan kinabukasan. Sa wakas, iwan lamang nang isang linya ang "susunod na sisimulanang pahina". Kapaki-pakinabang din ang paraan ng paggawa ng note sa paraan ng pagtatala ng study note.
+Sa unang araw ng muling pagsisimula, magsimula sa pakay na matapos sa loob ng 10 minuto. Sapat na ang isa — magbasa ng isang pahina ng materyal, sumagot ng isang tanong ng nakaraang pagsusulit, o basahin muli ang note noong nakaraan. Kahit tila kayang ipagpatuloy, kapag natapos, bumababa ang pagkabalitang buksan kinabukasan. Sa wakas, iwan lamang nang isang linya ang "susunod na sisimulanang pahina". Kapaki-pakinabang din ang paraan ng paggawa ng note sa [paraan ng pagtatala ng study note](/sns-affiliate-loop/tl/2026/12/15/learn-study-note-method/).
 
 ## Gumawa ng nakatakdang oras sa linggo at talang 3 linya
 
@@ -71,7 +71,7 @@ Sa wakas ng bawat pagkakataon, itala ang 3 linya — ginawa, nalaman, at susunod
 
 Pagkatapos mabigo nang isang beses, maaaring hindi madaling umangat sa paulit-ulit lamang na parehong pag-aaral. Ang mga hakbang sa pagsusuri muli ng resulta at mga kundisyon ay nakatipon sa paghahanda ng muling pagsusulit ng pagsusulit sa sertipiko.
 
-Kapag nag-aalinlangan kung magsisimula muli sa sariling pag-aaral o sa kurso, kumpirmahin ang deadline ng pag-aaral at kundisyon ng pagtatapos, hindi lamang ang gastos. Sa Manabi DX na pinapatakbo ng Ministry of Economy, Trade and Industry at IPA, mahahanap ang mga kurso kaugnay ng digital skills. Ang Educational Training Benefit ng Ministry of Health, Labour and Welfare ng Japan ay sistema na nagbibigay ng bahagi ng gastos kapag natapos ang educational training na tinukoy ng Minister of Health, Labour and Welfare, at ang aplikasyon ay isinasagawa sa Hello Work. Dahil hindi magiging target kapag tumigil sa gitna, tingnan muna ang deadline at kundisyon ng pagtatapos. Kapag huminto ang online course, tukuyin din ang pagbabalik mula sa pagkabigo sa online course.
+Kapag nag-aalinlangan kung magsisimula muli sa sariling pag-aaral o sa kurso, kumpirmahin ang deadline ng pag-aaral at kundisyon ng pagtatapos, hindi lamang ang gastos. Sa Manabi DX na pinapatakbo ng Ministry of Economy, Trade and Industry at IPA, mahahanap ang mga kurso kaugnay ng digital skills. Ang Educational Training Benefit ng Ministry of Health, Labour and Welfare ng Japan ay sistema na nagbibigay ng bahagi ng gastos kapag natapos ang educational training na tinukoy ng Minister of Health, Labour and Welfare, at ang aplikasyon ay isinasagawa sa Hello Work. Dahil hindi magiging target kapag tumigil sa gitna, tingnan muna ang deadline at kundisyon ng pagtatapos. Kapag huminto ang online course, tukuyin din ang [pagbabalik mula sa pagkabigo sa online course](/sns-affiliate-loop/tl/2026/12/15/online-course-restart/).
 
 ## Buod
 

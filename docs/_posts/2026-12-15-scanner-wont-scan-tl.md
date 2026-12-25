@@ -70,9 +70,9 @@ Kapag hindi gumaling hanggang dito, subukan sa ibang USB port o ibang PC, at kum
 - Kumpirmahin ang pagpili ng scanner sa app at setting ng resolution
 - Suriin muli ang pagkakalagay ng orihinal, ADF, at dumi ng salamin; kapag hindi gumaling, itanong sa manufacturer
 
-Ang pag-aalaga sa paligid ng PC ay sumangguni din sa pagpapanatili ng PC sa work-from-home, at ang pagpili ng peripheral ay sa pagpili ng peripheral para sa work-from-home.
+Ang pag-aalaga sa paligid ng PC ay sumangguni din sa [pagpapanatili ng PC sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-pc-maintenance/), at ang pagpili ng peripheral ay sa [pagpili ng peripheral para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-peripherals/).
 
-Basahin din: pagkumpirmahin kapag madilim ang scan at hindi mabasa — pagwawasto mula sa setting at pagkakalagay ng orihinal; kapag mabagal ang pag-print ng printer — pagkumpirmahin sa pagkakasunod ng queue, koneksyon, at setting; at kapag nanatiling madilim ang screen ng monitor — pagkumpirmahin sa pagkakasunod mula sa setting ng liwanag at koneksyon.
+Basahin din: pagkumpirmahin kapag madilim ang scan at hindi mabasa — pagwawasto mula sa setting at pagkakalagay ng orihinal; kapag mabagal ang pag-print ng printer — pagkumpirmahin sa pagkakasunod ng queue, koneksyon, at setting; at [kapag nanatiling madilim ang screen ng monitor — pagkumpirmahin sa pagkakasunod mula sa setting ng liwanag at koneksyon](/sns-affiliate-loop/tl/2026/12/15/monitor-too-dark/).
 
 ## Mga Sanggunian
 

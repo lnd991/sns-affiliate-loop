@@ -66,9 +66,9 @@ Sa pagkumpirmahin kung nakikilala ang parehong device sa ibang PC, nahahati kung
 - Kumpirmahin ang babala na marka at error code sa Device Manager
 - Kapag hindi rin nakikilala sa ibang PC, isipin ang sira sa panig ng device, at itanong sa manufacturer
 
-Ang pag-aalaga sa paligid ng PC ay sumangguni din sa pagpapanatili ng PC sa work-from-home, at ang paraan ng pagtingin sa second-hand na PC ay sa second-hand na PC at Windows 11.
+Ang pag-aalaga sa paligid ng PC ay sumangguni din sa [pagpapanatili ng PC sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-pc-maintenance/), at ang paraan ng pagtingin sa second-hand na PC ay sa [second-hand na PC at Windows 11](/sns-affiliate-loop/tl/2026/12/09/used-pc-windows11/).
 
-Basahin din: pagkumpirmahin kapag pumipihit ang device sa pamamagitan ng USB hub — paghihiwalay ng dahilan na inaalis ang hub at direktang kumokonekta; at pagkumpirmahin kapag mabagal mag-charge ang smartphone — paghihiwalay mula sa cable · charger at temperatura sa pagkakasunod.
+Basahin din: pagkumpirmahin kapag pumipihit ang device sa pamamagitan ng USB hub — paghihiwalay ng dahilan na inaalis ang hub at direktang kumokonekta; at [pagkumpirmahin kapag mabagal mag-charge ang smartphone — paghihiwalay mula sa cable · charger at temperatura sa pagkakasunod](/sns-affiliate-loop/tl/2026/12/15/smartphone-charging-slow/).
 
 ## Mga Sanggunian
 

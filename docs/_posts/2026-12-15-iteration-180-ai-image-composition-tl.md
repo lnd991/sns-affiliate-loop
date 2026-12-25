@@ -79,7 +79,7 @@ Bilang mga limitasyon ng modelo, binabanggit ng gabay ng OpenAI na mahirap ilaga
 - Kung malabo ang mga salita ng posisyon (palitan ang "pakanan" ng "isang-ikatlo sa kanan ng screen")
 - Kung ang teksto o logo ay maaaring patungan sa pagwawasto pagkatapos ng paggawa
 
-Ang mga batayan ng pang-araw-araw na prompt ay ang 6 bagay na kumpirmahin bago magsulat ng prompt sa AI. Para sa mga item ng pagkumpirma ng image generation sa trabaho, ang checklist ng paggamit ng AI image generation sa trabaho, at para sa karapatan at kaligtasan, ang safety checklist bago gumawa ng imahe sa AI ay mga sanggunian din.
+Ang mga batayan ng pang-araw-araw na prompt ay ang [6 bagay na kumpirmahin bago magsulat ng prompt sa AI](/sns-affiliate-loop/tl/2026/12/12/ai-prompt-basics-checklist/). Para sa mga item ng pagkumpirma ng image generation sa trabaho, ang checklist ng paggamit ng AI image generation sa trabaho, at para sa karapatan at kaligtasan, ang [safety checklist bago gumawa ng imahe sa AI](/sns-affiliate-loop/tl/2026/12/12/ai-image-generation-safety-checklist/) ay mga sanggunian din.
 
 ## Buod
 

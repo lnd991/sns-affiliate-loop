@@ -68,9 +68,9 @@ Kung hindi bumubuti hanggang dito, i-restart ang router at subukan sa parehong k
 - Ihinto ang sync · update · download na nagdodoble sa gabi at subukan
 - Paghambingin sa wired at ihiwalay kung panig ng Wi-Fi o panig ng linya
 
-Ang pagkumpirmahin ng mismong linya ay sumangguni sa paraan ng pagpili ng home internet line, at ang hindi pagdating ng signal ay sumangguni din sa checklist ng mesh Wi-Fi.
+Ang pagkumpirmahin ng mismong linya ay sumangguni sa [paraan ng pagpili ng home internet line](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/), at ang hindi pagdating ng signal ay sumangguni din sa [checklist ng mesh Wi-Fi](/sns-affiliate-loop/tl/2026/12/11/mesh-wifi-checklist/).
 
-Basahin din: kapag madalas ang muling koneksyon ng router — paghihiwalay ng dahilan sa pagkakasunod ng setting ng terminal, signal, IP address, at router.
+Basahin din: [kapag madalas ang muling koneksyon ng router — paghihiwalay ng dahilan sa pagkakasunod ng setting ng terminal, signal, IP address, at router](/sns-affiliate-loop/tl/2026/12/15/router-reconnects/).
 
 ## Mga Sanggunian
 

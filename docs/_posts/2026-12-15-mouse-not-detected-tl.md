@@ -67,11 +67,11 @@ Kapag walang lumalabas na cursor, i-right-click ang Start at buksan ang Device M
 - Code 43: huminto pagkatapos iulat ang problema → i-install muli
 - Code 22: naka-disable → i-enable
 
-I-update ang driver sa pamamagitan ng "Update driver" o Windows Update, at kapag hindi umayos, i-uninstall pagkatapos ay isagawa ang "Scan for hardware changes". Kapag pareho ang sintomas sa USB device sa pangkalahatan, unang tingnan ang paraan kapag hindi nakikilala ang USB device.
+I-update ang driver sa pamamagitan ng "Update driver" o Windows Update, at kapag hindi umayos, i-uninstall pagkatapos ay isagawa ang "Scan for hardware changes". Kapag pareho ang sintomas sa USB device sa pangkalahatan, unang tingnan ang [paraan kapag hindi nakikilala ang USB device](/sns-affiliate-loop/tl/2026/12/15/usb-device-not-recognized/).
 
 ## Ihiwalay ang dahilan gamit ang ibang PC o ibang mouse
 
-Subukan ang parehong mouse sa ibang PC. Kapag hindi gumana doon din, ang mismong mouse; kapag gumana, ang panig ng PC. Sa kabaliktaran, subukan ang ibang mouse sa kasalukuyang PC; kapag gumana, ang orihinal na mouse ang sira, kapag hindi, ang panig ng PC. Kapag lumalabas ang cursor ngunit napuputol o tumatalon, kumpirmahin ang bilis ng pointer at "Enhance pointer precision" sa "Settings > Bluetooth and devices > Mouse", at para sa detalye, tingnan ang artikulo kapag napuputol ang mouse. Kapag hindi rin tumutugon ang keyboard, tingnan din ang artikulo kapag hindi nakikilala ang keyboard.
+Subukan ang parehong mouse sa ibang PC. Kapag hindi gumana doon din, ang mismong mouse; kapag gumana, ang panig ng PC. Sa kabaliktaran, subukan ang ibang mouse sa kasalukuyang PC; kapag gumana, ang orihinal na mouse ang sira, kapag hindi, ang panig ng PC. Kapag lumalabas ang cursor ngunit napuputol o tumatalon, kumpirmahin ang bilis ng pointer at "Enhance pointer precision" sa "Settings > Bluetooth and devices > Mouse", at para sa detalye, tingnan ang [artikulo kapag napuputol ang mouse](/sns-affiliate-loop/tl/2026/12/15/mouse-disconnects/). Kapag hindi rin tumutugon ang keyboard, tingnan din ang artikulo kapag hindi nakikilala ang keyboard.
 
 ## Buod
 
@@ -81,7 +81,7 @@ Subukan ang parehong mouse sa ibang PC. Kapag hindi gumana doon din, ang mismong
 - Ikumpara sa ibang PC o ibang mouse at hiwalayin kung mismong mouse o panig ng PC
 - Bago makipag-ugnayan, itala ang sintomas, mga sinubukan, at error code
 
-Kaugnay na pagbabasa: kapag hindi nakikilala ang mikropono — pagkumpirmahin sa pagkakasunod mula sa input destination, pahintulot, app, at driver.
+Kaugnay na pagbabasa: [kapag hindi nakikilala ang mikropono — pagkumpirmahin sa pagkakasunod mula sa input destination, pahintulot, app, at driver](/sns-affiliate-loop/tl/2026/12/15/microphone-not-detected/).
 
 ## Mga Sanggunian
 

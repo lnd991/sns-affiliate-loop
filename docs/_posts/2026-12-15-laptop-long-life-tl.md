@@ -56,7 +56,7 @@ Ang `powercfg /energy` ay gagawa ng report na sumusuri sa mga problema tungkol s
 
 ## Alagaan ang alikabok at paligid
 
-Kapag nabuo ang alikabok sa intake o exhaust port, naipon ang init. Patayin muna ang kuryente, at dahan-dahang tanggalin ang alikabok sa ibabaw gamit ang malambot na brush. Ang pagbubuwag at paglilinis sa loob ay may panganib sa warranty o kuryenteng kuryente, kaya sundin ang gabay ng gumawa. Ang pang-araw-araw na maintenance ay makatutulong din sa artikulo ng PC maintenance para sa work-from-home.
+Kapag nabuo ang alikabok sa intake o exhaust port, naipon ang init. Patayin muna ang kuryente, at dahan-dahang tanggalin ang alikabok sa ibabaw gamit ang malambot na brush. Ang pagbubuwag at paglilinis sa loob ay may panganib sa warranty o kuryenteng kuryente, kaya sundin ang gabay ng gumawa. Ang pang-araw-araw na maintenance ay makatutulong din sa [artikulo ng PC maintenance para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Buod
 
@@ -65,7 +65,7 @@ Kapag nabuo ang alikabok sa intake o exhaust port, naipon ang init. Patayin muna
 - Kumpirmahin ang kalagayan sa `powercfg /batteryreport` at `/energy`
 - Kapag may pamamaga o abnormal na init, pihitin ang paggamit at kumonsulta sa gumawa
 
-Basahin din: paraan ng paggamit na pinapahaba ang buhay ng mobile battery — pagsusuri muli ng init, pag-charge, pag-iimbak, at impact; paraan ng paggamit na pinapahaba ang buhay ng projector — pagsasaayos ng init, alikabok, at kapaligiran ng pag-install; at kasanayan ng pagsisiyasat na bumabawas sa pasan ng init, alikabok, at cable ng power strip.
+Basahin din: [paraan ng paggamit na pinapahaba ang buhay ng mobile battery — pagsusuri muli ng init, pag-charge, pag-iimbak, at impact](/sns-affiliate-loop/tl/2026/12/15/mobile-battery-long-life/); paraan ng paggamit na pinapahaba ang buhay ng projector — pagsasaayos ng init, alikabok, at kapaligiran ng pag-install; at [kasanayan ng pagsisiyasat na bumabawas sa pasan ng init, alikabok, at cable ng power strip](/sns-affiliate-loop/tl/2026/12/15/power-strip-long-life/).
 
 ## Mga Sanggunian
 

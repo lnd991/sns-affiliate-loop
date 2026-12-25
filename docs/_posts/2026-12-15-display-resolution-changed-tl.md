@@ -66,7 +66,7 @@ Kapag nagbago simula pagkatapos lamang ng Windows Update o pag-update ng graphic
 - Kumpirmahin ang muling pagpasok ng kable at paglipat ng input ng monitor
 - Kapag pagkatapos lamang ng update, pagsuspetsahan ang driver, at sa huli kumonsulta sa manufacturer
 
-Para sa pangkalahatang larawan ng pagpili ng monitor, kapaki-pakinabang ang checklist bago bumili ng monitor, at kapag nananatiling madilim ang screen, kapaki-pakinabang din ang pagkumpirma sa madilim na screen ng monitor.
+Para sa pangkalahatang larawan ng pagpili ng monitor, kapaki-pakinabang ang [checklist bago bumili ng monitor](/sns-affiliate-loop/tl/2026/12/11/monitor-checklist/), at kapag nananatiling madilim ang screen, kapaki-pakinabang din ang [pagkumpirma sa madilim na screen ng monitor](/sns-affiliate-loop/tl/2026/12/15/monitor-too-dark/).
 
 ## Mga Sanggunian
 

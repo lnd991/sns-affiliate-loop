@@ -52,7 +52,7 @@ Kapag maliit ang iniwang ebidensya ng pagbabasa, nagiging madali ang pagpapatulo
 
 ## Paraan ng pagbili na hindi nagpapadami ng mga aklat na nakatambak
 
-Kapag mas dumami ang bili, mas hindi nababasa, palitan ang paraan ng pagbili. Basahin ang unang kabanata sa pagbabasa ng sample, at kapag hindi akma, huwag bumili. Kapag lumampas sa 3 ang mga hindi pa tapos basahin, itigil ang pagbili ng bago. Kung magagamit ang electronic lending sa rehiyon, gawing kakampi ang deadline ng aklatan. Ang paraan ng pagpili at memo ay tukuyin sa mga kaya sa pagpapatuloy ng pag-aaral gamit ang e-book, ang disenyo ng dami at oras ay tukuyin sa mga tip sa pagpapatuloy ng pagbabasa, at kapag bubuksan pagkatapos ng mahabang panahon, tukuyin din ang pagbabalik mula sa pagkabigo sa pagbabasa.
+Kapag mas dumami ang bili, mas hindi nababasa, palitan ang paraan ng pagbili. Basahin ang unang kabanata sa pagbabasa ng sample, at kapag hindi akma, huwag bumili. Kapag lumampas sa 3 ang mga hindi pa tapos basahin, itigil ang pagbili ng bago. Kung magagamit ang electronic lending sa rehiyon, gawing kakampi ang deadline ng aklatan. Ang paraan ng pagpili at memo ay tukuyin sa [mga kaya sa pagpapatuloy ng pag-aaral gamit ang e-book](/sns-affiliate-loop/tl/2026/12/11/ebook-learning-habit/), ang disenyo ng dami at oras ay tukuyin sa [mga tip sa pagpapatuloy ng pagbabasa](/sns-affiliate-loop/tl/2026/12/15/reading-keep-going/), at kapag bubuksan pagkatapos ng mahabang panahon, tukuyin din ang [pagbabalik mula sa pagkabigo sa pagbabasa](/sns-affiliate-loop/tl/2026/12/15/reading-restart/).
 
 ## Talahanayan ng pagsusuri muli ayon sa sintomas
 

@@ -42,11 +42,11 @@ Ang sanhi ng paghinto ng pagbabasa ay hindi lamang hindi kaaya-aya ang libro. Na
 
 Ang librong balikan ay pumili ng isa lamang mula sa nakapundang libro. Dahil kapag maraming sabay, madaling magtapos sa gitna lahat. Bilang pamantayan ng pagpili, mabuti ang libro na malapit sa kasalukuyang trabaho o interes at kaunting kawalan kahit huminto sa gitna. Pwede ring buksan ang talaan ng nilalaman at basahin ng 10 minuto lamang ang pinaka-gustong kabanata. Huwag gawing unang layunin ang pagtatapos ng pagbasa; itakda ang layunin na "maramdaman ang libro sa loob ng 10 minuto".
 
-Kapag hindi tugma ang librong papel, pagpipilian din ang ebook o audiobook. Sa mga paraan ng pagpapatuloy ng pagkatuto sa ebook, iniaayos ang paraan ng pagpili ng libro at pag-iwan ng memo. Ang pagkatuto sa audiobook na makikinig habang naglalakbay o gumagawa ay naghahalili din sa araw na walang oras magbasa ng teksto.
+Kapag hindi tugma ang librong papel, pagpipilian din ang ebook o audiobook. Sa [mga paraan ng pagpapatuloy ng pagkatuto sa ebook](/sns-affiliate-loop/tl/2026/12/11/ebook-learning-habit/), iniaayos ang paraan ng pagpili ng libro at pag-iwan ng memo. Ang [pagkatuto sa audiobook na makikinig habang naglalakbay o gumagawa](/sns-affiliate-loop/tl/2026/12/11/audiobook-learning-habit/) ay naghahalili din sa araw na walang oras magbasa ng teksto.
 
 ## Unang pasyahan ang oras ng pagbasa at itakda ang lugar
 
-Ang oras ng pagbasa ay hindi "babasahin kapag nabakante", kundi unang pasyahan. Kapag ikinabit sa paligid ng umiiral nang gawi — pagkatapos ng kape sa umaga, unang 5 minuto ng tanghalian, o maikling panahon bago matulog — mas madaling magsimula. Kapag napasyahan ang oras, ilagay ang libro sa lugar na iyon para mabawasan ang trabaho hanggang sa pagbukas. Kapag magtatala ng oras ng pag-aaral, unahin ang kayang ipagpatuloy kaysa katumpakan. Sa pagkumpirmahin ng paraan ng pagtatala ng oras ng pag-aaral din, inirerekomenda ang pinakamaliit na tala na nag-iwan lamang ng simula at katapusan.
+Ang oras ng pagbasa ay hindi "babasahin kapag nabakante", kundi unang pasyahan. Kapag ikinabit sa paligid ng umiiral nang gawi — pagkatapos ng kape sa umaga, unang 5 minuto ng tanghalian, o maikling panahon bago matulog — mas madaling magsimula. Kapag napasyahan ang oras, ilagay ang libro sa lugar na iyon para mabawasan ang trabaho hanggang sa pagbukas. Kapag magtatala ng oras ng pag-aaral, unahin ang kayang ipagpatuloy kaysa katumpakan. Sa [pagkumpirmahin ng paraan ng pagtatala ng oras ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-study-time-recording/) din, inirerekomenda ang pinakamaliit na tala na nag-iwan lamang ng simula at katapusan.
 
 | Pasyahan | Halimbawa | Layunin |
 | --- | --- | --- |

@@ -44,7 +44,7 @@ Susunod, ilagay ang madalas gamiting mga input device sa saklaw na naaabot haban
 
 ## Siguraduhin ang lalim
 
-Para mapanatili ang layo ng monitor at mata, kailangan ang lalim ng top board at ang puwang sa likod ng monitor. Kapag kulang ang lalim, binabanggit sa mga dokumento ang mga paraan tulad ng paglalayo ng desk sa dingding upang magkaroon ng puwang sa likuran ng monitor, paggamit ng manipis na monitor, at paggamit ng posisyon sa sulok. Kapag itinaas ang screen gamit ang monitor arm, gaganti ang espasyo ng top board sa laki ng stand. Ang paraan ng pagkaka-install ay tinatalakay sa artikulo tungkol sa monitor arm.
+Para mapanatili ang layo ng monitor at mata, kailangan ang lalim ng top board at ang puwang sa likod ng monitor. Kapag kulang ang lalim, binabanggit sa mga dokumento ang mga paraan tulad ng paglalayo ng desk sa dingding upang magkaroon ng puwang sa likuran ng monitor, paggamit ng manipis na monitor, at paggamit ng posisyon sa sulok. Kapag itinaas ang screen gamit ang monitor arm, gaganti ang espasyo ng top board sa laki ng stand. Ang paraan ng pagkaka-install ay tinatalakay sa [artikulo tungkol sa monitor arm](/sns-affiliate-loop/tl/2026/12/09/home-office-monitor-arm/).
 
 ## Kumpirmahin ang gilid at taas ng top board at ang espasyo sa ilalim
 
@@ -52,7 +52,7 @@ Kapag hindi tugma ang taas ng top board, magiging pagtatrabaho habang iniunat an
 
 ## Ilipat sa ilalim ng top board ang mga kable at bigat
 
-Ang marami sa mga dahilan kung bakit hindi nagagalaw ang pagiging maayos sa ibabaw ng top board ay ang mga kable at paligid ng suplay ng kuryente. Gawing nakasunod sa ilalim ng top board o sa clip ang mga kable, at gawing ruta na hindi tatapakan sa ilalim ng paa. Binabanggit din sa mga dokumento ng OSHA na hindi labis na ilagay sa ilalim ng mesa ang PC at iba pa. Habang pinapanatili ang espasyo ng mga binti, ang paraan ng pagtitipon ay tukuyin sa artikulo tungkol sa cable management.
+Ang marami sa mga dahilan kung bakit hindi nagagalaw ang pagiging maayos sa ibabaw ng top board ay ang mga kable at paligid ng suplay ng kuryente. Gawing nakasunod sa ilalim ng top board o sa clip ang mga kable, at gawing ruta na hindi tatapakan sa ilalim ng paa. Binabanggit din sa mga dokumento ng OSHA na hindi labis na ilagay sa ilalim ng mesa ang PC at iba pa. Habang pinapanatili ang espasyo ng mga binti, ang paraan ng pagtitipon ay tukuyin sa [artikulo tungkol sa cable management](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/).
 
 Ang pagkakasunod ng pagsusuri muli ay maaari ring gawin sa paatras mula sa sintomas na ikinababahala.
 
@@ -71,7 +71,7 @@ Ang pagkakasunod ng pagsusuri muli ay maaari ring gawin sa paatras mula sa sinto
 - Kapag kulang ang lalim, mag-isip ng paraan tulad ng layo sa dingding at pagtataas ng monitor
 - Kumpirmahin ang gilid ng top board at ang espasyo sa ilalim, at itulak sa likuran ang mga kable
 
-Kapag nais bawasan ang mga inilalagay sa ibabaw ng top board, makatutulong din ang artikulo tungkol sa pag-oorganisa ng desk.
+Kapag nais bawasan ang mga inilalagay sa ibabaw ng top board, makatutulong din ang [artikulo tungkol sa pag-oorganisa ng desk](/sns-affiliate-loop/tl/2026/12/09/home-office-desk-organization/).
 
 ## Mga Sanggunian
 

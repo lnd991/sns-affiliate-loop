@@ -66,7 +66,7 @@ Ang mga device na tapos na sa pagpapalit o pag-aayos ay i-charge ayon sa gabay n
 - Makipag-ugnayan nang maaga sa support ng gumawa o pinagbilhan
 - Ang pagtatapon at pagpapadala ay ayon sa gabay ng gumawa o lokal na pamahalaan
 
-Para sa pag-aalaga sa paligid ng PC, ang PC maintenance para sa work-from-home, at para sa paraan ng pagtingin sa second-hand na PC, ang second-hand na PC at Windows 11 ay mga sanggunian din.
+Para sa pag-aalaga sa paligid ng PC, ang [PC maintenance para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-pc-maintenance/), at para sa paraan ng pagtingin sa second-hand na PC, ang [second-hand na PC at Windows 11](/sns-affiliate-loop/tl/2026/12/09/used-pc-windows11/) ay mga sanggunian din.
 
 ## Mga Sanggunian
 

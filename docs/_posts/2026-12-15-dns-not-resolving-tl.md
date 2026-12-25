@@ -66,9 +66,9 @@ Kapag awtomatiko ang pagkuha ng IP address, karaniwang ibinibigay din ng router 
 - Kumpirmahin ang tugon ng DNS server gamit ang `nslookup`
 - Kapag nangyayari sa lahat ng device, kumpirmahin ang setting sa gilid ng router at ang pag-restart
 
-Ang pagkumpirma ng mismong linya ay makatutulong ang paraan ng pagpili ng home internet line, at ang network environment ng buong bahay ay makatutulong ang home office network sa work-from-home.
+Ang pagkumpirma ng mismong linya ay makatutulong ang [paraan ng pagpili ng home internet line](/sns-affiliate-loop/tl/2026/12/09/home-internet-line/), at ang network environment ng buong bahay ay makatutulong ang [home office network sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-network/).
 
-Basahin din: pagkumpirma kapag hindi makakonekta sa VPN — paghihiwalay sa pagkakasunod ng linya, login information, setting ng application, at komunikasyon sa loob ng kompanya; pagkumpirma kapag hindi sumisindi ang lamp ng LAN cable — pagtingin sa pagkakasunod ng pagkakapasok, port, kable, at setting; paghihiwalay ng delay ng remote desktop — pagtingin sa pagkakasunod ng linya, PC ng kabila, load ng display, at oras; kapag hindi makakonekta sa IPv6 — paghihiwalay ng linya, router, at device; at pagkumpirma kapag hindi makita ang SSID ng 5GHz — pagkumpirma sa parehong device at router.
+Basahin din: pagkumpirma kapag hindi makakonekta sa VPN — paghihiwalay sa pagkakasunod ng linya, login information, setting ng application, at komunikasyon sa loob ng kompanya; pagkumpirma kapag hindi sumisindi ang lamp ng LAN cable — pagtingin sa pagkakasunod ng pagkakapasok, port, kable, at setting; paghihiwalay ng delay ng remote desktop — pagtingin sa pagkakasunod ng linya, PC ng kabila, load ng display, at oras; kapag hindi makakonekta sa IPv6 — paghihiwalay ng linya, router, at device; at [pagkumpirma kapag hindi makita ang SSID ng 5GHz — pagkumpirma sa parehong device at router](/sns-affiliate-loop/tl/2026/12/15/wifi-5ghz-invisible/).
 
 ## Mga Sanggunian
 

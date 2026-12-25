@@ -66,7 +66,7 @@ Sa mga Bluetooth headset, muling nagkakonekta sa pag-on muli ng power o paggisin
 - Ayusin ang pagkakasunod ng koneksyon at i-disable ang mga output na hindi gagamitin
 - Ang Bluetooth ay i-fix muli ang default sa disconnect at reconnect
 
-Ang pagpili ng headset ay tingnan ang pagpili ng headset sa work-from-home, ang panig ng mikropono ay ang pagkumpirma bago i-set up ang PC microphone, at ang kabuuang inspeksyon ay ang audio check ng web meeting.
+Ang pagpili ng headset ay tingnan ang [pagpili ng headset sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-headset/), ang panig ng mikropono ay ang [pagkumpirma bago i-set up ang PC microphone](/sns-affiliate-loop/tl/2026/12/11/pc-microphone-checklist/), at ang kabuuang inspeksyon ay ang [audio check ng web meeting](/sns-affiliate-loop/tl/2026/12/11/web-meeting-audio-check/).
 
 ## Mga Sanggunian
 

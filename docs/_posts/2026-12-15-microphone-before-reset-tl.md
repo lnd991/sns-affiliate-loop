@@ -36,7 +36,7 @@ Kapag hindi maayos ang takbo ng mikropono, tila mabilis na solusyon ang "i-initi
 
 ## Alamin muna ang mga mawawala sa initialization
 
-Hindi iisa ang "initialization ng mikropono". May sound setting ng Windows, pahintulot sa privacy, meeting app, site permission ng browser, driver, at setting ng mismong device tulad ng headset. Kapag magkaiba ang layer, magkakalayo din ang aayusin. Nahahati din ng troubleshooting ng Microsoft ang mga yugto — sound enhancement, default na device, audio service, at driver. Ang initialization ng mismong device ay iniaayos sa pagkumpirma bago i-initialize ang mga setting ng headset.
+Hindi iisa ang "initialization ng mikropono". May sound setting ng Windows, pahintulot sa privacy, meeting app, site permission ng browser, driver, at setting ng mismong device tulad ng headset. Kapag magkaiba ang layer, magkakalayo din ang aayusin. Nahahati din ng troubleshooting ng Microsoft ang mga yugto — sound enhancement, default na device, audio service, at driver. Ang initialization ng mismong device ay iniaayos sa [pagkumpirma bago i-initialize ang mga setting ng headset](/sns-affiliate-loop/tl/2026/12/15/headset-before-reset/).
 
 ## I-memo ang sintomas at ang app na ginagamit
 
@@ -68,7 +68,7 @@ Una, ibalik ang mga maibabalik nang hindi nag-i-initialize. Kung i-off ang enhan
 
 Kung tuloy ang hindi maayos na takbo, i-restart ang mga service tulad ng "Windows Audio" at "Windows Audio Endpoint Builder". Kapag lumala pagkatapos ng update, mapipili din ang rollback ng driver.
 
-Pagkatapos ng initialization, muling ipasok sa pagkakasunod ang input device, volume, sound enhancement, mikropono ng app, at pahintulot ng site, at kumpirmahin sa test recording. Kung hindi gumagaling, ihiwalay ang dahilan sa [pagkakasunod ng pagkumpirma kapag hindi nakikilala ang mikropono](/sns-affiliate-loop/tl/2026/12/15/microphone-not-detected/) o sa pagkumpirma ng audio sa Web meeting.
+Pagkatapos ng initialization, muling ipasok sa pagkakasunod ang input device, volume, sound enhancement, mikropono ng app, at pahintulot ng site, at kumpirmahin sa test recording. Kung hindi gumagaling, ihiwalay ang dahilan sa [pagkakasunod ng pagkumpirma kapag hindi nakikilala ang mikropono](/sns-affiliate-loop/tl/2026/12/15/microphone-not-detected/) o sa [pagkumpirma ng audio sa Web meeting](/sns-affiliate-loop/tl/2026/12/11/web-meeting-audio-check/).
 
 ## Buod
 

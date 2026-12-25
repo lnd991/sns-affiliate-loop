@@ -39,7 +39,7 @@ Tingnan ang monitor stand na kagamitan na nagtataas ng screen nang isang hakbang
 
 ## Tiyakin muna ang posisyon ng pag-upo at lalim ng desk
 
-Umupo nang malalim sa upuan, ipatong ang mga talampakan sa sahig, at ilagay ang keyboard sa posisyon na maging halos tuwid na anggulo ang siko. Kapag itugma lamang ang screen nang hindi napapasya ang posisyong ito, muling uulitin ang parehong pagsasaayos kapag umupo muli. Ang paraan ng pag-upo ay iniaayos din sa artikulo ng posture para sa work-from-home.
+Umupo nang malalim sa upuan, ipatong ang mga talampakan sa sahig, at ilagay ang keyboard sa posisyon na maging halos tuwid na anggulo ang siko. Kapag itugma lamang ang screen nang hindi napapasya ang posisyong ito, muling uulitin ang parehong pagsasaayos kapag umupo muli. Ang paraan ng pag-upo ay iniaayos din sa [artikulo ng posture para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
 
 Kapag nakalagay ang stand, tingnan din kung natitira ang lalim sa pagitan ng screen at mata. Inaabisuhan ng OSHA na gawin ang work surface sa lalim na makakakuha ng hindi bababa sa 20 pulgada (mga 50cm) na distansya ng pagtingin, at mailalagay ang monitor sa harap. Sinasabi na kapag mababaw ang mesa, makakakuha ng lalim sa paggamit ng sulok.
 
@@ -77,7 +77,7 @@ Iwanang mabilog ang sobra ng cable sa saklaw ng paggalaw ng stand at ikabit nang
 | Madalas tumanaw sa gilid | Oryentasyon | Ibalik ang pangunahing screen sa harap, at gawing patayo sa bintana |
 | Maalikabok ang ilalim ng stand | Bentilasyon at wiring | Buksan ang butas ng bentilasyon, at tiyakin ang sobra ng cable |
 
-Para sa pagkumpirma bago bumili muli, ang pagkumpirma bago ang paggamit ng monitor stand; para sa pagsasaayos sa arm, ang pagsusuri muli ng kaayusan ng [monitor arm](/sns-affiliate-loop/tl/2026/12/15/monitor-arm-layout/) — mga sanggunian din.
+Para sa pagkumpirma bago bumili muli, ang [pagkumpirma bago ang paggamit ng monitor stand](/sns-affiliate-loop/tl/2026/12/11/monitor-riser-checklist/); para sa pagsasaayos sa arm, ang pagsusuri muli ng kaayusan ng [monitor arm](/sns-affiliate-loop/tl/2026/12/15/monitor-arm-layout/) — mga sanggunian din.
 
 ## Buod
 

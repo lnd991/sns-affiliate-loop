@@ -60,7 +60,7 @@ Bago mag-apply, iimbak ang pahina ng kurso bilang PDF o screenshot. Kumpirmahin 
 
 ## Habang nag-aaral, iwan ang learning memo na isang linya
 
-Sa araw ng pag-aaral, isulat nang isang linya ang petsa, kabanata, nagawa, at hindi naunawaan. Sapat na ang tulad ng "Kabanata 3, paraan ng paggawa ng talahanayan, tapos. Hindi malinaw ang kahulugan ng pagsasanib." Para sa paraan ng pagsukat ng oras, sumangguni sa pagkumpirmahin ng paraan ng pagtatala ng oras ng pag-aaral. Kapag idikit din ang tanong at sagot sa parehong memo, mananatili ang konteksto kapag binasa muli.
+Sa araw ng pag-aaral, isulat nang isang linya ang petsa, kabanata, nagawa, at hindi naunawaan. Sapat na ang tulad ng "Kabanata 3, paraan ng paggawa ng talahanayan, tapos. Hindi malinaw ang kahulugan ng pagsasanib." Para sa paraan ng pagsukat ng oras, sumangguni sa [pagkumpirmahin ng paraan ng pagtatala ng oras ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-study-time-recording/). Kapag idikit din ang tanong at sagot sa parehong memo, mananatili ang konteksto kapag binasa muli.
 
 ## Sa araw ng pagdating, kunin ang sertipiko ng pagtatapos at resibo
 
@@ -83,7 +83,7 @@ Sa pag-iimbak lamang, hindi tiyak na nananatili ang tala. Nang isang beses kada 
 - Sa araw ng pagdating, iimbak bilang PDF ang sertipiko at resibo, at kumpirmahin ang pangalan at petsa
 - Pare-parehoin ang filename at lugar ng pag-iimbak, at nang isang beses kada kalahating taon, buksan talaga at tiyakin
 
-Kaugnay na pagbabasa: paraan ng pagtatabi ng tala ng video course — pagsasaayos ng memo at review na hindi natatapos sa panonood lamang, paraan ng pagtatabi ng tala ng online na English conversation — pag-uugnay ng itinamang pagwawasto sa susunod na beses, at paraan ng pagtatabi ng tala ng ebook — pagtitipon sa sariling kamay ng highlight, memo, at kasaysayan ng pagbili.
+Kaugnay na pagbabasa: paraan ng pagtatabi ng tala ng video course — pagsasaayos ng memo at review na hindi natatapos sa panonood lamang, paraan ng pagtatabi ng tala ng online na English conversation — pag-uugnay ng itinamang pagwawasto sa susunod na beses, at [paraan ng pagtatabi ng tala ng ebook — pagtitipon sa sariling kamay ng highlight, memo, at kasaysayan ng pagbili](/sns-affiliate-loop/tl/2026/12/15/ebook-record/).
 
 ## Mga Sanggunian
 

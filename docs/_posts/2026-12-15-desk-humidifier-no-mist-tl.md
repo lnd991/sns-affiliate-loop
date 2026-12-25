@@ -70,7 +70,7 @@ Kapag nakasandal ang mga dokumento o maliliit na bagay sa paligid ng katawan, ma
 - Ang dumi ng filter at blowout ay linisin ayon sa mga hakbang ng pag-aalaga ng bawat modelo
 - Kapag hindi gumaling, huwag piliting buwagin; itala ang model number at makipag-usap sa manufacturer
 
-Bilang karagdagan, kapaki-pakinabang din ang komprehensibong disenyo ng working environment sa work-from-home, at pagsusuri muli ng kaayusan sa ibabaw ng desk.
+Bilang karagdagan, kapaki-pakinabang din ang [komprehensibong disenyo ng working environment sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/), at [pagsusuri muli ng kaayusan sa ibabaw ng desk](/sns-affiliate-loop/tl/2026/12/15/desk-top-layout/).
 
 Basahin din: mga kumpirmahin sa mga hakbang sa lumang bahid ng water tank ng humidifier — tingnan mula sa pagpapalit ng tubig at pag-aalaga ayon sa manual.
 

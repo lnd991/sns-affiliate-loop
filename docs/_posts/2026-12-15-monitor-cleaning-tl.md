@@ -66,7 +66,7 @@ Pagkatapos maglinis, lubos na patuyuin ang ibabaw, at i-on ang kuryente pagkatap
 
 Nagkakaiba ang gabay sa paghawak ng alkohol ayon sa gamit. Sa pangkalahatang gabay sa paglilinis ng Dell, nakalista ang halo ng 70% isopropyl alkohol at tubig, ngunit sa gabay para sa monitor, ipinapakita na iwasan ang alkohol. Sinasabi din ng EIZO na ang ethyl alcohol para sa disinfection ay "maliit ang panganib", ngunit ang madalas na paggamit ay humahantong sa pagbabago ng kislap at pagbabago ng kulay. Ihiwalay ang disinfection at pang-araw-araw na paglilinis, at panghuli, unahin ang manual mismo ng produkto.
 
-Ang mga hakbang ng paglilinis ng screen ay makatutulong sa checklist ng paglilinis ng screen ng monitor at laptop, ang pagpili ng kagamitan sa pagkumpirma bago ang paggamit ng monitor cleaning kit, at ang paglilinis ng paligid sa paglilinis at pag-aalaga ng desk light.
+Ang mga hakbang ng paglilinis ng screen ay makatutulong sa checklist ng paglilinis ng screen ng monitor at laptop, ang pagpili ng kagamitan sa pagkumpirma bago ang paggamit ng monitor cleaning kit, at ang paglilinis ng paligid sa [paglilinis at pag-aalaga ng desk light](/sns-affiliate-loop/tl/2026/12/15/desk-light-cleaning/).
 
 ## Buod
 
@@ -76,7 +76,7 @@ Ang mga hakbang ng paglilinis ng screen ay makatutulong sa checklist ng paglilin
 - Iwasan ang mga bawal na kemikal, at lubos na patuyuin bago i-on ang kuryente
 - Kapag nagkakaiba ang gabay, unahin ang manual mismo ng produkto
 
-Bilang kaugnay na artikulo, ang mga tip para hindi masira sa paglilinis ng smart speaker — paraan ng pagpupunas na hindi nagpapapasok ng likido sa mesh, ang mga hakbang ng lens, air filter, at labas na katawan sa paglilinis ng projector, at ang pagkakasunod ng pag-aalaga na nagsisimula sa tuyong pagpupunas sa paglilinis ng external HDD — mga sanggunian din.
+Bilang kaugnay na artikulo, ang mga tip para hindi masira sa paglilinis ng smart speaker — paraan ng pagpupunas na hindi nagpapapasok ng likido sa mesh, ang [mga hakbang ng lens, air filter, at labas na katawan sa paglilinis ng projector](/sns-affiliate-loop/tl/2026/12/15/projector-cleaning/), at ang [pagkakasunod ng pag-aalaga na nagsisimula sa tuyong pagpupunas sa paglilinis ng external HDD](/sns-affiliate-loop/tl/2026/12/15/external-hdd-cleaning/) — mga sanggunian din.
 
 ## Mga Sanggunian
 

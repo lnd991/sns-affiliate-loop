@@ -36,7 +36,7 @@ Ang bookshelf ay muwebles na ginagamit nang maraming taon nang hindi inililipat 
 
 ## Una, kumpirmahin ang materyal at specs
 
-Una, kumpirmahin sa manual o talahanayan ng specs ang materyal at pagtatapos (finish) ng shelf board, back panel, at frame. Kahit gawa sa kahoy, iba ang kahinaan sa tubig ng solid wood, plywood, at particle board. Kapag ang ibabaw ay laminate o pintura, nagbabago rin ang uri ng detergent na magagamit. Ipinapaliwanag din ng Sanwa Supply sa impormasyon ng produkto ang mga katangian ng materyal at pintura ng muwebles. Kapag hindi alam, itala ang model number at tanungin ang manufacturer. Ang mga aytem na kumpirmahin bago bumili ay tinipon sa mga kailangang kumpirmahin bago i-set up ang bookshelf.
+Una, kumpirmahin sa manual o talahanayan ng specs ang materyal at pagtatapos (finish) ng shelf board, back panel, at frame. Kahit gawa sa kahoy, iba ang kahinaan sa tubig ng solid wood, plywood, at particle board. Kapag ang ibabaw ay laminate o pintura, nagbabago rin ang uri ng detergent na magagamit. Ipinapaliwanag din ng Sanwa Supply sa impormasyon ng produkto ang mga katangian ng materyal at pintura ng muwebles. Kapag hindi alam, itala ang model number at tanungin ang manufacturer. Ang mga aytem na kumpirmahin bago bumili ay tinipon sa [mga kailangang kumpirmahin bago i-set up ang bookshelf](/sns-affiliate-loop/tl/2026/12/11/bookshelf-checklist/).
 
 ## Simulan ang alikabok sa tuyong pagpupunas
 
@@ -50,7 +50,7 @@ Ang shelf board ng kahoy ay lumalaki o naiiwid dahil sa hamog, at ang mga hardwa
 
 Ang mga mabibigat na libro at sanggunian ay ilagay sa ibabang antas at huwag isiksik sa isang gilid ng shelf board. Kapag may mga palatandaan tulad ng pagyuko ng shelf board, pagkahiwalay ng back panel, o pagkalag ng kabuuan, ibaba muna ang mga libro at kumpirmahin. Ang mga bookshelf na binubuo ay maaaring may kalagan ang mga turnilyo habang ginagamit. Sa muling paghihigpit, ibaba muna ang lahat ng libro, ipahawak sa iba, at pagkatapos ay higpitan nang kaunti-kaunti sa pagkakasunod ng diagonal. Ipinapakita rin ng IKEA na ang nanginginig na muwebles ay maaaring maibalik sa kaunting pagkukumpuni o pagsasaayos. Sundin ang takda ng manual upang hindi mapalawak ang butas dahil sa sobrang pwersa.
 
-Ang kahinaan sa pagkatumba ay isa rin sa mga bagay na gusto kumpirmahin nang sabay. Inilabas ng NITE (National Institute of Technology and Evaluation) ang reproduction video ng mga aksidente ng pagkatumba dahil sa pag-akyat ng bata sa tansu (cabinet), at nananawagan na ilagay sa lugar na hindi naaabot ng mga batang mumuntin ang mga bagay na maaaring matumba, at kumpirmahin sa manual ang ligtas na paggamit at mga hindi dapat gawin. Ang lugar ng paglalagay at pagkakabit ng bookshelf ay iniaayos sa mga kailangang kumpirmahin bago maiwasan ang pagkatumba at pagkahulog ng bookshelf.
+Ang kahinaan sa pagkatumba ay isa rin sa mga bagay na gusto kumpirmahin nang sabay. Inilabas ng NITE (National Institute of Technology and Evaluation) ang reproduction video ng mga aksidente ng pagkatumba dahil sa pag-akyat ng bata sa tansu (cabinet), at nananawagan na ilagay sa lugar na hindi naaabot ng mga batang mumuntin ang mga bagay na maaaring matumba, at kumpirmahin sa manual ang ligtas na paggamit at mga hindi dapat gawin. Ang lugar ng paglalagay at pagkakabit ng bookshelf ay iniaayos sa [mga kailangang kumpirmahin bago maiwasan ang pagkatumba at pagkahulog ng bookshelf](/sns-affiliate-loop/tl/2026/12/15/bookshelf-tip-prevention/).
 
 ## Suriin muli ayon sa panahon
 

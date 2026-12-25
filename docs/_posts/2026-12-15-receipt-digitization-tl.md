@@ -57,7 +57,7 @@ Kapag napasyahan ang paraan ng pag-iimbak, ayingosin sa hugis mahahanap. Kapag i
 
 ## Iugnay sa libro at invoice
 
-Ang resibo ay itugma sa tala ng libro, hindi nag-iisa. Kapag inilagay sa isang linya ng journal ang filename ng resibo o bilang ng invoice, masusubaybahan ang batayan ng halaga. Ayingosin din ang kopya ng inisyu na invoice, at huwag haluin sa natanggap na resibo. Ang mga hakbang ng muling pag-isyu ng invoice ay hina-hawakan sa artikulo ng muling pag-isyu ng invoice.
+Ang resibo ay itugma sa tala ng libro, hindi nag-iisa. Kapag inilagay sa isang linya ng journal ang filename ng resibo o bilang ng invoice, masusubaybahan ang batayan ng halaga. Ayingosin din ang kopya ng inisyu na invoice, at huwag haluin sa natanggap na resibo. Ang mga hakbang ng muling pag-isyu ng invoice ay hina-hawakan sa [artikulo ng muling pag-isyu ng invoice](/sns-affiliate-loop/tl/2026/12/15/business-reissue-invoice/).
 
 | Item | Kumpirmahin |
 | --- | --- |
@@ -67,7 +67,7 @@ Ang resibo ay itugma sa tala ng libro, hindi nag-iisa. Kapag inilagay sa isang l
 | Katugma sa libro | Mauugnay ba ang journal at filename |
 | Backup | May isa bang naiimbak din sa ibang lugar |
 
-Dahil nagbabago ang panahon ng pag-iimbak ayon sa uri ng dokumento at kategorya ng pagdedeklara, kumpirmahin sa artikulo ng panahon ng pag-iimbak ng resibo at huwag burahin agad. Ang saklaw na magagawang gastos ay magagamit sa artikulo ng gastos sa work-from-home.
+Dahil nagbabago ang panahon ng pag-iimbak ayon sa uri ng dokumento at kategorya ng pagdedeklara, kumpirmahin sa artikulo ng panahon ng pag-iimbak ng resibo at huwag burahin agad. Ang saklaw na magagawang gastos ay magagamit sa [artikulo ng gastos sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-expenses/).
 
 ## Buod
 
@@ -76,7 +76,7 @@ Dahil nagbabago ang panahon ng pag-iimbak ayon sa uri ng dokumento at kategorya 
 - Ayingosin nang mababaw at pare-pareho ang filename at folder, at itugma sa libro
 - Kumpirmahin ang panahon ng pag-iimbak at backup
 
-Kaugnay na pagbabasa: digitalisasyon ng kontrata — paghihiwalay at pagsasaayos ng electronic na kontrata, pag-iimbak sa scanner, at pag-iimbak ng electronic na transaksyon, at digitalisasyon ng withholding — pagsasaayos ng electronic na pagsusumite ng year-end adjustment, legal adjustment record, at withholding slip.
+Kaugnay na pagbabasa: [digitalisasyon ng kontrata — paghihiwalay at pagsasaayos ng electronic na kontrata, pag-iimbak sa scanner, at pag-iimbak ng electronic na transaksyon](/sns-affiliate-loop/tl/2026/12/15/contract-digitization/), at digitalisasyon ng withholding — pagsasaayos ng electronic na pagsusumite ng year-end adjustment, legal adjustment record, at withholding slip.
 
 ## Mga Sanggunian
 

@@ -70,9 +70,9 @@ Kapag hindi gumaling hanggang dito, ihiwalay ang dahilan gamit ang ibang speaker
 - Lutasin ang sabay na takbo sa power cable, at alisin ang daan ng hub at ihambing
 - Kumpirmahin ang output device at driver, ihiwalay ang dahilan sa ibang device bago kumonsulta
 
-Ang kapaligiran ng pakikinig ay sumangguni din sa pagpili ng headset para sa work-from-home, at ang paghihiwalay ng dahilan ng tunog ay sa tsek ng audio sa Web meeting.
+Ang kapaligiran ng pakikinig ay sumangguni din sa [pagpili ng headset para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-headset/), at ang paghihiwalay ng dahilan ng tunog ay sa [tsek ng audio sa Web meeting](/sns-affiliate-loop/tl/2026/12/11/web-meeting-audio-check/).
 
-Basahin din: kapag natatagalan ang tunog sa Bluetooth earphone — pagkumpirmahin sa pagkakasunod mula sa connection mode at setting ng audio; kapag baligtad ang sariling larawan sa Web meeting — pagkumpirmahin sa pagkakasunod mula sa spec ng preview hanggang sa setting ng camera; at kapag kusang namamatay ang PC — pagkumpirmahin sa pagkakasunod mula sa tugon sa abnormal na init at amoy.
+Basahin din: [kapag natatagalan ang tunog sa Bluetooth earphone — pagkumpirmahin sa pagkakasunod mula sa connection mode at setting ng audio](/sns-affiliate-loop/tl/2026/12/15/bluetooth-audio-delay/); kapag baligtad ang sariling larawan sa Web meeting — pagkumpirmahin sa pagkakasunod mula sa spec ng preview hanggang sa setting ng camera; at kapag kusang namamatay ang PC — pagkumpirmahin sa pagkakasunod mula sa tugon sa abnormal na init at amoy.
 
 ## Mga Sanggunian
 

@@ -60,7 +60,7 @@ Ang mga orihinal na naglalaman ng sensitibo at personal na impormasyon ay kumpir
 - Ang mga numero, petsa, at yunit ay ibalik sa talahanayan ng orihinal at itugma
 - Kumpirmahin ang paghawak ng sensitibong impormasyon bago i-paste, at patunayan ang mahahalagang dokumento sa pangunahing impormasyon
 
-Ang yugto ng draft ay tingnan din ang checklist sa pagsusulat ng artikulong AI, at ang pagsusuri muli pagkatapos ayusin ay ang pagkumpirma sa pagwawasto ng AI writing.
+Ang yugto ng draft ay tingnan din ang [checklist sa pagsusulat ng artikulong AI](/sns-affiliate-loop/tl/2026/12/11/ai-article-writing-checklist/), at ang pagsusuri muli pagkatapos ayusin ay ang pagkumpirma sa pagwawasto ng AI writing.
 
 ## Mga Sanggunian
 

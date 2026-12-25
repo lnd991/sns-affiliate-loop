@@ -66,7 +66,7 @@ Ayon sa posisyon ng ilaw, maaaring bumagsak sa kamay ang sariling anino. Kapag i
 - Sa hapon, ibaba din ang liwanag ng screen, at pigilan ang kasindakan
 - Bago palitan ang lighting fixture, suriin muli ang posisyon at ang paraan ng pagpasok ng anino
 
-Ang kapaligiran ng buong kuwarto ay tukuyin din sa paglikha ng kapaligiran sa work-from-home, at ang kaugnayan sa posisyon ay sa posisyon sa work-from-home.
+Ang kapaligiran ng buong kuwarto ay tukuyin din sa [paglikha ng kapaligiran sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/), at ang kaugnayan sa posisyon ay sa [posisyon sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/).
 
 ## Mga Sanggunian
 

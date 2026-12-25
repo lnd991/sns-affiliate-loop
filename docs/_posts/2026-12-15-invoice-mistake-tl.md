@@ -64,7 +64,7 @@ Sa Q&A ng National Tax Agency ng Japan (Tanong 33), dalawa ang pangunahing ipina
 1. Itama ang mga maling bagay, at maghatid ng invoice na muling nagtatala ng lahat ng nakasulat
 2. Gawing malinaw ang kaugnayan sa orihinal na invoice, at maghatid ng dokumentong ipinapakita ang mga binago
 
-Kapag itatama ang halaga o tax rate, 1; kapag pagbabago lamang sa pangalan ng destinasyon, 2 — ganito ang paghahati-hati sa paggamit. Sa alinmang kaso, kinakailangang ihatid ng nagbebenta ang binagong bersyon sa bumibili. Ang mga batayan ng invoice at invoice system ay makikita din sa artikulo tungkol sa invoice at invoice system.
+Kapag itatama ang halaga o tax rate, 1; kapag pagbabago lamang sa pangalan ng destinasyon, 2 — ganito ang paghahati-hati sa paggamit. Sa alinmang kaso, kinakailangang ihatid ng nagbebenta ang binagong bersyon sa bumibili. Ang mga batayan ng invoice at invoice system ay makikita din sa [artikulo tungkol sa invoice at invoice system](/sns-affiliate-loop/tl/2026/12/09/invoice-practice/).
 
 ## Ipakita ang kaugnayan sa orihinal na invoice
 
@@ -86,7 +86,7 @@ Ang tumanggap, bilang pangunahing tuntunin, ay hindi maaaring sariling magwasto 
 - Iimbak nang magkakasama ang kopya ng orihinal na invoice at ang binagong bersyon
 - Ang tumanggap ay humihingi ng paghahatid o humaharap sa nakumpirmang purchase statement
 
-Basahin din: pamamaraan ng pagbibigay-alam ng pagwawasto pagkatapos ng pagpapadala kapag napansin ang mali sa estimate; at [mga hakbang sa pagharap sa problema ng invoice — paghihiwalay ng hindi bayad, maling destinasyon, at dobleng singil](/sns-affiliate-loop/tl/2026/12/15/invoice-trouble/).
+Basahin din: [pamamaraan ng pagbibigay-alam ng pagwawasto pagkatapos ng pagpapadala kapag napansin ang mali sa estimate](/sns-affiliate-loop/tl/2026/12/15/estimate-mistake/); at [mga hakbang sa pagharap sa problema ng invoice — paghihiwalay ng hindi bayad, maling destinasyon, at dobleng singil](/sns-affiliate-loop/tl/2026/12/15/invoice-trouble/).
 
 ## Mga Sanggunian
 

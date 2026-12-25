@@ -72,7 +72,7 @@ Sa malapit sa repeater, kumonekta nang diretso sa SSID ng parent unit at subukan
 - Alisin ang panlabas na posibilidad sa pagkakasunod ng direktang koneksyon sa parent unit · wired · impormasyon ng abala
 - Kapag hindi gumaling, kumonsulta kasama ang model number, bersyon ng firmware, oras ng pangyayari, at mga hakbang na nasubukan
 
-Basahin din: pagpasyahan ng lugar ng paglalagay ng repeater — pagkumpirmahin sa pagkakasunod ng distansya sa parent unit, taas, at mga hadlang.
+Basahin din: [pagpasyahan ng lugar ng paglalagay ng repeater — pagkumpirmahin sa pagkakasunod ng distansya sa parent unit, taas, at mga hadlang](/sns-affiliate-loop/tl/2026/12/15/repeater-placement/).
 
 ## Mga Sanggunian
 

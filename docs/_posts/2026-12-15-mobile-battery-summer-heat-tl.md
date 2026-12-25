@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Sa mga pupuntahan sa tag-araw o sa tabi ng bintana, madaling uminit ang mobile battery. Dahil tumataas ang panganib ng paglala at aksidente kapag naiipon ang init, kumpirmahin sa pagkakasunod ng lugar ng paglalagay, charging, habang ginagamit, at mga senyales ng abnormal. Nahawakan ang paraan ng pagpili ng produkto sa pagkumpirma bago ang paggamit ng mobile battery.
+Sa mga pupuntahan sa tag-araw o sa tabi ng bintana, madaling uminit ang mobile battery. Dahil tumataas ang panganib ng paglala at aksidente kapag naiipon ang init, kumpirmahin sa pagkakasunod ng lugar ng paglalagay, charging, habang ginagamit, at mga senyales ng abnormal. Nahawakan ang paraan ng pagpili ng produkto sa [pagkumpirma bago ang paggamit ng mobile battery](/sns-affiliate-loop/tl/2026/12/11/mobile-battery-checklist/).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ang pag-iwas sa init ng mobile battery sa tag-araw ay kumpirmahin sa pagkakasunod ng lugar ng paglalagay, charging, habang ginagamit, at mga senyales ng abnormal">
@@ -54,7 +54,7 @@ Kapag ipinagpatuloy ang mabigat na trabaho tulad ng navigation, laro, at pagkuha
 
 ## Mga senyales ng abnormal: pamamaga, kakaibang amoy, pagkabali-bali
 
-Kapag may pamamaga, pagkabali-bali, kakaibang amoy, pagbabago ng kulay, o abnormal na init, pihitin ang paggamit at charging. Mahalaga din na hindi pindutin o buksan ang namagang bahagi. Binabalaan ng Ministry of Economy, Trade and Industry na nasira dahil sa malakas na impact o presyon at maaaring mag-init o magliyab pagkatapos ng panahon, kaya pihitin ang paggamit ng produktong nahulog. Ang pagharap sa device na magnaga ay itinitipon sa pagharap kapag magnaga ang battery.
+Kapag may pamamaga, pagkabali-bali, kakaibang amoy, pagbabago ng kulay, o abnormal na init, pihitin ang paggamit at charging. Mahalaga din na hindi pindutin o buksan ang namagang bahagi. Binabalaan ng Ministry of Economy, Trade and Industry na nasira dahil sa malakas na impact o presyon at maaaring mag-init o magliyab pagkatapos ng panahon, kaya pihitin ang paggamit ng produktong nahulog. Ang pagharap sa device na magnaga ay itinitipon sa [pagharap kapag magnaga ang battery](/sns-affiliate-loop/tl/2026/12/15/laptop-battery-swelling/).
 
 Kung sakaling magliyab, inaabisuhan ng NITE na patayin sa maraming tubig at tumawag sa emergency na 119 habang nailubog sa tubig hangga't maaari.
 

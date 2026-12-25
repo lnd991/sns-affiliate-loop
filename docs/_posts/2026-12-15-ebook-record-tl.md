@@ -65,7 +65,7 @@ Pagkatapos matapos ang pagbabasa, habang bukas ang application, ilipat lamang sa
 - Isang highlight na pinaka-magagamit
 - Susunod na susubukan, o pag-aaralan
 
-Hindi kinakailangang ilipat lahat. Ang isang linya sa kamay ay maaaring balikan nang katabi ng ibang application o note sa papel. Kapag nag-aalinlangan sa format, kapaki-pakinabang ang paraan ng pag-iiwan ng tala ng pagbabasa; kapag nais dagdagan ang mga item, kapaki-pakinabang ang checklist sa paggawa ng reading memo gamit ang AI.
+Hindi kinakailangang ilipat lahat. Ang isang linya sa kamay ay maaaring balikan nang katabi ng ibang application o note sa papel. Kapag nag-aalinlangan sa format, kapaki-pakinabang ang [paraan ng pag-iiwan ng tala ng pagbabasa](/sns-affiliate-loop/tl/2026/12/15/reading-record/); kapag nais dagdagan ang mga item, kapaki-pakinabang ang checklist sa paggawa ng reading memo gamit ang AI.
 
 ## Itala nang hiwalay ang tala ng pagbili at paghiram
 
@@ -73,7 +73,7 @@ Bukod sa highlight, iwan din ang tala ng mga binili at hiram na aklat. Kapag isi
 
 ## Isang beses sa buwan, buksan ang tala
 
-Ang nai-export na tala ay walang iba kundi file kung hindi bubuksan. Isang beses sa buwan, buksan ang note sa loob lamang ng 5 minuto, at piliin ang isang bagay na tila magagamit. Kahit parehong memo, pagkatapos ng isang buwan nagbabago ang lugar na tumatama. Kapag naglagay ng marka sa linyang ikinababahala, ito ang lagusan sa susunod na pagbabalik-basa. Ang mismong paraan ng pag-aaral ay tukuyin din sa mga kaya sa pagpapatuloy ng pag-aaral gamit ang e-book.
+Ang nai-export na tala ay walang iba kundi file kung hindi bubuksan. Isang beses sa buwan, buksan ang note sa loob lamang ng 5 minuto, at piliin ang isang bagay na tila magagamit. Kahit parehong memo, pagkatapos ng isang buwan nagbabago ang lugar na tumatama. Kapag naglagay ng marka sa linyang ikinababahala, ito ang lagusan sa susunod na pagbabalik-basa. Ang mismong paraan ng pag-aaral ay tukuyin din sa [mga kaya sa pagpapatuloy ng pag-aaral gamit ang e-book](/sns-affiliate-loop/tl/2026/12/11/ebook-learning-habit/).
 
 ## Buod
 

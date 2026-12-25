@@ -47,7 +47,7 @@ Una, gamit ang tuyong malambot na tela, i-walis ang alikabok sa ibabaw at loob n
 
 ## Ang pagpupunas ay gamit ang higpit na ipinigang tela
 
-Pagkatapos alisin ang alikabok, punasin ang tray gamit ang tela na nilagyan ng tubig at higpit na ipiniga. Huwag direktang i-spray ang detergent o tubig sa tray o plug; ilagay sa tela. Kapag gumamit ng neutral detergent, alisin ang mga natirang bahagi gamit ang basang pagpupunas. Huwag mag-iwan ng mga patak ng tubig sa mga talim ng plug o butas ng tap, at patuyuin nang lubusan bago ibalik. Kapag pumipili ng tray, gawing batayan ng pagpapasya ang "kadalian ng paglilinis" na nasa mga kailangang kumpirmahin bago gamitin ang cable tray.
+Pagkatapos alisin ang alikabok, punasin ang tray gamit ang tela na nilagyan ng tubig at higpit na ipiniga. Huwag direktang i-spray ang detergent o tubig sa tray o plug; ilagay sa tela. Kapag gumamit ng neutral detergent, alisin ang mga natirang bahagi gamit ang basang pagpupunas. Huwag mag-iwan ng mga patak ng tubig sa mga talim ng plug o butas ng tap, at patuyuin nang lubusan bago ibalik. Kapag pumipili ng tray, gawing batayan ng pagpapasya ang "kadalian ng paglilinis" na nasa [mga kailangang kumpirmahin bago gamitin ang cable tray](/sns-affiliate-loop/tl/2026/12/11/cable-tray-checklist/).
 
 ## Suriin ang abnormalidad ng plug at tap
 
@@ -55,7 +55,7 @@ Bilang mga checkpoint ng mga wiring device, binabanggit ng NITE ang pag-alis ng 
 
 ## Kapag ibinabalik, huwag masyadong isiksik ang mga kable
 
-Pagkatapos ng paglilinis, ibalik ang mga kable sa tray. Ihiwalay hangga't maaari ang power cable at data cable, at huwag higpiting itali ang sobrang haba. Nagbabala ang NITE na kapag lumampas sa maximum na konsumo ng kuryente dahil sa octopus wiring, maaaring mag-apoy. Nagpapakita ito na gumamit ng extension cord nang pinakakaunti sa mga kagamitan na malaki ang konsumo ng kuryente. Kahit may takip, huwag isiksik ang mga kable nang labis upang hindi matamlay ang takip. Ang pagsasaayos ng mga kable ay mas malalim na tinatalakay sa artikulo tungkol sa pag-oorganisa ng mga kable sa work-from-home.
+Pagkatapos ng paglilinis, ibalik ang mga kable sa tray. Ihiwalay hangga't maaari ang power cable at data cable, at huwag higpiting itali ang sobrang haba. Nagbabala ang NITE na kapag lumampas sa maximum na konsumo ng kuryente dahil sa octopus wiring, maaaring mag-apoy. Nagpapakita ito na gumamit ng extension cord nang pinakakaunti sa mga kagamitan na malaki ang konsumo ng kuryente. Kahit may takip, huwag isiksik ang mga kable nang labis upang hindi matamlay ang takip. Ang pagsasaayos ng mga kable ay mas malalim na tinatalakay sa [artikulo tungkol sa pag-oorganisa ng mga kable sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-cable-management/).
 
 ## Gabay sa pagsusuri
 

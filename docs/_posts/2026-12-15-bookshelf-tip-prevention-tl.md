@@ -44,7 +44,7 @@ Una, kumpirmahin kung nakalagay ang bookshelf sa pantay na sahig at hindi nakata
 
 ## Paraan ng pagtutumpak: Ilagay ang mga mabibigat sa ibabang antas
 
-Kapag ang mga mabibigat na libro at kagamitan ay inilagay sa itaas na antas, tataas ang sentro ng bigat at madaling matumba. Ang mga mabibigat ay ilagay sa ibabang antas nang hindi nakakumpol sa kaliwa o kanan. Kumpirmahin din na bawat shelf board ay ginagamit sa saklaw ng load capacity na ipinapakita ng bookshelf. Ang kaugalian na maglagay lamang ng mga magagaan sa itaas na antas ay binabawasan din ang panganib kapag nahulog. Ang pag-iisip sa pasanin sa pangkalahatang storage rack ay iniaayos sa pagkumpirma ng load capacity ng storage rack.
+Kapag ang mga mabibigat na libro at kagamitan ay inilagay sa itaas na antas, tataas ang sentro ng bigat at madaling matumba. Ang mga mabibigat ay ilagay sa ibabang antas nang hindi nakakumpol sa kaliwa o kanan. Kumpirmahin din na bawat shelf board ay ginagamit sa saklaw ng load capacity na ipinapakita ng bookshelf. Ang kaugalian na maglagay lamang ng mga magagaan sa itaas na antas ay binabawasan din ang panganib kapag nahulog. Ang pag-iisip sa pasanin sa pangkalahatang storage rack ay iniaayos sa [pagkumpirma ng load capacity ng storage rack](/sns-affiliate-loop/tl/2026/12/15/storage-rack-load-limit/).
 
 ## Pagkakailangan ng pagkakabit: Isaalang-alang ang pagkakabit sa dingding o gusali
 

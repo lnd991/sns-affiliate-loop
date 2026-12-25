@@ -55,11 +55,11 @@ Minsan humihinto ang paggawa dahil sa safety filter. Sa halip na maghanap ng daa
 
 ## Ang output ay kumpirmahin ang parehong katotohanan at anyo
 
-Ang mga imaheng ginawa, kahit maganda sa unang tingin, ay maaaring may nabaling mga daliri o teksto, hindi tugmang dami, o kamukha ng umiiral na logo o tao. Kapag gagamitin sa dokumento o artikulo, kumpirmahin ang mga taong lumilitaw, background, teksto, at numero nang isa-isa. Suriin din muli ang paraan ng pagguhit ng tao kung nakatuon sa tiyak na imahe ang tungkulin, edad, kasarian, at nasyonalidad. May mga kaso ring hindi ito angkop sa mga diagram na kailangang basahin nang tumpak ang teksto o kung saan may kahulugan ang posisyon ng mga elemento. Ang pagpapasya sa kung saan gagamitin ay makatutulong sa pagpili kung kailan gagamitin ang AI image generation.
+Ang mga imaheng ginawa, kahit maganda sa unang tingin, ay maaaring may nabaling mga daliri o teksto, hindi tugmang dami, o kamukha ng umiiral na logo o tao. Kapag gagamitin sa dokumento o artikulo, kumpirmahin ang mga taong lumilitaw, background, teksto, at numero nang isa-isa. Suriin din muli ang paraan ng pagguhit ng tao kung nakatuon sa tiyak na imahe ang tungkulin, edad, kasarian, at nasyonalidad. May mga kaso ring hindi ito angkop sa mga diagram na kailangang basahin nang tumpak ang teksto o kung saan may kahulugan ang posisyon ng mga elemento. Ang pagpapasya sa kung saan gagamitin ay makatutulong sa [pagpili kung kailan gagamitin ang AI image generation](/sns-affiliate-loop/tl/2026/12/15/ai-image-when-to-use/).
 
 ## Iwanan ang pinagmulan at record, at suriin muli bago ilathala
 
-Ang C2PA ay nagbibigay ng teknikal na pamantayan na "Content Credentials" para sa pagtatala ng pinagmulan at pag-edit ng mga digital na nilalaman. Sa mga sumusuportang serbisyo, nagkakaroon ng impormasyon ng pinagmulan ang mga nabuo, ngunit ang metadata ay maaaring mawala kapag nai-post sa SNS at iba pa. Iwanan sa talahanayan ang pangalan ng serbisyo, modelo, petsa, prompt, mga reference na materyal, kasaysayan ng pagwawasto, at kumpirmador, at panatilihing kayang palitan o burahin ang imahe. Ang kaugnayan sa copyright ay makatutulong din sa "Pananaw tungkol sa AI at Copyright" at checklist at gabay ng Agency for Cultural Affairs. Ang pagkumpirma ng mga karapatan bago ilathala o ihatid ay isagawa ayon sa safety checklist bago gumawa ng imahe gamit ang AI.
+Ang C2PA ay nagbibigay ng teknikal na pamantayan na "Content Credentials" para sa pagtatala ng pinagmulan at pag-edit ng mga digital na nilalaman. Sa mga sumusuportang serbisyo, nagkakaroon ng impormasyon ng pinagmulan ang mga nabuo, ngunit ang metadata ay maaaring mawala kapag nai-post sa SNS at iba pa. Iwanan sa talahanayan ang pangalan ng serbisyo, modelo, petsa, prompt, mga reference na materyal, kasaysayan ng pagwawasto, at kumpirmador, at panatilihing kayang palitan o burahin ang imahe. Ang kaugnayan sa copyright ay makatutulong din sa "Pananaw tungkol sa AI at Copyright" at checklist at gabay ng Agency for Cultural Affairs. Ang pagkumpirma ng mga karapatan bago ilathala o ihatid ay isagawa ayon sa [safety checklist bago gumawa ng imahe gamit ang AI](/sns-affiliate-loop/tl/2026/12/12/ai-image-generation-safety-checklist/).
 
 ## Buod
 
@@ -69,7 +69,7 @@ Ang C2PA ay nagbibigay ng teknikal na pamantayan na "Content Credentials" para s
 - Sa output, tingnan ang teksto, numero, pagkakahawig, at bisyo
 - Iwanan ang pinagmulan at record ng paggawa, at kumpirmahin muli ang mga karapatan bago ilathala
 
-Mga kaugnay na artikulo: Pagsusuri para sa Ligtas na Paggamit ng AI Translation — pagtingin nang paghihiwalay sa impormasyong ipapasok, salin na lumalabas, at batayan na iiwanan; at Pagsusuri para sa Ligtas na Paggamit ng AI Minutes — mga puntong titingnan bago ipasa, pagkatapos lumabas, at bago ibahagi.
+Mga kaugnay na artikulo: [Pagsusuri para sa Ligtas na Paggamit ng AI Translation — pagtingin nang paghihiwalay sa impormasyong ipapasok, salin na lumalabas, at batayan na iiwanan](/sns-affiliate-loop/tl/2026/12/15/ai-translation-safety-check/); at [Pagsusuri para sa Ligtas na Paggamit ng AI Minutes — mga puntong titingnan bago ipasa, pagkatapos lumabas, at bago ibahagi](/sns-affiliate-loop/tl/2026/12/15/ai-minutes-safety-check/).
 
 ## Mga Sanggunian
 

@@ -66,7 +66,7 @@ Kahit itugma nang mag-isa ang armrest, walang saysay kung hindi akma ang taas ng
 - Piliin ang posisyon ng harap-likod sa saklaw kung saan sinusuportahan ang buong forearm
 - Pagkatapos i-adjust, gamitin sa loob ng ilang araw at tingnan ang pagbabago ng pagod ng balikat at braso
 
-Para sa pagsusuri muli ng kabuuang posture, kapaki-pakinabang din ang posture sa work-from-home, at para sa kabuuang working environment, ang working environment sa work-from-home.
+Para sa pagsusuri muli ng kabuuang posture, kapaki-pakinabang din ang [posture sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-posture/), at para sa kabuuang working environment, ang [working environment sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/home-office-environment/).
 
 ## Mga Sanggunian
 

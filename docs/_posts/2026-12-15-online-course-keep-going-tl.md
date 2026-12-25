@@ -52,7 +52,7 @@ Sa "gawin sa bakanteng oras", kadalasan ay hindi nababakante. Dalawa hanggang ta
 
 ## Sa dulo, magtala ng isang linya lamang
 
-Sa katapusan ng bawat beses, iwan sa isang linya ang pangalan ng kurso, napanoorin na saklaw, susunod na simulaang posisyon, at mga terminong nadapa. Sa susunod na pagbukas, hindi na kailangang maghanap kung saan manonood, at kahit 10 minutong pag-aaral ay maaaring umusad mula sa kinatapos noong nakaraan. Kapag nagtala ng oras ng pag-aaral, masusuri sa katapusan ng linggo kung sobrang laki o sobrang liit ng plano. Ang paraan ng pagtatala ay ibinubuod sa pagkumpirmahin kapag nagtatala ng oras ng pag-aaral.
+Sa katapusan ng bawat beses, iwan sa isang linya ang pangalan ng kurso, napanoorin na saklaw, susunod na simulaang posisyon, at mga terminong nadapa. Sa susunod na pagbukas, hindi na kailangang maghanap kung saan manonood, at kahit 10 minutong pag-aaral ay maaaring umusad mula sa kinatapos noong nakaraan. Kapag nagtala ng oras ng pag-aaral, masusuri sa katapusan ng linggo kung sobrang laki o sobrang liit ng plano. Ang paraan ng pagtatala ay ibinubuod sa [pagkumpirmahin kapag nagtatala ng oras ng pag-aaral](/sns-affiliate-loop/tl/2026/12/15/learn-study-time-recording/).
 
 ## Sa naputol na linggo, "huwag bumalik sa zero"
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Sa projector, kapag may alikabok sa lens o intake, humahalo ang imahe o madaling maiipon ang init sa katawan. Sa kabilang banda, ang lens ay delikado at kapag mali ang paraan ng pagpunas, may gasgas. Kahit sa gabay ng manufacturer, ipinapakita bawat modelo kung ano ang gagamitin at iwasan. Bago maglinis nang may palagay, kumpirmahin ang mga hakbang sa manual. Ang pagkumpirmahin ng lugar ng paglalagay at koneksyon ay ibinubuod sa pagkumpirmahin bago ang paggamit ng projector.
+Sa projector, kapag may alikabok sa lens o intake, humahalo ang imahe o madaling maiipon ang init sa katawan. Sa kabilang banda, ang lens ay delikado at kapag mali ang paraan ng pagpunas, may gasgas. Kahit sa gabay ng manufacturer, ipinapakita bawat modelo kung ano ang gagamitin at iwasan. Bago maglinis nang may palagay, kumpirmahin ang mga hakbang sa manual. Ang pagkumpirmahin ng lugar ng paglalagay at koneksyon ay ibinubuod sa [pagkumpirmahin bago ang paggamit ng projector](/sns-affiliate-loop/tl/2026/12/11/projector-checklist/).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Ang paglilinis ng projector: patayin ang power at palamigin, pagkatapos isagawa sa pagkakasunod ng lens, filter, at exterior">
@@ -49,11 +49,11 @@ Huwag gumamit ng alkohol, benzine, thinner, acidic o alkaline na cleaning soluti
 
 ## Ang air filter: vacuum, brush, o manual air blower
 
-Sa mga modelong maaaring tanggalin ang filter, alisin ang alikabok ng magkabilang panig gamit ang maliit na vacuum, malambot na brush, o manual na air blower (FAQ ng Epson). Hindi pwedeng hugasan sa tubig, at hindi rin gagamit ng detergent o solvent. Ang spray-type na air duster ay maaaring mag-iwan ng nasusunog na sangkap sa loob o itulak ang alikabok sa mga bahaging presiso, kaya ginagabayan ng Epson na hindi gamitin. Sa mga modelong hindi sariling matanggal ang filter, sundin ang mga tagubilin sa manual. Ang paghawak ng air duster sa paligid ng desk ay makatutulong din sa pagkumpirmahin bago ang paggamit ng air duster, ngunit sundin ang hangganang hindi gamitin sa filter.
+Sa mga modelong maaaring tanggalin ang filter, alisin ang alikabok ng magkabilang panig gamit ang maliit na vacuum, malambot na brush, o manual na air blower (FAQ ng Epson). Hindi pwedeng hugasan sa tubig, at hindi rin gagamit ng detergent o solvent. Ang spray-type na air duster ay maaaring mag-iwan ng nasusunog na sangkap sa loob o itulak ang alikabok sa mga bahaging presiso, kaya ginagabayan ng Epson na hindi gamitin. Sa mga modelong hindi sariling matanggal ang filter, sundin ang mga tagubilin sa manual. Ang paghawak ng air duster sa paligid ng desk ay makatutulong din sa [pagkumpirmahin bago ang paggamit ng air duster](/sns-affiliate-loop/tl/2026/12/11/air-duster-checklist/), ngunit sundin ang hangganang hindi gamitin sa filter.
 
 ## Ayausin ang exterior at paligid ng pagkaka-setup
 
-Ang exterior ay punasan nang magaan gamit ang malambot na tela. Kapag mabigat ang dumi, basain ang tela ng neutral detergent na dinilusyon sa tubig, pigaan nang mabuti bago pumunas, at tapusin gamit ang tuyong tela (Sony). Iwasan ang alkohol, benzine, thinner, at insecticide. Dahil maaaring magbago ang kalagayan kapag matagal na nakadikit sa mga produktong goma o vinyl, mag-ingat din sa pag-iimbak. Kapag hindi ginagamit, isuot ang lens cap (BenQ). Kapag nalilinis ang paligid ng intake, madaling maalis ang alikabok. Ang alikabok sa ilalim ng desk, kapag inayos sa pagkakasunod ng paglilinis at pag-aalaga sa ilalim ng desk, madaling alagaan kasama ang paligid ng projector.
+Ang exterior ay punasan nang magaan gamit ang malambot na tela. Kapag mabigat ang dumi, basain ang tela ng neutral detergent na dinilusyon sa tubig, pigaan nang mabuti bago pumunas, at tapusin gamit ang tuyong tela (Sony). Iwasan ang alkohol, benzine, thinner, at insecticide. Dahil maaaring magbago ang kalagayan kapag matagal na nakadikit sa mga produktong goma o vinyl, mag-ingat din sa pag-iimbak. Kapag hindi ginagamit, isuot ang lens cap (BenQ). Kapag nalilinis ang paligid ng intake, madaling maalis ang alikabok. Ang alikabok sa ilalim ng desk, kapag inayos sa [pagkakasunod ng paglilinis at pag-aalaga sa ilalim ng desk](/sns-affiliate-loop/tl/2026/12/15/under-desk-cleaning/), madaling alagaan kasama ang paligid ng projector.
 
 | Bahagi | Gagamitin | Iiwasan |
 | --- | --- | --- |

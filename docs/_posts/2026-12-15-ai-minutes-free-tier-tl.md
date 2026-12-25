@@ -59,7 +59,7 @@ Sa tulong ng Google Meet, ang recording ng pulong ay limitado sa mga miyembro ng
 
 - Unang subukan sa maikling panloob na pulong at kumpirmahin ang haba at kawastuhan ng isang beses
 - Itala ang natitirang oras sa buwan, at ang mahabang pulong ay prosesuhin nang hati sa unang kalahati at huling kalahati
-- Ang pagbubuod ay sa mga kinakailangang pulong lamang, at ang mga magagaang gawain ay ilipat sa kasangkapang may malaking libreng tier (tingnan ang pag-unawa sa libreng tier ng AI chat)
+- Ang pagbubuod ay sa mga kinakailangang pulong lamang, at ang mga magagaang gawain ay ilipat sa kasangkapang may malaking libreng tier (tingnan ang [pag-unawa sa libreng tier ng AI chat](/sns-affiliate-loop/tl/2026/12/15/ai-chat-free-tier/))
 - Sa mga servisong may sistema ng bilang ang pag-import ng file, huwag mag-upload nang paulit-ulit ng parehong audio
 - Bago panatilihin ang transcript, pagpasyahan ang pahintulot ng mga partisipante at panahon ng pagpapanatili ([Paghahanda ng Data na Ibibigay sa AI Minutes — Hakbang sa Pagsasaayos ng Audio, Dokumento, at Impormasyon ng mga Partisipante](/sns-affiliate-loop/tl/2026/12/15/ai-minutes-data-prep/))
 

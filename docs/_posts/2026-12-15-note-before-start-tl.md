@@ -42,7 +42,7 @@ Ang layunin ng note ay nahahati nang malaki sa tatlo: "maunawaan sa lugar", "tan
 
 Kapag kinopya ang lahat ng klase o video, hindi aabot ang kamay at hindi ka makakarinig. Inirerekomenda ng learning center ng University of North Carolina na kapag nag-aaral ng konsepto, mag-focus sa mga pangunahing punto sa halip na kopyahin ang lahat, at mag-iwan ng mga keyword at tanong na pupunan mamaya. Kapag pasyang muna na "iiwan ang mga punto, keyword, at hindi naunawaan", hindi ka na maliligaw.
 
-Sa simula ng pahina, isulat ang petsa at pangalan ng paksa, at pagsama-samahin ang mga note sa parehong paksa sa isang lugar ayon sa pagkakasunod ng oras. Ito ang batayan na binanggit ng parehong unibersidad para madaling mahanap ang impormasyon mamaya. Ang paraan ng pag-aayos ng isinulat ay makatutulong din sa pagkumpirmahin ng paraan ng paggawa ng study note.
+Sa simula ng pahina, isulat ang petsa at pangalan ng paksa, at pagsama-samahin ang mga note sa parehong paksa sa isang lugar ayon sa pagkakasunod ng oras. Ito ang batayan na binanggit ng parehong unibersidad para madaling mahanap ang impormasyon mamaya. Ang paraan ng pag-aayos ng isinulat ay makatutulong din sa [pagkumpirmahin ng paraan ng paggawa ng study note](/sns-affiliate-loop/tl/2026/12/15/learn-study-note-method/).
 
 ## Pasyahan ang mano-mano o digital
 
@@ -65,7 +65,7 @@ Sa papel, kapag pinasyahan sa isang notebook at dalawang kulay ng pen (pangunahi
 
 ## Unang pasyahan ang araw ng pagbabalik-basa
 
-Kapag isinulat ang note na may palagay na babasahin muli, natural itong nagiging maikli at mga punto lamang. Sa paliwanag ng parehong unibersidad, inirerekomenda ang pagsusuri sa loob ng 1 araw pagkatapos ng klase at pagpuno sa mga kulang o di-malinaw na salita. Isama sa iskedyul muna ang oras ng pagbabalik-basa tulad ng "5 minuto kinabukasang umaga" o "10 minuto sa katapusan ng linggo". Ang mga paraan ng pagpapatuloy ay ibinubuod sa paraan ng pagpapatuloy ng review note.
+Kapag isinulat ang note na may palagay na babasahin muli, natural itong nagiging maikli at mga punto lamang. Sa paliwanag ng parehong unibersidad, inirerekomenda ang pagsusuri sa loob ng 1 araw pagkatapos ng klase at pagpuno sa mga kulang o di-malinaw na salita. Isama sa iskedyul muna ang oras ng pagbabalik-basa tulad ng "5 minuto kinabukasang umaga" o "10 minuto sa katapusan ng linggo". Ang mga paraan ng pagpapatuloy ay ibinubuod sa [paraan ng pagpapatuloy ng review note](/sns-affiliate-loop/tl/2026/12/15/learn-review-notes-method/).
 
 ## Buod
 
@@ -77,7 +77,7 @@ Kapag isinulat ang note na may palagay na babasahin muli, natural itong nagiging
 
 Matatapos ang paghahanda sa loob ng ilang minuto. Sa unang pahina lamang, sumulat ayon sa mga item na ito, at kung hindi angkop, sapat na ang pagwasto sa lugar.
 
-Kaugnay na pagbabasa: mga kumpirmahin bago magsimula ng audiobook — unang pasyahan ang layunin, device, bayad, at volume, at mga kumpirmahin bago magsimula ng ebook — unang pasyahan ang device, account, at kundisyon ng bayad.
+Kaugnay na pagbabasa: [mga kumpirmahin bago magsimula ng audiobook — unang pasyahan ang layunin, device, bayad, at volume](/sns-affiliate-loop/tl/2026/12/15/audiobook-before-start/), at [mga kumpirmahin bago magsimula ng ebook — unang pasyahan ang device, account, at kundisyon ng bayad](/sns-affiliate-loop/tl/2026/12/15/ebook-before-start/).
 
 ## Mga Sanggunian
 
