@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag pipili ng tinta para sa fountain pen, mapapanatag kung titingnan muna ang saklaw ng tinta na gagamitin at kung paano ito pupunuin mula sa bote. Itakda din nang sabay ang mga hakbang sa paghugas ng nib at ang paraan ng pag-iimbak. Para sa konsepto ng refill, makatutulong ang mga kailangang tingnan bago bumili ng ballpoint refill, at para sa paraan ng pagpuno ng tinta, ang mga kailangang tingnan bago bumili ng seal ink.
+Kapag pipili ng tinta para sa fountain pen, mapapanatag kung titingnan muna ang saklaw ng tinta na gagamitin at kung paano ito pupunuin mula sa bote. Itakda din nang sabay ang mga hakbang sa paghugas ng nib at ang paraan ng pag-iimbak. Para sa konsepto ng refill, makatutulong ang [mga kailangang tingnan bago bumili ng ballpoint refill](/sns-affiliate-loop/tl/2026/12/11/ballpoint-refill-checklist/), at para sa paraan ng pagpuno ng tinta, ang [mga kailangang tingnan bago bumili ng seal ink](/sns-affiliate-loop/tl/2026/12/11/seal-ink-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

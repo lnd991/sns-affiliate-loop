@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag nag-iimbak ng data tulad ng mga litrato at dokumento, maaaring isaalang-alang ang paggamit ng external HDD. Bago pumili, mahalagang tiyakin ang saklaw ng data na iimbak at ang paraan ng pagkonekta. Para sa paghahambing ng external storage, makatutulong ang mga kailangang tingnan bago bumili ng external SSD, at para sa paghawak sa data sa loob ng computer, ang PC backup para sa work-from-home.
+Kapag nag-iimbak ng data tulad ng mga litrato at dokumento, maaaring isaalang-alang ang paggamit ng external HDD. Bago pumili, mahalagang tiyakin ang saklaw ng data na iimbak at ang paraan ng pagkonekta. Para sa paghahambing ng external storage, makatutulong ang [mga kailangang tingnan bago bumili ng external SSD](/sns-affiliate-loop/tl/2026/12/11/external-ssd-checklist/), at para sa paghawak sa data sa loob ng computer, ang [PC backup para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-081-home-office-backup/).
 
 ## Mga bagay na tingnan bago gumamit
 

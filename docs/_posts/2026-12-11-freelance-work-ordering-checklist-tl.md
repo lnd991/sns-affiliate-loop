@@ -18,7 +18,7 @@ Kapag ipinagagawa ang paggawa ng website, disenyo, pagsusulat, paggawa ng video,
 
 ## Pagsusuri sa mga batayan ng outsourcing
 
-Una, linawin ang layunin ng gawaing io-order at ang mga resultang inaasahan. Para sa paggawa o pagpapabuti ng homepage, makatutulong ang mga kailangang tingnan bago gumawa ng homepage para sa side job; para sa pagpaplano ng nilalaman ng paglalathala, ang paraan ng pagpapatuloy ng content marketing. Ang paraan ng pagpapatuloy sa panig ng tumatanggap ng gawain bilang side job ay tinalakay sa artikulo tungkol sa pagsisimula ng side job.
+Una, linawin ang layunin ng gawaing io-order at ang mga resultang inaasahan. Para sa paggawa o pagpapabuti ng homepage, makatutulong ang mga kailangang tingnan bago gumawa ng homepage para sa side job; para sa pagpaplano ng nilalaman ng paglalathala, ang [paraan ng pagpapatuloy ng content marketing](/sns-affiliate-loop/tl/2026/12/09/iteration-132-home-office-content-marketing/). Ang paraan ng pagpapatuloy sa panig ng tumatanggap ng gawain bilang side job ay tinalakay sa [artikulo tungkol sa pagsisimula ng side job](/sns-affiliate-loop/tl/2026/12/09/iteration-118-home-office-side-business/).
 
 ## Mga bagay na aayusin bago mag-order
 
@@ -39,7 +39,7 @@ Sa liham ng paghiling, isulat nang malinaw at maikli ang layunin, mga resulta, m
 
 ## Pagsusuri habang isinasagawa
 
-Kapag nagsimula na ang paggawa, suriin ang mga resulta sa bawat yugto at ipaalam sa loob ng takdang panahon kung kinakailangan ba ang pagwawasto. Kung may dagdag na gawain, tiyakin muna ang epekto sa gastos at sa takdang oras bago mag-order. Para sa pag-aayos ng mga transaksyon at tala, makatutulong din ang artikulo tungkol sa pagtatala ng gastos at proseso ng paningil ng freelancer.
+Kapag nagsimula na ang paggawa, suriin ang mga resulta sa bawat yugto at ipaalam sa loob ng takdang panahon kung kinakailangan ba ang pagwawasto. Kung may dagdag na gawain, tiyakin muna ang epekto sa gastos at sa takdang oras bago mag-order. Para sa pag-aayos ng mga transaksyon at tala, makatutulong din ang [artikulo tungkol sa pagtatala ng gastos at proseso ng paningil ng freelancer](/sns-affiliate-loop/tl/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Buod
 

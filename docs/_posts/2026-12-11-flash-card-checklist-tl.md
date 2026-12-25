@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag isinasaalang-alang ang paggamit ng memorization card sa pag-aaral, mahalagang tiyakin bago pumili ang saklaw na tandaan at ang paraan ng pag-iimbak. Ayon sa saklaw na tandaan, tiyakin din ang laki at ang paraan ng pagdadala. Para sa paraan ng pagsasaliksik, makatutulong din ang mga kailangang tingnan bago bumili ng electronic dictionary at ng desk whiteboard.
+Kapag isinasaalang-alang ang paggamit ng memorization card sa pag-aaral, mahalagang tiyakin bago pumili ang saklaw na tandaan at ang paraan ng pag-iimbak. Ayon sa saklaw na tandaan, tiyakin din ang laki at ang paraan ng pagdadala. Para sa paraan ng pagsasaliksik, makatutulong din ang [mga kailangang tingnan bago bumili ng electronic dictionary](/sns-affiliate-loop/tl/2026/12/11/electronic-dictionary-checklist/) at ng [desk whiteboard](/sns-affiliate-loop/tl/2026/12/11/desk-whiteboard-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

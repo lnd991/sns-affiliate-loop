@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-May mga pagkakataong bubutasan ang mga dokumento upang maitali sa file. Sa hole punch, nakasalalay sa pagkatugma ng posisyon ng mga butas at ng bilang ng mga bubutasang pahina sa mga dokumento kung malilinis ang pagkakabutas. Para sa kagamitan sa pagtatali, makatutulong ang mga kailangang tingnan bago bumili ng ring file, at para sa paraan ng pagsasama-sama ng mga dokumentong may butas, ang mga kailangang tingnan bago bumili ng binder.
+May mga pagkakataong bubutasan ang mga dokumento upang maitali sa file. Sa hole punch, nakasalalay sa pagkatugma ng posisyon ng mga butas at ng bilang ng mga bubutasang pahina sa mga dokumento kung malilinis ang pagkakabutas. Para sa kagamitan sa pagtatali, makatutulong ang [mga kailangang tingnan bago bumili ng ring file](/sns-affiliate-loop/tl/2026/12/11/ring-file-checklist/), at para sa paraan ng pagsasama-sama ng mga dokumentong may butas, ang [mga kailangang tingnan bago bumili ng binder](/sns-affiliate-loop/tl/2026/12/11/binder-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

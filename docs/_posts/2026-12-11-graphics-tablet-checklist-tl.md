@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Kapag gagamitin ang tablet para sa pagguhit o paglalagay ng teksto, mahalagang tiyakin muna ang mga katugmang kagamitan at ang paraan ng koneksyon. Bago pumili ayon sa gagamiting kagamitan, makatutulong ding tingnan ang mga kailangang tingnan bago bumili ng tablet at ang mga kailangang tingnan bago bumili ng stylus pen.
+Kapag gagamitin ang tablet para sa pagguhit o paglalagay ng teksto, mahalagang tiyakin muna ang mga katugmang kagamitan at ang paraan ng koneksyon. Bago pumili ayon sa gagamiting kagamitan, makatutulong ding tingnan ang [mga kailangang tingnan bago bumili ng tablet](/sns-affiliate-loop/tl/2026/12/11/tablet-checklist/) at ang [mga kailangang tingnan bago bumili ng stylus pen](/sns-affiliate-loop/tl/2026/12/11/stylus-pen-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 

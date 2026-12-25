@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ang greeting letter ay isang dokumentong ipinapadala na binubuo ng mga panahong salita at paggalang sa tatanggap sa maikling teksto. Kung pagpapasyahan muna ang ano ang isusulat at kailan ipapadala bago magsimula, magtutugma ang teksto at ang panahon. Para sa pagbuo ng teksto, makatutulong ang mga kailangang tingnan bago gumawa ng thank you letter, at para sa mga elemento ng paanyaya, ang mga kailangang tingnan bago gumawa ng notice letter.
+Ang greeting letter ay isang dokumentong ipinapadala na binubuo ng mga panahong salita at paggalang sa tatanggap sa maikling teksto. Kung pagpapasyahan muna ang ano ang isusulat at kailan ipapadala bago magsimula, magtutugma ang teksto at ang panahon. Para sa pagbuo ng teksto, makatutulong ang [mga kailangang tingnan bago gumawa ng thank you letter](/sns-affiliate-loop/tl/2026/12/11/thank-you-letter-checklist/), at para sa mga elemento ng paanyaya, ang [mga kailangang tingnan bago gumawa ng notice letter](/sns-affiliate-loop/tl/2026/12/11/notice-letter-checklist/).
 
 ## Mga bagay na tingnan bago gumawa
 

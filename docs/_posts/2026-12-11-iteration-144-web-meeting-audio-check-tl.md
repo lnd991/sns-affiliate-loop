@@ -47,7 +47,7 @@ Ang sanhi ng mahirap marinig ay pangunahing nahahati sa sumusunod na apat. Nagka
 
 ## Tiyakin ang sariling boses
 
-Una, tiyakin kung tama ang pagpasok ng sariling boses. Gamit ang audio test o recording feature ng meeting app, mag-record nang maikli ng sariling boses at pakinggan ito. Tiyakin kung gumagalaw ang meter ng volume at kung hindi napuputol ang boses. Nagbabago nang malaki ang volume ng microphone ayon sa distansya at direksyon mula sa bibig. Sa mga kagamitang malapit sa bibig tulad ng headset at lavalier microphone, maaaring umangat ito sa maliit na pagbabago lang ng puwesto. Para sa mismong paraan ng pagpili ng kagamitan, makatutulong din ang artikulo tungkol sa headset, ngunit unahin munang tiyakin ang puwesto at koneksyon ng kasalukuyang kagamitan.
+Una, tiyakin kung tama ang pagpasok ng sariling boses. Gamit ang audio test o recording feature ng meeting app, mag-record nang maikli ng sariling boses at pakinggan ito. Tiyakin kung gumagalaw ang meter ng volume at kung hindi napuputol ang boses. Nagbabago nang malaki ang volume ng microphone ayon sa distansya at direksyon mula sa bibig. Sa mga kagamitang malapit sa bibig tulad ng headset at lavalier microphone, maaaring umangat ito sa maliit na pagbabago lang ng puwesto. Para sa mismong paraan ng pagpili ng kagamitan, makatutulong din ang [pagpili ng headset para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-098-home-office-headset/), ngunit unahin munang tiyakin ang puwesto at koneksyon ng kasalukuyang kagamitan.
 
 ## Balikan ang tunog ng silid
 
@@ -55,11 +55,11 @@ Kung napapansin ang umalingawngaw na boses, may epekto din ang kapaligiran ng si
 
 ## Pagtukoy sa linya at koneksyon
 
-Sa mga sintomas tulad ng napuputol o late na dumarating na boses, isaalang-alang din ang posibilidad sa panig ng linya. Sa pamamagitan ng pagtigil sa video at paglipat sa audio lamang, matitiyak ang epekto ng load ng linya. Sa wireless na koneksyon, may epekto din ang distansya sa router at ang presensya ng hadlang. Sa mahalagang meeting, ang paglipat sa wired na koneksyon ay maaaring maging pagpipilian kung possible. Binabanggit din sa artikulo tungkol sa web camera ang pagsusuri sa mga kagamitang konektado, ngunit sa problema sa tunog, unahin munang paghiwalayin ang input at ang linya.
+Sa mga sintomas tulad ng napuputol o late na dumarating na boses, isaalang-alang din ang posibilidad sa panig ng linya. Sa pamamagitan ng pagtigil sa video at paglipat sa audio lamang, matitiyak ang epekto ng load ng linya. Sa wireless na koneksyon, may epekto din ang distansya sa router at ang presensya ng hadlang. Sa mahalagang meeting, ang paglipat sa wired na koneksyon ay maaaring maging pagpipilian kung possible. Binabanggit din sa artikulong [web camera](/sns-affiliate-loop/tl/2026/12/09/iteration-092-home-office-webcam/) ang pagsusuri sa mga kagamitang konektado, ngunit sa problema sa tunog, unahin munang paghiwalayin ang input at ang linya.
 
 ## Pagsusuring natatapos sa 30 segundo bago ang meeting
 
-Bago magsimula ang meeting, tiyakin lamang ang sumusunod na tatlo: kung hindi naiwan sa mute ang microphone, kung tama ang napiling konektahan ng earphone o headset, at kung naka-setting na hindi papasok ang mga hindi kinakailangang tunog tulad ng notification sound. Ang mga problema sa tunog ay mas madalas mangyari dahil sa maling pagpili o nakalimutang i-mute kaysa sa sira ng kagamitan, kaya't may mga kaso na napipigilan lamang sa pagsusuring ito. Para sa kabuuang larawan ng mga tool para sa meeting, makatutulong din ang artikulo tungkol sa mga communication tool.
+Bago magsimula ang meeting, tiyakin lamang ang sumusunod na tatlo: kung hindi naiwan sa mute ang microphone, kung tama ang napiling konektahan ng earphone o headset, at kung naka-setting na hindi papasok ang mga hindi kinakailangang tunog tulad ng notification sound. Ang mga problema sa tunog ay mas madalas mangyari dahil sa maling pagpili o nakalimutang i-mute kaysa sa sira ng kagamitan, kaya't may mga kaso na napipigilan lamang sa pagsusuring ito. Para sa kabuuang larawan ng mga tool para sa meeting, makatutulong din ang artikulo tungkol sa [mga communication tool](/sns-affiliate-loop/tl/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Buod
 

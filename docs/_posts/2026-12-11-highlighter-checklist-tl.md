@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magmamarka sa mga dokumento o notebook, maaaring isaalang-alang ang paggamit ng highlighter. Bago pumili, mahalagang tiyakin ang saklaw ng pagmamarka at ang lugar ng paglalagyan. Para sa kaugnay na pagsusuri, makatutulong ang mga kailangang tingnan bago bumili ng notebook at ang mga kailangang tingnan bago bumili ng sticky notes.
+Kapag magmamarka sa mga dokumento o notebook, maaaring isaalang-alang ang paggamit ng highlighter. Bago pumili, mahalagang tiyakin ang saklaw ng pagmamarka at ang lugar ng paglalagyan. Para sa kaugnay na pagsusuri, makatutulong ang [mga kailangang tingnan bago bumili ng notebook](/sns-affiliate-loop/tl/2026/12/11/notebook-checklist/) at [mga kailangang tingnan bago bumili ng sticky notes](/sns-affiliate-loop/tl/2026/12/11/sticky-notes-checklist/).
 
 ## Mga bagay na tingnan bago gumamit
 
