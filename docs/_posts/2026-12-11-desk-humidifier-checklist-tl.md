@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Sa paligid ng desk sa work-from-home, maaaring isaalang-alang ang paggamit ng desk humidifier. Bago ito ilagay, mahalagang tiyakin ang lugar ng paglalagay, ang paraan ng pagbibigay ng tubig, at ang dalas ng pag-aalaga. Para sa paglalagay ng ilaw, makatutulong ang mga kailangang tingnan sa lighting para sa work-from-home, at para sa kabuuang pagbuo ng kapaligiran sa trabaho, ang komprehensibong disenyo ng kapaligiran sa trabaho para sa work-from-home.
+Sa paligid ng desk sa work-from-home, maaaring isaalang-alang ang paggamit ng desk humidifier. Bago ito ilagay, mahalagang tiyakin ang lugar ng paglalagay, ang paraan ng pagbibigay ng tubig, at ang dalas ng pag-aalaga. Para sa paglalagay ng ilaw, makatutulong ang [mga kailangang tingnan sa lighting para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-089-home-office-lighting/), at para sa kabuuang pagbuo ng kapaligiran sa trabaho, ang [komprehensibong disenyo ng kapaligiran sa trabaho para sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-122-home-office-environment/).
 
 ## Mga bagay na tingnan bago gumamit
 

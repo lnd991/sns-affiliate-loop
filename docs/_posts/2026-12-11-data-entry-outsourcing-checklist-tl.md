@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag dumami ang gawaing pag-input ng mga dokumento, maaaring isaalang-alang ang pagpapaupa sa labas. Bago mag-order, mahalagang itakda ang saklaw ng gawaing sakop, ang format ng pag-input, at ang paraan ng pagsusuri. Para sa pangkalahatang pagpapatuloy ng outsourcing, makatutulong ang mga hakbang sa pagsusuri kapag ipapaupa ang gawain, at para sa pagsasaayos ng data, ang pamamahala ng data sa work-from-home.
+Kapag dumami ang gawaing pag-input ng mga dokumento, maaaring isaalang-alang ang pagpapaupa sa labas. Bago mag-order, mahalagang itakda ang saklaw ng gawaing sakop, ang format ng pag-input, at ang paraan ng pagsusuri. Para sa pangkalahatang pagpapatuloy ng outsourcing, makatutulong ang [mga hakbang sa pagsusuri kapag ipapaupa ang gawain](/sns-affiliate-loop/tl/2026/12/11/freelance-work-ordering-checklist/), at para sa pagsasaayos ng data, ang [pamamahala ng data sa work-from-home](/sns-affiliate-loop/tl/2026/12/09/iteration-126-home-office-data/).
 
 ## Mga bagay na tingnan bago mag-order
 

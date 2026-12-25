@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kapag magsasama-samang magpapadala ng mga abiso at iba pa, maaaring ipagkatiwala sa labas ang gawaing pagpapadala. Bago mag-order, mahalagang itakda ang uri ng mga ipapadala, ang paghawak sa data ng mga tatanggap, at ang panahon ng pagpapadala. Para sa mga abiso sa pamamagitan ng email, makatutulong ang mga kailangang tingnan bago gumamit ng email delivery, at para sa pag-iimbak at pagpapadala ng mga produkto, ang mga kailangang tingnan bago gumamit ng logistics warehouse.
+Kapag magsasama-samang magpapadala ng mga abiso at iba pa, maaaring ipagkatiwala sa labas ang gawaing pagpapadala. Bago mag-order, mahalagang itakda ang uri ng mga ipapadala, ang paghawak sa data ng mga tatanggap, at ang panahon ng pagpapadala. Para sa mga abiso sa pamamagitan ng email, makatutulong ang [mga kailangang tingnan bago gumamit ng email delivery](/sns-affiliate-loop/tl/2026/12/11/mail-delivery-checklist/), at para sa pag-iimbak at pagpapadala ng mga produkto, ang [mga kailangang tingnan bago gumamit ng logistics warehouse](/sns-affiliate-loop/tl/2026/12/11/logistics-warehouse-checklist/).
 
 ## Mga bagay na tingnan bago mag-order
 
