@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, compreso quello svolto per attività secondarie, l'autogestione e la costanza influenzano i risultati. A differenza dell'ufficio, l'autogestione ricade interamente sulla propria responsabilità, perciò è importante predisporre un sistema di gestione di sé. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, compreso quello svolto per attività secondarie, l'autogestione e la costanza influenzano i risultati. A differenza dell'ufficio, l'autogestione ricade interamente sulla propria responsabilità, perciò è importante predisporre un sistema di gestione di sé.
 
 ## Principi di base della gestione di sé
 

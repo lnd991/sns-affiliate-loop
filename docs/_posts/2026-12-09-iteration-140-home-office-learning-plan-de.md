@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Um neben Homeoffice und Nebentätigkeit neue Fähigkeiten zu erlernen, braucht es sowohl Zeit als auch eine Methode zum Dranbleiben. Viele setzen sich Lernziele, doch die Alltagshektik bringt den Plan dann durcheinander. Hier fassen wir zusammen, wie Sie einen Lernplan aufstellen, der sich ohne Überforderung halten lässt, und wie Sie ihn dokumentieren und überprüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Um neben Homeoffice und Nebentätigkeit neue Fähigkeiten zu erlernen, braucht es sowohl Zeit als auch eine Methode zum Dranbleiben. Viele setzen sich Lernziele, doch die Alltagshektik bringt den Plan dann durcheinander. Hier fassen wir zusammen, wie Sie einen Lernplan aufstellen, der sich ohne Überforderung halten lässt, und wie Sie ihn dokumentieren und überprüfen.
 
 ## Wie Sie einen Lernplan aufstellen
 

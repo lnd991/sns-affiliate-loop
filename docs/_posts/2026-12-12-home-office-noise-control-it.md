@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=noise%20control&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per la gestione del rumore nel lavoro da casa è più efficiente verificare fonti e modalità di propagazione prima di comprare prodotti. Secondo «Rumore della vita quotidiana» dell'Ufficio per l'ambiente del governo metropolitano di Tokyo, il suono si riflette, viene assorbito e trasmesso dalle pareti, e c'è anche la «propagazione laterale» attraverso fessure e intercapedini del soffitto. La base è: fonte, distanza, schermatura.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=blue%20return%20bookkeeping&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il «blue return» è un regime che, tenendo correttamente i libri contabili, consente trattamenti come detrazioni e riporto delle perdite. Decidere in anticipo scadenze e ordine delle registrazioni evita di farsi prendere dal panico al momento della dichiarazione. 
 

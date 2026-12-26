@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie eine Homepage für eine Nebentätigkeit aufbauen, prüfen Sie neben der Beschaffung der Domain auch die Vertragsbedingungen des gemieteten Servers, auf dem die Seite läuft. Die Prüfpunkte zur Homepage selbst finden Sie unter „Was vor dem Aufbau einer Homepage für die Nebentätigkeit zu prüfen ist“, die Schritte zur Domainbeschaffung unter „Domainregistrierung für die Nebentätigkeit-Homepage“. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie eine Homepage für eine Nebentätigkeit aufbauen, prüfen Sie neben der Beschaffung der Domain auch die Vertragsbedingungen des gemieteten Servers, auf dem die Seite läuft. Die Prüfpunkte zur Homepage selbst finden Sie unter „Was vor dem Aufbau einer Homepage für die Nebentätigkeit zu prüfen ist“, die Schritte zur Domainbeschaffung unter „Domainregistrierung für die Nebentätigkeit-Homepage“.
 
 ## Prüfpunkte vor dem Vertragsabschluss
 

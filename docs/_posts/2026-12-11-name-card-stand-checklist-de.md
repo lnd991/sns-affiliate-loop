@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Ein Namensschildständer ist eine Form, in die ein Namensschild eingesteckt und aufgestellt wird. Wenn Sie die Dicke und Größe des einzusteckenden Namensschilds im Voraus messen, ist die Wahl einfacher. Vergleichen Sie mit der Anleitung, ob die Breite des Einsteckschlitzs Spielraum hat und ob es einen gut lesbaren Winkel ist, und bestätigen Sie dies. Zur Aufbewahrung von Visitenkarten lesen Sie auch [die Checks vor der Anschaffung einer Visitenkartenmappe](/sns-affiliate-loop/de/2026/12/11/business-card-folder-checklist/), und zum Aufstellen von Karten [die Checks vor der Anschaffung eines Kartenständers](/sns-affiliate-loop/de/2026/12/11/card-stand-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

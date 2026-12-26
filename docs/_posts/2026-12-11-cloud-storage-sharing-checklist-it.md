@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si condividono file lavorando da casa, verificare in anticipo l'ambito di condivisione e le impostazioni dei permessi del cloud storage aiuta a evitare condivisioni superflue o pubblicazioni errate. Qui riassumiamo gli elementi da verificare prima dell'uso e la procedura di controllo durante l'operatività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si condividono file lavorando da casa, verificare in anticipo l'ambito di condivisione e le impostazioni dei permessi del cloud storage aiuta a evitare condivisioni superflue o pubblicazioni errate. Qui riassumiamo gli elementi da verificare prima dell'uso e la procedura di controllo durante l'operatività.
 
 ## Elementi da verificare prima dell'uso
 

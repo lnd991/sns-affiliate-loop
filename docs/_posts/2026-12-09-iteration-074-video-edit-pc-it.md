@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Per un PC destinato al montaggio video è necessario verificare i requisiti operativi del software di editing prima di decidere l'acquisto. Qui li riassumiamo dal punto di vista del controllo dello stato di supporto del sistema operativo e dei requisiti di sistema del software di editing. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per un PC destinato al montaggio video è necessario verificare i requisiti operativi del software di editing prima di decidere l'acquisto. Qui li riassumiamo dal punto di vista del controllo dello stato di supporto del sistema operativo e dei requisiti di sistema del software di editing.
 
 ## Sistemi operativi e requisiti software per il montaggio video
 

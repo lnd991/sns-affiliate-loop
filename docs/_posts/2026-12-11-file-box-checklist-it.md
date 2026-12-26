@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si mettono i documenti in verticale accanto alla scrivania, può capitare di valutare l'acquisto di una scatola per documenti. Prima di sceglierla è importante verificare l'ambito dei documenti da mettere in verticale e la profondità della scatola. Per come separare i documenti consulta anche [Controlli prima di acquistare una cartella trasparente: i documenti da inserire e come estrarli](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/), e per come leggere i documenti in verticale [Controlli prima di introdurre un porta-documenti](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/).
 

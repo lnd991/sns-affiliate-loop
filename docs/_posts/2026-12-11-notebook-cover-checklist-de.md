@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00S0GRA2W/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie mehrere Hefte gemeinsam mitnehmen, werden Umschlag und Innenpapier in der Tasche leicht beschädigt. Die Leichtigkeit des Ein- und Auslegens eines Notizbuch-Umschlags hängt davon ab, ob die Anzahl der unterzubringenden Hefte und die Verschlussart zusammenpassen. Zur Wahl des Notizbuch-Körpers lesen Sie auch [die Checks vor der Anschaffung eines Notizbuchs](/sns-affiliate-loop/de/2026/12/11/notebook-checklist/), und zur Transportmethode [die Checks vor der Anschaffung einer Notebook-Tasche](/sns-affiliate-loop/de/2026/12/11/laptop-bag-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

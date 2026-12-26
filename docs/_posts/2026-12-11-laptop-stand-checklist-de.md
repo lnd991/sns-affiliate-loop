@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie einen Laptop am Schreibtisch nutzen, ändert sich die Position des Bildschirms je nach Aufstellung. Vor der Anschaffung eines Ständers ist es wichtig, die Aufstellungsart, die Höhe und die Wärmeabfuhr zu prüfen. Zur Platzierung der Beleuchtung lesen Sie auch den Artikel über die Beleuchtung für die Arbeit von zu Hause, und zum Gesamtaufbau der Arbeitsumgebung den Artikel über die Gesamtgestaltung der Arbeitsumgebung für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie einen Laptop am Schreibtisch nutzen, ändert sich die Position des Bildschirms je nach Aufstellung. Vor der Anschaffung eines Ständers ist es wichtig, die Aufstellungsart, die Höhe und die Wärmeabfuhr zu prüfen. Zur Platzierung der Beleuchtung lesen Sie auch den Artikel über die Beleuchtung für die Arbeit von zu Hause, und zum Gesamtaufbau der Arbeitsumgebung den Artikel über die Gesamtgestaltung der Arbeitsumgebung für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

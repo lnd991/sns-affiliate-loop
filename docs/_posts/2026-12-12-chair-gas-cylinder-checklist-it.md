@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=chair%20gas%20cylinder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il cilindro a gas è il componente che sostiene l'altezza della sedia. Se si abbassa ogni volta che ti siedi, se si abbassa anche dopo aver rilasciato la leva o se emette rumori anomali, non continuare a usarla: distingui le cause e controllale una per una. 
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20expense%20allocation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lavorando da casa, una parte dell'affitto e della bolletta elettrica serve anche al lavoro. La ripartizione delle spese domestiche è il criterio con cui si divide quella quota su basi ragionevoli, considerando come spesa solo la parte aziendale.
 

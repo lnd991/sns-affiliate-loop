@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Geschäftliche Texte lassen sich nach dem Schreiben durch Lektorat und Korrekturlesen von Fehlern und Unleserlichkeit befreien. Dieselbe Prüfkette nutzen Sie für Texte in der Öffentlichkeitsarbeit wie für die Kundenkommunikation. Für die Planung von Inhalten lesen Sie auch den Artikel über die Vorgehensweise beim Content-Marketing, für die Kundenbetreuung den Artikel über die Kundenkommunikation bei Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Geschäftliche Texte lassen sich nach dem Schreiben durch Lektorat und Korrekturlesen von Fehlern und Unleserlichkeit befreien. Dieselbe Prüfkette nutzen Sie für Texte in der Öffentlichkeitsarbeit wie für die Kundenkommunikation. Für die Planung von Inhalten lesen Sie auch den Artikel über die Vorgehensweise beim Content-Marketing, für die Kundenbetreuung den Artikel über die Kundenkommunikation bei Heimarbeit.
 
 ## Prüfpunkte beim Korrekturlesen
 

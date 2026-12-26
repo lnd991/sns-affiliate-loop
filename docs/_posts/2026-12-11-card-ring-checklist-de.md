@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Karten gebündelt mitnehmen möchten, ist die Methode, sie auf einen Kartenring zu fädeln und zusammenzufassen, eine Option. Bevor Sie kaufen, vergewissern Sie sich, ob die Lochgröße der Karten, die Sie zusammenfassen möchten, und der Durchmesser des Rings zusammenpassen. Zur Aufbewahrung von Klammern und Kleinigkeiten lesen Sie auch die Checks vor der Anschaffung eines Klemmetuis, und zum Zusammenhalten von Papierbündeln die Checks vor der Anschaffung eines Doppelclips.
 
 ## Prüfpunkte vor der Anschaffung

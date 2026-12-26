@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Dokumente drucken möchten, kann ein Drucker infrage kommen. Prüfen Sie vor der Auswahl den Aufstellort und die Verbindungsmethode. Ergänzend können Sie die Prüfpunkte für Druckerständer und Laminiergeräte heranziehen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Dokumente drucken möchten, kann ein Drucker infrage kommen. Prüfen Sie vor der Auswahl den Aufstellort und die Verbindungsmethode. Ergänzend können Sie die Prüfpunkte für Druckerständer und Laminiergeräte heranziehen.
 
 ## Prüfpunkte vor der Anschaffung
 

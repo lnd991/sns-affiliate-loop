@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se temperi le matite spesso, verificare prima della scelta quali matite temperare e dove collocare lo strumento rende il lavoro più semplice. Per la gestione della punta e del fusto consulta anche [Controlli prima di acquistare matite](/sns-affiliate-loop/it/2026/12/11/pencil-checklist/); per correggere gli errori di scrittura, [Controlli prima dell'acquisto di una gomma da cancellare](/sns-affiliate-loop/it/2026/12/11/eraser-checklist/). Vale la pena controllare anche se è un luogo dove i trucioli cadono facilmente. 
 

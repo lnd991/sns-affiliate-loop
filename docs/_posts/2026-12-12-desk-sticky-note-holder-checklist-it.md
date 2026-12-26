@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20sticky%20note%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I notes adesivi sono utili per lasciare cose da non dimenticare o appunti telefonici in un punto visibile. Però, se lasciati sparsi sulla scrivania, quando servono non si trova un foglietto e i bordi si piegano o si sporcano. Il porta-notes è l'accessorio per raccogliere i notes ed estrarne uno alla volta quando serve. Prima di comprare, decidendo quante notes, dove metterle e come estrarle, è meno probabile sentire dopo «è scomodo». Per il riordino dei piccoli oggetti sulla scrivania consulta i [controlli prima di introdurre un vassoio organizzatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/), per rendere visibile la pianificazione le [verifiche prima di introdurre un calendario da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-calendar-board-checklist/) e per proteggere il piano i [controlli prima di acquistare un tappetino da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-mat-checklist/).
 

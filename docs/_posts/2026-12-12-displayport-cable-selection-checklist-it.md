@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=displayport%20cable%20selection&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si collega un monitor esterno, DisplayPort è un connettore che si vede spesso sia sul PC sia sul monitor. Anche se la forma è uguale, il contenuto non è necessariamente lo stesso: con uno standard vecchio può capitare di non poter scegliere la risoluzione o la frequenza di aggiornamento desiderate. Per i connettori consulta anche i [controlli prima di scegliere le porte di connessione del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-port-selection-checklist/), per il monitor in sé i [controlli prima di scegliere un monitor esterno](/sns-affiliate-loop/it/2026/12/12/external-monitor-selection-checklist/), e per HDMI i controlli prima di introdurre un [cavo HDMI](/sns-affiliate-loop/it/2026/12/11/hdmi-cable-checklist/).
 

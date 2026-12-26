@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=device%20maintenance&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituiscono la base dell'attività. Proponiamo criteri per la scelta e la manutenzione dei dispositivi, per costruire un ambiente di lavoro che duri a lungo. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, anche come attività secondaria, PC e periferiche costituiscono la base dell'attività. Proponiamo criteri per la scelta e la manutenzione dei dispositivi, per costruire un ambiente di lavoro che duri a lungo.
 
 ## Criteri per la scelta dei dispositivi
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si scrivono caratteri piccoli o si disegnano figure, può capitare di valutare l'acquisto di un portamina. Prima di sceglierlo, è importante verificare lo spessore delle mine compatibili e la quantità che esce a ogni pressione. Per la matita tradizionale puoi consultare anche [Controlli prima di acquistare matite](/sns-affiliate-loop/it/2026/12/11/pencil-checklist/), e per la preparazione del piano di scrittura [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/).
 

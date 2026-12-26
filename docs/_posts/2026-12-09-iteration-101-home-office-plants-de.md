@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Grün auf dem Schreibtisch erleichtert den Wechsel der Stimmung, wenn Sie den Blick vom Bildschirm abwenden. Andererseits können ein falscher Standort oder eine nachlässige Wasserpflege die Blätter schädigen oder den Schreibtisch durch Erde und Wasser beschmutzen. Hier fassen wir zusammen, worauf Sie achten sollten, wenn Sie Pflanzen auf den Homeoffice-Schreibtisch stellen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Grün auf dem Schreibtisch erleichtert den Wechsel der Stimmung, wenn Sie den Blick vom Bildschirm abwenden. Andererseits können ein falscher Standort oder eine nachlässige Wasserpflege die Blätter schädigen oder den Schreibtisch durch Erde und Wasser beschmutzen. Hier fassen wir zusammen, worauf Sie achten sollten, wenn Sie Pflanzen auf den Homeoffice-Schreibtisch stellen.
 
 ## Worauf Sie vor dem Aufstellen achten sollten
 

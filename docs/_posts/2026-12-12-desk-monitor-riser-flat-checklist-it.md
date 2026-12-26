@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20flat&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il rialzo per monitor di tipo piatto è un piano su cui si alza un po' lo schermo e sotto cui si possono mettere tastiera e piccoli oggetti. Molti modelli hanno gambe basse e si limitano a poggiare sul piano della scrivania; d'altro canto, se il piano è sottile, si flette quando il peso grava al centro e diventa instabile se lo si sposta verso il bordo. Confrontando prima dell'acquisto con misure reali l'ampiezza della scrivania, il peso di ciò che si appoggia, la linea dello sguardo da seduti e la tendenza a scivolare del supporto, si riducono i rifacimenti dopo l'installazione. Per il criterio di alzare lo schermo si veda [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per peso e alimentazione intorno alla scrivania, [Checklist per portata e alimentazione intorno alla scrivania](/sns-affiliate-loop/it/2026/12/12/desk-load-capacity-checklist/); per la scelta del supporto su cui appoggiare lo schermo, [Verifiche prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/).
 

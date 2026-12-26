@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=client%20onboarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il primo scambio con un nuovo cliente è un momento importante per ridurre le divergenze successive. Non si tratta solo di scambiarsi i biglietti da visita: chiarire fin dall'inizio chi decide cosa e a chi inviare le fatture riduce le verifiche da rifare quando il lavoro è avviato. Per la conservazione dei contratti vedi [le verifiche prima di archiviare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/) e per la preparazione delle fatture [le verifiche pratiche sulla fatturazione](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/).
 

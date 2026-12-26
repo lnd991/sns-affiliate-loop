@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente oder Notizen markieren möchten, kann die Anschaffung eines Textmarkers infrage kommen. Bevor Sie einen auswählen, ist es wichtig, den zu markierenden Bereich und den Aufstellort zu prüfen. Zur Unterstützung lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs und die Checks vor der Anschaffung von Haftnotizen.
 
 ## Prüfpunkte vor der Anschaffung

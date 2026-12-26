@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20withholding%20tax&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I compensi da freelance o da secondo lavoro possono essere pagati al netto di una parte dell'imposta sul reddito: è la ritenuta alla fonte. Poiché quanto trattenuto viene conguagliato con la dichiarazione, non è anomalo che l'importo fatturato e quello incassato non coincidano. Tuttavia, se si registra in modo errato, si incontrano difficoltà nel capire i ricavi o nel verificare il rimborso.
 

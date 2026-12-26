@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Arbeit von zu Hause im Rahmen von Homeoffice und Nebentätigkeit können sich die Stressfaktoren von denen im Büro unterscheiden. Wegen langer Bildschirmarbeit, Einsamkeit, übermäßigem Verantwortungsgefühl und Umweltfaktoren sind der Umgang mit Stress und die Verbesserung des Wohlbefindens nötig, um psychische und körperliche Beschwerden zu vermeiden. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Arbeit von zu Hause im Rahmen von Homeoffice und Nebentätigkeit können sich die Stressfaktoren von denen im Büro unterscheiden. Wegen langer Bildschirmarbeit, Einsamkeit, übermäßigem Verantwortungsgefühl und Umweltfaktoren sind der Umgang mit Stress und die Verbesserung des Wohlbefindens nötig, um psychische und körperliche Beschwerden zu vermeiden.
 
 ## Stress erkennen und bewältigen
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Nelle pause del lavoro da casa, gli e-book sono comodi per imparare. Tuttavia, se ci si limita a leggere è difficile che resti in memoria, e il tempo passa senza lasciare traccia. Qui riassumiamo come scegliere i libri e come annotare, così che l'apprendimento resti utile anche nel lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nelle pause del lavoro da casa, gli e-book sono comodi per imparare. Tuttavia, se ci si limita a leggere è difficile che resti in memoria, e il tempo passa senza lasciare traccia. Qui riassumiamo come scegliere i libri e come annotare, così che l'apprendimento resti utile anche nel lavoro.
 
 ## Come scegliere i libri
 

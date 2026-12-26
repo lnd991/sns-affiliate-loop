@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando un sito web non si apre o è lento, non è saggio cambiare subito il DNS. Il DNS è il meccanismo che converte i nomi di dominio in indirizzi IP. Prima si stabilisce se la causa è il DNS, la connessione o il sito.
 

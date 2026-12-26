@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa le occasioni per stampare documenti non sono poche, ma l'inchiostro è un consumabile: se lo si dimentica, il lavoro si ferma. Qui riassumiamo come capire il volume di stampa, i punti da verificare quando si sceglie l'inchiostro e la procedura per rendere visibili i costi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa le occasioni per stampare documenti non sono poche, ma l'inchiostro è un consumabile: se lo si dimentica, il lavoro si ferma. Qui riassumiamo come capire il volume di stampa, i punti da verificare quando si sceglie l'inchiostro e la procedura per rendere visibili i costi.
 
 ## Capire il volume di stampa
 

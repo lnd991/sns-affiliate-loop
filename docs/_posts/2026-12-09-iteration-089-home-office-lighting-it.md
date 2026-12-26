@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=lighting&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si passa molto tempo davanti al monitor lavorando da casa, l'affaticamento degli occhi cambia in base alla luminosità e all'orientamento dell'illuminazione. Sia una luce troppo forte sia una troppo debole affaticano, quindi si regola in base al tipo di lavoro e all'ora del giorno. Qui riassumiamo i criteri di base per l'illuminazione della scrivania. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si passa molto tempo davanti al monitor lavorando da casa, l'affaticamento degli occhi cambia in base alla luminosità e all'orientamento dell'illuminazione. Sia una luce troppo forte sia una troppo debole affaticano, quindi si regola in base al tipo di lavoro e all'ora del giorno. Qui riassumiamo i criteri di base per l'illuminazione della scrivania.
 
 ## Luminosità e temperatura di colore
 

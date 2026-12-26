@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20ha
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si studia con corsi tecnici o per corrispondenza tra un impegno e l'altro del lavoro da casa, verificare in anticipo la durata del corso e come procedere con i materiali aiuta a non fermarsi a metà. Qui riassumiamo i punti da verificare prima di iniziare e il metodo per registrare i progressi mentre si continua. Per organizzare il tempo di studio consulta anche [Piano di apprendimento per il lavoro da casa — come strutturarlo per continuare a migliorare le competenze](/sns-affiliate-loop/it/2026/12/09/iteration-140-home-office-learning-plan/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si studia con corsi tecnici o per corrispondenza tra un impegno e l'altro del lavoro da casa, verificare in anticipo la durata del corso e come procedere con i materiali aiuta a non fermarsi a metà. Qui riassumiamo i punti da verificare prima di iniziare e il metodo per registrare i progressi mentre si continua. Per organizzare il tempo di studio consulta anche [Piano di apprendimento per il lavoro da casa — come strutturarlo per continuare a migliorare le competenze](/sns-affiliate-loop/it/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Punti da verificare prima di iniziare
 

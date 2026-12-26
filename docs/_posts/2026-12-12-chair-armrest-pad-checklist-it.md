@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armrest%20pad&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando lavori seduto sulla sedia può capitare che il bracciolo sia duro e ti faccia male al gomito, o che il braccio scivoli per il sudore. In questi casi si valuta un cuscinetto per braccioli (un'imbottitura per l'appoggio dei gomiti), ma se le misure e il metodo di fissaggio non sono adatti la posizione del gomito diventa anzi più instabile. Prima di comprare, misura e controlla i braccioli della tua sedia. Per la scelta della sedia stessa consulta [la sedia per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-077-home-office-chair/), per il carico sulla zona lombare [le verifiche prima di acquistare un supporto lombare](/sns-affiliate-loop/it/2026/12/12/chair-lumbar-support-checklist/), e per il carico sui polsi le [verifiche prima di acquistare un poggiapolsi per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-wrist-rest-checklist/). 
 

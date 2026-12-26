@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Wenn Sie von zu Hause aus arbeiten, nutzen Sie Geräte und Verbindungen im Haushalt, um geschäftliche Informationen zu verarbeiten. Deshalb ist es wichtig, sich gegen Phishing-Angriffe zu wappnen, bei denen E-Mails oder Websites vorgetäuscht werden. Die vom japanischen Ministerium für innere Angelegenheiten und Kommunikation (Sōmu-shō) veröffentlichte „Cybersicherheitsseite für Bürgerinnen und Bürger“ zeigt Maßnahmen gegen Phishing und gezielte Angriffe.
 

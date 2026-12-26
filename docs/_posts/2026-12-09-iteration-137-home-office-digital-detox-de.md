@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Arbeit von zu Hause, auch im Nebenberuf, wird die Zeit am Bildschirm leicht lang. Wir schlagen Digital Detox und einen ausgewogenen Umgang vor und ordnen einen gesunden Umgang mit dem Bildschirm. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Arbeit von zu Hause, auch im Nebenberuf, wird die Zeit am Bildschirm leicht lang. Wir schlagen Digital Detox und einen ausgewogenen Umgang vor und ordnen einen gesunden Umgang mit dem Bildschirm.
 
 ## Grundlagen des Digital Detox
 

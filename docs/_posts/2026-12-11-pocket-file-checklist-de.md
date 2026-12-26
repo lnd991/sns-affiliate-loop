@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-In einer Dokumentenmappe mit Einsteckfächern lassen sich einzelne Dokumente getrennt aufbewahren, sodass Sie ein bestimmtes Blatt schnell finden können. Prüfen Sie vor dem Kauf, ob die Anzahl der Fächer für Ihre Dokumente ausreicht und in welcher Richtung die Blätter herausgenommen werden. Für das gemeinsame Abheften oder den Transport einzelner Blätter sind auch Prüfpunkte zu Präsentationsmappen und Klarsichthüllen hilfreich. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+In einer Dokumentenmappe mit Einsteckfächern lassen sich einzelne Dokumente getrennt aufbewahren, sodass Sie ein bestimmtes Blatt schnell finden können. Prüfen Sie vor dem Kauf, ob die Anzahl der Fächer für Ihre Dokumente ausreicht und in welcher Richtung die Blätter herausgenommen werden. Für das gemeinsame Abheften oder den Transport einzelner Blätter sind auch Prüfpunkte zu Präsentationsmappen und Klarsichthüllen hilfreich.
 
 ## Prüfpunkte vor der Anschaffung
 

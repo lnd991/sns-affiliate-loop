@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=vdt%20health%20checkup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Anche nel lavoro da casa, per chi usa PC o tablet a lungo in attività che comportano l'uso di apparecchiature informatiche valgono regole di tutela della salute. Le «Linee guida per la gestione della salute nei lavori con apparecchiature informatiche» del Ministero giapponese della salute, del lavoro e del welfare prevedono che il datore di lavoro sottoponga i lavoratori interessati a visita medica e gestisca orari di lavoro, postura e illuminazione. Qui verifichiamo nel seguente ordine se rientri tra i destinatari e quali visite fare.
 

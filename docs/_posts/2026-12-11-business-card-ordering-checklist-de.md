@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Bei Visitenkarten für die Arbeit kann ein Fehler in den Angaben oder ein Mangel in den Druckdaten eine Neuanfertigung nötig machen. Wenn Sie die Prüfpunkte vor der Bestellung festlegen, lassen sich Korrektur und Lieferzeit leichter verwalten. Die Bestellschritte für Druckerzeugnisse behandeln wir auch in den [Prüfschritten für den Druck von Neujahrskarten für die Arbeit](/sns-affiliate-loop/de/2026/12/11/business-new-year-card-printing/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei Visitenkarten für die Arbeit kann ein Fehler in den Angaben oder ein Mangel in den Druckdaten eine Neuanfertigung nötig machen. Wenn Sie die Prüfpunkte vor der Bestellung festlegen, lassen sich Korrektur und Lieferzeit leichter verwalten. Die Bestellschritte für Druckerzeugnisse behandeln wir auch in den [Prüfschritten für den Druck von Neujahrskarten für die Arbeit](/sns-affiliate-loop/de/2026/12/11/business-new-year-card-printing/).
 
 ## Prüfpunkte vor der Bestellung
 

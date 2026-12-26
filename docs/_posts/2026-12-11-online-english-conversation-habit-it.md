@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si continuano le conversazioni in inglese online tra un impegno e l'altro del lavoro da casa, decidere in anticipo la fascia oraria delle lezioni e la procedura di preparazione rende più facile proseguire lo studio senza interrompere il flusso di lavoro. Qui riassumiamo le voci da verificare prima, durante e dopo la lezione. Per organizzare il tempo di studio fai riferimento anche a Piano di apprendimento per il lavoro da casa, e per l'abitudine di lettura e appunti a [Continuare a imparare con gli e-book](/sns-affiliate-loop/it/2026/12/11/ebook-learning-habit/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si continuano le conversazioni in inglese online tra un impegno e l'altro del lavoro da casa, decidere in anticipo la fascia oraria delle lezioni e la procedura di preparazione rende più facile proseguire lo studio senza interrompere il flusso di lavoro. Qui riassumiamo le voci da verificare prima, durante e dopo la lezione. Per organizzare il tempo di studio fai riferimento anche a Piano di apprendimento per il lavoro da casa, e per l'abitudine di lettura e appunti a [Continuare a imparare con gli e-book](/sns-affiliate-loop/it/2026/12/11/ebook-learning-habit/).
 
 ## Cosa decidere prima della lezione
 

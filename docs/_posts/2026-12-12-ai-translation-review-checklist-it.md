@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20translation%20review&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La traduzione con l'IA può produrre in poco tempo bozze di documenti ed e-mail, ma lascia omissioni di significato, terminologia incoerente ed espressioni innaturali. Per documenti da inviare ai partner commerciali o testi da pubblicare, decidere in anticipo l'ordine dei controlli prima dell'uso riduce le sviste. Per la scelta dello strumento è utile anche la checklist per scegliere uno strumento di scrittura con l'IA, e per la gestione delle informazioni riservate la checklist per usare in sicurezza la chat con l'IA.
 

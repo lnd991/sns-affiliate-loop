@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Löcher in Dokumente stanzen müssen, um sie in einer Mappe zu heften, entscheidet die Passform der Lochposition und der Anzahl der gleichzeitig zu lochenden Blätter zum Dokument darüber, ob sie sauber gelocht werden. Zum Hefteen lesen Sie auch die Checks vor der Anschaffung eines Ringbuchordners, und zum Zusammenheften von gelochten Dokumenten die Checks vor der Anschaffung eines Ringbuchordners.
 
 ## Prüfpunkte vor der Anschaffung

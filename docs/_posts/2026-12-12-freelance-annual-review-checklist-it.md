@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20annual%20review&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il bilancio annuale, più che scrivere riflessioni a memoria, conviene iniziarlo dopo aver messo in ordine i numeri: così porta a decisioni migliori per l'anno successivo. Nella fase di riepilogo di incassi e spese sono utili [la checklist prima della simulazione delle imposte da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-tax-simulation-checklist/) e, per sistemare i documenti della dichiarazione, [i controlli prima di preparare la dichiarazione dei redditi da libero professionista](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/). Se vuoi decidere già come accettare il lavoro l'anno prossimo, leggi anche i [controlli prima del piano di carico di lavoro da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-capacity-planning-checklist/).
 

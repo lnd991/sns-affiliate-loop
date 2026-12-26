@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=app%20development%20ordering&tag=l
 affiliate_advertiser: "Amazon"
 ---
 
-Als Mittel zur Präsentation eines Nebenverdiensts oder Geschäfts kann die App-Entwicklung an externe Dienstleister vergeben werden. Vor der Beauftragung ist es wichtig, die benötigten Funktionen, die Nutzungsumgebung und den Wartungsumfang zu ordnen. Zum allgemeinen Vorgehen bei der Vergabe an Externe lesen Sie auch die Prüfschritte bei der Auslagerung von Arbeiten, und zum Serververtrag die Checks vor dem Abschluss eines Miet-Serververtrags für die Nebenerwerbs-Website. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Als Mittel zur Präsentation eines Nebenverdiensts oder Geschäfts kann die App-Entwicklung an externe Dienstleister vergeben werden. Vor der Beauftragung ist es wichtig, die benötigten Funktionen, die Nutzungsumgebung und den Wartungsumfang zu ordnen. Zum allgemeinen Vorgehen bei der Vergabe an Externe lesen Sie auch die Prüfschritte bei der Auslagerung von Arbeiten, und zum Serververtrag die Checks vor dem Abschluss eines Miet-Serververtrags für die Nebenerwerbs-Website.
 
 ## Prüfpunkte vor der Beauftragung
 

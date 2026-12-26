@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20file%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando fatture cartacee, contratti e documenti in corso si accumulano sulla scrivania, aumentano il tempo per cercare e la fatica per riordinare. Il porta-documenti è uno strumento che raccoglie i documenti in un unico posto, in verticale o divisi in scomparti, ma dopo l'acquisto capita spesso di scoprire che «non ci sta tutto», che «è difficile prenderli e rimetterli» o che «non c'è spazio». Annotando prima dell'acquisto la quantità e la forma dei documenti da riporre si riducono gli errori di scelta. 
 

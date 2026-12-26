@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La velocità dell'input giapponese non dipende solo dalla digitazione, ma da quante volte si «converte, corregge e conferma». Riducendo gli errori di conversione e registrando le parole usate spesso, anche per lo stesso testo cambiano il numero di battute e lo stress.
 

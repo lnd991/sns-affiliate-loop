@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Papierränder befestigen oder Gegenstände vorübergehend aufkleben möchten, kann die Anschaffung von Klebeband infrage kommen. Bevor Sie es auswählen, ist es wichtig, die Breite des Klebebands und den Bereich der zu klebenden Fläche zu prüfen. Zum Zuschneiden lesen Sie auch die Checks vor der Anschaffung eines Klebebandabrollers, und zum Aufkleben die Checks vor der Anschaffung eines Doppelseitigen Klebebands.
 
 ## Prüfpunkte vor der Anschaffung

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=browser%20profile%20separation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se usi lo stesso browser per il lavoro da casa e per l'uso personale, capitano login sbagliati e interferenze tra estensioni e sincronizzazione. Separando i profili puoi mantenere segnalibri, cronologia e password distinti per uso.
 

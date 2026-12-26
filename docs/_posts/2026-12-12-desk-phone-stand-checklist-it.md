@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Durante il lavoro da casa non sono rare le occasioni in cui usi lo smartphone come schermo secondario per notifiche e calendario, o lo appoggi sulla scrivania in attesa di una videoconferenza. Se resta disteso, finisci per guardare lo schermo dall'alto e anche il cavo di ricarica tende ad aggrovigliarsi sulla scrivania. Il supporto è lo strumento che sistema questo modo di appoggiarlo, ma se angolo e dimensioni non sono adatti è difficile usarlo mentre è appoggiato, oppure il cavo si piega e si stacca.
 

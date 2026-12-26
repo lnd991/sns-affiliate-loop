@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=device%20maintenance&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Heimarbeit im Homeoffice und im Nebenerwerb bilden Geräte wie der PC und die Peripherie die Grundlage der Arbeit. Wir stellen Überlegungen zur Geräteauswahl und -pflege vor und schaffen eine Werkzeugumgebung, die lange nutzbar ist. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Heimarbeit im Homeoffice und im Nebenerwerb bilden Geräte wie der PC und die Peripherie die Grundlage der Arbeit. Wir stellen Überlegungen zur Geräteauswahl und -pflege vor und schaffen eine Werkzeugumgebung, die lange nutzbar ist.
 
 ## Auswahlkriterien für Geräte
 

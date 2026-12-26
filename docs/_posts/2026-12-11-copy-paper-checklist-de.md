@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn das Papier für Druck oder Notizen einen festen Verwendungszweck hat, lässt es sich leichter auswählen. Kopierpapier verändert die Durchschlagsfähigkeit und die Neigung zum Stau je nachdem, ob der Verwendungszweck und die Papierstärke zusammenpassen. Zur Bestätigung des Druckgeräts lesen Sie auch die Checks vor der Anschaffung eines Druckers, und zur Wahl des Schreibpapiers die Checks vor der Anschaffung eines Notizbuchs.
 
 ## Prüfpunkte vor der Anschaffung

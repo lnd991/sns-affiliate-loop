@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Nachdem eine Sitzung beendet ist, erleichtert es die spätere Bestätigung, wenn Sie das Vereinbarte in Worte fassen. Ein Besprechungsprotokoll ist dann hilfreich, wenn die Beschlüsse und das Nächste zu tun lesbar sind. Zur Vorbereitung der Besprechung lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs, und zur Ordnung des geschriebenen Protokolls [die Checks vor der Anschaffung von Register-Laschen](/sns-affiliate-loop/de/2026/12/11/index-tab-checklist/).
 
 ## Punkte vor dem Schreiben

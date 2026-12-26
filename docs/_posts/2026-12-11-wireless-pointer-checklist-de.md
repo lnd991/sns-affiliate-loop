@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn während der Arbeit die Verbindung des Pointers abbricht oder der Akku nicht mehr ausreicht, stockt die Arbeit leicht. Deshalb ist es wichtig, vor der Auswahl die Verbindungsmethode und das Laden zu prüfen. Für Checks rund um Web-Meetings lesen Sie auch den Audio-Check für Web-Meetings, für die Kameraeinstellungen die Webcam für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn während der Arbeit die Verbindung des Pointers abbricht oder der Akku nicht mehr ausreicht, stockt die Arbeit leicht. Deshalb ist es wichtig, vor der Auswahl die Verbindungsmethode und das Laden zu prüfen. Für Checks rund um Web-Meetings lesen Sie auch den Audio-Check für Web-Meetings, für die Kameraeinstellungen die Webcam für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

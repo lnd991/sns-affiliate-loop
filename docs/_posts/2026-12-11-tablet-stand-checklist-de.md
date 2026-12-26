@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie ein Tablet zum Arbeiten oder Ansehen ablegen möchten, kann die Anschaffung eines Tablet-Ständers infrage kommen. Vor der Auswahl ist es wichtig, die Größe des Tablets und den Aufstellort zu prüfen. Zum Abstellen kleiner Geräte lesen Sie auch [die Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/), und zum Ablegen von Unterlagen [die Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie ein Tablet zum Arbeiten oder Ansehen ablegen möchten, kann die Anschaffung eines Tablet-Ständers infrage kommen. Vor der Auswahl ist es wichtig, die Größe des Tablets und den Aufstellort zu prüfen. Zum Abstellen kleiner Geräte lesen Sie auch [die Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/), und zum Ablegen von Unterlagen [die Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/).
 
 ## Prüfpunkte vor der Anschaffung
 

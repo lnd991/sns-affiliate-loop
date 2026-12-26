@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Heimarbeit im Homeoffice oder im Nebenjob entscheiden der Erhalt der Motivation und das Durchhalten über die Ergebnisse. Anders als im Büro liegt die Selbstorganisation ganz in eigener Verantwortung, deshalb ist es wichtig, Systeme zur Motivationserhaltung einzurichten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Heimarbeit im Homeoffice oder im Nebenjob entscheiden der Erhalt der Motivation und das Durchhalten über die Ergebnisse. Anders als im Büro liegt die Selbstorganisation ganz in eigener Verantwortung, deshalb ist es wichtig, Systeme zur Motivationserhaltung einzurichten.
 
 ## Grundprinzipien der Motivationserhaltung
 

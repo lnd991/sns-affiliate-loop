@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn gespitzte Bleistifte in ein Mäppchen gelegt werden, kann die Mine abbrechen oder Schmutz verursachen. Wie gut eine Bleistiftkappe hält, hängt davon ab, ob sie zur Stärke des Stifts passt. Ergänzend können Sie die Prüfpunkte für Bleistifte und Bleistiftspitzer heranziehen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn gespitzte Bleistifte in ein Mäppchen gelegt werden, kann die Mine abbrechen oder Schmutz verursachen. Wie gut eine Bleistiftkappe hält, hängt davon ab, ob sie zur Stärke des Stifts passt. Ergänzend können Sie die Prüfpunkte für Bleistifte und Bleistiftspitzer heranziehen.
 
 ## Prüfpunkte vor der Anschaffung
 

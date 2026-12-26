@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa capita spesso che l'inizio e la fine dell'attività si confondano. Stabilire come iniziare e come concludere il lavoro facilita il cambio di concentrazione e riduce il tempo in cui si continua senza uno scopo. Qui organizziamo abitudini sostenibili senza sforzi eccessivi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa capita spesso che l'inizio e la fine dell'attività si confondano. Stabilire come iniziare e come concludere il lavoro facilita il cambio di concentrazione e riduce il tempo in cui si continua senza uno scopo. Qui organizziamo abitudini sostenibili senza sforzi eccessivi.
 
 ## Prima di iniziare il lavoro
 

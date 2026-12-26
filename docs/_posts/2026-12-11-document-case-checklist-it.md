@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si vogliono raccogliere e conservare insieme i documenti, può capitare di valutare l'introduzione di una custodia portadocumenti. Prima di sceglierla è importante verificare l'ambito dei documenti da inserire e le dimensioni. Per la conservazione verticale dei documenti consulta anche [Controlli prima di introdurre un porta-documenti — verificare i documenti da riporre e le dimensioni](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/), per i documenti non più necessari [Controlli prima di introdurre un distruggidocumenti — documenti da triturare e posizione](/sns-affiliate-loop/it/2026/12/11/shredder-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si vogliono raccogliere e conservare insieme i documenti, può capitare di valutare l'introduzione di una custodia portadocumenti. Prima di sceglierla è importante verificare l'ambito dei documenti da inserire e le dimensioni. Per la conservazione verticale dei documenti consulta anche [Controlli prima di introdurre un porta-documenti — verificare i documenti da riporre e le dimensioni](/sns-affiliate-loop/it/2026/12/11/file-stand-checklist/), per i documenti non più necessari [Controlli prima di introdurre un distruggidocumenti — documenti da triturare e posizione](/sns-affiliate-loop/it/2026/12/11/shredder-checklist/).
 
 ## Voci da verificare prima dell'introduzione
 

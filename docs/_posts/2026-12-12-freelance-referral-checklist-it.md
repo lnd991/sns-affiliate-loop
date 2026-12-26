@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20referral&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Gli incarichi arrivati tramite segnalazione tendono a proseguire con condizioni poco chiare. Metti subito per iscritto la richiesta e confrontala con le voci di [Checklist prima del contratto: ambito, compenso e diritti d'autore](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/). Prima di parlare di importi, fissa la scadenza di risposta con [Verifiche prima del follow-up del preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/) e prepara il preventivo con [Modello di preventivo da freelance: verifiche prima di usarlo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/). Anche il ringraziamento va deciso in anticipo.
 

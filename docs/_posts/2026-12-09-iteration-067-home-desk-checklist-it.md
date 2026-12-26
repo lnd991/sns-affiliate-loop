@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A differenza dell'ufficio aziendale, la postazione di lavoro a casa si può decidere da sé. Di contro, nessuno la controlla per noi. Le «Linee guida per la gestione dell'igiene del lavoro nel lavoro con apparecchiature informatiche» del Ministero giapponese della salute, del lavoro e del welfare indicano come impostare ambiente e metodo di lavoro al computer. Prima di sostituire sedia o scrivania, verifichiamo in 6 punti l'ambiente attuale. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+A differenza dell'ufficio aziendale, la postazione di lavoro a casa si può decidere da sé. Di contro, nessuno la controlla per noi. Le «Linee guida per la gestione dell'igiene del lavoro nel lavoro con apparecchiature informatiche» del Ministero giapponese della salute, del lavoro e del welfare indicano come impostare ambiente e metodo di lavoro al computer. Prima di sostituire sedia o scrivania, verifichiamo in 6 punti l'ambiente attuale.
 
 ## 1. Ampiezza e altezza della scrivania
 

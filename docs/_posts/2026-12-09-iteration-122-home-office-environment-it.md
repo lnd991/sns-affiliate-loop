@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=environment&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa e nelle attività secondarie, cercare di conciliare concentrazione e creatività in un unico luogo mostra l'importanza della progettazione dell'ambiente. Progettando in modo integrato l'ambiente di lavoro da casa si possono aumentare produttività e creatività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa e nelle attività secondarie, cercare di conciliare concentrazione e creatività in un unico luogo mostra l'importanza della progettazione dell'ambiente. Progettando in modo integrato l'ambiente di lavoro da casa si possono aumentare produttività e creatività.
 
 ## Principi di base della progettazione dell'ambiente
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20scope%20change&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Dopo l'inizio del lavoro, un «già che ci sei», un «solo un piccolo ritocco» o un «in realtà» possono cambiare i confini del contratto. Per evitare che le intenzioni del committente e il carico del fornitore divergano, si concordano le modifiche per iscritto o con una traccia verificabile.
 

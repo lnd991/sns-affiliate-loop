@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20subcontracting&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'esternalizzazione permette di affidare lavori che non riesci a gestire da solo, ma se si procede con istruzioni vaghe nascono divergenze sui criteri dei deliverable e sulle condizioni di pagamento. Il punto di partenza è scrivere prima dell'ordine cosa, a chi, a che prezzo e entro quando, in una forma che entrambe le parti possano vedere con lo stesso contenuto. Per la verifica del contratto complessivo consulta anche la [checklist pre-contratto per freelance](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), per le informazioni riservate la [verifica preliminare sull'accordo di riservatezza (NDA) per freelance](/sns-affiliate-loop/it/2026/12/12/freelance-nda-checklist/) e per compensi e incassi la [checklist su condizioni di pagamento e verifica degli incassi per freelance](/sns-affiliate-loop/it/2026/12/12/freelance-payment-terms-checklist/).
 

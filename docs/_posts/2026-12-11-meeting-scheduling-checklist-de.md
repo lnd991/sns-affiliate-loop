@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=meeting%20scheduling&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-In der Heimarbeit kann die Terminabstimmung für Meetings mit Kundinnen, Kunden und Beteiligten zeitaufwendig sein. Wenn Sie vorab festlegen, wie Sie mögliche Termine vorschlagen und prüfen, können Sie die Zahl der Rückfragen verringern. Zur Tagesplanung lesen Sie auch Zeitmanagement in der Heimarbeit, und zum Umgang mit Kundinnen und Kunden die Notizen zu Kundenkontakt in der Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+In der Heimarbeit kann die Terminabstimmung für Meetings mit Kundinnen, Kunden und Beteiligten zeitaufwendig sein. Wenn Sie vorab festlegen, wie Sie mögliche Termine vorschlagen und prüfen, können Sie die Zahl der Rückfragen verringern. Zur Tagesplanung lesen Sie auch Zeitmanagement in der Heimarbeit, und zum Umgang mit Kundinnen und Kunden die Notizen zu Kundenkontakt in der Heimarbeit.
 
 ## Prüfpunkte vor dem Vorschlagen von Terminen
 

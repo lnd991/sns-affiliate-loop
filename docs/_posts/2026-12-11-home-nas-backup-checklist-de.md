@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20nas%20backup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ein Heim-NAS wird als Speicherort erwogen, um Backup-Daten im selben Netzwerk abzulegen. Wenn Sie vor der Anschaffung den Umfang der zu speichernden Daten und die Aufteilung der Rollen mit einem weiteren Speicherort festlegen, wird es leichter, ein Wiederherstellungsmittel sicherzustellen. Die Grundlagen zum Backup finden Sie in PC-Backup und Wiederherstellung für die Heimarbeit, und zur Speicherung in der Cloud auch in Dateifreigabe für die Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Ein Heim-NAS wird als Speicherort erwogen, um Backup-Daten im selben Netzwerk abzulegen. Wenn Sie vor der Anschaffung den Umfang der zu speichernden Daten und die Aufteilung der Rollen mit einem weiteren Speicherort festlegen, wird es leichter, ein Wiederherstellungsmittel sicherzustellen. Die Grundlagen zum Backup finden Sie in PC-Backup und Wiederherstellung für die Heimarbeit, und zur Speicherung in der Cloud auch in Dateifreigabe für die Heimarbeit.
 
 ## Prüfpunkte vor der Anschaffung
 

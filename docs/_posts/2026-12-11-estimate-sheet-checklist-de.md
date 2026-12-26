@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Ein Kostenvoranschlag ist ein Dokument, das die Aufschlüsselung und den Betrag pro Position, den Empfänger und die Gültigkeitsdauer auf einer Seite übermittelt. Wenn Sie die einzutragenden Punkte im Voraus festlegen, verringern Sie das Vergessen von Aufschlüsselungen oder das Vergessen des Eintragens der Frist. Sie entscheiden, ob die Gültigkeitsdauer als Anzahl der Tage ab dem Ausstellungsdatum oder als das Datum der Frist selbst geschrieben wird. Zur Art der Betragsangabe lesen Sie auch die Checks vor der Anschaffung einer Rechnung und des Rechnungswesens, und zur Organisation der eingegangenen Dokumente die Checks vor der Anschaffung einer Belegmappe.
 
 ## Punkte vor der Erstellung

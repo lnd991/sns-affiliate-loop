@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=side%20business&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Molte persone guadagnano lavorando da casa o svolgendo attività secondarie, ma quando se ne inizia una nuova sono importanti la preparazione e la creazione dell'ambiente. Ecco i primi passi per iniziare un'attività secondaria da casa e le basi della preparazione all'avvio. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Molte persone guadagnano lavorando da casa o svolgendo attività secondarie, ma quando se ne inizia una nuova sono importanti la preparazione e la creazione dell'ambiente. Ecco i primi passi per iniziare un'attività secondaria da casa e le basi della preparazione all'avvio.
 
 ## Preparazione prima di iniziare l'attività secondaria
 

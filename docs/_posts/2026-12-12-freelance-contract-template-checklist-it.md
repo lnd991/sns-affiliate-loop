@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20contract%20template&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il modello di contratto di affidamento è un punto di partenza per sistemare l'ossatura del contratto. Tuttavia i moduli distribuiti sono redatti in termini generali, e usarli così come sono non garantisce che si adattino al proprio lavoro. Per i punti del contratto nel suo insieme consulta anche [la checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), per il trattamento delle informazioni riservate [«Verifiche prima di introdurre un accordo di riservatezza (NDA) per liberi professionisti»](/sns-affiliate-loop/it/2026/12/12/freelance-nda-checklist/), e per la copia dopo la firma [la verifica prima di conservare un contratto: campo firma e metodo di conservazione](/sns-affiliate-loop/it/2026/12/11/contract-checklist/). Qui riassumiamo l'ordine delle verifiche dal momento in cui prendi in mano il modello fino alla firma.
 

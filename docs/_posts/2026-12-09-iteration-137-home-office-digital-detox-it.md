@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=digital%20detox&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, sia nel telelavoro sia nel lavoro secondario, il tempo trascorso davanti allo schermo tende ad allungarsi. Proponiamo il digital detox e un modo equilibrato di rapportarsi agli schermi, per organizzare un rapporto sano con i dispositivi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, sia nel telelavoro sia nel lavoro secondario, il tempo trascorso davanti allo schermo tende ad allungarsi. Proponiamo il digital detox e un modo equilibrato di rapportarsi agli schermi, per organizzare un rapporto sano con i dispositivi.
 
 ## Le basi del digital detox
 

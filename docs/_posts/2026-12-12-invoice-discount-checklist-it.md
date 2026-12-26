@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20discount&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si inserisce uno sconto o una rettifica in una fattura, non basta aggiungere una riga con l'importo. Perché è stato applicato, se è stato sottratto dall'imponibile o dal totale con imposta, a quale importo del preventivo corrisponde: chi riceve la fattura deve poterlo ricostruire in un solo documento. Per le basi della fattura si consulti la [checklist prima dell'emissione della fattura](/sns-affiliate-loop/it/2026/12/12/invoice-issuance-checklist/); per le differenze rispetto al preventivo, la [checklist prima della revisione del preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-revision-checklist/); per la voce sconto, il [controllo prima di introdurre un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/).
 

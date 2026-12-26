@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente aufrecht daneben am Tisch aufstellen möchten, kann die Anschaffung einer Aktenbox infrage kommen. Bevor Sie eine auswählen, ist es wichtig, den Bereich der aufzustellenden Dokumente und die Tiefe der Box zu prüfen. Zum Teilen von Dokumenten lesen Sie auch [die Checks vor der Anschaffung einer Klarsichtmappe](/sns-affiliate-loop/de/2026/12/11/clear-file-checklist/), und zum Aufrechten Lesen von Dokumenten [die Checks vor der Anschaffung eines Aktenständers](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

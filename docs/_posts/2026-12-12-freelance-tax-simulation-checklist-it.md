@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20tax%20simulation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La simulazione del carico fiscale dà una stima approssimativa inserendo pochi numeri: è comoda, ma se si procede con cifre dalla base vaga il risultato può discostarsi molto dall'importo effettivamente dovuto. Se prima della stima riassumi le previsioni di ricavi e spese per un anno e individui le deduzioni utilizzabili, cambia il modo di leggere il risultato. Per l'intero svolgimento della dichiarazione puoi anche consultare la [verifica preliminare sulla preparazione della dichiarazione dei redditi da freelance](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/), per i documenti che giustificano le spese la [verifica preliminare sulla gestione delle ricevute da freelance](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/), e per le fatture che sono alla base dei ricavi la [checklist prima dell'emissione della fattura da freelance](/sns-affiliate-loop/it/2026/12/12/invoice-issuance-checklist/): così è chiaro da dove vengono i numeri della stima.
 

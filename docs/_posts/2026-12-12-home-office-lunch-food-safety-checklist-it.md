@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=lunch%20food%20safety&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa ci sono giorni in cui ci si prepara il pranzo da soli e giorni in cui ci si affida alle scorte o alle consegne a domicilio. Il Ministero della salute, del lavoro e del welfare avverte che le intossicazioni alimentari si verificano non solo nei ristoranti ma anche nelle cucine domestiche, e che i sintomi lievi vengono facilmente scambiati per un raffreddore o per il freddo preso dormendo. Qui riassumiamo i punti da controllare in ordine di facilità di esecuzione nel pranzo quotidiano.
 

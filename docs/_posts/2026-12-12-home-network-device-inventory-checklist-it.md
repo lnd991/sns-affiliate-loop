@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando la connessione diventa instabile durante il lavoro da casa, bisogna isolare quale dispositivo sia la causa, ma se non si sa cosa è collegato in casa ci si blocca ogni volta. Prima di toccare le impostazioni, elencare i dispositivi rende più rapide le decisioni quando si rivede tutto in seguito. Per i collegamenti tra dispositivi vedere [Verifica dello schema della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/), per le operazioni di base della pagina di amministrazione la [Checklist di configurazione iniziale della pagina di amministrazione del router](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/), per le impostazioni di sicurezza [Verifica delle impostazioni di sicurezza della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-security-checklist/).
 

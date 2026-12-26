@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie vorab gezahlte Kosten abrechnen, ändert sich die Anzahl der Rücksendungen je nachdem, ob die Betragsgrundlagen vollständig sind. Eine Spesenabrechnung ist leichter zu schreiben, wenn Sie die Einklebemethode der Belege und die Bestätigung der Summe im Voraus festlegen. Zur Aufbewahrung von Belegen lesen Sie auch die Checks vor der Anschaffung einer Belegmappe, und zur Aufzeichnung von Geschäftsreisen [die Checks vor der Anschaffung eines Reiseberichts](/sns-affiliate-loop/de/2026/12/11/business-trip-report-checklist/).
 
 ## Punkte vor dem Schreiben

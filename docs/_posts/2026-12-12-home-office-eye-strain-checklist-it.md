@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=eye%20strain&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa nessuno controlla l'ambiente di lavoro. L'affaticamento degli occhi cambia già verificando quattro punti: distanza, pause, illuminazione e secchezza. Organizziamo le azioni praticabili seguendo le linee guida del Ministero giapponese della salute, del lavoro e del welfare sulla gestione sanitaria del lavoro con apparecchi informatici.
 

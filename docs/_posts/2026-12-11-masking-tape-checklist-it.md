@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si fissano provvisoriamente appunti o documenti, può capitare di valutare l'acquisto di un nastro adesivo di carta. Prima di sceglierlo, è importante verificare su quale superficie attaccarlo e quali dimensioni servono. Per i controlli correlati puoi consultare anche [Controlli prima di introdurre le note adesive](/sns-affiliate-loop/it/2026/12/11/sticky-notes-checklist/) e [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/).
 

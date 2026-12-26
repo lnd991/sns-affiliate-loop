@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie lange Texte eingeben, ändert sich die Ermüdung je nachdem, ob die Tastenfolge den Fingern liegt. Eine Tastatur ist leichter zu wählen, wenn Sie die Tastenanordnung und den Tastenabstand im Voraus festlegen. Für die kabellose Wahl lesen Sie auch [die Checks vor der Anschaffung einer kabellosen Tastatur](/sns-affiliate-loop/de/2026/12/11/wireless-keyboard-checklist/), und für die Handgelenkstütze lesen Sie auch [die Checks vor der Anschaffung eines Handgelenkstützes und einer Schreibtischunterlage](/sns-affiliate-loop/de/2026/12/09/iteration-093-home-office-wrist-rest/).
 
 ## Prüfpunkte vor der Anschaffung

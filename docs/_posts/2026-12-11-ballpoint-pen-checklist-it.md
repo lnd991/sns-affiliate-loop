@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si scrive su quaderni o documenti, può capitare di valutare l'acquisto di una penna a sfera. Prima di scegliere è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporla. Per preparare lo spazio in cui scrivere consulta anche [Controlli prima di acquistare un quaderno: cosa scrivere e dimensioni](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), per riporre gli strumenti di scrittura [Controlli prima di acquistare un astuccio per penne — strumenti da inserire e luogo di riposizione](/sns-affiliate-loop/it/2026/12/11/pen-case-checklist/). 
 

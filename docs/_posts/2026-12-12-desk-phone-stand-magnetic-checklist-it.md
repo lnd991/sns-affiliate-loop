@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=MagSafe%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se sulla scrivania usi lo smartphone per notifiche e calendario, un supporto magnetico che si fissa semplicemente appoggiandolo è comodo. Tuttavia il meccanismo di aggancio magnetico ha compatibilità diverse a seconda del peso del dispositivo e del materiale della custodia. Se scegli solo perché «si attacca», inclinandolo può scivolare, oppure la porta di ricarica può restare ostruita.
 

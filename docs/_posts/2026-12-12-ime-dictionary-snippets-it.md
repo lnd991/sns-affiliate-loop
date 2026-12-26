@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Riscrivere ogni volta lo stesso testo costa tempo e anche attenzione. Se si registrano frasi pronte nel dizionario utente dell'IME, basta una lettura breve per far comparire i candidati e inserire tutto in una volta. Per iniziare, conviene registrare solo ciò che si usa davvero di frequente.
 

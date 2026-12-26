@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20sticky%20note&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Tenere insieme i foglietti adesivi sotto il supporto per monitor permette di avere vicino allo schermo le note più usate e di liberare la scrivania. D'altra parte, sotto il supporto c'è meno luce che davanti a te, il calore di monitor e notebook ristagna facilmente e l'adesivo dei foglietti può indebolirsi. Prima di comprare, misura i foglietti che hai, il monitor e la scrivania e confrontali con le indicazioni del prodotto: ridurrai le correzioni dopo la consegna. Per le basi della regolazione dell'altezza dello schermo vedi i [controlli prima dell'acquisto di un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per riporre i foglietti vedi i [controlli prima dell'acquisto di un porta-foglietti adesivi](/sns-affiliate-loop/it/2026/12/12/desk-sticky-note-holder-checklist/); per [l'ordine sopra il tappetino](/sns-affiliate-loop/it/2026/12/12/desk-pad-organizer-checklist/) vedi anche [Gancio da scrivania: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/desk-hook-checklist/).
 

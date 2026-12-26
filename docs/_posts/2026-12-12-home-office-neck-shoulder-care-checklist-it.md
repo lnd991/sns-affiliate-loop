@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=neck%20shoulder%20care&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa nessuno ispeziona il tuo ambiente di lavoro. La rigidità di collo e spalle deriva dal sovrapporsi di più cause: schermo, postura, dispositivi di input e pause. Verifica in ordine dall'alto.
 

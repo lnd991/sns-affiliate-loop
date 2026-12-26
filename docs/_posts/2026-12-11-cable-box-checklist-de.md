@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CPSHQM2Y/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie die Kabel am Schreibtisch zusammenfassen möchten, kann die Anschaffung einer Kabelbox infrage kommen. Bevor Sie eine auswählen, ist es wichtig, den Bereich der unterzubringenden Kabel und den Aufstellort zu prüfen. Zur Befestigung von Kabeln lesen Sie auch die Checks vor der Anschaffung eines Kabelhalters, und zur Stromversorgung [die Checks vor der Anschaffung einer Steckdosenleiste](/sns-affiliate-loop/de/2026/12/11/power-tap-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

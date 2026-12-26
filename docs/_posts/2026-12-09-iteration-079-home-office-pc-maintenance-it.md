@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa un PC da lavoro a casa, gli aggiornamenti di OS e software sono importanti come misura di sicurezza. In particolare, dopo la fine del supporto di Windows 10, diventano necessari la migrazione a Windows 11 e la verifica degli aggiornamenti. Qui riassumiamo la procedura di aggiornamento del PC per il lavoro da casa in base allo stato di supporto e alla politica di aggiornamento di Microsoft. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si usa un PC da lavoro a casa, gli aggiornamenti di OS e software sono importanti come misura di sicurezza. In particolare, dopo la fine del supporto di Windows 10, diventano necessari la migrazione a Windows 11 e la verifica degli aggiornamenti. Qui riassumiamo la procedura di aggiornamento del PC per il lavoro da casa in base allo stato di supporto e alla politica di aggiornamento di Microsoft.
 
 ## Aggiornamento dell'OS e fine del supporto
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Kinder oder Haustiere im Haushalt leben, möchten Sie vielleicht unbenutzte Steckdosen verschließen. Die Auswahl fällt leichter, wenn Form der abzudeckenden Steckdosen und Handhabung der Abdeckung zusammenpassen. Für die Ordnung rund um Stromanschlüsse sind außerdem Prüfpunkte zu Steckdosenleisten und Kabelabdeckungen hilfreich. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Kinder oder Haustiere im Haushalt leben, möchten Sie vielleicht unbenutzte Steckdosen verschließen. Die Auswahl fällt leichter, wenn Form der abzudeckenden Steckdosen und Handhabung der Abdeckung zusammenpassen. Für die Ordnung rund um Stromanschlüsse sind außerdem Prüfpunkte zu Steckdosenleisten und Kabelabdeckungen hilfreich.
 
 ## Prüfpunkte vor der Anschaffung
 

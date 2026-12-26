@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0928NQHGZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
-Wenn Sie den Ort, an dem Sie lesen, kenntlich machen möchten, kann die Anschaffung eines Lesezeichens infrage kommen. Bevor Sie eines auswählen, ist es wichtig, den Bereich des einzuklemmenden Buches und den Aufstellort zu prüfen. Zur Vorbereitung des Schreiborts lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs, und zum aufrechten Lesen von Büchern lesen Sie [die Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/). Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Wenn Sie den Ort, an dem Sie lesen, kenntlich machen möchten, kann die Anschaffung eines Lesezeichens infrage kommen. Bevor Sie eines auswählen, ist es wichtig, den Bereich des einzuklemmenden Buches und den Aufstellort zu prüfen. Zur Vorbereitung des Schreiborts lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs, und zum aufrechten Lesen von Büchern lesen Sie [die Checks vor der Anschaffung eines Buchständers](/sns-affiliate-loop/de/2026/12/11/book-stand-checklist/).
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20label%20maker&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si attaccano etichette a cassetti della scrivania, raccoglitori di documenti, contenitori di cavi e piccoli oggetti, si riduce il tempo per cercare e diventa meno facile sbagliare dove rimettere le cose ordinate. L'etichettatrice è uno strumento che stampa caratteri su nastro e li applica, ma dopo l'acquisto capita spesso di trovarsi in situazioni come «manca il nastro della larghezza che volevo usare», «non si collega allo smartphone o al PC», «le batterie si scaricano subito». Prima dell'acquisto, annotare a cosa si vuole attaccare l'etichetta aiuta a ridurre gli errori di scelta.
 

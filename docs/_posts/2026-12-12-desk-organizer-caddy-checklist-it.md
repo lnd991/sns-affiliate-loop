@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organizer%20caddy&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se sulla scrivania si spargono cancelleria, cavi, foglietti adesivi, calcolatrice e altro, aumentano il tempo per cercare e la fatica per riordinare. L'organizer caddy è un contenitore con scatole e divisori, dotato di manico, che raccoglie i piccoli oggetti e si può portare dove serve. Tuttavia, se dimensioni e scomparti non sono adatti, si finisce con «non entra», «è pesante e non si porta» o «non c'è posto». Annotando prima dell'acquisto cosa riporre e dove metterlo, si riducono gli equivoci all'arrivo.
 

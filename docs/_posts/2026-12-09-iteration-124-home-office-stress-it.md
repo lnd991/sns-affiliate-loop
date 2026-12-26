@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=stress&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress possono essere diversi rispetto a quelli di un ufficio. Lavorare a lungo davanti allo schermo, la sensazione di solitudine, un senso di responsabilità eccessivo e i fattori legati all'ambiente possono generare stress o malessere fisico e mentale: per questo servono una gestione e un miglioramento del benessere. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa e nel lavoro secondario svolto da casa, i fattori di stress possono essere diversi rispetto a quelli di un ufficio. Lavorare a lungo davanti allo schermo, la sensazione di solitudine, un senso di responsabilità eccessivo e i fattori legati all'ambiente possono generare stress o malessere fisico e mentale: per questo servono una gestione e un miglioramento del benessere.
 
 ## Riconoscere e gestire lo stress
 

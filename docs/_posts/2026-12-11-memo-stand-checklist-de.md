@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie die Anschaffung eines Memo-Ständers in Betracht ziehen, prüfen Sie vor der Auswahl den Bereich des aufzustellenden Memos und den Aufstellort. Zur Unterstützung lesen Sie auch die Checks vor der Anschaffung von Haftnotizen und die Checks vor der Anschaffung eines Whiteboards für den Schreibtisch.
 
 ## Prüfpunkte vor der Anschaffung

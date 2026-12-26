@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Heimarbeit verbringt man viel Zeit vor dem Bildschirm, und die Augen ermüden oder trocknen leichter. Eine Blaulichtfilter-Brille ist eine Option, doch Abstand zum Bildschirm und regelmäßige Pausen haben oft den größeren Einfluss. Hier fassen wir Methoden zusammen, die sich ohne Überforderung fortsetzen lassen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Heimarbeit verbringt man viel Zeit vor dem Bildschirm, und die Augen ermüden oder trocknen leichter. Eine Blaulichtfilter-Brille ist eine Option, doch Abstand zum Bildschirm und regelmäßige Pausen haben oft den größeren Einfluss. Hier fassen wir Methoden zusammen, die sich ohne Überforderung fortsetzen lassen.
 
 ## So wählen Sie eine Blaulichtfilter-Brille
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si apre un sito web per un'attività secondaria o un lavoro autonomo, la scelta del dominio va decisa fin dalle prime fasi. L'acquisizione in sé è semplice, ma se si sbagliano la gestione della visibilità dei dati del registrante o le scadenze di rinnovo, le pratiche successive diventano più onerose. Qui riassumiamo i passi da verificare al momento della registrazione e nella gestione successiva. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si apre un sito web per un'attività secondaria o un lavoro autonomo, la scelta del dominio va decisa fin dalle prime fasi. L'acquisizione in sé è semplice, ma se si sbagliano la gestione della visibilità dei dati del registrante o le scadenze di rinnovo, le pratiche successive diventano più onerose. Qui riassumiamo i passi da verificare al momento della registrazione e nella gestione successiva.
 
 ## Come scegliere il nome di dominio
 

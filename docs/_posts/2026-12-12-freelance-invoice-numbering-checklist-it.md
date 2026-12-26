@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20invoice%20numbering&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Una fattura, una volta emessa, è un documento a cui è difficile riassegnare il numero in seguito. Se ci si accorge dopo l'emissione che «il numero era duplicato» o che «non si era deciso come trattare le riemissioni», si perde tempo in più nella riconciliazione dei pagamenti e nella preparazione della dichiarazione. Per le verifiche prima dell'emissione consulta anche [la checklist prima dell'emissione della fattura](/sns-affiliate-loop/it/2026/12/12/invoice-issuance-checklist/), per l'organizzazione dei documenti ricevuti [i controlli prima di gestire le ricevute da libero professionista](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/) e per le basi della gestione dei numeri [Controlli prima di introdurre la gestione dei numeri di fattura](/sns-affiliate-loop/it/2026/12/12/invoice-number-management-checklist/).
 

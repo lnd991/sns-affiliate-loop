@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=soundproofing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando lavorando da casa ti chiedi «la mia voce esce fuori?» oppure «il rumore del vicino dà fastidio», prima di comprare accessori per l'insonorizzazione conviene distinguere i punti da cui entra ed esce il suono e i tipi di rumore. Anche nel documento «Rumore della vita quotidiana» dell'Ufficio ambiente del governo metropolitano di Tokyo viene spiegato che il suono si riflette, viene assorbito e trasmesso dalle pareti, e che esiste la «propagazione per vie laterali» che passa attraverso fessure e soffitte. La base delle contromisure è la sorgente, la distanza e la schermatura. L'ordine delle misure, comprese chiamate e registrazioni, è riassunto nella [Guida alle contromisure contro il rumore nel lavoro da casa](/sns-affiliate-loop/it/2026/12/12/home-office-noise-control/).
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=document%20scanner%20app&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si digitalizzano documenti di lavoro con smartphone o computer, scegliendo un'app solo per la facilità d'uso si possono avere problemi in seguito con il formato di salvataggio o la destinazione di condivisione. Un'app per la scansione di documenti è uno strumento che decide non solo la lettura ma l'intero flusso: salvataggio, ricerca, condivisione e cancellazione. Prima di introdurla, elencare i documenti trattati e i destinatari rende più facile restringere le funzioni necessarie.
 

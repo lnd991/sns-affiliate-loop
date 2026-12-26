@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Arbeit von zu Hause am Schreibtisch kann die Anschaffung eines Tischbefeuchters erwogen werden. Vor dem Aufstellen ist es wichtig, Aufstellort, Wasserzufuhr und Pflegehäufigkeit zu prüfen. Zur Platzierung der Beleuchtung lesen Sie auch den Artikel über die Beleuchtung für die Arbeit von zu Hause, und zum Aufbau der gesamten Arbeitsumgebung den Artikel über die Gesamtplanung der Arbeitsumgebung für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Arbeit von zu Hause am Schreibtisch kann die Anschaffung eines Tischbefeuchters erwogen werden. Vor dem Aufstellen ist es wichtig, Aufstellort, Wasserzufuhr und Pflegehäufigkeit zu prüfen. Zur Platzierung der Beleuchtung lesen Sie auch den Artikel über die Beleuchtung für die Arbeit von zu Hause, und zum Aufbau der gesamten Arbeitsumgebung den Artikel über die Gesamtplanung der Arbeitsumgebung für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

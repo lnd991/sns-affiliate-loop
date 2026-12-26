@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Eine Grußkarte ist ein Dokument, das saisonale Grüße und den Respekt vor dem Empfänger in einem kurzen Text zusammenfasst und versendet. Wenn Sie vor dem Schreiben entscheiden, was Sie schreiben und wann Sie es versenden, stimmen Text und Zeitpunkt überein. Zum Aufbau des Textes lesen Sie auch die Checks vor der Anschaffung eines Dankschreibens, und zu den Elementen der Anschreiben die Checks vor der Anschaffung eines Informationsschreibens.
 
 ## Punkte vor dem Schreiben

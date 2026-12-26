@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie im Nebenberuf oder als Einzelunternehmer eine Homepage einrichten, verringert es spätere Nacharbeit bei Erstellung und Betrieb, wenn Sie vorab klären, wofür, für wen und was Sie vermitteln wollen – nicht nur das Design. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie im Nebenberuf oder als Einzelunternehmer eine Homepage einrichten, verringert es spätere Nacharbeit bei Erstellung und Betrieb, wenn Sie vorab klären, wofür, für wen und was Sie vermitteln wollen – nicht nur das Design.
 
 ## Zweck und Aufbau
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wer im Homeoffice oder im Nebenjob immer wieder neue Fähigkeiten lernt, schöpft daraus Wachstum. Ohne eine Lerngewohnheit bleibt es aber oft beim kurzfristigen Lernen. Wir zeigen, wie man eine dauerhafte Lerngewohnheit gestaltet und die eigene Weiterbildung wirksam vorantreibt. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wer im Homeoffice oder im Nebenjob immer wieder neue Fähigkeiten lernt, schöpft daraus Wachstum. Ohne eine Lerngewohnheit bleibt es aber oft beim kurzfristigen Lernen. Wir zeigen, wie man eine dauerhafte Lerngewohnheit gestaltet und die eigene Weiterbildung wirksam vorantreibt.
 
 ## Lernziele und Roadmap
 

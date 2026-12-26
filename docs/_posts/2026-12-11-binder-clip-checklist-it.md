@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si devono raccogliere e ordinare dei documenti, può capitare di valutare l'acquisto di clip a molla. Prima di scegliere è importante verificare l'ambito dei documenti da raccogliere e il luogo in cui riporle. Per conservare le clip consulta anche [Verifica prima di acquistare un portamolle: molle da inserire e luogo di collocazione](/sns-affiliate-loop/it/2026/12/11/clip-case-checklist/), per il metodo con cui fermare i documenti [Controlli prima di acquistare una cucitrice — documenti da spillare e luogo di appoggio](/sns-affiliate-loop/it/2026/12/11/stapler-checklist/). 
 

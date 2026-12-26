@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie mehr Geräte an einen Bildschirm anschließen möchten, kann die Anschaffung eines HDMI-Splitters infrage kommen. Vor der Auswahl ist es wichtig, die anzuschließenden Geräte und die Zahl der Ausgänge vorab zu prüfen. Zur Vorbereitung der Kabel lesen Sie auch die Checks vor der Anschaffung eines HDMI-Kabels, und zum Umschalten zwischen Geräten die Checks vor der Anschaffung eines KVM-Switches. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie mehr Geräte an einen Bildschirm anschließen möchten, kann die Anschaffung eines HDMI-Splitters infrage kommen. Vor der Auswahl ist es wichtig, die anzuschließenden Geräte und die Zahl der Ausgänge vorab zu prüfen. Zur Vorbereitung der Kabel lesen Sie auch die Checks vor der Anschaffung eines HDMI-Kabels, und zum Umschalten zwischen Geräten die Checks vor der Anschaffung eines KVM-Switches.
 
 ## Prüfpunkte vor der Anschaffung
 

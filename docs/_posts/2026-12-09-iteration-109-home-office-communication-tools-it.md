@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=communication%20tools&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, contatti, riunioni, condivisione dei file e gestione dei progressi si svolgono tramite strumenti. Gli strumenti utili sono molti, ma introdurli con obiettivi vaghi fa sì che le comunicazioni si disperdano in più luoghi. Qui riassumiamo i punti da verificare per ciascuno scopo. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, contatti, riunioni, condivisione dei file e gestione dei progressi si svolgono tramite strumenti. Gli strumenti utili sono molti, ma introdurli con obiettivi vaghi fa sì che le comunicazioni si disperdano in più luoghi. Qui riassumiamo i punti da verificare per ciascuno scopo.
 
 ## Strumenti per videoconferenze
 

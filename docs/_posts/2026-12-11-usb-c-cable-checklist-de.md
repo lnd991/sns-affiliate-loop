@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Verbindung und dem Laden von Geräten beeinflussen die Länge und die Ausrichtung der Anschlüsse eines USB-C-Kabels die Nutzbarkeit. Vor der Auswahl ist es wichtig, die verwendeten Geräte und die Entfernung zum Aufstellort zu prüfen. Zur Prüfung der Verbindungsumgebung lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zu Ladegeräten die Checks vor der Anschaffung eines USB-C-Ladegeräts. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Verbindung und dem Laden von Geräten beeinflussen die Länge und die Ausrichtung der Anschlüsse eines USB-C-Kabels die Nutzbarkeit. Vor der Auswahl ist es wichtig, die verwendeten Geräte und die Entfernung zum Aufstellort zu prüfen. Zur Prüfung der Verbindungsumgebung lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zu Ladegeräten die Checks vor der Anschaffung eines USB-C-Ladegeräts.
 
 ## Prüfpunkte vor der Anschaffung
 

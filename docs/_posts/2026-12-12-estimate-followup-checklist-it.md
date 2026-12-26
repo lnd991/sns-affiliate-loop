@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20followup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un preventivo non finisce nel momento in cui lo invii: il modo in cui ti tieni in contatto mentre l'interlocutore valuta e come registri le risposte cambia la decisione su un prossimo ordine o una revisione. Prima di pensare al testo del follow-up (il contatto dopo l'invio), se sistemi le basi di oggetto e destinatario con [Controlli prima di introdurre un modello di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/), riduci la fatica di riscrivere ogni volta. Se le condizioni stanno per cambiare, [Checklist prima di rivedere e reinviare un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-revision-checklist/); per gli elementi da inserire nel preventivo originale, consulta anche [Controlli prima di introdurre un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/).
 

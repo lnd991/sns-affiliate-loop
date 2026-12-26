@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B086QTS5YM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie bei der Anmeldung eine zusätzliche Bestätigungsmethode hinzufügen möchten, kann die Einführung eines Sicherheitsschlüssels infrage kommen. Vor der Auswahl ist es wichtig, die unterstützten Dienste und die Verbindungsmethode zu prüfen. Zum Schutz des Geräts lesen Sie auch die [Checks vor der Anschaffung eines Laptop-Schlosses](/sns-affiliate-loop/de/2026/12/11/laptop-lock-checklist/), und zur Kontrolle des Bildschirms den Artikel über die [Prüfung vor der Anschaffung einer Webcam-Abdeckung](/sns-affiliate-loop/de/2026/12/11/webcam-cover-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie bei der Anmeldung eine zusätzliche Bestätigungsmethode hinzufügen möchten, kann die Einführung eines Sicherheitsschlüssels infrage kommen. Vor der Auswahl ist es wichtig, die unterstützten Dienste und die Verbindungsmethode zu prüfen. Zum Schutz des Geräts lesen Sie auch die [Checks vor der Anschaffung eines Laptop-Schlosses](/sns-affiliate-loop/de/2026/12/11/laptop-lock-checklist/), und zur Kontrolle des Bildschirms den Artikel über die [Prüfung vor der Anschaffung einer Webcam-Abdeckung](/sns-affiliate-loop/de/2026/12/11/webcam-cover-checklist/).
 
 ## Prüfpunkte vor der Einführung
 

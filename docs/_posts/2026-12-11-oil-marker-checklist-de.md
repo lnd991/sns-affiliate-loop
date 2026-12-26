@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Zum Kennzeichnen von Dokumenten oder Werkzeugen kann ein Permanentmarker infrage kommen. Prüfen Sie vor der Auswahl, welche Dinge markiert werden sollen und wo der Marker aufbewahrt wird. Ergänzend können Sie die Prüfpunkte für Textmarker und Kugelschreiber heranziehen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Zum Kennzeichnen von Dokumenten oder Werkzeugen kann ein Permanentmarker infrage kommen. Prüfen Sie vor der Auswahl, welche Dinge markiert werden sollen und wo der Marker aufbewahrt wird. Ergänzend können Sie die Prüfpunkte für Textmarker und Kugelschreiber heranziehen.
 
 ## Prüfpunkte vor der Anschaffung
 

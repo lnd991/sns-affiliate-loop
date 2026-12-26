@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Für Aufnahmen und Videoaufzeichnungen kann die Anschaffung eines Smartphone-Stativs infrage kommen. Vor der Auswahl ist es wichtig, die Aufstellung und die Höheneinstellung zu prüfen. Zur Aufstellung auf dem Schreibtisch lesen Sie auch die [Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/), und zur Aufnahmeumgebung den Artikel über die Webcam für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Für Aufnahmen und Videoaufzeichnungen kann die Anschaffung eines Smartphone-Stativs infrage kommen. Vor der Auswahl ist es wichtig, die Aufstellung und die Höheneinstellung zu prüfen. Zur Aufstellung auf dem Schreibtisch lesen Sie auch die [Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/), und zur Aufnahmeumgebung den Artikel über die Webcam für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

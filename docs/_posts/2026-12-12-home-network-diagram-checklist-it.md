@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con il lavoro da casa aumentano linea, router e ripetitori, e non si ricorda più «quale dispositivo è collegato a cosa e come». Preparare un solo schema rende più rapido isolare i problemi quando la connessione è lenta o quando si sostituisce un dispositivo. Prima di iniziare, leggere [Verifica delle impostazioni di sicurezza della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-security-checklist/), la [Checklist prima di sostituire il router](/sns-affiliate-loop/2026/12/12/router-selection-checklist/) e la [Verifica prima di aggiungere un ripetitore Wi-Fi](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/) aiuta ad allineare i punti di vista su dispositivi e impostazioni, così le informazioni da riportare nello schema non cambiano.
 

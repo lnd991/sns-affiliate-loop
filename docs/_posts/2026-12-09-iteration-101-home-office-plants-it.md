@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=plants&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Avere del verde sulla scrivania aiuta a cambiare idea quando si distoglie lo sguardo dallo schermo. D'altra parte, se si sbagliano la posizione o la gestione dell'annaffiatura, le foglie possono danneggiarsi e il terriccio o l'acqua possono sporcare la scrivania. Qui riassumiamo come ragionare quando si mettono piante sulla scrivania del lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Avere del verde sulla scrivania aiuta a cambiare idea quando si distoglie lo sguardo dallo schermo. D'altra parte, se si sbagliano la posizione o la gestione dell'annaffiatura, le foglie possono danneggiarsi e il terriccio o l'acqua possono sporcare la scrivania. Qui riassumiamo come ragionare quando si mettono piante sulla scrivania del lavoro da casa.
 
 ## Cosa verificare prima di posizionare
 

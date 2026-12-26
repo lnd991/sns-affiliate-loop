@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20paper%20shredder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Ricevute, fatture accompagnatorie, copie di fatture: i fogli con dati personali o contenuti di transazioni è meglio non buttarli così come sono. Con un distruggidocumenti puoi ridurli in pezzi vicino alla scrivania prima di buttarli. Però se il tipo di taglio o la larghezza d'imbocco non sono adatti, può fermarsi a metà o non accettare la carta che vuoi inserire. Per riordinare le ricevute accumulate consulta anche [i controlli prima di introdurre una gestione delle ricevute da freelance](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/), per dove buttare i residui del taglio [i controlli prima di introdurre un cestino da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-waste-bin-checklist/), e per dove mettere i documenti i [controlli prima di introdurre un vassoio organizzatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/).
 

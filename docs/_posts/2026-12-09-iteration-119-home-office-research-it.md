@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=research&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di informazioni e la ricerca di mercato sono la chiave del successo. Proponiamo metodi di ricerca a sostegno del lavoro secondario iniziato da casa e il processo decisionale basato sulle informazioni. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si inizia un lavoro da casa o un lavoro secondario, la raccolta di informazioni e la ricerca di mercato sono la chiave del successo. Proponiamo metodi di ricerca a sostegno del lavoro secondario iniziato da casa e il processo decisionale basato sulle informazioni.
 
 ## Nozioni di base sulla raccolta di informazioni
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf%20light&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Una luce che illumina sotto la mensola rende più luminosi i documenti e la tastiera a portata di mano e libera il posto dell'illuminazione appoggiata sulla scrivania. Tuttavia, se prima non si verificano spessore e profondità del ripiano e il passaggio del cavo, dopo l'installazione ci si può trovare senza spazio. Per l'illuminazione complessiva della zona di lavoro consulta i [controlli prima di acquistare una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per l'illuminazione attorno allo schermo i [controlli prima di introdurre una light bar per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/) e per la scelta della mensola stessa i [controlli prima di acquistare una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/).
 

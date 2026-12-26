@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20thick&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il supporto per monitor alto è un supporto con piano spesso o a cassa, che consente di sollevare molto lo schermo ma aumenta anche l'influenza dello spazio occupato e del peso appoggiato. A differenza di un supporto che si limita a sostenere lo schermo dal basso, lascia spazio per riporre la tastiera sotto o impilare oggetti: misurare prima profondità della scrivania e portata rende più facile scegliere. Per come ragionare su un supporto su cui appoggiare lo schermo vedi [i controlli prima dell'acquisto di un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per le differenze rispetto al modello a piano sottile vedi [i controlli prima dell'acquisto di un supporto per monitor piatto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-flat-checklist/); per contenere l'altezza consulta anche [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-trio-checklist/).
 

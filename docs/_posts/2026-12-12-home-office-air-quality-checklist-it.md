@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=air%20quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si passa molto tempo a casa, l'aria viziata, la secchezza e la polvere influiscono poco a poco sulla concentrazione. Prima di comprare strumenti per la qualità dell'aria, decidi se vuoi «ventilare, regolare l'umidità o ridurre la polvere»: così eviti acquisti inutili. Se vuoi abbassare l'umidità consulta i [controlli prima di introdurre un deumidificatore](/sns-affiliate-loop/it/2026/12/11/dehumidifier-checklist/); se ti preoccupa la secchezza, i [controlli prima di introdurre un umidificatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-humidifier-checklist/); per la polvere, i [controlli prima di introdurre un piccolo purificatore d'aria](/sns-affiliate-loop/it/2026/12/11/air-purifier-checklist/).
 

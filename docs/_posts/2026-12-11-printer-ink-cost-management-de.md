@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=printer%20ink%20cost%20management&
 affiliate_advertiser: "Amazon"
 ---
 
-Im Homeoffice gibt es häufig Anlässe, Unterlagen zu drucken, doch Tinte ist ein Verbrauchsmaterial – ist sie aufgebraucht, stockt die Arbeit. Hier fassen wir zusammen, wie Sie die Druckmenge erfassen, welche Punkte Sie bei der Tintenauswahl prüfen und wie Sie die Kosten sichtbar machen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Im Homeoffice gibt es häufig Anlässe, Unterlagen zu drucken, doch Tinte ist ein Verbrauchsmaterial – ist sie aufgebraucht, stockt die Arbeit. Hier fassen wir zusammen, wie Sie die Druckmenge erfassen, welche Punkte Sie bei der Tintenauswahl prüfen und wie Sie die Kosten sichtbar machen.
 
 ## Druckmenge erfassen
 

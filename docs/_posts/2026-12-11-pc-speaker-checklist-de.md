@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie den Ton Ihres PCs über Lautsprecher hören möchten, kann die Anschaffung von PC-Lautsprechern infrage kommen. Vor der Auswahl ist es wichtig, Anschlussart und Aufstellort zu prüfen. Zur Prüfung des Tons lesen Sie auch die Schritte zur Prüfung des Tons in Webkonferenzen, und zum Umgang mit Headsets die Auswahl eines Headsets für die Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie den Ton Ihres PCs über Lautsprecher hören möchten, kann die Anschaffung von PC-Lautsprechern infrage kommen. Vor der Auswahl ist es wichtig, Anschlussart und Aufstellort zu prüfen. Zur Prüfung des Tons lesen Sie auch die Schritte zur Prüfung des Tons in Webkonferenzen, und zum Umgang mit Headsets die Auswahl eines Headsets für die Heimarbeit.
 
 ## Prüfpunkte vor der Anschaffung
 

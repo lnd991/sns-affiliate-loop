@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Eine Zeichenschablone ist ein Werkzeug, bei dem Sie ein Schreibgerät durch Löcher in Form von Kreis, Dreieck, Viereck usw. führen und den Rand nachfahren, um den Umriss nachzuzeichnen. Wenn Sie zuvor notieren, welche Form Sie zeichnen möchten, und auf dem Papier ausprobieren, ob der Schaft des verwendeten Stifts durch das Loch passt und ob die Linie nicht verwackelt, weil das Loch zu groß ist, ist die Auswahl einfacher. Für das Messen von Geraden und Winkeln lesen Sie auch die Checks vor der Anschaffung eines Geodreiecks und die Checks vor der Anschaffung eines Winkelmessers.
 
 ## Prüfpunkte vor der Anschaffung

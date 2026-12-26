@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Papier oder Kleinigkeiten mit Magneten befestigen möchten, erleichtert es die Wahl, wenn Sie zuvor sowohl den zu hebftenden Gegenstand als auch den Klebgrund prüfen. Es ist wichtig zu prüfen, ob der zu hebftende Gegenstand an einem Magneten haftet und ob der Klebgrund aus Metall besteht. Zur Unterstützung lesen Sie auch die Checks vor der Anschaffung von Reißzwecken und die Checks vor der Anschaffung eines Whiteboards für den Schreibtisch.
 
 ## Prüfpunkte vor der Anschaffung

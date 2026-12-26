@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=content%20license&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Immagini e testi si trovano facilmente nei risultati di ricerca o nelle pagine di distribuzione. Tuttavia «poter essere visto» e «poter essere scaricato» sono cose diverse da «poter essere usato nei propri materiali o sul proprio sito». Aprendo prima dell'uso i termini e la licenza di chi distribuisce e verificando le condizioni di uso, modifica e credito si riducono sostituzioni e scuse dopo la pubblicazione. Se usi i materiali in video o miniature vedi la checklist prima di creare una miniatura video, e se ricevi materiali dal cliente vedi anche la [checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/). 
 

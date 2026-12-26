@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20sum%20pension%20addon&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I liberi professionisti e gli imprenditori individuali versano un contributo fisso come assicurati di prima categoria della pensione nazionale. Aggiungendo il contributo aggiuntivo e possibile aumentare in futuro la pensione base di vecchiaia. Tuttavia non si pue versare durante i periodi in cui si beneficia di un'esenzione, e occorre prestare attenzione anche al rapporto con altri sistemi come l'iDeCo. Verifichiamo passo per passo.
 

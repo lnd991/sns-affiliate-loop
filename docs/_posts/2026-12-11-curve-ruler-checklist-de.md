@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Es gibt Situationen, in denen Sie Kurven von Hand zeichnen, die nicht mit einer geraden Linie gezeichnet werden können, wie auf Karten oder in Grafiken. Bei einer Französischen Kurve werden die Übergänge glatt, indem Sie die Anlegeposition festlegen und dann eine Linie ziehen. Für das Ziehen gerader Linien lesen Sie auch die Checks vor der Anschaffung eines Lineals, und zum Überprüfen von Winkeln die Checks vor der Anschaffung eines Setzkastens.
 
 ## Prüfpunkte vor der Anschaffung

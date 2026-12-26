@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Einführung eines Projektors erwägen, ist es wichtig, vor der Auswahl den Aufstellort und die Anschlussmethode zu prüfen. Zur Vorbereitung rund um das Bild lesen Sie auch die Prüfung vor der Einführung eines mobilen Displays, und zur Vorbereitung des Anschlusses die Prüfung vor der Einführung eines HDMI-Kabels. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie die Einführung eines Projektors erwägen, ist es wichtig, vor der Auswahl den Aufstellort und die Anschlussmethode zu prüfen. Zur Vorbereitung rund um das Bild lesen Sie auch die Prüfung vor der Einführung eines mobilen Displays, und zur Vorbereitung des Anschlusses die Prüfung vor der Einführung eines HDMI-Kabels.
 
 ## Prüfpunkte vor der Einführung
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0B5ZNXW3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie ein Headset liegen lassen, verheddern sich die Kabel leicht. Mit einem Ständer können Sie es aufgehängt lassen, und der Aufstellort ist festgelegt. Zur Wahl des Headsets lesen Sie auch [die Checks vor der Anschaffung eines Headsets für Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-098-home-office-headset/), und zur Verkabelung [die Checks vor der Anschaffung einer Kabelbox](/sns-affiliate-loop/de/2026/12/11/cable-box-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

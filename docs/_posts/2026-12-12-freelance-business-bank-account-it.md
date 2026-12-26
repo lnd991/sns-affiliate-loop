@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business%20bank%20account&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si avvia l'attività come libero professionista o lavoratore autonomo, ci si chiede «serve un conto aziendale?» e «si può usare il nome commerciale come intestazione del conto?». In sintesi, per un lavoratore autonomo non c'è obbligo di aprire un conto aziendale. Tuttavia, se incassi e spese personali restano sullo stesso conto, diventa difficile tenere i libri contabili e capire la situazione di cassa. Anche Mitsubishi UFJ Bank, pur precisando che non esiste un obbligo di separazione, spiega che collegando il software di contabilità anche i movimenti privati entrano nei libri e richiedono registrazioni come «prelievi del titolare» e «versamenti del titolare».
 

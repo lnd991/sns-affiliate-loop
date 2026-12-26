@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=vpn%20for%20remote%20work&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora da casa in luoghi diversi dall'abitazione o si usa il Wi-Fi pubblico, la verifica del percorso di comunicazione diventa importante. La VPN è un meccanismo che crea un canale di comunicazione cifrato tra il dispositivo e il server di destinazione e, se si decide in anticipo la procedura di verifica da seguire, si evita di farsi prendere dal panico sul posto. Qui riassumiamo gli elementi da controllare prima della connessione e come isolare i problemi in caso di difficoltà. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa in luoghi diversi dall'abitazione o si usa il Wi-Fi pubblico, la verifica del percorso di comunicazione diventa importante. La VPN è un meccanismo che crea un canale di comunicazione cifrato tra il dispositivo e il server di destinazione e, se si decide in anticipo la procedura di verifica da seguire, si evita di farsi prendere dal panico sul posto. Qui riassumiamo gli elementi da controllare prima della connessione e come isolare i problemi in caso di difficoltà.
 
 ## Verificare i presupposti dell'utilizzo
 

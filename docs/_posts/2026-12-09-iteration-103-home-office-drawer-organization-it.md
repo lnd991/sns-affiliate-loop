@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=drawer%20organization&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Per mantenere ampia la superficie della scrivania conta molto come si usano i cassetti. Se si ripone tutto dentro, non si trova ciò che serve; al contrario, se si aggiungono troppi contenitori, il tempo per cercare finisce per allungarsi. Qui riassumiamo la procedura per organizzare i cassetti e le regole per mantenere l'ordine. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per mantenere ampia la superficie della scrivania conta molto come si usano i cassetti. Se si ripone tutto dentro, non si trova ciò che serve; al contrario, se si aggiungono troppi contenitori, il tempo per cercare finisce per allungarsi. Qui riassumiamo la procedura per organizzare i cassetti e le regole per mantenere l'ordine.
 
 ## Procedura di organizzazione
 

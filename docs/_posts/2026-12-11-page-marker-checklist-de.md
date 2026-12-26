@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Seitenmarkierungen sind dünne Hilfsmittel, die Sie in Bücher oder Unterlagen legen, um eine bestimmte Seite wiederzufinden. Wenn Sie vorher festlegen, welche Seiten Sie markieren und wie Sie die Markierungen aufbewahren, wenn sie nicht gebraucht werden, vermeiden Sie Unsicherheit. Auch Lesezeichen und Haftnotizen können zum Markieren von Seiten dienen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Seitenmarkierungen sind dünne Hilfsmittel, die Sie in Bücher oder Unterlagen legen, um eine bestimmte Seite wiederzufinden. Wenn Sie vorher festlegen, welche Seiten Sie markieren und wie Sie die Markierungen aufbewahren, wenn sie nicht gebraucht werden, vermeiden Sie Unsicherheit. Auch Lesezeichen und Haftnotizen können zum Markieren von Seiten dienen.
 
 ## Prüfpunkte vor der Anschaffung
 

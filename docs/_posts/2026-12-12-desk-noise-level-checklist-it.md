@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A8%92%E9%9F%B3%E8%A8%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I rumori che danno fastidio durante il lavoro da casa cambiano a seconda della sorgente: voci, traffico esterno, ventole del PC, ventilatore, ronzio del frigorifero. Prima di acquistare materiali fonoassorbenti o tappi per le orecchie, distinguere da dove viene quale suono aiuta a ridurre spese inutili. Per i suoni vicino alle orecchie consulta anche [i controlli prima di introdurre tappi auricolari isolanti](/sns-affiliate-loop/it/2026/12/12/noise-cancelling-earplugs-checklist/), per le chiamate e la musica [i controlli prima di introdurre le cuffie](/sns-affiliate-loop/it/2026/12/11/headphone-checklist/), e per il rumore del vento [i controlli prima di introdurre un ventilatore da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-fan-checklist/).
 

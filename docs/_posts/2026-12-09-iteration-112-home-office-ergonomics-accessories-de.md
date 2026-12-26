@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ergonomics%20accessories&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie den Arbeitsplatz verbessern möchten, fallen Ihnen viele Hilfsmittel auf einmal ins Auge. Mehr Hilfsmittel bedeuten aber nicht automatisch mehr Komfort. Zunächst stellt man Höhe und Position ein und ergänzt erst dann mit Hilfsmitteln, wo noch etwas fehlt. Hier fassen wir die Reihenfolge der Prüfung und die Kontrollpunkte zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie den Arbeitsplatz verbessern möchten, fallen Ihnen viele Hilfsmittel auf einmal ins Auge. Mehr Hilfsmittel bedeuten aber nicht automatisch mehr Komfort. Zunächst stellt man Höhe und Position ein und ergänzt erst dann mit Hilfsmitteln, wo noch etwas fehlt. Hier fassen wir die Reihenfolge der Prüfung und die Kontrollpunkte zusammen.
 
 ## Zuerst einstellen
 

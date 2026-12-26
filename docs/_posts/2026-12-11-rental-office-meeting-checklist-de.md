@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-Für Besprechungen mit Kunden oder konzentrierte Arbeit kann es vorkommen, dass Sie ein Mietbüro oder einen Mietkonferenzraum nutzen. Wenn Sie vor der Buchung Zweck und Nutzungsbedingungen prüfen, können Sie Probleme am Nutzungstag vermeiden. Zur Vorgehensweise bei der Kundenbetreuung lesen Sie auch den Artikel über Kundenbetreuung bei Heimarbeit, zur Organisation von Aufzeichnungen den Artikel über Kostenerfassung und Rechnungsstellung für Freiberufler. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Für Besprechungen mit Kunden oder konzentrierte Arbeit kann es vorkommen, dass Sie ein Mietbüro oder einen Mietkonferenzraum nutzen. Wenn Sie vor der Buchung Zweck und Nutzungsbedingungen prüfen, können Sie Probleme am Nutzungstag vermeiden. Zur Vorgehensweise bei der Kundenbetreuung lesen Sie auch den Artikel über Kundenbetreuung bei Heimarbeit, zur Organisation von Aufzeichnungen den Artikel über Kostenerfassung und Rechnungsstellung für Freiberufler.
 
 ## Prüfpunkte vor der Nutzung
 

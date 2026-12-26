@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Im Homeoffice führt eine Störung der Leitung direkt zu einem Arbeitsausfall. Da Videokonferenzen und Dateifreigabe im Mittelpunkt stehen, sind „keine Unterbrechung" und „Einstellungen selbst überprüfen zu können" wichtiger als die Höchstgeschwindigkeit. Hier fassen wir zusammen, wie Sie eine Leitung auswählen und wie Sie bei Problemen Schritt für Schritt eingrenzen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Im Homeoffice führt eine Störung der Leitung direkt zu einem Arbeitsausfall. Da Videokonferenzen und Dateifreigabe im Mittelpunkt stehen, sind „keine Unterbrechung" und „Einstellungen selbst überprüfen zu können" wichtiger als die Höchstgeschwindigkeit. Hier fassen wir zusammen, wie Sie eine Leitung auswählen und wie Sie bei Problemen Schritt für Schritt eingrenzen.
 
 ## Kriterien für die Leitungsauswahl
 

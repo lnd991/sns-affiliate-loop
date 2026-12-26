@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Website-Erstellung, Design, Texte, Videoproduktion und Ähnliches auslagern, lassen sich Missverständnisse vermeiden, indem Sie Anforderungen und Bedingungen vor der Vergabe ordnen. Hier fassen wir zusammen, welche Punkte Sie bei der Vergabe prüfen und was Sie in die Anfrage schreiben sollten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Website-Erstellung, Design, Texte, Videoproduktion und Ähnliches auslagern, lassen sich Missverständnisse vermeiden, indem Sie Anforderungen und Bedingungen vor der Vergabe ordnen. Hier fassen wir zusammen, welche Punkte Sie bei der Vergabe prüfen und was Sie in die Anfrage schreiben sollten.
 
 ## Voraussetzungen der Vergabe prüfen
 

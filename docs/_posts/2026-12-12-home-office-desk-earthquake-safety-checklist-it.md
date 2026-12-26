@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20earthquake%20safety&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa si passa molto tempo intorno alla scrivania. Durante un terremoto c'è il rischio di ferirsi a causa di mobili che si ribaltano o di oggetti che cadono. L'Agenzia giapponese per i vigili del fuoco e la gestione dei disastri (Fire and Disaster Management Agency) riferisce che con un'intensità sismica di 5 forte anche un armadio può ribaltarsi, e cita esempi in cui in circa il 60% delle stanze i mobili si sono ribaltati o dispersi. Considera che «i mobili cadono sempre» e controlla l'area intorno alla scrivania.
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie zu Hause Wi-Fi für die Arbeit nutzen, prüfen Sie die Verwaltung der verbundenen Geräte und die Verschlüsselungseinstellungen. Da WLAN statt Kabel verwendet wird, besteht die Gefahr, dass Kommunikationsinhalte abgehört werden. Anders als im Büro eines Unternehmens gibt es keine Person, die die Anlagen wartet, daher ist es praktische Aufgabe der Nutzer selbst, die Einstellungen zu prüfen.
 
 ## Maßnahmen für Nutzer von Heim-Wi-Fi

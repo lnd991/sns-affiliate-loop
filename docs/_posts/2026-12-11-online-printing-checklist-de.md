@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20printing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie gedruckte Materialien wie Flyer in Auftrag geben, nutzen Sie manchmal eine Online-Druckerei. Vor der Bestellung ist es wichtig, die Vorbereitung der Druckdaten und die Art der Prüfung des Endformats festzulegen. Für den Druck von Neujahrskarten lesen Sie auch den Artikel über die Prüfschritte für den geschäftlichen Neujahrskarten-Druck, und für die Bestellung von Visitenkarten den Artikel über die Bestellschritte für geschäftliche Visitenkarten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie gedruckte Materialien wie Flyer in Auftrag geben, nutzen Sie manchmal eine Online-Druckerei. Vor der Bestellung ist es wichtig, die Vorbereitung der Druckdaten und die Art der Prüfung des Endformats festzulegen. Für den Druck von Neujahrskarten lesen Sie auch den Artikel über die Prüfschritte für den geschäftlichen Neujahrskarten-Druck, und für die Bestellung von Visitenkarten den Artikel über die Bestellschritte für geschäftliche Visitenkarten.
 
 ## Prüfpunkte vor der Bestellung
 

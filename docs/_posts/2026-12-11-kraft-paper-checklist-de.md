@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Geschenke oder Dokumente einpacken möchten, können Sie es mit Kraftpapier einfach einpacken. Wenn Sie die Größe des zu verpackenden Gegenstands und die Papierstärke im Voraus entscheiden, werden weniger Falten entstehen. Zum Einpacken in einen Umschlag lesen Sie auch [die Checks vor der Anschaffung eines Umschlags](/sns-affiliate-loop/de/2026/12/11/envelope-checklist/), und zur Aufbewahrung nach dem Einpacken [die Checks vor der Anschaffung einer Aktenbox](/sns-affiliate-loop/de/2026/12/11/file-box-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

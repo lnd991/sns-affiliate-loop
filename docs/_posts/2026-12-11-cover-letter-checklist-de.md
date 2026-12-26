@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente versenden, macht ein Begleitschreiben auf einen Blick klar, was Sie gesendet haben. Wenn Sie vorab den Empfänger und die Beilagen überprüfen, verringern Sie Missverständnisse nach dem Versand. Zum Einpacken von Dokumenten lesen Sie auch die Checks vor der Anschaffung eines Umschlags, und zur Organisation der Dokumente vor dem Versand [die Checks vor der Anschaffung einer Klarsichtmappe](/sns-affiliate-loop/de/2026/12/11/clear-file-checklist/).
 
 ## Punkte vor dem Verfassen

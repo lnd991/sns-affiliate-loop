@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp%20arm&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il braccio della lampada da scrivania, a differenza dei modelli con base, si fissa stringendo il bordo della scrivania con un morsetto: per questo è necessario misurare in anticipo spessore e profondità del piano. Una volta decisa la posizione di installazione, si verifica fin dove arriva il braccio quando lo si muove, verso le mani, lo schermo e i documenti. Per l'illuminazione dell'intera area di lavoro si veda [Controlli prima di introdurre una lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/), per la luce attorno allo schermo [Controlli prima di introdurre una barra luminosa per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/), per l'illuminazione da montare su uno scaffale si consulti anche [Controlli prima di introdurre una luce da sottoscaffale](/sns-affiliate-loop/it/2026/12/12/desk-shelf-light-checklist/).
 

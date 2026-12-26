@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20payment%20terms&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se si procede senza collegare il risultato del lavoro al pagamento, nascono ritardi negli incassi e differenze di importo. Verifichiamo in tre momenti: alla stipula del contratto, alla consegna e all'incasso.
 

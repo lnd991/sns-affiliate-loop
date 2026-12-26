@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001GR0ARO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Beim Wählen eines Umschlags vermeiden Sie das erneute Einlegen nach dem Verschließen, wenn Sie zuvor prüfen, ob das zu versendende Dokument richtig hineinpasst. Schreiben Sie die Arten und die Anzahl der unterzubringenden Dokumente auf, entscheiden Sie, ob Sie es gefaltet oder ungefaltet einlegen, und vergleichen Sie dann mit den Umschlagmaßen. Zum Zusammenfassen von Dokumenten lesen Sie auch [die Checks vor der Anschaffung einer Klarsichtmappe](/sns-affiliate-loop/de/2026/12/11/clear-file-checklist/), und zum Aufstellen von Dokumenten [die Checks vor der Anschaffung einer Dokumententasche](/sns-affiliate-loop/de/2026/12/11/document-case-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

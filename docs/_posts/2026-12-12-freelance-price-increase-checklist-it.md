@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'aumento delle tariffe sembra riguardare solo il momento in cui si comunica la cifra, ma in realtà è la preparazione che lo precede a creare i conflitti. Se le tariffe dei vari incarichi restano diverse l'una dall'altra, o se la motivazione si basa solo su «sensazioni», il cliente non ha elementi per decidere e l'aumento stesso rischia di diventare oggetto di negoziazione. Per come scrivere un preventivo, vedi anche [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per rileggere le condizioni contrattuali, [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/); per come comunicare una revisione, [Checklist prima della revisione di un preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-revision-checklist/).
 

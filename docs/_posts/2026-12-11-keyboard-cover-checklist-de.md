@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0000ACEX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Tastatur abdecken möchten, während Sie sie nicht benutzen, kann die Anschaffung einer Tastaturabdeckung infrage kommen. Vor der Auswahl ist es wichtig, Größe und Befestigung zu prüfen. Zur Auswahl der Eingabegeräte lesen Sie auch den Artikel über Maus und Tastatur beim Arbeiten von zu Hause, und zur Anordnung auf dem Schreibtisch die Schreibtischorganisation beim Arbeiten von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie die Tastatur abdecken möchten, während Sie sie nicht benutzen, kann die Anschaffung einer Tastaturabdeckung infrage kommen. Vor der Auswahl ist es wichtig, Größe und Befestigung zu prüfen. Zur Auswahl der Eingabegeräte lesen Sie auch den Artikel über Maus und Tastatur beim Arbeiten von zu Hause, und zur Anordnung auf dem Schreibtisch die Schreibtischorganisation beim Arbeiten von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

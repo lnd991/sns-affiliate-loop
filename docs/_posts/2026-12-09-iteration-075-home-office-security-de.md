@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Wer von zu Hause arbeitet, verwendet Computer, Smartphones und das WLAN im Haushalt für geschäftliche Informationsverarbeitung. Anders als im Büro müssen Sie die Geräteverwaltung und den Schutz der Verbindung selbst übernehmen. Deshalb ist es wichtig, die Informationssicherheit zu überprüfen.
 

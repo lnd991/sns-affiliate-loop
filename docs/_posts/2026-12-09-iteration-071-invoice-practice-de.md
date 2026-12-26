@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Wenn Freelancer Rechnungen ausstellen und erhalten, ist es Zeit, die Anforderungen des Rechnungssystems zu prüfen. Am 1. Oktober 2023 trat das Rechnungssystem für die Verbrauchsteuer in Kraft.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20security&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa la rete domestica diventa il canale di comunicazione per il lavoro. Se prima di sostituire il router o di ricevere un nuovo dispositivo dal provider si decide come gestire la configurazione di sicurezza, si riducono le operazioni successive all'installazione. Nella fase di scelta del dispositivo consulta la [checklist preliminare alla sostituzione del router](/sns-affiliate-loop/2026/12/12/router-selection-checklist/), per la collocazione la [verifica del luogo di installazione del router Wi-Fi](/sns-affiliate-loop/it/2026/12/12/home-wifi-router-placement-checklist/) e per la gestione delle password la [verifica preliminare all'introduzione di un'app per la gestione delle password](/sns-affiliate-loop/it/2026/12/12/password-manager-checklist/).
 

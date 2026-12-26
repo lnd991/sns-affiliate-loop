@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Höhe einstellen möchten, auf der Ihr Monitor steht, kann ein Monitorständer infrage kommen. Vor der Auswahl ist es wichtig, Höhe und Aufstellort zu prüfen. Zur Anordnung um den Bildschirm lesen Sie auch den Artikel über Ergonomie am Schreibtisch: Monitorarm und Schreibtischumfeld für die Heimarbeit, und zum Aufstellen des Laptops die Checks vor der Anschaffung eines Laptop-Ständers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie die Höhe einstellen möchten, auf der Ihr Monitor steht, kann ein Monitorständer infrage kommen. Vor der Auswahl ist es wichtig, Höhe und Aufstellort zu prüfen. Zur Anordnung um den Bildschirm lesen Sie auch den Artikel über Ergonomie am Schreibtisch: Monitorarm und Schreibtischumfeld für die Heimarbeit, und zum Aufstellen des Laptops die Checks vor der Anschaffung eines Laptop-Ständers.
 
 ## Prüfpunkte vor der Anschaffung
 

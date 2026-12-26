@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=workstation%20assessment&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-L'ambiente di lavoro non è qualcosa che si sistema una volta e basta. Quando cambia la comodità della sedia, si aggiunge un monitor o cambiano i vestiti con le stagioni, impostazioni che andavano bene non vanno più bene. Qui riassumiamo le voci da verificare nei controlli periodici. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+L'ambiente di lavoro non è qualcosa che si sistema una volta e basta. Quando cambia la comodità della sedia, si aggiunge un monitor o cambiano i vestiti con le stagioni, impostazioni che andavano bene non vanno più bene. Qui riassumiamo le voci da verificare nei controlli periodici.
 
 ## Sedia e scrivania
 

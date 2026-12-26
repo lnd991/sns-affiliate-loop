@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%83%E3%82%AF%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si sfoglia un fascicolo voluminoso, sapere dove si trova ogni capitolo riduce il tempo di ricerca. Con le linguette adesive, la facilità di sfogliare cambia a seconda che l'ordine di applicazione e l'altezza siano uniformi. Per dividere i documenti consulta anche i [controlli prima di introdurre un indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/), e per il metodo di rilegatura i [controlli prima di introdurre un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 

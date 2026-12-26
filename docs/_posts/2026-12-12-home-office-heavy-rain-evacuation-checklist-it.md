@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=heavy%20rain%20evacuation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, quando si avvicinano forti piogge o un tifone, bisogna decidere anche l'evacuazione mentre si continua il lavoro. L'evacuazione va completata entro il «livello di allerta 4». Se si aspetta il livello 5, il disastro è già in corso o imminente. Verifichiamo prima il significato delle informazioni.
 

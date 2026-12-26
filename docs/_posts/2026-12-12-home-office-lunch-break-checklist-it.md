@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=lunch%20break&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa la pausa pranzo diventa vaga, e si tende a guardare lo schermo mentre si mangia o a fare le faccende pensando che sia riposo, trascinando la stanchezza nel pomeriggio. Organizziamo con una procedura breve.
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando le transazioni del lavoro secondario aumentano, l'abbinamento tra emissione delle fatture e conferma dei pagamenti tende a essere rimandato. Un mancato incasso notato dopo la scadenza influisce non solo sulla liquidità ma anche sui rapporti con i committenti. Qui organizziamo come tenere traccia degli incassi fattura per fattura e il flusso di contatto in caso di mancato pagamento. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando le transazioni del lavoro secondario aumentano, l'abbinamento tra emissione delle fatture e conferma dei pagamenti tende a essere rimandato. Un mancato incasso notato dopo la scadenza influisce non solo sulla liquidità ma anche sui rapporti con i committenti. Qui organizziamo come tenere traccia degli incassi fattura per fattura e il flusso di contatto in caso di mancato pagamento.
 
 ## Principi di base della gestione delle fatture
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, anche come attività secondaria, la gestione della qualità è importante. Proponiamo metodi di gestione della qualità per proteggere i risultati del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, anche come attività secondaria, la gestione della qualità è importante. Proponiamo metodi di gestione della qualità per proteggere i risultati del lavoro.
 
 ## Principi di base della gestione della qualità
 

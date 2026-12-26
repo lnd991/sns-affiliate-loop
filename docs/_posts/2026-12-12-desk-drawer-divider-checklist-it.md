@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawer%20divider&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se nel cassetto si mescolano penne, graffette, cavi e foglietti adesivi, ogni volta che cerchi qualcosa ti fermi. Il vassoio divisorio serve a separare gli oggetti in scomparti e a dare a ognuno una posizione fissa, ma se le dimensioni non sono adatte galleggia in fondo al cassetto oppure urta il bordo o il corpo del cassetto e non si chiude più. Prima dell'acquisto, misurare le misure interne del cassetto e gli oggetti che vuoi riporre riduce questi errori. 
 

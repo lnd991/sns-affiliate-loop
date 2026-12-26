@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20proposal%20writing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La proposta è un documento che comunica in una pagina come hai compreso il problema del cliente e cosa puoi cambiare, e fino a che punto. Chi la legge la valuta non solo per il contenuto, ma anche confrontandola con il tuo preventivo e le condizioni contrattuali. Per le basi dell'importo, vedi [Verifiche prima di usare un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per la forma, [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per le condizioni dopo l'avvio, leggi insieme [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/): ridurrai le dimenticanze.
 

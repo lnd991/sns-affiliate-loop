@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20number%20management&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si emettono più fatture, i numeri si duplicano o mancano e la verifica dei pagamenti diventa laboriosa. Decidere subito la numerazione facilita la ricerca successiva di «a quale fattura corrisponde questo pagamento». Per come scrivere una fattura si veda anche la [verifica su fattura e sistema Invoice](/sns-affiliate-loop/it/2026/12/09/iteration-071-invoice-practice/), per la conservazione il [controllo prima di conservare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/).
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=focus%20bgm%20white%20noise&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa danno fastidio i rumori della vita in famiglia, i suoni del vicinato o una stanza troppo silenziosa. Aggiungere o togliere suoni sembra una questione di gusti, ma nella ricerca i risultati cambiano a seconda delle condizioni. È realistico provare e scegliere in base al tipo di attività.
 

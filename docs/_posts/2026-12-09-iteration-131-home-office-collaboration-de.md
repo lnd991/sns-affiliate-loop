@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Heimarbeit im Homeoffice und im Nebenjob ist die Remote-Zusammenarbeit mit Teammitgliedern und Kunden wichtig. Wir schlagen Methoden für die Teamzusammenarbeit vor. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Heimarbeit im Homeoffice und im Nebenjob ist die Remote-Zusammenarbeit mit Teammitgliedern und Kunden wichtig. Wir schlagen Methoden für die Teamzusammenarbeit vor.
 
 ## Grundprinzipien der Teamzusammenarbeit
 

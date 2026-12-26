@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20late%20fee&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando il pagamento non arriva dopo la scadenza, decidere sul momento quanto chiedere a titolo di interessi di mora, quando contattare per la prima volta il cliente e fino a dove conservare le registrazioni porta a decisioni incoerenti. Prima di contattare, è più sicuro aprire contratto e fattura e riordinare i fatti in una sola nota. Per come preparare il sollecito si veda anche la [guida alla preparazione del sollecito di pagamento](/sns-affiliate-loop/it/2026/12/12/payment-reminder-checklist/), per rileggere il contratto il [controllo prima di conservare un contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/), per verificare gli accordi con il cliente il [controllo prima di adottare un accordo di riservatezza](/sns-affiliate-loop/it/2026/12/12/freelance-nda-checklist/).
 

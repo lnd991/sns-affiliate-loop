@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf%20bracket&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si aggiunge una mensola sopra la scrivania, la scelta delle staffe (i supporti metallici) che reggono il ripiano influisce sulla stabilità dopo il montaggio. Esistono staffe che si agganciano al bordo del piano, staffe che sostengono dal lato inferiore e staffe che si fissano alla parete o a un montante per ricevere il ripiano; in ogni caso il primo bivio è «come si fissa al piano». Per scegliere la mensola stessa consulta i [controlli prima di acquistare una mensola da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-shelf-checklist/), per cambiare l'altezza della mensola i [controlli prima di introdurre un rialzo per mensola da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-shelf-riser-checklist/) e, se la monti sotto il piano, anche i [controlli prima di introdurre un supporto da montare sotto la scrivania](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/).
 

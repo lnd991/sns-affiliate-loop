@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie den Inhalt von Web-Meetings festhalten, erleichtert es die spätere Prüfung, wenn Sie vorab festlegen, wie Sie Notizen machen und wie Sie die Aufzeichnung behandeln. Für die Prüfschritte zum Ton lesen Sie auch den Artikel zur Audioprüfung in Web-Meetings. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie den Inhalt von Web-Meetings festhalten, erleichtert es die spätere Prüfung, wenn Sie vorab festlegen, wie Sie Notizen machen und wie Sie die Aufzeichnung behandeln. Für die Prüfschritte zum Ton lesen Sie auch den Artikel zur Audioprüfung in Web-Meetings.
 
 ## Prüfpunkte vor der Nutzung
 

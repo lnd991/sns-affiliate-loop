@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Bei kariertem Papier ist der Linienabstand selbst der Maßstab für die Maße von Zeichnungen und Tabellen, weshalb es spätere Umschreibearbeit reduziert, wenn Sie zuvor entscheiden, was Sie mit welcher Genauigkeit schreiben möchten. Messen Sie zuerst den Linienabstand, und vergewissern Sie sich anhand eines Entwurfs, ob der zu schreibende Inhalt in ein Kästchen passt oder wie viele Kästchen Sie verwenden, bevor Sie es wählen. Zum Unterscheiden von Kästchen lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs, und zum Ablesen von Maßen die Checks vor der Anschaffung eines Lineals.
 
 ## Prüfpunkte vor der Anschaffung

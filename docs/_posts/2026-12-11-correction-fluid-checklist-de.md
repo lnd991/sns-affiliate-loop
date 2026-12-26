@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGW324/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie falsch geschriebene Buchstaben übermalen möchten, eignet sich Korrekturflüssigkeit auch für schmale Bereiche. Wenn Sie die Auftragsart und das Trocknen im Voraus festlegen, wird es beim Überschreiben weniger verwischen. Zum Korrigieren mit Klebeband lesen Sie auch [die Checks vor der Anschaffung von Korrekturband](/sns-affiliate-loop/de/2026/12/11/correction-tape-checklist/), und zum Schreibgerät die Checks vor der Anschaffung eines Kugelschreibers.
 
 ## Prüfpunkte vor der Anschaffung

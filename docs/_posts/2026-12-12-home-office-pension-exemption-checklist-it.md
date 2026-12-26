@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=pension%20exemption&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I liberi professionisti hanno entrate che variano facilmente di mese in mese e potrebbero avere periodi in cui e difficile pagare i contributi della pensione nazionale. L'Agenzia giapponese delle pensioni ha un sistema di esenzione e uno di dilazione per chi ha difficolte economiche di pagamento. Tuttavia esenzione e dilazione si riflettono diversamente sull'importo futuro della pensione. Verifica prima la differenza tra i sistemi.
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente geklemmt handhaben möchten, kann die Anschaffung eines Klemmbretts infrage kommen. Bevor Sie eines auswählen, ist es wichtig, den Bereich der zu klemmenden Dokumente und die Größe zu prüfen. Zur Aufbewahrung von Dokumenten lesen Sie auch [die Checks vor der Anschaffung einer Dokumententasche](/sns-affiliate-loop/de/2026/12/11/document-case-checklist/), und zum Heften von Dokumenten [die Checks vor der Anschaffung eines Ringbuchordners](/sns-affiliate-loop/de/2026/12/11/binder-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

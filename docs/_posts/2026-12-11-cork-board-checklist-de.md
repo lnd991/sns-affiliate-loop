@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Notizen oder Kalender an die Wand heften, erhöht sich die Anzahl der Blicke, die darauf fallen. Die Handhabung einer Korkwand ändert sich je nachdem, ob das Gewicht der zu hebftenden Gegenstände und die Art der Reißzwecken zusammenpassen. Zur Wahl der Reißzwecken lesen Sie auch die Checks vor der Anschaffung von Reißzwecken, und zur Gestaltung von Haftnotizen die Checks vor der Anschaffung von Haftnotizen.
 
 ## Prüfpunkte vor der Anschaffung

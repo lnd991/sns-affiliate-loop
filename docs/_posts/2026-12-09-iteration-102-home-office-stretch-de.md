@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn bei der Heimarbeit die gleiche Haltung länger anhält, sammeln sich Spannungen in Schultern, Nacken und Rücken. Dehnen lässt sich ohne spezielle Hilfsmittel beginnen, doch bei Schmerzen oder Vorerkrankungen gilt: nicht überfordern. Hier fassen wir Bewegungen zusammen, die sich zwischen den Arbeiten machen lassen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn bei der Heimarbeit die gleiche Haltung länger anhält, sammeln sich Spannungen in Schultern, Nacken und Rücken. Dehnen lässt sich ohne spezielle Hilfsmittel beginnen, doch bei Schmerzen oder Vorerkrankungen gilt: nicht überfordern. Hier fassen wir Bewegungen zusammen, die sich zwischen den Arbeiten machen lassen.
 
 ## Dehnen des Oberkörpers
 

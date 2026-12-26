@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Im Homeoffice können kleine Störungen vor Arbeitsbeginn den ganzen Vormittag blockieren. Ein Wackelkontakt am Netzkabel, eine instabile Verbindung, Unterlagen, die sich nicht finden lassen. Weil die Untersuchung solcher Probleme nach der Arbeit viel Zeit kostet, lässt sich die Ursache schneller eingrenzen, wenn man sie vor Arbeitsbeginn in wenigen Minuten der Reihe nach prüft. Hier fassen wir zusammen, wie sich ein Check vor Arbeitsbeginn aufbauen lässt, der täglich in 5 Minuten erledigt ist.
 

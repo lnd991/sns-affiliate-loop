@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=disaster%20blackout&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 In caso di blackout o disastro, nel lavoro da casa l'importante non è non fermare il lavoro, ma dare priorità alla sicurezza e alle comunicazioni. Organizziamo qui solo le azioni da compiere quando accade. Per l'alimentazione elettrica consulta anche [Alimentazione e prese del lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-083-home-office-power/) e i [controlli prima di introdurre un UPS](/sns-affiliate-loop/it/2026/12/11/ups-checklist/).
 

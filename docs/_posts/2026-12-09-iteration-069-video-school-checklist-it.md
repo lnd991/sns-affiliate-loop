@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20school&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-I modi per imparare il montaggio video sono vari: studio autonomo, libri, corsi online, scuole. Poiché i corsi tendono a creare problemi con disdette e rimborsi dopo l'iscrizione, conviene stabilire in anticipo gli elementi da verificare prima di premere il pulsante di iscrizione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+I modi per imparare il montaggio video sono vari: studio autonomo, libri, corsi online, scuole. Poiché i corsi tendono a creare problemi con disdette e rimborsi dopo l'iscrizione, conviene stabilire in anticipo gli elementi da verificare prima di premere il pulsante di iscrizione.
 
 ## 1. Le indicazioni richieste dalla legge
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20latency&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I problemi come la voce che si interrompe durante una riunione web o le operazioni che rispondono con un ritardo non si spiegano solo con la velocità in download e upload. Qui entrano in gioco la latenza (valore ping) e la sua variabilità (jitter). Il valore ping esprime in millisecondi (ms) il tempo di andata e ritorno di un piccolo pacchetto di dati: più è basso, più rapida è la risposta. La procedura per misurare la velocità è nella [Checklist preliminare per la misurazione della velocità della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-speed-test-checklist/); per isolare i problemi leggi la [checklist preliminare alla diagnosi dei guasti della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-troubleshooting-checklist/) e, se sospetti il Wi-Fi, anche la [verifica delle interferenze Wi-Fi](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/).
 

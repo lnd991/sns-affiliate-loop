@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=internet%20fax%20usage&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si usa il fax per inviare e ricevere documenti, nel lavoro da casa si può ricorrere al fax via internet. Prima di iniziare, verificare come ottenere il numero e come trattare i dati ricevuti rende l'operatività più stabile. Per la gestione di fatture e altri documenti consulta anche [Fatture e gestione dei pagamenti nel lavoro secondario — stabilizzare fino all'incasso](/sns-affiliate-loop/it/2026/12/09/iteration-134-home-office-invoicing/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si usa il fax per inviare e ricevere documenti, nel lavoro da casa si può ricorrere al fax via internet. Prima di iniziare, verificare come ottenere il numero e come trattare i dati ricevuti rende l'operatività più stabile. Per la gestione di fatture e altri documenti consulta anche [Fatture e gestione dei pagamenti nel lavoro secondario — stabilizzare fino all'incasso](/sns-affiliate-loop/it/2026/12/09/iteration-134-home-office-invoicing/).
 
 ## Punti da verificare prima dell'uso
 

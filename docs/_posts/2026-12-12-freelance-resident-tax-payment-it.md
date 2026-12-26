@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20resident%20tax%20payment&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'imposta personale locale dei residenti è un'imposta accertata e riscossa dal comune in cui si risiede al 1° gennaio, in base al reddito dell'anno precedente. Poiché va pagata separatamente dall'imposta sul reddito, per chi ha una seconda attività o è freelance capire «quando, da dove, cosa arriva» aiuta a non dimenticare i pagamenti.
 

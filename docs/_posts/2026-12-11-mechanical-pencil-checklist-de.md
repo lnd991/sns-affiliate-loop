@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie feine Buchstaben oder Zeichnungen schreiben möchten, kann die Anschaffung eines Druckbleistifts infrage kommen. Bevor Sie einen auswählen, ist es wichtig, die passende Minenstärke und das Auslösevolumen pro Betätigung zu prüfen. Für einen gewöhnlichen Bleistift lesen Sie auch die Checks vor der Anschaffung eines Bleistifts, und für die Vorbereitung des Schreiborts die Checks vor der Anschaffung eines Notizbuchs.
 
 ## Prüfpunkte vor der Anschaffung

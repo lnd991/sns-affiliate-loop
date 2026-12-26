@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Vorbereitung von Aufnahmen oder Streams kann die Anschaffung eines Ringlichts erwogen werden. Vor der Auswahl ist es wichtig, den Aufstellort und die Einstellung der Helligkeit zu prüfen. Zur Vorbereitung der Kamera lesen Sie auch den Artikel über die Webcam für die Arbeit von zu Hause, und zur Befestigung den Artikel über die Checks vor der Anschaffung eines Smartphone-Stativs. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Vorbereitung von Aufnahmen oder Streams kann die Anschaffung eines Ringlichts erwogen werden. Vor der Auswahl ist es wichtig, den Aufstellort und die Einstellung der Helligkeit zu prüfen. Zur Vorbereitung der Kamera lesen Sie auch den Artikel über die Webcam für die Arbeit von zu Hause, und zur Befestigung den Artikel über die Checks vor der Anschaffung eines Smartphone-Stativs.
 
 ## Prüfpunkte vor der Anschaffung
 

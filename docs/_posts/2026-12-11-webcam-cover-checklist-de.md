@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Kamera nach einem Anruf abdecken möchten, kann eine Webcam-Abdeckung infrage kommen. Vor der Auswahl ist es wichtig, Befestigung und die Art des Öffnens und Schließens zu prüfen. Zur Webcam am Arbeitsplatz zu Hause lesen Sie auch die Checks vor der Anschaffung einer Webcam für die Arbeit von zu Hause, und zum Umgang mit Informationen die Informationssicherheitsmaßnahmen für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie die Kamera nach einem Anruf abdecken möchten, kann eine Webcam-Abdeckung infrage kommen. Vor der Auswahl ist es wichtig, Befestigung und die Art des Öffnens und Schließens zu prüfen. Zur Webcam am Arbeitsplatz zu Hause lesen Sie auch die Checks vor der Anschaffung einer Webcam für die Arbeit von zu Hause, und zum Umgang mit Informationen die Informationssicherheitsmaßnahmen für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

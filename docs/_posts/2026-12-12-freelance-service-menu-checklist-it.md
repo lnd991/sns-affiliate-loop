@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20service%20menu&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il menù dei servizi non è un semplice elenco di ciò che sai fare, ma il materiale con cui chi commissiona un lavoro decide «cosa ricevo, a che prezzo e entro quando». Prima di iniziare, con la [verifica preliminare sul calcolo della tariffa](/sns-affiliate-loop/it/2026/12/12/freelance-rate-calculation-checklist/) fissa il tuo limite minimo, con la [verifica preliminare sul modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/) uniforma il modo di presentare gli importi, e confronta le condizioni con la [verifica del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/): così è più difficile trovarsi dopo a discutere «questo era incluso?».
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20notebook%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lavora scrivendo su un quaderno alla scrivania, se resta appoggiato in piano lo sguardo si abbassa e serve una mano per tenere le pagine. Un supporto per quaderno è un accessorio che riduce questo sforzo, ma se dimensioni o angolazione non sono adatte il quaderno sporge o diventa difficile da sfogliare. Prima di acquistare, annota dimensioni e spessore del quaderno che usi di solito e dove vuoi metterlo. Per le basi dei supporti per libri consulta [i controlli prima di introdurre un supporto per libri](/sns-affiliate-loop/it/2026/12/12/desk-bookstand-checklist/); per leggere documenti cartacei, [i controlli prima di introdurre un supporto per documenti](/sns-affiliate-loop/it/2026/12/12/desk-document-stand-checklist/); per il principio di tenere verticale lo schermo, [i controlli prima di introdurre un porta-tablet](/sns-affiliate-loop/it/2026/12/12/desk-tablet-holder-checklist/).
 

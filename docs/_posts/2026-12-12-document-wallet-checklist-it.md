@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=document%20wallet&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si portano documenti a una riunione, sovrapponendo molte buste e cartelline trasparenti si perde tempo a cercare il foglio necessario. Il vantaggio di un portadocumenti è poter trasportare i fogli separati restando sottile. Stabilendo in anticipo i documenti da inserire e il modo di estrarli non si hanno dubbi sulle dimensioni. Per l'archiviazione dei documenti, vedi la [verifica preliminare della custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/); per la suddivisione, la [verifica preliminare della cartellina trasparente](/sns-affiliate-loop/it/2026/12/11/clear-file-checklist/).
 

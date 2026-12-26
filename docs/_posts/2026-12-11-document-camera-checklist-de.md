@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente oder Gegenstände auf einem Bildschirm anzeigen möchten, kann die Anschaffung einer Dokumentenkamera infrage kommen. Bevor Sie eine auswählen, ist es wichtig, den Aufstellort und die Anschlussmethode zu prüfen. Zur Wahl des anzuschließenden Geräts lesen Sie auch [die Checks vor der Anschaffung einer Webcam für Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-092-home-office-webcam/), und zur Vorbereitung des Lesens von Dokumenten [die Checks vor der Anschaffung eines Scanners](/sns-affiliate-loop/de/2026/12/11/scanner-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

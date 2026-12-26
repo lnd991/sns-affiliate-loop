@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Eine Dokumentenablage ermöglicht es, Dokumente gestaffelt zu verstauen. Wenn Sie die Arten und die Menge der zu stellenden Dokumente vorab notieren, lässt sich die Etagenzahl leichter entscheiden. Nachdem Sie entschieden haben, was in welche Etage kommt, wählen Sie anhand der Tiefe und des Vorhandenseins einer Rutschfestigkeit aus. Als Aufbewahrungsort in Betracht gezogen werden die Checks vor der Anschaffung einer Schubladenaufbewahrung, und für die Ablage auf dem Schreibtisch [die Checks vor der Anschaffung eines Schreibtischtabletts](/sns-affiliate-loop/de/2026/12/11/desk-tray-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

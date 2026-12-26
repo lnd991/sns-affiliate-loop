@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20bookstand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando lavori alla scrivania consultando un libro, se resta disteso lo sguardo si abbassa e serve anche una mano per tenere le pagine. Il leggilibro riduce questa fatica, ma se l'angolo o le dimensioni non sono adatti il libro cade o la scrivania si restringe. Prima di comprare, decidi concretamente quali libri userai e dove lo metterai.
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Visitenkarten, die Sie von Geschäftspartnern erhalten haben, möchten Sie später wiederfinden können und deshalb ordentlich aufbewahren. Beim Kauf einer Visitenkartenmappe sollten Sie prüfen, ob Visitenkarten in die passende Größe passen, ob die Taschenanzahl ausreicht, und die Reihenfolge des Hinzufügens festlegen, um Verwirrung zu vermeiden. Für das schnelle Herausnehmen von Visitenkarten lesen Sie auch [die Checks vor der Anschaffung einer Visitenkartenetui](/sns-affiliate-loop/de/2026/12/11/business-card-case-checklist/), und zur Ablage von Dokumenten die Checks vor der Anschaffung einer Klarsichtmappe.
 
 ## Prüfpunkte vor der Anschaffung

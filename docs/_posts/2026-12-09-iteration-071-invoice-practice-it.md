@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20template&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando un libero professionista inizia a emettere e a ricevere fatture, è il momento di verificare l'adeguamento al sistema della fattura qualificata (Invoice). In Giappone il sistema Invoice ai fini dell'IVA sui consumi è entrato in vigore il 1° ottobre 2023. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando un libero professionista inizia a emettere e a ricevere fatture, è il momento di verificare l'adeguamento al sistema della fattura qualificata (Invoice). In Giappone il sistema Invoice ai fini dell'IVA sui consumi è entrato in vigore il 1° ottobre 2023.
 
 ## Perché diventa necessaria la fattura qualificata
 

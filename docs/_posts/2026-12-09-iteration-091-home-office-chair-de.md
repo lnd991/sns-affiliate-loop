@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Langes Sitzen bei der Arbeit im Homeoffice kann Rückenschmerzen, Nacken- und Schulterschmerzen sowie eine schlechte Durchblutung verursachen. Wir fassen Werkzeuge und Methoden zusammen, mit denen Sie einen passenden Schreibtischstuhl auswählen und eine ergonomische Sitzhaltung einüben, um die Belastung des Körpers zu verringern und die Arbeitseffizienz zu erhöhen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Langes Sitzen bei der Arbeit im Homeoffice kann Rückenschmerzen, Nacken- und Schulterschmerzen sowie eine schlechte Durchblutung verursachen. Wir fassen Werkzeuge und Methoden zusammen, mit denen Sie einen passenden Schreibtischstuhl auswählen und eine ergonomische Sitzhaltung einüben, um die Belastung des Körpers zu verringern und die Arbeitseffizienz zu erhöhen.
 
 ## Auswahl des Schreibtischstuhls
 

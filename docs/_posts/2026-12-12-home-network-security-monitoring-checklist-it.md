@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel monitoraggio della rete di casa è più importante decidere prima «cosa considerare normale» che procurarsi dispositivi costosi. Senza un criterio, a ogni notifica il giudizio oscilla e alla fine si smette di guardarle. Per prima cosa elenca i dispositivi attualmente connessi con la [Checklist preliminare all'inventario dei dispositivi della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e registra lo stato attuale delle impostazioni con la [checklist di verifica prima di iniziare il controllo di sicurezza del Wi-Fi di casa](/sns-affiliate-loop/2026/12/12/wifi-security-audit-checklist/): avrai una base su cui confrontare. Per come conservare i log consulta anche la [verifica preliminare del controllo dei log del router](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/).
 

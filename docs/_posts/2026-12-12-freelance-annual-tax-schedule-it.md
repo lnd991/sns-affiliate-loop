@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20annual%20tax%20schedule&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le incombenze fiscali di liberi professionisti e di chi ha un lavoro extra, se ci si concentra solo sul periodo della dichiarazione, finiscono facilmente per lasciare indietro notifiche e pagamenti. Se si vede l'anno come una ripetizione di «registrare → controllare le notifiche → dichiarare e pagare» e la si mette in agenda mese per mese, è più semplice muoversi. Per l'applicazione delle norme e la valutazione degli importi, rivolgiti all'ufficio delle imposte o a un professionista come un consulente fiscale.
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00IMAB51I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Die erforderliche Papierstärke von Zeichenpapier hängt vom zu zeichnenden Inhalt und dem verwendeten Zeichenmaterial ab, weshalb es leichter zu wählen ist, wenn Sie zuvor entscheiden, was Sie zeichnen möchten. Da die Papierstärke das Übermalen und die Verwendung des Radiergummis beeinflusst, ist es beruhigend, nach einer Probezeichnung die benötigte Menge zu entscheiden. Zum Durchscheinen und Kopieren des Papiers lesen Sie auch die Checks vor der Anschaffung von Kopierpapier, und zum Farbunterschied und Markieren die Checks vor der Anschaffung eines Textmarkers.
 
 ## Prüfpunkte vor der Anschaffung

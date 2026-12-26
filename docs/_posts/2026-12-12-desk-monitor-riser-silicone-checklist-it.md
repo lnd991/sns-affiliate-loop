@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20silicone&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il supporto per monitor in silicone è morbido e con angoli arrotondati, e ha il pregio di non graffiare scrivania e piedini del monitor. D'altro canto trattiene facilmente la polvere e, se vi si appoggia a lungo un monitor pesante, può infossarsi. Non sceglierlo solo per l'aspetto: misura prima dimensioni e peso. Per il criterio dell'altezza dello schermo consulta [Verifiche prima dell'acquisto di un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per le differenze tra materiali anche [Verifiche prima dell'acquisto di un rialzo per monitor in tessuto](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-fabric-checklist/) e [Verifiche prima dell'acquisto di un rialzo per monitor in legno](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wood-checklist/).
 

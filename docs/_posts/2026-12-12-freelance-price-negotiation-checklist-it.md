@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20price%20negotiation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La negoziazione sul prezzo sembra iniziare quando si parla della cifra, ma in realtà la preparazione avviene prima. Se accetti uno sconto senza avere chiaro il tuo minimo, in seguito soffrirai per il volume di lavoro; se non prepari motivazioni, basta un «può fare un po' meno?» per farti cedere. Per come fissare la tariffa, vedi [Verifiche prima del calcolo della tariffa](/sns-affiliate-loop/it/2026/12/12/freelance-rate-calculation-checklist/); per come scrivere l'offerta, [Verifiche prima di usare un modello di preventivo](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per rileggere le condizioni, [Checklist prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/).
 

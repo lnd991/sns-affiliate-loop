@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20stapler&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si riuniscono fatture, contratti o documenti da spedire, la cucitrice è lo strumento che allinea e fissa qualche foglio. Si trova sia in cartoleria sia online, ma è anche uno strumento in cui nascono facilmente equivoci: i punti comprati non sono adatti al corpo, il fascio spesso non si cuce, si passa al modello senza punti e poi non si riesce a togliere. Prima dell'acquisto, mettendo sul tavolo i documenti da cucire e i punti che si usano, si riducono gli errori di scelta.
 

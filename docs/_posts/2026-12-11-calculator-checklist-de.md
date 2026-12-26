@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002CJM1EA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Für die Prüfung von Beträgen wird manchmal ein Taschenrechner verwendet. Vor der Auswahl ist es wichtig, Tastenanordnung und Ablesbarkeit der Anzeige zu prüfen. Zur Prüfung von Unterlagen lesen Sie auch den Artikel über Rechnungen und das Invoice-System, und zur Anordnung auf dem Schreibtisch den Artikel über die Schreibtischorganisation bei der Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Für die Prüfung von Beträgen wird manchmal ein Taschenrechner verwendet. Vor der Auswahl ist es wichtig, Tastenanordnung und Ablesbarkeit der Anzeige zu prüfen. Zur Prüfung von Unterlagen lesen Sie auch den Artikel über Rechnungen und das Invoice-System, und zur Anordnung auf dem Schreibtisch den Artikel über die Schreibtischorganisation bei der Heimarbeit.
 
 ## Prüfpunkte vor der Anschaffung
 

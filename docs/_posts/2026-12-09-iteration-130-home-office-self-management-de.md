@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=self%20management&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Heimarbeit im Homeoffice oder im Nebenjob entscheiden Selbstmanagement und Durchhaltevermögen über die Ergebnisse. Anders als im Büro liegt die Selbstorganisation ganz in eigener Verantwortung, deshalb ist es wichtig, Systeme für das Selbstmanagement einzurichten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Heimarbeit im Homeoffice oder im Nebenjob entscheiden Selbstmanagement und Durchhaltevermögen über die Ergebnisse. Anders als im Büro liegt die Selbstorganisation ganz in eigener Verantwortung, deshalb ist es wichtig, Systeme für das Selbstmanagement einzurichten.
 
 ## Grundprinzipien des Selbstmanagements
 

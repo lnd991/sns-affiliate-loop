@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20purifier&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando durante il lavoro danno fastidio polvere o odori, viene voglia di considerare un purificatore d'aria da scrivania. Però nei modelli piccoli le indicazioni di superficie coperta e rumore sono poco chiare, e se si compra senza decidere dove metterlo la scrivania tende a diventare stretta. Verificando prima dell'acquisto le dimensioni della stanza e della scrivania e la posizione della presa si riducono le divergenze alla consegna. Per le contromisure al vento attorno alla scrivania vedi [le verifiche prima di introdurre un ventilatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-fan-selection-checklist/), per il riscaldamento invernale [le verifiche prima di introdurre un riscaldatore da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-heater-selection-checklist/), e per l'ordine sulla scrivania [le verifiche prima di introdurre un vassoio per organizzare la scrivania](/sns-affiliate-loop/it/2026/12/12/desk-organizer-checklist/).
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=privacy%20filter&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lavorando da casa, le informazioni sui clienti o i contenuti delle chat visualizzati sullo schermo possono finire sotto gli occhi dei familiari o di chi entra in casa. Il filtro privacy è uno strumento che rende lo schermo leggibile frontalmente ma difficile da vedere di lato. Da solo, però, non basta a evitare fughe di informazioni. Qui riassumiamo come sceglierlo e quali altre misure adottare. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Lavorando da casa, le informazioni sui clienti o i contenuti delle chat visualizzati sullo schermo possono finire sotto gli occhi dei familiari o di chi entra in casa. Il filtro privacy è uno strumento che rende lo schermo leggibile frontalmente ma difficile da vedere di lato. Da solo, però, non basta a evitare fughe di informazioni. Qui riassumiamo come sceglierlo e quali altre misure adottare.
 
 ## Come scegliere il filtro
 

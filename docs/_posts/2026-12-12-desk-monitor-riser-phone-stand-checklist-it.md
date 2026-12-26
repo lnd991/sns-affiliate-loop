@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20phone%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto il rialzo del monitor è comodo per appoggiare lo smartphone, ma in altezza e profondità non c'è molto margine: inserendo un supporto, lo schermo tende a puntare troppo verso l'alto o il cavo di ricarica si piega. Per prima cosa decidiamo lo scopo: «vedere notifiche e calendario», «usarlo come schermata di attesa durante le videoconferenze» oppure «appoggiarlo mentre si ricarica». Poi scegliamo l'abbinamento supporto-rialzo adatto a quell'uso. Il criterio per regolare l'altezza dello schermo è in [Cosa verificare prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), la scelta del solo supporto è in [Cosa verificare prima di introdurre un supporto per smartphone da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-phone-stand-checklist/) e, se lo si usa durante la ricarica, si veda anche [Controlli prima di introdurre un supporto di ricarica per smartphone](/sns-affiliate-loop/it/2026/12/12/desk-phone-charger-stand-checklist/). 
 

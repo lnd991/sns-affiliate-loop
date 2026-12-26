@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Continuare ad apprendere nuove competenze lavorando da casa o svolgendo attività secondarie è una fonte di crescita. Tuttavia, senza l'abitudine di continuare a imparare, spesso ci si ferma a un apprendimento di breve periodo. Ecco come progettare un'abitudine di apprendimento continuo e portare avanti in modo efficace la propria crescita personale. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Continuare ad apprendere nuove competenze lavorando da casa o svolgendo attività secondarie è una fonte di crescita. Tuttavia, senza l'abitudine di continuare a imparare, spesso ci si ferma a un apprendimento di breve periodo. Ecco come progettare un'abitudine di apprendimento continuo e portare avanti in modo efficace la propria crescita personale.
 
 ## Obiettivi di apprendimento e roadmap
 

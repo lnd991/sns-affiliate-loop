@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20client%20retainer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I contratti di consulenza o i contratti mensili continuativi, a differenza degli incarichi singoli, durano mesi. Se all'inizio non si definiscono ambito e limiti, le richieste aumentano poco a poco, il carico cresce e il compenso diventa inadeguato. Le condizioni di un incarico singolo sono riassunte in [la checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), la verifica dei pagamenti in [«Condizioni di pagamento e verifica dell'accredito»](/sns-affiliate-loop/it/2026/12/12/freelance-payment-terms-checklist/) e la stima dei tempi in [i controlli prima del piano di carico di lavoro da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-capacity-planning-checklist/).
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie auch bei einem Stromausfall verhindern möchten, dass Geräte ausfallen, kann die Anschaffung einer UPS infrage kommen. Vor der Auswahl ist es wichtig, die anzuschließenden Geräte und den Aufstellort zu prüfen. Allgemeine Hinweise zur Stromversorgung finden Sie auch unter Stromversorgung und Steckdosen im Homeoffice, und eine andere Art der Stromversorgung beschreibt der Artikel Prüfung vor der Anschaffung eines mobilen Stromspeichers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie auch bei einem Stromausfall verhindern möchten, dass Geräte ausfallen, kann die Anschaffung einer UPS infrage kommen. Vor der Auswahl ist es wichtig, die anzuschließenden Geräte und den Aufstellort zu prüfen. Allgemeine Hinweise zur Stromversorgung finden Sie auch unter Stromversorgung und Steckdosen im Homeoffice, und eine andere Art der Stromversorgung beschreibt der Artikel Prüfung vor der Anschaffung eines mobilen Stromspeichers.
 
 ## Prüfpunkte vor der Anschaffung
 

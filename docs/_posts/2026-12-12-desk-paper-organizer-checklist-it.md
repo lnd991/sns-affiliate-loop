@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20paper%20organizer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando fatture, ricevute, contratti e materiali in corso si accumulano sulla scrivania, aumentano il tempo per cercare e la fatica per riordinare. Il vassoio portadocumenti serve a raccogliere i documenti divisi per livelli e scomparti, invece di lasciarli impilati. Però se il numero di livelli o le dimensioni non sono adeguati alla quantità di documenti, può succedere che non ci stiano, che siano difficili da estrarre o che non ci sia posto per il vassoio. Prima dell'acquisto, tira fuori sulla scrivania tutti i documenti da riporre e annota per tipo il numero di fogli e il formato: decidi con più facilità.
 

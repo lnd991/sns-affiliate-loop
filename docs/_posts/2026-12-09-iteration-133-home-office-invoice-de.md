@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Heimarbeit im Rahmen von Homeoffice und Nebentätigkeit sind das Rechnungssystem (Invoice-System) und die Behandlung von Ausgaben wichtig. Wir schlagen Punkte vor, die steuerlich geprüft werden sollten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Heimarbeit im Rahmen von Homeoffice und Nebentätigkeit sind das Rechnungssystem (Invoice-System) und die Behandlung von Ausgaben wichtig. Wir schlagen Punkte vor, die steuerlich geprüft werden sollten.
 
 ## Grundlagen des Rechnungssystems
 

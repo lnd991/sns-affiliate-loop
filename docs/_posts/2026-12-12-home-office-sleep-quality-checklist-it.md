@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=sleep%20quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa non c'è il pendolarismo, e il confine tra la fine del lavoro e l'ora di dormire tende a diventare sfumato. Qui raccogliamo, in ordine di facilità di esecuzione, una checklist per valutare da soli la qualità del sonno. Non è un giudizio di natura medica: usatela come riferimento per rivedere il vostro ritmo quotidiano.
 

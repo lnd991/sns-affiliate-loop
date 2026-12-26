@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettendo un copricavi sotto il supporto monitor potete nascondere i cavi penzolanti, che così intralciano meno i piedi e la pulizia. Tuttavia non basta che «il copricavi entri sotto il supporto». Molti copricavi si infilano dall'estremità, i connettori sono più spessi del cavo stesso e gli alimentatori AC producono calore. Misurando prima dell'acquisto cavi da raggruppare, copricavi, supporto e scrivania, riducete il rischio di dover rifare il passaggio all'arrivo. Per la scelta del supporto consultate [Controlli prima di introdurre un supporto monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/), per il tipo che sostiene lo schermo [«Controlli prima di introdurre un supporto monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), per il tipo che serve solo a raggruppare [Controlli prima di introdurre una guaina per cavi](/sns-affiliate-loop/it/2026/12/12/cable-sleeve-checklist/) e per la canalina [«Controlli prima di introdurre una canalina per cavi da monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-cable-tray-checklist/).
 

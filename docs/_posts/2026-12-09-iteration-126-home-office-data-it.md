@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad aumentare. Una gestione sistematica dei dati permette di mantenere efficienza e qualità del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, anche come attività secondaria, i dati di lavoro tendono ad aumentare. Una gestione sistematica dei dati permette di mantenere efficienza e qualità del lavoro.
 
 ## Principi di base della gestione dei dati
 

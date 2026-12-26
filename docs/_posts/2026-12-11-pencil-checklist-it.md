@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si scrivono bozze o appunti, può essere utile valutare l'acquisto di matite. Prima di sceglierle è importante verificare l'ambito di ciò che si scrive e il luogo in cui riporle. Per preparare il posto dove scrivere consulta anche [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per gli strumenti con cui marcare [Controlli prima di acquistare un evidenziatore](/sns-affiliate-loop/it/2026/12/11/highlighter-checklist/).
 

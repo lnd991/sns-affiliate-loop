@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20lead%20generation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La raccolta di potenziali clienti non dura a lungo se si parte dall'aumentare il numero di pubblicazioni. Decidendo prima «dove pubblicare, da dove arrivano le richieste e come conservare le risposte» si può rispondere senza panico quando arriva un contatto. Se vuoi preparare l'ingresso delle pubblicazioni, vedi [i controlli prima di preparare il portfolio](/sns-affiliate-loop/it/2026/12/12/portfolio-preparation-checklist/); se vuoi decidere prima cosa offrire, [la verifica del menu dei servizi](/sns-affiliate-loop/it/2026/12/12/freelance-service-menu-checklist/); se vuoi creare contatti periodici, anche i [controlli prima di introdurre una newsletter](/sns-affiliate-loop/it/2026/12/12/freelance-newsletter-checklist/).
 

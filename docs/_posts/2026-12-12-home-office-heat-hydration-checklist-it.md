@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=heat%20hydration&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, non avendo spostamenti, si tende a sopportare il caldo e continuare a lavorare. Il colpo di calore può verificarsi anche in casa. Riassumiamo le contromisure al caldo estivo e l'idratazione nell'ordine da seguire prima del lavoro.
 

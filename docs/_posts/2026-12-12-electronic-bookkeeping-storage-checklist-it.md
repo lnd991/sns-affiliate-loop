@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20bookkeeping%20storage&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Conservare fatture e ricevute su carta o come dati incide direttamente sul carico di lavoro contabile e sulla possibilità di ricerca. La legge giapponese sulla conservazione elettronica dei libri contabili prevede requisiti diversi a seconda dell'oggetto e del metodo di conservazione.
 

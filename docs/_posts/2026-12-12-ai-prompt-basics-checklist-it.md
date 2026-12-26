@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt%20basics&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando un'istruzione all'IA non funziona, spesso la causa non è la capacità dell'IA ma «l'insufficienza delle informazioni fornite». Prima di premere il pulsante di invio, controllare in ordine questi sei punti riduce le ripetizioni.
 

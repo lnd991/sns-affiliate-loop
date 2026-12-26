@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=content%20marketing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nella pubblicazione di contenuti per il lavoro secondario, più della quantità conta restringere «a chi e a quale problema» si risponde, e questo rende più facile continuare. Se il tema è vago, si finisce per stancarsi ogni volta che si cercano nuovi argomenti. Qui riassumiamo come raccogliere i temi di pubblicazione dai registri del lavoro svolto e come trasformarli in un piano di aggiornamento sostenibile. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nella pubblicazione di contenuti per il lavoro secondario, più della quantità conta restringere «a chi e a quale problema» si risponde, e questo rende più facile continuare. Se il tema è vago, si finisce per stancarsi ogni volta che si cercano nuovi argomenti. Qui riassumiamo come raccogliere i temi di pubblicazione dai registri del lavoro svolto e come trasformarli in un piano di aggiornamento sostenibile.
 
 ## Principi di base del content marketing
 

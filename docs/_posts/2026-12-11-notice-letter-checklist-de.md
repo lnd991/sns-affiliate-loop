@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie zu einer Veranstaltung oder einem Verfahren einladen, beeinflusst die Verständlichkeit von Datum und Rückmeldeadresse, was die Empfänger tun. Ein Einladungsschreiben wird vollständiger, wenn Sie vorher die Reihenfolge der Inhalte festlegen. Weitere Orientierung bieten auch Checklisten für Dankesschreiben und Begleitschreiben. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie zu einer Veranstaltung oder einem Verfahren einladen, beeinflusst die Verständlichkeit von Datum und Rückmeldeadresse, was die Empfänger tun. Ein Einladungsschreiben wird vollständiger, wenn Sie vorher die Reihenfolge der Inhalte festlegen. Weitere Orientierung bieten auch Checklisten für Dankesschreiben und Begleitschreiben.
 
 ## Prüfpunkte vor dem Verfassen
 

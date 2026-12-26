@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie von zu Hause aus arbeiten, hängt die Wahl zwischen Notebook und Desktop-PC vom Arbeitsinhalt ab. Wer Mobilität braucht, ist mit einem Notebook gut bedient; wer Erweiterbarkeit und Leistung benötigt, eher mit einem Desktop-PC. Hier fassen wir die Entscheidungspunkte nach OS-Anforderungen und Arbeitsinhalt zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie von zu Hause aus arbeiten, hängt die Wahl zwischen Notebook und Desktop-PC vom Arbeitsinhalt ab. Wer Mobilität braucht, ist mit einem Notebook gut bedient; wer Erweiterbarkeit und Leistung benötigt, eher mit einem Desktop-PC. Hier fassen wir die Entscheidungspunkte nach OS-Anforderungen und Arbeitsinhalt zusammen.
 
 ## OS-Anforderungen
 

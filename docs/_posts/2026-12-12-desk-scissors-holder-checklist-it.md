@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20scissors%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le forbici sono uno strumento usato spesso al lavoro sulla scrivania, ma se le lasci in giro la lama tocca tavolo e documenti e ogni volta devi cercarle. Il portaforbici è lo strumento che le raccoglie in un posto fisso proteggendo la punta, ma se dimensioni e posizione non sono adatte portano a insoddisfazione: «non entrano», «si ribalta», «anzi sono più difficili da estrarre». Decidere prima con concretezza quali forbici riporre e dove metterle è la scorciatoia per ridurre gli errori di scelta.
 

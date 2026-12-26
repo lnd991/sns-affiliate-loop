@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Termine verwalten möchten, kann ein Terminplaner infrage kommen. Prüfen Sie vor der Auswahl, welche Termine Sie eintragen und welche Größe für Sie passt. Ergänzend können Sie die Prüfpunkte für Tischkalender und Notizbücher heranziehen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Termine verwalten möchten, kann ein Terminplaner infrage kommen. Prüfen Sie vor der Auswahl, welche Termine Sie eintragen und welche Größe für Sie passt. Ergänzend können Sie die Prüfpunkte für Tischkalender und Notizbücher heranziehen.
 
 ## Prüfpunkte vor der Anschaffung
 

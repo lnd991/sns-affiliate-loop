@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9A%97%E5%8F%B7%E5%8C%96%20USB%E3%83%A1%E3%83%A2%E3%83%AA&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa o nel lavoro secondario, i materiali dei clienti, le fatture e i file di progetto in lavorazione tendono a concentrarsi su un solo notebook o su una chiavetta USB. La crittografia protegge il contenuto in caso di smarrimento o furto del dispositivo, ma non sostituisce il backup né le verifiche prima della condivisione.
 

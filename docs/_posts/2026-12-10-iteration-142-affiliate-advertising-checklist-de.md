@@ -16,7 +16,7 @@ Bei Affiliate-Werbung ist es wichtig, dass Leserinnen und Leser frei und vernün
 
 ## 1. Kennzeichnen Sie an gut sichtbarer Stelle, dass es sich um Werbung handelt
 
-- Bei Artikeln mit Affiliate-Werbung kennzeichnen Sie dies etwa mit „Dieser Artikel enthält Affiliate-Werbung.“ Verwenden lassen sich Begriffe und Formulierungen wie „Werbung“, „Anzeige“, „Promotion“ oder „PR“, an denen Endverbraucher erkennen, dass es sich um eine Angabe des Anbieters handelt.
+- Bei Artikeln mit Affiliate-Werbung kennzeichnen Sie dies etwa mit „“ Verwenden lassen sich Begriffe und Formulierungen wie „Werbung“, „Anzeige“, „Promotion“ oder „PR“, an denen Endverbraucher erkennen, dass es sich um eine Angabe des Anbieters handelt.
 - Machen Sie erkennbar, welche Links oder Banner Werbung sind und worin sie sich vom eigentlichen Artikeltext unterscheiden. Entscheidend ist, dass sich dies aus der gesamten Kennzeichnung ergibt; prüfen Sie auch Schriftgröße, Farbe und Platzierung.
 - Auch wenn am Seitenanfang nur steht, dass diese Website Werbung verwendet, prüfen Sie, ob beim Betrachten des einzelnen Artikels oder Beitrags erkennbar ist, dass es sich um eine Angabe des Anbieters handelt. An Stellen, an denen Verwechslung droht, kennzeichnen Sie in der Nähe, dass der Inhalt vom Werbetreibenden bereitgestellt oder beauftragt wurde.
 - Bei Beiträgen, Kommentaren oder Bewertungen, die auf Beauftragung, Bereitstellung, Vergütung, Gegenleistung oder redaktioneller Bearbeitung durch den Werbetreibenden beruhen, erwecken Sie nicht den Anschein einer freiwilligen Kundenstimme. Fällt der Inhalt unter eine „Angabe des Anbieters“, kennzeichnen Sie dies deutlich, und verschweigen Sie unabhängig davon, ob eine solche Angabe vorliegt, die Tatsachen wie Bereitstellung, Beauftragung, Vergütung, Gegenleistung oder Bearbeitung nicht. Eine kostenlose Bereitstellung oder eine bloße Bitte um einen Beitrag erfordert nicht immer dieselbe Zusatzkennzeichnung; prüfen Sie daher die einzelnen Ausnahmen der Japanischen Verbraucherbehörde (Consumer Affairs Agency, CAA), den tatsächlichen Geschäftsvorgang sowie die Bedingungen der ASP und Werbetreibenden.
@@ -55,8 +55,6 @@ Im Folgenden geht es um die Prüfung von Werbebetrieb, Vertrag und individuellen
 2. Trennen Sie Fakten, Empfehlung, Werbeaussagen der Werbetreibenden und Unbestätigtes, und vermeiden Sie unbegründete Aussagen zur Güte oder zu Vorteilen.
 3. Prüfen Sie Genehmigungen von Werbetreibenden, Produkten und Programmen getrennt von den Bedingungen der ASP, Werbetreibenden und einzelnen Programme.
 4. Dokumentieren Sie Primärquellen, Prüfdatum, erneute Prüfung und Abbruchbedingungen, und überprüfen Sie veränderliche Inhalte regelmäßig.
-
-Dieser Artikel enthält Affiliate-Werbung.
 
 ## Quellen
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Lavorare seduti a lungo da casa può causare mal di schiena, rigidità alle spalle e problemi di circolazione. Scegliendo una sedia da scrivania adeguata e adottando una postura ergonomica si riduce il carico sul corpo; qui organizziamo strumenti e metodi per migliorare l'efficienza del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Lavorare seduti a lungo da casa può causare mal di schiena, rigidità alle spalle e problemi di circolazione. Scegliendo una sedia da scrivania adeguata e adottando una postura ergonomica si riduce il carico sul corpo; qui organizziamo strumenti e metodi per migliorare l'efficienza del lavoro.
 
 ## Come scegliere una sedia da scrivania
 

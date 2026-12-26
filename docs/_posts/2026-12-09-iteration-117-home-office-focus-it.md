@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Con il passaggio al lavoro da casa è venuta meno la limitazione della concentrazione dovuta all'ambiente fisico, come avveniva in ufficio. In compenso, però, diventa più importante il controllo della concentrazione da parte di ciascuno. Proponiamo un ambiente e abitudini per aumentare la concentrazione ed evitare il multitasking. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Con il passaggio al lavoro da casa è venuta meno la limitazione della concentrazione dovuta all'ambiente fisico, come avveniva in ufficio. In compenso, però, diventa più importante il controllo della concentrazione da parte di ciascuno. Proponiamo un ambiente e abitudini per aumentare la concentrazione ed evitare il multitasking.
 
 ## Creare un ambiente per la concentrazione
 

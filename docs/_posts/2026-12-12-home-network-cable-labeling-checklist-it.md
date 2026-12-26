@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A9%E3%83%99%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando aumentano router, switch, NAS e dispositivi intorno alla scrivania, i cavi LAN, simili tra loro, finiscono in fasci uguali e non si capisce più quale sia collegato a cosa. L'etichetta non è la fine del lavoro: è importante lasciare una traccia leggibile in seguito. Prima di iniziare, leggere [Verifica prima di creare lo schema della rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-diagram-checklist/), la [Checklist prima dell'inventario dei dispositivi di rete di casa](/sns-affiliate-loop/it/2026/12/12/home-network-device-inventory-checklist/) e [Verifica prima dell'acquisto di un cavo LAN](/sns-affiliate-loop/it/2026/12/11/lan-cable-checklist/) aiuta ad allineare con le stesse parole i nomi dei dispositivi e il quadro generale del cablaggio.
 

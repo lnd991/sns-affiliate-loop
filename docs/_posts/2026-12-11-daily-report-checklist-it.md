@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lasciare una breve registrazione alla fine della giornata aiuta a definire più facilmente la scaletta del mattino successivo. Il rapporto giornaliero dura nel tempo se si decide in anticipo in che momento scrivere cosa e cosa rimandare. Per il metodo di riepilogo settimanale, consulta anche [Controlli prima di introdurre un rapporto settimanale — i numeri da raccogliere e i controlli prima di condividerlo](/sns-affiliate-loop/it/2026/12/11/weekly-report-checklist/), per le registrazioni delle riunioni [Controlli prima di redigere il verbale di riunione — voci da scrivere e verifica prima della condivisione](/sns-affiliate-loop/it/2026/12/11/minutes-checklist/). 
 

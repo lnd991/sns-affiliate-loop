@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie einen Speicherort für Arbeitsdaten einrichten möchten, kann die Anschaffung einer externen SSD infrage kommen. Vor der Auswahl ist es wichtig, den Anschluss und den Umfang der zu speichernden Daten zu prüfen. Zum Vorgehen beim Backup lesen Sie auch PC-Backup und Wiederherstellung, und zum Netzwerkspeicher die Checks vor der Anschaffung eines NAS für zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie einen Speicherort für Arbeitsdaten einrichten möchten, kann die Anschaffung einer externen SSD infrage kommen. Vor der Auswahl ist es wichtig, den Anschluss und den Umfang der zu speichernden Daten zu prüfen. Zum Vorgehen beim Backup lesen Sie auch PC-Backup und Wiederherstellung, und zum Netzwerkspeicher die Checks vor der Anschaffung eines NAS für zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

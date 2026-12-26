@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20edit%20pc&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei einem PC für die Videobearbeitung sollten Sie den Kauf erst entscheiden, nachdem Sie die Systemanforderungen der Bearbeitungssoftware geprüft haben. Hier fassen wir es aus der Perspektive zusammen, den Support-Status des Betriebssystems und die Systemanforderungen der Bearbeitungssoftware zu prüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei einem PC für die Videobearbeitung sollten Sie den Kauf erst entscheiden, nachdem Sie die Systemanforderungen der Bearbeitungssoftware geprüft haben. Hier fassen wir es aus der Perspektive zusammen, den Support-Status des Betriebssystems und die Systemanforderungen der Bearbeitungssoftware zu prüfen.
 
 ## Erforderliche Betriebssystem- und Softwareanforderungen für die Videobearbeitung
 

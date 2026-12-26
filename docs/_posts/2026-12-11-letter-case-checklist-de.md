@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Post oder Umschläge gesammelt ablegen möchten, kann die Anschaffung eines Briefkastens infrage kommen. Bevor Sie einen auswählen, ist es wichtig, den Bereich der unterzubringenden Post und den Aufstellort zu prüfen. Zur Aufbewahrung von Dokumenten im Aufstellen lesen Sie auch [die Checks vor der Anschaffung eines Aktenständers](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/), und zum Platz für Kleinigkeiten [die Checks vor der Anschaffung eines Schreibtischtabletts](/sns-affiliate-loop/de/2026/12/11/desk-tray-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

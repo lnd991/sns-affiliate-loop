@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lavora da casa, si usano PC, smartphone e il Wi-Fi domestico per elaborare informazioni di lavoro. A differenza dell'ufficio, occorre gestire da soli la protezione dei dispositivi e delle comunicazioni, per questo è importante verificare le misure di sicurezza informatica.
 

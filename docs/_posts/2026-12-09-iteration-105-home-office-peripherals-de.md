@@ -48,8 +48,6 @@ Für Details zur Verkabelung lesen Sie den Artikel zur Kabelordnung, für die Pr
 - Auch den Standard der anzuschließenden Geräte prüfen
 - Kabel mit Wanne und Clips bündeln und den Fußbereich sicher halten
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 ## Quellen
 
 - Japanisches Ministerium für Gesundheit, Arbeit und Soziales „Leitlinie zum Arbeitsschutz bei der Arbeit an Informationsgeräten": [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (geprüft am: 2026-12-09)

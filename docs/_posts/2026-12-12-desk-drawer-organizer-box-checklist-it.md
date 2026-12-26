@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawer%20organizer%20box&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nei cassetti si mescolano facilmente penne, clip, post-it, cavi, forbici e così via, e ogni volta che si cerca qualcosa ci si ferma. Le scatole organizzatrici sono uno strumento per dividere il cassetto in scomparti e dare un posto fisso agli oggetti. Però, se le dimensioni esterne non sono giuste, la scatola si inceppa davanti oppure il coperchio e i divisori urtano e non si chiude. Misurare prima dell'acquisto le dimensioni interne del cassetto e gli oggetti da riporre riduce il rischio di scoprire dopo che «non entra». 
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20school&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Videoschnitt lässt sich auf verschiedene Weise lernen: im Selbststudium, mit Büchern, Onlinekursen, Schulen und mehr. Bei Kursen kommt es nach der Anmeldung leicht zu Problemen mit Kündigung oder Rückerstattung. Deshalb legen wir vor dem Klick auf den Anmeldebutton fest, welche Punkte wir prüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Videoschnitt lässt sich auf verschiedene Weise lernen: im Selbststudium, mit Büchern, Onlinekursen, Schulen und mehr. Bei Kursen kommt es nach der Anmeldung leicht zu Problemen mit Kündigung oder Rückerstattung. Deshalb legen wir vor dem Klick auf den Anmeldebutton fest, welche Punkte wir prüfen.
 
 ## 1. Gesetzlich geforderte Angaben
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Bücher gesammelt aufbewahren möchten, kann die Anschaffung eines Bücherregals infrage kommen. Bevor Sie eines auswählen, ist es wichtig, den Bereich der unterzubringenden Bücher und den Aufstellort zu prüfen. Zum Aufstellen von Büchern lesen Sie auch [die Checks vor der Anschaffung eines Buchendes](/sns-affiliate-loop/de/2026/12/11/bookend-checklist/), und zur Aufbewahrung von Dokumenten [die Checks vor der Anschaffung eines Aktenständers](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

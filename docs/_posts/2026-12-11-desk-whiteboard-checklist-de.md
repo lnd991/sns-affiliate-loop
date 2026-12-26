@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B077TGBB72/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Notizen und Termine auf dem Schreibtisch ordnen möchten, kann die Anschaffung eines Schreibtisch-Whiteboards infrage kommen. Vor der Auswahl ist es wichtig, den Aufstellort und die Schreibutensilien zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch den Artikel über die Schreibtischorganisation für die Heimarbeit, und zur Ordnung der Schreibumgebung die Checks vor der Anschaffung eines Buchständers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Notizen und Termine auf dem Schreibtisch ordnen möchten, kann die Anschaffung eines Schreibtisch-Whiteboards infrage kommen. Vor der Auswahl ist es wichtig, den Aufstellort und die Schreibutensilien zu prüfen. Zur Anordnung auf dem Schreibtisch lesen Sie auch den Artikel über die Schreibtischorganisation für die Heimarbeit, und zur Ordnung der Schreibumgebung die Checks vor der Anschaffung eines Buchständers.
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Inhalte, die Sie auswendig lernen möchten, auf kleine Karten aufteilen, können Sie sie unterwegs mitnehmen und wiederholen. Die Handhabung von Vokabelkarten ändert sich je nachdem, ob die Menge, die auf eine Karte geschrieben wird, und die Bindung festgelegt sind. Zum Zusammenfassen in einem Notizbuch lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs, und zum Markieren und Wiederholen die Checks vor der Anschaffung eines Textmarkers.
 
 ## Prüfpunkte vor der Anschaffung

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Con il diffondersi del lavoro da casa, l'ambiente di rete domestico diventa la base del lavoro. Con adeguate misure di sicurezza e l'uso della VPN si costruisce un ambiente di accesso remoto sicuro e si proteggono i dati di lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Con il diffondersi del lavoro da casa, l'ambiente di rete domestico diventa la base del lavoro. Con adeguate misure di sicurezza e l'uso della VPN si costruisce un ambiente di accesso remoto sicuro e si proteggono i dati di lavoro.
 
 ## Misure di sicurezza per la rete domestica
 

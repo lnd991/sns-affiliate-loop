@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Ci sono occasioni in cui bisogna fare dei fori per rilegare i documenti in un raccoglitore. Con una perforatrice, la riuscita di fori puliti dipende dal fatto che la posizione dei fori e il numero di fogli da forare siano adatti ai documenti. Per gli strumenti di rilegatura consulta anche [Controlli prima di introdurre un raccoglitore ad anelli](/sns-affiliate-loop/it/2026/12/11/ring-file-checklist/), e per come raccogliere i documenti già forati i [controlli prima di acquistare un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 

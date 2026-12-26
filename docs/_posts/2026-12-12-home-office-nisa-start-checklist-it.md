@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=nisa%20start&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il NISA e un sistema che rende esenti da imposte i guadagni degli investimenti. Di norma plusvalenze e dividendi di azioni e fondi comuni sono soggetti a un'imposta di circa il 20%, ma i profitti dei prodotti investiti nel conto NISA sono esenti ([Agenzia dei servizi finanziari «Conoscere il NISA»](https://www.fsa.go.jp/policy/nisa2/know/)). Poiche i liberi professionisti hanno entrate molto variabili, e importante iniziare dopo aver compreso i limiti del sistema e la facilite di prelievo, distinguendo tra riserva per le spese di vita e fondi per la pensione.
 

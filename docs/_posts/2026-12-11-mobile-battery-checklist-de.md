@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie unterwegs Smartphone oder Tablet nutzen, kann sich die Anschaffung einer Powerbank anbieten. Vor der Auswahl ist es wichtig, die Kapazitätsangabe, die Anschlüsse zum Laden und die einfache Mitnahme zu prüfen. Zur Prüfung der Anschlussumgebung lesen Sie auch die [Checks vor der Anschaffung eines USB-C-Hubs](/sns-affiliate-loop/de/2026/12/11/usb-c-hub-checklist/), und zur Platzierung die [Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie unterwegs Smartphone oder Tablet nutzen, kann sich die Anschaffung einer Powerbank anbieten. Vor der Auswahl ist es wichtig, die Kapazitätsangabe, die Anschlüsse zum Laden und die einfache Mitnahme zu prüfen. Zur Prüfung der Anschlussumgebung lesen Sie auch die [Checks vor der Anschaffung eines USB-C-Hubs](/sns-affiliate-loop/de/2026/12/11/usb-c-hub-checklist/), und zur Platzierung die [Checks vor der Anschaffung eines Smartphone-Ständers](/sns-affiliate-loop/de/2026/12/11/smartphone-stand-checklist/).
 
 ## Prüfpunkte vor der Anschaffung
 

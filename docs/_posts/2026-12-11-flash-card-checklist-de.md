@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie die Anschaffung von Lernkarten für das Lernen in Betracht ziehen, ist es wichtig, den zu lernenden Bereich und die Aufbewahrungsmethode vor der Auswahl zu prüfen. Passen Sie die Größe und die Transportmethode an den zu lernenden Bereich an. Als Nachschlageweise lesen Sie auch [die Checks vor der Anschaffung eines elektronischen Wörterbuchs](/sns-affiliate-loop/de/2026/12/11/electronic-dictionary-checklist/) und [die Checks vor der Anschaffung eines Whiteboards für den Schreibtisch](/sns-affiliate-loop/de/2026/12/11/desk-whiteboard-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

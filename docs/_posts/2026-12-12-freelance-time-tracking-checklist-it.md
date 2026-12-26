@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20time%20tracking&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Registrare le ore di lavoro non continua solo premendo un timer. Se decidi in anticipo cosa contare come singola voce, a quale lavoro attribuirla e a cosa servono i numeri raccolti, eviti la situazione di fine mese in cui «il totale c'è ma non serve a nulla». Per il modo di ricavare la tariffa dal tempo consulta anche la [verifica preliminare sul calcolo della tariffa da freelance](/sns-affiliate-loop/it/2026/12/12/freelance-rate-calculation-checklist/), per il flusso che riflette le ore lavorate nelle fatture la [checklist prima dell'emissione della fattura da freelance](/sns-affiliate-loop/it/2026/12/12/invoice-issuance-checklist/), e per come creare i preventivi la [verifica preliminare sul modello di preventivo da freelance](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/).
 

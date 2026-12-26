@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente als dicken Bündel aufbewahren möchten, erleichtert es die Wahl, wenn Sie zuvor das Heftmittel und die Härte des Umschlags einer Aktenmappe betrachten. Da flache Heftmittel Dokumente im gestapelten Zustand einklemmen, entscheiden Sie über die Dicke und den Bereich der zu hebftenden Dokumente und suchen Sie dann das Passende aus. Zur Unterstützung lesen Sie auch [die Checks vor der Anschaffung eines Ringbuchordners](/sns-affiliate-loop/de/2026/12/11/binder-checklist/) und [die Checks vor der Anschaffung eines Klarsichtbuchs](/sns-affiliate-loop/de/2026/12/11/clear-book-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

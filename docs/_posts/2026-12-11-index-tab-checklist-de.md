@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Kennzeichnungen an den Rändern von Dokumenten oder Notizen anbringen möchten, um die Suchzeit zu verkürzen, kann die Anschaffung von Register-Laschen infrage kommen. Bevor Sie kaufen, schreiben Sie auf, an welchen Seiten oder Dokumenten Sie Überschriften anbringen und wo Sie die Laschen kleben möchten, um die Auswahl zu erleichtern. Zum Zusammenfassen von Dokumenten lesen Sie auch [die Checks vor der Anschaffung einer Klarsichtmappe](/sns-affiliate-loop/de/2026/12/11/clear-file-checklist/), und zur Ordnung gehefteter Dokumente [die Checks vor der Anschaffung eines Ringbuchordners](/sns-affiliate-loop/de/2026/12/11/binder-checklist/). Um den Aufwand des erneuten Ablösens nach dem Aufkleben zu reduzieren, vergewissern Sie sich der Position, indem Sie sie einmal auf Papier zeichnen.
 
 ## Prüfpunkte vor der Anschaffung

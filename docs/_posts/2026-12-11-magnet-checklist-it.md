@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si fissano carta o piccoli oggetti con le calamite, è più facile scegliere se prima si controllano sia l'oggetto da fissare sia la superficie. È importante verificare se l'oggetto da fissare è di un materiale che aderisce al magnete e se la superficie è metallica. Per controlli simili consulta anche [Controlli prima di introdurre una puntina da disegno](/sns-affiliate-loop/it/2026/12/11/push-pin-checklist/) e i [controlli prima di acquistare una lavagnetta bianca da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-whiteboard-checklist/).
 

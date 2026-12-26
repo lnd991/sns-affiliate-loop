@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Daten wie Fotos oder Dokumente speichern, kann die Anschaffung einer externen HDD infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu speichernden Daten und die Anschlussart zu prüfen. Zum Vergleich externer Speichermedien lesen Sie auch die Prüfung vor der Anschaffung einer externen SSD, und zum Umgang mit Daten auf dem PC die PC-Sicherung für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Daten wie Fotos oder Dokumente speichern, kann die Anschaffung einer externen HDD infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu speichernden Daten und die Anschlussart zu prüfen. Zum Vergleich externer Speichermedien lesen Sie auch die Prüfung vor der Anschaffung einer externen SSD, und zum Umgang mit Daten auf dem PC die PC-Sicherung für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

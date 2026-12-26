@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Le informazioni e le conoscenze trattate nel lavoro da casa e nel lavoro secondario sono un patrimonio importante che si accumula nel tempo. Con una gestione sistematica delle informazioni e della conoscenza si crea un ambiente che migliora l'apprendimento, il lavoro e la creatività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Le informazioni e le conoscenze trattate nel lavoro da casa e nel lavoro secondario sono un patrimonio importante che si accumula nel tempo. Con una gestione sistematica delle informazioni e della conoscenza si crea un ambiente che migliora l'apprendimento, il lavoro e la creatività.
 
 ## Fondamenti della gestione delle informazioni
 

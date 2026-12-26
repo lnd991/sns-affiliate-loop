@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Notizen oder Dokumente provisorisch befestigen möchten, kann die Anschaffung von Malerkrepp infrage kommen. Bevor Sie es auswählen, ist es wichtig, den Klebebereich und die Größe zu prüfen. Zur Unterstützung lesen Sie auch die Checks vor der Anschaffung von Haftnotizen und die Checks vor der Anschaffung eines Notizbuchs.
 
 ## Prüfpunkte vor der Anschaffung

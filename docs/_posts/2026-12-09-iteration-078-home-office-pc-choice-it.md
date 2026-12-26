@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora da casa, la scelta tra PC portatile e desktop dipende dal tipo di attività. Se si cerca mobilità è adatto il portatile, se si cercano espandibilità e prestazioni è adatto il desktop. Qui riassumiamo i punti di decisione in base ai requisiti del sistema operativo e alle attività. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa, la scelta tra PC portatile e desktop dipende dal tipo di attività. Se si cerca mobilità è adatto il portatile, se si cercano espandibilità e prestazioni è adatto il desktop. Qui riassumiamo i punti di decisione in base ai requisiti del sistema operativo e alle attività.
 
 ## Requisiti del sistema operativo
 

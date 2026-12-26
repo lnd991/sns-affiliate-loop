@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Dokumente nicht verrutschen sollen, kann ein Briefbeschwerer infrage kommen. Prüfen Sie vor der Auswahl, welche Dokumente Sie beschweren und wo Sie ihn ablegen möchten. Zum Binden und Ordnen von Dokumenten sind außerdem Prüfpunkte zu Ordnern und Papierschneidern hilfreich. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Dokumente nicht verrutschen sollen, kann ein Briefbeschwerer infrage kommen. Prüfen Sie vor der Auswahl, welche Dokumente Sie beschweren und wo Sie ihn ablegen möchten. Zum Binden und Ordnen von Dokumenten sind außerdem Prüfpunkte zu Ordnern und Papierschneidern hilfreich.
 
 ## Prüfpunkte vor der Anschaffung
 

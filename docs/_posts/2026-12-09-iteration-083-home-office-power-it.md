@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=power%20strip&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Riassumiamo come scegliere alimentazione e prese per PC, monitor, stampanti e altre periferiche usate nel lavoro da casa, e i punti per un cablaggio sicuro. Collegare apparecchiature che superano la capacità di una presa domestica comporta rischi di surriscaldamento e incendio. Qui presentiamo le nozioni di base sulla sicurezza elettrica e come scegliere le apparecchiature di cablaggio adatte a un ufficio in casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Riassumiamo come scegliere alimentazione e prese per PC, monitor, stampanti e altre periferiche usate nel lavoro da casa, e i punti per un cablaggio sicuro. Collegare apparecchiature che superano la capacità di una presa domestica comporta rischi di surriscaldamento e incendio. Qui presentiamo le nozioni di base sulla sicurezza elettrica e come scegliere le apparecchiature di cablaggio adatte a un ufficio in casa.
 
 ## Conoscenze di base sulle prese e calcolo del carico
 

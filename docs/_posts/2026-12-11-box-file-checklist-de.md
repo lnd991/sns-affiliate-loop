@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente gesammelt in einer Schachtel zusammenfassen und im Regal aufbewahren möchten, nimmt ein Box-Datei weniger Platz ein als das flache Ablegen. Die Handlichkeit einer Box-Datei ändert sich je nachdem, ob die Maße im montierten Zustand zum Aufstellort passen. Zum Aufstellen von Akten lesen Sie auch die Checks vor der Anschaffung einer Aktenbox, und zum Heften von Dokumenten [die Checks vor der Anschaffung eines Ringbuchordners](/sns-affiliate-loop/de/2026/12/11/binder-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

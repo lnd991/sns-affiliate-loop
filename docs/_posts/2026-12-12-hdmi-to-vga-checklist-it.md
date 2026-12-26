@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI-VGA%E5%A4%89%E6%8F%9B%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si vuole inviare l'immagine da un notebook o da un desktop con sola porta HDMI a un vecchio monitor o a un proiettore dotato solo di VGA, si usa un adattatore da HDMI a VGA. HDMI trasmette video e audio in digitale, mentre VGA trasmette solo il video in analogico: non serve quindi un semplice cavo che cambia la forma, ma un adattatore con un chip di conversione. La differenza rispetto ai prodotti in direzione opposta è trattata in [Verifica prima dell'acquisto di un adattatore da VGA a HDMI](/sns-affiliate-loop/2026/12/12/vga-to-hdmi-adapter-checklist/), mentre per riconoscere le porte del monitor si veda [Verifica prima dell'acquisto delle porte di connessione del monitor](/sns-affiliate-loop/it/2026/12/12/monitor-port-selection-checklist/). Per il lato cavo HDMI, consultare anche [Verifica prima dell'acquisto di un cavo HDMI](/sns-affiliate-loop/it/2026/12/12/hdmi-cable-selection-checklist/).
 

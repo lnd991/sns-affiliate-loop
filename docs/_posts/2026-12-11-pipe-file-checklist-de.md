@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei einem Ordner mit Stangenmechanik werden Dokumente eingelegt und anschließend die Stangen geschlossen. Daher empfiehlt es sich, vorab die Bedienung und den Ablageort zu prüfen. Achten Sie darauf, ob sich die Mechanik vollständig schließen lässt und die Lochung der Dokumente zu den Stangen passt. Ergänzend können Sie die Prüfpunkte für Ordner und Flachhefter heranziehen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei einem Ordner mit Stangenmechanik werden Dokumente eingelegt und anschließend die Stangen geschlossen. Daher empfiehlt es sich, vorab die Bedienung und den Ablageort zu prüfen. Achten Sie darauf, ob sich die Mechanik vollständig schließen lässt und die Lochung der Dokumente zu den Stangen passt. Ergänzend können Sie die Prüfpunkte für Ordner und Flachhefter heranziehen.
 
 ## Prüfpunkte vor der Anschaffung
 

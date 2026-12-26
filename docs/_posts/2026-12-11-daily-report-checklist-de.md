@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CY9BQW8L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie am Ende eines Tages kurz eine Aufzeichnung hinterlassen, lässt sich die Planung für den nächsten Morgen leichter festlegen. Ein Tagesbericht ist leichter durchzuhalten, wenn Sie entschieden haben, zu welchem Zeitpunkt Sie was schreiben und was Sie übertragen. Zur Zusammenfassung auf Wochenbasis lesen Sie auch die Checks vor der Anschaffung eines Wochenberichts, und zur Besprechungsaufzeichnung die Checks vor der Anschaffung eines Protokolls.
 
 ## Punkte vor dem Feierabend

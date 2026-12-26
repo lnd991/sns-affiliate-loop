@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Per proteggere i dati del PC usato nel lavoro da casa, organizziamo le procedure di backup e ripristino del sistema. Windows 11 dispone di funzioni di backup utilizzabili subito con la configurazione iniziale. Qui, sulla base delle linee guida di Microsoft, organizziamo la configurazione del backup preventivo e le procedure di ripristino in caso di problemi al sistema. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per proteggere i dati del PC usato nel lavoro da casa, organizziamo le procedure di backup e ripristino del sistema. Windows 11 dispone di funzioni di backup utilizzabili subito con la configurazione iniziale. Qui, sulla base delle linee guida di Microsoft, organizziamo la configurazione del backup preventivo e le procedure di ripristino in caso di problemi al sistema.
 
 ## Tipi di backup e scopi
 
@@ -23,20 +23,20 @@ Per proteggere i dati del PC usato nel lavoro da casa, organizziamo le procedure
 ## Procedura di configurazione
 
 1. **Preparare lo spazio di archiviazione**
-   - Salva su un disco rigido esterno o su un NAS. Con una capacità pari a 2-3 volte i dati in uso si ha un buon margine.
+ - Salva su un disco rigido esterno o su un NAS. Con una capacità pari a 2-3 volte i dati in uso si ha un buon margine.
 2. **Attivare la cronologia file**
-   - Da «Impostazioni» → «Sistema» → «Archiviazione» → «Cronologia file», seleziona l'unità esterna e attivala. Le cartelle principali come Documenti, Immagini, Musica e Desktop vengono salvate automaticamente.
+ - Da «Impostazioni» → «Sistema» → «Archiviazione» → «Cronologia file», seleziona l'unità esterna e attivala. Le cartelle principali come Documenti, Immagini, Musica e Desktop vengono salvate automaticamente.
 3. **Creare l'immagine del sistema**
-   - Dal Pannello di controllo, «Sistema e sicurezza» → «Backup e ripristino», fai clic su «Crea immagine del sistema». Seleziona l'unità di destinazione e avvia la creazione. Si consiglia di crearla periodicamente.
+ - Dal Pannello di controllo, «Sistema e sicurezza» → «Backup e ripristino», fai clic su «Crea immagine del sistema». Seleziona l'unità di destinazione e avvia la creazione. Si consiglia di crearla periodicamente.
 
 ## Procedura di ripristino in caso di problemi
 
 1. **Preparare un disco di ripristino all'avvio**
-   - Se esegui «Crea disco di ripristino del sistema» al momento della creazione dell'immagine, ti sarà utile quando il PC non si avvia.
+ - Se esegui «Crea disco di ripristino del sistema» al momento della creazione dell'immagine, ti sarà utile quando il PC non si avvia.
 2. **Ripristino dal backup**
-   - Riavvia il PC e, con F11 o Maiusc + pulsante di accensione, procedi in quest'ordine: «Risoluzione dei problemi» → «Opzioni avanzate» → «Ripristino immagine del sistema». Segui le istruzioni visualizzate per il ripristino.
+ - Riavvia il PC e, con F11 o Maiusc + pulsante di accensione, procedi in quest'ordine: «Risoluzione dei problemi» → «Opzioni avanzate» → «Ripristino immagine del sistema». Segui le istruzioni visualizzate per il ripristino.
 3. **Ripristino dalla cronologia file**
-   - Da «Impostazioni» → «Aggiornamento e sicurezza» → «Backup» → «Cronologia file», fai clic su «Ripristina file personali», seleziona i file necessari dalla destinazione e ripristinali.
+ - Da «Impostazioni» → «Aggiornamento e sicurezza» → «Backup» → «Cronologia file», fai clic su «Ripristina file personali», seleziona i file necessari dalla destinazione e ripristinali.
 
 Correlati: consulta anche [Aggiornamento e manutenzione del PC per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-079-home-office-pc-maintenance/) e [Organizzazione dei cassetti della scrivania](/sns-affiliate-loop/it/2026/12/09/iteration-103-home-office-drawer-organization/).
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn sich das Mauskabel auf dem Schreibtisch verhakt, entsteht bei jeder Bewegung Widerstand. Ein Mausbungee fixiert das Kabel mit einer Klemme und lässt es in der Nähe der Maus liegen, sodass sich das Kabel der Mausbewegung anpasst. Bevor Sie eines kaufen, messen Sie die Dicke des zu befestigenden Mauskabels und die Position, an der Sie das Bungee platzieren möchten. Zur Kabelbündelung lesen Sie auch [die Checks vor der Anschaffung von Kabelbindern](/sns-affiliate-loop/de/2026/12/11/cable-tie-checklist/), und für die Mausoberfläche [die Checks vor der Anschaffung einer Mausunterlage](/sns-affiliate-loop/de/2026/12/11/mouse-pad-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

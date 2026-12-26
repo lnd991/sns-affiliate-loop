@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20trio&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Riunire tre monitor su un unico supporto facilita l'allineamento del bordo inferiore degli schermi e libera spazio sulla scrivania. Tuttavia, se lo scegli con l'idea di uno o due monitor, può succedere che il piano si abbassi per il peso complessivo, che la larghezza dei tre schermi sporga dal piano o che solo lo schermo centrale non sia all'altezza giusta. La base è misurare peso e dimensioni dei piedini dei tuoi tre monitor e confrontarli con quanto indicato nel prodotto. Per le basi del supporto vedi [i controlli prima dell'acquisto di un supporto per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per come ragionare su un supporto largo vedi [i controlli prima dell'acquisto di un supporto per monitor largo](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wide-checklist/); se disponi gli schermi con bracci consulta anche [Verifiche prima di introdurre l'uso di due bracci per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-arm-double-checklist/).
 

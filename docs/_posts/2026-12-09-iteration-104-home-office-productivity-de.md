@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Im Homeoffice verschwimmen leicht die Grenzen zwischen Arbeitsbeginn und Feierabend. Wenn Sie festlegen, wie Sie die Arbeit beginnen und beenden, fällt der Wechsel der Konzentration leichter, und Sie können die Zeit verringern, in der Sie einfach weiterarbeiten. Hier fassen wir Gewohnheiten zusammen, die sich ohne Überforderung durchhalten lassen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Im Homeoffice verschwimmen leicht die Grenzen zwischen Arbeitsbeginn und Feierabend. Wenn Sie festlegen, wie Sie die Arbeit beginnen und beenden, fällt der Wechsel der Konzentration leichter, und Sie können die Zeit verringern, in der Sie einfach weiterarbeiten. Hier fassen wir Gewohnheiten zusammen, die sich ohne Überforderung durchhalten lassen.
 
 ## Vor Arbeitsbeginn
 

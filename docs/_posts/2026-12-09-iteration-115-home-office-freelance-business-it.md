@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Per chi lavora da casa o ha un'attività secondaria e guadagna come libero professionista, la registrazione delle spese e la fatturazione sono pratiche importanti per proteggere l'attività. Una corretta contabilizzazione delle spese e un flusso di fatturazione regolare prevengono problemi fiscali e confusione nella gestione. Ecco alcuni punti pratici sulla gestione delle spese e sulla fatturazione nel lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per chi lavora da casa o ha un'attività secondaria e guadagna come libero professionista, la registrazione delle spese e la fatturazione sono pratiche importanti per proteggere l'attività. Una corretta contabilizzazione delle spese e un flusso di fatturazione regolare prevengono problemi fiscali e confusione nella gestione. Ecco alcuni punti pratici sulla gestione delle spese e sulla fatturazione nel lavoro da casa.
 
 ## Fondamenti della deduzione delle spese
 

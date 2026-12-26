@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Papier schneiden möchten, ohne den Tisch zu beschädigen, ist eine Unterlage beruhigend. Die Handhabung einer Schneidematte ändert sich je nachdem, ob die Position der Maßstäbe und die Größe Ihrer eigenen Arbeit zusammenpassen. Zum Schneidwerkzeug lesen Sie auch die Checks vor der Anschaffung eines Cuttermessers, und zum Ziehen von Linien die Checks vor der Anschaffung eines Lineals.
 
 ## Prüfpunkte vor der Anschaffung

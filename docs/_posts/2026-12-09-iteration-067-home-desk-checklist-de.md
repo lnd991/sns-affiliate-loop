@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=home%20desk&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Anders als im Büro des Unternehmens können Sie den Arbeitsplatz zu Hause selbst gestalten. Dafür prüft ihn niemand für Sie. Die „Leitlinie zur Arbeitshygiene-Verwaltung bei der Arbeit mit Informationsgeräten" des japanischen Ministeriums für Gesundheit, Arbeit und Soziales zeigt, wie sich Umgebung und Arbeitsweise bei der Bildschirmarbeit gestalten lassen. Bevor Sie Stuhl oder Schreibtisch austauschen, prüfen Sie die vorhandene Umgebung anhand von sechs Punkten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Anders als im Büro des Unternehmens können Sie den Arbeitsplatz zu Hause selbst gestalten. Dafür prüft ihn niemand für Sie. Die „Leitlinie zur Arbeitshygiene-Verwaltung bei der Arbeit mit Informationsgeräten" des japanischen Ministeriums für Gesundheit, Arbeit und Soziales zeigt, wie sich Umgebung und Arbeitsweise bei der Bildschirmarbeit gestalten lassen. Bevor Sie Stuhl oder Schreibtisch austauschen, prüfen Sie die vorhandene Umgebung anhand von sechs Punkten.
 
 ## 1. Größe und Höhe des Schreibtischs
 

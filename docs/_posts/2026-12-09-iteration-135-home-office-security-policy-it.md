@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora da casa, aumentano le occasioni in cui si gestiscono da soli dispositivi, dati e account. Qui riassumiamo le regole da definire, nell'ordine di protezione delle informazioni, gestione degli accessi e risposta agli incidenti. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa, aumentano le occasioni in cui si gestiscono da soli dispositivi, dati e account. Qui riassumiamo le regole da definire, nell'ordine di protezione delle informazioni, gestione degli accessi e risposta agli incidenti.
 
 ## Principi di base della politica di sicurezza
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20project%20kickoff&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Anche dopo aver firmato il contratto e ricevuto l'incarico, se si inizia senza rileggere le condizioni («verifiche preliminari»), a ridosso della consegna emergono equivoci come «questo era incluso nel contratto?» o «i materiali non sono ancora arrivati». Le voci da controllare in fase contrattuale sono raccolte in [Checklist del contratto con il cliente](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), come conservare i verbali delle riunioni in [Verifiche prima delle note delle riunioni con il cliente](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/) e gli scambi dopo l'invio del preventivo in [Verifiche prima del follow-up del preventivo](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/). In questo articolo riassumo la procedura per verificare in 6 punti i presupposti dopo l'ordine, subito prima di iniziare l'incarico.
 

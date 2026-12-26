@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie einen Kreis zeichnen möchten, kann die Anschaffung eines Zirkels infrage kommen. Bevor Sie einen auswählen, ist es wichtig, die Größe des zu zeichnenden Kreises und den Ort, an dem Sie ihn verwenden möchten, zu prüfen. Zur Unterstützung lesen Sie auch die Checks vor der Anschaffung eines Lineals und die Checks vor der Anschaffung eines Druckbleistifts.
 
 ## Prüfpunkte vor der Anschaffung

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=payroll%20outsourcing&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Mitarbeitende beschäftigen, kann der Aufwand für die Lohnabrechnung steigen. Bei einer Vergabe an Externe ist es wichtig, vorher den Umfang der Leistungen und die Art der Informationsweitergabe zu prüfen. Zur Vorbereitung der Gründung lesen Sie auch die [Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer](/sns-affiliate-loop/de/2026/12/11/business-opening-notification-checklist/), und zur Ordnung der Ausgaben den Artikel über Kostenverbuchung und Rechnungsstellung als Freelancer. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Mitarbeitende beschäftigen, kann der Aufwand für die Lohnabrechnung steigen. Bei einer Vergabe an Externe ist es wichtig, vorher den Umfang der Leistungen und die Art der Informationsweitergabe zu prüfen. Zur Vorbereitung der Gründung lesen Sie auch die [Eröffnungsanzeige einreichen – Vorbereitung für Einzelunternehmer](/sns-affiliate-loop/de/2026/12/11/business-opening-notification-checklist/), und zur Ordnung der Ausgaben den Artikel über Kostenverbuchung und Rechnungsstellung als Freelancer.
 
 ## Prüfpunkte vor der Beauftragung
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DM8VRLL7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Für Entwürfe oder Notizen kann ein Bleistift infrage kommen. Prüfen Sie vor der Auswahl, wofür Sie schreiben und wo Sie den Stift aufbewahren. Fürs Schreiben sind außerdem Prüfpunkte zu Notizbüchern hilfreich; für Zeichnungen solche zu Zirkeln, Zeichenpapier und Kurvenlinealen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Für Entwürfe oder Notizen kann ein Bleistift infrage kommen. Prüfen Sie vor der Auswahl, wofür Sie schreiben und wo Sie den Stift aufbewahren. Fürs Schreiben sind außerdem Prüfpunkte zu Notizbüchern hilfreich; für Zeichnungen solche zu Zirkeln, Zeichenpapier und Kurvenlinealen.
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Ein Klarsichtbuch ist ein praktisches Werkzeug, wenn Sie viele Dokumente mitnehmen, da Sie Dokumente getrennt aufbewahren können, während mehrere Taschen in einem Band zusammengeheftet bleiben. Wenn Sie vor dem Kauf vergewissern, ob der Bereich der unterzubringenden Dokumente und die Anzahl der Taschen zusammenpassen, müssen Sie sie später nicht mehr umsortieren. Zum Trennen von Dokumenten Blatt für Blatt lesen Sie auch die Checks vor der Anschaffung einer Klarsichtmappe, und zum Aufstellen von Dokumenten die Checks vor der Anschaffung einer Aktenbox.
 
 ## Prüfpunkte vor der Anschaffung

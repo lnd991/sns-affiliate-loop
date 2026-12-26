@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20client%20testimonial&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le testimonianze dei clienti sono materiale che trasmette l'atmosfera del lavoro; d'altra parte, se si pubblicano lasciando vaghi l'ambito dell'autorizzazione e il trattamento dei dati personali, in seguito saranno necessari interventi di correzione o ritiro. Nella fase di scelta dei casi da pubblicare, come per le [verifiche prima di pubblicare un portfolio](/sns-affiliate-loop/it/2026/12/12/portfolio-preparation-checklist/), si ragiona separando «quali informazioni si possono pubblicare» e «quali numeri si possono indicare». Poiché il trattamento dell'obbligo di riservatezza e del diritto d'autore si basa su quanto deciso nella [verifica prima del contratto](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), prima di pubblicare le testimonianze rileggi il contratto e gli scambi. Anche il punto se la descrizione dei servizi offerti e il contenuto delle testimonianze non siano in contraddizione merita uno sguardo.
 

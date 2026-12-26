@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Videos für die Vorstellung oder Erklärung eines Geschäfts nutzen, kann die Produktion an ein externes Unternehmen vergeben werden. Vor dem Auftrag ist es wichtig, Ziel und benötigtes Material sowie Länge und Liefertermin festzulegen. Zum allgemeinen Vorgehen bei der Vergabe an Externe lesen Sie auch die Prüfschritte beim Auslagern von Arbeiten, und zur Planung der Kommunikation den Artikel zum Vorgehen beim Content-Marketing. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Videos für die Vorstellung oder Erklärung eines Geschäfts nutzen, kann die Produktion an ein externes Unternehmen vergeben werden. Vor dem Auftrag ist es wichtig, Ziel und benötigtes Material sowie Länge und Liefertermin festzulegen. Zum allgemeinen Vorgehen bei der Vergabe an Externe lesen Sie auch die Prüfschritte beim Auslagern von Arbeiten, und zur Planung der Kommunikation den Artikel zum Vorgehen beim Content-Marketing.
 
 ## Prüfpunkte vor dem Auftrag
 

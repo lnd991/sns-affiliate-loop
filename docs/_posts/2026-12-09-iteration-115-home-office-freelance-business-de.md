@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business&tag=loopbg-22
 affiliate_advertiser: "Amazon"
 ---
 
-Für Freelancer, die mit Heimarbeit oder als Nebentätigkeit Einkommen erzielen, sind der Ausgabenabzug und die Rechnungsstellung wichtige praktische Aufgaben, die das Geschäft absichern. Eine ordnungsgemäße Erfassung der Ausgaben und ein reibungsloser Rechnungsprozess beugen steuerlichen Problemen und betrieblichen Verwicklungen vor. Wir stellen die Praxis der Ausgabenverwaltung und Rechnungsstellung bei Heimarbeit vor. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Für Freelancer, die mit Heimarbeit oder als Nebentätigkeit Einkommen erzielen, sind der Ausgabenabzug und die Rechnungsstellung wichtige praktische Aufgaben, die das Geschäft absichern. Eine ordnungsgemäße Erfassung der Ausgaben und ein reibungsloser Rechnungsprozess beugen steuerlichen Problemen und betrieblichen Verwicklungen vor. Wir stellen die Praxis der Ausgabenverwaltung und Rechnungsstellung bei Heimarbeit vor.
 
 ## Grundlagen des Ausgabenabzugs
 

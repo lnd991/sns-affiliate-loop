@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08GKJ21Y5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Gegenstände zusammenkleben möchten, kann die Anschaffung von doppelseitigem Klebeband infrage kommen. Bevor Sie es auswählen, ist es wichtig, den Bereich des zu klebenden Gegenstands und den Aufstellort zu prüfen. Zum Kleben mit Markierung lesen Sie auch die Checks vor der Anschaffung von Malerkrepp, und zum Kleben mit Auftrag die Checks vor der Anschaffung eines Klebestifts.
 
 ## Prüfpunkte vor der Anschaffung

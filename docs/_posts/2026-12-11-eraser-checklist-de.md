@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Buchstaben oder Zeilen korrigieren möchten, kann die Anschaffung eines Radiergummis infrage kommen. Bevor Sie einen auswählen, ist es wichtig, den Bereich des zu korrigierenden Inhalts und den Aufstellort zu prüfen. Zur Unterstützung lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs und die Checks vor der Anschaffung eines Textmarkers.
 
 ## Prüfpunkte vor der Anschaffung

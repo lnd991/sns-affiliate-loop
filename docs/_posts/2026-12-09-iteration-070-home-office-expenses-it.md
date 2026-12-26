@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=expense%20tracker&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Le spese per il lavoro da casa si valutano in base al criterio «se sono state necessarie per l'attività». Tuttavia, i costi della propria abitazione mescolano vita privata e lavoro. Sulla base delle informazioni dell'Agenzia nazionale giapponese delle entrate (National Tax Agency), organizziamo il trattamento di PC, scrivania e costi di comunicazione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Le spese per il lavoro da casa si valutano in base al criterio «se sono state necessarie per l'attività». Tuttavia, i costi della propria abitazione mescolano vita privata e lavoro. Sulla base delle informazioni dell'Agenzia nazionale giapponese delle entrate (National Tax Agency), organizziamo il trattamento di PC, scrivania e costi di comunicazione.
 
 ## 1. Le basi delle spese necessarie
 

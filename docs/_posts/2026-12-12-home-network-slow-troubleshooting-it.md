@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20slow%20troubleshooting&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa capita spesso di non capire se la causa di un «lento» che interrompe le riunioni web o che non termina un caricamento di file sia la linea, il Wi-Fi o il PC. Per prima cosa si cambia una condizione alla volta per capire dove cala la velocità.
 

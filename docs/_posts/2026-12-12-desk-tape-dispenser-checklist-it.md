@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20tape%20dispenser&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Chiudere una busta, unire documenti, sigillare una scatola per la restituzione. Tagliare e applicare il nastro sono operazioni singolarmente brevi, ma ogni volta che si cerca la forbice la mano si ferma. Il dispenser è l'accessorio che permette di srotolare e tagliare il nastro con una mano, ma dopo l'acquisto capita spesso di scoprire che «il nastro che ho non entra», che «è troppo leggero e si sposta sul tavolo» o che «la taglierina è spuntata e il bordo esce dentellato». Prima di comprare, scrivendo il nastro che usi e dove metterlo, si riducono gli errori di scelta.
 

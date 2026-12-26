@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=knowledge&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Informationen und Wissen, die im Homeoffice oder in einem Nebenjob anfallen, sind ein wichtiger Vermögenswert, der mit der Zeit wächst. Mit systematischem Informations- und Wissensmanagement schaffen Sie ein Umfeld, das Lernen, Arbeit und Kreativität fördert. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Informationen und Wissen, die im Homeoffice oder in einem Nebenjob anfallen, sind ein wichtiger Vermögenswert, der mit der Zeit wächst. Mit systematischem Informations- und Wissensmanagement schaffen Sie ein Umfeld, das Lernen, Arbeit und Kreativität fördert.
 
 ## Grundlagen des Informationsmanagements
 

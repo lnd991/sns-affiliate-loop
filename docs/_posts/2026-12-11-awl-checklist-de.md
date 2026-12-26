@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
-Zum Einstechen kleiner Löcher in Papier oder zum Anlegen von Falzen lässt sich eine Ahle verwenden. Ob sich die gewünschte Stelle gut treffen lässt, hängt davon ab, ob die Feinheit der Spitze und die Handhaltung zueinander passen. Zum Werkzeug, das Löcher stanzt, lesen Sie auch den Artikel über Locher vor der Anschaffung, zum Schneidewerkzeug den Artikel über Cuttermesser vor der Anschaffung. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Zum Einstechen kleiner Löcher in Papier oder zum Anlegen von Falzen lässt sich eine Ahle verwenden. Ob sich die gewünschte Stelle gut treffen lässt, hängt davon ab, ob die Feinheit der Spitze und die Handhaltung zueinander passen. Zum Werkzeug, das Löcher stanzt, lesen Sie auch den Artikel über Locher vor der Anschaffung, zum Schneidewerkzeug den Artikel über Cuttermesser vor der Anschaffung.
 
 ## Prüfpunkte vor der Anschaffung
 

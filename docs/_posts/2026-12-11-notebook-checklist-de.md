@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie auf Papier schreiben und organisieren möchten, kann die Anschaffung eines Notizbuchs infrage kommen. Bevor Sie eines auswählen, ist es wichtig, den Bereich des Schreibinhalts und die Größe zu prüfen. Zum Schreiben mit elektronischen Geräten lesen Sie auch die Checks vor der Anschaffung eines elektronischen Memo-Pads, und zum Heften von Dokumenten die Checks vor der Anschaffung eines Ringbuchordners.
 
 ## Prüfpunkte vor der Anschaffung

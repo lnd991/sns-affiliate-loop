@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Auf der Website eines Nebenerwerbs und auf Seiten, die über Ihre Arbeit informieren, wird ein Kontaktformular als Kontaktmöglichkeit genutzt. Bevor Sie das Formular einrichten, ist es wichtig, die erhobenen Angaben, den Umgang mit personenbezogenen Daten und die Bearbeitung nach dem Absenden festzulegen. Zur Vorbereitung vor dem Start einer Website lesen Sie auch Was vor dem Eröffnen einer Website im Nebenerwerb zu prüfen ist, und zum Kundenkontakt die Notizen zu Kundenkontakt in der Heimarbeit. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Auf der Website eines Nebenerwerbs und auf Seiten, die über Ihre Arbeit informieren, wird ein Kontaktformular als Kontaktmöglichkeit genutzt. Bevor Sie das Formular einrichten, ist es wichtig, die erhobenen Angaben, den Umgang mit personenbezogenen Daten und die Bearbeitung nach dem Absenden festzulegen. Zur Vorbereitung vor dem Start einer Website lesen Sie auch Was vor dem Eröffnen einer Website im Nebenerwerb zu prüfen ist, und zum Kundenkontakt die Notizen zu Kundenkontakt in der Heimarbeit.
 
 ## Prüfpunkte vor dem Einrichten
 

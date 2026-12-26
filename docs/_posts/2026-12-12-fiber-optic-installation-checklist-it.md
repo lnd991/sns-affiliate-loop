@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20optic%20installation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La fibra ottica non è qualcosa che «basta richiederla per usarla subito»: diventa stabile solo quando immobile, linea, data dei lavori, configurazione del router e disdetta della vecchia linea sono tutti a posto. Verifichiamo separatamente prima e dopo i lavori.
 

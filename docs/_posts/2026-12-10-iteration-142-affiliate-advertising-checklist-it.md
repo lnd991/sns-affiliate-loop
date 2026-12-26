@@ -56,8 +56,6 @@ Da qui si tratta di verifiche su gestione pubblicitaria, contratti e condizioni 
 3. Verificare separatamente l'approvazione di inserzionista, prodotto e programma e le condizioni di ASP, inserzionista e singolo programma.
 4. Conservare fonti primarie, date di verifica, ri-verifiche e condizioni di sospensione, e rivedere periodicamente i contenuti soggetti a cambiamento.
 
-Questo articolo include pubblicità di affiliazione.
-
 ## Fonti
 
 - Agenzia giapponese per i consumatori (Consumer Affairs Agency) «Dal 1° ottobre 2023 il marketing occulto viola la Legge contro i premi ingiustificati e le rappresentazioni ingannevoli»: [Pagina](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing) (verificato il: 2026-12-10)

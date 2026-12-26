@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20bookkeeping%20routine&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Spesso il motivo per cui la contabilità non dura a lungo non è la motivazione, ma «le cose non decise». Dove mettere le ricevute, quando fare cosa, cosa guardare quando si è indecisi sulla voce. Decidere prima queste cose riduce il tempo passato a fermarsi ogni volta. Per il trattamento dei giustificativi vedi [i controlli prima di gestire le ricevute da libero professionista](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/), per la scelta delle voci [i controlli prima di suddividere le spese da libero professionista](/sns-affiliate-loop/it/2026/12/12/freelance-expense-categorization-checklist/), per la conservazione dei dati la [checklist per la conservazione elettronica secondo la legge sulla conservazione elettronica dei libri contabili](/sns-affiliate-loop/it/2026/12/12/electronic-bookkeeping-storage-checklist/).
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=citation%20manager&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 In una relazione le fonti aumentano con il numero delle affermazioni. Se raccogli la bibliografia dopo aver finito di scrivere, non riesci più a capire quale affermazione si basa su quale documento. La regola di base è registrare mentre leggi e prepararti uno stato in cui, quando citi, puoi tornare al documento originale.
 

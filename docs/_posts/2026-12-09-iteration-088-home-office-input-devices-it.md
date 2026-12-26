@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=input%20devices&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Usando a lungo mouse e tastiera nel lavoro da casa, la piegatura del polso e la rigidità delle spalle diventano un peso. È importante regolare non solo la forma dello strumento, ma anche l'altezza della scrivania e la disposizione. Qui riassumiamo i punti da verificare nella scelta. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Usando a lungo mouse e tastiera nel lavoro da casa, la piegatura del polso e la rigidità delle spalle diventano un peso. È importante regolare non solo la forma dello strumento, ma anche l'altezza della scrivania e la disposizione. Qui riassumiamo i punti da verificare nella scelta.
 
 ## Come scegliere il mouse
 

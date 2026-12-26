@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Da die Heimarbeit sich etabliert hat, wird die Netzwerkumgebung zu Hause zur Grundlage der Arbeit. Mit geeigneten Sicherheitsmaßnahmen und dem Einsatz eines VPN schützen Sie Geschäftsdaten und schaffen eine sichere Umgebung für den Fernzugriff. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Da die Heimarbeit sich etabliert hat, wird die Netzwerkumgebung zu Hause zur Grundlage der Arbeit. Mit geeigneten Sicherheitsmaßnahmen und dem Einsatz eines VPN schützen Sie Geschäftsdaten und schaffen eine sichere Umgebung für den Fernzugriff.
 
 ## Sicherheitsmaßnahmen für das Heimnetzwerk
 

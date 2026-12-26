@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0029ULLRU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie die Anschaffung eines KVM-Switch erwägen, ist es wichtig, vor der Auswahl die anzuschließenden Geräte und die Umschaltmethode zu prüfen. Zum Anschluss von Peripheriegeräten lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zum Anschluss an den Bildschirm die Checks vor der Anschaffung eines HDMI-Kabels. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie die Anschaffung eines KVM-Switch erwägen, ist es wichtig, vor der Auswahl die anzuschließenden Geräte und die Umschaltmethode zu prüfen. Zum Anschluss von Peripheriegeräten lesen Sie auch die Checks vor der Anschaffung eines USB-C-Hubs, und zum Anschluss an den Bildschirm die Checks vor der Anschaffung eines HDMI-Kabels.
 
 ## Prüfpunkte vor der Anschaffung
 

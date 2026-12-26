@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001H275NK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Dokumente gesammelt aufbewahren möchten, kann eine Dokumentenbox infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der Unterlagen und die Größe zu prüfen. Zur stehenden Aufbewahrung von Dokumenten lesen Sie auch die Checks vor der Anschaffung eines Aktenständers, und zum Umgang mit unnötigen Dokumenten die Checks vor der Anschaffung eines Aktenvernichters. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Dokumente gesammelt aufbewahren möchten, kann eine Dokumentenbox infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der Unterlagen und die Größe zu prüfen. Zur stehenden Aufbewahrung von Dokumenten lesen Sie auch die Checks vor der Anschaffung eines Aktenständers, und zum Umgang mit unnötigen Dokumenten die Checks vor der Anschaffung eines Aktenvernichters.
 
 ## Prüfpunkte vor der Anschaffung
 

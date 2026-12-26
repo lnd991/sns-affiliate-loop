@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=email%20misdelivery%20prevention&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'invio errato è un incidente diverso da quello di ricevere un link pericoloso: è la persona che ha inviato con intenzione corretta a sbagliare destinatario o contenuto. Ci si ferma una volta prima dell'invio e, dopo, si verificano registrazioni e possibilità di annullamento.
 

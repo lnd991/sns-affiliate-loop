@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Arbeit von zu Hause oder im Nebenjob kann es vorkommen, dass Sie Hinweise per E-Mail an Leser oder Kunden versenden. Vor der Nutzung eines E-Mail-Versands ist es wichtig, die Herkunft der Empfängerliste, die Art der Einwilligung und das Abmeldeverfahren zu prüfen. Für die Planung Ihrer Inhalte lesen Sie auch den Artikel zum Vorgehen beim Content-Marketing, und für die Aufzeichnung der Kundenkommunikation den Artikel zur Kundenbetreuung bei der Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Arbeit von zu Hause oder im Nebenjob kann es vorkommen, dass Sie Hinweise per E-Mail an Leser oder Kunden versenden. Vor der Nutzung eines E-Mail-Versands ist es wichtig, die Herkunft der Empfängerliste, die Art der Einwilligung und das Abmeldeverfahren zu prüfen. Für die Planung Ihrer Inhalte lesen Sie auch den Artikel zum Vorgehen beim Content-Marketing, und für die Aufzeichnung der Kundenkommunikation den Artikel zur Kundenbetreuung bei der Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Nutzung
 

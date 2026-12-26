@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per raccogliere documenti e piccoli oggetti può capitare di valutare l'acquisto di elastici. Prima di scegliere è importante verificare l'ambito degli oggetti da raccogliere e il luogo in cui riporli. Per i controlli correlati consulta anche i [controlli prima di acquistare un porta-clip](/sns-affiliate-loop/it/2026/12/11/clip-case-checklist/) e i [controlli prima di acquistare un astuccio per penne](/sns-affiliate-loop/it/2026/12/11/pen-case-checklist/). 
 

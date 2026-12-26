@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ipv%206%20connection&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Sentire «compatibile IPv6» non significa che la comunicazione avvenga davvero in IPv6. Si controllano separatamente le indicazioni del router e i risultati delle misurazioni.
 

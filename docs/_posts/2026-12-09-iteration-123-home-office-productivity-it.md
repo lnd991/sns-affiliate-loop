@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=productivity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa e nell'attività secondaria, per conciliare produttività e qualità è importante la progettazione stessa del lavoro. Proponiamo metodi per aumentare produttività e qualità del lavoro da casa. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa e nell'attività secondaria, per conciliare produttività e qualità è importante la progettazione stessa del lavoro. Proponiamo metodi per aumentare produttività e qualità del lavoro da casa.
 
 ## Basi della progettazione del lavoro
 

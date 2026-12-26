@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pencil%20cup&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La tazza portapenne raccoglie in un solo punto penne, matite, righelli e forbici. Se sparsi sulla scrivania, quando ti servono devi cercarli e le punte possono urtarsi e rovinarsi. Però se profondità e diametro non sono adatti, le penne corte sprofondano sul fondo e i righelli lunghi si inclinano e cadono. Se decidi prima lunghezza e numero degli strumenti da inserire e il luogo dove metterla, riduci le delusioni dopo la consegna.
 

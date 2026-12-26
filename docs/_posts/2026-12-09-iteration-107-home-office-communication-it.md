@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=communication&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Nelle riunioni online espressioni e pause sono diverse da quelle in presenza, e nascono problemi come il suono poco chiaro o l'incertezza sul momento di intervenire. Oltre alle impostazioni di apparecchi e strumenti, servono accorgimenti su come condurre la riunione. Qui organizziamo dalla preparazione al follow-up. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nelle riunioni online espressioni e pause sono diverse da quelle in presenza, e nascono problemi come il suono poco chiaro o l'incertezza sul momento di intervenire. Oltre alle impostazioni di apparecchi e strumenti, servono accorgimenti su come condurre la riunione. Qui organizziamo dalla preparazione al follow-up.
 
 ## Preparazione prima della riunione
 

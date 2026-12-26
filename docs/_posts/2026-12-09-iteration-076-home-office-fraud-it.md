@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=security%20camera&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lavora da casa, si usano i dispositivi e la connessione domestici per gestire informazioni aziendali. Per questo è importante adottare contromisure contro le tecniche di phishing che si mascherano da email o siti web. Il «Sito di cybersecurity per i cittadini» pubblicato dal Ministero giapponese degli affari interni e delle comunicazioni (Ministry of Internal Affairs and Communications) illustra le misure contro il phishing e gli attacchi mirati.
 

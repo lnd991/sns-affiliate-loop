@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie den Monitorbildschirm abwischen möchten, kann die Anschaffung eines Monitorreinigers infrage kommen. Bevor Sie einen auswählen, ist es wichtig, den Bereich des abzuwischenden Bildschirms und den Aufstellort zu prüfen. Für die Reinigung von nahen Verschmutzungen lesen Sie auch die Checks vor der Anschaffung eines Handstaubsaugers, und zum Schutz des Bildschirms die Checks vor der Anschaffung einer Schutzfolie.
 
 ## Prüfpunkte vor der Anschaffung

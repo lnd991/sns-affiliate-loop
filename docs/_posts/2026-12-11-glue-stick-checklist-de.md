@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Papier zusammenkleben möchten, kann die Anschaffung eines Klebestifts infrage kommen. Bevor Sie einen auswählen, ist es wichtig, den Bereich des zu klebenden Gegenstands und den Aufstellort zu prüfen. Zum Kleben mit Markierung lesen Sie auch die Checks vor der Anschaffung von Malerkrepp, und zum Kleben von Haftnotizen die Checks vor der Anschaffung von Haftnotizen.
 
 ## Prüfpunkte vor der Anschaffung

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001MTA990/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Bei der Wahl der Tinte für einen Tintenfüllfederhalter ist es beruhigend, den Bereich der verwendeten Tinte und die Art der Auffüllung aus der Flasche im Voraus zu prüfen. Legen Sie auch die Waschfolge der Feder und die Aufbewahrungsmethode fest. Zum Nachfüllkonzept lesen Sie auch die Checks vor der Anschaffung eines Kugelschreiber-Nachfüllers, und zur Art der Tintenauffüllung die Checks vor der Anschaffung von Stempeltinte.
 
 ## Prüfpunkte vor der Anschaffung

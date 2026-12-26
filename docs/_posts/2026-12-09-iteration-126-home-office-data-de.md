@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Bei Heimarbeit, auch im Nebenjob, wachsen die Arbeitsdaten schnell an. Eine systematische Datenverwaltung hilft, Effizienz und Qualität der Arbeit zu erhalten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei Heimarbeit, auch im Nebenjob, wachsen die Arbeitsdaten schnell an. Eine systematische Datenverwaltung hilft, Effizienz und Qualität der Arbeit zu erhalten.
 
 ## Grundprinzipien der Datenverwaltung
 

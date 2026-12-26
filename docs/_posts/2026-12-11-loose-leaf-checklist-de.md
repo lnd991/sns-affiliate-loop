@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie ein Notizbuch austauschbar verwenden möchten, erleichtern Sie das Umsortieren und Umschreiben. Die Umblätterfreundlichkeit von Losen Blättern hängt davon ab, ob der Lochabstand zum Heftmittel passt. Zur Wahl des gesamten Notizbuchs lesen Sie auch die Checks vor der Anschaffung eines Notizbuchs, und für den Schreibstift die Checks vor der Anschaffung eines Kugelschreibers.
 
 ## Prüfpunkte vor der Anschaffung

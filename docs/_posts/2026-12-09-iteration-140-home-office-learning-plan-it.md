@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=learning%20plan&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Per acquisire nuove competenze continuando il lavoro da casa e le attività secondarie servono sia il tempo a disposizione sia un modo per continuare. Anche chi stabilisce obiettivi di apprendimento non di rado vede il piano crollare a causa degli impegni. Qui organizziamo come impostare un piano di apprendimento sostenibile e come registrarlo e rivederlo. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per acquisire nuove competenze continuando il lavoro da casa e le attività secondarie servono sia il tempo a disposizione sia un modo per continuare. Anche chi stabilisce obiettivi di apprendimento non di rado vede il piano crollare a causa degli impegni. Qui organizziamo come impostare un piano di apprendimento sostenibile e come registrarlo e rivederlo.
 
 ## Come impostare un piano di apprendimento
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Nach der Rückkehr aus einer Geschäftsreise bringen Sie den Reiseplan und die vorliegenden Ausgaben in einen gemeinsamen Zustand, sodass Sie die besuchten Orte, die Daten und die verwendeten Beträge erläuterbar machen. Ein Reisebericht ist für den Leser leichter zu prüfen, wenn die Aufzeichnungen über die Reisebewegungen und die Aufzeichnungen über die Ausgaben in derselben Reihenfolge nachvollziehbar sind. Für die Zusammenstellung der Reisekosten lesen Sie auch die Checks vor der Anschaffung einer Spesenabrechnung, und zur Ordnung der Belege die Checks vor der Anschaffung einer Belegmappe.
 
 ## Punkte vor der Erstellung

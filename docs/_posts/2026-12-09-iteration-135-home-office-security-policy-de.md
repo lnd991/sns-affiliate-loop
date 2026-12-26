@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=security%20policy&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wer von zu Hause aus arbeitet, übernimmt häufiger selbst die Verwaltung von Geräten, Daten und Konten. Hier fassen wir in der Reihenfolge Schutz der Informationen, Zugriffsverwaltung und Incident-Reaktion die Regeln zusammen, die Sie vorab festlegen sollten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wer von zu Hause aus arbeitet, übernimmt häufiger selbst die Verwaltung von Geräten, Daten und Konten. Hier fassen wir in der Reihenfolge Schutz der Informationen, Zugriffsverwaltung und Incident-Reaktion die Regeln zusammen, die Sie vorab festlegen sollten.
 
 ## Grundprinzipien der Sicherheitsrichtlinie
 

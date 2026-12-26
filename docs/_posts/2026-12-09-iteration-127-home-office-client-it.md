@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=client&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si gestiscono i clienti da casa, le registrazioni delle comunicazioni e delle conferme restano solo nella propria testa e diventa difficile accorgersi dei malintesi. La fiducia si mantiene non solo con un linguaggio cortese, ma con «il fatto che ciò che è stato concordato resti registrato». Qui organizziamo il metodo per strutturare comunicazione, conferme e registrazioni come un unico flusso. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si gestiscono i clienti da casa, le registrazioni delle comunicazioni e delle conferme restano solo nella propria testa e diventa difficile accorgersi dei malintesi. La fiducia si mantiene non solo con un linguaggio cortese, ma con «il fatto che ciò che è stato concordato resti registrato». Qui organizziamo il metodo per strutturare comunicazione, conferme e registrazioni come un unico flusso.
 
 ## Principi di base nella gestione dei clienti
 

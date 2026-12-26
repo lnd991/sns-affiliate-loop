@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=used%20pc%20windows%2011&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Bei gebrauchten PCs kann die nutzbare Dauer selbst bei gleicher Modellnummer je nach OS-Zustand und Supportlage variieren. Bevor Sie allein nach dem Preis entscheiden, prüfen Sie das OS-Enddatum und die Anforderungen von Windows 11. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei gebrauchten PCs kann die nutzbare Dauer selbst bei gleicher Modellnummer je nach OS-Zustand und Supportlage variieren. Bevor Sie allein nach dem Preis entscheiden, prüfen Sie das OS-Enddatum und die Anforderungen von Windows 11.
 
 ## Zuerst das Support-Ende prüfen
 

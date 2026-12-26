@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20converter&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Il convertitore per scrivania standing è un dispositivo che si appoggia sulla scrivania esistente per cambiarne l'altezza. Permette di alternare posizione seduta e in piedi senza comprare una nuova scrivania, ma l'obiettivo non è restare in piedi a lungo. Qui riassumiamo come sceglierlo e cosa considerare nell'uso. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Il convertitore per scrivania standing è un dispositivo che si appoggia sulla scrivania esistente per cambiarne l'altezza. Permette di alternare posizione seduta e in piedi senza comprare una nuova scrivania, ma l'obiettivo non è restare in piedi a lungo. Qui riassumiamo come sceglierlo e cosa considerare nell'uso.
 
 ## Come sceglierlo
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%BA%A7%E5%B8%83%E5%9B%A3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro seduti a lungo, anche una minima differenza nell'altezza della seduta cambia la sensazione a livello di schiena e ginocchia. Aggiungere un cuscino da pavimento alza la seduta, quindi conviene valutare prima la combinazione di altezza con la scrivania. Per sistemare l'appoggio dei piedi vedi [le verifiche prima di introdurre un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/); per il supporto delle mani consulta anche [il tappetino da scrivania e il poggiapolsi](/sns-affiliate-loop/it/2026/12/09/iteration-093-home-office-wrist-rest/).
 

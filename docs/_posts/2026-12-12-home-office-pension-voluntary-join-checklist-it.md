@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=pension%20voluntary%20join&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Liberi professionisti e titolari di attivite individuali, come assicurati di categoria 1 della pensione nazionale, versano i contributi fino a 60 anni. Tuttavia, se ci sono periodi non versati o di esenzione, potrebbero non raggiungere i 40 anni (480 mesi) di periodi versati e la pensione di vecchiaia di base potrebbe non essere piena. In questo caso puoi aderire volontariamente anche dopo i 60 anni per aumentare l'importo della pensione.
 

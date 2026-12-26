@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Papier stapelweise zuschneiden möchten, kann die Anschaffung einer Papierschneidemaschine infrage kommen. Vor der Auswahl ist es wichtig, den Bereich des zu schneidenden Papiers und den Aufstellort zu prüfen. Zum Umgang mit unnötigen Dokumenten lesen Sie auch die Checks vor der Anschaffung eines Aktenvernichters, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumentenbox. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Papier stapelweise zuschneiden möchten, kann die Anschaffung einer Papierschneidemaschine infrage kommen. Vor der Auswahl ist es wichtig, den Bereich des zu schneidenden Papiers und den Aufstellort zu prüfen. Zum Umgang mit unnötigen Dokumenten lesen Sie auch die Checks vor der Anschaffung eines Aktenvernichters, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumentenbox.
 
 ## Prüfpunkte vor der Anschaffung
 

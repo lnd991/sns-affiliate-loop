@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20client%20questionnaire&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il primo colloquio è il momento in cui cogliere in una sola volta il quadro complessivo del progetto. Tuttavia, con un modulo in cui le domande sono disposte solo nell'ordine in cui vengono in mente, l'interlocutore si blocca nelle risposte e noi finiamo per richiedere le stesse informazioni in un secondo momento. Se prima di preparare il modulo decidiamo cosa chiedere, in quale ordine chiederlo e come conservare le risposte, possiamo ridurre il numero di scambi. Per allineare le condizioni consulta anche [la checklist prima del contratto per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), per come annotare i colloqui [le verifiche prima di introdurre appunti delle riunioni con i clienti](/sns-affiliate-loop/it/2026/12/12/client-meeting-notes-checklist/), e per il seguito dopo l'invio del preventivo [la checklist prima di iniziare il follow-up dei preventivi](/sns-affiliate-loop/it/2026/12/12/estimate-followup-checklist/).
 

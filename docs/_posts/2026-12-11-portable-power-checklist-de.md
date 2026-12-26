@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D3HJM175/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie bei einem Stromausfall oder unterwegs Geräte laden möchten, kann die Anschaffung eines tragbaren Stromspeichers infrage kommen. Vor der Auswahl ist es wichtig, die zu ladenden Geräte und den Aufstellort zu prüfen. Wie Sie die Stromversorgung ordnen, lesen Sie auch unter Stromversorgung und Steckdosen bei der Heimarbeit, und zu mobilen Optionen in der Prüfung vor der Anschaffung einer Powerbank. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie bei einem Stromausfall oder unterwegs Geräte laden möchten, kann die Anschaffung eines tragbaren Stromspeichers infrage kommen. Vor der Auswahl ist es wichtig, die zu ladenden Geräte und den Aufstellort zu prüfen. Wie Sie die Stromversorgung ordnen, lesen Sie auch unter Stromversorgung und Steckdosen bei der Heimarbeit, und zu mobilen Optionen in der Prüfung vor der Anschaffung einer Powerbank.
 
 ## Prüfpunkte vor der Anschaffung
 

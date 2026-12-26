@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=external%20hard%20drive&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Um die Daten des PCs zu schützen, den Sie im Homeoffice nutzen, fassen wir hier die Schritte für Backup und Systemwiederherstellung zusammen. Windows 11 bringt Backup-Funktionen mit, die Sie nach der Ersteinrichtung sofort nutzen können. Hier fassen wir auf Basis der Microsoft-Leitlinien die vorbereitende Backup-Einrichtung und das Vorgehen zur Wiederherstellung bei Systemstörungen zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Um die Daten des PCs zu schützen, den Sie im Homeoffice nutzen, fassen wir hier die Schritte für Backup und Systemwiederherstellung zusammen. Windows 11 bringt Backup-Funktionen mit, die Sie nach der Ersteinrichtung sofort nutzen können. Hier fassen wir auf Basis der Microsoft-Leitlinien die vorbereitende Backup-Einrichtung und das Vorgehen zur Wiederherstellung bei Systemstörungen zusammen.
 
 ## Arten von Backups und ihr Zweck
 
@@ -23,20 +23,20 @@ Um die Daten des PCs zu schützen, den Sie im Homeoffice nutzen, fassen wir hier
 ## Schritte zur Einrichtung
 
 1. **Speicherplatz bereitstellen**
-   - Auf einer externen Festplatte oder einem NAS speichern. Bei einer Speicherkapazität vom Zwei- bis Dreifachen der genutzten Daten ist man auf der sicheren Seite.
+ - Auf einer externen Festplatte oder einem NAS speichern. Bei einer Speicherkapazität vom Zwei- bis Dreifachen der genutzten Daten ist man auf der sicheren Seite.
 2. **Dateiversionsverlauf aktivieren**
-   - Unter „Einstellungen“ → „System“ → „Speicher“ → „Dateiversionsverlauf“ ein externes Laufwerk auswählen und einschalten. Die wichtigsten Ordner wie Dokumente, Bilder, Musik und Desktop werden automatisch gesichert.
+ - Unter „Einstellungen“ → „System“ → „Speicher“ → „Dateiversionsverlauf“ ein externes Laufwerk auswählen und einschalten. Die wichtigsten Ordner wie Dokumente, Bilder, Musik und Desktop werden automatisch gesichert.
 3. **Systemabbild erstellen**
-   - In der Systemsteuerung unter „System und Sicherheit“ → „Sichern und Wiederherstellen“ auf „Systemabbild erstellen“ klicken. Das Ziel-Laufwerk auswählen und die Erstellung starten. Eine regelmäßige Erstellung ist empfehlenswert.
+ - In der Systemsteuerung unter „System und Sicherheit“ → „Sichern und Wiederherstellen“ auf „Systemabbild erstellen“ klicken. Das Ziel-Laufwerk auswählen und die Erstellung starten. Eine regelmäßige Erstellung ist empfehlenswert.
 
 ## Vorgehen zur Wiederherstellung bei Problemen
 
 1. **Wiederherstellungsdatenträger vorbereiten**
-   - Wenn Sie beim Erstellen des Systemabbilds auch „Systemreparaturdatenträger erstellen“ ausführen, ist das eine Rettung, wenn der PC nicht mehr startet.
+ - Wenn Sie beim Erstellen des Systemabbilds auch „Systemreparaturdatenträger erstellen“ ausführen, ist das eine Rettung, wenn der PC nicht mehr startet.
 2. **Wiederherstellung aus dem Backup**
-   - Den PC neu starten und über F11 oder Umschalt + Ein/Aus-Taste zu „Problembehandlung“ → „Erweiterte Optionen“ → „Systemabbild-Wiederherstellung“ gehen. Nach den angezeigten Schritten die Wiederherstellung durchführen.
+ - Den PC neu starten und über F11 oder Umschalt + Ein/Aus-Taste zu „Problembehandlung“ → „Erweiterte Optionen“ → „Systemabbild-Wiederherstellung“ gehen. Nach den angezeigten Schritten die Wiederherstellung durchführen.
 3. **Wiederherstellung aus dem Dateiversionsverlauf**
-   - Unter „Einstellungen“ → „Update und Sicherheit“ → „Sicherung“ → „Dateiversionsverlauf“ auf „Eigene Dateien wiederherstellen“ klicken, die nötigen Dateien am Speicherort auswählen und wiederherstellen.
+ - Unter „Einstellungen“ → „Update und Sicherheit“ → „Sicherung“ → „Dateiversionsverlauf“ auf „Eigene Dateien wiederherstellen“ klicken, die nötigen Dateien am Speicherort auswählen und wiederherstellen.
 
 Verwandt dazu lesen Sie auch [Updates und Wartung des PCs im Homeoffice](/sns-affiliate-loop/de/2026/12/09/iteration-079-home-office-pc-maintenance/) und [Schreibtischschubladen organisieren](/sns-affiliate-loop/de/2026/12/09/iteration-103-home-office-drawer-organization/).
 

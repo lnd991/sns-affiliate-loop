@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HNWHRRP4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn sich feiner Staub rund um den Schreibtisch sammelt, kann die Anschaffung eines Handstaubsaugers infrage kommen. Vor der Auswahl ist es wichtig, den Saugbereich und den Aufstellort zu prüfen. Zur Organisation des Arbeitsplatzes lesen Sie auch den Artikel zur Schreibtischorganisation für die Arbeit von zu Hause, und zur Verwaltung von Papier die Checks vor der Anschaffung eines Aktenvernichters. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn sich feiner Staub rund um den Schreibtisch sammelt, kann die Anschaffung eines Handstaubsaugers infrage kommen. Vor der Auswahl ist es wichtig, den Saugbereich und den Aufstellort zu prüfen. Zur Organisation des Arbeitsplatzes lesen Sie auch den Artikel zur Schreibtischorganisation für die Arbeit von zu Hause, und zur Verwaltung von Papier die Checks vor der Anschaffung eines Aktenvernichters.
 
 ## Prüfpunkte vor der Anschaffung
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FT3NG4TC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie die Kabel unter dem Tisch zusammenfassen, erleichtert es die Wahl, wenn Sie vorab entscheiden, wo und wie der Kanal montiert wird. Sie vergleichen die Größe, nachdem Sie die Befestigung an der Unterseite der Tischplatte und die Stärke und Anzahl der zu verlegenden Kabel geprüft haben. Zur Aufbewahrung am Tisch lesen Sie auch [die Checks vor der Anschaffung einer Kabelbox](/sns-affiliate-loop/de/2026/12/11/cable-box-checklist/), und zum Bündeln von Kabeln [die Checks vor der Anschaffung von Kabelbindern](/sns-affiliate-loop/de/2026/12/11/cable-tie-checklist/).
 
 ## Prüfpunkte vor der Montage

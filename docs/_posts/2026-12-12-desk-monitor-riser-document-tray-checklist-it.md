@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20document%20tray&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto il rialzo per monitor è un'intercapedine comoda per mettere un vassoio per documenti. Tenendo lo schermo sollevato, si possono raccogliere a portata di mano posta e fatture in attesa di essere gestite. Tuttavia, se all'altezza del vassoio si sommano lo spessore dei documenti e il margine per le dita, lo spazio può non bastare, e il peso delle carte può far oscillare il supporto. Prima di acquistare, si misurano vassoio, documenti, monitor e scrivania. Per le basi del supporto si veda [Verifiche prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/); per la scelta del solo vassoio, [Verifiche prima di introdurre un vassoio per documenti](/sns-affiliate-loop/it/2026/12/11/document-tray-checklist/); per l'ordine dei cavi, [Verifiche prima di introdurre un vassoio portacavi per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-cable-tray-checklist/).
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=input%20devices&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie bei der Heimarbeit über lange Zeit Maus und Tastatur benutzen, belasten abgeknickte Handgelenke und hochgezogene Schultern. Wichtig ist, nicht nur die Form der Geräte, sondern auch die Tischhöhe und die Ablage zu justieren. Hier fassen wir die Prüfpunkte für die Auswahl zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie bei der Heimarbeit über lange Zeit Maus und Tastatur benutzen, belasten abgeknickte Handgelenke und hochgezogene Schultern. Wichtig ist, nicht nur die Form der Geräte, sondern auch die Tischhöhe und die Ablage zu justieren. Hier fassen wir die Prüfpunkte für die Auswahl zusammen.
 
 ## Auswahl der Maus
 

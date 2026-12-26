@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Anschreiben und ähnliche Sendungen gebündelt versenden möchten, kann es sinnvoll sein, den Versand extern zu beauftragen. Vor der Bestellung ist es wichtig, die Art der Sendungen, den Umgang mit den Adressdaten und den Versandzeitpunkt festzulegen. Für Hinweise per E-Mail lesen Sie auch die Checks vor der Nutzung des E-Mail-Versands, und für Lagerung und Versand von Waren die Checks vor der Nutzung eines Logistiklagers. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Anschreiben und ähnliche Sendungen gebündelt versenden möchten, kann es sinnvoll sein, den Versand extern zu beauftragen. Vor der Bestellung ist es wichtig, die Art der Sendungen, den Umgang mit den Adressdaten und den Versandzeitpunkt festzulegen. Für Hinweise per E-Mail lesen Sie auch die Checks vor der Nutzung des E-Mail-Versands, und für Lagerung und Versand von Waren die Checks vor der Nutzung eines Logistiklagers.
 
 ## Prüfpunkte vor der Bestellung
 

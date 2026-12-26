@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20new%20year%20card%20pri
 affiliate_advertiser: "Amazon"
 ---
 
-Berufliche Neujahrskarten bereitet man in der hektischen Zeit zum Jahresende in einem Rutsch vor. Bei einer externen Druckvergabe wirken sich Datenfehler oder übersehene Liefertermine unmittelbar auf den Eindruck beim Empfänger aus. Hier fassen wir die Schritte zusammen, mit denen Sie vor der Vergabe Adressen, Text, Auflage und Liefertermin prüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Berufliche Neujahrskarten bereitet man in der hektischen Zeit zum Jahresende in einem Rutsch vor. Bei einer externen Druckvergabe wirken sich Datenfehler oder übersehene Liefertermine unmittelbar auf den Eindruck beim Empfänger aus. Hier fassen wir die Schritte zusammen, mit denen Sie vor der Vergabe Adressen, Text, Auflage und Liefertermin prüfen.
 
 ## Adressliste vorbereiten
 

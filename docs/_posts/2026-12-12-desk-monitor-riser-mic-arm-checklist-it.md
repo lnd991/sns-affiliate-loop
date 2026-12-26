@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Fissando un braccio per microfono al rialzo del monitor si avvicina il microfono alla bocca senza graffiare il piano. Tuttavia il braccio è una «leva» che porta il microfono all'estremità, e sul morsetto e sul piano agisce una forza diversa da quella di un oggetto appoggiato sopra. Per il rialzo si vedano [i controlli prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), per il braccio [i controlli prima di introdurre un braccio per microfono dal punto di vista della scelta](/sns-affiliate-loop/it/2026/12/12/microphone-arm-selection-checklist/), e per i modelli da appoggio [i controlli prima di introdurre un supporto per microfono](/sns-affiliate-loop/it/2026/12/12/mic-stand-checklist/).
 

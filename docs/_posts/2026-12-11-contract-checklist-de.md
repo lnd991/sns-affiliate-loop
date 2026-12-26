@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Ein Vertrag ist ein Dokument, um den vereinbarten Inhalt später zu vergewissern, weshalb Sie vor dem Verstauen prüfen sollten, „das unterzeichnet wurde“ und „wie es aufbewahrt wird“ Sie sehen sich das Signaturfeld und das Datum an und vergewissern sich, dass Sie Ihre eigene Abschrift getrennt von dem Teil, den Sie der Gegenpartei übergeben haben, vorliegen haben. Bevor Sie die Aufbewahrungsbox oder den Aufbewahrungsort festlegen, lesen Sie auch die Checks vor der Anschaffung einer Aktenbox und [die Checks vor der Anschaffung einer Dokumententasche](/sns-affiliate-loop/de/2026/12/11/document-case-checklist/), um die Art des Aufstellens und Verwahrens von Dokumenten zu berücksichtigen.
 
 ## Punkte vor der Aufbewahrung

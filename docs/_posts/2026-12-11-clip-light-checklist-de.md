@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie nur Bücher oder den Arbeitsplatz beleuchten möchten, kann eine Clip-Leuchte platzsparend genutzt werden. Wenn Sie vorab die Dicke der klemmenden Stelle und den beleuchteten Bereich prüfen, wird sie leichter zu verwenden sein. Für die Beleuchtung des gesamten Schreibtischs lesen Sie auch die Checks vor der Anschaffung einer Schreibtischleuchte, und für die Beleuchtung rund um den Bildschirm [die Checks vor der Anschaffung einer Monitorleiste](/sns-affiliate-loop/de/2026/12/11/monitor-light-bar-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

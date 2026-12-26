@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20generation%20safety&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Le immagini generate con l'IA si possono rifare, ma una volta pubblicate restano nei risultati di ricerca, sui social e nei materiali consegnati. Separare i controlli da fare prima di crearle da quelli da fare prima di pubblicarle aiuta a spiegare la provenienza e l'ambito d'uso.
 

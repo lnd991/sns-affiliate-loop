@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=meals%20snacks&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa puoi decidere sia quanto sia quando mangiare. Qui ci concentriamo su quantità, spuntini, idratazione, igiene della scrivania e tempo di preparazione.
 

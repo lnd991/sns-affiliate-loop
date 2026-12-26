@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie den Bodenbelag an die Bewegung Ihres Stuhls anpassen möchten, kann eine Stuhlmatte infrage kommen. Vor der Auswahl ist es wichtig, Größe und Bodenbelag zu prüfen. Zur Fußablage lesen Sie auch die Checks vor der Anschaffung einer Fußstütze, und zur Stuhlauswahl den Artikel über den Stuhl für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie den Bodenbelag an die Bewegung Ihres Stuhls anpassen möchten, kann eine Stuhlmatte infrage kommen. Vor der Auswahl ist es wichtig, Größe und Bodenbelag zu prüfen. Zur Fußablage lesen Sie auch die Checks vor der Anschaffung einer Fußstütze, und zur Stuhlauswahl den Artikel über den Stuhl für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

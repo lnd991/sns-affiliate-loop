@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Bei einer Schreibtischlampe ändern sich der Aufstellort und die Wahl je nachdem, bis wohin Sie die Arbeitsfläche und die Unterlagen beleuchten möchten. Vergewissern Sie sich zunächst auf dem Tisch über den zu beleuchtenden Bereich und prüfen Sie, ob ausreichend Platz zum Ablegen der Lampenbasis vorhanden ist. Bei derselben Schreibtischbeleuchtung unterscheidet sich der Einsatzbereich: für die Bildschirmumgebung lesen Sie [die Checks vor der Anschaffung einer Monitorleiste](/sns-affiliate-loop/de/2026/12/11/monitor-light-bar-checklist/), für das Lesen von Hand [die Checks vor der Anschaffung eines Buchlichts](/sns-affiliate-loop/de/2026/12/11/book-light-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

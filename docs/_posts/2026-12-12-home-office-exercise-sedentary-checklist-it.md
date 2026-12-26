@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=exercise%20sedentary&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il lavoro da casa riduce spostamenti e trasferimenti, quindi è un modo di lavorare in cui i passi giornalieri tendono a calare. Nelle «Linee guida giapponesi 2023 per l'attività fisica e l'esercizio per la salute» del Ministero giapponese della salute, del lavoro e del welfare si raccomanda agli adulti almeno 23 MET-ora a settimana di attività fisica di 3 MET o più (equivalenti a 60 minuti o più al giorno, circa 8.000 passi o più) e allenamento muscolare 2-3 giorni a settimana. Qui le riassumiamo in ordine di facilità di esecuzione durante il lavoro alla scrivania.
 

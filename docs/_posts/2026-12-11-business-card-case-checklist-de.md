@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Vor der Auswahl einer Visitenkartenmappe ist es wichtig, die aufzubewahrenden Visitenkarten und den Aufbewahrungsort zu prüfen. Zur Bestellung von Visitenkarten lesen Sie auch die Bestellschritte für Visitenkarten für die Arbeit, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumententasche. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Vor der Auswahl einer Visitenkartenmappe ist es wichtig, die aufzubewahrenden Visitenkarten und den Aufbewahrungsort zu prüfen. Zur Bestellung von Visitenkarten lesen Sie auch die Bestellschritte für Visitenkarten für die Arbeit, und zur Aufbewahrung von Dokumenten die Checks vor der Anschaffung einer Dokumententasche.
 
 ## Prüfpunkte vor der Anschaffung
 

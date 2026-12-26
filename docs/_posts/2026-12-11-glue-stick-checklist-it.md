@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si incollano fogli di carta, può capitare di considerare l'acquisto di una colla stick. Prima di sceglierla, è importante verificare l'ambito dei materiali da incollare e il luogo di appoggio. Per il metodo di incollare e contrassegnare puoi consultare anche [Controlli prima di acquistare un nastro adesivo di carta (masking tape)](/sns-affiliate-loop/it/2026/12/11/masking-tape-checklist/), e per i foglietti da incollare [Controlli prima di introdurre le note adesive](/sns-affiliate-loop/it/2026/12/11/sticky-notes-checklist/).
 

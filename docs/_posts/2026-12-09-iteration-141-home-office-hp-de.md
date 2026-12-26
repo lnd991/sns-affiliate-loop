@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Im Nebenjob von zu Hause wird die Website zur Informationsbasis. Hier fassen wir den Ablauf zusammen: erst Zweck und Zielgruppe festlegen, dann die Struktur planen und nach der Veröffentlichung überprüfen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Im Nebenjob von zu Hause wird die Website zur Informationsbasis. Hier fassen wir den Ablauf zusammen: erst Zweck und Zielgruppe festlegen, dann die Struktur planen und nach der Veröffentlichung überprüfen.
 
 ## Zweck und Grundsätze der Website-Erstellung
 

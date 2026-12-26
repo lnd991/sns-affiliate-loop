@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Eine Zeichentusche ist ein Werkzeug, um eine Linie zu ziehen, weshalb Sie vorab notieren sollten, welche Linienstärke von fein bis breit benötigt wird. Da viele zum Auffüllen der Tinte geeignet sind und lange verwendet werden können, vermeiden Sie durch die Prüfung der Art und der Auffüllfolge Ärger, falls die Linie unterwegs blass wird. Als Grundlage zum Ziehen einer geraden Linie lesen Sie die Checks vor der Anschaffung eines Lineals, und zum Ziehen von Parallellinien lesen Sie auch die Checks vor der Anschaffung eines Geodreiecks, um die Wahl der Stärke zu erleichtern.
 
 ## Prüfpunkte vor der Anschaffung

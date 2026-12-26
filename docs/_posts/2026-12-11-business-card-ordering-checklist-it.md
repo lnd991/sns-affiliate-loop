@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Per i biglietti da visita di lavoro, un errore nelle informazioni o dati di stampa incompleti possono rendere necessaria la ristampa. Stabilire in anticipo le voci da controllare prima dell'ordine facilita la gestione delle bozze e dei tempi di consegna. La procedura per ordinare materiale stampato è trattata anche in [Controlli per la stampa dei biglietti di auguri di fine anno per il lavoro](/sns-affiliate-loop/it/2026/12/11/business-new-year-card-printing/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Per i biglietti da visita di lavoro, un errore nelle informazioni o dati di stampa incompleti possono rendere necessaria la ristampa. Stabilire in anticipo le voci da controllare prima dell'ordine facilita la gestione delle bozze e dei tempi di consegna. La procedura per ordinare materiale stampato è trattata anche in [Controlli per la stampa dei biglietti di auguri di fine anno per il lavoro](/sns-affiliate-loop/it/2026/12/11/business-new-year-card-printing/).
 
 ## Voci da verificare prima dell'ordine
 

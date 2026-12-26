@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Dokumente als elektronische Daten handhaben möchten, kann die Anschaffung eines Scanners in Betracht gezogen werden. Vor der Auswahl ist es wichtig, die Verbindungsmethode und den Aufstellort zu prüfen. Zur Aufbewahrung der verarbeiteten Daten lesen Sie auch PC-Backup und Wiederherstellung, zu Geräten rund um den Anschluss die [Prüfschritte vor der Anschaffung eines USB-C-Hubs](/sns-affiliate-loop/de/2026/12/11/usb-c-hub-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Dokumente als elektronische Daten handhaben möchten, kann die Anschaffung eines Scanners in Betracht gezogen werden. Vor der Auswahl ist es wichtig, die Verbindungsmethode und den Aufstellort zu prüfen. Zur Aufbewahrung der verarbeiteten Daten lesen Sie auch PC-Backup und Wiederherstellung, zu Geräten rund um den Anschluss die [Prüfschritte vor der Anschaffung eines USB-C-Hubs](/sns-affiliate-loop/de/2026/12/11/usb-c-hub-checklist/).
 
 ## Prüfpunkte vor der Anschaffung
 

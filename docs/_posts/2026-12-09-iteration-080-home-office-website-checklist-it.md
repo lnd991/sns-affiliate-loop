@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si apre un sito web per un lavoro secondario o un'attività individuale, non basta pensare al design: chiarire prima per quale scopo, a chi e cosa si vuole comunicare aiuta a ridurre le correzioni successive nella realizzazione e nella gestione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si apre un sito web per un lavoro secondario o un'attività individuale, non basta pensare al design: chiarire prima per quale scopo, a chi e cosa si vuole comunicare aiuta a ridurre le correzioni successive nella realizzazione e nella gestione.
 
 ## Scopo e struttura
 

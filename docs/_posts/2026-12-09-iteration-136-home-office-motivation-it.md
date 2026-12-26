@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=motivation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, compreso quello svolto per attività secondarie, il mantenimento della motivazione e la costanza influenzano i risultati. A differenza dell'ufficio, l'autogestione ricade interamente sulla propria responsabilità, perciò è importante predisporre un sistema per mantenere la motivazione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, compreso quello svolto per attività secondarie, il mantenimento della motivazione e la costanza influenzano i risultati. A differenza dell'ufficio, l'autogestione ricade interamente sulla propria responsabilità, perciò è importante predisporre un sistema per mantenere la motivazione.
 
 ## Principi di base per mantenere la motivazione
 

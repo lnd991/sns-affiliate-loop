@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20health%20insurance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lascia l'azienda e si diventa liberi professionisti, l'assicurazione sanitaria passa da quella del datore di lavoro all'assicurazione sanitaria nazionale. L'assicurazione sanitaria nazionale è un sistema destinato ai residenti che non sono iscritti ad altre assicurazioni sanitarie; iscrizione, cessazione e contributi sono gestiti allo sportello del comune di residenza (compresi i quartieri speciali) (esclusi i gruppi assicurativi dell'assicurazione sanitaria nazionale). Poiché le procedure hanno scadenze, una volta decisa la data di dimissioni è rassicurante verificare prima le indicazioni dell'ufficio comunale.
 

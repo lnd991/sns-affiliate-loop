@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=business%20new%20year%20card%20printing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-I biglietti di auguri di Capodanno per il lavoro si preparano tutti insieme nel periodo più intenso di fine anno. Quando si affida la stampa a terzi, errori nei dati o tempi di consegna trascurati influiscono direttamente sull'impressione che si dà ai destinatari. Qui riassumiamo i passi per verificare indirizzi, testo, numero di copie e tempi di consegna prima di affidare l'ordine a terzi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+I biglietti di auguri di Capodanno per il lavoro si preparano tutti insieme nel periodo più intenso di fine anno. Quando si affida la stampa a terzi, errori nei dati o tempi di consegna trascurati influiscono direttamente sull'impressione che si dà ai destinatari. Qui riassumiamo i passi per verificare indirizzi, testo, numero di copie e tempi di consegna prima di affidare l'ordine a terzi.
 
 ## Preparazione della lista degli indirizzi
 

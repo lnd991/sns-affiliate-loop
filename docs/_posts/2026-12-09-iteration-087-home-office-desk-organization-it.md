@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa è facile che PC, monitor, cancelleria e documenti si accumulino sulla scrivania. Quando lo spazio di lavoro si restringe, aumenta il tempo passato a cercare i documenti e la concentrazione cala più facilmente. Qui riassumiamo come organizzare la scrivania in base alla frequenza d'uso. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa è facile che PC, monitor, cancelleria e documenti si accumulino sulla scrivania. Quando lo spazio di lavoro si restringe, aumenta il tempo passato a cercare i documenti e la concentrazione cala più facilmente. Qui riassumiamo come organizzare la scrivania in base alla frequenza d'uso.
 
 ## Fare il punto della situazione
 

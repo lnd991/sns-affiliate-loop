@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si portano con sé documenti, può servire un prodotto che si chiuda per non farli sparpagliare. Per una cartella portadocumenti, l'usabilità dipende dal fatto che il tipo di fermaglio e la presenza di divisori interni siano adatti. Per raccogliere documenti sottili consulta anche i [controlli prima dell'acquisto di una cartellina trasparente: spessore dei documenti e come portarli con sé](/sns-affiliate-loop/it/2026/12/11/clear-holder-checklist/), e per conservarne molti [i controlli prima dell'acquisto di una custodia per documenti](/sns-affiliate-loop/it/2026/12/11/document-case-checklist/). 
 

@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Ein Magnetclip klemmt Dokumente oder Kleinigkeiten und wird auf einer Metallfläche angebracht. Wenn Sie vor der Auswahl die Dicke des zu hebftenden Gegenstands und ob der Klebgrund aus Metall ist, prüfen, ist die Auswahl einfacher. Zur Befestigung mit dem Magneten allein lesen Sie auch [die Checks vor der Anschaffung von Magneten](/sns-affiliate-loop/de/2026/12/11/magnet-checklist/), und zum bloßen Klemmen [die Checks vor der Anschaffung eines Doppelclips](/sns-affiliate-loop/de/2026/12/11/binder-clip-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

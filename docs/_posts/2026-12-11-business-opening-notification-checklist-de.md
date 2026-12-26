@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20opening%20notification&
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie als Einzelunternehmer eine Tätigkeit beginnen, ist die Vorbereitung der Anzeige anlässlich der Geschäftseröffnung erforderlich. Wenn Sie vor der Einreichung die anzugebenden Punkte, die Einreichungsstelle und die Aufbewahrung des Belegs prüfen, lässt sich das Verfahren leichter durchführen. Zum Start eines Nebengewerbes von zu Hause aus lesen Sie auch „Nebengewerbe von zu Hause aus starten“, und zur Organisation von Rechnungen „Kostenverbuchung und Rechnungsstellung als Freelancer“. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie als Einzelunternehmer eine Tätigkeit beginnen, ist die Vorbereitung der Anzeige anlässlich der Geschäftseröffnung erforderlich. Wenn Sie vor der Einreichung die anzugebenden Punkte, die Einreichungsstelle und die Aufbewahrung des Belegs prüfen, lässt sich das Verfahren leichter durchführen. Zum Start eines Nebengewerbes von zu Hause aus lesen Sie auch „Nebengewerbe von zu Hause aus starten“, und zur Organisation von Rechnungen „Kostenverbuchung und Rechnungsstellung als Freelancer“.
 
 ## Prüfpunkte vor der Einreichung
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=hay%20fever&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa si può sistemare da soli l'ambiente di lavoro, ma nella stagione dei pollini «aprire la finestra per arieggiare» non è sempre una buona idea. Dando priorità al non far entrare i pollini in casa, ingegniamoci su ricambio d'aria e umidificazione. Controllare in anticipo la situazione di diffusione sul sito di informazione sui pollini del Ministero dell'ambiente rende più facile decidere. Poiché naso chiuso e starnuti portano anche a una riduzione della concentrazione, è consigliabile inserire la cura tra un'attività e l'altra. Per le basi dell'arieggiamento consulta anche [Come regolare ventilazione e temperatura ambiente nel lavoro da casa — procedura per verificare l'ambiente di lavoro con i numeri](/sns-affiliate-loop/it/2026/12/12/home-office-ventilation-temperature-checklist/).
 

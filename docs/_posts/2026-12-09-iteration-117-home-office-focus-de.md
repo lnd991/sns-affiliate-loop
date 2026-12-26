@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=focus&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Mit dem Wechsel ins Homeoffice fällt die Dämpfung der Konzentration durch die physische Umgebung weg, wie sie im Büro vorhanden war. Umso wichtiger wird die eigene Steuerung der Konzentration. Wir schlagen eine Umgebung und Gewohnheiten vor, mit denen Sie die Konzentration erhöhen und Multitasking vermeiden. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Mit dem Wechsel ins Homeoffice fällt die Dämpfung der Konzentration durch die physische Umgebung weg, wie sie im Büro vorhanden war. Umso wichtiger wird die eigene Steuerung der Konzentration. Wir schlagen eine Umgebung und Gewohnheiten vor, mit denen Sie die Konzentration erhöhen und Multitasking vermeiden.
 
 ## Eine Umgebung für die Konzentration schaffen
 

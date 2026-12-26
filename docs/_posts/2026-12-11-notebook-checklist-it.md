@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01EDXVAFI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si organizza qualcosa scrivendo su carta, può capitare di valutare l'acquisto di un quaderno. Prima di scegliere è importante controllare l'ambito di ciò che scriverai e le dimensioni. Per scrivere con un dispositivo digitale consulta anche i [controlli prima dell'acquisto di una memo pad elettronica](/sns-affiliate-loop/it/2026/12/11/electronic-memo-pad-checklist/), e per rilegare i documenti i [controlli prima dell'acquisto di un raccoglitore](/sns-affiliate-loop/it/2026/12/11/binder-checklist/). 
 

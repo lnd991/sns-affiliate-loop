@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, ogni volta che arriva una notifica l'attenzione si interrompe e ci vuole tempo per tornare al lavoro di prima. Invece di disattivare tutte le notifiche, è realistico distinguerle in «cose da vedere subito», «cose da vedere a un orario stabilito» e «cose inutili», e far passare solo le comunicazioni necessarie durante il tempo di concentrazione. In Windows la funzione si chiama «Non disturbare», nei prodotti Apple «Modalità concentrazione».
 

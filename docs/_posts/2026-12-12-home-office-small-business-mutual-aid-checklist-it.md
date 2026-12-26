@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=small%20business%20mutual%20aid&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il fondo di mutuo soccorso per piccole imprese è un regime di liquidazione a contribuzione destinato a imprenditori e amministratori di piccole imprese e a ditte individuali, gestito da SME Support Japan (Agenzia indipendente per il rafforzamento della base delle piccole e medie imprese) ([SME Support Japan «Panoramica del sistema»](https://www.smrj.go.jp/kyosai/skyosai/features/index.html)). I liberi professionisti non hanno una liquidazione aziendale, quindi questo può essere uno strumento per mettere da parte autonomamente risorse per la vecchiaia o per quando chiudono l'attività. Prima di decidere l'adesione, verifica nel seguente ordine.
 

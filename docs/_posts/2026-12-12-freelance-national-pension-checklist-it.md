@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20pension&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lascia l'azienda e si diventa liberi professionisti o si lavora soprattutto con un secondo lavoro, oltre all'assicurazione sanitaria è necessario cambiare anche la pensione nazionale. Sistema e sportello sono diversi, quindi non fermiamoci a metà. L'assicurazione sanitaria è riassunta ne [L'assicurazione sanitaria nazionale per i liberi professionisti](/sns-affiliate-loop/it/2026/12/12/freelance-national-health-insurance/); qui vediamo le procedure di categoria 1 della pensione e come verificare i contributi.
 

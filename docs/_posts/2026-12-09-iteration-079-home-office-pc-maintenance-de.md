@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=pc%20maintenance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wer den beruflichen PC zu Hause nutzt, für den sind Updates von OS und Software als Sicherheitsmaßnahme wichtig. Besonders nach dem Ende des Supports für Windows 10 sind der Umstieg auf Windows 11 und die Prüfung auf Updates nötig. Hier fassen wir auf Basis des Microsoft-Supportstatus und der Update-Strategie das Vorgehen für PC-Updates im Homeoffice zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wer den beruflichen PC zu Hause nutzt, für den sind Updates von OS und Software als Sicherheitsmaßnahme wichtig. Besonders nach dem Ende des Supports für Windows 10 sind der Umstieg auf Windows 11 und die Prüfung auf Updates nötig. Hier fassen wir auf Basis des Microsoft-Supportstatus und der Update-Strategie das Vorgehen für PC-Updates im Homeoffice zusammen.
 
 ## OS-Updates und Ende des Supports
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20power%20strip%20capacity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La ciabatta è comoda, ma se il totale degli apparecchi collegati supera il valore nominale può causare riscaldamento o incendio. Non si ragiona sul consumo di ciascun apparecchio, ma sul totale dell'intera ciabatta.
 

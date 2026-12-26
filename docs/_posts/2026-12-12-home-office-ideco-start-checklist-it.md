@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'iDeCo (fondo pensione a contribuzione definita individuale) e un sistema in cui si accumula e si investe da soli il proprio fondo pensione futuro. Per i liberi professionisti e gli imprenditori individuali la sola pensione nazionale tende a rendere debole la preparazione alla vecchiaia, quindi e un'opzione. Tuttavia il denaro versato in linea di massima non si pue prelevare prima dei 60 anni. Prima di iniziare, verificare i punti seguenti.
 

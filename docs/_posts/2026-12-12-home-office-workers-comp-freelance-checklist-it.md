@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8A%B4%E7%81%BD%E4%BF%9D%E9%99%BA&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 I liberi professionisti non sono lavoratori subordinati e quindi non sono automaticamente iscritti all'assicurazione contro gli infortuni sul lavoro. Tuttavia, con il sistema dell'«iscrizione speciale» si possono ricevere indennizzi per infortuni, malattie e decessi durante il lavoro o il tragitto. Dal 1º novembre 2024 anche i liberi professionisti che ricevono incarichi da imprese sono diventati destinatari, indipendentemente da settore e mansione ([Ministero giapponese della salute, del lavoro e del welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/kanyu_r3.4.1_00010.html)).
 

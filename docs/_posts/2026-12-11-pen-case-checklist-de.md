@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie Schreibutensilien gemeinsam aufbewahren möchten, kann ein Federmäppchen infrage kommen. Prüfen Sie vor der Auswahl, welche Utensilien hineinkommen und wo Sie das Mäppchen ablegen. Für die aufrechte Aufbewahrung eignen sich die Prüfpunkte zu Stiftehaltern; für Kleinteile auf dem Schreibtisch die zu Schreibtischablagen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie Schreibutensilien gemeinsam aufbewahren möchten, kann ein Federmäppchen infrage kommen. Prüfen Sie vor der Auswahl, welche Utensilien hineinkommen und wo Sie das Mäppchen ablegen. Für die aufrechte Aufbewahrung eignen sich die Prüfpunkte zu Stiftehaltern; für Kleinteile auf dem Schreibtisch die zu Schreibtischablagen.
 
 ## Prüfpunkte vor der Anschaffung
 

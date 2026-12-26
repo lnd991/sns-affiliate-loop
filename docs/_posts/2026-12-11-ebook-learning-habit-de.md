@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ebook%20learning%20habit&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Für das Lernen in Pausen der Heimarbeit sind E-Books praktisch. Wer jedoch nur liest, behält wenig, und die Zeit verstreicht. Hier fassen wir zusammen, wie Sie vom Auswählen eines Buchs bis zum Festhalten von Notizen erreichen, dass vom Lernen etwas für die Arbeit bleibt. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Für das Lernen in Pausen der Heimarbeit sind E-Books praktisch. Wer jedoch nur liest, behält wenig, und die Zeit verstreicht. Hier fassen wir zusammen, wie Sie vom Auswählen eines Buchs bis zum Festhalten von Notizen erreichen, dass vom Lernen etwas für die Arbeit bleibt.
 
 ## Buchauswahl
 

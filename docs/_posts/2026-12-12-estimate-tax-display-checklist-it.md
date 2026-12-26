@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20tax%20display&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'indicazione delle imposte su un preventivo non è solo l'aggiunta di una riga di importo. L'importo che l'interlocutore legge cambia a seconda che si consideri il netto IVA o il totale IVA inclusa, di come si arrotondano le frazioni e se si applica la ritenuta. Decidendolo prima, si riducono le richieste di chiarimento dopo l'invio. Per le basi delle voci da scrivere, [Controlli prima di introdurre un preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/); per la scelta del modello, [Controlli prima di introdurre un modello di preventivo per freelance](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/); per il rapporto tra sconti e imposte, consulta anche [Checklist prima di inserire sconti o rettifiche in una fattura](/sns-affiliate-loop/it/2026/12/12/invoice-discount-checklist/).
 

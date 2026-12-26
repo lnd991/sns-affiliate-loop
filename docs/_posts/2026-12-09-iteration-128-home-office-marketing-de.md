@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=marketing&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Marketing und Kundengewinnung bei Heimarbeit und im Nebenjob sind für das Wachstum eines Nebenjobs unverzichtbar. Wir zeigen Wege, wie Sie einen von zu Hause begonnenen Nebenjob ausbauen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Marketing und Kundengewinnung bei Heimarbeit und im Nebenjob sind für das Wachstum eines Nebenjobs unverzichtbar. Wir zeigen Wege, wie Sie einen von zu Hause begonnenen Nebenjob ausbauen.
 
 ## Grundprinzipien des Marketings
 

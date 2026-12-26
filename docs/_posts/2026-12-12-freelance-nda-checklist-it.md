@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20nda&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'NDA (accordo di riservatezza) è un'intesa che stabilisce fino a che punto, fino a quando e in quali casi si possono usare le informazioni ricevute durante riunioni e prototipi. I liberi professionisti spesso leggono il testo completo solo quando il committente dice «firmi prima l'NDA» e tendono a essere messi sotto pressione a decidere sul momento. Per la verifica dell'intero contratto vedi la [checklist prima del contratto da libero professionista](/sns-affiliate-loop/it/2026/12/12/client-contract-checklist/), e per il trattamento delle copie dopo la firma anche i [controlli prima di conservare il contratto](/sns-affiliate-loop/it/2026/12/11/contract-checklist/). Qui riassumiamo in ordine cosa leggere e cosa chiedere prima di firmare.
 

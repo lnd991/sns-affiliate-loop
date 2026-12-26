@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=time%20tracking&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
 
 Mit der Einführung von Telearbeit wird die Frage, wie die Arbeitszeit zwischen Büro und Zuhause verwaltet wird, zur Aufgabe. Das japanische Ministerium für Gesundheit, Arbeit und Soziales hat eine Leitlinie zur Förderung der angemessenen Einführung und Umsetzung von Telearbeit veröffentlicht.
 

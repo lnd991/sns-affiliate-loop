@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20shop%20setup&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie als Nebentätigkeit Produkte verkaufen, erfordert die Eröffnung eines Online-Shops nicht nur die Produktregistrierung, sondern auch Vorbereitungen für Zahlung, Versand und die Bearbeitung von Anfragen. Wenn Sie die Prüfpunkte vor der Eröffnung vorab ordnen, lassen sich Probleme nach dem Verkaufsstart vermeiden. Für die Domain-Registrierung lesen Sie die Anleitung zur Domain-Registrierung für die Nebenverdienst-Website, für den Serververtrag die [Prüfschritte vor dem Abschluss eines Miet-Serververtrags für die Nebenverdienst-Website](/sns-affiliate-loop/de/2026/12/11/rental-server-contract-checklist/). Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie als Nebentätigkeit Produkte verkaufen, erfordert die Eröffnung eines Online-Shops nicht nur die Produktregistrierung, sondern auch Vorbereitungen für Zahlung, Versand und die Bearbeitung von Anfragen. Wenn Sie die Prüfpunkte vor der Eröffnung vorab ordnen, lassen sich Probleme nach dem Verkaufsstart vermeiden. Für die Domain-Registrierung lesen Sie die Anleitung zur Domain-Registrierung für die Nebenverdienst-Website, für den Serververtrag die [Prüfschritte vor dem Abschluss eines Miet-Serververtrags für die Nebenverdienst-Website](/sns-affiliate-loop/de/2026/12/11/rental-server-contract-checklist/).
 
 ## Prüfpunkte vor der Eröffnung
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%83%8F%E3%83%96&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn die Anschlüsse eines Notebooks knapp sind, kann ein USB-C-Hub die Zahl der Anschlussmöglichkeiten erhöhen. Vor der Anschaffung ist es wichtig, die anzuschließenden Geräte, die benötigten Anschlüsse und die Stromversorgung zu prüfen. Zur Überprüfung der Aufstellung lesen Sie auch den Artikel über Notebook-Ständer vor der Anschaffung, und zur Prüfung der gesamten Peripherie den Artikel über Peripheriegeräte für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn die Anschlüsse eines Notebooks knapp sind, kann ein USB-C-Hub die Zahl der Anschlussmöglichkeiten erhöhen. Vor der Anschaffung ist es wichtig, die anzuschließenden Geräte, die benötigten Anschlüsse und die Stromversorgung zu prüfen. Zur Überprüfung der Aufstellung lesen Sie auch den Artikel über Notebook-Ständer vor der Anschaffung, und zur Prüfung der gesamten Peripherie den Artikel über Peripheriegeräte für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

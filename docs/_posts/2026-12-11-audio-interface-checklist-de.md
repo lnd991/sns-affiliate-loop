@@ -13,9 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
-Bevor Sie ein Audio-Interface kaufen, schreiben Sie zunächst auf, was Sie anschließen möchten. Mikrofone und Instrumente kommen an die Eingänge, Lautsprecher und Kopfhörer an die Ausgänge; wenn Sie vorab prüfen, ob Zahl und Form der Anschlüsse ausreichen, fällt die Auswahl leichter. Grundlagen zu Eingängen finden Sie im Artikel über [PC-Mikrofone vor der Anschaffung](/sns-affiliate-loop/de/2026/12/11/pc-microphone-checklist/), zur Kontrolle direkt am Ohr im Artikel über Ohrhörer vor der Anschaffung. Diese deutsche Ausgabe enthält nicht den Affiliate-Link der japanischen Ausgabe.
+Bevor Sie ein Audio-Interface kaufen, schreiben Sie zunächst auf, was Sie anschließen möchten. Mikrofone und Instrumente kommen an die Eingänge, Lautsprecher und Kopfhörer an die Ausgänge; wenn Sie vorab prüfen, ob Zahl und Form der Anschlüsse ausreichen, fällt die Auswahl leichter. Grundlagen zu Eingängen finden Sie im Artikel über [PC-Mikrofone vor der Anschaffung](/sns-affiliate-loop/de/2026/12/11/pc-microphone-checklist/), zur Kontrolle direkt am Ohr im Artikel über Ohrhörer vor der Anschaffung.
 
 ## Prüfpunkte vor der Anschaffung
 

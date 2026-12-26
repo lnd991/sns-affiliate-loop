@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=work%20life%20balance&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Con il diffondersi del lavoro da casa, il confine tra lavoro e vita privata tende a diventare sfumato. Non si tratta solo di fissare la scrivania come posto di lavoro: sistemando il modo di passare il tempo con la famiglia e la gestione delle ore si crea un ambiente che mantiene la concentrazione sul lavoro e, allo stesso tempo, buoni rapporti familiari. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Con il diffondersi del lavoro da casa, il confine tra lavoro e vita privata tende a diventare sfumato. Non si tratta solo di fissare la scrivania come posto di lavoro: sistemando il modo di passare il tempo con la famiglia e la gestione delle ore si crea un ambiente che mantiene la concentrazione sul lavoro e, allo stesso tempo, buoni rapporti familiari.
 
 ## Il confine tra lavoro e vita privata
 

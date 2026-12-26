@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%96%E3%82%A6%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Lo spazio sotto un supporto per monitor viene spesso pensato come posto per la tastiera o per i documenti, ma se ci si può collocare un subwoofer si libera lo spazio in basso e si ordinano più facilmente i cavi delle casse. Il subwoofer però pesa molto e produce vibrazioni sui bassi, e lo spazio sotto il supporto è anche un punto in cui il calore si accumula facilmente: con un supporto pensato solo per il monitor possono quindi comparire oscillazioni e surriscaldamento. Per le basi di un supporto che alza lo schermo vedi i [controlli prima dell'acquisto di un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), per la scelta delle casse vedi i [controlli prima dell'acquisto per scegliere casse da scrivania](/sns-affiliate-loop/it/2026/12/12/monitor-speaker-selection-checklist/), e per i controlli da fare quando si appoggiano le casse sopra il supporto vedi i [controlli prima dell'acquisto di un supporto per monitor su cui appoggiare le casse](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-speaker-checklist/).
 

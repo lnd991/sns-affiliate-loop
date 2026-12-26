@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20work%20ordering&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si esternalizzano la realizzazione di un sito web, il design, la scrittura o la produzione di video, chiarire in anticipo requisiti e condizioni aiuta a prevenire fraintendimenti. Qui riassumiamo gli elementi da verificare al momento dell'ordine e ciò che conviene scrivere nella richiesta. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si esternalizzano la realizzazione di un sito web, il design, la scrittura o la produzione di video, chiarire in anticipo requisiti e condizioni aiuta a prevenire fraintendimenti. Qui riassumiamo gli elementi da verificare al momento dell'ordine e ciò che conviene scrivere nella richiesta.
 
 ## Verificare i presupposti dell'esternalizzazione
 

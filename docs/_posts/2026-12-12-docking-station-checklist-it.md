@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%89%E3%83%83%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Aggiungere una docking station a un notebook permette di collegare insieme schermo, tastiera, mouse, rete e altro, riducendo il fastidio di staccare e riattaccare i cavi ogni volta. Tuttavia non tutte le combinazioni di notebook e docking station funzionano allo stesso modo. Anzitutto è importante elencare le porte del notebook e i dispositivi che si vogliono collegare. Per le basi sulle porte, vedi la [verifica preliminare dell'hub USB-C](/sns-affiliate-loop/it/2026/12/11/usb-c-hub-checklist/), per il collegamento dello schermo la [verifica preliminare del cavo DisplayPort](/sns-affiliate-loop/it/2026/12/11/displayport-cable-checklist/) e per l'alimentazione la [verifica preliminare della ciabatta elettrica](/sns-affiliate-loop/it/2026/12/11/power-tap-checklist/).
 

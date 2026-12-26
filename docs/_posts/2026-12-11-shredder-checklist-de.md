@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie nicht mehr benötigte Unterlagen zu Hause behandeln, kann die Anschaffung eines Aktenvernichters infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu vernichtenden Unterlagen und den Aufstellort zu prüfen. Zum Umgang mit Informationen lesen Sie auch die Maßnahmen zur Informationssicherheit beim Arbeiten von zu Hause, und zur Anordnung auf dem Schreibtisch die Schreibtischorganisation beim Arbeiten von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie nicht mehr benötigte Unterlagen zu Hause behandeln, kann die Anschaffung eines Aktenvernichters infrage kommen. Vor der Auswahl ist es wichtig, den Umfang der zu vernichtenden Unterlagen und den Aufstellort zu prüfen. Zum Umgang mit Informationen lesen Sie auch die Maßnahmen zur Informationssicherheit beim Arbeiten von zu Hause, und zur Anordnung auf dem Schreibtisch die Schreibtischorganisation beim Arbeiten von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

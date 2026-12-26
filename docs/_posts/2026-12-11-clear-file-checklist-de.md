@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Dokumente getrennt mitnehmen möchten, kann die Anschaffung einer Klarsichtmappe infrage kommen. Bevor Sie eine auswählen, ist es wichtig, die Größe der unterzubringenden Dokumente und die Taschenanzahl zu prüfen. Zum Heften von Dokumenten lesen Sie auch [die Checks vor der Anschaffung eines Ringbuchordners](/sns-affiliate-loop/de/2026/12/11/binder-checklist/), und zum Aufstellen von Dokumenten [die Checks vor der Anschaffung eines Aktenständers](/sns-affiliate-loop/de/2026/12/11/file-stand-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20pen%20holder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il rialzo per monitor è uno strumento che solleva lo schermo e crea sotto spazio per tastiera e piccoli oggetti. Se ci si sistema sotto un portapenne, la scrivania si usa meglio, ma se l'altezza non basta le penne urtano, o è scomodo arrivarci ogni volta che si prende o si ripone qualcosa. Misurare prima dell'acquisto portapenne e misure interne del rialzo permette di evitare spiacevoli sorprese alla consegna. Per le basi del rialzo su cui appoggiare lo schermo vedere la [guida di verifica del supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), per scegliere il solo portapenne quella del [portapenne da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-pen-holder-checklist/), e per i contenitori degli strumenti di scrittura quella del [bicchiere portapenne](/sns-affiliate-loop/it/2026/12/12/desk-pencil-cup-checklist/). 
 

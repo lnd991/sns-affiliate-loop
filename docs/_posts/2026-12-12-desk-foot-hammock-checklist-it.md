@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20foot%20hammock&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Un'amaca poggiapiedi, su cui appoggiare i piedi restando seduti, è un'opzione quando la posizione dei piedi a terra non è quella giusta. Molti modelli però si fissano al piano del tavolo con cinghie o elementi metallici, quindi prima di acquistarne uno bisogna verificare che sia utilizzabile con la propria scrivania e la propria sedia. Se vuoi prima sistemare l'appoggio per i piedi, consulta [i controlli prima di acquistare un poggiapiedi](/sns-affiliate-loop/it/2026/12/11/footrest-checklist/); nella stagione in cui senti freddo ai piedi, anche [i controlli prima di acquistare uno scaldapiedi](/sns-affiliate-loop/it/2026/12/11/foot-warmer-checklist/); per il montaggio sotto il piano della scrivania in generale, i controlli prima di acquistare un supporto da fissare sotto il piano. 
 

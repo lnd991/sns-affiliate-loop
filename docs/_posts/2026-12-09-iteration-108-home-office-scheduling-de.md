@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=scheduling&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Arbeit von zu Hause gibt es keine klare Trennung durch den Arbeitsweg und den Feierabend, deshalb liegt die Zeiteinteilung bei Ihnen selbst. Weder ein überfüllter Terminplan noch ein Tag ganz ohne Vorgaben halten die Konzentration aufrecht. Hier fassen wir zusammen, wie Sie den Tag strukturieren und Faktoren reduzieren, die die Konzentration stören. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Arbeit von zu Hause gibt es keine klare Trennung durch den Arbeitsweg und den Feierabend, deshalb liegt die Zeiteinteilung bei Ihnen selbst. Weder ein überfüllter Terminplan noch ein Tag ganz ohne Vorgaben halten die Konzentration aufrecht. Hier fassen wir zusammen, wie Sie den Tag strukturieren und Faktoren reduzieren, die die Konzentration stören.
 
 ## Prioritäten setzen
 

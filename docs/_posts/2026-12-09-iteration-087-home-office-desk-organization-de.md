@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organization&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Im Homeoffice verteilen sich PC, Monitor, Büromaterial und Unterlagen schnell auf dem Schreibtisch. Wird der Arbeitsplatz enger, steigt die Zeit für die Suche nach Dokumenten, und die Konzentration lässt leichter nach. Hier fassen wir zusammen, wie Sie den Schreibtisch nach Nutzungshäufigkeit ordnen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Im Homeoffice verteilen sich PC, Monitor, Büromaterial und Unterlagen schnell auf dem Schreibtisch. Wird der Arbeitsplatz enger, steigt die Zeit für die Suche nach Dokumenten, und die Konzentration lässt leichter nach. Hier fassen wir zusammen, wie Sie den Schreibtisch nach Nutzungshäufigkeit ordnen.
 
 ## Den Ist-Zustand erfassen
 

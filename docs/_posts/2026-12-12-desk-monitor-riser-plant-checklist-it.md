@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20plant&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Usare lo spazio sotto il rialzo del monitor come posto per una pianta da interno alza l'altezza dello schermo e libera la scrivania. Tuttavia sotto il rialzo l'acqua dell'irrigazione è anche vicina al monitor e ai cavi. Non basta che l'estetica sia giusta: verifichiamo in anticipo se il vaso entra e se è sicuro anche in caso di versamento. 
 

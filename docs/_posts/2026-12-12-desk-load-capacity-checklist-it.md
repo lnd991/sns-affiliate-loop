@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20load%20capacity&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Sulla scrivania bisogna guardare più a «regge?» che a «ci sta?». Il braccio per monitor concentra la forza sulla parte del morsetto, mentre diffusori e stampanti vibrano. 
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie am Schreibtisch das Datum prüfen möchten, kann die Anschaffung eines Tischkalenders infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Größe der Anzeige zu prüfen. Für Geräte zur Uhrzeitkontrolle lesen Sie auch die Checks vor der Anschaffung einer Tischuhr, und für die Ordnung am Schreibtisch die Deskororganisation für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie am Schreibtisch das Datum prüfen möchten, kann die Anschaffung eines Tischkalenders infrage kommen. Vor der Auswahl ist es wichtig, Aufstellort und Größe der Anzeige zu prüfen. Für Geräte zur Uhrzeitkontrolle lesen Sie auch die Checks vor der Anschaffung einer Tischuhr, und für die Ordnung am Schreibtisch die Deskororganisation für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

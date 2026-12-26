@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=collaboration&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa e nel lavoro a distanza per il telelavoro e le attività secondarie, la collaborazione a distanza con i membri del team e con i clienti è importante. Proponiamo alcuni metodi di collaborazione in team. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa e nel lavoro a distanza per il telelavoro e le attività secondarie, la collaborazione a distanza con i membri del team e con i clienti è importante. Proponiamo alcuni metodi di collaborazione in team.
 
 ## Principi di base della collaborazione in team
 

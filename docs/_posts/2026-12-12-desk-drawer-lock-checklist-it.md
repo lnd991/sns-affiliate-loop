@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawer%20lock&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si lavora da casa capita di allontanarsi dal posto lasciando documenti, piccoli oggetti o supporti esterni chiusi nel cassetto. Una serratura per cassetti è uno strumento per proteggere in modo semplice questo contenuto. Tuttavia, se ci si accorge solo dopo l'acquisto che «il pannello è troppo sottile per fissarla», che «la chiave non gira» o che «il cassetto non si chiude», sistemare il foro già fatto diventa difficile. Prima si sceglie il cassetto su cui installarla e si misurano dimensioni e struttura, poi si compra. 
 

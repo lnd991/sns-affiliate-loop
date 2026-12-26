@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ventilation%20temperature&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa gestisci da solo aria e temperatura della stanza. Le linee guida sul telelavoro del Ministero giapponese della salute, del lavoro e del welfare prevedono una checklist per i lavoratori per verificare l'ambiente di lavoro quando si opera da casa. Prima rivedi una volta l'ambiente attuale seguendo la checklist.
 

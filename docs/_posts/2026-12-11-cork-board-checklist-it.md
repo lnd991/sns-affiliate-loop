@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Appendere promemoria e agende al muro aumenta le volte in cui li si ha sotto gli occhi. Con una bacheca in sughero la comodità d'uso cambia a seconda che il peso degli oggetti da fissare e il tipo di puntine siano adeguati. Per scegliere le puntine, consulta anche [Controlli prima di introdurre una puntina da disegno — oggetti da fissare e posizione](/sns-affiliate-loop/it/2026/12/11/push-pin-checklist/), per le note da attaccare [Controlli prima di introdurre le note adesive — dove attaccarle e dimensioni](/sns-affiliate-loop/it/2026/12/11/sticky-notes-checklist/). 
 

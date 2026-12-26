@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=work%20start%20check&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Nel lavoro da casa, piccoli malfunzionamenti prima di iniziare possono bloccare la mattinata. Un cavo di alimentazione con un contatto difettoso, una linea instabile, un documento che non si trova. Se li si indaga tutti insieme dopo il lavoro, si perde tempo; controllarli in pochi minuti prima dell'inizio, in un ordine fisso, rende più rapida l'identificazione della causa. Qui riassumiamo come organizzare un controllo pre-inizio da completare in 5 minuti ogni giorno.
 

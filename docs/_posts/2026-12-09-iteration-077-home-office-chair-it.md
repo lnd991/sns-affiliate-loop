@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si lavora da casa, stare seduti a lungo aumenta il rischio di mal di schiena e di posture scorrette. A differenza dell'ufficio, non c'è un responsabile delle strutture che prepara l'attrezzatura: è l'utente stesso a dover scegliere e regolare la sedia. Qui organizziamo la verifica e la regolazione della sedia sulla base delle linee guida del Ministero giapponese della salute, del lavoro e del welfare per l'igiene del lavoro nel lavoro con dispositivi informatici. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si lavora da casa, stare seduti a lungo aumenta il rischio di mal di schiena e di posture scorrette. A differenza dell'ufficio, non c'è un responsabile delle strutture che prepara l'attrezzatura: è l'utente stesso a dover scegliere e regolare la sedia. Qui organizziamo la verifica e la regolazione della sedia sulla base delle linee guida del Ministero giapponese della salute, del lavoro e del welfare per l'igiene del lavoro nel lavoro con dispositivi informatici.
 
 ## Nozioni di base sulla sedia
 

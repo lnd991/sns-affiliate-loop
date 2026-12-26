@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organizer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando penne, foglietti adesivi, clip e cavi si spargono sulla scrivania, aumenta il tempo sprecato prima di iniziare a lavorare. Il vassoio organizzatore è uno strumento per raccogliere questi piccoli oggetti, ma spesso dopo l'acquisto ci si ritrova con «non ci sta», «non c'è posto» o «si sparge subito di nuovo». Decidere prima cosa mettere e dove aiuta a ridurre gli errori di scelta.
 

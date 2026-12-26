@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20pbx&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Für geschäftliche Telefonnummern wird Cloud-PBX als System genutzt, das unabhängig vom Standort verfügbar ist. Vor der Einführung ist es wichtig, die genutzten Nummern, den Umfang der Nebenstellen und den Ablauf von Anrufen und Rückrufen zu prüfen. Zur Annahme von Anrufen lesen Sie auch die Anleitung zur Nutzung der Rufumleitung, und zur Kundenbetreuung die Notizen zum Kundenkontakt im Homeoffice. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Für geschäftliche Telefonnummern wird Cloud-PBX als System genutzt, das unabhängig vom Standort verfügbar ist. Vor der Einführung ist es wichtig, die genutzten Nummern, den Umfang der Nebenstellen und den Ablauf von Anrufen und Rückrufen zu prüfen. Zur Annahme von Anrufen lesen Sie auch die Anleitung zur Nutzung der Rufumleitung, und zur Kundenbetreuung die Notizen zum Kundenkontakt im Homeoffice.
 
 ## Prüfpunkte vor der Einführung
 

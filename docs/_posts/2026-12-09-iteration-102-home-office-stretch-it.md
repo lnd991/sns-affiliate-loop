@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=stretch&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Quando la stessa postura continua durante il lavoro da casa, le tensioni tendono ad accumularsi su spalle, collo e schiena. Lo stretching si può iniziare anche senza attrezzatura speciale, ma se si ha dolore o una patologia di base il presupposto è non forzare. Qui organizziamo i movimenti che si possono fare durante le pause del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando la stessa postura continua durante il lavoro da casa, le tensioni tendono ad accumularsi su spalle, collo e schiena. Lo stretching si può iniziare anche senza attrezzatura speciale, ma se si ha dolore o una patologia di base il presupposto è non forzare. Qui organizziamo i movimenti che si possono fare durante le pause del lavoro.
 
 ## Stretching della parte superiore del corpo
 

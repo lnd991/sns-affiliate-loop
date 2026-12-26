@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=lower%20back%20care&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il mal di schiena nel lavoro da casa non è causato tanto da una singola postura, quanto dal mantenere a lungo la stessa posizione con sedia, appoggio dei piedi e posizione dello schermo non adatti. Verifichiamo sia l'ambiente sia le pause.
 

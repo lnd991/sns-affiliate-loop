@@ -33,10 +33,10 @@ La gerarchia si tiene entro 3-4 livelli: più è profonda, più crescono i passa
 
 ```
 lavoro/
-  01_inbox/      … PDF ricevuti
-  02_working/    … in elaborazione, in attesa di risposta
-  03_saved/2026/clientA/
-  09_archive/    … pratiche chiuse, vecchie versioni
+ 01_inbox/ … PDF ricevuti
+ 02_working/ … in elaborazione, in attesa di risposta
+ 03_saved/2026/clientA/
+ 09_archive/ … pratiche chiuse, vecchie versioni
 ```
 
 Se si separa l'anno solare in cifre occidentali e si divide per cliente, si possono estrarre insieme anche al momento della dichiarazione dei redditi. `01_inbox` si svuota una volta a settimana.

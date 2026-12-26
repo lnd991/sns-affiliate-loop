@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Zum Zusammenhalten dünner Dokumentenstapel können Büroklammern infrage kommen. Prüfen Sie vor der Auswahl die verschiedenen Formen und die Anzahl der Blätter, die Sie zusammenheften möchten. Ergänzend können Sie die Prüfpunkte für Foldback-Klammern und Klammerboxen heranziehen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Zum Zusammenhalten dünner Dokumentenstapel können Büroklammern infrage kommen. Prüfen Sie vor der Auswahl die verschiedenen Formen und die Anzahl der Blätter, die Sie zusammenheften möchten. Ergänzend können Sie die Prüfpunkte für Foldback-Klammern und Klammerboxen heranziehen.
 
 ## Prüfpunkte vor der Anschaffung
 

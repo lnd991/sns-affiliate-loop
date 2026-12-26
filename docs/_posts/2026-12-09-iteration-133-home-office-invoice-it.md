@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20software&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa e nel lavoro secondario, è importante il trattamento del sistema delle fatture (invoice) e delle spese. Proponiamo i punti da verificare ai fini fiscali. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa e nel lavoro secondario, è importante il trattamento del sistema delle fatture (invoice) e delle spese. Proponiamo i punti da verificare ai fini fiscali.
 
 ## Le basi del sistema delle fatture
 

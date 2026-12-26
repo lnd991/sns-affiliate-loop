@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie auf nicht lesbare Kanji oder Worte mit unklarer Bedeutung stoßen, kann ein Japanisches Wörterbuch nachgeschlagen werden, indem Sie mit dem Finger über die Druckseite fahren. Schreiben Sie die nachzuschlagenden Wörter zuvor auf und entscheiden Sie, ob Sie nach der Fünfzig-Laute-Reihenfolge oder nach dem Kanji-Radikal nachschlagen, um bei der Auswahl nicht zu zögern. Für den ähnlichen Verwendungszweck zur Hand lesen Sie auch [die Checks vor der Anschaffung eines elektronischen Wörterbuchs](/sns-affiliate-loop/de/2026/12/11/electronic-dictionary-checklist/), und um Nachschlageseiten mit Markierungen zu versehen [die Checks vor der Anschaffung von Register-Laschen](/sns-affiliate-loop/de/2026/12/11/index-tab-checklist/).
 
 ## Prüfpunkte vor der Anschaffung

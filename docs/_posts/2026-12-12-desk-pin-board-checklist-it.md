@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pin%20board&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando vuoi attaccare al muro agende, note con le scadenze, biglietti da visita, materiali di riferimento e simili, la bacheca è lo strumento che raccoglie le informazioni a portata di sguardo. Tuttavia, se la compri senza aver deciso come montarla, possono sorgere problemi: «non posso fare buchi nel muro», «le puntine cadono», «blocca la visuale». Decidere prima dove metterla e come fissarla riduce gli errori di scelta.
 

@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 L'iDeCo e un sistema in cui si accumulano contributi e si ricevono in vecchiaia. Prima di iniziare a ricevere, verificare da quando e con quale modalite ricevere. In linea di principio, pere, non e possibile il riscatto anticipato. Decidere considerando le prospettive di spesa per vivere e il trattamento fiscale del momento del ricevimento.
 

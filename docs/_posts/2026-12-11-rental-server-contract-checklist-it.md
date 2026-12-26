@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si apre un sito web per il lavoro secondario, insieme all'acquisizione del dominio conviene verificare le condizioni contrattuali del server in affitto su cui installarlo. Per i punti da verificare sul sito web stesso vedi i [controlli prima di aprire un sito web per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/), mentre la procedura per acquisire un dominio è riassunta in [acquisizione del dominio per il sito web del lavoro secondario](/sns-affiliate-loop/it/2026/12/11/domain-registration-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si apre un sito web per il lavoro secondario, insieme all'acquisizione del dominio conviene verificare le condizioni contrattuali del server in affitto su cui installarlo. Per i punti da verificare sul sito web stesso vedi i [controlli prima di aprire un sito web per il lavoro secondario](/sns-affiliate-loop/it/2026/12/09/iteration-080-home-office-website-checklist/), mentre la procedura per acquisire un dominio è riassunta in [acquisizione del dominio per il sito web del lavoro secondario](/sns-affiliate-loop/it/2026/12/11/domain-registration-checklist/).
 
 ## Punti da verificare prima del contratto
 

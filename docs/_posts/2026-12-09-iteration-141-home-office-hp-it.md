@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=website%20builder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro secondario da casa, un sito web diventa la base da cui diffondere le informazioni. Qui riassumiamo il percorso che va dalla definizione di obiettivi e destinatari alla struttura delle pagine, fino alle revisioni dopo la pubblicazione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro secondario da casa, un sito web diventa la base da cui diffondere le informazioni. Qui riassumiamo il percorso che va dalla definizione di obiettivi e destinatari alla struttura delle pagine, fino alle revisioni dopo la pubblicazione.
 
 ## Scopo e impostazione della creazione del sito web
 

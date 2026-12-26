@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wifi%20router&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei der Heimarbeit steht die Arbeit still, wenn die Leitung ausfällt. Wer sich nur nach dem Monatsbetrag von Vergleichsseiten entscheidet, kann beim Anschlusstermin oder bei der tatsächlichen Geschwindigkeit Überraschungen erleben. Vor der Bestellung prüfen Sie die folgenden vier Punkte. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei der Heimarbeit steht die Arbeit still, wenn die Leitung ausfällt. Wer sich nur nach dem Monatsbetrag von Vergleichsseiten entscheidet, kann beim Anschlusstermin oder bei der tatsächlichen Geschwindigkeit Überraschungen erleben. Vor der Bestellung prüfen Sie die folgenden vier Punkte.
 
 ## 1. Verfügbarkeit und Gebäudebedingungen
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=cloud%20storage%20sharing&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie im Homeoffice Dateien teilen, können Sie unnötige Freigaben und versehentliche Veröffentlichungen vermeiden, indem Sie Freigabebereich und Berechtigungen des Cloud-Speichers vorab prüfen. Hier fassen wir die Punkte zusammen, die vor der Nutzung zu prüfen sind, sowie die Prüfschritte im laufenden Betrieb. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie im Homeoffice Dateien teilen, können Sie unnötige Freigaben und versehentliche Veröffentlichungen vermeiden, indem Sie Freigabebereich und Berechtigungen des Cloud-Speichers vorab prüfen. Hier fassen wir die Punkte zusammen, die vor der Nutzung zu prüfen sind, sowie die Prüfschritte im laufenden Betrieb.
 
 ## Prüfpunkte vor der Nutzung
 

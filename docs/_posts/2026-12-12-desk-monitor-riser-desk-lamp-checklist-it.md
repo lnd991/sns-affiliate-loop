@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20desk%20lamp&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettere una lampada da tavolo sotto il supporto del monitor permette di illuminare il piano di lavoro lasciando libera la parte anteriore. Se però si sceglie solo a occhio, pensando «ci starà», capitano errori come la testa della lampada che urta il piano, il cavo che si tende ogni volta che si muove il braccio o la luce che si riflette sullo schermo. Per scegliere il supporto in sé consulta [Verifiche prima di introdurre un rialzo per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/); per la lampada da sola, [«Controlli prima dell'acquisto del braccio di una lampada da scrivania»](/sns-affiliate-loop/it/2026/12/12/desk-lamp-arm-checklist/); per l'ordine dei cavi, [«Controlli prima dell'acquisto di un canale portacavi per monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-cable-tray-checklist/).
 

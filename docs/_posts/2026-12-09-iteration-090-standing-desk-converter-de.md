@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=standing%20desk%20converter&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Ein Steh-Schreibtisch-Konverter ist ein Gerät, das Sie auf den vorhandenen Schreibtisch stellen und damit die Höhe verändern. So können Sie zwischen Sitzen und Stehen wechseln, ohne einen neuen Schreibtisch zu kaufen – es geht aber nicht darum, lange Zeit durchgehend zu stehen. Hier fassen wir die Auswahl und die Hinweise zum Wechsel zwischen beiden Haltungen zusammen. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Ein Steh-Schreibtisch-Konverter ist ein Gerät, das Sie auf den vorhandenen Schreibtisch stellen und damit die Höhe verändern. So können Sie zwischen Sitzen und Stehen wechseln, ohne einen neuen Schreibtisch zu kaufen – es geht aber nicht darum, lange Zeit durchgehend zu stehen. Hier fassen wir die Auswahl und die Hinweise zum Wechsel zwischen beiden Haltungen zusammen.
 
 ## Auswahl
 

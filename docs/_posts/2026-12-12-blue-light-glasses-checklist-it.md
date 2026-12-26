@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light%20glasses&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si guarda lo schermo fino a sera, si considerano occhiali con filtro per la luce blu allo scopo di ridurre l'affaticamento degli occhi. Più che inseguire solo il numero della percentuale di filtro, è più facile scegliere decidendo prima in quali situazioni usarli e se serve la gradazione. Per la luminosità dello schermo è utile anche la [verifica preliminare per la barra luminosa per monitor](/sns-affiliate-loop/it/2026/12/11/monitor-light-bar-checklist/), e per l'ambiente di lavoro la [verifica preliminare per la lampada da scrivania](/sns-affiliate-loop/it/2026/12/11/desk-light-checklist/). 
 

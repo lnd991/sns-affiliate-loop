@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=domain%20registration&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie für Nebenjob oder Selbstständigkeit eine eigene Website betreiben, müssen Sie die Domain frühzeitig festlegen. Die Registrierung selbst ist einfach, doch bei der Offenlegung der Registrantendaten und der Verwaltung der Verlängerungsfristen entsteht später Aufwand, wenn man Fehler macht. Hier fassen wir die Schritte zusammen, die bei der Registrierung und der anschließenden Verwaltung geprüft werden sollten. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie für Nebenjob oder Selbstständigkeit eine eigene Website betreiben, müssen Sie die Domain frühzeitig festlegen. Die Registrierung selbst ist einfach, doch bei der Offenlegung der Registrantendaten und der Verwaltung der Verlängerungsfristen entsteht später Aufwand, wenn man Fehler macht. Hier fassen wir die Schritte zusammen, die bei der Registrierung und der anschließenden Verwaltung geprüft werden sollten.
 
 ## Auswahl des Domainnamens
 

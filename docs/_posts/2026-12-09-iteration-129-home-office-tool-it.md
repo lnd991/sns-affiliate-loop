@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20organizer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Nel lavoro da casa, sia come telelavoro sia come attività secondaria, usare strumenti pensati per il lavoro a distanza può aumentare la produttività e l'efficienza. Qui proponiamo come usare gli strumenti per il lavoro a distanza. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Nel lavoro da casa, sia come telelavoro sia come attività secondaria, usare strumenti pensati per il lavoro a distanza può aumentare la produttività e l'efficienza. Qui proponiamo come usare gli strumenti per il lavoro a distanza.
 
 ## Principi di base degli strumenti per il lavoro a distanza
 

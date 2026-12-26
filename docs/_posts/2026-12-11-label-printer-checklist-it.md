@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se vuoi creare etichette per organizzare, può essere utile valutare una stampante per etichette. Prima della scelta è importante controllare cosa stampare e il tipo di nastro. Per l'organizzazione della scrivania consulta anche [Organizzare la scrivania nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-087-home-office-desk-organization/); per la gestione delle carte, [Controlli prima di introdurre un distruggidocumenti](/sns-affiliate-loop/it/2026/12/11/shredder-checklist/). Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Se vuoi creare etichette per organizzare, può essere utile valutare una stampante per etichette. Prima della scelta è importante controllare cosa stampare e il tipo di nastro. Per l'organizzazione della scrivania consulta anche [Organizzare la scrivania nel lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-087-home-office-desk-organization/); per la gestione delle carte, [Controlli prima di introdurre un distruggidocumenti](/sns-affiliate-loop/it/2026/12/11/shredder-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

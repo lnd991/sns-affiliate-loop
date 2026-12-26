@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20invoice%20reminder%20template&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Quando si invia un sollecito a chi è in ritardo con il pagamento, iniziare subito con parole aggressive può rendere più difficile il dialogo successivo. Teniamo prima a portata di mano la copia della fattura e il contenuto del contratto, chiariamo i fatti da comunicare e solo dopo prepariamo il testo. Per come procedere con i solleciti, vedi anche [i controlli prima di introdurre i solleciti di pagamento](/sns-affiliate-loop/it/2026/12/12/payment-reminder-checklist/), [la verifica degli interessi di mora in caso di ritardo](/sns-affiliate-loop/it/2026/12/12/invoice-late-fee-checklist/), e per il modello di email i [controlli prima di introdurre modelli di email di lavoro](/sns-affiliate-loop/it/2026/12/12/business-email-template-checklist/).
 

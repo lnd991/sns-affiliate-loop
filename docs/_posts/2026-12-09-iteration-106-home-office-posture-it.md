@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=posture&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando, nel lavoro da casa, persistono dolori a spalle e schiena, la causa può essere la combinazione tra altezza della scrivania e della sedia. Prima di sostituire gli strumenti, controlliamo in ordine l'altezza della sedia, l'altezza della scrivania, la posizione del monitor e l'appoggio dei polsi. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando, nel lavoro da casa, persistono dolori a spalle e schiena, la causa può essere la combinazione tra altezza della scrivania e della sedia. Prima di sostituire gli strumenti, controlliamo in ordine l'altezza della sedia, l'altezza della scrivania, la posizione del monitor e l'appoggio dei polsi.
 
 ## Regolazioni a partire dalla sedia
 

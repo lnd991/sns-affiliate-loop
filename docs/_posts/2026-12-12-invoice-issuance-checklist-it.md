@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20issuance&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 La fattura non è un documento che comunica solo un importo: è un documento che in un'unica pagina indica a chi, per cosa e entro quando si deve pagare. Se si prende l'abitudine di ricontrollare le stesse voci a ogni emissione, errori nel destinatario o scostamenti di importo si scoprono prima dell'invio. Per i controlli in fase di preventivo si veda il [controllo prima dell'adozione del preventivo](/sns-affiliate-loop/it/2026/12/11/estimate-sheet-checklist/), per la scelta del modello il [controllo prima di introdurre un modello di preventivo per liberi professionisti](/sns-affiliate-loop/it/2026/12/12/freelance-quote-template-checklist/), per la gestione dei numeri dopo l'emissione il [controllo prima di introdurre la gestione dei numeri di fattura](/sns-affiliate-loop/it/2026/12/12/invoice-number-management-checklist/).
 

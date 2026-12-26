@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Bei Heimarbeit und Nebenjobs ist das Qualitätsmanagement der Arbeit von zu Hause wichtig. Wir zeigen Methoden des Qualitätsmanagements, mit denen die Arbeitsergebnisse geschützt werden. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Bei Heimarbeit und Nebenjobs ist das Qualitätsmanagement der Arbeit von zu Hause wichtig. Wir zeigen Methoden des Qualitätsmanagements, mit denen die Arbeitsergebnisse geschützt werden.
 
 ## Grundprinzipien des Qualitätsmanagements
 

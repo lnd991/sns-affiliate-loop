@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Smart-Home-Geräte lassen sich als Mittel zur Automatisierung von Beleuchtung und Haushaltsgeräten auch in die Homeoffice-Umgebung einbinden. Wenn Sie vor der Anschaffung den Einsatzbereich und die Grundgedanken zur Einrichtung festlegen, lassen sich Fehlfunktionen und Bedienprobleme vermeiden. Zur Auswahl der Beleuchtung lesen Sie auch den Artikel zur Beleuchtung für die Arbeit von zu Hause, und zur Ordnung rund um die Stromversorgung den Artikel zum Strommanagement für die Arbeit von zu Hause. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Smart-Home-Geräte lassen sich als Mittel zur Automatisierung von Beleuchtung und Haushaltsgeräten auch in die Homeoffice-Umgebung einbinden. Wenn Sie vor der Anschaffung den Einsatzbereich und die Grundgedanken zur Einrichtung festlegen, lassen sich Fehlfunktionen und Bedienprobleme vermeiden. Zur Auswahl der Beleuchtung lesen Sie auch den Artikel zur Beleuchtung für die Arbeit von zu Hause, und zur Ordnung rund um die Stromversorgung den Artikel zum Strommanagement für die Arbeit von zu Hause.
 
 ## Prüfpunkte vor der Anschaffung
 

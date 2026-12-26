@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20plant%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettere una pianta da interno sulla scrivania crea un punto su cui riposare lo sguardo tra un lavoro e l'altro e cambia anche l'impressione della stanza. Il supporto per piante è lo strumento che solleva il vaso dandogli altezza, ma se pensi al peso del vaso e all'acqua delle annaffiature, scegliendo solo per l'aspetto rischia di diventare instabile sulla scrivania. Prima di introdurlo, verifichiamo con i numeri la combinazione tra vaso e supporto che vuoi mettere.
 

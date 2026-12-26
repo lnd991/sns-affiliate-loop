@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20printer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Mettere la stampante sotto il rialzo del monitor permette di usare più spazio sulla scrivania, ma la stampante occupa più posto di quanto sembri e vibra ogni volta che stampa. Bisogna misurare sia il peso del monitor appoggiato sopra sia le dimensioni della stampante sistemata sotto. Per scegliere il rialzo si veda [Cosa verificare prima di introdurre un rialzo per monitor in legno](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wood-checklist/), per regolare l'altezza dello schermo [Cosa verificare prima di introdurre un supporto per monitor](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/) e, per confrontare le stampanti stesse, [Cosa verificare prima di scegliere una stampante per il lavoro da casa](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/). 
 

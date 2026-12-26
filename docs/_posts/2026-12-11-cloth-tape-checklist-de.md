@@ -13,8 +13,6 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
-
 Wenn Sie Pappkartons verschließen oder Kabel am Boden provisorisch befestigen möchten, hilft Gewebeklebeband weiter. Wenn Sie vorab die Art der zu klebenden Fläche und ob Sie es von Hand oder mit einem Werkzeug zuschneiden, reduzieren Sie das erneute Aufkleben. Da Gewebeband leicht einreißen kann, die Schnittstelle aber leicht schief wird, legen Sie die Richtung und Länge des Zuschneidens fest, bevor Sie es verwenden. Zum Zusammenfassen von Paketen lesen Sie auch die Checks vor der Anschaffung von Kraftpapier, und für den Versandbehälter die Checks vor der Anschaffung eines Umschlags.
 
 ## Prüfpunkte vor der Anschaffung

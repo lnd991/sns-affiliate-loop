@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=web%20meeting%20audio%20check&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Quando in una riunione web si ha l'impressione che si senta male, la causa può essere nel proprio ambiente audio oppure nella parte dell'interlocutore o nella connessione. Prima di sostituire le apparecchiature senza criterio, dividere la causa in 4 gruppi e verificarli in ordine aiuta a capire cosa correggere. Qui riassumiamo la procedura di individuazione da fare prima e durante la riunione. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando in una riunione web si ha l'impressione che si senta male, la causa può essere nel proprio ambiente audio oppure nella parte dell'interlocutore o nella connessione. Prima di sostituire le apparecchiature senza criterio, dividere la causa in 4 gruppi e verificarli in ordine aiuta a capire cosa correggere. Qui riassumiamo la procedura di individuazione da fare prima e durante la riunione.
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Il controllo audio si fa in ordine: il proprio input, il suono della stanza, la connessione, le impostazioni dell'app">

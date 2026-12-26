@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20arm&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Il lavoro prolungato da casa tende a provocare affaticamento visivo e posture scorrette, e diventa causa di una riduzione dell'efficienza. L'introduzione di un braccio per monitor e un'adeguata impostazione ergonomica della postazione permettono di ottimizzare l'altezza dello sguardo e di ridurre il carico su spalle e collo. Qui riassumiamo i punti chiave di un setup che migliora l'efficienza del lavoro. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Il lavoro prolungato da casa tende a provocare affaticamento visivo e posture scorrette, e diventa causa di una riduzione dell'efficienza. L'introduzione di un braccio per monitor e un'adeguata impostazione ergonomica della postazione permettono di ottimizzare l'altezza dello sguardo e di ridurre il carico su spalle e collo. Qui riassumiamo i punti chiave di un setup che migliora l'efficienza del lavoro.
 
 ## Come scegliere un braccio per monitor
 

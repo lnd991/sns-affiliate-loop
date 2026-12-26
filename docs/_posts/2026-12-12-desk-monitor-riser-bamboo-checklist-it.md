@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20bamboo&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Il supporto monitor in bambù è adatto ad alzare un po' lo schermo e a creare sotto uno spazio per tastiera e oggetti. Il bambù ha venature dritte e molti prodotti sono realizzati sovrapponendo pannelli, ma spessore e lavorazione della superficie variano da prodotto a prodotto: scegliendo solo in base all'aspetto potrebbero emergere oscillazioni una volta appoggiato il monitor o difficoltà di manutenzione. Per la scelta del supporto che sostiene lo schermo consultate [«Controlli prima di introdurre un supporto monitor»](/sns-affiliate-loop/it/2026/12/12/monitor-stand-checklist/), per le differenze con un supporto in legno [«Controlli prima di introdurre un supporto monitor in legno»](/sns-affiliate-loop/it/2026/12/12/desk-monitor-riser-wood-checklist/), e per il criterio sull'altezza [«Controlli prima di introdurre un supporto monitor»](/sns-affiliate-loop/it/2026/12/11/monitor-riser-checklist/).
 

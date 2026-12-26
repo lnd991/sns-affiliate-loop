@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CWRN1SPC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Dopo la riunione, mettere per iscritto ciò che è stato deciso rende più facile ricontrollare in seguito. Un verbale è utile o meno a seconda che se ne possano ricavare le decisioni e ciò che va fatto dopo. Per la preparazione della riunione puoi consultare anche [Controlli prima di acquistare un quaderno](/sns-affiliate-loop/it/2026/12/11/notebook-checklist/), e per l'organizzazione degli appunti scritti [Controlli prima di acquistare le linguette indice](/sns-affiliate-loop/it/2026/12/11/index-tab-checklist/).
 

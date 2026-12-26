@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=ergonomics%20accessories&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Quando si cerca di sistemare l'ambiente di lavoro, si notano molti strumenti diversi. Aggiungere strumenti, però, non significa automaticamente lavorare più comodi. L'ordine più realistico è regolare prima altezza e posizione, e poi coprire con gli strumenti le parti che restano comunque scomode. Qui riassumiamo l'ordine in cui valutarli e i punti da controllare. Questo articolo contiene pubblicità di affiliazione (link a prodotti).
+Quando si cerca di sistemare l'ambiente di lavoro, si notano molti strumenti diversi. Aggiungere strumenti, però, non significa automaticamente lavorare più comodi. L'ordine più realistico è regolare prima altezza e posizione, e poi coprire con gli strumenti le parti che restano comunque scomode. Qui riassumiamo l'ordine in cui valutarli e i punti da controllare.
 
 ## Regolare prima
 

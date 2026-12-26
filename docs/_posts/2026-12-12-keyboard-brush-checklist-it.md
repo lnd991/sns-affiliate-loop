@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20brush&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Per spolverare la polvere che si accumula negli spazi tra i tasti si può valutare l'acquisto di un pennello. Poiché la comodità dipende dal fatto che le setole arrivino tra i tasti, prima di comprare si confrontano la forma della tastiera che si possiede e l'uso previsto del pennello. Si legge il manuale e, per i dubbi, si consultano le indicazioni del produttore. Per la pulizia in generale si veda anche il [controllo prima di acquistare un kit di pulizia per tastiera](/sns-affiliate-loop/it/2026/12/12/keyboard-cleaning-kit-checklist/), per la polvere negli spazi il [controllo prima di acquistare uno spray ad aria compressa](/sns-affiliate-loop/it/2026/12/11/air-duster-checklist/).
 

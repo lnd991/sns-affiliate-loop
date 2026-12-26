@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=time%20tracking&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Con l'introduzione del telelavoro, diventa un problema come gestire l'orario di lavoro tra ufficio e casa. Il Ministero giapponese della salute, del lavoro e del welfare ha pubblicato linee guida per la corretta introduzione e attuazione del telelavoro.
 

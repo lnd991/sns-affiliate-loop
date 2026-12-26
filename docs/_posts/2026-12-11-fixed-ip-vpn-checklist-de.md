@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=fixed%20ip%20vpn&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Wenn Sie von unterwegs eine Verbindung zu Geräten zu Hause herstellen möchten, kommt die Nutzung einer festen IP oder eines dedizierten VPN infrage. Vor der Buchung ist es wichtig, das Zielgerät und die Kombination mit dem Anschluss sowie die Verwaltung der Zugangsdaten zu prüfen. Für ein allgemeines VPN lesen Sie auch die Prüfschritte bei der VPN-Nutzung im Homeoffice, und zur Einführung eines NAS im Heimnetz die Prüfpunkte vor der Einrichtung eines NAS im Heimnetz. Dieser Artikel enthält Affiliate-Werbung (Produktlinks).
+Wenn Sie von unterwegs eine Verbindung zu Geräten zu Hause herstellen möchten, kommt die Nutzung einer festen IP oder eines dedizierten VPN infrage. Vor der Buchung ist es wichtig, das Zielgerät und die Kombination mit dem Anschluss sowie die Verwaltung der Zugangsdaten zu prüfen. Für ein allgemeines VPN lesen Sie auch die Prüfschritte bei der VPN-Nutzung im Homeoffice, und zur Einführung eines NAS im Heimnetz die Prüfpunkte vor der Einrichtung eines NAS im Heimnetz.
 
 ## Prüfpunkte vor der Nutzung
 

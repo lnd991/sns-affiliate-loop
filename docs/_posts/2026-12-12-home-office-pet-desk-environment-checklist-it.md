@@ -12,7 +12,6 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=pet%20desk%20environment&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
 Se il tempo passato a lavorare da casa con gli animali domestici si allunga, oltre alle cose carine aumentano anche piccoli problemi: mordere i cavi, salire sulla tastiera, peli che entrano nei dispositivi. Qui riassumiamo l'ordine con cui controllare l'ambiente della scrivania per tutelare sia la sicurezza degli animali sia la concentrazione sul lavoro. Per la salute e l'educazione degli animali rivolgiti anche al veterinario di fiducia o agli sportelli del comune.
 
