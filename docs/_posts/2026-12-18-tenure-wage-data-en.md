@@ -43,7 +43,7 @@ There are three points to read from this.
 | Recording skills | Record skills with the same weight as years of service |
 | Side work alongside | Consider supplementing with side work while continuing in your job |
 
-You may also find these useful: age-wage curve data, mid-size firm wage data, and job entry and exit data.
+You may also find these useful: [age-wage curve data](/sns-affiliate-loop/en/2026/12/17/age-wage-curve-data/), [mid-size firm wage data](/sns-affiliate-loop/en/2026/12/18/mid-size-firm-wage-data/), and [job entry and exit data](/sns-affiliate-loop/en/2026/12/17/job-entry-exit-rate-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ You may also find these useful: age-wage curve data, mid-size firm wage data, an
 - 14.1 years at large companies versus 11.5 at small ones, a 2.6-year gap
 - For a job change, calculate the effect of tenure resetting to zero as an annual amount
 
-Also worth reading: wages of younger workers
+Also worth reading: [wages of younger workers](/sns-affiliate-loop/en/2026/12/18/young-wage-growth-data/)
 
 ## References
 

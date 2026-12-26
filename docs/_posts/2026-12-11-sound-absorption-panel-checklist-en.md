@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If your voice echoes in the room during web meetings, you may consider installing a sound absorption panel. Before choosing one, it is important to check where you will install it and its size. For checking audio overall, please also refer to web meeting audio checks, and for separating your work environment, also refer to focus while working from home.
+If your voice echoes in the room during web meetings, you may consider installing a sound absorption panel. Before choosing one, it is important to check where you will install it and its size. For checking audio overall, please also refer to [web meeting audio checks](/sns-affiliate-loop/en/2026/12/11/iteration-144-web-meeting-audio-check/), and for separating your work environment, also refer to [focus while working from home](/sns-affiliate-loop/en/2026/12/09/iteration-117-home-office-focus/).
 
 ## Before you buy: what to check
 

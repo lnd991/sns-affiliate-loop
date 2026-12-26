@@ -44,7 +44,7 @@ There are three points to read from this.
 | Plan for relearning | Design relearning for your forties and beyond in advance |
 | Room for side work | Check how well side work suits each age range |
 
-You may also find these useful: age-wage curve data, [tenure and wage data](/sns-affiliate-loop/en/2026/12/18/tenure-wage-data/), and designing learning with a smartphone.
+You may also find these useful: [age-wage curve data](/sns-affiliate-loop/en/2026/12/17/age-wage-curve-data/), [tenure and wage data](/sns-affiliate-loop/en/2026/12/18/tenure-wage-data/), and [designing learning with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/).
 
 ## Summary
 
@@ -52,7 +52,7 @@ You may also find these useful: age-wage curve data, [tenure and wage data](/sns
 - Small companies are highest at 46.0, where securing younger workers is a challenge
 - Design your own next ten years, not the average
 
-Also worth reading: women's wage curve
+Also worth reading: [women's wage curve](/sns-affiliate-loop/en/2026/12/18/female-wage-curve-data/)
 
 ## References
 

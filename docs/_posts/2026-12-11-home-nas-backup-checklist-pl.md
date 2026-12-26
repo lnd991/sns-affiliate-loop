@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Domowy NAS rozważa się jako miejsce przechowywania danych kopii zapasowej w obrębie tej samej sieci. Jeśli przed zakupem ustalisz zakres danych do zapisania i podział ról między różnymi miejscami przechowywania, łatwiej będzie zapewnić sobie środki odzyskiwania danych. Podstawy tworzenia kopii zapasowych opisuje artykuł o kopii zapasowej i odzyskiwaniu danych na komputerze w pracy zdalnej, a zapis po stronie chmury artykuł o udostępnianiu plików w pracy zdalnej.
+Domowy NAS rozważa się jako miejsce przechowywania danych kopii zapasowej w obrębie tej samej sieci. Jeśli przed zakupem ustalisz zakres danych do zapisania i podział ról między różnymi miejscami przechowywania, łatwiej będzie zapewnić sobie środki odzyskiwania danych. Podstawy tworzenia kopii zapasowych opisuje artykuł o [kopii zapasowej i odzyskiwaniu danych na komputerze w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-081-home-office-backup/), a zapis po stronie chmury artykuł o [udostępnianiu plików w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/11/cloud-storage-sharing-checklist/).
 
 ## Co sprawdzić przed zakupem
 

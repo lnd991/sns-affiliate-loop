@@ -43,7 +43,7 @@ Three points stand out.
 | Automating records | Making expense records lighter with an app |
 | Future income sources | Planning investment in qualifications and reskilling |
 
-See also: income data for households with children, types of side jobs you can start with a smartphone, and designing reskilling on a smartphone.
+See also: [income data for households with children](/sns-affiliate-loop/en/2026/12/18/household-with-children-income-data/), [types of side jobs you can start with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/), and [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: income data for households with children, types of side jobs you can s
 - Improving, +5.2% year on year
 - With 80.3% earned income, diversifying income sources matters
 
-Also worth reading: caregiving and single households
+Also worth reading: [caregiving and single households](/sns-affiliate-loop/en/2026/12/18/care-single-household-data/)
 
 ## References
 

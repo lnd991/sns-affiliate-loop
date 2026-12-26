@@ -69,7 +69,7 @@ Se continuar lento mesmo mudando a combinacao, anote o modelo do aparelho e as c
 - Conferir a insercao do conector e a posicao do carregamento sem fio
 - Quando o corpo esta quente a carga pode atrasar, portanto espere a temperatura voltar
 
-Para a revisao de perifericos, veja tambem o guia de perifericos para trabalho remoto; para as verificacoes do entorno do PC, o artigo de manutencao do PC no trabalho remoto.
+Para a revisao de perifericos, veja tambem o [guia de perifericos para trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/); para as verificacoes do entorno do PC, o [artigo de manutencao do PC no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Referências
 

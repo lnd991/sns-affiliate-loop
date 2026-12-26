@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you use a USB flash drive to transfer or store data, it is important to check the type of connector and the range of data you will store. For checking a storage destination, also see the external SSD pre-installation checklist, and for backup procedures, also see PC backup and recovery.
+If you use a USB flash drive to transfer or store data, it is important to check the type of connector and the range of data you will store. For checking a storage destination, also see the [external SSD pre-installation checklist](/sns-affiliate-loop/en/2026/12/11/external-ssd-checklist/), and for backup procedures, also see [PC backup and recovery](/sns-affiliate-loop/en/2026/12/09/iteration-081-home-office-backup/).
 
 ## Before you buy: what to check
 

@@ -51,7 +51,7 @@ Dragging a laptop or papers across the mat tends to move the mat with them. Simp
 
 ## Review the size and placement
 
-If the mat is too small for the top, it rotates easily when things gather at the edge. If it is too big and overhangs, it catches on the edge. Decide where your equipment goes first, then the mat's position. For the relationship with the mat on the chair side, see checking chair mat placement.
+If the mat is too small for the top, it rotates easily when things gather at the edge. If it is too big and overhangs, it catches on the edge. Decide where your equipment goes first, then the mat's position. For the relationship with the mat on the chair side, see [checking chair mat placement](/sns-affiliate-loop/en/2026/12/15/chair-mat-layout/).
 
 ## Narrowing it down by symptom
 
@@ -69,7 +69,7 @@ If the mat is too small for the top, it rotates easily when things gather at the
 - Change from dragging equipment to lifting and placing
 - If the size doesn't fit, rethink placement; check the material before fixing with adhesive
 
-Also see [reviewing the layout on your desk](/sns-affiliate-loop/en/2026/12/15/desk-top-layout/), checking chair mat placement, and [overall design of a home office work environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/).
+Also see [reviewing the layout on your desk](/sns-affiliate-loop/en/2026/12/15/desk-top-layout/), [checking chair mat placement](/sns-affiliate-loop/en/2026/12/15/chair-mat-layout/), and [overall design of a home office work environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/).
 
 ## References
 

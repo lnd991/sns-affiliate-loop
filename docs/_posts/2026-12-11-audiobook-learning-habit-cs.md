@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/audiobook-learning-habit/
 ---
 
-Audioknihy jsou způsob, jak si vyslechnout obsah knihy během cesty nebo mezi prací. Abychom neskončili pouze u poslechu, je dobré si předem určit poslechový čas a způsob zápisu — obsah je pak snazší využít v práci. Návyky čtení papíru a e-knih naleznete v [nápadech na pokračování učení přes e-knihy](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), plán učení v [plánu učení pro práci z domova](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/).
+Audioknihy jsou způsob, jak si vyslechnout obsah knihy během cesty nebo mezi prací. Abychom neskončili pouze u poslechu, je dobré si předem určit poslechový čas a způsob zápisu — obsah je pak snazší využít v práci. Návyky čtení papíru a e-knih naleznete v [nápadech na pokračování učení přes e-knihy](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), plán učení v [plánu učení pro práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Položky kontroly před poslechem
 

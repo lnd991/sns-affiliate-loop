@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/cable-clip-checklist/
 ---
 
-Když kabel spadne z okraje stolu, upevnění kabelovou sponou usnadní vedení. Předem ověřit shodu materiálu lepené plochy a tloušťky provlékaných kabelů snižuje riziko selhání. Se podívejte na [kontrolu před zavenením kabelové pásky](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) a [kontrolu před zavenením kabelového žlabu](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
+Když kabel spadne z okraje stolu, upevnění kabelovou sponou usnadní vedení. Předem ověřit shodu materiálu lepené plochy a tloušťky provlékaných kabelů snižuje riziko selhání. Se podívejte na [kontrolu před zavenením kabelové pásky](/sns-affiliate-loop/cs/2026/12/11/cable-tie-checklist/) a [kontrolu před zavenením kabelového žlabu](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
 
 ## Položky kontroly před zavenením
 

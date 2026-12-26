@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/business-card-ordering-checklist/
 ---
 
-U pracovních vizitek je nutná nová výroba, pokud jsou chyby v uvedených informacích nebo nedostatky ve vstupních datech. Rozhodněte si předem položky kontroly před objednávkou, což usnadňuje korekturu a správu dodacích lhůt. Postup objednávání tiskovin je zpracován i v [postupu kontroly tisku novoročních přání pro práci](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/).
+U pracovních vizitek je nutná nová výroba, pokud jsou chyby v uvedených informacích nebo nedostatky ve vstupních datech. Rozhodněte si předem položky kontroly před objednávkou, což usnadňuje korekturu a správu dodacích lhůt. Postup objednávání tiskovin je zpracován i v [postupu kontroly tisku novoročních přání pro práci](/sns-affiliate-loop/cs/2026/12/11/business-new-year-card-printing/).
 
 ## Položky kontroly před objednávkou
 

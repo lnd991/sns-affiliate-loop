@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=data%20entry%20outsourcing&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando aumenta el trabajo de introducción de datos de documentos, puede que considere encargarlos a un proveedor externo. Antes de hacer el encargo, es importante definir el alcance del trabajo, el formato de entrada y el método de verificación. Para el procedimiento general de externalización, consulte «Procedimiento de comprobación al externalizar un trabajo», y para la organización de datos, «Gestión de datos en el trabajo desde casa». Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando aumenta el trabajo de introducción de datos de documentos, puede que considere encargarlos a un proveedor externo. Antes de hacer el encargo, es importante definir el alcance del trabajo, el formato de entrada y el método de verificación. Para el procedimiento general de externalización, consulte «[Procedimiento de comprobación al externalizar un trabajo](/sns-affiliate-loop/es/2026/12/11/freelance-work-ordering-checklist/)», y para la organización de datos, «[Gestión de datos en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/)». Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes del encargo
 

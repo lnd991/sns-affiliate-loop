@@ -29,14 +29,14 @@ Dengan penyingkapan kerja di rumah, sempadan antara kerja dan peribadi menjadi k
 
 ## Penyediaan Masa Rehat dan Masa Peribadi
 
-- **Penyediaan Masa Rehat": tetapkan kebiasaan meninggalkan meja pada rehat tengah hari, rehat pendek, dan penghujung kerja. Penyusunan meja (artikel sebelum ini 103) dan penyediaan masa rehat dilaksanakan sebagai set.
+- **Penyediaan Masa Rehat": tetapkan kebiasaan meninggalkan meja pada rehat tengah hari, rehat pendek, dan penghujung kerja. Penyusunan meja ([artikel sebelum ini 103](/sns-affiliate-loop/ms/2026/12/09/iteration-103-home-office-drawer-organization/)) dan penyediaan masa rehat dilaksanakan sebagai set.
 - **Komunikasi Asinkronus": mengikut keadaaan dengan keluarga dan pasukan, beza komunikasi sinkronus dan asinkronus, supaya gangguan dalam kerja tidak berlaku.
 - **Masa Hobi dan Penambahbaikan Diri": sediakan masa untuk hobi, senaman, penambahbaikan diri di luar kerja, tinggikan kualiti hidup. Gabungkan dengan tidur dan rehat (artikel sebelum ini 111).
 
 ## Penyatuan Kerja Sampingan dan Kerja Utama
 
 - **Anggaran Masa": apabila ada kerja utama dan kerja sampingan, anggarkan masa sebelum ini, tetapkan rutin penukaran.
-- **Penghadapan Masa Kerja Sampingan": hadkan kepada hujung minggu dan masa lapang, supaya kerja sampingan tidak memasuki masa kerja utama. Pertimbangkan pemisahan persekitaran kerja (artikel sebelum ini 112) untuk kerja sampingan dan utama.
+- **Penghadapan Masa Kerja Sampingan": hadkan kepada hujung minggu dan masa lapang, supaya kerja sampingan tidak memasuki masa kerja utama. Pertimbangkan pemisahan persekitaran kerja ([artikel sebelum ini 112](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) untuk kerja sampingan dan utama.
 - **Peluang Menilai Kembali": secara berkala nilai kembali pembahagian masa kerja, kerja sampingan, peribadi, sekiranya tidak seimbang laraskan.
 
 ## Ringkasan

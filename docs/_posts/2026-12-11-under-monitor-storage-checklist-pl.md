@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy uporządkujemy drobiazgi w przestrzeni pod monitorem, zyskujemy więcej miejsca z przodu blatu. Najpierw mierzymy wysokość drobiazgów, które chcemy tam włożyć, oraz wysokość od dolnej krawędzi monitora do blatu. O dobieraniu wysokości przeczytasz w artykule o podstawce pod monitor, a o porządkowaniu przodu blatu w artykule o tacy na biurko.
+Gdy uporządkujemy drobiazgi w przestrzeni pod monitorem, zyskujemy więcej miejsca z przodu blatu. Najpierw mierzymy wysokość drobiazgów, które chcemy tam włożyć, oraz wysokość od dolnej krawędzi monitora do blatu. O dobieraniu wysokości przeczytasz w artykule o [podstawce pod monitor](/sns-affiliate-loop/pl/2026/12/11/monitor-riser-checklist/), a o porządkowaniu przodu blatu w artykule o [tacy na biurko](/sns-affiliate-loop/pl/2026/12/11/desk-tray-checklist/).
 
 ## Co sprawdzić przed zakupem
 

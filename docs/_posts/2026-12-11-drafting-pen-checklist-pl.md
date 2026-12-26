@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Pióro kreślarskie to przyrząd do rozróżniania grubości jednej linii, dlatego najpierw wypisz, jakie grubości od cienkich do grubych są potrzebne. Wiele z nich uzupełnia się tuszem i używa długo, więc gdy sprawdzisz rodzaj i procedurę uzupełniania, nie będziesz panikować, jeśli linia w trakcie się prześwituje. Podstawy rysowania linii prostych opisuje artykuł „Podstawy rysunku technicznego to linijka”, a przy rysowaniu linii równoległych warto przeczytać też artykuł „Linie równoległe to trójkąt kreślarski”, co ułatwia wybór grubości.
+Pióro kreślarskie to przyrząd do rozróżniania grubości jednej linii, dlatego najpierw wypisz, jakie grubości od cienkich do grubych są potrzebne. Wiele z nich uzupełnia się tuszem i używa długo, więc gdy sprawdzisz rodzaj i procedurę uzupełniania, nie będziesz panikować, jeśli linia w trakcie się prześwituje. Podstawy rysowania linii prostych opisuje artykuł „[Podstawy rysunku technicznego to linijka](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/)”, a przy rysowaniu linii równoległych warto przeczytać też artykuł „[Linie równoległe to trójkąt kreślarski](/sns-affiliate-loop/pl/2026/12/11/triangle-ruler-checklist/)”, co ułatwia wybór grubości.
 
 ## Punkty do sprawdzenia przed zakupem
 

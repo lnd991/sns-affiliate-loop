@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn kiểm tra nhiệt độ và độ ẩm phòng, có thể cân nhắc mua nhiệt ẩm kế. Trước khi chọn, điều quan trọng là xác nhận nơi đặt và cách đọc hiển thị. Về thiết bị quanh độ ẩm, bạn có thể tham khảo bài kiểm tra trước khi mua máy tạo ẩm để bàn; về thiết bị quanh không khí, bài kiểm tra trước khi mua máy lọc không khí cỡ nhỏ.
+Khi muốn kiểm tra nhiệt độ và độ ẩm phòng, có thể cân nhắc mua nhiệt ẩm kế. Trước khi chọn, điều quan trọng là xác nhận nơi đặt và cách đọc hiển thị. Về thiết bị quanh độ ẩm, bạn có thể tham khảo [bài kiểm tra trước khi mua máy tạo ẩm để bàn](/sns-affiliate-loop/vi/2026/12/11/desk-humidifier-checklist/); về thiết bị quanh không khí, [bài kiểm tra trước khi mua máy lọc không khí cỡ nhỏ](/sns-affiliate-loop/vi/2026/12/11/air-purifier-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

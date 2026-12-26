@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy sprzedajesz produkty w ramach pracy dodatkowej, założenie sklepu internetowego wymaga nie tylko rejestracji produktów, ale też przygotowania płatności, wysyłki i obsługi zapytań. Uporządkowanie listy kontrolnej przed założeniem sklepu pozwala uniknąć problemów po rozpoczęciu sprzedaży. Pozyskiwanie domeny opisuje artykuł o procedurze pozyskania domeny do strony firmowej prowadzonej w ramach pracy dodatkowej, a umowę na serwer artykuł o tym, co sprawdzić przed zawarciem umowy na serwer wynajmowany.
+Gdy sprzedajesz produkty w ramach pracy dodatkowej, założenie sklepu internetowego wymaga nie tylko rejestracji produktów, ale też przygotowania płatności, wysyłki i obsługi zapytań. Uporządkowanie listy kontrolnej przed założeniem sklepu pozwala uniknąć problemów po rozpoczęciu sprzedaży. Pozyskiwanie domeny opisuje [artykuł o procedurze pozyskania domeny do strony firmowej prowadzonej w ramach pracy dodatkowej](/sns-affiliate-loop/pl/2026/12/11/domain-registration-checklist/), a umowę na serwer artykuł o tym, co sprawdzić przed zawarciem umowy na serwer wynajmowany.
 
 ## Co sprawdzić przed założeniem sklepu
 

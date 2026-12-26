@@ -17,15 +17,15 @@ Voor freelancers die inkomen genereren bij thuiswerk en bijwerk zijn kostenaftre
 
 ## Basis van kostenaftrek
 
-- **Kosten vastleggen": bij thuiswerk bureau, stoel, pc, randapparatuur, monitoren, verlichting, boeken, software etc., vastleggen van aan het bedrijf gerelateerde uitgaven. Het perspectief "kan als kosten aftrekken" voor aankoop (vorig artikel 112 accessoires, 105 randapparatuur) is belangrijk.
+- **Kosten vastleggen": bij thuiswerk bureau, stoel, pc, randapparatuur, monitoren, verlichting, boeken, software etc., vastleggen van aan het bedrijf gerelateerde uitgaven. Het perspectief "kan als kosten aftrekken" voor aankoop ([vorig artikel 112 accessoires](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [105 randapparatuur](/sns-affiliate-loop/nl/2026/12/09/iteration-105-home-office-peripherals/)) is belangrijk.
 - **Bewaren van ontvangstbewijzen": voor werkgerelateerde uitgaven, ordenen en bewaren van ontvangstbewijzen en betalingsregistraties. Kosten zonder ontvangstbewijs zijn moeilijk af te trekken.
 - **Categoriseren van kosten": vormkosten, reiskosten, communicatiekosten, verbruikskosten etc., verdelen in fiscale kostencategorieën. Overweeg gebruik van boekhoudsoftware of spreadsheets.
 
 ## Kostenbeheer bij thuiswerk
 
-- **Bureaumgevingkosten": pc, monitoren, stoel, bureau, accessoires (vorig artikel 112) aangeschaft bij thuiswerk, controleer of ze voor het bedrijf zijn, beoordeel of ze als kosten aftrekbaar zijn.
+- **Bureaumgevingkosten": pc, monitoren, stoel, bureau, accessoires ([vorig artikel 112](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) aangeschaft bij thuiswerk, controleer of ze voor het bedrijf zijn, beoordeel of ze als kosten aftrekbaar zijn.
 - **Aankoop van huishoudapparaten en meubels": of uitgaven voor bedrijfsverbetering als bedrijfskosten aftrekbaar zijn, wordt beoordeeld op basis van de verhouding particuliere en zakelijke gebruik. Apportionment-berekening kan vereist zijn.
-- **Communicatiekosten": kosten van hoogwaardige communicatieomgeving (vorig artikel 068 glasvezel), internetverbinding, mobiele communicatie voor zakelijk gebruik aftrekken.
+- **Communicatiekosten": kosten van hoogwaardige communicatieomgeving ([vorig artikel 068 glasvezel](/sns-affiliate-loop/nl/2026/12/09/iteration-068-home-internet-line/)), internetverbinding, mobiele communicatie voor zakelijk gebruik aftrekken.
 
 ## Factureringsprocessen in de praktijk
 

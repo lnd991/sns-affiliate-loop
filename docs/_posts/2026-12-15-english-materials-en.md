@@ -73,7 +73,7 @@ Avoid materials with many blank cells in this table, as those tend to become "re
 
 ## Review after a month
 
-Once bought, use the same material for a month, and at the end of the month look at just three records: the number of days you worked on it, one thing you became able to do, and one place where you got stuck. If the number of days is low, change the volume or the time slot; if you feel no progress, step down one level or go back to free materials. For deciding between books and video, the criteria in Using books and video courses in different ways are useful.
+Once bought, use the same material for a month, and at the end of the month look at just three records: the number of days you worked on it, one thing you became able to do, and one place where you got stuck. If the number of days is low, change the volume or the time slot; if you feel no progress, step down one level or go back to free materials. For deciding between books and video, the criteria in [Using books and video courses in different ways](/sns-affiliate-loop/en/2026/12/15/iteration-164-learn-book-vs-video/) are useful.
 
 ## Summary
 
@@ -82,7 +82,7 @@ Once bought, use the same material for a month, and at the end of the month look
 - Try candidates with free materials for 1–2 weeks, and buy only what meets the checkpoints
 - After a month, review by days, what you achieved and where you got stuck, and change direction if needed
 
-Also worth reading: [Choosing materials for a certification exam — narrowing from official information]
+Also worth reading: [Choosing materials for a certification exam — narrowing from official information](/sns-affiliate-loop/en/2026/12/15/exam-materials/)
 
 ## References
 

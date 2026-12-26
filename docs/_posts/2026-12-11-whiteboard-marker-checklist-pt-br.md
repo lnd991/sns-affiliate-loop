@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando aumenta o conteúdo a escrever no quadro branco, pode-se considerar a compra de marcadores. Antes de escolher, é importante confirmar o que vai escrever e como vai apagar. Para preparar o quadro, veja também a verificação antes de comprar um quadro branco de mesa; para escritas que não saem, veja também a verificação antes de comprar marcadores permanentes.
+Quando aumenta o conteúdo a escrever no quadro branco, pode-se considerar a compra de marcadores. Antes de escolher, é importante confirmar o que vai escrever e como vai apagar. Para preparar o quadro, veja também [a verificação antes de comprar um quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/); para escritas que não saem, veja também [a verificação antes de comprar marcadores permanentes](/sns-affiliate-loop/pt-br/2026/12/11/oil-marker-checklist/).
 
 ## Itens a confirmar antes da compra
 

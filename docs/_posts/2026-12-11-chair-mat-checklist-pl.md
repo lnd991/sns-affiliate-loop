@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz uporządkować podłogę pod przesuwanym krzesłem, warto rozważyć matę pod krzesło. Przed wyborem ważne jest sprawdzenie rozmiaru i materiału podłogi. Ustawienie nóg opisuje artykuł o podnóżku, a wybór krzesła artykuł o krzesłach do pracy zdalnej.
+Gdy chcesz uporządkować podłogę pod przesuwanym krzesłem, warto rozważyć matę pod krzesło. Przed wyborem ważne jest sprawdzenie rozmiaru i materiału podłogi. Ustawienie nóg opisuje artykuł o [podnóżku](/sns-affiliate-loop/pl/2026/12/11/footrest-checklist/), a wybór krzesła artykuł o [krzesłach do pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-077-home-office-chair/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie przesuń krzesło i sprawdź, czy mata nie przesuwa się poza obszar. Jeśli się przesuwa, popraw ustawienie. Jeśli trudno ją czyścić, zmień sposób ułożenia.
 
-Jako powiązany artykuł można też sprawdzić: System faktur przy pracy dodatkowej i wydatki — kwestie podatkowe do sprawdzenia.
+Jako powiązany artykuł można też sprawdzić: [System faktur przy pracy dodatkowej i wydatki — kwestie podatkowe do sprawdzenia](/sns-affiliate-loop/pl/2026/12/09/iteration-133-home-office-invoice/).
 
 ## Podsumowanie
 

@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/cable-clip-checklist/
 ---
 
-Als een kabel van de rand van het bureau valt, maakt vastzetting met een kabelclip de geleiding gemakkelijker. Vooraf controleren of de materiaal van het te beplakken oppervlak en de dikte van doorgevoerde kabels overeenkomen vermindert falen. Zie de [controle vóór invoering van kabelbinder](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) en de [controle vóór invoering van kabelbak](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
+Als een kabel van de rand van het bureau valt, maakt vastzetting met een kabelclip de geleiding gemakkelijker. Vooraf controleren of de materiaal van het te beplakken oppervlak en de dikte van doorgevoerde kabels overeenkomen vermindert falen. Zie de [controle vóór invoering van kabelbinder](/sns-affiliate-loop/nl/2026/12/11/cable-tie-checklist/) en de [controle vóór invoering van kabelbak](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
 
 ## Controlepunten vóór invoering
 

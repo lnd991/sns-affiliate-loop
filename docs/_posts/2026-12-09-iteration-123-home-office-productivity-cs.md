@@ -18,12 +18,12 @@ Při práci z domova a vedlejší práci, aby se dosáhlo produktivity i kvality
 ## Základy návrhu práce
 
 - **Jasné stanovení cílů": u každé práce ujasněte cíl, definujte očekávání výsledků. Nejasné cíle vedou ke snížení productivity i kvality.
-- **Realistický plán": s ohledem na čas a zdroje nastavte realistický plán. Přelhané plány vedou ke snížení kvality a vyhoření (předchozí článek 108 časová správa, 121 správa znalostí).
+- **Realistický plán": s ohledem na čas a zdroje nastavte realistický plán. Přelhané plány vedou ke snížení kvality a vyhoření ([předchozí článek 108 časová správa](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/), [121 správa znalostí](/sns-affiliate-loop/cs/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Prioritizace": důležitou práci prioritizujte, naléhavou a nedůležitou práci vhodně spravujte.
 
 ## Zvýšení productivity
 
-- **Prostředí pro soustředění": uspořádejte prostředí pro soustředění, realizujte hlubokou soustředěnost (předchozí článek 117 koncentrace, 122 celkový návrh).
+- **Prostředí pro soustředění": uspořádejte prostředí pro soustředění, realizujte hlubokou soustředěnost ([předchozí článek 117 koncentrace](/sns-affiliate-loop/cs/2026/12/09/iteration-117-home-office-focus/), [122 celkový návrh](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/)).
 - **Správa času": využijte Pomodoro techniku a časové bloky pro zvyšování productivity (předchozí článek 108 časová správa).
 - **Odstranění zbytečné práce": zbytečná schůzky, kontroly, administrativa odstraňte, věnujte čas podstatné práci.
 

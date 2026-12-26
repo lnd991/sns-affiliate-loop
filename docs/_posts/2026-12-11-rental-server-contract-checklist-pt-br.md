@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Ao abrir o site de uma atividade paralela, junto com a obtenção do domínio, confirme as condições de contrato do servidor de hospedagem onde o site será instalado. Para os itens a confirmar sobre o próprio site, veja o guia de verificação antes de abrir um site para atividade paralela; para os passos de obtenção de domínio, veja o guia de obtenção de domínio para o site da atividade paralela. Este artigo contém anúncios de afiliados (links de produtos).
+Ao abrir o site de uma atividade paralela, junto com a obtenção do domínio, confirme as condições de contrato do servidor de hospedagem onde o site será instalado. Para os itens a confirmar sobre o próprio site, veja [o guia de verificação antes de abrir um site para atividade paralela](/sns-affiliate-loop/pt-br/2026/12/09/iteration-080-home-office-website-checklist/); para os passos de obtenção de domínio, veja [o guia de obtenção de domínio para o site da atividade paralela](/sns-affiliate-loop/pt-br/2026/12/11/domain-registration-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do contrato
 

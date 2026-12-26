@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cần bấm gộp giấy tờ, có thể cân nhắc mua máy bấm kim. Trước khi chọn, điều quan trọng là xác nhận phạm vi giấy tờ cần bấm và nơi đặt. Về cách đóng giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua bìa còng; về cách sắp xếp giấy tờ, bài kiểm tra trước khi mua máy cắt giấy.
+Khi cần bấm gộp giấy tờ, có thể cân nhắc mua máy bấm kim. Trước khi chọn, điều quan trọng là xác nhận phạm vi giấy tờ cần bấm và nơi đặt. Về cách đóng giấy tờ, bạn có thể tham khảo [bài kiểm tra trước khi mua bìa còng](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/); về cách sắp xếp giấy tờ, [bài kiểm tra trước khi mua máy cắt giấy](/sns-affiliate-loop/vi/2026/12/11/paper-cutter-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy bấm thử giấy tờ và kiểm tra vị trí bấm có đúng không, có vừa nơi đặt không. Nếu vị trí không đúng, hãy xem lại cách dùng. Nếu nơi đặt không phù hợp, hãy điều chỉnh chỗ đặt.
 
-Như các bài viết liên quan, bạn cũng có thể tham khảo bài kiểm tra trước khi mua chặn giấy — giấy tờ cần giữ và nơi đặt, bài kiểm tra trước khi mua kẹp giấy — giấy tờ cần gom và nơi đặt.
+Như các bài viết liên quan, bạn cũng có thể tham khảo [bài kiểm tra trước khi mua chặn giấy — giấy tờ cần giữ và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/paperweight-checklist/), [bài kiểm tra trước khi mua kẹp giấy — giấy tờ cần gom và nơi đặt](/sns-affiliate-loop/vi/2026/12/11/paper-clip-checklist/).
 
 ## Tóm tắt
 

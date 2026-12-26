@@ -79,7 +79,7 @@ affiliate_advertiser: "Amazon"
 - 隐藏个人信息，确认外部服务的训练利用和保存期间
 - 长会议分段，指示不明确处写明不明确
 
-推荐阅读：《交给AI翻译的数据整理 — 整理原文、术语、符号的步骤》。
+推荐阅读：《[交给AI翻译的数据整理 — 整理原文、术语、符号的步骤](/sns-affiliate-loop/zh-cn/2026/12/15/ai-translation-data-prep/)》。
 
 ## 参考资料
 

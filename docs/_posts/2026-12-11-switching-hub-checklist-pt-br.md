@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%A4%E3%83%83%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando o número de dispositivos conectados por LAN cabeada aumenta, pode valer a pena considerar a instalação de um switch (hub). Antes de escolher, é importante confirmar o número de dispositivos a conectar e o local de instalação. Para a preparação dos cabos, veja também o guia de verificação antes de instalar um cabo LAN; para organizar as conexões, veja o guia de verificação antes de instalar um hub USB-C. Este artigo contém anúncios de afiliados (links de produtos).
+Quando o número de dispositivos conectados por LAN cabeada aumenta, pode valer a pena considerar a instalação de um switch (hub). Antes de escolher, é importante confirmar o número de dispositivos a conectar e o local de instalação. Para a preparação dos cabos, veja também [o guia de verificação antes de instalar um cabo LAN](/sns-affiliate-loop/pt-br/2026/12/11/lan-cable-checklist/); para organizar as conexões, veja [o guia de verificação antes de instalar um hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

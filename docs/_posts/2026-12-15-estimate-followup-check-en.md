@@ -56,7 +56,7 @@ When the other party asks to change terms or discuss a discount, don't answer on
 - Keep the message to the amount and the points to confirm, with one action
 - On a term change, reissue as a new quotation and separate the versions
 
-For the validity period of a quotation, see Quotation validity period, for a pre-issuance check, [Pre-issuance check for quotations](/sns-affiliate-loop/en/2026/12/15/estimate-document-check/), and for chasing payment, [Phone call to remind about payment](/sns-affiliate-loop/en/2026/12/15/payment-reminder-call/).
+For the validity period of a quotation, see [Quotation validity period](/sns-affiliate-loop/en/2026/12/15/estimate-validity-period/), for a pre-issuance check, [Pre-issuance check for quotations](/sns-affiliate-loop/en/2026/12/15/estimate-document-check/), and for chasing payment, [Phone call to remind about payment](/sns-affiliate-loop/en/2026/12/15/payment-reminder-call/).
 
 ## References
 

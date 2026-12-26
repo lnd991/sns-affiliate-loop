@@ -17,15 +17,15 @@ Dalam kerja di rumah dan kerja sampingan, pencapaian fokus dan kreativiti di sat
 
 ## Prinsip Asas Rekabentuk Persekitaran
 
-- **Pemisahan Fungsi": pertimbangkan pemisahan persekitaran mengikut fungsi — kerja fokus, kerja kreatif, kerja pentadbiran. Mencampur di satu tempat meningkatkan kos penukaran (artikel sebelum ini 117 penambahbaikan fokus).
-- **Penyediaan Tempat": sediakan tempat untuk rehat dan kreativiti, mudahkan penukaran fokus dan kreativiti (artikel sebelum ini 113 work-life balance).
+- **Pemisahan Fungsi": pertimbangkan pemisahan persekitaran mengikut fungsi — kerja fokus, kerja kreatif, kerja pentadbiran. Mencampur di satu tempat meningkatkan kos penukaran ([artikel sebelum ini 117 penambahbaikan fokus](/sns-affiliate-loop/ms/2026/12/09/iteration-117-home-office-focus/)).
+- **Penyediaan Tempat": sediakan tempat untuk rehat dan kreativiti, mudahkan penukaran fokus dan kreativiti ([artikel sebelum ini 113 work-life balance](/sns-affiliate-loop/ms/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Larasan Ruang": mengikut kandungan kerja laksanakan larasan ruang — luas yang diperlukan, pencahayaan, langkah anti-hingar.
 
 ## Rekabentuk Persekitaran untuk Fokus
 
-- **Minimumkan Meja": meja kerja fokus dikecilkan, letakkan hanya yang perlu (artikel sebelum ini 105 penyusunan peranti pinggir, 112 aksesori ergonomik).
-- **Pemisahan Notifikasi": pada masa fokus blok notifikasi (artikel sebelum ini 117).
-- **Pemisahan Visual": untuk kerja fokus dan kreatif pertimbangkan pemisahan visual persekitaran (artikel sebelum ini 113).
+- **Minimumkan Meja": meja kerja fokus dikecilkan, letakkan hanya yang perlu ([105 penyusunan peranti pinggir](/sns-affiliate-loop/ms/2026/12/09/iteration-105-home-office-peripherals/), [112 aksesori ergonomik](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Pemisahan Notifikasi": pada masa fokus blok notifikasi ([artikel sebelum ini 117](/sns-affiliate-loop/ms/2026/12/09/iteration-117-home-office-focus/)).
+- **Pemisahan Visual": untuk kerja fokus dan kreatif pertimbangkan pemisahan visual persekitaran ([artikel sebelum ini 113](/sns-affiliate-loop/ms/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Rekabentuk Persekitaran untuk Kreativiti
 
@@ -36,7 +36,7 @@ Dalam kerja di rumah dan kerja sampingan, pencapaian fokus dan kreativiti di sat
 ## Rekabentuk Persekitaran untuk Pentadbiran
 
 - **Kerja Pentadbiran dan Digital": sediakan persekitaran untuk tugas pentadbiran, mudahkan penukaran dengan persekitaran fokus.
-- **Rekod dan Pengurusan Maklumat": maklumat dan pengetahuan yang diproses dalam kerja pentadbiran uruskan secara sistematik (artikel sebelum ini 121 pengurusan pengetahuan).
+- **Rekod dan Pengurusan Maklumat": maklumat dan pengetahuan yang diproses dalam kerja pentadbiran uruskan secara sistematik ([artikel sebelum ini 121 pengurusan pengetahuan](/sns-affiliate-loop/ms/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Amalan Rekabentuk Keseluruhan
 

@@ -64,7 +64,7 @@ Ao terminar de ler, com o aplicativo aberto, copie para o caderno só os três i
 - O destaque mais útil, um só
 - O que testar ou pesquisar em seguida
 
-Não é preciso copiar tudo. A linha ao seu lado pode ser vista em paralelo com outros aplicativos ou cadernos de papel. Na dúvida sobre o formato, ajuda o artigo sobre como guardar os registros de leitura; para aumentar os itens, o checklist de criar notas de leitura com IA também serve.
+Não é preciso copiar tudo. A linha ao seu lado pode ser vista em paralelo com outros aplicativos ou cadernos de papel. Na dúvida sobre o formato, ajuda o [artigo sobre como guardar os registros de leitura](/sns-affiliate-loop/pt-br/2026/12/15/reading-record/); para aumentar os itens, o checklist de criar notas de leitura com IA também serve.
 
 ## Anote separadamente os registros de compra e empréstimo
 
@@ -72,7 +72,7 @@ Além dos destaques, guarde também os registros dos livros comprados e empresta
 
 ## Uma vez por mês, abra as anotações
 
-Os registros exportados, se não abrir, são só arquivos. Uma vez por mês, abra o caderno por apenas 5 minutos e escolha um que pareça usável. Mesmo a mesma nota, daqui a 1 mês muda o lugar que chama atenção. Se marcar a linha que te interessou, vira a entrada da próxima releitura. Para a forma de aprender em si, consulte também o artigo sobre truques para continuar aprendendo com e-books.
+Os registros exportados, se não abrir, são só arquivos. Uma vez por mês, abra o caderno por apenas 5 minutos e escolha um que pareça usável. Mesmo a mesma nota, daqui a 1 mês muda o lugar que chama atenção. Se marcar a linha que te interessou, vira a entrada da próxima releitura. Para a forma de aprender em si, consulte também o [artigo sobre truques para continuar aprendendo com e-books](/sns-affiliate-loop/pt-br/2026/12/11/ebook-learning-habit/).
 
 ## Resumo
 

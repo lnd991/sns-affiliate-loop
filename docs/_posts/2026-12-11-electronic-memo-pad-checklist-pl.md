@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy rozważasz zakup elektronicznej tabliczki do notatek, warto przed wyborem sprawdzić, gdzie będziesz pisać i jak się kasuje. Sposoby pisania na biurku opisuje artykuł o tablicy suchościeralnej na biurko przed zakupem, a pracę na dużym ekranie artykuł o tablecie przed zakupem. Warto też sprawdzić miejsce ustawienia i rozmiar.
+Gdy rozważasz zakup elektronicznej tabliczki do notatek, warto przed wyborem sprawdzić, gdzie będziesz pisać i jak się kasuje. Sposoby pisania na biurku opisuje artykuł o [tablicy suchościeralnej na biurko przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/), a pracę na dużym ekranie artykuł o [tablecie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/tablet-checklist/). Warto też sprawdzić miejsce ustawienia i rozmiar.
 
 ## Punkty do sprawdzenia przed zakupem
 

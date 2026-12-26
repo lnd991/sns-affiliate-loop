@@ -43,7 +43,7 @@ O que lembrou, use uma vez em um exercicio ou em um pequeno resultado. Um exerci
 
 ## O registro fica em 3 linhas
 
-Fixe em 3 linhas: "o que fiz hoje, o que entendi, o que farei depois". Escrever longo nao se sustenta, entao limite a acrescentar termos que travaram e numeros de problemas. O formato esta resumido no artigo sobre como manter o caderno de revisao de estudo.
+Fixe em 3 linhas: "o que fiz hoje, o que entendi, o que farei depois". Escrever longo nao se sustenta, entao limite a acrescentar termos que travaram e numeros de problemas. O formato esta resumido no [artigo sobre como manter o caderno de revisao de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-review-notes-method/).
 
 ## Reler depois de 1 semana
 
@@ -51,7 +51,7 @@ Na semana seguinte ao estudo, coloque uma faixa de 30 minutos na agenda e, em ve
 
 ## Confira as condicoes de conclusao
 
-A existencia de teste final ou tarefas, confira na pagina de resumo do curso. No beneficio de formacao educacional do Ministerio da Saude, Trabalho e Bem-Estar do Japao, ao concluir uma formacao designada parte do custo e repassada, e o pedido e recebido no Hello Work (agencia publica de emprego do Japao). Se o curso e elegivel ao beneficio, pode-se verificar no "Sistema de busca de cursos de formacao educacional" do ministerio; a formacao pratica especializada paga a cada 6 meses durante o curso, e a formacao especifica geral e a formacao geral pagam apos a conclusao. Como desistir no meio nao da direito, eliminar os pontos fracos cedo tambem aproxima da conclusao. A verificacao para terminar tambem e util no artigo sobre terminar um curso online ate o fim.
+A existencia de teste final ou tarefas, confira na pagina de resumo do curso. No beneficio de formacao educacional do Ministerio da Saude, Trabalho e Bem-Estar do Japao, ao concluir uma formacao designada parte do custo e repassada, e o pedido e recebido no Hello Work (agencia publica de emprego do Japao). Se o curso e elegivel ao beneficio, pode-se verificar no "Sistema de busca de cursos de formacao educacional" do ministerio; a formacao pratica especializada paga a cada 6 meses durante o curso, e a formacao especifica geral e a formacao geral pagam apos a conclusao. Como desistir no meio nao da direito, eliminar os pontos fracos cedo tambem aproxima da conclusao. A verificacao para terminar tambem e util no [artigo sobre terminar um curso online ate o fim](/sns-affiliate-loop/pt-br/2026/12/15/learn-course-finish-check/).
 
 | Sintoma | Causa comum | Correcao |
 | --- | --- | --- |
@@ -67,9 +67,9 @@ A existencia de teste final ou tarefas, confira na pagina de resumo do curso. No
 - O registro fica em 3 linhas, e o dia da releitura entra antes na agenda
 - Confira as condicoes de conclusao e os requisitos do beneficio na pagina oficial
 
-A estrutura para continuar o curso esta resumida no artigo sobre como continuar um curso online.
+A estrutura para continuar o curso esta resumida no [artigo sobre como continuar um curso online](/sns-affiliate-loop/pt-br/2026/12/15/online-course-keep-going/).
 
-Leia tambem: Como revisar a leitura — girar em curto lembrar, usar e reler
+Leia tambem: [Como revisar a leitura — girar em curto lembrar, usar e reler](/sns-affiliate-loop/pt-br/2026/12/15/reading-review/)
 
 ## Referências
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy rozliczaniu wydatków opłaconych z góry liczba zwrotów do poprawy zależy od tego, czy dowody kwot są kompletne. Formularz rozliczenia wydatków łatwiej wypełnić, gdy najpierw ustalisz sposób naklejania paragonów i sprawdzania sum. Przechowywanie paragonów opisuje artykuł o segregatorze na paragony przed zakupem, a dokumentowanie wyjazdów artykuł o raporcie z podróży służbowej przed zakupem.
+Przy rozliczaniu wydatków opłaconych z góry liczba zwrotów do poprawy zależy od tego, czy dowody kwot są kompletne. Formularz rozliczenia wydatków łatwiej wypełnić, gdy najpierw ustalisz sposób naklejania paragonów i sprawdzania sum. Przechowywanie paragonów opisuje artykuł o [segregatorze na paragony przed zakupem](/sns-affiliate-loop/pl/2026/12/11/receipt-file-checklist/), a dokumentowanie wyjazdów artykuł o [raporcie z podróży służbowej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/business-trip-report-checklist/).
 
 ## Co sprawdzić przed użyciem
 

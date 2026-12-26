@@ -71,7 +71,7 @@ affiliate_advertiser: "Catchy"
 - 確認端子的插入與無線充電的位置
 - 本體發熱時充電有時延遲，等待溫度恢復
 
-周邊設備的重新檢視可參考「周邊設備的整理與 USB 集線器的選擇 — 減少桌面配線」，PC 週邊的確認可參考「居家工作 PC 的保養」。
+周邊設備的重新檢視可參考「[周邊設備的整理與 USB 集線器的選擇 — 減少桌面配線](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-105-home-office-peripherals/)」，PC 週邊的確認可參考「[居家工作 PC 的保養](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-pc-maintenance/)」。
 
 ## 參考資料
 

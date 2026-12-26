@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/bookmark-checklist/
 ---
 
-Apabila mahu mengetahui tempat bacaan buku, anda mungkin mempertimbangkan pelaksanaan penanda buku (bookmark). Sebelum memilih, penting untuk menyemak skop buku diselitkan dan tempat simpanan. Untuk persediaan tempat menulis rujuk [semakan sebelum pelaksanaan buku nota](/sns-affiliate-loop/2026/12/11/notebook-checklist/), dan untuk membaca dengan buku berdiri [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/2026/12/11/book-stand-checklist/).
+Apabila mahu mengetahui tempat bacaan buku, anda mungkin mempertimbangkan pelaksanaan penanda buku (bookmark). Sebelum memilih, penting untuk menyemak skop buku diselitkan dan tempat simpanan. Untuk persediaan tempat menulis rujuk [semakan sebelum pelaksanaan buku nota](/sns-affiliate-loop/2026/12/11/notebook-checklist/), dan untuk membaca dengan buku berdiri [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/ms/2026/12/11/book-stand-checklist/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

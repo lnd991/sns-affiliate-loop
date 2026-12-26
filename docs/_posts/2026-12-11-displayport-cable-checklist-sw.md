@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Skrini na PC zinapounganishwa, umbo la kichwa kilicholingana kinapanga kama itaonekana. Kamba ya DisplayPort, umbo la kichwa na urefu wa kamba kinacholingana na eneo la kusakina, kuhubiriwa awali. Kamba za kichwa tofauti, uthibitisho kabla ya kuingiza kamba ya HDMI, skrini za zamani, uthibitisho kabla ya kuingiza kamba ya VGA pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Skrini na PC zinapounganishwa, umbo la kichwa kilicholingana kinapanga kama itaonekana. Kamba ya DisplayPort, umbo la kichwa na urefu wa kamba kinacholingana na eneo la kusakina, kuhubiriwa awali. Kamba za kichwa tofauti, [uthibitisho kabla ya kuingiza kamba ya HDMI](/sns-affiliate-loop/sw/2026/12/11/hdmi-cable-checklist/), skrini za zamani, uthibitisho kabla ya kuingiza kamba ya VGA pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz zaznaczać miejsce czytania w książce, warto rozważyć zakładki. Przed wyborem ważne jest sprawdzenie zakresu książek i miejsca przechowywania. Przygotowanie miejsca do pisania opisano w artykule „Notatniki przed zakupem”, a czytanie z książką na stojaku w artykule [Stojak na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/).
+Gdy chcesz zaznaczać miejsce czytania w książce, warto rozważyć zakładki. Przed wyborem ważne jest sprawdzenie zakresu książek i miejsca przechowywania. Przygotowanie miejsca do pisania opisano w artykule „[Notatniki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/)”, a czytanie z książką na stojaku w artykule [Stojak na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 

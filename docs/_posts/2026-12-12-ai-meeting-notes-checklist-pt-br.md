@@ -86,7 +86,7 @@ Nas correções, não apague o texto original: acrescente com data e versão. Co
 - Confira nomes e números com o original e apague dados pessoais e de autenticação antes de compartilhar
 - Organize a revisão pré-compartilhamento em itens e registre as correções com data e versão
 
-Leitura complementar: procedimento de conferência de textos traduzidos por IA — corrigir termos, números e terminações confrontando com o original; conferências ao criar descrições de imagens com IA.
+Leitura complementar: [procedimento de conferência de textos traduzidos por IA — corrigir termos, números e terminações confrontando com o original](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-review-check/); conferências ao criar descrições de imagens com IA.
 
 ## Referências
 

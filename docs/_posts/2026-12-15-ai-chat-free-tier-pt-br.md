@@ -51,7 +51,7 @@ Resumo do que foi possível conferir nas páginas oficiais (situação de dezemb
 
 Bater no limite não significa que o plano pago seja logo necessário. Primeiro, abra uma conversa nova. Conversas longas fazem o contexto ser relido a cada vez, e mesmo a mesma pergunta tende a consumir mais. Em seguida, divida os pedidos em partes menores e reduza os materiais anexados. Se não houver pressa, espere um tempo. Como o intervalo de reinício do limite difere por serviço, confirme na ajuda oficial.
 
-Se mesmo assim não der para esperar, use junto outro serviço com limite gratuito. Resumos e parafrasear se resolvem num chat leve, e só a pesquisa de textos longos ou a criação de imagens vão para o serviço que ainda tem folga, o que permite continuar o trabalho sem parar. Sobre o que delegar a qual ferramenta, veja também "Como dividir o uso do chat de IA".
+Se mesmo assim não der para esperar, use junto outro serviço com limite gratuito. Resumos e parafrasear se resolvem num chat leve, e só a pesquisa de textos longos ou a criação de imagens vão para o serviço que ainda tem folga, o que permite continuar o trabalho sem parar. Sobre o que delegar a qual ferramenta, veja também ["Como dividir o uso do chat de IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-chat-when-to-use/).
 
 ## O tratamento dos dados, que merece conferência mesmo no limite gratuito
 

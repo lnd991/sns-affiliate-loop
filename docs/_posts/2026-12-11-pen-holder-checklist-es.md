@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere reunir los instrumentos de escritura sobre el escritorio, puede plantearse instalar un portalápices. Antes de elegirlo, es importante confirmar de antemano el alcance de lo que se guardará y la ubicación. Como referencia para la disposición en el escritorio, consulte Organización del escritorio en el trabajo desde casa, y para el almacenamiento de documentos, consulte Comprobaciones antes de instalar un soporte para archivos. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere reunir los instrumentos de escritura sobre el escritorio, puede plantearse instalar un portalápices. Antes de elegirlo, es importante confirmar de antemano el alcance de lo que se guardará y la ubicación. Como referencia para la disposición en el escritorio, consulte [Organización del escritorio en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-087-home-office-desk-organization/), y para el almacenamiento de documentos, consulte [Comprobaciones antes de instalar un soporte para archivos](/sns-affiliate-loop/es/2026/12/11/file-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

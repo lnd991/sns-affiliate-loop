@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Pod biurkiem łatwo nachodzą na siebie ruch siedziska krzesła i kolan oraz otwieranie szuflad. Przed ustawieniem przechowywania warto zmierzyć, ile jest miejsca między nogami biurka i jak daleko szuflada wysuwa się do przodu – wtedy łatwiej wybrać miejsce. O porządkowaniu w szufladach przeczytasz w artykule o organizatorze szuflad, a o układaniu kabli w artykule o korytku na kable.
+Pod biurkiem łatwo nachodzą na siebie ruch siedziska krzesła i kolan oraz otwieranie szuflad. Przed ustawieniem przechowywania warto zmierzyć, ile jest miejsca między nogami biurka i jak daleko szuflada wysuwa się do przodu – wtedy łatwiej wybrać miejsce. O porządkowaniu w szufladach przeczytasz w artykule o [organizatorze szuflad](/sns-affiliate-loop/pl/2026/12/11/drawer-organizer-checklist/), a o układaniu kabli w artykule o [korytku na kable](/sns-affiliate-loop/pl/2026/12/11/cable-tray-checklist/).
 
 ## Co sprawdzić przed zakupem
 

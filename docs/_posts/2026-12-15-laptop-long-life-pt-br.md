@@ -43,7 +43,7 @@ O que mais influencia o desgaste da bateria é o calor. A Apple define a tempera
 
 Se o adaptador AC fica ligado o dia todo mantendo 100%, aumenta o tempo em carga alta. Nos modelos com limite de carga ou modo de proteção da bateria, confirme o manual e use. A Apple também orienta a função que atrasa a carga cheia conforme o padrão de uso.
 
-Para guardar por muito tempo, carregue perto de 50%, desligue e coloque em lugar fresco, abaixo de 32 °C e sem umidade. Se for guardar por 6 meses ou mais, carregue até 50% a cada 6 meses. Se sentir calor anormal carregando ou usando, desligue e interrompa o carregamento. O tratamento quando há inchaço está reunido no artigo de quando a bateria incha.
+Para guardar por muito tempo, carregue perto de 50%, desligue e coloque em lugar fresco, abaixo de 32 °C e sem umidade. Se for guardar por 6 meses ou mais, carregue até 50% a cada 6 meses. Se sentir calor anormal carregando ou usando, desligue e interrompa o carregamento. O tratamento quando há inchaço está reunido no [artigo de quando a bateria incha](/sns-affiliate-loop/pt-br/2026/12/15/laptop-battery-swelling/).
 
 ## Confirme o estado da bateria em números
 
@@ -55,7 +55,7 @@ O `powercfg /energy` cria um relatório que analisa problemas de eficiência ene
 
 ## Cuide da poeira e do entorno
 
-Se a poeira acumula nas entradas e saídas de ar, o calor fica preso. Com o aparelho desligado, tire de leve a poeira da superfície com uma escova macia. Como a limpeza interna desmontada tem risco de garantia e de choque, siga a orientação do fabricante. Para a manutenção diária, também ajuda o artigo de manutenção do PC no trabalho remoto.
+Se a poeira acumula nas entradas e saídas de ar, o calor fica preso. Com o aparelho desligado, tire de leve a poeira da superfície com uma escova macia. Como a limpeza interna desmontada tem risco de garantia e de choque, siga a orientação do fabricante. Para a manutenção diária, também ajuda o [artigo de manutenção do PC no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Resumo
 

@@ -36,7 +36,7 @@ Dengan penyingkapan kerja di rumah, persekitaran rangkaian rumah menjadi asas ke
 
 ## Semakan Semula Rangkaian Rumah
 
-- **Semakan Garis": mengikut jumlah pekerjaan pertimbangkan pengukuhan garis (artikel sebelum ini 068 pertukaran ke fiber optik). Pastikan lebar jalur dan kestabilan yang mencukupi.
+- **Semakan Garis": mengikut jumlah pekerjaan pertimbangkan pengukuhan garis ([artikel sebelum ini 068 pertukaran ke fiber optik](/sns-affiliate-loop/ms/2026/12/09/iteration-068-home-internet-line/)). Pastikan lebar jalur dan kestabilan yang mencukupi.
 - **Persekitaran Mudah Alih": gunakan peranti mudah alih dan telefon pintar untuk meningkatkan kebolehubah persekitaran rangkaian.
 - **Semakan Berkala": semak semula konfigurasi rangkaian dan langkah keselamatan secara berkala, tindak balas kepada ancaman baharu.
 
@@ -46,7 +46,7 @@ Dengan penyingkapan kerja di rumah, persekitaran rangkaian rumah menjadi asas ke
 - Pengasingan rangkaian tetamu dan kemas kini firmware dilaksanakan
 - Gunakan VPN, pastikan penyulitan data pekerjaan dan akses remot
 - Backup berkala dan pengurusan akses untuk memperkukuhkan perlindungan data
-- Gunakan garis (artikel sebelum ini 068) dan persekitaran mudah alih, mengekalkan rangkaian rumah yang selamat
+- Gunakan garis ([artikel sebelum ini 068](/sns-affiliate-loop/ms/2026/12/09/iteration-068-home-internet-line/)) dan persekitaran mudah alih, mengekalkan rangkaian rumah yang selamat
 
 Artikel ini mengandungi iklan afiliat.
 

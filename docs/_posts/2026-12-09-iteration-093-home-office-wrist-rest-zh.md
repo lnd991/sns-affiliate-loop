@@ -47,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 如果在桌垫上鼠标过于滑动，可以配合使用鼠标垫
 - 定期清洗套子，并擦去灰尘
 
-另请参考鼠标与键盘的选购方法，以及桌面高度与姿势。
+另请参考[鼠标与键盘的选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-088-home-office-input-devices/)，以及桌面高度与姿势。
 
 ## 总结
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao tratar documentos como dados eletrônicos, pode-se considerar a introdução de um scanner. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Sobre o armazenamento dos dados tratados, consulte também o artigo de backup e restauração do PC; sobre os dispositivos relacionados à conexão, consulte também a [verificação antes de introduzir um hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Ao tratar documentos como dados eletrônicos, pode-se considerar a introdução de um scanner. Antes de escolher, é importante confirmar o método de conexão e o local de instalação. Sobre o armazenamento dos dados tratados, consulte também [o artigo de backup e restauração do PC](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/); sobre os dispositivos relacionados à conexão, consulte também a [verificação antes de introduzir um hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

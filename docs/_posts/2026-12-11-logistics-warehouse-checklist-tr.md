@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=logistics%20warehouse&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Ürün satıyorsanız bunları evden depolamak ve göndermek bir yük haline gelebilir. Bir lojistik deposu kullanmayı düşünüyorsanız depolayacağınız ürünleri, giriş ve çıkış akışını ve sözleşme koşullarını önceden kontrol etmeniz önemlidir. Mağaza kurulumu için [çevrimiçi mağaza kurulum prosedürlerine](/sns-affiliate-loop/tr/2026/12/11/online-shop-setup-checklist), adresle ilgili hazırlıklar için de [sanal ofis kullanım öncesi kontrole](/sns-affiliate-loop/tr/2026/12/11/virtual-office-address-checklist) göz atabilirsiniz.
+Ürün satıyorsanız bunları evden depolamak ve göndermek bir yük haline gelebilir. Bir lojistik deposu kullanmayı düşünüyorsanız depolayacağınız ürünleri, giriş ve çıkış akışını ve sözleşme koşullarını önceden kontrol etmeniz önemlidir. Mağaza kurulumu için [çevrimiçi mağaza kurulum prosedürlerine](/sns-affiliate-loop/tr/2026/12/11/online-shop-setup-checklist/), adresle ilgili hazırlıklar için de [sanal ofis kullanım öncesi kontrole](/sns-affiliate-loop/tr/2026/12/11/virtual-office-address-checklist/) göz atabilirsiniz.
 
 ## Kullanmadan önce: kontrol edilecekler
 

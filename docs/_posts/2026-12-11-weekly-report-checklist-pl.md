@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przegląd tygodnia pracy pokazuje, co w kolejnym tygodniu ma priorytet. To, jak długo piszesz raport tygodniowy, zależy od tego, czy sposób zbierania liczb jest ustalony. O codziennych zapiskach przeczytasz w artykule o sprawdzaniu przed wdrożeniem raportu dziennego, a o udostępnianiu zebranych danych – w artykule o sprawdzaniu przed wdrożeniem raportu.
+Przegląd tygodnia pracy pokazuje, co w kolejnym tygodniu ma priorytet. To, jak długo piszesz raport tygodniowy, zależy od tego, czy sposób zbierania liczb jest ustalony. O codziennych zapiskach przeczytasz w artykule o sprawdzaniu przed wdrożeniem [raportu dziennego](/sns-affiliate-loop/pl/2026/12/11/daily-report-checklist/), a o udostępnianiu zebranych danych – w artykule o sprawdzaniu przed wdrożeniem [raportu](/sns-affiliate-loop/pl/2026/12/11/report-checklist/).
 
 ## Co sprawdzić przed napisaniem
 

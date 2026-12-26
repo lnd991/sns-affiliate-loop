@@ -60,7 +60,7 @@ Finally, align quotation numbers and file names. When you change the amount for 
 - Match required items and registration numbers, validity period and payment terms against the contract
 - Separate versions when storing, and carry won/lost status into the next year
 
-Also worth reading: [Reviewing invoices once a year](/sns-affiliate-loop/en/2026/12/15/invoice-annual-review/), Checking quotation documents, [Freelance estimate sheet checklist](/sns-affiliate-loop/en/2026/12/13/freelance-estimate-sheet-checklist/)
+Also worth reading: [Reviewing invoices once a year](/sns-affiliate-loop/en/2026/12/15/invoice-annual-review/), [Checking quotation documents](/sns-affiliate-loop/en/2026/12/15/estimate-document-check/), [Freelance estimate sheet checklist](/sns-affiliate-loop/en/2026/12/13/freelance-estimate-sheet-checklist/)
 
 ## References
 

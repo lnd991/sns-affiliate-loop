@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi cân nhắc dùng chuột bi để thao tác máy tính, điều quan trọng là xác nhận nơi đặt và cách kết nối trước khi chọn. Liên quan đến việc này, hãy tham khảo thêm bài kiểm tra trước khi mua con trỏ không dây và bài kiểm tra trước khi mua micro PC. Hãy kiểm tra lần lượt các mục theo không gian trên bàn và môi trường kết nối của bạn.
+Khi cân nhắc dùng chuột bi để thao tác máy tính, điều quan trọng là xác nhận nơi đặt và cách kết nối trước khi chọn. Liên quan đến việc này, hãy tham khảo thêm [bài kiểm tra trước khi mua con trỏ không dây](/sns-affiliate-loop/vi/2026/12/11/wireless-pointer-checklist/) và [bài kiểm tra trước khi mua micro PC](/sns-affiliate-loop/vi/2026/12/11/pc-microphone-checklist/). Hãy kiểm tra lần lượt các mục theo không gian trên bàn và môi trường kết nối của bạn.
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi mua, hãy kiểm tra xem có vừa nơi đặt không. Kết nối lại theo trình tự được hướng dẫn. Nếu nơi đặt không phù hợp, hãy điều chỉnh cách bố trí trên bàn.
 
-Như một bài viết liên quan, bạn cũng có thể tham khảo bài kiểm tra trước khi mua gimbal cho smartphone — xác nhận smartphone cần gắn và cách kết nối.
+Như một bài viết liên quan, bạn cũng có thể tham khảo [bài kiểm tra trước khi mua gimbal cho smartphone — xác nhận smartphone cần gắn và cách kết nối](/sns-affiliate-loop/vi/2026/12/11/smartphone-gimbal-checklist/).
 
 ## Tóm tắt
 

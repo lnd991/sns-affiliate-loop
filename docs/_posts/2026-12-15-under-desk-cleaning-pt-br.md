@@ -47,7 +47,7 @@ Se definir de antemao o que se acumula onde, da para conferir com o mesmo proced
 
 ## Antes de limpar, conferir a energia e a fiacao
 
-Primeiro desligue o PC e os perifericos e, se necessario, tire os plugs da tomada. Nao toque no entorno de tomadas e filtros de linha com maos ou panos umidos. O fenomeno de tracking, em que a poeira acumulada entre plug e tomada absorve umidade e provaca faiscas e incendio, tambem e tema de cartazes de alerta da NITE. Aproveitando que tirou o plug, veja tambem feridas na capa e insercao excessiva no filtro. Para organizar a fiacao, veja tambem o artigo sobre organizacao de cabos.
+Primeiro desligue o PC e os perifericos e, se necessario, tire os plugs da tomada. Nao toque no entorno de tomadas e filtros de linha com maos ou panos umidos. O fenomeno de tracking, em que a poeira acumulada entre plug e tomada absorve umidade e provaca faiscas e incendio, tambem e tema de cartazes de alerta da NITE. Aproveitando que tirou o plug, veja tambem feridas na capa e insercao excessiva no filtro. Para organizar a fiacao, veja tambem o [artigo sobre organizacao de cabos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Poeira de cima para baixo, com ferramentas secas
 
@@ -59,7 +59,7 @@ A poeira das entradas e saidas de ar deve ficar na aspiracao por fora. Abrir a t
 
 ## Piso e rodizios, com cuidado conforme o material
 
-Por ultimo, o piso e o pe da cadeira. Em piso de madeira, o basico e o pano seco; se a sujeira resta, limpe conforme a indicacao do material do piso. Em carpetes e tapetes, use aspirador e afaste o tapete periodicamente. Cabelos e linhas enrolados nos rodizios devem ser cortados com tesoura em vez de puxados; assim e mais dificil danificar as rodas. Para a umidade, tenha como referencia a umidade relativa de 30 a 60% indicada pela OSHA. Umidificar demais provaca condensacao e mofo. Para organizar os objetos, veja o artigo sobre organizacao da mesa; os itens de inspecao estao no checklist do ambiente da mesa.
+Por ultimo, o piso e o pe da cadeira. Em piso de madeira, o basico e o pano seco; se a sujeira resta, limpe conforme a indicacao do material do piso. Em carpetes e tapetes, use aspirador e afaste o tapete periodicamente. Cabelos e linhas enrolados nos rodizios devem ser cortados com tesoura em vez de puxados; assim e mais dificil danificar as rodas. Para a umidade, tenha como referencia a umidade relativa de 30 a 60% indicada pela OSHA. Umidificar demais provaca condensacao e mofo. Para organizar os objetos, veja o [artigo sobre organizacao da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/); os itens de inspecao estao no [checklist do ambiente da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Verificacao depois de terminar
 
@@ -74,7 +74,7 @@ Por ultimo, o piso e o pe da cadeira. Em piso de madeira, o basico e o pano seco
 - Limpeza umida apenas ate onde o manual permite; no entorno das tomadas, inspecione seco
 - Piso uma vez por mes; fiacao e plugs, nas trocas de estacao
 
-Leia tambem: Limpeza e cuidado da bandeja de cabos — procedimento para checar poeira e aquecimento, Limpeza e cuidado do suporte de monitor — organizar sem danificar tampa, vao inferior e fiacao
+Leia tambem: [Limpeza e cuidado da bandeja de cabos — procedimento para checar poeira e aquecimento](/sns-affiliate-loop/pt-br/2026/12/15/cable-tray-cleaning/), Limpeza e cuidado do suporte de monitor — organizar sem danificar tampa, vao inferior e fiacao
 
 ## Referências
 

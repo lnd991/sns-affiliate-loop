@@ -62,7 +62,7 @@ The blue return system gives you benefits such as deductions and loss carryforwa
 
 Blue return filing flows as: application → daily records → monthly reconciliation → year-end cleanup → submission. Deadlines and deduction requirements change by year, so check the National Tax Agency's guidance and your accounting software's documentation every year.
 
-Also worth reading: procedures after filing your opening notification, a checklist of deadlines for the blue return, pension, and insurance.
+Also worth reading: [procedures after filing your opening notification, a checklist of deadlines for the blue return, pension, and insurance](/sns-affiliate-loop/en/2026/12/15/iteration-173-business-post-opening-procedures/).
 
 ## References
 

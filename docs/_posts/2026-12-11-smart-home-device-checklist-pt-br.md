@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Os dispositivos de casa inteligente também podem ser integrados ao ambiente de trabalho em casa como meio de automatizar a operação de iluminação e eletrodomésticos. Definir antes da instalação o uso e a forma de configuração ajuda a evitar funcionamento incorreto e dificuldade de uso. Para escolher a iluminação, consulte também o guia de iluminação para trabalho em casa; para organizar a parte elétrica, consulte também o guia de gestão de energia para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Os dispositivos de casa inteligente também podem ser integrados ao ambiente de trabalho em casa como meio de automatizar a operação de iluminação e eletrodomésticos. Definir antes da instalação o uso e a forma de configuração ajuda a evitar funcionamento incorreto e dificuldade de uso. Para escolher a iluminação, consulte também [o guia de iluminação para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-089-home-office-lighting/); para organizar a parte elétrica, consulte também [o guia de gestão de energia para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

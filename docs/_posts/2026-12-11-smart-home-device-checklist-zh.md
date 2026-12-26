@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smart%20home%20device&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-智能家居设备可以作为照明和家电操作自动化的手段，纳入居家办公环境。导入前如果先确定用途和设置的思路，可以避免误动作和用起来不便。关于照明的选择，请参考居家办公的照明；关于电源周边的整理，请参考居家办公的电源管理。本文章包含联盟广告（产品链接）。
+智能家居设备可以作为照明和家电操作自动化的手段，纳入居家办公环境。导入前如果先确定用途和设置的思路，可以避免误动作和用起来不便。关于照明的选择，请参考[居家办公的照明](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-089-home-office-lighting/)；关于电源周边的整理，请参考[居家办公的电源管理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-083-home-office-power/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

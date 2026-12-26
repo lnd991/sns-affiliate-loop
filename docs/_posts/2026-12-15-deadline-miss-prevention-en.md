@@ -56,7 +56,7 @@ Finally, review the list at a fixed timing such as once a week, delete finished 
 - Set aside checking time the day before, and bring deliverables to their final form early
 - Review the list regularly, and write the next action for anything not moving
 
-For organizing email, see [Email folder organization], and for invoice-related scheduling, [Invoice issuance checklist](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/).
+For organizing email, see [Email folder organization](/sns-affiliate-loop/en/2026/12/15/email-folder-organization/), and for invoice-related scheduling, [Invoice issuance checklist](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/).
 
 ## References
 

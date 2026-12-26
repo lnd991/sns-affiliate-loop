@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Barua za maelekezo n.k. zinapotumwa pamoja, utendaji wa kutuma kinaweza kuagizwa nje. Kabla ya kuagiza, vitu vinazotumwa, data ya anwani, mwisho wa kutuma imekubaliwa. Matumizi ya barua pepe, uthibitisho kabla ya matumizi ya utangazaji wa barua pepe, uhifadhi na kutuma bidhaa, uthibitisho kabla ya matumizi ya stoa ya ustawi pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Barua za maelekezo n.k. zinapotumwa pamoja, utendaji wa kutuma kinaweza kuagizwa nje. Kabla ya kuagiza, vitu vinazotumwa, data ya anwani, mwisho wa kutuma imekubaliwa. Matumizi ya barua pepe, [uthibitisho kabla ya matumizi ya utangazaji wa barua pepe](/sns-affiliate-loop/sw/2026/12/11/mail-delivery-checklist/), uhifadhi na kutuma bidhaa, [uthibitisho kabla ya matumizi ya stoa ya ustawi](/sns-affiliate-loop/sw/2026/12/11/logistics-warehouse-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuagiza
 

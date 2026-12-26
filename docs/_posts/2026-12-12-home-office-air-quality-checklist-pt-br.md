@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=air%20quality&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando se passa muito tempo trabalhando em casa, o ar parado, o ressecamento e a poeira afetam pouco a pouco a concentração no trabalho. Antes de comprar equipamentos para a qualidade do ar, decidir primeiro "quero ventilar, ajustar a umidade ou reduzir a poeira" reduz compras desnecessárias. Para baixar a umidade, veja o guia de desumidificador; se o ressecamento incomoda, o guia de umidificador de mesa; contra poeira, o guia de purificador de ar compacto.
+Quando se passa muito tempo trabalhando em casa, o ar parado, o ressecamento e a poeira afetam pouco a pouco a concentração no trabalho. Antes de comprar equipamentos para a qualidade do ar, decidir primeiro "quero ventilar, ajustar a umidade ou reduzir a poeira" reduz compras desnecessárias. Para baixar a umidade, veja [o guia de desumidificador](/sns-affiliate-loop/pt-br/2026/12/11/dehumidifier-checklist/); se o ressecamento incomoda, [o guia de umidificador de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/); contra poeira, [o guia de purificador de ar compacto](/sns-affiliate-loop/pt-br/2026/12/11/air-purifier-checklist/).
 
 ## Itens a confirmar antes da compra
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Khi thiết bị kết nối bằng LAN có dây tăng lên, có trường hợp cân nhắc dùng switching hub. Trước khi chọn, điều quan trọng là xác nhận số thiết bị kết nối và nơi đặt. Về chuẩn bị cáp, hãy tham khảo thêm bài Kiểm tra trước khi dùng cáp LAN; về sắp xếp quanh kết nối, hãy tham khảo thêm bài Kiểm tra trước khi dùng hub USB-C.
+Khi thiết bị kết nối bằng LAN có dây tăng lên, có trường hợp cân nhắc dùng switching hub. Trước khi chọn, điều quan trọng là xác nhận số thiết bị kết nối và nơi đặt. Về chuẩn bị cáp, hãy tham khảo thêm [bài Kiểm tra trước khi dùng cáp LAN](/sns-affiliate-loop/vi/2026/12/11/lan-cable-checklist/); về sắp xếp quanh kết nối, hãy tham khảo thêm [bài Kiểm tra trước khi dùng hub USB-C](/sns-affiliate-loop/vi/2026/12/11/usb-c-hub-checklist/).
 
 ## Mục cần kiểm tra trước khi dùng
 
@@ -33,7 +33,7 @@ Trước khi dùng, hãy kiểm tra các mục sau.
 
 Sau khi dùng, hãy kết nối thiết bị và xác nhận có kết nối được không và có vừa nơi đặt không. Nếu không kết nối được, hãy xem lại cách kết nối. Nếu cáp cản trở, hãy điều chỉnh cách đi dây.
 
-Là các bài liên quan, bạn có thể cùng xác nhận thêm bài Kiểm tra trước khi dùng máy đo cáp LAN — xác nhận cáp và cách kết nối và bài Kiểm tra trước khi dùng card mạng không dây — xác nhận chuẩn tương thích và chỗ cắm.
+Là các bài liên quan, bạn có thể cùng xác nhận thêm [bài Kiểm tra trước khi dùng máy đo cáp LAN — xác nhận cáp và cách kết nối](/sns-affiliate-loop/vi/2026/12/11/lan-tester-checklist/) và [bài Kiểm tra trước khi dùng card mạng không dây — xác nhận chuẩn tương thích và chỗ cắm](/sns-affiliate-loop/vi/2026/12/11/wireless-lan-adapter-checklist/).
 
 ## Tóm tắt
 

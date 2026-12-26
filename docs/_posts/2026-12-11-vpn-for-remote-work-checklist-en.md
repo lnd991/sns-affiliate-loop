@@ -41,7 +41,7 @@ For symptoms such as being unable to connect, becoming slow, or being disconnect
 3. Change the line (for example, between your home line and mobile line) and check whether the symptoms change
 4. For important work such as meetings, prioritize connection stability and switch to a wired connection or working from home if necessary
 
-For network-wide measures, see also network security for remote work, and for minimum measures, see also [Information security measures for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/).
+For network-wide measures, see also [network security for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-116-home-office-network-security/), and for minimum measures, see also [Information security measures for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/).
 
 ## Summary
 

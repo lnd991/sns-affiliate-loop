@@ -55,7 +55,7 @@ Confirme tambem o local. Verifique se o piso esta nivelado, se o estado dos rodi
 
 A capacidade de carga fala do peso que vem de cima, mas a estante tambem pode tombar. Nos avisos da NITE (Organizacao Nacional de Avaliacao de Tecnologia), sao apresentados em videos de reconstrucao acidentes de criancas que sobem no guarda-roupa e caem, e de armarios que tombaram em terremoto e danificaram cabos de energia ate provocar curto-circuito. O site pede: colocar objetos que podem tombar fora do alcance de criancas pequenas, fixar bem os moveis e tirar da tomada os aparelhos eletronicos nao usados.
 
-Prepare na instalacao metodos de fixacao adequados a estante: ferragens de fixacao na parede ou no piso, conectores entre moveis, cintas antissimicas etc. Para escolher estantes que recebem muitos livros, veja tambem a confirmacao antes de adquirir uma estante de livros; para o raciocinio sobre prateleiras sobre a mesa, a confirmacao antes de adquirir a prateleira de mesa.
+Prepare na instalacao metodos de fixacao adequados a estante: ferragens de fixacao na parede ou no piso, conectores entre moveis, cintas antissimicas etc. Para escolher estantes que recebem muitos livros, veja tambem a [confirmacao antes de adquirir uma estante de livros](/sns-affiliate-loop/pt-br/2026/12/11/bookshelf-checklist/); para o raciocinio sobre prateleiras sobre a mesa, a [confirmacao antes de adquirir a prateleira de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-shelf-checklist/).
 
 ## Checklist antes da compra e antes do uso
 

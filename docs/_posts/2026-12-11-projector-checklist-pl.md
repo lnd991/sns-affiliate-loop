@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy rozważasz zakup projektora, przed wyborem warto sprawdzić miejsce ustawienia i sposób podłączenia. Przy przygotowaniu ekranu zob. też [monitor przenośny przed zakupem](/sns-affiliate-loop/pl/2026/12/11/portable-monitor-checklist/), a przy podłączaniu artykuł o kablu HDMI przed zakupem.
+Gdy rozważasz zakup projektora, przed wyborem warto sprawdzić miejsce ustawienia i sposób podłączenia. Przy przygotowaniu ekranu zob. też [monitor przenośny przed zakupem](/sns-affiliate-loop/pl/2026/12/11/portable-monitor-checklist/), a przy podłączaniu [artykuł o kablu HDMI przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/).
 
 ## Co sprawdzić przed zakupem
 

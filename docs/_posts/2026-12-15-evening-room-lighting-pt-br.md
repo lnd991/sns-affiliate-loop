@@ -65,7 +65,7 @@ Conforme a posição da iluminação, a sua própria sombra pode cair nas mãos.
 - No fim da tarde, baixe também o brilho da tela e contenha o ofuscamento
 - Antes de trocar o aparelho de luz, reveja a posição e a entrada de sombras
 
-Para o ambiente de todo o quarto, consulte também o artigo sobre a criação do ambiente no trabalho remoto; e para a relação com a postura, o artigo sobre postura no trabalho remoto.
+Para o ambiente de todo o quarto, consulte também o [artigo sobre a criação do ambiente no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/); e para a relação com a postura, o [artigo sobre postura no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/).
 
 ## Referências
 

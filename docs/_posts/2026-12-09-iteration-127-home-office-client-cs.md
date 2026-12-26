@@ -24,13 +24,13 @@ Při práci z domova a vedlejší práci je zákaznická podpora důležitým pr
 ## Zákaznická podpora v domovské práci
 
 - **Pravidelná zpráva": pravidelně posílejte zprávy o pokroku, udržujte vztah se zákazníky.
-- **Shromažďování zpětné vazby": zpětnou vazbu od zákazníků shromažďujte, reflektujte do zlepšení (předchozí článek 119 získávání informací).
+- **Shromažďování zpětné vazby": zpětnou vazbu od zákazníků shromažďujte, reflektujte do zlepšení ([předchozí článek 119 získávání informací](/sns-affiliate-loop/cs/2026/12/09/iteration-119-home-office-research/)).
 - **Řešení problémů": při vzniku problémů reagujte rychle a upřímně.
 
 ## Integrace zákaznické podpory s domovským prostředím
 
-- **Prostředí a podpora": domovské prostředí (předchozí článek 122 celkový návrh) a zákaznickou podporu integrujte, budujte důvěru.
-- **Správa času a podpora": časová správa (předchozí článek 108 časová správa) a zákaznickou podporu integrujte, vyvažte.
+- **Prostředí a podpora": domovské prostředí ([předchozí článek 122 celkový návrh](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/)) a zákaznickou podporu integrujte, budujte důvěru.
+- **Správa času a podpora": časová správa ([předchozí článek 108 časová správa](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/)) a zákaznickou podporu integrujte, vyvažte.
 
 ## Shrnutí
 

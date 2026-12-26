@@ -65,7 +65,7 @@ Se mudou logo após o Windows Update ou a atualização do driver gráfico, susp
 - Confirme o reencaixe do cabo e a troca de entrada do monitor
 - Se foi logo após uma atualização, suspeite do driver; por último, consulte o fabricante
 
-Para a visão geral da escolha do monitor, consulte também o checklist antes de comprar um monitor; e para o caso de a tela ficar escura, o artigo de verificação quando a tela do monitor não sai da escuridão.
+Para a visão geral da escolha do monitor, consulte também o [checklist antes de comprar um monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-checklist/); e para o caso de a tela ficar escura, o [artigo de verificação quando a tela do monitor não sai da escuridão](/sns-affiliate-loop/pt-br/2026/12/15/monitor-too-dark/).
 
 ## Referências
 

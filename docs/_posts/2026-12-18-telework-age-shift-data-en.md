@@ -43,7 +43,7 @@ Three points stand out.
 | Designing continuity | Check the relation between remote days and results in your own records |
 | Combining with side work | How to use the spare time on remote days |
 
-See also: data on telework implementation rates, data on the gender gap in telework, and the 2026 work-from-home market report.
+See also: [data on telework implementation rates](/sns-affiliate-loop/en/2026/12/17/telework-population-rate-2026/), [data on the gender gap in telework](/sns-affiliate-loop/en/2026/12/18/telework-gender-gap-data/), and [the 2026 work-from-home market report](/sns-affiliate-loop/en/2026/12/16/wfh-market-report-2026/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: data on telework implementation rates, data on the gender gap in telew
 - Self-employed rises in the 30s–40s
 - Working from home is ceasing to belong to a particular group
 
-Also worth reading: the distribution of income
+Also worth reading: [the distribution of income](/sns-affiliate-loop/en/2026/12/18/income-distribution-data/)
 
 ## References
 

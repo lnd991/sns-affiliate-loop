@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-PBX w chmurze bywa używany jako rozwiązanie pozwalające korzystać z firmowych numerów telefonu niezależnie od miejsca. Przed wdrożeniem trzeba sprawdzić używane numery, zakres numerów wewnętrznych i przebieg połączeń przychodzących i wychodzących. O odbieraniu telefonów przeczytasz w artykule o procedurze korzystania z przekierowania połączeń, a o zapisywaniu obsługi klientów w artykule o obsłudze klientów w pracy zdalnej.
+PBX w chmurze bywa używany jako rozwiązanie pozwalające korzystać z firmowych numerów telefonu niezależnie od miejsca. Przed wdrożeniem trzeba sprawdzić używane numery, zakres numerów wewnętrznych i przebieg połączeń przychodzących i wychodzących. O odbieraniu telefonów przeczytasz w artykule o [procedurze korzystania z przekierowania połączeń](/sns-affiliate-loop/pl/2026/12/11/phone-forwarding-checklist/), a o zapisywaniu obsługi klientów w artykule o obsłudze klientów w pracy zdalnej.
 
 ## Elementy do sprawdzenia przed wdrożeniem
 

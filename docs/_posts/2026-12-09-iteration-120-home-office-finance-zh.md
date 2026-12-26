@@ -18,12 +18,12 @@ affiliate_advertiser: "Amazon"
 ## 收支管理的基本
 
 - **收益的把握**：定期把握副业的收益，掌握销售额、收益的规律。不仅要把握销售额，还要把握收支（收入−支出）。
-- **支出的把握**：把握与副业相关的支出（设备、通信费、广告费、经费等）（也可参考自由职业者的经费计入与开票手续）。
+- **支出的把握**：把握与副业相关的支出（设备、通信费、广告费、经费等）（也可参考[自由职业者的经费计入与开票手续](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/)）。
 - **收支的计算**：计算每月、每年的收支，掌握盈利能力和现金流。
 
 ## 资金计划
 
-- **初期投资的估算**：有计划地筹措开始副业所需的初期投资（设备、环境整顿等）（也可参考[外围设备的整理与USB集线器的选购方法](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、[人体工学配件](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）。
+- **初期投资的估算**：有计划地筹措开始副业所需的初期投资（设备、环境整顿等）（也可参考[外围设备的整理与USB集线器的选购方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)、[人体工学配件](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-112-home-office-ergonomics-accessories/)）。
 - **资金的结转**：规划如何将副业的收益结转到资金中（副业的投资、生活费、储蓄）。
 - **节约与支出管理**：管理副业的支出，减少不必要的支出。
 

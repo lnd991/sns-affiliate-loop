@@ -35,7 +35,7 @@ Com e-books, basta instalar o aplicativo e comprar o livro para ler logo. Porém
 
 ## Reduza a uma só o que vai ler
 
-Decida em uma linha o objetivo de começar com e-books. Conhecimento para o trabalho, conferência de procedimentos, visão geral de um campo do seu interesse — o conteúdo pode ser qualquer um, mas em vez de comprar vários livros desde o início, restringir a um primeiro facilita a escolha. Do livro escolhido, veja o sumário e a existência de amostra grátis, e confirme se o alcance que você quer saber está incluído e se o tamanho permite ler até o fim. A forma de decidir o objetivo e o tempo de leitura está reunida no artigo de confirmação antes de começar a ler.
+Decida em uma linha o objetivo de começar com e-books. Conhecimento para o trabalho, conferência de procedimentos, visão geral de um campo do seu interesse — o conteúdo pode ser qualquer um, mas em vez de comprar vários livros desde o início, restringir a um primeiro facilita a escolha. Do livro escolhido, veja o sumário e a existência de amostra grátis, e confirme se o alcance que você quer saber está incluído e se o tamanho permite ler até o fim. A forma de decidir o objetivo e o tempo de leitura está reunida no [artigo de confirmação antes de começar a ler](/sns-affiliate-loop/pt-br/2026/12/15/reading-before-start/).
 
 ## Decida primeiro o dispositivo e o aplicativo
 
@@ -56,11 +56,11 @@ Como os livros costumam ficar guardados vinculados à conta, decida primeiro uma
 
 ## Na assinatura, leia a tela de inscrição
 
-Se for usar um serviço de leitura ilimitada, leia as condições antes de assinar. Confirme o período do teste grátis e o preço depois do fim, se há renovação automática, o método de cancelamento e se o livro está incluído na leitura ilimitada. Na página de medidas contra problemas de transações da Agência de Assuntos do Consumidor do Japão, também são pedidos cuidado com problemas de compras periódicas e a captura de tela da tela de confirmação final. Se você salvar o que aparece na tela de inscrição e anotar no calendário a data do fim do período grátis, evita cobranças involuntárias. Para a forma de aprender com serviços de leitura ilimitada, também ajuda o artigo sobre truques para continuar aprendendo com e-books.
+Se for usar um serviço de leitura ilimitada, leia as condições antes de assinar. Confirme o período do teste grátis e o preço depois do fim, se há renovação automática, o método de cancelamento e se o livro está incluído na leitura ilimitada. Na página de medidas contra problemas de transações da Agência de Assuntos do Consumidor do Japão, também são pedidos cuidado com problemas de compras periódicas e a captura de tela da tela de confirmação final. Se você salvar o que aparece na tela de inscrição e anotar no calendário a data do fim do período grátis, evita cobranças involuntárias. Para a forma de aprender com serviços de leitura ilimitada, também ajuda o [artigo sobre truques para continuar aprendendo com e-books](/sns-affiliate-loop/pt-br/2026/12/11/ebook-learning-habit/).
 
 ## Experimente como ficam as anotações e os destaques
 
-Em e-books, as marcações e as anotações costumam ficar dentro do aplicativo e, às vezes, não podem ser transferidas para outro aplicativo. Antes de começar, experimente a separação por cores dos destaques, a exportação das anotações e a extensão das citações. Para as anotações que deixar, decida o método de reunir em um só lugar depois de ler. A forma de reunir pode ser vista no artigo sobre a conferência de como fazer notas de estudo.
+Em e-books, as marcações e as anotações costumam ficar dentro do aplicativo e, às vezes, não podem ser transferidas para outro aplicativo. Antes de começar, experimente a separação por cores dos destaques, a exportação das anotações e a extensão das citações. Para as anotações que deixar, decida o método de reunir em um só lugar depois de ler. A forma de reunir pode ser vista no [artigo sobre a conferência de como fazer notas de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-note-method/).
 
 ## Confirme o tratamento dos livros comprados e os direitos autorais
 

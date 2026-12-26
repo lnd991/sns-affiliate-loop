@@ -19,18 +19,18 @@ Dalam kerja di rumah dan kerja sampingan, data pekerjaan mudah bertambah. Pengur
 
 - **Klasifikasi Data": data pekerjaan, data pembelajaran, data penciptaan dll., klasifikasikan jenis dan matlamat data.
 - **Penyimpanan dan Penyusunan": simpan data di lokasi yang sesuai, calkan dalam keadaan boleh dicari. Peraturan nama fail dan tag diseragamkan.
-- **Backup": data penting backup berkala, pastikan perlindungan (artikel sebelum ini 116 keselamatan rangkaian).
+- **Backup": data penting backup berkala, pastikan perlindungan ([artikel sebelum ini 116 keselamatan rangkaian](/sns-affiliate-loop/ms/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Pengurusan Data dalam Kerja Rumah
 
-- **Rekod Data Pekerjaan": pengetahuan dan keputusan yang diperolehi dalam kerja rekodkan, timbun sebagai pengetahuan (artikel sebelum ini 121 pengurusan pengetahuan).
+- **Rekod Data Pekerjaan": pengetahuan dan keputusan yang diperolehi dalam kerja rekodkan, timbun sebagai pengetahuan ([artikel sebelum ini 121 pengurusan pengetahuan](/sns-affiliate-loop/ms/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Pengurusan Data Pelanggan dan Projek": maklumat mengenai pelanggan dan projek uruskan secara sistematik, pastikan pematuhan undang-undang dan kecekapan kerja.
-- **Pengurusan Data Kewangan": aspek kewangan data pekerjaan uruskan, integrasikan perbelanjaan boleh dapat potongan cukai (artikel sebelum ini 115) dan pengurusan dana (artikel sebelum ini 120).
+- **Pengurusan Data Kewangan": aspek kewangan data pekerjaan uruskan, integrasikan perbelanjaan boleh dapat potongan cukai ([artikel sebelum ini 115](/sns-affiliate-loop/ms/2026/12/09/iteration-115-home-office-freelance-business/)) dan pengurusan dana ([artikel sebelum ini 120](/sns-affiliate-loop/ms/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Integrasi Data dan Kerja
 
-- **Data dan Rekabentuk Kerja": pengurusan data dan rekabentuk kerja (artikel sebelum ini 123 produktiviti dan kualiti) integrasikan, maksimumkan penggunaan data.
-- **Persekitaran dan Data": persekitaran rumah (artikel sebelum ini 122 rekabentuk keseluruhan) dan pengurusan data integrasikan, tingkatkan kecekapan manipulasi data.
+- **Data dan Rekabentuk Kerja": pengurusan data dan rekabentuk kerja ([artikel sebelum ini 123 produktiviti dan kualiti](/sns-affiliate-loop/ms/2026/12/09/iteration-123-home-office-productivity/)) integrasikan, maksimumkan penggunaan data.
+- **Persekitaran dan Data": persekitaran rumah ([artikel sebelum ini 122 rekabentuk keseluruhan](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/)) dan pengurusan data integrasikan, tingkatkan kecekapan manipulasi data.
 
 ## Ringkasan
 

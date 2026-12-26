@@ -65,7 +65,7 @@ affiliate_advertiser: "Catchy"
 - 用 `powercfg /batteryreport` 与 `/energy` 确认状态
 - 有鼓胀或异常热时中止使用，咨询厂商
 
-相关阅读: [让移动电源更耐用的使用方法 — 重新审视热・充电・保管・冲击](/sns-affiliate-loop/zh-cn/2026/12/15/mobile-battery-long-life/)、让投影仪更耐用的使用方法 — 调整热・灰尘・设置环境、让电源插排更耐用的使用方法 — 减少发热・灰尘・线缆负担的点检习惯。
+相关阅读: [让移动电源更耐用的使用方法 — 重新审视热・充电・保管・冲击](/sns-affiliate-loop/zh-cn/2026/12/15/mobile-battery-long-life/)、让投影仪更耐用的使用方法 — 调整热・灰尘・设置环境、[让电源插排更耐用的使用方法 — 减少发热・灰尘・线缆负担的点检习惯](/sns-affiliate-loop/zh-cn/2026/12/15/power-strip-long-life/)。
 
 ## 参考资料
 

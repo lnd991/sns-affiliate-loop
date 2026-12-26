@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Wizytówki otrzymane od kontrahentów warto uporządkować tak, aby później je odnaleźć. Przy wyborze organizera na wizytówki, poza sprawdzeniem rozmiaru i liczby kieszeni, warto ustalić kolejność wkładania. Jak szybko wyjąć wizytówkę opisano w artykule [Etui na wizytówki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/business-card-case-checklist/), a przechowywanie razem z dokumentami w artykule „Koszulki na dokumenty przed zakupem”.
+Wizytówki otrzymane od kontrahentów warto uporządkować tak, aby później je odnaleźć. Przy wyborze organizera na wizytówki, poza sprawdzeniem rozmiaru i liczby kieszeni, warto ustalić kolejność wkładania. Jak szybko wyjąć wizytówkę opisano w artykule [Etui na wizytówki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/business-card-case-checklist/), a przechowywanie razem z dokumentami w artykule „[Koszulki na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

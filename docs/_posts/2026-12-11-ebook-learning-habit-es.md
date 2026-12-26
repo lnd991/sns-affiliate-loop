@@ -43,7 +43,7 @@ Las condiciones mostradas varían según el proveedor, por lo que si confirma lo
 
 ## Consejos para convertir la lectura en hábito
 
-Coloque el tiempo de lectura en huecos de su rutina diaria, como los descansos entre tareas del trabajo o los tiempos de desplazamiento, donde pueda integrarlo. Para cómo crear tiempo para empezar a aprender, consulte también el hábito de aprendizaje del teletrabajo y los trabajos secundarios. Si reflexiona no por el número de libros leídos sino por si las notas le sirvieron en el trabajo, la precisión de su selección mejorará.
+Coloque el tiempo de lectura en huecos de su rutina diaria, como los descansos entre tareas del trabajo o los tiempos de desplazamiento, donde pueda integrarlo. Para cómo crear tiempo para empezar a aprender, consulte también [el hábito de aprendizaje del teletrabajo y los trabajos secundarios](/sns-affiliate-loop/es/2026/12/09/iteration-114-home-office-learning/). Si reflexiona no por el número de libros leídos sino por si las notas le sirvieron en el trabajo, la precisión de su selección mejorará.
 
 ## Resumen
 

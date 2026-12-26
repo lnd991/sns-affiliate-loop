@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 
 
-AI translation can draft documents and emails in a short time, but it leaves omissions of meaning, inconsistent terminology, and unnatural phrasing. For documents you send to business partners or text you publish, deciding the order of checks before use reduces oversights. For choosing a tool, the guide to choosing an AI writing tool is also useful (Japanese edition); for handling confidential information, the checklist for using AI chat safely (Japanese edition).
+AI translation can draft documents and emails in a short time, but it leaves omissions of meaning, inconsistent terminology, and unnatural phrasing. For documents you send to business partners or text you publish, deciding the order of checks before use reduces oversights. For choosing a tool, the [guide to choosing an AI writing tool](/sns-affiliate-loop/en/2026/12/13/ai-writing-tool-selection-checklist/) is also useful (Japanese edition); for handling confidential information, the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) (Japanese edition).
 
 ## 1. Decide the purpose and the reader
 

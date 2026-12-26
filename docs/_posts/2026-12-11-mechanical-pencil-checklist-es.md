@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para escribir letras o dibujos pequeños, puede plantearse usar un portaminas. Antes de elegirlo, es importante comprobar el grosor de mina compatible y la cantidad que avanza al pulsar. Para un lápiz normal puede consultar [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/), y para preparar el lugar donde escribir, Antes de comprar un cuaderno. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Para escribir letras o dibujos pequeños, puede plantearse usar un portaminas. Antes de elegirlo, es importante comprobar el grosor de mina compatible y la cantidad que avanza al pulsar. Para un lápiz normal puede consultar [Antes de comprar un lápiz](/sns-affiliate-loop/es/2026/12/11/pencil-checklist/), y para preparar el lugar donde escribir, [Antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

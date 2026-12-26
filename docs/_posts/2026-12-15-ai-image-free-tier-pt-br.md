@@ -56,11 +56,11 @@ No Gemini do Google, o plano gratuito inclui "geração e edição de imagens". 
 - Salve logo as imagens de que gosta e não refaça as mesmas
 - Pequenas correções: em vez de gerar do início, informe o que mudar
 
-A forma de contar o limite difere por serviço, e não há garantia de economia. Mas reduzir gerações desnecessárias ajuda em qualquer serviço. A ideia de delegar tarefas leves a outro serviço está reunida também em "Entender os limites gratuitos do chat de IA".
+A forma de contar o limite difere por serviço, e não há garantia de economia. Mas reduzir gerações desnecessárias ajuda em qualquer serviço. A ideia de delegar tarefas leves a outro serviço está reunida também em ["Entender os limites gratuitos do chat de IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-chat-free-tier/).
 
 ## Confira também o tratamento da saída, como parte do limite gratuito
 
-Mesmo imagens criadas grátis exigem conferência à parte das condições de publicação e uso comercial. Na página de geração de imagens do Gemini consta que as imagens geradas recebem uma marca d'água invisível chamada SynthID. Como é um mecanismo que revela a origem por IA, não tente remover; trate como está. Sobre permissão de uso comercial e indicação de créditos, confira os termos de cada serviço, como em "Conferência do uso comercial de imagens feitas com IA". A divisão por tipo de imagem está organizada em "Como dividir o uso da geração de imagens por IA".
+Mesmo imagens criadas grátis exigem conferência à parte das condições de publicação e uso comercial. Na página de geração de imagens do Gemini consta que as imagens geradas recebem uma marca d'água invisível chamada SynthID. Como é um mecanismo que revela a origem por IA, não tente remover; trate como está. Sobre permissão de uso comercial e indicação de créditos, confira os termos de cada serviço, como em "Conferência do uso comercial de imagens feitas com IA". A divisão por tipo de imagem está organizada em ["Como dividir o uso da geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-image-when-to-use/).
 
 ## Critério para mudar para o plano pago
 

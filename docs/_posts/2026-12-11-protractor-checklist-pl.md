@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W kątomierzu środek przykłada się do wierzchołka mierzonego kąta, a sposób odczytu zależy od tego, na którym ramieniu kąta leży skala 0 stopni. Najpierw ustal zakres mierzonych kątów i zapisz na rysunku, czy wystarczy półkole, czy potrzebne jest pełne koło oraz której skali używasz — wewnętrznej czy zewnętrznej. Przy narzędziach do rysowania prostych zob. artykuł o linijce przed zakupem, a przy papierze do szkiców artykuł o papierze milimetrowym przed zakupem.
+W kątomierzu środek przykłada się do wierzchołka mierzonego kąta, a sposób odczytu zależy od tego, na którym ramieniu kąta leży skala 0 stopni. Najpierw ustal zakres mierzonych kątów i zapisz na rysunku, czy wystarczy półkole, czy potrzebne jest pełne koło oraz której skali używasz — wewnętrznej czy zewnętrznej. Przy narzędziach do rysowania prostych zob. [artykuł o linijce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/), a przy papierze do szkiców [artykuł o papierze milimetrowym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/graph-paper-checklist/).
 
 ## Co sprawdzić przed zakupem
 

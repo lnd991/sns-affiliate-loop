@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz ciąć papier lub taśmę, warto rozważyć nożyczki. Przed wyborem warto ustalić, co dokładnie będziesz ciąć i gdzie nożyczki będą leżeć. O cięciu większych ilości przeczytasz w artykule o gilotynie do papieru, a o cięciu taśmy w artykule o dozowniku do taśmy.
+Gdy chcesz ciąć papier lub taśmę, warto rozważyć nożyczki. Przed wyborem warto ustalić, co dokładnie będziesz ciąć i gdzie nożyczki będą leżeć. O cięciu większych ilości przeczytasz w [artykule o gilotynie do papieru](/sns-affiliate-loop/pl/2026/12/11/paper-cutter-checklist/), a o cięciu taśmy w [artykule o dozowniku do taśmy](/sns-affiliate-loop/pl/2026/12/11/tape-dispenser-checklist/).
 
 ## Co sprawdzić przed zakupem
 

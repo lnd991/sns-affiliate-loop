@@ -18,7 +18,7 @@ Kerja meja dalam kerja di rumah, sekiranya ketinggian meja dan postur tidak sepa
 ## Optimasi Ketinggian Meja
 
 - **Ketinggian Siku**: dalam duduk, apabila siku kira-kira 90 darjah, itulah ketinggian meja yang ideal. Jika meja lebih rendah dari siku, bahu terangkat, jika terlalu tinggi, lengan tergantung. Meja yang boleh dilaras atau bolak kaki meja then ketinggian boleh dilaraskan dengan halus.
-- **Kedudukan Monitor": hujung atas monitor dilaraskan pada ketinggian pandangan atau sedikit lebih rendah. Kombinasi ketinggian meja dan ketinggian monitor mengekalkan postur di mana leher tidak condong ke hadapan. Lengan monitor (artikel sebelum ini 086) then melarang larasan ketinggian yang lebih fleksibel.
+- **Kedudukan Monitor": hujung atas monitor dilaraskan pada ketinggian pandangan atau sedikit lebih rendah. Kombinasi ketinggian meja dan ketinggian monitor mengekalkan postur di mana leher tidak condong ke hadapan. Lengan monitor ([artikel sebelum ini 086](/sns-affiliate-loop/ms/2026/12/09/iteration-086-home-office-monitor-arm/)) then melarang larasan ketinggian yang lebih fleksibel.
 - **Letak Kaki": apabila tapak kaki menyentuh lantai, lutut kira-kira 90 darjah, menggalakkan peredaran darah. Apabila kaki tidak sampai ke lantai, gunakan penyelepung kaki (footrest) then lutut tidak turun di bawah ketinggiannya.
 
 ## Cara Duduk dan Postur yang Betul
@@ -32,7 +32,7 @@ Kerja meja dalam kerja di rumah, sekiranya ketinggian meja dan postur tidak sepa
 
 - **Ketinggian Penyelepung Lengan": laraskan ketinggian penyelepung lengan supaya bahu kekal rileks. Terlalu tinggi bahu terangkat, terlalu rendah lengan tergantung.
 - **Condong Kerusi": sudut condong kerusi 100°–110° mengurangkan beban tulang belakang. Apabila kerja lama, condong yang sederhana membahagikan tekanan pada pinggang bawah.
-- **Tukar Postur Berkala": setiap jam bangun atau protahan (artikel sebelum ini 102) then menggalakkan peredaran darah dan melepaskan ketegangan otot. Alaram atau penyebut masa memudahkan kebiasaan.
+- **Tukar Postur Berkala": setiap jam bangun atau protahan ([artikel sebelum ini 102](/sns-affiliate-loop/ms/2026/12/09/iteration-102-home-office-stretch/)) then menggalakkan peredaran darah dan melepaskan ketegangan otot. Alaram atau penyebut masa memudahkan kebiasaan.
 
 ## Kombinasi dengan Langkah Ergonomik Lain
 

@@ -41,7 +41,7 @@ Los síntomas como no poder conectarse, que la conexión se vuelva lenta o que s
 3. Cambie la línea (por ejemplo, entre la línea de casa y la línea móvil) y compruebe si los síntomas cambian
 4. En tareas importantes, como reuniones, dé prioridad a la estabilidad de la conexión y, si es necesario, cambie a una conexión por cable o al trabajo desde casa
 
-Consulte también Seguridad de red para el teletrabajo para las medidas de seguridad de red en su conjunto, y las [medidas de seguridad de la información para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-075-home-office-security/) para las medidas mínimas.
+Consulte también [Seguridad de red para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-116-home-office-network-security/) para las medidas de seguridad de red en su conjunto, y las [medidas de seguridad de la información para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-075-home-office-security/) para las medidas mínimas.
 
 ## Resumen
 

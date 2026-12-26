@@ -69,7 +69,7 @@ Mixing in one output, like speaking aloud or writing, not just input, makes it e
 
 Rather than taking time in a burst on motivated days, put 10 minutes at the same time every day. Attaching it right after an existing habit makes it easy to remember.
 
-For busy days, also decide a minimum "place to return to": solve one question, listen to one minute of audio, or check three words. If you miss a day, do half the next day, and never miss two in a row. If you want to make listening a habit, see also the pre-start checklist for starting an English listening habit, and if you want to keep speaking practice going in an app, see also [speaking practice with an English conversation app](/sns-affiliate-loop/en/2026/12/11/english-app-practice-habit/).
+For busy days, also decide a minimum "place to return to": solve one question, listen to one minute of audio, or check three words. If you miss a day, do half the next day, and never miss two in a row. If you want to make listening a habit, see also [the pre-start checklist for starting an English listening habit](/sns-affiliate-loop/en/2026/12/12/english-listening-habit-checklist/), and if you want to keep speaking practice going in an app, see also [speaking practice with an English conversation app](/sns-affiliate-loop/en/2026/12/11/english-app-practice-habit/).
 
 ## Keep records short, and adjust just once a week
 

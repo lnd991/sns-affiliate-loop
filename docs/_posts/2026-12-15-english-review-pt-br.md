@@ -53,7 +53,7 @@ No fim do estudo, escreva uma linha no formato a seguir.
 
 `data / o que fez / uma coisa que conseguiu / um ponto em que travou`
 
-O exemplo é "12/15 leitura em voz alta 10 min / consegui ler os exemplos de present perfect / ao criar frase própria, acabei usando o passado". Não é preciso escrever longo; se juntar o número da página ou da questão do material, volta ao mesmo lugar na próxima vez. Na fala, além do registro, se gravar curto o mesmo texto e ouvir de novo, depois dá para comparar as mudanças de pronúncia e de pausas. Para saber mais sobre a forma de registrar, também ajuda o artigo de confirmação ao registrar o tempo de estudo.
+O exemplo é "12/15 leitura em voz alta 10 min / consegui ler os exemplos de present perfect / ao criar frase própria, acabei usando o passado". Não é preciso escrever longo; se juntar o número da página ou da questão do material, volta ao mesmo lugar na próxima vez. Na fala, além do registro, se gravar curto o mesmo texto e ouvir de novo, depois dá para comparar as mudanças de pronúncia e de pausas. Para saber mais sobre a forma de registrar, também ajuda o [artigo de confirmação ao registrar o tempo de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/).
 
 ## Separe o motivo da parada em três
 
@@ -74,7 +74,7 @@ No fim da retrospectiva, decida uma única coisa a testar na próxima semana. Em
 - Em vez de "memorizar 10 palavras", "de manhã de segunda, quarta e sexta, ler em voz alta e gravar as 5 frases erradas da última vez"
 - Em vez de "reforçar a escuta", "ouvir 3 vezes o mesmo áudio no transporte e registrar as palavras que entendeu"
 
-O truque é fazer de uma forma em que você mesmo possa julgar se terminou. Se continuar 1 semana e a carga for grande demais, reduza à metade na semana seguinte. Quando quiser arrumar a forma de continuar em si, consulte também o artigo sobre truques para continuar o estudo de inglês.
+O truque é fazer de uma forma em que você mesmo possa julgar se terminou. Se continuar 1 semana e a carga for grande demais, reduza à metade na semana seguinte. Quando quiser arrumar a forma de continuar em si, consulte também o [artigo sobre truques para continuar o estudo de inglês](/sns-affiliate-loop/pt-br/2026/12/15/english-keep-going/).
 
 ## Uma vez por mês, veja a posição atual pelo Can-do
 

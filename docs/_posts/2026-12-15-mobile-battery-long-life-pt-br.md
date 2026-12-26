@@ -39,7 +39,7 @@ A Apple explica que o desgaste quimico da bateria de ions de litio nao depende a
 
 ## Como guardalo sem gerar calor
 
-O basico e nao deixar o aparelho em locais onde o calor se acumula, como o interior do carro no verao, peitoril com sol direto, sobre futon ou sobre a bolsa. Se o corpo aquecer durante o carregamento, retire a capa e mova-o para um local ventilado. Se continuar operando em carga alta enquanto carrega, ele aquece: de um descanso. O procedimento de verificacao na epoca quente esta resumido no guia de medidas contra o calor ao usar o power bank no verao.
+O basico e nao deixar o aparelho em locais onde o calor se acumula, como o interior do carro no verao, peitoril com sol direto, sobre futon ou sobre a bolsa. Se o corpo aquecer durante o carregamento, retire a capa e mova-o para um local ventilado. Se continuar operando em carga alta enquanto carrega, ele aquece: de um descanso. O procedimento de verificacao na epoca quente esta resumido no [guia de medidas contra o calor ao usar o power bank no verao](/sns-affiliate-loop/pt-br/2026/12/15/mobile-battery-summer-heat/).
 
 ## Carregue em horarios em que possa observar
 
@@ -66,7 +66,7 @@ Se houver expansao, deformacao, cheiro estranho, mudanca de cor ou calor anormal
 - Evite o calor. Fique longe de locais acima de 35°C e de luz solar direta, e retire a capa durante o carregamento
 - Carregue em horarios em que possa observar e interrompa imediatamente ao sentir calor anormal
 - Para guardar por muito tempo, deixe com cerca de 50%, em local fresco, e recarregue a cada 6 meses
-- Em caso de expansao, cheiro estranho ou deformacao, nao use. Para saber a hora de trocar, veja o guia de como identificar o momento de substituir o power bank
+- Em caso de expansao, cheiro estranho ou deformacao, nao use. Para saber a hora de trocar, veja o [guia de como identificar o momento de substituir o power bank](/sns-affiliate-loop/pt-br/2026/12/15/mobile-battery-replacement-timing/)
 
 Leia tambem: Como usar o suporte de tablet para durar mais - revisando carga, angulo, superficie de apoio, cabos e local de guarda nesta ordem, Como usar o cabo de alimentacao para durar mais - proteja-o de dobras, calor e poeira no dia a dia
 

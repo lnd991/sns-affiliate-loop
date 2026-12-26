@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/business-card-folder-checklist/
 ---
 
-Vizitky obdržené od obchodních partnerů je vhodné uspořádat, aby je bylo možné později najít. Při výběru složky na vizitky je kromě toho, zda se vizitky vejdou a zda je dost řad, dobré rozhodnout o pořadí přidávání. Pro rychlé vyjmutí vizitek se podívejte na [kontrolu před zavenením pouzdra na vizitky](/sns-affiliate-loop/2026/12/11/business-card-case-checklist/), pro ukládání po dokumentech na [kontrolu před zavenením přehledného souboru](/sns-affiliate-loop/2026/12/11/clear-file-checklist/).
+Vizitky obdržené od obchodních partnerů je vhodné uspořádat, aby je bylo možné později najít. Při výběru složky na vizitky je kromě toho, zda se vizitky vejdou a zda je dost řad, dobré rozhodnout o pořadí přidávání. Pro rychlé vyjmutí vizitek se podívejte na [kontrolu před zavenením pouzdra na vizitky](/sns-affiliate-loop/cs/2026/12/11/business-card-case-checklist/), pro ukládání po dokumentech na [kontrolu před zavenením přehledného souboru](/sns-affiliate-loop/2026/12/11/clear-file-checklist/).
 
 ## Položky kontroly před zavenením
 

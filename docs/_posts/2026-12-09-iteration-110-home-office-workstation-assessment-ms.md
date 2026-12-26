@@ -18,7 +18,7 @@ Kerja meja lama dalam kerja di rumah, sekiranya tetapan tidak optimum, boleh men
 ## Senarai Semak Penilaian Stesen Kerja
 
 - **Ketinggian Meja**: semak sama ada dalam duduk siku kira-kira 90 darjah. Bolak kaki meja melaraskan ketinggian dengan halus. Jika siku terlalu rendah, bahu terangkat, jika terlalu tinggi, lengan tergantung.
-- **Kedudukan Monitor": hujung atas monitor pada ketinggian pandangan atau sedikit lebih rendah. Lengan monitor (artikel sebelum ini 086) membolehkan larasan ketinggian yang lebih fleksibel. Jarak mata ke monitor 50-80 cm dicadangkan.
+- **Kedudukan Monitor": hujung atas monitor pada ketinggian pandangan atau sedikit lebih rendah. Lengan monitor ([artikel sebelum ini 086](/sns-affiliate-loop/ms/2026/12/09/iteration-086-home-office-monitor-arm/)) membolehkan larasan ketinggian yang lebih fleksibel. Jarak mata ke monitor 50-80 cm dicadangkan.
 - **Tetapan Kerusi": semak ketinggian kerusi supaya lutut kira-kira 90 darjah. Bantal pinggang atau gulungan menyokong kelengkungan semulajadi pinggang. Ketinggian penyelepung lengan supaya siku dalam keadaaan rehat.
 - **Letak Kaki": apabila tapak kaki menyentuh lantai, lutut kira-kira 90 darjah, menggalakkan peredaran darah. Apabila kaki tidak sampai ke lantai, gunakan penyelepung kaki (footrest) supaya lutut tidak turun di bawah ketinggiannya.
 - **Kedudukan Papan Kekunci dan Tetikus": letakkan papan kekunci di hadapan badan, tetikus di kedudukan intuitif di sisi papan kekunci. Penyelepung pergelangan tangan (artikel sebelum ini 103) menyokong supaya pergelangan tangan tidak tergantung.

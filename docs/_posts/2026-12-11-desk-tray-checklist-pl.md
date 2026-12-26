@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz zebrać drobne przedmioty na biurku, możesz rozważyć tacę na biurko. Przed wyborem warto sprawdzić, co ma na niej leżeć, i gdzie ją postawisz. O rozmieszczeniu rzeczy na biurku przeczytasz w artykule „Organizacja biurka w pracy zdalnej”, a o przechowywaniu przyborów piśmienniczych w artykule „Organizer na przybory piśmiennicze przed zakupem”.
+Gdy chcesz zebrać drobne przedmioty na biurku, możesz rozważyć tacę na biurko. Przed wyborem warto sprawdzić, co ma na niej leżeć, i gdzie ją postawisz. O rozmieszczeniu rzeczy na biurku przeczytasz w artykule „Organizacja biurka w pracy zdalnej”, a o przechowywaniu przyborów piśmienniczych w artykule „[Organizer na przybory piśmiennicze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pen-holder-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=scanner&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-如果您将文件作为电子数据处理，可能会考虑导入扫描仪。在选择之前，请确认连接方法和放置位置。关于所处理数据的保存，请参考PC备份与恢复，关于连接周边的设备，请参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。
+如果您将文件作为电子数据处理，可能会考虑导入扫描仪。在选择之前，请确认连接方法和放置位置。关于所处理数据的保存，请参考[PC备份与恢复](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)，关于连接周边的设备，请参考[USB-C 集线器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

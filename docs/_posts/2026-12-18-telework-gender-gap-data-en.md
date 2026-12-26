@@ -43,7 +43,7 @@ Three points stand out.
 | Setting up the environment | Line, desk and chair at home |
 | Sharing at home | Designing the split of housework with remote hours |
 
-See also: data on telework implementation rates, data on the regional gap in telework, and the 2026 work-from-home market report.
+See also: [data on telework implementation rates](/sns-affiliate-loop/en/2026/12/17/telework-population-rate-2026/), [data on the regional gap in telework](/sns-affiliate-loop/en/2026/12/18/telework-region-gap-data/), and [the 2026 work-from-home market report](/sns-affiliate-loop/en/2026/12/16/wfh-market-report-2026/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: data on telework implementation rates, data on the regional gap in tel
 - Self-employed: reversed, 35.1% for women vs. 28.2% for men
 - The structure of remote work differs between employment and self-employment
 
-Also worth reading: the regional gap in telework
+Also worth reading: [the regional gap in telework](/sns-affiliate-loop/en/2026/12/18/telework-region-gap-data/)
 
 ## References
 

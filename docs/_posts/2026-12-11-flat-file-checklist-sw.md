@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ukitaka kuhifadhi nyaraka kama mkusanyiko mwenye unene, kuangalia kwanza kifungio na ugumu wa jalada vya faili tambarare kunarahisisha kuchagua. Kifungio tambarare kinashika nyaraka zikiwa zimekarishwa pamoja, kwa hivyo amua unene na wigo wa nyaraka za kufunga kwanza, kisha tafute inayofaa. Ukaguzi unaohusiana umeandikwa pia kwenye ukaguzi kabla ya kuanza kutumia bayinda na ukaguzi kabla ya kuanza kutumia kitabu cha wazi. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukitaka kuhifadhi nyaraka kama mkusanyiko mwenye unene, kuangalia kwanza kifungio na ugumu wa jalada vya faili tambarare kunarahisisha kuchagua. Kifungio tambarare kinashika nyaraka zikiwa zimekarishwa pamoja, kwa hivyo amua unene na wigo wa nyaraka za kufunga kwanza, kisha tafute inayofaa. Ukaguzi unaohusiana umeandikwa pia kwenye [ukaguzi kabla ya kuanza kutumia bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/) na [ukaguzi kabla ya kuanza kutumia kitabu cha wazi](/sns-affiliate-loop/sw/2026/12/11/clear-book-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 
@@ -33,7 +33,7 @@ Kabla ya kuanza kutumia, kagua mambo yafuatayo.
 
 Baada ya kufunga kifungio, hakikisha nyaraka hazitoki na kuanguka unapoinua mgongo. Ikiwa jalada linapindika, gawanya idadi ya nyaraka za kufunga na kagua tena upana wa mgongo usilazimike. Ukikagua pia ikiwa maandishi ya mgongo yanasomeka wakati imesimamishwa kwenye rafu, kutafuta baadaye kunarahisi.
 
-Kama makala zinazohusiana, unaweza kukagua pia ukaguzi kabla ya kuanza kutumia faili ya barua — kukagua nyaraka zinazowekwa na migawanyo, ukaguzi kabla ya kuanza kutumia faili inayofungwa kwa kamba — kukagua kamba ya kufunga na kuingiza na kutoa, na ukaguzi kabla ya kuanza kutumia faili ya mifuko — kukagua idadi ya mifuko na njia ya kutoa.
+Kama makala zinazohusiana, unaweza kukagua pia [ukaguzi kabla ya kuanza kutumia faili ya barua — kukagua nyaraka zinazowekwa na migawanyo](/sns-affiliate-loop/sw/2026/12/11/letter-file-checklist/), ukaguzi kabla ya kuanza kutumia faili inayofungwa kwa kamba — kukagua kamba ya kufunga na kuingiza na kutoa, na ukaguzi kabla ya kuanza kutumia faili ya mifuko — kukagua idadi ya mifuko na njia ya kutoa.
 
 ## Muhtasari
 

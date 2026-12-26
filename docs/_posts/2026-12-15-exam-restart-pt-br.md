@@ -58,7 +58,7 @@ A prova não garante que data nem alcance das questões sejam os mesmos todos os
 
 ## Reduza a primeira sessão a 10 minutos
 
-No primeiro dia da retomada, comece com a intenção de terminar em 10 minutos. Basta uma das três: ler 1 página do material, resolver 1 questão da prova passada ou reler o caderno anterior. Mesmo que dê para continuar, ao terminar, a resistência de abrir no dia seguinte fica menor. No fim, deixe só uma linha com "a página em que começa a próxima". A forma de fazer o caderno também é útil no artigo de como fazer notas de estudo.
+No primeiro dia da retomada, comece com a intenção de terminar em 10 minutos. Basta uma das três: ler 1 página do material, resolver 1 questão da prova passada ou reler o caderno anterior. Mesmo que dê para continuar, ao terminar, a resistência de abrir no dia seguinte fica menor. No fim, deixe só uma linha com "a página em que começa a próxima". A forma de fazer o caderno também é útil no [artigo de como fazer notas de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-note-method/).
 
 ## Crie o bloco fixo semanal e o registro de 3 linhas
 
@@ -70,7 +70,7 @@ No fim de cada sessão, registre 3 linhas: o que fez, o que entendeu e o que faz
 
 Depois de reprovar uma vez, só repetir o mesmo estudo pode não render. O passo de rever notas e requisitos está reunido no artigo de preparação para tentar de novo a prova de certificação.
 
-Na dúvida entre retomar por conta própria ou fazer curso, confirme não só o custo, mas o prazo de frequência e as condições de conclusão. No Manabi DX, operado pelo Ministério da Economia do Japão e pela IPA, é possível procurar cursos sobre habilidades digitais. O subsídio de educação e treinamento do Ministério da Saúde, Trabalho e Bem-Estar do Japão é um sistema que repassa parte do custo ao concluir treinamento designado pelo ministro, e a solicitação é feita no Hello Work (agência pública de emprego). Se desistir no meio, não é objeto, por isso veja antes o prazo e as condições de conclusão. Se o curso on-line está parado, consulte também o artigo sobre a retomada do curso on-line depois de desistir.
+Na dúvida entre retomar por conta própria ou fazer curso, confirme não só o custo, mas o prazo de frequência e as condições de conclusão. No Manabi DX, operado pelo Ministério da Economia do Japão e pela IPA, é possível procurar cursos sobre habilidades digitais. O subsídio de educação e treinamento do Ministério da Saúde, Trabalho e Bem-Estar do Japão é um sistema que repassa parte do custo ao concluir treinamento designado pelo ministro, e a solicitação é feita no Hello Work (agência pública de emprego). Se desistir no meio, não é objeto, por isso veja antes o prazo e as condições de conclusão. Se o curso on-line está parado, consulte também o [artigo sobre a retomada do curso on-line depois de desistir](/sns-affiliate-loop/pt-br/2026/12/15/online-course-restart/).
 
 ## Resumo
 

@@ -50,7 +50,7 @@ Se voce acrescenta valor ou nome por conta propria, depois nao se sabe "como era
 
 ## Peca correcao e reemissao ao emissor
 
-Contate a loja ou o cliente, informe data, valor e nome do recibo, o ponto que esta errado e o conteudo correto, e peca a reemissao. Por e-mail, escreva curto e concreto, como "O nome do destinatario do recibo de tal dia estava em branco. Peco a reemissao com o nome comercial tal". Registre a data e hora do pedido e a resposta. Anotar numeros e a correspondencia da transacao facilita a conferencia posterior. O procedimento do lado da fatura esta organizado em [reemissao de faturas].
+Contate a loja ou o cliente, informe data, valor e nome do recibo, o ponto que esta errado e o conteudo correto, e peca a reemissao. Por e-mail, escreva curto e concreto, como "O nome do destinatario do recibo de tal dia estava em branco. Peco a reemissao com o nome comercial tal". Registre a data e hora do pedido e a resposta. Anotar numeros e a correspondencia da transacao facilita a conferencia posterior. O procedimento do lado da fatura esta organizado em [reemissao de faturas](/sns-affiliate-loop/pt-br/2026/12/15/iteration-175-business-reissue-invoice/).
 
 ## Confirme o numero de registro e a fatura qualificada simplificada
 
@@ -60,7 +60,7 @@ Se o numero de registro parecer estranho, e possivel buscar no site de publicaca
 
 Se a reemissao for dificil, reuna extrato do cartao, registro do cadernete, e-mail de confirmacao do pedido, faturas etc. como prova da mesma transacao e anote a relacao com o recibo. Eles ajudam a mostrar o fato do pagamento, mas o credito de imposto sobre o consumo sobre compras tem, em principio, como condicao a conservacao da fatura qualificada (Instoboce) (ha excecoes, como o metodo simplificado, os casos especiais de 20% e 30% e medidas de transicao). Se nao der para decidir, consulte a reparticao fiscal ou um contador (zeirishi).
 
-Se o livro ja foi registrado, nao apague a anotacao original: corrija o valor deixando a data e o motivo da correcao. Ligue o nome do arquivo do recibo ao numero do lancamento; se guardar em dados, verifique os requisitos da Lei de Conservacao de Livros Contabeis Eletronicos do Japao. O metodo de guarda esta organizado em [digitalizacao de recibos]. O periodo de conservacao de faturas, recibos e afins e de 5 anos (Agencia Nacional de Impostos do Japao No.2080).
+Se o livro ja foi registrado, nao apague a anotacao original: corrija o valor deixando a data e o motivo da correcao. Ligue o nome do arquivo do recibo ao numero do lancamento; se guardar em dados, verifique os requisitos da Lei de Conservacao de Livros Contabeis Eletronicos do Japao. O metodo de guarda esta organizado em [digitalizacao de recibos](/sns-affiliate-loop/pt-br/2026/12/15/receipt-digitization/). O periodo de conservacao de faturas, recibos e afins e de 5 anos (Agencia Nacional de Impostos do Japao No.2080).
 
 ## Resumo
 

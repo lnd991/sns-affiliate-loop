@@ -36,7 +36,7 @@ Toplantı kaydı hazırlığında yapay zekâ kullanmak transkripsiyondan özete
 
 ## Neyin için kalacağıyla ayırın
 
-Tutağın görevi sıradan bir konuşma kopyası değildir. Kararı paylaşmak, kimin ne yapacağını bırakmak, sonradan kanıtı kontrol etmek gibi amaca göre gereken doğruluk değişir. Önce "kararların okunması yetiyor mu", "sözlerin olduğu gibi kalması gerekiyor mu" belirlenir. Birincide yapay zekâ özetine insan kontrolü eklemek uygundur; ikincide yapay zekâ taslak olarak kullanılır, özgün ses veya resmî kayıt ayrıca bırakılır. Yazılacak maddelerin temeli toplantı tutanağını başlatmadan önce kontrol yazısında düzenlenmiştir.
+Tutağın görevi sıradan bir konuşma kopyası değildir. Kararı paylaşmak, kimin ne yapacağını bırakmak, sonradan kanıtı kontrol etmek gibi amaca göre gereken doğruluk değişir. Önce "kararların okunması yetiyor mu", "sözlerin olduğu gibi kalması gerekiyor mu" belirlenir. Birincide yapay zekâ özetine insan kontrolü eklemek uygundur; ikincide yapay zekâ taslak olarak kullanılır, özgün ses veya resmî kayıt ayrıca bırakılır. Yazılacak maddelerin temeli [toplantı tutanağını başlatmadan önce kontrol](/sns-affiliate-loop/tr/2026/12/11/minutes-checklist/) yazısında düzenlenmiştir.
 
 ## Yapay zekâ tutanağının uygun olduğu ve olmadığı toplantılar
 

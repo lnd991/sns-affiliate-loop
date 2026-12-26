@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%86%E3%83%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-No removedor de grampos, a forma da ponta e o modo de segurar necessários mudam conforme a espessura e a quantidade dos grampos a remover; listar antes os grampos que deseja remover facilita a escolha. Conte os grampos que ficaram nos documentos, veja se estão cravados fundo ou tortos e confirme se consegue segurar o cabo sem esforço. Para o manuseio depois de remover, veja também a verificação antes de comprar um grampeador; para grampear de novo, veja também a verificação antes de comprar um fichário.
+No removedor de grampos, a forma da ponta e o modo de segurar necessários mudam conforme a espessura e a quantidade dos grampos a remover; listar antes os grampos que deseja remover facilita a escolha. Conte os grampos que ficaram nos documentos, veja se estão cravados fundo ou tortos e confirme se consegue segurar o cabo sem esforço. Para o manuseio depois de remover, veja também [a verificação antes de comprar um grampeador](/sns-affiliate-loop/pt-br/2026/12/11/stapler-checklist/); para grampear de novo, veja também [a verificação antes de comprar um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/).
 
 ## Itens a confirmar antes da compra
 

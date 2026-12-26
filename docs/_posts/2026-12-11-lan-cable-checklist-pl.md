@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy łączeniu urządzeń kablem długość kabla LAN i trasa przewodów wpływają na wygodę. Przed wyborem sprawdź odległość między urządzeniami a miejscem ich ustawienia. Kwestie łącza opisuje artykuł o wyborze łącza i Wi-Fi w pracy zdalnej, a inne kable artykuł o kablu USB-C przed zakupem.
+Przy łączeniu urządzeń kablem długość kabla LAN i trasa przewodów wpływają na wygodę. Przed wyborem sprawdź odległość między urządzeniami a miejscem ich ustawienia. Kwestie łącza opisuje artykuł o [wyborze łącza i Wi-Fi w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-139-home-office-network/), a inne kable artykuł o [kablu USB-C przed zakupem](/sns-affiliate-loop/pl/2026/12/11/usb-c-cable-checklist/).
 
 ## Co sprawdzić przed zakupem
 

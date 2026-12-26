@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Na stronach internetowych pracy dodatkowej i stronach z ofertą usług formularz kontaktowy bywa głównym kanałem kontaktu. Przed umieszczeniem formularza warto ustalić, jakie pola zbierasz, jak obchodzisz się z danymi osobowymi i jak odpowiadasz po wysłaniu. Przy otwieraniu strony przyda się też artykuł o tym, co sprawdzić przed uruchomieniem strony w pracy dodatkowej, a przy dokumentowaniu obsługi klientów artykuł o obsłudze klientów w pracy zdalnej.
+Na stronach internetowych pracy dodatkowej i stronach z ofertą usług formularz kontaktowy bywa głównym kanałem kontaktu. Przed umieszczeniem formularza warto ustalić, jakie pola zbierasz, jak obchodzisz się z danymi osobowymi i jak odpowiadasz po wysłaniu. Przy otwieraniu strony przyda się też artykuł o tym, [co sprawdzić przed uruchomieniem strony w pracy dodatkowej](/sns-affiliate-loop/pl/2026/12/09/iteration-080-home-office-website-checklist/), a przy dokumentowaniu obsługi klientów artykuł o obsłudze klientów w pracy zdalnej.
 
 ## Co sprawdzić przed umieszczeniem formularza
 

@@ -40,7 +40,7 @@ A PDF is the final form you show to others, so ideally merging, splitting and ad
 
 After adopting it, run the whole sequence once (merge, add text, send) and check for garbled characters and file size. For highly confidential documents, avoid server-side tools and favor local processing.
 
-See also: choosing an OCR and document scanning app, choosing a way to hand over large files, and choosing a password manager.
+See also: [choosing an OCR and document scanning app](/sns-affiliate-loop/en/2026/12/17/ocr-scan-app-checklist/), [choosing a way to hand over large files](/sns-affiliate-loop/en/2026/12/17/large-file-transfer-checklist/), and [choosing a password manager](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing an OCR and document scanning app, choosing a way to hand over
 - Check how uploads are handled first
 - Favor local processing for confidential documents
 
-Also worth reading: subtitle tools
+Also worth reading: [subtitle tools](/sns-affiliate-loop/en/2026/12/18/subtitle-tool-checklist/)
 
 ## References
 

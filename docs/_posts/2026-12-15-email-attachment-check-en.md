@@ -56,9 +56,9 @@ Finally, write the attached file names in the body. Writing them concretely, suc
 - Check size and format, and make it openable on the recipient's side
 - Write the file name concretely in the body, and think about checking after sending
 
-For polishing your signature, see Email signature setup, and for organizing email overall, Email folder organization.
+For polishing your signature, see [Email signature setup](/sns-affiliate-loop/en/2026/12/15/email-signature-setup/), and for organizing email overall, [Email folder organization](/sns-affiliate-loop/en/2026/12/15/email-folder-organization/).
 
-Also worth reading: [Check before sending a year-end greeting email — addressee, dates and signature in order]
+Also worth reading: [Check before sending a year-end greeting email — addressee, dates and signature in order](/sns-affiliate-loop/en/2026/12/15/year-end-greeting-send-check/)
 
 ## References
 

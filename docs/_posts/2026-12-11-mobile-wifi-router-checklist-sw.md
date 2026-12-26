@@ -14,7 +14,7 @@ affiliate_advertiser: "Comu"
 
 ---
 
-Ukihitaji muunganisho wa Mtandao nje ya nyumbani au ukiwasafiri, kunaweza kufikiriwa kununua routa ya Wi-Fi ya mkononi. Kabla ya kuchagua, ni muhimu kukagua maudhui ya mkataba na mahali pa kutumia. Kwa kuchaji vifaa vinavyobebekwa, rejea ukaguzi kabla ya kununua betri ya mkononi, na kwa kukagua vifaa vinavyo skrini, rejea ukaguzi kabla ya kununua tabuleti. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukihitaji muunganisho wa Mtandao nje ya nyumbani au ukiwasafiri, kunaweza kufikiriwa kununua routa ya Wi-Fi ya mkononi. Kabla ya kuchagua, ni muhimu kukagua maudhui ya mkataba na mahali pa kutumia. Kwa kuchaji vifaa vinavyobebekwa, rejea [ukaguzi kabla ya kununua betri ya mkononi](/sns-affiliate-loop/sw/2026/12/11/mobile-battery-checklist/), na kwa kukagua vifaa vinavyo skrini, rejea ukaguzi kabla ya kununua tabuleti. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kununua
 

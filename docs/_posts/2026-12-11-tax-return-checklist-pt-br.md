@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=tax%20return&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Na preparação da declaração de imposto de renda, reunir documentos só quando lembrar deles tende a deixar falhas e duplicações. Fica mais fácil avançar se você reunir primeiro os documentos do ano inteiro, confrontar com os registros de renda e despesas e então definir um lugar para guardá-los em conjunto. Para organizar recibos, veja também a verificação antes de comprar uma pasta de recibos; para o manuseio de faturas, veja também o guia de faturas e sistema de imposto sobre valor agregado.
+Na preparação da declaração de imposto de renda, reunir documentos só quando lembrar deles tende a deixar falhas e duplicações. Fica mais fácil avançar se você reunir primeiro os documentos do ano inteiro, confrontar com os registros de renda e despesas e então definir um lugar para guardá-los em conjunto. Para organizar recibos, veja também [a verificação antes de comprar uma pasta de recibos](/sns-affiliate-loop/pt-br/2026/12/11/receipt-file-checklist/); para o manuseio de faturas, veja também [o guia de faturas e sistema de imposto sobre valor agregado](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/).
 
 ## Itens a confirmar na preparação
 

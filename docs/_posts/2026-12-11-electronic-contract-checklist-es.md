@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=electronic%20contract&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando en el teletrabajo se avanza el trabajo con clientes, surgen las tareas de envío e intercambio de contratos. Incluso al utilizar la contratación electrónica, antes de celebrarla es importante confirmar con la otra parte el contenido acordado, el método de verificación de identidad y el método de conservación posterior. Consulte también [Contabilización de gastos y procedimientos de facturación para autónomos: la práctica que protege sus ingresos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando en el teletrabajo se avanza el [trabajo con clientes](/sns-affiliate-loop/es/2026/12/09/iteration-127-home-office-client/), surgen las tareas de envío e intercambio de contratos. Incluso al utilizar la contratación electrónica, antes de celebrarla es importante confirmar con la otra parte el contenido acordado, el método de verificación de identidad y el método de conservación posterior. Consulte también [Contabilización de gastos y procedimientos de facturación para autónomos: la práctica que protege sus ingresos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de su uso
 

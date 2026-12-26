@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=VGA%E3%82%B1%E3%83%BC%E3%83%96%E3%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao conectar monitores ou projetores antigos, o terminal VGA pode ser necessário. O terminal poder ser fixado com parafuso ajuda a evitar que o cabo se solte ou pare de transmitir imagem. Para cabos de outros terminais, veja também a verificação antes de comprar um cabo DisplayPort; para HDMI, veja também a verificação antes de comprar um cabo HDMI.
+Ao conectar monitores ou projetores antigos, o terminal VGA pode ser necessário. O terminal poder ser fixado com parafuso ajuda a evitar que o cabo se solte ou pare de transmitir imagem. Para cabos de outros terminais, veja também [a verificação antes de comprar um cabo DisplayPort](/sns-affiliate-loop/pt-br/2026/12/11/displayport-cable-checklist/); para HDMI, veja também [a verificação antes de comprar um cabo HDMI](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-cable-checklist/).
 
 ## Itens a confirmar antes da compra
 
@@ -32,7 +32,7 @@ Antes de comprar, confirme os itens a seguir.
 
 Depois de conectar, aperte levemente os parafusos e veja se a tela aparece e se as cores não estão deslocadas. Se não aparecer, reinsira o terminal. Se a imagem ficar borrada, reveja se o comprimento do cabo combina.
 
-Como artigo relacionado, você também pode conferir a verificação antes de comprar um cabo de extensão USB — o formato dos terminais e o comprimento.
+Como artigo relacionado, você também pode conferir [a verificação antes de comprar um cabo de extensão USB — o formato dos terminais e o comprimento](/sns-affiliate-loop/pt-br/2026/12/11/usb-extension-checklist/).
 
 ## Resumo
 

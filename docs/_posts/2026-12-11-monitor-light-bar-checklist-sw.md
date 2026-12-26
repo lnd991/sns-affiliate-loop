@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ukinunua taa inayowekwa juu ya monitor, ni muhimu kukagua nafasi ya kuweka na kurekebisha mwangaza mapema. Kabla ya kuweka, kagua mchanganyiko na monitor na jinsi ya kupata umeme. Kwa mpangilio wa mwanga kwa ujumla, rejea mwanga wa kazi nyumbani, na kwa mazingira ya miguu, rejea ukaguzi kabla ya kununua stendi ya miguu. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukinunua taa inayowekwa juu ya monitor, ni muhimu kukagua nafasi ya kuweka na kurekebisha mwangaza mapema. Kabla ya kuweka, kagua mchanganyiko na monitor na jinsi ya kupata umeme. Kwa mpangilio wa mwanga kwa ujumla, rejea [mwanga wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-089-home-office-lighting/), na kwa mazingira ya miguu, rejea [ukaguzi kabla ya kununua stendi ya miguu](/sns-affiliate-loop/sw/2026/12/11/footrest-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kununua
 

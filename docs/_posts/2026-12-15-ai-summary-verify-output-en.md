@@ -58,7 +58,7 @@ A study by Liu et al. auditing generative search engines reported that, across t
 
 ## Find added content and substitutions
 
-AI sometimes adds connecting explanations or conclusions not in the original. Changes in numbers, subjects, or assertions become harder to notice the more natural the prose is. Microsoft Learn's groundedness detection provides task specifications assuming matching of a summary against the original, but also states the limitation that it is currently optimized for English content. For Japanese summaries, use automatic judgment as a premise for human matching rather than as a pass on its own. General fact-checking perspectives are gathered in the checklist for fact-checking AI output.
+AI sometimes adds connecting explanations or conclusions not in the original. Changes in numbers, subjects, or assertions become harder to notice the more natural the prose is. Microsoft Learn's groundedness detection provides task specifications assuming matching of a summary against the original, but also states the limitation that it is currently optimized for English content. For Japanese summaries, use automatic judgment as a premise for human matching rather than as a pass on its own. General fact-checking perspectives are gathered in [the checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/).
 
 ## Check dropped content
 
@@ -66,7 +66,7 @@ List the original's headings, chapter structure, and table rows, and match in th
 
 ## Use automatic checks as assistance
 
-A grounding check API returns a support score from 0 to 1 and can also output scores per claim. But the score indicates the approximate proportion of grounded claims, and there are constraints on the languages and lengths you can input. Discarding by threshold alone can't catch conclusions not in the original or attribution errors. Use automatic checks to narrow candidates, and leave the final judgment to a person. For verifying numbers, the procedure for verifying numbers in tables made by AI is also useful.
+A grounding check API returns a support score from 0 to 1 and can also output scores per claim. But the score indicates the approximate proportion of grounded claims, and there are constraints on the languages and lengths you can input. Discarding by threshold alone can't catch conclusions not in the original or attribution errors. Use automatic checks to narrow candidates, and leave the final judgment to a person. For verifying numbers, [the procedure for verifying numbers in tables made by AI](/sns-affiliate-loop/en/2026/12/15/iteration-184-ai-check-table-numbers/) is also useful.
 
 ## Decide pass criteria and records
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se você guarda selos, pode considerar a compra de um porta-selos. Antes de escolher, é importante confirmar o escopo dos selos a guardar e o local onde colocar. Para como agrupar documentos, veja também a verificação antes de comprar um grampeador; para como encadernar documentos, veja também a verificação antes de comprar um fichário.
+Se você guarda selos, pode considerar a compra de um porta-selos. Antes de escolher, é importante confirmar o escopo dos selos a guardar e o local onde colocar. Para como agrupar documentos, veja também [a verificação antes de comprar um grampeador](/sns-affiliate-loop/pt-br/2026/12/11/stapler-checklist/); para como encadernar documentos, veja também [a verificação antes de comprar um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/).
 
 ## Itens a confirmar antes da compra
 

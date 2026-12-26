@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kamba za mazingira ya meza zinapounganishwa, sanduku la kamba kinaweza kuingizwa. Kabla ya kuchagua, kamba zinazowekwa na eneo la kusakina kuhubiriwe. Uthibitisho wa kamba, [uthibitisho kabla ya kuingiza mkono wa kamba](/sns-affiliate-loop/sw/2026/12/11/cable-holder-checklist/), njia ya kupata nishati, uthibitisho kabla ya kuingiza tapu ya nishati pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Kamba za mazingira ya meza zinapounganishwa, sanduku la kamba kinaweza kuingizwa. Kabla ya kuchagua, kamba zinazowekwa na eneo la kusakina kuhubiriwe. Uthibitisho wa kamba, [uthibitisho kabla ya kuingiza mkono wa kamba](/sns-affiliate-loop/sw/2026/12/11/cable-holder-checklist/), njia ya kupata nishati, [uthibitisho kabla ya kuingiza tapu ya nishati](/sns-affiliate-loop/sw/2026/12/11/power-tap-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8&t
 affiliate_advertiser: "Amazon"
 ---
 
-Se você está revisando o alcance da comunicação sem fio em casa ou no trabalho, pode considerar a compra de um repetidor Wi-Fi. Antes de escolher, é importante confirmar o local de instalação e os equipamentos a conectar. Confira também a verificação antes de comprar Wi-Fi mesh e a verificação antes de comprar um roteador Wi-Fi móvel.
+Se você está revisando o alcance da comunicação sem fio em casa ou no trabalho, pode considerar a compra de um repetidor Wi-Fi. Antes de escolher, é importante confirmar o local de instalação e os equipamentos a conectar. Confira também [a verificação antes de comprar Wi-Fi mesh](/sns-affiliate-loop/pt-br/2026/12/11/mesh-wifi-checklist/) e [a verificação antes de comprar um roteador Wi-Fi móvel](/sns-affiliate-loop/pt-br/2026/12/11/mobile-wifi-router-checklist/).
 
 ## Itens a confirmar antes da compra
 

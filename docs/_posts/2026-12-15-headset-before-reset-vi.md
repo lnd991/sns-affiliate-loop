@@ -40,7 +40,7 @@ Headset không kết nối được, chỉ một bên có tiếng, trong cuộc 
 
 ## Ghi triệu chứng và điều kiện phát sinh
 
-Trước khi khởi tạo, ghi lại: từ bao giờ, ứng dụng nào, cái gì phát sinh. Chỉ mic hay chỉ phát, chỉ một bên hay cả hai thì nơi nghi ngờ khác nhau. Chỉ trong họp web thì nghi phía ứng dụng, ứng dụng nào cũng vậy thì nghi hệ điều hành hay phía headset. Có bản ghi thì sau khởi tạo có thể so sánh cùng điều kiện xem hết chưa. Cách phân loại âm thanh cũng là tham khảo trong bài kiểm tra âm thanh họp web.
+Trước khi khởi tạo, ghi lại: từ bao giờ, ứng dụng nào, cái gì phát sinh. Chỉ mic hay chỉ phát, chỉ một bên hay cả hai thì nơi nghi ngờ khác nhau. Chỉ trong họp web thì nghi phía ứng dụng, ứng dụng nào cũng vậy thì nghi hệ điều hành hay phía headset. Có bản ghi thì sau khởi tạo có thể so sánh cùng điều kiện xem hết chưa. Cách phân loại âm thanh cũng là tham khảo trong bài [kiểm tra âm thanh họp web](/sns-affiliate-loop/vi/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Phân biệt bằng thiết bị khác・cáp khác
 

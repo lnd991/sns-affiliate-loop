@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do ładowania smartfona lub tabletu możesz rozważyć ładowarkę USB-C. Przed wyborem warto sprawdzić ładowane urządzenia, potrzebne kable i położenie gniazdek. Ładowanie w podróży omawia też artykuł o powerbanku, a środowisko połączeń [artykuł o hubie USB-C](/sns-affiliate-loop/pl/2026/12/11/usb-c-hub-checklist/).
+Do ładowania smartfona lub tabletu możesz rozważyć ładowarkę USB-C. Przed wyborem warto sprawdzić ładowane urządzenia, potrzebne kable i położenie gniazdek. Ładowanie w podróży omawia też artykuł o [powerbanku](/sns-affiliate-loop/pl/2026/12/11/mobile-battery-checklist/), a środowisko połączeń [artykuł o hubie USB-C](/sns-affiliate-loop/pl/2026/12/11/usb-c-hub-checklist/).
 
 ## Co sprawdzić przed zakupem
 

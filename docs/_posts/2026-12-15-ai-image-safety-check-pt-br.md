@@ -42,7 +42,7 @@ A geração de imagens por IA é prática, mas há pontos a conferir em todas as
 
 ## Antes de entrar, confira a origem e os direitos do material
 
-Imagens de referência, fotos de rosto, materiais de clientes e fotos com logo são enviados a serviços externos no momento da entrada. Confira antes se o material foi criado por você, se há consentimento e se dados de trabalho podem ir para fora. Fotos de rosto, de crianças ou com crachás pedem cuidado redobrado. A política de uso da OpenAI também proíbe usos que violem a privacidade de terceiros e o uso de semelhantes sem consentimento. A organização antes de passar está reunida em "Organizar os dados passados à geração de imagens por IA".
+Imagens de referência, fotos de rosto, materiais de clientes e fotos com logo são enviados a serviços externos no momento da entrada. Confira antes se o material foi criado por você, se há consentimento e se dados de trabalho podem ir para fora. Fotos de rosto, de crianças ou com crachás pedem cuidado redobrado. A política de uso da OpenAI também proíbe usos que violem a privacidade de terceiros e o uso de semelhantes sem consentimento. A organização antes de passar está reunida em ["Organizar os dados passados à geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-image-data-prep/).
 
 ## Defina a instrução a partir do "que é permitido criar"
 
@@ -54,11 +54,11 @@ A geração pode parar em filtros de segurança. Em vez de procurar brechas troc
 
 ## Na saída, confira fatos e aparência
 
-Imagens geradas, mesmo bonitas, podem ter dedos ou texto deformados, quantidades erradas, semelhança com logos ou pessoas reais. Para usar em materiais e artigos, confira um a um as pessoas, o fundo, o texto e os números. Revise também se a forma de retratar pessoas não privilegia um estereótipo de papel, idade, gênero ou nacionalidade. Em figuras que exigem leitura precisa de texto ou cuja posição dos elementos é significativa, o uso pode ser inadequado. O critério de onde usar veja em "Como dividir o uso da geração de imagens por IA".
+Imagens geradas, mesmo bonitas, podem ter dedos ou texto deformados, quantidades erradas, semelhança com logos ou pessoas reais. Para usar em materiais e artigos, confira um a um as pessoas, o fundo, o texto e os números. Revise também se a forma de retratar pessoas não privilegia um estereótipo de papel, idade, gênero ou nacionalidade. Em figuras que exigem leitura precisa de texto ou cuja posição dos elementos é significativa, o uso pode ser inadequado. O critério de onde usar veja em ["Como dividir o uso da geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-image-when-to-use/).
 
 ## Guarde proveniência e registro, e revise antes de publicar
 
-A C2PA oferece o padrão técnico "Content Credentials" para registrar a origem e a edição de conteúdos digitais. Em serviços compatíveis, a geração vem com informação de proveniência, mas metadados podem se perder ao postar em redes sociais. Deixe em tabela o nome do serviço, modelo, data, prompt, material de referência, histórico de correções e conferente, mantendo a possibilidade de substituir ou apagar a imagem. Sobre direitos autorais, servem de referência o documento da Agência de Assuntos Culturais «Sobre a IA e os direitos autorais» e sua checklist e guia. A conferência de direitos antes de publicar ou entregar segue "Checklist de segurança antes de criar imagens com IA".
+A C2PA oferece o padrão técnico "Content Credentials" para registrar a origem e a edição de conteúdos digitais. Em serviços compatíveis, a geração vem com informação de proveniência, mas metadados podem se perder ao postar em redes sociais. Deixe em tabela o nome do serviço, modelo, data, prompt, material de referência, histórico de correções e conferente, mantendo a possibilidade de substituir ou apagar a imagem. Sobre direitos autorais, servem de referência o documento da Agência de Assuntos Culturais «Sobre a IA e os direitos autorais» e sua checklist e guia. A conferência de direitos antes de publicar ou entregar segue ["Checklist de segurança antes de criar imagens com IA"](/sns-affiliate-loop/pt-br/2026/12/12/ai-image-generation-safety-checklist/).
 
 ## Resumo
 

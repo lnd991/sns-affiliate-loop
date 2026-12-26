@@ -46,7 +46,7 @@ Compre organizadores después de medir el tamaño de lo que va a guardar. Si com
 - Cada tres meses, revise el contenido y deshágase de lo innecesario
 - Antes de comprar algo nuevo, decida dónde se guardará
 
-Para la organización general del escritorio, vea el artículo sobre la organización del escritorio; para el tratamiento de documentos, consulte también el [artículo sobre la gestión de documentos](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/).
+Para la organización general del escritorio, vea el [artículo sobre la organización del escritorio](/sns-affiliate-loop/es/2026/12/09/iteration-087-home-office-desk-organization/); para el tratamiento de documentos, consulte también el [artículo sobre la gestión de documentos](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/).
 
 ## Resumen
 

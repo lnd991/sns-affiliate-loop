@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do poprawiania liter i linii warto rozważyć gumkę. Przed wyborem sprawdź zakres poprawek i miejsce trzymania. Powiązane wskazówki zawierają też artykuły o zeszycie przed zakupem i o zakreślaczu przed zakupem.
+Do poprawiania liter i linii warto rozważyć gumkę. Przed wyborem sprawdź zakres poprawek i miejsce trzymania. Powiązane wskazówki zawierają też artykuły o [zeszycie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/) i o [zakreślaczu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/highlighter-checklist/).
 
 ## Co sprawdzić przed zakupem
 

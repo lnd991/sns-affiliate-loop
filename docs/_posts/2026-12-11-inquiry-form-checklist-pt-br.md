@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Em sites de atividades paralelas e páginas de apresentação de serviços, o formulário de contato é usado como meio de comunicação. Antes de instalar o formulário, é importante definir os campos coletados, o tratamento de dados pessoais e a resposta após o envio. Para verificações antes de abrir um site, veja também o guia de verificações antes de abrir um site para atividades paralelas; para o registro do atendimento a clientes, veja também o guia de atendimento a clientes no trabalho remoto. Este artigo contém anúncios de afiliados (links de produtos).
+Em sites de atividades paralelas e páginas de apresentação de serviços, o formulário de contato é usado como meio de comunicação. Antes de instalar o formulário, é importante definir os campos coletados, o tratamento de dados pessoais e a resposta após o envio. Para verificações antes de abrir um site, veja também [o guia de verificações antes de abrir um site para atividades paralelas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-080-home-office-website-checklist/); para o registro do atendimento a clientes, veja também o [guia de atendimento a clientes no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

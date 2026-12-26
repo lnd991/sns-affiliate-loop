@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando se envían documentos, una carta de presentación permite ver de un vistazo qué se ha enviado. Si primero confirma que el destinatario y los adjuntos coinciden, puede reducir las confusiones después del envío. Para la forma de envolver los documentos, consulte la comprobación previa del sobre; para organizar los documentos antes de enviarlos, la [comprobación previa del archivador transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando se envían documentos, una carta de presentación permite ver de un vistazo qué se ha enviado. Si primero confirma que el destinatario y los adjuntos coinciden, puede reducir las confusiones después del envío. Para la forma de envolver los documentos, consulte [la comprobación previa del sobre](/sns-affiliate-loop/es/2026/12/11/envelope-checklist/); para organizar los documentos antes de enviarlos, la [comprobación previa del archivador transparente](/sns-affiliate-loop/es/2026/12/11/clear-file-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de prepararla
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Wakati unapokuwa na andiko kwenye daftari au nyaraka, kuingiza kalamu ya bobo kinaweza kuzingatiwa. Kabla ya kuchagua, eneo la kuandika na eneo la kuweka kuhubiriwe. Utaiyari wa eneo la kuandika, uthibitisho kabla ya kuingiza daftari, utekelezaji wa vifaa vya kuandika, uthibitisho kabla ya kuingiza keshi ya kalamu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Wakati unapokuwa na andiko kwenye daftari au nyaraka, kuingiza kalamu ya bobo kinaweza kuzingatiwa. Kabla ya kuchagua, eneo la kuandika na eneo la kuweka kuhubiriwe. Utaiyari wa eneo la kuandika, [uthibitisho kabla ya kuingiza daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/), utekelezaji wa vifaa vya kuandika, uthibitisho kabla ya kuingiza keshi ya kalamu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

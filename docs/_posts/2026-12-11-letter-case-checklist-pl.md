@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz trzymać razem listy i koperty, warto rozważyć organizer na korespondencję. Przed wyborem warto ustalić, jaką korespondencję będziesz w nim trzymać i gdzie stanie. O przechowywaniu dokumentów na stojąco przeczytasz w artykule o stojaku na dokumenty, a o miejscu na drobiazgi w artykule o tacy na biurko.
+Gdy chcesz trzymać razem listy i koperty, warto rozważyć organizer na korespondencję. Przed wyborem warto ustalić, jaką korespondencję będziesz w nim trzymać i gdzie stanie. O przechowywaniu dokumentów na stojąco przeczytasz w artykule o [stojaku na dokumenty](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/), a o miejscu na drobiazgi w artykule o [tacy na biurko](/sns-affiliate-loop/pl/2026/12/11/desk-tray-checklist/).
 
 ## Co sprawdzić przed zakupem
 

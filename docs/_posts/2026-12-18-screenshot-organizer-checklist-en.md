@@ -40,7 +40,7 @@ Screenshots easily become an end in themselves, and before you know it there are
 
 After a month, compare how many you took with how many you kept. Deciding the criteria for keeping (ones used in a delivery, ones put in a procedure guide) speeds up the decision to delete.
 
-See also: choosing an OCR and document scanning app, choosing free cloud storage, and choosing a task management app.
+See also: [choosing an OCR and document scanning app](/sns-affiliate-loop/en/2026/12/17/ocr-scan-app-checklist/), [choosing free cloud storage](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/), and [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing an OCR and document scanning app, choosing free cloud storage
 - Reduce search effort with naming and OCR search
 - Review the criteria for keeping every month
 
-Also worth reading: whiteboards
+Also worth reading: [whiteboards](/sns-affiliate-loop/en/2026/12/18/whiteboard-app-checklist/)
 
 ## References
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz ustawić książki razem, warto rozważyć regał na książki. Przed wyborem ważne jest sprawdzenie zakresu książek i miejsca ustawienia. Podpórki do ustawiania książek opisano w artykule [Podpórki do książek przed zakupem](/sns-affiliate-loop/pl/2026/12/11/bookend-checklist/), a ustawianie dokumentów w pionie w artykule „Stojak na dokumenty przed zakupem”.
+Gdy chcesz ustawić książki razem, warto rozważyć regał na książki. Przed wyborem ważne jest sprawdzenie zakresu książek i miejsca ustawienia. Podpórki do ustawiania książek opisano w artykule [Podpórki do książek przed zakupem](/sns-affiliate-loop/pl/2026/12/11/bookend-checklist/), a ustawianie dokumentów w pionie w artykule „[Stojak na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

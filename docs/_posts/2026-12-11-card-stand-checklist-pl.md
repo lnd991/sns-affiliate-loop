@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz ustawić karty pionowo do prezentacji, czasem rozważa się zakup stojaka na karty. Przed wyborem warto sprawdzić zakres ustawianych kart i miejsce ustawienia. Przydatne mogą być też artykuły o stojaku na książki przed zakupem oraz o stojaku na dokumenty przed zakupem.
+Gdy chcesz ustawić karty pionowo do prezentacji, czasem rozważa się zakup stojaka na karty. Przed wyborem warto sprawdzić zakres ustawianych kart i miejsce ustawienia. Przydatne mogą być też artykuły o [stojaku na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/) oraz o [stojaku na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 

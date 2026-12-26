@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz dostosować wysokość, na której stoi monitor, warto rozważyć zakup podstawki pod monitor. Przed wyborem warto sprawdzić wysokość i miejsce ustawienia. Układ wokół ekranu opisuje artykuł o ramieniu monitora i ergonomii biurka przy pracy zdalnej, a ustawienie laptopa artykuł o podstawce pod laptopa przed zakupem.
+Gdy chcesz dostosować wysokość, na której stoi monitor, warto rozważyć zakup podstawki pod monitor. Przed wyborem warto sprawdzić wysokość i miejsce ustawienia. Układ wokół ekranu opisuje artykuł o ramieniu monitora i ergonomii biurka przy pracy zdalnej, a ustawienie laptopa [artykuł o podstawce pod laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 

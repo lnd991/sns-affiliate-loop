@@ -44,7 +44,7 @@ Kabla ya kuanza kazi, angalia eneo la kazi, mwanga wa skrini, vifaa, kiti, na me
 
 Mwongozo unadai uchunguzi wa afya wa kazi ya taasisi za habari na msimamizi wa afya ya kazi kwa biashara, wakati kazi ya skrini na kiborodishi inafanywa kwa saa 4 au zaidi kwa siku. Ikiwa unalingana, hakikisha kwa mwajiri au mwenye mkataba. Ikiwa msongo wa macho au bega unaendelea, usijaribu kuhakimu mwenyewe, enda hospitali.
 
-Kuhusu hili, [kiti cha kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-077-home-office-chair/) na uwazo wa kazi nyumbani pia vinaweza kusaidia.
+Kuhusu hili, [kiti cha kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-077-home-office-chair/) na [uwazo wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-117-home-office-focus/) pia vinaweza kusaidia.
 
 ## Muhtasari
 

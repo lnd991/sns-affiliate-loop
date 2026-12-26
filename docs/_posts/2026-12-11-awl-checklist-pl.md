@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz zrobić w papierze mały otwór lub zagiąć kartkę, przyda się szydło. Łatwość trafienia w zamierzone miejsce zależy od tego, czy cienka końcówka i sposób trzymania są dobrze zrównoważone. Narzędzia do robienia otworów opisuje artykuł o dziurkaczu przed zakupem, a narzędzia do cięcia artykuł o nożu segmentowym przed zakupem.
+Gdy chcesz zrobić w papierze mały otwór lub zagiąć kartkę, przyda się szydło. Łatwość trafienia w zamierzone miejsce zależy od tego, czy cienka końcówka i sposób trzymania są dobrze zrównoważone. Narzędzia do robienia otworów opisuje artykuł o [dziurkaczu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hole-punch-checklist/), a narzędzia do cięcia artykuł o [nożu segmentowym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/utility-knife-checklist/).
 
 ## Co sprawdzić przed zakupem
 

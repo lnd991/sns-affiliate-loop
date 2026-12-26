@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=online%20english%20conversation%20
 affiliate_advertiser: "Amazon"
 ---
 
-When continuing online English conversation lessons between work-from-home tasks, deciding the lesson time slot and preparation steps in advance makes it easier to keep learning without disrupting the flow of work. Here, the items to check before, during, and after lessons are set out. For how to structure study time, see the working from home learning plan, and for reading and note-taking habits, also see keeping learning going with ebooks.
+When continuing online English conversation lessons between work-from-home tasks, deciding the lesson time slot and preparation steps in advance makes it easier to keep learning without disrupting the flow of work. Here, the items to check before, during, and after lessons are set out. For how to structure study time, see [the working from home learning plan](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/), and for reading and note-taking habits, also see [keeping learning going with ebooks](/sns-affiliate-loop/en/2026/12/11/ebook-learning-habit/).
 
 ## Decide before the lesson
 
@@ -26,7 +26,7 @@ First, decide the following items.
 | Environment | Whether you can secure a quiet place and a stable connection |
 | Equipment | Whether you have checked that the microphone and speakers (or a headset) work |
 
-For the audio checking procedure, also see the web meeting audio check.
+For the audio checking procedure, also see [the web meeting audio check](/sns-affiliate-loop/en/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Checking during the lesson
 

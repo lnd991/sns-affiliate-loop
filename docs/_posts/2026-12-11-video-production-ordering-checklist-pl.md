@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy używasz wideo do prezentacji lub wyjaśniania działalności, produkcję możesz zlecić na zewnątrz. Przed zleceniem warto ustalić cel, potrzebne materiały, długość i termin. Ogólne zasady zlecania omawia też artykuł o sprawdzaniu przy zlecaniu pracy, a planowanie komunikacji artykuł o prowadzeniu marketingu treści.
+Gdy używasz wideo do prezentacji lub wyjaśniania działalności, produkcję możesz zlecić na zewnątrz. Przed zleceniem warto ustalić cel, potrzebne materiały, długość i termin. Ogólne zasady zlecania omawia też artykuł o [sprawdzaniu przy zlecaniu pracy](/sns-affiliate-loop/pl/2026/12/11/freelance-work-ordering-checklist/), a planowanie komunikacji artykuł o prowadzeniu marketingu treści.
 
 ## Co sprawdzić przed zleceniem
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Barua ya salamu, maneno ya msimu na heshima kwa mwenyewe huungwa kwenye barua fupi. Kabla ya kuanza kuandika, nini kinachowekwa na lini itatumiwa imekubaliwa, maudhui na mwisho hukamalishwa. Mpangilio wa maudhui, uthibitisho kabla ya kuandika barua ya shukrani, vipengele vya barua ya taarifa, uthibitisho kabla ya kuandika barua ya taarifa pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Barua ya salamu, maneno ya msimu na heshima kwa mwenyewe huungwa kwenye barua fupi. Kabla ya kuanza kuandika, nini kinachowekwa na lini itatumiwa imekubaliwa, maudhui na mwisho hukamalishwa. Mpangilio wa maudhui, [uthibitisho kabla ya kuandika barua ya shukrani](/sns-affiliate-loop/sw/2026/12/11/thank-you-letter-checklist/), vipengele vya barua ya taarifa, [uthibitisho kabla ya kuandika barua ya taarifa](/sns-affiliate-loop/sw/2026/12/11/notice-letter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuandika
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 Questo articolo contiene pubblicità di affiliazione (link a prodotti).
 
-Dietro la scrivania i cavi si aggrovigliano e ogni volta che ne sostituisci uno non capisci più quale sia quale, rischiando di staccare quello sbagliato. Con un'etichetta puoi distinguere a colpo d'occhio se è un caricabatterie o un cavo del monitor. Però se la attacchi senza pensare a posizione e materiale, si stacca subito o il testo è troppo piccolo per essere letto. Prima di riordinare i fili consulta le verifiche prima di introdurre un portacavi; se vuoi nascondere i fili sulla scrivania vedi le verifiche prima di introdurre una scatola per cavi da scrivania; per la parte elettrica può esserti utile anche la verifica prima di introdurre una ciabatta multipla. 
+Dietro la scrivania i cavi si aggrovigliano e ogni volta che ne sostituisci uno non capisci più quale sia quale, rischiando di staccare quello sbagliato. Con un'etichetta puoi distinguere a colpo d'occhio se è un caricabatterie o un cavo del monitor. Però se la attacchi senza pensare a posizione e materiale, si stacca subito o il testo è troppo piccolo per essere letto. Prima di riordinare i fili consulta le [verifiche prima di introdurre un portacavi](/sns-affiliate-loop/it/2026/12/11/cable-holder-checklist/); se vuoi nascondere i fili sulla scrivania vedi le [verifiche prima di introdurre una scatola per cavi da scrivania](/sns-affiliate-loop/it/2026/12/12/desk-cable-box-checklist/); per la parte elettrica può esserti utile anche la [verifica prima di introdurre una ciabatta multipla](/sns-affiliate-loop/it/2026/12/11/power-tap-checklist/). 
 
 ## Elementi da verificare prima dell'introduzione
 

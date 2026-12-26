@@ -40,7 +40,7 @@ The biggest trap with video courses is feeling like you learned something just b
 
 Two weeks after you start, record the ratio of practice time to watching time. If watching is 90 percent, change the design to add more practice.
 
-You may also find these useful: designing learning with a smartphone, choosing a free note app, and app combinations for running work from a smartphone.
+You may also find these useful: [designing learning with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [choosing a free note app](/sns-affiliate-loop/en/2026/12/18/note-app-checklist/), and [app combinations for running work from a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ You may also find these useful: designing learning with a smartphone, choosing a
 - Make a deliverable for each course
 - Record the ratio after two weeks and adjust
 
-Also worth reading: running a reading list
+Also worth reading: [running a reading list](/sns-affiliate-loop/en/2026/12/18/reading-list-checklist/)
 
 ## References
 

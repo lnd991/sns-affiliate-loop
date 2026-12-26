@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ukitaka kufunga nyaraka kwa filamu, kunaweza kuzingatiwa kuanza kutumia kifaa cha kulaminisha. Kabla ya kuchagua, ni muhimu kukagua wigo wa nyaraka za kulaminisha na mahali pa kuweka. Kuhusu uhifadhi wa nyaraka, ukaguzi kabla ya kuanza kutumia kasha la nyaraka, na kuhusu maandalizi ya kadi za biashara za kazi, hatua za kuagiza kadi za biashara pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukitaka kufunga nyaraka kwa filamu, kunaweza kuzingatiwa kuanza kutumia kifaa cha kulaminisha. Kabla ya kuchagua, ni muhimu kukagua wigo wa nyaraka za kulaminisha na mahali pa kuweka. Kuhusu uhifadhi wa nyaraka, [ukaguzi kabla ya kuanza kutumia kasha la nyaraka](/sns-affiliate-loop/sw/2026/12/11/document-case-checklist/), na kuhusu maandalizi ya kadi za biashara za kazi, [hatua za kuagiza kadi za biashara](/sns-affiliate-loop/sw/2026/12/11/business-card-ordering-checklist/) pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 

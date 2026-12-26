@@ -19,7 +19,7 @@ Gdy zlecasz na zewnątrz tworzenie strony internetowej, projekt, teksty, montaż
 
 ## Najpierw ustal założenia zlecenia
 
-Zacznij od jasnego określenia celu pracy i rezultatów. O tworzeniu i poprawianiu stron internetowych przeczytasz w artykule o tym, co sprawdzić przed założeniem strony do pracy dodatkowej; o planowaniu publikowanych treści w artykule o prowadzeniu marketingu treści; a o stronie przyjmującej zlecenia jako pracę dodatkową w artykule o tym, jak zacząć pracę dodatkową.
+Zacznij od jasnego określenia celu pracy i rezultatów. O tworzeniu i poprawianiu stron internetowych przeczytasz w artykule o tym, [co sprawdzić przed założeniem strony do pracy dodatkowej](/sns-affiliate-loop/pl/2026/12/09/iteration-141-home-office-hp/); o planowaniu publikowanych treści w artykule o prowadzeniu marketingu treści; a o stronie przyjmującej zlecenia jako pracę dodatkową w artykule o tym, jak zacząć pracę dodatkową.
 
 ## Co uporządkować przed zleceniem
 

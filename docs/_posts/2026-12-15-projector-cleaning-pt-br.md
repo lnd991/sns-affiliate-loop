@@ -48,11 +48,11 @@ Nao use alcool, benzina, thinner, solucao de limpeza acida ou alcalina, detergen
 
 ## Filtro de ar: aspirador, escova ou soprador manual
 
-Se o filtro e removivel no modelo, retire a poeira dos dois lados com aspirador pequeno, escova macia ou soprador de ar manual (FAQ da Epson). Nao pode lavar com agua, nem usar detergente ou solvente. Sopradores tipo spray podem deixar material inflamavel dentro ou empurrar poeira para pecas de precisao, e a Epson orienta nao usar. Nos modelos em que o filtro nao sai sozinho, siga as instrucoes do manual. O manejo do soprador na mesa tambem e util na verificacao antes de usar o soprador de ar, mas mantenha a linha de nao usar no filtro.
+Se o filtro e removivel no modelo, retire a poeira dos dois lados com aspirador pequeno, escova macia ou soprador de ar manual (FAQ da Epson). Nao pode lavar com agua, nem usar detergente ou solvente. Sopradores tipo spray podem deixar material inflamavel dentro ou empurrar poeira para pecas de precisao, e a Epson orienta nao usar. Nos modelos em que o filtro nao sai sozinho, siga as instrucoes do manual. O manejo do soprador na mesa tambem e util n[a verificacao antes de usar o soprador de ar](/sns-affiliate-loop/pt-br/2026/12/11/air-duster-checklist/), mas mantenha a linha de nao usar no filtro.
 
 ## Arrume a carcaca e a volta da instalacao
 
-A carcaca, limpe levemente com pano macio. Se a sujeira e forte, umedeca o pano com detergente neutro diluido em agua, esprema bem, limpe e finalize com pano seco (Sony). Evite alcool, benzina, thinner e inseticida. Contato longo com produtos de borracha ou vinil pode alterar o material, cuidado tambem na guarda. Quando nao usa, coloque a tampa da lente (BenQ). Deixar arrumado perto da entrada de ar facilita tirar a poeira. A poeira embaixo da mesa fica mais facil de cuidar, junto com o entorno do projetor, seguindo a ordem do artigo de limpeza e manutencao embaixo da mesa.
+A carcaca, limpe levemente com pano macio. Se a sujeira e forte, umedeca o pano com detergente neutro diluido em agua, esprema bem, limpe e finalize com pano seco (Sony). Evite alcool, benzina, thinner e inseticida. Contato longo com produtos de borracha ou vinil pode alterar o material, cuidado tambem na guarda. Quando nao usa, coloque a tampa da lente (BenQ). Deixar arrumado perto da entrada de ar facilita tirar a poeira. A poeira embaixo da mesa fica mais facil de cuidar, junto com o entorno do projetor, seguindo a ordem do [artigo de limpeza e manutencao embaixo da mesa](/sns-affiliate-loop/pt-br/2026/12/15/under-desk-cleaning/).
 
 | Parte | O que usar | O que evitar |
 | --- | --- | --- |

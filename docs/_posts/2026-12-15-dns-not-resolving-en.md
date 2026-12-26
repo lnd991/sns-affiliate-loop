@@ -67,7 +67,7 @@ If the IP address is obtained automatically, the DNS server is normally also han
 
 For checking the line itself, see [choosing a home internet line](/sns-affiliate-loop/en/2026/12/09/iteration-068-home-internet-line/); for the home's whole network environment, see [home office network](/sns-affiliate-loop/en/2026/12/09/iteration-139-home-office-network/).
 
-Related reading: When a VPN won't connect, When the LAN cable light doesn't come on, Isolating remote desktop lag, When IPv6 won't connect, and [when the 5GHz SSID is invisible](/sns-affiliate-loop/en/2026/12/15/wifi-5ghz-invisible/).
+Related reading: [When a VPN won't connect](/sns-affiliate-loop/en/2026/12/15/vpn-connection-fails/), [When the LAN cable light doesn't come on](/sns-affiliate-loop/en/2026/12/15/lan-cable-link-light/), [Isolating remote desktop lag](/sns-affiliate-loop/en/2026/12/15/remote-desktop-lag/), [When IPv6 won't connect](/sns-affiliate-loop/en/2026/12/15/ipv6-connection-trouble/), and [when the 5GHz SSID is invisible](/sns-affiliate-loop/en/2026/12/15/wifi-5ghz-invisible/).
 
 ## References
 

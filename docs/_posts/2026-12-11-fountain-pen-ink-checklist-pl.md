@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy wyborze atramentu do pióra wiecznego warto najpierw sprawdzić zakres użycia atramentu i to, jak uzupełniać go z butelki. Ustal też, jak myć stalówkę i jak przechowywać atrament. O wymianie wkładów przeczytasz w artykule o wkładach do długopisu przed zakupem, a o uzupełnianiu atramentu w artykule o tuszu do pieczątki przed zakupem.
+Przy wyborze atramentu do pióra wiecznego warto najpierw sprawdzić zakres użycia atramentu i to, jak uzupełniać go z butelki. Ustal też, jak myć stalówkę i jak przechowywać atrament. O wymianie wkładów przeczytasz w artykule o [wkładach do długopisu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ballpoint-refill-checklist/), a o uzupełnianiu atramentu w artykule o [tuszu do pieczątki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/seal-ink-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po uzupełnieniu najpierw napisz coś na próbę i sprawdź, czy nie ma bladych miejsc ani rozmazywania. Kolor sprawdź, rysując krótką linię na białym papierze i zestawiając ją z próbką – czy jest zbliżony do wyobrażonego. Gdy pisanie jest ciężkie, lekko przemyj pióro wodą, dobrze wysusz i uzupełnij ponownie.
 
-Powiązany artykuł, który warto też sprawdzić: rapidograf przed zakupem — grubość linii i uzupełnianie atramentu.
+Powiązany artykuł, który warto też sprawdzić: [rapidograf przed zakupem — grubość linii i uzupełnianie atramentu](/sns-affiliate-loop/pl/2026/12/11/drafting-pen-checklist/).
 
 ## Podsumowanie
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Ukiweka maikrofoni juu ya meza, kunaweza kufikiriwa kununua mkono wa maikrofoni. Kabla ya kuchagua, ni muhimu kukagua mahali pa kuweka na maikrofoni zinazofaa. Kwa kukagua maikrofoni yenyewe, rejea ukaguzi kabla ya kununua maikrofoni ya PC, na kwa kukagua sauti kwa ujumla, rejea ukaguzi wa sauti ya mikutano ya Web. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukiweka maikrofoni juu ya meza, kunaweza kufikiriwa kununua mkono wa maikrofoni. Kabla ya kuchagua, ni muhimu kukagua mahali pa kuweka na maikrofoni zinazofaa. Kwa kukagua maikrofoni yenyewe, rejea ukaguzi kabla ya kununua maikrofoni ya PC, na kwa kukagua sauti kwa ujumla, rejea [ukaguzi wa sauti ya mikutano ya Web](/sns-affiliate-loop/sw/2026/12/11/iteration-144-web-meeting-audio-check/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kununua
 

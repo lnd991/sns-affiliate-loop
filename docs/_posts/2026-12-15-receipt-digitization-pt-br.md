@@ -56,7 +56,7 @@ Definido o metodo de guarda, organize para conseguir encontrar. Colocar data, co
 
 ## Ligue aos livros contabeis e faturas
 
-O recibo nao fica sozinho: corresponde a um registro do livro contabil. Se anotar na linha do lancamento o nome do arquivo do recibo ou o numero da fatura, da para rastrear a origem do valor. Organize tambem as copias das faturas emitidas, sem misturar com os recibos recebidos. O procedimento de reemissao de faturas e tratado no artigo sobre reemissao de faturas.
+O recibo nao fica sozinho: corresponde a um registro do livro contabil. Se anotar na linha do lancamento o nome do arquivo do recibo ou o numero da fatura, da para rastrear a origem do valor. Organize tambem as copias das faturas emitidas, sem misturar com os recibos recebidos. O procedimento de reemissao de faturas e tratado no [artigo sobre reemissao de faturas](/sns-affiliate-loop/pt-br/2026/12/15/iteration-175-business-reissue-invoice/).
 
 | Item | O que confirmar |
 | --- | --- |
@@ -66,7 +66,7 @@ O recibo nao fica sozinho: corresponde a um registro do livro contabil. Se anota
 | Correspondencia com o livro | Da para ligar lancamento e nome de arquivo |
 | Backup | Tem pelo menos uma copia em outro lugar |
 
-O periodo de guarda varia por tipo de documento e categoria de declaracao; confira no artigo sobre periodo de conservacao de recibos e evite apagar cedo. Para o alcance das despesas dedutiveis, o artigo sobre despesas de trabalho remoto e util.
+O periodo de guarda varia por tipo de documento e categoria de declaracao; confira no artigo sobre periodo de conservacao de recibos e evite apagar cedo. Para o alcance das despesas dedutiveis, o artigo sobre [despesas de trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-070-home-office-expenses/) e util.
 
 ## Resumo
 
@@ -75,7 +75,7 @@ O periodo de guarda varia por tipo de documento e categoria de declaracao; confi
 - Padronize nomes e pastas de forma rasa e ligue ao livro contabil
 - Verifique periodo de guarda e backup
 
-Leia tambem: [Digitalizacao de contratos — separar contrato eletronico, conservacao por scanner e guarda de transacoes eletronicas], [Digitalizacao da retencao na fonte — organizar o ajuste de fim de ano e a apresentacao eletronica de documentos]
+Leia tambem: [Digitalizacao de contratos — separar contrato eletronico, conservacao por scanner e guarda de transacoes eletronicas](/sns-affiliate-loop/pt-br/2026/12/15/contract-digitization/), [Digitalizacao da retencao na fonte — organizar o ajuste de fim de ano e a apresentacao eletronica de documentos]
 
 ## Referências
 

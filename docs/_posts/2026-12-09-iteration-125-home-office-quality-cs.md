@@ -19,7 +19,7 @@ Při práci z domova a vedlejší práci je správa kvality důležitá. My navr
 
 - **Stanovení standardů kvality": standardy kvality práce ujasněte, definujte očekávání výsledků. Standardy kvality se liší podle povahy práce a služeb.
 - **Kontrola kvality": k ověření kvality práce nastavte checklists nebo procesy. Kontrola kvality proveďte podle fáze práce.
-- **Zpětnovazební smyčka": výsledky kontroly kvality zpětně vazbu, reflektujte do zlepšení (předchozí článek 123 produktivita a kvalita).
+- **Zpětnovazební smyčka": výsledky kontroly kvality zpětně vazbu, reflektujte do zlepšení ([předchozí článek 123 produktivita a kvalita](/sns-affiliate-loop/cs/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Správa kvality domovské práce
 
@@ -29,8 +29,8 @@ Při práci z domova a vedlejší práci je správa kvality důležitá. My navr
 
 ## Integrace domovského prostředí a správy kvality
 
-- **Prostředí a kvalita": domovské prostředí (předchozí článek 122 celkový návrh) a správu kvality integrujte, uspořádejte prostředí zajišťující kvalitu.
-- **Čas a kvalita": časová správa (předchozí článek 108 časová správa) a správu kvality integrujte, proveďte bezpřípadnou zajištění kvality.
+- **Prostředí a kvalita": domovské prostředí ([předchozí článek 122 celkový návrh](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/)) a správu kvality integrujte, uspořádejte prostředí zajišťující kvalitu.
+- **Čas a kvalita": časová správa ([předchozí článek 108 časová správa](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/)) a správu kvality integrujte, proveďte bezpřípadnou zajištění kvality.
 
 ## Shrnutí
 

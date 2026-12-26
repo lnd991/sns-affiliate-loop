@@ -50,7 +50,7 @@ Decide the order of the items and the separator. For example, "date | min | skil
 
 ## Decide on one place to keep it
 
-When records live in several places, you spend time searching for where you wrote something. Decide on one place you open right before you start studying, and write everything there. The basics of note-taking are summarized in taking notes for online learning. For records you want to keep long term, choose a format you can export as text, or an app with an export function, and back it up once a month. The Council of Europe's European Language Portfolio (ELP) was created to record achievements and experiences in language learning, and has three parts: a language passport, a language biography, and a dossier. That three-way split is a useful model for dividing records into "summary," "process," and "artifacts."
+When records live in several places, you spend time searching for where you wrote something. Decide on one place you open right before you start studying, and write everything there. The basics of note-taking are summarized in [taking notes for online learning](/sns-affiliate-loop/en/2026/12/12/online-learning-note-taking-checklist/). For records you want to keep long term, choose a format you can export as text, or an app with an export function, and back it up once a month. The Council of Europe's European Language Portfolio (ELP) was created to record achievements and experiences in language learning, and has three parts: a language passport, a language biography, and a dossier. That three-way split is a useful model for dividing records into "summary," "process," and "artifacts."
 
 ## Once a week, decide the next action from the record
 
@@ -73,7 +73,7 @@ Spend just 15 minutes on the weekend rereading the week's records. Look less at 
 - Fix the format and the place, and back it up once a month
 - Review for 15 minutes once a week, deciding "what to change" rather than totals
 
-Also worth reading: [keeping records of online courses — completing certificates, receipts, and study notes in one place](/sns-affiliate-loop/en/2026/12/15/online-course-record/), and keeping records of video editing: how to make work notes you can reproduce and fix later.
+Also worth reading: [keeping records of online courses — completing certificates, receipts, and study notes in one place](/sns-affiliate-loop/en/2026/12/15/online-course-record/), and [keeping records of video editing: how to make work notes you can reproduce and fix later](/sns-affiliate-loop/en/2026/12/15/video-editing-record/).
 
 ## References
 

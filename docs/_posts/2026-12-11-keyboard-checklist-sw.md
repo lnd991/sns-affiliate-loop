@@ -33,7 +33,7 @@ Kabla ya kuingiza, vipengele vifuatavyo vihubiriwe.
 
 Kipigwe kidogo kidogo, vidole vinayofikia viungo vilivyo lengwa na miguu haivuti huangaliwe. Haifikiki, umbali wa viungo lilahubiriwe tena. Miguu iyavuta, kifaa cha juu kileazwe.
 
-Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza kipimo cha nambari pia inaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, [uthibitisho kabla ya kuingiza kipimo cha nambari](/sns-affiliate-loop/sw/2026/12/11/numeric-keypad-checklist/) pia inaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

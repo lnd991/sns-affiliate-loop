@@ -33,7 +33,7 @@ Kabla ya kuingiza, vipengele vifuatavyo vihubiriwe.
 
 Kuingizwa, nyaraka zimeingizwa, kuondoa na kuingiza kwa urahisi na alama kwa utafutaji kuhubiriwe. Haingiki, ukubwa wa nyaraka lilahubiriwe tena. Hazitafutiki, alama zilahubiriwe tena.
 
-Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza faili ya bochi, uthibitisho kabla ya kuingiza faili ya barua, [uthibitisho kabla ya kuingiza faili ya kuungwa](/sns-affiliate-loop/sw/2026/12/11/hanging-file-checklist/) pia vinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza faili ya bochi, [uthibitisho kabla ya kuingiza faili ya barua](/sns-affiliate-loop/sw/2026/12/11/letter-file-checklist/), [uthibitisho kabla ya kuingiza faili ya kuungwa](/sns-affiliate-loop/sw/2026/12/11/hanging-file-checklist/) pia vinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

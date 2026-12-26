@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy podsumowujesz naukę rysunkami, wygodny jest zeszyt, w którym bez pilnowania kolejności zapisujesz wszystko w jednym miejscu. W szkicowniku o komforcie rysowania decyduje dopasowanie materiałów do grubości papieru, więc ustal je wcześniej. O podkładce pod kartkę przeczytasz w artykule o podkładce do pisania, a o przytrzymywaniu luźnych kartek w artykule o klipsownicy.
+Gdy podsumowujesz naukę rysunkami, wygodny jest zeszyt, w którym bez pilnowania kolejności zapisujesz wszystko w jednym miejscu. W szkicowniku o komforcie rysowania decyduje dopasowanie materiałów do grubości papieru, więc ustal je wcześniej. O podkładce pod kartkę przeczytasz w artykule o [podkładce do pisania](/sns-affiliate-loop/pl/2026/12/11/writing-board-checklist/), a o przytrzymywaniu luźnych kartek w artykule o [klipsownicy](/sns-affiliate-loop/pl/2026/12/11/clipboard-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po rozpoczęciu rysowania zrób próbę na obu stronach tego samego materiału i sprawdź, jak przesiąka. Jeśli papier się faluje od materiałów z wodą, wciśnij go i wysusz. Zapisane strony zamknij i połóż na płaskiej powierzchni, by rogi się nie zgięły.
 
-Warto też zajrzeć do artykułów: okładka na książkę przed zakupem (owijane książki i ich zakładanie) oraz [stoper przed zakupem](/sns-affiliate-loop/pl/2026/12/12/stopwatch-checklist/).
+Warto też zajrzeć do artykułów: [okładka na książkę przed zakupem (owijane książki i ich zakładanie)](/sns-affiliate-loop/pl/2026/12/11/book-cover-checklist/) oraz [stoper przed zakupem](/sns-affiliate-loop/pl/2026/12/12/stopwatch-checklist/).
 
 ## Podsumowanie
 

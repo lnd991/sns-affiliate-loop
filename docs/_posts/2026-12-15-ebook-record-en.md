@@ -64,7 +64,7 @@ When you finish a book, with the app still open, copy just these three things in
 - One highlight you found most useful
 - What you'll try next, or what you'll look up
 
-You don't have to copy everything. A single line in your own hands can be reviewed alongside other apps or a paper notebook. If you're unsure of the format, [keeping a reading record](/sns-affiliate-loop/en/2026/12/15/reading-record/) helps, and if you want more items, a checklist for making reading notes with AI is a good reference.
+You don't have to copy everything. A single line in your own hands can be reviewed alongside other apps or a paper notebook. If you're unsure of the format, [keeping a reading record](/sns-affiliate-loop/en/2026/12/15/reading-record/) helps, and if you want more items, [a checklist for making reading notes with AI](/sns-affiliate-loop/en/2026/12/13/ai-reading-notes-checklist/) is a good reference.
 
 ## Keep purchase and borrowing records separately
 

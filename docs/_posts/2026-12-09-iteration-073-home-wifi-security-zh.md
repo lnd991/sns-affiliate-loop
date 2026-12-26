@@ -47,7 +47,7 @@ affiliate_advertiser: "Amazon"
 
 使用公共Wi-Fi时，应优先确认接入点和HTTPS通信，并重新检视文件共享功能的关闭情况。
 
-另外，请参阅[居家办公的信息安全对策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)和[居家办公的网络钓鱼对策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/)。
+另外，请参阅[居家办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)和[居家办公的网络钓鱼对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-076-home-office-fraud/)。
 
 ## 总结
 

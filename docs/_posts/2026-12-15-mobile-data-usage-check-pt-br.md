@@ -67,7 +67,7 @@ A indicacao do aparelho e a da operadora nao coincidem necessariamente. A ajuda 
 
 Para separar quando fica lento a noite, veja a verificacao quando o Wi-Fi esta lento a noite; se a banda de 5GHz nao aparece, veja a verificacao quando o 5GHz nao aparece; e o basico da escolha da linha esta [no artigo sobre a internet residencial](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/).
 
-Leia tambem: Ao conferir o periodo de renovacao do contrato de linha — veja em ordem o documento do contrato e a pagina do cliente, Ao desligar a conexao Wi-Fi automatica do smartphone — veja pelas redes salvas e pelas configuracoes
+Leia tambem: [Ao conferir o periodo de renovacao do contrato de linha — veja em ordem o documento do contrato e a pagina do cliente](/sns-affiliate-loop/pt-br/2026/12/15/internet-contract-renewal-check/), Ao desligar a conexao Wi-Fi automatica do smartphone — veja pelas redes salvas e pelas configuracoes
 
 ## Referências
 

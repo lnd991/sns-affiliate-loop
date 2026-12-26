@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do ustawiania dokumentów pionowo obok biurka warto rozważyć pudełko na dokumenty. Przed wyborem sprawdź zakres dokumentów i głębokość pudełka. Sposób dzielenia dokumentów opisuje artykuł o koszulce na dokumenty przed zakupem, a czytanie dokumentów w pionie [artykuł o stojaku na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/).
+Do ustawiania dokumentów pionowo obok biurka warto rozważyć pudełko na dokumenty. Przed wyborem sprawdź zakres dokumentów i głębokość pudełka. Sposób dzielenia dokumentów opisuje artykuł o [koszulce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/), a czytanie dokumentów w pionie [artyku? o stojaku na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie ustaw dokumenty pionowo i sprawdź, czy mieszczą się bez przewracania i czy łatwo je wyjąć. Jeśli łatwo się przewracają, dostosuj ilość dokumentów. Jeśli trudno je wyjąć, przejrzyj sposób wykorzystania przegród.
 
-Powiązane artykuły: segregator pudełkowy przed zakupem, segregator rurowy przed zakupem i indeks zakładkowy przed zakupem.
+Powiązane artykuły: [segregator pudełkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/box-file-checklist/), [segregator rurowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pipe-file-checklist/) i [indeks zakładkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/tack-index-checklist/).
 
 ## Podsumowanie
 

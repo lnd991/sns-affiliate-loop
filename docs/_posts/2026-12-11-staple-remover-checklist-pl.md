@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W przypadku rozszywacza potrzebny kształt końcówki i sposób trzymania zależą od grubości i liczby zszywek, więc łatwiej wybrać, gdy najpierw wypiszesz zszywki, które chcesz usunąć. Policz zszywki pozostałe w dokumentach, zobacz, czy są głęboko wbite i czy są wygięte, a potem sprawdź, czy uchwyt mieści się wygodnie w dłoni. Co robić z zszywkami po usunięciu opisuje artykuł o zszywaczu przed zakupem, a sposoby ponownego zszycia artykuł o segregatorze przed zakupem.
+W przypadku rozszywacza potrzebny kształt końcówki i sposób trzymania zależą od grubości i liczby zszywek, więc łatwiej wybrać, gdy najpierw wypiszesz zszywki, które chcesz usunąć. Policz zszywki pozostałe w dokumentach, zobacz, czy są głęboko wbite i czy są wygięte, a potem sprawdź, czy uchwyt mieści się wygodnie w dłoni. Co robić z zszywkami po usunięciu opisuje artykuł o [zszywaczu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/stapler-checklist/), a sposoby ponownego zszycia artykuł o [segregatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Co sprawdzić przed zakupem
 

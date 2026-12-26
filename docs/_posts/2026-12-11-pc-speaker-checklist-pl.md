@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz słuchać dźwięku z komputera przez głośniki, warto rozważyć ich zakup. Przed wyborem sprawdź podłączenie i miejsce ustawienia. Przy sprawdzaniu dźwięku zob. artykuł o kontroli dźwięku w spotkaniach online, a przy zestawach słuchawkowych artykuł o wyborze słuchawek z mikrofonem do pracy zdalnej.
+Gdy chcesz słuchać dźwięku z komputera przez głośniki, warto rozważyć ich zakup. Przed wyborem sprawdź podłączenie i miejsce ustawienia. Przy sprawdzaniu dźwięku zob. [artykuł o kontroli dźwięku w spotkaniach online](/sns-affiliate-loop/pl/2026/12/11/iteration-144-web-meeting-audio-check/), a przy zestawach słuchawkowych artykuł o wyborze słuchawek z mikrofonem do pracy zdalnej.
 
 ## Co sprawdzić przed zakupem
 

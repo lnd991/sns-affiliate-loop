@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=direct%20mail%20shipping&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a la información por correo electrónico, consulte t[Comprobaciones antes de utilizar un almacén logístico: almacenamiento y envíos](/sns-affiliate-loop/es/2026/12/11/logistics-warehouse-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si envía cartas de información de forma conjunta, es posible que encargue el trabajo de envío a un proveedor externo. Antes de contratarlo, es importante decidir el tipo de envío y el tratamiento de los datos de los destinatarios, y el momento de envío. En cuanto a [la información por correo electrónico](/sns-affiliate-loop/es/2026/12/11/mail-delivery-checklist/), consulte t[Comprobaciones antes de utilizar un almacén logístico: almacenamiento y envíos](/sns-affiliate-loop/es/2026/12/11/logistics-warehouse-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la contratación
 

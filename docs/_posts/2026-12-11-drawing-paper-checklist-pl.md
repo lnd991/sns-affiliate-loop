@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W papierze rysunkowym potrzebna grubość zmienia się w zależności od tego, co rysujesz, i od używanych materiałów plastycznych, dlatego łatwiej wybrać, gdy najpierw zdecydujesz, co będziesz rysować. Grubość papieru wpływa też na wielokrotne nakładanie warstw i użycie gumki, więc warto najpierw zrobić próbę, a potem ustalić potrzebną ilość. Prześwitywanie i przenoszenie opisuje artykuł o kalce technicznej przed zakupem, a rozróżnianie kolorów i oznaczanie artykuł o zakreślaczach przed zakupem.
+W papierze rysunkowym potrzebna grubość zmienia się w zależności od tego, co rysujesz, i od używanych materiałów plastycznych, dlatego łatwiej wybrać, gdy najpierw zdecydujesz, co będziesz rysować. Grubość papieru wpływa też na wielokrotne nakładanie warstw i użycie gumki, więc warto najpierw zrobić próbę, a potem ustalić potrzebną ilość. Prześwitywanie i przenoszenie opisuje artykuł o [kalce technicznej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/tracing-paper-checklist/), a rozróżnianie kolorów i oznaczanie artykuł o [zakreślaczach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/highlighter-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 

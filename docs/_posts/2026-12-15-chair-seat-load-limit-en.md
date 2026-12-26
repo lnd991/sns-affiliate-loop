@@ -76,7 +76,7 @@ If you see changes like the following, stop using it before doing any math:
 - Loose bolts or missing parts
 - Torn fabric with the inside exposed
 
-First consult the manufacturer and check whether repair parts exist. The gas cylinder contains high-pressure gas, so never disassemble it, drill into it, or incinerate it yourself. For isolating damage, the [checklist for when a chair's gas cylinder sinks](/sns-affiliate-loop/en/2026/12/12/chair-gas-cylinder-checklist/) and the [checklist for a worn chair seat](/sns-affiliate-loop/en/2026/12/13/chair-seat-cushion-wear-checklist/) are also useful. Load on the desk top side is organized in checking the load capacity of a desk top.
+First consult the manufacturer and check whether repair parts exist. The gas cylinder contains high-pressure gas, so never disassemble it, drill into it, or incinerate it yourself. For isolating damage, the [checklist for when a chair's gas cylinder sinks](/sns-affiliate-loop/en/2026/12/12/chair-gas-cylinder-checklist/) and the [checklist for a worn chair seat](/sns-affiliate-loop/en/2026/12/13/chair-seat-cushion-wear-checklist/) are also useful. Load on the desk top side is organized in [checking the load capacity of a desk top](/sns-affiliate-loop/en/2026/12/15/desk-top-load-limit/).
 
 ## Summary
 

@@ -40,7 +40,7 @@ The risk of a side job differs depending on whether you start quietly or report 
 
 After a month, record the total of your main job's hours and your side work. Side jobs counted in working-hour management affect the 36 Agreement limits, so they become material for deciding whether to report.
 
-See also: types of side jobs you can start with a smartphone, an introduction to tax for smartphone side jobs, and the timing of job changes and side jobs.
+See also: [types of side jobs you can start with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/), [an introduction to tax for smartphone side jobs](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-tax-checklist/), and [the timing of job changes and side jobs](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: types of side jobs you can start with a smartphone, an introduction to
 - Decide the format for reporting and keep records
 - Check first whether it counts as working-hour management
 
-Also worth reading: how to read a contract
+Also worth reading: [how to read a contract](/sns-affiliate-loop/en/2026/12/18/contract-reading-checklist/)
 
 ## References
 

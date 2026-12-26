@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se você consulta documentos abertos com frequência, o formato encadernado com anéis é mais adequado. No fichário de anéis, a facilidade de folhear depende de os anéis e a posição dos furos combinarem com os documentos. Para métodos de guardar documentos antes de furar, consulte também a confirmação antes de adquirir uma caixa para documentos; para métodos de encadernação, consulte também o [fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Se você consulta documentos abertos com frequência, o formato encadernado com anéis é mais adequado. No fichário de anéis, a facilidade de folhear depende de os anéis e a posição dos furos combinarem com os documentos. Para métodos de guardar documentos antes de furar, consulte também [a confirmação antes de adquirir uma caixa para documentos](/sns-affiliate-loop/pt-br/2026/12/11/document-file-checklist/); para métodos de encadernação, consulte também o [fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

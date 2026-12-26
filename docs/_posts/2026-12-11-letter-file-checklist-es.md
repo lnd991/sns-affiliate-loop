@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Un archivador de cartas sujeta documentos entre cubiertas rígidas y puede ganar grosor en el lomo. Resulta más fácil elegirlo si primero decide qué documentos guardará y luego comprueba cuántos separadores necesita y qué rigidez conviene. Valore cuánto quiere separar los documentos y si su grosor total cabrá en el lomo para evitar reorganizarlos más adelante. Para otros formatos de almacenamiento, consulte [qué comprobar antes de usar una caja para archivos](/sns-affiliate-loop/es/2026/12/11/file-box-checklist/) y [qué comprobar antes de elegir un archivador para documentos](/sns-affiliate-loop/2026/12/11/document-case-checklist/).
+Un archivador de cartas sujeta documentos entre cubiertas rígidas y puede ganar grosor en el lomo. Resulta más fácil elegirlo si primero decide qué documentos guardará y luego comprueba cuántos separadores necesita y qué rigidez conviene. Valore cuánto quiere separar los documentos y si su grosor total cabrá en el lomo para evitar reorganizarlos más adelante. Para otros formatos de almacenamiento, consulte [qué comprobar antes de usar una caja para archivos](/sns-affiliate-loop/es/2026/12/11/file-box-checklist/) y [qué comprobar antes de elegir un archivador para documentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/).
 
 ## Qué comprobar antes de comprarlo
 

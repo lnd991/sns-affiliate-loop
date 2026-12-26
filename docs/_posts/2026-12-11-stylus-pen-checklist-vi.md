@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Khi ghi chú hay làm việc trên máy tính bảng, có trường hợp cân nhắc dùng bút cảm ứng (stylus pen). Trước khi chọn, điều quan trọng là xác nhận hướng dẫn thiết bị tương thích và cách sạc. Về chuẩn bị máy tính bảng, hãy tham khảo thêm bài Kiểm tra trước khi dùng máy tính bảng; về sắp xếp nơi đặt, hãy tham khảo thêm bài Kiểm tra trước khi dùng giá đỡ sách.
+Khi ghi chú hay làm việc trên máy tính bảng, có trường hợp cân nhắc dùng bút cảm ứng (stylus pen). Trước khi chọn, điều quan trọng là xác nhận hướng dẫn thiết bị tương thích và cách sạc. Về chuẩn bị máy tính bảng, hãy tham khảo thêm [bài Kiểm tra trước khi dùng máy tính bảng](/sns-affiliate-loop/vi/2026/12/11/tablet-checklist/); về sắp xếp nơi đặt, hãy tham khảo thêm [bài Kiểm tra trước khi dùng giá đỡ sách](/sns-affiliate-loop/vi/2026/12/11/book-stand-checklist/).
 
 ## Mục cần kiểm tra trước khi dùng
 

@@ -36,7 +36,7 @@ Door de vestiging van thuiswerk wordt de thuisnetwerkomgeving de basis van het w
 
 ## Herziening van het thuisnetwerk
 
-- **Lijnherziening": naar aanleiding van de werklast overweeg versterking van de verbinding (vorig artikel 068 overschakelen op glasvezel). Zorg voor voldoende bandbreedte en stabiliteit.
+- **Lijnherziening": naar aanleiding van de werklast overweeg versterking van de verbinding ([vorig artikel 068 overschakelen op glasvezel](/sns-affiliate-loop/nl/2026/12/09/iteration-068-home-internet-line/)). Zorg voor voldoende bandbreedte en stabiliteit.
 - **Mobiele omgeving": benut mobiele apparaten en smartphones voor verhoogde flexibiliteit van de netwerkomgeving.
 - **Periodieke herziening": herzie periodiek de netwerkconfiguratie en beveiligingsmaatregelen, reageer op nieuwe dreigingen.
 
@@ -46,7 +46,7 @@ Door de vestiging van thuiswerk wordt de thuisnetwerkomgeving de basis van het w
 - Gastnetwerkscheiding en firmware-update uitvoeren
 - Gebruik VPN, waarborg versleuteling van werksgegevens en remote-toegang
 - Periodieke back-ups en toegangsbeheer voor versterking van databescherming
-- Gebruik verbinding (vorig artikel 068) en mobiele omgeving, handhaaf veilig thuisnetwerk
+- Gebruik verbinding ([vorig artikel 068](/sns-affiliate-loop/nl/2026/12/09/iteration-068-home-internet-line/)) en mobiele omgeving, handhaaf veilig thuisnetwerk
 
 Dit artikel bevat affiliate-advertenties.
 

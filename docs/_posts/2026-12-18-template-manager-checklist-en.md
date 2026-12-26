@@ -40,7 +40,7 @@ Choose canned text by how fast you can recall it, not by how long you spend sear
 
 Two weeks after you start, record how often each template is used and how much time you spend searching. If search time is approaching zero, your setup is appropriate.
 
-You may also find these useful: choosing tools to automate routine work, choosing a task management app, and designing smartphone work communication.
+You may also find these useful: [choosing tools to automate routine work](/sns-affiliate-loop/en/2026/12/17/work-automation-tools-checklist/), [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), and [designing smartphone work communication](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ You may also find these useful: choosing tools to automate routine work, choosin
 - Use variables to get rewriting close to zero
 - Measure search time over two weeks
 
-Also worth reading: backup design
+Also worth reading: [backup design](/sns-affiliate-loop/en/2026/12/18/backup-scheduler-checklist/)
 
 ## References
 

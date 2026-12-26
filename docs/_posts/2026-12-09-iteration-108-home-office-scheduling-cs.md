@@ -24,7 +24,7 @@ Správa času při práci z domova je v prostředí odlišném od kanceláře ne
 ## Návrh Denní rutiny
 
 - **Ranní nastavení": ráno jako první vyberete 1–3 nejdůležitější úkoly (MIT: Most Important Tasks) a zahájíte je v čase, kdy máte nejvíce energie. Kontrola e-mailů a sociálních sítí posuňte na konec ranní rutiny, abyste zabránili poklesu koncentrace.
-- **Aktivity v obědové pauze": pro obnovení energie do odpoledne proveďte procházku, lehké protahování (předchozí článek 102), vyvážené jídlo. Odejmutí od obrazovky snižuje vizuální únavu a resetuje náladu.
+- **Aktivity v obědové pauze": pro obnovení energie do odpoledne proveďte procházku, lehké protahování ([předchozí článek 102](/sns-affiliate-loop/cs/2026/12/09/iteration-102-home-office-stretch/)), vyvážené jídlo. Odejmutí od obrazovky snižuje vizuální únavu a resetuje náladu.
 - **Zpracování úkolů v odpoledni": odpoledne se energie snižuje. Rutinní a administrativní úkoly seskupíte, kreativní práci posuňte do ranních hodin. Když pocítíte únavu, vložte krátkou pauzu pro reset.
 - **Závěrečný zvyek": na konci dne se podíváte zpět na splněné úkoly, nastavíte priority na zítřek. Uklidnění stolu (předchozí článek 103) a vytvoření To Do listy na zítřek zlepší spuštění dalšího dne.
 

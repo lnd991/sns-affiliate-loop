@@ -64,7 +64,7 @@ Before submitting, actually open each link in the reference list and check that 
 | Style | It matches the format required by the destination |
 | Links | All of them open, and the content and access dates match |
 
-Combining reference organisation with the storage rules in Organising PDF documents from work, and with the final checks in [Proofreading and editing work writing](/sns-affiliate-loop/en/2026/12/11/proofreading-writing-checklist/), helps you catch fewer oversights before submission.
+Combining reference organisation with the storage rules in [Organising PDF documents from work](/sns-affiliate-loop/en/2026/12/12/pdf-file-organization/), and with the final checks in [Proofreading and editing work writing](/sns-affiliate-loop/en/2026/12/11/proofreading-writing-checklist/), helps you catch fewer oversights before submission.
 
 ## References
 

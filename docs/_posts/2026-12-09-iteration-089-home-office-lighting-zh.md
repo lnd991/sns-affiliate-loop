@@ -44,7 +44,7 @@ affiliate_advertiser: "Amazon"
 
 即使调整好了照明，长时间连续作业也会导致疲劳。每隔20分钟，休息约20秒看看远处，容易让眼睛的紧张状态切换过来。也有意识地不要减少眨眼次数，这一点也很重要。如果眼睛疲劳或疼痛持续，不要只凭照明判断，请咨询医疗机构。
 
-还可以参考蓝光与眼睛护理、桌面高度与姿势的相关内容。
+还可以参考[蓝光与眼睛护理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-099-home-office-blue-light/)、[桌面高度与姿势](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-106-home-office-posture/)的相关内容。
 
 ## 总结
 
@@ -53,7 +53,7 @@ affiliate_advertiser: "Amazon"
 - 白天利用自然光，夜晚将桌面灯与间接照明组合起来
 - 每20分钟休息一次，并注意眨眼，如果疼痛持续则进行咨询
 
-相关文章: [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/), [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/2026/12/09/iteration-091-home-office-chair/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)
+相关文章: [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-091-home-office-chair/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/), [居家办公的桌面整理 — 保持桌面的收纳与布局](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/), [居家办公的办公椅与人体工学 — 舒适度与对身体的关照](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-091-home-office-chair/), [居家办公的时间管理 — 一天的安排与保持专注](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)
 
 ## 参考资料
 

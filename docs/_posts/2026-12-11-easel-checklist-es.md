@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando quiera mostrar documentos en posición vertical, un caballete le evita tener que sostenerlos con la mano. Que el tamaño de lo que va a colocar y la amplitud del lugar de instalación coincidan es el punto clave al elegir. Para leer de pie, consulte también [Antes de comprar un atril](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/); para ideas de exposición, el soporte para tarjetas de nombre. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando quiera mostrar documentos en posición vertical, un caballete le evita tener que sostenerlos con la mano. Que el tamaño de lo que va a colocar y la amplitud del lugar de instalación coincidan es el punto clave al elegir. Para leer de pie, consulte también [Antes de comprar un atril](/sns-affiliate-loop/es/2026/12/11/book-stand-checklist/); para ideas de exposición, [el soporte para tarjetas de nombre](/sns-affiliate-loop/es/2026/12/11/name-card-stand-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

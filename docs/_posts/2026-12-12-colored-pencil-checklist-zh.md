@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=colored%20pencil&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-用彩色铅笔在笔记本上区分书写内容或为图表上色时，可以按颜色区分含义，日后回看时也更容易跟上内容。颜色太多反而难以选择，所以先确定要使用的颜色，再逐步配齐。整理笔芯的工具可以参考卷笔刀的购买前确认，重写的工具可以参考橡皮的购买前确认。本文章包含联盟广告（产品链接）。
+用彩色铅笔在笔记本上区分书写内容或为图表上色时，可以按颜色区分含义，日后回看时也更容易跟上内容。颜色太多反而难以选择，所以先确定要使用的颜色，再逐步配齐。整理笔芯的工具可以参考[卷笔刀的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/pencil-sharpener-checklist/)，重写的工具可以参考[橡皮的购买前确认](/sns-affiliate-loop/zh-cn/2026/12/11/eraser-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 购买前确认事项
 

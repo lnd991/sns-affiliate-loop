@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi vẽ hình, việc kẻ được đường vuông góc hay đường song song thẳng hay không phụ thuộc vào cách áp dụng cụ. Với ê-ke tam giác, độ dễ dùng thay đổi tùy theo có đọc được vạch chia không và khi ghép hai chiếc thì góc có khớp không. Về dụng cụ đo thẳng, hãy tham khảo bài kiểm tra trước khi mua thước kẻ; về dụng cụ đo góc, bài kiểm tra trước khi mua thước đo góc.
+Khi vẽ hình, việc kẻ được đường vuông góc hay đường song song thẳng hay không phụ thuộc vào cách áp dụng cụ. Với ê-ke tam giác, độ dễ dùng thay đổi tùy theo có đọc được vạch chia không và khi ghép hai chiếc thì góc có khớp không. Về dụng cụ đo thẳng, hãy tham khảo [bài kiểm tra trước khi mua thước kẻ](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/); về dụng cụ đo góc, [bài kiểm tra trước khi mua thước đo góc](/sns-affiliate-loop/vi/2026/12/11/protractor-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 
@@ -34,7 +34,7 @@ Trước khi mua, hãy kiểm tra các mục sau.
 
 Sau khi kẻ đường, hãy áp thước kẻ để xác nhận góc vuông có bị lệch không. Khi đường song song bị cong, hãy đổi cách áp hai chiếc. Khi khó nhìn vạch chia, hãy đổi cách chiếu sáng rồi đọc.
 
-Như một bài viết liên quan, bạn cũng có thể tham khảo bài kiểm tra trước khi mua thước cong — xác nhận cách áp và cách vệ sinh.
+Như một bài viết liên quan, bạn cũng có thể tham khảo [bài kiểm tra trước khi mua thước cong — xác nhận cách áp và cách vệ sinh](/sns-affiliate-loop/vi/2026/12/11/curve-ruler-checklist/).
 
 ## Tóm tắt
 

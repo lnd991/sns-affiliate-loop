@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy w każdej sprawie przybywa dokumentów, łatwo zgubić, co jest gdzie. W teczce na akta projektu o łatwości porządkowania decyduje dopasowanie liczby przegród i sposobu noszenia. O przewożeniu dokumentów razem przeczytasz w artykule Teczka na sprawy przed zakupem, a o przechowywaniu ich w podziale w artykule Teczka z koszulkami przed zakupem.
+Gdy w każdej sprawie przybywa dokumentów, łatwo zgubić, co jest gdzie. W teczce na akta projektu o łatwości porządkowania decyduje dopasowanie liczby przegród i sposobu noszenia. O przewożeniu dokumentów razem przeczytasz w [artykule Teczka na sprawy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/case-file-checklist/), a o przechowywaniu ich w podziale w [artykule Teczka z koszulkami przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-book-checklist/).
 
 ## Co sprawdzić przed zakupem
 

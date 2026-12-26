@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz rozdzielić drobiazgi w szufladzie, czasem rozważa się zakup organizatora do szuflady. Przed wyborem warto sprawdzić zakres drobiazgów i miejsce ustawienia. Sposoby ustawiania drobiazgów opisuje artykuł o tacy biurkowej przed zakupem, a przechowywanie przyborów do pisania artykuł o piórniku przed zakupem.
+Gdy chcesz rozdzielić drobiazgi w szufladzie, czasem rozważa się zakup organizatora do szuflady. Przed wyborem warto sprawdzić zakres drobiazgów i miejsce ustawienia. Sposoby ustawiania drobiazgów opisuje artykuł o [tacy biurkowej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-tray-checklist/), a przechowywanie przyborów do pisania artykuł o [piórniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pen-case-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie włóż drobiazgi i sprawdź, czy łatwo je wyjąć i czy organizator mieści się w szufladzie. Jeśli trudno je wyjąć, przejrzyj zakres wkładanych drobiazgów. Jeśli rozmiar nie pasuje, dostosuj miejsce włożenia.
 
-Warto też sprawdzić powiązane artykuły: Pojemnik na listy przed zakupem — wkładana poczta i miejsce ustawienia; Organizator pod monitorem przed zakupem — drobiazgi i wysokość; Organizator pod biurkiem przed zakupem — kolizja z nogami i wyjmowanie szuflad.
+Warto też sprawdzić powiązane artykuły: [Pojemnik na listy przed zakupem — wkładana poczta i miejsce ustawienia](/sns-affiliate-loop/pl/2026/12/11/letter-case-checklist/); [Organizator pod monitorem przed zakupem — drobiazgi i wysokość](/sns-affiliate-loop/pl/2026/12/11/under-monitor-storage-checklist/); [Organizator pod biurkiem przed zakupem — kolizja z nogami i wyjmowanie szuflad](/sns-affiliate-loop/pl/2026/12/11/under-desk-storage-checklist/).
 
 ## Podsumowanie
 

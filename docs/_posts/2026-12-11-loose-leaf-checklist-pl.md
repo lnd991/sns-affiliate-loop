@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy używasz notesu, wymieniając kartki, łatwiej zmieniasz kolejność i poprawiasz zapiski. W luźnych kartkach komfort przewracania zależy od tego, czy rozstaw dziurek pasuje do mechanizmu. O wyborze całego notesu przeczytasz w artykule Notes przed zakupem, a o piórze do notatek w artykule Długopis przed zakupem.
+Gdy używasz notesu, wymieniając kartki, łatwiej zmieniasz kolejność i poprawiasz zapiski. W luźnych kartkach komfort przewracania zależy od tego, czy rozstaw dziurek pasuje do mechanizmu. O wyborze całego notesu przeczytasz w artykule [Notes przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a o piórze do notatek w artykule [Długopis przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ballpoint-pen-checklist/).
 
 ## Co sprawdzić przed zakupem
 

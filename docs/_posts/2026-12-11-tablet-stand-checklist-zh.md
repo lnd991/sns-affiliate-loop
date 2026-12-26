@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=tablet%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-放置平板进行工作或观看时，可能会考虑导入平板支架。在选择之前，确认平板的大小和放置位置很重要。小型设备的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)，资料的放置方式可参考[书立导入前确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
+放置平板进行工作或观看时，可能会考虑导入平板支架。在选择之前，确认平板的大小和放置位置很重要。小型设备的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)，资料的放置方式可参考[书立导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认项目
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 导入后，请放置平板并确认角度和稳定性
 - 如果容易倒下，请调整放置位置
 
-相关文章: [智能手机支架导入前确认 — 放置方式与充电的取放](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/), [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/), [引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/handheld-cleaner-checklist/), [智能手机支架导入前确认 — 放置方式与充电的取放](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/), [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/2026/12/11/book-stand-checklist/), [引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/handheld-cleaner-checklist/)
+相关文章: [智能手机支架导入前确认 — 放置方式与充电的取放](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/), [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/), [引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/handheld-cleaner-checklist/), [智能手机支架导入前确认 — 放置方式与充电的取放](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/), [书立导入前确认 — 放置资料与角度的确认](/sns-affiliate-loop/zh-cn/2026/12/11/book-stand-checklist/), [引入手持吸尘器前的确认 — 吸尘范围与放置位置的确认](/sns-affiliate-loop/2026/12/11/handheld-cleaner-checklist/)
 
 ## 参考资料
 

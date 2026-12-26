@@ -61,7 +61,7 @@ Dùng dịch vụ đọc không giới hạn thì đọc điều kiện trước
 
 ## Thử cách để lại ghi chú và đánh dấu
 
-Với sách điện tử, đường gạch và ghi chú thường còn lại trong ứng dụng, có khi không chuyển sang ứng dụng khác được. Trước khi bắt đầu, thử phân màu đánh dấu, xuất ghi chú, phạm vi trích dẫn. Ghi chú đã để lại, quyết phương pháp gom vào một nơi sau khi đọc xong. Cách gom có thể tham khảo bài xác nhận cách làm ghi chú học tập.
+Với sách điện tử, đường gạch và ghi chú thường còn lại trong ứng dụng, có khi không chuyển sang ứng dụng khác được. Trước khi bắt đầu, thử phân màu đánh dấu, xuất ghi chú, phạm vi trích dẫn. Ghi chú đã để lại, quyết phương pháp gom vào một nơi sau khi đọc xong. Cách gom có thể tham khảo bài [xác nhận cách làm ghi chú học tập](/sns-affiliate-loop/vi/2026/12/15/learn-study-note-method/).
 
 ## Xác nhận cách xử lý sách đã mua và bản quyền
 

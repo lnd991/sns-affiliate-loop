@@ -17,13 +17,13 @@ Přechodem na práci z domova zmizelo fyzické prostředí kanceláře, které p
 
 ## Tvorba prostředí pro koncentraci
 
-- **Minimalizace stolu": na stole nechte jen to, co používáte současně, ostatní uložte (předchozí článek 105 uspořádání periferií, 112 akscesory). čím méně je na stole, tím méně se vědomí rozptyluje.
+- **Minimalizace stolu": na stole nechte jen to, co používáte současně, ostatní uložte ([předchozí článek 105 uspořádání periferií](/sns-affiliate-loop/cs/2026/12/09/iteration-105-home-office-peripherals/), [112 akscesory](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). čím méně je na stole, tím méně se vědomí rozptyluje.
 - **Oddělení upozornění": v koncentračním čase dočasně zablokujte upozornění, zajistěte čas pro hlubokou práci. Uspořádejte typy a frekvenci upozornění.
-- **Vizuální oddělení": pracovní a soukromé prostředí vizuálně oddělte, přepnutí do koncentrace bude plynulejší (předchozí článek 113 work-life balance).
+- **Vizuální oddělení": pracovní a soukromé prostředí vizuálně oddělte, přepnutí do koncentrace bude plynulejší ([předchozí článek 113 work-life balance](/sns-affiliate-loop/cs/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Návyky koncentrace
 
-- **Pomodoro technika": cykly 25 minut práce + 5 minut pauzy zvyšují koncentraci (předchozí článek 108 časová správa). Krátkými jednotkami můžete přepínat koncentraci.
+- **Pomodoro technika": cykly 25 minut práce + 5 minut pauzy zvyšují koncentraci ([předchozí článek 108 časová správa](/sns-affiliate-loop/cs/2026/12/09/iteration-108-home-office-scheduling/)). Krátkými jednotkami můžete přepínat koncentraci.
 - **Ponoření do jednoho úkolu": multitasking ukončete, určete čas pro koncentraci na jeden úkol. Zabraňte poklesu pozornosti při přepínání úkolů.
 - **Pravidelné nastavení koncentračního času": každé den blokujte čas, který můžete věnovat koncentraci, upevněte ho jako plán. Neprerušitelný koncentrační čas s pocitem splnění je důležitý.
 - **Kontrola prostředí pro koncentraci": před koncentrací ověřte prostředí (osvětlení, hluk, upozornění), zda nebrání koncentraci.
@@ -36,7 +36,7 @@ Přechodem na práci z domova zmizelo fyzické prostředí kanceláře, které p
 
 ## Obnova po koncentraci
 
-- **Hluboký odpočinek": po dlouhé koncentraci proveďte vhodnou pauzu (předchozí článek 111 přestávky) a cvičení (předchozí článek 102 protahování), resetujte koncentraci.
+- **Hluboký odpočinek": po dlouhé koncentraci proveďte vhodnou pauzu (předchozí článek 111 přestávky) a cvičení ([předchozí článek 102 protahování](/sns-affiliate-loop/cs/2026/12/09/iteration-102-home-office-stretch/)), resetujte koncentraci.
 - **Zpětný pohled": ohodnoťte efekt koncentrační relace, využijte pro zlepšení koncentrace.
 
 ## Shrnutí

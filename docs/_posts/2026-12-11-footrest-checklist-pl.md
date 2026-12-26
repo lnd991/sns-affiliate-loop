@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy długiej pracy przy biurku warto rozważyć podnóżek, aby lepiej ułożyć stopy. Przed jego ustawieniem ważne jest sprawdzenie wysokości krzesła, ułożenia stóp i sposobu regulacji kąta. Wybór krzesła opisuje artykuł o krzesłach do pracy zdalnej, a poprawę postawy artykuł o postawie przy pracy zdalnej.
+Przy długiej pracy przy biurku warto rozważyć podnóżek, aby lepiej ułożyć stopy. Przed jego ustawieniem ważne jest sprawdzenie wysokości krzesła, ułożenia stóp i sposobu regulacji kąta. Wybór krzesła opisuje artykuł o [krzesłach do pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-077-home-office-chair/), a poprawę postawy artykuł o postawie przy pracy zdalnej.
 
 ## Co sprawdzić przed zakupem
 

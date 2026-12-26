@@ -63,9 +63,9 @@ If you won't renew, or want to review the terms, briefly explain the reason and 
 - Send notice the specified way and keep the send date and replies
 - If not renewing, tell them early, including handover and settlement
 
-Related articles: checking an invoice before issuing it, and [checking invoicing practice when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/).
+Related articles: [checking an invoice before issuing it](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/), and [checking invoicing practice when working from home](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/).
 
-Related reading: Checking a contract before stamping it, and [what to check before calling to chase a payment](/sns-affiliate-loop/en/2026/12/15/payment-reminder-call/).
+Related reading: [Checking a contract before stamping it](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/), and [what to check before calling to chase a payment](/sns-affiliate-loop/en/2026/12/15/payment-reminder-call/).
 
 ## References
 

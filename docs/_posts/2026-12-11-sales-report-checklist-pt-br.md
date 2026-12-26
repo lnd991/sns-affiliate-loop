@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%B2%E4%B8%8A%E5%A0%B1%E5%91%
 affiliate_advertiser: "Amazon"
 ---
 
-No relatório de vendas, a leitura muda conforme quais números são somados e com quem, e como, o conteúdo é compartilhado. Antes de totalizar, alinhar o escopo dos dados e os cortes de período facilita evitar divergências de números depois. Para os números por semana, veja também a verificação antes de elaborar o relatório semanal; para como comunicar o conteúdo resumido, veja também a verificação antes de elaborar um relatório.
+No relatório de vendas, a leitura muda conforme quais números são somados e com quem, e como, o conteúdo é compartilhado. Antes de totalizar, alinhar o escopo dos dados e os cortes de período facilita evitar divergências de números depois. Para os números por semana, veja também [a verificação antes de elaborar o relatório semanal](/sns-affiliate-loop/pt-br/2026/12/11/weekly-report-checklist/); para como comunicar o conteúdo resumido, veja também [a verificação antes de elaborar um relatório](/sns-affiliate-loop/pt-br/2026/12/11/report-checklist/).
 
 ## Itens a confirmar antes da totalização
 

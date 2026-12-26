@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CZ6WCHGF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere crear etiquetas para organizar, puede plantearse instalar una impresora de etiquetas. Antes de elegirla, es importante comprobar qué va a imprimir y el tipo de cinta. Para organizar el escritorio en el trabajo desde casa, consulte también Organización del escritorio en el trabajo desde casa, y para organizar documentos en papel, consulte [Comprobaciones antes de instalar una destructora de documentos](/sns-affiliate-loop/es/2026/12/11/shredder-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere crear etiquetas para organizar, puede plantearse instalar una impresora de etiquetas. Antes de elegirla, es importante comprobar qué va a imprimir y el tipo de cinta. Para organizar el escritorio en el trabajo desde casa, consulte también [Organización del escritorio en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-087-home-office-desk-organization/), y para organizar documentos en papel, consulte [Comprobaciones antes de instalar una destructora de documentos](/sns-affiliate-loop/es/2026/12/11/shredder-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

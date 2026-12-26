@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=phone%20forwarding&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando se concentra en el trabajo en casa, puede que la respuesta a las llamadas laborales quede relegada. Si utiliza la desviación de llamadas, definir de antemano el destino de desviación, el horario de atención y el método de registro de mensajes puede evitar que se pase por alto alguna llamada. Consulte también la atención a clientes en el teletrabajo y, para ajustar el horario, [cómo programar reuniones](/sns-affiliate-loop/es/2026/12/11/meeting-scheduling-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando se concentra en el trabajo en casa, puede que la respuesta a las llamadas laborales quede relegada. Si utiliza la desviación de llamadas, definir de antemano el destino de desviación, el horario de atención y el método de registro de mensajes puede evitar que se pase por alto alguna llamada. Consulte también [la atención a clientes en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-127-home-office-client/) y, para ajustar el horario, [cómo programar reuniones](/sns-affiliate-loop/es/2026/12/11/meeting-scheduling-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de su uso
 

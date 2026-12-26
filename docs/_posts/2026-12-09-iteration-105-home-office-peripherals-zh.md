@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 - 尽可能将电源线与数据线分开
 - 将多余的线缆宽松束起并固定
 
-有关布线的详细内容，请参考[线缆整理文章](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)；有关电源方面的确认，请参考[电源与插座文章](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)。
+有关布线的详细内容，请参考[线缆整理文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-085-home-office-cable-management/)；有关电源方面的确认，请参考[电源与插座文章](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-083-home-office-power/)。
 
 ## 总结
 

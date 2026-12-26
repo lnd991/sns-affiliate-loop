@@ -55,11 +55,11 @@ Se só repetir o mesmo treino, fica fraca a sensação de estar crescendo. Combi
 
 ## Com o registro de 1 linha, guarde "o que passou a conseguir"
 
-No fim de cada sessão, escreva em uma linha: a data, o que fez e uma coisa que passou a conseguir. Basta uma pequena mudança como "uma frase que não conseguia entender na semana passada, conseguiu". Com o registro, quando sentir que não está crescendo, é possível rever o que de fato se acumulou. A forma de registrar está reunida no artigo de confirmação ao registrar o tempo de estudo. Uma ideia é usar, como confirmação de posição a cada poucos meses, um material em que se confirme em lista o que se consegue, como a lista Can-do do Eiken.
+No fim de cada sessão, escreva em uma linha: a data, o que fez e uma coisa que passou a conseguir. Basta uma pequena mudança como "uma frase que não conseguia entender na semana passada, conseguiu". Com o registro, quando sentir que não está crescendo, é possível rever o que de fato se acumulou. A forma de registrar está reunida no [artigo de confirmação ao registrar o tempo de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/). Uma ideia é usar, como confirmação de posição a cada poucos meses, um material em que se confirme em lista o que se consegue, como a lista Can-do do Eiken.
 
 ## Quando interromper, não volte ao zero
 
-Em períodos ocupados ou dias com a saúde ruim, o estudo inevitavelmente fica em branco. Nesse momento recomeçar do primeiro capítulo facilita desistir de novo. A volta é de logo antes do ponto em que parou, e no primeiro dia de retomada decida que serão só 5 minutos. Mesmo descansando 1 dia, faça metade no dia seguinte e evite deixar 2 dias seguidos em branco. A forma de separar o motivo da parada e os passos da retomada são tratados em detalhe no artigo sobre a retomada do estudo de inglês depois de desistir.
+Em períodos ocupados ou dias com a saúde ruim, o estudo inevitavelmente fica em branco. Nesse momento recomeçar do primeiro capítulo facilita desistir de novo. A volta é de logo antes do ponto em que parou, e no primeiro dia de retomada decida que serão só 5 minutos. Mesmo descansando 1 dia, faça metade no dia seguinte e evite deixar 2 dias seguidos em branco. A forma de separar o motivo da parada e os passos da retomada são tratados em detalhe no [artigo sobre a retomada do estudo de inglês depois de desistir](/sns-affiliate-loop/pt-br/2026/12/15/english-restart/).
 
 ## Resumo
 

@@ -48,7 +48,7 @@ A TP-Link orienta evitar espelhos, grandes pecas metalicas, paredes e armarios, 
 
 ## Ao mudar o local, compare nas mesmas condicoes
 
-Se mudar varias condicoes de uma vez, nao se sabe o que funcionou. Mude local, altura e direcao um por vez, e compare no mesmo terminal, lugar e horario. Anotando os locais e valores antes e depois, fica facil voltar atras. Usar uma regua de tomadas facilita o ajuste (TP-Link). Separando os SSIDs do principal e do repetidor, fica mais facil ver a qual esta conectado (TP-Link). Para revisar configuracoes, veja tambem [revisar as configuracoes do repetidor].
+Se mudar varias condicoes de uma vez, nao se sabe o que funcionou. Mude local, altura e direcao um por vez, e compare no mesmo terminal, lugar e horario. Anotando os locais e valores antes e depois, fica facil voltar atras. Usar uma regua de tomadas facilita o ajuste (TP-Link). Separando os SSIDs do principal e do repetidor, fica mais facil ver a qual esta conectado (TP-Link). Para revisar configuracoes, veja tambem [revisar as configuracoes do repetidor](/sns-affiliate-loop/pt-br/2026/12/15/repeater-settings-review/).
 
 ## Se mesmo assim nao melhorar
 

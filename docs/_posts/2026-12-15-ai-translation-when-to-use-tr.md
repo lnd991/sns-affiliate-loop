@@ -44,7 +44,7 @@ Yabancı yazı, kılavuz ve başvurunun özgün metnini okurken yapay zekâ çev
 
 ## Aktarılacak metni taslak çeviri yapıp insan bitirir
 
-E-posta, sohbet, teşekkür ve takvim düzenleme gibi karşı tarafın okuyacağı metinlerde yapay zekâ çevirisini olduğu gibi göndermeyin; taslak çeviri olarak kullanın. Yapay zekâ grameri düzeltmede yetkin olsa bile hitabın ayırımı, nezaketin derecesi ve kültürel anlatım farkı kalma eğilimindedir. Bir kez ters dile çevirip anlamın uyuşup uyuşmadığını sağlayın; sesli okuduktan sonra gönderirseniz tuhaflığı fark etmesi kolaylaşır. Özgün metnin verilme yöntemi ile kontrol sırası yapay zekâ çevirisini kullanmadan önce kontrol listesinde toplanmıştır.
+E-posta, sohbet, teşekkür ve takvim düzenleme gibi karşı tarafın okuyacağı metinlerde yapay zekâ çevirisini olduğu gibi göndermeyin; taslak çeviri olarak kullanın. Yapay zekâ grameri düzeltmede yetkin olsa bile hitabın ayırımı, nezaketin derecesi ve kültürel anlatım farkı kalma eğilimindedir. Bir kez ters dile çevirip anlamın uyuşup uyuşmadığını sağlayın; sesli okuduktan sonra gönderirseniz tuhaflığı fark etmesi kolaylaşır. Özgün metnin verilme yöntemi ile kontrol sırası [yapay zekâ çevirisini kullanmadan önce kontrol listesinde](/sns-affiliate-loop/tr/2026/12/12/ai-translation-review-checklist/) toplanmıştır.
 
 ## Sözleşme, başvuru ve yayımlanan metni insana verin
 

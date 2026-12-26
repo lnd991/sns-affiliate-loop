@@ -18,13 +18,13 @@ Er zijn veel mensen die inkomen genereren bij thuiswerk en bijwerk, maar als men
 ## Voorbereiding voor het starten van een bijwerk
 
 - **Doel en doelen van het bijwerk": verduidelijk het doel van het bijwerk (inkomensverhoging, ervaring, vaardigheidsverwerving), stel een doelbedrag in.
-- **Vaardigheden en middelen controleren": richting van bijwerk die huidige vaardigheden benut, controleer benodigde apparatuur (vorig artikel 105 randapparatuur, 112 ergonomische accessoires, 115 kosten).
+- **Vaardigheden en middelen controleren": richting van bijwerk die huidige vaardigheden benut, controleer benodigde apparatuur ([vorig artikel 105 randapparatuur](/sns-affiliate-loop/nl/2026/12/09/iteration-105-home-office-peripherals/), [112 ergonomische accessoires](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [115 kosten](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Juridische en fiscale controle": bij het starten van een bijwerk controleer de fiscale behandeling van inkomsten volgens type (bedrijfsinkomen of overig inkomen). Registratie- en aangiftevereiste bevestig bij een expert.
 
 ## Inrichting van de thuisongeving
 
-- **Werkruimte": reserveer een werkruimte voor het bijwerk, scheid helder van het hoofdwerk (vorig artikel 113 work-life balance). Richt een focusomgeving in (vorig artikel 117).
-- **Bureau en apparatuur": bereid benodigde apparatuur voor het bijwerk (vorig artikel 105, 112), richt een omgeving in die scheiding van gebruik voor hoofdwerk en bijwerk mogelijk maakt.
+- **Werkruimte": reserveer een werkruimte voor het bijwerk, scheid helder van het hoofdwerk ([vorig artikel 113 work-life balance](/sns-affiliate-loop/nl/2026/12/09/iteration-113-home-office-work-life-balance/)). Richt een focusomgeving in ([vorig artikel 117](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/)).
+- **Bureau en apparatuur": bereid benodigde apparatuur voor het bijwerk ([vorig artikel 105](/sns-affiliate-loop/nl/2026/12/09/iteration-105-home-office-peripherals/), [112](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/)), richt een omgeving in die scheiding van gebruik voor hoofdwerk en bijwerk mogelijk maakt.
 - **Tijdbeheer": op een geplande manier voer de verdeling van hoofdwerk- en bijwerktijd uit, reserveer een tijdblok voor het bijwerk.
 
 ## Manier om een bijwerk te beginnen
@@ -35,15 +35,15 @@ Er zijn veel mensen die inkomen genereren bij thuiswerk en bijwerk, maar als men
 
 ## Handhaving en ontwikkeling van het bijwerk
 
-- **Winstbeheer": winsten en kosten van het bijwerk (vorig artikel 115) correct beheren, fiscale verwerking uitvoeren.
+- **Winstbeheer": winsten en kosten van het bijwerk ([vorig artikel 115](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/)) correct beheren, fiscale verwerking uitvoeren.
 - **Schalingsoverweging": wanneer orderaantallen en know-how accumuleren, overweeg ontwikkelingsopties zoals schaalvergroting of teamvorming.
-- **Balans van bijwerk en hoofdwerk": als de belasting van het bijwerk toeneemt, kijk terug op de verdeling van tijd en winsten (vorig artikel 113 work-life balance).
+- **Balans van bijwerk en hoofdwerk": als de belasting van het bijwerk toeneemt, kijk terug op de verdeling van tijd en winsten ([vorig artikel 113 work-life balance](/sns-affiliate-loop/nl/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Samenvatting
 
 - Verduidelijk doel en doelen van het bijwerk, in de voorbereidingsfase een plan vastleggen
-- Inricht thuisongeving (vorig artikel 112, 117) voor bijwerk en hoofdwerk
-- Tijdbeheer en kostenbeheer (vorig artikel 115) nauwkeurig uitvoeren
+- Inricht thuisongeving ([vorig artikel 112](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [117](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/)) voor bijwerk en hoofdwerk
+- Tijdbeheer en kostenbeheer ([vorig artikel 115](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/)) nauwkeurig uitvoeren
 - Begin met kleine resultaten, verhog schaal stap voor stap
 - Balans van bijwerk en hoofdwerk handhaven voor duurzame voortzetting
 

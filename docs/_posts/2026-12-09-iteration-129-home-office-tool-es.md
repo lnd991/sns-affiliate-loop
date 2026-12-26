@@ -29,7 +29,7 @@ Al trabajar desde casa, en el teletrabajo y en trabajos secundarios, aprovechar 
 
 ## Integración del entorno en casa y las herramientas
 
-- **Entorno en casa y herramientas**: se integra el aprovechamiento de las herramientas con el entorno en casa (véase también El diseño integral del entorno de trabajo en casa) para aumentar la productividad.
+- **Entorno en casa y herramientas**: se integra el aprovechamiento de las herramientas con el entorno en casa (véase también [El diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) para aumentar la productividad.
 - **Gestión del tiempo y herramientas**: se integra el aprovechamiento de las herramientas con la gestión del tiempo (véase también [La gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) para aumentar la productividad.
 
 ## Resumen

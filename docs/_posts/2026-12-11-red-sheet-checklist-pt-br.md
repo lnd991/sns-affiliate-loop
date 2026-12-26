@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001BAFPZI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Em materiais de estudo, as palavras a memorizar são escritas em letras vermelhas e ocultadas com a folha vermelha sobreposta. Antes de comprar, fica mais fácil de escolher confirmando qual área se quer ocultar e se o tamanho da folha combina com o material. Para o mecanismo de ocultar texto, veja também o guia dos cartões de palavras; para marcas com cores, veja o guia das canetas fluorescentes.
+Em materiais de estudo, as palavras a memorizar são escritas em letras vermelhas e ocultadas com a folha vermelha sobreposta. Antes de comprar, fica mais fácil de escolher confirmando qual área se quer ocultar e se o tamanho da folha combina com o material. Para o mecanismo de ocultar texto, veja também [o guia dos cartões de palavras](/sns-affiliate-loop/pt-br/2026/12/11/flashcard-checklist/); para marcas com cores, veja [o guia das canetas fluorescentes](/sns-affiliate-loop/pt-br/2026/12/11/highlighter-checklist/).
 
 ## Itens a confirmar antes da compra
 

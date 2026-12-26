@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E7%B7%9ALAN%E5%AD%90%E6%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer conectar sem fio um PC de mesa ou um notebook antigo, um adaptador de rede sem fio permite a conexão sem aumentar a fiação. No adaptador, o uso muda conforme os padrões suportados e o local de inserção combinam com o equipamento. Para as configurações do roteador, veja também a verificação antes de comprar um roteador Wi-Fi móvel; para organizar a fiação, veja também a verificação antes de comprar um cabo de rede.
+Quando você quer conectar sem fio um PC de mesa ou um notebook antigo, um adaptador de rede sem fio permite a conexão sem aumentar a fiação. No adaptador, o uso muda conforme os padrões suportados e o local de inserção combinam com o equipamento. Para as configurações do roteador, veja também [a verificação antes de comprar um roteador Wi-Fi móvel](/sns-affiliate-loop/pt-br/2026/12/11/mobile-wifi-router-checklist/); para organizar a fiação, veja também [a verificação antes de comprar um cabo de rede](/sns-affiliate-loop/pt-br/2026/12/11/lan-cable-checklist/).
 
 ## Itens a confirmar antes da compra
 

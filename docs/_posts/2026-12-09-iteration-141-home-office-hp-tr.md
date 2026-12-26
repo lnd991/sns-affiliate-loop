@@ -30,7 +30,7 @@ Evde yapılan yan iş için web sitesi, bilgi yayınlama üssünüz olur. Burada
 ## Evden çalışma ve web sitesi işletimi
 
 - **Güncellemeyi alışkanlık haline getirmek**: Sitenin ihmal edilmiş hale gelmemesi için içeriği düzenli güncelleyin.
-- **Güvenlik**: SSL desteği ve yedekleme gibi temel güvenlik önlemlerini uygulayın (bkz. ayrıca evden çalışma güvenlik politikası).
+- **Güvenlik**: SSL desteği ve yedekleme gibi temel güvenlik önlemlerini uygulayın (bkz. ayrıca [evden çalışma güvenlik politikası](/sns-affiliate-loop/tr/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Analiz ve iyileştirme**: Ziyaretçi eğilimlerini kontrol edin ve sayfaları küçük adımlarla iyileştirin.
 
 ## Yayın sonrası gözden geçirme adımları

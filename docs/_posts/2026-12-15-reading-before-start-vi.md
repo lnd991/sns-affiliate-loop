@@ -61,7 +61,7 @@ Khi chọn sách, hãy xem cùng nhau năm xuất bản lần đầu và lần i
 
 Nếu vừa đọc vừa ghi chú, quyết định quy tắc trước. Khi chép nguyên văn văn bản người khác, kèm tên tác giả, tên sách, trang. Phạm vi sao chép hay phát tán sách đừng tự quyết, hãy xác nhận ở [trang hướng dẫn tổng hợp về chính sách bản quyền của Cục Văn hóa (Nhật Bản)](https://www.bunka.go.jp/seisaku/chosakuken/). Cách xử lý khác nhau giữa ghi chú riêng tư và văn bản công bố trên SNS hay công việc.
 
-Ghi chú không cần dài. Chỉ để lại 1 dòng "điều dùng được", "điều không cần" mỗi chương cũng là chỗ dựa khi xem lại sau. Khi đọc sách điện tử, nơi ghi chú còn lại khác nhau theo từng thiết bị, nên quyết định cả cách tổng hợp sau khi đọc xong. Cách học bằng sách điện tử được tổng hợp trong bài Công sức tiếp tục học bằng sách điện tử.
+Ghi chú không cần dài. Chỉ để lại 1 dòng "điều dùng được", "điều không cần" mỗi chương cũng là chỗ dựa khi xem lại sau. Khi đọc sách điện tử, nơi ghi chú còn lại khác nhau theo từng thiết bị, nên quyết định cả cách tổng hợp sau khi đọc xong. Cách học bằng sách điện tử được tổng hợp trong bài [Công sức tiếp tục học bằng sách điện tử](/sns-affiliate-loop/vi/2026/12/11/ebook-learning-habit/).
 
 ## Tóm tắt
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A page marker is a tool you slip thinly into the target page of a book or document to mark it. Before you start using one, deciding which pages you will clip it to and how you will store it when not in use makes things less confusing. Tools that mark paper in a similar way are covered in Bookmark before you buy and Sticky notes before you buy.
+A page marker is a tool you slip thinly into the target page of a book or document to mark it. Before you start using one, deciding which pages you will clip it to and how you will store it when not in use makes things less confusing. Tools that mark paper in a similar way are covered in [Bookmark before you buy](/sns-affiliate-loop/en/2026/12/11/bookmark-checklist/) and [Sticky notes before you buy](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/).
 
 ## Before you buy: what to check
 

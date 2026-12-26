@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do sprawdzania temperatury i wilgotności w pokoju możesz rozważyć termometr z higrometrem. Przed wyborem warto sprawdzić miejsce ustawienia i sposób odczytu. Sprzęt domowy związany z wilgotnością omawia też artykuł o nawilżaczu na biurko, a związany z powietrzem artykuł o małej oczyszczarce powietrza.
+Do sprawdzania temperatury i wilgotności w pokoju możesz rozważyć termometr z higrometrem. Przed wyborem warto sprawdzić miejsce ustawienia i sposób odczytu. Sprzęt domowy związany z wilgotnością omawia też artykuł o [nawilżaczu na biurko](/sns-affiliate-loop/pl/2026/12/11/desk-humidifier-checklist/), a związany z powietrzem artykuł o [małej oczyszczarce powietrza](/sns-affiliate-loop/pl/2026/12/11/air-purifier-checklist/).
 
 ## Co sprawdzić przed zakupem
 

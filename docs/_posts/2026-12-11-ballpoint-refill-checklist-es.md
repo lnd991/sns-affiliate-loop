@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando, tras seguir escribiendo, la tinta se vuelve más clara, hay la opción de cambiar solo la recarga sin cambiar el cuerpo. En las recargas, que encajen bien depende de si coinciden el modelo del cuerpo y la longitud de la recarga. Para elegir el cuerpo puede consultar [Antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/), y para recargar tinta, Antes de comprar tinta de pluma estilográfica. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando, tras seguir escribiendo, la tinta se vuelve más clara, hay la opción de cambiar solo la recarga sin cambiar el cuerpo. En las recargas, que encajen bien depende de si coinciden el modelo del cuerpo y la longitud de la recarga. Para elegir el cuerpo puede consultar [Antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/), y para recargar tinta, [Antes de comprar tinta de pluma estilográfica](/sns-affiliate-loop/es/2026/12/11/fountain-pen-ink-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarla
 

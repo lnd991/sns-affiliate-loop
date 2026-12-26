@@ -24,7 +24,7 @@ Tijdbeheer bij thuiswerk is in een omgeving die anders is dan kantoor, eigen beh
 ## Ontwerp van de dagelijkse routine
 
 - **Morgeninstelling": 's ochtends als eerste selecteert u de 1–3 belangrijkste taken (MIT: Most Important Tasks) en begint u daarmee wanneer de energie het hoogst is. E-mailcheck en sociale media verschuift u naar het einde van de ochtendroutine, om focusverlies te voorkomen.
-- **Middagpauze-activiteit": voor herstel van energie voor de middag, een wandeling of lichte strekking (vorig artikel 102), een gebalanceerde maaltijd. Van het scherm afgaan vermindert visuele vermoeiding en reset de stemming.
+- **Middagpauze-activiteit": voor herstel van energie voor de middag, een wandeling of lichte strekking ([vorig artikel 102](/sns-affiliate-loop/nl/2026/12/09/iteration-102-home-office-stretch/)), een gebalanceerde maaltijd. Van het scherm afgaan vermindert visuele vermoeiding en reset de stemming.
 - **Namiddagse taakverwerking": 's middags daalt de energie geneigd. Routinematig en administratief werk bundelen, creatief werk verschuiven naar de ochtend. Vermoeidheid voelen, korte pauze invoegen voor reset.
 - **Eind-van-de-dag-gewoonte": aan het einde van de dag kijkt u terug op voltooide taken, stelt u prioriteiten voor morgen. Bureau opruimen (vorig artikel 103) en To Do-lijst voor morgen aanmaken leidt tot vlotte start de volgende dag.
 

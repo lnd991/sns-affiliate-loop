@@ -17,7 +17,7 @@ Apabila meningkatkan kecekapan kerja di rumah, keseimbangan antara kerja dan keh
 
 ## Rutin Sebelum Mulai Kerja
 
-- **Penyusunan Meja": mengemas alat tulis dan dokumen dari kerja sebelum ini, menyediakan persekitaran meja yang bersih untuk kerja seterusnya. Kaedah dari artikel sebelum ini (103 pengurusan laci) mengekalkan meja minimum.
+- **Penyusunan Meja": mengemas alat tulis dan dokumen dari kerja sebelum ini, menyediakan persekitaran meja yang bersih untuk kerja seterusnya. Kaedah dari artikel sebelum ini ([103 pengurusan laci](/sns-affiliate-loop/ms/2026/12/09/iteration-103-home-office-drawer-organization/)) mengekalkan meja minimum.
 - **Penetapan Matlamat": mengecilkan tugas keutamaan hari ini kepada 3 sahaja, menjelaskan apa dan bila akan disiapkan. Tugasan besar dibahagikan kepada langkah-langkah kecil, memvisualkan kemajuan.
 - **Pelanan Blok Masa": dalam kalendar, rancang masa kerja dan masa rehat. Kerja berterusan 90 minit diikuti rehat 10–15 minit, teknik Pomodoro klasik, memudahkan ketekunan.
 

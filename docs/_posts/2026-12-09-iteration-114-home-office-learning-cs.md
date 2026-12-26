@@ -23,7 +23,7 @@ Při práci z domova a vedlejší práci se neustále učit novým dovednostem s
 
 ## Návrh učebních návyků
 
-- **Zajištění pravidelného učebního času": každý den/každý týden fixujte čas věnovaný učení. Práce z domova uspořádejte prostředí pro koncentraci za deskou (předchozí článek 112) a zablokujte čas pro učení.
+- **Zajištění pravidelného učebního času": každý den/každý týden fixujte čas věnovaný učení. Práce z domova uspořádejte prostředí pro koncentraci za deskou ([předchozí článek 112](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) a zablokujte čas pro učení.
 - **Začněte s malými návyky": 15 minut denně, začněte s množstvím snadným k začátku, nahromaděte jako udržitelný návyk. Nezávislost na motivaci, důležité je udržet jako návyk.
 - **Uspořádání učebního prostředí": zajistěte prostor a nástroje pro učení (předchozí článek 112 ergonomické akscesory), udržujte prostředí pro soustředěné učení.
 - **Zpětný pohled a záznam": zaznamenávejte obsah učení a pokrok, pravidelně se podívejte zpět. Efektivní jako mechanismus zvyknutí.

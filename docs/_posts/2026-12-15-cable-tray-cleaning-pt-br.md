@@ -46,7 +46,7 @@ Primeiro retire a poeira da parte de cima e do interior da bandeja com pano seco
 
 ## Limpeza com pano bem torcido
 
-Depois de tirar a poeira, limpe a bandeja com pano umedecido e bem torcido. Não borrife detergente ou água na bandeja ou nos plugues: no pano. Com detergente neutro, retire o resíduo com pano úmido. Não deixe gotas nas lâminas dos plugues e nas entradas do filtro, seque por completo e só então recoloque. Ao escolher a bandeja também, use a "facilidade de limpeza" da "Conferência antes da bandeja de cabos" como critério.
+Depois de tirar a poeira, limpe a bandeja com pano umedecido e bem torcido. Não borrife detergente ou água na bandeja ou nos plugues: no pano. Com detergente neutro, retire o resíduo com pano úmido. Não deixe gotas nas lâminas dos plugues e nas entradas do filtro, seque por completo e só então recoloque. Ao escolher a bandeja também, use a "facilidade de limpeza" da "[Conferência antes da bandeja de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-tray-checklist/)" como critério.
 
 ## Inspecione anomalias de plugues e filtro
 
@@ -54,7 +54,7 @@ A NITE lista como pontos de checagem dos equipamentos de fiação: remover a poe
 
 ## Ao recolocar, não encha demais os cabos
 
-Terminada a limpeza, recoloque os cabos na bandeja. Separe na medida do possível cabos de energia e de dados, e não aperte o comprimento sobrando. A NITE alerta que a fiação em polvo passando do consumo máximo pode pegar fogo, e orienta evitar ao máximo extensões em equipamentos de alto consumo. Mesmo com tampa, não encha os cabos a ponto de a tampa flutuar. A organização da fiação está detalhada no artigo de organização de cabos no trabalho remoto.
+Terminada a limpeza, recoloque os cabos na bandeja. Separe na medida do possível cabos de energia e de dados, e não aperte o comprimento sobrando. A NITE alerta que a fiação em polvo passando do consumo máximo pode pegar fogo, e orienta evitar ao máximo extensões em equipamentos de alto consumo. Mesmo com tampa, não encha os cabos a ponto de a tampa flutuar. A organização da fiação está detalhada no [artigo de organização de cabos no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/).
 
 ## Diretriz de inspeção
 

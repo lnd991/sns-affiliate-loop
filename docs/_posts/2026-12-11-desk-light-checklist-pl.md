@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W przypadku lampki na biurko miejsce ustawienia i wybór modelu zależą od tego, jak szeroko ma oświetlać obszar pracy i materiały. Najpierw sprawdź na biurku, co chcesz oświetlić, i upewnij się, że w miejscu ustawienia lampki jest dość wolnego miejsca. Oświetlenie biurka ma różne zastosowania: wokół ekranu sprawdź „Listwę świetlną na monitor przed zakupem”, a do czytania przy ręku „Lampkę do książek przed zakupem”.
+W przypadku lampki na biurko miejsce ustawienia i wybór modelu zależą od tego, jak szeroko ma oświetlać obszar pracy i materiały. Najpierw sprawdź na biurku, co chcesz oświetlić, i upewnij się, że w miejscu ustawienia lampki jest dość wolnego miejsca. Oświetlenie biurka ma różne zastosowania: wokół ekranu sprawdź „[Listwę świetlną na monitor przed zakupem](/sns-affiliate-loop/pl/2026/12/11/monitor-light-bar-checklist/)”, a do czytania przy ręku „[Lampkę do książek przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-light-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Po ustaleniu rozmieszczenia biurka sprawdź kolejno następujące elementy.
 
 Po ustawieniu sprawdź podczas rzeczywistej pracy, czy światło dociera do rąk i materiałów. Zmień przyciemnienie i temperaturę barwową, a potem sprawdź, czy lampka stoi w miejscu wygodnym do obsługi. Jeśli kabel zasilania zaczepia o kubek na długopisy lub dokumenty, najpierw uporządkuj jego prowadzenie.
 
-Możesz też sprawdzić powiązany artykuł: Lampa zaciskowa przed zakupem — miejsce mocowania i obszar oświetlenia.
+Możesz też sprawdzić powiązany artykuł: [Lampa zaciskowa przed zakupem — miejsce mocowania i obszar oświetlenia](/sns-affiliate-loop/pl/2026/12/11/clip-light-checklist/).
 
 ## Podsumowanie
 

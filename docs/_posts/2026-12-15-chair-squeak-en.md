@@ -67,7 +67,7 @@ If the sound remains after tightening, look for spots where wood rubs on wood or
 
 For the relationship between chair and posture, see [posture for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/); for the room environment as a whole, see [setting up a home office environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/).
 
-Related reading: [When your desk humidifier produces no mist](/sns-affiliate-loop/en/2026/12/15/desk-humidifier-no-mist/), [Labeling what is in your drawers](/sns-affiliate-loop/en/2026/12/15/desk-drawer-labeling/), and Checking an indoor plant before repotting.
+Related reading: [When your desk humidifier produces no mist](/sns-affiliate-loop/en/2026/12/15/desk-humidifier-no-mist/), [Labeling what is in your drawers](/sns-affiliate-loop/en/2026/12/15/desk-drawer-labeling/), and [Checking an indoor plant before repotting](/sns-affiliate-loop/en/2026/12/15/plant-repotting-check/).
 
 ## References
 

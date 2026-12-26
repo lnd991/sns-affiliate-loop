@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/ai-article-writing-checklist/
 ---
 
-I při vytváření návrhu pomocí nástrojů pro tvorbu článků pomocí AI je nutné, aby postup kontroly před publikováním provedl člověk. Zejména u čísel a vlastních jmen ověřte základy a u formulací zobrazení a podmínek zkontrolujte, zda nejsou v rozporu se skutečným obsahem. Pro plánování obsahu se podívejte na [postup content marketingu](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/), pro kontrolu článků s reklamou na [zobrazení, obsah a ověření spolupráce před vložením affiliate reklamy do článku](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/).
+I při vytváření návrhu pomocí nástrojů pro tvorbu článků pomocí AI je nutné, aby postup kontroly před publikováním provedl člověk. Zejména u čísel a vlastních jmen ověřte základy a u formulací zobrazení a podmínek zkontrolujte, zda nejsou v rozporu se skutečným obsahem. Pro plánování obsahu se podívejte na [postup content marketingu](/sns-affiliate-loop/cs/2026/12/09/iteration-132-home-office-content-marketing/), pro kontrolu článků s reklamou na [zobrazení, obsah a ověření spolupráce před vložením affiliate reklamy do článku](/sns-affiliate-loop/cs/2026/12/10/iteration-142-affiliate-advertising-checklist/).
 
 ## Položky kontroly před publikováním
 

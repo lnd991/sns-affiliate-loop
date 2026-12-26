@@ -53,7 +53,7 @@ Carregar enquanto continua navegacao por GPS, jogos ou gravacao de video soma as
 
 ## Sinais de anomalia: expansao, cheiro estranho, deformacao
 
-Se houver expansao, deformacao, cheiro estranho, mudanca de cor ou calor anormal, interrompa o uso e o carregamento. Tambem e importante nao pressionar a parte expandida nem desmontar o aparelho. O Ministerio da Economia, Comercio e Industria do Japao alerta que o aparelho pode ser danificado por impacto forte ou pressao e aquecer ou pegar fogo depois de um tempo, e pede para interromper o uso de produtos que cairam. Como lidar com o aparelho expandido esta resumido no guia do que fazer quando a bateria incha.
+Se houver expansao, deformacao, cheiro estranho, mudanca de cor ou calor anormal, interrompa o uso e o carregamento. Tambem e importante nao pressionar a parte expandida nem desmontar o aparelho. O Ministerio da Economia, Comercio e Industria do Japao alerta que o aparelho pode ser danificado por impacto forte ou pressao e aquecer ou pegar fogo depois de um tempo, e pede para interromper o uso de produtos que cairam. Como lidar com o aparelho expandido esta resumido no [guia do que fazer quando a bateria incha](/sns-affiliate-loop/pt-br/2026/12/15/laptop-battery-swelling/).
 
 Em caso de inicio de fogo, o NITE orienta apagar com grande volume de agua e acionar o 119 com o aparelho submerso na medida do possivel.
 

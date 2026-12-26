@@ -39,7 +39,7 @@ A desktop PC problem can't be judged from "the case is hot" alone. Intel lists o
 
 ## Secure placement and intake/exhaust
 
-Don't put the case directly on the floor, and don't press it against a wall or shelf. Intel describes typical ATX airflow as "intake at the front, exhaust at the rear" and "intake at the bottom, exhaust at the top," and recommends placing it where air flows well and using it in an air-conditioned room in summer. Check that the intake and exhaust directions are not reversed, and that the case door or cover isn't left closed. Managing the room temperature itself is organized in Summer room temperature and PC heat measures. Even for desktops, Apple publishes the Mac mini operating temperature as 10–35°C and relative humidity as 5–90% (non-condensing), so it is safer not to push it during hours when the room is outside that range.
+Don't put the case directly on the floor, and don't press it against a wall or shelf. Intel describes typical ATX airflow as "intake at the front, exhaust at the rear" and "intake at the bottom, exhaust at the top," and recommends placing it where air flows well and using it in an air-conditioned room in summer. Check that the intake and exhaust directions are not reversed, and that the case door or cover isn't left closed. Managing the room temperature itself is organized in [Summer room temperature and PC heat measures](/sns-affiliate-loop/en/2026/12/15/iteration-159-desk-summer-heat/). Even for desktops, Apple publishes the Mac mini operating temperature as 10–35°C and relative humidity as 5–90% (non-condensing), so it is safer not to push it during hours when the room is outside that range.
 
 ## Remove dust from the intake and exhaust
 

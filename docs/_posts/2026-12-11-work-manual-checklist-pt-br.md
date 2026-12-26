@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A5%AD%E5%8B%99%E3%83%9E%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-O manual de trabalho só se torna útil quando é atualizado nas mãos de quem usa, não terminando com a criação. Antes de começar a escrever, decidir até qual procedimento incluir e quem reflete as mudanças, e como, reduz as correções posteriores. Para listar os procedimentos, veja também a verificação antes de criar um documento de procedimentos; para compartilhar com os envolvidos, veja também a verificação antes de redigir atas.
+O manual de trabalho só se torna útil quando é atualizado nas mãos de quem usa, não terminando com a criação. Antes de começar a escrever, decidir até qual procedimento incluir e quem reflete as mudanças, e como, reduz as correções posteriores. Para listar os procedimentos, veja também [a verificação antes de criar um documento de procedimentos](/sns-affiliate-loop/pt-br/2026/12/11/procedure-checklist/); para compartilhar com os envolvidos, veja também [a verificação antes de redigir atas](/sns-affiliate-loop/pt-br/2026/12/11/minutes-checklist/).
 
 ## Itens a confirmar antes da criação
 

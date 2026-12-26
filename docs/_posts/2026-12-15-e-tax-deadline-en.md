@@ -41,7 +41,7 @@ e-Tax is the sending channel; the deadlines themselves are set by tax type and p
 
 The income tax final return period is, in principle, February 16 to March 15 of the following year, and the filing and payment deadline is in principle March 15 (National Tax Agency No.2020). Sending via e-Tax completes the filing, but payment remains separate. Check whether payment is done together with the send result.
 
-Returns aimed only at a refund may have a different period, so organize your own case with something like [Checking whether a side job requires a tax return].
+Returns aimed only at a refund may have a different period, so organize your own case with something like [Checking whether a side job requires a tax return](/sns-affiliate-loop/en/2026/12/15/side-job-filing-required-check/).
 
 ## Estimated tax prepayment is twice a year
 
@@ -53,7 +53,7 @@ With direct debit (furikae nozei), the amount for your return or estimated tax i
 
 ## e-Tax reception hours and a record of sending
 
-e-Tax is available 24 hours except during maintenance, but some procedures are limited to 8:30 to 24:00. Reception hours can change, so don't send everything right before the deadline; send a few days early with time to spare. After sending, check the reception result and the message box, and save them with a copy of the return. Preparation by payment method is organized in [Checking tax payment methods].
+e-Tax is available 24 hours except during maintenance, but some procedures are limited to 8:30 to 24:00. Reception hours can change, so don't send everything right before the deadline; send a few days early with time to spare. After sending, check the reception result and the message box, and save them with a copy of the return. Preparation by payment method is organized in [Checking tax payment methods](/sns-affiliate-loop/en/2026/12/15/tax-payment-method-check/).
 
 ## Make a list for the year
 

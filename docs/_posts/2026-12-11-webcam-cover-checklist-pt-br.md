@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Se você cobre a câmera após terminar uma chamada, pode considerar adquirir uma tampa de webcam. Antes de escolher, é importante confirmar a forma de fixação e como abrir e fechar. Para verificar o que envolve a câmera, consulte também o guia de webcam para trabalho em casa; para o tratamento de informações, consulte também o guia de medidas de segurança da informação para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Se você cobre a câmera após terminar uma chamada, pode considerar adquirir uma tampa de webcam. Antes de escolher, é importante confirmar a forma de fixação e como abrir e fechar. Para verificar o que envolve a câmera, consulte também [o guia de webcam para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-092-home-office-webcam/); para o tratamento de informações, consulte também [o guia de medidas de segurança da informação para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-075-home-office-security/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

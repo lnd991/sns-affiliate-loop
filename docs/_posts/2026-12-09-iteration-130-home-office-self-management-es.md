@@ -29,8 +29,8 @@ En el trabajo desde casa como teletrabajo o actividad secundaria, la autogestió
 
 ## Integración del entorno doméstico y la autogestión
 
-- **Entorno doméstico y autogestión**: integrar el entorno doméstico (véase también Diseño integral del entorno de trabajo en el teletrabajo) y la autogestión para apoyar la gestión de uno mismo.
-- **Gestión del estrés y autogestión**: integrar la gestión del estrés (véase también Gestión del estrés en el teletrabajo) y la autogestión para compatibilizar la salud física y mental con la productividad.
+- **Entorno doméstico y autogestión**: integrar el entorno doméstico (véase también [Diseño integral del entorno de trabajo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) y la autogestión para apoyar la gestión de uno mismo.
+- **Gestión del estrés y autogestión**: integrar la gestión del estrés (véase también [Gestión del estrés en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-124-home-office-stress/)) y la autogestión para compatibilizar la salud física y mental con la productividad.
 
 ## Resumen
 

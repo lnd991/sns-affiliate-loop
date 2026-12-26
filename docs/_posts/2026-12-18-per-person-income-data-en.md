@@ -43,7 +43,7 @@ Three points stand out.
 | The role of assets | Plan asset drawdown as you shift to pensions |
 | Continuing from home | Prepare remote work you can keep doing in your 70s |
 
-See also: the distribution of income, data showing 31.9% elderly households, and the average and median of household income.
+See also: [the distribution of income](/sns-affiliate-loop/en/2026/12/18/income-distribution-data/), [data showing 31.9% elderly households](/sns-affiliate-loop/en/2026/12/17/elderly-household-data/), and [the average and median of household income](/sns-affiliate-loop/en/2026/12/17/household-income-survey-2026/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: the distribution of income, data showing 31.9% elderly households, and
 - 3.34 million for 60–69 vs. 2.041 million for 70+
 - Plan for the pension transition in advance
 
-Also worth reading: prices of daily necessities
+Also worth reading: [prices of daily necessities](/sns-affiliate-loop/en/2026/12/18/daily-goods-price-data/)
 
 ## References
 

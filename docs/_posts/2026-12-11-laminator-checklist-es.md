@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si va a envolver documentos con película, puede plantearse introducir una laminadora. Antes de elegirla, es importante comprobar el alcance de los documentos a laminar y la ubicación. Para guardar documentos, consulte también [Comprobaciones antes de introducir una carpeta portadocumentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/); para preparar tarjetas de visita para el trabajo, consulte también Procedimiento de pedido de tarjetas de visita para el trabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a envolver documentos con película, puede plantearse introducir una laminadora. Antes de elegirla, es importante comprobar el alcance de los documentos a laminar y la ubicación. Para guardar documentos, consulte también [Comprobaciones antes de introducir una carpeta portadocumentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/); para preparar tarjetas de visita para el trabajo, consulte también [Procedimiento de pedido de tarjetas de visita para el trabajo](/sns-affiliate-loop/es/2026/12/11/business-card-ordering-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

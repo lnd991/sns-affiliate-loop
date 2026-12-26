@@ -60,7 +60,7 @@ Trước khi đăng ký, lưu trang khóa bằng PDF hay ảnh màn hình. Xác 
 
 ## Trong khi học để lại ghi chú học 1 dòng
 
-Ngày học, viết mỗi thứ 1 dòng: ngày, chương, điều làm được, điều không hiểu. Cỡ "Chương 3 cách làm bảng xong. Không rõ nghĩa của gộp ô" là đủ. Cách đo thời gian tham khảo bài Xác nhận cách ghi lại thời gian học. Câu hỏi và trả lời nếu dán cùng ghi chú đó, khi đọc lại còn bối cảnh.
+Ngày học, viết mỗi thứ 1 dòng: ngày, chương, điều làm được, điều không hiểu. Cỡ "Chương 3 cách làm bảng xong. Không rõ nghĩa của gộp ô" là đủ. Cách đo thời gian tham khảo bài [Xác nhận cách ghi lại thời gian học](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/). Câu hỏi và trả lời nếu dán cùng ghi chú đó, khi đọc lại còn bối cảnh.
 
 ## Ngày nhận chứng chỉ hoàn thành và biên lai thì lấy ra ngay
 
@@ -83,7 +83,7 @@ Chỉ lưu thì chưa chắc bản ghi còn lại. Nửa năm một lần, vừa
 - Chứng chỉ hoàn thành và biên lai ngày nhận lưu PDF, xác nhận tên và ngày
 - Thống nhất tên file và nơi lưu, nửa năm một lần mở thực tế xác nhận
 
-Các bài đọc kèm: Cách để lại bản ghi khóa video — sắp xếp ghi chú và ôn tập không kết thúc chỉ ở mức xem; Cách để lại bản ghi hội thoại tiếng Anh trực tuyến — nối diễn đạt được sửa sang lần tiếp; Cách để lại bản ghi sách điện tử — gom highlight, ghi chú, lịch sử mua về trong tay.
+Các bài đọc kèm: Cách để lại bản ghi khóa video — sắp xếp ghi chú và ôn tập không kết thúc chỉ ở mức xem; Cách để lại bản ghi hội thoại tiếng Anh trực tuyến — nối diễn đạt được sửa sang lần tiếp; [Cách để lại bản ghi sách điện tử — gom highlight, ghi chú, lịch sử mua về trong tay](/sns-affiliate-loop/vi/2026/12/15/ebook-record/).
 
 ## Tài liệu tham khảo
 

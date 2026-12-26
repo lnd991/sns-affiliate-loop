@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Kredki ołówkowe przydają się, gdy chcesz rozdzielić zapiski w notesie lub pokolorować rysunki: kolory pozwalają rozróżnić znaczenia, więc później łatwiej wrócić do treści. Zbyt duży zestaw kolorów utrudnia wybór, dlatego najpierw ustal, których kolorów używasz, a dopiero potem je skompletuj. O narzędziach do temperowania przeczytasz w artykule o temperówce, a o poprawianiu zapisów w artykule o gumce.
+Kredki ołówkowe przydają się, gdy chcesz rozdzielić zapiski w notesie lub pokolorować rysunki: kolory pozwalają rozróżnić znaczenia, więc później łatwiej wrócić do treści. Zbyt duży zestaw kolorów utrudnia wybór, dlatego najpierw ustal, których kolorów używasz, a dopiero potem je skompletuj. O narzędziach do temperowania przeczytasz w artykule o [temperówce](/sns-affiliate-loop/pl/2026/12/11/pencil-sharpener-checklist/), a o poprawianiu zapisów w artykule o [gumce](/sns-affiliate-loop/pl/2026/12/11/eraser-checklist/).
 
 ## Co sprawdzić przed zakupem
 

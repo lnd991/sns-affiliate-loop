@@ -23,19 +23,19 @@ Při práci z domova a vedlejší práci jsou stresové faktory odlišné od kan
 
 ## Zvyšování wellness
 
-- **Odpočinek a regenerace": po dlouhé práci proveďte vhodný odpočinek a regeneraci (předchozí článek 111 přestávky, 102 protahování).
+- **Odpočinek a regenerace": po dlouhé práci proveďte vhodný odpočinek a regeneraci (předchozí článek 111 přestávky, [102 protahování](/sns-affiliate-loop/cs/2026/12/09/iteration-102-home-office-stretch/)).
 - **Cvičení a rytmus": pravidelným cvičením a fyzickou aktivitou udržujte zdraví těla i duše.
 - **Mindfulness": mindfulness, meditaci atd. techniky zapojte, spravujte stres.
 
 ## Prostředí a wellness
 
 - **Pohodlí prostředí": osvětlení, hluk, teplota atd., prostředí práce ovlivňuje wellness, uvědomte si to. Zajistěte pohodlné prostředí.
-- **Zajištění soukromého prostoru": při práci z domova chybí soukromý prostor. Zajistěte prostor pro odpočinek (předchozí článek 113 work-life balance).
+- **Zajištění soukromého prostoru": při práci z domova chybí soukromý prostor. Zajistěte prostor pro odpočinek ([předchozí článek 113 work-life balance](/sns-affiliate-loop/cs/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Integrace domovského prostředí a správy stresu
 
-- **Prostředí a stres": domovské prostředí (předchozí článek 122 celkový návrh) a správu stresu integrujte, zajistěte prostředí snižující stres.
-- **Práce a wellness": návrh práce (předchozí článek 123 produktivita a kvalita) a wellness integrujte, vyvažte produktivitu a zdraví.
+- **Prostředí a stres": domovské prostředí ([předchozí článek 122 celkový návrh](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/)) a správu stresu integrujte, zajistěte prostředí snižující stres.
+- **Práce a wellness": návrh práce ([předchozí článek 123 produktivita a kvalita](/sns-affiliate-loop/cs/2026/12/09/iteration-123-home-office-productivity/)) a wellness integrujte, vyvažte produktivitu a zdraví.
 
 ## Shrnutí
 

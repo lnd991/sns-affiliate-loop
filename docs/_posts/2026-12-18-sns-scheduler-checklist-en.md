@@ -40,7 +40,7 @@ A scheduler is a tool for turning posting into a system. Choose by each network'
 
 Two weeks in, check whether failed scheduled posts and cut-off text are at zero. If failure alerts don't arrive, revisit the settings.
 
-See also: choosing automation tools for routine work, choosing a task management app, and choosing free apps for video design.
+See also: [choosing automation tools for routine work](/sns-affiliate-loop/en/2026/12/17/work-automation-tools-checklist/), [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), and [choosing free apps for video design](/sns-affiliate-loop/en/2026/12/16/video-design-free-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing automation tools for routine work, choosing a task management
 - Build ad disclosure into the process
 - Confirm zero failures after two weeks
 
-Also worth reading: choosing payment tracking
+Also worth reading: [choosing payment tracking](/sns-affiliate-loop/en/2026/12/18/payment-tracking-checklist/)
 
 ## References
 

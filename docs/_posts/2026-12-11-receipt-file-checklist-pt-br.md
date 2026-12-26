@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se os recibos ficarem como foram recebidos, fica difícil saber de quando são. Antes de reunir em uma pasta, decidir quais recibos manter e como separar facilita a busca depois. Para o tratamento de faturas, veja também o guia de faturas e o sistema de faturas; para a escolha da caixa organizadora, veja o guia das caixas organizadoras.
+Se os recibos ficarem como foram recebidos, fica difícil saber de quando são. Antes de reunir em uma pasta, decidir quais recibos manter e como separar facilita a busca depois. Para o tratamento de faturas, veja também [o guia de faturas e o sistema de faturas](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/); para a escolha da caixa organizadora, veja [o guia das caixas organizadoras](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/).
 
 ## Itens a confirmar antes da compra
 
@@ -32,7 +32,7 @@ Antes de comprar a pasta, anote os seis itens a seguir e prepare a resposta de c
 
 Depois de guardar, retire alguns recibos e confira se os que atravessam meses não estão misturados na mesma divisão. Se a busca ficar confusa, reescreva os títulos das divisões ou mude a ordem de retirada da ordem de mês para a ordem de data. Se ficar cheia e difícil de fechar, antes de mover o que passou do período de guarda para outro lugar, revise folha a folha se realmente não é necessário.
 
-Como artigos relacionados, também é possível confirmar a pasta com presilhas — verificação dos documentos e das divisões, a pasta de projetos — verificação dos casos a separar e do transporte, a balança — verificação do peso e da unidade de exibição, a conferência antes de anexar arquivos ao e-mail — verificação de arquivo, destinatário e capacidade em ordem, e a conferência quando o recibo de despesas não é encontrado — teste em ordem de como buscar registros alternativos.
+Como artigos relacionados, também é possível confirmar [a pasta com presilhas](/sns-affiliate-loop/pt-br/2026/12/11/letter-file-checklist/) — verificação dos documentos e das divisões, [a pasta de projetos](/sns-affiliate-loop/pt-br/2026/12/11/project-file-checklist/) — verificação dos casos a separar e do transporte, [a balança](/sns-affiliate-loop/pt-br/2026/12/12/scale-checklist/) — verificação do peso e da unidade de exibição, a conferência antes de anexar arquivos ao e-mail — verificação de arquivo, destinatário e capacidade em ordem, e a conferência quando o recibo de despesas não é encontrado — teste em ordem de como buscar registros alternativos.
 
 ## Resumo
 

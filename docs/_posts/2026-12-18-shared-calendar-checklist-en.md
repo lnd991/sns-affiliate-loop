@@ -40,7 +40,7 @@ Whether a shared calendar lasts is decided by the effort it takes the people ent
 
 After a month, compare how many events are entered in the shared vs. personal calendar. If they're split, narrow the scope (e.g., only work plans in the shared one) and keep going.
 
-See also: choosing a scheduling and booking app, choosing a task management app, and designing smartphone communication for work.
+See also: [choosing a scheduling and booking app](/sns-affiliate-loop/en/2026/12/17/calendar-booking-app-checklist/), [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), and [designing smartphone communication for work](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a scheduling and booking app, choosing a task management app,
 - Keep the option of showing only free time
 - Check where entries are going after a month
 
-Also worth reading: choosing a reminder
+Also worth reading: [choosing a reminder](/sns-affiliate-loop/en/2026/12/18/reminder-app-checklist/)
 
 ## References
 

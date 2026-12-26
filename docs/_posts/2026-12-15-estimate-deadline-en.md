@@ -45,7 +45,7 @@ A quotation's deadline is not just its validity period. For each project, write 
 | Delivery / inspection date | Purchase order, contract | Contact early at the point it looks late |
 | Payment due date | Quotation's payment terms, invoice | Confirm deposit; if unpaid, decide the next step |
 
-Even if the quotation states a validity period, the order deadline and payment due date may only be in the contract or purchase order. Gathering them into one table across documents lets you see at a glance which is closest. How to write the validity period is covered in How to communicate a quotation's validity period.
+Even if the quotation states a validity period, the order deadline and payment due date may only be in the contract or purchase order. Gathering them into one table across documents lets you see at a glance which is closest. How to write the validity period is covered in [How to communicate a quotation's validity period](/sns-affiliate-loop/en/2026/12/15/estimate-validity-period/).
 
 ## Create a quotation ledger
 
@@ -74,7 +74,7 @@ Make sure a signal reaches you a little before each deadline. Too many notificat
 - The day before the reply deadline: contact briefly, just once
 - 3 days before the payment due date: check the expected deposit, and decide the next step if unpaid
 
-Write "what to do" in the notification too. Instead of "check estimate A's deadline," phrase it as one action, like "reply on whether estimate A can be extended." How to compose the message is covered in Checking follow-up after sending a quotation.
+Write "what to do" in the notification too. Instead of "check estimate A's deadline," phrase it as one action, like "reply on whether estimate A can be extended." How to compose the message is covered in [Checking follow-up after sending a quotation](/sns-affiliate-loop/en/2026/12/15/estimate-followup-check/).
 
 ## Handling expired quotations and extensions
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-If you will browse or enter information on a tablet, you may consider introducing one. Before choosing one, it is important to check its size and connection method. For placement, see Tablet stand before you buy, and for placing small devices, see Smartphone stand before you buy.
+If you will browse or enter information on a tablet, you may consider introducing one. Before choosing one, it is important to check its size and connection method. For placement, see [Tablet stand before you buy](/sns-affiliate-loop/en/2026/12/11/tablet-stand-checklist/), and for placing small devices, see [Smartphone stand before you buy](/sns-affiliate-loop/en/2026/12/11/smartphone-stand-checklist/).
 
 ## Items to check before introducing one
 

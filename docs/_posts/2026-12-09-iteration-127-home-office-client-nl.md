@@ -24,13 +24,13 @@ Bij thuiswerk en bijwerk is klantenondersteuning in thuiswerk een belangrijk ele
 ## Klantenondersteuning in thuiswerk
 
 - **Periodieke rapportage": periodiek voortgangsrapporten versturen, de relatie met klanten handhaven.
-- **Feedback verzamelen": feedback van klanten verzamelen, reflecteren in verbetering (vorig artikel 119 informatieverzameling).
+- **Feedback verzamelen": feedback van klanten verzamelen, reflecteren in verbetering ([vorig artikel 119 informatieverzameling](/sns-affiliate-loop/nl/2026/12/09/iteration-119-home-office-research/)).
 - **Probleemoplossing": bij problemen snel en eerlijk reageren.
 
 ## Integratie van klantenondersteuning met de thuisomgeving
 
-- **Omgeving en ondersteuning": thuisomgeving (vorig artikel 122 totaal ontwerp) en klantenondersteuning integreren, vertrouwen opbouwen.
-- **Tijdbeheer en ondersteuning": tijdbeheer (vorig artikel 108 tijdbeheer) en klantenondersteuning integreren, balanceren.
+- **Omgeving en ondersteuning": thuisomgeving ([vorig artikel 122 totaal ontwerp](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/)) en klantenondersteuning integreren, vertrouwen opbouwen.
+- **Tijdbeheer en ondersteuning": tijdbeheer ([vorig artikel 108 tijdbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/)) en klantenondersteuning integreren, balanceren.
 
 ## Samenvatting
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Ukipanga kuanza kutumia swichi ya KVM, ni muhimu kabla ya kuchagua kukagua vifaa vinavyounganishwa na njia ya kugeuza. Kuhusu jinsi ya kuunganisha vifaa pembeni, ukaguzi kabla ya kuanza kutumia hubi ya USB-C, na kuhusu kuunganisha na skrini, ukaguzi kabla ya kuanza kutumia kebo ya HDMI pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukipanga kuanza kutumia swichi ya KVM, ni muhimu kabla ya kuchagua kukagua vifaa vinavyounganishwa na njia ya kugeuza. Kuhusu jinsi ya kuunganisha vifaa pembeni, [ukaguzi kabla ya kuanza kutumia hubi ya USB-C](/sns-affiliate-loop/sw/2026/12/11/usb-c-hub-checklist/), na kuhusu kuunganisha na skrini, [ukaguzi kabla ya kuanza kutumia kebo ya HDMI](/sns-affiliate-loop/sw/2026/12/11/hdmi-cable-checklist/) pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 

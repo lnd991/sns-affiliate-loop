@@ -29,14 +29,14 @@ Apabila memulakan kerja di rumah dan kerja sampingan, pengumpulan maklumat dan k
 
 ## Integrasi Kajian dan Pembelajaran
 
-- **Kitaran Pembelajaran dan Kajian": cabaran dan keperluan yang diperolehi daripada kajian dipantulkan ke tema pembelajaran, belajar kemahiran yang diperlukan (artikel sebelum ini 114 amalan pembelajaran).
-- **Amalan dan Maklum Balas": berdasarkan kajian dan pelan, laksanakan amalan kecil (uji cuba), dapatkan maklum balas, kemas kini pelan (artikel sebelum ini 118 permulaan kerja sampingan).
+- **Kitaran Pembelajaran dan Kajian": cabaran dan keperluan yang diperolehi daripada kajian dipantulkan ke tema pembelajaran, belajar kemahiran yang diperlukan ([artikel sebelum ini 114 amalan pembelajaran](/sns-affiliate-loop/ms/2026/12/09/iteration-114-home-office-learning/)).
+- **Amalan dan Maklum Balas": berdasarkan kajian dan pelan, laksanakan amalan kecil (uji cuba), dapatkan maklum balas, kemas kini pelan ([artikel sebelum ini 118 permulaan kerja sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-118-home-office-side-business/)).
 - **Kajian Berterusan": mengikut perubahan pasaran dan keperluan, laksanakan pengumpulan maklumat dan kajian berterusan.
 
 ## Hubungan Persekitaran Rumah dan Kajian
 
-- **Persekitaran untuk Kajian": susun persekitaran fokus (artikel sebelum ini 117), sediakan persekitaran untuk kajian dan pembelajaran yang tertumpu.
-- **Pengurusan Masa": secara berancang sediakan masa untuk kajian dan pembelajaran, sekakkan dengan kerja utama dan sampingan (artikel sebelum ini 113 work-life balance).
+- **Persekitaran untuk Kajian": susun persekitaran fokus ([artikel sebelum ini 117](/sns-affiliate-loop/ms/2026/12/09/iteration-117-home-office-focus/)), sediakan persekitaran untuk kajian dan pembelajaran yang tertumpu.
+- **Pengurusan Masa": secara berancang sediakan masa untuk kajian dan pembelajaran, sekakkan dengan kerja utama dan sampingan ([artikel sebelum ini 113 work-life balance](/sns-affiliate-loop/ms/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Ringkasan
 
@@ -44,7 +44,7 @@ Apabila memulakan kerja di rumah dan kerja sampingan, pengumpulan maklumat dan k
 - Tetapkan objektif kajian, kenal pasti sumber maklumat, susun data
 - Keputusan kajian dipantulkan ke tema pembelajaran, kemas kini pelan dengan amalan dan maklum balas
 - Laksanakan kajian dan pembelajaran berterusan untuk menjawab perubahan pasaran
-- Gabungkan persekitaran rumah (artikel sebelum ini 112, 117) dan pengurusan masa (artikel sebelum ini 113, 118) untuk pelaksanaan
+- Gabungkan persekitaran rumah (artikel sebelum ini [112](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [117](/sns-affiliate-loop/ms/2026/12/09/iteration-117-home-office-focus/)) dan pengurusan masa (artikel sebelum ini [113](/sns-affiliate-loop/ms/2026/12/09/iteration-113-home-office-work-life-balance/), [118](/sns-affiliate-loop/ms/2026/12/09/iteration-118-home-office-side-business/)) untuk pelaksanaan
 
 Artikel ini mengandungi iklan afiliat.
 

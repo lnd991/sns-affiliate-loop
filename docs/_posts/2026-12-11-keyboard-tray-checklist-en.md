@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B09PD5K5FN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When placing a keyboard underneath your desk, you may consider buying a keyboard tray. Before choosing one, it is important to check the mounting location and height. For how to choose input devices, see Mice and keyboards for telework, and for checking your desk setup, see also the checklist for setting up a telework desk environment.
+When placing a keyboard underneath your desk, you may consider buying a keyboard tray. Before choosing one, it is important to check the mounting location and height. For how to choose input devices, see [Mice and keyboards for telework](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/), and for checking your desk setup, see also the [checklist for setting up a telework desk environment](/sns-affiliate-loop/en/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Before you buy: what to check
 

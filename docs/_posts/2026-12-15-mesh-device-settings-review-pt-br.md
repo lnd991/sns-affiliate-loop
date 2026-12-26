@@ -38,7 +38,7 @@ O Wi-Fi mesh é a estrutura em que vários aparelhos funcionam como uma rede. Ao
 
 ## Decida a ordem da revisão e registre o estado atual
 
-Antes de entrar na tela de administração, escreva: qual nó é o principal, quais são os satélites, se cada nó conecta por cabo ou sem fio e se as versões de firmware estão iguais. Anote também o SSID, a senha, o alcance do DHCP e a lista dos aparelhos com IP fixo. Se exportar as configurações antes de mudar, dá para voltar e separar. Para a organização das configurações do roteador sozinho, consulte o artigo de revisão das configurações do roteador; e para os itens antes da introdução, a confirmação antes de introduzir o Wi-Fi mesh.
+Antes de entrar na tela de administração, escreva: qual nó é o principal, quais são os satélites, se cada nó conecta por cabo ou sem fio e se as versões de firmware estão iguais. Anote também o SSID, a senha, o alcance do DHCP e a lista dos aparelhos com IP fixo. Se exportar as configurações antes de mudar, dá para voltar e separar. Para a organização das configurações do roteador sozinho, consulte o [artigo de revisão das configurações do roteador](/sns-affiliate-loop/pt-br/2026/12/15/router-settings-review/); e para os itens antes da introdução, [a confirmação antes de introduzir o Wi-Fi mesh](/sns-affiliate-loop/pt-br/2026/12/11/mesh-wifi-checklist/).
 
 ## Confirme a posição dos nós e o backhaul
 

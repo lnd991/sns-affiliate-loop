@@ -23,19 +23,19 @@ Bij thuiswerk en bijwerk kunnen stressfactoren afwijken van kantoor. Langdurig s
 
 ## Wellnessverhoging
 
-- **Rust en herstel": na langdurig werk voer passende rust en herstel uit (vorig artikel 111 pauzes, 102 strekken).
+- **Rust en herstel": na langdurig werk voer passende rust en herstel uit (vorig artikel 111 pauzes, [102 strekken](/sns-affiliate-loop/nl/2026/12/09/iteration-102-home-office-stretch/)).
 - **Oefening en ritme": regelmatige oefening en lichamelijke activiteit voor handhaving van gezondheid van lichaam en geest.
 - **Mindfulness": mindfulness, meditatie etc. technieken toepassen, stress managen.
 
 ## Omgeving en wellness
 
 - **Omgevingscomfort": verlichting, geluid, temperatuur etc., werkomgeving beïnvloedt wellness, wees u zich daarvan bewust. Zorg voor een comfortabele omgeving.
-- **Privé-ruimte waarborgen": bij thuiswerk ontbreekt vaak privé-ruimte. Zorg voor een ruimte voor rust (vorig artikel 113 work-life balance).
+- **Privé-ruimte waarborgen": bij thuiswerk ontbreekt vaak privé-ruimte. Zorg voor een ruimte voor rust ([vorig artikel 113 work-life balance](/sns-affiliate-loop/nl/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Integratie van thuisomgeving en stressbeheer
 
-- **Omgeving en stress": thuisomgeving (vorig artikel 122 totaal ontwerp) en stressbeheer integreren, zorg voor een stressverminderende omgeving.
-- **Werk en wellness": werkontwerp (vorig artikel 123 productiviteit en kwaliteit) en wellness integreren, balanceren productiviteit en gezondheid.
+- **Omgeving en stress": thuisomgeving ([vorig artikel 122 totaal ontwerp](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/)) en stressbeheer integreren, zorg voor een stressverminderende omgeving.
+- **Werk en wellness": werkontwerp ([vorig artikel 123 productiviteit en kwaliteit](/sns-affiliate-loop/nl/2026/12/09/iteration-123-home-office-productivity/)) en wellness integreren, balanceren productiviteit en gezondheid.
 
 ## Samenvatting
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do oznaczania dokumentów i narzędzi warto rozważyć marker olejowy. Przed wyborem ważne jest sprawdzenie, co będziesz oznaczać i gdzie go trzymać. Warto też zajrzeć do artykułów o zakreślaczach przed zakupem i długopisach przed zakupem.
+Do oznaczania dokumentów i narzędzi warto rozważyć marker olejowy. Przed wyborem ważne jest sprawdzenie, co będziesz oznaczać i gdzie go trzymać. Warto też zajrzeć do [artykułów o zakreślaczach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/highlighter-checklist/) i [długopisach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ballpoint-pen-checklist/).
 
 ## Co sprawdzić przed zakupem
 

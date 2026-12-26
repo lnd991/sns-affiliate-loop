@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przed zakupem interfejsu audio najpierw wypisz, co chcesz do niego podłączyć. Zakładając, że mikrofon i instrumenty trafiają do wejść, a głośniki i słuchawki do wyjść, łatwiej wybrać, gdy sprawdzisz, czy liczba i kształt gniazd wystarczą. Podstawy wejścia opisuje artykuł o mikrofonie do komputera przed zakupem, a sprawdzanie przy uchu artykuł o słuchawkach dousznych przed zakupem.
+Przed zakupem interfejsu audio najpierw wypisz, co chcesz do niego podłączyć. Zakładając, że mikrofon i instrumenty trafiają do wejść, a głośniki i słuchawki do wyjść, łatwiej wybrać, gdy sprawdzisz, czy liczba i kształt gniazd wystarczą. Podstawy wejścia opisuje artykuł o [mikrofonie do komputera przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pc-microphone-checklist/), a sprawdzanie przy uchu artykuł o [słuchawkach dousznych przed zakupem](/sns-affiliate-loop/pl/2026/12/11/earphone-checklist/).
 
 ## Co sprawdzić przed zakupem
 

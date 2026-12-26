@@ -65,7 +65,7 @@ O basico do reinicio e desligar a unidade terminal da linha e o roteador, espera
 
 ## Para quem pedir ajuda quando nao resolve
 
-Sem falha do lado da linha, sem melhora na conexao direta e com o mesmo sintoma em varios aparelhos, consulte o provedor ou a operadora da linha. Se funciona na conexao direta mas so vai mal via roteador, o suporte do fabricante e o indicado. Antes de contatar, reuna modelo, versao do firmware, horario de ocorrencia, estado das luzes e passos ja testados, e a explicacao sera mais curta. Se desconexoes e reinicios se repetem com frequencia, confira tambem o artigo sobre reconexoes e reinicios frequentes do roteador.
+Sem falha do lado da linha, sem melhora na conexao direta e com o mesmo sintoma em varios aparelhos, consulte o provedor ou a operadora da linha. Se funciona na conexao direta mas so vai mal via roteador, o suporte do fabricante e o indicado. Antes de contatar, reuna modelo, versao do firmware, horario de ocorrencia, estado das luzes e passos ja testados, e a explicacao sera mais curta. Se desconexoes e reinicios se repetem com frequencia, confira tambem o artigo sobre [reconexoes e reinicios frequentes do roteador](/sns-affiliate-loop/pt-br/2026/12/15/router-reconnects/).
 
 ## Resumo
 
@@ -74,7 +74,7 @@ Sem falha do lado da linha, sem melhora na conexao direta e com o mesmo sintoma 
 - Veja as informacoes de falha da operadora e reduza a causa comparando com a conexao direta
 - No reinicio, confira o resultado uma vez a cada vez; se nao resolver, procure ajuda com o modelo e o historico
 
-Leia tambem: Como verificar se e falha da LAN cabeada — isole em ordem cabo, porta e linha, Como verificar se e falha da fibra optica — isole pelas luzes do ONU e informacoes de obra e defeito, Como verificar se e falha da VPN — ordem do diagnostico e itens a registrar, Como verificar se e falha do repetidor — isole em ordem roteador principal, repetidor e linha, Como verificar se e falha do ONU — inspecione em ordem alimentacao, luzes e cabos, Como verificar se e falha do equipamento mesh Wi-Fi — procedimento para separar subunidade offline e parada da linha
+Leia tambem: Como verificar se e falha da LAN cabeada — isole em ordem cabo, porta e linha, Como verificar se e falha da fibra optica — isole pelas luzes do ONU e informacoes de obra e defeito, Como verificar se e falha da VPN — ordem do diagnostico e itens a registrar, [Como verificar se e falha do repetidor — isole em ordem roteador principal, repetidor e linha](/sns-affiliate-loop/pt-br/2026/12/15/repeater-outage-check/), Como verificar se e falha do ONU — inspecione em ordem alimentacao, luzes e cabos, Como verificar se e falha do equipamento mesh Wi-Fi — procedimento para separar subunidade offline e parada da linha
 
 ## Referências
 

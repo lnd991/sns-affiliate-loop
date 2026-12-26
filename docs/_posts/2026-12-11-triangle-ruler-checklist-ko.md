@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 선을 그은 뒤 자를 대어 직각이 어긋나지 않았는지 확인합니다. 평행선이 휠 때는 2개를 대는 방법을 바꿉니다. 눈금이 잘 보이지 않을 때는 빛이 닿는 방향을 바꾼 뒤 읽습니다.
 
-관련 글로 [곡선자 도입 전 확인 — 대는 방법과 손질의 확인](/sns-affiliate-loop/2026/12/11/curve-ruler-checklist/) 글도 함께 확인할 수 있습니다.
+관련 글로 [곡선자 도입 전 확인 — 대는 방법과 손질의 확인](/sns-affiliate-loop/ko/2026/12/11/curve-ruler-checklist/) 글도 함께 확인할 수 있습니다.
 
 ## 정리
 

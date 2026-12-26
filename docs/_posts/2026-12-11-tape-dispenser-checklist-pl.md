@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy używasz taśmy na co dzień, warto rozważyć dyspenser. Przed wyborem sprawdź zakres używanych taśm i miejsce ustawienia. Przydadzą się też artykuły: o segregatorze przed zakupem i o karteczkach samoprzylepnych przed zakupem.
+Gdy używasz taśmy na co dzień, warto rozważyć dyspenser. Przed wyborem sprawdź zakres używanych taśm i miejsce ustawienia. Przydadzą się też artykuły: o [segregatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/) i o [karteczkach samoprzylepnych przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sticky-notes-checklist/).
 
 ## Co sprawdzić przed zakupem
 

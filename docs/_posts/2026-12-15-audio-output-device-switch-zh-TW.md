@@ -67,7 +67,7 @@ affiliate_advertiser: "Catchy"
 - 整理連線的順序，停用不用的輸出
 - 藍牙用中斷與重連重新固定預設
 
-耳麥的選擇可參考「在家工作的耳麥選擇」，麥克風端可參考「PC 麥克風的導入前確認」，整體的點檢可參考「Web 會議的聲音檢查」。
+耳麥的選擇可參考「[在家工作的耳麥選擇](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)」，麥克風端可參考「[PC 麥克風的導入前確認](/sns-affiliate-loop/zh-tw/2026/12/11/pc-microphone-checklist/)」，整體的點檢可參考「[Web 會議的聲音檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)」。
 
 ## 參考資料
 

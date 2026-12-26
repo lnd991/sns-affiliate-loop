@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Katika majira ya baridi ukiwa unafanya kazi kwenye dawati, kunaweza kuzingatiwa kuanza kutumia kipasha joto cha miguu. Kabla ya kuchagua, ni muhimu kukagua mahali pa kuweka na jinsi ya kupata nishati. Kuhusu jinsi ya kuweka miguu, [ukaguzi kabla ya kuanza kutumia kipumzisho cha miguu](/sns-affiliate-loop/sw/2026/12/11/footrest-checklist/) na kuhusu vifaa vinavyozunguka dawati, ukaguzi kabla ya kuanza kutumia kinyunyiza maji cha dawati pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Katika majira ya baridi ukiwa unafanya kazi kwenye dawati, kunaweza kuzingatiwa kuanza kutumia kipasha joto cha miguu. Kabla ya kuchagua, ni muhimu kukagua mahali pa kuweka na jinsi ya kupata nishati. Kuhusu jinsi ya kuweka miguu, [ukaguzi kabla ya kuanza kutumia kipumzisho cha miguu](/sns-affiliate-loop/sw/2026/12/11/footrest-checklist/) na kuhusu vifaa vinavyozunguka dawati, [ukaguzi kabla ya kuanza kutumia kinyunyiza maji cha dawati](/sns-affiliate-loop/sw/2026/12/11/desk-humidifier-checklist/) pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 
@@ -33,7 +33,7 @@ Kabla ya kuanza kutumia, kagua mambo yafuatayo.
 
 Ukianza kutumia, kagua ikiwa inaweza kuwekwa miguuni na ikiwa kebo haizuui kazi. Mahali pasipofaa, rekebisha mahali. Mahali pa kuhifadhi pasipopatikana, kagua tena mahali pa kuweka.
 
-Kama makala zinazohusiana, unaweza kukagua pia ukaguzi kabla ya kuanza kutumia jiko la chai — kukagua mahali pa kuweka na nishati, ukaguzi kabla ya kuanza kutumia kipasha joto cha dawati — kukagua mahali pa kuweka na nishati, na ukaguzi kabla ya kuanza kutumia vifaa vya nyumba mahiri — jinsi ya kujumuisha katika mazingira ya kazi nyumbani.
+Kama makala zinazohusiana, unaweza kukagua pia [ukaguzi kabla ya kuanza kutumia jiko la chai — kukagua mahali pa kuweka na nishati](/sns-affiliate-loop/sw/2026/12/11/cup-warmer-checklist/), [ukaguzi kabla ya kuanza kutumia kipasha joto cha dawati — kukagua mahali pa kuweka na nishati](/sns-affiliate-loop/sw/2026/12/11/desk-heater-checklist/), na ukaguzi kabla ya kuanza kutumia vifaa vya nyumba mahiri — jinsi ya kujumuisha katika mazingira ya kazi nyumbani.
 
 ## Muhtasari
 

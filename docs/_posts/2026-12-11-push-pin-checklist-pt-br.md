@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VKDSJJT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao fixar papéis ou cartões, pode valer a pena introduzir alfinetes de pressão. Antes de escolher, é importante confirmar o que será fixado e o local. Para confirmações relacionadas, veja também os guias do quadro branco de mesa e dos post-its.
+Ao fixar papéis ou cartões, pode valer a pena introduzir alfinetes de pressão. Antes de escolher, é importante confirmar o que será fixado e o local. Para confirmações relacionadas, veja também os guias [do quadro branco de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-whiteboard-checklist/) e [dos post-its](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/).
 
 ## Itens a confirmar antes da compra
 

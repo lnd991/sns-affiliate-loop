@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armrest%20pad&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-When you sit in your chair and work, the armrest may be hard and hurt your elbows, or your arms may slide on sweat. In that case you would consider an armrest pad (a cushion for the armrest), but if the size or attachment doesn't fit, your elbows end up less stable than before. Measure your chair's armrests before buying. For choosing the chair itself, see the [home-office chair article](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for lower-back load, the chair lumbar support buying checklist; for wrist load, the keyboard wrist rest buying checklist.
+When you sit in your chair and work, the armrest may be hard and hurt your elbows, or your arms may slide on sweat. In that case you would consider an armrest pad (a cushion for the armrest), but if the size or attachment doesn't fit, your elbows end up less stable than before. Measure your chair's armrests before buying. For choosing the chair itself, see the [home-office chair article](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for lower-back load, [the chair lumbar support buying checklist](/sns-affiliate-loop/en/2026/12/12/chair-lumbar-support-checklist/); for wrist load, [the keyboard wrist rest buying checklist](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/).
 
 ## What to check before buying
 
@@ -44,7 +44,7 @@ For price, compare not just the unit price but the total including shipping and 
 
 Once attached, first check that it sits snugly on the armrest. Rest your arm and check that the pad doesn't shift forward or back or curl at the edges. Move the height adjustment to both ends and check there's no catching. After a few days, review whether the elbow contact point is consistent and whether it slips with sweat, and adjust the belt tightness or position if needed. If discomfort continues, don't force it: consider a different thickness or attachment method.
 
-Related articles: chair headrest buying checklist, gel desk wrist pad buying checklist, and [chair armrest adjustment: reviewing height, width, and depth for where your arms rest](/sns-affiliate-loop/en/2026/12/15/chair-armrest-adjust/) are also worth a look.
+Related articles: [chair headrest buying checklist](/sns-affiliate-loop/en/2026/12/12/chair-headrest-checklist/), [gel desk wrist pad buying checklist](/sns-affiliate-loop/en/2026/12/12/desk-wrist-pad-gel-checklist/), and [chair armrest adjustment: reviewing height, width, and depth for where your arms rest](/sns-affiliate-loop/en/2026/12/15/chair-armrest-adjust/) are also worth a look.
 
 ## Summary
 

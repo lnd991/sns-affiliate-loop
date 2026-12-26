@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy uczysz się na kursie technicznym lub korespondencyjnym między obowiązkami w pracy zdalnej, wcześniejsze sprawdzenie okresu nauki i sposobu pracy z materiałami ułatwia dotarcie do końca. Poniżej porządkujemy elementy do sprawdzenia przed rozpoczęciem kursu oraz sposób notowania, który pomaga go kontynuować. Planowanie czasu nauki omawia też artykuł o planie nauki w pracy zdalnej.
+Gdy uczysz się na kursie technicznym lub korespondencyjnym między obowiązkami w pracy zdalnej, wcześniejsze sprawdzenie okresu nauki i sposobu pracy z materiałami ułatwia dotarcie do końca. Poniżej porządkujemy elementy do sprawdzenia przed rozpoczęciem kursu oraz sposób notowania, który pomaga go kontynuować. Planowanie czasu nauki omawia też artykuł o [planie nauki w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Co sprawdzić przed rozpoczęciem kursu
 

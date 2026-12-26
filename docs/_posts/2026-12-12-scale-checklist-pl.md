@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy z góry zważysz dokumenty lub paczkę, unikniesz doklejania kolejnych znaczków i dopłacania za przesyłkę. W wygodzie wagi wiele zależy od tego, czy jej zakres i jednostka pasują do tego, co ważysz, dlatego przed zakupem wypisz, co będziesz ważyć. O pakowaniu dokumentów przeczytasz w artykule o kopertach, a o wysyłaniu rzeczy kruchych w artykule o kopertach bąbelkowych.
+Gdy z góry zważysz dokumenty lub paczkę, unikniesz doklejania kolejnych znaczków i dopłacania za przesyłkę. W wygodzie wagi wiele zależy od tego, czy jej zakres i jednostka pasują do tego, co ważysz, dlatego przed zakupem wypisz, co będziesz ważyć. O pakowaniu dokumentów przeczytasz w artykule o [kopertach](/sns-affiliate-loop/pl/2026/12/11/envelope-checklist/), a o wysyłaniu rzeczy kruchych w artykule o [kopertach bąbelkowych](/sns-affiliate-loop/pl/2026/12/11/cushion-envelope-checklist/).
 
 ## Co sprawdzić przed zakupem
 

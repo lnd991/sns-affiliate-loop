@@ -77,7 +77,7 @@ A referencia e rever a cada seis meses, alem de logo apos mudanca de endereco, a
 - Organizar configuracoes inexplicaveis como abertura de portas e UPnP, e manter as que nao devem ser tocadas
 - Mudar uma coisa por vez, ate a confirmacao da conexao e a atualizacao do registro
 
-Leia tambem: Rever as configuracoes de DNS — itens para inspecionar a resolucao de nomes de casa e como voltar atras, Rever as configuracoes de VPN — inspecione em ordem destino, autenticacao, escopo de comunicacao e resolucao de nomes
+Leia tambem: [Rever as configuracoes de DNS — itens para inspecionar a resolucao de nomes de casa e como voltar atras](/sns-affiliate-loop/pt-br/2026/12/15/dns-settings-review/), Rever as configuracoes de VPN — inspecione em ordem destino, autenticacao, escopo de comunicacao e resolucao de nomes
 
 ## Referências
 

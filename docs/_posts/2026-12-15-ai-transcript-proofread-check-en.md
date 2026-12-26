@@ -65,7 +65,7 @@ Finally, divide it with headings and paragraphs into a form where it's clear who
 - Tidy fillers without changing the meaning, preserving the speaker's intent
 - Separate by speaker so it's clear who said what
 
-For polishing text, see also the AI writing revision check, and before writing an article, the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/).
+For polishing text, see also [the AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/), and before writing an article, the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/).
 
 Also worth reading: [Checks when fixing the tone of an AI-written email — recipient, facts, commitments](/sns-affiliate-loop/en/2026/12/15/ai-email-tone-check/)
 

@@ -56,7 +56,7 @@ Finally, before confirming, read the four points on screen aloud — destination
 - Match the amount and holder name against the documents, and confirm any discrepancy before requesting
 - Read the four points aloud before confirming, and keep the receipt with the documents
 
-For checking invoices, see also the invoice issuance check, for payment reminders, the payment reminder call, and for contract-related checks, the contract and seal check.
+For checking invoices, see also [the invoice issuance check](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/), for payment reminders, [the payment reminder call](/sns-affiliate-loop/en/2026/12/15/payment-reminder-call/), and for contract-related checks, [the contract and seal check](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/).
 
 ## References
 

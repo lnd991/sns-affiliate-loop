@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Al abrir un sitio web de un trabajo secundario, conviene comprobar, junto con la adquisición del dominio, las condiciones del contrato del servidor de alquiler donde se instalará. Los puntos de comprobación del propio sitio web están resumidos en qué comprobar antes de abrir un sitio web con un trabajo secundario, y el procedimiento de adquisición del dominio está resumido en adquisición del dominio para un sitio web de un trabajo secundario. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al abrir un sitio web de un trabajo secundario, conviene comprobar, junto con la adquisición del dominio, las condiciones del contrato del servidor de alquiler donde se instalará. Los puntos de comprobación del propio sitio web están resumidos en [qué comprobar antes de abrir un sitio web con un trabajo secundario](/sns-affiliate-loop/es/2026/12/09/iteration-080-home-office-website-checklist/), y el procedimiento de adquisición del dominio está resumido en [adquisición del dominio para un sitio web de un trabajo secundario](/sns-affiliate-loop/es/2026/12/11/domain-registration-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos de comprobación antes de la contratación
 

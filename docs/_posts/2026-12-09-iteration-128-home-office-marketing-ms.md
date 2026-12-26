@@ -25,12 +25,12 @@ Pemasaran dan penarikan pelanggan dalam kerja di rumah untuk kerja sampingan ada
 
 - **Penarikan Dalam Talian": pertimbangkan penarikan pelanggan dalam talian seperti laman web, blog, SNS, iklan dll. Penarikan dalam talian boleh dilaksanakan dalam kerja di rumah.
 - **Rujukan dan Rangkaian": manfaatkan rujukan dan rangkaian, laksanakan penarikan pelanggan berasaskan kepercayaan (artikel sebelum ini 123 sokongan pelanggan).
-- **Pemasaran Kandungan": sediakan maklumat yang berguna, bina pengenalan jenama dan kepercayaan (artikel sebelum ini 119 pengumpulan maklumat dan kajian pasaran).
+- **Pemasaran Kandungan": sediakan maklumat yang berguna, bina pengenalan jenama dan kepercayaan ([artikel sebelum ini 119 pengumpulan maklumat dan kajian pasaran](/sns-affiliate-loop/ms/2026/12/09/iteration-119-home-office-research/)).
 
 ## Integrasi Pemasaran dengan Persekitaran Rumah
 
-- **Persekitaran Rumah dan Pemasaran": integrasikan persekitaran rumah (artikel sebelum ini 122 rekabentuk keseluruhan) dan pemasaran, sokong aktiviti pemasaran.
-- **Pengurusan Masa dan Pemasaran": integrasikan pengurusan masa (artikel sebelum ini 108 pengurusan masa) dan pemasaran, wujudkan aktiviti pemasaran yang mampan.
+- **Persekitaran Rumah dan Pemasaran": integrasikan persekitaran rumah ([artikel sebelum ini 122 rekabentuk keseluruhan](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/)) dan pemasaran, sokong aktiviti pemasaran.
+- **Pengurusan Masa dan Pemasaran": integrasikan pengurusan masa ([artikel sebelum ini 108 pengurusan masa](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/)) dan pemasaran, wujudkan aktiviti pemasaran yang mampan.
 
 ## Ringkasan
 

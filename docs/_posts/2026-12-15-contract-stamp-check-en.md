@@ -67,7 +67,7 @@ Once sealed, copy or scan your company's copy the same day, and separate where t
 
 For organizing invoices, see [Handling invoices for work from home](/sns-affiliate-loop/en/2026/12/09/iteration-134-home-office-invoicing/), and for issuance steps, [Invoice issuance checklist](/sns-affiliate-loop/en/2026/12/12/invoice-issuance-checklist/).
 
-Also worth reading: [Check before writing a shipping slip — addressee, sender and contents in order], [Check to prevent missed work deadlines — listing and bringing tasks forward in order]
+Also worth reading: [Check before writing a shipping slip — addressee, sender and contents in order](/sns-affiliate-loop/en/2026/12/15/shipping-label-check/), [Check to prevent missed work deadlines — listing and bringing tasks forward in order](/sns-affiliate-loop/en/2026/12/15/deadline-miss-prevention/)
 
 ## References
 

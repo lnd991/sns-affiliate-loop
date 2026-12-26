@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C7T5LF48/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao reunir os documentos de candidatura, se faltar algum item do currículo, você perceberá depois de submeter. Definir antes os itens a escrever e o tratamento da foto reduz reescritas. Para o documento que detalha a carreira, veja também o guia do histórico profissional; para guardar os documentos de candidatura, veja o guia da pasta com furos.
+Ao reunir os documentos de candidatura, se faltar algum item do currículo, você perceberá depois de submeter. Definir antes os itens a escrever e o tratamento da foto reduz reescritas. Para o documento que detalha a carreira, veja também [o guia do histórico profissional](/sns-affiliate-loop/pt-br/2026/12/11/work-history-checklist/); para guardar os documentos de candidatura, veja [o guia da pasta com furos](/sns-affiliate-loop/pt-br/2026/12/11/clear-file-checklist/).
 
 ## Itens a confirmar antes de escrever
 

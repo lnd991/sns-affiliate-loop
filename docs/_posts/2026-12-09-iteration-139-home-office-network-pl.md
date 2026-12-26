@@ -20,7 +20,7 @@ Przy pracy zdalnej awaria łącza oznacza wprost zatrzymanie pracy. Skoro liczą
 ## Kryteria wyboru łącza
 
 - **Prędkość i stabilność**: Zapewnij prędkość potrzebną do wideokonferencji i przesyłania plików, kładąc nacisk na stabilność połączenia.
-- **Zmiana dostawcy lub przejście do innego**: Jeśli obecne łącze jest niestabilne, rozważ zmianę dostawcy lub przejście do innego (zobacz też artykuły o czterech rzeczach do sprawdzenia przed zamówieniem światłowodu do domu i o przejściu do innego dostawcy światłowodu przy pracy zdalnej oraz formalnościach).
+- **Zmiana dostawcy lub przejście do innego**: Jeśli obecne łącze jest niestabilne, rozważ zmianę dostawcy lub przejście do innego (zobacz też artykuły o [czterech rzeczach do sprawdzenia przed zamówieniem światłowodu do domu](/sns-affiliate-loop/pl/2026/12/09/iteration-068-home-internet-line/) i o przejściu do innego dostawcy światłowodu przy pracy zdalnej oraz formalnościach).
 - **Rozdzielenie kabla i bezprzewodu**: Do ważnych zadań używaj przewodu LAN, a do urządzeń mobilnych Wi-Fi.
 
 ## Przygotowanie środowiska Wi-Fi

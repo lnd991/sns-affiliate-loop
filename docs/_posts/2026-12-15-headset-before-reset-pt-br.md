@@ -39,7 +39,7 @@ O headset não conecta, só um lado sai som, o microfone não é reconhecido na 
 
 ## Anote os sintomas e as condições em que ocorrem
 
-Antes de inicializar, anote desde quando, em qual aplicativo e o que acontece. Conforme seja só microfone, só reprodução ou só um lado, muda o lugar a suspeitar. Se é só na reunião por vídeo, o lado do aplicativo; se é em qualquer aplicativo, suspeite do sistema operacional ou do headset. Com a anotação, dá para comparar nas mesmas condições se melhorou após a inicialização. Para separar o áudio, também ajuda o artigo de checagem do áudio de reuniões por vídeo.
+Antes de inicializar, anote desde quando, em qual aplicativo e o que acontece. Conforme seja só microfone, só reprodução ou só um lado, muda o lugar a suspeitar. Se é só na reunião por vídeo, o lado do aplicativo; se é em qualquer aplicativo, suspeite do sistema operacional ou do headset. Com a anotação, dá para comparar nas mesmas condições se melhorou após a inicialização. Para separar o áudio, também ajuda o [artigo de checagem do áudio de reuniões por vídeo](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Separe com outro aparelho e outro cabo
 
@@ -62,7 +62,7 @@ Também na orientação dos AirPods da Apple, quando não conecta, faça antes: 
 
 ## Quando ainda não resolve
 
-Depois de inicializar, reemparelhe perto do terminal com carga. Como o registro se apagou, é preciso refazer em todos os aparelhos que você usava. Reconfigure também a escolha de microfone e alto-falante do aplicativo e a supressão de ruído. Se o som do Bluetooth atrasa, no artigo do atraso do áudio Bluetooth é possível conferir o modo de conexão e como revisar as configurações. Se ainda assim o sintoma é o mesmo, também se considera falha ou desgaste do headset. Sem desmontar, leve à ajuda do fabricante ou ao balcão de garantia com a anotação dos sintomas, o modelo e o que você testou. Se pensar em trocar, consulte também o artigo da escolha de headset para trabalho em casa.
+Depois de inicializar, reemparelhe perto do terminal com carga. Como o registro se apagou, é preciso refazer em todos os aparelhos que você usava. Reconfigure também a escolha de microfone e alto-falante do aplicativo e a supressão de ruído. Se o som do Bluetooth atrasa, no [artigo do atraso do áudio Bluetooth](/sns-affiliate-loop/pt-br/2026/12/15/bluetooth-audio-delay/) é possível conferir o modo de conexão e como revisar as configurações. Se ainda assim o sintoma é o mesmo, também se considera falha ou desgaste do headset. Sem desmontar, leve à ajuda do fabricante ou ao balcão de garantia com a anotação dos sintomas, o modelo e o que você testou. Se pensar em trocar, consulte também o [artigo da escolha de headset para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/).
 
 ## Resumo
 

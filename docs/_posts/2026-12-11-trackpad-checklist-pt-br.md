@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0F7JV5GP5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você prefere operar pelo movimento dos dedos em vez do mouse, o touchpad é um candidato. O grau de cansaço muda conforme a área sobre a qual os dedos deslizam e a altura em que é colocado combinam com a mão. Para a escolha do mouse, veja também o guia de mouse e teclado para trabalho em casa; para a disposição da mesa, veja também a verificação antes de comprar um suporte de teclado.
+Quando você prefere operar pelo movimento dos dedos em vez do mouse, o touchpad é um candidato. O grau de cansaço muda conforme a área sobre a qual os dedos deslizam e a altura em que é colocado combinam com a mão. Para a escolha do mouse, veja também [o guia de mouse e teclado para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-088-home-office-input-devices/); para a disposição da mesa, veja também [a verificação antes de comprar um suporte de teclado](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-tray-checklist/).
 
 ## Itens a confirmar antes da compra
 

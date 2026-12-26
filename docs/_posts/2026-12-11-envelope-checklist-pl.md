@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Wybierając kopertę, najpierw sprawdź, czy wysyłane dokumenty się mieszczą — unikniesz przekładania po zaklejeniu. Wypisz rodzaje i liczbę dokumentów, ustal, czy wkładasz je złożone, czy bez składania, i porównaj z wymiarami koperty. Sposób porządkowania dokumentów opisuje artykuł o koszulce na dokumenty przed zakupem, a przechowywanie w pionie artykuł o teczce na dokumenty przed zakupem.
+Wybierając kopertę, najpierw sprawdź, czy wysyłane dokumenty się mieszczą — unikniesz przekładania po zaklejeniu. Wypisz rodzaje i liczbę dokumentów, ustal, czy wkładasz je złożone, czy bez składania, i porównaj z wymiarami koperty. Sposób porządkowania dokumentów opisuje artykuł o [koszulce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/), a przechowywanie w pionie artykuł o [teczce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed wzięciem koperty do ręki sprawdź po kolei następujące elementy.
 
 Przed zaklejeniem sprawdź, czy rogi dokumentów się nie zgięły i czy zakładka klejowa nie wystaje. Po zaklejeniu, jeśli koperta ma okienko, sprawdź, czy adres nie przesunął się względem okienka. Jeśli coś napisałeś błędnie, przy kolejnej kopercie najpierw ustal położenie adresu, a potem pisz.
 
-Powiązane artykuły: pieczątka na podstawce przed zakupem, teczka-portfel na dokumenty przed zakupem i centrala PBX w chmurze przed zakupem.
+Powiązane artykuły: [pieczątka na podstawce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/rubber-stamp-checklist/), teczka-portfel na dokumenty przed zakupem i [centrala PBX w chmurze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cloud-pbx-checklist/).
 
 ## Podsumowanie
 

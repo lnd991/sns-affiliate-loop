@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy zamawiasz materiały drukowane, takie jak ulotki, możesz skorzystać z druku online. Przed złożeniem zamówienia warto ustalić przygotowanie danych do druku i sposób potwierdzenia efektu końcowego. Druk kart noworocznych opisuje artykuł o procedurze sprawdzania druku kart noworocznych do celów służbowych, a zamawianie wizytówek artykuł o procedurze zamawiania wizytówek służbowych.
+Gdy zamawiasz materiały drukowane, takie jak ulotki, możesz skorzystać z druku online. Przed złożeniem zamówienia warto ustalić przygotowanie danych do druku i sposób potwierdzenia efektu końcowego. Druk kart noworocznych opisuje [artykuł o procedurze sprawdzania druku kart noworocznych do celów służbowych](/sns-affiliate-loop/pl/2026/12/11/business-new-year-card-printing/), a zamawianie wizytówek [artykuł o procedurze zamawiania wizytówek służbowych](/sns-affiliate-loop/pl/2026/12/11/business-card-ordering-checklist/).
 
 ## Co sprawdzić przed złożeniem zamówienia
 

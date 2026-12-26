@@ -47,7 +47,7 @@ Nie rezygnuj z obecnej usługi, dopóki nowe łącze nie zostanie uruchomione i 
 - Jakie są warunki rozwiązania obecnej umowy?
 - Jaki standard LAN obsługuje używany komputer?
 
-Powiązane informacje znajdziesz w artykule o zmianie łącza i formalnościach przy pracy zdalnej oraz o zabezpieczeniach informacji w pracy zdalnej.
+Powiązane informacje znajdziesz w artykule o zmianie łącza i formalnościach przy pracy zdalnej oraz o [zabezpieczeniach informacji w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-075-home-office-security/).
 
 ## Podsumowanie
 

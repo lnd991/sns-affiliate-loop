@@ -40,7 +40,7 @@ A quote is not the end of the conversation but an agreement on scope. Settling t
 
 After two jobs, record the gap between the quote and actual hours. Feed big gaps into the next estimate to improve accuracy.
 
-See also: choosing an invoice and quote tool, the first step into crowdsourcing, and choosing a task management app.
+See also: [choosing an invoice and quote tool](/sns-affiliate-loop/en/2026/12/18/invoice-tool-checklist/), [the first step into crowdsourcing](/sns-affiliate-loop/en/2026/12/17/crowdsourcing-first-step-checklist/), and [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing an invoice and quote tool, the first step into crowdsourcing,
 - State what is and isn't included
 - Verify quote accuracy after the second job
 
-Also worth reading: payment terms
+Also worth reading: [payment terms](/sns-affiliate-loop/en/2026/12/18/payment-term-checklist/)
 
 ## References
 

@@ -56,7 +56,7 @@ Ngược lại, ảnh muốn chữ được đọc chính xác, hình mà quan h
 
 ## Làm hình giải thích và chữ bằng công cụ khác
 
-Hình quy trình hay biểu đồ làm bằng chức năng biểu đồ của bảng tính, công cụ hình khối, bảng Markdown, và chữ chồng bên ngoài ảnh thì dễ sửa hơn. Tạo ảnh AI dùng làm bản nháp xuất phương án phối màu hay cảm giác icon, và hình cuối dựng bằng công cụ khác là cách phân công thực tế. Mẹo chỉ định bố cục bằng lời được tổng hợp trong bài Mẹo chỉ định bố cục khi tạo ảnh AI.
+Hình quy trình hay biểu đồ làm bằng chức năng biểu đồ của bảng tính, công cụ hình khối, bảng Markdown, và chữ chồng bên ngoài ảnh thì dễ sửa hơn. Tạo ảnh AI dùng làm bản nháp xuất phương án phối màu hay cảm giác icon, và hình cuối dựng bằng công cụ khác là cách phân công thực tế. Mẹo chỉ định bố cục bằng lời được tổng hợp trong [bài Mẹo chỉ định bố cục khi tạo ảnh AI](/sns-affiliate-loop/vi/2026/12/15/iteration-180-ai-image-composition/).
 
 ## Nếu cho xem vật thật thì chọn ảnh chụp
 
@@ -64,7 +64,7 @@ Mặt bàn, cổng kết nối thiết bị, bao bì, hiển thị màn hình, h
 
 ## Xác nhận trước công bố và cách thử khi lúng túng
 
-Trước khi công bố, xác nhận quyền và thông tin cá nhân. Cơ quan Văn hóa Nhật Bản công bố quan điểm và danh mục kiểm tra về AI và quyền tác giả. Ủy ban Bảo vệ Thông tin Cá nhân Nhật Bản công bố cảnh báo liên quan đến việc sử dụng dịch vụ AI tạo sinh, và khi dùng ảnh nhân vật hay thông tin khách hàng làm tư liệu cũng cần xác nhận điều khoản nơi nhập. Các mục kiểm tra trước khi dùng cho công việc được tổng hợp trong bài Danh mục kiểm tra dùng tạo ảnh AI cho công việc, xác nhận quyền trước công bố được tổng hợp trong bài Danh mục kiểm tra an toàn trước khi tạo ảnh bằng AI.
+Trước khi công bố, xác nhận quyền và thông tin cá nhân. Cơ quan Văn hóa Nhật Bản công bố quan điểm và danh mục kiểm tra về AI và quyền tác giả. Ủy ban Bảo vệ Thông tin Cá nhân Nhật Bản công bố cảnh báo liên quan đến việc sử dụng dịch vụ AI tạo sinh, và khi dùng ảnh nhân vật hay thông tin khách hàng làm tư liệu cũng cần xác nhận điều khoản nơi nhập. Các mục kiểm tra trước khi dùng cho công việc được tổng hợp trong bài Danh mục kiểm tra dùng tạo ảnh AI cho công việc, xác nhận quyền trước công bố được tổng hợp trong [bài Danh mục kiểm tra an toàn trước khi tạo ảnh bằng AI](/sns-affiliate-loop/vi/2026/12/12/ai-image-generation-safety-checklist/).
 
 Khi lúng túng, trước hết thử một ảnh bằng AI, và chữ hay số về sau đưa vào bằng công cụ khác — cách thử nhỏ như vậy được khuyến nghị.
 

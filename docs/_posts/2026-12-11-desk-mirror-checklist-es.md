@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08T5R5719/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando quiere comprobar su aspecto antes de una llamada, puede plantearse introducir un espejo de escritorio. Antes de elegirlo, es importante comprobar el lugar de colocación y el tamaño. Sobre la comprobación alrededor de la cámara, puede consultar también la webcam para el teletrabajo, y sobre la disposición del escritorio, la organización del escritorio para el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando quiere comprobar su aspecto antes de una llamada, puede plantearse introducir un espejo de escritorio. Antes de elegirlo, es importante comprobar el lugar de colocación y el tamaño. Sobre la comprobación alrededor de la cámara, puede consultar también [la webcam para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-092-home-office-webcam/), y sobre la disposición del escritorio, [la organización del escritorio para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-087-home-office-desk-organization/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

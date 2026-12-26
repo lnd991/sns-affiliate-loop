@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy wyrównywaniu krawędzi papieru lub drewna nie będziesz się zastanawiać, gdy najpierw ustalisz zakres materiału do szlifowania i od jakiego ziarna zaczynasz. Ziarno wybieraj w kolejności od grubego do drobnego, a pracując, usuwaj pył, żeby łatwiej było kontynuować. Podkładka pod spód opisana jest w artykule o macie do cięcia przed zakupem, a wyznaczanie zakresu linijką w artykule o linijce przed zakupem.
+Przy wyrównywaniu krawędzi papieru lub drewna nie będziesz się zastanawiać, gdy najpierw ustalisz zakres materiału do szlifowania i od jakiego ziarna zaczynasz. Ziarno wybieraj w kolejności od grubego do drobnego, a pracując, usuwaj pył, żeby łatwiej było kontynuować. Podkładka pod spód opisana jest w [artykule o macie do cięcia przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cutting-mat-checklist/), a wyznaczanie zakresu linijką w [artykule o linijce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/).
 
 ## Co sprawdzić przed zakupem
 

@@ -65,7 +65,7 @@ Sau khi quyết định dùng AI chat, kết quả vẫn thay đổi theo cách 
 - Ngay cả với AI chat, cũng thay đổi cách nhờ bằng cách truyền mục đích, tư liệu, định dạng
 - Với nhập thông tin cá nhân và công bố sản phẩm tạo ra, hãy xác nhận điều khoản và quyền
 
-Đọc thêm: Cách dùng riêng tạo ảnh AI — cách chọn hình minh họa, sơ đồ, ảnh chụp, ảnh chụp màn hình, Cách dùng riêng biên bản họp AI — cuộc họp phù hợp và cuộc họp nên do người viết, Cách dùng riêng viết mã AI — công việc nên giao và công việc người xác nhận
+Đọc thêm: [Cách dùng riêng tạo ảnh AI — cách chọn hình minh họa, sơ đồ, ảnh chụp, ảnh chụp màn hình](/sns-affiliate-loop/vi/2026/12/15/ai-image-when-to-use/), [Cách dùng riêng biên bản họp AI — cuộc họp phù hợp và cuộc họp nên do người viết](/sns-affiliate-loop/vi/2026/12/15/ai-minutes-when-to-use/), Cách dùng riêng viết mã AI — công việc nên giao và công việc người xác nhận
 
 ## Tài liệu tham khảo
 

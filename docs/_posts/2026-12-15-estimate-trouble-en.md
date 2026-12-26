@@ -58,7 +58,7 @@ For requests by phone or in a meeting, send an email the same day titled "Confir
 
 ## For reductions and payment trouble, check the law and where to consult
 
-For outsourced work to freelancers, the Freelance Act sets out the statement of transaction terms, payment due dates, and prohibited acts such as one-sided price reductions, buying at unfairly low prices, and refusal to accept deliverables. If an amount agreed in the quotation is cut without explanation, or payment passes the due date, line up the contract, purchase order, quotation, invoice and exchanges chronologically. How to structure a re-proposal is summarized in Reproposing when an estimate doesn't fit.
+For outsourced work to freelancers, the Freelance Act sets out the statement of transaction terms, payment due dates, and prohibited acts such as one-sided price reductions, buying at unfairly low prices, and refusal to accept deliverables. If an amount agreed in the quotation is cut without explanation, or payment passes the due date, line up the contract, purchase order, quotation, invoice and exchanges chronologically. How to structure a re-proposal is summarized in [Reproposing when an estimate doesn't fit](/sns-affiliate-loop/en/2026/12/15/iteration-169-business-quote-mismatch/).
 
 If discussion doesn't resolve it, you can consult the Freelance Trouble 110 hotline (free, operated by the Tokyo Bar Association's Second Tokyo Bar Association) or the Small and Medium Enterprise Agency's Trade Kakekomi Temple. In both, organized materials about the situation help the consultation move forward. Since the application of laws varies with individual circumstances, check with a professional such as a lawyer if you are unsure.
 

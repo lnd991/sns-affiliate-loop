@@ -43,7 +43,7 @@ Three points stand out.
 | Redesigning the commute | Check how often hybrid work requires commuting |
 | Line and environment | The internet options in the countryside and setting up a workspace |
 
-See also: data on telework implementation rates, data on the gender gap in telework, and data on the internet usage foundation.
+See also: [data on telework implementation rates](/sns-affiliate-loop/en/2026/12/17/telework-population-rate-2026/), [data on the gender gap in telework](/sns-affiliate-loop/en/2026/12/18/telework-gender-gap-data/), and [data on the internet usage foundation](/sns-affiliate-loop/en/2026/12/16/internet-usage-telework-foundation/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: data on telework implementation rates, data on the gender gap in telew
 - Chukyo area is level with regional cities at 22.8%
 - Choosing jobs you can do remotely from the countryside is key
 
-Also worth reading: the change by age
+Also worth reading: [the change by age](/sns-affiliate-loop/en/2026/12/18/telework-age-shift-data/)
 
 ## References
 

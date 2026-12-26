@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you need to listen to sound for web meetings or music playback, you may consider buying headphones. Before choosing one, check how they are worn and which devices they support. For where to keep them, see also the headphone stand pre-purchase check, and for how sound is played, see also the PC speaker pre-purchase check.
+If you need to listen to sound for web meetings or music playback, you may consider buying headphones. Before choosing one, check how they are worn and which devices they support. For where to keep them, see also the [headphone stand pre-purchase check](/sns-affiliate-loop/en/2026/12/11/headphone-stand-checklist/), and for how sound is played, see also the [PC speaker pre-purchase check](/sns-affiliate-loop/en/2026/12/11/pc-speaker-checklist/).
 
 ## Before you buy: what to check
 

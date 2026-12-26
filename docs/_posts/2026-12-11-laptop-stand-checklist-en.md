@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you use a laptop at a desk, how you place it changes the position of the screen. Before buying a stand, check the placement types and height, and make sure heat can dissipate. For lighting placement, also see the Home Office Lighting guide; for setting up your overall work environment, also see the Comprehensive Home Office Environment Design guide.
+When you use a laptop at a desk, how you place it changes the position of the screen. Before buying a stand, check the placement types and height, and make sure heat can dissipate. For lighting placement, also see [the Home Office Lighting guide](/sns-affiliate-loop/en/2026/12/09/iteration-089-home-office-lighting/); for setting up your overall work environment, also see [the Comprehensive Home Office Environment Design guide](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/).
 
 ## Before you buy: what to check
 

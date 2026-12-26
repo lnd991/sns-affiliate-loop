@@ -30,7 +30,7 @@ Przed zamówieniem sprawdź następujące elementy.
 | Nakład i termin | Czy nakład jest wystarczający, a termin wyliczono wstecz od momentu rozpoczęcia użycia |
 | Format przekazania | Czy sprawdzono format danych i sposób przekazania wymagane przez drukarnię |
 
-Zapis domeny i danych kontaktowych warto ujednolić z artykułem „Rejestracja domeny dla strony dodatkowej działalności”, aby zadbać o spójność informacji.
+Zapis domeny i danych kontaktowych warto ujednolić z artykułem „[Rejestracja domeny dla strony dodatkowej działalności](/sns-affiliate-loop/pl/2026/12/11/domain-registration-checklist/)”, aby zadbać o spójność informacji.
 
 ## Pliki do druku
 
@@ -40,7 +40,7 @@ Przygotowując plik do druku, sprawdź następujące kwestie. Litery i znaki w a
 
 Jeśli wyświetlany jest plik do korekty, przed drukiem sprawdź po jednym znaku zapis imienia i nazwiska, danych kontaktowych i przynależności. Ewentualne poprawki zgłoś jak najszybciej, w zakresie, który nie wpłynie na termin realizacji. Otrzymane wizytówki sprawdź pod kątem danych i wyglądu, zanim zaczniesz ich używać. Dane kontaktowe na wizytówce mogą być danymi osobowymi, dlatego podczas przechowywania i wyrzucania zachowaj ostrożność. Pojęcie danych osobowych wyjaśniają również materiały Komisji Ochrony Informacji Osobistych.
 
-Powiązane artykuły: „Zamawianie druku w internecie — przygotowanie i sprawdzenie pliku z projektem”, „Zamawianie usług wprowadzania danych — zakres prac i przebieg współpracy”.
+Powiązane artykuły: „[Zamawianie druku w internecie — przygotowanie i sprawdzenie pliku z projektem](/sns-affiliate-loop/pl/2026/12/11/online-printing-checklist/)”, „[Zamawianie usług wprowadzania danych — zakres prac i przebieg współpracy](/sns-affiliate-loop/pl/2026/12/11/data-entry-outsourcing-checklist/)”.
 
 ## Podsumowanie
 

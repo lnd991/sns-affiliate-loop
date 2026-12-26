@@ -40,7 +40,7 @@ Reading often lacks a design for after you finish. Running a list reduces the un
 
 After a month, compare how many you added with how many you finished. If you added more, switch to a "one finished, one added" rule.
 
-See also: designing reskilling on a smartphone, choosing a free note-taking app, and choosing a Markdown drafting tool.
+See also: [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [choosing a free note-taking app](/sns-affiliate-loop/en/2026/12/18/note-app-checklist/), and [choosing a Markdown drafting tool](/sns-affiliate-loop/en/2026/12/18/markdown-draft-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: designing reskilling on a smartphone, choosing a free note-taking app,
 - Always leave a three-line summary
 - Compare additions and completions after a month
 
-Also worth reading: speaking practice
+Also worth reading: [speaking practice](/sns-affiliate-loop/en/2026/12/18/english-speaking-practice-checklist/)
 
 ## References
 

@@ -40,7 +40,7 @@ Negotiate a rate not by asking for more but by presenting the evidence. We organ
 
 One month after negotiating, record the change in rate and in volume. If volume dropped, decide to add new work; if it held, repeat the same cycle every six months.
 
-See also: building a portfolio on a smartphone, the timing of job changes and side jobs, and choosing an invoice and quote tool.
+See also: [building a portfolio on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-portfolio-checklist/), [the timing of job changes and side jobs](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/), and [choosing an invoice and quote tool](/sns-affiliate-loop/en/2026/12/18/invoice-tool-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: building a portfolio on a smartphone, the timing of job changes and si
 - Propose before renewal
 - If refused, keep alternatives as material for your decision
 
-Also worth reading: choosing a payment model
+Also worth reading: [choosing a payment model](/sns-affiliate-loop/en/2026/12/18/payment-model-checklist/)
 
 ## References
 

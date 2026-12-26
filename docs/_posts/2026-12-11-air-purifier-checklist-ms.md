@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/air-purifier-checklist/
 ---
 
-Apabila mempertimbangkan pelaksanaan pembersih udara kecil di sekitar meja, penting untuk menyemak tempat letak dan kaedah penyelenggaraan sebelum memilih. Sebagai semakan berkaitan, rujuk [semakan sebelum pelaksanaan pelembap meja](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) dan [susunan meja kerja di rumah](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
+Apabila mempertimbangkan pelaksanaan pembersih udara kecil di sekitar meja, penting untuk menyemak tempat letak dan kaedah penyelenggaraan sebelum memilih. Sebagai semakan berkaitan, rujuk [semakan sebelum pelaksanaan pelembap meja](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) dan [susunan meja kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

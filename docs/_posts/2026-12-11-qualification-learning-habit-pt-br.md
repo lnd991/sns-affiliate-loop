@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=qualification%20learning%20habit&t
 affiliate_advertiser: "Amazon"
 ---
 
-Ao buscar uma certificação, é importante decidir primeiro qual certificação será o alvo e como reservar tempo para continuar estudando. Antes de se inscrever, confirme o alvo de estudo, as condições de preço e o procedimento de cancelamento. Para cursos técnicos, consulte também o [estudo de cursos técnicos em casa](/sns-affiliate-loop/pt-br/2026/12/11/technical-course-learning-habit/); para montar o plano de estudo, consulte também o plano de estudo para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao buscar uma certificação, é importante decidir primeiro qual certificação será o alvo e como reservar tempo para continuar estudando. Antes de se inscrever, confirme o alvo de estudo, as condições de preço e o procedimento de cancelamento. Para cursos técnicos, consulte também o [estudo de cursos técnicos em casa](/sns-affiliate-loop/pt-br/2026/12/11/technical-course-learning-habit/); para montar o plano de estudo, consulte também [o plano de estudo para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de começar
 

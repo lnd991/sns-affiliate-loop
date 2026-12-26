@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Nyaraka zinapokuwa zinahitaji kukamatiwa kwa ajili ya kuzitumia, bodi ya klipu inaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazokamatiwa na ukubwa kuhubiriwe. Uhifadhi wa nyaraka, uthibitisho kabla ya kuingiza keshi ya nyaraka, nyaraka zinazounganishwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Nyaraka zinapokuwa zinahitaji kukamatiwa kwa ajili ya kuzitumia, bodi ya klipu inaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazokamatiwa na ukubwa kuhubiriwe. Uhifadhi wa nyaraka, [uthibitisho kabla ya kuingiza keshi ya nyaraka](/sns-affiliate-loop/sw/2026/12/11/document-case-checklist/), nyaraka zinazounganishwa, [uthibitisho kabla ya kuingiza bayinda](/sns-affiliate-loop/sw/2026/12/11/binder-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

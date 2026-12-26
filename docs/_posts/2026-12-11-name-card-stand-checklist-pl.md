@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Stojak na plakietkę imienną działa na zasadzie wsuwania i podpierania plakietki, więc łatwiej wybrać, gdy najpierw zmierzysz grubość i rozmiar wkładanej plakietki. Sprawdzasz, czy szczelina ma zapas szerokości i czy kąt pozwala czytać z miejsca siedzenia, porównując to z instrukcją. Sprawdzenie części do przechowywania wizytówek opisuje artykuł o wizytowniku przed zakupem, a podstawki na karty artykuł o stojaku na karty przed zakupem.
+Stojak na plakietkę imienną działa na zasadzie wsuwania i podpierania plakietki, więc łatwiej wybrać, gdy najpierw zmierzysz grubość i rozmiar wkładanej plakietki. Sprawdzasz, czy szczelina ma zapas szerokości i czy kąt pozwala czytać z miejsca siedzenia, porównując to z instrukcją. Sprawdzenie części do przechowywania wizytówek opisuje [artykuł o wizytowniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/business-card-folder-checklist/), a podstawki na karty [artykuł o stojaku na karty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/card-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 

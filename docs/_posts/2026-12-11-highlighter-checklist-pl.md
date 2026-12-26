@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy zaznaczasz coś w dokumentach lub notatkach, warto rozważyć zakup zakreślacza. Przed wyborem dobrze jest ustalić zakres zaznaczania i miejsce przechowywania. Powiązane kwestie opisują też artykuły o notesie przed zakupem i karteczkach samoprzylepnych przed zakupem.
+Gdy zaznaczasz coś w dokumentach lub notatkach, warto rozważyć zakup zakreślacza. Przed wyborem dobrze jest ustalić zakres zaznaczania i miejsce przechowywania. Powiązane kwestie opisują też artykuły o [notesie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/) i [karteczkach samoprzylepnych przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sticky-notes-checklist/).
 
 ## Co sprawdzić przed zakupem
 

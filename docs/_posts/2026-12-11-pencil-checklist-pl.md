@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do szkiców i notatek warto rozważyć zakup ołówków. Przed wyborem ważne jest sprawdzenie, co i ile będziesz pisać oraz gdzie będziesz je trzymać. Przygotowanie miejsca do pisania opisuje artykuł o zeszytach przed zakupem, a narzędzia do zaznaczania artykuł o zakreślaczach przed zakupem.
+Do szkiców i notatek warto rozważyć zakup ołówków. Przed wyborem ważne jest sprawdzenie, co i ile będziesz pisać oraz gdzie będziesz je trzymać. Przygotowanie miejsca do pisania opisuje [artykuł o zeszytach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a narzędzia do zaznaczania [artykuł o zakreślaczach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/highlighter-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdzamy następujące elementy.
 
 Po zakupie napisz coś i sprawdź, czy pisze się wygodnie i czy ołówki mieszczą się w miejscu przechowywania. Jeśli pisze się niewygodnie, zmień zakres tego, co piszesz. Jeśli miejsce nie pasuje, dostosuj je.
 
-Powiązane artykuły: notatnik na kółkach przed zakupem — co pisać i jak go otwierać, cyrkiel przed zakupem — rysowane okręgi i miejsce ustawienia, papier rysunkowy przed zakupem — co rysować i grubość papieru oraz krzywka przed zakupem — przykładanie i pielęgnacja.
+Powiązane artykuły: [notatnik na kółkach przed zakupem — co pisać i jak go otwierać](/sns-affiliate-loop/pl/2026/12/11/ring-notebook-checklist/), [cyrkiel przed zakupem — rysowane okręgi i miejsce ustawienia](/sns-affiliate-loop/pl/2026/12/11/compass-checklist/), [papier rysunkowy przed zakupem — co rysować i grubość papieru](/sns-affiliate-loop/pl/2026/12/11/drawing-paper-checklist/) oraz [krzywka przed zakupem — przykładanie i pielęgnacja](/sns-affiliate-loop/pl/2026/12/11/curve-ruler-checklist/).
 
 ## Podsumowanie
 

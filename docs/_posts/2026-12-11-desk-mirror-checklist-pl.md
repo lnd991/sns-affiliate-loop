@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie sprawdź, czy widzisz je z pozycji siedzącej i czy można regulować kąt. Jeśli słabo widzisz, zmień miejsce ustawienia. Jeśli łatwo się przewraca, przejrzyj sposób ustawienia.
 
-Możesz też sprawdzić powiązane artykuły: Poduszka na siedzenie przed zakupem — twardość i rozmiar siedziska oraz Touchpad przed zakupem — miejsce ustawienia i zakres obsługi.
+Możesz też sprawdzić powiązane artykuły: [Poduszka na siedzenie przed zakupem — twardość i rozmiar siedziska](/sns-affiliate-loop/pl/2026/12/12/floor-cushion-checklist/) oraz [Touchpad przed zakupem — miejsce ustawienia i zakres obsługi](/sns-affiliate-loop/pl/2026/12/11/trackpad-checklist/).
 
 ## Podsumowanie
 

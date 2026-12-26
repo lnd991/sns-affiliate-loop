@@ -63,7 +63,7 @@ Se não renovar ou quiser revisar as condições, comunique motivo e desejo com 
 - Envie pelo meio indicado e guarde data de envio e resposta
 - Ao não renovar, avise cedo, incluindo passagem e acerto
 
-Como artigos relacionados, veja também "Checagem antes de emitir a fatura" e "Conferir a prática de faturamento no trabalho remoto".
+Como artigos relacionados, veja também "Checagem antes de emitir a fatura" e "[Conferir a prática de faturamento no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-134-home-office-invoicing/)".
 
 Leia também: O que conferir antes de carimbar o contrato — veja na ordem: conteúdo, selo e guarda, [O que conferir antes de ligar para cobrar atraso — veja na ordem: fatura e situação dos recebimentos](/sns-affiliate-loop/pt-br/2026/12/15/payment-reminder-call/)
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%83%E3%82%AF%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao folhear um material grosso, saber em que capítulo está cada parte encurta o tempo de busca. Nos índices adesivos, a facilidade de folhear muda conforme a ordem de colagem e a altura estão alinhadas. Para dividir documentos, veja também a verificação antes de comprar índices adesivos; para encadernar, veja também a verificação antes de comprar um fichário.
+Ao folhear um material grosso, saber em que capítulo está cada parte encurta o tempo de busca. Nos índices adesivos, a facilidade de folhear muda conforme a ordem de colagem e a altura estão alinhadas. Para dividir documentos, veja também [a verificação antes de comprar índices adesivos](/sns-affiliate-loop/pt-br/2026/12/11/index-tab-checklist/); para encadernar, veja também [a verificação antes de comprar um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/).
 
 ## Itens a confirmar antes da compra
 

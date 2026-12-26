@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy przy pracy zdalnej skupiasz się na zadaniach, odbieranie telefonów służbowych może zejść na dalszy plan. Przy przekierowaniu połączeń warto wcześniej ustalić cel, godziny i sposób zapisywania wiadomości, aby nie przegapić kontaktu. Przy obsłudze klientów zob. artykuł o kontaktach z klientem przy pracy zdalnej, a przy ustalaniu terminów artykuł o organizacji spotkań.
+Gdy przy pracy zdalnej skupiasz się na zadaniach, odbieranie telefonów służbowych może zejść na dalszy plan. Przy przekierowaniu połączeń warto wcześniej ustalić cel, godziny i sposób zapisywania wiadomości, aby nie przegapić kontaktu. Przy obsłudze klientów zob. artykuł o kontaktach z klientem przy pracy zdalnej, a przy ustalaniu terminów [artykuł o organizacji spotkań](/sns-affiliate-loop/pl/2026/12/11/meeting-scheduling-checklist/).
 
 ## Co sprawdzić przed rozpoczęciem korzystania
 

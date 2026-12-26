@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy dobierasz torbę do laptopa, który nosisz, najpierw ustal, czy laptop się zmieści i czy będziesz go nosić na ramieniu, czy w ręce. Rozmiar sprawdzisz w artykule [laptop przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-checklist/), a o ustawieniu w miejscu docelowym przeczytasz razem z artykułem o podstawce pod laptopa: łatwiej wtedy zawęzić wymagania.
+Gdy dobierasz torbę do laptopa, który nosisz, najpierw ustal, czy laptop się zmieści i czy będziesz go nosić na ramieniu, czy w ręce. Rozmiar sprawdzisz w artykule [laptop przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-checklist/), a o ustawieniu w miejscu docelowym przeczytasz razem z artykułem o [podstawce pod laptopa](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/): łatwiej wtedy zawęzić wymagania.
 
 ## Co sprawdzić przed zakupem
 

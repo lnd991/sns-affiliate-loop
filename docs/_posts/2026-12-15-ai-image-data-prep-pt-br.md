@@ -35,7 +35,7 @@ A geração de imagens por IA não recebe apenas um prompt. Situações como edi
 
 ## Decida primeiro o uso e o formato de saída
 
-No início, decida para que a imagem será usada. Capa de blog, ilustração de material, post em redes sociais e recorte de produto exigem proporções e resoluções diferentes. No guia de geração de imagens da OpenAI constam tamanhos de saída como 1024x1024 (quadrado), 1536x1024 (horizontal) e 1024x1536 (vertical); tamanhos personalizados são múltiplos de 16 em largura e altura, e a proporção vai de 1:3 a 3:1. No guia do Imagen do Google Cloud também estão organizadas as proporções 1:1, 4:3, 3:4, 16:9 e 9:16. Se precisar de transparência, escolha PNG ou WebP. O critério de quando usar IA na imagem está organizado em "Como dividir o uso da geração de imagens por IA".
+No início, decida para que a imagem será usada. Capa de blog, ilustração de material, post em redes sociais e recorte de produto exigem proporções e resoluções diferentes. No guia de geração de imagens da OpenAI constam tamanhos de saída como 1024x1024 (quadrado), 1536x1024 (horizontal) e 1024x1536 (vertical); tamanhos personalizados são múltiplos de 16 em largura e altura, e a proporção vai de 1:3 a 3:1. No guia do Imagen do Google Cloud também estão organizadas as proporções 1:1, 4:3, 3:4, 16:9 e 9:16. Se precisar de transparência, escolha PNG ou WebP. O critério de quando usar IA na imagem está organizado em ["Como dividir o uso da geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-image-when-to-use/).
 
 ## Divida o material por papel
 
@@ -50,7 +50,7 @@ As imagens de referência não são passadas juntas: defina o papel uma a uma. O
 
 ## Uniformize formato e tamanho dos arquivos
 
-Antes de passar à IA, confirme formato, número de pixels, proporção e tamanho do arquivo. No guia de geração de imagens da OpenAI, a entrada de edição é imagem raster em PNG, JPEG, WebP etc., e mesmo quando a saída é SVG a entrada pressupõe raster. Se usar marcação (imagem transparente para indicar círculos), crie um PNG transparente com a mesma largura e altura da imagem original. Imagem original e anotação vão até 16.777.216 pixels cada, e o arquivo de anotação até 50 MB. O formato e tamanho da máscara diferem por modelo e endpoint, por isso confira as especificações do serviço. Se precisar de transparência, prepare um PNG com o fundo recortado e confira a olho se não ficou opaco depois da saída. Nomear como "data_uso_papel_sequencia" facilita registro e conferência. Dicas de composição veja também em "Como indicar a composição na geração de imagens por IA".
+Antes de passar à IA, confirme formato, número de pixels, proporção e tamanho do arquivo. No guia de geração de imagens da OpenAI, a entrada de edição é imagem raster em PNG, JPEG, WebP etc., e mesmo quando a saída é SVG a entrada pressupõe raster. Se usar marcação (imagem transparente para indicar círculos), crie um PNG transparente com a mesma largura e altura da imagem original. Imagem original e anotação vão até 16.777.216 pixels cada, e o arquivo de anotação até 50 MB. O formato e tamanho da máscara diferem por modelo e endpoint, por isso confira as especificações do serviço. Se precisar de transparência, prepare um PNG com o fundo recortado e confira a olho se não ficou opaco depois da saída. Nomear como "data_uso_papel_sequencia" facilita registro e conferência. Dicas de composição veja também em ["Como indicar a composição na geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/iteration-180-ai-image-composition/).
 
 ## Confira direitos e dados pessoais
 

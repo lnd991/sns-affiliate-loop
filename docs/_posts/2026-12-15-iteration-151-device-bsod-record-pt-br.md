@@ -74,7 +74,7 @@ Reunidos os registros, separe seguindo os passos básicos que a Microsoft cita.
 5. Aplique o Windows Update
 6. Se não melhorar, use opções de recuperação como a restauração do sistema
 
-Na análise da Microsoft, a causa dos erros de parada são drivers de terceiros cerca de 70%, hardware cerca de 10%, código da Microsoft cerca de 5%, e os cerca de 15% restantes são danos de memória que não se analisam. Ou seja, nem sempre se identifica a causa a partir dos registros. Para a confirmação das atualizações, também ajuda o artigo de manutenção do PC no trabalho remoto.
+Na análise da Microsoft, a causa dos erros de parada são drivers de terceiros cerca de 70%, hardware cerca de 10%, código da Microsoft cerca de 5%, e os cerca de 15% restantes são danos de memória que não se analisam. Ou seja, nem sempre se identifica a causa a partir dos registros. Para a confirmação das atualizações, também ajuda o [artigo de manutenção do PC no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
 ## Modelo da nota de registro
 
@@ -86,7 +86,7 @@ Se reunir os itens seguintes na nota, a busca e a consulta ao suporte fluem.
 - Nome e destino dos arquivos de dump
 - O tratamento testado e os sintomas depois disso
 
-Se a forma de desligar ou de reiniciar é estranha, faça em paralelo a confirmação da energia e da fiação. Os itens de confirmação estão reunidos no artigo de energia e fiação no trabalho remoto. E, para proteger os dados de trabalho, evacuar enquanto o sintoma está calmo, seguindo os passos do artigo de backup, é seguro.
+Se a forma de desligar ou de reiniciar é estranha, faça em paralelo a confirmação da energia e da fiação. Os itens de confirmação estão reunidos no [artigo de energia e fiação no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/). E, para proteger os dados de trabalho, evacuar enquanto o sintoma está calmo, seguindo os passos do [artigo de backup](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/), é seguro.
 
 ## Resumo
 

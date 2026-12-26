@@ -40,7 +40,7 @@ Before blaming the line, slow Wi-Fi may be a matter of how the signal reaches yo
 
 One week in, measure the speed in each room and compare before and after. For rooms that don't improve, move on to considering mesh Wi-Fi or an extender.
 
-See also: how to read a speed test, dealing with Wi-Fi channel congestion, and where to place your router.
+See also: [how to read a speed test](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/), [dealing with Wi-Fi channel congestion](/sns-affiliate-loop/en/2026/12/18/wifi-channel-checklist/), and [where to place your router](/sns-affiliate-loop/en/2026/12/18/router-placement-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: how to read a speed test, dealing with Wi-Fi channel congestion, and w
 - Move away from appliance interference
 - Confirm the effect by measuring before and after
 
-Also worth reading: dealing with channels
+Also worth reading: [dealing with channels](/sns-affiliate-loop/en/2026/12/18/wifi-channel-checklist/)
 
 ## References
 

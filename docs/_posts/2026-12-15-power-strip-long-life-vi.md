@@ -44,7 +44,7 @@ PC hay màn hình công suất tiêu thụ tương đối nhỏ, máy sấy tóc
 
 Nối ổ cắm khác vào ổ cắm, "nối chuỗi", thay vì tăng số cổng thì tải dồn về một chỗ. Khó biết định mức của ổ nào đang có hiệu lực, dễ bỏ sót quá nhiệt. Khi thiếu cổng, đừng tăng bằng nối chuỗi, mà chia ổ tường hay xem lại thiết bị kết nối.
 
-Dây điện nguồn to và dễ sinh nhiệt, nên nếu quyết định trước tuyến đi như bài Sắp xếp dây dẫn khi làm việc tại nhà thì giảm được kết nối thừa.
+Dây điện nguồn to và dễ sinh nhiệt, nên nếu quyết định trước tuyến đi như bài [Sắp xếp dây dẫn khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/) thì giảm được kết nối thừa.
 
 ## Bảo vệ cổng cắm khỏi bụi và ẩm
 
@@ -78,7 +78,7 @@ Nếu phía ổ tường cháy xém hay đổi màu đen, cần kiểm tra bản
 - Loại bỏ bụi và ẩm, đừng giẫm hay buộc chặt dây
 - Nếu sinh nhiệt, biến dạng, mùi khét, lung lay thì thay
 
-Cách chọn và tư duy toàn bộ ổ tường tham khảo bài Nguồn điện và ổ cắm khi làm việc tại nhà, ứng phó nhiễu của thiết bị ngoại vi tham khảo bài Nhiễu và tiếng hum của loa.
+Cách chọn và tư duy toàn bộ ổ tường tham khảo bài [Nguồn điện và ổ cắm khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-083-home-office-power/), ứng phó nhiễu của thiết bị ngoại vi tham khảo bài [Nhiễu và tiếng hum của loa](/sns-affiliate-loop/vi/2026/12/15/speaker-hum-noise/).
 
 ## Tài liệu tham khảo
 

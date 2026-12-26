@@ -32,7 +32,7 @@ Przed połączeniem sprawdź następujące elementy.
 | Automatyczne połączenie | Czy ustawiono automatyczne włączanie VPN po połączeniu z Wi-Fi |
 | Prędkość transmisji | Czy przy włączonym i wyłączonym VPN spotkania i przesyłanie plików nie są utrudnione |
 
-Przy korzystaniu z publicznego Wi-Fi sprawdź, czy punkt dostępowy, z którym się łączysz, jest właściwy, i dodatkowo używaj połączeń HTTPS. Kwestie samej konfiguracji Wi-Fi omawia też artykuł o zabezpieczaniu domowego Wi-Fi.
+Przy korzystaniu z publicznego Wi-Fi sprawdź, czy punkt dostępowy, z którym się łączysz, jest właściwy, i dodatkowo używaj połączeń HTTPS. Kwestie samej konfiguracji Wi-Fi omawia też artykuł o [zabezpieczaniu domowego Wi-Fi](/sns-affiliate-loop/pl/2026/12/09/iteration-073-home-wifi-security/).
 
 ## Rozdzielanie przyczyn problemów
 
@@ -43,7 +43,7 @@ Objawy takie jak brak połączenia, spowolnienie czy rozłączanie sprawdzaj w n
 3. Sprawdź, czy objawy zmieniają się po zmianie łącza (np. domowego i komórkowego)
 4. Przy ważnych zadaniach, takich jak spotkania, stawiaj na stabilność połączenia i w razie potrzeby przejdź na połączenie kablowe lub pracę z domu
 
-Ogólne zabezpieczenia sieci omawia artykuł o bezpieczeństwie sieci w pracy zdalnej, a minimalne środki ochrony artykuł o zabezpieczeniach informacyjnych w pracy zdalnej.
+Ogólne zabezpieczenia sieci omawia artykuł o bezpieczeństwie sieci w pracy zdalnej, a minimalne środki ochrony artykuł o [zabezpieczeniach informacyjnych w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-075-home-office-security/).
 
 ## Podsumowanie
 

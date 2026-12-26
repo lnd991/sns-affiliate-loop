@@ -40,7 +40,7 @@ USB-C cables look the same on the outside but differ inside. Choose one by which
 
 One week after you start, label cables by purpose (charging, data, video). Just stopping the mixing reduces "it won't connect".
 
-You may also find these useful: a smartphone plus external keyboard work setup, app combinations for running work from a smartphone, and choosing a password manager.
+You may also find these useful: [a smartphone plus external keyboard work setup](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), [app combinations for running work from a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/), and [choosing a password manager](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 

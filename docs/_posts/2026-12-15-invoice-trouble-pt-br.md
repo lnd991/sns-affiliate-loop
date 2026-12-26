@@ -46,13 +46,13 @@ Mesmo sendo o mesmo "problema da fatura", o tratamento muda conforme o cliente t
 
 ## Tratamento por sintoma
 
-Se não caiu pagamento, coteje o extrato bancário com o valor, o número e o nome do transferidor da fatura. Se o nome da empresa e o nome do transferidor diferem, mesmo pago não se percebe, por isso confirme junto com o prazo do contrato ou do pedido. O primeiro contato é adequado um e-mail que mostre em uma linha o número da fatura, o valor, o prazo e a conta de transferência e "para quando se espera o pagamento". Os itens a confirmar antes do telefonema de cobrança estão reunidos no artigo do telefonema de cobrança de recebimento. Comunicando só os fatos e o pedido, as trocas seguintes também ficam fáceis de guardar.
+Se não caiu pagamento, coteje o extrato bancário com o valor, o número e o nome do transferidor da fatura. Se o nome da empresa e o nome do transferidor diferem, mesmo pago não se percebe, por isso confirme junto com o prazo do contrato ou do pedido. O primeiro contato é adequado um e-mail que mostre em uma linha o número da fatura, o valor, o prazo e a conta de transferência e "para quando se espera o pagamento". Os itens a confirmar antes do telefonema de cobrança estão reunidos no [artigo do telefonema de cobrança de recebimento](/sns-affiliate-loop/pt-br/2026/12/15/payment-reminder-call/). Comunicando só os fatos e o pedido, as trocas seguintes também ficam fáceis de guardar.
 
 Se disseram que não chegou, reenvie o PDF e confirme se o destino é o endereço do responsável. Se foi pelo correio, procure a cópia das informações de rastreamento. No reenvio, junte o número e a data de emissão da fatura original e indique claramente "reenvio da mesma fatura". Se reemitir com número novo, não confere com o processamento do pagamento e confunde.
 
-Erros de valor, destinatário ou alíquota: emita a versão corrigida e indique claramente que a fatura original fica sem efeito. Se enviar, antes da conferência do pagamento, mais uma fatura do mesmo conteúdo, vira cobrança dupla. A forma de emitir e guardar a versão corrigida está organizada no artigo do erro da fatura. Se já pagou, mostre a data e o detalhamento e acorde reembolso ou compensação com a próxima cobrança.
+Erros de valor, destinatário ou alíquota: emita a versão corrigida e indique claramente que a fatura original fica sem efeito. Se enviar, antes da conferência do pagamento, mais uma fatura do mesmo conteúdo, vira cobrança dupla. A forma de emitir e guardar a versão corrigida está organizada no [artigo do erro da fatura](/sns-affiliate-loop/pt-br/2026/12/15/invoice-mistake/). Se já pagou, mostre a data e o detalhamento e acorde reembolso ou compensação com a próxima cobrança.
 
-O número de registro e a alíquota podem ser confirmados no site especial do sistema invoice da Agência Tributária do Japão e nos sites públicos. Os itens básicos de confirmação também são tratados no artigo da fatura e do sistema invoice.
+O número de registro e a alíquota podem ser confirmados no site especial do sistema invoice da Agência Tributária do Japão e nos sites públicos. Os itens básicos de confirmação também são tratados no [artigo da fatura e do sistema invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/).
 
 ## A ordem quando ainda não pagam
 

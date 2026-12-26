@@ -79,7 +79,7 @@ affiliate_advertiser: "Amazon"
 - 遮掩個人資料，確認外部服務的訓練利用與保存期間
 - 長會議分段，並指示不明之處就寫不明
 
-延伸閱讀：「整理交給 AI 翻譯的資料 — 整齊原文、術語、符號的步驟」
+延伸閱讀：「[整理交給 AI 翻譯的資料 — 整齊原文、術語、符號的步驟](/sns-affiliate-loop/zh-tw/2026/12/15/ai-translation-data-prep/)」
 
 ## 參考資料
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz tymczasowo przymocować notatki lub dokumenty, warto rozważyć taśmę maskującą. Przed wyborem warto sprawdzić miejsce przyklejania i rozmiar. Powiązane sprawdzenia opisują też artykuł o karteczkach samoprzylepnych przed zakupem i [artykuł o notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
+Gdy chcesz tymczasowo przymocować notatki lub dokumenty, warto rozważyć taśmę maskującą. Przed wyborem warto sprawdzić miejsce przyklejania i rozmiar. Powiązane sprawdzenia opisują też artykuł o [karteczkach samoprzylepnych przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sticky-notes-checklist/) i [artykuł o notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 
 ## Co sprawdzić przed zakupem
 

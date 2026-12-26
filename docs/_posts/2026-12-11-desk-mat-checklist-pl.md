@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz uporządkować powierzchnię roboczą biurka, możesz rozważyć matę na biurko. Przed położeniem warto sprawdzić powierzchnię biurka, rozmiar i grubość maty. O porządkach wokół biurka przeczytasz w artykule [Nawilżacz biurkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-humidifier-checklist/), a o zmianie ustawienia w artykule „Podstawka pod laptopa przed zakupem”.
+Gdy chcesz uporządkować powierzchnię roboczą biurka, możesz rozważyć matę na biurko. Przed położeniem warto sprawdzić powierzchnię biurka, rozmiar i grubość maty. O porządkach wokół biurka przeczytasz w artykule [Nawilżacz biurkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-humidifier-checklist/), a o zmianie ustawienia w artykule „[Podstawka pod laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie sprawdź, czy mata się nie przesuwa i czy wygodnie się pracuje. Jeśli rozmiar nie pasuje, przejrzyj obszar, na którym leży. Jeśli częstotliwość czyszczenia nie odpowiada pracy, dostosuj sposób czyszczenia.
 
-Możesz też sprawdzić powiązane artykuły: Mata pod biurko zmniejszająca zmęczenie przed zakupem oraz Papier ścierny przed zakupem — wybór ziarnistości i postępowanie z odpadami.
+Możesz też sprawdzić powiązane artykuły: Mata pod biurko zmniejszająca zmęczenie przed zakupem oraz [Papier ścierny przed zakupem — wybór ziarnistości i postępowanie z odpadami](/sns-affiliate-loop/pl/2026/12/11/sandpaper-checklist/).
 
 ## Podsumowanie
 

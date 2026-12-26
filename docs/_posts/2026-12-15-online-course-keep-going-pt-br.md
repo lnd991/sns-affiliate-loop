@@ -51,11 +51,11 @@ Em "quando sobrar tempo", normalmente nao sobra. Decida 2 ou 3 dias por semana e
 
 ## No fim, registre apenas uma linha
 
-No fim de cada sessao, deixe em uma linha o nome do curso, a parte vista, a posicao em que comecara depois e os termos em que travou. Assim, ao abrir da proxima vez, nao e preciso procurar de onde assistir, e mesmo 10 minutos de estudo avancam de onde parou. Registrar o tempo de estudo permite revisar no fim de semana se o plano estava grande ou pequeno demais. A forma de registrar esta resumida no artigo sobre como registrar o tempo de estudo.
+No fim de cada sessao, deixe em uma linha o nome do curso, a parte vista, a posicao em que comecara depois e os termos em que travou. Assim, ao abrir da proxima vez, nao e preciso procurar de onde assistir, e mesmo 10 minutos de estudo avancam de onde parou. Registrar o tempo de estudo permite revisar no fim de semana se o plano estava grande ou pequeno demais. A forma de registrar esta resumida n[o artigo sobre como registrar o tempo de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/).
 
 ## Numa semana perdida, "nao volte a zero"
 
-Mesmo que nao abra por uma semana, nao e preciso recomecar do primeiro capitulo. Volte apenas de pouco antes da secao em que parou, e veja o capitulo anterior so quando surgir um termo que nao entende. No primeiro dia de retomada, decida apenas 10 minutos, e basta ver uma secao ou resolver 1 exercicio. Como achar a posicao onde parou e os passos de retomada estao detalhados no artigo sobre retomada de um curso online apos interrupcao.
+Mesmo que nao abra por uma semana, nao e preciso recomecar do primeiro capitulo. Volte apenas de pouco antes da secao em que parou, e veja o capitulo anterior so quando surgir um termo que nao entende. No primeiro dia de retomada, decida apenas 10 minutos, e basta ver uma secao ou resolver 1 exercicio. Como achar a posicao onde parou e os passos de retomada estao detalhados no [artigo sobre retomada de um curso online apos interrupcao](/sns-affiliate-loop/pt-br/2026/12/15/online-course-restart/).
 
 ## Ajuste velocidade e ambiente a voce
 

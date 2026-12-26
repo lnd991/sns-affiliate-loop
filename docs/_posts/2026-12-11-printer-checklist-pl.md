@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy drukujesz dokumenty, warto rozważyć zakup drukarki. Przed wyborem ważne jest sprawdzenie miejsca ustawienia i sposobu podłączenia. Przygotowanie miejsca opisuje artykuł o stojaku pod drukarkę przed zakupem, a pracę z papierem artykuł o laminatorze przed zakupem.
+Gdy drukujesz dokumenty, warto rozważyć zakup drukarki. Przed wyborem ważne jest sprawdzenie miejsca ustawienia i sposobu podłączenia. Przygotowanie miejsca opisuje [artykuł o stojaku pod drukarkę przed zakupem](/sns-affiliate-loop/pl/2026/12/11/printer-stand-checklist/), a pracę z papierem [artykuł o laminatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laminator-checklist/).
 
 ## Co sprawdzić przed zakupem
 

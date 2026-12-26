@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy podłączaniu monitora do komputera o tym, czy obraz się pojawi, decyduje dopasowanie kształtu złączy. W przypadku kabla DisplayPort warto najpierw sprawdzić, czy kształt złącza i długość kabla pasują do miejsca instalacji. O kablach z innymi złączami przeczytasz w artykule „Kabel HDMI przed zakupem”, a o starszych monitorach w artykule „Kabel VGA przed zakupem”.
+Przy podłączaniu monitora do komputera o tym, czy obraz się pojawi, decyduje dopasowanie kształtu złączy. W przypadku kabla DisplayPort warto najpierw sprawdzić, czy kształt złącza i długość kabla pasują do miejsca instalacji. O kablach z innymi złączami przeczytasz w artykule „[Kabel HDMI przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/)”, a o starszych monitorach w artykule „[Kabel VGA przed zakupem](/sns-affiliate-loop/pl/2026/12/11/vga-cable-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

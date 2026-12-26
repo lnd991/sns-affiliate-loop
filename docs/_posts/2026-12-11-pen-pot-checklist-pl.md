@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli na biurku trzymasz przybory do pisania pionowo, kubek na przybory jest jednym z kandydatów. Przed zakupem sprawdź, jakie przybory w nim zmieścisz i gdzie go postawisz. Nawet przy tych samych przyborach zastosowanie bywa inne: [piórnik](/sns-affiliate-loop/pl/2026/12/11/pen-case-checklist/) sprawdza się przy przenoszeniu całego zestawu, a stojak na długopisy przy płytkim ustawianiu.
+Jeśli na biurku trzymasz przybory do pisania pionowo, kubek na przybory jest jednym z kandydatów. Przed zakupem sprawdź, jakie przybory w nim zmieścisz i gdzie go postawisz. Nawet przy tych samych przyborach zastosowanie bywa inne: [piórnik](/sns-affiliate-loop/pl/2026/12/11/pen-case-checklist/) sprawdza się przy przenoszeniu całego zestawu, a [stojak na długopisy](/sns-affiliate-loop/pl/2026/12/11/pen-holder-checklist/) przy płytkim ustawianiu.
 
 ## Co sprawdzić przed zakupem
 

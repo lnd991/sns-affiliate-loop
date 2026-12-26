@@ -66,7 +66,7 @@ Dù căn chỉ riêng tay vịn, nếu chiều cao mặt ngồi hay chiều cao 
 - Vị trí trước sau chọn trong phạm vi toàn bộ cẳng tay được đỡ
 - Sau khi điều chỉnh dùng vài ngày xem thay đổi mỏi vai hay mỏi tay
 
-Xem lại toàn bộ tư thế tham khảo thêm Tư thế khi làm việc tại nhà, toàn bộ môi trường làm việc tham khảo Môi trường làm việc khi làm việc tại nhà.
+Xem lại toàn bộ tư thế tham khảo thêm [Tư thế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/), toàn bộ môi trường làm việc tham khảo [Môi trường làm việc khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-122-home-office-environment/).
 
 ## Tài liệu tham khảo
 

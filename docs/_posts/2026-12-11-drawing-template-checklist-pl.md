@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Szablon do rysowania to przyrząd, przez którego otwory w kształcie kół, trójkątów, kwadratów i innych figur przeprowadza się przybór do pisania i obrysowuje kontur wzdłuż krawędzi. Łatwiej wybrać, gdy najpierw wypiszesz figury, które chcesz narysować, i sprawdzisz na papierze, czy trzpień używanego pióra przechodzi przez otwór i czy otwór nie jest zbyt duży, przez co linia się chwieje. Przyrządy do pomiaru linii prostych i kątów opisują też artykuły o trójkącie kreślarskim przed zakupem i kątomierzu przed zakupem.
+Szablon do rysowania to przyrząd, przez którego otwory w kształcie kół, trójkątów, kwadratów i innych figur przeprowadza się przybór do pisania i obrysowuje kontur wzdłuż krawędzi. Łatwiej wybrać, gdy najpierw wypiszesz figury, które chcesz narysować, i sprawdzisz na papierze, czy trzpień używanego pióra przechodzi przez otwór i czy otwór nie jest zbyt duży, przez co linia się chwieje. Przyrządy do pomiaru linii prostych i kątów opisują też artykuły o [trójkącie kreślarskim przed zakupem](/sns-affiliate-loop/pl/2026/12/11/triangle-ruler-checklist/) i [kątomierzu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/protractor-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 

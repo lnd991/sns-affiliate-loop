@@ -54,7 +54,7 @@ Não mude tudo de uma vez; confirme na ordem a seguir.
 - Se a VPN, o navegador ou as configurações do terminal não estão sobrepondo o DNS
 - Se o mesmo sintoma aparece também nos terminais da família
 
-Os itens de inspeção do lado do roteador estão no artigo de revisão das configurações do roteador, e as configurações do lado do Wi-Fi no artigo de revisão das configurações do Wi-Fi.
+Os itens de inspeção do lado do roteador estão no [artigo de revisão das configurações do roteador](/sns-affiliate-loop/pt-br/2026/12/15/router-settings-review/), e as configurações do lado do Wi-Fi no artigo de revisão das configurações do Wi-Fi.
 
 ## Decida o que ver pelos sintomas
 
@@ -70,7 +70,7 @@ O DNS se divide em papéis entre o resolvedor, que faz as consultas em seu lugar
 
 ## Mude um a um, até a confirmação e o registro
 
-Depois de mudar, apague o cache de DNS com `ipconfig /flushdns` e abra de novo no navegador. O Microsoft Learn também explica o uso de apagar o cache em problemas de DNS. No procedimento do Google, há orientação de testar abrindo pelo nome e pelo endereço IP. Se abre por IP mas não pelo nome, suspeite da configuração de DNS. Ao contrário, se não abre de nenhum dos dois jeitos, confirme primeiro a linha ou o lado do Wi-Fi. A separação da resolução de nomes está reunida no artigo sobre quando a resolução de nomes não funciona. Use por um tempo e, se houver problema, volte; por último, registre de novo a data da mudança, o valor e o motivo.
+Depois de mudar, apague o cache de DNS com `ipconfig /flushdns` e abra de novo no navegador. O Microsoft Learn também explica o uso de apagar o cache em problemas de DNS. No procedimento do Google, há orientação de testar abrindo pelo nome e pelo endereço IP. Se abre por IP mas não pelo nome, suspeite da configuração de DNS. Ao contrário, se não abre de nenhum dos dois jeitos, confirme primeiro a linha ou o lado do Wi-Fi. A separação da resolução de nomes está reunida no [artigo sobre quando a resolução de nomes não funciona](/sns-affiliate-loop/pt-br/2026/12/15/dns-not-resolving/). Use por um tempo e, se houver problema, volte; por último, registre de novo a data da mudança, o valor e o motivo.
 
 ## Resumo
 

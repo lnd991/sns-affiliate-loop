@@ -39,7 +39,7 @@ Kuchuja mwanga wa bluu hakuwezi kusemwa kwa uhakika kwamba kunazuia uchovu wa ma
 - Weka pembe ambayo mwanga wa taa ya meza hauakisii moja kwa moja kwenye skrini
 - Usizimishe chumba kupita kiasi; punguza tofauti kati ya skrini na mazingira
 
-Kuhusu fikra za mwanga, rejelea pia makala ya taa ya meza ya kazi, na kuhusu mkao na urefu wa skrini rejelea makala ya urefu wa meza na mkao.
+Kuhusu fikra za mwanga, rejelea pia [makala ya taa ya meza ya kazi](/sns-affiliate-loop/sw/2026/12/09/iteration-089-home-office-lighting/), na kuhusu mkao na urefu wa skrini rejelea [makala ya urefu wa meza na mkao](/sns-affiliate-loop/sw/2026/12/09/iteration-106-home-office-posture/).
 
 ## Mambo ya kuzingatia
 

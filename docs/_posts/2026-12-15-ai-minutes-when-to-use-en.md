@@ -58,11 +58,11 @@ If you send audio to an external AI service, check whether it is used for traini
 
 ## What AI handles and what a person checks
 
-AI is good at high-volume work: transcription, organizing by remark, summarizing long meetings, extracting To-do candidates, drafting next agenda items. A person, meanwhile, should check whether there are decisions, amounts, dates and deadlines, proper nouns, "do / do not" negation, who promised what, and what can go outside the company. Transcription errs easily with audio quality or jargon, and summaries can change the strength or nuance of remarks, so do not skip re-reading before distribution. Detailed check items are gathered in the AI meeting minutes work checklist.
+AI is good at high-volume work: transcription, organizing by remark, summarizing long meetings, extracting To-do candidates, drafting next agenda items. A person, meanwhile, should check whether there are decisions, amounts, dates and deadlines, proper nouns, "do / do not" negation, who promised what, and what can go outside the company. Transcription errs easily with audio quality or jargon, and summaries can change the strength or nuance of remarks, so do not skip re-reading before distribution. Detailed check items are gathered in [the AI meeting minutes work checklist](/sns-affiliate-loop/en/2026/12/13/ai-meeting-minutes-checklist/).
 
 ## Use it alongside handwritten notes
 
-When unsure whether it fits, split it like this. Let AI handle long meetings, large meetings and meetings meant for sharing; keep short consultations, highly confidential meetings and meetings where recording consent is not obtained as handwritten notes. For meetings with important decisions, use AI drafts alongside a person's notes, and have a person rewrite the final decided content. For retention and deletion when you keep recordings or transcripts, see Checking how long to keep and delete meeting recordings.
+When unsure whether it fits, split it like this. Let AI handle long meetings, large meetings and meetings meant for sharing; keep short consultations, highly confidential meetings and meetings where recording consent is not obtained as handwritten notes. For meetings with important decisions, use AI drafts alongside a person's notes, and have a person rewrite the final decided content. For retention and deletion when you keep recordings or transcripts, see [Checking how long to keep and delete meeting recordings](/sns-affiliate-loop/en/2026/12/12/meeting-recording-retention-checklist/).
 
 ## Summary
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao ouvir som em reuniões web ou na reprodução de música, pode-se considerar a aquisição de fones de ouvido. Antes de escolher, é importante confirmar o método de uso e os aparelhos compatíveis. Para confirmar o local de instalação, consulte também a confirmação antes de adquirir um suporte para fones de ouvido; para a forma de emitir som, consulte também a confirmação antes de adquirir caixas de som para PC. Este artigo contém anúncios de afiliados (links de produtos).
+Ao ouvir som em reuniões web ou na reprodução de música, pode-se considerar a aquisição de fones de ouvido. Antes de escolher, é importante confirmar o método de uso e os aparelhos compatíveis. Para confirmar o local de instalação, consulte também [a confirmação antes de adquirir um suporte para fones de ouvido](/sns-affiliate-loop/pt-br/2026/12/11/headphone-stand-checklist/); para a forma de emitir som, consulte também [a confirmação antes de adquirir caixas de som para PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-speaker-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

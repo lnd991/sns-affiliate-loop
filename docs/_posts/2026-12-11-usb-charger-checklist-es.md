@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8&t
 affiliate_advertiser: "Amazon"
 ---
 
-Si va a cargar un teléfono inteligente o una tableta, puede plantearse instalar un cargador USB-C. Antes de elegirlo, es importante comprobar los dispositivos a cargar, el cable necesario y la ubicación del enchufe. Consulte también Comprobaciones antes de instalar una batería móvil para la carga fuera de casa y [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/) para comprobar el entorno de conexión. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a cargar un teléfono inteligente o una tableta, puede plantearse instalar un cargador USB-C. Antes de elegirlo, es importante comprobar los dispositivos a cargar, el cable necesario y la ubicación del enchufe. Consulte también [Comprobaciones antes de instalar una batería móvil para la carga fuera de casa](/sns-affiliate-loop/es/2026/12/11/mobile-battery-checklist/) y [Comprobaciones antes de instalar un concentrador USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-hub-checklist/) para comprobar el entorno de conexión. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

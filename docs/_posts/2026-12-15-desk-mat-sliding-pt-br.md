@@ -69,7 +69,7 @@ Se o tapete for pequeno demais para o tampo, quando os objetos se acumulam na bo
 - Mude o movimento dos aparelhos para erguer em vez de arrastar
 - Se o tamanho não combinar, reveja a partir da posição; na fixação com adesivo, confirme o material antes de escolher
 
-Consulte também o artigo sobre a revisão do layout da mesa, o artigo de checagem da posição do tapete de cadeira e o artigo sobre o planejamento conjunto do ambiente de trabalho em home office.
+Consulte também o [artigo sobre a revisão do layout da mesa](/sns-affiliate-loop/pt-br/2026/12/15/desk-top-layout/), o artigo de checagem da posição do tapete de cadeira e o [artigo sobre o planejamento conjunto do ambiente de trabalho em home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/).
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-If you are considering introducing a trackball for computer operation, it is important to check the placement and connection method before choosing one. Also see the wireless pointer checklist and the PC microphone checklist. Check the following items in order, according to your desk space and connection environment.
+If you are considering introducing a trackball for computer operation, it is important to check the placement and connection method before choosing one. Also see the [wireless pointer checklist](/sns-affiliate-loop/en/2026/12/11/wireless-pointer-checklist/) and the [PC microphone checklist](/sns-affiliate-loop/en/2026/12/11/pc-microphone-checklist/). Check the following items in order, according to your desk space and connection environment.
 
 ## Before you buy: what to check
 

@@ -65,7 +65,7 @@ Don't input internal documents or personal information into AI to have it help w
 - Check numbers and quotes in the original, and add conditions that were dropped
 - Don't use answers with unopenable sources as a basis, and don't hand confidential information to verification
 
-For checking article creation, see also the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing while revising, the AI writing revision checklist.
+For checking article creation, see also the [AI article writing checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing while revising, [the AI writing revision checklist](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 ## References
 

@@ -54,7 +54,7 @@ Dù tiếp vài ngày không đọc được, đừng quyết là bỏ, dựng l
 - Không hợp thì bỏ qua chương hay đổi sách khác
 - Ngày chữ nặng thì chuyển sang sách nói
 
-Bài Công sức học bằng sách nói nghe được khi di chuyển là thay thế cho ngày không theo được chữ.
+Bài [Công sức học bằng sách nói](/sns-affiliate-loop/vi/2026/12/11/audiobook-learning-habit/) nghe được khi di chuyển là thay thế cho ngày không theo được chữ.
 
 ## Bản ghi 1 dòng là đủ
 
@@ -66,7 +66,7 @@ Bản ghi chỉ dùng như cửa vào để tiếp. So với tóm tắt, để l
 | Điểm có vẻ dùng | "Xuất báo giá trước" | Gắn nội dung vào công việc |
 | Lượng đọc tiếp | "Ngày mai chỉ 5 phút" | Hạ rào cản bắt đầu lại |
 
-Thời gian học cũng ưu tiên hình thức tiếp nổi hơn chính xác. Trong bài Xác nhận khi ghi lại thời gian học khuyến khích bản ghi tối tiểu chỉ để lại bắt đầu và kết thúc.
+Thời gian học cũng ưu tiên hình thức tiếp nổi hơn chính xác. Trong bài [Xác nhận khi ghi lại thời gian học](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/) khuyến khích bản ghi tối tiểu chỉ để lại bắt đầu và kết thúc.
 
 ## Tóm tắt
 
@@ -77,7 +77,7 @@ Thời gian học cũng ưu tiên hình thức tiếp nổi hơn chính xác. Tr
 
 Ôn cách quãng hay luyện nhớ ra để dùng cũng có ích cho việc khắc sâu tri thức. Hãy tiếp với nhịp hợp với mình.
 
-Các bài đọc kèm: Mẹo tiếp tục sách điện tử — chỉnh vị trí đọc và thiết lập hiển thị; Mẹo tiếp tục khóa video — cách lắp ghép xem không kết thúc chỉ ở mức xem.
+Các bài đọc kèm: [Mẹo tiếp tục sách điện tử — chỉnh vị trí đọc và thiết lập hiển thị](/sns-affiliate-loop/vi/2026/12/15/ebook-keep-going/); Mẹo tiếp tục khóa video — cách lắp ghép xem không kết thúc chỉ ở mức xem.
 
 ## Tài liệu tham khảo
 

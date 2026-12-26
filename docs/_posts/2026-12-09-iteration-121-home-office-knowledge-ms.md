@@ -23,14 +23,14 @@ Maklumat dan pengetahuan yang diproses dalam kerja di rumah dan kerja sampingan 
 
 ## Kaedah Pengurusan Pengetahuan
 
-- **Nota Pembelajaran": kandungan pembelajaran direkodkan dalam nota atau dokumen, timbun sebagai pengetahuan. Yang dipelajari dalam artikel sebelum ini 114 amalan pembelajaran ditinggalkan sebagai rekod.
+- **Nota Pembelajaran": kandungan pembelajaran direkodkan dalam nota atau dokumen, timbun sebagai pengetahuan. Yang dipelajari dalam [artikel sebelum ini 114 amalan pembelajaran](/sns-affiliate-loop/ms/2026/12/09/iteration-114-home-office-learning/) ditinggalkan sebagai rekod.
 - **Kongsi Pengetahuan": pengetahuan yang dipelajari dan pengetahuan kerja dikongsi dalam pasukan atau komuniti, membawa ke penggunaan semula dan emergensi idea baharu.
 - **Penghukuman": pengetahuan disusun secara sistematik, tukar ke bentuk yang boleh digunakan semula. Sebagai senarai semak atau templat digunakan (artikel sebelum ini 105 penyusunan peranti pinggir, 117 penambahbaikan fokus).
 
 ## Hubungan Persekitaran Rumah dan Pengurusan Pengetahuan
 
-- **Persekitaran Fokus": pengurusan pengetahuan dalam persekitaran fokus (artikel sebelum ini 117) membolehkan pemprosesan yang mendalam.
-- **Pengurusan Masa": sediakan masa untuk pengurusan pengetahuan, sekakkan dengan kerja utama dan sampingan (artikel sebelum ini 120 perancangan kewangan).
+- **Persekitaran Fokus": pengurusan pengetahuan dalam persekitaran fokus ([artikel sebelum ini 117](/sns-affiliate-loop/ms/2026/12/09/iteration-117-home-office-focus/)) membolehkan pemprosesan yang mendalam.
+- **Pengurusan Masa": sediakan masa untuk pengurusan pengetahuan, sekakkan dengan kerja utama dan sampingan ([artikel sebelum ini 120 perancangan kewangan](/sns-affiliate-loop/ms/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Ringkasan
 

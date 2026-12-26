@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=proofreading%20writing&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-Textos de trabalho podem ser revisados e corrigidos depois de escritos, o que evita erros e trechos difíceis de ler. O mesmo fluxo de verificação vale tanto para textos de divulgação quanto para a comunicação com clientes. Para o planejamento do conteúdo da comunicação, veja também como conduzir o marketing de conteúdo; para o atendimento ao cliente, veja também atendimento a clientes no trabalho em home office. Este artigo contém anúncios de afiliados (links de produtos).
+Textos de trabalho podem ser revisados e corrigidos depois de escritos, o que evita erros e trechos difíceis de ler. O mesmo fluxo de verificação vale tanto para textos de divulgação quanto para a comunicação com clientes. Para o planejamento do conteúdo da comunicação, veja também [como conduzir o marketing de conteúdo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-132-home-office-content-marketing/); para o atendimento ao cliente, veja também [atendimento a clientes no trabalho em home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens de verificação da correção
 

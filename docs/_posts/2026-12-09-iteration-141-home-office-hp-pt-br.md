@@ -30,7 +30,7 @@ No negócio paralelo feito em casa, o site funciona como base de divulgação de
 ## Trabalho em casa e operação do site
 
 - **Criar o hábito de atualizar**: atualize o conteúdo regularmente para que o site não fique abandonado.
-- **Segurança**: adote medidas mínimas de segurança, como SSL e backup (veja também a política de segurança do trabalho em casa).
+- **Segurança**: adote medidas mínimas de segurança, como SSL e backup (veja também [a política de segurança do trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Análise e melhoria**: acompanhe o comportamento dos visitantes e melhore as páginas aos poucos.
 
 ## Procedimento de revisão após a publicação

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ukipanga kutumia stendi ya kumbusho, kagua kabla ya kuchagua wigo wa kumbusho zitakazowekwa wima na mahali pa kuweka. Ukaguzi unaohusiana, ukaguzi kabla ya kununua karatasi za kubandika na ukaguzi kabla ya kununua bodi ya haita ya meza pia unaweza kutumika kama rejeo. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukipanga kutumia stendi ya kumbusho, kagua kabla ya kuchagua wigo wa kumbusho zitakazowekwa wima na mahali pa kuweka. Ukaguzi unaohusiana, [ukaguzi kabla ya kununua karatasi za kubandika](/sns-affiliate-loop/sw/2026/12/11/sticky-notes-checklist/) na [ukaguzi kabla ya kununua bodi ya haita ya meza](/sns-affiliate-loop/sw/2026/12/11/desk-whiteboard-checklist/) pia unaweza kutumika kama rejeo. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kununua
 

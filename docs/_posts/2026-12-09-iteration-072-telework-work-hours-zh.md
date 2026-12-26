@@ -40,7 +40,7 @@ affiliate_advertiser: "Amazon"
 3. 制定休息日劳动、深夜劳动或规定外劳动持续时的提醒方法
 4. 一并整备防止长时间劳动的机制，例如工作间隔期和加班劳动的上限等
 
-另外，请参阅[居家办公的经费](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)和[副业开设主页之前需要确认的事项](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)。
+另外，请参阅[居家办公的经费](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-070-home-office-expenses/)和[副业开设主页之前需要确认的事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)。
 
 ## 总结
 

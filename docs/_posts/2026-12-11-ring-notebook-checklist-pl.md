@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz pisać na płasko otwartych stronach, wygodny będzie zeszyt na kółkach. Komfort pisania zależy od tego, czy położenie kółek i rozmiar papieru pasują. Jak wybrać zeszyt, opisuje artykuł o zeszycie przed zakupem, a wymienne strony artykuł o luźnych kartkach przed zakupem.
+Gdy chcesz pisać na płasko otwartych stronach, wygodny będzie zeszyt na kółkach. Komfort pisania zależy od tego, czy położenie kółek i rozmiar papieru pasują. Jak wybrać zeszyt, opisuje [artykuł o zeszycie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a wymienne strony [artykuł o luźnych kartkach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/loose-leaf-checklist/).
 
 ## Co sprawdzić przed zakupem
 

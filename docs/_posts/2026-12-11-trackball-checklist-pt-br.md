@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao considerar a introdução de um trackball para operar o computador, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para mais informações, consulte também a verificação prévia do ponteiro sem fio e a verificação prévia do microfone para PC. Confira os itens na ordem, de acordo com o espaço na mesa e o ambiente de conexão. Este artigo contém anúncios de afiliados (links de produtos).
+Ao considerar a introdução de um trackball para operar o computador, é importante confirmar o local de instalação e o método de conexão antes de escolher. Para mais informações, consulte também [a verificação prévia do ponteiro sem fio](/sns-affiliate-loop/pt-br/2026/12/11/wireless-pointer-checklist/) e [a verificação prévia do microfone para PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/). Confira os itens na ordem, de acordo com o espaço na mesa e o ambiente de conexão. Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

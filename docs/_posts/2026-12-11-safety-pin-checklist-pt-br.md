@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para prender documentos e pequenos objetos, pode-se considerar a compra de alfinetes de segurança. Antes de escolher, é importante confirmar o escopo dos itens a prender e o local onde guardar. Para confirmações relacionadas, veja também a verificação antes de comprar tachas e a verificação antes de comprar fita crepe.
+Para prender documentos e pequenos objetos, pode-se considerar a compra de alfinetes de segurança. Antes de escolher, é importante confirmar o escopo dos itens a prender e o local onde guardar. Para confirmações relacionadas, veja também [a verificação antes de comprar tachas](/sns-affiliate-loop/pt-br/2026/12/11/push-pin-checklist/) e [a verificação antes de comprar fita crepe](/sns-affiliate-loop/pt-br/2026/12/11/masking-tape-checklist/).
 
 ## Itens a confirmar antes da compra
 

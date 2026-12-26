@@ -67,9 +67,9 @@ affiliate_advertiser: "Comu"
 - 記下不續約時的聯絡手段與期限，登記到行事曆
 - 條件曖昧的地方向業者確認，留下回覆的記錄
 
-線路選擇的基本可參考「家裡的網際網路線路」，宅內網路整體的重新檢視可參考「居家辦公室的網路」。
+線路選擇的基本可參考「[家裡的網際網路線路](/sns-affiliate-loop/zh-tw/2026/12/09/home-internet-line/)」，宅內網路整體的重新檢視可參考「[居家辦公室的網路](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-139-home-office-network/)」。
 
-延伸閱讀：確認手機數據用量時 — 從裝置的顯示與各應用程式明細查看
+延伸閱讀：[確認手機數據用量時 — 從裝置的顯示與各應用程式明細查看](/sns-affiliate-loop/zh-tw/2026/12/15/mobile-data-usage-check/)
 
 ## 參考資料
 

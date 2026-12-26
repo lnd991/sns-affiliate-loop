@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli rozważasz karty do zapamiętywania do nauki, przed wyborem sprawdź zakres materiału i sposób przechowywania. Dopasuj też rozmiar i sposób przenoszenia do zakresu materiału. Sposób sprawdzania informacji opisują również artykuły o słowniku elektronicznym przed zakupem i o białej tablicy biurkowej przed zakupem.
+Jeśli rozważasz karty do zapamiętywania do nauki, przed wyborem sprawdź zakres materiału i sposób przechowywania. Dopasuj też rozmiar i sposób przenoszenia do zakresu materiału. Sposób sprawdzania informacji opisują również artykuły o [słowniku elektronicznym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/electronic-dictionary-checklist/) i o [białej tablicy biurkowej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/).
 
 ## Co sprawdzić przed zakupem
 

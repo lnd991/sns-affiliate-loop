@@ -30,7 +30,7 @@ Antes de usarla, compruebe los siguientes puntos.
 
 ## Comprobaciones después de la reunión
 
-Al terminar la reunión, extraiga del registro las decisiones, los responsables y los plazos, y compártalos. Antes de usar el resultado de la transcripción, compruebe que no contenga errores en nombres propios ni en cifras. Asimismo, consulte también Colaboración en equipo en el trabajo desde casa para saber cómo avanzar en equipo.
+Al terminar la reunión, extraiga del registro las decisiones, los responsables y los plazos, y compártalos. Antes de usar el resultado de la transcripción, compruebe que no contenga errores en nombres propios ni en cifras. Asimismo, consulte también [Colaboración en equipo en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-131-home-office-collaboration/) para saber cómo avanzar en equipo.
 
 ## Resumen
 

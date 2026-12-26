@@ -25,12 +25,12 @@ El marketing y la captación de clientes en el trabajo en casa y el trabajo secu
 
 - **Captación en línea**: considere la captación en línea mediante el sitio web, el blog, las redes sociales, la publicidad, etc. La captación en línea es viable con el trabajo en casa.
 - **Referencias y red de contactos**: aproveche las referencias y la red de contactos para captar clientes sobre la base de la confianza (véase también [Atención al cliente en el teletrabajo: comunicación y registro para mantener la confianza](/sns-affiliate-loop/es/2026/12/09/iteration-127-home-office-client/).
-- **Marketing de contenidos**: proporcione información útil y construya el reconocimiento de la marca y la confianza (véase también Recopilación de información y estudio de mercado para el trabajo secundario).
+- **Marketing de contenidos**: proporcione información útil y construya el reconocimiento de la marca y la confianza (véase también [Recopilación de información y estudio de mercado para el trabajo secundario](/sns-affiliate-loop/es/2026/12/09/iteration-119-home-office-research/)).
 
 ## Integración del marketing y el entorno en casa
 
-- **Entorno en casa y marketing**: integre el entorno en casa (véase también Diseño integral del entorno de trabajo en casa) con el marketing y apoye las actividades de marketing.
-- **Gestión del tiempo y marketing**: integre la gestión del tiempo (véase también Gestión del tiempo en el trabajo en casa) con el marketing y realice actividades de marketing sostenibles.
+- **Entorno en casa y marketing**: integre el entorno en casa (véase también [Diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) con el marketing y apoye las actividades de marketing.
+- **Gestión del tiempo y marketing**: integre la gestión del tiempo (véase también [Gestión del tiempo en el trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) con el marketing y realice actividades de marketing sostenibles.
 
 ## Resumen
 

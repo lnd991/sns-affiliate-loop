@@ -69,13 +69,13 @@ Se, além da entrada, incluir uma saída como falar em voz alta ou escrever, fic
 
 O tempo não deve ser arrancado em bloco nos dias motivados; coloque 10 minutos todos os dias no mesmo horário. Encostar logo depois de um hábito já existente torna difícil esquecer.
 
-Para os dias ocupados, decida também um "lugar de volta" com "mínimo até aqui". Uma das três: resolver uma questão só, ouvir 1 minuto do áudio, confirmar 3 palavras. Mesmo descansando 1 dia, faça metade no dia seguinte e evite 2 dias seguidos em branco. Quando quiser transformar a escuta em hábito, veja a confirmação antes de introduzir o hábito de listening em inglês; para continuar o treino de fala no aplicativo, o artigo do treino de fala no aplicativo de conversação em inglês também ajuda.
+Para os dias ocupados, decida também um "lugar de volta" com "mínimo até aqui". Uma das três: resolver uma questão só, ouvir 1 minuto do áudio, confirmar 3 palavras. Mesmo descansando 1 dia, faça metade no dia seguinte e evite 2 dias seguidos em branco. Quando quiser transformar a escuta em hábito, veja a confirmação antes de introduzir o hábito de listening em inglês; para continuar o treino de fala no aplicativo, o [artigo do treino de fala no aplicativo de conversação em inglês](/sns-affiliate-loop/pt-br/2026/12/11/english-app-practice-habit/) também ajuda.
 
 ## O registro é curto, e o ajuste só uma vez por semana
 
 O que registrar é só: data, o que fez, uma coisa que passou a conseguir, um ponto em que travou e uma coisa a fazer a seguir. Se tentar escrever longo, não continua; uma linha basta.
 
-Reveja uma vez por semana e mude só um dos seguintes: aumentar a quantidade, trocar o material, mudar o horário. Restringindo a um, depois dá para julgar o que funcionou. Se estuda em curso on-line, os passos do artigo sobre a retomada do curso on-line depois de desistir servem da mesma forma.
+Reveja uma vez por semana e mude só um dos seguintes: aumentar a quantidade, trocar o material, mudar o horário. Restringindo a um, depois dá para julgar o que funcionou. Se estuda em curso on-line, os passos do [artigo sobre a retomada do curso on-line depois de desistir](/sns-affiliate-loop/pt-br/2026/12/15/online-course-restart/) servem da mesma forma.
 
 ## Use testes e certificados como pontos de passagem
 

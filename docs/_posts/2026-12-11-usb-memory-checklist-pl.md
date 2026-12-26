@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli używasz pamięci USB do przekazywania lub przechowywania danych, warto sprawdzić rodzaj złącza i zakres danych, które będą na niej zapisywane. Sprawdzanie miejsca docelowego zapisu omawia też artykuł o zewnętrznym dysku SSD, a procedurę tworzenia kopii zapasowych artykuł o kopiach zapasowych i odtwarzaniu komputera.
+Jeśli używasz pamięci USB do przekazywania lub przechowywania danych, warto sprawdzić rodzaj złącza i zakres danych, które będą na niej zapisywane. Sprawdzanie miejsca docelowego zapisu omawia też artykuł o [zewnętrznym dysku SSD](/sns-affiliate-loop/pl/2026/12/11/external-ssd-checklist/), a procedurę tworzenia kopii zapasowych artykuł o [kopiach zapasowych i odtwarzaniu komputera](/sns-affiliate-loop/pl/2026/12/09/iteration-081-home-office-backup/).
 
 ## Co sprawdzić przed zakupem
 

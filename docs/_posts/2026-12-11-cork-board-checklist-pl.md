@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy notatki i terminarz wiszą na ścianie, częściej rzucają się w oczy. W przypadku tablicy korkowej wygoda użycia zależy od tego, czy waga przypinanych rzeczy i rodzaj pinezek są dopasowane. O wyborze pinezek przeczytasz w artykule o pinezkach przed zakupem, a o sposobach używania karteczek w artykule o karteczkach samoprzylepnych przed zakupem.
+Gdy notatki i terminarz wiszą na ścianie, częściej rzucają się w oczy. W przypadku tablicy korkowej wygoda użycia zależy od tego, czy waga przypinanych rzeczy i rodzaj pinezek są dopasowane. O wyborze pinezek przeczytasz w artykule o [pinezkach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/push-pin-checklist/), a o sposobach używania karteczek w artykule o [karteczkach samoprzylepnych przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sticky-notes-checklist/).
 
 ## Elementy do sprawdzenia przed zakupem
 

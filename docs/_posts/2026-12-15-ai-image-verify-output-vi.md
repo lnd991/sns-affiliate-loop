@@ -75,7 +75,7 @@ Cuối cùng, để lại bản ghi ảnh đó được tạo ra thế nào. Con
 - Chữ, số, hình dạng đếm được phóng to và đối chiếu từng cái một
 - Sự khớp với chỉ thị, sự không tự nhiên ở mép, bản ghi nguồn gốc gộp thành một bộ
 
-Đọc thêm: Tìm lỗi trong ảnh tạo bằng AI — kiểm tra theo thứ tự số lượng, chữ, ánh sáng, ý nghĩa, Kiểm chứng đầu ra của viết mã AI — thủ tục xác nhận tách biệt chạy được, đúng, an toàn, Kiểm chứng đầu ra của dịch AI — thủ tục đánh giá bắt đầu từ tiêu chuẩn đậu và phân loại lỗi
+Đọc thêm: [Tìm lỗi trong ảnh tạo bằng AI — kiểm tra theo thứ tự số lượng, chữ, ánh sáng, ý nghĩa](/sns-affiliate-loop/vi/2026/12/15/ai-image-find-errors/), Kiểm chứng đầu ra của viết mã AI — thủ tục xác nhận tách biệt chạy được, đúng, an toàn, [Kiểm chứng đầu ra của dịch AI — thủ tục đánh giá bắt đầu từ tiêu chuẩn đậu và phân loại lỗi](/sns-affiliate-loop/vi/2026/12/15/ai-translation-verify-output/)
 
 ## Tài liệu tham khảo
 

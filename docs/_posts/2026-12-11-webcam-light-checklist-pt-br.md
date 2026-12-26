@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Antes de escolher uma luz para webcam, anotar até onde quer iluminar e como fixar na câmera ou no monitor faz a conferência avançar. Como a posição do rosto muda conforme a forma de sentar, não decida de antemão: veja se é possível testar na posição em que realmente senta. Para a região da fixação, veja também a verificação antes de comprar uma tampa de webcam; para a iluminação ao redor da tela, veja também a verificação antes de comprar uma barra de luz para monitor.
+Antes de escolher uma luz para webcam, anotar até onde quer iluminar e como fixar na câmera ou no monitor faz a conferência avançar. Como a posição do rosto muda conforme a forma de sentar, não decida de antemão: veja se é possível testar na posição em que realmente senta. Para a região da fixação, veja também [a verificação antes de comprar uma tampa de webcam](/sns-affiliate-loop/pt-br/2026/12/11/webcam-cover-checklist/); para a iluminação ao redor da tela, veja também [a verificação antes de comprar uma barra de luz para monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-light-bar-checklist/).
 
 ## Itens a confirmar antes da compra
 

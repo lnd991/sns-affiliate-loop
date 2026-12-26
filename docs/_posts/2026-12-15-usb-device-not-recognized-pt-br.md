@@ -65,9 +65,9 @@ Conectando o mesmo aparelho em outro PC, da para separar se o problema e do PC o
 - Conferir marcas de aviso e codigos de erro no Gerenciador de Dispositivos
 - Se nao reconhece em outro PC, considerar defeito do aparelho e contatar o fabricante
 
-Para a manutencao do PC, veja tambem o artigo sobre manutencao do PC no trabalho remoto; para avaliar PCs usados, o artigo sobre PCs usados e Windows 11.
+Para a manutencao do PC, veja tambem o [artigo sobre manutencao do PC no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/); para avaliar PCs usados, o [artigo sobre PCs usados e Windows 11](/sns-affiliate-loop/pt-br/2026/12/09/iteration-066-used-pc-windows11/).
 
-Leia tambem: Quando o dispositivo cai via hub USB — diagnostico retirando o hub e conectando direto, Quando o carregamento do smartphone esta lento — separar por cabos, carregador e temperatura
+Leia tambem: Quando o dispositivo cai via hub USB — diagnostico retirando o hub e conectando direto, [Quando o carregamento do smartphone esta lento — separar por cabos, carregador e temperatura](/sns-affiliate-loop/pt-br/2026/12/15/smartphone-charging-slow/)
 
 ## Referências
 

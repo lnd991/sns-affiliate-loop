@@ -61,7 +61,7 @@ No fim de semana, tire o total da semana e o detalhamento por matéria. A difere
 - Total e revisão uma vez por semana, usados no ajuste da agenda da próxima semana
 - Se não continuar, reduza o registro e priorize a continuação sobre a precisão
 
-Para a forma de começar, veja também o artigo de começar a aprender no trabalho remoto; e para fazer o plano, o artigo do plano de estudo no trabalho remoto.
+Para a forma de começar, veja também o [artigo de começar a aprender no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/); e para fazer o plano, o [artigo do plano de estudo no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Os grampos podem não entrar bem se a letra do tamanho compatível com o aparelho e o comprimento das pernas não estiverem alinhados. Antes de repor, confirme o tamanho pela caixa vazia ou pela indicação no aparelho e defina também onde guardar os grampos que sobrarem; assim não hesita na próxima reposição. Para a conferência do aparelho, veja também a verificação antes de comprar um grampeador; para o manuseio dos grampos removidos, veja também a verificação antes de comprar um removedor de grampos.
+Os grampos podem não entrar bem se a letra do tamanho compatível com o aparelho e o comprimento das pernas não estiverem alinhados. Antes de repor, confirme o tamanho pela caixa vazia ou pela indicação no aparelho e defina também onde guardar os grampos que sobrarem; assim não hesita na próxima reposição. Para a conferência do aparelho, veja também [a verificação antes de comprar um grampeador](/sns-affiliate-loop/pt-br/2026/12/11/stapler-checklist/); para o manuseio dos grampos removidos, veja também [a verificação antes de comprar um removedor de grampos](/sns-affiliate-loop/pt-br/2026/12/11/staple-remover-checklist/).
 
 ## Itens a confirmar antes da reposição
 

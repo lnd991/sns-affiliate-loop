@@ -30,7 +30,7 @@ Dalam kerja di rumah dan sampingan, laman web (HP) menjadi tapak penyiaran sendi
 ## Kerja di Rumah dan Operasi Laman Web
 
 - **Kebiasaan Kemas Kini**: Kemas kini kandungan secara berkala, supaya tidak menjadi laman web yang ditinggalkan.
-- **Keselamatan**: SSL, sandaran, dan sebagainya, langkah keselamatan minimum (artikel sebelum ini 135 dasar keselamatan).
+- **Keselamatan**: SSL, sandaran, dan sebagainya, langkah keselamatan minimum ([artikel sebelum ini 135 dasar keselamatan](/sns-affiliate-loop/ms/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Analisis dan Penambahbaikan**: Mengesahkan gerakan pengunjung dan memperbaiki halaman sedikit demi sedikit.
 
 ## Ringkasan

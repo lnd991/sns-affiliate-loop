@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20cable&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在连接设备或充电时，USB-C 线缆的长度和接口方向会影响使用便利性。在选用之前，请确认使用的设备与摆放位置之间的距离。连接环境的确认可参考 USB-C 集线器导入前确认，充电器的确认可参考 USB-C 充电器导入前确认。本文章包含联盟广告（产品链接）。
+在连接设备或充电时，USB-C 线缆的长度和接口方向会影响使用便利性。在选用之前，请确认使用的设备与摆放位置之间的距离。连接环境的确认可参考 [USB-C 集线器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-c-hub-checklist/)，充电器的确认可参考 [USB-C 充电器导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-charger-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

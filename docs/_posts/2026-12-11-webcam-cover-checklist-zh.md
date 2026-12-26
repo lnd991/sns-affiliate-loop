@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=webcam%20cover&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-通话结束后，可以考虑用网络摄像头保护盖盖住摄像头。在选择之前，确认安装方法和开合方法很重要。摄像头周围的确认可参考在宅办公的网络摄像头，信息的处理可参考在宅办公的信息安全对策。本文章包含联盟广告（产品链接）。
+通话结束后，可以考虑用网络摄像头保护盖盖住摄像头。在选择之前，确认安装方法和开合方法很重要。摄像头周围的确认可参考[在宅办公的网络摄像头](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/)，信息的处理可参考[在宅办公的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

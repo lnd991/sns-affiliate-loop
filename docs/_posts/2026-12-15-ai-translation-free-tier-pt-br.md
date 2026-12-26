@@ -51,11 +51,11 @@ A contagem de caracteres também difere por serviço. O Google conta por caracte
 
 ## Estime se basta para o seu uso
 
-Primeiro conte os caracteres dos materiais que costuma traduzir com o contador do editor de textos e multiplique pela frequência mensal. Material de 10.000 caracteres 5 vezes por mês soma 50.000, o tamanho da franquia mensal do DeepL gratuito. A tradução de arquivos também consome franquia de usos, à parte dos caracteres. Ao chegar perto do limite, aja nessa ordem: dividir pedidos, reduzir os idiomas, usar outro serviço junto. O que delegar a qual ferramenta está em "Como dividir o uso da tradução por IA", e a diferença para os limites gratuitos dos chats de IA em "Entender os limites gratuitos do chat de IA".
+Primeiro conte os caracteres dos materiais que costuma traduzir com o contador do editor de textos e multiplique pela frequência mensal. Material de 10.000 caracteres 5 vezes por mês soma 50.000, o tamanho da franquia mensal do DeepL gratuito. A tradução de arquivos também consome franquia de usos, à parte dos caracteres. Ao chegar perto do limite, aja nessa ordem: dividir pedidos, reduzir os idiomas, usar outro serviço junto. O que delegar a qual ferramenta está em ["Como dividir o uso da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-when-to-use/), e a diferença para os limites gratuitos dos chats de IA em ["Entender os limites gratuitos do chat de IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-chat-free-tier/).
 
 ## Tratamento de dados a conferir antes de usar o limite gratuito
 
-O tratamento do original colado não é igual nas versões gratuita e paga. Na tabela comparativa do DeepL, o item "não usa para treinamento" não consta no gratuito, mas sim nos planos pagos. Nomes de clientes, materiais pré-contrato e dados de pessoal: confira regras internas e a política de privacidade antes de colar e, se necessário, substitua nomes próprios. O procedimento de conferência da tradução está em "Procedimento de conferência da tradução por IA".
+O tratamento do original colado não é igual nas versões gratuita e paga. Na tabela comparativa do DeepL, o item "não usa para treinamento" não consta no gratuito, mas sim nos planos pagos. Nomes de clientes, materiais pré-contrato e dados de pessoal: confira regras internas e a política de privacidade antes de colar e, se necessário, substitua nomes próprios. O procedimento de conferência da tradução está em ["Procedimento de conferência da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-review-check/).
 
 ## Resumo
 

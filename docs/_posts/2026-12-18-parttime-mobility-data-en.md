@@ -43,7 +43,7 @@ Three points stand out.
 | Several channels | Holding work that doesn't depend on one company |
 | Records | Record when you were hired and when you left |
 
-See also: hires and separations in the labour market, judging the market before starting side work, and data on women's labour mobility.
+See also: [hires and separations in the labour market](/sns-affiliate-loop/en/2026/12/17/job-entry-exit-rate-data/), [judging the market before starting side work](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/), and [data on women's labour mobility](/sns-affiliate-loop/en/2026/12/18/female-mobility-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ See also: hires and separations in the labour market, judging the market before 
 - Net hires for part-time: +248.4 thousand
 - Fast-moving segments mean both more chances and more separations
 
-Also worth reading: women's labour mobility
+Also worth reading: [women's labour mobility](/sns-affiliate-loop/en/2026/12/18/female-mobility-data/)
 
 ## References
 

@@ -56,7 +56,7 @@ Finally, put the timing to stop it in your schedule. If you set a period, it end
 - Write only emergency contacts you have consent for, and show what action to take
 - When you return, check on the settings screen that the auto-reply has stopped
 
-For polishing your signature, see Email signature setup, and for organizing email, Email folder organization.
+For polishing your signature, see [Email signature setup](/sns-affiliate-loop/en/2026/12/15/email-signature-setup/), and for organizing email, [Email folder organization](/sns-affiliate-loop/en/2026/12/15/email-folder-organization/).
 
 ## References
 

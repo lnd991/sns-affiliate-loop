@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Po zakończeniu spotkania zapisanie ustaleń w słowach ułatwia późniejsze sprawdzenie. Wartość protokołu zależy od tego, czy można z niego odczytać decyzje i następne kroki. Przygotowanie do spotkania opisuje artykuł o notatniku przed zakupem, a porządkowanie zapisanej dokumentacji [artykuł o indeksach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/index-tab-checklist/).
+Po zakończeniu spotkania zapisanie ustaleń w słowach ułatwia późniejsze sprawdzenie. Wartość protokołu zależy od tego, czy można z niego odczytać decyzje i następne kroki. Przygotowanie do spotkania opisuje artykuł o [notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a porządkowanie zapisanej dokumentacji [artykuł o indeksach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/index-tab-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed pisaniem sprawdź następujące elementy.
 
 Po napisaniu sprawdź w całości, czy decyzje da się policzyć. Sprawdź też, czy nazwiska uczestników i daty nie zawierają błędów. Jeśli protokół jest zbyt długi, najpierw umieść najważniejsze punkty, a potem dodaj szczegóły.
 
-Powiązany artykuł: Raport ze sprzedaży przed zakupem — sumowane pozycje i sprawdzenie przed udostępnieniem.
+Powiązany artykuł: [Raport ze sprzedaży przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sales-report-checklist/) — sumowane pozycje i sprawdzenie przed udostępnieniem.
 
 ## Podsumowanie
 

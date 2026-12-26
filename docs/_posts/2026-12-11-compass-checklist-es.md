@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Al dibujar círculos, puede plantearse introducir un compás. Antes de elegirlo, es importante comprobar el tamaño del círculo que se quiere dibujar y el lugar donde se va a usar. Para comprobaciones relacionadas, consulte también la comprobación antes de introducir una regla y la comprobación antes de introducir un [portaminas](/sns-affiliate-loop/es/2026/12/11/mechanical-pencil-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al dibujar círculos, puede plantearse introducir un compás. Antes de elegirlo, es importante comprobar el tamaño del círculo que se quiere dibujar y el lugar donde se va a usar. Para comprobaciones relacionadas, consulte también [la comprobación antes de introducir una regla](/sns-affiliate-loop/es/2026/12/11/ruler-checklist/) y la comprobación antes de introducir un [portaminas](/sns-affiliate-loop/es/2026/12/11/mechanical-pencil-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlo
 

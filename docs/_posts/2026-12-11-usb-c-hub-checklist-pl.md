@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy laptop ma mało portów, możesz rozważyć hub USB-C, który zwiększy liczbę miejsc podłączenia. Przed zakupem warto sprawdzić podłączane urządzenia, potrzebne porty i sposób zasilania. Ustawienie sprzętu omawia też artykuł o podstawce pod laptopa, a ogólny przegląd urządzeń peryferyjnych artykuł o urządzeniach peryferyjnych w pracy zdalnej.
+Gdy laptop ma mało portów, możesz rozważyć hub USB-C, który zwiększy liczbę miejsc podłączenia. Przed zakupem warto sprawdzić podłączane urządzenia, potrzebne porty i sposób zasilania. Ustawienie sprzętu omawia też artykuł o [podstawce pod laptopa](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/), a ogólny przegląd urządzeń peryferyjnych artykuł o urządzeniach peryferyjnych w pracy zdalnej.
 
 ## Co sprawdzić przed zakupem
 

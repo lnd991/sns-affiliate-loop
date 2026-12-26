@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Na umieszczenie klawiatury pod blatem biurka warto rozważyć półkę na klawiaturę. Przed wyborem sprawdź miejsce montażu i wysokość. Wybór urządzeń wejściowych opisuje artykuł o myszce i klawiaturze w pracy zdalnej, a organizację biurka lista kontrolna do urządzania środowiska pracy zdalnej.
+Na umieszczenie klawiatury pod blatem biurka warto rozważyć półkę na klawiaturę. Przed wyborem sprawdź miejsce montażu i wysokość. Wybór urządzeń wejściowych opisuje artykuł o myszce i klawiaturze w pracy zdalnej, a organizację biurka [lista kontrolna do urządzania środowiska pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Co sprawdzić przed zakupem
 

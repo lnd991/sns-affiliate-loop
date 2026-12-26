@@ -23,9 +23,9 @@ Dalam kerja di rumah dan kerja sampingan, belajar kemahiran baharu secara berter
 
 ## Rekabentuk Amalan Pembelajaran
 
-- **Penyediaan Masa Pembelajaran Berkala": setiap hari/minggu tetapkan masa tetap yang diluangkan untuk pembelajaran. Kerja di rumah susun persekitaran fokus di meja (artikel sebelum ini 112) dan blok masa untuk pembelajaran.
+- **Penyediaan Masa Pembelajaran Berkala": setiap hari/minggu tetapkan masa tetap yang diluangkan untuk pembelajaran. Kerja di rumah susun persekitaran fokus di meja ([artikel sebelum ini 112](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) dan blok masa untuk pembelajaran.
 - **Mula dengan Amalan Kecil": 15 minit sehari, mula dengan kuantiti yang mudah untuk bermula, longgokkan sebagai amalan yang mampan. Tidak bergantung pada motivasi, penting untuk mengekalkan sebagai amalan.
-- **Penyediaan Persekitaran Pembelajaran": sediakan ruang dan alat untuk pembelajaran (artikel sebelum ini 112 aksesori ergonomik), mengekalkan persekitaran yang membolehkan fokus belajar.
+- **Penyediaan Persekitaran Pembelajaran": sediakan ruang dan alat untuk pembelajaran ([artikel sebelum ini 112 aksesori ergonomik](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/)), mengekalkan persekitaran yang membolehkan fokus belajar.
 - **Menilai Kembali dan Rekod": rekodkan kandungan pembelajaran dan kemajuan, nilai kembali secara berkala. Berkesan sebagai mekanisme pengamalan.
 
 ## Kaedah Pembelajaran yang Berkesan

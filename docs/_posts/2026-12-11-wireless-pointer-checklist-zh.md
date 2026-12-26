@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20pointer&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-工作过程中，如果指针设备断开连接或电量不足，工作更容易中断。在选择之前，请事先确认连接方法和充电方式，这一点很重要。关于网络会议方面的确认，请参考Web会议的音频检查，关于摄像头的设置，请参考居家工作的网络摄像头。本文章包含联盟广告（产品链接）。
+工作过程中，如果指针设备断开连接或电量不足，工作更容易中断。在选择之前，请事先确认连接方法和充电方式，这一点很重要。关于网络会议方面的确认，请参考[Web会议的音频检查](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/)，关于摄像头的设置，请参考[居家工作的网络摄像头](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

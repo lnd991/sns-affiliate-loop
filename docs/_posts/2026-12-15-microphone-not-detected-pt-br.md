@@ -48,7 +48,7 @@ Separe o seu estado na tabela seguinte.
 
 Primeiro, veja se o microfone está conectado corretamente. Se usa hub USB, tire o hub e conecte direto em outra porta USB do corpo do PC. No terminal de 3,5 mm, conforme a orientação da Microsoft, o rosa é entrada de microfone e o verde é saída de áudio. No adaptador de conversão USB-C, confirme também se é compatível com áudio. No microfone Bluetooth, reveja o emparelhamento e a conexão.
 
-Em seguida, confirme a entrada do Windows. Em "Configurações" → "Sistema" → "Som" → "Entrada", escolha o dispositivo e veja no teste do microfone se a voz reflete no medidor. Às vezes resolve só trocar o microfone escolhido. Para a separação por tipo de conexão, também ajuda a ordem de confirmação quando o headset não é reconhecido.
+Em seguida, confirme a entrada do Windows. Em "Configurações" → "Sistema" → "Som" → "Entrada", escolha o dispositivo e veja no teste do microfone se a voz reflete no medidor. Às vezes resolve só trocar o microfone escolhido. Para a separação por tipo de conexão, também ajuda [a ordem de confirmação quando o headset não é reconhecido](/sns-affiliate-loop/pt-br/2026/12/15/headset-not-detected/).
 
 ## Confirme a permissão de microfone do Windows
 
@@ -64,13 +64,13 @@ Os aplicativos de área de trabalho não aparecem na lista, então se controla p
 
 Mesmo permitido no Windows, se o aplicativo não tem permissão, não funciona. Nas configurações do aplicativo de reunião, veja se a entrada é o microfone desejado e se não está no mudo. Desfaça também o interruptor de mudo do headset e o mudo do lado do serviço.
 
-Se usa o serviço de reunião no navegador, também é precisa a permissão por site. No Chrome, em "Configurações" → "Privacidade e segurança" → "Configurações do site" → "Microfone", confirme a permissão do site alvo e o microfone padrão. No Microsoft Edge também, além da permissão do Windows, é precisa a permissão por site. Quando não reflete, reinicie o navegador ou o PC. A ideia da entrada do lado do aplicativo também é tratada em quando o microfone do headset não é usado.
+Se usa o serviço de reunião no navegador, também é precisa a permissão por site. No Chrome, em "Configurações" → "Privacidade e segurança" → "Configurações do site" → "Microfone", confirme a permissão do site alvo e o microfone padrão. No Microsoft Edge também, além da permissão do Windows, é precisa a permissão por site. Quando não reflete, reinicie o navegador ou o PC. A ideia da entrada do lado do aplicativo também é tratada em [quando o microfone do headset não é usado](/sns-affiliate-loop/pt-br/2026/12/15/iteration-149-device-headset-mic-not-used/).
 
 ## Separe pelo driver e por outro PC
 
 Se não resolve até aqui, reinstale o driver. No gerenciador de dispositivos, expanda "controladores de som, vídeo e jogos", clique com o botão direito no dispositivo de áudio e escolha "desinstalar dispositivo". Marque "tentar remover o driver deste dispositivo", execute e reinicie o PC. Se não reinstala, execute "ação" → "examinar alterações de hardware" e atualize com "atualizar driver".
 
-Se mesmo assim não, teste o mesmo microfone em outro PC. Se é reconhecido no outro, é do lado do PC; se não em nenhum, é problema do microfone. Comunique ao suporte do fabricante os passos testados e as mensagens de erro. Para a confirmação antes de trocar, também ajuda a confirmação antes de introduzir o microfone de PC.
+Se mesmo assim não, teste o mesmo microfone em outro PC. Se é reconhecido no outro, é do lado do PC; se não em nenhum, é problema do microfone. Comunique ao suporte do fabricante os passos testados e as mensagens de erro. Para a confirmação antes de trocar, também ajuda [a confirmação antes de introduzir o microfone de PC](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/).
 
 ## Resumo
 

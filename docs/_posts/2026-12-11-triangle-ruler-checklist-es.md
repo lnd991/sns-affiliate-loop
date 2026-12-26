@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%89%E8%A7%92%E5%AE%9A%E8%A6%
 affiliate_advertiser: "Amazon"
 ---
 
-Al dibujar figuras, que las líneas perpendiculares o paralelas salgan rectas depende de cómo se apoya la herramienta. En una escuadra, la facilidad de uso cambia según si la escala se puede leer y si los ángulos coinciden al combinar las dos piezas. Para medir en línea recta, consulte también [Antes de comprar una regla](/sns-affiliate-loop/es/2026/12/11/ruler-checklist/); para medir ángulos, consulte también Antes de comprar un transportador de ángulos. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al dibujar figuras, que las líneas perpendiculares o paralelas salgan rectas depende de cómo se apoya la herramienta. En una escuadra, la facilidad de uso cambia según si la escala se puede leer y si los ángulos coinciden al combinar las dos piezas. Para medir en línea recta, consulte también [Antes de comprar una regla](/sns-affiliate-loop/es/2026/12/11/ruler-checklist/); para medir ángulos, consulte también [Antes de comprar un transportador de ángulos](/sns-affiliate-loop/es/2026/12/11/protractor-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la compra
 

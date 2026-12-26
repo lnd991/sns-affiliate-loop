@@ -67,7 +67,7 @@ affiliate_advertiser: "Catchy"
 - 藍牙重新配對，確認左右的連接狀態
 - 其他裝置也重現時考慮斷線或本體故障，向製造商詢問
 
-耳機的選擇可參考「居家工作的耳機麥克風選擇」，會議聲音的確認可參考「Web 會議的聲音檢查」。
+耳機的選擇可參考「[居家工作的耳機麥克風選擇](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)」，會議聲音的確認可參考「[Web 會議的聲音檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)」。
 
 ## 參考資料
 

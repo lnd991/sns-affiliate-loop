@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz przeciąć papier równo, wygoda noża segmentowego zależy od sposobu wysuwania ostrza. Jeśli najpierw dopasujesz długość ostrza do ciętego materiału, unikniesz zbędnego nacisku. O podkładce do równego cięcia przeczytasz w artykule o sprawdzaniu przed wdrożeniem maty do cięcia, a o narzędziach do rysowania linii – w artykule o sprawdzaniu przed wdrożeniem linijki.
+Gdy chcesz przeciąć papier równo, wygoda noża segmentowego zależy od sposobu wysuwania ostrza. Jeśli najpierw dopasujesz długość ostrza do ciętego materiału, unikniesz zbędnego nacisku. O podkładce do równego cięcia przeczytasz w artykule o sprawdzaniu przed wdrożeniem [maty do cięcia](/sns-affiliate-loop/pl/2026/12/11/cutting-mat-checklist/), a o narzędziach do rysowania linii – w artykule o sprawdzaniu przed wdrożeniem [linijki](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/).
 
 ## Co sprawdzić przed zakupem
 

@@ -20,14 +20,14 @@ W pracy zdalnej i pobocznej wykonywanej z domu podstawą pracy są urządzenia: 
 ## Kryteria wyboru urządzeń
 
 - **Wybór dopasowany do zastosowania**: Rozpoznaj potrzebną specyfikację zależnie od charakteru pracy (biuro, montaż wideo, programowanie itd.).
-- **Korzystanie z urządzeń używanych**: Aby obniżyć koszty i zachować jakość, rozważ też używane komputery i sprzęt odnawiany (zobacz też artykuł o używaniu używanego komputera w pracy przed zakupem).
+- **Korzystanie z urządzeń używanych**: Aby obniżyć koszty i zachować jakość, rozważ też używane komputery i sprzęt odnawiany (zobacz też artykuł o [używaniu używanego komputera w pracy przed zakupem](/sns-affiliate-loop/pl/2026/12/09/iteration-066-used-pc-windows11/)).
 - **Możliwość rozbudowy i naprawy**: Sprawdź, czy można dołożyć pamięć lub dysk i czy części zamienne są łatwo dostępne.
 
 ## Utrzymanie i wydłużanie życia
 
 - **Regularne czyszczenie**: Regularnie usuwaj kurz z klawiatury, myszy, monitora i wnętrza komputera.
 - **Aktualizacje oprogramowania**: Utrzymuj system i aplikacje w aktualnej wersji, by zachować bezpieczeństwo i wydajność.
-- **Kopie zapasowe**: Regularnie rób kopie ważnych danych, by ograniczyć ryzyko przy awarii (zobacz też artykuł o kopiach zapasowych i odtwarzaniu komputera przy pracy zdalnej).
+- **Kopie zapasowe**: Regularnie rób kopie ważnych danych, by ograniczyć ryzyko przy awarii (zobacz też artykuł o [kopiach zapasowych i odtwarzaniu komputera przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-081-home-office-backup/)).
 
 ## Współpraca z peryferiami
 

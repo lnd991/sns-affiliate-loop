@@ -59,7 +59,7 @@ Tránh chỉ thị tái hiện nguyên trạng logo thương hiệu, nội dung 
 
 ## Để lại nguồn gốc và bản ghi, xem lại trước công bố
 
-C2PA cung cấp tiêu chuẩn kỹ thuật "Content Credentials" để ghi lại nguồn gốc và biên tập của nội dung số. Ở dịch vụ hỗ trợ, sản phẩm tạo ra có gắn thông tin nguồn gốc, nhưng khi đăng lên SNS, v.v. thì siêu dữ liệu có thể mất đi. Để lại trong bảng tên dịch vụ, mô hình, ngày, prompt, tư liệu tham chiếu, lịch sử sửa, người xác nhận, và giữ trạng thái có thể thay thế hay xóa ảnh. Quan hệ với quyền tác giả, hãy tham khảo "Quan điểm về AI và quyền tác giả" và danh mục kiểm tra & hướng dẫn của Cơ quan Văn hóa Nhật Bản. Xác nhận quyền trước công bố hay bàn giao, hãy tiến hành theo bài Danh mục kiểm tra an toàn trước khi tạo ảnh bằng AI.
+C2PA cung cấp tiêu chuẩn kỹ thuật "Content Credentials" để ghi lại nguồn gốc và biên tập của nội dung số. Ở dịch vụ hỗ trợ, sản phẩm tạo ra có gắn thông tin nguồn gốc, nhưng khi đăng lên SNS, v.v. thì siêu dữ liệu có thể mất đi. Để lại trong bảng tên dịch vụ, mô hình, ngày, prompt, tư liệu tham chiếu, lịch sử sửa, người xác nhận, và giữ trạng thái có thể thay thế hay xóa ảnh. Quan hệ với quyền tác giả, hãy tham khảo "Quan điểm về AI và quyền tác giả" và danh mục kiểm tra & hướng dẫn của Cơ quan Văn hóa Nhật Bản. Xác nhận quyền trước công bố hay bàn giao, hãy tiến hành theo [bài Danh mục kiểm tra an toàn trước khi tạo ảnh bằng AI](/sns-affiliate-loop/vi/2026/12/12/ai-image-generation-safety-checklist/).
 
 ## Tóm tắt
 

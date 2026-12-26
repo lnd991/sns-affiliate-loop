@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Nyaraka zinapokuwa zinahitaji kuhifadhiwa pamoja, keshi ya nyaraka inaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazowekwa na ukubwa kuhubiriwe. Utekelezaji wa nyaraka zilizoimara, uthibitisho kabla ya kuingiza kituo cha faili, nyaraka zisizohitajika, uthibitisho kabla ya kuingiza shinredda pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Nyaraka zinapokuwa zinahitaji kuhifadhiwa pamoja, keshi ya nyaraka inaweza kuingizwa. Kabla ya kuchagua, nyaraka zinazowekwa na ukubwa kuhubiriwe. Utekelezaji wa nyaraka zilizoimara, [uthibitisho kabla ya kuingiza kituo cha faili](/sns-affiliate-loop/sw/2026/12/11/file-stand-checklist/), nyaraka zisizohitajika, uthibitisho kabla ya kuingiza shinredda pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

@@ -69,7 +69,7 @@ Storage is easier to search later if split in the order year → project → doc
 | Corrected | Old and new versions and an explanation of the difference | project/quotation/old |
 | Received on paper | Original | Paper file by year |
 
-Fix the file name fields, like "quotation number_version_addressee_date." If you store in the cloud, check the sharing scope too. For naming ideas, see How to name work files.
+Fix the file name fields, like "quotation number_version_addressee_date." If you store in the cloud, check the sharing scope too. For naming ideas, see [How to name work files](/sns-affiliate-loop/en/2026/12/15/work-file-naming/).
 
 ## What to check before the retention period and disposal
 
@@ -77,7 +77,7 @@ National Tax Agency No.2080 gives 5 years for documents such as invoices and rec
 
 If you issue qualified invoices, keeping a copy is also required. If a quotation also serves as an invoice, check whether its items meet the invoice requirements.
 
-Passing the period doesn't mean you can throw it away immediately. Decide your own rules, such as keeping it for a while after a project ends to prepare for contracts or past inquiries. Manage the validity period together so an expired quotation isn't mistaken for the latest. Retention period categories are also organized in Receipt retention period and organization.
+Passing the period doesn't mean you can throw it away immediately. Decide your own rules, such as keeping it for a while after a project ends to prepare for contracts or past inquiries. Manage the validity period together so an expired quotation isn't mistaken for the latest. Retention period categories are also organized in [Receipt retention period and organization](/sns-affiliate-loop/en/2026/12/15/receipt-retention-period/).
 
 ## Summary
 

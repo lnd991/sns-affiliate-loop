@@ -29,14 +29,14 @@ Bij het starten van thuiswerk en bijwerk zijn informatieverzameling en marktonde
 
 ## Integratie van onderzoek en leren
 
-- **Leer- en onderzoeksclos": uitdagingen en behoeften verkregen uit onderzoek reflecteren in leerthema's, leer benodigde vaardigheden (vorig artikel 114 leergewoonten).
-- **Praktijk en feedback": op basis van onderzoek en planning voer kleine praktijk (test) uit, ontvang feedback, werk het plan bij (vorig artikel 118 bijwerk starten).
+- **Leer- en onderzoeksclos": uitdagingen en behoeften verkregen uit onderzoek reflecteren in leerthema's, leer benodigde vaardigheden ([vorig artikel 114 leergewoonten](/sns-affiliate-loop/nl/2026/12/09/iteration-114-home-office-learning/)).
+- **Praktijk en feedback": op basis van onderzoek en planning voer kleine praktijk (test) uit, ontvang feedback, werk het plan bij ([vorig artikel 118 bijwerk starten](/sns-affiliate-loop/nl/2026/12/09/iteration-118-home-office-side-business/)).
 - **Voortdurend onderzoek": volgens marktveranderingen en behoeften voer voortdurende informatieverzameling en onderzoek uit.
 
 ## Relatie tussen thuisomgeving en onderzoek
 
-- **Onderzoeksomgeving": orden een focusomgeving (vorig artikel 117), zorg voor een omgeving voor geconcentreerd onderzoek en leren.
-- **Tijdbeheer": op een geplande manier reserveer tijd voor onderzoek en leren, balanseer met hoofdwerk en bijwerk (vorig artikel 113 work-life balance).
+- **Onderzoeksomgeving": orden een focusomgeving ([vorig artikel 117](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/)), zorg voor een omgeving voor geconcentreerd onderzoek en leren.
+- **Tijdbeheer": op een geplande manier reserveer tijd voor onderzoek en leren, balanseer met hoofdwerk en bijwerk ([vorig artikel 113 work-life balance](/sns-affiliate-loop/nl/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Samenvatting
 
@@ -44,7 +44,7 @@ Bij het starten van thuiswerk en bijwerk zijn informatieverzameling en marktonde
 - Onderzoeksdoel vastleggen, informatiebronnen identificeren, data ordenen
 - Onderzoeksresultaten reflecteren in leerthema's, plan bijwerken met praktijk en feedback
 - Voortdurend onderzoek en leren voor reactie op marktveranderingen
-- Combineer thuisomgeving (vorig artikel 112, 117) en tijdbeheer (vorig artikel 113, 118) voor uitvoering
+- Combineer thuisomgeving ([vorig artikel 112](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [117](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/)) en tijdbeheer ([vorig artikel 113](/sns-affiliate-loop/nl/2026/12/09/iteration-113-home-office-work-life-balance/), [118](/sns-affiliate-loop/nl/2026/12/09/iteration-118-home-office-side-business/)) voor uitvoering
 
 Dit artikel bevat affiliate-advertenties.
 

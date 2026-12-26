@@ -17,7 +17,7 @@ Pro freelancery získávající příjmy při práci z domova a vedlejší prác
 
 ## Základy účtování výdajů
 
-- **Zaznamenání výdajů": při práci z domova používaný stůl, židle, PC, periferie, monitory, osvětlení, knihy, software atd., výdaje související s podnikáním zaznamenávejte. Pohled „lze účtovat jako výdaj“ před nákupem (předchozí článek 112 akscesory, 105 periferie) je důležitý.
+- **Zaznamenání výdajů": při práci z domova používaný stůl, židle, PC, periferie, monitory, osvětlení, knihy, software atd., výdaje související s podnikáním zaznamenávejte. Pohled „lze účtovat jako výdaj“ před nákupem ([předchozí článek 112 akscesory](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [105 periferie](/sns-affiliate-loop/cs/2026/12/09/iteration-105-home-office-peripherals/)) je důležitý.
 - **Uchovávání dokladů": u pracovně souvisejících výdajů uspořádejte a uchovávejte doklady a platební záznamy. Výdaje bez dokladu se obtížně účtují.
 - **Kategorizace výdajů": náklady na formy, cestovné, komunikační náklady, spotřební materiál atd., rozdělte do daňových kategorií výdajů. Zvažte využití účetnictví software nebo tabulek.
 
@@ -25,7 +25,7 @@ Pro freelancery získávající příjmy při práci z domova a vedlejší prác
 
 - **Výdaje na deskové prostředí": PC, monitory, židle, stoly, akscesory (předchozí článek 112) nákoupené při práci z domova, ověřte, zda jsou pro podnikání, zhodnoťte, zda lze účtovat jako výdaje.
 - **Nákup spotřebičů a nábytku": zda výdaje na zlepšení provozu podnikají, soudí se podle poměru osobní a podnikatelské úžitku. Může být vyžadováno rozdělení (apportionment).
-- **Komunikační náklady": náklady na vyspělé komunikační prostředí (předchozí článek 068 optické vlákno), internetové připojení, mobilní komunikaci pro podnikání účtujte.
+- **Komunikační náklady": náklady na vyspělé komunikační prostředí ([předchozí článek 068 optické vlákno](/sns-affiliate-loop/cs/2026/12/09/iteration-068-home-internet-line/)), internetové připojení, mobilní komunikaci pro podnikání účtujte.
 
 ## Praktické fakturační procesy
 

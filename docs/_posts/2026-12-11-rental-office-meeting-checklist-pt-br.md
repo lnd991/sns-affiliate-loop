@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20office%20meeting&tag=loop
 affiliate_advertiser: "Amazon"
 ---
 
-Há casos em que se usa escritório alugado ou sala de reunião alugada como local para reuniões com clientes ou trabalho focado. Confirmar a finalidade e as condições de uso antes de reservar ajuda a evitar problemas no dia da utilização. Para saber como conduzir o atendimento ao cliente, veja também o guia de atendimento ao cliente em trabalho remoto; para organizar os registros, veja também o guia de contabilização de despesas e faturamento de freelancers. Este artigo contém anúncios de afiliados (links de produtos).
+Há casos em que se usa escritório alugado ou sala de reunião alugada como local para reuniões com clientes ou trabalho focado. Confirmar a finalidade e as condições de uso antes de reservar ajuda a evitar problemas no dia da utilização. Para saber como conduzir o atendimento ao cliente, veja também [o guia de atendimento ao cliente em trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/); para organizar os registros, veja também [o guia de contabilização de despesas e faturamento de freelancers](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

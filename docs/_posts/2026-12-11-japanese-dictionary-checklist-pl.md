@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy natrafisz na nieznany znak kanji lub słowo o niejasnym znaczeniu, słownik języka japońskiego pozwala szukać, wodząc palcem po stronach. Jeśli najpierw wypiszesz szukane słowa i zdecydujesz, czy szukać według porządku sylabicznego, czy według klucza znaku kanji, przy wyborze nie będziesz się wahać. Jeśli chcesz zastąpić podobne zastosowanie pod ręką, zobacz artykuł o słowniku elektronicznym przed zakupem, a jeśli chcesz dodać wskazówki ułatwiające znajdowanie słów, [artykuł o indeksach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/index-tab-checklist/).
+Gdy natrafisz na nieznany znak kanji lub słowo o niejasnym znaczeniu, słownik języka japońskiego pozwala szukać, wodząc palcem po stronach. Jeśli najpierw wypiszesz szukane słowa i zdecydujesz, czy szukać według porządku sylabicznego, czy według klucza znaku kanji, przy wyborze nie będziesz się wahać. Jeśli chcesz zastąpić podobne zastosowanie pod ręką, zobacz [artykuł o słowniku elektronicznym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/electronic-dictionary-checklist/), a jeśli chcesz dodać wskazówki ułatwiające znajdowanie słów, [artykuł o indeksach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/index-tab-checklist/).
 
 ## Co sprawdzić przed zakupem
 

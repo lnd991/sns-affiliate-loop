@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=inquiry%20form&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-On side-business websites and work information pages, an inquiry form is used as a means of contact. Before installing a form, it is important to decide in advance which items to collect, how personal information will be handled, and how to respond after submission. For checks before opening a website, see "Checks before opening a website for a side business"; for recording client correspondence, see "Client correspondence for remote work" as well.
+On side-business websites and work information pages, an inquiry form is used as a means of contact. Before installing a form, it is important to decide in advance which items to collect, how personal information will be handled, and how to respond after submission. For checks before opening a website, see ["Checks before opening a website for a side business"](/sns-affiliate-loop/en/2026/12/09/iteration-080-home-office-website-checklist/); for recording client correspondence, see ["Client correspondence for remote work"](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/) as well.
 
 ## Before setup: items to check
 

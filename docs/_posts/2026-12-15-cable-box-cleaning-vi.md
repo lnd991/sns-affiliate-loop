@@ -63,7 +63,7 @@ Bụi tích giữa các chân phích cắm lấy bằng vải khô hay chổi. N
 
 ## Cách đặt không để bụi tích và thời điểm
 
-Hộp đừng đặt trực tiếp trên sàn, đặt chỗ ít ẩm. Tránh cách đặt chắn chỗ dễ ngưng tụ như quanh nước hay gần cửa sổ, chắn cổng xả của thiết bị tỏa nhiệt. Nếu muốn giảm chính dây điện, như giới thiệu ở Sắp xếp dây cáp khi làm việc tại nhà, gom theo thứ tự từ thiết bị hay dùng thì dễ quản lý.
+Hộp đừng đặt trực tiếp trên sàn, đặt chỗ ít ẩm. Tránh cách đặt chắn chỗ dễ ngưng tụ như quanh nước hay gần cửa sổ, chắn cổng xả của thiết bị tỏa nhiệt. Nếu muốn giảm chính dây điện, như giới thiệu ở [Sắp xếp dây cáp khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/), gom theo thứ tự từ thiết bị hay dùng thì dễ quản lý.
 
 Thời điểm dọn dẹp, nếu quyết định tại mốc thấy bụi như khi thay thiết bị, lúc đổi mùa, khi mở hộp thì dễ tiếp. Xem nội dung định kỳ cũng dẫn đến sớm nhận ra bất thường của phích cắm.
 

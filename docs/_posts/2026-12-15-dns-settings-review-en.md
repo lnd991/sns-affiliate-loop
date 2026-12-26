@@ -54,7 +54,7 @@ Don't change everything at once; check in this order.
 - Are VPN, browser, or device settings overriding DNS?
 - Does the same symptom appear on family devices too?
 
-Router-side check items are covered in [reviewing router settings](/sns-affiliate-loop/en/2026/12/15/router-settings-review/), and Wi-Fi-side settings are covered in the article on reviewing Wi-Fi settings.
+Router-side check items are covered in [reviewing router settings](/sns-affiliate-loop/en/2026/12/15/router-settings-review/), and Wi-Fi-side settings are covered in the article on [reviewing Wi-Fi settings](/sns-affiliate-loop/en/2026/12/15/wifi-settings-review/).
 
 ## Decide where to look from the symptom
 

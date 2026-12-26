@@ -76,7 +76,7 @@ Em cursos com apoio publico, a conclusao pode ser condicao do beneficio. No bene
 
 No primeiro dia de retomada, decida apenas 10 minutos e abra o curso. Basta uma destas: ver uma secao, reler a nota anterior ou resolver 1 exercicio. Mesmo que parea que consegue continuar, terminar ali reduz a resistencia de abrir no dia seguinte.
 
-No fim de cada sessao, deixe em uma linha a posicao de inicio da proxima. Guardando nome do curso, parte vista, tempo, inicio da proxima vez e termos que travaram, a proxima retomada nao hesita. A forma de organizar as anotacoes tambem e util no artigo sobre como fazer anotacoes de estudo.
+No fim de cada sessao, deixe em uma linha a posicao de inicio da proxima. Guardando nome do curso, parte vista, tempo, inicio da proxima vez e termos que travaram, a proxima retomada nao hesita. A forma de organizar as anotacoes tambem e util no [artigo sobre como fazer anotacoes de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-note-method/).
 
 ## Resumo
 
@@ -85,7 +85,7 @@ No fim de cada sessao, deixe em uma linha a posicao de inicio da proxima. Guarda
 - Coloque faixas fixas curtas na agenda e confira prazos e condicoes de conclusao
 - No primeiro dia, so 10 minutos, e deixe a posicao de inicio da proxima vez
 
-Leia tambem: Retomar o estudo para prova de certificacao apos interrupcao — passos para recomecar pequeno depois da parada, Retomar a edicao de video apos interrupcao — passos para recuperar o ritmo a partir de um video de 1 minuto, Verificacao para terminar um curso online ate o fim
+Leia tambem: [Retomar o estudo para prova de certificacao apos interrupcao — passos para recomecar pequeno depois da parada](/sns-affiliate-loop/pt-br/2026/12/15/exam-restart/), Retomar a edicao de video apos interrupcao — passos para recuperar o ritmo a partir de um video de 1 minuto, [Verificacao para terminar um curso online ate o fim](/sns-affiliate-loop/pt-br/2026/12/15/learn-course-finish-check/)
 
 ## Referências
 

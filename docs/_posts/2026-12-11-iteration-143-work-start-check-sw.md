@@ -30,7 +30,7 @@ Ukaguzi unafanywa kwa mambo matano yafuatayo kwa mpangilio uleule kila mara. Iki
 
 ## Ukaguzi wa nishati na chaji
 
-Kwanza, kagua eneo la nishati. Kompyuta ya mkononi, usiangalie kiwango cha betri tu, kagua pia ikiwa kebo ya chaji imeingizwa kwa uhakika. Kompyuta ya dawati na skrini, usiangalie kuwaka kwa onyesho tu, angalia pia kama kebo imekwamishwa na miguu ya dawati au droo. Vifaa joto lake linapowasumbua, kagua pia kama vitu vimewekwa karibu na mlango wa hewa kuingia. Ukaguzi wa eneo la nishati umechunguzwa pia kwenye makala ya ukaguzi wa nishati na soketi.
+Kwanza, kagua eneo la nishati. Kompyuta ya mkononi, usiangalie kiwango cha betri tu, kagua pia ikiwa kebo ya chaji imeingizwa kwa uhakika. Kompyuta ya dawati na skrini, usiangalie kuwaka kwa onyesho tu, angalia pia kama kebo imekwamishwa na miguu ya dawati au droo. Vifaa joto lake linapowasumbua, kagua pia kama vitu vimewekwa karibu na mlango wa hewa kuingia. Ukaguzi wa eneo la nishati umechunguzwa pia kwenye [makala ya ukaguzi wa nishati na soketi](/sns-affiliate-loop/sw/2026/12/09/iteration-083-home-office-power/).
 
 ## Ukaguzi wa mawasiliano na zana
 
@@ -38,11 +38,11 @@ Ifuatayo ni mawasiliano. Usiangalie muunganisho tu, kagua pia kama zana kuu kama
 
 ## Maandalizi ya nyaraka na mahali pa kazi
 
-Kagua pia kama nyaraka za kutumia katika kazi ziko tayari kufunguka mara moja. Faili za folda za pamoja au za wingu, ukiamua njia moja ya kufungua ili zitafutwe kwa tarehe au jina la kazi badala ya majina maalum, muda wa kutafuta unapungua. Juu ya dawati, acha vitu vya leo tu na panga vitu vilivyobaki ya jana. Mahali pa skrini, urefu wa kiti, na mwanga wa chumba, panga mara moja tu wakati wa kuanza. Ukichanganya na mbinu za mpangilio zilizochunguzwa kwenye makala ya kupanga dawati, maandalizi ya kila asubuhi yanatuliana.
+Kagua pia kama nyaraka za kutumia katika kazi ziko tayari kufunguka mara moja. Faili za folda za pamoja au za wingu, ukiamua njia moja ya kufungua ili zitafutwe kwa tarehe au jina la kazi badala ya majina maalum, muda wa kutafuta unapungua. Juu ya dawati, acha vitu vya leo tu na panga vitu vilivyobaki ya jana. Mahali pa skrini, urefu wa kiti, na mwanga wa chumba, panga mara moja tu wakati wa kuanza. Ukichanganya na mbinu za mpangilio zilizochunguzwa kwenye [makala ya kupanga dawati](/sns-affiliate-loop/sw/2026/12/09/iteration-087-home-office-desk-organization/), maandalizi ya kila asubuhi yanatuliana.
 
 ## Mbinu za kuendelea na ukaguzi
 
-Mambo ya kukagua, yaweke mahali panapoingia jicho, kama maandishi ya karatasi au kadi za kubandika pembeni ya skrini. Mambo yakiongezeka, yagawanye kwa yanayoangaliwa kila siku na yanayotoshea mara moja kwa wiki. Kwa mfano, sasisho za programu zihamishiwe ukaguzi wa mara moja kwa wiki badala ya kila siku, na ukaguzi wa msingi wa nishati na mawasiliano tu ubaki kwenye mambo ya kila siku. Mambo yaliyopatwa na hitilafu, ukiyamemba kwa ufupi sababu na suluhisho siku hiyohiyo, kugawanya sababu kunakuwa haraka hitilafu hiyo ikirudia. Orodha ya ukaguzi wa mazingira ya dawati pia inaweza tumika pamoja kama ukaguzi wa wakati wa mipangilio.
+Mambo ya kukagua, yaweke mahali panapoingia jicho, kama maandishi ya karatasi au kadi za kubandika pembeni ya skrini. Mambo yakiongezeka, yagawanye kwa yanayoangaliwa kila siku na yanayotoshea mara moja kwa wiki. Kwa mfano, sasisho za programu zihamishiwe ukaguzi wa mara moja kwa wiki badala ya kila siku, na ukaguzi wa msingi wa nishati na mawasiliano tu ubaki kwenye mambo ya kila siku. Mambo yaliyopatwa na hitilafu, ukiyamemba kwa ufupi sababu na suluhisho siku hiyohiyo, kugawanya sababu kunakuwa haraka hitilafu hiyo ikirudia. [Orodha ya ukaguzi wa mazingira ya dawati](/sns-affiliate-loop/sw/2026/12/09/iteration-067-home-desk-checklist/) pia inaweza tumika pamoja kama ukaguzi wa wakati wa mipangilio.
 
 ## Muhtasari
 

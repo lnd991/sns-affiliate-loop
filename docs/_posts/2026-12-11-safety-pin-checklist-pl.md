@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do spinania dokumentów lub drobiazgów bywa potrzebna agrafka. Przed wyborem warto sprawdzić zakres mocowanych przedmiotów i miejsce przechowywania. Przy podobnych zakupach zob. też artykuł o pinezkach, a przy innych sposobach mocowania artykuł o taśmie maskującej.
+Do spinania dokumentów lub drobiazgów bywa potrzebna agrafka. Przed wyborem warto sprawdzić zakres mocowanych przedmiotów i miejsce przechowywania. Przy podobnych zakupach zob. też [artykuł o pinezkach](/sns-affiliate-loop/pl/2026/12/11/push-pin-checklist/), a przy innych sposobach mocowania [artykuł o taśmie maskującej](/sns-affiliate-loop/pl/2026/12/11/masking-tape-checklist/).
 
 ## Co sprawdzić przed zakupem
 

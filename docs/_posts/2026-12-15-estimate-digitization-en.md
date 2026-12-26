@@ -43,7 +43,7 @@ Rather than creating from scratch each time, decide on a quotation template. Put
 
 ## Record sending and acceptance
 
-The means of sending may be email, a sharing link, postal mail and so on. Whichever you use, put the quotation number in the subject and file name, and keep a record of who you sent it to and when. When an acceptance reply or a stamped quotation comes back, store it separately from the sent version as "confirmed." Since files with the same number but different content cause confusion, manage version and status as a set. Classification and storage locations for copies are organized in How to keep copies of quotations.
+The means of sending may be email, a sharing link, postal mail and so on. Whichever you use, put the quotation number in the subject and file name, and keep a record of who you sent it to and when. When an acceptance reply or a stamped quotation comes back, store it separately from the sent version as "confirmed." Since files with the same number but different content cause confusion, manage version and status as a set. Classification and storage locations for copies are organized in [How to keep copies of quotations](/sns-affiliate-loop/en/2026/12/15/estimate-record-copy/).
 
 ## A quotation can also be an invoice
 
@@ -63,7 +63,7 @@ Store so you can search and retrieve later. Decide a rule that lines up date, co
 
 ## Hand off to the invoice
 
-An accepted quotation becomes the basis for the invoice. Record the quotation number on the invoice too, and note the reason the amount or scope changed. If the quotation and invoice correspond, payment confirmation and inquiries go faster. For organizing invoice creation, sending and storage, see [Digitizing invoices](/sns-affiliate-loop/en/2026/12/15/invoice-digitization/), and for checking amounts and terms before ordering, see Checking quotation documents.
+An accepted quotation becomes the basis for the invoice. Record the quotation number on the invoice too, and note the reason the amount or scope changed. If the quotation and invoice correspond, payment confirmation and inquiries go faster. For organizing invoice creation, sending and storage, see [Digitizing invoices](/sns-affiliate-loop/en/2026/12/15/invoice-digitization/), and for checking amounts and terms before ordering, see [Checking quotation documents](/sns-affiliate-loop/en/2026/12/15/estimate-document-check/).
 
 ## Summary
 

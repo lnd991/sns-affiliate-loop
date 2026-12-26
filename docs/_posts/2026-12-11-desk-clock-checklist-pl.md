@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie sprawdź, czy z pozycji siedzącej widać godzinę i czy czas jest poprawny. Jeśli słabo widać, zmień miejsce ustawienia. Jeśli zegar łatwo się przewraca, przejrzyj sposób ustawienia.
 
-Możesz też sprawdzić powiązany artykuł: Zegar ścienny przed zakupem — miejsce montażu i czytelność wyświetlacza.
+Możesz też sprawdzić powiązany artykuł: [Zegar ścienny przed zakupem — miejsce montażu i czytelność wyświetlacza](/sns-affiliate-loop/pl/2026/12/12/wall-clock-checklist/).
 
 ## Podsumowanie
 

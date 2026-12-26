@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Taca na dokumenty pozwala rozdzielić dokumenty na poziomy, dlatego łatwiej ustalić liczbę poziomów, gdy najpierw wypiszesz rodzaje i ilość dokumentów. Najpierw zdecyduj, co kładziesz na jednym poziomie, a potem dopasuj głębokość i obecność antypoślizgu. Kandydatów na miejsce przechowywania opisuje [organizator do szuflady przed zakupem](/sns-affiliate-loop/pl/2026/12/11/drawer-organizer-checklist/), a jeśli stawiasz na biurku, sprawdź też tacę biurkową przed zakupem.
+Taca na dokumenty pozwala rozdzielić dokumenty na poziomy, dlatego łatwiej ustalić liczbę poziomów, gdy najpierw wypiszesz rodzaje i ilość dokumentów. Najpierw zdecyduj, co kładziesz na jednym poziomie, a potem dopasuj głębokość i obecność antypoślizgu. Kandydatów na miejsce przechowywania opisuje [organizator do szuflady przed zakupem](/sns-affiliate-loop/pl/2026/12/11/drawer-organizer-checklist/), a jeśli stawiasz na biurku, sprawdź też [tacę biurkową przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-tray-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 

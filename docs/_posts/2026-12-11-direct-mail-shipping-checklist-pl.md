@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy wysyłasz zaproszenia czy inne pisma w większej liczbie, możesz zlecić wysyłkę firmie zewnętrznej. Przed złożeniem zamówienia warto ustalić rodzaj przesyłek, sposób obchodzenia się z danymi adresatów i termin wysyłki. O wysyłce e-maili przeczytasz w artykule „Wysyłka e-maili przed rozpoczęciem korzystania”, a o przechowywaniu i wysyłce towarów w artykule „Magazyn logistyczny przed rozpoczęciem korzystania”.
+Gdy wysyłasz zaproszenia czy inne pisma w większej liczbie, możesz zlecić wysyłkę firmie zewnętrznej. Przed złożeniem zamówienia warto ustalić rodzaj przesyłek, sposób obchodzenia się z danymi adresatów i termin wysyłki. O wysyłce e-maili przeczytasz w artykule „[Wysyłka e-maili przed rozpoczęciem korzystania](/sns-affiliate-loop/pl/2026/12/11/mail-delivery-checklist/)”, a o przechowywaniu i wysyłce towarów w artykule „[Magazyn logistyczny przed rozpoczęciem korzystania](/sns-affiliate-loop/pl/2026/12/11/logistics-warehouse-checklist/)”.
 
 ## Co sprawdzić przed zleceniem
 

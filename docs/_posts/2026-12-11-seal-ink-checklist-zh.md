@@ -12,7 +12,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
-经常盖章时，印台会逐渐变浅。对于印泥来说，补充是否容易、盖子是否密合，会影响其耐用程度。关于盖章的垫面，请参考购买印章垫前的确认文章；关于印章的收纳，请参考[购买印章盒前的确认：要收纳的印章与存放位置](/sns-affiliate-loop/zh-cn/2026/12/11/seal-case-checklist/)。
+经常盖章时，印台会逐渐变浅。对于印泥来说，补充是否容易、盖子是否密合，会影响其耐用程度。关于盖章的垫面，请参考[购买印章垫前的确认文章](/sns-affiliate-loop/zh-cn/2026/12/11/seal-mat-checklist/)；关于印章的收纳，请参考[购买印章盒前的确认：要收纳的印章与存放位置](/sns-affiliate-loop/zh-cn/2026/12/11/seal-case-checklist/)。
 
 ## 导入前的确认项目
 

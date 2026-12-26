@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%
 affiliate_advertiser: "Amazon"
 ---
 
-O currículo profissional é um documento para comunicar o trabalho até agora. Se os períodos e as realizações estão organizados, muda se a mensagem chega a quem lê. Para o documento com as informações básicas, veja também a verificação antes de preparar um currículo; para guardar os documentos de envio, veja também a verificação antes de comprar uma caixa para arquivos.
+O currículo profissional é um documento para comunicar o trabalho até agora. Se os períodos e as realizações estão organizados, muda se a mensagem chega a quem lê. Para o documento com as informações básicas, veja também [a verificação antes de preparar um currículo](/sns-affiliate-loop/pt-br/2026/12/11/resume-checklist/); para guardar os documentos de envio, veja também [a verificação antes de comprar uma caixa para arquivos](/sns-affiliate-loop/pt-br/2026/12/11/file-box-checklist/).
 
 ## Itens a confirmar antes da elaboração
 

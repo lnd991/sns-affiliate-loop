@@ -36,7 +36,7 @@ Začleněním práce z domova se domovské síťové prostředí stává základ
 
 ## Revize domovské sítě
 
-- **Revize připojení": podle pracovního objemu zvažte posílení připojení (předchozí článek 068 přechod na optické vlákno). Zajistěte dostatečné pásmo a stabilitu.
+- **Revize připojení": podle pracovního objemu zvažte posílení připojení ([předchozí článek 068 přechod na optické vlákno](/sns-affiliate-loop/cs/2026/12/09/iteration-068-home-internet-line/)). Zajistěte dostatečné pásmo a stabilitu.
 - **Mobilní prostředí": využijte mobilní zařízení a chytré telefony pro zvýšení flexibility síťového prostředí.
 - **Pravidelná revize": pravidelně revidujte síťovou konfiguraci a bezpečnostní opatření, reagujte na nové hrozby.
 

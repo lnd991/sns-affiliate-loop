@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smartphone%20stand&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-在使用智能手机进行网络会议或拍摄的情况下，可能会考虑导入支架。在放置之前，请务必确认放置方式的种类和充电线缆的取放。摄像头的选择方法是“在家办公的网络摄像头”，音频的确认是“网络会议的音频检查”，也请参考这些内容。本文章包含联盟广告（产品链接）。
+在使用智能手机进行网络会议或拍摄的情况下，可能会考虑导入支架。在放置之前，请务必确认放置方式的种类和充电线缆的取放。摄像头的选择方法是“[在家办公的网络摄像头](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/)”，音频的确认是“[网络会议的音频检查](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/)”，也请参考这些内容。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认项目
 

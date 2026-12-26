@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Mkutano ulipokwisha, ukirekili kwa maneno yaliyoamuliwa, ukaguzi baadaye kunakuwa rahisi. Muhtasari wa mkutano una faida kulingana na kama maazimio na kazi zijazo zinaeleweka ndani yake. Kwa maandalizi ya mkutano, rejea ukaguzi kabla ya kununua daftari, na kwa kupanga rekodi zilizoandikwa, rejea ukaguzi kabla ya kununua vichupo vya faharasa. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Mkutano ulipokwisha, ukirekili kwa maneno yaliyoamuliwa, ukaguzi baadaye kunakuwa rahisi. Muhtasari wa mkutano una faida kulingana na kama maazimio na kazi zijazo zinaeleweka ndani yake. Kwa maandalizi ya mkutano, rejea [ukaguzi kabla ya kununua daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/), na kwa kupanga rekodi zilizoandikwa, rejea [ukaguzi kabla ya kununua vichupo vya faharasa](/sns-affiliate-loop/sw/2026/12/11/index-tab-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuandika
 

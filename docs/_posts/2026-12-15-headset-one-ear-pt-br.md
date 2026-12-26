@@ -65,7 +65,7 @@ Testando o mesmo fone no celular ou em outro PC, dá para separar se é do apare
 - No Bluetooth, reemparelhe e confirme o estado da conexão dos lados
 - Se reproduz em outro aparelho, considere rompimento ou falha do corpo e contate o fabricante
 
-Para a escolha do fone, consulte também o artigo da escolha de headset para trabalho em casa; e para a confirmação do áudio de reunião, a checagem de áudio de reunião por vídeo.
+Para a escolha do fone, consulte também o [artigo da escolha de headset para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/); e para a confirmação do áudio de reunião, a [checagem de áudio de reunião por vídeo](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Referências
 

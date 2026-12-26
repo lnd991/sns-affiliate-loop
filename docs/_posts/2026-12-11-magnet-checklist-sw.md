@@ -33,7 +33,7 @@ Kabla ya kuingiza, vipengele sita vifuatavyo vihubiriwe kwenye mazingira halisi 
 
 Kuingizwa, halisi eneo la kukamba limewekwa, vitu vinavyokamwa havihamiki zinazoshikilia kuhubiriwe. Zinapohamia, hali ya eneo la kukamba na eneo la kuweka lilahubiriwe tena. Unapotoa, eneo la kukamba kingamwe, vitu vilivyokamwa usigawwe.
 
-Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza klipu ya maginetti — uthibitisho wa vitu vinavyokamwa na eneo la kukamba, uthibitisho kabla ya kuingiza bodi ya maginetti — uthibitisho wa vitu vinavyokamwa na njia ya kusakina, [uthibitisho kabla ya kuingiza bodi ya korki — uthibitisho wa vitu vinavyokamwa na utekelezaji wa uso](/sns-affiliate-loop/sw/2026/12/11/cork-board-checklist/) pia zinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, [uthibitisho kabla ya kuingiza klipu ya maginetti — uthibitisho wa vitu vinavyokamwa na eneo la kukamba](/sns-affiliate-loop/sw/2026/12/11/magnetic-clip-checklist/), [uthibitisho kabla ya kuingiza bodi ya maginetti — uthibitisho wa vitu vinavyokamwa na njia ya kusakina](/sns-affiliate-loop/sw/2026/12/11/magnetic-board-checklist/), [uthibitisho kabla ya kuingiza bodi ya korki — uthibitisho wa vitu vinavyokamwa na utekelezaji wa uso](/sns-affiliate-loop/sw/2026/12/11/cork-board-checklist/) pia zinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

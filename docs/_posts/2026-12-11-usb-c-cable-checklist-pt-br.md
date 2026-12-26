@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E3%82%B1%E3%83%BC%E3%83%96%E
 affiliate_advertiser: "Amazon"
 ---
 
-Na conexão e no carregamento de dispositivos, o comprimento do cabo USB-C e a orientação do conector influenciam a praticidade. Antes de escolher, é importante confirmar a distância entre o dispositivo usado e o local de instalação. Para verificar o ambiente de conexão, consulte também a verificação prévia do hub USB-C; para carregadores, consulte a verificação prévia do carregador USB-C. Este artigo contém anúncios de afiliados (links de produtos).
+Na conexão e no carregamento de dispositivos, o comprimento do cabo USB-C e a orientação do conector influenciam a praticidade. Antes de escolher, é importante confirmar a distância entre o dispositivo usado e o local de instalação. Para verificar o ambiente de conexão, consulte também [a verificação prévia do hub USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-c-hub-checklist/); para carregadores, consulte [a verificação prévia do carregador USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-charger-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

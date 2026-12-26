@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=USB%E5%BB%B6%E9%95%B7%E3%82%B1%E3%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando o PC fica no fundo da mesa, você precisa estender a mão toda vez que for conectar um dispositivo USB. No cabo de extensão USB, a usabilidade muda conforme o formato dos terminais e o comprimento combinam. Para escolher os dispositivos a conectar, veja também o guia de seleção de hubs USB; para guardar dados, veja também a verificação antes de comprar um pen drive.
+Quando o PC fica no fundo da mesa, você precisa estender a mão toda vez que for conectar um dispositivo USB. No cabo de extensão USB, a usabilidade muda conforme o formato dos terminais e o comprimento combinam. Para escolher os dispositivos a conectar, veja também [o guia de seleção de hubs USB](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/); para guardar dados, veja também [a verificação antes de comprar um pen drive](/sns-affiliate-loop/pt-br/2026/12/11/usb-memory-checklist/).
 
 ## Itens a confirmar antes da compra
 

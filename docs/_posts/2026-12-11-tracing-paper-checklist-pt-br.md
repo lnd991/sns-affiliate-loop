@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%AC%E3%83%BC%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-No papel vegetal, o tamanho necessário muda conforme o uso de copiar figuras ou letras que estão embaixo. Antes de começar a usar, medir o alcance a copiar e o tamanho do papel reduz falhas como faltar material no meio do caminho ou sair da margem. Para estimar a quantidade a copiar, veja também a verificação antes de comprar um caderno; para o instrumento de traçar linhas, veja também a verificação antes de comprar uma régua.
+No papel vegetal, o tamanho necessário muda conforme o uso de copiar figuras ou letras que estão embaixo. Antes de começar a usar, medir o alcance a copiar e o tamanho do papel reduz falhas como faltar material no meio do caminho ou sair da margem. Para estimar a quantidade a copiar, veja também [a verificação antes de comprar um caderno](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/); para o instrumento de traçar linhas, veja também [a verificação antes de comprar uma régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/).
 
 ## Itens a confirmar antes da compra
 

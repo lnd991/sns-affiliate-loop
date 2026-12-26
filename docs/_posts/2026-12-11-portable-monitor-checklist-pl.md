@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz rozszerzyć ekran laptopa w poziomie, warto rozważyć monitor przenośny. Przed wyborem sprawdź sposób podłączenia i miejsce ustawienia. Przy ustawieniu laptopa zob. artykuł o podstawce pod laptopa przed zakupem, a przy rozmieszczeniu ekranów artykuł o ramieniu monitora i ergonomii biurka przy pracy zdalnej.
+Gdy chcesz rozszerzyć ekran laptopa w poziomie, warto rozważyć monitor przenośny. Przed wyborem sprawdź sposób podłączenia i miejsce ustawienia. Przy ustawieniu laptopa zob. [artykuł o podstawce pod laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/), a przy rozmieszczeniu ekranów artykuł o ramieniu monitora i ergonomii biurka przy pracy zdalnej.
 
 ## Co sprawdzić przed zakupem
 

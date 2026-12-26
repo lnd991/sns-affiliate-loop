@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to keep writing instruments together on your desk, you may consider a pen holder. Before choosing one, check what it will hold and where you will place it. For arranging your desk, see the home-office desk organization article, and for storing documents, see the file stand check before buying.
+If you want to keep writing instruments together on your desk, you may consider a pen holder. Before choosing one, check what it will hold and where you will place it. For arranging your desk, see the [home-office desk organization article](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/), and for storing documents, see the [file stand check before buying](/sns-affiliate-loop/en/2026/12/11/file-stand-checklist/).
 
 ## Before you buy: what to check
 

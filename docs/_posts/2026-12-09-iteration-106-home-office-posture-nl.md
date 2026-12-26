@@ -18,7 +18,7 @@ Bij bureawerk thuis, als de bureaubuighte en houding niet passen, leiden schoude
 ## Optimalisatie van de bureaubuighte
 
 - **Ellebooghoogte": in zittende houding, wanneer de ellebogen ongeveer 90 graden zijn, is dat de ideale bureaubuighte. Als het bureau lager is dan de ellebogen, gaan de schouders omhoog, als het te hoog is, hangen de armen. Een instelbaar bureau of bouten aan de bureau-poten stellen u in staat de hoogte fijn af te stellen.
-- **Monitorpositie": de bovenrand van de monitor op ooghoogte of iets lager instellen. De combinatie van bureaubuighte en monitorhoogte zorgt ervoor dat de houding wordt behouden waarbij de nek niet naar voren buigt. Een monitorarm (vorig artikel 086) maakt flexibele hoogteinstelling mogelijk.
+- **Monitorpositie": de bovenrand van de monitor op ooghoogte of iets lager instellen. De combinatie van bureaubuighte en monitorhoogte zorgt ervoor dat de houding wordt behouden waarbij de nek niet naar voren buigt. Een monitorarm ([vorig artikel 086](/sns-affiliate-loop/nl/2026/12/09/iteration-086-home-office-monitor-arm/)) maakt flexibele hoogteinstelling mogelijk.
 - **Plaatsing van de voeten": wanneer de voetzolen de vloer raken, zijn de knieën ongeveer 90 graden, wat de bloedcirculatie bevordert. Als de voeten de vloer niet raken, gebruikt u een voetsteun (footrest) om te voorkomen dat de knieën onder hun hoogte zakken.
 
 ## Juiste zithouding
@@ -32,7 +32,7 @@ Bij bureawerk thuis, als de bureaubuighte en houding niet passen, leiden schoude
 
 - **Armsteunhoogte": stel de hoogte van de armsteunen in zodat de schouders ontspannen blijven. Te hoog houdt de schouders omhoog, te laag laat de armen hangen.
 - **Stoelhoek": een kantelhoek van 100°–110° vermindert de belasting op de ruggraat. Bij langdurig werk verdeelt een matige kanteling de druk op de onderrug.
-- **Regelmatige houdingsverandering": elk uur opstaan of strekken (vorig artikel 102) bevordert de bloedcirculatie en lost spierspanning op. Een alarm of timer vergemakkelijkt het aanleren van de gewoonte.
+- **Regelmatige houdingsverandering": elk uur opstaan of strekken ([vorig artikel 102](/sns-affiliate-loop/nl/2026/12/09/iteration-102-home-office-stretch/)) bevordert de bloedcirculatie en lost spierspanning op. Een alarm of timer vergemakkelijkt het aanleren van de gewoonte.
 
 ## Combinatie met andere ergonomische maatregelen
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Ao trabalhar em home office, pode surgir hesitação em informar o endereço residencial a clientes e parceiros de trabalho. O escritório virtual é usado para a menção de endereço e o recebimento de correspondência, mas antes de contratar é importante confirmar o escopo de uso. Para o uso de salas de reunião, veja também o guia de verificação antes de usar escritório de aluguel e sala de reunião; para o registro do atendimento ao cliente, veja também o guia de atendimento a clientes no trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao trabalhar em home office, pode surgir hesitação em informar o endereço residencial a clientes e parceiros de trabalho. O escritório virtual é usado para a menção de endereço e o recebimento de correspondência, mas antes de contratar é importante confirmar o escopo de uso. Para o uso de salas de reunião, veja também [o guia de verificação antes de usar escritório de aluguel e sala de reunião](/sns-affiliate-loop/pt-br/2026/12/11/rental-office-meeting-checklist/); para o registro do atendimento ao cliente, veja também [o guia de atendimento a clientes no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-127-home-office-client/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 

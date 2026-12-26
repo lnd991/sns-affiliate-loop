@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy w trakcie pracy wskaźnik traci połączenie albo brakuje mu energii, praca łatwo się zatrzymuje. Przed wyborem ważne jest sprawdzenie sposobu podłączenia i ładowania. O sprawdzaniu dźwięku w spotkaniach online przeczytasz w artykule o kontroli dźwięku w spotkaniach online, a o ustawieniach kamery w artykule o kamerze internetowej w pracy zdalnej.
+Gdy w trakcie pracy wskaźnik traci połączenie albo brakuje mu energii, praca łatwo się zatrzymuje. Przed wyborem ważne jest sprawdzenie sposobu podłączenia i ładowania. O sprawdzaniu dźwięku w spotkaniach online przeczytasz w artykule o [kontroli dźwięku w spotkaniach online](/sns-affiliate-loop/pl/2026/12/11/iteration-144-web-meeting-audio-check/), a o ustawieniach kamery w artykule o kamerze internetowej w pracy zdalnej.
 
 ## Co sprawdzić przed zakupem
 

@@ -30,7 +30,7 @@ Before using it, check the following items.
 
 ## Checking after the meeting
 
-After the meeting ends, extract the decisions, responsibilities, and deadlines from the recording and share them. Check the transcription results for errors in proper nouns and figures before using them. For how a team works together, see also Home-office team collaboration.
+After the meeting ends, extract the decisions, responsibilities, and deadlines from the recording and share them. Check the transcription results for errors in proper nouns and figures before using them. For how a team works together, see also [Home-office team collaboration](/sns-affiliate-loop/en/2026/12/09/iteration-131-home-office-collaboration/).
 
 ## Summary
 

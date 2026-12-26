@@ -74,7 +74,7 @@ The Personal Information Protection Commission has issued advisories on using ge
 - Build a glossary and style rules first, and protect insertion markers with temporary tokens
 - Check personal information before sending, and compare the translation with the original afterward
 
-For general data preparation before giving text to AI, see Organizing data for AI chat, and for checking the translation, see [the procedure for reviewing AI translations](/sns-affiliate-loop/en/2026/12/15/ai-translation-review-check/).
+For general data preparation before giving text to AI, see [Organizing data for AI chat](/sns-affiliate-loop/en/2026/12/15/ai-chat-data-prep/), and for checking the translation, see [the procedure for reviewing AI translations](/sns-affiliate-loop/en/2026/12/15/ai-translation-review-check/).
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao carimbar, pode-se considerar a compra de uma almofada de carimbo. Antes de escolher, é importante confirmar o escopo dos selos a usar e o local onde colocar. Para confirmações relacionadas, veja também a verificação antes de comprar um grampeador e a verificação antes de comprar um fichário.
+Ao carimbar, pode-se considerar a compra de uma almofada de carimbo. Antes de escolher, é importante confirmar o escopo dos selos a usar e o local onde colocar. Para confirmações relacionadas, veja também [a verificação antes de comprar um grampeador](/sns-affiliate-loop/pt-br/2026/12/11/stapler-checklist/) e [a verificação antes de comprar um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/).
 
 ## Itens a confirmar antes da compra
 

@@ -65,7 +65,7 @@ Nos fones Bluetooth, religar o equipamento ou sair da hibernação reconecta, e 
 - Organize a ordem de conexão e desative as saídas não usadas
 - No Bluetooth, refixe o padrão com desconectar e reconectar
 
-Para escolher o fone, veja "Como escolher fones para o trabalho remoto"; para o microfone, "Conferências antes do microfone de PC"; para a revisão geral, "Checagem de áudio em reuniões por web".
+Para escolher o fone, veja ["Como escolher fones para o trabalho remoto"](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/); para o microfone, ["Conferências antes do microfone de PC"](/sns-affiliate-loop/pt-br/2026/12/11/pc-microphone-checklist/); para a revisão geral, ["Checagem de áudio em reuniões por web"](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Referências
 

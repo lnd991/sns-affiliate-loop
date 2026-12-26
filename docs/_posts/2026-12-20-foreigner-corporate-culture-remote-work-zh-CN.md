@@ -27,7 +27,7 @@ affiliate_advertiser: "Amazon"
 - **自有商品·自制服务**: 自己制作商品或服务并销售。花时间，但收入没有上限
 - **混合模式（公司职员＋副业）**: 保留公司职员的稳定，用副业尝试在宅项目
 
-各自的初期成本·收入稳定性·自由度在「4种模式的比较」一文中已整理成表格。
+各自的初期成本·收入稳定性·自由度在「[4种模式的比较](/sns-affiliate-loop/zh-cn/2026/12/20/remote-work-4-models-foreigner/)」一文中已整理成表格。
 
 <svg viewBox="0 0 760 242" width="100%" role="img" aria-label="与日本企业文化的距离感（参考·5级）">
 <text x="0" y="20" font-size="16" font-weight="bold" fill="#111">与日本企业文化的距离感（参考·5级）</text>
@@ -60,7 +60,7 @@ affiliate_advertiser: "Amazon"
 5. **确定合同与交付的模板**: 业务范围、修改次数、交期、付款条件
 6. **整理税务·保险**: 开业申报、确定申告、健康保险
 
-自由职业的具体步骤已汇总在「外国人自由职业的开始方法」中。
+自由职业的具体步骤已汇总在「[外国人自由职业的开始方法](/sns-affiliate-loop/zh-cn/2026/12/20/freelance-start-foreigner/)」中。
 
 ## 避开日本企业文化的3个技巧
 

@@ -23,14 +23,14 @@ Informatie en kennis die bij thuiswerk en bijwerk verwerkt worden, worden met de
 
 ## Methodes van kennisbeheer
 
-- **Leernotities": leerinhoud noteren in notities of documenten, opbouwen als kennis. Wat geleerd is in vorig artikel 114 leergewoonten, laten als registratie.
+- **Leernotities": leerinhoud noteren in notities of documenten, opbouwen als kennis. Wat geleerd is in [vorig artikel 114 leergewoonten](/sns-affiliate-loop/nl/2026/12/09/iteration-114-home-office-learning/), laten als registratie.
 - **Kennisdelen": geleerde kennis en werkinsichten delen met team of gemeenschap, leidt tot hergebruik en opkomst van nieuwe ideeën.
 - **Systematiseren": kennis systematisch ordenen, omzetten in herbruikbare vorm. Als checklists of sjablonen gebruiken (vorig artikel 105 randapparatuursorganisatie, 117 focusverbetering).
 
 ## Relatie tussen thuisomgeving en kennisbeheer
 
-- **Focusomgeving": kennisbeheer in een focusomgeving (vorig artikel 117) maakt diepgang verwerking mogelijk.
-- **Tijdbeheer": reserveer tijd voor kennisbeheer, balanseer met hoofdwerk en bijwerk (vorig artikel 120 financiële planning).
+- **Focusomgeving": kennisbeheer in een focusomgeving ([vorig artikel 117](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/)) maakt diepgang verwerking mogelijk.
+- **Tijdbeheer": reserveer tijd voor kennisbeheer, balanseer met hoofdwerk en bijwerk ([vorig artikel 120 financiële planning](/sns-affiliate-loop/nl/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Samenvatting
 

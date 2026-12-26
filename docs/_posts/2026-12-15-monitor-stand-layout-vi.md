@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 ## Trước tiên đảm bảo vị trí ngồi và chiều sâu bàn
 
-Ngồi sâu vào ghế, đặt lòng bàn chân lên sàn, và đặt bàn phím ở vị trí khuỷu tay gần như vuông góc. Nếu chỉ khớp màn hình mà không quyết tư thế này, khi ngồi lại sẽ phải làm lại cùng một điều chỉnh. Cách ngồi cũng được sắp xếp trong bài tư thế khi làm việc tại nhà.
+Ngồi sâu vào ghế, đặt lòng bàn chân lên sàn, và đặt bàn phím ở vị trí khuỷu tay gần như vuông góc. Nếu chỉ khớp màn hình mà không quyết tư thế này, khi ngồi lại sẽ phải làm lại cùng một điều chỉnh. Cách ngồi cũng được sắp xếp trong bài [tư thế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/).
 
 Ở trạng thái đã đặt đế, cũng xem còn chiều sâu giữa màn hình và mắt hay không. OSHA hướng dẫn làm mặt làm việc có chiều sâu để lấy được khoảng cách nhìn ít nhất 20 inch (khoảng 50cm), và đặt được màn hình ở phía trước. Nếu bàn cạn, được nói rằng dùng phần góc sẽ giành được chiều sâu.
 
@@ -77,7 +77,7 @@ Dây để phần dư trong phạm vi động đế rồi buộc lại. Nếu bu
 | Thường nhìn ở hướng ngang | Hướng | Trở màn hình chính về phía trước, và vuông góc với cửa sổ |
 | Dưới đế nhiều bụi | Thông khí và đi dây | Mở lỗ thông khí, đảm bảo phần dư của dây |
 
-Xác nhận trước khi thay mới tham khảo xác nhận trước khi dùng đế màn hình, điều chỉnh bằng tay nâng tham khảo cả phần xem lại vị trí tay nâng màn hình.
+Xác nhận trước khi thay mới tham khảo [xác nhận trước khi dùng đế màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-riser-checklist/), điều chỉnh bằng tay nâng tham khảo cả phần [xem lại vị trí tay nâng màn hình](/sns-affiliate-loop/vi/2026/12/15/monitor-arm-layout/).
 
 ## Tóm tắt
 

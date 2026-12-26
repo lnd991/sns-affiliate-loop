@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A8%9F%E8%AD%B0%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Para avançar assuntos dentro da empresa, há momentos em que é preciso comunicar o conteúdo a quem decide e obter aprovação. No documento de aprovação interna, o tempo de conferência muda conforme a escrita segue uma ordem que facilita a decisão do aprovador. Para a forma de relatório, veja também a verificação antes de usar um relatório; para a forma de proposta, veja também a verificação antes de usar um documento de proposta.
+Para avançar assuntos dentro da empresa, há momentos em que é preciso comunicar o conteúdo a quem decide e obter aprovação. No documento de aprovação interna, o tempo de conferência muda conforme a escrita segue uma ordem que facilita a decisão do aprovador. Para a forma de relatório, veja também [a verificação antes de usar um relatório](/sns-affiliate-loop/pt-br/2026/12/11/report-checklist/); para a forma de proposta, veja também [a verificação antes de usar um documento de proposta](/sns-affiliate-loop/pt-br/2026/12/11/proposal-checklist/).
 
 ## Itens a confirmar antes da elaboração
 

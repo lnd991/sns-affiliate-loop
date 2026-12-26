@@ -43,7 +43,7 @@ Em seguida, coloque os dispositivos de entrada mais usados dentro do alcance, ma
 
 ## Garanta a profundidade
 
-Para manter a distância entre o monitor e os olhos, são necessários a profundidade do tampo e um espaço atrás do monitor. Quando a profundidade falta, o material cita métodos como: afastar a mesa da parede para criar espaço atrás do monitor, usar um monitor fino, e aproveitar a posição do canto. Levantar a tela com um suporte de monitor libera no tampo o espaço da base. A forma de instalação é tratada no artigo sobre suportes de monitor.
+Para manter a distância entre o monitor e os olhos, são necessários a profundidade do tampo e um espaço atrás do monitor. Quando a profundidade falta, o material cita métodos como: afastar a mesa da parede para criar espaço atrás do monitor, usar um monitor fino, e aproveitar a posição do canto. Levantar a tela com um suporte de monitor libera no tampo o espaço da base. A forma de instalação é tratada no [artigo sobre suportes de monitor](/sns-affiliate-loop/pt-br/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Confirme a borda e a altura do tampo e o espaço embaixo
 
@@ -51,7 +51,7 @@ Se a altura do tampo não combinar, você trabalhará com o braço esticado ou o
 
 ## Deixe fiação e peso escaparem para baixo do tampo
 
-Grande parte da causa de a parte de cima do tampo não se arrumar é a fiação e o entorno da alimentação. Encaminhe os cabos ao longo do verso do tampo ou de clipes, em uma rota em que não sejam pisados aos pés. O material da OSHA também menciona não colocar o corpo do PC e afins demais embaixo da mesa. Mantendo o espaço das pernas, consulte o artigo sobre organização de cabos para a forma de agrupar.
+Grande parte da causa de a parte de cima do tampo não se arrumar é a fiação e o entorno da alimentação. Encaminhe os cabos ao longo do verso do tampo ou de clipes, em uma rota em que não sejam pisados aos pés. O material da OSHA também menciona não colocar o corpo do PC e afins demais embaixo da mesa. Mantendo o espaço das pernas, consulte o [artigo sobre organização de cabos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/) para a forma de agrupar.
 
 A ordem de revisão também pode ser feita de trás para frente, a partir do sintoma que incomoda.
 
@@ -70,7 +70,7 @@ A ordem de revisão também pode ser feita de trás para frente, a partir do sin
 - Se faltar profundidade, capriche na distância da parede e na forma de suspender o monitor
 - Confirme a borda do tampo e o espaço embaixo, e deixe a fiação escapar para trás
 
-Se quiser reduzir o que fica sobre o tampo, consulte também o artigo sobre organização da mesa.
+Se quiser reduzir o que fica sobre o tampo, consulte também o [artigo sobre organização da mesa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Referências
 

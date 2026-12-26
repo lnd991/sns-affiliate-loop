@@ -29,7 +29,7 @@ La difusión de información para una actividad secundaria continúa más fácil
 
 ## Integración del entorno de trabajo en casa con el marketing de contenido
 
-- **Entorno de trabajo en casa y difusión de información**: integrar el entorno de trabajo en casa (consulte también Diseño integral del entorno de trabajo en casa) con el marketing de contenido para apoyar la difusión de información.
+- **Entorno de trabajo en casa y difusión de información**: integrar el entorno de trabajo en casa (consulte también [Diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) con el marketing de contenido para apoyar la difusión de información.
 - **Gestión del tiempo y difusión de información**: integrar la gestión del tiempo (consulte también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) con la difusión de información para lograr una actividad de difusión sostenible.
 
 ## Estructuración de temas y actualización

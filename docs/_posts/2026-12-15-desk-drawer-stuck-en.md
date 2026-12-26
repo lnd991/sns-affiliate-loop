@@ -67,7 +67,7 @@ If every drawer is heavy at the same spot, suspect the body. A tilted desk, mism
 
 For tidying around the desk, see [home office work environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/); for reviewing posture, see [posture for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
-Related reading: Checking desk airflow when it stalls, [when a desk mat keeps sliding](/sns-affiliate-loop/en/2026/12/15/desk-mat-sliding/), and Adjusting curtains and blinds at a window-side desk.
+Related reading: [Checking desk airflow when it stalls](/sns-affiliate-loop/en/2026/12/15/desk-airflow-check/), [when a desk mat keeps sliding](/sns-affiliate-loop/en/2026/12/15/desk-mat-sliding/), and [Adjusting curtains and blinds at a window-side desk](/sns-affiliate-loop/en/2026/12/15/desk-window-shade-adjust/).
 
 ## References
 

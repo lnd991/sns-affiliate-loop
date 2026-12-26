@@ -43,7 +43,7 @@ Sprawdź też, czy dokumenty potrzebne do pracy da się od razu otworzyć. W fol
 
 ## Jak utrzymać nawyk kontroli
 
-Listę punktów umieść w widocznym miejscu: na kartce lub na karteczce obok ekranu. Gdy punktów przybywa, podziel je na codzienne i takie, które wystarczy sprawdzać raz w tygodniu. Na przykład aktualizacje oprogramowania przenieś z codziennej kontroli na cotygodniową, a w codziennej zostaw tylko podstawowe sprawdzenie zasilania i łączności. Punkt, w którym wystąpiła usterka, krótko opisz w notatce tego samego dnia (przyczyna i rozwiązanie) — następnym razem diagnoza pójdzie szybciej. Lista kontrolna środowiska przy biurku przyda się też przy konfiguracji.
+Listę punktów umieść w widocznym miejscu: na kartce lub na karteczce obok ekranu. Gdy punktów przybywa, podziel je na codzienne i takie, które wystarczy sprawdzać raz w tygodniu. Na przykład aktualizacje oprogramowania przenieś z codziennej kontroli na cotygodniową, a w codziennej zostaw tylko podstawowe sprawdzenie zasilania i łączności. Punkt, w którym wystąpiła usterka, krótko opisz w notatce tego samego dnia (przyczyna i rozwiązanie) — następnym razem diagnoza pójdzie szybciej. [Lista kontrolna środowiska przy biurku](/sns-affiliate-loop/pl/2026/12/09/iteration-067-home-desk-checklist/) przyda się też przy konfiguracji.
 
 ## Podsumowanie
 

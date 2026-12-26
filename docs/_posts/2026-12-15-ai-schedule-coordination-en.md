@@ -65,7 +65,7 @@ As a rule, don't input addresses, phone numbers, meeting details of internal mee
 - Match dates, weekdays, and participants against your own calendar and information sources
 - Don't input personal or internal information, and recheck the sharing scope before sending
 
-For learning plans and scheduling, see also [Learning plans for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/), and for reviewing text, the AI writing revision checklist.
+For learning plans and scheduling, see also [Learning plans for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-140-home-office-learning-plan/), and for reviewing text, [the AI writing revision checklist](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 ## References
 

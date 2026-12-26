@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli tę samą pracę powtarzasz wielokrotnie, instrukcja postępowania pomaga uzyskać ten sam wynik nawet po zmianie osoby odpowiedzialnej. Zanim zaczniesz pisać, ustal, od jakiej czynności do jakiej obejmuje jeden dokument i gdzie wstawić momenty kontroli — zmniejszy to późniejsze poprawki. O porządkowaniu codziennych zapisów przeczytasz w artykule Raport dzienny przed przygotowaniem, a o układaniu kolejności przekazu w artykule Raport przed przygotowaniem.
+Jeśli tę samą pracę powtarzasz wielokrotnie, instrukcja postępowania pomaga uzyskać ten sam wynik nawet po zmianie osoby odpowiedzialnej. Zanim zaczniesz pisać, ustal, od jakiej czynności do jakiej obejmuje jeden dokument i gdzie wstawić momenty kontroli — zmniejszy to późniejsze poprawki. O porządkowaniu codziennych zapisów przeczytasz w [artykule Raport dzienny przed przygotowaniem](/sns-affiliate-loop/pl/2026/12/11/daily-report-checklist/), a o układaniu kolejności przekazu w [artykule Raport przed przygotowaniem](/sns-affiliate-loop/pl/2026/12/11/report-checklist/).
 
 ## Co sprawdzić przed przygotowaniem
 

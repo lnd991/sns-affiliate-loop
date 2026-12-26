@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Krótki zapis na koniec dnia ułatwia ustalenie planu na następny poranek. Raport dzienny łatwiej utrzymać, gdy z góry ustalisz, o jakiej porze co zapisujesz i co przenosisz na kolejny dzień. Metodę podsumowywania w skali tygodnia opisuje artykuł o raporcie tygodniowym przed wdrożeniem, a zapis spotkań artykuł o protokołach z zebrań przed wdrożeniem.
+Krótki zapis na koniec dnia ułatwia ustalenie planu na następny poranek. Raport dzienny łatwiej utrzymać, gdy z góry ustalisz, o jakiej porze co zapisujesz i co przenosisz na kolejny dzień. Metodę podsumowywania w skali tygodnia opisuje artykuł o [raporcie tygodniowym przed wdrożeniem](/sns-affiliate-loop/pl/2026/12/11/weekly-report-checklist/), a zapis spotkań artykuł o [protokołach z zebrań przed wdrożeniem](/sns-affiliate-loop/pl/2026/12/11/minutes-checklist/).
 
 ## Elementy do sprawdzenia przed końcem dnia pracy
 

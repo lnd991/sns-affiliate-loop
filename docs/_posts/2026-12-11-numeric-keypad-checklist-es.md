@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si tiene mucho trabajo de introducción de números, puede valorar introducir un teclado numérico. Antes de elegirlo, es importante comprobar la disposición de las teclas y el método de conexión. Para la comprobación del importe, consulte también [Comprobaciones antes de introducir una calculadora](/sns-affiliate-loop/es/2026/12/11/calculator-checklist/), y para elegir dispositivos de entrada, consulte también Ratón y teclado para el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si tiene mucho trabajo de introducción de números, puede valorar introducir un teclado numérico. Antes de elegirlo, es importante comprobar la disposición de las teclas y el método de conexión. Para la comprobación del importe, consulte también [Comprobaciones antes de introducir una calculadora](/sns-affiliate-loop/es/2026/12/11/calculator-checklist/), y para elegir dispositivos de entrada, consulte también [Ratón y teclado para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-088-home-office-input-devices/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

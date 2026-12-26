@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B097PDS4Y4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando se utiliza en reuniones web o llamadas, puede plantearse la introducción de un micrófono para PC. Antes de elegirlo, es importante comprobar la ubicación y el método de conexión. Como referencia, también puede consultar la comprobación de audio para reuniones web y, para el equipo que se utiliza junto con él, la [Comprobación antes de introducir unos auriculares](/sns-affiliate-loop/es/2026/12/11/headphone-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando se utiliza en reuniones web o llamadas, puede plantearse la introducción de un micrófono para PC. Antes de elegirlo, es importante comprobar la ubicación y el método de conexión. Como referencia, también puede consultar [la comprobación de audio para reuniones web](/sns-affiliate-loop/es/2026/12/11/iteration-144-web-meeting-audio-check/) y, para el equipo que se utiliza junto con él, la [Comprobación antes de introducir unos auriculares](/sns-affiliate-loop/es/2026/12/11/headphone-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

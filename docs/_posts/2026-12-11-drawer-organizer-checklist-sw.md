@@ -33,7 +33,7 @@ Kabla ya kuingiza, vipengele vifuatavyo vihubiriwe.
 
 Kuingizwa, vitu vidogo vimeingizwa, kuondoa kwa urahisi na kulingana na drawa kuhubiriwe. Haiondoevi, vitu vidogo vinazowekwa zilahubiriwe tena. Ukubwa kisicholingana, eneo la kusakina lileazwe.
 
-Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza keshi ya barua, uthibitisho kabla ya kuingiza utekelezaji chini ya skrini, uthibitisho kabla ya kuingiza utekelezaji chini ya meza pia vinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, [uthibitisho kabla ya kuingiza keshi ya barua](/sns-affiliate-loop/sw/2026/12/11/letter-case-checklist/), uthibitisho kabla ya kuingiza utekelezaji chini ya skrini, uthibitisho kabla ya kuingiza utekelezaji chini ya meza pia vinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

@@ -71,7 +71,7 @@ Papers or small items leaning against the body can block the mist outlet or the 
 
 Also see [overall design of a home office work environment](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/) and [reviewing the layout on your desk](/sns-affiliate-loop/en/2026/12/15/desk-top-layout/).
 
-Related reading: Dealing with slime in a humidifier tank.
+Related reading: [Dealing with slime in a humidifier tank](/sns-affiliate-loop/en/2026/12/15/humidifier-tank-slime-check/).
 
 ## References
 

@@ -65,7 +65,7 @@ Dry the washed parts thoroughly before putting them back, and confirm that the g
 - If the cord is damaged or there is a strange smell, don't return to operation; prioritize inspection or consultation
 - After reassembly, check fixation and wobble, and watch it run from a distance
 
-For care of desk appliances, see [Checking a desk humidifier](/sns-affiliate-loop/en/2026/12/15/desk-humidifier-no-mist/), and for seasonal room temperature measures, [Summer measures for houseplants].
+For care of desk appliances, see [Checking a desk humidifier](/sns-affiliate-loop/en/2026/12/15/desk-humidifier-no-mist/), and for seasonal room temperature measures, [[Summer measures for houseplants](/sns-affiliate-loop/en/2026/12/15/plant-summer/)].
 
 ## References
 

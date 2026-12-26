@@ -56,7 +56,7 @@ Tersi durumda, yazıyı tam olarak okutmak istenen görseller, ögelerin konum i
 
 ## Şemayı ve yazıyı başka araçla kurun
 
-Adım şeması ve grafik, hesap tablosunun grafik işlevi, şekil aracı veya Markdown tablosuyla kurulur; yazı görselin dışına bindirilince düzeltmesi kolaylaşır. Yapay zekâ görsel üretimi renk düzeni önerisi ve ikon havasını veren taslak olarak kullanılır; son şemayı başka araçla kurmak gerçekçi bir iş bölümüdür. Kompozisyonu sözle belirtmenin püf noktaları yapay zekâ görsel üretiminde kompozisyon belirtme püf noktaları yazısında toplanmıştır.
+Adım şeması ve grafik, hesap tablosunun grafik işlevi, şekil aracı veya Markdown tablosuyla kurulur; yazı görselin dışına bindirilince düzeltmesi kolaylaşır. Yapay zekâ görsel üretimi renk düzeni önerisi ve ikon havasını veren taslak olarak kullanılır; son şemayı başka araçla kurmak gerçekçi bir iş bölümüdür. Kompozisyonu sözle belirtmenin püf noktaları [yapay zekâ görsel üretiminde kompozisyon belirtme püf noktaları](/sns-affiliate-loop/tr/2026/12/15/iteration-180-ai-image-composition/) yazısında toplanmıştır.
 
 ## Gerçeği gösterecekseniz fotoğraf seçin
 
@@ -64,7 +64,7 @@ Masa üstü, cihazın bağlantı noktaları, paket ve ekran gösterimi için ger
 
 ## Yayımlama öncesi kontrol ve kararsız kaldığınızda deneme yöntemi
 
-Yayımlamadan önce hakları ve kişisel bilgiyi kontrol edin. Kültür İşleri Ajansı yapay zekâ ve telif hakkı üzerine görüş ile kontrol listesini yayımladı. Kişisel Bilgileri Koruma Komisyonu üretken yapay zekâ hizmetlerinin kullanımına ilişkin uyarı yayımladı; kişi fotoğrafını veya müşteri bilgisini malzeme yaparken girişin gönderileceği yerin koşulları da kontrol edilir. İşte kullanmadan önceki kontrol maddeleri yapay zekâ görsel üretimini işte kullanma kontrol listesinde, yayımlama öncesi hak kontrolü yapay zekâ ile görsel üretmeden önce güvenlik kontrol listesinde toplanmıştır.
+Yayımlamadan önce hakları ve kişisel bilgiyi kontrol edin. Kültür İşleri Ajansı yapay zekâ ve telif hakkı üzerine görüş ile kontrol listesini yayımladı. Kişisel Bilgileri Koruma Komisyonu üretken yapay zekâ hizmetlerinin kullanımına ilişkin uyarı yayımladı; kişi fotoğrafını veya müşteri bilgisini malzeme yaparken girişin gönderileceği yerin koşulları da kontrol edilir. İşte kullanmadan önceki kontrol maddeleri yapay zekâ görsel üretimini işte kullanma kontrol listesinde, yayımlama öncesi hak kontrolü [yapay zekâ ile görsel üretmeden önce güvenlik kontrol listesinde](/sns-affiliate-loop/tr/2026/12/12/ai-image-generation-safety-checklist/) toplanmıştır.
 
 Kararsız kaldığınızda önce yalnızca tek görseli yapay zekâ ile deneyip yazıyı ve rakamları sonra başka araçla eklemek gibi küçük bir deneme önerilir.
 

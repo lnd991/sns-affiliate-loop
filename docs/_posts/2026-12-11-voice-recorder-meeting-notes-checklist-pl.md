@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy notujesz przebieg spotkania online, warto wcześniej ustalić sposób robienia notatek i postępowania z zapisami — dzięki temu później łatwiej zweryfikujesz treść. Procedurę sprawdzania dźwięku omawia też artykuł o kontroli dźwięku w spotkaniach online.
+Gdy notujesz przebieg spotkania online, warto wcześniej ustalić sposób robienia notatek i postępowania z zapisami — dzięki temu później łatwiej zweryfikujesz treść. Procedurę sprawdzania dźwięku omawia też artykuł o [kontroli dźwięku w spotkaniach online](/sns-affiliate-loop/pl/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Co sprawdzić przed użyciem
 

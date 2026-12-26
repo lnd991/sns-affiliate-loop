@@ -69,7 +69,7 @@ Avançado até a última unidade, confirme na página oficial as condições do 
 - Registre onde e por que parou e ajuste o plano no fim de semana
 - Por último, confirme na página oficial as condições de conclusão e o progresso
 
-Para a escolha antes de se inscrever, veja também a confirmação antes de se inscrever no curso on-line; para retomar o curso parado, a confirmação de retomar o curso on-line; e para o registro do tempo de estudo, a confirmação ao registrar o tempo de estudo.
+Para a escolha antes de se inscrever, veja também a confirmação antes de se inscrever no curso on-line; para retomar o curso parado, [a confirmação de retomar o curso on-line](/sns-affiliate-loop/pt-br/2026/12/15/online-course-restart/); e para o registro do tempo de estudo, [a confirmação ao registrar o tempo de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/).
 
 ## Referências
 

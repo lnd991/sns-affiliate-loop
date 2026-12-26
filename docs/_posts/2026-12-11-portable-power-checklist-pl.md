@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz ładować urządzenia podczas awarii zasilania lub poza domem, warto rozważyć przenośną stację zasilania. Przed wyborem sprawdź ładowane urządzenia i miejsce ustawienia. Przy porządkowaniu zasilania zob. artykuł o zasilaniu i gniazdkach przy pracy zdalnej, a przy rozwiązaniach mobilnych artykuł o powerbanku przed zakupem.
+Gdy chcesz ładować urządzenia podczas awarii zasilania lub poza domem, warto rozważyć przenośną stację zasilania. Przed wyborem sprawdź ładowane urządzenia i miejsce ustawienia. Przy porządkowaniu zasilania zob. artykuł o zasilaniu i gniazdkach przy pracy zdalnej, a przy rozwiązaniach mobilnych [artykuł o powerbanku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/mobile-battery-checklist/).
 
 ## Co sprawdzić przed zakupem
 

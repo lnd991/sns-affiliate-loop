@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W przypadku papieru używanego do drukowania i notatek łatwiej wybrać, gdy wiadomo, do czego będzie służyć. W przypadku papieru do kopiowania to, czy grubość pasuje do zastosowania, wpływa na prześwitywanie i ryzyko zatorów. O sprawdzaniu urządzenia drukującego przeczytasz w artykule o drukarce przed zakupem, a o wyborze papieru do pisania w artykule o notesie przed zakupem.
+W przypadku papieru używanego do drukowania i notatek łatwiej wybrać, gdy wiadomo, do czego będzie służyć. W przypadku papieru do kopiowania to, czy grubość pasuje do zastosowania, wpływa na prześwitywanie i ryzyko zatorów. O sprawdzaniu urządzenia drukującego przeczytasz w artykule o [drukarce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/printer-checklist/), a o wyborze papieru do pisania w artykule o [notesie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 
 ## Elementy do sprawdzenia przed zakupem
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=voice%20recorder%20meeting%20notes
 affiliate_advertiser: "Amazon"
 ---
 
-Ao registrar o conteúdo de uma reunião online, definir previamente como anotar e como tratar o registro facilita a conferência do conteúdo depois. Para o procedimento de verificação do áudio, veja também a verificação de áudio em reuniões online. Este artigo contém anúncios de afiliados (links de produtos).
+Ao registrar o conteúdo de uma reunião online, definir previamente como anotar e como tratar o registro facilita a conferência do conteúdo depois. Para o procedimento de verificação do áudio, veja também [a verificação de áudio em reuniões online](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do uso
 
@@ -30,7 +30,7 @@ Antes de usar, confirme os itens a seguir.
 
 ## Conferência após a reunião
 
-Quando a reunião terminar, extraia do registro as decisões, os responsáveis e os prazos, e compartilhe. O resultado da transcrição deve ser conferido quanto a erros em nomes próprios e valores numéricos antes de ser usado. Para a forma de conduzir o trabalho em equipe, veja também a colaboração em equipe no trabalho em casa.
+Quando a reunião terminar, extraia do registro as decisões, os responsáveis e os prazos, e compartilhe. O resultado da transcrição deve ser conferido quanto a erros em nomes próprios e valores numéricos antes de ser usado. Para a forma de conduzir o trabalho em equipe, veja também [a colaboração em equipe no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-131-home-office-collaboration/).
 
 ## Resumo
 

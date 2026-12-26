@@ -18,7 +18,7 @@ Při práci za stolem při práci z domova, když výška stolu a póza nesedí,
 ## Optimalizace výšky stolu
 
 - **Výška loktů": v sezení, kdy jsou lokty zhruba 90 stupňů, je ideální výška stolu. Pokud je stůl nižší než lokty, rameno se zvedne, pokud je příliš vysoké, paže visí. U nastavitelného stolu nebo šroubů u nohou stolu jemně doladíte výšku.
-- **Pozice monitoru": horní okraj monitoru nastavíte na výšku pohledu nebo mírně níže. Kombinací výšky stolu a výšky monitoru udržíte pósu, při které se krk nepředkloní vpřed. Monitorová ruka (předchozí článek 086) umožňuje flexibilnější nastavení výšky.
+- **Pozice monitoru": horní okraj monitoru nastavíte na výšku pohledu nebo mírně níže. Kombinací výšky stolu a výšky monitoru udržíte pósu, při které se krk nepředkloní vpřed. Monitorová ruka ([předchozí článek 086](/sns-affiliate-loop/cs/2026/12/09/iteration-086-home-office-monitor-arm/)) umožňuje flexibilnější nastavení výšky.
 - **Umístění nohou": když paty dotýkají podlahu, kolena jsou zhruba 90 stupňů, což podporuje oběh krve. Když paty nesahají podlahu, použijte podnožek (footrest), abyste zabránili tomu, že kolena klesnou pod svou výšku.
 
 ## Správné sezení a póza
@@ -32,7 +32,7 @@ Při práci za stolem při práci z domova, když výška stolu a póza nesedí,
 
 - **Výška opěrek paží": nastavíte výšku opěrek paží tak, aby rameny zůstaly uvolněné. Příliš vysoké zvednou rameno, příliš nízké paže visí.
 - **Naklonění židle": úhel naklonění židle 100°–110° snižuje zátěž páteře. U dlouhodobé práce mírné lehání rozptyluje tlak na krk.
-- **Pravidelná změna pózy": každou hodinu vstanete nebo se protáhnete (předchozí článek 102) pro podporu oběhu krve a uvolnění svalové napětí. Alarm nebo časovač usnadní zvyknutí.
+- **Pravidelná změna pózy": každou hodinu vstanete nebo se protáhnete ([předchozí článek 102](/sns-affiliate-loop/cs/2026/12/09/iteration-102-home-office-stretch/)) pro podporu oběhu krve a uvolnění svalové napětí. Alarm nebo časovač usnadní zvyknutí.
 
 ## Kombinace s dalšími ergonomickými opatřeními
 

@@ -24,7 +24,7 @@ Pengurusan masa dalam kerja di rumah, dalam persekitaran yang berbeza dari pejab
 ## Rekabentuk Rutin Harian
 
 - **Persediaan Pagi": pagi pertama pilih 1–3 tugas paling penting (MIT: Most Important Tasks) dan mula kerjakan pada masa di mana tenaga paling tinggi. Semakan e-mel dan media sosial dikembalikan ke akhir rutin pagi, elakkan penurunan fokus.
-- **Aktiviti Rehat Tengah Hari": untuk memulangkan tenaga ke petang, berjalan atau regangan ringan (artikel sebelum ini 102), makanan seimbang. Jauhkan dari skrin then mengurangkan kelelahan visual dan reset mood.
+- **Aktiviti Rehat Tengah Hari": untuk memulangkan tenaga ke petang, berjalan atau regangan ringan ([artikel sebelum ini 102](/sns-affiliate-loop/ms/2026/12/09/iteration-102-home-office-stretch/)), makanan seimbang. Jauhkan dari skrin then mengurangkan kelelahan visual dan reset mood.
 - **Pemprosesan Tugasan Petang": petang tenaga cenderung menurun. Kerja rutin dan pentadbiran dikumpulkan, kerja kreatif dipindahkan ke pagi. Apabila rasa letih, masukkan rehat ringkas untuk reset.
 - **Tabiat Penutup Hari": pada penghujung hari, menilai kembali tugas yang siap, tetapkan keutamaan esok. Penyusunan meja (artikel sebelum ini 103) dan pembuatan senarai To Do untuk esok then ke permulaan yang lancar esok.
 

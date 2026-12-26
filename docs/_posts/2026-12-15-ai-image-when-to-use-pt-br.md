@@ -55,7 +55,7 @@ Ao contrário: imagens em que o texto precisa ser lido com exatidão, figuras em
 
 ## Diagramas e texto em outra ferramenta
 
-Figuras de passos e gráficos se fazem com o gráfico da planilha, ferramentas de formas e tabelas em Markdown; sobrepor o texto fora da imagem facilita corrigir. É realista dividir: a geração por IA serve como rascunho de esquema de cores e atmosfera de ícones, e a figura final se monta em outra ferramenta. Dicas de indicar a composição em palavras estão em "Como indicar a composição na geração de imagens por IA".
+Figuras de passos e gráficos se fazem com o gráfico da planilha, ferramentas de formas e tabelas em Markdown; sobrepor o texto fora da imagem facilita corrigir. É realista dividir: a geração por IA serve como rascunho de esquema de cores e atmosfera de ícones, e a figura final se monta em outra ferramenta. Dicas de indicar a composição em palavras estão em ["Como indicar a composição na geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/iteration-180-ai-image-composition/).
 
 ## Se for mostrar o real, escolha foto
 
@@ -63,7 +63,7 @@ A mesa, as portas do equipamento, a embalagem e a tela usam foto real ou imagem 
 
 ## Conferência antes de publicar e como testar em dúvida
 
-Antes de publicar, confira direitos e dados pessoais. A Agência de Assuntos Culturais publica seu entendimento e checklist sobre IA e direitos autorais. A agência de proteção de dados pessoais do Japão emitiu alertas sobre o uso de serviços de IA generativa; ao usar fotos de pessoas ou dados de clientes como material, confira também os termos do destino. Os itens antes do uso profissional estão em "Checklist para usar geração de imagens por IA no trabalho", e a conferência de direitos antes de publicar em "Checklist de segurança antes de criar imagens com IA".
+Antes de publicar, confira direitos e dados pessoais. A Agência de Assuntos Culturais publica seu entendimento e checklist sobre IA e direitos autorais. A agência de proteção de dados pessoais do Japão emitiu alertas sobre o uso de serviços de IA generativa; ao usar fotos de pessoas ou dados de clientes como material, confira também os termos do destino. Os itens antes do uso profissional estão em "Checklist para usar geração de imagens por IA no trabalho", e a conferência de direitos antes de publicar em ["Checklist de segurança antes de criar imagens com IA"](/sns-affiliate-loop/pt-br/2026/12/12/ai-image-generation-safety-checklist/).
 
 Em dúvida, teste pequeno: gere só uma imagem com IA e coloque texto e números depois com outra ferramenta.
 

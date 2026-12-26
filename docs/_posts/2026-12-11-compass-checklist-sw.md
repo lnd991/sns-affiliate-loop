@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Mduara unapokuwa unachorwa, kampasi inaweza kuingizwa. Kabla ya kuchagua, mduara wa kuchora na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza mistari, uthibitisho kabla ya kuingiza kalamu ya sharubu pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Mduara unapokuwa unachorwa, kampasi inaweza kuingizwa. Kabla ya kuchagua, mduara wa kuchora na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza mistari, [uthibitisho kabla ya kuingiza kalamu ya sharubu](/sns-affiliate-loop/sw/2026/12/11/mechanical-pencil-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

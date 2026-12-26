@@ -35,7 +35,7 @@ Usar IA para criar registros de reuniões permite rascunhar em pouco tempo, da t
 
 ## Divida pelo motivo de guardar
 
-O papel da ata não é cópia da conversa. A precisão necessária muda pelo objetivo: compartilhar o que foi decidido, deixar quem faz o que, permitir conferir as bases depois. Primeiro decida: "basta ler as decisões?" ou "é preciso guardar as falas tal como foram?". No primeiro caso, serve resumo da IA mais conferência humana; no segundo, use a IA como rascunho e guarde à parte o áudio original e o registro oficial. O básico dos itens a escrever está organizado em "Conferências antes da ata".
+O papel da ata não é cópia da conversa. A precisão necessária muda pelo objetivo: compartilhar o que foi decidido, deixar quem faz o que, permitir conferir as bases depois. Primeiro decida: "basta ler as decisões?" ou "é preciso guardar as falas tal como foram?". No primeiro caso, serve resumo da IA mais conferência humana; no segundo, use a IA como rascunho e guarde à parte o áudio original e o registro oficial. O básico dos itens a escrever está organizado em ["Conferências antes da ata"](/sns-affiliate-loop/pt-br/2026/12/11/minutes-checklist/).
 
 ## Reuniões adequadas e inadequadas às atas com IA
 

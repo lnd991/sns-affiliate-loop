@@ -23,9 +23,9 @@ Bij thuiswerk en bijwerk het continu leren van nieuwe vaardigheden wordt een bro
 
 ## Ontwerp van leergewoonten
 
-- **Vaste leertijd waarborgen": elke dag/week reserveer een vast tijdslot voor leren. Bij thuiswerk ordent u een focusomgeving aan het bureau (vorig artikel 112) en blokkeert u tijd voor leren.
+- **Vaste leertijd waarborgen": elke dag/week reserveer een vast tijdslot voor leren. Bij thuiswerk ordent u een focusomgeving aan het bureau ([vorig artikel 112](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) en blokkeert u tijd voor leren.
 - **Begin met kleine gewoontes": 15 minuten per dag, begin met een hoeveelheid die gemakkelijk te starten is, stapel op als een houdbare gewoonte. Onafhankelijkheid van motivatie, het is belangrijk om het als gewoonte te handhaven.
-- **Leeromgeving inrichten": reserveer ruimte en tools voor leren (vorig artikel 112 ergonomische accessoires), handhaaf een omgeving die geconcentreerd leren mogelijk maakt.
+- **Leeromgeving inrichten": reserveer ruimte en tools voor leren ([vorig artikel 112 ergonomische accessoires](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/)), handhaaf een omgeving die geconcentreerd leren mogelijk maakt.
 - **Evaluatie en registratie": noteer leerinhoud en voortgang, evalueer regelmatig. Effectief als mechanismus voor gewoontevorming.
 
 ## Effectieve leermethoden

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Podczas cięcia papieru podkładka chroni biurko przed zarysowaniem. W przypadku maty do cięcia łatwość użycia zależy od tego, czy położenie podziałki pasuje do rozmiaru wykonywanej pracy. O narzędziu do cięcia przeczytasz w artykule o nożu do cięcia przed zakupem, a o narzędziu do rysowania linii w artykule o linijce przed zakupem.
+Podczas cięcia papieru podkładka chroni biurko przed zarysowaniem. W przypadku maty do cięcia łatwość użycia zależy od tego, czy położenie podziałki pasuje do rozmiaru wykonywanej pracy. O narzędziu do cięcia przeczytasz w artykule o [nożu do cięcia przed zakupem](/sns-affiliate-loop/pl/2026/12/11/utility-knife-checklist/), a o narzędziu do rysowania linii w artykule o [linijce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/).
 
 ## Elementy do sprawdzenia przed zakupem
 

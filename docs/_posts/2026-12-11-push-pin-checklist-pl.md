@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz przypinać papier i kartki, warto rozważyć zakup pinezek. Przed wyborem ważne jest sprawdzenie, co będziesz przypinać i gdzie. Przydatne będą też artykuły Tablica biała na biurko przed zakupem i Karteczki samoprzylepne przed zakupem.
+Gdy chcesz przypinać papier i kartki, warto rozważyć zakup pinezek. Przed wyborem ważne jest sprawdzenie, co będziesz przypinać i gdzie. Przydatne będą też artykuły [Tablica biała na biurko przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/) i [Karteczki samoprzylepne przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sticky-notes-checklist/).
 
 ## Co sprawdzić przed zakupem
 

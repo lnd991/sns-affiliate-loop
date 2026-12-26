@@ -17,13 +17,13 @@ Při práci z domova a vedlejší práci je dosažení soustředění i kreativi
 
 ## Základní principy návrhu prostředí
 
-- **Oddělení funkcí": zvažte oddělení prostředí podle funkcí — soustředěná práce, kreativní práce, řídící práce. Smíchat do jednoho místa zvyšuje náklady na přepínání (předchozí článek 117 koncentrace).
-- **Zajištění místa": zajistěte místo pro odpočinek a kreativitu, usnadněte přepínání soustředění a kreativity (předchozí článek 113 work-life balance).
+- **Oddělení funkcí": zvažte oddělení prostředí podle funkcí — soustředěná práce, kreativní práce, řídící práce. Smíchat do jednoho místa zvyšuje náklady na přepínání ([předchozí článek 117 koncentrace](/sns-affiliate-loop/cs/2026/12/09/iteration-117-home-office-focus/)).
+- **Zajištění místa": zajistěte místo pro odpočinek a kreativitu, usnadněte přepínání soustředění a kreativity ([předchozí článek 113 work-life balance](/sns-affiliate-loop/cs/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Prostorová úprava": podle obsahu práce proveďte prostorové úpravy — potřebná plocha, osvětlení, protihlukové opatření.
 
 ## Návrh prostředí pro soustředění
 
-- **Minimalizace stolu": soustředěná pracovní stůl zmenšete, rozmístěte jen to nezbytné (předchozí článek 105 uspořádání periferií, 112 akscesory).
+- **Minimalizace stolu": soustředěná pracovní stůl zmenšete, rozmístěte jen to nezbytné ([předchozí článek 105 uspořádání periferií](/sns-affiliate-loop/cs/2026/12/09/iteration-105-home-office-peripherals/), [112 akscesory](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Oddělení upozornění": v soustředěném čase zablokujte upozornění (předchozí článek 117).
 - **Vizuální oddělení": pro soustředěnou a kreativní práci zvažte vizuální oddělení prostředí (předchozí článek 113).
 
@@ -36,7 +36,7 @@ Při práci z domova a vedlejší práci je dosažení soustředění i kreativi
 ## Návrh prostředí pro řízení
 
 - **Řídící a digitální práce": zajistěte prostředí pro řídící úkoly, usnadněte přepínání s prostředím pro soustředění.
-- **Záznamy a správa informací": informace a znalosti zpracovávané v řídící práci systematicky spravujte (předchozí článek 121 správa znalostí).
+- **Záznamy a správa informací": informace a znalosti zpracovávané v řídící práci systematicky spravujte ([předchozí článek 121 správa znalostí](/sns-affiliate-loop/cs/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Praxe celkového návrhu
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00KGUF360/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-A carta de saudação é um documento que reúne em um texto breve palavras sazonais e respeito pelo destinatário. Antes de começar a escrever, decidir o que escrever e quando enviar faz com que o texto e a época se alinhem. Para a estrutura do texto, consulte também a verificação prévia da carta de agradecimento; para os elementos de um aviso, consulte também a verificação prévia da carta de convite. Este artigo contém anúncios de afiliados (links de produtos).
+A carta de saudação é um documento que reúne em um texto breve palavras sazonais e respeito pelo destinatário. Antes de começar a escrever, decidir o que escrever e quando enviar faz com que o texto e a época se alinhem. Para a estrutura do texto, consulte também [a verificação prévia da carta de agradecimento](/sns-affiliate-loop/pt-br/2026/12/11/thank-you-letter-checklist/); para os elementos de um aviso, consulte também [a verificação prévia da carta de convite](/sns-affiliate-loop/pt-br/2026/12/11/notice-letter-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de preparar
 

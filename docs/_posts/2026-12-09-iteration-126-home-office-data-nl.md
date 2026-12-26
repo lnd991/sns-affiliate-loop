@@ -19,18 +19,18 @@ Bij thuiswerk en bijwerk nemen bedrijfsdata toe. Systematisch databeheer handhaa
 
 - **Datacategorisering": bedrijfsdata, leergdata, creatiedata etc., categoriseer datatypen en doeleinden.
 - **Opslag en ordening": bewaar data op passende plekken, houd ze zoekbaar. Bestandsnamen en tags regels uniform maken.
-- **Back-uppen": belangrijke data periodiek back-uppen, waarborg bescherming (vorig artikel 116 netwerkbeveiliging).
+- **Back-uppen": belangrijke data periodiek back-uppen, waarborg bescherming ([vorig artikel 116 netwerkbeveiliging](/sns-affiliate-loop/nl/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Databeheer in thuiswerk
 
-- **Registratie van werkdata": inzichten en resultaten verkregen in het werk registreren, opbouwen als kennis (vorig artikel 121 kennisbeheer).
+- **Registratie van werkdata": inzichten en resultaten verkregen in het werk registreren, opbouwen als kennis ([vorig artikel 121 kennisbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Klant- en projectdatabeheer": informatie over klanten en projecten systematisch beheren, wetgevingnaleving en werkefficiëntie waarborgen.
-- **Financieel databeheer": financiële aspecten van bedrijfsdata beheren, integreren kostenaftrek (vorig artikel 115) en kapitaalbeheer (vorig artikel 120).
+- **Financieel databeheer": financiële aspecten van bedrijfsdata beheren, integreren kostenaftrek ([vorig artikel 115](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/)) en kapitaalbeheer ([vorig artikel 120](/sns-affiliate-loop/nl/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Integratie van data en werk
 
-- **Data en werkontwerp": databeheer en werkontwerp (vorig artikel 123 productiviteit en kwaliteit) integreren, datagebruik maximaliseren.
-- **Omgeving en data": thuisomgeving (vorig artikel 122 totaal ontwerp) en databeheer integreren, datarekenkundige efficiëntie verhogen.
+- **Data en werkontwerp": databeheer en werkontwerp ([vorig artikel 123 productiviteit en kwaliteit](/sns-affiliate-loop/nl/2026/12/09/iteration-123-home-office-productivity/)) integreren, datagebruik maximaliseren.
+- **Omgeving en data": thuisomgeving ([vorig artikel 122 totaal ontwerp](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/)) en databeheer integreren, datarekenkundige efficiëntie verhogen.
 
 ## Samenvatting
 

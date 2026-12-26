@@ -91,7 +91,7 @@ Os itens da fatura são os seis que a Agência Tributária indica (destino, nome
 - O número é gerido com o original junto ou por subnúmero, deixando no livro a relação com o antigo
 - Escreva claramente "reemissão" e o número original, não sobrescreva e guarde também o e-mail de envio
 
-Para o básico da fatura e do sistema invoice, consulte também o artigo da fatura e do sistema invoice.
+Para o básico da fatura e do sistema invoice, consulte também o [artigo da fatura e do sistema invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/).
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BD%AE%E3%81%8F%E3%81%A0%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-Se você quer preparar um ambiente em que basta apoiar o smartphone para carregá-lo, é importante confirmar os aparelhos compatíveis e o local de instalação. Antes de adotar, confirme os aparelhos que serão carregados e como a alimentação será ligada. Para carregamento por cabo, veja também o guia de verificação antes de comprar um carregador USB-C; para carregamento fora de casa, consulte o guia antes de comprar um power bank. Este artigo contém anúncios de afiliados (links de produtos).
+Se você quer preparar um ambiente em que basta apoiar o smartphone para carregá-lo, é importante confirmar os aparelhos compatíveis e o local de instalação. Antes de adotar, confirme os aparelhos que serão carregados e como a alimentação será ligada. Para carregamento por cabo, veja também [o guia de verificação antes de comprar um carregador USB-C](/sns-affiliate-loop/pt-br/2026/12/11/usb-charger-checklist/); para carregamento fora de casa, consulte [o guia antes de comprar um power bank](/sns-affiliate-loop/pt-br/2026/12/11/mobile-battery-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

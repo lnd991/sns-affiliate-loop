@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Instrukcja operacyjna nie kończy się na napisaniu – staje się użyteczna dopiero wtedy, gdy jest aktualizowana w rękach użytkowników. Jeśli przed rozpoczęciem pisania ustalisz, które kroki opisujesz i kto ma wprowadzać zmiany, późniejszych poprawek będzie mniej. O tym, jak wypisać kolejne kroki, przeczytasz w artykule o sprawdzaniu przed wdrożeniem procedury, a o sposobie udostępniania ich osobom zainteresowanym – w artykule o sprawdzaniu przed wdrożeniem protokołu ze spotkania.
+Instrukcja operacyjna nie kończy się na napisaniu – staje się użyteczna dopiero wtedy, gdy jest aktualizowana w rękach użytkowników. Jeśli przed rozpoczęciem pisania ustalisz, które kroki opisujesz i kto ma wprowadzać zmiany, późniejszych poprawek będzie mniej. O tym, jak wypisać kolejne kroki, przeczytasz w artykule o sprawdzaniu przed wdrożeniem [procedury](/sns-affiliate-loop/pl/2026/12/11/procedure-checklist/), a o sposobie udostępniania ich osobom zainteresowanym – w artykule o sprawdzaniu przed wdrożeniem [protokołu ze spotkania](/sns-affiliate-loop/pl/2026/12/11/minutes-checklist/).
 
 ## Co sprawdzić przed napisaniem
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mobile%20wifi%20router&tag=loopbg-
 affiliate_advertiser: "Amazon"
 ---
 
-在外出或移动中需要互联网连接时，有时会考虑引入移动Wi-Fi路由器。在选择之前，确认合同内容和使用场所很重要。关于便携设备的充电，请参考移动电源引入前确认；关于带屏幕设备的确认，请参考[平板电脑引入前确认](/sns-affiliate-loop/2026/12/11/tablet-checklist/)。本文章包含联盟广告（产品链接）。
+在外出或移动中需要互联网连接时，有时会考虑引入移动Wi-Fi路由器。在选择之前，确认合同内容和使用场所很重要。关于便携设备的充电，请参考[移动电源引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)；关于带屏幕设备的确认，请参考[平板电脑引入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

@@ -30,7 +30,7 @@ Bij thuiswerk en zij-in komsten wordt een website (HP) je eigen uitzendbasis. We
 ## Thuiswerk en Website-exploitatie
 
 - **Gewoonte van Updaten**: Inhoud regelmatig updaten, zodat het geen verlaten website wordt.
-- **Veiligheid**: SSL, back-up, enz., minimale veiligheidsmaatregelen (vorig artikel 135 beveiligingsbeleid).
+- **Veiligheid**: SSL, back-up, enz., minimale veiligheidsmaatregelen ([vorig artikel 135 beveiligingsbeleid](/sns-affiliate-loop/nl/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Analyse en Verbetering**: Beweging van bezoekers controleren en pagina's stap voor stap verbeteren.
 
 ## Samenvatting

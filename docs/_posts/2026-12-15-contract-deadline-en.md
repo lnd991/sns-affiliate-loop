@@ -62,7 +62,7 @@ Before choosing a dedicated app, a spreadsheet or paper is enough. Prepare at le
 - Action date (who does what, how many days before)
 - Where the source file is, and the date you checked it
 
-Too many columns make updating tedious. If you are the only person in charge, "action date" and "source" are enough to get back on track when you forget a deadline. The weak points of calendar-only management are also touched on in the check to prevent missed work deadlines, but contract deadlines are worth keeping in a list because they involve communication with the other party.
+Too many columns make updating tedious. If you are the only person in charge, "action date" and "source" are enough to get back on track when you forget a deadline. The weak points of calendar-only management are also touched on in the [check to prevent missed work deadlines](/sns-affiliate-loop/en/2026/12/15/deadline-miss-prevention/), but contract deadlines are worth keeping in a list because they involve communication with the other party.
 
 ## Counting back from the deadline to set reminders
 

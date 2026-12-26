@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy zatrudniasz pracowników, ilość pracy związanej z naliczaniem płac może wzrosnąć. Jeśli zlecasz ją na zewnątrz, warto najpierw potwierdzić zakres zleconych zadań i sposób przekazywania informacji. Przygotowanie do rozpoczęcia działalności opisano w artykule o procedurze składania zgłoszenia o rozpoczęciu działalności, a porządkowanie spraw związanych z kosztami w artykule o rozliczaniu kosztów i wystawianiu faktur przez freelancera.
+Gdy zatrudniasz pracowników, ilość pracy związanej z naliczaniem płac może wzrosnąć. Jeśli zlecasz ją na zewnątrz, warto najpierw potwierdzić zakres zleconych zadań i sposób przekazywania informacji. Przygotowanie do rozpoczęcia działalności opisano w [artykule o procedurze składania zgłoszenia o rozpoczęciu działalności](/sns-affiliate-loop/pl/2026/12/11/business-opening-notification-checklist/), a porządkowanie spraw związanych z kosztami w artykule o rozliczaniu kosztów i wystawianiu faktur przez freelancera.
 
 ## Co sprawdzić przed złożeniem zamówienia
 

@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/book-light-checklist/
 ---
 
-Při zvažování zavedení lampy pro čtení je před výběrem důležité ověřit místo instalace a nastavení jasu. Podle pozice, kde je kniha položena, se podívejte také na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/2026/12/11/book-stand-checklist/). Pro myšlenku osvětlení celého stolu se podívejte na [osvětlení stolu při práci z domova](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/).
+Při zvažování zavedení lampy pro čtení je před výběrem důležité ověřit místo instalace a nastavení jasu. Podle pozice, kde je kniha položena, se podívejte také na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/cs/2026/12/11/book-stand-checklist/). Pro myšlenku osvětlení celého stolu se podívejte na [osvětlení stolu při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Položky kontroly před zavedením
 

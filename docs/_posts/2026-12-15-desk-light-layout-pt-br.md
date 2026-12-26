@@ -37,13 +37,13 @@ A luminária de mesa costuma ser escolhida apenas pelo "lugar onde cabe". Porém
 
 Desligue o monitor ou use uma tela com fundo escuro e veja onde a luz da luminária está refletindo. No Computer Workstations eTool da OSHA (órgão de segurança e saúde no trabalho dos Estados Unidos), consta que o painel do monitor deve ser posicionado em ângulo reto em relação às janelas e às fontes de luz, e que a iluminação de tarefa deve ficar em uma posição em que a luz não se reflita na tela. Experimente na ordem: inclinar um pouco a cabeça da luminária, movê-la para perto ou para o lado, e inclinar levemente o monitor para baixo; assim fica mais fácil comparar as mudanças.
 
-A poeira da tela também aumenta o reflexo, por isso limpe-a antes de mudar a posição. O mesmo material aponta que, quando a fonte de luz fica atrás da tela, a diferença de brilho pode dificultar a visualização. A posição do próprio monitor é tratada em detalhe no artigo sobre a revisão do tampo da mesa.
+A poeira da tela também aumenta o reflexo, por isso limpe-a antes de mudar a posição. O mesmo material aponta que, quando a fonte de luz fica atrás da tela, a diferença de brilho pode dificultar a visualização. A posição do próprio monitor é tratada em detalhe no [artigo sobre a revisão do tampo da mesa](/sns-affiliate-loop/pt-br/2026/12/15/desk-top-layout/).
 
 ## Defina o lado pela sombra nas mãos
 
 Em seguida, escreva algo no papel ou digite no teclado e veja se a sombra cai sobre as mãos. Se a luminária for colocada no mesmo lado da mão dominante, a sombra da mão pode se sobrepor às letras. Primeiro troque a luminária de lado e compare a intensidade e a direção da sombra. Se a sombra estiver muito escura, experimente na ordem: subir um pouco a luminária, afastá-la das mãos ou usar uma cobertura que difusa a luz.
 
-Verifique também se a base do suporte não está estreitando o lugar do teclado e do mouse. Se o tampo for estreito, trocar por um modelo de garra ou por uma light bar de monitor é uma opção, mas a verificação antes da compra está reunida no artigo de checagem da luminária de mesa.
+Verifique também se a base do suporte não está estreitando o lugar do teclado e do mouse. Se o tampo for estreito, trocar por um modelo de garra ou por uma light bar de monitor é uma opção, mas a verificação antes da compra está reunida no [artigo de checagem da luminária de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-light-checklist/).
 
 ## Ajuste a altura e o ângulo
 
@@ -55,7 +55,7 @@ No caso do modelo de garra, confira também se combina com a espessura do tampo 
 
 Se apenas as mãos estiverem claras e o entorno escuro, os olhos cansam com facilidade. O material da OSHA também aponta que uma grande diferença de brilho entre a tela, a superfície de trabalho e o entorno pode levar a fadiga e dor de cabeça, e recomenda usar luz difusa bem distribuída. Paredes e tampo em cores foscas refletem menos, e dividir a luz em várias luminárias fracas gera menos ofuscamento do que uma única luz forte.
 
-Use junto a luz do teto e, à noite, reduza um pouco o brilho da tela. Para o equilíbrio com o ambiente inteiro, consulte também o artigo sobre a escuridão do quarto no fim da tarde e ideias de iluminação.
+Use junto a luz do teto e, à noite, reduza um pouco o brilho da tela. Para o equilíbrio com o ambiente inteiro, consulte também o [artigo sobre a escuridão do quarto no fim da tarde e ideias de iluminação](/sns-affiliate-loop/pt-br/2026/12/15/evening-room-lighting/).
 
 ## O que confirmar depois de mudar
 

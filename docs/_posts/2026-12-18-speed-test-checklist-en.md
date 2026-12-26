@@ -40,7 +40,7 @@ There are several possible causes of "slow." Keeping the measurement conditions 
 
 Over one week, measure and record the 8 combinations of time of day × location × wired/wireless. If it is slow even wired, the line is the issue; if only wireless, move on to Wi-Fi measures.
 
-See also: dealing with Wi-Fi channel congestion, where to place your router, and duplicating your line.
+See also: [dealing with Wi-Fi channel congestion](/sns-affiliate-loop/en/2026/12/18/wifi-channel-checklist/), [where to place your router](/sns-affiliate-loop/en/2026/12/18/router-placement-checklist/), and [duplicating your line](/sns-affiliate-loop/en/2026/12/18/backup-internet-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: dealing with Wi-Fi channel congestion, where to place your router, and
 - Use the difference from wired to isolate Wi-Fi
 - Keep records as material for reviewing your contract
 
-Also worth reading: making use of eSIM
+Also worth reading: [making use of eSIM](/sns-affiliate-loop/en/2026/12/18/esim-checklist/)
 
 ## References
 

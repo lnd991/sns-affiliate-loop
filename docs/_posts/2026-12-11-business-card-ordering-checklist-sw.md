@@ -39,7 +39,7 @@ Wakati data ya uingizio inapoundiwa, pointi zifuatazo zihubiriwe. Barua pepe au 
 
 Data ya ukaguzi ikiwa inaonyeshwa, kabla ya kuchapisha jina, mawasiliano, chuo zinahubiriwa herufi kwa herufi. Urekebisho unahitajika, ndani ya eneo lisichangia mwisho haraka huwasilishwe. Kadi ya biashara zilizopokelewa, taarifa zinazowekwa na matokeo ya kuchapisha zihubiriwa kabla ya matumizi. Mawasiliano yanayowekwa kwenye kadi ya biashara ni taarifa binafsi, hivyo uhifadhi na ufagio unahitaji tahadhari. Mtazamo wa taarifa binafsi, vyanzo vya Kamati ya Ulinzi wa Taarifa Binafsi pia vinatumika.
 
-Makala inayohusiana kama vile, hatua za agizo la mtandao wa uchapisho — utaiyari na uthibitisho wa data ya asili, [hatua za agizo la uingizo wa data — eneo la kazi na mwelekeo](/sns-affiliate-loop/sw/2026/12/11/data-entry-outsourcing-checklist/) pia vinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, [hatua za agizo la mtandao wa uchapisho — utaiyari na uthibitisho wa data ya asili](/sns-affiliate-loop/sw/2026/12/11/online-printing-checklist/), [hatua za agizo la uingizo wa data — eneo la kazi na mwelekeo](/sns-affiliate-loop/sw/2026/12/11/data-entry-outsourcing-checklist/) pia vinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

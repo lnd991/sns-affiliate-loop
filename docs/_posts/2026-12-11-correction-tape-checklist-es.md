@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando quiere borrar letras escritas por error, la cinta correctora tiene la ventaja de que permite corregir sin esperar a que se seque. Según si el ancho de la cinta coincide con el alcance de lo que corrige, cambia la facilidad de no salirse del espacio. Para corregir con tinta, consulte también las comprobaciones antes de comprar líquido corrector, y para el útil de escritura, [las comprobaciones antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando quiere borrar letras escritas por error, la cinta correctora tiene la ventaja de que permite corregir sin esperar a que se seque. Según si el ancho de la cinta coincide con el alcance de lo que corrige, cambia la facilidad de no salirse del espacio. Para corregir con tinta, consulte también [las comprobaciones antes de comprar líquido corrector](/sns-affiliate-loop/es/2026/12/11/correction-fluid-checklist/), y para el útil de escritura, [las comprobaciones antes de comprar un bolígrafo](/sns-affiliate-loop/es/2026/12/11/ballpoint-pen-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

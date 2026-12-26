@@ -59,7 +59,7 @@ Check whether you can learn in places where you cannot play audio or in environm
 
 ## Look at progress saving and the review path
 
-For materials you log in to use, check whether how far you watched is saved and whether you can continue on another device. Bookmark, search and a "redo only the questions you got wrong" feature reduce the effort of review. Checking when recording study time is organized in [Checking when recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/). For how to read materials for a whole course, see [Choosing materials for online courses](/sns-affiliate-loop/en/2026/12/15/online-course-materials/), and for terms of use of free materials, [Checking when looking for free learning materials].
+For materials you log in to use, check whether how far you watched is saved and whether you can continue on another device. Bookmark, search and a "redo only the questions you got wrong" feature reduce the effort of review. Checking when recording study time is organized in [Checking when recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/). For how to read materials for a whole course, see [Choosing materials for online courses](/sns-affiliate-loop/en/2026/12/15/online-course-materials/), and for terms of use of free materials, [Checking when looking for free learning materials](/sns-affiliate-loop/en/2026/12/15/iteration-166-learn-free-materials/).
 
 ## Check the update date and provider, and decide in a form you can continue
 

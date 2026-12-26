@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz nosić dokumenty podzielone na części, czasem rozważa się zakup koszulek na dokumenty. Przed wyborem warto sprawdzić rozmiar wkładanych dokumentów i liczbę kieszeni. Sposoby łączenia dokumentów opisuje artykuł o segregatorze przed zakupem, a przechowywanie dokumentów w pionie artykuł o stojaku na dokumenty przed zakupem.
+Gdy chcesz nosić dokumenty podzielone na części, czasem rozważa się zakup koszulek na dokumenty. Przed wyborem warto sprawdzić rozmiar wkładanych dokumentów i liczbę kieszeni. Sposoby łączenia dokumentów opisuje artykuł o [segregatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/), a przechowywanie dokumentów w pionie artykuł o [stojaku na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie włóż dokumenty i sprawdź, czy łatwo je wkładać i wyjmować oraz czy łatwo je znaleźć po opisie. Jeśli trudno je włożyć, sprawdź, czy rozmiar dokumentów pasuje do kieszeni. Jeśli trudno je znaleźć, dostosuj sposób opisania.
 
-Jako powiązane artykuły można też sprawdzić: teczkę z kieszeniami przed zakupem, teczkę na listy przed zakupem i teczkę zawieszaną przed zakupem.
+Jako powiązane artykuły można też sprawdzić: [teczkę z kieszeniami przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pocket-file-checklist/), [teczkę na listy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/letter-file-checklist/) i [teczkę zawieszaną przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hanging-file-checklist/).
 
 ## Podsumowanie
 

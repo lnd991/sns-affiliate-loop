@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you stamp often, the ink pad starts to run thin. With stamp ink, how easy it is to refill and how well the lid closes change how long it lasts. For the surface you stamp on, see the article on checking a stamp mat before you buy; for storing seals, see [Before you buy a seal case: the seals you'll store and where to keep it](/sns-affiliate-loop/en/2026/12/11/seal-case-checklist/).
+If you stamp often, the ink pad starts to run thin. With stamp ink, how easy it is to refill and how well the lid closes change how long it lasts. For the surface you stamp on, see the [article on checking a stamp mat before you buy](/sns-affiliate-loop/en/2026/12/11/seal-mat-checklist/); for storing seals, see [Before you buy a seal case: the seals you'll store and where to keep it](/sns-affiliate-loop/en/2026/12/11/seal-case-checklist/).
 
 ## Checks before you start
 

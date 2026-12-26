@@ -72,7 +72,7 @@ affiliate_advertiser: "Amazon"
 
 ## 定下载体，坚持不下去时就减轻
 
-纸质笔记还是应用，选能坚持的那个。想搜索就数字，想手写记住就纸质，按目的选。从图书馆借的书，把归还期限也写进备忘就不会忘。文部科学省的[图书馆的振兴](https://www.mext.go.jp/a_menu/shougai/tosho/)页面上汇总了图书馆相关法令和调查研究的信息。想每读完1本就写却来不及的时候，减到只写读过的范围和1行。坚持读书本身的窍门请参考[坚持读书的窍门 — 把阅读量・时间・记录保持得小一些](/sns-affiliate-loop/zh-cn/2026/12/15/reading-keep-going/)，停下后的重新开始请参考[读书受挫后的重新开始 — 从1本・10分钟重新读起](/sns-affiliate-loop/zh-cn/2026/12/15/reading-restart/)，所花时间的记录可参考《记录学习时间时的确认》。
+纸质笔记还是应用，选能坚持的那个。想搜索就数字，想手写记住就纸质，按目的选。从图书馆借的书，把归还期限也写进备忘就不会忘。文部科学省的[图书馆的振兴](https://www.mext.go.jp/a_menu/shougai/tosho/)页面上汇总了图书馆相关法令和调查研究的信息。想每读完1本就写却来不及的时候，减到只写读过的范围和1行。坚持读书本身的窍门请参考[坚持读书的窍门 — 把阅读量・时间・记录保持得小一些](/sns-affiliate-loop/zh-cn/2026/12/15/reading-keep-going/)，停下后的重新开始请参考[读书受挫后的重新开始 — 从1本・10分钟重新读起](/sns-affiliate-loop/zh-cn/2026/12/15/reading-restart/)，所花时间的记录可参考《[记录学习时间时的确认](/sns-affiliate-loop/zh-cn/2026/12/15/learn-study-time-recording/)》。
 
 ## 总结
 

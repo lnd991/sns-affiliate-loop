@@ -61,7 +61,7 @@ affiliate_advertiser: "Catchy"
 
 PC周围的保养可参考《在宅工作PC的维护》，二手PC的看法可参考《二手PC与Windows 11》。
 
-延伸阅读：《USB经集线器设备掉线时的确认 — 拔掉集线器直接连接的排查》《手机充电慢时的确认 — 从线缆・充电器与温度按顺序排查》。
+延伸阅读：《USB经集线器设备掉线时的确认 — 拔掉集线器直接连接的排查》《[手机充电慢时的确认 — 从线缆・充电器与温度按顺序排查](/sns-affiliate-loop/zh-cn/2026/12/15/smartphone-charging-slow/)》。
 
 ## 参考资料
 

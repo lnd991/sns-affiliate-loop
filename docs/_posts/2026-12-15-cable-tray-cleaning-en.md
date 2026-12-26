@@ -42,7 +42,7 @@ First shut down devices like your PC, turn off the switch on the power strip in 
 
 ## Remove dust with a dry cloth and a soft brush
 
-First brush dust off the top and inside of the tray from top to bottom with a dry, soft cloth. For grooves and corners, remove lightly with a soft brush or cotton swab. Don't touch plug blades or connector metal with the brush directly. Whisking dust up makes it cling to nearby devices, and static electricity is a concern in dry seasons. For handling in winter, the article on protecting desk devices from winter static electricity is also useful.
+First brush dust off the top and inside of the tray from top to bottom with a dry, soft cloth. For grooves and corners, remove lightly with a soft brush or cotton swab. Don't touch plug blades or connector metal with the brush directly. Whisking dust up makes it cling to nearby devices, and static electricity is a concern in dry seasons. For handling in winter, [the article on protecting desk devices from winter static electricity](/sns-affiliate-loop/en/2026/12/15/iteration-160-desk-static-electricity/) is also useful.
 
 ## Wipe with a firmly wrung cloth
 

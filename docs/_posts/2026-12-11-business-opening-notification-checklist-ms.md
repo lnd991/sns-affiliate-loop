@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/business-opening-notification-checklist/
 ---
 
-Apabila memulakan kerja sebagai pemilik perniagaan individu, persediaan pemberitahuan berkaitan pembukaan diperlukan. Sebelum menghantar, jika menyemak item yang direkodkan, tempat penghantaran dan kaedah simpanan salinan, prosedur lebih mudah. Untuk permulaan kerja sampingan dari rumah rujuk [memulakan kerja sampingan dari rumah](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), dan untuk susunan sekitar penginvoisan [perbelanjaan boleh dapat potongan cukai dan proses bil freelancer](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/).
+Apabila memulakan kerja sebagai pemilik perniagaan individu, persediaan pemberitahuan berkaitan pembukaan diperlukan. Sebelum menghantar, jika menyemak item yang direkodkan, tempat penghantaran dan kaedah simpanan salinan, prosedur lebih mudah. Untuk permulaan kerja sampingan dari rumah rujuk [memulakan kerja sampingan dari rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-118-home-office-side-business/), dan untuk susunan sekitar penginvoisan [perbelanjaan boleh dapat potongan cukai dan proses bil freelancer](/sns-affiliate-loop/ms/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Item Semakan Sebelum Penghantaran
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz uporządkować przybory piśmienne na biurku, warto rozważyć przybornik. Przed wyborem sprawdź, co w nim trzymasz i gdzie go postawisz. Przy układaniu biurka zob. artykuł o organizacji biurka przy pracy zdalnej, a przy przechowywaniu dokumentów artykuł o stojaku na dokumenty przed zakupem.
+Gdy chcesz uporządkować przybory piśmienne na biurku, warto rozważyć przybornik. Przed wyborem sprawdź, co w nim trzymasz i gdzie go postawisz. Przy układaniu biurka zob. artykuł o organizacji biurka przy pracy zdalnej, a przy przechowywaniu dokumentów [artykuł o stojaku na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 

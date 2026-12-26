@@ -74,7 +74,7 @@ For clauses you are unsure about, you can use a free consultation desk such as t
 - Check the required disclosures of transaction terms and whether the payment due date is specific
 - Record corrections and versions, and decide where the final version is kept
 
-For the final check before sealing, see What to check before sealing a contract, for cautions when reading with AI, [Checklist for reviewing contracts with AI](/sns-affiliate-loop/en/2026/12/13/ai-contract-review-work-checklist/), and for storage steps, [Pre-storage check for contracts](/sns-affiliate-loop/en/2026/12/11/contract-checklist/).
+For the final check before sealing, see [What to check before sealing a contract](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/), for cautions when reading with AI, [Checklist for reviewing contracts with AI](/sns-affiliate-loop/en/2026/12/13/ai-contract-review-work-checklist/), and for storage steps, [Pre-storage check for contracts](/sns-affiliate-loop/en/2026/12/11/contract-checklist/).
 
 ## References
 

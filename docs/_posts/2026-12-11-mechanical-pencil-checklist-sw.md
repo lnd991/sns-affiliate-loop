@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ukiandika herufi au michoro ndogo, kunaweza kufikiriwa kununua penseli ya kubonyeza. Kabla ya kuchagua, ni muhimu kukagua unene wa ledi unaofaa na kiasi kinachotoka kwa kubonyeza mara moja. Kwa penseli ya kawaida, rejea ukaguzi kabla ya kununua penseli, na kwa maandalizi ya mahali pa kuandika, rejea ukaguzi kabla ya kununua daftari. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukiandika herufi au michoro ndogo, kunaweza kufikiriwa kununua penseli ya kubonyeza. Kabla ya kuchagua, ni muhimu kukagua unene wa ledi unaofaa na kiasi kinachotoka kwa kubonyeza mara moja. Kwa penseli ya kawaida, rejea [ukaguzi kabla ya kununua penseli](/sns-affiliate-loop/sw/2026/12/11/pencil-checklist/), na kwa maandalizi ya mahali pa kuandika, rejea [ukaguzi kabla ya kununua daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kununua
 
@@ -33,7 +33,7 @@ Kabla ya kununua, kagua mambo yafuatayo.
 
 Ukishanunua, andika halisi na kagua kama ledi inatoka bila kuziba na kama klipu inaingia kwenye mfuko. Ikiwa inaziba kwa urahisi, kagua tena kama unene wa ledi unafaa na mwili wa penseli. Ikiwa inatoka kupita kiasi, rekebisha idadi ya kubonyeza.
 
-Kama makala inayohusiana, ukaguzi kabla ya kununua kalamu ya uchoraji — unene wa mstari na kuongeza wini pia unaweza kukaguliwa pamoja.
+Kama makala inayohusiana, [ukaguzi kabla ya kununua kalamu ya uchoraji — unene wa mstari na kuongeza wini](/sns-affiliate-loop/sw/2026/12/11/drafting-pen-checklist/) pia unaweza kukaguliwa pamoja.
 
 ## Muhtasari
 

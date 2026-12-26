@@ -77,7 +77,7 @@ Se a tomada da parede estiver queimada ou escurecida, a propria tomada precisa d
 - Remova poeira e umidade, nao pise no cabo e nao amarre apertado
 - Com aquecimento, deformacao, cheiro de queimado ou folga, troque
 
-A forma de escolher e a visao geral das tomadas sao uteis no [artigo sobre energia e tomadas no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/), e as medidas de ruido de perifericos, no artigo sobre ruido e zumbido de caixas de som.
+A forma de escolher e a visao geral das tomadas sao uteis no [artigo sobre energia e tomadas no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/), e as medidas de ruido de perifericos, no [artigo sobre ruido e zumbido de caixas de som](/sns-affiliate-loop/pt-br/2026/12/15/speaker-hum-noise/).
 
 ## Referências
 

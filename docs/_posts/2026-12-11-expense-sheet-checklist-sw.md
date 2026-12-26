@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Unaporejesha gharama ulizolipa kwa niaba ya kazi, idadi ya mara ombi linalorudishwa hutegemea kama ushahidi wa kiasi umekamilika. Karatasi ya malipo ya gharama huwa rahisi kuandika ukiamua kwanza jinsi ya kubandika risiti na jinsi ya kukagua jumla. Kuhusu uhifadhi wa risiti, angalia ukaguzi kabla ya kuanza kutumia faili ya risiti, na kuhusu kumbukumbu za safari za kazi, angalia ukaguzi kabla ya kuanza kutumia ripoti ya safari ya kazi. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Unaporejesha gharama ulizolipa kwa niaba ya kazi, idadi ya mara ombi linalorudishwa hutegemea kama ushahidi wa kiasi umekamilika. Karatasi ya malipo ya gharama huwa rahisi kuandika ukiamua kwanza jinsi ya kubandika risiti na jinsi ya kukagua jumla. Kuhusu uhifadhi wa risiti, angalia ukaguzi kabla ya kuanza kutumia faili ya risiti, na kuhusu kumbukumbu za safari za kazi, angalia [ukaguzi kabla ya kuanza kutumia ripoti ya safari ya kazi](/sns-affiliate-loop/sw/2026/12/11/business-trip-report-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 

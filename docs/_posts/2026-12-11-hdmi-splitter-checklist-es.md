@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si quiere aumentar el número de dispositivos que muestran en una pantalla, puede plantearse instalar un divisor HDMI. Antes de elegirlo, es importante confirmar de antemano los dispositivos que se conectan y el número de salidas. Como referencia para preparar los cables, consulte Comprobaciones antes de instalar un cable HDMI, y para saber cómo cambiar de dispositivo, consulte Comprobaciones antes de instalar un conmutador KVM. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si quiere aumentar el número de dispositivos que muestran en una pantalla, puede plantearse instalar un divisor HDMI. Antes de elegirlo, es importante confirmar de antemano los dispositivos que se conectan y el número de salidas. Como referencia para preparar los cables, consulte [Comprobaciones antes de instalar un cable HDMI](/sns-affiliate-loop/es/2026/12/11/hdmi-cable-checklist/), y para saber cómo cambiar de dispositivo, consulte [Comprobaciones antes de instalar un conmutador KVM](/sns-affiliate-loop/es/2026/12/11/kvm-switch-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

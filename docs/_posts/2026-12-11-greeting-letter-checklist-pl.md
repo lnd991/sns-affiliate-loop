@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-List okolicznościowy to pismo, w którym w krótkiej treści łączysz słowa sezonowe i szacunek dla odbiorcy. Jeśli przed pisaniem ustalisz, co napisać i kiedy wysłać, treść i termin będą współgrały. Układ treści opisuje pismo z podziękowaniem przed wysłaniem, a elementy zaproszenia pismo informacyjne przed wysłaniem.
+List okolicznościowy to pismo, w którym w krótkiej treści łączysz słowa sezonowe i szacunek dla odbiorcy. Jeśli przed pisaniem ustalisz, co napisać i kiedy wysłać, treść i termin będą współgrały. Układ treści opisuje [pismo z podziękowaniem przed wysłaniem](/sns-affiliate-loop/pl/2026/12/11/thank-you-letter-checklist/), a elementy zaproszenia [pismo informacyjne przed wysłaniem](/sns-affiliate-loop/pl/2026/12/11/notice-letter-checklist/).
 
 ## Co sprawdzić przed przygotowaniem
 

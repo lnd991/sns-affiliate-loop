@@ -40,7 +40,7 @@ Jeśli zlecasz wykonanie strony, przed rozpoczęciem ustal zakres rezultatu (lic
 
 Przed publikacją sprawdź dane kontaktowe, niedziałające linki, układ strony i widok na smartfonie. Po publikacji ustal, jak będą aktualizowane informacje i kto zadba o utrzymanie. Tworząc stronę samodzielnie, sprawdź też informacje o prawach autorskich i uprawnienia do wykorzystania treści, zdjęć i innych materiałów — nie kopiuj materiałów bez zgody.
 
-Powiązane informacje znajdziesz w artykułach o [fakturach i systemie faktur](/sns-affiliate-loop/pl/2026/12/09/iteration-071-invoice-practice/) oraz o tworzeniu strony i pozyskiwaniu klientów w ramach pracy dodatkowej.
+Powiązane informacje znajdziesz w artykułach o [fakturach i systemie faktur](/sns-affiliate-loop/pl/2026/12/09/iteration-071-invoice-practice/) oraz o [tworzeniu strony i pozyskiwaniu klientów w ramach pracy dodatkowej](/sns-affiliate-loop/pl/2026/12/09/iteration-141-home-office-hp/).
 
 ## Podsumowanie
 

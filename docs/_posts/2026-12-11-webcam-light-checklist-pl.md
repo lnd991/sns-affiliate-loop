@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przed wyborem lampki do kamery internetowej warto wypisać, jaki obszar ma być oświetlony i jak lampka ma być przymocowana do kamery lub monitora – to ułatwia weryfikację. Położenie twarzy zmienia się w zależności od tego, jak siedzisz, więc nie zakładaj go z góry i sprawdź, czy da się przetestować lampkę w faktycznej pozycji siedzącej. O sprawdzaniu elementów montażu przeczytasz w artykule o sprawdzaniu przed wdrożeniem osłonki kamery internetowej, a o oświetleniu wokół ekranu – w artykule o sprawdzaniu przed wdrożeniem belki świetlnej do monitora.
+Przed wyborem lampki do kamery internetowej warto wypisać, jaki obszar ma być oświetlony i jak lampka ma być przymocowana do kamery lub monitora – to ułatwia weryfikację. Położenie twarzy zmienia się w zależności od tego, jak siedzisz, więc nie zakładaj go z góry i sprawdź, czy da się przetestować lampkę w faktycznej pozycji siedzącej. O sprawdzaniu elementów montażu przeczytasz w artykule o sprawdzaniu przed wdrożeniem [osłonki kamery internetowej](/sns-affiliate-loop/pl/2026/12/11/webcam-cover-checklist/), a o oświetleniu wokół ekranu – w artykule o sprawdzaniu przed wdrożeniem [belki świetlnej do monitora](/sns-affiliate-loop/pl/2026/12/11/monitor-light-bar-checklist/).
 
 ## Co sprawdzić przed zakupem
 

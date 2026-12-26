@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Kupując karteczki samoprzylepne, warto najpierw sprawdzić, gdzie i w jakim rozmiarze będą używane. Jeśli od razu pomyślisz też o potrzebnej liczbie sztuk i sposobie przechowywania, łatwiej będzie ich używać po zakupie. Zajrzyj też do artykułu o tablicy suchościeralnej na biurko i artykułu o notesie przed zakupem.
+Kupując karteczki samoprzylepne, warto najpierw sprawdzić, gdzie i w jakim rozmiarze będą używane. Jeśli od razu pomyślisz też o potrzebnej liczbie sztuk i sposobie przechowywania, łatwiej będzie ich używać po zakupie. Zajrzyj też do artykułu o [tablicy suchościeralnej na biurko](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/) i artykułu o [notesie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie sprawdź miejsce przyklejania i rozmiar. Jeśli nie pasują do miejsca, dostosuj je. Jeśli niewiele zostanie, sprawdź liczbę sztuk.
 
-Możesz też sprawdzić powiązane artykuły: czerwona folia do zasłaniania tekstu przed zakupem, terminarz przed zakupem, kredki ołówkowe przed zakupem, szablon do rysowania przed zakupem, klepsydra przed zakupem i tworzenie scenorysu wideo przed zakupem.
+Możesz też sprawdzić powiązane artykuły: [czerwona folia do zasłaniania tekstu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/red-sheet-checklist/), [terminarz przed zakupem](/sns-affiliate-loop/pl/2026/12/11/planner-checklist/), [kredki ołówkowe przed zakupem](/sns-affiliate-loop/pl/2026/12/12/colored-pencil-checklist/), [szablon do rysowania przed zakupem](/sns-affiliate-loop/pl/2026/12/11/drawing-template-checklist/), [klepsydra przed zakupem](/sns-affiliate-loop/pl/2026/12/12/hourglass-checklist/) i tworzenie scenorysu wideo przed zakupem.
 
 ## Podsumowanie
 

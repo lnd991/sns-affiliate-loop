@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When preparing for filming or streaming, you may consider introducing a ring light. Before choosing one, it is important to check placement and how to adjust brightness in advance. For camera preparation, also refer to the home-office webcam guide, and for how to fix it, also refer to the smartphone tripod pre-install checklist.
+When preparing for filming or streaming, you may consider introducing a ring light. Before choosing one, it is important to check placement and how to adjust brightness in advance. For camera preparation, also refer to the [home-office webcam guide](/sns-affiliate-loop/en/2026/12/09/iteration-092-home-office-webcam/), and for how to fix it, also refer to the [smartphone tripod pre-install checklist](/sns-affiliate-loop/en/2026/12/11/smartphone-tripod-checklist/).
 
 ## Before installation: what to check
 

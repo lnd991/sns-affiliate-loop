@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy sprawdzaniu kwot czasem używa się kalkulatora. Przed wyborem warto sprawdzić układ klawiszy i czytelność wyświetlacza. Kwestie związane z dokumentami opisuje artykuł o fakturach i systemie faktur kwalifikowanych, a rozmieszczenie sprzętu na biurku artykuł o porządkowaniu biurka przy pracy zdalnej.
+Przy sprawdzaniu kwot czasem używa się kalkulatora. Przed wyborem warto sprawdzić układ klawiszy i czytelność wyświetlacza. Kwestie związane z dokumentami opisuje artykuł o [fakturach i systemie faktur kwalifikowanych](/sns-affiliate-loop/pl/2026/12/09/iteration-071-invoice-practice/), a rozmieszczenie sprzętu na biurku artykuł o porządkowaniu biurka przy pracy zdalnej.
 
 ## Punkty do sprawdzenia przed zakupem
 

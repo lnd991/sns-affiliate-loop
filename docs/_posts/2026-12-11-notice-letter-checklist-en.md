@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 ---
 
 
-When you send a notice about a gathering or a procedure, how clearly the date, time, and reply contact are written changes how the recipient acts. With a notice letter, deciding the order of what you write reduces omissions. For thank-you notes, see Thank-you letter before you write; for cover letters, see [Cover letter before you send](/sns-affiliate-loop/en/2026/12/11/cover-letter-checklist/) as well.
+When you send a notice about a gathering or a procedure, how clearly the date, time, and reply contact are written changes how the recipient acts. With a notice letter, deciding the order of what you write reduces omissions. For thank-you notes, see [Thank-you letter before you write](/sns-affiliate-loop/en/2026/12/11/thank-you-letter-checklist/); for cover letters, see [Cover letter before you send](/sns-affiliate-loop/en/2026/12/11/cover-letter-checklist/) as well.
 
 ## What to check before writing
 

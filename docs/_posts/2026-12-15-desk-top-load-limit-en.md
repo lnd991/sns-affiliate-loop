@@ -61,7 +61,7 @@ First adjust in the order of removing items, changing the layout, and moving hea
 - Watch concentrated loads, moving loads and unevenness, and leave a margin
 - Stop using it if there are cracks, sagging or abnormal noise
 
-For daily care of the top, see Making the desk top last, and for organizing the equipment you place, [Desk top load capacity and checklist for appliances placed on top](/sns-affiliate-loop/en/2026/12/12/desk-load-capacity-checklist/).
+For daily care of the top, see [Making the desk top last](/sns-affiliate-loop/en/2026/12/15/desk-top-long-life/), and for organizing the equipment you place, [Desk top load capacity and checklist for appliances placed on top](/sns-affiliate-loop/en/2026/12/12/desk-load-capacity-checklist/).
 
 Also worth reading: [Checking a bookshelf's load capacity — estimating book weight by shelf](/sns-affiliate-loop/en/2026/12/15/bookshelf-load-limit/)
 

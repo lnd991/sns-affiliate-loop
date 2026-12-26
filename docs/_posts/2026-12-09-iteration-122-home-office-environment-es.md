@@ -24,7 +24,7 @@ En el teletrabajo y el trabajo secundario, tratar de lograr al mismo tiempo conc
 ## Diseño del entorno de concentración
 
 - **Reducción del escritorio al mínimo**: Reduzca al mínimo el escritorio para el trabajo concentrado y coloque solo lo necesario (véanse también [organización de periféricos y cómo elegir un concentrador USB](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/) y [accesorios ergonómicos](/sns-affiliate-loop/es/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
-- **Separación de notificaciones**: Prepare mecanismos para bloquear las notificaciones durante el horario de concentración (véase también concentración en el teletrabajo).
+- **Separación de notificaciones**: Prepare mecanismos para bloquear las notificaciones durante el horario de concentración (véase también [concentración en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-117-home-office-focus/)).
 - **Separación visual**: Considere separar el entorno visual entre el trabajo concentrado y el trabajo creativo (véase también [equilibrio entre trabajo y vida personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Diseño del entorno creativo

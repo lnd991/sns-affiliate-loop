@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you do a lot of numeric data entry, you may consider adding a numeric keypad. Before choosing one, it is important to check the key layout and connection method. For checking the price, see also the [calculator pre-purchase check](/sns-affiliate-loop/en/2026/12/11/calculator-checklist/); for choosing input devices, see also the work-from-home mouse and keyboard.
+If you do a lot of numeric data entry, you may consider adding a numeric keypad. Before choosing one, it is important to check the key layout and connection method. For checking the price, see also the [calculator pre-purchase check](/sns-affiliate-loop/en/2026/12/11/calculator-checklist/); for choosing input devices, see also [the work-from-home mouse and keyboard](/sns-affiliate-loop/en/2026/12/09/iteration-088-home-office-input-devices/).
 
 ## Before you buy: what to check
 

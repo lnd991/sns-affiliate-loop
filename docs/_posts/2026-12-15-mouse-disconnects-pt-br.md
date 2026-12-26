@@ -67,7 +67,7 @@ Conectando o mesmo mouse a outro PC, o resultado resolve ou nao separa se o prob
 
 Para a escolha de perifericos, veja a [escolha de perifericos para o trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/); para os cuidados do PC em si, veja tambem a [manutencao do PC para o trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
-Leia tambem: Quando o cursor do mouse se move sozinho — confirme a partir do sensor e das configuracoes, Quando o ruido e o zumbido das caixas de som incomodam — confirme a partir dos cabos e da alimentacao, Quando a digitacao do teclado se repete — confirme a partir das configuracoes de repeticao e das teclas presas, Quando a rolagem do mouse salta — confirme em ordem configuracoes, conexao e roda, Quando o clique do mouse vem em dobro — confirme em ordem configuracoes e outro mouse, Quando o relogio do PC atrasa — confirme a partir do ajuste automatico e do fuso horario
+Leia tambem: Quando o cursor do mouse se move sozinho — confirme a partir do sensor e das configuracoes, [Quando o ruido e o zumbido das caixas de som incomodam — confirme a partir dos cabos e da alimentacao](/sns-affiliate-loop/pt-br/2026/12/15/speaker-hum-noise/), Quando a digitacao do teclado se repete — confirme a partir das configuracoes de repeticao e das teclas presas, Quando a rolagem do mouse salta — confirme em ordem configuracoes, conexao e roda, Quando o clique do mouse vem em dobro — confirme em ordem configuracoes e outro mouse, Quando o relogio do PC atrasa — confirme a partir do ajuste automatico e do fuso horario
 
 ## Referências
 

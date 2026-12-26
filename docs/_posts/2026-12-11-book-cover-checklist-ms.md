@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/book-cover-checklist/
 ---
 
-Apabila mahu melindungi kulit buku yang dibawa, dengan sarung buku ia kurang mudah rosak. Bergantung kepada kesesuaian saiz buku diliputi dengan dimensi sarung, kemudahan pemasangan berubah. Untuk cara membaca dengan buku berdiri rujuk [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/2026/12/11/book-stand-checklist/), dan untuk menanda tempat bacaan [semakan sebelum pelaksanaan penanda halaman](/sns-affiliate-loop/2026/12/11/page-marker-checklist/).
+Apabila mahu melindungi kulit buku yang dibawa, dengan sarung buku ia kurang mudah rosak. Bergantung kepada kesesuaian saiz buku diliputi dengan dimensi sarung, kemudahan pemasangan berubah. Untuk cara membaca dengan buku berdiri rujuk [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/ms/2026/12/11/book-stand-checklist/), dan untuk menanda tempat bacaan [semakan sebelum pelaksanaan penanda halaman](/sns-affiliate-loop/2026/12/11/page-marker-checklist/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

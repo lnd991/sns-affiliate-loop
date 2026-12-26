@@ -25,12 +25,12 @@ En el trabajo desde casa y en los trabajos secundarios realizados desde casa, el
 
 - **Reflexión periódica**: reflexionar periódicamente y sentir el crecimiento (véase también [la autogestión en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-130-home-office-self-management/)).
 - **Conexión con compañeros**: conectar con comunidades en línea o con compañeros y reducir la sensación de soledad (véase también [la colaboración en equipos remotos](/sns-affiliate-loop/es/2026/12/09/iteration-131-home-office-collaboration/)).
-- **Aprendizaje y crecimiento**: aprender nuevas habilidades y sentir el crecimiento (véase también el hábito de aprendizaje del trabajo desde casa y los trabajos secundarios).
+- **Aprendizaje y crecimiento**: aprender nuevas habilidades y sentir el crecimiento (véase también [el hábito de aprendizaje del trabajo desde casa y los trabajos secundarios](/sns-affiliate-loop/es/2026/12/09/iteration-114-home-office-learning/)).
 
 ## Entorno de trabajo en casa y mantenimiento de la motivación
 
-- **Entorno de trabajo en casa y motivación**: integrar el mantenimiento de la motivación con el entorno de trabajo en casa (véase también el diseño integral del entorno de trabajo desde casa) y garantizar un entorno cómodo para trabajar.
-- **Gestión del estrés y motivación**: integrar el mantenimiento de la motivación con la gestión del estrés (véase también la gestión del estrés en el trabajo desde casa) y equilibrar la salud física y mental con la productividad.
+- **Entorno de trabajo en casa y motivación**: integrar el mantenimiento de la motivación con el entorno de trabajo en casa (véase también [el diseño integral del entorno de trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) y garantizar un entorno cómodo para trabajar.
+- **Gestión del estrés y motivación**: integrar el mantenimiento de la motivación con la gestión del estrés (véase también [la gestión del estrés en el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-124-home-office-stress/)) y equilibrar la salud física y mental con la productividad.
 
 ## Resumen
 

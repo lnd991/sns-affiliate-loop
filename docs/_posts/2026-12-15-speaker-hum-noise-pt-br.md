@@ -69,9 +69,9 @@ Se nao resolver ate aqui, isole com outra caixa de som ou outro PC e depois cons
 - Eliminar a paralela com cabos de energia e comparar sem o hub
 - Conferir dispositivo de saida e drivers, isolar com outro equipamento e depois consultar
 
-Para o ambiente de escuta, veja tambem o guia de headsets para trabalho remoto; para o diagnostico de voz, o artigo de checagem de audio em videoconferencias.
+Para o ambiente de escuta, veja tambem o [guia de headsets para trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/); para o diagnostico de voz, o [artigo de checagem de audio em videoconferencias](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/).
 
-Leia tambem: Quando o som atrasa nos fones Bluetooth — confira em ordem o modo de conexao e as configuracoes de audio, Quando sua propria imagem aparece invertida na videoconferencia — confira em ordem da especificacao de pre-visualizacao ate as configuracoes da camera, Quando o PC desliga sozinho — comecando pela resposta a calor anormal ou cheiro estranho
+Leia tambem: [Quando o som atrasa nos fones Bluetooth — confira em ordem o modo de conexao e as configuracoes de audio](/sns-affiliate-loop/pt-br/2026/12/15/bluetooth-audio-delay/), Quando sua propria imagem aparece invertida na videoconferencia — confira em ordem da especificacao de pre-visualizacao ate as configuracoes da camera, Quando o PC desliga sozinho — comecando pela resposta a calor anormal ou cheiro estranho
 
 ## Referências
 

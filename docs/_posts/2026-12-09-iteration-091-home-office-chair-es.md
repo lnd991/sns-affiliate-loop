@@ -32,7 +32,7 @@ Trabajar sentado durante muchas horas en el teletrabajo puede provocar dolor lum
 ## Combinación con el entorno del escritorio
 
 - **Altura del escritorio**: Compruebe si el margen de ajuste de la silla coincide con la altura del escritorio. Si está pensando en utilizarla junto con un escritorio de pie, compruebe si el mecanismo de elevación sube y baja sin problemas.
-- **Gestión de cables**: Para que las ruedas de la silla no enganchen los cables, fije los cables con el método descrito en el artículo sobre organización de cables.
+- **Gestión de cables**: Para que las ruedas de la silla no enganchen los cables, fije los cables con el método descrito en el [artículo sobre organización de cables](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/).
 - **Espacio entre el apoyabrazos y el escritorio**: Compruebe si el ancho del apoyabrazos y la profundidad del escritorio permiten garantizar un espacio de trabajo suficiente.
 
 ## Resumen

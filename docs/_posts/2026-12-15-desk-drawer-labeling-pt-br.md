@@ -65,7 +65,7 @@ Ao usar divisores e bandejas, iguale a divisão do divisor ao alcance da etiquet
 - Cole alinhado no centro da frente, evitando bordas de atrito e lugares do dedo
 - Iguale compartimento e alcance da etiqueta e defina o modo de guardar quando crescer
 
-Se a gaveta trava, veja "Conferências quando a gaveta trava"; para organizar a gaveta inteira, "Organização das gavetas no trabalho remoto".
+Se a gaveta trava, veja "[Conferências quando a gaveta trava](/sns-affiliate-loop/pt-br/2026/12/15/desk-drawer-stuck/)"; para organizar a gaveta inteira, "[Organização das gavetas no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-103-home-office-drawer-organization/)".
 
 ## Referências
 

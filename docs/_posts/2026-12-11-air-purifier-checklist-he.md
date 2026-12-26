@@ -13,7 +13,7 @@ lang: he
 permalink: /he/2026/12/11/air-purifier-checklist/
 ---
 
-כששוקלים הטמעת מטהר אוויר קטן סביב השולחן, חשוב לפני הבחירה לאמת את מקום ההצבה ואת אופן הטיפול. כבדיקות קשורות עיינו ב[בדיקה לפני הטמעת מכשיר אדים שולחני](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) וב[סידור שולחן בעבודה מהבית](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
+כששוקלים הטמעת מטהר אוויר קטן סביב השולחן, חשוב לפני הבחירה לאמת את מקום ההצבה ואת אופן הטיפול. כבדיקות קשורות עיינו ב[בדיקה לפני הטמעת מכשיר אדים שולחני](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) וב[סידור שולחן בעבודה מהבית](/sns-affiliate-loop/he/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## פריטי בדיקה לפני ההטמעה
 

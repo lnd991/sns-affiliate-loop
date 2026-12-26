@@ -58,11 +58,11 @@ Na ajuda do Google Meet, a gravação de reuniões fica restrita a membros de ed
 
 - Teste primeiro em reuniões curtas internas e confira duração e precisão por vez
 - Anote as horas restantes do mês e processe reuniões longas em primeira e segunda partes
-- Reserve resumos para as reuniões necessárias e delegue tarefas leves a ferramentas com limite maior ("Entender os limites gratuitos do chat de IA")
+- Reserve resumos para as reuniões necessárias e delegue tarefas leves a ferramentas com limite maior (["Entender os limites gratuitos do chat de IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-chat-free-tier/))
 - Em serviços com importação de arquivos por número de usos, não envie o mesmo áudio em duplicidade
-- Antes de guardar transcrições, defina consentimento dos participantes e período de guarda ("Organizar os dados passados às atas com IA")
+- Antes de guardar transcrições, defina consentimento dos participantes e período de guarda (["Organizar os dados passados às atas com IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-minutes-data-prep/))
 
-Decidir quais reuniões delegar à IA também economiza minutos. Reuniões curtas de consulta e de alta confidencialidade em notas próprias liberam o limite gratuito para reuniões longas. O critério de divisão está em "Como dividir o uso das atas com IA".
+Decidir quais reuniões delegar à IA também economiza minutos. Reuniões curtas de consulta e de alta confidencialidade em notas próprias liberam o limite gratuito para reuniões longas. O critério de divisão está em ["Como dividir o uso das atas com IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-minutes-when-to-use/).
 
 ## O que conferir antes de subir para o plano pago
 

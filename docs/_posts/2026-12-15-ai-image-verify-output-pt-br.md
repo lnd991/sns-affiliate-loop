@@ -38,7 +38,7 @@ Imagens feitas por IA podem estar visualmente arrumadas, mas com texto deformado
 
 ## Decida primeiro que mensagem a imagem carrega
 
-O critério de verificação é criado antes de olhar a imagem. "Ilustração fofa" basta se a impressão combinar; em "figura que mostra 3 passos", é preciso ver se quantidade, ordem e rótulos dos elementos estão corretos. Escrever em uma linha o uso e a condição de aprovação evita dúvidas na conferência depois. O critério de quando usar IA está organizado em "Como dividir o uso da geração de imagens por IA".
+O critério de verificação é criado antes de olhar a imagem. "Ilustração fofa" basta se a impressão combinar; em "figura que mostra 3 passos", é preciso ver se quantidade, ordem e rótulos dos elementos estão corretos. Escrever em uma linha o uso e a condição de aprovação evita dúvidas na conferência depois. O critério de quando usar IA está organizado em ["Como dividir o uso da geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-image-when-to-use/).
 
 ## Texto e números: leia um a um
 
@@ -66,7 +66,7 @@ Mesmo sem problemas no conjunto, bordas e fundo podem guardar algo estranho. Amp
 
 ## Guarde proveniência e registro
 
-Por fim, registre como aquela imagem foi feita. O Content Credentials da C2PA é um padrão para indicar a origem e o histórico de edição de conteúdos, e em ferramentas compatíveis a informação é embutida na imagem. O SynthID do Google é descrito como uma marca invisível inserida no momento da geração, projetada para sobreviver a cortes e compressão. Porém, há imagens sem informação ou que a perdem no caminho. A ausência de marca não prova que não é geração por IA; anote por conta própria o prompt, o nome do modelo, a data e as correções. Antes de publicar, veja "Conferências para usar geração de imagens por IA com segurança"; para composição, "Como indicar a composição na geração de imagens por IA".
+Por fim, registre como aquela imagem foi feita. O Content Credentials da C2PA é um padrão para indicar a origem e o histórico de edição de conteúdos, e em ferramentas compatíveis a informação é embutida na imagem. O SynthID do Google é descrito como uma marca invisível inserida no momento da geração, projetada para sobreviver a cortes e compressão. Porém, há imagens sem informação ou que a perdem no caminho. A ausência de marca não prova que não é geração por IA; anote por conta própria o prompt, o nome do modelo, a data e as correções. Antes de publicar, veja ["Conferências para usar geração de imagens por IA com segurança"](/sns-affiliate-loop/pt-br/2026/12/15/ai-image-safety-check/); para composição, ["Como indicar a composição na geração de imagens por IA"](/sns-affiliate-loop/pt-br/2026/12/15/iteration-180-ai-image-composition/).
 
 ## Resumo
 

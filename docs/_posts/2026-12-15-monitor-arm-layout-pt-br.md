@@ -75,7 +75,7 @@ Como a carga maxima e o tamanho suportado variam por braco, este artigo nao apre
 - Confirme a distancia estendendo levemente o braco e, se estiver perto, mova a cadeira ou o braco
 - Deixe sobra nos cabos e fixe a garra sem danificar a tampa da mesa
 
-Leia tambem: Revisando a posicao do suporte de monitor — confira em ordem altura, distancia e estabilidade, Revisando a posicao da bandeja de teclado — confirme em ordem altura, angulo, largura e area dos pes, Revisando a posicao da estante de livros — organize em ordem facilidade de pegar, peso e passagem
+Leia tambem: [Revisando a posicao do suporte de monitor — confira em ordem altura, distancia e estabilidade](/sns-affiliate-loop/pt-br/2026/12/15/monitor-stand-layout/), [Revisando a posicao da bandeja de teclado — confirme em ordem altura, angulo, largura e area dos pes](/sns-affiliate-loop/pt-br/2026/12/15/keyboard-tray-layout/), [Revisando a posicao da estante de livros — organize em ordem facilidade de pegar, peso e passagem](/sns-affiliate-loop/pt-br/2026/12/15/bookshelf-layout/)
 
 ## Referências
 

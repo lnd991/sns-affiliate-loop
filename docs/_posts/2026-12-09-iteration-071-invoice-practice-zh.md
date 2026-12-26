@@ -47,7 +47,7 @@ affiliate_advertiser: "Amazon"
 4. 保存已开具的请求书副本，接收的请求书也要一并保管
 5. 抵扣是否可用或特例的适用，请按交易形态在日本国税厅的信息中确认
 
-相关内容请参考[副业创建网站前需要确认的事项](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)和[自由职业者的经费计入与请求手续](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)。
+相关内容请参考[副业创建网站前需要确认的事项](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-080-home-office-website-checklist/)和[自由职业者的经费计入与请求手续](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-115-home-office-freelance-business/)。
 
 ## 总结
 

@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/business-card-ordering-checklist/
 ---
 
-Bij zakelijke visitekaartjes is herproduktie nodig als er fouten in de vermelde informatie of tekortkomingen in de invoerdata zijn. Vooraf vastleggen van controlepunten vergemakkelijkt proeflezen en levertermijnbeheer. De bestelprocedure van drukwerk wordt ook behandeld in [de controleprocedure van nieuwjaarskaartdruk voor werk](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/).
+Bij zakelijke visitekaartjes is herproduktie nodig als er fouten in de vermelde informatie of tekortkomingen in de invoerdata zijn. Vooraf vastleggen van controlepunten vergemakkelijkt proeflezen en levertermijnbeheer. De bestelprocedure van drukwerk wordt ook behandeld in [de controleprocedure van nieuwjaarskaartdruk voor werk](/sns-affiliate-loop/nl/2026/12/11/business-new-year-card-printing/).
 
 ## Controlepunten vóór bestelling
 

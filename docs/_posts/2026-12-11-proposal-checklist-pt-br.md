@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8F%90%E6%A1%88%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-A proposta é um documento que transmite em espaço limitado como se entende o problema do interlocutor e com qual plano resolvê-lo. Antes de começar a escrever, definir o que incluir e em que ordem combina o argumento com as fundamentações. Para conferir omissões de itens, veja também o guia do orçamento; para a releitura depois de escrever, veja o guia do relatório.
+A proposta é um documento que transmite em espaço limitado como se entende o problema do interlocutor e com qual plano resolvê-lo. Antes de começar a escrever, definir o que incluir e em que ordem combina o argumento com as fundamentações. Para conferir omissões de itens, veja também [o guia do orçamento](/sns-affiliate-loop/pt-br/2026/12/11/estimate-sheet-checklist/); para a releitura depois de escrever, veja [o guia do relatório](/sns-affiliate-loop/pt-br/2026/12/11/report-checklist/).
 
 ## Itens a confirmar antes de escrever
 

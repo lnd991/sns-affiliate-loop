@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przed zakupem zewnętrznej nagrywarki DVD warto sprawdzić rodzaj odczytywanych płyt i sposób podłączenia. Przygotowanie połączenia opisuje artykuł o pamięci USB przed zakupem, a porządkowanie odczytu artykuł o czytniku kart SD przed zakupem.
+Przed zakupem zewnętrznej nagrywarki DVD warto sprawdzić rodzaj odczytywanych płyt i sposób podłączenia. Przygotowanie połączenia opisuje artykuł o [pamięci USB przed zakupem](/sns-affiliate-loop/pl/2026/12/11/usb-memory-checklist/), a porządkowanie odczytu artykuł o czytniku kart SD przed zakupem.
 
 ## Co sprawdzić przed zakupem
 

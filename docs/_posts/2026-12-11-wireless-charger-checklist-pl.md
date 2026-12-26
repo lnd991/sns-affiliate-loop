@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli chcesz mieć możliwość ładowania smartfona przez samo położenie go na ładowarce, ważne jest sprawdzenie zgodnych urządzeń i miejsca ustawienia. Przed zakupem sprawdź, jakie urządzenie będziesz ładować i jak podłączysz zasilanie. O ładowaniu kablem przeczytasz w artykule o ładowarce USB-C przed zakupem, a o ładowaniu w podróży w artykule o powerbanku przed zakupem.
+Jeśli chcesz mieć możliwość ładowania smartfona przez samo położenie go na ładowarce, ważne jest sprawdzenie zgodnych urządzeń i miejsca ustawienia. Przed zakupem sprawdź, jakie urządzenie będziesz ładować i jak podłączysz zasilanie. O ładowaniu kablem przeczytasz w artykule o [ładowarce USB-C przed zakupem](/sns-affiliate-loop/pl/2026/12/11/usb-charger-checklist/), a o ładowaniu w podróży w artykule o [powerbanku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/mobile-battery-checklist/).
 
 ## Co sprawdzić przed zakupem
 

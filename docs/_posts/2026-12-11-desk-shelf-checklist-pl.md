@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy rzeczy na biurku zaczyna przybywać, chce się dodać półkę i przechowywać je pionowo. W przypadku półki na biurko wygoda pracy przy biurku zależy od tego, czy pasuje ona do ciężaru odkładanych rzeczy i sposobu montażu. O przechowywaniu na biurku przeczytasz w artykule „Kubek na długopisy przed zakupem”, a o wysokości ekranu w artykule „Podstawka pod monitor przed zakupem”.
+Gdy rzeczy na biurku zaczyna przybywać, chce się dodać półkę i przechowywać je pionowo. W przypadku półki na biurko wygoda pracy przy biurku zależy od tego, czy pasuje ona do ciężaru odkładanych rzeczy i sposobu montażu. O przechowywaniu na biurku przeczytasz w artykule „[Kubek na długopisy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pen-pot-checklist/)”, a o wysokości ekranu w artykule „[Podstawka pod monitor przed zakupem](/sns-affiliate-loop/pl/2026/12/11/monitor-riser-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

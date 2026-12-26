@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W papierze milimetrowym rozstaw kratek jest podstawą wymiarów rysunków i tabel, więc jeśli najpierw zdecydujesz, co i z jaką dokładnością będziesz zapisywać, unikniesz późniejszego poprawiania. Najpierw zmierz rozstaw kratek i sprawdź w projekcie, czy to, co piszesz, mieści się w jednej kratce i ile kratek zajmie, a potem wybieraj. O zastosowaniach kratki poczytasz też w notesie przed zakupem, a o odczytywaniu wymiarów w linijce przed zakupem.
+W papierze milimetrowym rozstaw kratek jest podstawą wymiarów rysunków i tabel, więc jeśli najpierw zdecydujesz, co i z jaką dokładnością będziesz zapisywać, unikniesz późniejszego poprawiania. Najpierw zmierz rozstaw kratek i sprawdź w projekcie, czy to, co piszesz, mieści się w jednej kratce i ile kratek zajmie, a potem wybieraj. O zastosowaniach kratki poczytasz też w [notesie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a o odczytywaniu wymiarów w [linijce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/).
 
 ## Co sprawdzić przed zakupem
 

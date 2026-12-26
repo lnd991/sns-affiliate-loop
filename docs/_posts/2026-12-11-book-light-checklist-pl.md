@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie sprawdź, czy miejsce montażu jest stabilne. Zapoznaj się ze sposobem regulacji jasności; jeśli widzisz słabo, dopasuj kierunek światła lub miejsce ustawienia. Jeśli kabel się zaczepia, przejrzyj sposób jego prowadzenia.
 
-Powiązany artykuł: „Lampka zaciskowa przed zakupem — sprawdzenie miejsca mocowania i oświetlanego obszaru”.
+Powiązany artykuł: „[Lampka zaciskowa przed zakupem — sprawdzenie miejsca mocowania i oświetlanego obszaru](/sns-affiliate-loop/pl/2026/12/11/clip-light-checklist/)”.
 
 ## Podsumowanie
 

@@ -73,7 +73,7 @@ Se no sistema operacional a conexão continua mas cai só na reunião, suspeite 
 - Testar o mesmo headset em outro PC → se não cai, o lado do PC
 - Comparar via hub e conexão direta → se houver diferença, o hub
 
-Se cai em qualquer PC, suspeite do próprio headset e consulte o fabricante. Se no mesmo PC também caem outros aparelhos Bluetooth, é do lado do adaptador ou do driver. Quando não é reconhecido, veja a ordem de confirmação quando o headset não é reconhecido; quando o som atrasa, o artigo de quando o som atrasa no fone Bluetooth; e a escolha do aparelho também ajuda no artigo da escolha de headset para trabalho em casa.
+Se cai em qualquer PC, suspeite do próprio headset e consulte o fabricante. Se no mesmo PC também caem outros aparelhos Bluetooth, é do lado do adaptador ou do driver. Quando não é reconhecido, veja a [ordem de confirmação quando o headset não é reconhecido](/sns-affiliate-loop/pt-br/2026/12/15/headset-not-detected/); quando o som atrasa, o [artigo de quando o som atrasa no fone Bluetooth](/sns-affiliate-loop/pt-br/2026/12/15/bluetooth-audio-delay/); e a escolha do aparelho também ajuda no [artigo da escolha de headset para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/).
 
 ## Resumo
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy kładziesz tablet, aby pracować lub oglądać treści, możesz rozważyć podstawkę pod tablet. Przed wyborem warto sprawdzić rozmiar tabletu i miejsce ustawienia. Ustawianie mniejszych urządzeń omawia też artykuł o podstawce pod smartfon, a ustawianie materiałów artykuł o podstawce pod książki.
+Gdy kładziesz tablet, aby pracować lub oglądać treści, możesz rozważyć podstawkę pod tablet. Przed wyborem warto sprawdzić rozmiar tabletu i miejsce ustawienia. Ustawianie mniejszych urządzeń omawia też artykuł o podstawce pod smartfon, a ustawianie materiałów artykuł o [podstawce pod książki](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie połóż tablet i sprawdź kąt oraz stabilność. Jeśli łatwo się przewraca, dostosuj miejsce ustawienia. Jeśli kabel ładowania przeszkadza, przejrzyj jego prowadzenie.
 
-Możesz też sprawdzić powiązane artykuły: podstawka na notatki przed zakupem — ustawiane notatki i miejsce ustawienia, kosz na śmieci pod biurko przed zakupem — rozmiar i miejsce ustawienia oraz podstawka pod zestaw słuchawkowy przed zakupem — miejsce zawieszenia i kabel.
+Możesz też sprawdzić powiązane artykuły: [podstawka na notatki przed zakupem — ustawiane notatki i miejsce ustawienia](/sns-affiliate-loop/pl/2026/12/11/memo-stand-checklist/), [kosz na śmieci pod biurko przed zakupem — rozmiar i miejsce ustawienia](/sns-affiliate-loop/pl/2026/12/11/desk-trash-bin-checklist/) oraz [podstawka pod zestaw słuchawkowy przed zakupem — miejsce zawieszenia i kabel](/sns-affiliate-loop/pl/2026/12/11/headset-stand-checklist/).
 
 ## Podsumowanie
 

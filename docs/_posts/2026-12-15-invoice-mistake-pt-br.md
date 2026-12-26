@@ -54,7 +54,7 @@ Colocando lado a lado com orçamento, documento de entrega e pedido, fica mais f
 
 Em seguida, confirme se o cliente já pagou ou ainda não. Se já pagou, o objetivo da versão corrigida é liquidar a diferença ou trocar o documento. Se não pagou, avise cedo para que o cliente possa pagar pelo valor corrigido.
 
-O contato usa o responsável e o contato que vocês usam no dia a dia. Um e-mail que pede, junto com a correção da fatura, mudar a conta de transferência, é confundível com fraude mesmo vindo de um cliente real, por isso não use a conta nova até conseguir confirmar por outro meio, como telefone. O passo quando o cliente pede a reemissão está organizado no artigo sobre quando pedem a reemissão da fatura.
+O contato usa o responsável e o contato que vocês usam no dia a dia. Um e-mail que pede, junto com a correção da fatura, mudar a conta de transferência, é confundível com fraude mesmo vindo de um cliente real, por isso não use a conta nova até conseguir confirmar por outro meio, como telefone. O passo quando o cliente pede a reemissão está organizado no [artigo sobre quando pedem a reemissão da fatura](/sns-affiliate-loop/pt-br/2026/12/15/iteration-175-business-reissue-invoice/).
 
 ## Escolha entre os dois métodos de versão corrigida
 
@@ -63,7 +63,7 @@ No Q&A da Agência Tributária (pergunta 33), são indicados principalmente dois
 1. Emitir uma fatura corrigindo o item errado e reescrevendo todos os itens de novo
 2. Emitir um documento que torne clara a relação com a fatura original e indique o item corrigido
 
-Se corrige valor ou alíquota, o 1; se só muda o destinatário, o 2; assim se faz a escolha. Em ambos os casos, o vendedor precisa entregar a versão corrigida ao comprador. Para o básico da fatura e do sistema invoice, também ajuda o artigo da fatura e do sistema invoice.
+Se corrige valor ou alíquota, o 1; se só muda o destinatário, o 2; assim se faz a escolha. Em ambos os casos, o vendedor precisa entregar a versão corrigida ao comprador. Para o básico da fatura e do sistema invoice, também ajuda o [artigo da fatura e do sistema invoice](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/).
 
 ## Torne explícita a relação com a fatura original
 

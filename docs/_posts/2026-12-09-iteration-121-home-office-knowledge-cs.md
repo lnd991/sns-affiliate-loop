@@ -23,14 +23,14 @@ Informace a znalosti zpracovávané při práci z domova a vedlejší práci se 
 
 ## Metody správy znalostí
 
-- **Učební poznámky": obsah učení zaznamenávejte do poznámek nebo dokumentů, uskládejte jako znalosti. To, co jste se naučili v předchozím článku 114 učební návyky, zanechte jako záznam.
+- **Učební poznámky": obsah učení zaznamenávejte do poznámek nebo dokumentů, uskládejte jako znalosti. To, co jste se naučili v [předchozím článku 114 učební návyky](/sns-affiliate-loop/cs/2026/12/09/iteration-114-home-office-learning/), zanechte jako záznam.
 - **Sdílení poznatků": naučené znalosti a poznatky z práce sdílejte v týmu nebo komunitě, povede k opětovnému využití a vzniku nových myšlenek.
 - **Systematizace": znalosti systematicky uspořádejte, převeďte do znovu použitelné formy. Jako checklists nebo šablony využívejte (předchozí článek 105 uspořádání periferií, 117 koncentrace).
 
 ## Vztah domovského prostředí a správy znalostí
 
-- **Prostředí pro koncentraci": správa znalostí při práci v prostředí pro koncentraci (předchozí článek 117) umožňuje hlubší zpracování.
-- **Správa času": zajistěte čas pro správu znalostí, vyvážte s hlavní a vedlejší prací (předchozí článek 120 finanční plánování).
+- **Prostředí pro koncentraci": správa znalostí při práci v prostředí pro koncentraci ([předchozí článek 117](/sns-affiliate-loop/cs/2026/12/09/iteration-117-home-office-focus/)) umožňuje hlubší zpracování.
+- **Správa času": zajistěte čas pro správu znalostí, vyvážte s hlavní a vedlejší prací ([předchozí článek 120 finanční plánování](/sns-affiliate-loop/cs/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Shrnutí
 

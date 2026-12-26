@@ -18,13 +18,13 @@ Bij thuiswerk en bijwerk, om productiviteit en kwaliteit te vereisen, is het ont
 ## Basis van werkontwerp
 
 - **Duidelijke doelstelling": voor elk werk stel het doel, definieer de verwachting van resultaten. Vage doelen leiden tot daling van productiviteit en kwaliteit.
-- **Realistische planning": met oog op tijd en middelen stel een realistische planning. Overdreven planning leidt tot kwaliteitsverlaging en uitbranding (vorig artikel 108 tijdbeheer, 121 kennisbeheer).
+- **Realistische planning": met oog op tijd en middelen stel een realistische planning. Overdreven planning leidt tot kwaliteitsverlaging en uitbranding ([vorig artikel 108 tijdbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/), [121 kennisbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Prioriteren": belangrijk werk prioriteren, urgent en niet-belangrijk werk passend beheren.
 
 ## Productiviteitsverhoging
 
-- **Focusomgeving": orden een focusomgeving, realiseer diepe focus (vorig artikel 117 focusverbetering, 122 totaal ontwerp).
-- **Tijdbeheer": benut Pomodoro-techniek en tijdblokken voor productiviteitsverhoging (vorig artikel 108 tijdbeheer).
+- **Focusomgeving": orden een focusomgeving, realiseer diepe focus ([vorig artikel 117 focusverbetering](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/), [122 totaal ontwerp](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/)).
+- **Tijdbeheer": benut Pomodoro-techniek en tijdblokken voor productiviteitsverhoging ([vorig artikel 108 tijdbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Onnodig werk elimineren": onnodige vergaderingen, controles, administratie elimineren, tijd besteden aan wezenlijk werk.
 
 ## Kwaliteitswaarborging
@@ -35,8 +35,8 @@ Bij thuiswerk en bijwerk, om productiviteit en kwaliteit te vereisen, is het ont
 
 ## Integratie met de thuisomgeving
 
-- **Omgeving en werkontwerp": thuisomgeving (vorig artikel 122 totaal ontwerp) en werkontwerp integreren, productiviteit en kwaliteit behalen.
-- **Informatie en kennis": in het werk verkregen kennis informatief beheren (vorig artikel 121 kennisbeheer), leiden tot hergebruik en verbetering.
+- **Omgeving en werkontwerp": thuisomgeving ([vorig artikel 122 totaal ontwerp](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/)) en werkontwerp integreren, productiviteit en kwaliteit behalen.
+- **Informatie en kennis": in het werk verkregen kennis informatief beheren ([vorig artikel 121 kennisbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-121-home-office-knowledge/)), leiden tot hergebruik en verbetering.
 
 ## Samenvatting
 

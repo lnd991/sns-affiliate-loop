@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W przypadku kalki technicznej potrzebny rozmiar zależy od zastosowania, czyli od tego, jaki rysunek lub tekst kopiujesz. Jeśli przed rozpoczęciem pracy zmierzysz zakres kopiowania i rozmiar arkusza, unikniesz braku materiału w trakcie i wychodzenia poza arkusz. Przy szacowaniu ilości kopii przyda się artykuł o zeszycie przed zakupem, a przy narzędziach do rysowania linii artykuł o linijce przed zakupem.
+W przypadku kalki technicznej potrzebny rozmiar zależy od zastosowania, czyli od tego, jaki rysunek lub tekst kopiujesz. Jeśli przed rozpoczęciem pracy zmierzysz zakres kopiowania i rozmiar arkusza, unikniesz braku materiału w trakcie i wychodzenia poza arkusz. Przy szacowaniu ilości kopii przyda się artykuł o [zeszycie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a przy narzędziach do rysowania linii artykuł o [linijce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/).
 
 ## Co sprawdzić przed zakupem
 

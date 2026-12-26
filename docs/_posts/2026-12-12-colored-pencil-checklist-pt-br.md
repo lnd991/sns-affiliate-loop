@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Ao usar lápis de cor para diferenciar anotações em cadernos ou colorir diagramas, você pode separar significados por cor e facilitar a revisão do conteúdo depois. Como muitas cores também deixam a escolha confusa, decida primeiro quais cores vai usar e só depois monte o conjunto. Para as ferramentas de ajuste do grafite, consulte também o guia de apontador de lápis; para as ferramentas de correção, o guia de borracha. Este artigo contém anúncios de afiliados (links de produtos).
+Ao usar lápis de cor para diferenciar anotações em cadernos ou colorir diagramas, você pode separar significados por cor e facilitar a revisão do conteúdo depois. Como muitas cores também deixam a escolha confusa, decida primeiro quais cores vai usar e só depois monte o conjunto. Para as ferramentas de ajuste do grafite, consulte também [o guia de apontador de lápis](/sns-affiliate-loop/pt-br/2026/12/11/pencil-sharpener-checklist/); para as ferramentas de correção, [o guia de borracha](/sns-affiliate-loop/pt-br/2026/12/11/eraser-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

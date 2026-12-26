@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz oznaczyć brzegi dokumentów lub notatników i skrócić czas szukania, zakup indeksów jest jedną z opcji. Jeśli przed zakupem zapiszesz, na których stronach lub w których dokumentach chcesz umieścić hasła i gdzie przykleić zakładki, łatwiej wybrać. Sprawdzenie przed łączeniem dokumentów opisuje artykuł o koszulkach na dokumenty przed zakupem, a porządkowanie spiętych dokumentów artykuł o segregatorach przed zakupem. Aby ograniczyć kłopot z odklejaniem, warto najpierw naszkicować położenie na kartce.
+Gdy chcesz oznaczyć brzegi dokumentów lub notatników i skrócić czas szukania, zakup indeksów jest jedną z opcji. Jeśli przed zakupem zapiszesz, na których stronach lub w których dokumentach chcesz umieścić hasła i gdzie przykleić zakładki, łatwiej wybrać. Sprawdzenie przed łączeniem dokumentów opisuje artykuł o [koszulkach na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/), a porządkowanie spiętych dokumentów artykuł o [segregatorach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/). Aby ograniczyć kłopot z odklejaniem, warto najpierw naszkicować położenie na kartce.
 
 ## Co sprawdzić przed zakupem
 

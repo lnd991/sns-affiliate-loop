@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz uporządkować kable wokół biurka, warto rozważyć pudełko na kable. Przed wyborem ważne jest sprawdzenie zakresu wkładanych kabli i miejsca ustawienia. Sposoby mocowania kabli opisano w artykule „Uchwyty do kabli przed zakupem”, a zasilanie w artykule „Listwa zasilająca przed zakupem”.
+Gdy chcesz uporządkować kable wokół biurka, warto rozważyć pudełko na kable. Przed wyborem ważne jest sprawdzenie zakresu wkładanych kabli i miejsca ustawienia. Sposoby mocowania kabli opisano w artykule „[Uchwyty do kabli przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cable-holder-checklist/)”, a zasilanie w artykule „[Listwa zasilająca przed zakupem](/sns-affiliate-loop/pl/2026/12/11/power-tap-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

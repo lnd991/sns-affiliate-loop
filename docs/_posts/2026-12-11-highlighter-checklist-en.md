@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When marking documents or notebooks, you may consider getting a highlighter. Before choosing one, it helps to check the range you will mark and where you will keep it. For related checks, see Notebook before you buy and Sticky notes before you buy.
+When marking documents or notebooks, you may consider getting a highlighter. Before choosing one, it helps to check the range you will mark and where you will keep it. For related checks, see [Notebook before you buy](/sns-affiliate-loop/en/2026/12/11/notebook-checklist/) and [Sticky notes before you buy](/sns-affiliate-loop/en/2026/12/11/sticky-notes-checklist/).
 
 ## Before you buy: what to check
 

@@ -41,11 +41,11 @@ A leitura nao para apenas porque o livro nao e interessante. Problemas de planej
 
 Escolha apenas 1 livro da pilha de "a ler". Se ler varios em paralelo, todos tendem a ficar pela metade. O criterio de escolha e um livro proximo do trabalho ou interesse atual, em que desistir no meio cause pouca perda. Pode ser simplesmente abrir o sumario e ler por 10 minutos o capitulo que mais quer ler. Nao coloque como meta inicial terminar o livro; a meta e "tocar no livro por 10 minutos".
 
-Se o livro de papel nao combinar, ebook e audiobook tambem sao opcoes. Em [manter o aprendizado com ebooks] esta organizado como escolher livros e deixar anotacoes. [Aprender com audiobooks](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/), que da para ouvir em deslocamentos ou durante tarefas, substitui os dias em que nao ha tempo para ler texto.
+Se o livro de papel nao combinar, ebook e audiobook tambem sao opcoes. Em [[manter o aprendizado com ebooks](/sns-affiliate-loop/pt-br/2026/12/11/ebook-learning-habit/)] esta organizado como escolher livros e deixar anotacoes. [Aprender com audiobooks](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/), que da para ouvir em deslocamentos ou durante tarefas, substitui os dias em que nao ha tempo para ler texto.
 
 ## Defina o horario antes e fixe o lugar
 
-O horario de leitura nao deve ser "quando sobrar tempo": defina antes. Conectar a habitos existentes facilita comecar, como apos o cafe da manha, os primeiros 5 minutos do almoco ou um curto periodo antes de dormir. Definido o horario, deixe o livro nesse lugar para reduzir o esforco ate abrir. Se for registrar o tempo de estudo, priorize a forma que da para manter sobre a precisao. Em [verificacao do metodo de registro do tempo de estudo] tambem e recomendado o registro minimo, deixando apenas inicio e fim.
+O horario de leitura nao deve ser "quando sobrar tempo": defina antes. Conectar a habitos existentes facilita comecar, como apos o cafe da manha, os primeiros 5 minutos do almoco ou um curto periodo antes de dormir. Definido o horario, deixe o livro nesse lugar para reduzir o esforco ate abrir. Se for registrar o tempo de estudo, priorize a forma que da para manter sobre a precisao. Em [[verificacao do metodo de registro do tempo de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/)] tambem e recomendado o registro minimo, deixando apenas inicio e fim.
 
 | O que definir | Exemplo | Objetivo |
 | --- | --- | --- |

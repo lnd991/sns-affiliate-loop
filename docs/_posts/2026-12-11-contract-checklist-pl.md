@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Umowa to dokument służący późniejszemu sprawdzeniu zawartych ustaleń, dlatego przed odłożeniem do archiwum sprawdzamy, „co zostało podpisane” i „jak to zachować”. Przeglądamy miejsca na podpisy i daty oraz sprawdzamy, czy mamy własną kopię, oddzielną od egzemplarza przekazanego drugiej stronie. Zanim ustalisz pudło lub miejsce przechowywania, przeczytaj artykuły o pudle na dokumenty przed zakupem i o teczce na dokumenty przed zakupem, gdzie opisano, jak ustawiać i wkładać dokumenty.
+Umowa to dokument służący późniejszemu sprawdzeniu zawartych ustaleń, dlatego przed odłożeniem do archiwum sprawdzamy, „co zostało podpisane” i „jak to zachować”. Przeglądamy miejsca na podpisy i daty oraz sprawdzamy, czy mamy własną kopię, oddzielną od egzemplarza przekazanego drugiej stronie. Zanim ustalisz pudło lub miejsce przechowywania, przeczytaj artykuły o [pudle na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-box-checklist/) i o [teczce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/), gdzie opisano, jak ustawiać i wkładać dokumenty.
 
 ## Elementy do sprawdzenia przed zarchiwizowaniem
 

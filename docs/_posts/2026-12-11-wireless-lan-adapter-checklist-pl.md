@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz podłączyć komputer stacjonarny lub starszy laptop bezprzewodowo, adapter Wi-Fi pozwala to zrobić bez dodatkowych kabli. To, czy adapter będzie działać, zależy od zgodności obsługiwanych standardów i miejsca podłączenia z urządzeniem. O ustawieniach po stronie routera przeczytasz w artykule o sprawdzaniu przed wdrożeniem przenośnego routera Wi-Fi, a o porządkowaniu okablowania – w artykule o sprawdzaniu przed wdrożeniem kabla LAN.
+Gdy chcesz podłączyć komputer stacjonarny lub starszy laptop bezprzewodowo, adapter Wi-Fi pozwala to zrobić bez dodatkowych kabli. To, czy adapter będzie działać, zależy od zgodności obsługiwanych standardów i miejsca podłączenia z urządzeniem. O ustawieniach po stronie routera przeczytasz w artykule o sprawdzaniu przed wdrożeniem [przenośnego routera Wi-Fi](/sns-affiliate-loop/pl/2026/12/11/mobile-wifi-router-checklist/), a o porządkowaniu okablowania – w artykule o sprawdzaniu przed wdrożeniem [kabla LAN](/sns-affiliate-loop/pl/2026/12/11/lan-cable-checklist/).
 
 ## Co sprawdzić przed zakupem
 

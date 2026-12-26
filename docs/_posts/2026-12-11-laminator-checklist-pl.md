@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do zabezpieczania dokumentów folią warto rozważyć laminator. Przed wyborem sprawdź zakres dokumentów do laminowania i miejsce ustawienia. Przechowywanie dokumentów opisuje artykuł o teczce na dokumenty przed zakupem, a przygotowanie wizytówek służbowych artykuł o zamawianiu wizytówek służbowych.
+Do zabezpieczania dokumentów folią warto rozważyć laminator. Przed wyborem sprawdź zakres dokumentów do laminowania i miejsce ustawienia. Przechowywanie dokumentów opisuje artykuł o [teczce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/), a przygotowanie wizytówek służbowych artykuł o [zamawianiu wizytówek służbowych](/sns-affiliate-loop/pl/2026/12/11/business-card-ordering-checklist/).
 
 ## Co sprawdzić przed zakupem
 

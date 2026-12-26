@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Aplikacje do angielskiego służą do krótkich ćwiczeń mówienia w przerwach w pracy. Aby kontynuować, warto ustalić porę ćwiczeń i sposób powtórek. Nauka w formie lekcji opisana jest w artykule o tym, jak kontynuować konwersacje online po angielsku, a nauka słuchania w artykule o uczeniu się z audiobooków.
+Aplikacje do angielskiego służą do krótkich ćwiczeń mówienia w przerwach w pracy. Aby kontynuować, warto ustalić porę ćwiczeń i sposób powtórek. Nauka w formie lekcji opisana jest w artykule o tym, jak kontynuować [konwersacje online po angielsku](/sns-affiliate-loop/pl/2026/12/11/online-english-conversation-habit/), a nauka słuchania w artykule o uczeniu się z [audiobooków](/sns-affiliate-loop/pl/2026/12/11/audiobook-learning-habit/).
 
 ## Co sprawdzić przed rozpoczęciem
 

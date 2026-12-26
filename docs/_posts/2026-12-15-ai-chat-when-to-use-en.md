@@ -39,7 +39,7 @@ AI chat answers in natural prose, so even when it is wrong, the error does not s
 
 ## Work AI chat is good at
 
-Drafting, summarizing, paraphrasing, organizing bullet points, comparing options, and talking through a problem you are stuck on all suit AI chat. Each is work where you read the output before using it rather than sending it as is. OpenAI's prompt guide recommends giving instructions, examples and context as separate parts, and revising your request while evaluating the output. When you pass in a long document, separating the instructions from the material with tags or headings reduces mix-ups. How to share assumptions is covered in Passing context to AI.
+Drafting, summarizing, paraphrasing, organizing bullet points, comparing options, and talking through a problem you are stuck on all suit AI chat. Each is work where you read the output before using it rather than sending it as is. OpenAI's prompt guide recommends giving instructions, examples and context as separate parts, and revising your request while evaluating the output. When you pass in a long document, separating the instructions from the material with tags or headings reduces mix-ups. How to share assumptions is covered in [Passing context to AI](/sns-affiliate-loop/en/2026/12/15/iteration-183-ai-share-context/).
 
 ## What to send to search and primary sources
 
@@ -51,11 +51,11 @@ Totals, counts, unit conversions, matching large numbers of rows, and sorting da
 
 ## What to ask a person about, and decide yourself
 
-Contracts, taxes, medical or health matters, and legal judgment should not be adopted straight from an AI answer; you or an expert decide. Personal information such as customer lists, national ID numbers and health information also gives pause before going into AI chat. The Personal Information Protection Commission has published advisories on using generative AI services. Whether input is used for training and how long it is kept differ by service, so check the terms and settings and mask names if needed. A checklist of items to confirm is gathered in the AI chat safety checklist. The Agency for Cultural Affairs has also published its thinking on AI and copyright, so keep rights in mind when publishing or selling generated text or images.
+Contracts, taxes, medical or health matters, and legal judgment should not be adopted straight from an AI answer; you or an expert decide. Personal information such as customer lists, national ID numbers and health information also gives pause before going into AI chat. The Personal Information Protection Commission has published advisories on using generative AI services. Whether input is used for training and how long it is kept differ by service, so check the terms and settings and mask names if needed. A checklist of items to confirm is gathered in [the AI chat safety checklist](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/). The Agency for Cultural Affairs has also published its thinking on AI and copyright, so keep rights in mind when publishing or selling generated text or images.
 
 ## The same AI chat gives different results depending on how you ask
 
-Even after you decide to use AI chat, the result changes with how you ask. Write the goal and audience, the material, the constraints and the format you want, in that order, and split long requests into "summarize," "outline" and "polish." Anthropic's documentation recommends deciding success criteria first, and not trying to solve every problem with prompt tweaks but choosing a tool or model that fits the job. Choosing the right tool connects to judging how much to leave to AI. Reading How to split work between what you give AI and what you keep also makes the call easier.
+Even after you decide to use AI chat, the result changes with how you ask. Write the goal and audience, the material, the constraints and the format you want, in that order, and split long requests into "summarize," "outline" and "polish." Anthropic's documentation recommends deciding success criteria first, and not trying to solve every problem with prompt tweaks but choosing a tool or model that fits the job. Choosing the right tool connects to judging how much to leave to AI. Reading [How to split work between what you give AI and what you keep](/sns-affiliate-loop/en/2026/12/15/iteration-185-ai-good-bad-tasks/) also makes the call easier.
 
 ## Summary
 

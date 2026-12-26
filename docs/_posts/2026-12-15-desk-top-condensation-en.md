@@ -72,7 +72,7 @@ Panasonic's guidance introduces wiping mold first with disinfecting ethanol. Sod
 
 ## Watching humidity and heating in numbers
 
-Indoor humidity is generally targeted at 40–60%, and for mold control aim to keep it under 60%. Mold is said to prefer 25–30°C and 60–80% humidity, so place the hygrometer at desk-top height rather than relying on the air conditioner display, and check it daily. Keep heating around 20°C and don't overdo it; electric heating is said to cause less condensation than kerosene or gas stoves that release water vapor when burning. Don't stop 24-hour ventilation, and open windows once or twice a day to exchange the air. For the full picture of cold air and condensation at windows, see [Winter measures for a window-side desk], and for moisture sources around the whole desk, [Mold and condensation measures around the desk].
+Indoor humidity is generally targeted at 40–60%, and for mold control aim to keep it under 60%. Mold is said to prefer 25–30°C and 60–80% humidity, so place the hygrometer at desk-top height rather than relying on the air conditioner display, and check it daily. Keep heating around 20°C and don't overdo it; electric heating is said to cause less condensation than kerosene or gas stoves that release water vapor when burning. Don't stop 24-hour ventilation, and open windows once or twice a day to exchange the air. For the full picture of cold air and condensation at windows, see [Winter measures for a window-side desk](/sns-affiliate-loop/en/2026/12/15/window-desk-winter/), and for moisture sources around the whole desk, [[Mold and condensation measures around the desk](/sns-affiliate-loop/en/2026/12/15/iteration-155-desk-mold-condensation/)].
 
 ## Summary
 

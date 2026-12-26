@@ -40,7 +40,7 @@ Reskilling doesn't start until you know what's missing. Write out the gap betwee
 
 One week in, make a single stocktake sheet. Build a learning plan for the top-priority gap and update the sheet every six months.
 
-See also: designing reskilling on a smartphone, building a portfolio on a smartphone, and types of side jobs you can start with a smartphone.
+See also: [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [building a portfolio on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-portfolio-checklist/), and [types of side jobs you can start with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: designing reskilling on a smartphone, building a portfolio on a smartp
 - Prioritize by frequency × value
 - Update the stocktake every six months
 
-Also worth reading: planning for certifications
+Also worth reading: [planning for certifications](/sns-affiliate-loop/en/2026/12/18/certification-plan-checklist/)
 
 ## References
 

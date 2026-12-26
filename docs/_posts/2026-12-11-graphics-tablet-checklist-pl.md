@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy używasz tabletu do rysowania lub wpisywania tekstu, warto najpierw sprawdzić obsługiwane urządzenia i sposób podłączenia. Zanim wybierzesz model dopasowany do urządzeń, z których korzystasz, sprawdź też tablet przed zakupem i rysik przed zakupem.
+Gdy używasz tabletu do rysowania lub wpisywania tekstu, warto najpierw sprawdzić obsługiwane urządzenia i sposób podłączenia. Zanim wybierzesz model dopasowany do urządzeń, z których korzystasz, sprawdź też [tablet przed zakupem](/sns-affiliate-loop/pl/2026/12/11/tablet-checklist/) i rysik przed zakupem.
 
 ## Co sprawdzić przed zakupem
 

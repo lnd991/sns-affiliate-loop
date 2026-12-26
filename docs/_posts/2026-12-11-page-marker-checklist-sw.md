@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Alama ya ukurasa ni zana inayowekwa kwa upana kati ya kurasa za kitabu au nyaraka kama alama ya ukurasa unaulenga. Ukiamua kabla ya kuanza kutumia kurasa zipi zitawekwa kati na jinsi itakavyohifadhiwa isipotumika, kuamua kunakuwa rahisi. Zana zinazofanana za kuweka alama kwenye karatasi zinaweza kukaguliwa pia kwenye ukaguzi kabla ya kununua alama ya kitabu na ukaguzi kabla ya kununua karatasi za kubandika. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Alama ya ukurasa ni zana inayowekwa kwa upana kati ya kurasa za kitabu au nyaraka kama alama ya ukurasa unaulenga. Ukiamua kabla ya kuanza kutumia kurasa zipi zitawekwa kati na jinsi itakavyohifadhiwa isipotumika, kuamua kunakuwa rahisi. Zana zinazofanana za kuweka alama kwenye karatasi zinaweza kukaguliwa pia kwenye [ukaguzi kabla ya kununua alama ya kitabu](/sns-affiliate-loop/sw/2026/12/11/bookmark-checklist/) na [ukaguzi kabla ya kununua karatasi za kubandika](/sns-affiliate-loop/sw/2026/12/11/sticky-notes-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kununua
 

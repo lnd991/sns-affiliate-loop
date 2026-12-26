@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Veeg na gebruik na of er stof in de buurt is achtergebleven. Als het stof terugkomt, zuig licht af vóór het blazen. Wanneer de tuit eraf valt, steek die weer aan en gebruik.
 
-Als gerelateerd artikel kunt u ook [controle vóór invoering van priknaald — controle van gebruiksituaties en behandeling van de punt](/sns-affiliate-loop/2026/12/11/awl-checklist/) controleren.
+Als gerelateerd artikel kunt u ook [controle vóór invoering van priknaald — controle van gebruiksituaties en behandeling van de punt](/sns-affiliate-loop/nl/2026/12/11/awl-checklist/) controleren.
 
 ## Samenvatting
 

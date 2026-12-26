@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz przytrzymać dokumenty, by się nie przesuwały, warto rozważyć zakup przycisku do papieru. Przed wyborem ważne jest sprawdzenie, jakie dokumenty będziesz przytrzymywać i gdzie go odkładać. O spinaniu dokumentów przeczytasz w artykule Segregator pierścieniowy przed zakupem, a o porządkowaniu papierów w artykule Gilotyna do papieru przed zakupem.
+Gdy chcesz przytrzymać dokumenty, by się nie przesuwały, warto rozważyć zakup przycisku do papieru. Przed wyborem ważne jest sprawdzenie, jakie dokumenty będziesz przytrzymywać i gdzie go odkładać. O spinaniu dokumentów przeczytasz w [artykule Segregator pierścieniowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/), a o porządkowaniu papierów w [artykule Gilotyna do papieru przed zakupem](/sns-affiliate-loop/pl/2026/12/11/paper-cutter-checklist/).
 
 ## Co sprawdzić przed zakupem
 

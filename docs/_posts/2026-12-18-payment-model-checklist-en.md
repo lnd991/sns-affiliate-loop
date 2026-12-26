@@ -40,7 +40,7 @@ Pay comes in three broad forms: hourly, fixed and performance-based, each balanc
 
 After a month, record income by model and check the swings. If the fixed share falls short of living costs, decide to add hourly work.
 
-See also: types of side jobs you can start with a smartphone, the timing of job changes and side jobs, and choosing an invoice and quote tool.
+See also: [types of side jobs you can start with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-side-job-types-checklist/), [the timing of job changes and side jobs](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/), and [choosing an invoice and quote tool](/sns-affiliate-loop/en/2026/12/18/invoice-tool-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: types of side jobs you can start with a smartphone, the timing of job 
 - Build on fixed pay and add performance pay
 - Check the swings with a month of income records
 
-Also worth reading: how to start blue return filing
+Also worth reading: [how to start blue return filing](/sns-affiliate-loop/en/2026/12/18/blue-return-start-checklist/)
 
 ## References
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FM7N5RM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When working at a desk for long periods, you may consider adding a footrest to provide a place for your feet. Before placing one, check your chair height and how you place your feet, as well as how the angle is adjusted. For choosing a chair, see the article on home office chairs, and for reviewing your posture, see the article on home office posture.
+When working at a desk for long periods, you may consider adding a footrest to provide a place for your feet. Before placing one, check your chair height and how you place your feet, as well as how the angle is adjusted. For choosing a chair, see the article on [home office chairs](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/), and for reviewing your posture, see the article on [home office posture](/sns-affiliate-loop/en/2026/12/09/iteration-106-home-office-posture/).
 
 ## Before you buy: what to check
 

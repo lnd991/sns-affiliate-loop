@@ -17,7 +17,7 @@ Al externalizar la creación de sitios web, el diseño, la redacción, la produc
 
 ## Comprobar los requisitos previos de la externalización
 
-En primer lugar, aclare el objetivo del trabajo que va a encargar y el entregable. Para la creación o la mejora de un sitio web, consulte también [Qué comprobar antes de crear el sitio web de su actividad secundaria](/sns-affiliate-loop/es/2026/12/09/iteration-141-home-office-hp/) y, para planificar el contenido que va a difundir, [Cómo desarrollar el marketing de contenidos](/sns-affiliate-loop/es/2026/12/09/iteration-132-home-office-content-marketing/). Cómo proceder cuando usted es quien recibe el trabajo como actividad secundaria se trata en Cómo empezar una actividad secundaria.
+En primer lugar, aclare el objetivo del trabajo que va a encargar y el entregable. Para la creación o la mejora de un sitio web, consulte también [Qué comprobar antes de crear el sitio web de su actividad secundaria](/sns-affiliate-loop/es/2026/12/09/iteration-141-home-office-hp/) y, para planificar el contenido que va a difundir, [Cómo desarrollar el marketing de contenidos](/sns-affiliate-loop/es/2026/12/09/iteration-132-home-office-content-marketing/). Cómo proceder cuando usted es quien recibe el trabajo como actividad secundaria se trata en [Cómo empezar una actividad secundaria](/sns-affiliate-loop/es/2026/12/09/iteration-118-home-office-side-business/).
 
 ## Puntos que conviene organizar antes del encargo
 
@@ -38,7 +38,7 @@ En el texto de la solicitud, escriba de forma concisa el objetivo, el entregable
 
 ## Comprobaciones durante el trabajo
 
-Cuando comience la producción, compruebe el entregable en cada hito y comunique dentro de plazo si es necesaria alguna revisión. Si surge trabajo adicional, solicítelo después de confirmar su repercusión en el coste y en el plazo. La organización de las transacciones y los registros se trata también en Cómo registrar los gastos y tramitar las facturas como freelance.
+Cuando comience la producción, compruebe el entregable en cada hito y comunique dentro de plazo si es necesaria alguna revisión. Si surge trabajo adicional, solicítelo después de confirmar su repercusión en el coste y en el plazo. La organización de las transacciones y los registros se trata también en [Cómo registrar los gastos y tramitar las facturas como freelance](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Resumen
 

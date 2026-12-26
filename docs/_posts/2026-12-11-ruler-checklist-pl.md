@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz coś zmierzyć, warto rozważyć linijkę. Przed wyborem warto ustalić, co będziesz mierzyć i gdzie linijka będzie leżała. Zobacz też artykuły o gilotynie do papieru i o notatniku.
+Gdy chcesz coś zmierzyć, warto rozważyć linijkę. Przed wyborem warto ustalić, co będziesz mierzyć i gdzie linijka będzie leżała. Zobacz też [artykuły o gilotynie do papieru](/sns-affiliate-loop/pl/2026/12/11/paper-cutter-checklist/) i o [notatniku](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 
 ## Co sprawdzić przed zakupem
 

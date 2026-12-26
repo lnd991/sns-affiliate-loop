@@ -43,7 +43,7 @@ Alto demais: o pé não toca o piso, você escorrega para frente e se afasta do 
 
 Em seguida, confira a profundidade. A OSHA usa como referência o assento que sustenta a maior parte da coxa sem tocar o joelho na borda frontal. Sentado fundo no respaldo, se há um pouco de folga entre o joelho e a borda, está em geral certo.
 
-Profundidade longa demais: o joelho se comprime e a circulação trava, ou você senta raso e as costas perdem apoio. Curta demais: a coxa não se sustenta e o peso concentra no bumbum. Se o assento desliza para frente e para trás, ajuste; senão, alguns tipos permitem substituir pela posição frontal do respaldo. As configurações da própria cadeira estão organizadas também no artigo sobre cadeira no trabalho remoto.
+Profundidade longa demais: o joelho se comprime e a circulação trava, ou você senta raso e as costas perdem apoio. Curta demais: a coxa não se sustenta e o peso concentra no bumbum. Se o assento desliza para frente e para trás, ajuste; senão, alguns tipos permitem substituir pela posição frontal do respaldo. As configurações da própria cadeira estão organizadas também no [artigo sobre cadeira no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-077-home-office-chair/).
 
 ## Confira a inclinação e o toque da borda
 
@@ -55,7 +55,7 @@ Primeiro, trave o reclinar e sinta com o assento horizontal ou quase. Se a borda
 
 Mudando a altura do assento, muda a distância da mesa. Mesa alta levanta o ombro; baixa arredonda as costas. Nos materiais da OSHA, se não dá para baixar o assento para manter teclado e monitor, indica-se apoiar os pés com apoio.
 
-Ao contrário, mesa baixa e joelho que não entra: suba a cadeira com apoio dos pés, ou reduza o armazenamento sob a mesa para abrir espaço às pernas. Após ajustar o assento, confira em sequência se o teclado fica onde o cotovelo dobra cerca de 90 a 120 graus junto ao corpo e se a tela se vê de frente. Para a revisão do desk inteiro, serve "Checklist do ambiente do desk".
+Ao contrário, mesa baixa e joelho que não entra: suba a cadeira com apoio dos pés, ou reduza o armazenamento sob a mesa para abrir espaço às pernas. Após ajustar o assento, confira em sequência se o teclado fica onde o cotovelo dobra cerca de 90 a 120 graus junto ao corpo e se a tela se vê de frente. Para a revisão do desk inteiro, serve "[Checklist do ambiente do desk](/sns-affiliate-loop/pt-br/2026/12/09/iteration-067-home-desk-checklist/)".
 
 ## Tabela de conferência por sintoma
 
@@ -66,7 +66,7 @@ Ao contrário, mesa baixa e joelho que não entra: suba a cadeira com apoio dos 
 | Lombar arredonda, bumbum doendo | Inclinação e dureza | Aproximar o assento da horizontal e sentar sem toque duro |
 | Ombro levanta, pulso dobra | Desk e apoio dos pés | Ajustar a mesa à altura da cadeira ou apoiar os pés |
 
-Se o ruído e o rangido incomodam, ler também "Conferências quando a cadeira range" facilita separar problema de peças do jeito de sentar.
+Se o ruído e o rangido incomodam, ler também "[Conferências quando a cadeira range](/sns-affiliate-loop/pt-br/2026/12/15/chair-squeak/)" facilita separar problema de peças do jeito de sentar.
 
 ## Resumo
 

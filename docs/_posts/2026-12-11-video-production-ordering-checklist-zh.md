@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-如果要将视频用于业务介绍或说明，可能需要委托外部制作。在委托之前，确定目的、所需素材、时长和交期非常重要。关于外包工作的整体推进方法，请参考“外包工作时的确认流程”；关于内容传播的企划，请参考“内容营销的推进方法”。本文章包含联盟广告（产品链接）。
+如果要将视频用于业务介绍或说明，可能需要委托外部制作。在委托之前，确定目的、所需素材、时长和交期非常重要。关于外包工作的整体推进方法，请参考“[外包工作时的确认流程](/sns-affiliate-loop/zh-cn/2026/12/11/freelance-work-ordering-checklist/)”；关于内容传播的企划，请参考“[内容营销的推进方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-132-home-office-content-marketing/)”。本文章包含联盟广告（产品链接）。
 
 ## 委托前确认事项
 

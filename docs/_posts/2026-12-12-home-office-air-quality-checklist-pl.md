@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy spędzasz w domu dużo czasu, zastój powietrza, suchość i kurz stopniowo wpływają na koncentrację. Jeśli przed zakupem sprzętu związanego z jakością powietrza zdecydujesz, czy chcesz wietrzyć, regulować wilgotność czy ograniczyć kurz, unikniesz niepotrzebnych wydatków. O obniżaniu wilgotności przeczytasz w artykule o sprawdzaniu przed wdrożeniem osuszacza, o dokuczliwej suchości – w artykule o sprawdzaniu przed wdrożeniem nawilżacza biurkowego, a o walce z kurzem – w artykule o sprawdzaniu przed wdrożeniem małego oczyszczacza powietrza.
+Gdy spędzasz w domu dużo czasu, zastój powietrza, suchość i kurz stopniowo wpływają na koncentrację. Jeśli przed zakupem sprzętu związanego z jakością powietrza zdecydujesz, czy chcesz wietrzyć, regulować wilgotność czy ograniczyć kurz, unikniesz niepotrzebnych wydatków. O obniżaniu wilgotności przeczytasz w artykule o sprawdzaniu przed wdrożeniem [osuszacza](/sns-affiliate-loop/pl/2026/12/11/dehumidifier-checklist/), o dokuczliwej suchości – w artykule o sprawdzaniu przed wdrożeniem [nawilżacza biurkowego](/sns-affiliate-loop/pl/2026/12/11/desk-humidifier-checklist/), a o walce z kurzem – w artykule o sprawdzaniu przed wdrożeniem [małego oczyszczacza powietrza](/sns-affiliate-loop/pl/2026/12/11/air-purifier-checklist/).
 
 ## Co sprawdzić przed zakupem
 

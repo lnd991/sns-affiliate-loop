@@ -36,7 +36,7 @@ Nếu dùng AI cho việc tạo bản ghi cuộc họp, có thể soạn thảo 
 
 ## Chia theo mục đích giữ lại để làm gì
 
-Vai trò của biên bản họp không phải bản sao hội thoại đơn thuần. Độ chính xác cần thiết thay đổi theo từng mục đích như chia sẻ điều đã quyết định, để lại ai làm gì, xác nhận căn cứ về sau. Trước hết hãy quyết định "chỉ cần đọc được quyết định là đủ" hay "cần để lại nguyên trạng phát ngôn". Nếu là dạng trước, phương pháp thêm xác nhận của người vào tóm tắt AI là phù hợp, nếu dạng sau, dùng AI làm bản thảo và để riêng âm thanh gốc hay bản ghi chính thức. Cơ bản các mục viết được sắp xếp trong bài Kiểm tra trước khi dùng biên bản họp.
+Vai trò của biên bản họp không phải bản sao hội thoại đơn thuần. Độ chính xác cần thiết thay đổi theo từng mục đích như chia sẻ điều đã quyết định, để lại ai làm gì, xác nhận căn cứ về sau. Trước hết hãy quyết định "chỉ cần đọc được quyết định là đủ" hay "cần để lại nguyên trạng phát ngôn". Nếu là dạng trước, phương pháp thêm xác nhận của người vào tóm tắt AI là phù hợp, nếu dạng sau, dùng AI làm bản thảo và để riêng âm thanh gốc hay bản ghi chính thức. Cơ bản các mục viết được sắp xếp trong [bài Kiểm tra trước khi dùng biên bản họp](/sns-affiliate-loop/vi/2026/12/11/minutes-checklist/).
 
 ## Cuộc họp phù hợp với biên bản họp AI và cuộc họp không phù hợp
 
@@ -70,7 +70,7 @@ Khi lúng túng về phù hợp hay không, chia như sau. Cuộc họp dài, cu
 - AI nhận ghi chép, tóm tắt, ứng cử ToDo, người nhận quyết định, số liệu, danh từ riêng, quyết định phát
 - Ghi âm và ghi chép xác nhận sự đồng thuận và cài đặt, quyết định thời gian để lại và xóa
 
-Đọc thêm: Cách dùng riêng dịch AI — chia công cụ và người theo 3 điều là đọc, truyền, giữ lại
+Đọc thêm: [Cách dùng riêng dịch AI — chia công cụ và người theo 3 điều là đọc, truyền, giữ lại](/sns-affiliate-loop/vi/2026/12/15/ai-translation-when-to-use/)
 
 ## Tài liệu tham khảo
 

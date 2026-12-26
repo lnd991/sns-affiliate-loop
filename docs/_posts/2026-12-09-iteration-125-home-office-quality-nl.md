@@ -19,7 +19,7 @@ Bij thuiswerk en bijwerk is kwaliteitsbeheer van thuiswerk essentieel. We stelle
 
 - **Kwaliteitsstandaarden vastleggen": kwaliteitsstandaarden van het werk duidelijk maken, resultaatverwachtingen definiëren. Kwaliteitsstandaarden verschillen per aard van het werk en de dienst.
 - **Kwaliteitscontrole": om de kwaliteit van het werk te verifiëren, stel checklists of processen in. Kwaliteitscontrole uitvoeren volgens de werkafstand.
-- **Feedbacklus": kwaliteitscontrole-resultaten feedback, reflecteer in verbetering (vorig artikel 123 productiviteit en kwaliteit).
+- **Feedbacklus": kwaliteitscontrole-resultaten feedback, reflecteer in verbetering ([vorig artikel 123 productiviteit en kwaliteit](/sns-affiliate-loop/nl/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Kwaliteitsbeheer van thuiswerk
 
@@ -29,8 +29,8 @@ Bij thuiswerk en bijwerk is kwaliteitsbeheer van thuiswerk essentieel. We stelle
 
 ## Integratie met de thuisomgeving
 
-- **Omgeving en kwaliteit": thuisomgeving (vorig artikel 122 totaal ontwerp) en kwaliteitsbeheer integreren, een kwaliteitswaarborgende omgeving inrichten.
-- **Tijd en kwaliteit": tijdbeheer (vorig artikel 108 tijdbeheer) en kwaliteitsbeheer integreren, een ongedwongen kwaliteitswaarborging uitvoeren.
+- **Omgeving en kwaliteit": thuisomgeving ([vorig artikel 122 totaal ontwerp](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/)) en kwaliteitsbeheer integreren, een kwaliteitswaarborgende omgeving inrichten.
+- **Tijd en kwaliteit": tijdbeheer ([vorig artikel 108 tijdbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/)) en kwaliteitsbeheer integreren, een ongedwongen kwaliteitswaarborging uitvoeren.
 
 ## Samenvatting
 

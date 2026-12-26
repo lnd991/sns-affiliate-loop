@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy podłączaniu starszego monitora lub projektora czasem potrzebne jest złącze VGA. To, czy złącze można przykręcić śrubami, pomaga uniknąć wypadnięcia kabla i utraty obrazu. O kablach z innymi złączami przeczytasz w artykułach o sprawdzaniu przed wdrożeniem kabla DisplayPort i kabla HDMI.
+Przy podłączaniu starszego monitora lub projektora czasem potrzebne jest złącze VGA. To, czy złącze można przykręcić śrubami, pomaga uniknąć wypadnięcia kabla i utraty obrazu. O kablach z innymi złączami przeczytasz w artykułach o sprawdzaniu przed wdrożeniem [kabla DisplayPort](/sns-affiliate-loop/pl/2026/12/11/displayport-cable-checklist/) i [kabla HDMI](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po podłączeniu lekko dokręć śruby i sprawdź, czy obraz się pojawia i czy kolory nie są przesunięte. Jeśli obrazu nie ma, wypnij i wepnij złącze ponownie. Jeśli obraz jest rozmyty, sprawdź, czy długość kabla jest odpowiednia.
 
-Powiązany artykuł: sprawdzanie przed wdrożeniem przedłużacza USB — kształt złącza i długość.
+Powiązany artykuł: [sprawdzanie przed wdrożeniem przedłużacza USB — kształt złącza i długość](/sns-affiliate-loop/pl/2026/12/11/usb-extension-checklist/).
 
 ## Podsumowanie
 

@@ -45,7 +45,7 @@ Take all power strips, AC adapters, and cables out of the box and spread them on
 
 Wipe the box itself with a soft dry cloth, starting from the inside bottom and corners. Don't push dust in; brush it from top to bottom. For sticky dirt, wipe with a cloth lightly dampened with neutral detergent, remove the detergent with a cloth wrung out in water, and finish with a dry cloth. Cleaners differ by material, so prioritize the product label and manual.
 
-Never spray cleaning liquid directly on power strips or plugs. NITE warns that spraying alcohol or diluted detergent on a power strip can cause tracking inside and lead to fire, and advises limiting cleaning to dry wiping. For tools for dust in fine gaps, the pre-purchase check for a keyboard cleaning kit is also useful.
+Never spray cleaning liquid directly on power strips or plugs. NITE warns that spraying alcohol or diluted detergent on a power strip can cause tracking inside and lead to fire, and advises limiting cleaning to dry wiping. For tools for dust in fine gaps, [the pre-purchase check for a keyboard cleaning kit](/sns-affiliate-loop/en/2026/12/12/keyboard-cleaning-kit-checklist/) is also useful.
 
 ## Inspect the power strip and plugs
 

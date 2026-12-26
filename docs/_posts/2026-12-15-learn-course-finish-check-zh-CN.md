@@ -70,7 +70,7 @@ affiliate_advertiser: "Amazon"
 - 记录停下的位置与理由，周末调整计划
 - 最后在官方页面确认结业条件与进度显示
 
-听课前的选法可参考在线课程的报名前确认，停下课程的重新开始可参考重新开始在线课程的确认，学习时间的记录也可参考[记录学习时间时的确认](/sns-affiliate-loop/zh-cn/2026/12/15/learn-study-time-recording/)。
+听课前的选法可参考在线课程的报名前确认，停下课程的重新开始可参考[重新开始在线课程的确认](/sns-affiliate-loop/zh-cn/2026/12/15/online-course-restart/)，学习时间的记录也可参考[记录学习时间时的确认](/sns-affiliate-loop/zh-cn/2026/12/15/learn-study-time-recording/)。
 
 ## 参考资料
 

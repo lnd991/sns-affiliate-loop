@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Segregator rurowy zbiera dokumenty po włożeniu ich i zamknięciu mechanizmu, więc łatwiej go wybrać, gdy najpierw sprawdzisz wygodę otwierania i zamykania oraz miejsce przechowywania. Przed zakupem warto zobaczyć, czy mechanizm domyka się do końca bez zacięć i czy dziurki w dokumentach trafiają w położenie metalowych elementów. Podobne wskazówki zebraliśmy w artykułach Segregator pierścieniowy przed zakupem i Teczka płaska przed zakupem.
+Segregator rurowy zbiera dokumenty po włożeniu ich i zamknięciu mechanizmu, więc łatwiej go wybrać, gdy najpierw sprawdzisz wygodę otwierania i zamykania oraz miejsce przechowywania. Przed zakupem warto zobaczyć, czy mechanizm domyka się do końca bez zacięć i czy dziurki w dokumentach trafiają w położenie metalowych elementów. Podobne wskazówki zebraliśmy w artykułach [Segregator pierścieniowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/) i [Teczka płaska przed zakupem](/sns-affiliate-loop/pl/2026/12/11/flat-file-checklist/).
 
 ## Co sprawdzić przed zakupem
 

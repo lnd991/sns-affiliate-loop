@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Sposób czytania raportu sprzedaży zależy od tego, które liczby się sumuje i komu oraz jak się go udostępnia. Jeśli przed zestawieniem uzgodnimy zakres i podział okresu, później liczby rzadziej się rozjeżdżają. O liczbach tygodniowych przeczytasz w artykule o raporcie tygodniowym, a o przekazywaniu podsumowania w artykule o [raporcie](/sns-affiliate-loop/pl/2026/12/11/report-checklist/).
+Sposób czytania raportu sprzedaży zależy od tego, które liczby się sumuje i komu oraz jak się go udostępnia. Jeśli przed zestawieniem uzgodnimy zakres i podział okresu, później liczby rzadziej się rozjeżdżają. O liczbach tygodniowych przeczytasz w [artykule o raporcie tygodniowym](/sns-affiliate-loop/pl/2026/12/11/weekly-report-checklist/), a o przekazywaniu podsumowania w artykule o [raporcie](/sns-affiliate-loop/pl/2026/12/11/report-checklist/).
 
 ## Co sprawdzić przed zestawieniem
 

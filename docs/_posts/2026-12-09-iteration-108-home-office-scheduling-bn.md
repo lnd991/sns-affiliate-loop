@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - ইয়ারফোন বা হেডসেট দিয়ে চারপাশের শব্দ কমান
 - কোনো ব্যাঘাত এলে একবার নোটে লিখে রাখুন এবং ভাগ করার সময়ে দেখুন
 
-ডেস্ক গোছানোর জন্য ডেস্ক গোছানোর লেখা, বিরতি নেওয়ার উপায়ের জন্য [স্ট্রেচিংয়ের লেখা](/sns-affiliate-loop/bn/2026/12/09/iteration-102-home-office-stretch/)ও দেখুন।
+ডেস্ক গোছানোর জন্য [ডেস্ক গোছানোর লেখা](/sns-affiliate-loop/bn/2026/12/09/iteration-087-home-office-desk-organization/), বিরতি নেওয়ার উপায়ের জন্য [স্ট্রেচিংয়ের লেখা](/sns-affiliate-loop/bn/2026/12/09/iteration-102-home-office-stretch/)ও দেখুন।
 
 ## লিখে রাখা ও পর্যালোচনা
 

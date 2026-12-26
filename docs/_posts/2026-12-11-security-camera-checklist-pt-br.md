@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Se você está considerando instalar uma câmera de segurança, é importante confirmar antes o local de instalação e o método de conexão. Para a região da webcam interna, veja também a verificação antes de comprar uma tampa de webcam; para câmeras usadas no trabalho, veja também o guia de webcam para trabalho em casa.
+Se você está considerando instalar uma câmera de segurança, é importante confirmar antes o local de instalação e o método de conexão. Para a região da webcam interna, veja também [a verificação antes de comprar uma tampa de webcam](/sns-affiliate-loop/pt-br/2026/12/11/webcam-cover-checklist/); para câmeras usadas no trabalho, veja também [o guia de webcam para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-092-home-office-webcam/).
 
 ## Itens a confirmar antes da compra
 

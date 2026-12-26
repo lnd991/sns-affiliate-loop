@@ -40,7 +40,7 @@ A monitor arm is a tool that frees up desk space and fixes the height of your ey
 
 One week in, check the eye level (the top of the screen roughly at eye level) and compare how your posture feels day to day. If cables are pulled tight, add a guide.
 
-See also: a work environment with a smartphone and external keyboard, app combinations for getting work done on a smartphone, and choosing focus apps.
+See also: [a work environment with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/), and [choosing focus apps](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 

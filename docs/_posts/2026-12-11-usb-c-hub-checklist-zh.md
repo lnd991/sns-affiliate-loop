@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=usb%20c%20hub&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-笔记本电脑的接口较少时，可以考虑用 USB-C 集线器增加连接对象。在导入之前，确认要连接的设备和所需接口、电源来源很重要。摆放方式的调整可参考笔记本电脑支架导入前确认，外围设备整体的确认可参考居家办公的外围设备。本文章包含联盟广告（产品链接）。
+笔记本电脑的接口较少时，可以考虑用 USB-C 集线器增加连接对象。在导入之前，确认要连接的设备和所需接口、电源来源很重要。摆放方式的调整可参考[笔记本电脑支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/laptop-stand-checklist/)，外围设备整体的确认可参考[居家办公的外围设备](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

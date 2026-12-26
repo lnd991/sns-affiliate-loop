@@ -39,7 +39,7 @@ First check the material and finish of the shelf boards, back panel, and frame i
 
 ## Start dust with a dry wipe
 
-Remove dust with a dry, soft cloth. If dirt remains, use a cloth with diluted neutral detergent, wring it out firmly, and dry-wipe afterward so no water remains. Abrasive cleaners and stiff brushes can scratch the surface. On shelf boards touched by book spines and paper, especially avoid leaving moisture. The same idea applies to storage rack care, but because a bookshelf is close to paper, not getting it too wet matters more.
+Remove dust with a dry, soft cloth. If dirt remains, use a cloth with diluted neutral detergent, wring it out firmly, and dry-wipe afterward so no water remains. Abrasive cleaners and stiff brushes can scratch the surface. On shelf boards touched by book spines and paper, especially avoid leaving moisture. The same idea applies to [storage rack care](/sns-affiliate-loop/en/2026/12/15/storage-rack-long-life/), but because a bookshelf is close to paper, not getting it too wet matters more.
 
 ## Avoid moisture and direct sunlight
 

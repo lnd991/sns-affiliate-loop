@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy na tablicy białej przybywa zapisków, warto rozważyć zakup markerów. Przed wyborem trzeba ustalić, co będzie się pisać i jak będzie się to ścierać. O przygotowaniu tablicy przeczytasz w artykule o sprawdzaniu przed wdrożeniem tablicy białej biurkowej, a o radzeniu sobie z zapisami, których nie da się zetrzeć – w artykule o sprawdzaniu przed wdrożeniem markera olejowego.
+Gdy na tablicy białej przybywa zapisków, warto rozważyć zakup markerów. Przed wyborem trzeba ustalić, co będzie się pisać i jak będzie się to ścierać. O przygotowaniu tablicy przeczytasz w artykule o sprawdzaniu przed wdrożeniem [tablicy białej biurkowej](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/), a o radzeniu sobie z zapisami, których nie da się zetrzeć – w artykule o sprawdzaniu przed wdrożeniem [markera olejowego](/sns-affiliate-loop/pl/2026/12/11/oil-marker-checklist/).
 
 ## Co sprawdzić przed zakupem
 

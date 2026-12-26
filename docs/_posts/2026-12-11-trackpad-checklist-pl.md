@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz sterować kursorem ruchem palca zamiast myszą, trackpad jest jedną z opcji. Zmęczenie zależy od powierzchni, po której przesuwasz palec, i od tego, czy wysokość ustawienia pasuje do dłoni. Jak wybrać mysz, opisuje artykuł o myszy i klawiaturze do pracy zdalnej, a rozstaw biurka artykuł o szufladzie na klawiaturę przed zakupem.
+Gdy chcesz sterować kursorem ruchem palca zamiast myszą, trackpad jest jedną z opcji. Zmęczenie zależy od powierzchni, po której przesuwasz palec, i od tego, czy wysokość ustawienia pasuje do dłoni. Jak wybrać mysz, opisuje artykuł o myszy i klawiaturze do pracy zdalnej, a rozstaw biurka artykuł o [szufladzie na klawiaturę przed zakupem](/sns-affiliate-loop/pl/2026/12/11/keyboard-tray-checklist/).
 
 ## Co sprawdzić przed zakupem
 

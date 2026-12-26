@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy rośnie liczba dokumentów do wprowadzenia, warto rozważyć zlecenie pracy na zewnątrz. Przed złożeniem zamówienia trzeba ustalić zakres zlecanych prac, format danych i sposób kontroli. Ogólne zasady zlecania prac na zewnątrz opisuje artykuł o procedurze sprawdzania przy zlecaniu pracy na zewnątrz, a o porządkowaniu danych przeczytasz w artykule o zarządzaniu danymi przy pracy zdalnej.
+Gdy rośnie liczba dokumentów do wprowadzenia, warto rozważyć zlecenie pracy na zewnątrz. Przed złożeniem zamówienia trzeba ustalić zakres zlecanych prac, format danych i sposób kontroli. Ogólne zasady zlecania prac na zewnątrz opisuje artykuł o [procedurze sprawdzania przy zlecaniu pracy na zewnątrz](/sns-affiliate-loop/pl/2026/12/11/freelance-work-ordering-checklist/), a o porządkowaniu danych przeczytasz w artykule o zarządzaniu danymi przy pracy zdalnej.
 
 ## Co sprawdzić przed złożeniem zamówienia
 
@@ -34,7 +34,7 @@ Przed złożeniem zamówienia sprawdź następujące elementy.
 
 Po rozpoczęciu zlecenia sprawdzaj, czy dane są dostarczane zgodnie z ustalonym formatem. Jeśli zakres zlecanych prac się zmienia, przed zleceniem potwierdź zakres i warunki cenowe. Dokumenty udostępniaj tylko w zakresie niezbędnym do pracy, a w przypadku dokumentów, które przestały być potrzebne, przejrzyj sposób ich obchodzenia.
 
-Jako powiązane artykuły można też przejrzeć: procedurę zamawiania usług naliczania wynagrodzeń, procedurę zamawiania usług wysyłki direct mail oraz procedurę zamawiania tworzenia aplikacji.
+Jako powiązane artykuły można też przejrzeć: [procedurę zamawiania usług naliczania wynagrodzeń](/sns-affiliate-loop/pl/2026/12/11/payroll-outsourcing-checklist/), [procedurę zamawiania usług wysyłki direct mail](/sns-affiliate-loop/pl/2026/12/11/direct-mail-shipping-checklist/) oraz [procedurę zamawiania tworzenia aplikacji](/sns-affiliate-loop/pl/2026/12/11/app-development-ordering-checklist/).
 
 ## Podsumowanie
 

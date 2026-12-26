@@ -23,7 +23,7 @@ En el teletrabajo y los trabajos secundarios, para combinar la productividad y l
 
 ## Mejora de la productividad
 
-- **Entorno para concentrarse**: Prepare un entorno de concentración para lograr una concentración profunda (véase también el artículo sobre la concentración en el teletrabajo y [el diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)).
+- **Entorno para concentrarse**: Prepare un entorno de concentración para lograr una concentración profunda (véase también [el artículo sobre la concentración en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-117-home-office-focus/) y [el diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)).
 - **Gestión del tiempo**: Utilice técnicas como Pomodoro o la asignación por bloques de tiempo para aumentar la productividad (véase también [la gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)).
 - **Eliminación del trabajo innecesario**: Elimine reuniones, comprobaciones y trámites innecesarios, y dedique el tiempo al trabajo esencial.
 

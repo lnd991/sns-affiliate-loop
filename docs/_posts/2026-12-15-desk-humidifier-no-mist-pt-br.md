@@ -69,7 +69,7 @@ Com documentos e objetos apoiados no corpo, a saída da névoa ou a entrada de a
 - A sujeira de filtro e saída se limpa pelo procedimento de cada modelo
 - Se não resolve, não desmonte por conta; anote o modelo e consulte o fabricante
 
-Veja também "Projeto geral do ambiente de trabalho remoto" e "Revisão da disposição sobre o desk".
+Veja também "[Projeto geral do ambiente de trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)" e "[Revisão da disposição sobre o desk](/sns-affiliate-loop/pt-br/2026/12/15/desk-top-layout/)".
 
 Leia também: Conferências contra o limo no tanque do umidificador — a partir da troca de água e da manutenção pelo manual
 

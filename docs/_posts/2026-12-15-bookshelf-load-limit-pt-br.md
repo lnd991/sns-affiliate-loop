@@ -39,11 +39,11 @@ A estante costuma ser escolhida por "quantos livros cabem", mas o que as pratele
 
 ## Procure a indicação de capacidade
 
-Primeiro, confirme o número do modelo da estante. O modelo fica na etiqueta das prateleiras, atrás do fundo ou nos documentos de compra. Com o modelo, pesquise a capacidade nas instruções e na tabela de especificações. Importante não aplicar os números de outro produto parecido. Sem indicação visível, não julgue por material e tamanho por conta própria; consulte o suporte do fabricante. Estantes usadas ou herdadas muitas vezes não têm documentos; trate com cuidado redobrado. Os eixos de comparação antes da compra estão reunidos em "Conferências antes de comprar a estante".
+Primeiro, confirme o número do modelo da estante. O modelo fica na etiqueta das prateleiras, atrás do fundo ou nos documentos de compra. Com o modelo, pesquise a capacidade nas instruções e na tabela de especificações. Importante não aplicar os números de outro produto parecido. Sem indicação visível, não julgue por material e tamanho por conta própria; consulte o suporte do fabricante. Estantes usadas ou herdadas muitas vezes não têm documentos; trate com cuidado redobrado. Os eixos de comparação antes da compra estão reunidos em "[Conferências antes de comprar a estante](/sns-affiliate-loop/pt-br/2026/12/11/bookshelf-checklist/)".
 
 ## Leia separados a capacidade total e a de cada prateleira
 
-A capacidade não é sempre um número só. Nas informações do rack de alta capacidade da Sanwa Supply consta "cada prateleira 50 kg, capacidade total 200 kg (com rodízios e pés niveladores combinados)". O limite de uma prateleira e o limite do conjunto são números diferentes. Não presuma que "o limite por nível vezes o número de níveis está tudo bem": confira também o total. Se os números mudam por condição, leia até a condição. O tampo e as gavetas podem ter limites próprios. A leitura em racks de armazenamento veja em "Conferência da capacidade de carga de racks".
+A capacidade não é sempre um número só. Nas informações do rack de alta capacidade da Sanwa Supply consta "cada prateleira 50 kg, capacidade total 200 kg (com rodízios e pés niveladores combinados)". O limite de uma prateleira e o limite do conjunto são números diferentes. Não presuma que "o limite por nível vezes o número de níveis está tudo bem": confira também o total. Se os números mudam por condição, leia até a condição. O tampo e as gavetas podem ter limites próprios. A leitura em racks de armazenamento veja em "[Conferência da capacidade de carga de racks](/sns-affiliate-loop/pt-br/2026/12/15/storage-rack-load-limit/)".
 
 ## Estime o peso dos livros por nível
 
@@ -51,7 +51,7 @@ O esforço da estante se pensa em peso, não em volumes. Livros de bolso e atlos
 
 ## Evite desvio e concentração
 
-Mesmo dentro do total, pendendo para um lado a carga concentra em parte da prateleira e das presilhas. Coloque os livros equilibrados em largura e empurrados para o fundo, sem sobressair na frente. Porque com o centro de gravidade à frente, a queda se torna problema antes da capacidade. Livros e equipamentos pesados embaixo, leves em cima, com suportes para não caírem. A prevenção de queda está organizada em "Conferências antes de prevenir queda da estante".
+Mesmo dentro do total, pendendo para um lado a carga concentra em parte da prateleira e das presilhas. Coloque os livros equilibrados em largura e empurrados para o fundo, sem sobressair na frente. Porque com o centro de gravidade à frente, a queda se torna problema antes da capacidade. Livros e equipamentos pesados embaixo, leves em cima, com suportes para não caírem. A prevenção de queda está organizada em "[Conferências antes de prevenir queda da estante](/sns-affiliate-loop/pt-br/2026/12/15/bookshelf-tip-prevention/)".
 
 ## Curvatura, ruído e folga são sinais
 

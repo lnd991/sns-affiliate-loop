@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy pracy pobocznej lub w działalności zdarza się zlecać tworzenie aplikacji jako kanał dotarcia do odbiorców. Przed zamówieniem warto uporządkować potrzebne funkcje, środowisko użytkowania i zakres utrzymania. Ogólny sposób zlecania prac opisuje artykuł o elementach do sprawdzenia przy zlecaniu pracy, a umowę serwera artykuł o sprawdzeniu przed umową na serwer wynajmowany do strony firmowej.
+Przy pracy pobocznej lub w działalności zdarza się zlecać tworzenie aplikacji jako kanał dotarcia do odbiorców. Przed zamówieniem warto uporządkować potrzebne funkcje, środowisko użytkowania i zakres utrzymania. Ogólny sposób zlecania prac opisuje artykuł o [elementach do sprawdzenia przy zlecaniu pracy](/sns-affiliate-loop/pl/2026/12/11/freelance-work-ordering-checklist/), a umowę serwera artykuł o sprawdzeniu przed umową na serwer wynajmowany do strony firmowej.
 
 ## Co sprawdzić przed zamówieniem
 

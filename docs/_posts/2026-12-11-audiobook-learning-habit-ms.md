@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/audiobook-learning-habit/
 ---
 
-Buku audio ialah kaedah mendengar kandungan buku semasa perjalanan atau di antara kerja. Supaya tidak berakhir dengan mendengar sahaja, baik untuk menentukan masa dengar dan kaedah catatan terlebih dahulu — kandungan lebih mudah digunakan dalam kerja. Untuk amalan membaca kertas dan e-buku rujuk [idea untuk terus belajar dengan e-buku](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), dan untuk rancangan pembelajaran [rancangan pembelajaran kerja di rumah](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/).
+Buku audio ialah kaedah mendengar kandungan buku semasa perjalanan atau di antara kerja. Supaya tidak berakhir dengan mendengar sahaja, baik untuk menentukan masa dengar dan kaedah catatan terlebih dahulu — kandungan lebih mudah digunakan dalam kerja. Untuk amalan membaca kertas dan e-buku rujuk [idea untuk terus belajar dengan e-buku](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), dan untuk rancangan pembelajaran [rancangan pembelajaran kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Item Semakan Sebelum Mendengar
 

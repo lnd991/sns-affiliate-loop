@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Propozycja ofertowa to dokument, który na ograniczonej liczbie stron przekazuje, jak rozumiesz problem odbiorcy i którym rozwiązaniem go rozwiążesz. Zanim zaczniesz pisać, ustal, co umieścisz i w jakiej kolejności — wtedy teza i uzasadnienie będą spójne. O sprawdzaniu brakujących elementów przeczytasz w artykule Wycena ofertowa przed przygotowaniem, a o czytaniu po napisaniu w artykule Raport przed przygotowaniem.
+Propozycja ofertowa to dokument, który na ograniczonej liczbie stron przekazuje, jak rozumiesz problem odbiorcy i którym rozwiązaniem go rozwiążesz. Zanim zaczniesz pisać, ustal, co umieścisz i w jakiej kolejności — wtedy teza i uzasadnienie będą spójne. O sprawdzaniu brakujących elementów przeczytasz w [artykule Wycena ofertowa przed przygotowaniem](/sns-affiliate-loop/pl/2026/12/11/estimate-sheet-checklist/), a o czytaniu po napisaniu w [artykule Raport przed przygotowaniem](/sns-affiliate-loop/pl/2026/12/11/report-checklist/).
 
 ## Co sprawdzić przed przygotowaniem
 

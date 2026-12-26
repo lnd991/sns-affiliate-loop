@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy porządkujesz informacje na papierze, warto rozważyć zakup notatnika. Przed wyborem warto sprawdzić zakres treści, które będziesz zapisywać, i rozmiar. Sposób pisania na urządzeniach elektronicznych opisuje artykuł o notatniku elektronicznym przed zakupem, a sposoby spięcia dokumentów artykuł o segregatorze przed zakupem.
+Gdy porządkujesz informacje na papierze, warto rozważyć zakup notatnika. Przed wyborem warto sprawdzić zakres treści, które będziesz zapisywać, i rozmiar. Sposób pisania na urządzeniach elektronicznych opisuje [artykuł o notatniku elektronicznym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/electronic-memo-pad-checklist/), a sposoby spięcia dokumentów [artykuł o segregatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie spróbuj coś zapisać i sprawdź, czy pisze się wygodnie i czy notatnik mieści się w miejscu przechowywania. Jeśli pisze się niewygodnie, przejrzyj zakres zapisywanych treści. Jeśli miejsce nie pasuje, dostosuj je.
 
-Jako powiązane artykuły można również sprawdzić: Notatnik na pierścieniach przed zakupem (sprawdzenie treści i sposobu otwierania), Terminarz przed zakupem (sprawdzenie zapisywanych planów i rozmiaru), Czerwona folia przed zakupem (sprawdzenie zakrywanego zakresu i rozmiaru), Szablon przed zakupem (sprawdzenie używanych figur i rozmiaru otworów), Okładka na notatnik przed zakupem (sprawdzenie liczby notatników i sposobu zamykania), Klepsydra przed zakupem (mierzony czas i czytanie ilości piasku).
+Jako powiązane artykuły można również sprawdzić: [Notatnik na pierścieniach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ring-notebook-checklist/) (sprawdzenie treści i sposobu otwierania), [Terminarz przed zakupem](/sns-affiliate-loop/pl/2026/12/11/planner-checklist/) (sprawdzenie zapisywanych planów i rozmiaru), [Czerwona folia przed zakupem](/sns-affiliate-loop/pl/2026/12/11/red-sheet-checklist/) (sprawdzenie zakrywanego zakresu i rozmiaru), [Szablon przed zakupem](/sns-affiliate-loop/pl/2026/12/11/drawing-template-checklist/) (sprawdzenie używanych figur i rozmiaru otworów), [Okładka na notatnik przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-cover-checklist/) (sprawdzenie liczby notatników i sposobu zamykania), [Klepsydra przed zakupem](/sns-affiliate-loop/pl/2026/12/12/hourglass-checklist/) (mierzony czas i czytanie ilości piasku).
 
 ## Podsumowanie
 

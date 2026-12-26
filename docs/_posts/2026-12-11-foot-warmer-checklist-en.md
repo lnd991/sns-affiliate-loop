@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you work at a desk in the cold season, you may consider introducing a foot warmer. Before choosing one, it is important to check where you will place it and how you will connect it to power. For foot placement, see also the footrest checklist before you buy; for equipment around your desk, see also the desk humidifier checklist before you buy.
+If you work at a desk in the cold season, you may consider introducing a foot warmer. Before choosing one, it is important to check where you will place it and how you will connect it to power. For foot placement, see also the [footrest checklist before you buy](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/); for equipment around your desk, see also the [desk humidifier checklist before you buy](/sns-affiliate-loop/en/2026/12/11/desk-humidifier-checklist/).
 
 ## Before you buy: what to check
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W przypadku kleju w płynie, gdy najpierw ustalisz powierzchnię i ilość nakładania pędzelkiem, zmniejszysz ryzyko wyciekania i nierównego schnięcia. Sprawdź materiał i rozmiar klejonych rzeczy, a klej nakładaj stopniowo, nie rozciągając powierzchni zbyt szeroko. Gdy używasz pojemnika z pędzelkiem, przeczytaj też artykuł Klej w sztyfcie przed zakupem, a przy łączeniu drewnianych desek artykuł Klej do drewna przed zakupem — łatwiej wtedy dostrzec różnice w sposobie nakładania.
+W przypadku kleju w płynie, gdy najpierw ustalisz powierzchnię i ilość nakładania pędzelkiem, zmniejszysz ryzyko wyciekania i nierównego schnięcia. Sprawdź materiał i rozmiar klejonych rzeczy, a klej nakładaj stopniowo, nie rozciągając powierzchni zbyt szeroko. Gdy używasz pojemnika z pędzelkiem, przeczytaj też artykuł [Klej w sztyfcie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/glue-stick-checklist/), a przy łączeniu drewnianych desek artykuł [Klej do drewna przed zakupem](/sns-affiliate-loop/pl/2026/12/11/wood-glue-checklist/) — łatwiej wtedy dostrzec różnice w sposobie nakładania.
 
 ## Co sprawdzić przed zakupem
 

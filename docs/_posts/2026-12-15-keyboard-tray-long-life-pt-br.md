@@ -47,7 +47,7 @@ O apoio de pulso e a borda da bandeja são lugares de acumular gordura e poeira.
 
 ## Reveja os objetos e os cabos
 
-Na bandeja ficam teclado, mouse e, às vezes, papéis, mas evite aumentar o que fica sempre. Se o peso aumenta, sobrecarrega os trilhos da gaveta e a mola do ajuste de ângulo. O cabo deve ter comprimento e rota que não sejam puxados quando a bandeja se move; use fixador de plugue. Cuidado também que, se a espessura do mouse pad ou do apoio de pulso aumenta, a folga com o tampo diminui e fica fácil prender o dedo. Se ainda está em dúvida na escolha da bandeja em si, o artigo de confirmação antes de introduzir a bandeja de teclado organiza os itens de confirmação do lugar de instalação e da altura.
+Na bandeja ficam teclado, mouse e, às vezes, papéis, mas evite aumentar o que fica sempre. Se o peso aumenta, sobrecarrega os trilhos da gaveta e a mola do ajuste de ângulo. O cabo deve ter comprimento e rota que não sejam puxados quando a bandeja se move; use fixador de plugue. Cuidado também que, se a espessura do mouse pad ou do apoio de pulso aumenta, a folga com o tampo diminui e fica fácil prender o dedo. Se ainda está em dúvida na escolha da bandeja em si, o [artigo de confirmação antes de introduzir a bandeja de teclado](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-tray-checklist/) organiza os itens de confirmação do lugar de instalação e da altura.
 
 ## Itens de inspeção e referência de revisão
 
@@ -59,7 +59,7 @@ Na bandeja ficam teclado, mouse e, às vezes, papéis, mas evite aumentar o que 
 | Trilhos e gaveta | Peso, folga | Não aumentar demais o que coloca |
 | Cabos | Tração, prensagem | Comprimento com folga mesmo movendo |
 
-Mesmo ajustando, se a folga e a queda espontânea continuam, considere fim da vida útil das peças. Consulte o manual ou o suporte do fabricante com o modelo, confirme o tratamento da garantia e então troque. O ambiente de trabalho inteiro pode ser inspecionado no checklist de organizar o ambiente de mesa no trabalho remoto.
+Mesmo ajustando, se a folga e a queda espontânea continuam, considere fim da vida útil das peças. Consulte o manual ou o suporte do fabricante com o modelo, confirme o tratamento da garantia e então troque. O ambiente de trabalho inteiro pode ser inspecionado no [checklist de organizar o ambiente de mesa no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-067-home-desk-checklist/).
 
 ## Resumo
 
@@ -68,7 +68,7 @@ Mesmo ajustando, se a folga e a queda espontânea continuam, considere fim da vi
 - A sujeira começa com pano seco; não jogue detergente nem água direto
 - Folga e queda que não resolvem com ajuste: consulte o fabricante antes de trocar
 
-Leia também: Cuidado para a estante de livros durar — inspecione na ordem: poeira, umidade, peso e afrouxamento
+Leia também: [Cuidado para a estante de livros durar — inspecione na ordem: poeira, umidade, peso e afrouxamento](/sns-affiliate-loop/pt-br/2026/12/15/bookshelf-long-life/)
 
 ## Referências
 

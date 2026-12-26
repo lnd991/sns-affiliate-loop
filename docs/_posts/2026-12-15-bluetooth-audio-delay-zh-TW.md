@@ -65,7 +65,7 @@ affiliate_advertiser: "Catchy"
 - 解除配對重新連接，重新檢視充電與距離
 - 確認應用程式端的設定與驅動程式更新，修不好就諮詢製造商
 
-混入雜音時可參考「在意的喇叭雜音與哼聲」，會議整體的聽取方式可參考「Web 會議的聲音檢查」。
+混入雜音時可參考「[在意的喇叭雜音與哼聲](/sns-affiliate-loop/zh-tw/2026/12/15/speaker-hum-noise/)」，會議整體的聽取方式可參考「[Web 會議的聲音檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)」。
 
 ## 參考資料
 

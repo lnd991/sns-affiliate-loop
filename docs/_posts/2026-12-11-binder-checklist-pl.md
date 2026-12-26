@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz spinać i przechowywać dokumenty, warto rozważyć zakup segregatora. Przed wyborem warto sprawdzić zakres i rozmiar dokumentów do spięcia. Przechowywanie dokumentów opisuje artykuł o teczce na dokumenty przed zakupem, a przechowywanie dokumentów w pozycji pionowej artykuł o podstawce na dokumenty przed zakupem.
+Gdy chcesz spinać i przechowywać dokumenty, warto rozważyć zakup segregatora. Przed wyborem warto sprawdzić zakres i rozmiar dokumentów do spięcia. Przechowywanie dokumentów opisuje artykuł o [teczce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/), a przechowywanie dokumentów w pozycji pionowej artykuł o [podstawce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 

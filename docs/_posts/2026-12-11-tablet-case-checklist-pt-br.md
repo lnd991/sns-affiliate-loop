@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao guardar o tablet dentro de uma capa, você pode considerar a adoção de uma capa para tablet. Antes de escolher, é importante confirmar o tamanho do tablet compatível e a forma de encaixe. Para escolher o tablet, veja também a [verificação antes de comprar um tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/); para confirmar como apoiá-lo, veja também a verificação antes de usar um suporte para tablet. Este artigo contém anúncios de afiliados (links de produtos).
+Ao guardar o tablet dentro de uma capa, você pode considerar a adoção de uma capa para tablet. Antes de escolher, é importante confirmar o tamanho do tablet compatível e a forma de encaixe. Para escolher o tablet, veja também a [verificação antes de comprar um tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/); para confirmar como apoiá-lo, veja também [a verificação antes de usar um suporte para tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da adoção
 

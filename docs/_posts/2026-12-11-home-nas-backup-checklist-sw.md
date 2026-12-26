@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-NAS ya nyumbani inazingatiwa kama mahali pa kuhifadhi data ya nakala rudufu kwenye mtandao huo huo. Kabla ya kuanzisha, ikiwa utaamua wigo wa data ya kuhifadhi na mgawanyo wa majukumu na mahali pengine pa kuhifadhi, itakuwa rahisi kuhakikisha njia za kurejesha. Msingi wa nakala rudufu ni makala ya nakala rudufu ya PC na kurejesha katika kazi ya nyumbani; kuhusu kuhifadhi upande wa wingu, rejelea pia makala ya kushiriki faili katika kazi ya nyumbani. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+NAS ya nyumbani inazingatiwa kama mahali pa kuhifadhi data ya nakala rudufu kwenye mtandao huo huo. Kabla ya kuanzisha, ikiwa utaamua wigo wa data ya kuhifadhi na mgawanyo wa majukumu na mahali pengine pa kuhifadhi, itakuwa rahisi kuhakikisha njia za kurejesha. Msingi wa nakala rudufu ni [makala ya nakala rudufu ya PC na kurejesha katika kazi ya nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-081-home-office-backup/); kuhusu kuhifadhi upande wa wingu, rejelea pia [makala ya kushiriki faili katika kazi ya nyumbani](/sns-affiliate-loop/sw/2026/12/11/cloud-storage-sharing-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Vitu vya kuthibitisha kabla ya kuanzisha
 

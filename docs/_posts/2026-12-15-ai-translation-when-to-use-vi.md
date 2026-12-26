@@ -44,7 +44,7 @@ Khi đọc bài viết nước ngoài, tài liệu hướng dẫn, văn bản g�
 
 ## Văn bản truyền đạt dùng làm bản nháp, người hoàn thiện
 
-Văn bản để đối phương đọc như email, chat, lời cảm ơn, sắp xếp lịch trình: không gửi bản dịch của AI nguyên trạng mà dùng làm bản nháp dịch. Vì AI giỏi chỉnh ngữ pháp, nhưng cách phân biệt xưng hô, mức độ lịch sự, khác biệt cách diễn đạt văn hóa dễ còn sót. Dịch ngược sang ngôn ngữ khác một lần để xác nhận nghĩa khớp không, và đọc to trước khi gửi thì dễ nhận ra thiếu tự nhiên. Cách đưa văn bản gốc và thứ tự xác nhận được tổng hợp trong bài Danh mục kiểm tra xác nhận trước khi dùng dịch AI.
+Văn bản để đối phương đọc như email, chat, lời cảm ơn, sắp xếp lịch trình: không gửi bản dịch của AI nguyên trạng mà dùng làm bản nháp dịch. Vì AI giỏi chỉnh ngữ pháp, nhưng cách phân biệt xưng hô, mức độ lịch sự, khác biệt cách diễn đạt văn hóa dễ còn sót. Dịch ngược sang ngôn ngữ khác một lần để xác nhận nghĩa khớp không, và đọc to trước khi gửi thì dễ nhận ra thiếu tự nhiên. Cách đưa văn bản gốc và thứ tự xác nhận được tổng hợp trong [bài Danh mục kiểm tra xác nhận trước khi dùng dịch AI](/sns-affiliate-loop/vi/2026/12/12/ai-translation-review-checklist/).
 
 ## Hợp đồng, đơn, văn bản công bố giao cho người
 

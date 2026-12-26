@@ -68,7 +68,7 @@ affiliate_advertiser: "Amazon"
 - 停掉晚上重疊的同步・更新・下載後試試
 - 與有線比較，切分是 Wi-Fi 側還是線路側
 
-線路本身的確認可參考「居家網路線路的選擇方式」，電波難以到達可參考[Mesh Wi-Fi 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mesh-wifi-checklist/)，反覆斷線的症狀可參考[路由器反覆重新連接時](/sns-affiliate-loop/zh-tw/2026/12/15/router-reconnects/)。
+線路本身的確認可參考「[居家網路線路的選擇方式](/sns-affiliate-loop/zh-tw/2026/12/09/home-internet-line/)」，電波難以到達可參考[Mesh Wi-Fi 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mesh-wifi-checklist/)，反覆斷線的症狀可參考[路由器反覆重新連接時](/sns-affiliate-loop/zh-tw/2026/12/15/router-reconnects/)。
 
 ## 參考資料
 

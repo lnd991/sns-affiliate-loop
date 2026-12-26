@@ -29,14 +29,14 @@ Při zahájení práce z domova a vedlejší práce jsou získávání informac�
 
 ## Integrace výzkumu a učení
 
-- **Kruh učení a výzkumu": výzvou a potřebami získanými výzkumem reflektujte do učebních témat, naučte se potřebné dovednosti (předchozí článek 114 učební návyky).
-- **Praxe a zpětná vazba": na základě výzkumu a plánu proveďte malou praxi (test), získejte zpětnou vazbu, aktualizujte plán (předchozí článek 118 zahájení vedlejší práce).
+- **Kruh učení a výzkumu": výzvou a potřebami získanými výzkumem reflektujte do učebních témat, naučte se potřebné dovednosti ([předchozí článek 114 učební návyky](/sns-affiliate-loop/cs/2026/12/09/iteration-114-home-office-learning/)).
+- **Praxe a zpětná vazba": na základě výzkumu a plánu proveďte malou praxi (test), získejte zpětnou vazbu, aktualizujte plán ([předchozí článek 118 zahájení vedlejší práce](/sns-affiliate-loop/cs/2026/12/09/iteration-118-home-office-side-business/)).
 - **Neustálý výzkum": podle změn trhu a potřeb provádějte neustálé získávání informací a výzkum.
 
 ## Vztah domovského prostředí a výzkumu
 
-- **Prostředí pro výzkum": uspořádejte prostředí pro koncentraci (předchozí článek 117), zajistěte prostředí pro soustředěný výzkum a učení.
-- **Správa času": plánově zajistěte čas pro výzkum a učení, vyvážte s hlavní a vedlejší prací (předchozí článek 113 work-life balance).
+- **Prostředí pro výzkum": uspořádejte prostředí pro koncentraci ([předchozí článek 117](/sns-affiliate-loop/cs/2026/12/09/iteration-117-home-office-focus/)), zajistěte prostředí pro soustředěný výzkum a učení.
+- **Správa času": plánově zajistěte čas pro výzkum a učení, vyvážte s hlavní a vedlejší prací ([předchozí článek 113 work-life balance](/sns-affiliate-loop/cs/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Shrnutí
 
@@ -44,7 +44,7 @@ Při zahájení práce z domova a vedlejší práce jsou získávání informac�
 - Stanovte účel výzkumu, identifikujte zdroje informací, uspořádejte data
 - Výsledky výzkumu reflektujte do učebních témat, aktualizujte plán praxí a zpětnou vazbou
 - Proveďte neustálý výzkum a učení pro reakci na tržní změny
-- Kombinujte domovské prostředí (předchozí článek 112, 117) a správu času (předchozí článek 113, 118) pro provedení
+- Kombinujte domovské prostředí ([předchozí článek 112](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/), 117) a správu času (předchozí článek 113, 118) pro provedení
 
 Tento článek obsahuje affiliateskou reklamu.
 

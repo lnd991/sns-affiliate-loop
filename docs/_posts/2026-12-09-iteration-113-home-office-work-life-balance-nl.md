@@ -29,14 +29,14 @@ Door de vestiging van thuiswerk vervagen de grenzen tussen werk en privé gemakk
 
 ## Waarborgen van pauzes en privé-tijd
 
-- **Pauzetijd waarborgen**: vestig de gewoonte om het bureau te verlaten tijdens de middagpauze, korte pauzes en werkend. Bureau opruimen (vorig artikel 103) en pauzetijd waarborgen als set uitvoeren.
+- **Pauzetijd waarborgen**: vestig de gewoonte om het bureau te verlaten tijdens de middagpauze, korte pauzes en werkend. Bureau opruimen ([vorig artikel 103](/sns-affiliate-loop/nl/2026/12/09/iteration-103-home-office-drawer-organization/)) en pauzetijd waarborgen als set uitvoeren.
 - **Asynchrone communicatie": naar gelang de situatie met het gezin en het team onderscheidt u synchrone en asynchrone communicatie, zodat werkhinder niet ontstaat.
 - **Hobby- en zelfontwikkelingstijd": reserveer tijd voor hobby's, sport, zelfontwikkeling buiten het werk, verhoog de levenskwaliteit. Combineer met slaap en rust (vorig artikel 111).
 
 ## Combinaat van bijwerk en hoofdwerk
 
 - **Tijdbegroting": als u hoofdwerk en bijwerk hebt, schat een tijdsbudget van tevoren, vestig een wisselroutine.
-- **Beperking van bijwerktijd": beperk tot weekends en vrije tijd, zodat het bijwerk de werktijden van het hoofdwerk niet binnendraait. Overweeg scheiding van werkomgeving (vorig artikel 112) voor bijwerk en hoofdwerk.
+- **Beperking van bijwerktijd": beperk tot weekends en vrije tijd, zodat het bijwerk de werktijden van het hoofdwerk niet binnendraait. Overweeg scheiding van werkomgeving ([vorig artikel 112](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) voor bijwerk en hoofdwerk.
 - **Herzieningskans": regelmatig kijk terug op de verdeling van werk, bijwerk, privé, bij onevenwichtigheid pas aan.
 
 ## Samenvatting

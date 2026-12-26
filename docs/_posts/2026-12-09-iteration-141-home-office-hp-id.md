@@ -30,7 +30,7 @@ Dalam pekerjaan sampingan dari rumah, situs web menjadi basis penyampaian inform
 ## Kerja dari rumah dan pengoperasian situs web
 
 - **Membiasakan pembaruan**: Perbarui konten secara berkala agar situs tidak terbengkalai.
-- **Keamanan**: Lakukan tindakan keamanan minimal, seperti dukungan SSL dan pencadangan (lihat juga kebijakan keamanan kerja dari rumah).
+- **Keamanan**: Lakukan tindakan keamanan minimal, seperti dukungan SSL dan pencadangan (lihat juga [kebijakan keamanan kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Analisis dan perbaikan**: Pantau perilaku pengunjung dan perbaiki halaman sedikit demi sedikit.
 
 ## Langkah peninjauan setelah publikasi

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E9%80%B1%E5%A0%B1&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao revisar o trabalho da semana, fica visível o que priorizar na semana seguinte. No relatório semanal, o tempo de escrita muda conforme o modo de reunir números está definido. Para os registros diários, veja também a verificação antes de elaborar o relatório diário; para compartilhar registros resumidos, veja também a verificação antes de elaborar um relatório.
+Ao revisar o trabalho da semana, fica visível o que priorizar na semana seguinte. No relatório semanal, o tempo de escrita muda conforme o modo de reunir números está definido. Para os registros diários, veja também [a verificação antes de elaborar o relatório diário](/sns-affiliate-loop/pt-br/2026/12/11/daily-report-checklist/); para compartilhar registros resumidos, veja também [a verificação antes de elaborar um relatório](/sns-affiliate-loop/pt-br/2026/12/11/report-checklist/).
 
 ## Itens a confirmar antes da elaboração
 

@@ -63,9 +63,9 @@ When moving money from the business account to living expenses, or putting perso
 - Keep date, counterparty, amount, and description of transactions in a list
 - Note the reason for transfers between accounts, and confirm expense judgments with official information
 
-Related articles: the side-job expense record check and the [tax filing preparation checklist](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/) are also worth a look.
+Related articles: [the side-job expense record check](/sns-affiliate-loop/en/2026/12/13/side-job-expense-record-checklist/) and the [tax filing preparation checklist](/sns-affiliate-loop/en/2026/12/12/tax-filing-preparation-checklist/) are also worth a look.
 
-Also worth reading: [Checks before requesting a bank transfer — matching recipient, account and amount against source documents](/sns-affiliate-loop/en/2026/12/15/bank-transfer-check/), checks before sending a follow-up after a meeting (separating what was decided from open items)
+Also worth reading: [Checks before requesting a bank transfer — matching recipient, account and amount against source documents](/sns-affiliate-loop/en/2026/12/15/bank-transfer-check/), [checks before sending a follow-up after a meeting (separating what was decided from open items)](/sns-affiliate-loop/en/2026/12/15/meeting-followup-send-check/)
 
 ## References
 

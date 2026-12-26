@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/ai-article-writing-checklist/
 ---
 
-Ook bij het maken van een ontwerp met AI-artikelgeneratietools moet een mens de controleprocedure vóór publicatie uitvoeren. Met name bij cijfers en eigennamen dient u de onderbouwing te verifiëren, en bij formuleringen van weergaven en voorwaarden te herzien of er geen afwijking is met de werkelijke inhoud. Voor contentplanning raadpleeg [de aanpak van contentmarketing](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/), en voor controle van artikelen met advertenties [weergave, inhoud en partnerschapsverificatie vóór het plaatsen van affiliate-reclame in een artikel](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/).
+Ook bij het maken van een ontwerp met AI-artikelgeneratietools moet een mens de controleprocedure vóór publicatie uitvoeren. Met name bij cijfers en eigennamen dient u de onderbouwing te verifiëren, en bij formuleringen van weergaven en voorwaarden te herzien of er geen afwijking is met de werkelijke inhoud. Voor contentplanning raadpleeg [de aanpak van contentmarketing](/sns-affiliate-loop/nl/2026/12/09/iteration-132-home-office-content-marketing/), en voor controle van artikelen met advertenties [weergave, inhoud en partnerschapsverificatie vóór het plaatsen van affiliate-reclame in een artikel](/sns-affiliate-loop/nl/2026/12/10/iteration-142-affiliate-advertising-checklist/).
 
 ## Controlepunten vóór publicatie
 

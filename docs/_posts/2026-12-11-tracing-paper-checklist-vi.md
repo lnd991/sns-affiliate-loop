@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Kích thước cần thiết của giấy can thay đổi tùy theo mục đích can hình vẽ hay chữ bên dưới. Nếu đo trước phạm vi cần can và kích thước giấy trước khi bắt đầu dùng, bạn sẽ giảm được lỗi thiếu giấy giữa chừng hoặc bị tràn ra ngoài. Về cách ước lượng lượng cần can, hãy tham khảo bài kiểm tra trước khi mua sổ tay; về dụng cụ kẻ đường, bài kiểm tra trước khi mua thước kẻ.
+Kích thước cần thiết của giấy can thay đổi tùy theo mục đích can hình vẽ hay chữ bên dưới. Nếu đo trước phạm vi cần can và kích thước giấy trước khi bắt đầu dùng, bạn sẽ giảm được lỗi thiếu giấy giữa chừng hoặc bị tràn ra ngoài. Về cách ước lượng lượng cần can, hãy tham khảo [bài kiểm tra trước khi mua sổ tay](/sns-affiliate-loop/vi/2026/12/11/notebook-checklist/); về dụng cụ kẻ đường, [bài kiểm tra trước khi mua thước kẻ](/sns-affiliate-loop/vi/2026/12/11/ruler-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

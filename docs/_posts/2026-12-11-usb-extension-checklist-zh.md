@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 本文包含联盟广告（产品链接）。
 
-当电脑主机在桌子深处时，每次插入 USB 设备都要伸手。USB 延长线的易用性会因端子形状和长度是否匹配而不同。要插入的设备的选择可以参考USB 集线器的选择方法，数据的保存位置可以参考[USB 存储器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/)。本中文版不包含日文版的联盟广告链接。
+当电脑主机在桌子深处时，每次插入 USB 设备都要伸手。USB 延长线的易用性会因端子形状和长度是否匹配而不同。要插入的设备的选择可以参考[USB 集线器的选择方法](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-105-home-office-peripherals/)，数据的保存位置可以参考[USB 存储器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-memory-checklist/)。本中文版不包含日文版的联盟广告链接。
 
 ## 导入前的确认项目
 

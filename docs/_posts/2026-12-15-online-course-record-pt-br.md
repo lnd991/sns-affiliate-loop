@@ -59,7 +59,7 @@ Antes de se inscrever, salve a pagina do curso em PDF ou captura de tela. Confir
 
 ## Durante o curso, deixe notas de estudo de uma linha
 
-Nos dias de estudo, escreva em uma linha cada: data, capitulo, o que conseguiu e o que nao entendeu. Algo como "Capitulo 3: criacao de tabelas, concluido. Significado de join, incerto" e suficiente. Para medir o tempo, use como referencia o artigo sobre como registrar o tempo de estudo. Colar perguntas e respostas na mesma nota mantem o contexto ao reler.
+Nos dias de estudo, escreva em uma linha cada: data, capitulo, o que conseguiu e o que nao entendeu. Algo como "Capitulo 3: criacao de tabelas, concluido. Significado de join, incerto" e suficiente. Para medir o tempo, use como referencia o [artigo sobre como registrar o tempo de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/). Colar perguntas e respostas na mesma nota mantem o contexto ao reler.
 
 ## Certificado e recibo: retire no dia em que chegarem
 
@@ -73,7 +73,7 @@ No local de armazenamento, crie uma pasta por curso e divida como "01_informacoe
 
 ## Uma vez a cada seis meses, confirme se abre
 
-So salvar nao garante que o registro esta ali. A cada seis meses, escolha um curso olhando o catalogo e abra de fato o certificado e o recibo. Confirme se o arquivo abre, se o nome esta certo e se o link de compartilhamento nao expirou. Ideias para continuar tambem sao uteis no artigo sobre como continuar um curso online.
+So salvar nao garante que o registro esta ali. A cada seis meses, escolha um curso olhando o catalogo e abra de fato o certificado e o recibo. Confirme se o arquivo abre, se o nome esta certo e se o link de compartilhamento nao expirou. Ideias para continuar tambem sao uteis no [artigo sobre como continuar um curso online](/sns-affiliate-loop/pt-br/2026/12/15/online-course-keep-going/).
 
 ## Resumo
 
@@ -82,7 +82,7 @@ So salvar nao garante que o registro esta ali. A cada seis meses, escolha um cur
 - Certificado e recibo: salve em PDF no dia em que chegarem, conferindo nome e data
 - Unifique nomes de arquivo e local, e a cada seis meses abra de fato para confirmar
 
-Leia tambem: Como guardar os registros de um curso em video — notas e revisao que vao alem de assistir, Como guardar os registros de aulas de ingles online — ligar as correcoes a proxima sessao, Como guardar os registros de livros digitais — reunir destaques, notas e historico de compras
+Leia tambem: Como guardar os registros de um curso em video — notas e revisao que vao alem de assistir, Como guardar os registros de aulas de ingles online — ligar as correcoes a proxima sessao, [Como guardar os registros de livros digitais — reunir destaques, notas e historico de compras](/sns-affiliate-loop/pt-br/2026/12/15/ebook-record/)
 
 ## Referências
 

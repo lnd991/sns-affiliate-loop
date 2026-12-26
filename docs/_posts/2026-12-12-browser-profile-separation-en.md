@@ -45,7 +45,7 @@ Separate root folders: "Clients," "Invoices," "Work tools" for work; "Shopping,"
 
 ## Switching habits
 
-Start by opening the work window, and close it when you are done. Before entering confidential information, confirm with the icon at the top right, and don't mix tabs in the same window. On a shared PC, sign out when you are done. During screen sharing, tabs from other profiles can appear too, so follow the screen-sharing safety checklist as well.
+Start by opening the work window, and close it when you are done. Before entering confidential information, confirm with the icon at the top right, and don't mix tabs in the same window. On a shared PC, sign out when you are done. During screen sharing, tabs from other profiles can appear too, so follow the [screen-sharing safety checklist](/sns-affiliate-loop/en/2026/12/12/screen-sharing-safety-checklist/) as well.
 
 ## What not to do
 
@@ -53,7 +53,7 @@ Sharing one OS account and thinking browser profiles alone are enough. Chrome's 
 
 ## Before deleting
 
-Deleting a Chrome profile removes bookmarks, history, and passwords from the PC. First export bookmarks to HTML and passwords by the official steps, and check the sync destination too. In Firefox, "Remove only the profile" keeps the data, while "Delete all files" cannot be undone. When returning a device, the article on securely disposing of information and removing sharing for remote work is also worth reading.
+Deleting a Chrome profile removes bookmarks, history, and passwords from the PC. First export bookmarks to HTML and passwords by the official steps, and check the sync destination too. In Firefox, "Remove only the profile" keeps the data, while "Delete all files" cannot be undone. When returning a device, the [article on securely disposing of information and removing sharing for remote work](/sns-affiliate-loop/en/2026/12/12/secure-disposal-for-remote-work/) is also worth reading.
 
 Related articles: [Separating your work phone number: a second line, a 050 number, or a dedicated device](/sns-affiliate-loop/en/2026/12/12/business-phone-number/) is also worth a look.
 

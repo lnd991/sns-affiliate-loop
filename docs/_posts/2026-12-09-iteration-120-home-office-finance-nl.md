@@ -18,12 +18,12 @@ Bij het genereren van inkomen met thuiswerk en bijwerk is inkomen- en kostenbehe
 ## Basis van inkomen- en kostenbeheer
 
 - **Inkomen vastleggen": regelmatig het inkomen van het bijwerk vastleggen, het verkoop- en inkomenspatroon begrijpen. Niet alleen omzet, maar ook winst (inkomsten - kosten) begrijpen.
-- **Kosten vastleggen": begrijp de met het bijwerk gerelateerde kosten (apparatuur, communicatiekosten, adverteringskosten, kosten etc.) (vorig artikel 115 kostenaftrek).
+- **Kosten vastleggen": begrijp de met het bijwerk gerelateerde kosten (apparatuur, communicatiekosten, adverteringskosten, kosten etc.) ([vorig artikel 115 kostenaftrek](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Winst-en-verliesberekening": maandelijks en jaarlijks winst en verlies berekenen, winstgevendheid en cashflow begrijpen.
 
 ## Financiële planning
 
-- **Initiële investeringsschatting": initiële investering om het bijwerk te starten (apparatuur, omgevingsverbetering etc.) op een geplande manier verzekeren (vorig artikel 105, 112).
+- **Initiële investeringsschatting": initiële investering om het bijwerk te starten (apparatuur, omgevingsverbetering etc.) op een geplande manier verzekeren ([vorig artikel 105](/sns-affiliate-loop/nl/2026/12/09/iteration-105-home-office-peripherals/), [112](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Kapitaaldoorstroming": hoe de inkomsten van het bijwerk door te laten stromen naar kapitaal (investering in bijwerk, levenskosten, spaargeld) plannen.
 - **Besparing en kostenbeheer": beheer de kosten van het bijwerk, elimineer onnodige kosten.
 
@@ -35,7 +35,7 @@ Bij het genereren van inkomen met thuiswerk en bijwerk is inkomen- en kostenbehe
 
 ## Fiscaal, juridisch en financieel
 
-- **Fiscale overwegingen": inkomsten en kosten van het bijwerk correct registreren, fiscale verwerking uitvoeren (vorig artikel 115 kostenaftrek).
+- **Fiscale overwegingen": inkomsten en kosten van het bijwerk correct registreren, fiscale verwerking uitvoeren ([vorig artikel 115 kostenaftrek](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Samenwerking met experts": boekhouding, belasting, juridische experts betrekken, financieel en fiscieel advies ontvangen.
 
 ## Samenvatting

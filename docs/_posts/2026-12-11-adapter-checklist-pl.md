@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy podłączasz komputer lub urządzenia peryferyjne, warto rozważyć zakup przejściówki. Przed wyborem warto sprawdzić rodzaje gniazd i zgodność urządzeń. Sprawdzanie połączeń opisuje artykuł o hubie USB-C przed zakupem, a połączenia obrazu artykuł o kablu HDMI przed zakupem.
+Gdy podłączasz komputer lub urządzenia peryferyjne, warto rozważyć zakup przejściówki. Przed wyborem warto sprawdzić rodzaje gniazd i zgodność urządzeń. Sprawdzanie połączeń opisuje artykuł o [hubie USB-C przed zakupem](/sns-affiliate-loop/pl/2026/12/11/usb-c-hub-checklist/), a połączenia obrazu artykuł o [kablu HDMI przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/).
 
 ## Co sprawdzić przed zakupem
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Vitu vinavyovunjika au vinavyo na uzito zinapotumwa, barua pepe inayoweza kukamba na kulinda ndani inahitajika. Kabla ya kutumia, ukubwa wa vitu na uzito wa kinga, njia ya kufunga kuhubiriwa. Barua pepe jumla, uthibitisho kabla ya kuingiza barua pepe, uhifadhi wa nyaraka, uthibitisho kabla ya kuingiza keshi ya nyaraka pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Vitu vinavyovunjika au vinavyo na uzito zinapotumwa, barua pepe inayoweza kukamba na kulinda ndani inahitajika. Kabla ya kutumia, ukubwa wa vitu na uzito wa kinga, njia ya kufunga kuhubiriwa. Barua pepe jumla, [uthibitisho kabla ya kuingiza barua pepe](/sns-affiliate-loop/sw/2026/12/11/envelope-checklist/), uhifadhi wa nyaraka, [uthibitisho kabla ya kuingiza keshi ya nyaraka](/sns-affiliate-loop/sw/2026/12/11/document-case-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

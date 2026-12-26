@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Thư cảm ơn là văn bản để nhớ cụ thể mình đã được giúp gì và truyền đạt lòng biết ơn về sự việc đó không chậm trễ. Trước khi bắt đầu viết, nếu liệt kê sự việc cần cảm ơn, cách ghi người nhận và thời điểm gửi thì nội dung thư và việc chuẩn bị gửi sẽ khớp nhau. Về cách dựng lời chào hỏi, bạn có thể tham khảo bài kiểm tra trước khi viết thư chào hỏi; về giấy tờ gửi kèm, bài kiểm tra trước khi viết thư gửi kèm.
+Thư cảm ơn là văn bản để nhớ cụ thể mình đã được giúp gì và truyền đạt lòng biết ơn về sự việc đó không chậm trễ. Trước khi bắt đầu viết, nếu liệt kê sự việc cần cảm ơn, cách ghi người nhận và thời điểm gửi thì nội dung thư và việc chuẩn bị gửi sẽ khớp nhau. Về cách dựng lời chào hỏi, bạn có thể tham khảo [bài kiểm tra trước khi viết thư chào hỏi](/sns-affiliate-loop/vi/2026/12/11/greeting-letter-checklist/); về giấy tờ gửi kèm, [bài kiểm tra trước khi viết thư gửi kèm](/sns-affiliate-loop/vi/2026/12/11/cover-letter-checklist/).
 
 ## Các mục cần kiểm tra trước khi viết
 

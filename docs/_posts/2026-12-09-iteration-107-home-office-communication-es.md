@@ -36,7 +36,7 @@ En una reunión en línea, las expresiones faciales y las pausas se perciben de 
 - **Compartir**: envíe los materiales a los participantes y, si es necesario, colóquelos en una unidad compartida.
 - **Fijar la fecha de la próxima reunión**: si es necesario, decida la fecha en el momento y añádala al calendario.
 
-Para el entorno de sonido de las reuniones, consulte tambié[Herramientas de comunicación para el teletrabajo: cómo elegirlas según el objetivo](/sns-affiliate-loop/es/2026/12/09/iteration-109-home-office-communication-tools/).
+Para [el entorno de sonido de las reuniones](/sns-affiliate-loop/es/2026/12/09/iteration-098-home-office-headset/), consulte tambié[Herramientas de comunicación para el teletrabajo: cómo elegirlas según el objetivo](/sns-affiliate-loop/es/2026/12/09/iteration-109-home-office-communication-tools/).
 
 ## Resumen
 

@@ -57,7 +57,7 @@ Fotografar cada tela com o smartphone evita procurar de novo os nomes dos itens.
 
 Antes do reset, confirme se o sintoma vem das configuracoes. Se nada aparece na tela, verifique a conexao do cabo de sinal e a "selecao de entrada". As mesmas etapas estao indicadas nas perguntas frequentes de suporte da BenQ (os produtos afetados estao descritos na pagina). Se a entrada apenas mudou para outro conector, nao e preciso redefinir.
 
-Quando esta escuro ou com cores estranhas, troque o cabo ou veja se o sintoma muda em outra entrada. Tambem o resquicio de imagem, parecido com queima de tela, pode nao ser so problema de configuracao. Nas perguntas frequentes da BenQ, esta explicado que o resquicio do LCD geralmente nao e permanente e que alguns modelos tem funcao de limpador de resquicios. Para a tela escura, veja o guia de verificacao quando a tela do monitor continua escura; se a conexao e a suspeita, veja o guia quando o monitor nao e reconhecido.
+Quando esta escuro ou com cores estranhas, troque o cabo ou veja se o sintoma muda em outra entrada. Tambem o resquicio de imagem, parecido com queima de tela, pode nao ser so problema de configuracao. Nas perguntas frequentes da BenQ, esta explicado que o resquicio do LCD geralmente nao e permanente e que alguns modelos tem funcao de limpador de resquicios. Para a tela escura, veja o [guia de verificacao quando a tela do monitor continua escura](/sns-affiliate-loop/pt-br/2026/12/15/monitor-too-dark/); se a conexao e a suspeita, veja o guia quando o monitor nao e reconhecido.
 
 ## Separe as configuracoes do sistema operacional das do monitor
 
@@ -75,7 +75,7 @@ Se o sintoma nao muda mesmo apos a redefinicao, ou o mesmo sintoma aparece em ou
 - Sintomas como tela que nao acende, escura ou com resquicio devem ter as causas separadas antes: entrada, cabo, configuracoes do sistema operacional
 - Apos o reset, devolva conector de entrada e configuracoes de imagem; se nada mudar, confira a orientacao de reparo do fabricante
 
-Leia tambem: O que confirmar antes de redefinir as configuracoes do teclado, O que confirmar antes de redefinir as configuracoes do microfone, O que confirmar antes de redefinir as configuracoes do mouse
+Leia tambem: O que confirmar antes de redefinir as configuracoes do teclado, [O que confirmar antes de redefinir as configuracoes do microfone](/sns-affiliate-loop/pt-br/2026/12/15/microphone-before-reset/), O que confirmar antes de redefinir as configuracoes do mouse
 
 ## Referências
 

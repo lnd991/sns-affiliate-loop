@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/bookend-checklist/
 ---
 
-Apabila menyusun semula buku di rak buku atau di atas meja, anda mungkin mempertimbangkan pelaksanaan penahan buku (bookend). Sebelum memilih, penting untuk menyemak saiz buku diletakkan dan tempat simpanan. Rujuk juga [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/2026/12/11/book-stand-checklist/) dan [semakan sebelum pelaksanaan rak fail](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Apabila menyusun semula buku di rak buku atau di atas meja, anda mungkin mempertimbangkan pelaksanaan penahan buku (bookend). Sebelum memilih, penting untuk menyemak saiz buku diletakkan dan tempat simpanan. Rujuk juga [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/ms/2026/12/11/book-stand-checklist/) dan [semakan sebelum pelaksanaan rak fail](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
 
 ## Item Semakan Sebelum Pelaksanaan
 
@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, semak sama ada condong apabila buku diletakkan. Jika condong, semak semula cara menyusun buku diletakkan dan kedudukan pemasangan.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan rak buku — semakan buku diletakkan dan tempat simpanan](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [semakan sebelum pelaksanaan tong sampah meja — semakan saiz dan tempat simpanan](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/) dan [semakan sebelum pelaksanaan penahan buku meja — cara pilih mengikut jumlah buku dan tempat simpanan](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan rak buku — semakan buku diletakkan dan tempat simpanan](/sns-affiliate-loop/ms/2026/12/11/bookshelf-checklist/), [semakan sebelum pelaksanaan tong sampah meja — semakan saiz dan tempat simpanan](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/) dan [semakan sebelum pelaksanaan penahan buku meja — cara pilih mengikut jumlah buku dan tempat simpanan](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/).
 
 ## Ringkasan
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy mocujesz papier i drobne przedmioty magnesem, łatwiej wybrać, jeśli najpierw sprawdzisz zarówno mocowane rzeczy, jak i powierzchnię. Ważne, by zobaczyć, czy mocowane rzeczy przyciąga magnes i czy powierzchnia jest metalowa. Przydatne będą też artykuły [Pinezka przed zakupem](/sns-affiliate-loop/pl/2026/12/11/push-pin-checklist/) i Tablica biała na biurko przed zakupem.
+Gdy mocujesz papier i drobne przedmioty magnesem, łatwiej wybrać, jeśli najpierw sprawdzisz zarówno mocowane rzeczy, jak i powierzchnię. Ważne, by zobaczyć, czy mocowane rzeczy przyciąga magnes i czy powierzchnia jest metalowa. Przydatne będą też artykuły [Pinezka przed zakupem](/sns-affiliate-loop/pl/2026/12/11/push-pin-checklist/) i [Tablica biała na biurko przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące sześć elementów w rzeczywistym otoczeniu
 
 Po zakupie umieść magnes na rzeczywistej powierzchni i sprawdź, czy przytrzymuje rzeczy bez przesuwania. Jeśli się przesuwają, przejrzyj stan powierzchni i położenie magnesu. Przy zdejmowaniu przytrzymaj magnes, a nie mocowane rzeczy, i przesuń go.
 
-Powiązane artykuły: [Klips magnetyczny przed zakupem](/sns-affiliate-loop/pl/2026/12/11/magnetic-clip-checklist/), [Tablica magnetyczna przed zakupem](/sns-affiliate-loop/pl/2026/12/11/magnetic-board-checklist/) i Tablica korkowa przed zakupem.
+Powiązane artykuły: [Klips magnetyczny przed zakupem](/sns-affiliate-loop/pl/2026/12/11/magnetic-clip-checklist/), [Tablica magnetyczna przed zakupem](/sns-affiliate-loop/pl/2026/12/11/magnetic-board-checklist/) i [Tablica korkowa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cork-board-checklist/).
 
 ## Podsumowanie
 

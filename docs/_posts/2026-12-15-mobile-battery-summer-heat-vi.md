@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Ở nơi đến vào mùa hè hay mép cửa sổ, pin dự phòng dễ nóng lên. Nếu nhiệt kín lại, rủi ro xuống cấp và sự cố tăng, nên xác nhận theo thứ tự: nơi đặt, sạc, khi đang dùng, dấu hiệu bất thường. Cách chọn sản phẩm được đề cập trong phần xác nhận trước khi dùng pin dự phòng.
+Ở nơi đến vào mùa hè hay mép cửa sổ, pin dự phòng dễ nóng lên. Nếu nhiệt kín lại, rủi ro xuống cấp và sự cố tăng, nên xác nhận theo thứ tự: nơi đặt, sạc, khi đang dùng, dấu hiệu bất thường. Cách chọn sản phẩm được đề cập trong phần [xác nhận trước khi dùng pin dự phòng](/sns-affiliate-loop/vi/2026/12/11/mobile-battery-checklist/).
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="Đối sách nhiệt mùa hè cho pin dự phòng xác nhận theo thứ tự: nơi đặt, sạc, khi đang dùng, dấu hiệu bất thường">
@@ -54,7 +54,7 @@ Nếu tiếp tục thao tác tải cao như định vị, game, quay video trong
 
 ## Dấu hiệu bất thường: phồng, mùi lạ, biến dạng
 
-Nếu có phồng, biến dạng, mùi lạ, đổi màu, nhiệt bất thường, ngừng sử dụng và sạc. Việc không ép hay tháo rời phần phồng cũng quan trọng. Bộ Kinh tế, Thương mại và Công nghiệp chú ý rằng có khi bị hư hại do va đập hay áp lực mạnh, và sinh nhiệt, bốc cháy sau một thời gian, nên sản phẩm bị rơi thì ngừng sử dụng. Đối sách cho thiết bị phồng được tổng hợp trong phần đối xử khi pin phồng.
+Nếu có phồng, biến dạng, mùi lạ, đổi màu, nhiệt bất thường, ngừng sử dụng và sạc. Việc không ép hay tháo rời phần phồng cũng quan trọng. Bộ Kinh tế, Thương mại và Công nghiệp chú ý rằng có khi bị hư hại do va đập hay áp lực mạnh, và sinh nhiệt, bốc cháy sau một thời gian, nên sản phẩm bị rơi thì ngừng sử dụng. Đối sách cho thiết bị phồng được tổng hợp trong phần [đối xử khi pin phồng](/sns-affiliate-loop/vi/2026/12/15/laptop-battery-swelling/).
 
 Nếu lỡ bùng cháy, NITE hướng dẫn dập bằng lượng nước lớn, và gọi 119 trong trạng thái chìm dưới nước càng nhiều càng tốt.
 

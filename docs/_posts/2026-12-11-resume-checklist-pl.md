@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy kompletowaniu dokumentów aplikacyjnych brakujące pozycje w CV zauważysz dopiero po złożeniu. Jeśli najpierw ustalisz pozycje i obchodzenie się ze zdjęciem, ograniczysz poprawki. Dokument ze szczegółową historią pracy opisuje artykuł o życiorysie zawodowym przed zakupem, a przechowywanie dokumentów aplikacyjnych artykuł o koszulce na dokumenty przed zakupem.
+Przy kompletowaniu dokumentów aplikacyjnych brakujące pozycje w CV zauważysz dopiero po złożeniu. Jeśli najpierw ustalisz pozycje i obchodzenie się ze zdjęciem, ograniczysz poprawki. Dokument ze szczegółową historią pracy opisuje [artykuł o życiorysie zawodowym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/work-history-checklist/), a przechowywanie dokumentów aplikacyjnych [artykuł o koszulce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/).
 
 ## Co sprawdzić przed przygotowaniem
 

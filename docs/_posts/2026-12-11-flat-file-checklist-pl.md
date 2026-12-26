@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli chcesz przechowywać dokumenty jako gruby plik, łatwiej wybrać, gdy najpierw sprawdzisz mechanizm wiązania i sztywność okładki. Płaski mechanizm wiązania polega na wciśnięciu dokumentów ułożonych w stos, więc najpierw ustal grubość i zakres dokumentów, a potem szukaj pasującego produktu. Powiązane wskazówki zebrano także w artykułach o segregatorze przed zakupem i o koszulce z okładką przed zakupem.
+Jeśli chcesz przechowywać dokumenty jako gruby plik, łatwiej wybrać, gdy najpierw sprawdzisz mechanizm wiązania i sztywność okładki. Płaski mechanizm wiązania polega na wciśnięciu dokumentów ułożonych w stos, więc najpierw ustal grubość i zakres dokumentów, a potem szukaj pasującego produktu. Powiązane wskazówki zebrano także w artykułach o [segregatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/) i o koszulce z okładką przed zakupem.
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zamknięciu mechanizmu sprawdź, czy dokumenty nie wysuwają się, gdy podniesiesz teczkę za grzbiet. Jeśli okładka się wygina, rozdziel wpinane kartki i sprawdź, czy szerokość grzbietu nie jest przekroczona. Warto też sprawdzić, czy opis na grzbiecie jest czytelny, gdy teczka stoi na półce — później łatwiej ją odnaleźć.
 
-Powiązane artykuły: teczka listowa przed zakupem, teczka wiązana sznurkiem przed zakupem i teczka z kieszeniami przed zakupem.
+Powiązane artykuły: [teczka listowa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/letter-file-checklist/), [teczka wiązana sznurkiem przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-book-checklist/) i [teczka z kieszeniami przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pocket-file-checklist/).
 
 ## Podsumowanie
 

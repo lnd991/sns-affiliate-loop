@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Faili la barua lina jalada gumu linaloshika nyaraka kati yake, hivyo mgongo unakuwa na unene. Ukitanguliza kukamata nyaraka utakazoweka, kisha ulinganisha idadi ya vigawanyo na ugumu wa jalada, kuchagua kunakuwa rahisi. Ukiangalia hadi nyaraka zitakavyogawanywa na kama unene wake unaingia kwenye upana wa mgongo, jitihada ya kubadilisha baadaye inapungua. Njia za kuhifadhi zenye matumizi yanayofanana zimekusanywa pia kwenye ukaguzi kabla ya kununua boksi la faili na ukaguzi kabla ya kununua kesi ya nyaraka. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Faili la barua lina jalada gumu linaloshika nyaraka kati yake, hivyo mgongo unakuwa na unene. Ukitanguliza kukamata nyaraka utakazoweka, kisha ulinganisha idadi ya vigawanyo na ugumu wa jalada, kuchagua kunakuwa rahisi. Ukiangalia hadi nyaraka zitakavyogawanywa na kama unene wake unaingia kwenye upana wa mgongo, jitihada ya kubadilisha baadaye inapungua. Njia za kuhifadhi zenye matumizi yanayofanana zimekusanywa pia kwenye [ukaguzi kabla ya kununua boksi la faili](/sns-affiliate-loop/sw/2026/12/11/file-box-checklist/) na [ukaguzi kabla ya kununua kesi ya nyaraka](/sns-affiliate-loop/sw/2026/12/11/document-case-checklist/). Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kununua
 

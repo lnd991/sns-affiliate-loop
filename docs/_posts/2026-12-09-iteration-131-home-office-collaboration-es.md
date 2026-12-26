@@ -29,7 +29,7 @@ En el trabajo en casa y en las actividades paralelas realizadas desde casa, la c
 
 ## Integración del entorno doméstico y la colaboración en equipo
 
-- **Entorno doméstico y colaboración**: integrar el entorno en casa (véase también Diseño integral del entorno de trabajo en casa) con la colaboración en equipo para apoyar el trabajo conjunto.
+- **Entorno doméstico y colaboración**: integrar el entorno en casa (véase también [Diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) con la colaboración en equipo para apoyar el trabajo conjunto.
 - **Gestión del tiempo y colaboración**: integrar la gestión del tiempo (véase también [Gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) con la colaboración para lograr una colaboración eficiente.
 
 ## Resumen

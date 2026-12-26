@@ -62,7 +62,7 @@ O carimbo de tempo é a tecnologia que prova a existência dos dados em certo mo
 
 ## Ao digitalizar o contrato em papel
 
-Ao transformar o contrato de papel em dados, também não jogue logo o original. Confira no arquivo digitalizado resolução, orientação e páginas faltando, e se quer buscar texto, gere PDF com OCR. Como na digitalização de recibos, o importante é decidir qual, papel ou dado, fica como original. O procedimento veja também em "Digitalização de recibos".
+Ao transformar o contrato de papel em dados, também não jogue logo o original. Confira no arquivo digitalizado resolução, orientação e páginas faltando, e se quer buscar texto, gere PDF com OCR. Como na digitalização de recibos, o importante é decidir qual, papel ou dado, fica como original. O procedimento veja também em "[Digitalização de recibos](/sns-affiliate-loop/pt-br/2026/12/15/receipt-digitization/)".
 
 Nos requisitos de guarda fiscal, o Q&A da Agência Tributária do Japão explica os requisitos dos dados de transação eletrônica pelos pontos "garantia de autenticidade" e "garantia de visibilidade". Autenticidade se refere a carimbo de tempo e histórico de correções e exclusões; visibilidade, à disponibilidade de monitor e impressora e à função de busca. Os requisitos da sua categoria de declaração se confirmam na informação oficial.
 
@@ -70,11 +70,11 @@ Nos requisitos de guarda fiscal, o Q&A da Agência Tributária do Japão explica
 
 A causa de ficar difícil achar após digitalizar é mais a variação de nomes que os requisitos de guarda. Defina uma regra que junte data, destinatário, nome do contrato e estado, como "2026-12-15_NomeDoCliente_ContratoDeDelegacao_VersaoAssinada.pdf". Não sobrescreva versões; mantenha a revisada como arquivo separado. Guarde na nuvem e no disco local e confira periodicamente se restaura.
 
-A conferência ao guardar o contrato em papel está reunida em "Conferências antes de guardar o contrato".
+A conferência ao guardar o contrato em papel está reunida em "[Conferências antes de guardar o contrato](/sns-affiliate-loop/pt-br/2026/12/11/contract-checklist/)".
 
 ## Gere a tabela resumo para gerir renovações e prazos
 
-Contrato não termina ao guardar. Com nome do contrato, destinatário, data de assinatura, prazo, data de renovação e local de guarda em uma tabela, reduza esquecimentos de renovação e de prazo de rescisão. A conferência antes da renovação está organizada em "O que conferir antes de renovar o contrato". Em dúvida, considere consultar especialista sobre a própria validade do contrato.
+Contrato não termina ao guardar. Com nome do contrato, destinatário, data de assinatura, prazo, data de renovação e local de guarda em uma tabela, reduza esquecimentos de renovação e de prazo de rescisão. A conferência antes da renovação está organizada em "[O que conferir antes de renovar o contrato](/sns-affiliate-loop/pt-br/2026/12/15/contract-renewal-check/)". Em dúvida, considere consultar especialista sobre a própria validade do contrato.
 
 ## Resumo
 

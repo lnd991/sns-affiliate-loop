@@ -47,7 +47,7 @@ Trước hết, bằng vải mềm khô, quét bụi mặt trên và trong khay 
 
 ## Lau bằng vải vắt kỹ
 
-Lấy bụi xong, lau khay bằng vải thấm nước vắt kỹ. Không phun chất tẩy hay nước trực tiếp vào khay hay phích cắm, thấm vào vải. Khi dùng chất tẩy trung tính, lau nước để lấy phần còn lại. Không để lại giọt nước ở chân phích cắm hay cổng cắm ổ, phơi khô hoàn toàn rồi mới trả lại. Khi chọn khay cũng vậy, hãy lấy "dễ lau dọn" ở Xác nhận trước khi đưa khay cáp vào sử dụng làm vật liệu phán đoán.
+Lấy bụi xong, lau khay bằng vải thấm nước vắt kỹ. Không phun chất tẩy hay nước trực tiếp vào khay hay phích cắm, thấm vào vải. Khi dùng chất tẩy trung tính, lau nước để lấy phần còn lại. Không để lại giọt nước ở chân phích cắm hay cổng cắm ổ, phơi khô hoàn toàn rồi mới trả lại. Khi chọn khay cũng vậy, hãy lấy "dễ lau dọn" ở [Xác nhận trước khi đưa khay cáp vào sử dụng](/sns-affiliate-loop/vi/2026/12/11/cable-tray-checklist/) làm vật liệu phán đoán.
 
 ## Kiểm tra bất thường của phích cắm và ổ
 

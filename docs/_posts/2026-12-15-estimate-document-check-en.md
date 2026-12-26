@@ -51,11 +51,11 @@ Check whether subtotals and tax amounts are separated by rate, and whether reduc
 
 ## Check payment terms, delivery date and the connection to the contract
 
-Check the payment due date, payment method, who bears transfer fees, delivery date and delivery format, and see whether they conflict with the contract or purchase order. Under the Freelance Act, the ordering party must state the transaction terms at the time of order and pay remuneration by the agreed due date. Put orally agreed terms back into the quotation or email. For what to do when amounts don't match, Reproposing when an estimate doesn't fit is also useful.
+Check the payment due date, payment method, who bears transfer fees, delivery date and delivery format, and see whether they conflict with the contract or purchase order. Under the Freelance Act, the ordering party must state the transaction terms at the time of order and pay remuneration by the agreed due date. Put orally agreed terms back into the quotation or email. For what to do when amounts don't match, [Reproposing when an estimate doesn't fit](/sns-affiliate-loop/en/2026/12/15/iteration-169-business-quote-mismatch/) is also useful.
 
 ## Keep a record of approval
 
-Keep an approved quotation as a PDF, together with the approval message and purchase order. When a revision comes out, don't delete the old one; distinguish it by number or date. When the invoice arrives, match the quotation number, amount and scope, and inquire before paying if something differs. The check items on the invoice side are gathered in Checking invoice documents.
+Keep an approved quotation as a PDF, together with the approval message and purchase order. When a revision comes out, don't delete the old one; distinguish it by number or date. When the invoice arrives, match the quotation number, amount and scope, and inquire before paying if something differs. The check items on the invoice side are gathered in [Checking invoice documents](/sns-affiliate-loop/en/2026/12/15/invoice-document-check/).
 
 ## Summary
 
@@ -63,7 +63,7 @@ Keep an approved quotation as a PDF, together with the approval message and purc
 - Ask about ambiguous items before approving, and keep the answer in writing
 - Carry the quotation number and version through to invoice reconciliation
 
-Also worth reading: [Checking a work manual document — verifying version, steps, figures and terms before distribution], [Checking a rate card document — aligning units, tax, scope and version], [Checking a trade name document — finding variations in how your business name is written]
+Also worth reading: [Checking a work manual document — verifying version, steps, figures and terms before distribution](/sns-affiliate-loop/en/2026/12/15/work-manual-document-check/), [Checking a rate card document — aligning units, tax, scope and version](/sns-affiliate-loop/en/2026/12/15/rate-card-document-check/), [Checking a trade name document — finding variations in how your business name is written](/sns-affiliate-loop/en/2026/12/15/trade-name-document-check/)
 
 ## References
 

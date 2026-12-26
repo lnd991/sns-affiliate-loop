@@ -67,11 +67,11 @@ Khi không có con trỏ, nhấp chuột phải Start để mở Device Manager,
 - Mã 43: Báo vấn đề và dừng → cài lại
 - Mã 22: Vô hiệu → bật
 
-Driver cập nhật bằng "Update driver" hay Windows Update, và nếu không cải thiện thì uninstall rồi thực hiện "Scan for hardware changes". Nếu cùng triệu chứng ở tổng thể thiết bị USB, trước tiên xác nhận bài khi thiết bị USB không được nhận diện.
+Driver cập nhật bằng "Update driver" hay Windows Update, và nếu không cải thiện thì uninstall rồi thực hiện "Scan for hardware changes". Nếu cùng triệu chứng ở tổng thể thiết bị USB, trước tiên xác nhận bài [khi thiết bị USB không được nhận diện](/sns-affiliate-loop/vi/2026/12/15/usb-device-not-recognized/).
 
 ## Tách nguyên nhân bằng máy khác, chuột khác
 
-Thử cùng chuột ở máy khác. Nếu cũng không chạy ở đó thì bản thân chuột, nếu chạy thì phía PC. Ngược lại, thử chuột khác ở PC hiện tại, nếu chạy thì chuột ban đầu, nếu không chạy thì phán đoán phía PC. Nếu có con trỏ nhưng đứt quãng hay bay, ở "Settings > Bluetooth & devices > Mouse" xác nhận tốc độ pointer hay "Enhance pointer precision", và chi tiết xem bài khi chuột đứt quãng. Nếu bàn phím cũng không phản ứng, cả bài khi bàn phím không được nhận diện cùng xem.
+Thử cùng chuột ở máy khác. Nếu cũng không chạy ở đó thì bản thân chuột, nếu chạy thì phía PC. Ngược lại, thử chuột khác ở PC hiện tại, nếu chạy thì chuột ban đầu, nếu không chạy thì phán đoán phía PC. Nếu có con trỏ nhưng đứt quãng hay bay, ở "Settings > Bluetooth & devices > Mouse" xác nhận tốc độ pointer hay "Enhance pointer precision", và chi tiết xem bài [khi chuột đứt quãng](/sns-affiliate-loop/vi/2026/12/15/mouse-disconnects/). Nếu bàn phím cũng không phản ứng, cả bài khi bàn phím không được nhận diện cùng xem.
 
 ## Tóm tắt
 
@@ -81,7 +81,7 @@ Thử cùng chuột ở máy khác. Nếu cũng không chạy ở đó thì bả
 - So sánh bằng máy khác, chuột khác, và tách bản thân hay phía PC
 - Trước khi hỏi, ghi lại triệu chứng, việc đã thử, mã lỗi
 
-Các bài đọc kèm: Trình tự xác nhận khi micro không được nhận diện — tách lần lượt thiết bị vào, quyền, ứng dụng, driver.
+Các bài đọc kèm: [Trình tự xác nhận khi micro không được nhận diện — tách lần lượt thiết bị vào, quyền, ứng dụng, driver](/sns-affiliate-loop/vi/2026/12/15/microphone-not-detected/).
 
 ## Tài liệu tham khảo
 

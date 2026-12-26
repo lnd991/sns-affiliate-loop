@@ -19,7 +19,7 @@ Dalam kerja di rumah dan kerja sampingan, pengurusan kualiti kerja rumah adalah 
 
 - **Penetapan Standard Kualiti": standard kualiti kerja jelaskan, takrifkan jangkaan keputusan. Standard kualiti berbeza mengikut sifat kerja dan khidmat.
 - **Semakan Kualiti": untuk mengesahkan kualiti kerja tetapkan senarai semak atau proses. Semakan kualiti laksanakan mengikut fasa kerja.
-- **Gelang Balik Maklum Balas": keputusan semakan kualiti maklum balas, pantulkan ke penambahbaikan (artikel sebelum ini 123 produktiviti dan kualiti).
+- **Gelang Balik Maklum Balas": keputusan semakan kualiti maklum balas, pantulkan ke penambahbaikan ([artikel sebelum ini 123 produktiviti dan kualiti](/sns-affiliate-loop/ms/2026/12/09/iteration-123-home-office-productivity/)).
 
 ## Pengurusan Kualiti Kerja Rumah
 
@@ -29,8 +29,8 @@ Dalam kerja di rumah dan kerja sampingan, pengurusan kualiti kerja rumah adalah 
 
 ## Integrasi Persekitaran Rumah dan Pengurusan Kualiti
 
-- **Persekitaran dan Kualiti": persekitaran rumah (artikel sebelum ini 122 rekabentuk keseluruhan) dan pengurusan kualiti integrasikan, susun persekitaran yang menjamin kualiti.
-- **Masa dan Kualiti": pengurusan masa (artikel sebelum ini 108 pengurusan masa) dan pengurusan kualiti integrasikan, laksanakan penjaminan kualiti tanpa beban.
+- **Persekitaran dan Kualiti": persekitaran rumah ([artikel sebelum ini 122 rekabentuk keseluruhan](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/)) dan pengurusan kualiti integrasikan, susun persekitaran yang menjamin kualiti.
+- **Masa dan Kualiti": pengurusan masa ([artikel sebelum ini 108 pengurusan masa](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/)) dan pengurusan kualiti integrasikan, laksanakan penjaminan kualiti tanpa beban.
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao acertar cantos de papel ou madeira, decidir antes o escopo do que vai lixar e com qual granulação começar evita hesitação. Escolha a granulação na ordem de ir da mais grossa para a mais fina; lixar removendo o pó no meio do caminho torna o trabalho mais fácil de continuar. Para o que colocar embaixo, veja também a verificação antes de comprar uma base de corte; para traçar linhas e definir o alcance, veja também a verificação antes de comprar uma régua.
+Ao acertar cantos de papel ou madeira, decidir antes o escopo do que vai lixar e com qual granulação começar evita hesitação. Escolha a granulação na ordem de ir da mais grossa para a mais fina; lixar removendo o pó no meio do caminho torna o trabalho mais fácil de continuar. Para o que colocar embaixo, veja também [a verificação antes de comprar uma base de corte](/sns-affiliate-loop/pt-br/2026/12/11/cutting-mat-checklist/); para traçar linhas e definir o alcance, veja também [a verificação antes de comprar uma régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/).
 
 ## Itens a confirmar antes da compra
 

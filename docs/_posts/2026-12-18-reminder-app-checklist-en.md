@@ -40,7 +40,7 @@ A reminder's purpose is not to ring but to get you to act. The more often they r
 
 Two weeks in, look at what share of reminders led to action. If it is below 50%, reduce the number or separate out only the important ones.
 
-See also: choosing a task management app, choosing automation tools for routine work, and choosing focus apps.
+See also: [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [choosing automation tools for routine work](/sns-affiliate-loop/en/2026/12/17/work-automation-tools-checklist/), and [choosing focus apps](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a task management app, choosing automation tools for routine 
 - Check repeat and advance-notification settings
 - Check the action rate after two weeks and decide what to cut
 
-Also worth reading: choosing business card management
+Also worth reading: [choosing business card management](/sns-affiliate-loop/en/2026/12/18/business-card-app-checklist/)
 
 ## References
 

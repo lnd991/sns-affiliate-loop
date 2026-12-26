@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07FTG84SW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si va a utilizar un smartphone para grabar o transmitir, es posible que considere introducir un gimbal para smartphone. Antes de elegirlo, es importante comprobar el tamaño del smartphone que se va a montar y el método de conexión. En cuanto al método de grabación con fijación, consulte también [Comprobaciones antes de introducir un trípode para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-tripod-checklist/) y, en cuanto al entorno de grabación con ordenador, consulte también la webcam para el trabajo desde casa. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a utilizar un smartphone para grabar o transmitir, es posible que considere introducir un gimbal para smartphone. Antes de elegirlo, es importante comprobar el tamaño del smartphone que se va a montar y el método de conexión. En cuanto al método de grabación con fijación, consulte también [Comprobaciones antes de introducir un trípode para smartphone](/sns-affiliate-loop/es/2026/12/11/smartphone-tripod-checklist/) y, en cuanto al entorno de grabación con ordenador, consulte también la [webcam para el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-092-home-office-webcam/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

@@ -59,7 +59,7 @@ Before pasting source text that contains confidential or personal information in
 - Go back to the source tables to reconcile numbers, dates, and units
 - Check how confidential information is handled before pasting, and back important texts with primary sources
 
-For the drafting stage, see the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/). For a review after polishing, the AI writing revision check is also worth reading.
+For the drafting stage, see the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/). For a review after polishing, [the AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/) is also worth reading.
 
 ## References
 

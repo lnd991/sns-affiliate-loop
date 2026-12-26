@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Al llevar documentos, hay situaciones en las que se quiere elegir algo que se cierre para que el contenido no se desparrame. En un archivador de carpeta, la facilidad de uso depende de si coinciden el tipo de cierre y la presencia de separadores internos. Para agrupar documentos finos, consulte la comprobación antes de introducir una funda transparente; para guardar muchos, consulte también la [comprobación antes de introducir una caja para documentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al llevar documentos, hay situaciones en las que se quiere elegir algo que se cierre para que el contenido no se desparrame. En un archivador de carpeta, la facilidad de uso depende de si coinciden el tipo de cierre y la presencia de separadores internos. Para agrupar documentos finos, consulte [la comprobación antes de introducir una funda transparente](/sns-affiliate-loop/es/2026/12/11/clear-holder-checklist/); para guardar muchos, consulte también la [comprobación antes de introducir una caja para documentos](/sns-affiliate-loop/es/2026/12/11/document-case-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de introducirlo
 

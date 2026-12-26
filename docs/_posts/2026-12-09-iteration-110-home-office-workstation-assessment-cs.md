@@ -18,7 +18,7 @@ Dlouhodobá práce za stolem při práci z domova, když není nastavení optim�
 ## Kontrolní seznam hodnocení pracovní stanice
 
 - **Výška stolu**: ověřte, zda v sezení jsou lokty zhruba 90 stupňů. Šrouby u nohou stolu jemně doladí výšku. Pokud jsou lokty příliš nízko, zvednou se ramena, pokud příliš vysoko, visí paže.
-- **Pozice monitoru": horní okraj monitoru na výšku pohledu nebo mírně níže. Monitorová ruka (předchozí článek 086) umožňuje flexibilnější nastavení výšky. Vzdálenost očí od monitoru 50-80 cm je doporučována.
+- **Pozice monitoru": horní okraj monitoru na výšku pohledu nebo mírně níže. Monitorová ruka ([předchozí článek 086](/sns-affiliate-loop/cs/2026/12/09/iteration-086-home-office-monitor-arm/)) umožňuje flexibilnější nastavení výšky. Vzdálenost očí od monitoru 50-80 cm je doporučována.
 - **Nastavení židle": ověřte výšku židle tak, aby kolena byla zhruba 90 stupňů. Podložka pod krčník nebo role podporuje přirozenou křivku zad. Výška opěrek paží tak, aby lokty byly v klidu.
 - **Umístění nohou": když paty dotýkají podlahu, kolena jsou zhruba 90 stupňů, podporuje se oběh krve. Když paty nesahají podlahu, použijte podnožek (footrest), aby kolena neklesla pod svou výšku.
 - **Pozice klávesnice a myši": klávesnici umístěte před tělo, myš do intuitivní polohy vedle klávesnice. Opěrka zápěstí (předchozí článek 103) pak podporuje, aby se zápěstí nevisela.

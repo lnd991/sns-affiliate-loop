@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas selesai guna, lap sama ada habuk terkumpul di kawasan berdekatan. Jika habuk kembali, sedut ringan dengan penyedut sebelum meniup. Apabila muncung tercabut, pasang semula sebelum menggunakan.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan penusuk jarum — semakan keadaan guna dan pengendalian hujung](/sns-affiliate-loop/2026/12/11/awl-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan penusuk jarum — semakan keadaan guna dan pengendalian hujung](/sns-affiliate-loop/ms/2026/12/11/awl-checklist/).
 
 ## Ringkasan
 

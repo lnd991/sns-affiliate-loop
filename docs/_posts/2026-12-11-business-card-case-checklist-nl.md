@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/business-card-case-checklist/
 ---
 
-Vóór de keuze van een visitekaarthouder is het belangrijk de op te bergen visitekaartjes en de opslagplaats te controleren. Raadpleeg voor bestelling van visitekaartjes de [bestelprocedure van zakelijke visitekaartjes](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/), en voor documentopslag de [controle vóór invoering van documentkoffer](/sns-affiliate-loop/2026/12/11/document-case-checklist/).
+Vóór de keuze van een visitekaarthouder is het belangrijk de op te bergen visitekaartjes en de opslagplaats te controleren. Raadpleeg voor bestelling van visitekaartjes de [bestelprocedure van zakelijke visitekaartjes](/sns-affiliate-loop/nl/2026/12/11/business-card-ordering-checklist/), en voor documentopslag de [controle vóór invoering van documentkoffer](/sns-affiliate-loop/2026/12/11/document-case-checklist/).
 
 ## Controlepunten vóór invoering
 

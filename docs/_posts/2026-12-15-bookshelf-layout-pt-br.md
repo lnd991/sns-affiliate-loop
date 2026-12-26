@@ -43,15 +43,15 @@ Coloque uma lona na frente da estante e tire todos os livros. Ao mesmo tempo, me
 
 ## Divida os níveis pela frequência de uso
 
-Ao recolocar, divida não pelo conteúdo do livro, mas por "quantas vezes por semana abre". Materiais de uso diário nos níveis alcançáveis em pé, sem esforço; livros mensais em cima ou embaixo; os que quase não abrem, em caixa, para outro lugar. A orientação de estações de trabalho da OSHA também indica colocar equipamentos de uso frequente ao alcance e não acumular coisas sob a área de trabalho. Empilhar livros sob o desk foge dessa regra. Para reescolher a própria estante, veja também "Conferências antes de comprar a estante".
+Ao recolocar, divida não pelo conteúdo do livro, mas por "quantas vezes por semana abre". Materiais de uso diário nos níveis alcançáveis em pé, sem esforço; livros mensais em cima ou embaixo; os que quase não abrem, em caixa, para outro lugar. A orientação de estações de trabalho da OSHA também indica colocar equipamentos de uso frequente ao alcance e não acumular coisas sob a área de trabalho. Empilhar livros sob o desk foge dessa regra. Para reescolher a própria estante, veja também "[Conferências antes de comprar a estante](/sns-affiliate-loop/pt-br/2026/12/11/bookshelf-checklist/)".
 
 ## Pesados nos níveis de baixo, deixe livre a direção da queda
 
-A estante é alta e o conteúdo é pesado. Livros e pastas pesados ficam nos níveis de baixo, sem concentrar para um lado. A NITE alerta sobre a prevenção de acidentes com móveis e mostra casos como crianças que sobem em gaveteiros e caem. Se houver cadeira ou desk logo na frente da estante, uma queda vai direto para a pessoa. Ao usar suportes de fixação ou barras de pressão, confira a estrutura da parede e as instruções do fabricante; em imóvel alugado, consulte a administradora. A decisão da fixação está reunida em "Conferências antes de prevenir queda da estante".
+A estante é alta e o conteúdo é pesado. Livros e pastas pesados ficam nos níveis de baixo, sem concentrar para um lado. A NITE alerta sobre a prevenção de acidentes com móveis e mostra casos como crianças que sobem em gaveteiros e caem. Se houver cadeira ou desk logo na frente da estante, uma queda vai direto para a pessoa. Ao usar suportes de fixação ou barras de pressão, confira a estrutura da parede e as instruções do fabricante; em imóvel alugado, consulte a administradora. A decisão da fixação está reunida em "[Conferências antes de prevenir queda da estante](/sns-affiliate-loop/pt-br/2026/12/15/bookshelf-tip-prevention/)".
 
 ## Defina a distância do desk e a passagem
 
-A estante fica fora do trajeto de recuar a cadeira e levantar. Posição que obriga a empurrar a cadeira a cada retirada não se mantém. Deixe na frente da estante largura para ficar de pé e agachar. Confira também não bloquear tomadas e cabos. Para reduzir itens sobre o desk, veja também "Organização do desk no trabalho remoto".
+A estante fica fora do trajeto de recuar a cadeira e levantar. Posição que obriga a empurrar a cadeira a cada retirada não se mantém. Deixe na frente da estante largura para ficar de pé e agachar. Confira também não bloquear tomadas e cabos. Para reduzir itens sobre o desk, veja também "[Organização do desk no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-087-home-office-desk-organization/)".
 
 ## Deixe espaço da parede para facilitar a limpeza
 

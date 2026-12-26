@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli po zakończeniu rozmowy zakrywasz kamerę, warto rozważyć osłonkę na kamerę internetową. Przed wyborem ważne jest sprawdzenie montażu i sposobu otwierania. O sprawdzaniu kamery przeczytasz w artykule o kamerze internetowej w pracy zdalnej, a o obchodzeniu się z informacjami w artykule o bezpieczeństwie informacji w pracy zdalnej.
+Jeśli po zakończeniu rozmowy zakrywasz kamerę, warto rozważyć osłonkę na kamerę internetową. Przed wyborem ważne jest sprawdzenie montażu i sposobu otwierania. O sprawdzaniu kamery przeczytasz w artykule o kamerze internetowej w pracy zdalnej, a o obchodzeniu się z informacjami w artykule o [bezpieczeństwie informacji w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-075-home-office-security/).
 
 ## Co sprawdzić przed zakupem
 

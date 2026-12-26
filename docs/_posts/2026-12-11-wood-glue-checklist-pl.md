@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy łączeniu drewnianych desek lub listew warto najpierw ustalić, co będzie klejone i gdzie oraz jak nałożyć klej – wtedy praca przebiega sprawniej. O sprawdzaniu miejsca nakładania i docisku przeczytasz w artykule o sprawdzaniu przed wdrożeniem klejów w sztyfcie, a o wstępnym mocowaniu łączonych elementów – w artykule o sprawdzaniu przed wdrożeniem taśmy dwustronnej. Ponieważ efekt zależy od tego, co dzieje się między nałożeniem kleju a unieruchomieniem elementów, uwzględnij także czas schnięcia i pielęgnację narzędzi.
+Przy łączeniu drewnianych desek lub listew warto najpierw ustalić, co będzie klejone i gdzie oraz jak nałożyć klej – wtedy praca przebiega sprawniej. O sprawdzaniu miejsca nakładania i docisku przeczytasz w artykule o sprawdzaniu przed wdrożeniem [klejów w sztyfcie](/sns-affiliate-loop/pl/2026/12/11/glue-stick-checklist/), a o wstępnym mocowaniu łączonych elementów – w artykule o sprawdzaniu przed wdrożeniem [taśmy dwustronnej](/sns-affiliate-loop/pl/2026/12/11/double-sided-tape-checklist/). Ponieważ efekt zależy od tego, co dzieje się między nałożeniem kleju a unieruchomieniem elementów, uwzględnij także czas schnięcia i pielęgnację narzędzi.
 
 ## Co sprawdzić przed użyciem
 

@@ -41,7 +41,7 @@ Seat degradation splits into several phenomena: cushion sinking, fabric fuzzing,
 
 The biggest burden is sitting in the same spot in the same direction for a long time. Unevenness like only the back half of the seat sinking or one side thinning comes from habits in how you sit.
 
-In the U.S. Occupational Safety and Health Administration (OSHA) chair guidance, the ideal is for the seat to support most of your thighs without the back of the knees or the front edge pressing. Supporting your feet on the floor or a footrest and sitting deep into the backrest keeps your weight from gathering at one point. On working posture, OSHA also recommends not staying in the same posture, adjusting the chair often, and standing up to walk from time to time. How to match height and depth is covered in detail in the article on chair seat position.
+In the U.S. Occupational Safety and Health Administration (OSHA) chair guidance, the ideal is for the seat to support most of your thighs without the back of the knees or the front edge pressing. Supporting your feet on the floor or a footrest and sitting deep into the backrest keeps your weight from gathering at one point. On working posture, OSHA also recommends not staying in the same posture, adjusting the chair often, and standing up to walk from time to time. How to match height and depth is covered in detail in [the article on chair seat position](/sns-affiliate-loop/en/2026/12/15/chair-seat-layout/).
 
 ## Don't let dirt and friction accumulate
 

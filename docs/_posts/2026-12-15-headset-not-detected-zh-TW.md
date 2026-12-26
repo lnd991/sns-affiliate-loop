@@ -70,7 +70,7 @@ affiliate_advertiser: "Catchy"
 - 藍牙重新配對，確認應用程式的麥克風權限與輸入裝置
 - 哪台 PC 都不辨識時懷疑裝置端，向製造商詢問
 
-耳機麥克風的選擇可參考「居家工作的耳機麥克風選擇」，USB 連接的切分可參考「USB 裝置無法辨識時」，會議前的聲音確認可參考「Web 會議的聲音檢查」。
+耳機麥克風的選擇可參考「[居家工作的耳機麥克風選擇](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-098-home-office-headset/)」，USB 連接的切分可參考「[USB 裝置無法辨識時](/sns-affiliate-loop/zh-tw/2026/12/15/usb-device-not-recognized/)」，會議前的聲音確認可參考「[Web 會議的聲音檢查](/sns-affiliate-loop/zh-tw/2026/12/11/iteration-144-web-meeting-audio-check/)」。
 
 ## 參考資料
 

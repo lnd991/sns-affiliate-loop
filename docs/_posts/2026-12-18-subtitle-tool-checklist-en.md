@@ -40,7 +40,7 @@ Choosing subtitles by ease of editing rather than by accurate transcription redu
 
 On the first video, time the whole sequence: recognize, correct, export. If correction takes long, reduce it with term registration and templates, and aim to halve it from the second video on.
 
-See also: choosing a meeting transcription app, choosing free apps for video design, and choosing a screen recording tool.
+See also: [choosing a meeting transcription app](/sns-affiliate-loop/en/2026/12/16/meeting-transcription-apps-checklist/), [choosing free apps for video design](/sns-affiliate-loop/en/2026/12/16/video-design-free-apps-checklist/), and [choosing a screen recording tool](/sns-affiliate-loop/en/2026/12/16/screen-recording-free-tools-checklist/).
 
 ## Summary
 

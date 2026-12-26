@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy mocujesz dokumenty podczas pracy, czasem rozważa się zakup podkładki z klipsem. Przed wyborem warto sprawdzić zakres i rozmiar mocowanych dokumentów. Przechowywanie dokumentów opisuje artykuł o pudle na dokumenty przed zakupem, a sposoby łączenia dokumentów artykuł o segregatorze przed zakupem.
+Gdy mocujesz dokumenty podczas pracy, czasem rozważa się zakup podkładki z klipsem. Przed wyborem warto sprawdzić zakres i rozmiar mocowanych dokumentów. Przechowywanie dokumentów opisuje artykuł o [pudle na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/), a sposoby łączenia dokumentów artykuł o [segregatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 

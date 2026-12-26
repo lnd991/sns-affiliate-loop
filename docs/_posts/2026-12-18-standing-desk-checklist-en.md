@@ -40,7 +40,7 @@ A standing desk is a tool for breaking up sitting. Choose by weight capacity, he
 
 Two weeks in, record how many times you switch between standing and sitting. Start with 2–3 times a day, and once used to it, split by time of day.
 
-See also: a work environment with a smartphone and external keyboard, app combinations for getting work done on a smartphone, and choosing focus apps.
+See also: [a work environment with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/), and [choosing focus apps](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: a work environment with a smartphone and external keyboard, app combin
 - Use presets to reduce the effort of switching
 - Record switch counts for two weeks
 
-Also worth reading: deciding when to replace
+Also worth reading: [deciding when to replace](/sns-affiliate-loop/en/2026/12/18/laptop-replacement-checklist/)
 
 ## References
 

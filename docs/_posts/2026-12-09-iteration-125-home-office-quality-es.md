@@ -29,8 +29,8 @@ En el trabajo en casa del teletrabajo y los trabajos secundarios, la gestión de
 
 ## El entorno en casa y la gestión de calidad
 
-- **Entorno y calidad**: Integre el entorno en casa (consulte también el diseño integral del entorno de trabajo en el teletrabajo) y la gestión de calidad, y cree un entorno que garantice la calidad.
-- **Tiempo y calidad**: Integre la gestión del tiempo (consulte también la gestión del tiempo en el teletrabajo) y la gestión de calidad, y garantice la calidad sin forzarla.
+- **Entorno y calidad**: Integre el entorno en casa (consulte también [el diseño integral del entorno de trabajo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) y la gestión de calidad, y cree un entorno que garantice la calidad.
+- **Tiempo y calidad**: Integre la gestión del tiempo (consulte también [la gestión del tiempo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-108-home-office-scheduling/)) y la gestión de calidad, y garantice la calidad sin forzarla.
 
 ## Resumen
 

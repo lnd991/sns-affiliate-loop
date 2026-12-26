@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli tekst napisany na tablicy po wytarciu pozostaje blady, trudniej czyta się kolejne zapiski. Wygoda użytkowania gąbki zależy od tego, czy materiał powierzchni ścierającej i kształt uchwytu są dopasowane. O przygotowaniu tablicy przeczytasz w artykule o sprawdzaniu przed wdrożeniem tablicy białej biurkowej, a o narzędziach do pisania – w artykule [Marker do tablicy białej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/whiteboard-marker-checklist/).
+Jeśli tekst napisany na tablicy po wytarciu pozostaje blady, trudniej czyta się kolejne zapiski. Wygoda użytkowania gąbki zależy od tego, czy materiał powierzchni ścierającej i kształt uchwytu są dopasowane. O przygotowaniu tablicy przeczytasz w artykule o sprawdzaniu przed wdrożeniem [tablicy białej biurkowej](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/), a o narzędziach do pisania – w artykule [Marker do tablicy białej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/whiteboard-marker-checklist/).
 
 ## Co sprawdzić przed zakupem
 

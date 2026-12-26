@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/book-light-checklist/
 ---
 
-Wanneer u invoering van een leeslamp overweegt, is het vóór de keuze belangrijk de montageplaats en de helderheidsregeling te controleren. Naar de positie van het boek raadpleeg ook de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/2026/12/11/book-stand-checklist/). Voor het idee van de verlichting van het hele bureau zie de [bureausverlichting bij thuiswerk](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/).
+Wanneer u invoering van een leeslamp overweegt, is het vóór de keuze belangrijk de montageplaats en de helderheidsregeling te controleren. Naar de positie van het boek raadpleeg ook de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/nl/2026/12/11/book-stand-checklist/). Voor het idee van de verlichting van het hele bureau zie de [bureausverlichting bij thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Controlepunten vóór invoering
 

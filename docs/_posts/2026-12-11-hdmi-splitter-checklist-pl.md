@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz zwiększyć liczbę urządzeń wyświetlających obraz na ekranie, warto rozważyć zakup rozdzielacza HDMI. Przed wyborem dobrze jest najpierw sprawdzić podłączane urządzenia i liczbę wyjść. Przygotowanie kabli opisuje [kabel HDMI przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/), a przełączanie urządzeń artykuł o przełączniku KVM przed zakupem.
+Gdy chcesz zwiększyć liczbę urządzeń wyświetlających obraz na ekranie, warto rozważyć zakup rozdzielacza HDMI. Przed wyborem dobrze jest najpierw sprawdzić podłączane urządzenia i liczbę wyjść. Przygotowanie kabli opisuje [kabel HDMI przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/), a przełączanie urządzeń artykuł o [przełączniku KVM przed zakupem](/sns-affiliate-loop/pl/2026/12/11/kvm-switch-checklist/).
 
 ## Co sprawdzić przed zakupem
 

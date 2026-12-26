@@ -18,12 +18,12 @@ Apabila memperolehi pendapatan dalam kerja di rumah dan kerja sampingan, penguru
 ## Asas Pengurusan Pendapatan dan Perbelanjaan
 
 - **Penjejakan Pendapatan": secara berkala jejakkan pendapatan kerja sampingan, fahami corak jualan dan pendapatan. Bukan jualan semata, tetapi keuntungan (pendapatan - perbelanjaan) fahami.
-- **Penjejakan Perbelanjaan": fahami perbelanjaan berkaitan kerja sampingan (peralatan, kos komunikasi, kos iklan, perbelanjaan dll.) (artikel sebelum ini 115 perbelanjaan boleh dapat potongan cukai).
+- **Penjejakan Perbelanjaan": fahami perbelanjaan berkaitan kerja sampingan (peralatan, kos komunikasi, kos iklan, perbelanjaan dll.) ([artikel sebelum ini 115 perbelanjaan boleh dapat potongan cukai](/sns-affiliate-loop/ms/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Kiraan Untung Rugi": bulanan dan tahunan kira untung rugi, fahami keuntungan dan aliran tunai.
 
 ## Perancangan Kewangan
 
-- **Anggaran Pelaburan Awal": pelaburan awal untuk memulakan kerja sampingan (peralatan, penambahbaikan persekitaran dll.) secara berancang pastikan (artikel sebelum ini 105, 112).
+- **Anggaran Pelaburan Awal": pelaburan awal untuk memulakan kerja sampingan (peralatan, penambahbaikan persekitaran dll.) secara berancang pastikan (artikel sebelum ini [105](/sns-affiliate-loop/ms/2026/12/09/iteration-105-home-office-peripherals/), [112](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Peralihan Dana": bagaimana untuk mengalihkan pendapatan kerja sampingan ke dana (pelaburan kerja sampingan, perbelanjaan hidupan, simpanan) rancangkan.
 - **Penjimatan dan Pengurusan Perbelanjaan": urus perbelanjaan kerja sampingan, nyahakan perbelanjaan yang tidak perlu.
 
@@ -35,7 +35,7 @@ Apabila memperolehi pendapatan dalam kerja di rumah dan kerja sampingan, penguru
 
 ## Cukai, Undang-Undang dan Kewangan
 
-- **Pertimbangan Cukai": pendapatan dan perbelanjaan kerja sampingan rekodkan dengan betul, laksanakan pemprosesan cukai (artikel sebelum ini 115 perbelanjaan boleh dapat potongan cukai).
+- **Pertimbangan Cukai": pendapatan dan perbelanjaan kerja sampingan rekodkan dengan betul, laksanakan pemprosesan cukai ([artikel sebelum ini 115 perbelanjaan boleh dapat potongan cukai](/sns-affiliate-loop/ms/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Kerjasama dengan Pakar": perakaunan, cukai, undang-undang pakar libatkan, dapatkan nasihat kewangan dan cukai.
 
 ## Ringkasan

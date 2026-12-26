@@ -56,7 +56,7 @@ Chỉ lặp cùng một bài luyện thì cảm giác tiến bộ sẽ nhạt đ
 
 ## Ghi lại "điều đã làm được" bằng bản ghi 1 dòng
 
-Cuối mỗi lần học, viết 1 dòng gồm ngày, việc đã làm, và 1 điều đã làm được. Thay đổi nhỏ như "câu mà tuần trước nghe không ra thì nay nghe ra được" là đủ. Có bản ghi thì khi cảm thấy không tiến bộ, bạn có thể xem lại những gì thực sự tích lũy. Cách ghi bản ghi được tóm tắt trong bài kiểm tra khi ghi lại thời gian học. Cũng là một phương án khi dùng tài liệu có thể xem danh sách những điều làm được, như danh sách Can-do của Eiken, để xác nhận vị trí hiện tại mỗi vài tháng một lần.
+Cuối mỗi lần học, viết 1 dòng gồm ngày, việc đã làm, và 1 điều đã làm được. Thay đổi nhỏ như "câu mà tuần trước nghe không ra thì nay nghe ra được" là đủ. Có bản ghi thì khi cảm thấy không tiến bộ, bạn có thể xem lại những gì thực sự tích lũy. Cách ghi bản ghi được tóm tắt trong bài [kiểm tra khi ghi lại thời gian học](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/). Cũng là một phương án khi dùng tài liệu có thể xem danh sách những điều làm được, như danh sách Can-do của Eiken, để xác nhận vị trí hiện tại mỗi vài tháng một lần.
 
 ## Khi đứt quãng, đừng quay về số 0
 

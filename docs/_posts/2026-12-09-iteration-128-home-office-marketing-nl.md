@@ -24,13 +24,13 @@ Marketing en klantenwerving bij thuiswerk voor bijwerk zijn onmisbaar voor de gr
 ## Methoden van klantenwerving
 
 - **Online klantenwerving": overweeg online klantenwerving zoals website, blog, SNS, advertenties. Online klantenwerving is bij thuiswerk mogelijk.
-- **Verwijzingen en netwerk": benut verwijzingen en uw netwerk, streef naar vertrouwensgebaseerde klantenwerving (vorig artikel 127 klantenondersteuning).
-- **Contentmarketing": lever nuttige informatie, bouw merkherkenning en vertrouwen op (vorig artikel 119 informatieverzameling en marktonderzoek).
+- **Verwijzingen en netwerk": benut verwijzingen en uw netwerk, streef naar vertrouwensgebaseerde klantenwerving ([vorig artikel 127 klantenondersteuning](/sns-affiliate-loop/nl/2026/12/09/iteration-127-home-office-client/)).
+- **Contentmarketing": lever nuttige informatie, bouw merkherkenning en vertrouwen op ([vorig artikel 119 informatieverzameling en marktonderzoek](/sns-affiliate-loop/nl/2026/12/09/iteration-119-home-office-research/)).
 
 ## Integratie van marketing met de thuisomgeving
 
-- **Thuisomgeving en marketing": integreer de thuisomgeving (vorig artikel 122 totaal ontwerp) en marketing, ondersteun marketingactiviteiten.
-- **Tijdbeheer en marketing": integreer tijdbeheer (vorig artikel 108 tijdbeheer) en marketing, realiseer duurzame marketingactiviteiten.
+- **Thuisomgeving en marketing": integreer de thuisomgeving ([vorig artikel 122 totaal ontwerp](/sns-affiliate-loop/nl/2026/12/09/iteration-122-home-office-environment/)) en marketing, ondersteun marketingactiviteiten.
+- **Tijdbeheer en marketing": integreer tijdbeheer ([vorig artikel 108 tijdbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-108-home-office-scheduling/)) en marketing, realiseer duurzame marketingactiviteiten.
 
 ## Samenvatting
 

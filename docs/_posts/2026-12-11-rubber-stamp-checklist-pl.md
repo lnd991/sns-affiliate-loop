@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy wielokrotnie stawiasz ten sam odcisk na dokumentach, pieczątka gumowa oszczędza pracy. Łatwość stawiania odcisku zależy od tego, jak trzyma się uchwyt i jak łatwo uzupełnić tusz. Podkładka do stawiania pieczątek opisana jest w artykule o macie do pieczątek przed zakupem, a obchodzenie się z tuszem w artykule o tuszu do pieczątek przed zakupem.
+Gdy wielokrotnie stawiasz ten sam odcisk na dokumentach, pieczątka gumowa oszczędza pracy. Łatwość stawiania odcisku zależy od tego, jak trzyma się uchwyt i jak łatwo uzupełnić tusz. Podkładka do stawiania pieczątek opisana jest w [artykule o macie do pieczątek przed zakupem](/sns-affiliate-loop/pl/2026/12/11/seal-mat-checklist/), a obchodzenie się z tuszem w [artykule o tuszu do pieczątek przed zakupem](/sns-affiliate-loop/pl/2026/12/11/seal-ink-checklist/).
 
 ## Co sprawdzić przed zakupem
 

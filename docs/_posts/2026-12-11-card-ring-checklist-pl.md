@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz nosić karty razem, jednym z rozwiązań jest połączenie ich na kółku. Przed zakupem sprawdź, czy rozmiar otworów w kartach pasuje do średnicy kółka. Do przechowywania spinaczy i drobiazgów służy [pudełko na spinacze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clip-case-checklist/), a do spinania pliku papierów klips podwójny przed zakupem — to inne sposoby łączenia.
+Gdy chcesz nosić karty razem, jednym z rozwiązań jest połączenie ich na kółku. Przed zakupem sprawdź, czy rozmiar otworów w kartach pasuje do średnicy kółka. Do przechowywania spinaczy i drobiazgów służy [pudełko na spinacze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clip-case-checklist/), a do spinania pliku papierów [klips podwójny przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-clip-checklist/) — to inne sposoby łączenia.
 
 ## Punkty do sprawdzenia przed zakupem
 

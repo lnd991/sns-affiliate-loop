@@ -35,7 +35,7 @@ A tradução por IA muitas vezes devolve texto natural em gramática. Porém, le
 
 ## Fluência não é prova de correção
 
-Como a saída da tradução por IA costura frases plausíveis a partir das palavras vizinhas, mesmo ao acrescentar complementos que não estavam no original ou ao derrubar condições, o resultado fica suave. Quanto mais natural parece ao leitor, mais fácil deixar passar o erro. Por isso, em vez de reler só a tradução repetidamente, separe a tarefa de correspondência com o original. Até onde a pessoa confere por uso está organizado em "Como dividir o uso da tradução por IA".
+Como a saída da tradução por IA costura frases plausíveis a partir das palavras vizinhas, mesmo ao acrescentar complementos que não estavam no original ou ao derrubar condições, o resultado fica suave. Quanto mais natural parece ao leitor, mais fácil deixar passar o erro. Por isso, em vez de reler só a tradução repetidamente, separe a tarefa de correspondência com o original. Até onde a pessoa confere por uso está organizado em ["Como dividir o uso da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-when-to-use/).
 
 ## Decida primeiro os pontos a olhar
 
@@ -67,7 +67,7 @@ Correspondência frase por frase, copiando os elementos do original para a tradu
 
 ## Ataque os pontos fracos com outra tradução
 
-A retrotradução, traduzir a mesma frase de volta ao idioma original, expõe com facilidade desvios de sentido. Porém, como a retrotradução comete o mesmo tipo de troca, não prova correção: use apenas como auxílio de descoberta e decida no final pelo original. Em ferramentas que fixam termos, configure o glossário para a mesma palavra não vacilar. A documentação do Azure Translator apresenta tradução de documentos mantendo o layout e o Custom Translator, que cria sistema próprio com memória de tradução. Ainda que as ferramentas melhorem, a correspondência original-tradução permanece. O procedimento detalhado de conferência está em "Procedimento de conferência da tradução por IA".
+A retrotradução, traduzir a mesma frase de volta ao idioma original, expõe com facilidade desvios de sentido. Porém, como a retrotradução comete o mesmo tipo de troca, não prova correção: use apenas como auxílio de descoberta e decida no final pelo original. Em ferramentas que fixam termos, configure o glossário para a mesma palavra não vacilar. A documentação do Azure Translator apresenta tradução de documentos mantendo o layout e o Custom Translator, que cria sistema próprio com memória de tradução. Ainda que as ferramentas melhorem, a correspondência original-tradução permanece. O procedimento detalhado de conferência está em ["Procedimento de conferência da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-review-check/).
 
 ## Resumo
 
@@ -76,7 +76,7 @@ A retrotradução, traduzir a mesma frase de volta ao idioma original, expõe co
 - Registre os erros classificados em "inversão, omissão, acréscimo, termos e formato"
 - Use a retrotradução como auxílio e decida pelo original
 
-Para preparar o original antes de passar, veja "Checklist de conferência antes de usar tradução por IA".
+Para preparar o original antes de passar, veja ["Checklist de conferência antes de usar tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/12/ai-translation-review-checklist/).
 
 Leia também: Encontrar erros nas atas com IA — procedimento para comparar decisões, números, nomes e negações com o original
 

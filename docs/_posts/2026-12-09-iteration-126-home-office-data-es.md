@@ -25,12 +25,12 @@ En el trabajo desde casa, incluido el trabajo secundario desde casa, los datos l
 
 - **Registro de los datos laborales**: registre los conocimientos y resultados obtenidos en el trabajo y acumúlelos como conocimiento (véase también la [gestión de la información y del conocimiento en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Gestión de datos de clientes y proyectos**: gestione sistemáticamente la información relativa a clientes y proyectos para garantizar el cumplimiento normativo y la eficiencia del trabajo.
-- **Gestión de datos financieros**: gestione el aspecto financiero de los datos laborales e integre la contabilización de gastos (véase también el registro de gastos y los trámites de facturación de los autónomos) y la gestión de fondos (véase también la gestión de ingresos y gastos y la planificación financiera en el trabajo secundario).
+- **Gestión de datos financieros**: gestione el aspecto financiero de los datos laborales e integre la contabilización de gastos (véase también [el registro de gastos y los trámites de facturación de los autónomos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/)) y la gestión de fondos (véase también [la gestión de ingresos y gastos y la planificación financiera en el trabajo secundario](/sns-affiliate-loop/es/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Integración de datos y trabajo
 
-- **Datos y diseño del trabajo**: integre la gestión de datos y el diseño del trabajo (véase también la productividad y la calidad en el teletrabajo) para aprovechar al máximo los datos.
-- **Entorno y datos**: integre el entorno en casa (véase también el diseño integral del entorno de trabajo en el teletrabajo) y la gestión de datos para aumentar la eficiencia en el trabajo con los datos.
+- **Datos y diseño del trabajo**: integre la gestión de datos y el diseño del trabajo (véase también [la productividad y la calidad en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-123-home-office-productivity/)) para aprovechar al máximo los datos.
+- **Entorno y datos**: integre el entorno en casa (véase también [el diseño integral del entorno de trabajo en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)) y la gestión de datos para aumentar la eficiencia en el trabajo con los datos.
 
 ## Resumen
 

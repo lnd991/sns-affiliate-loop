@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When you connect devices by wire, the length of a LAN cable and its routing affect usability. Before choosing one, it is important to check the distance between the devices you will connect and where you will place them. For checking your connection, please also refer to Home office line selection and Wi-Fi, and for other cables, [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/).
+When you connect devices by wire, the length of a LAN cable and its routing affect usability. Before choosing one, it is important to check the distance between the devices you will connect and where you will place them. For checking your connection, please also refer to [Home office line selection and Wi-Fi](/sns-affiliate-loop/en/2026/12/09/iteration-139-home-office-network/), and for other cables, [USB-C cable before you buy](/sns-affiliate-loop/en/2026/12/11/usb-c-cable-checklist/).
 
 ## Before you buy: what to check
 

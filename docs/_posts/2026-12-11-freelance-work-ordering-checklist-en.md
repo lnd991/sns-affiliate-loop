@@ -17,7 +17,7 @@ When outsourcing website production, design, writing, video production, and simi
 
 ## Confirm the premise of the outsourcing
 
-First, clarify the purpose of the work you are ordering and the deliverables. For website production and improvement, see [What to check before making a website for a side business](/sns-affiliate-loop/en/2026/12/09/iteration-141-home-office-hp/), and for planning content to publish, see [How to proceed with content marketing](/sns-affiliate-loop/en/2026/12/09/iteration-132-home-office-content-marketing/) as well. How to proceed on the side that receives work as a side business is covered in How to start a side business.
+First, clarify the purpose of the work you are ordering and the deliverables. For website production and improvement, see [What to check before making a website for a side business](/sns-affiliate-loop/en/2026/12/09/iteration-141-home-office-hp/), and for planning content to publish, see [How to proceed with content marketing](/sns-affiliate-loop/en/2026/12/09/iteration-132-home-office-content-marketing/) as well. How to proceed on the side that receives work as a side business is covered in [How to start a side business](/sns-affiliate-loop/en/2026/12/09/iteration-118-home-office-side-business/).
 
 ## Items to organize before ordering
 
@@ -38,7 +38,7 @@ In your request, briefly state the purpose, deliverables, requirements, approxim
 
 ## Checks while work is in progress
 
-Once production begins, check the deliverables at each milestone and communicate within the deadline whether revisions are needed. If additional work arises, confirm its impact on cost and deadline before requesting it. For organizing transactions and records, also refer to Freelance expense posting and invoicing procedures.
+Once production begins, check the deliverables at each milestone and communicate within the deadline whether revisions are needed. If additional work arises, confirm its impact on cost and deadline before requesting it. For organizing transactions and records, also refer to [Freelance expense posting and invoicing procedures](/sns-affiliate-loop/en/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Summary
 

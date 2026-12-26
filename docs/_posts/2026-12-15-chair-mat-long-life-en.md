@@ -69,7 +69,7 @@ When laying it, don't overlap it; make it completely flat. When not in use, stor
 
 ## In winter, also check condensation underneath
 
-The air under a mat stagnates and condensation forms easily. If your desk is near a window or wall, check for water droplets when you lift it. If you find any, wipe them and dry it completely before putting it back. The procedure for humidity under the desk is summarized in dealing with condensation and mold under the desk.
+The air under a mat stagnates and condensation forms easily. If your desk is near a window or wall, check for water droplets when you lift it. If you find any, wipe them and dry it completely before putting it back. The procedure for humidity under the desk is summarized in [dealing with condensation and mold under the desk](/sns-affiliate-loop/en/2026/12/15/under-desk-condensation/).
 
 ## Summary
 
@@ -80,7 +80,7 @@ The air under a mat stagnates and condensation forms easily. If your desk is nea
 - Dry the floor under the mat, and wipe up spills immediately
 - Let a rolled mat flatten slowly in a warm room before use
 
-Also worth reading: maintaining a storage rack for a long life (wipe, tighten, support, dry, in that order), [Making a chair seat last — reviewing how you sit, cleaning, and environment in order](/sns-affiliate-loop/en/2026/12/15/chair-seat-long-life/)
+Also worth reading: [maintaining a storage rack for a long life (wipe, tighten, support, dry, in that order)](/sns-affiliate-loop/en/2026/12/15/storage-rack-long-life/), [Making a chair seat last — reviewing how you sit, cleaning, and environment in order](/sns-affiliate-loop/en/2026/12/15/chair-seat-long-life/)
 
 ## References
 

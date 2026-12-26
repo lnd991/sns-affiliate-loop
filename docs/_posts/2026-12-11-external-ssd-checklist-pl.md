@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy przygotowujesz miejsce na dane robocze, warto rozważyć zewnętrzny SSD. Przed wyborem sprawdź złącza i zakres danych do zapisania. Procedurę tworzenia kopii opisuje artykuł o kopii zapasowej i odzyskiwaniu danych na PC, a sieciowe miejsce zapisu artykuł o domowym NAS przed zakupem.
+Gdy przygotowujesz miejsce na dane robocze, warto rozważyć zewnętrzny SSD. Przed wyborem sprawdź złącza i zakres danych do zapisania. Procedurę tworzenia kopii opisuje artykuł o [kopii zapasowej i odzyskiwaniu danych na PC](/sns-affiliate-loop/pl/2026/12/09/iteration-081-home-office-backup/), a sieciowe miejsce zapisu artykuł o [domowym NAS przed zakupem](/sns-affiliate-loop/pl/2026/12/11/home-nas-backup-checklist/).
 
 ## Co sprawdzić przed zakupem
 

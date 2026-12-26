@@ -43,7 +43,7 @@ There are three points to read from this.
 | Timing for job changes | Moving during high-growth years pays off |
 | Starting side work | Check how well starting side work in your twenties suits you |
 
-You may also find these useful: age-wage curve data, designing learning with a smartphone, and judging the market timing for starting a side business.
+You may also find these useful: [age-wage curve data](/sns-affiliate-loop/en/2026/12/17/age-wage-curve-data/), [designing learning with a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), and [judging the market timing for starting a side business](/sns-affiliate-loop/en/2026/12/16/job-market-timing-side-business/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ You may also find these useful: age-wage curve data, designing learning with a s
 - The gender gap is the smallest at 6.1 thousand yen
 - Younger workers should look at wages by growth rate
 
-Also worth reading: mobility of part-time work
+Also worth reading: [mobility of part-time work](/sns-affiliate-loop/en/2026/12/18/parttime-mobility-data/)
 
 ## References
 

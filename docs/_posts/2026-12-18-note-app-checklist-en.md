@@ -40,7 +40,7 @@ Notes are valuable not when written and forgotten but when they can be found lat
 
 Two weeks after starting, test whether you can find notes by search. If many can't be found, fix how you tag; every three months, clean up unused folders.
 
-See also: choosing a task management app, choosing free cloud storage, and app combinations for getting work done on a smartphone.
+See also: [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [choosing free cloud storage](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/), and [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a task management app, choosing free cloud storage, and app c
 - Choose on four axes: search, hierarchy, attachments, export
 - Check findability after two weeks, tidy every three months
 
-Also worth reading: free PDF tools
+Also worth reading: [free PDF tools](/sns-affiliate-loop/en/2026/12/18/pdf-tool-checklist/)
 
 ## References
 

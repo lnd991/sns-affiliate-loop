@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Al pegar papeles, puede plantearse usar un pegamento en barra. Antes de elegirlo, conviene comprobar el alcance de lo que va a pegar y dónde lo colocará. Para marcar después de pegar, consulte también las comprobaciones antes de comprar cinta adhesiva de enmascarar, y para tomar notas que se pegan, [las comprobaciones antes de comprar notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al pegar papeles, puede plantearse usar un pegamento en barra. Antes de elegirlo, conviene comprobar el alcance de lo que va a pegar y dónde lo colocará. Para marcar después de pegar, consulte también [las comprobaciones antes de comprar cinta adhesiva de enmascarar](/sns-affiliate-loop/es/2026/12/11/masking-tape-checklist/), y para tomar notas que se pegan, [las comprobaciones antes de comprar notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

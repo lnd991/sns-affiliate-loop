@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%BC%E3%83%97%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-Se você usa fita no dia a dia, pode considerar a compra de um dispensador de fita. Antes de escolher, é importante confirmar o escopo das fitas a usar e o local onde colocar. Para agrupar documentos, veja também a verificação antes de comprar um fichário; para colar recados, veja também a verificação antes de comprar blocos adesivos.
+Se você usa fita no dia a dia, pode considerar a compra de um dispensador de fita. Antes de escolher, é importante confirmar o escopo das fitas a usar e o local onde colocar. Para agrupar documentos, veja também [a verificação antes de comprar um fichário](/sns-affiliate-loop/pt-br/2026/12/11/binder-checklist/); para colar recados, veja também [a verificação antes de comprar blocos adesivos](/sns-affiliate-loop/pt-br/2026/12/11/sticky-notes-checklist/).
 
 ## Itens a confirmar antes da compra
 

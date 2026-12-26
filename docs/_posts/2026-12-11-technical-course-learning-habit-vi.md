@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi học khóa kỹ thuật hay khóa học trực tuyến trong lúc làm việc tại nhà, nếu xác nhận trước thời gian học và cách triển khai tài liệu thì sẽ khó bị dừng giữa chừng. Ở đây, tôi sắp xếp các mục cần kiểm tra trước khi đăng ký học và cách ghi chép khi tiếp tục. Về cách sắp xếp thời gian học, bạn có thể tham khảo bài về kế hoạch học khi làm việc tại nhà.
+Khi học khóa kỹ thuật hay khóa học trực tuyến trong lúc làm việc tại nhà, nếu xác nhận trước thời gian học và cách triển khai tài liệu thì sẽ khó bị dừng giữa chừng. Ở đây, tôi sắp xếp các mục cần kiểm tra trước khi đăng ký học và cách ghi chép khi tiếp tục. Về cách sắp xếp thời gian học, bạn có thể tham khảo [bài về kế hoạch học khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Các mục cần kiểm tra trước khi đăng ký học
 

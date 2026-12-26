@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W materiałach do nauki zdarza się zapisywać słówka do zapamiętania czerwonymi literami i zasłaniać je czerwoną folią. Przed zakupem łatwiej wybrać, jeśli sprawdzimy, jaki zakres chcemy zasłaniać i czy rozmiar folii pasuje do materiałów pod ręką. O sposobach zasłaniania tekstu przeczytasz w artykule o fiszkach, a o zaznaczaniu kolorem w artykule o zakreślaczu.
+W materiałach do nauki zdarza się zapisywać słówka do zapamiętania czerwonymi literami i zasłaniać je czerwoną folią. Przed zakupem łatwiej wybrać, jeśli sprawdzimy, jaki zakres chcemy zasłaniać i czy rozmiar folii pasuje do materiałów pod ręką. O sposobach zasłaniania tekstu przeczytasz w [artykule o fiszkach](/sns-affiliate-loop/pl/2026/12/11/flashcard-checklist/), a o zaznaczaniu kolorem w [artykule o zakreślaczu](/sns-affiliate-loop/pl/2026/12/11/highlighter-checklist/).
 
 ## Co sprawdzić przed zakupem
 

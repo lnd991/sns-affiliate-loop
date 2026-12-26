@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A0%B1%E5%91%8A%E6%9B%B8&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Ao resumir e comunicar o resultado de uma investigação, uma estrutura definida de relatório não deixa o leitor em dúvida. Definir antes se a conclusão vem primeiro ou se a fundamentação vem depois facilita a escrita. Para o registro da reunião, veja também o guia da ata; para a forma de proposta, veja o guia da proposta.
+Ao resumir e comunicar o resultado de uma investigação, uma estrutura definida de relatório não deixa o leitor em dúvida. Definir antes se a conclusão vem primeiro ou se a fundamentação vem depois facilita a escrita. Para o registro da reunião, veja também [o guia da ata](/sns-affiliate-loop/pt-br/2026/12/11/minutes-checklist/); para a forma de proposta, veja [o guia da proposta](/sns-affiliate-loop/pt-br/2026/12/11/proposal-checklist/).
 
 ## Itens a confirmar antes de escrever
 

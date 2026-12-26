@@ -65,7 +65,7 @@ Se todas as gavetas pesam no mesmo ponto, suspeite do corpo do móvel. Desk incl
 - Aperte os parafusos igualmente aos poucos; peças quebradas se buscam nas do fabricante
 - Em todos os níveis, revise o nivelamento do corpo e o estado do piso
 
-Para arrumar o desk, veja "Ambiente de trabalho no trabalho remoto"; para revisar a postura, "Postura no trabalho remoto".
+Para arrumar o desk, veja "[Ambiente de trabalho no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)"; para revisar a postura, "[Postura no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/)".
 
 Leia também: Conferências quando o fluxo de ar do desk para — veja na ordem: saída de ar, móveis e ventilação, [Conferências quando o tapete do desk escorrega — revise tampo, verso e objetos](/sns-affiliate-loop/pt-br/2026/12/15/desk-mat-sliding/), Conferências ao ajustar cortina e persiana no desk na janela — veja na ordem: luz, tela e horário
 

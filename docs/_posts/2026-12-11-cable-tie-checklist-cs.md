@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/cable-tie-checklist/
 ---
 
-Když svazujete kabely pod stolem, můžete zvažovat zavenení kabelové pásky. Před výběrem je důležité ověřit rozsah kabelů k seskupení a volbu délky. Pro upevnění kabelů se podívejte na [kontrolu před zavenením kabelového držáku](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/), pro uložení kabelů na [kontrolu před zavenením kabelového boxu](/sns-affiliate-loop/2026/12/11/cable-box-checklist/).
+Když svazujete kabely pod stolem, můžete zvažovat zavenení kabelové pásky. Před výběrem je důležité ověřit rozsah kabelů k seskupení a volbu délky. Pro upevnění kabelů se podívejte na [kontrolu před zavenením kabelového držáku](/sns-affiliate-loop/cs/2026/12/11/cable-holder-checklist/), pro uložení kabelů na [kontrolu před zavenením kabelového boxu](/sns-affiliate-loop/cs/2026/12/11/cable-box-checklist/).
 
 ## Položky kontroly před zavenením
 

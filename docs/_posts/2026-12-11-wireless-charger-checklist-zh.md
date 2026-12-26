@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=wireless%20charger&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-准备只需将智能手机放在上面即可充电的环境时，确认支持的设备和摆放位置很重要。导入前，请确认要充电的设备和电源的取法。关于线缆充电，也请参考USB-C充电器的导入前确认；关于外出时的充电，也请参考移动电源的导入前确认。本文章包含联盟广告（产品链接）。
+准备只需将智能手机放在上面即可充电的环境时，确认支持的设备和摆放位置很重要。导入前，请确认要充电的设备和电源的取法。关于线缆充电，也请参考[USB-C充电器的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/usb-charger-checklist/)；关于外出时的充电，也请参考[移动电源的导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/mobile-battery-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前的确认项目
 

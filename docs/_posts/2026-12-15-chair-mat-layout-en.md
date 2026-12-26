@@ -37,7 +37,7 @@ We tend to think a chair mat is done once laid. But when the chair or desk posit
 
 Placement starts with measuring how far the chair actually moves. In addition to where you sit, include the distance you pull back when standing up, the distance you slide sideways, and rotation. If an edge lands where your feet go, you keep stepping on a step, so keep it separate from the caster area.
 
-For orientation, if the chair moves mostly forward and back, run the long side along that direction. Tuck the front edge under the desk and extend the back edge far enough that the casters stay on it at the furthest pull-back. Sit, pull, turn, and check that you don't fall off the edge. How to choose the size is organized in the chair mat pre-purchase check.
+For orientation, if the chair moves mostly forward and back, run the long side along that direction. Tuck the front edge under the desk and extend the back edge far enough that the casters stay on it at the furthest pull-back. Sit, pull, turn, and check that you don't fall off the edge. How to choose the size is organized in [the chair mat pre-purchase check](/sns-affiliate-loop/en/2026/12/11/chair-mat-checklist/).
 
 ## Check floor material and caster compatibility
 
@@ -63,7 +63,7 @@ For symptoms you notice after placing it, use the table below to narrow the loca
 - Run the long side along the direction of movement; front edge under the desk, back edge to the furthest pull-back
 - Judge over-slipperiness and over-heaviness separately from the match between mat surface and casters
 
-Taking photos lets you compare after changing chairs. If changing casters, see also the pre-change check for chair casters. The Korean and Turkish versions of the chair mat article cover the same content.
+Taking photos lets you compare after changing chairs. If changing casters, see also [the pre-change check for chair casters](/sns-affiliate-loop/en/2026/12/12/chair-caster-wheels-checklist/). The Korean and Turkish versions of the chair mat article cover the same content.
 
 ## References
 

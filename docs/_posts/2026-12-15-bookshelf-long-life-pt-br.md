@@ -35,7 +35,7 @@ A estante de livros é mobília que se usa por anos após colocar. Além de tira
 
 ## Primeiro, confirme o material e as especificações
 
-No início, confira nas instruções e na tabela de especificações o material e o acabamento de prateleiras, fundo e estrutura. Mesmo madeira, madeira maciça, compensado e aglomerado diferem na fraqueza à água. Se a superfície é laminada ou pintada, mudam também os detergentes possíveis. A Sanwa Supply explica em informações de produto as características de material e pintura dos móveis. Em dúvida, anote o modelo e consulte o fabricante. Os itens antes da compra estão reunidos em "Conferências antes de comprar a estante".
+No início, confira nas instruções e na tabela de especificações o material e o acabamento de prateleiras, fundo e estrutura. Mesmo madeira, madeira maciça, compensado e aglomerado diferem na fraqueza à água. Se a superfície é laminada ou pintada, mudam também os detergentes possíveis. A Sanwa Supply explica em informações de produto as características de material e pintura dos móveis. Em dúvida, anote o modelo e consulte o fabricante. Os itens antes da compra estão reunidos em "[Conferências antes de comprar a estante](/sns-affiliate-loop/pt-br/2026/12/11/bookshelf-checklist/)".
 
 ## A poeira começa pela limpeza seca
 
@@ -49,7 +49,7 @@ Prateleiras de madeira incham e entortam com umidade, e presilhas enferrujam se 
 
 Livros e materiais pesados embaixo, sem pendurar para um lado da prateleira. Se a prateleira curva, o fundo solta ou o conjunto balança, tire os livros e confira. Estantes de montagem podem afrouxar parafusos com o uso. Para reapertar, tire todos os livros, peça ajuda para segurar e aperte aos poucos em ordem diagonal. A IKEA informa que móveis balançantes às vezes voltam com pequenos consertos e ajustes. Siga as indicações do manual para não alargar os furos com força demais.
 
-A facilidade de queda também merece conferência junto. A NITE (organização de avaliação de produtos) publicou vídeo recriando acidentes de crianças que sobem em gaveteiros e caem, e pede que objetos que podem tombar fiquem fora do alcance de crianças e que se confira no manual o uso seguro e o que não fazer. A posição e a fixação da estante estão organizadas em "Conferências antes de prevenir queda da estante".
+A facilidade de queda também merece conferência junto. A NITE (organização de avaliação de produtos) publicou vídeo recriando acidentes de crianças que sobem em gaveteiros e caem, e pede que objetos que podem tombar fiquem fora do alcance de crianças e que se confira no manual o uso seguro e o que não fazer. A posição e a fixação da estante estão organizadas em "[Conferências antes de prevenir queda da estante](/sns-affiliate-loop/pt-br/2026/12/15/bookshelf-tip-prevention/)".
 
 ## Revise por estação
 

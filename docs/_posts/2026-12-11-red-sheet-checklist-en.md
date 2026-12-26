@@ -39,7 +39,7 @@ Lay the sheet over the material you have and see whether the text you want to hi
 - After buying, lay it over the material and see whether the text you want to hide becomes unreadable
 - If anything remains visible, shift the position or double the layer
 
-Related articles: Checking when looking for free learning materials — looking at the scope of "free" and the terms of use
+Related articles: [Checking when looking for free learning materials — looking at the scope of "free" and the terms of use](/sns-affiliate-loop/en/2026/12/15/iteration-166-learn-free-materials/)
 
 ## References
 

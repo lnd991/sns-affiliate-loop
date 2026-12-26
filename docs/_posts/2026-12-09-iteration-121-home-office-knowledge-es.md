@@ -23,14 +23,14 @@ La información y el conocimiento que se manejan en el teletrabajo y en el traba
 
 ## Métodos de gestión del conocimiento
 
-- **Notas de aprendizaje**: el contenido aprendido se registra como notas o documentos y se acumula como conocimiento. Se deja registrado, como registro, el contenido tratado en el artículo sobre los hábitos de aprendizaje.
+- **Notas de aprendizaje**: el contenido aprendido se registra como notas o documentos y se acumula como conocimiento. Se deja registrado, como registro, el contenido tratado en el [artículo sobre los hábitos de aprendizaje](/sns-affiliate-loop/es/2026/12/09/iteration-114-home-office-learning/).
 - **Compartir conocimientos**: compartir con el equipo o la comunidad el conocimiento aprendido y los conocimientos adquiridos sobre el trabajo conduce a su reutilización y a la emergencia de nuevas ideas.
 - **Sistematización**: el conocimiento se organiza de forma sistemática y se convierte en una forma reutilizable. Se utiliza como listas de comprobación y plantillas.
 
 ## Gestión del conocimiento y entorno de teletrabajo
 
 - **Entorno de concentración**: cuando la gestión del conocimiento se combina con el trabajo en un entorno de concentración (véase [Concentración en el teletrabajo — cómo crear un entorno que evite la multitarea](/sns-affiliate-loop/es/2026/12/09/iteration-117-home-office-focus/).
-- **Gestión del tiempo**: se reserva tiempo para la gestión del conocimiento y se busca el equilibrio con el trabajo principal y el trabajo secundario (véase también el artículo sobre la gestión de ingresos y gastos y la planificación financiera del trabajo secundario).
+- **Gestión del tiempo**: se reserva tiempo para la gestión del conocimiento y se busca el equilibrio con el trabajo principal y el trabajo secundario (véase también el [artículo sobre la gestión de ingresos y gastos y la planificación financiera del trabajo secundario](/sns-affiliate-loop/es/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Resumen
 

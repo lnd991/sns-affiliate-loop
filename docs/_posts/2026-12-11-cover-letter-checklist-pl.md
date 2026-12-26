@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Wysyłając dokumenty, pismo przewodnie pozwala od razu zobaczyć, co wysłano. Wcześniejsze sprawdzenie zgodności adresata i załączników ogranicza nieporozumienia po wysyłce. O sposobie pakowania dokumentów przeczytasz w artykule o kopertach przed zakupem, a o porządkowaniu dokumentów przed wysłaniem w artykule o koszulkach na dokumenty przed zakupem.
+Wysyłając dokumenty, pismo przewodnie pozwala od razu zobaczyć, co wysłano. Wcześniejsze sprawdzenie zgodności adresata i załączników ogranicza nieporozumienia po wysyłce. O sposobie pakowania dokumentów przeczytasz w artykule o [kopertach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/envelope-checklist/), a o porządkowaniu dokumentów przed wysłaniem w artykule o [koszulkach na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/).
 
 ## Elementy do sprawdzenia przed napisaniem
 
@@ -34,7 +34,7 @@ Przed napisaniem sprawdź następujące elementy.
 
 Po napisaniu policz załączniki i porównaj z wykazem. Odczytaj adres i nazwisko adresata razem z kopertą. W pilnych sprawach dopisz krótkie zdanie o celu wysyłki i wyślij.
 
-Jako powiązany artykuł można też sprawdzić: dokument zatwierdzający w obiegu (ringi) przed przygotowaniem — osoba zatwierdzająca i załączniki.
+Jako powiązany artykuł można też sprawdzić: [dokument zatwierdzający w obiegu (ringi) przed przygotowaniem — osoba zatwierdzająca i załączniki](/sns-affiliate-loop/pl/2026/12/11/ringi-checklist/).
 
 ## Podsumowanie
 

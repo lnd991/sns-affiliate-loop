@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli chcesz, aby urządzenia nie wyłączały się podczas przerwy w zasilaniu, możesz rozważyć zasilacz UPS. Przed wyborem warto sprawdzić podłączane urządzenia i miejsce ustawienia. Ogólne kwestie zasilania omawia też artykuł o zasilaniu i gniazdkach w pracy zdalnej, a ustawienie innego źródła zasilania artykuł o przenośnym zasilaniu.
+Jeśli chcesz, aby urządzenia nie wyłączały się podczas przerwy w zasilaniu, możesz rozważyć zasilacz UPS. Przed wyborem warto sprawdzić podłączane urządzenia i miejsce ustawienia. Ogólne kwestie zasilania omawia też artykuł o zasilaniu i gniazdkach w pracy zdalnej, a ustawienie innego źródła zasilania artykuł o [przenośnym zasilaniu](/sns-affiliate-loop/pl/2026/12/11/portable-power-checklist/).
 
 ## Co sprawdzić przed zakupem
 

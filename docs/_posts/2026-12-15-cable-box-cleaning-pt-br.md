@@ -39,7 +39,7 @@ Primeiro, desligue o interruptor do filtro de linha e tire o plugue da tomada. O
 
 ## Tire o conteúdo e separe por tipo
 
-Retire da caixa o filtro de linha, adaptadores AC e cabos, e espalhe em lugar plano. Qual cabo liga em qual equipamento: registre com etiquetas ou foto antes de desconectar, e não haja dúvida na volta. Cabos sem uso e plugues desconectados saem nesta oportunidade. Encher demais atrapalha a dissipação de calor; revise o tamanho da caixa e o volume na "Conferência antes da caixa de cabos".
+Retire da caixa o filtro de linha, adaptadores AC e cabos, e espalhe em lugar plano. Qual cabo liga em qual equipamento: registre com etiquetas ou foto antes de desconectar, e não haja dúvida na volta. Cabos sem uso e plugues desconectados saem nesta oportunidade. Encher demais atrapalha a dissipação de calor; revise o tamanho da caixa e o volume na "[Conferência antes da caixa de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-box-checklist/)".
 
 ## Na caixa, o básico é a limpeza seca
 
@@ -62,7 +62,7 @@ A poeira entre as lâminas do plugue sai com pano seco ou escova. A NITE avisa q
 
 ## Como não acumular poeira: disposição e ritmo
 
-Não coloque a caixa direto no piso; escolha lugar de pouca umidade. Evite perto de água, condensação de janela e tampar saídas de ar de equipamentos quentes. Se quiser reduzir a fiação em si, como apresentado em "Organização de cabos no trabalho remoto", agrupar a partir dos equipamentos mais usados facilita a gestão.
+Não coloque a caixa direto no piso; escolha lugar de pouca umidade. Evite perto de água, condensação de janela e tampar saídas de ar de equipamentos quentes. Se quiser reduzir a fiação em si, como apresentado em "[Organização de cabos no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-085-home-office-cable-management/)", agrupar a partir dos equipamentos mais usados facilita a gestão.
 
 O ritmo da limpeza fica mais fácil de manter se definido em marcos: ao trocar equipamentos, nas mudanças de estação e ao abrir a caixa. Ver o interior periodicamente também ajuda a notar cedo anomalias dos plugues.
 

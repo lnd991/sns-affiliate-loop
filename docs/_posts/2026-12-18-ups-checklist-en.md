@@ -40,7 +40,7 @@ A UPS is a tool that buys you the time to save your work and shut down safely du
 
 One month after you start, do a test discharge once (following the manual) and check that it runs for the expected time. The battery is generally due for replacement every three to five years.
 
-You may also find these useful: redundant internet connections, how to read speed tests, and how to read tax filing and e-Tax.
+You may also find these useful: [redundant internet connections](/sns-affiliate-loop/en/2026/12/18/backup-internet-checklist/), [how to read speed tests](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/), and [how to read tax filing and e-Tax](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ You may also find these useful: redundant internet connections, how to read spee
 - Check that the expected runtime covers saving and shutting down
 - Do a test discharge within a month
 
-Also worth reading: pen tablets
+Also worth reading: [pen tablets](/sns-affiliate-loop/en/2026/12/18/pen-tablet-checklist/)
 
 ## References
 

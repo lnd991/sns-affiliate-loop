@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli paragony zostają tak, jak je otrzymasz, po czasie nie wiadomo, którego okresu dotyczą. Zanim włożysz je do teczki, zdecyduj, które paragony zostawić i jak je dzielić — później łatwiej je znajdziesz. O obsłudze faktur przeczytasz w artykule Faktury i system faktur kwalifikowanych, a o wyborze pudełka na dokumenty w artykule Pudełko na dokumenty przed zakupem.
+Jeśli paragony zostają tak, jak je otrzymasz, po czasie nie wiadomo, którego okresu dotyczą. Zanim włożysz je do teczki, zdecyduj, które paragony zostawić i jak je dzielić — później łatwiej je znajdziesz. O obsłudze faktur przeczytasz w [artykule Faktury i system faktur kwalifikowanych](/sns-affiliate-loop/pl/2026/12/09/iteration-071-invoice-practice/), a o wyborze pudełka na dokumenty w [artykule Pudełko na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-box-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem teczki wypisz sześć elementów i przygotuj odpowiedź na każdy 
 
 Po włożeniu paragonów wyciągnij kilka i sprawdź, czy paragony z różnych miesięcy nie trafiły do jednej przegrody. Jeśli szukanie sprawia trudność, przepisz nagłówki przegród albo zmień kolejność wyjmowania z miesięcznej na datę. Gdy teczka się zapełni i trudno ją zamknąć, zanim przeniesiesz pozycje po terminie przechowywania w inne miejsce, przejrzyj każdą z nich, czy na pewno nie jest już potrzebna.
 
-Powiązane artykuły: [Teczka kopertowa na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/letter-file-checklist/), [Teczka na akta projektu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/project-file-checklist/), Waga przed zakupem, Sprawdzenie przed załączeniem pliku do e-maila oraz Gdy brakuje paragonu za wydatek.
+Powiązane artykuły: [Teczka kopertowa na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/letter-file-checklist/), [Teczka na akta projektu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/project-file-checklist/), [Waga przed zakupem](/sns-affiliate-loop/pl/2026/12/12/scale-checklist/), Sprawdzenie przed załączeniem pliku do e-maila oraz Gdy brakuje paragonu za wydatek.
 
 ## Podsumowanie
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do spinania cienkich plików dokumentów warto rozważyć spinacze biurowe. Przed wyborem ważne jest sprawdzenie rodzaju kształtu i liczby spinanych kartek. O większych klipsach przeczytasz w artykule o klipsach do dokumentów przed zakupem, a o przechowywaniu spinaczy w artykule o pudełku na spinacze przed zakupem.
+Do spinania cienkich plików dokumentów warto rozważyć spinacze biurowe. Przed wyborem ważne jest sprawdzenie rodzaju kształtu i liczby spinanych kartek. O większych klipsach przeczytasz w [artykule o klipsach do dokumentów przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-clip-checklist/), a o przechowywaniu spinaczy w [artykule o pudełku na spinacze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clip-case-checklist/).
 
 ## Co sprawdzić przed zakupem
 

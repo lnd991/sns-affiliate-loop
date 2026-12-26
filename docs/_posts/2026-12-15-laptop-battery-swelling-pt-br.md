@@ -65,7 +65,7 @@ O aparelho consertado ou trocado carrega conforme a orientação do fabricante. 
 - Contate cedo o suporte do fabricante ou da loja
 - O descarte e o reenvio seguem a orientação do fabricante ou do município
 
-Para o cuidado em volta do PC, consulte também o artigo de manutenção do PC no trabalho remoto; e para ver o PC usado, o artigo do PC usado e o Windows 11.
+Para o cuidado em volta do PC, consulte também o [artigo de manutenção do PC no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/); e para ver o PC usado, o [artigo do PC usado e o Windows 11](/sns-affiliate-loop/pt-br/2026/12/09/iteration-066-used-pc-windows11/).
 
 ## Referências
 

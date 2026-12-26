@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao verificar a temperatura e a umidade do ambiente, você pode considerar a compra de um termo-higrômetro. Antes de escolher, é importante confirmar o local de colocação e como ler o visor. Para eletrodomésticos relacionados à umidade, veja também o guia do umidificador de mesa; para eletrodomésticos relacionados ao ar, veja também o guia do purificador de ar compacto. Este artigo contém anúncios de afiliados (links de produtos).
+Ao verificar a temperatura e a umidade do ambiente, você pode considerar a compra de um termo-higrômetro. Antes de escolher, é importante confirmar o local de colocação e como ler o visor. Para eletrodomésticos relacionados à umidade, veja também [o guia do umidificador de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-humidifier-checklist/); para eletrodomésticos relacionados ao ar, veja também [o guia do purificador de ar compacto](/sns-affiliate-loop/pt-br/2026/12/11/air-purifier-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -38,7 +38,7 @@ The remaining-ink display is only a guide and does not necessarily indicate the 
 
 ## Recording costs
 
-To make ink costs visible, record the month of purchase and the amount. Keeping these together with your page counts gives you an estimate of your monthly printing cost. For organizing peripheral devices overall, please also refer to Organizing peripheral devices and how to choose a USB hub.
+To make ink costs visible, record the month of purchase and the amount. Keeping these together with your page counts gives you an estimate of your monthly printing cost. For organizing peripheral devices overall, please also refer to [Organizing peripheral devices and how to choose a USB hub](/sns-affiliate-loop/en/2026/12/09/iteration-105-home-office-peripherals/).
 
 ## Summary
 

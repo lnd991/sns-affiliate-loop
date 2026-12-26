@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz wyznaczyć granice pracy i przerw, postawienie jednego narzędzia do odmierzania czasu ułatwia przełączanie. W timerze kuchennym, jeśli najpierw sprawdzisz długość mierzonego czasu i głośność dźwięku, możesz go używać w różnych miejscach. Narzędzia do stałego sprawdzania czasu opisuje artykuł o zegarze biurkowym przed zakupem, a planowanie granic artykuł o zarządzaniu czasem w pracy zdalnej.
+Gdy chcesz wyznaczyć granice pracy i przerw, postawienie jednego narzędzia do odmierzania czasu ułatwia przełączanie. W timerze kuchennym, jeśli najpierw sprawdzisz długość mierzonego czasu i głośność dźwięku, możesz go używać w różnych miejscach. Narzędzia do stałego sprawdzania czasu opisuje artykuł o [zegarze biurkowym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-clock-checklist/), a planowanie granic artykuł o zarządzaniu czasem w pracy zdalnej.
 
 ## Co sprawdzić przed zakupem
 

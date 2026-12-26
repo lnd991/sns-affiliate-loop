@@ -35,7 +35,7 @@ Quando o microfone fica ruim, a "inicialização das configurações" parece uma
 
 ## Primeiro saiba o que se perde na inicialização
 
-A "inicialização do microfone" não é uma só. São as configurações de som do Windows, as permissões de privacidade, o aplicativo de reunião, as permissões de sites do navegador, o driver e o próprio aparelho, como o headset. Se a camada difere, o lugar de consertar também muda. O troubleshooting da Microsoft também separa em estágios: ênfase de som, aparelho padrão, serviço de áudio, driver. A inicialização do próprio aparelho está organizada no artigo do que confirmar antes de inicializar as configurações do headset.
+A "inicialização do microfone" não é uma só. São as configurações de som do Windows, as permissões de privacidade, o aplicativo de reunião, as permissões de sites do navegador, o driver e o próprio aparelho, como o headset. Se a camada difere, o lugar de consertar também muda. O troubleshooting da Microsoft também separa em estágios: ênfase de som, aparelho padrão, serviço de áudio, driver. A inicialização do próprio aparelho está organizada no [artigo do que confirmar antes de inicializar as configurações do headset](/sns-affiliate-loop/pt-br/2026/12/15/headset-before-reset/).
 
 ## Anote os sintomas e os aplicativos em uso
 
@@ -67,7 +67,7 @@ Primeiro, volte o que dá para voltar sem inicializar. Se desligou a ênfase, o 
 
 Se a má condição continua, reinicie serviços como o "Windows Audio" e o "Windows Audio Endpoint Builder". Se piorou após a atualização, também é possível reverter o driver.
 
-Depois de inicializar, reinsira na ordem: dispositivo de entrada, volume, ênfase de som, microfone do aplicativo, permissões de sites, e confirme com gravação de teste. Se não resolver, separe com a ordem de confirmação quando o microfone não é reconhecido e a checagem de áudio de reunião por vídeo.
+Depois de inicializar, reinsira na ordem: dispositivo de entrada, volume, ênfase de som, microfone do aplicativo, permissões de sites, e confirme com gravação de teste. Se não resolver, separe com [a ordem de confirmação quando o microfone não é reconhecido](/sns-affiliate-loop/pt-br/2026/12/15/microphone-not-detected/) e [a checagem de áudio de reunião por vídeo](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Resumo
 

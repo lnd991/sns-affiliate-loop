@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20caster%20wheels&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-When the chair's casters stop rolling well, or the floor gets scratched every time you move, you may consider replacing the casters. But if the stem thickness or insertion depth doesn't match, you can't attach them even after they arrive. First remove one of the current casters, measure it, and write down the requirements. To protect the floor under the chair, see the [chair mat buying checklist](/sns-affiliate-loop/en/2026/12/11/chair-mat-checklist/); if the desktop surface is getting scratched, see the [desk mat buying checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); to rethink seating comfort, the chair lumbar support buying checklist is also worth a look.
+When the chair's casters stop rolling well, or the floor gets scratched every time you move, you may consider replacing the casters. But if the stem thickness or insertion depth doesn't match, you can't attach them even after they arrive. First remove one of the current casters, measure it, and write down the requirements. To protect the floor under the chair, see the [chair mat buying checklist](/sns-affiliate-loop/en/2026/12/11/chair-mat-checklist/); if the desktop surface is getting scratched, see the [desk mat buying checklist](/sns-affiliate-loop/en/2026/12/11/desk-mat-checklist/); to rethink seating comfort, [the chair lumbar support buying checklist](/sns-affiliate-loop/en/2026/12/12/chair-lumbar-support-checklist/) is also worth a look.
 
 ## What to check before buying
 
@@ -46,7 +46,7 @@ Once attached, first rock the whole chair lightly and check for wobble. If rotat
 - Measure the actual casters after removing them, and compare with the product's compatibility chart
 - After attaching, check wobble, rotation, floor scratches, and that the lock works
 
-Also worth reading: how to troubleshoot stiff or non-turning chair casters.
+Also worth reading: [how to troubleshoot stiff or non-turning chair casters](/sns-affiliate-loop/en/2026/12/15/iteration-157-desk-caster-stuck/).
 
 ## References
 

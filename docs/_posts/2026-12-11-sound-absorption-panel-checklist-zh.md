@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=sound%20absorption%20panel&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-如果网络会议的语音在房间里产生回响，可能需要考虑安装吸音板。在选择之前，确认安装位置和尺寸很重要。关于语音整体的确认，请参考网络会议语音检查；关于工作环境的划分，请参考在家办公的专注力。本文章包含联盟广告（产品链接）。
+如果网络会议的语音在房间里产生回响，可能需要考虑安装吸音板。在选择之前，确认安装位置和尺寸很重要。关于语音整体的确认，请参考[网络会议语音检查](/sns-affiliate-loop/zh-cn/2026/12/11/iteration-144-web-meeting-audio-check/)；关于工作环境的划分，请参考[在家办公的专注力](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-117-home-office-focus/)。本文章包含联盟广告（产品链接）。
 
 ## 安装前确认事项
 

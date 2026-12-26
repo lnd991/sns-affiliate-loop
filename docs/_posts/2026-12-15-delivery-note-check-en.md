@@ -56,7 +56,7 @@ Finally, check that the delivery location, delivery date, acceptance method and 
 - Recalculate the unit price, breakdown and total, and never correct without a basis
 - Confirm the delivery location, delivery date and acceptance method before sending
 
-For checking the invoice side, see [Pre-issuance check for invoices], for the receipt side, [Checking receipts], and for sealing matters, [Checking contracts and seals](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/).
+For checking the invoice side, see [Pre-issuance check for invoices](/sns-affiliate-loop/en/2026/12/15/invoice-document-check/), for the receipt side, [Checking receipts](/sns-affiliate-loop/en/2026/12/15/receipt-document-check/), and for sealing matters, [Checking contracts and seals](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/).
 
 ## References
 

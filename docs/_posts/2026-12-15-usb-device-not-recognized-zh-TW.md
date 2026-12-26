@@ -67,9 +67,9 @@ USB 設備插入卻沒有反應時，不一定是設備的故障，原因多半�
 - 用裝置管理員確認警告標記與錯誤碼
 - 其他 PC 也無法辨識時考慮設備側的故障，詢問廠商
 
-PC 週邊的保養可參考「居家工作 PC 的保養」，中古 PC 的看法可參考「中古 PC 與 Windows 11」。
+PC 週邊的保養可參考「[居家工作 PC 的保養](/sns-affiliate-loop/zh-tw/2026/12/09/home-office-pc-maintenance/)」，中古 PC 的看法可參考「[中古 PC 與 Windows 11](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-066-used-pc-windows11/)」。
 
-延伸閱讀：「經由 USB 集線器設備斷線時的確認 — 拔下集線器直連的切分」、「手機充電緩慢時的確認 — 從線材・充電器與溫度依序切分」
+延伸閱讀：「經由 USB 集線器設備斷線時的確認 — 拔下集線器直連的切分」、「[手機充電緩慢時的確認 — 從線材・充電器與溫度依序切分](/sns-affiliate-loop/zh-tw/2026/12/15/smartphone-charging-slow/)」
 
 ## 參考資料
 

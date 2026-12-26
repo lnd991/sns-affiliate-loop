@@ -39,7 +39,7 @@ Before filing, match the gathered documents against the ledger figures once more
 - Match the gathered documents against your bankbook and ledger figures every month
 - Before filing, check blank fields and the number of attachments, and keep your copy in the same order
 
-Related articles: Checking whether a side job requires a tax return — how to tell from your income and category, Switching to National Health Insurance — where to apply and what documents to prepare, Year-end business review and next year's preparation — reviewing documents, contracts, and records, Preparing to consult the pension office — checking the counter and what to bring in advance
+Related articles: [Checking whether a side job requires a tax return](/sns-affiliate-loop/en/2026/12/15/side-job-filing-required-check/) — how to tell from your income and category, [Switching to National Health Insurance](/sns-affiliate-loop/en/2026/12/15/health-insurance-switching/) — where to apply and what documents to prepare, [Year-end business review and next year's preparation](/sns-affiliate-loop/en/2026/12/15/year-end-business-review/) — reviewing documents, contracts, and records, [Preparing to consult the pension office](/sns-affiliate-loop/en/2026/12/15/pension-consultation-prep/) — checking the counter and what to bring in advance
 
 ## References
 

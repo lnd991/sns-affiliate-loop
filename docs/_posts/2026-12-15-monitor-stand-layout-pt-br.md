@@ -76,7 +76,7 @@ Deixe sobra de cabo na area em que o suporte sera movido antes de amarrar. Se ap
 | Costuma ver de lado | Orientacao | Voltar a tela principal para a frente e perpendicular a janela |
 | Suporte empoeirado por baixo | Ventilacao e cabos | Abrir as aberturas de ventilacao e garantir sobra de cabo |
 
-Para a verificacao antes da compra, veja o [guia de confirmacao antes de adquirir o suporte de monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-riser-checklist/); para ajuste com braco, veja a revisao da posicao do braco de monitor.
+Para a verificacao antes da compra, veja o [guia de confirmacao antes de adquirir o suporte de monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-riser-checklist/); para ajuste com braco, veja [a revisao da posicao do braco de monitor](/sns-affiliate-loop/pt-br/2026/12/15/monitor-arm-layout/).
 
 ## Resumo
 

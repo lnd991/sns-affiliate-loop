@@ -40,7 +40,7 @@ The strength of RSS is that you choose what reaches you. Subscribing too much le
 
 Two weeks in, compare how many feeds you subscribed to with how many you actually read. Pause sources you read less than 30% of, protecting the amount you read.
 
-See also: designing reskilling on a smartphone, choosing a task management app, and choosing focus apps.
+See also: [designing reskilling on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-learning-checklist/), [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), and [choosing focus apps](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: designing reskilling on a smartphone, choosing a task management app, 
 - Adjust volume by pausing sources
 - Check the share you read after two weeks
 
-Also worth reading: choosing image compression
+Also worth reading: [choosing image compression](/sns-affiliate-loop/en/2026/12/18/image-compress-checklist/)
 
 ## References
 

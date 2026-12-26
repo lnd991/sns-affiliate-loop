@@ -40,7 +40,7 @@ If you can't read "closes at month end, paid at the end of the following month" 
 
 After a month, put the expected payments on one sheet. Having a boilerplate follow-up (a check-in email three days after the payment date) makes it less awkward.
 
-See also: choosing a payment tracking tool, choosing an invoice and quote tool, and choosing an expense and household record app.
+See also: [choosing a payment tracking tool](/sns-affiliate-loop/en/2026/12/18/payment-tracking-checklist/), [choosing an invoice and quote tool](/sns-affiliate-loop/en/2026/12/18/invoice-tool-checklist/), and [choosing an expense and household record app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a payment tracking tool, choosing an invoice and quote tool, 
 - Put expected payments on one sheet
 - Have the follow-up template ready in advance
 
-Also worth reading: designing meetings
+Also worth reading: [designing meetings](/sns-affiliate-loop/en/2026/12/18/online-meeting-client-checklist/)
 
 ## References
 

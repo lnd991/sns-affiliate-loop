@@ -30,7 +30,7 @@ Przed rozpoczęciem korzystania sprawdź następujące elementy.
 | Kopia zapasowa | Czy ustalono podział ról między plikami w chmurze a kopią zapasową na urządzeniu |
 | Postępowanie po zakończeniu umowy | Czy wiadomo, jak przenieść dane i jak je usunąć po zakończeniu umowy |
 
-O kopiach zapasowych na urządzeniu przeczytasz w artykule o kopiach zapasowych i odzyskiwaniu na komputerze w pracy zdalnej, a o zarządzaniu całością danych w artykule o zarządzaniu danymi w pracy zdalnej.
+O kopiach zapasowych na urządzeniu przeczytasz w artykule o [kopiach zapasowych i odzyskiwaniu na komputerze w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-081-home-office-backup/), a o zarządzaniu całością danych w artykule o zarządzaniu danymi w pracy zdalnej.
 
 ## Kontrola w trakcie użytkowania
 

@@ -43,7 +43,7 @@ A quantidade diaria deve ser algo como "10 minutos" ou "5 paginas", um tamanho q
 
 ## Reduza os livros e divida a pilha de "a ler"
 
-Leia no maximo 2 livros ao mesmo tempo. Dividindo os papeis — um livro para estudar a fundo e outro leve para relaxar — nao ha duvida sobre qual abrir. Nao trate toda a pilha de "a ler" como objeto de leitura: divida em "ler agora", "ler depois" e "abandonar", e reuna o "ler depois" em um canto da estante. Deixe na mesa ou junto a almofada apenas o livro que esta lendo agora. Se ha duvida sobre retomar a leitura, o artigo sobre retomar a leitura apos uma interrupcao organiza o procedimento para recomecar com 1 livro e 10 minutos.
+Leia no maximo 2 livros ao mesmo tempo. Dividindo os papeis — um livro para estudar a fundo e outro leve para relaxar — nao ha duvida sobre qual abrir. Nao trate toda a pilha de "a ler" como objeto de leitura: divida em "ler agora", "ler depois" e "abandonar", e reuna o "ler depois" em um canto da estante. Deixe na mesa ou junto a almofada apenas o livro que esta lendo agora. Se ha duvida sobre retomar a leitura, [o artigo sobre retomar a leitura apos uma interrupcao](/sns-affiliate-loop/pt-br/2026/12/15/reading-restart/) organiza o procedimento para recomecar com 1 livro e 10 minutos.
 
 ## Se perder o ritmo, volte para "metade"
 
@@ -65,7 +65,7 @@ Use o registro apenas como porta de entrada para continuar. Em vez de um resumo,
 | Ponto util | "enviar a estimativa antes" | Permite ligar o conteudo ao trabalho |
 | Proxima quantidade | "amanha so 5 minutos" | Reduz a barreira para retomar |
 
-Tambem para o tempo de estudo, a forma que da para manter tem prioridade sobre a precisao. Em [verificacoes ao registrar o tempo de estudo], recomenda-se o registro minimo, deixando apenas inicio e fim.
+Tambem para o tempo de estudo, a forma que da para manter tem prioridade sobre a precisao. Em [[verificacoes ao registrar o tempo de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-time-recording/)], recomenda-se o registro minimo, deixando apenas inicio e fim.
 
 ## Resumo
 
@@ -76,7 +76,7 @@ Tambem para o tempo de estudo, a forma que da para manter tem prioridade sobre a
 
 Revisoes com intervalo e praticas de lembrar para usar tambem ajudam a fixar o conhecimento. Continue no ritmo que combina com voce.
 
-Leia tambem: [Dicas para continuar com ebooks — ajustar a posicao de leitura e as configuracoes de tela], [Dicas para continuar cursos em video — estruturar a assistencia para nao terminar apenas assistindo]
+Leia tambem: [[Dicas para continuar com ebooks — ajustar a posicao de leitura e as configuracoes de tela](/sns-affiliate-loop/pt-br/2026/12/15/ebook-keep-going/)], [Dicas para continuar cursos em video — estruturar a assistencia para nao terminar apenas assistindo]
 
 ## Referências
 

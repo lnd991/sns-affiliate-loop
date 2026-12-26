@@ -19,18 +19,18 @@ Při práci z domova a vedlejší práci se pracovní data snadno hromadí. Syst
 
 - **Kategorizace dat": pracovní data, učební data, tvůrčí data atd., kategorizujte typy a účely dat.
 - **Uložení a uspořádání": data uložte do vhodných míst, udržujte je prohledatelná. Pravidla pro názvy souborů a štítky ujednotěte.
-- **Zálohování": důležitá data pravidelně zálohujte, zajistěte ochranu (předchozí článek 116 síťová bezpečnost).
+- **Zálohování": důležitá data pravidelně zálohujte, zajistěte ochranu ([předchozí článek 116 síťová bezpečnost](/sns-affiliate-loop/cs/2026/12/09/iteration-116-home-office-network-security/)).
 
 ## Správa dat v domovské práci
 
-- **Záznam pracovních dat": poznatky a výsledky získané v práci zaznamenejte, uskládejte jako znalosti (předchozí článek 121 správa znalostí).
+- **Záznam pracovních dat": poznatky a výsledky získané v práci zaznamenejte, uskládejte jako znalosti ([předchozí článek 121 správa znalostí](/sns-affiliate-loop/cs/2026/12/09/iteration-121-home-office-knowledge/)).
 - **Správa dat klientů a projektů": informace o klientech a projektech systematicky spravujte, zajistěte dodržování předpisů a efektivitu práce.
-- **Správa finančních dat": finanční aspekty pracovních dat spravujte, integrujte účtování výdajů (předchozí článek 115) a správu prostředků (předchozí článek 120).
+- **Správa finančních dat": finanční aspekty pracovních dat spravujte, integrujte účtování výdajů ([předchozí článek 115](/sns-affiliate-loop/cs/2026/12/09/iteration-115-home-office-freelance-business/)) a správu prostředků ([předchozí článek 120](/sns-affiliate-loop/cs/2026/12/09/iteration-120-home-office-finance/)).
 
 ## Integrace dat a práce
 
-- **Data a návrh práce": správa dat a návrh práce (předchozí článek 123 produktivita a kvalita) integrujte, maximalizujte využití dat.
-- **Prostředí a data": domovské prostředí (předchozí článek 122 celkový návrh) a správu dat integrujte, zvyšte efektivitu manipulace s daty.
+- **Data a návrh práce": správa dat a návrh práce ([předchozí článek 123 produktivita a kvalita](/sns-affiliate-loop/cs/2026/12/09/iteration-123-home-office-productivity/)) integrujte, maximalizujte využití dat.
+- **Prostředí a data": domovské prostředí ([předchozí článek 122 celkový návrh](/sns-affiliate-loop/cs/2026/12/09/iteration-122-home-office-environment/)) a správu dat integrujte, zvyšte efektivitu manipulace s daty.
 
 ## Shrnutí
 

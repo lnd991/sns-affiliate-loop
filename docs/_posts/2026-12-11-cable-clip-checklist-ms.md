@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/cable-clip-checklist/
 ---
 
-Apabila kabel jatuh dari tepi meja, pengukuhan dengan klip kabel memudahkan laluan. Menyemak awal kesesuaian bahan permukaan tampal dan ketebalan kabel dilalukan mengurangkan kegagalan. Rujuk [semakan sebelum pelaksanaan ikat kabel](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) dan [semakan sebelum pelaksanaan dulang kabel](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
+Apabila kabel jatuh dari tepi meja, pengukuhan dengan klip kabel memudahkan laluan. Menyemak awal kesesuaian bahan permukaan tampal dan ketebalan kabel dilalukan mengurangkan kegagalan. Rujuk [semakan sebelum pelaksanaan ikat kabel](/sns-affiliate-loop/ms/2026/12/11/cable-tie-checklist/) dan [semakan sebelum pelaksanaan dulang kabel](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

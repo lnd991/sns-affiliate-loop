@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao carimbar o mesmo selo repetidamente em documentos, um carimbo de borracha reduz o trabalho. A facilidade de carimbar muda conforme é fácil segurar a base e repor a tinta. Para a base onde se carimba, veja também a verificação antes de comprar uma base de carimbo; para o manuseio da tinta, veja também a verificação antes de comprar tinta de carimbo.
+Ao carimbar o mesmo selo repetidamente em documentos, um carimbo de borracha reduz o trabalho. A facilidade de carimbar muda conforme é fácil segurar a base e repor a tinta. Para a base onde se carimba, veja também [a verificação antes de comprar uma base de carimbo](/sns-affiliate-loop/pt-br/2026/12/11/seal-mat-checklist/); para o manuseio da tinta, veja também [a verificação antes de comprar tinta de carimbo](/sns-affiliate-loop/pt-br/2026/12/11/seal-ink-checklist/).
 
 ## Itens a confirmar antes da compra
 

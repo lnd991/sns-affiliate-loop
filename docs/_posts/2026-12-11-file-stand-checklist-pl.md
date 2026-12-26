@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do ustawiania dokumentów pionowo na biurku warto rozważyć stojak na dokumenty. Przed wyborem sprawdź rozmiar dokumentów i miejsce ustawienia. Porządkowanie wokół biurka opisuje artykuł o organizacji biurka przy pracy zdalnej, a sprzęt do czytania w pionie artykuł o stojaku na książki przed zakupem.
+Do ustawiania dokumentów pionowo na biurku warto rozważyć stojak na dokumenty. Przed wyborem sprawdź rozmiar dokumentów i miejsce ustawienia. Porządkowanie wokół biurka opisuje artykuł o [organizacji biurka przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/), a sprzęt do czytania w pionie artykuł o stojaku na książki przed zakupem.
 
 ## Co sprawdzić przed zakupem
 

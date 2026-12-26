@@ -69,9 +69,9 @@ Se ainda assim nao funcionar, teste em outra porta USB ou em outro PC e confirme
 - Conferir a escolha do scanner dentro do aplicativo e a resolucao
 - Rever o posicionamento do documento, o ADF e a sujeira no vidro; se nao resolver, contatar o fabricante
 
-Para a manutencao do PC, veja tambem o artigo sobre manutencao do PC no trabalho remoto; para a escolha de perifericos, o guia de perifericos para trabalho remoto.
+Para a manutencao do PC, veja tambem o artigo sobre [manutencao do PC no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/); para a escolha de perifericos, o [guia de perifericos para trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-105-home-office-peripherals/).
 
-Leia tambem: Quando a digitalizacao sai escura — corrigir a partir das configuracoes e do posicionamento do documento, Quando a impressao da impressora esta lenta — confira em ordem fila, conexao e configuracoes, Quando a tela do monitor permanece escura — confira em ordem brilho e conexoes
+Leia tambem: Quando a digitalizacao sai escura — corrigir a partir das configuracoes e do posicionamento do documento, Quando a impressao da impressora esta lenta — confira em ordem fila, conexao e configuracoes, [Quando a tela do monitor permanece escura — confira em ordem brilho e conexoes](/sns-affiliate-loop/pt-br/2026/12/15/monitor-too-dark/)
 
 ## Referências
 

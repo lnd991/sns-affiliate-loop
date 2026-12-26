@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si necesita conexión a Internet cuando está fuera o en movimiento, puede plantearse adquirir un router Wi-Fi móvil. Antes de elegirlo, es importante comprobar el contenido del contrato y el lugar de uso. Para cargar los dispositivos que lleva consigo, consulte también Comprobaciones antes de adquirir una batería móvil; para comprobar los dispositivos con pantalla, [Comprobaciones antes de adquirir una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si necesita conexión a Internet cuando está fuera o en movimiento, puede plantearse adquirir un router Wi-Fi móvil. Antes de elegirlo, es importante comprobar el contenido del contrato y el lugar de uso. Para cargar los dispositivos que lleva consigo, consulte también [Comprobaciones antes de adquirir una batería móvil](/sns-affiliate-loop/es/2026/12/11/mobile-battery-checklist/); para comprobar los dispositivos con pantalla, [Comprobaciones antes de adquirir una tableta](/sns-affiliate-loop/es/2026/12/11/tablet-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos que comprobar antes de la introducción
 

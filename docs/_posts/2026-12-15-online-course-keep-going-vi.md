@@ -52,7 +52,7 @@ Chia việc học mỗi lần thành cỡ thấy được điểm kết thúc. M
 
 ## Cuối cùng chỉ ghi 1 dòng
 
-Cuối mỗi lần, để lại 1 dòng: tên khóa, phạm vi đã xem, vị trí bắt đầu tiếp, thuật ngữ bị vấp. Lần mở tiếp khỏi tìm xem từ đâu, học 10 phút cũng tiến được từ phần tiếp lần trước. Nếu ghi lại thời gian học, cuối tuần xem lại được kế hoạch quá lớn hay quá nhỏ. Cách ghi bản ghi được tổng hợp trong bài Xác nhận khi ghi lại thời gian học.
+Cuối mỗi lần, để lại 1 dòng: tên khóa, phạm vi đã xem, vị trí bắt đầu tiếp, thuật ngữ bị vấp. Lần mở tiếp khỏi tìm xem từ đâu, học 10 phút cũng tiến được từ phần tiếp lần trước. Nếu ghi lại thời gian học, cuối tuần xem lại được kế hoạch quá lớn hay quá nhỏ. Cách ghi bản ghi được tổng hợp trong bài [Xác nhận khi ghi lại thời gian học](/sns-affiliate-loop/vi/2026/12/15/learn-study-time-recording/).
 
 ## Tuần đứt quãng thì "không trở về số không"
 

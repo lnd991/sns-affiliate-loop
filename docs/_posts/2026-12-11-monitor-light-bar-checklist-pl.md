@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy montujesz na monitorze lampkę, warto uprzednio sprawdzić miejsce montażu i regulację jasności. Przed montażem sprawdź zgodność z monitorem i sposób zasilania. Układ całego oświetlenia opisuje artykuł o oświetleniu przy pracy zdalnej, a warunki pod stopami artykuł o podnóżku przed zakupem.
+Gdy montujesz na monitorze lampkę, warto uprzednio sprawdzić miejsce montażu i regulację jasności. Przed montażem sprawdź zgodność z monitorem i sposób zasilania. Układ całego oświetlenia opisuje artykuł o oświetleniu przy pracy zdalnej, a warunki pod stopami [artykuł o podnóżku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/footrest-checklist/).
 
 ## Co sprawdzić przed zakupem
 

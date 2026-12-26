@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przygotowanie do zeznania podatkowego polegające tylko na zbieraniu dokumentów, gdy o nich pomyślisz, łatwo zostawia braki i duplikaty. Łatwiej jest najpierw zebrać dokumenty za cały rok, porównać je z ewidencją przychodów i kosztów, a potem wyznaczyć miejsce ich wspólnego przechowywania. Porządkowanie paragonów opisuje artykuł o koszulce na dokumenty przed zakupem, a dokumenty sprzedaży artykuł o fakturach i systemie invoice.
+Przygotowanie do zeznania podatkowego polegające tylko na zbieraniu dokumentów, gdy o nich pomyślisz, łatwo zostawia braki i duplikaty. Łatwiej jest najpierw zebrać dokumenty za cały rok, porównać je z ewidencją przychodów i kosztów, a potem wyznaczyć miejsce ich wspólnego przechowywania. Porządkowanie paragonów opisuje artykuł o koszulce na dokumenty przed zakupem, a dokumenty sprzedaży artykuł o [fakturach i systemie invoice](/sns-affiliate-loop/pl/2026/12/09/iteration-071-invoice-practice/).
 
 ## Co sprawdzić w przygotowaniu
 

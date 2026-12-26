@@ -58,7 +58,7 @@ Nếu chụp từng màn hình bằng điện thoại thông minh, khỏi phải
 
 Trước khi khởi tạo, xác nhận triệu chứng có do cấu hình hay không. Nếu màn hình không hiển thị, xác nhận kết nối cáp tín hiệu và "chọn đầu vào". FAQ hỗ trợ của BenQ cũng hướng dẫn cùng trình tự đó (sản phẩm đối tượng được ghi trên trang). Nếu chỉ đầu vào đã chuyển sang cổng khác, không cần khởi tạo.
 
-Khi tối hay màu lạ, đổi cáp hay xem tại cổng đầu vào khác xem triệu chứng có thay đổi không. Đốm như burn-in cũng không nhất thiết chỉ là vấn đề cấu hình. FAQ của BenQ giải thích rằng vệt của LCD nói chung không phải vĩnh viễn, và một số model có chức năng residual image cleaner. Chi tiết màn hình được tổng hợp trong phần xác nhận khi màn hình vẫn tối không trở lại, và khi kết nối đáng ngờ thì trong phần xác nhận khi màn hình không được nhận diện.
+Khi tối hay màu lạ, đổi cáp hay xem tại cổng đầu vào khác xem triệu chứng có thay đổi không. Đốm như burn-in cũng không nhất thiết chỉ là vấn đề cấu hình. FAQ của BenQ giải thích rằng vệt của LCD nói chung không phải vĩnh viễn, và một số model có chức năng residual image cleaner. Chi tiết màn hình được tổng hợp trong phần [xác nhận khi màn hình vẫn tối không trở lại](/sns-affiliate-loop/vi/2026/12/15/monitor-too-dark/), và khi kết nối đáng ngờ thì trong phần xác nhận khi màn hình không được nhận diện.
 
 ## Tách để suy nghĩ cấu hình phía OS và phía màn hình
 
@@ -76,7 +76,7 @@ Nếu triệu chứng không thay đổi dù đã khởi tạo, hay cùng triệ
 - Triệu chứng như màn hình không ra, tối, có vệt, trước hết tách nguyên nhân khác như đầu vào, cáp, cấu hình OS
 - Sau khởi tạo, khôi phục cổng đầu vào và cấu hình chất lượng hình, nếu không thay đổi thì xác nhận hướng dẫn sửa chữa của nhà sản xuất
 
-Các bài đọc kèm: Những điều cần xác nhận trước khi khởi tạo cấu hình bàn phím; Những điều cần xác nhận trước khi khởi tạo cấu hình micro; Những điều cần xác nhận trước khi khởi tạo cấu hình chuột.
+Các bài đọc kèm: Những điều cần xác nhận trước khi khởi tạo cấu hình bàn phím; [Những điều cần xác nhận trước khi khởi tạo cấu hình micro](/sns-affiliate-loop/vi/2026/12/15/microphone-before-reset/); Những điều cần xác nhận trước khi khởi tạo cấu hình chuột.
 
 ## Tài liệu tham khảo
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi lật tài liệu dày, nếu biết chương nào nằm ở đâu sẽ rút ngắn thời gian tìm kiếm. Với tab dán mép, độ dễ lật thay đổi tùy theo thứ tự dán và độ cao có đều nhau không. Về cách phân chia giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua tab phân cách; về cách đóng giấy tờ, bài kiểm tra trước khi mua bìa còng.
+Khi lật tài liệu dày, nếu biết chương nào nằm ở đâu sẽ rút ngắn thời gian tìm kiếm. Với tab dán mép, độ dễ lật thay đổi tùy theo thứ tự dán và độ cao có đều nhau không. Về cách phân chia giấy tờ, bạn có thể tham khảo [bài kiểm tra trước khi mua tab phân cách](/sns-affiliate-loop/vi/2026/12/11/index-tab-checklist/); về cách đóng giấy tờ, [bài kiểm tra trước khi mua bìa còng](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

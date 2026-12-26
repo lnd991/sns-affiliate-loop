@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Karatasi ya mweupe, maudhui ya kuchora na vifaa vya mweupe vinavyotumika zinazobadilisha uzito unahitajika. Kabla ya kuchagua, nini kinachochorwa na vifaa vya mweupe vinavyotumika kuhubiriwa awali. Uzito wa karatasi kinachangia mara nyingi na uondoa kisu na vifaa vya mweupe, kwa hivyo jaribio la kuandika kwa ajili ya kuchagua kiasi cha karatasi kinachohitajika ni salama. Utambulisho wa karatasi au uchapishaji, uthibitisho kabla ya kuingiza karatasi ya tracing, njia ya kuchagua rangi, uthibitisho kabla ya kuingiza kalamu ya fluorensenti pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Karatasi ya mweupe, maudhui ya kuchora na vifaa vya mweupe vinavyotumika zinazobadilisha uzito unahitajika. Kabla ya kuchagua, nini kinachochorwa na vifaa vya mweupe vinavyotumika kuhubiriwa awali. Uzito wa karatasi kinachangia mara nyingi na uondoa kisu na vifaa vya mweupe, kwa hivyo jaribio la kuandika kwa ajili ya kuchagua kiasi cha karatasi kinachohitajika ni salama. Utambulisho wa karatasi au uchapishaji, uthibitisho kabla ya kuingiza karatasi ya tracing, njia ya kuchagua rangi, [uthibitisho kabla ya kuingiza kalamu ya fluorensenti](/sns-affiliate-loop/sw/2026/12/11/highlighter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

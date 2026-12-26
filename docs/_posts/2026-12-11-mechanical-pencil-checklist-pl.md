@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy piszesz drobne znaki lub rysujesz, warto rozważyć zakup automatycznego ołówka. Przed wyborem warto sprawdzić grubość obsługiwanego wkładu i ilość wysuwaną jednym kliknięciem. Zwykły ołówek opisuje artykuł o ołówku przed zakupem, a przygotowanie miejsca do pisania [artykuł o notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
+Gdy piszesz drobne znaki lub rysujesz, warto rozważyć zakup automatycznego ołówka. Przed wyborem warto sprawdzić grubość obsługiwanego wkładu i ilość wysuwaną jednym kliknięciem. Zwykły ołówek opisuje artykuł o [ołówku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pencil-checklist/), a przygotowanie miejsca do pisania [artykuł o notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie napisz coś i sprawdź, czy wkład wysuwa się bez zacięć i czy klips mieści się w kieszeni. Jeśli wkład się zacina, sprawdź, czy jego grubość pasuje do korpusu. Jeśli wysuwa się za dużo, dostosuj liczbę kliknięć.
 
-Jako powiązany artykuł można również sprawdzić: Pisak kreślarski przed zakupem (grubość linii i uzupełnianie tuszu).
+Jako powiązany artykuł można również sprawdzić: [Pisak kreślarski przed zakupem](/sns-affiliate-loop/pl/2026/12/11/drafting-pen-checklist/) (grubość linii i uzupełnianie tuszu).
 
 ## Podsumowanie
 

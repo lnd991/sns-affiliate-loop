@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz obniżyć wilgotność w pomieszczeniu, możesz rozważyć osuszacz powietrza. Przed wyborem warto sprawdzić miejsce ustawienia i obsługę zbiornika. O urządzeniach podnoszących wilgotność przeczytasz w artykule [Nawilżacz biurkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-humidifier-checklist/), a o urządzeniach związanych z powietrzem w artykule „Mały oczyszczacz powietrza przed zakupem”.
+Gdy chcesz obniżyć wilgotność w pomieszczeniu, możesz rozważyć osuszacz powietrza. Przed wyborem warto sprawdzić miejsce ustawienia i obsługę zbiornika. O urządzeniach podnoszących wilgotność przeczytasz w artykule [Nawilżacz biurkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-humidifier-checklist/), a o urządzeniach związanych z powietrzem w artykule [„Mały oczyszczacz powietrza przed zakupem”](/sns-affiliate-loop/pl/2026/12/11/air-purifier-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie ustaw urządzenie w wybranym miejscu i sprawdź, czy działa oraz czy obsługa zbiornika jest wygodna. Jeśli obsługa jest trudna, zmień miejsce ustawienia. Jeśli nie da się uruchomić, przejrzyj sposób pracy.
 
-Możesz też sprawdzić powiązany artykuł: Szydło przed zakupem — zastosowania i obchodzenie się z grotem.
+Możesz też sprawdzić powiązany artykuł: [Szydło przed zakupem — zastosowania i obchodzenie się z grotem](/sns-affiliate-loop/pl/2026/12/11/awl-checklist/).
 
 ## Podsumowanie
 

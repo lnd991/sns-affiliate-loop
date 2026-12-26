@@ -30,7 +30,7 @@ Při práci z domova a podnikání jsou webové stránky (HP) vaší vlastní vy
 ## Práce z domova a provoz webových stránek
 
 - **Zvyknutí na aktualizaci**: pravidelně aktualizujte obsah, abyste se nevrátili k opuštěným stránkám.
-- **Bezpečnost**: SSL, zálohování atd., minimální bezpečnostní opatření (předchozí článek 135 bezpečnostní politika).
+- **Bezpečnost**: SSL, zálohování atd., minimální bezpečnostní opatření ([předchozí článek 135 bezpečnostní politika](/sns-affiliate-loop/cs/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Analýza a zlepšení**: ověřujete pohyb návštěvníků a zlepšujete stránky krok za krokem.
 
 ## Shrnutí

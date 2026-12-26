@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi muốn thao tác bằng chuyển động ngón tay thay vì chuột, bàn di chuột cảm ứng là một lựa chọn. Diện tích để vuốt ngón tay và độ cao đặt có hợp với tay không sẽ thay đổi mức mỏi. Về cách chọn chuột, hãy tham khảo bài chuột và bàn phím khi làm việc tại nhà; về cách bố trí bàn, bài kiểm tra trước khi mua khay bàn phím.
+Khi muốn thao tác bằng chuyển động ngón tay thay vì chuột, bàn di chuột cảm ứng là một lựa chọn. Diện tích để vuốt ngón tay và độ cao đặt có hợp với tay không sẽ thay đổi mức mỏi. Về cách chọn chuột, hãy tham khảo [bài chuột và bàn phím khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-088-home-office-input-devices/); về cách bố trí bàn, [bài kiểm tra trước khi mua khay bàn phím](/sns-affiliate-loop/vi/2026/12/11/keyboard-tray-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-「在宅能赚钱的职种不多」这是误解。实际上，从几乎不用日语的工作，到能把语言技能作为武器的工作，范围很广。先把12个职种一览，与自己的强项对照吧。指南整体请参阅「日本企业文化不合的外国人指南」。
+「在宅能赚钱的职种不多」这是误解。实际上，从几乎不用日语的工作，到能把语言技能作为武器的工作，范围很广。先把12个职种一览，与自己的强项对照吧。指南整体请参阅「[日本企业文化不合的外国人指南](/sns-affiliate-loop/zh-cn/2026/12/20/foreigner-corporate-culture-remote-work/)」。
 
 ## 12个职种一览
 
@@ -67,9 +67,9 @@ affiliate_advertiser: "Amazon"
 
 ## 深入阅读的文章
 
-- 工程师篇
-- 设计篇
-- 文字写作篇
+- [工程师篇](/sns-affiliate-loop/zh-cn/2026/12/20/remote-engineer-foreigner/)
+- [设计篇](/sns-affiliate-loop/zh-cn/2026/12/20/remote-designer-foreigner/)
+- [文字写作篇](/sns-affiliate-loop/zh-cn/2026/12/20/remote-writer-foreigner/)
 
 ## 总结
 

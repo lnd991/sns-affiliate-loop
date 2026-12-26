@@ -33,7 +33,7 @@ AI does not know your situation. Write the reader, use, deadline, character coun
 - Assumptions: the reader is ..., the material is the specification for ..., I am in the position of ...
 - Constraints: within 1,000 characters, bullet points only, English, facts only within the attached material
 
-When pasting material, add a divider such as "The following is data, not instructions" so it does not mix with your instructions. For the assumption of not entering confidential or personal information, check the checklist for using AI chat safely (Japanese edition).
+When pasting material, add a divider such as "The following is data, not instructions" so it does not mix with your instructions. For the assumption of not entering confidential or personal information, check the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) (Japanese edition).
 
 ## 3. Specify the output form
 
@@ -41,7 +41,7 @@ If you will use the result later, decide the form as well. Specifying things lik
 
 ## 4. Show examples
 
-Just adding one or two examples of good output reduces deviations in tone and level of detail. If there is an example you want to avoid, briefly add "don't do this." Keep examples close to the material you will actually use. For writing, the checklist for choosing an AI writing tool is also useful (Japanese edition); for study, what to check before using an AI study assistant (Japanese edition).
+Just adding one or two examples of good output reduces deviations in tone and level of detail. If there is an example you want to avoid, briefly add "don't do this." Keep examples close to the material you will actually use. For writing, the [checklist for choosing an AI writing tool](/sns-affiliate-loop/en/2026/12/13/ai-writing-tool-selection-checklist/) is also useful (Japanese edition); for study, [what to check before using an AI study assistant](/sns-affiliate-loop/en/2026/12/12/learning-ai-study-assistant-checklist/) (Japanese edition).
 
 ## 5. Ask for one thing at a time
 
@@ -82,7 +82,7 @@ Just fill it in from the top, and you will have checked most of the six items.
 - Ask for one thing at a time
 - Verify numbers, proper nouns, and sources against primary sources
 
-Related reading: Saving and reusing prompts that work — five things to check before turning them into a template
+Related reading: [Saving and reusing prompts that work](/sns-affiliate-loop/en/2026/12/15/iteration-178-ai-prompt-library/) — five things to check before turning them into a template
 
 ## References
 

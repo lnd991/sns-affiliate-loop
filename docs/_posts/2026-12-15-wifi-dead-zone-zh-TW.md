@@ -62,7 +62,7 @@ affiliate_advertiser: "Amazon"
 - 仍有到不了的地方時，考慮中繼器或 Mesh Wi-Fi
 - 在變更設定之前，先重新檢視放置地點與周圍的物品
 
-以多台涵蓋的想法可參考[Mesh Wi-Fi 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mesh-wifi-checklist/)，全家的線路環境可參考「居家辦公的網路環境」。
+以多台涵蓋的想法可參考[Mesh Wi-Fi 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mesh-wifi-checklist/)，全家的線路環境可參考「[居家辦公的網路環境](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-139-home-office-network/)」。
 
 ## 參考資料
 

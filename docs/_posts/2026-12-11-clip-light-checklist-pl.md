@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz oświetlić tylko książkę lub miejsce, na którym pracują ręce, lampka na klips nie zajmuje miejsca. Łatwiej się jej używa, gdy najpierw sprawdzisz, czy grubość miejsca mocowania i zasięg światła są dopasowane. Oświetlenie całego biurka opisuje artykuł o lampce biurkowej przed zakupem, a oświetlenie wokół ekranu artykuł o pasku świetlnym do monitora przed zakupem.
+Gdy chcesz oświetlić tylko książkę lub miejsce, na którym pracują ręce, lampka na klips nie zajmuje miejsca. Łatwiej się jej używa, gdy najpierw sprawdzisz, czy grubość miejsca mocowania i zasięg światła są dopasowane. Oświetlenie całego biurka opisuje artykuł o [lampce biurkowej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-light-checklist/), a oświetlenie wokół ekranu artykuł o [pasku świetlnym do monitora przed zakupem](/sns-affiliate-loop/pl/2026/12/11/monitor-light-bar-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 

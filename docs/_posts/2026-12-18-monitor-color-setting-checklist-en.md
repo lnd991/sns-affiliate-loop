@@ -40,7 +40,7 @@ Monitor color is less about "does it look exactly as designed" and more about ba
 
 One week in, switch between two settings: one for work, one for the evening. Fix the rule that night mode stays off while you are creating something.
 
-See also: choosing free apps for video design, a work environment with a smartphone and external keyboard, and choosing focus apps.
+See also: [choosing free apps for video design](/sns-affiliate-loop/en/2026/12/16/video-design-free-apps-checklist/), [a work environment with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), and [choosing focus apps](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing free apps for video design, a work environment with a smartph
 - Keep night mode off while creating
 - Make switching the two settings a habit within a week
 
-Also worth reading: where to place your router
+Also worth reading: [where to place your router](/sns-affiliate-loop/en/2026/12/18/router-placement-checklist/)
 
 ## References
 

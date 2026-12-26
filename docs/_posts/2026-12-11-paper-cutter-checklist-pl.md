@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy porządkujesz i przycinasz papier, warto rozważyć zakup gilotyny do papieru. Przed wyborem warto sprawdzić zakres ciętego papieru i miejsce ustawienia. Postępowanie z niepotrzebnymi dokumentami opisuje artykuł o niszczarce przed zakupem, a przechowywanie dokumentów artykuł o teczkach na dokumenty przed zakupem.
+Gdy porządkujesz i przycinasz papier, warto rozważyć zakup gilotyny do papieru. Przed wyborem warto sprawdzić zakres ciętego papieru i miejsce ustawienia. Postępowanie z niepotrzebnymi dokumentami opisuje artykuł o niszczarce przed zakupem, a przechowywanie dokumentów [artykuł o teczkach na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/).
 
 ## Co sprawdzić przed zakupem
 

@@ -78,7 +78,7 @@ Back-translating the same sentence into the source language is a method that ten
 
 For preparation before handing over the source, see [the checklist before using AI translation](/sns-affiliate-loop/en/2026/12/12/ai-translation-review-checklist/).
 
-Also worth reading: Finding mistakes in AI minutes — matching decisions, numbers, names and negation against the original
+Also worth reading: [Finding mistakes in AI minutes — matching decisions, numbers, names and negation against the original](/sns-affiliate-loop/en/2026/12/15/ai-minutes-find-errors/)
 
 ## References
 

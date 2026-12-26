@@ -42,7 +42,7 @@ Mục đích sổ chia lớn thành 3: "hiểu ngay tại chỗ", "nhớ lại s
 
 Chép lại tất cả bài giảng hay video thì tay không theo kịp, và không nghe được bài. Trung tâm học tập Đại học Bắc Carolina khuyến khích cách học khái niệm tập trung vào điểm chính thay vì chép toàn bộ, để lại từ khóa hay điểm thắc mắc rồi bổ sung sau. Nếu quyết định trước "giữ điểm chính, từ khóa, chỗ chưa hiểu" thì khỏi phân vân.
 
-Đầu trang viết ngày và tên đề tài, sổ cùng đề tài gom một chỗ theo dòng thời gian. Đây là cơ bản để tìm thông tin sau do chính đại học nêu. Cách sắp xếp nội dung đã viết tham khảo cả bài Xác nhận cách ghi sổ học tập.
+Đầu trang viết ngày và tên đề tài, sổ cùng đề tài gom một chỗ theo dòng thời gian. Đây là cơ bản để tìm thông tin sau do chính đại học nêu. Cách sắp xếp nội dung đã viết tham khảo cả bài [Xác nhận cách ghi sổ học tập](/sns-affiliate-loop/vi/2026/12/15/learn-study-note-method/).
 
 ## Quyết định viết tay hay số
 
@@ -65,7 +65,7 @@ Trường hợp giấy, quyết còn 1 cuốn sổ và 2 màu bút (nguyên văn
 
 ## Quyết định trước ngày đọc lại
 
-Sổ nếu viết trên giả định đọc lại thì tự nhiên ngắn, chỉ còn điểm chính. Theo giải thích của đại học, được khuyến khích xem lại trong vòng 1 ngày sau bài giảng, bổ sung chỗ thiếu hay cụm từ chưa hiểu ý. Như "5 phút sáng hôm sau", "10 phút cuối tuần", đưa thời gian đọc lại vào kế hoạch trước. Công sức để tiếp được tổng hợp trong bài cách tiếp tục sổ nhìn lại.
+Sổ nếu viết trên giả định đọc lại thì tự nhiên ngắn, chỉ còn điểm chính. Theo giải thích của đại học, được khuyến khích xem lại trong vòng 1 ngày sau bài giảng, bổ sung chỗ thiếu hay cụm từ chưa hiểu ý. Như "5 phút sáng hôm sau", "10 phút cuối tuần", đưa thời gian đọc lại vào kế hoạch trước. Công sức để tiếp được tổng hợp trong bài [cách tiếp tục sổ nhìn lại](/sns-affiliate-loop/vi/2026/12/15/learn-review-notes-method/).
 
 ## Tóm tắt
 
@@ -77,7 +77,7 @@ Sổ nếu viết trên giả định đọc lại thì tự nhiên ngắn, ch�
 
 Chuẩn bị kết thúc trong vài phút. Thử viết trang đầu theo các mục này, không hợp thì sửa ngay tại đó là đủ.
 
-Các bài đọc kèm: Xác nhận trước khi bắt đầu sách nói — quyết định trước mục đích, thiết bị, phí, âm lượng; Xác nhận trước khi bắt đầu sách điện tử — quyết định trước thiết bị, tài khoản, điều kiện phí.
+Các bài đọc kèm: [Xác nhận trước khi bắt đầu sách nói — quyết định trước mục đích, thiết bị, phí, âm lượng](/sns-affiliate-loop/vi/2026/12/15/audiobook-before-start/); [Xác nhận trước khi bắt đầu sách điện tử — quyết định trước thiết bị, tài khoản, điều kiện phí](/sns-affiliate-loop/vi/2026/12/15/ebook-before-start/).
 
 ## Tài liệu tham khảo
 

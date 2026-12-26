@@ -38,7 +38,7 @@ El entorno de trabajo no queda terminado una sola vez al organizarlo. Cuando cam
 - Si no se escribe durante períodos prolongados manteniendo las muñecas en el aire
 - Si los cables no están enredados a los pies
 
-Para saber cómo usar el reposamuñecas, consulte también el artículo sobre el reposamuñecas; sobre la posición del monitor, consulte también el artículo sobre el brazo para monitor.
+Para saber cómo usar el reposamuñecas, consulte también el [artículo sobre el reposamuñecas](/sns-affiliate-loop/es/2026/12/09/iteration-093-home-office-wrist-rest/); sobre la posición del monitor, consulte también el [artículo sobre el brazo para monitor](/sns-affiliate-loop/es/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Frecuencia de inspección
 

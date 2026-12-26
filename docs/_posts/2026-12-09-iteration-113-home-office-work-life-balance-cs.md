@@ -29,14 +29,14 @@ Začleněním práce z domova se hranice mezi prací a soukromím snadno zatemň
 
 ## Zajištění přestávek a soukromého času
 
-- **Zajištění přestávkového času**: ustalte zvyku odcházet od stolu v obědové přestávce, krátkých přestávkách i po skončení práce. Uklidnění stolu (předchozí článek 103) a zajištění přestávky proveďte jako soubor.
+- **Zajištění přestávkového času**: ustalte zvyku odcházet od stolu v obědové přestávce, krátkých přestávkách i po skončení práce. Uklidnění stolu ([předchozí článek 103](/sns-affiliate-loop/cs/2026/12/09/iteration-103-home-office-drawer-organization/)) a zajištění přestávky proveďte jako soubor.
 - **Asynchronní komunikace": podle situace s rodinou a týmem rozlište synchronní a asynchronní komunikaci, aby nepříjemnosti v práci nezpůsobily.
 - **Čas na koníčky a sebervzdělávání**: zajistěte čas na koníčky, cvičení, sebervzdělávání mimo práci, zvyšte kvalitu života. Kombinujte se spánkem a odpočinkem (předchozí článek 111).
 
 ## Souběh vedlejší práce a hlavní práce
 
 - **Rozpočet času": když máte hlavní i vedlejší práci, odhadněte časový rozpočet předem, ustalte rutinní přepínání.
-- **Omezení času vedlejší práce": omezte na víkendy a volný čas, aby vedlejší práce nezasáhla pracovní dobu hlavní práce. Zvažte rozdělení pracovního prostředí (předchozí článek 112) pro vedlejší a hlavní práci.
+- **Omezení času vedlejší práce": omezte na víkendy a volný čas, aby vedlejší práce nezasáhla pracovní dobu hlavní práce. Zvažte rozdělení pracovního prostředí ([předchozí článek 112](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) pro vedlejší a hlavní práci.
 - **Příležitost zpětného pohledu": pravidelně se podívejte na rozdělení času práce, vedlejší práce, soukromí, při nedrovnalosti upravte.
 
 ## Shrnutí

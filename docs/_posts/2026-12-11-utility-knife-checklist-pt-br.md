@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%83%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você quer cortar papel em linha reta, a usabilidade do estilete muda conforme a forma de estender a lâmina. Decidir antes se o que vai cortar e o comprimento da lâmina combinam evita aplicar força demais. Para a base para cortar em linha reta, veja também a verificação antes de comprar uma base de corte; para traçar linhas, veja também a verificação antes de comprar uma régua.
+Quando você quer cortar papel em linha reta, a usabilidade do estilete muda conforme a forma de estender a lâmina. Decidir antes se o que vai cortar e o comprimento da lâmina combinam evita aplicar força demais. Para a base para cortar em linha reta, veja também [a verificação antes de comprar uma base de corte](/sns-affiliate-loop/pt-br/2026/12/11/cutting-mat-checklist/); para traçar linhas, veja também [a verificação antes de comprar uma régua](/sns-affiliate-loop/pt-br/2026/12/11/ruler-checklist/).
 
 ## Itens a confirmar antes da compra
 

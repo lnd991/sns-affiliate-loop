@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=shredder&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-处理不再需要的文书时，有时会考虑在家引入碎纸机。在选用之前，确认要碎的文书范围和摆放位置非常重要。信息的处理请参考居家工作的信息安全对策，桌面上的布置请参考居家工作的桌面整理。本文章包含联盟广告（产品链接）。
+处理不再需要的文书时，有时会考虑在家引入碎纸机。在选用之前，确认要碎的文书范围和摆放位置非常重要。信息的处理请参考[居家工作的信息安全对策](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-075-home-office-security/)，桌面上的布置请参考[居家工作的桌面整理](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-087-home-office-desk-organization/)。本文章包含联盟广告（产品链接）。
 
 ## 引入前确认事项
 

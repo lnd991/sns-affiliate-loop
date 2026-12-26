@@ -40,7 +40,7 @@ A wall board is a tool for designing what stays in view. If you narrow down what
 
 Two weeks after you start, check whether you have kept updating the board once a week. In a week when you stuck on too much, go back to "three at most".
 
-You may also find these useful: choosing a task management app, choosing a focus app, and choosing a free note app.
+You may also find these useful: [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [choosing a focus app](/sns-affiliate-loop/en/2026/12/16/focus-apps-checklist/), and [choosing a free note app](/sns-affiliate-loop/en/2026/12/18/note-app-checklist/).
 
 ## Summary
 

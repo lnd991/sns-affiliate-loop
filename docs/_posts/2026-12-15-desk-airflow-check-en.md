@@ -47,7 +47,7 @@ If a large bookshelf or partition stands in front of a window or vent, it blocks
 
 ## Ventilation: align inlet and outlet
 
-Even with one window open, the flow weakens unless there is both an inlet and an outlet. Open facing windows or doors and exchange the air even briefly. The meaning of opening them differs between cooler and warmer hours outdoors. If the air feels heavy while you work, review not only the room temperature but whether you are ventilating. For organizing the whole window-side desk, [Summer measures for a window-side desk] is also useful.
+Even with one window open, the flow weakens unless there is both an inlet and an outlet. Open facing windows or doors and exchange the air even briefly. The meaning of opening them differs between cooler and warmer hours outdoors. If the air feels heavy while you work, review not only the room temperature but whether you are ventilating. For organizing the whole window-side desk, [[Summer measures for a window-side desk](/sns-affiliate-loop/en/2026/12/15/window-desk-summer/)] is also useful.
 
 ## Heat: check whether device heat is trapped
 
@@ -69,7 +69,7 @@ When heat from the PC, monitor or power strip is trapped around the desk, the st
 - Align inlet and outlet, such as window and door, and exchange air even briefly
 - Don't block device exhaust vents, and keep heat sources out of direct sunlight
 
-Also see [Overall design of a work environment for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/) and [Summer measures for a window-side desk].
+Also see [Overall design of a work environment for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-122-home-office-environment/) and [[Summer measures for a window-side desk](/sns-affiliate-loop/en/2026/12/15/window-desk-summer/)].
 
 ## References
 

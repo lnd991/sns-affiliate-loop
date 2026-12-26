@@ -47,7 +47,7 @@ Si se superponen la alfombrilla de escritorio y el reposamuñecas, la altura pue
 - Si el ratón se desliza demasiado sobre la alfombrilla de escritorio, usar también una alfombrilla para ratón
 - Lavar la funda periódicamente y limpiar el polvo
 
-Como referencia, véanse también Cómo elegir el ratón y el teclado y Altura del escritorio y postura.
+Como referencia, véanse también [Cómo elegir el ratón y el teclado](/sns-affiliate-loop/es/2026/12/09/iteration-088-home-office-input-devices/) y [Altura del escritorio y postura](/sns-affiliate-loop/es/2026/12/09/iteration-106-home-office-posture/).
 
 ## Resumen
 

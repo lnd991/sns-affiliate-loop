@@ -24,13 +24,13 @@ Dalam kerja di rumah dan kerja sampingan, sokongan pelanggan dalam kerja rumah a
 ## Sokongan Pelanggan dalam Kerja Rumah
 
 - **Laporan Berkala": secara berkala hantar laporan kemajuan, mengekalkan hubungan dengan pelanggan.
-- **Pengumpulan Maklum Balas": maklum balas daripada pelanggan kumpul, pantulkan ke penambahbaikan (artikel sebelum ini 119 pengumpulan maklumat).
+- **Pengumpulan Maklum Balas": maklum balas daripada pelanggan kumpul, pantulkan ke penambahbaikan ([artikel sebelum ini 119 pengumpulan maklumat](/sns-affiliate-loop/ms/2026/12/09/iteration-119-home-office-research/)).
 - **Penyelesaian Masalah": apabila timbul masalah, tindak balas dengan cepat dan jujur.
 
 ## Integrasi Sokongan Pelanggan dengan Persekitaran Rumah
 
-- **Persekitaran dan Sokongan": persekitaran rumah (artikel sebelum ini 122 rekabentuk keseluruhan) dan sokongan pelanggan integrasikan, bina kepercayaan.
-- **Pengurusan Masa dan Sokongan": pengurusan masa (artikel sebelum ini 108 pengurusan masa) dan sokongan pelanggan integrasikan, sekakkan.
+- **Persekitaran dan Sokongan": persekitaran rumah ([artikel sebelum ini 122 rekabentuk keseluruhan](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/)) dan sokongan pelanggan integrasikan, bina kepercayaan.
+- **Pengurusan Masa dan Sokongan": pengurusan masa ([artikel sebelum ini 108 pengurusan masa](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/)) dan sokongan pelanggan integrasikan, sekakkan.
 
 ## Ringkasan
 

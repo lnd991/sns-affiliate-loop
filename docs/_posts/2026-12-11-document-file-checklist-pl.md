@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy zbierzesz dokumenty w jednym segregatorze i ustawisz je na półce, łatwiej je znaleźć, kiedy są potrzebne. W segregatorze łatwość codziennego wyjmowania i wkładania zależy od dopasowania rodzaju mechanizmu i sposobu wyjmowania dokumentów. Gdy ustalisz ilość wkładanych dokumentów, najpierw sprawdź procedurę otwierania i zamykania mechanizmu oraz kierunek wyjmowania i wkładania dokumentów. Powiązane punkty kontrolne zestawiają też teczka płaska przed zakupem i teczka na dokumenty przed zakupem.
+Gdy zbierzesz dokumenty w jednym segregatorze i ustawisz je na półce, łatwiej je znaleźć, kiedy są potrzebne. W segregatorze łatwość codziennego wyjmowania i wkładania zależy od dopasowania rodzaju mechanizmu i sposobu wyjmowania dokumentów. Gdy ustalisz ilość wkładanych dokumentów, najpierw sprawdź procedurę otwierania i zamykania mechanizmu oraz kierunek wyjmowania i wkładania dokumentów. Powiązane punkty kontrolne zestawiają też [teczka płaska przed zakupem](/sns-affiliate-loop/pl/2026/12/11/flat-file-checklist/) i [teczka na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/case-file-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 

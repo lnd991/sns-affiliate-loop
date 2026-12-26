@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy łączysz urządzenie z monitorem, na wygodę korzystania wpływa rodzaj złączy i długość kabla HDMI. Przed wyborem dobrze jest sprawdzić odległość między urządzeniem a miejscem ustawienia. Inne kable opisuje kabel USB-C przed zakupem, a konfigurację połączeń hub USB-C przed zakupem.
+Gdy łączysz urządzenie z monitorem, na wygodę korzystania wpływa rodzaj złączy i długość kabla HDMI. Przed wyborem dobrze jest sprawdzić odległość między urządzeniem a miejscem ustawienia. Inne kable opisuje [kabel USB-C przed zakupem](/sns-affiliate-loop/pl/2026/12/11/usb-c-cable-checklist/), a konfigurację połączeń [hub USB-C przed zakupem](/sns-affiliate-loop/pl/2026/12/11/usb-c-hub-checklist/).
 
 ## Co sprawdzić przed zakupem
 

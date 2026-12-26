@@ -30,7 +30,7 @@ Antes de empezar a usarlo, compruebe los siguientes puntos.
 
 ## Comprobación de funcionamiento
 
-Cuando termine la configuración, realice un envío y una recepción de prueba, por ejemplo a su propio número, y compruebe que las imágenes y el texto lleguen en estado legible. Organice los documentos recibidos decidiendo el lugar de almacenamiento. Para la organización general de los datos, consulte también la gestión de datos en el teletrabajo.
+Cuando termine la configuración, realice un envío y una recepción de prueba, por ejemplo a su propio número, y compruebe que las imágenes y el texto lleguen en estado legible. Organice los documentos recibidos decidiendo el lugar de almacenamiento. Para la organización general de los datos, consulte también [la gestión de datos en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-126-home-office-data/).
 
 ## Resumen
 

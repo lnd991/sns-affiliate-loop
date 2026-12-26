@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-List z podziękowaniem to pismo, w którym konkretnie przypominasz sobie, co ktoś dla ciebie zrobił, i bez zwłoki wyrażasz wdzięczność za to wydarzenie. Jeśli przed zaczęciem pisania wypiszesz wydarzenie, za które dziękujesz, sposób adresowania i termin wysyłki, treść i przygotowanie do wysyłki będą spójne. Przy układaniu zwrotów grzecznościowych przyda się artykuł o liście grzecznościowym przed zakupem, a przy dokumentach dołączanych do przesyłki artykuł o piśmie przewodnim przed zakupem.
+List z podziękowaniem to pismo, w którym konkretnie przypominasz sobie, co ktoś dla ciebie zrobił, i bez zwłoki wyrażasz wdzięczność za to wydarzenie. Jeśli przed zaczęciem pisania wypiszesz wydarzenie, za które dziękujesz, sposób adresowania i termin wysyłki, treść i przygotowanie do wysyłki będą spójne. Przy układaniu zwrotów grzecznościowych przyda się artykuł o [liście grzecznościowym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/greeting-letter-checklist/), a przy dokumentach dołączanych do przesyłki artykuł o [piśmie przewodnim przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cover-letter-checklist/).
 
 ## Co sprawdzić przed napisaniem
 

@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/business-opening-notification-checklist/
 ---
 
-Wanneer u werk begint als zelfstandige is voorbereiding van de openingverklaring nodig. Vóór het indienen is de procedure gemakkelijker als u de te vermelden items, de inzendplaats en de kopie-opslag controleert. Voor het starten van bijwerk vanuit huis raadpleeg [bijwerk starten vanuit huis](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), en voor het ordenen rond facturering [kostenaftrek en factureringsprocessen van freelancer](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/).
+Wanneer u werk begint als zelfstandige is voorbereiding van de openingverklaring nodig. Vóór het indienen is de procedure gemakkelijker als u de te vermelden items, de inzendplaats en de kopie-opslag controleert. Voor het starten van bijwerk vanuit huis raadpleeg [bijwerk starten vanuit huis](/sns-affiliate-loop/nl/2026/12/09/iteration-118-home-office-side-business/), en voor het ordenen rond facturering [kostenaftrek en factureringsprocessen van freelancer](/sns-affiliate-loop/nl/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Controlepunten vóór inzending
 

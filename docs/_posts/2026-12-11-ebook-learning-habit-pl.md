@@ -19,7 +19,7 @@ E-booki są wygodne do nauki w przerwach w pracy zdalnej. Jeśli jednak kończy 
 
 ## Jak wybierać książki
 
-Najpierw wybierz jeden temat bezpośrednio związany z obecną pracą. Przejrzyj spis treści i sprawdź, czy obejmuje zakres, którego chcesz się nauczyć, i czy długość pozwoli ją przeczytać do końca, a potem wybierz. Rozdzielenie okresów szerokiego czytania książek popularnych od okresów czytania w celu rozwiązania jednego praktycznego problemu ułatwia wybór. Sam plan nauki opisuje też artykuł o planie nauki przy pracy zdalnej.
+Najpierw wybierz jeden temat bezpośrednio związany z obecną pracą. Przejrzyj spis treści i sprawdź, czy obejmuje zakres, którego chcesz się nauczyć, i czy długość pozwoli ją przeczytać do końca, a potem wybierz. Rozdzielenie okresów szerokiego czytania książek popularnych od okresów czytania w celu rozwiązania jednego praktycznego problemu ułatwia wybór. Sam plan nauki opisuje też artykuł o [planie nauki przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Jak prowadzić notatki
 

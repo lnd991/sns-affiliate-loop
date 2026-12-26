@@ -43,7 +43,7 @@ Primeiro, confira se a estante está em piso nivelado e se pés e base não flut
 
 ## Empilhamento: pesados nos níveis de baixo
 
-Livros e equipamentos pesados em cima elevam o centro de gravidade e facilitam a queda. Coloque os pesados embaixo, sem pendurar para os lados. Confira também usar cada prateleira dentro da capacidade indicada pela estante. O hábito de deixar em cima só leves reduz o risco também se caírem. A ideia de carga em racks de armazenamento em geral está organizada em "Conferência da capacidade de carga de racks".
+Livros e equipamentos pesados em cima elevam o centro de gravidade e facilitam a queda. Coloque os pesados embaixo, sem pendurar para os lados. Confira também usar cada prateleira dentro da capacidade indicada pela estante. O hábito de deixar em cima só leves reduz o risco também se caírem. A ideia de carga em racks de armazenamento em geral está organizada em "[Conferência da capacidade de carga de racks](/sns-affiliate-loop/pt-br/2026/12/15/storage-rack-load-limit/)".
 
 ## Necessidade de fixar: considere fixar na parede ou na estrutura
 
@@ -69,7 +69,7 @@ Depois de um terremoto, confira deslocamento da estante, prateleiras fora, livro
 - Fixar na parede seguindo a estrutura e o fabricante; se preciso, especialista
 - Após terremoto, veja deslocamento e cabos; sem força para voltar se anormal
 
-Veja também "Conferência da capacidade de carga de racks" e "Conferências quando a gaveta do desk trava".
+Veja também "Conferência da capacidade de carga de racks" e "[Conferências quando a gaveta do desk trava](/sns-affiliate-loop/pt-br/2026/12/15/desk-drawer-stuck/)".
 
 ## Referências
 

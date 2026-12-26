@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Nyaraka au daftari zinapokuwa zinahitaji alama, kalamu ya fluorensenti inaweza kuingizwa. Kabla ya kuchagua, eneo la kuweka alama na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza daftari, uthibitisho kabla ya kuingiza sticky notes pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Nyaraka au daftari zinapokuwa zinahitaji alama, kalamu ya fluorensenti inaweza kuingizwa. Kabla ya kuchagua, eneo la kuweka alama na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, [uthibitisho kabla ya kuingiza daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/), [uthibitisho kabla ya kuingiza sticky notes](/sns-affiliate-loop/sw/2026/12/11/sticky-notes-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

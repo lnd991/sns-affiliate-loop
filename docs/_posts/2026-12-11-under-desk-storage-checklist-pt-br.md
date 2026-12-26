@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%
 affiliate_advertiser: "Amazon"
 ---
 
-A região sob a mesa é um lugar onde o movimento do assento da cadeira e dos joelhos se sobrepõe com a abertura e o fechamento das gavetas. Antes de colocar o armazenamento, medir quanto espaço há dentro das pernas da mesa e quanto o conteúdo sai para a frente ao puxar a gaveta evita hesitar no local de instalação. Para organizar dentro das gavetas, veja também a verificação antes de comprar organizador de gavetas; para agrupar a fiação, veja também a verificação antes de comprar uma bandeja de cabos.
+A região sob a mesa é um lugar onde o movimento do assento da cadeira e dos joelhos se sobrepõe com a abertura e o fechamento das gavetas. Antes de colocar o armazenamento, medir quanto espaço há dentro das pernas da mesa e quanto o conteúdo sai para a frente ao puxar a gaveta evita hesitar no local de instalação. Para organizar dentro das gavetas, veja também [a verificação antes de comprar organizador de gavetas](/sns-affiliate-loop/pt-br/2026/12/11/drawer-organizer-checklist/); para agrupar a fiação, veja também [a verificação antes de comprar uma bandeja de cabos](/sns-affiliate-loop/pt-br/2026/12/11/cable-tray-checklist/).
 
 ## Itens a confirmar antes da compra
 

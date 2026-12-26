@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy używasz mikrofonu do spotkań online lub rozmów, warto rozważyć zakup. Przed wyborem sprawdź miejsce ustawienia i podłączenie. Przy testowaniu dźwięku zob. artykuł o kontroli dźwięku w spotkaniach online, a przy pozostałych urządzeniach artykuł o słuchawkach przed zakupem.
+Gdy używasz mikrofonu do spotkań online lub rozmów, warto rozważyć zakup. Przed wyborem sprawdź miejsce ustawienia i podłączenie. Przy testowaniu dźwięku zob. [artykuł o kontroli dźwięku w spotkaniach online](/sns-affiliate-loop/pl/2026/12/11/iteration-144-web-meeting-audio-check/), a przy pozostałych urządzeniach [artykuł o słuchawkach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/headphone-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdzamy następujące elementy.
 
 Po zakupie stawiamy mikrofon w ustalonym miejscu i sprawdzamy, czy łączy się z urządzeniem. Jeśli kabel przeszkadza, korygujemy miejsce jego poprowadzenia. Po użyciu odkładamy mikrofon na miejsce przechowywania.
 
-Warto też sprawdzić powiązane artykuły: kamera monitoringu przed zakupem (miejsce ustawienia i podłączenie), kamera dokumentowa przed zakupem (miejsce ustawienia i podłączenie), [projektor przed zakupem](/sns-affiliate-loop/pl/2026/12/11/projector-checklist/), trackball przed zakupem, lampa pierścieniowa przed zakupem (miejsce ustawienia i regulacja jasności), zewnętrzny napęd DVD przed zakupem (odczytywane płyty i podłączenie).
+Warto też sprawdzić powiązane artykuły: [kamera monitoringu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/security-camera-checklist/) (miejsce ustawienia i podłączenie), [kamera dokumentowa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-camera-checklist/) (miejsce ustawienia i podłączenie), [projektor przed zakupem](/sns-affiliate-loop/pl/2026/12/11/projector-checklist/), [trackball przed zakupem](/sns-affiliate-loop/pl/2026/12/11/trackball-checklist/), [lampa pierścieniowa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ring-light-checklist/) (miejsce ustawienia i regulacja jasności), [zewnętrzny napęd DVD przed zakupem](/sns-affiliate-loop/pl/2026/12/11/external-dvd-drive-checklist/) (odczytywane płyty i podłączenie).
 
 ## Podsumowanie
 

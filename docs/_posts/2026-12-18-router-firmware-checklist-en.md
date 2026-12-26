@@ -40,7 +40,7 @@ A router is the device whose updates get postponed most at home. Making firmware
 
 Afterward, put the twice-yearly updates (January and July) in the calendar. If an old model no longer gets updates, treat that as grounds for replacement.
 
-See also: where to place your router, guest network isolation, and choosing a password manager.
+See also: [where to place your router](/sns-affiliate-loop/en/2026/12/18/router-placement-checklist/), [guest network isolation](/sns-affiliate-loop/en/2026/12/18/guest-network-checklist/), and [choosing a password manager](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: where to place your router, guest network isolation, and choosing a pa
 - Record settings before updating
 - Models without updates are candidates for replacement
 
-Also worth reading: isolating IoT devices
+Also worth reading: [isolating IoT devices](/sns-affiliate-loop/en/2026/12/18/iot-device-security-checklist/)
 
 ## References
 

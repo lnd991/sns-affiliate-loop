@@ -37,13 +37,13 @@ As atas com IA entram com o áudio e a transcrição da reunião em conjunto e c
 
 A entrada das atas com IA é o próprio conteúdo falado na reunião. Antes de gravar ou transcrever, avise os participantes que "será registrado" e "resumido por IA" e defina o que fica. Na explicação do Teams, da Microsoft, a configuração do administrador permite exigir dos participantes o consentimento explícito para gravação e transcrição. A gravação é salva no OneDrive do organizador (reuniões privadas) ou no SharePoint (reuniões de canal). Participantes convidados podem ver, e convidados e pessoas externas apenas quando compartilhado explicitamente. Quem organiza e se há gente de fora mudam onde fica e quem vê.
 
-Deixe também a opção de não gravar. Reuniões de avaliação de pessoal ou consulta médica, em que se evita o registro em si, podem não ser adequadas a atas com IA. A adequação por reunião está organizada em "Como dividir o uso das atas com IA".
+Deixe também a opção de não gravar. Reuniões de avaliação de pessoal ou consulta médica, em que se evita o registro em si, podem não ser adequadas a atas com IA. A adequação por reunião está organizada em ["Como dividir o uso das atas com IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-minutes-when-to-use/).
 
 ## Reduza as informações passadas
 
 Na transcrição se misturam nomes, contatos, saúde, avaliações e condições de negócio. Nas diretrizes da agência de proteção de dados do Japão (parte geral), informações de gravação que identificam pessoas a partir de nomes etc. também são exemplos de dados pessoais. A obtenção de dados pessoais de cuidado especial exige, em princípio, o consentimento do titular. Oculte ou corte antes de passar informações desnecessárias ao resumo: nome de clientes, diagnósticos, avaliações, número de funcionário, senhas e contas.
 
-Ao passar a serviços de IA externos, confira uso para treinamento e período de guarda. Na explicação corporativa da OpenAI consta que por padrão os dados de clientes não são usados para treinar modelos, e em planos como Enterprise é possível escolher o período de retenção. Porém, as condições diferem por uso pessoal ou corporativo e por plano gratuito ou pago; nem sempre são iguais em todos os serviços. A agência de proteção de dados também emitiu alertas sobre serviços de IA generativa. A organização dos dados veja também em "Organizar os dados passados às atas com IA".
+Ao passar a serviços de IA externos, confira uso para treinamento e período de guarda. Na explicação corporativa da OpenAI consta que por padrão os dados de clientes não são usados para treinar modelos, e em planos como Enterprise é possível escolher o período de retenção. Porém, as condições diferem por uso pessoal ou corporativo e por plano gratuito ou pago; nem sempre são iguais em todos os serviços. A agência de proteção de dados também emitiu alertas sobre serviços de IA generativa. A organização dos dados veja também em ["Organizar os dados passados às atas com IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-minutes-data-prep/).
 
 ## Confira as configurações do lado do serviço
 

@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/business-card-ordering-checklist/
 ---
 
-Bagi kad nama kerja, pembuatan semula diperlukan jika ada kesilapan maklumat tertulis atau kecacatan data masukan. Menetapkan item semakan sebelum pesanan memudahkan pembacaan dan pengurusan tarikh penghantaran. Prosedur pesanan cetakan ditangani juga dalam [prosedur semakan cetakan kad tahun baharu kerja](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/).
+Bagi kad nama kerja, pembuatan semula diperlukan jika ada kesilapan maklumat tertulis atau kecacatan data masukan. Menetapkan item semakan sebelum pesanan memudahkan pembacaan dan pengurusan tarikh penghantaran. Prosedur pesanan cetakan ditangani juga dalam [prosedur semakan cetakan kad tahun baharu kerja](/sns-affiliate-loop/ms/2026/12/11/business-new-year-card-printing/).
 
 ## Item Semakan Sebelum Pesanan
 

@@ -68,9 +68,9 @@ Nếu vẫn tối dù làm đến đâu, tách nguyên nhân bằng PC hay màn 
 - Xác nhận menu và preset của thân màn hình, và chuyển đầu vào
 - Xem lại cáp và nguồn, nếu không hết thì tách nguyên nhân bằng thiết bị khác
 
-Cơ bản chọn màn hình tham khảo kiểm tra trước khi dùng màn hình, khi đen thui không hiển thị tham khảo cả phần khi màn hình không được nhận diện.
+Cơ bản chọn màn hình tham khảo [kiểm tra trước khi dùng màn hình](/sns-affiliate-loop/vi/2026/12/11/monitor-checklist/), khi đen thui không hiển thị tham khảo cả phần khi màn hình không được nhận diện.
 
-Các bài đọc kèm: Khi độ phân giải màn hình tự thay đổi — xác nhận theo thứ tự từ cấu hình và kết nối; Khi loa tích hợp màn hình không ra tiếng — xác nhận từ đích ra và kết nối.
+Các bài đọc kèm: [Khi độ phân giải màn hình tự thay đổi — xác nhận theo thứ tự từ cấu hình và kết nối](/sns-affiliate-loop/vi/2026/12/15/display-resolution-changed/); Khi loa tích hợp màn hình không ra tiếng — xác nhận từ đích ra và kết nối.
 
 ## Tài liệu tham khảo
 

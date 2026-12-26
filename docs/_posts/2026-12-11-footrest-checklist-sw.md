@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ukifanya kazi kwa muda mrefu kwenye dawati, kunaweza kuzingatiwa kuanza kutumia kipumzisho cha miguu ili kupanga mahali pa kuweka miguu. Kabla ya kuweka, ni muhimu kukagua urefu wa kiti, jinsi ya kuweka miguu, na njia ya kurekebisha pembe. Kuhusu jinsi ya kuchagua kiti, makala ya kiti cha kazi nyumbani, na kuhusu kukagua tena mkao wa mwili, makala ya mkao wa kazi nyumbani pia zinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukifanya kazi kwa muda mrefu kwenye dawati, kunaweza kuzingatiwa kuanza kutumia kipumzisho cha miguu ili kupanga mahali pa kuweka miguu. Kabla ya kuweka, ni muhimu kukagua urefu wa kiti, jinsi ya kuweka miguu, na njia ya kurekebisha pembe. Kuhusu jinsi ya kuchagua kiti, [makala ya kiti cha kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-077-home-office-chair/), na kuhusu kukagua tena mkao wa mwili, [makala ya mkao wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-106-home-office-posture/) pia zinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 

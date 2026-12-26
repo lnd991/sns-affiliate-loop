@@ -70,7 +70,7 @@ A summary is material for judgment, but never the only basis. Decisions involvin
 - Narrow confidential input before handing over, and decide the recipient and retention before sharing
 - The more a summary is used for judgment, the more you go back to the original and official information
 
-Also worth reading: the checklist for fact-checking AI output
+Also worth reading: [the checklist for fact-checking AI output](/sns-affiliate-loop/en/2026/12/13/ai-fact-checking-checklist/)
 
 ## References
 

@@ -17,15 +17,15 @@ Bij thuiswerk en bijwerk is het bereiken van focus en creativiteit op één plek
 
 ## Basisprincipes van omgevingsontwerp
 
-- **Functionele scheiding": overweeg scheiding van de omgeving per functie — focuswerk, creatief werk, beheerswerk. Vermengen op één plek verhoogt schakelkosten (vorig artikel 117 focusverbetering).
-- **Plaats waarborgen": reserveer een plaats voor rust en creativiteit, vergemakkelijk de wissel tussen focus en creativiteit (vorig artikel 113 work-life balance).
+- **Functionele scheiding": overweeg scheiding van de omgeving per functie — focuswerk, creatief werk, beheerswerk. Vermengen op één plek verhoogt schakelkosten ([vorig artikel 117 focusverbetering](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/)).
+- **Plaats waarborgen": reserveer een plaats voor rust en creativiteit, vergemakkelijk de wissel tussen focus en creativiteit ([vorig artikel 113 work-life balance](/sns-affiliate-loop/nl/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Ruimtelijke aanpassing": volgens de werkinhoud voer ruimtelijke aanpassingen uit — benodigde oppervlakte, verlichting, geluiddempende maatregelen.
 
 ## Ontwerp van een focusomgeving
 
-- **Bureau minimaliseren": focuswerkbureau verkleinen, alleen het noodzakelijke plaatsen (vorig artikel 105 randapparatuursorganisatie, 112 ergonomische accessoires).
-- **Notificaties scheiden": tijdens focus notificaties blokkeren (vorig artikel 117).
-- **Visuele scheiding": voor focus- en creatief werk overweeg visuele scheiding van de omgeving (vorig artikel 113).
+- **Bureau minimaliseren": focuswerkbureau verkleinen, alleen het noodzakelijke plaatsen ([vorig artikel 105 randapparatuursorganisatie](/sns-affiliate-loop/nl/2026/12/09/iteration-105-home-office-peripherals/), [112 ergonomische accessoires](/sns-affiliate-loop/nl/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
+- **Notificaties scheiden": tijdens focus notificaties blokkeren ([vorig artikel 117](/sns-affiliate-loop/nl/2026/12/09/iteration-117-home-office-focus/)).
+- **Visuele scheiding": voor focus- en creatief werk overweeg visuele scheiding van de omgeving ([vorig artikel 113](/sns-affiliate-loop/nl/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Ontwerp van een creativiteitsomgeving
 
@@ -36,7 +36,7 @@ Bij thuiswerk en bijwerk is het bereiken van focus en creativiteit op één plek
 ## Ontwerp van een beheersomgeving
 
 - **Beheers- en digitaal werk": reserveer een omgeving voor beheerstaken, vergemakkelijk de wissel met de focusomgeving.
-- **Registratie en informatiebeheer": informatie en kennis die in beheerswerk verwerkt worden, systematisch beheren (vorig artikel 121 kennisbeheer).
+- **Registratie en informatiebeheer": informatie en kennis die in beheerswerk verwerkt worden, systematisch beheren ([vorig artikel 121 kennisbeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-121-home-office-knowledge/)).
 
 ## Praktijk van totaal ontwerp
 

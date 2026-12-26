@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para agrupar documentos e pequenos objetos, pode-se considerar a compra de elásticos. Antes de escolher, é importante confirmar o escopo dos itens a agrupar e o local onde guardar. Para confirmações relacionadas, veja também a verificação antes de comprar um porta-clips e a verificação antes de comprar um estojo de canetas.
+Para agrupar documentos e pequenos objetos, pode-se considerar a compra de elásticos. Antes de escolher, é importante confirmar o escopo dos itens a agrupar e o local onde guardar. Para confirmações relacionadas, veja também [a verificação antes de comprar um porta-clips](/sns-affiliate-loop/pt-br/2026/12/11/clip-case-checklist/) e [a verificação antes de comprar um estojo de canetas](/sns-affiliate-loop/pt-br/2026/12/11/pen-case-checklist/).
 
 ## Itens a confirmar antes da compra
 
@@ -32,7 +32,7 @@ Antes de comprar, confirme os itens a seguir.
 
 Depois de comprar, agrupe itens de fato e confirme se é fácil usar no lugar onde guardou. Se os itens agrupados se soltam com facilidade, reveja o escopo dos itens a agrupar ou o modo de usar.
 
-Como artigos relacionados, você também pode conferir a verificação antes de comprar clips de papel — o que agrupar e onde guardar e a verificação antes de comprar anéis para cartões — os cartões a agrupar e o diâmetro.
+Como artigos relacionados, você também pode conferir [a verificação antes de comprar clips de papel](/sns-affiliate-loop/pt-br/2026/12/11/paper-clip-checklist/) — o que agrupar e onde guardar e [a verificação antes de comprar anéis para cartões](/sns-affiliate-loop/pt-br/2026/12/11/card-ring-checklist/) — os cartões a agrupar e o diâmetro.
 
 ## Resumo
 

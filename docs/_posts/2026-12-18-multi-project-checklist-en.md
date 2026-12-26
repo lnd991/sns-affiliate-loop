@@ -40,7 +40,7 @@ With several projects, the basic idea is not to run them all at once but to divi
 
 Two weeks in, record the gap between plan and actual for the week. Weeks where focus blocks can't be protected become evidence for reducing the number of projects.
 
-See also: choosing a task management app, choosing a time tracker, and choosing automation tools for routine work.
+See also: [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/), [choosing a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/), and [choosing automation tools for routine work](/sns-affiliate-loop/en/2026/12/17/work-automation-tools-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a task management app, choosing a time tracker, and choosing 
 - Put all deadlines on one sheet
 - Check plan vs. actual after two weeks
 
-Also worth reading: designing a cap on workload
+Also worth reading: [designing a cap on workload](/sns-affiliate-loop/en/2026/12/18/burnout-prevention-checklist/)
 
 ## References
 

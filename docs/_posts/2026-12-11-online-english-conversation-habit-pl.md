@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy kontynuujesz naukę angielskiego online w przerwach od pracy zdalnej, ustalenie godzin zajęć i kolejności przygotowań pomaga uczyć się bez zaburzania rytmu pracy. Poniżej uporządkowano elementy do sprawdzenia przed zajęciami, w ich trakcie i po nich. Sposób układania czasu nauki opisuje artykuł o planie nauki przy pracy zdalnej, a nawyki czytania i robienia notatek artykuł o kontynuowaniu nauki z e-bookami.
+Gdy kontynuujesz naukę angielskiego online w przerwach od pracy zdalnej, ustalenie godzin zajęć i kolejności przygotowań pomaga uczyć się bez zaburzania rytmu pracy. Poniżej uporządkowano elementy do sprawdzenia przed zajęciami, w ich trakcie i po nich. Sposób układania czasu nauki opisuje [artykuł o planie nauki przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-140-home-office-learning-plan/), a nawyki czytania i robienia notatek [artykuł o kontynuowaniu nauki z e-bookami](/sns-affiliate-loop/pl/2026/12/11/ebook-learning-habit/).
 
 ## Co ustalić przed zajęciami
 

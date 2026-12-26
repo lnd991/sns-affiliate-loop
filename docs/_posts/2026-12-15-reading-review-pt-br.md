@@ -49,11 +49,11 @@ Se tentar escrever tudo, nao continua. Se anexar apenas numero de pagina e capit
 
 ## Use o conteudo lido uma vez
 
-So de ler, as ideias se apagam rapido. Experimente usar uma vez em pequenas situacoes, como procedimentos do trabalho, decisoes de compra ou conversas. Se adicionar ao lado da nota o resultado do uso, o que fica nao e "o conteudo lido", e sim "a sua propria experiencia". Para organizar o habito de leitura em si, [dicas para manter a leitura] ajuda.
+So de ler, as ideias se apagam rapido. Experimente usar uma vez em pequenas situacoes, como procedimentos do trabalho, decisoes de compra ou conversas. Se adicionar ao lado da nota o resultado do uso, o que fica nao e "o conteudo lido", e sim "a sua propria experiencia". Para organizar o habito de leitura em si, [[dicas para manter a leitura](/sns-affiliate-loop/pt-br/2026/12/15/reading-keep-going/)] ajuda.
 
 ## Uma vez por semana, reveja por pouco tempo
 
-Como na pratica de intervalo (spaced practice) apresentada por The Learning Scientists, entrar em contato varias vezes com intervalo fixa mais do que uma unica revisao. No fim de semana, olhe as notas da semana por 5 minutos e escolha uma coisa utilizavel na semana seguinte. Nao e preciso revisar tudo. Colocando o dia de revisao no calendario, nao se esquece. Distribuindo a revisao em alguns momentos com intervalo, como no dia seguinte, uma semana depois e um mes depois, da para manter sem esforco maior que revisar tudo de uma vez; nas semanas em que nao da para reler tudo, olhar apenas a nota de uma linha basta. A forma de escrever o caderno de revisao e tratada em detalhe tambem em [como manter o caderno de revisao de estudos].
+Como na pratica de intervalo (spaced practice) apresentada por The Learning Scientists, entrar em contato varias vezes com intervalo fixa mais do que uma unica revisao. No fim de semana, olhe as notas da semana por 5 minutos e escolha uma coisa utilizavel na semana seguinte. Nao e preciso revisar tudo. Colocando o dia de revisao no calendario, nao se esquece. Distribuindo a revisao em alguns momentos com intervalo, como no dia seguinte, uma semana depois e um mes depois, da para manter sem esforco maior que revisar tudo de uma vez; nas semanas em que nao da para reler tudo, olhar apenas a nota de uma linha basta. A forma de escrever o caderno de revisao e tratada em detalhe tambem em [[como manter o caderno de revisao de estudos](/sns-affiliate-loop/pt-br/2026/12/15/learn-review-notes-method/)].
 
 ## Como corrigir quando a revisao nao continua
 
@@ -71,7 +71,7 @@ Como na pratica de intervalo (spaced practice) apresentada por The Learning Scie
 - Mesmo pequeno, usar uma vez deixa o conteudo como experiencia propria
 - Uma vez por semana, reveja em curto e escolha o proximo item
 
-Leia tambem: [Como revisar cursos online — girar em curto lembrar, usar e rever]
+Leia tambem: [[Como revisar cursos online — girar em curto lembrar, usar e rever](/sns-affiliate-loop/pt-br/2026/12/15/online-course-review/)]
 
 ## Referências
 

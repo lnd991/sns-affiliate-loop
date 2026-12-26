@@ -14,7 +14,7 @@ affiliate_advertiser: "Catchy"
 
 ---
 
-Ukichagua mfuko wa vidude, kagua kwanza kama vidude vinavyowekwa na migawanyo vinalingana, kabla ya kuangalia mwonekano wake. Ikiwa idadi na umbo wa vitu unavyobeba — sikio la masikioni, kebo za kuchaji, adapta za kubadilisha na mengine — vimeamuliwa, kuchagua idadi ya migawanyo na mpangilio wa mifuko kunarahisika. Ikiwa unafunga pamoja kebo, ukaguzi kabla ya kuanza kutumia kipinifu cha kebo, na ikiwa unabeba ya akiba ya kuchaji, ukaguzi kabla ya kuanza kutumia betri ya mkononi pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukichagua mfuko wa vidude, kagua kwanza kama vidude vinavyowekwa na migawanyo vinalingana, kabla ya kuangalia mwonekano wake. Ikiwa idadi na umbo wa vitu unavyobeba — sikio la masikioni, kebo za kuchaji, adapta za kubadilisha na mengine — vimeamuliwa, kuchagua idadi ya migawanyo na mpangilio wa mifuko kunarahisika. Ikiwa unafunga pamoja kebo, [ukaguzi kabla ya kuanza kutumia kipinifu cha kebo](/sns-affiliate-loop/sw/2026/12/11/cable-tie-checklist/), na ikiwa unabeba ya akiba ya kuchaji, [ukaguzi kabla ya kuanza kutumia betri ya mkononi](/sns-affiliate-loop/sw/2026/12/11/mobile-battery-checklist/) pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 

@@ -68,7 +68,7 @@ affiliate_advertiser: "Amazon"
 - 在路由器側確認 5GHz 的無線是否啟用
 - 拉近後重新整理清單，必要時重新啟動
 
-整體設定的重新檢視可參考[重新檢視路由器的設定](/sns-affiliate-loop/zh-tw/2026/12/15/router-settings-review/)，訊號難以到達可參考[Mesh Wi-Fi 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mesh-wifi-checklist/)，居家 Wi-Fi 的安全設定可參考「居家 Wi-Fi 的安全」。
+整體設定的重新檢視可參考[重新檢視路由器的設定](/sns-affiliate-loop/zh-tw/2026/12/15/router-settings-review/)，訊號難以到達可參考[Mesh Wi-Fi 的選購前確認](/sns-affiliate-loop/zh-tw/2026/12/11/mesh-wifi-checklist/)，居家 Wi-Fi 的安全設定可參考「[居家 Wi-Fi 的安全](/sns-affiliate-loop/zh-tw/2026/12/09/home-wifi-security/)」。
 
 ## 參考資料
 

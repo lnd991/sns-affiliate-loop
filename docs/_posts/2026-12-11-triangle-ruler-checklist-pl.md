@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy rysowaniu figur to, czy uda się poprowadzić prosty kąt prosty lub linie równoległe, zależy od sposobu przyłożenia narzędzia. W ekierce o wygodzie decyduje czytelność skali oraz to, czy dwie ekierki da się złożyć pod właściwym kątem. O narzędziu do pomiaru linii prostych przeczytasz w artykule [linijka przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/), a o pomiarze kątów w artykule o kątomierzu.
+Przy rysowaniu figur to, czy uda się poprowadzić prosty kąt prosty lub linie równoległe, zależy od sposobu przyłożenia narzędzia. W ekierce o wygodzie decyduje czytelność skali oraz to, czy dwie ekierki da się złożyć pod właściwym kątem. O narzędziu do pomiaru linii prostych przeczytasz w artykule [linijka przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/), a o pomiarze kątów w artykule o [kątomierzu](/sns-affiliate-loop/pl/2026/12/11/protractor-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po narysowaniu linii przyłóż linijkę i sprawdź, czy kąt prosty się nie przesunął. Jeśli linie równoległe wychodzą krzywe, zmień sposób przyłożenia obu ekierek. Jeśli skala jest słabo widoczna, zmień oświetlenie i dopiero potem ją odczytuj.
 
-Warto też zajrzeć do artykułu o krzywiku (przykładanie i pielęgnacja).
+Warto też zajrzeć do artykułu o [krzywiku (przykładanie i pielęgnacja)](/sns-affiliate-loop/pl/2026/12/11/curve-ruler-checklist/).
 
 ## Podsumowanie
 

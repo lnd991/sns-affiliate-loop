@@ -25,12 +25,12 @@ En el trabajo desde casa y las actividades secundarias, los dispositivos como el
 
 - **Limpieza periódica**: se limpia periódicamente el polvo del teclado, el ratón, el monitor y el interior del PC.
 - **Actualización del software**: se mantienen actualizados el sistema operativo y las aplicaciones para preservar la seguridad y el rendimiento.
-- **Copia de seguridad**: se hacen periódicamente copias de seguridad de los datos importantes para reducir el riesgo en caso de avería (véase también «Copia de seguridad y recuperación del PC para el teletrabajo»).
+- **Copia de seguridad**: se hacen periódicamente copias de seguridad de los datos importantes para reducir el riesgo en caso de avería (véase también «[Copia de seguridad y recuperación del PC para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-081-home-office-backup/)»).
 
 ## Coordinación con los periféricos
 
 - **Monitor y periféricos**: se organizan los periféricos que repercuten directamente en la eficiencia del trabajo, como el brazo para monitor, el teclado y el ratón (véase también [Brazo para monitor y ergonomía del entorno de escritorio para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-086-home-office-monitor-arm/), [Organización de periféricos y cómo elegir un concentrador USB](/sns-affiliate-loop/es/2026/12/09/iteration-105-home-office-peripherals/)).
-- **Gestión de cables**: se organizan los cables cuidando de no desconectarlos ni dañarlos por accidente (véase también «Organización de cables para el teletrabajo»).
+- **Gestión de cables**: se organizan los cables cuidando de no desconectarlos ni dañarlos por accidente (véase también «[Organización de cables para el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/)»).
 - **Gestión de la alimentación eléctrica**: se gestiona bien la energía, por ejemplo apagando los dispositivos que no se necesitan.
 
 ## Resumen

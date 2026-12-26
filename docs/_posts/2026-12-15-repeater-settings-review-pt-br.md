@@ -35,7 +35,7 @@ O repetidor Wi-Fi tende a ser usado por muito tempo com as configuracoes da epoc
 
 ## Antes de revisar, escreva as configuracoes atuais
 
-Acesse a tela de gerenciamento e anote o SSID do repetidor, o SSID do aparelho principal, o modo de conexao (repeticao, bridge etc.), o metodo de criptografia, a senha e a versao do firmware. Como os nomes variam por modelo, se for possivel salvar capturas de tela ou arquivo de configuracao, guarde. Isso ajuda nao so para restaurar apos a mudanca, mas tambem para julgar quais configuracoes ainda sao necessarias. Fazer a inspecao do roteador na mesma ordem de [revisar as configuracoes do roteador] evita verificacoes duplicadas.
+Acesse a tela de gerenciamento e anote o SSID do repetidor, o SSID do aparelho principal, o modo de conexao (repeticao, bridge etc.), o metodo de criptografia, a senha e a versao do firmware. Como os nomes variam por modelo, se for possivel salvar capturas de tela ou arquivo de configuracao, guarde. Isso ajuda nao so para restaurar apos a mudanca, mas tambem para julgar quais configuracoes ainda sao necessarias. Fazer a inspecao do roteador na mesma ordem de [revisar as configuracoes do roteador](/sns-affiliate-loop/pt-br/2026/12/15/router-settings-review/) evita verificacoes duplicadas.
 
 ## Verifique o estado de conexao com o aparelho principal
 
@@ -69,7 +69,7 @@ Avisos como "a atualizacao reseta as configuracoes" ou "algumas funcoes mudam" e
 - Veja a intensidade do sinal com o aparelho principal e ajuste primeiro o local
 - No uso conjunto com mesh, confira modelo por modelo nas informacoes de verificacao de conexao e restricoes do fabricante
 
-Leia tambem: [Revisar as configuracoes de aparelhos mesh Wi-Fi — inspecionar da disposicao dos nos ate o roaming]
+Leia tambem: [Revisar as configuracoes de aparelhos mesh Wi-Fi — inspecionar da disposicao dos nos ate o roaming](/sns-affiliate-loop/pt-br/2026/12/15/mesh-device-settings-review/)
 
 ## Referências
 

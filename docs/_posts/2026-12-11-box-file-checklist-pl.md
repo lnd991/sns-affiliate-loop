@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy dokumenty włożysz do pudełka i ustawisz na półce, zajmą mniej miejsca niż ułożone płasko. W pudełkach na dokumenty łatwość użycia zależy od tego, czy wymiary po złożeniu pasują do miejsca ustawienia. Sposoby ustawiania dokumentów w pionie opisano w artykule „Pudełko na akta przed zakupem”, a łączenie dokumentów w artykule „Segregator przed zakupem”.
+Gdy dokumenty włożysz do pudełka i ustawisz na półce, zajmą mniej miejsca niż ułożone płasko. W pudełkach na dokumenty łatwość użycia zależy od tego, czy wymiary po złożeniu pasują do miejsca ustawienia. Sposoby ustawiania dokumentów w pionie opisano w artykule „[Pudełko na akta przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-box-checklist/)”, a łączenie dokumentów w artykule „[Segregator przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

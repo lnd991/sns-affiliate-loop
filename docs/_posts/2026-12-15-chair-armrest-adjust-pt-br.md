@@ -65,7 +65,7 @@ Mesmo ajustando só o apoio, de nada adianta se altura de assento e desk não co
 - A profundidade na faixa em que o antebraço inteiro se sustenta
 - Após ajustar, use alguns dias e veja a mudança no cansaço de ombros e braços
 
-Para revisar a postura inteira, veja "Postura no trabalho remoto"; para o ambiente inteiro, "Ambiente de trabalho no trabalho remoto".
+Para revisar a postura inteira, veja "[Postura no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/)"; para o ambiente inteiro, "[Ambiente de trabalho no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)".
 
 ## Referências
 

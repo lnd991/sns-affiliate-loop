@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando se quieren mostrar documentos u objetos en pantalla, a veces se plantea introducir una cámara de documentos. Antes de elegirla, es importante comprobar el lugar de colocación y el método de conexión. Para saber cómo elegir el dispositivo al que se conecta, consulte la guía sobre la cámara web para el trabajo desde casa; para preparar la lectura de documentos, la [comprobación previa a la introducción de un escáner](/sns-affiliate-loop/es/2026/12/11/scanner-checklist/) también puede servirle de referencia. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Cuando se quieren mostrar documentos u objetos en pantalla, a veces se plantea introducir una cámara de documentos. Antes de elegirla, es importante comprobar el lugar de colocación y el método de conexión. Para saber cómo elegir el dispositivo al que se conecta, consulte [la guía sobre la cámara web para el trabajo desde casa](/sns-affiliate-loop/es/2026/12/09/iteration-092-home-office-webcam/); para preparar la lectura de documentos, la [comprobación previa a la introducción de un escáner](/sns-affiliate-loop/es/2026/12/11/scanner-checklist/) también puede servirle de referencia. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la introducción
 

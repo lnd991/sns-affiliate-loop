@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz zszyć dokumenty w jeden plik, warto rozważyć zszywacz. Przed wyborem warto ustalić, jakie dokumenty będziesz zszywać i gdzie zszywacz będzie stał. O sposobach łączenia dokumentów przeczytasz też w artykule o segregatorach, a o porządkowaniu dokumentów w artykule o gilotynie do papieru.
+Gdy chcesz zszyć dokumenty w jeden plik, warto rozważyć zszywacz. Przed wyborem warto ustalić, jakie dokumenty będziesz zszywać i gdzie zszywacz będzie stał. O sposobach łączenia dokumentów przeczytasz też w artykule o [segregatorach](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/), a o porządkowaniu dokumentów w artykule o [gilotynie do papieru](/sns-affiliate-loop/pl/2026/12/11/paper-cutter-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie zszyj dokumenty i sprawdź, czy zszywki trafiają we właściwe miejsce oraz czy zszywacz mieści się w miejscu ustawienia. Jeśli pozycja nie pasuje, przejrzyj sposób użycia. Jeśli miejsce nie pasuje, dostosuj ustawienie.
 
-Warto też zajrzeć do artykułów o obciążniku do papieru (przytrzymywane dokumenty i miejsce ustawienia) i o spinaczu biurowym (łączone dokumenty i miejsce ustawienia).
+Warto też zajrzeć do artykułów o [obciążniku do papieru (przytrzymywane dokumenty i miejsce ustawienia)](/sns-affiliate-loop/pl/2026/12/11/paperweight-checklist/) i o [spinaczu biurowym (łączone dokumenty i miejsce ustawienia)](/sns-affiliate-loop/pl/2026/12/11/paper-clip-checklist/).
 
 ## Podsumowanie
 

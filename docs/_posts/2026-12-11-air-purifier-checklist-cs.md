@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/air-purifier-checklist/
 ---
 
-Při zvažování zavedení malého čističe vzduchu kolem stolu je před výběrem důležité ověřit místo umístění a způsob údržby. Jako související kontroly se podívejte na [kontrolu před zavedením stolního zvlhčovače](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) a na [uspořádání stolu při práci z domova](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
+Při zvažování zavedení malého čističe vzduchu kolem stolu je před výběrem důležité ověřit místo umístění a způsob údržby. Jako související kontroly se podívejte na [kontrolu před zavedením stolního zvlhčovače](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) a na [uspořádání stolu při práci z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Položky kontroly před zavedením
 

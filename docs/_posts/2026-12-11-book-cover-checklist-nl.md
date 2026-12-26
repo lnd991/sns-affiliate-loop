@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/book-cover-checklist/
 ---
 
-Wanneer u de omslag van een boek dat u meedraagt wilt beschermen, is het met een boekhoes minder vatbaar voor beschadiging. Naar gelang de overeenkomst tussen de grootte van het ingepakte boek en de afmetingen van de hoes verandert het gemak van aanbrengen. Raadpleeg voor lezen met een staand boek de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/2026/12/11/book-stand-checklist/), en voor het markeren van de leesplaats de [controle vóór invoering van paginamarker](/sns-affiliate-loop/2026/12/11/page-marker-checklist/).
+Wanneer u de omslag van een boek dat u meedraagt wilt beschermen, is het met een boekhoes minder vatbaar voor beschadiging. Naar gelang de overeenkomst tussen de grootte van het ingepakte boek en de afmetingen van de hoes verandert het gemak van aanbrengen. Raadpleeg voor lezen met een staand boek de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/nl/2026/12/11/book-stand-checklist/), en voor het markeren van de leesplaats de [controle vóór invoering van paginamarker](/sns-affiliate-loop/2026/12/11/page-marker-checklist/).
 
 ## Controlepunten vóór invoering
 

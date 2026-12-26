@@ -38,7 +38,7 @@ Antes de restringir as opções, verifique na seguinte ordem.
 3. De acordo com o trabalho, estime se é necessário reforçar a configuração além dos requisitos mínimos
 4. No caso de PC usado, além da compatibilidade, confirme antecipadamente a garantia e as condições de devolução
 
-Como referência, consulte também o artigo sobre atualização e manutenção do PC para trabalho em casa e o artigo antes de usar um PC usado no trabalho.
+Como referência, consulte também o artigo sobre [atualização e manutenção do PC para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-079-home-office-pc-maintenance/) e o artigo [antes de usar um PC usado no trabalho](/sns-affiliate-loop/pt-br/2026/12/09/iteration-066-used-pc-windows11/).
 
 ## Resumo
 

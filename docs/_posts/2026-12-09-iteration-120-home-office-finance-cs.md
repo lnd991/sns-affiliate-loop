@@ -18,12 +18,12 @@ Při získávání příjmů v práci z domova a vedlejší práci je správa p�
 ## Základy správy příjmů a výdajů
 
 - **Zaznamenání příjmů": pravidelně zaznamenávejte příjmy vedlejší práce, chápete vzorce prodeje a příjmů. Ne jen prodej, ale i zisk (příjem - výdaje) chápete.
-- **Zaznamenání výdajů": chápete výdaje související s vedlejší prací (zařízení, komunikační náklady, reklamní náklady, výdaje atd.) (předchozí článek 115 účtování výdajů).
+- **Zaznamenání výdajů": chápete výdaje související s vedlejší prací (zařízení, komunikační náklady, reklamní náklady, výdaje atd.) ([předchozí článek 115 účtování výdajů](/sns-affiliate-loop/cs/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Výpočet zisku a ztrát": měsíčně a ročně vypočítejte zisk a ztráty, chápete ziskovost a cash flow.
 
 ## Finanční plánování
 
-- **Odhad počáteční investice": počáteční investice pro zahájení vedlejší práce (zařízení, úprava prostředí atd.) plánově zajistěte (předchozí článek 105, 112).
+- **Odhad počáteční investice": počáteční investice pro zahájení vedlejší práce (zařízení, úprava prostředí atd.) plánově zajistěte ([předchozí článek 105](/sns-affiliate-loop/cs/2026/12/09/iteration-105-home-office-peripherals/), [112](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/)).
 - **Převod prostředků": jak předat příjmy vedlejší práce do prostředků (investice do vedlejší práce, životní náklady, úspory) plánujte.
 - **Úspora a správa výdajů": spravujte výdaje vedlejší práce, odstraňte nepotřebné výdaje.
 

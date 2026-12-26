@@ -47,11 +47,11 @@ Se levantar os pés traseiros do teclado, às vezes você digita com o pulso dob
 
 ## Garanta a largura para teclado e mouse no mesmo plano
 
-Se a bandeja é pequena, o mouse vai para uma posição distante sobre o tampo e o cotovelo se afasta do corpo, operando com o braço suspenso. A OSHA pede espaço suficiente na bandeja para colocar vários dispositivos de entrada, por isso confirme se cabem teclado e mouse, ou pelo menos se dá para decidir o lugar do mouse. Mesmo quando o apoio de braço interfere no tampo e a postura não se decide, fica mais fácil alinhar a posição com a bandeja. A altura do apoio de braço pode ser conferida no artigo de ajuste dos apoios de braço da cadeira.
+Se a bandeja é pequena, o mouse vai para uma posição distante sobre o tampo e o cotovelo se afasta do corpo, operando com o braço suspenso. A OSHA pede espaço suficiente na bandeja para colocar vários dispositivos de entrada, por isso confirme se cabem teclado e mouse, ou pelo menos se dá para decidir o lugar do mouse. Mesmo quando o apoio de braço interfere no tampo e a postura não se decide, fica mais fácil alinhar a posição com a bandeja. A altura do apoio de braço pode ser conferida no [artigo de ajuste dos apoios de braço da cadeira](/sns-affiliate-loop/pt-br/2026/12/15/chair-armrest-adjust/).
 
 ## Confirme a interferência e o espaço dos pés
 
-Ao instalar a bandeja, embaixo do tampo fica apertado. No material de mesas da OSHA, está indicado garantir em geral cerca de 50 a 72 cm de altura no espaço das pernas e não colocar demais objetos guardados. Veja se a coxa ou o joelho não encosta na bandeja ou nas ferragens e se dá para trocar a posição das pernas sentado. E também: que a fiação não fique presa no curso de subir e baixar a bandeja. A disposição dos objetos sobre o tampo fica mais fácil de organizar pensando junto com o artigo da revisão do tampo da mesa.
+Ao instalar a bandeja, embaixo do tampo fica apertado. No material de mesas da OSHA, está indicado garantir em geral cerca de 50 a 72 cm de altura no espaço das pernas e não colocar demais objetos guardados. Veja se a coxa ou o joelho não encosta na bandeja ou nas ferragens e se dá para trocar a posição das pernas sentado. E também: que a fiação não fique presa no curso de subir e baixar a bandeja. A disposição dos objetos sobre o tampo fica mais fácil de organizar pensando junto com o [artigo da revisão do tampo da mesa](/sns-affiliate-loop/pt-br/2026/12/15/desk-top-layout/).
 
 | Ponto de atenção | Onde ver | O que confirmar |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ Ao instalar a bandeja, embaixo do tampo fica apertado. No material de mesas da O
 - Garanta a largura para teclado e mouse no mesmo plano
 - Após instalar, confirme sentado a interferência em volta do joelho e da fiação
 
-O conjunto dos itens de inspeção do ambiente de trabalho está reunido no checklist do ambiente de mesa no trabalho remoto. Se a dor continua, sem julgar por si, consulte um serviço médico.
+O conjunto dos itens de inspeção do ambiente de trabalho está reunido no [checklist do ambiente de mesa no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-067-home-desk-checklist/). Se a dor continua, sem julgar por si, consulte um serviço médico.
 
 Leia também: Limpeza e cuidado da bandeja de teclado — confirme na ordem: poeira, trilhos e altura, [Fazendo a bandeja de teclado durar — inspecione na ordem: fixação, partes móveis e limpeza](/sns-affiliate-loop/pt-br/2026/12/15/keyboard-tray-long-life/)
 

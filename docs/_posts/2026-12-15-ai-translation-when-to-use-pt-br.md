@@ -43,7 +43,7 @@ Ao ler artigos do exterior, manuais e originais de consultas, a tradução por I
 
 ## Textos de comunicação: use como pré-tradução e finalize com pessoas
 
-E-mails, chats, agradecimentos e ajustes de agenda, textos que o outro vai ler: não envie a tradução da IA como veio; use como pré-tradução. A IA arruma bem a gramática, mas deixam-se resíduos o uso de tratamento, o grau de cortesia e diferenças culturais de expressão. Traduza de volta ao outro idioma para ver se o sentido se mantém e leia em voz alta antes de enviar: fica mais fácil notar a estranheza. A forma de passar o original e a ordem de conferência estão em "Checklist de conferência antes de usar tradução por IA".
+E-mails, chats, agradecimentos e ajustes de agenda, textos que o outro vai ler: não envie a tradução da IA como veio; use como pré-tradução. A IA arruma bem a gramática, mas deixam-se resíduos o uso de tratamento, o grau de cortesia e diferenças culturais de expressão. Traduza de volta ao outro idioma para ver se o sentido se mantém e leia em voz alta antes de enviar: fica mais fácil notar a estranheza. A forma de passar o original e a ordem de conferência estão em ["Checklist de conferência antes de usar tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/12/ai-translation-review-checklist/).
 
 ## Contratos, pedidos e documentos públicos: para pessoas
 
@@ -69,7 +69,7 @@ Como checagem de 3 minutos antes do trabalho, confira na ordem:
 - Retrotraduzir e ver se o sentido mudou
 - Conferir o serviço de destino e a versão gratuita ou paga
 
-O procedimento detalhado de conferência está em "Procedimento de conferência da tradução por IA".
+O procedimento detalhado de conferência está em ["Procedimento de conferência da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-review-check/).
 
 ## Resumo
 

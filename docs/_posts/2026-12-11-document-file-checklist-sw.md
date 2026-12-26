@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Nyaraka zinapokuwa zimeng'anywa kwenye daftari mmoja na kugawanywa kwenye rafu, kupata wakati wa hitaji kinaweza kurahisishwa. Faili ya nyaraka, aina ya kifaa cha kufunga na njia ya kutoa nyaraka kinacholingana, huongeza urahisi ya kila siku ya kuondoa na kuingiza. Idadi ya nyaraka imekubaliwa, kifaa cha kufunga kufunguliwa na kufunga hatua na mwelekeo wa kuondoa na kuingiza nyaraka kuhubiriwa awali. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza faili wima, [uthibitisho kabla ya kuingiza keshi ya nyaraka](/sns-affiliate-loop/sw/2026/12/11/case-file-checklist/) pia zimejumuishwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Nyaraka zinapokuwa zimeng'anywa kwenye daftari mmoja na kugawanywa kwenye rafu, kupata wakati wa hitaji kinaweza kurahisishwa. Faili ya nyaraka, aina ya kifaa cha kufunga na njia ya kutoa nyaraka kinacholingana, huongeza urahisi ya kila siku ya kuondoa na kuingiza. Idadi ya nyaraka imekubaliwa, kifaa cha kufunga kufunguliwa na kufunga hatua na mwelekeo wa kuondoa na kuingiza nyaraka kuhubiriwa awali. Uthibitisho unayohusiana, [uthibitisho kabla ya kuingiza faili wima](/sns-affiliate-loop/sw/2026/12/11/flat-file-checklist/), [uthibitisho kabla ya kuingiza keshi ya nyaraka](/sns-affiliate-loop/sw/2026/12/11/case-file-checklist/) pia zimejumuishwa. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

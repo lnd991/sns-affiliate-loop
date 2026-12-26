@@ -54,7 +54,7 @@ MQM's guidelines explain that full-text evaluation is the safest, but sample eva
 
 ## Reconcile numbers, proper nouns, and structure mechanically
 
-Before human reading, complete the fixed checks. Line up the numbers in source and translation and see whether amounts, dates, model numbers, and percentages match. Use search to confirm URLs, codes, and product names are unchanged in the translation. Count headings, table rows and columns, and list items too. For checking the numbers in a table, the procedure for checking numbers in an AI-made table can be used as is. Recording errors at this stage as "machine checks", separate from human evaluation, lets you see translation quality and process quality separately.
+Before human reading, complete the fixed checks. Line up the numbers in source and translation and see whether amounts, dates, model numbers, and percentages match. Use search to confirm URLs, codes, and product names are unchanged in the translation. Count headings, table rows and columns, and list items too. For checking the numbers in a table, [the procedure for checking numbers in an AI-made table](/sns-affiliate-loop/en/2026/12/15/iteration-184-ai-check-table-numbers/) can be used as is. Recording errors at this stage as "machine checks", separate from human evaluation, lets you see translation quality and process quality separately.
 
 ## Record in a comparable form
 

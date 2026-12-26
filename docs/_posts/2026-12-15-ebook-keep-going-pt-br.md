@@ -51,7 +51,7 @@ Deixar um pequeno registro de que leu facilita continuar. Nos livros compatívei
 
 ## Forma de comprar que não aumenta a pilha por ler
 
-Se quanto mais compra menos lê, mude a forma de comprar. Leia o primeiro capítulo na amostra e, se não combinar, não compre. Se passar de 3 livros pela metade, pare a compra nova. Se o empréstimo digital estiver disponível na sua região, use a data limite da biblioteca a seu favor. A forma de escolher e as notas estão no artigo sobre truques para continuar aprendendo com e-books; o design de quantidade e tempo no artigo de truques para continuar a leitura; e quando abrir depois de muito tempo, o artigo sobre retomar a leitura depois de desistir também ajudam.
+Se quanto mais compra menos lê, mude a forma de comprar. Leia o primeiro capítulo na amostra e, se não combinar, não compre. Se passar de 3 livros pela metade, pare a compra nova. Se o empréstimo digital estiver disponível na sua região, use a data limite da biblioteca a seu favor. A forma de escolher e as notas estão no [artigo sobre truques para continuar aprendendo com e-books](/sns-affiliate-loop/pt-br/2026/12/11/ebook-learning-habit/); o design de quantidade e tempo no [artigo de truques para continuar a leitura](/sns-affiliate-loop/pt-br/2026/12/15/reading-keep-going/); e quando abrir depois de muito tempo, o [artigo sobre retomar a leitura depois de desistir](/sns-affiliate-loop/pt-br/2026/12/15/reading-restart/) também ajudam.
 
 ## Tabela de revisão por sintoma
 

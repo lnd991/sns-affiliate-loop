@@ -62,7 +62,7 @@ Na tela de gerenciamento do repetidor, confirme o estado de conexao com o aparel
 
 ## Elimine as possibilidades do aparelho principal e da linha
 
-Perto do repetidor, conecte-se direto ao SSID do aparelho principal e teste abrir o mesmo site. Se funciona direto ao principal e falha so via repetidor, o problema e do repetidor; se falha dos dois jeitos, e do principal ou da linha. Se o mesmo sintoma ocorre tambem por cabo LAN, a chance de estar fora do repetidor e grande. Verifique as informacoes de falha da operadora de linha (como a NTT East) no mesmo horario. Mesmo com o terminal "conectado", pode nao receber endereco por DHCP e nao trafegar, e ate expirar o lease ele pode seguir usando o endereco antigo (RFC 2131). O panorama completo do isolamento esta em [verificar se e falha do Wi-Fi]; o lado do aparelho principal, em [verificar se e falha do roteador].
+Perto do repetidor, conecte-se direto ao SSID do aparelho principal e teste abrir o mesmo site. Se funciona direto ao principal e falha so via repetidor, o problema e do repetidor; se falha dos dois jeitos, e do principal ou da linha. Se o mesmo sintoma ocorre tambem por cabo LAN, a chance de estar fora do repetidor e grande. Verifique as informacoes de falha da operadora de linha (como a NTT East) no mesmo horario. Mesmo com o terminal "conectado", pode nao receber endereco por DHCP e nao trafegar, e ate expirar o lease ele pode seguir usando o endereco antigo (RFC 2131). O panorama completo do isolamento esta em [verificar se e falha do Wi-Fi]; o lado do aparelho principal, em [verificar se e falha do roteador](/sns-affiliate-loop/pt-br/2026/12/15/router-outage-check/).
 
 ## Resumo
 
@@ -71,7 +71,7 @@ Perto do repetidor, conecte-se direto ao SSID do aparelho principal e teste abri
 - Elimine as causas externas na ordem: direto ao principal, cabo, avisos de falha
 - Se nao resolver, consulte com modelo, versao do firmware, horario de ocorrencia e passos testados
 
-Leia tambem: [Escolher o local do repetidor Wi-Fi — confirmar na ordem distancia, altura e obstaculos em relacao ao aparelho principal]
+Leia tambem: [Escolher o local do repetidor Wi-Fi — confirmar na ordem distancia, altura e obstaculos em relacao ao aparelho principal](/sns-affiliate-loop/pt-br/2026/12/15/repeater-placement/)
 
 ## Referências
 

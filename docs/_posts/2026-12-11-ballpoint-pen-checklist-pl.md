@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy piszesz w notatniku lub na dokumentach, warto rozważyć zakup długopisu. Przed wyborem warto sprawdzić zakres zapisywanych treści i miejsce, w którym długopis będzie trzymany. Przygotowanie miejsca do pisania opisuje artykuł o notatniku przed zakupem, a przechowywanie przyborów piśmiennych artykuł o piórniku przed zakupem.
+Gdy piszesz w notatniku lub na dokumentach, warto rozważyć zakup długopisu. Przed wyborem warto sprawdzić zakres zapisywanych treści i miejsce, w którym długopis będzie trzymany. Przygotowanie miejsca do pisania opisuje artykuł o [notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a przechowywanie przyborów piśmiennych artykuł o [piórniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pen-case-checklist/).
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie spróbuj pisać i sprawdź, czy pisze się wygodnie oraz czy długopis mieści się w miejscu trzymania. Jeśli pisze się niewygodnie, przejrzyj zakres zapisywanych treści. Jeśli miejsce nie pasuje, dostosuj je.
 
-Powiązany artykuł: pisak do rysunku technicznego przed zakupem — grubość linii i uzupełnianie tuszu.
+Powiązany artykuł: [pisak do rysunku technicznego przed zakupem — grubość linii i uzupełnianie tuszu](/sns-affiliate-loop/pl/2026/12/11/drafting-pen-checklist/).
 
 ## Podsumowanie
 

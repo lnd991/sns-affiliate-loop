@@ -47,7 +47,7 @@ Under Settings → System → Power & battery → Power mode, you can choose the
 
 ## Secure dust and airflow
 
-Turn off the PC and unplug the power cable, then check the intake, exhaust and filters for dust. Clogged dust lowers cooling efficiency and makes fans run longer. Intel lists "CPU and system fan too loud" as an overheating symptom and advises checking fan dust, operation, ventilation and BIOS defaults. Don't press the case against a wall or shelf, and don't cover it with cloth. Cleaning the inside involves disassembly and may affect the warranty, so consult the manufacturer if unsure. For daily care see [PC maintenance for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-100-home-office-pc-maintenance/), and for the heat side, Summer heat measures for a desktop PC.
+Turn off the PC and unplug the power cable, then check the intake, exhaust and filters for dust. Clogged dust lowers cooling efficiency and makes fans run longer. Intel lists "CPU and system fan too loud" as an overheating symptom and advises checking fan dust, operation, ventilation and BIOS defaults. Don't press the case against a wall or shelf, and don't cover it with cloth. Cleaning the inside involves disassembly and may affect the warranty, so consult the manufacturer if unsure. For daily care see [PC maintenance for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-100-home-office-pc-maintenance/), and for the heat side, [Summer heat measures for a desktop PC](/sns-affiliate-loop/en/2026/12/15/desktop-pc-summer-heat/).
 
 ## Reduce vibration and resonance at the placement
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E5%81%9C%E9%9B%BB%E6%BA%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao querer evitar que os dispositivos parem durante uma queda de energia, você pode considerar a instalação de um UPS. Antes de escolher, é importante confirmar os dispositivos a conectar e o local de instalação. Para verificações gerais sobre energia elétrica, consulte também o guia de energia e tomadas para trabalho em casa; para outra forma de posicionar a fonte de energia, consulte também o guia de verificação antes de instalar uma fonte de energia portátil. Este artigo contém anúncios de afiliados (links de produtos).
+Ao querer evitar que os dispositivos parem durante uma queda de energia, você pode considerar a instalação de um UPS. Antes de escolher, é importante confirmar os dispositivos a conectar e o local de instalação. Para verificações gerais sobre energia elétrica, consulte também [o guia de energia e tomadas para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-083-home-office-power/); para outra forma de posicionar a fonte de energia, consulte também [o guia de verificação antes de instalar uma fonte de energia portátil](/sns-affiliate-loop/pt-br/2026/12/11/portable-power-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

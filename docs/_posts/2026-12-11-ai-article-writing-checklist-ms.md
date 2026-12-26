@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/ai-article-writing-checklist/
 ---
 
-Walaupun membuat draf dengan alat penulisan artikel AI, prosedur semakan sebelum penerbitan perlu dilakukan oleh manusia. Terutama, sahkan asas bagi nombor dan kata nama khas, dan semak semula sama ada ungkapan paparan dan syarat bercanggah dengan kandungan sebenar. Untuk perancangan kandungan, rujuk [cara melaksanakan pemasaran kandungan](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/), dan untuk semakan artikel dengan iklan [paparan, kandungan dan pengesahan kerjasama sebelum memasukkan iklan afiliat ke artikel](/sns-affiliate-loop/2026/12/10/iteration-142-affiliate-advertising-checklist/).
+Walaupun membuat draf dengan alat penulisan artikel AI, prosedur semakan sebelum penerbitan perlu dilakukan oleh manusia. Terutama, sahkan asas bagi nombor dan kata nama khas, dan semak semula sama ada ungkapan paparan dan syarat bercanggah dengan kandungan sebenar. Untuk perancangan kandungan, rujuk [cara melaksanakan pemasaran kandungan](/sns-affiliate-loop/ms/2026/12/09/iteration-132-home-office-content-marketing/), dan untuk semakan artikel dengan iklan [paparan, kandungan dan pengesahan kerjasama sebelum memasukkan iklan afiliat ke artikel](/sns-affiliate-loop/ms/2026/12/10/iteration-142-affiliate-advertising-checklist/).
 
 ## Item Semakan Sebelum Penerbitan
 

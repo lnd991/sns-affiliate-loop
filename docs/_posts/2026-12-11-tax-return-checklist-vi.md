@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi chuẩn bị khai thuế, nếu chỉ thu thập giấy tờ mỗi khi nghĩ ra thì dễ sót và trùng lặp. Trước hết hãy thu thập đủ giấy tờ của một năm, đối chiếu với ghi chép thu nhập và chi phí, rồi quyết định nơi lưu giữ gọn gàng sẽ dễ tiến hành hơn. Về sắp xếp biên lai, bạn có thể tham khảo bài kiểm tra trước khi mua bìa hồ sơ biên lai; về xử lý hóa đơn, bài về hóa đơn và chế độ invoice.
+Khi chuẩn bị khai thuế, nếu chỉ thu thập giấy tờ mỗi khi nghĩ ra thì dễ sót và trùng lặp. Trước hết hãy thu thập đủ giấy tờ của một năm, đối chiếu với ghi chép thu nhập và chi phí, rồi quyết định nơi lưu giữ gọn gàng sẽ dễ tiến hành hơn. Về sắp xếp biên lai, bạn có thể tham khảo [bài kiểm tra trước khi mua bìa hồ sơ biên lai](/sns-affiliate-loop/vi/2026/12/11/receipt-file-checklist/); về xử lý hóa đơn, [bài về hóa đơn và chế độ invoice](/sns-affiliate-loop/vi/2026/12/09/iteration-071-invoice-practice/).
 
 ## Các mục cần kiểm tra khi chuẩn bị
 

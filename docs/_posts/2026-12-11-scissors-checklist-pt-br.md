@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0079WLDLW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao cortar papel ou fita, você pode considerar comprar uma tesoura. Antes de escolher, é importante confirmar o intervalo do que se corta e o local onde ela ficará. Para cortar em lote, veja também [Antes de comprar a guilhotina](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/); para cortar fita, veja também o guia de cortador de fita. Este artigo contém anúncios de afiliados (links de produtos).
+Ao cortar papel ou fita, você pode considerar comprar uma tesoura. Antes de escolher, é importante confirmar o intervalo do que se corta e o local onde ela ficará. Para cortar em lote, veja também [Antes de comprar a guilhotina](/sns-affiliate-loop/pt-br/2026/12/11/paper-cutter-checklist/); para cortar fita, veja também [o guia de cortador de fita](/sns-affiliate-loop/pt-br/2026/12/11/tape-dispenser-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

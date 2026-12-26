@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli często przeglądasz dokumenty w rozłożonej formie, spinanie na pierścienie będzie wygodne. W segregatorze ringowym o łatwości przewracania stron decyduje to, czy średnica pierścieni i rozstaw otworów pasują do dokumentów. O przechowywaniu dokumentów przed dziurkowaniem przeczytasz w artykule o segregatorze na dokumenty, a o spinaniu w artykule o segregatorze.
+Jeśli często przeglądasz dokumenty w rozłożonej formie, spinanie na pierścienie będzie wygodne. W segregatorze ringowym o łatwości przewracania stron decyduje to, czy średnica pierścieni i rozstaw otworów pasują do dokumentów. O przechowywaniu dokumentów przed dziurkowaniem przeczytasz w [artykule o segregatorze na dokumenty](/sns-affiliate-loop/pl/2026/12/11/document-file-checklist/), a o spinaniu w [artykule o segregatorze](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Co sprawdzić przed zakupem
 

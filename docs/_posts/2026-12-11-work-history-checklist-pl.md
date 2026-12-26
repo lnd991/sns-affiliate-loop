@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Życiorys zawodowy to dokument, który opisuje dotychczasową pracę. To, czy czytelnik zrozumie Twoje doświadczenie, zależy od uporządkowania okresów i osiągnięć. O dokumencie z podstawowymi danymi przeczytasz w artykule o sprawdzaniu przed wdrożeniem CV, a o przechowywaniu dokumentów aplikacyjnych – w artykule o sprawdzaniu przed wdrożeniem skrzynki na dokumenty.
+Życiorys zawodowy to dokument, który opisuje dotychczasową pracę. To, czy czytelnik zrozumie Twoje doświadczenie, zależy od uporządkowania okresów i osiągnięć. O dokumencie z podstawowymi danymi przeczytasz w artykule o sprawdzaniu przed wdrożeniem [CV](/sns-affiliate-loop/pl/2026/12/11/resume-checklist/), a o przechowywaniu dokumentów aplikacyjnych – w artykule o sprawdzaniu przed wdrożeniem [skrzynki na dokumenty](/sns-affiliate-loop/pl/2026/12/11/file-box-checklist/).
 
 ## Co sprawdzić przed napisaniem
 

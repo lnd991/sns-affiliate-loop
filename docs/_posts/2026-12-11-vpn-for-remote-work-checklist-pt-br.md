@@ -41,7 +41,7 @@ Sintomas como não conseguir conectar, lentidão ou quedas são isolados na segu
 3. Confirme se o sintoma muda ao trocar a linha (linha de casa e linha móvel etc.)
 4. Em trabalhos importantes como reuniões, priorize a estabilidade da conexão e, se necessário, mude para conexão por cabo ou para o trabalho a partir de casa
 
-Para medidas de rede como um todo, «Segurança de rede no teletrabalho» também pode servir de referência, e para medidas mínimas, «Medidas de segurança da informação no teletrabalho».
+Para medidas de rede como um todo, [«Segurança de rede no teletrabalho»](/sns-affiliate-loop/pt-br/2026/12/09/iteration-116-home-office-network-security/) também pode servir de referência, e para medidas mínimas, [«Medidas de segurança da informação no teletrabalho»](/sns-affiliate-loop/pt-br/2026/12/09/iteration-075-home-office-security/).
 
 ## Resumo
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy kładziesz mikrofon na biurku, warto rozważyć zakup ramienia mikrofonowego. Przed wyborem warto sprawdzić miejsce montażu i obsługiwane mikrofony. Sprawdzenie samego mikrofonu opisuje artykuł o mikrofonie do komputera przed zakupem, a sprawdzenie całego dźwięku artykuł o sprawdzaniu dźwięku w spotkaniach internetowych.
+Gdy kładziesz mikrofon na biurku, warto rozważyć zakup ramienia mikrofonowego. Przed wyborem warto sprawdzić miejsce montażu i obsługiwane mikrofony. Sprawdzenie samego mikrofonu opisuje artykuł o [mikrofonie do komputera przed zakupem](/sns-affiliate-loop/pl/2026/12/11/pc-microphone-checklist/), a sprawdzenie całego dźwięku artykuł o [sprawdzaniu dźwięku w spotkaniach internetowych](/sns-affiliate-loop/pl/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Co sprawdzić przed zakupem
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Evde veya işte ağ düzeninizi gözden geçirirken mesh Wi-Fi kurulumunu düşünebilirsiniz. Seçmeden önce kurulum yerini ve bağlayacağınız cihazları kontrol etmek önemlidir. Çevre birimlerinin nasıl bağlanacağı için [anahtar hub satın alma öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/switching-hub-checklist), ev veya ofis dışındaki bağlantı için de [taşınabilir Wi-Fi yönlendirici satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/mobile-wifi-router-checklist) bakabilirsiniz.
+Evde veya işte ağ düzeninizi gözden geçirirken mesh Wi-Fi kurulumunu düşünebilirsiniz. Seçmeden önce kurulum yerini ve bağlayacağınız cihazları kontrol etmek önemlidir. Çevre birimlerinin nasıl bağlanacağı için [anahtar hub satın alma öncesi kontrol listesi](/sns-affiliate-loop/tr/2026/12/11/switching-hub-checklist/), ev veya ofis dışındaki bağlantı için de [taşınabilir Wi-Fi yönlendirici satın alma öncesi kontrol listesine](/sns-affiliate-loop/tr/2026/12/11/mobile-wifi-router-checklist/) bakabilirsiniz.
 
 ## Satın almadan önce: neleri kontrol etmeli
 

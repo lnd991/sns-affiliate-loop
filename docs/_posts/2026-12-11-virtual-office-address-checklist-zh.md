@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-在家工作时，可能会对将自家地址告知工作相关方有所顾虑。虚拟办公室用于地址标注和收取邮件，但在申请前确认可使用范围很重要。会议室的使用请参考[租赁办公室与会议室使用前确认](/sns-affiliate-loop/2026/12/11/rental-office-meeting-checklist/)，客户应对的记录请参考居家工作的客户应对。本文章包含联盟广告（产品链接）。
+在家工作时，可能会对将自家地址告知工作相关方有所顾虑。虚拟办公室用于地址标注和收取邮件，但在申请前确认可使用范围很重要。会议室的使用请参考[租赁办公室与会议室使用前确认](/sns-affiliate-loop/2026/12/11/rental-office-meeting-checklist/)，客户应对的记录请参考[居家工作的客户应对](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-127-home-office-client/)。本文章包含联盟广告（产品链接）。
 
 ## 使用前确认项目
 

@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/cable-tie-checklist/
 ---
 
-Apabila mengumpulkan kabel di bawah meja, anda mungkin mempertimbangkan pelaksanaan ikat kabel. Sebelum memilih, penting untuk menyemak skop kabel dikumpulkan dan pemilihan panjang. Untuk pemasangan kabel rujuk [semakan sebelum pelaksanaan pemegang kabel](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/), dan untuk simpanan kabel [semakan sebelum pelaksanaan kotak kabel](/sns-affiliate-loop/2026/12/11/cable-box-checklist/).
+Apabila mengumpulkan kabel di bawah meja, anda mungkin mempertimbangkan pelaksanaan ikat kabel. Sebelum memilih, penting untuk menyemak skop kabel dikumpulkan dan pemilihan panjang. Untuk pemasangan kabel rujuk [semakan sebelum pelaksanaan pemegang kabel](/sns-affiliate-loop/ms/2026/12/11/cable-holder-checklist/), dan untuk simpanan kabel [semakan sebelum pelaksanaan kotak kabel](/sns-affiliate-loop/ms/2026/12/11/cable-box-checklist/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

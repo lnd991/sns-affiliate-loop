@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy pakujesz prezenty lub dokumenty, papier kraftowy ułatwia zawijanie. Jeśli najpierw dopasujesz rozmiar pakowanych rzeczy i grubość papieru, papier będzie się mniej gniótł. O kopertach do pakowania przeczytasz w artykule o kopertach, a o przechowywaniu zapakowanych rzeczy w artykule o pudełku na dokumenty.
+Gdy pakujesz prezenty lub dokumenty, papier kraftowy ułatwia zawijanie. Jeśli najpierw dopasujesz rozmiar pakowanych rzeczy i grubość papieru, papier będzie się mniej gniótł. O kopertach do pakowania przeczytasz w artykule o [kopertach](/sns-affiliate-loop/pl/2026/12/11/envelope-checklist/), a o przechowywaniu zapakowanych rzeczy w artykule o [pudełku na dokumenty](/sns-affiliate-loop/pl/2026/12/11/file-box-checklist/).
 
 ## Co sprawdzić przed zakupem
 

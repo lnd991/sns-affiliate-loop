@@ -35,13 +35,13 @@ Voce decide fazer anotacoes e trava nos primeiros minutos: nao sabe o que escrev
 
 ## Decida em uma linha para que serve escrever
 
-O objetivo das anotacoes pode ser dividido em tres grandes grupos: "entender na hora", "reaprender depois" e "usar no trabalho ou em apresentacoes". Conforme o objetivo, mudam a quantidade escrita e as informacoes a manter. Escrever em uma linha, como "hoje vou conseguir explicar este capitulo com minhas proprias palavras", deixa claro, ao reler, quais partes sao desnecessarias. A preparacao antes da leitura tambem esta organizada no artigo de verificacao antes de comecar a leitura, mas o ponto das anotacoes e decidir antes "o que manter depois de ler".
+O objetivo das anotacoes pode ser dividido em tres grandes grupos: "entender na hora", "reaprender depois" e "usar no trabalho ou em apresentacoes". Conforme o objetivo, mudam a quantidade escrita e as informacoes a manter. Escrever em uma linha, como "hoje vou conseguir explicar este capitulo com minhas proprias palavras", deixa claro, ao reler, quais partes sao desnecessarias. A preparacao antes da leitura tambem esta organizada no [artigo de verificacao antes de comecar a leitura](/sns-affiliate-loop/pt-br/2026/12/15/reading-before-start/), mas o ponto das anotacoes e decidir antes "o que manter depois de ler".
 
 ## Defina o escopo e o nivel de detalhe do que escrever
 
 Se voce copiar tudo de uma aula ou video, a mao nao acompanha e voce deixa de ouvir. O Learning Center da Universidade da Carolina do Norte recomenda, ao aprender conceitos, concentrar-se nos pontos principais em vez de copiar tudo, deixando palavras-chave e duvidas para completar depois. Se decidir de inicio "manter pontos principais, palavras-chave e o que nao entendi", nao ha hesitacao.
 
-No topo da pagina, escreva a data e o nome do material, e reuna as anotacoes do mesmo material em um lugar, em ordem cronologica. Este e um basico apontado pela mesma universidade para facilitar encontrar informacoes depois. A forma de organizar o que foi escrito tambem e util no artigo sobre como preencher anotacoes de estudo.
+No topo da pagina, escreva a data e o nome do material, e reuna as anotacoes do mesmo material em um lugar, em ordem cronologica. Este e um basico apontado pela mesma universidade para facilitar encontrar informacoes depois. A forma de organizar o que foi escrito tambem e util n[o artigo sobre como preencher anotacoes de estudo](/sns-affiliate-loop/pt-br/2026/12/15/learn-study-note-method/).
 
 ## Decida entre escrita a mao e digital
 
@@ -64,7 +64,7 @@ No papel, decida apenas um caderno e duas cores de caneta (corpo do texto e duvi
 
 ## Decida antes o dia da releitura
 
-Se voce escreve as anotacoes assumindo que vai reler, elas naturalmente ficam curtas e so com o essencial. Na explicacao da mesma universidade, recomenda-se revisar em ate 1 dia apos a aula, completando omissoes e termos de significado incerto. Coloque o tempo de releitura na agenda antes, como "5 minutos na manha seguinte" ou "10 minutos no fim de semana". As ideias para continuar estao reunidas no artigo sobre como manter o caderno de revisao.
+Se voce escreve as anotacoes assumindo que vai reler, elas naturalmente ficam curtas e so com o essencial. Na explicacao da mesma universidade, recomenda-se revisar em ate 1 dia apos a aula, completando omissoes e termos de significado incerto. Coloque o tempo de releitura na agenda antes, como "5 minutos na manha seguinte" ou "10 minutos no fim de semana". As ideias para continuar estao reunidas no [artigo sobre como manter o caderno de revisao](/sns-affiliate-loop/pt-br/2026/12/15/learn-review-notes-method/).
 
 ## Resumo
 
@@ -76,7 +76,7 @@ Se voce escreve as anotacoes assumindo que vai reler, elas naturalmente ficam cu
 
 A preparacao leva poucos minutos. Escreva apenas a primeira pagina seguindo estes itens e, se nao se adequar, corrija ali mesmo.
 
-Leia tambem: Antes de comecar audiolivros — decida primeiro objetivo, aparelho, preco e volume, Antes de comecar livros digitais — decida primeiro aparelho, conta e condicoes de preco
+Leia tambem: [Antes de comecar audiolivros — decida primeiro objetivo, aparelho, preco e volume](/sns-affiliate-loop/pt-br/2026/12/15/audiobook-before-start/), [Antes de comecar livros digitais — decida primeiro aparelho, conta e condicoes de preco](/sns-affiliate-loop/pt-br/2026/12/15/ebook-before-start/)
 
 ## Referências
 

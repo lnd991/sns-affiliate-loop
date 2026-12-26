@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W firmach zdarza się, że trzeba przedstawić sprawę osobie decydującej i uzyskać zgodę. W przypadku wniosku o zatwierdzenie (ringisho) czas sprawdzania zależy od tego, czy jest napisany w kolejności ułatwiającej ocenę decydentowi. Formę raportu opisuje artykuł o raporcie przed zakupem, a formę propozycji artykuł o propozycji przed zakupem.
+W firmach zdarza się, że trzeba przedstawić sprawę osobie decydującej i uzyskać zgodę. W przypadku wniosku o zatwierdzenie (ringisho) czas sprawdzania zależy od tego, czy jest napisany w kolejności ułatwiającej ocenę decydentowi. Formę raportu opisuje [artykuł o raporcie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/report-checklist/), a formę propozycji [artykuł o propozycji przed zakupem](/sns-affiliate-loop/pl/2026/12/11/proposal-checklist/).
 
 ## Co sprawdzić przed napisaniem
 

@@ -59,7 +59,7 @@ Check company rules before pasting confidential information such as unreleased s
 - Open the sources for examples and numbers and check them as primary information
 - Check the rules before pasting confidential information, and allocate time per chapter
 
-For how to make headings, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing after organizing, the AI writing revision check.
+For how to make headings, see also the [AI article checklist](/sns-affiliate-loop/en/2026/12/11/ai-article-writing-checklist/), and for reviewing after organizing, [the AI writing revision check](/sns-affiliate-loop/en/2026/12/13/ai-writing-revision-checklist/).
 
 ## References
 

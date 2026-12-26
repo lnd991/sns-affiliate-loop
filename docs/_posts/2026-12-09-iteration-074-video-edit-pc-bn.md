@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 3. কাজের ধরন অনুযায়ী ন্যূনতম শর্ত থেকে বাড়ানো প্রয়োজন কি না দেখে নিন
 4. পুরনো PC হলে সামঞ্জস্যের পাশাপাশি ওয়ারেন্টি ও ফেরতের শর্ত কেনার আগে যাচাই করুন
 
-সম্পর্কিতভাবে, [হোম অফিসের PC আপডেট ও রক্ষণাবেক্ষণ](/sns-affiliate-loop/bn/2026/12/09/iteration-079-home-office-pc-maintenance/) এবং পুরনো PC কাজে ব্যবহার করার আগের লেখাও দেখুন।
+সম্পর্কিতভাবে, [হোম অফিসের PC আপডেট ও রক্ষণাবেক্ষণ](/sns-affiliate-loop/bn/2026/12/09/iteration-079-home-office-pc-maintenance/) এবং [পুরনো PC কাজে ব্যবহার করার আগের লেখা](/sns-affiliate-loop/bn/2026/12/09/iteration-066-used-pc-windows11/)ও দেখুন।
 
 ## সারসংক্ষেপ
 

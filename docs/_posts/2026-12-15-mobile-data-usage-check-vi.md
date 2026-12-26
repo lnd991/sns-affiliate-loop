@@ -66,9 +66,9 @@ Hiển thị của máy và hiển thị của nhà cung cấp không nhất thi
 - Vì máy và nhà cung cấp đo khác nhau, đối chiếu với hiển thị của nhà cung cấp
 - Khi thử tiết kiệm, so sánh phân loại trước và sau áp dụng với cùng kỳ
 
-Việc tách nguyên nhân khi chậm vào ban đêm tham khảo phần xác nhận khi Wi-Fi chậm vào ban đêm, khi băng tần không thấy tham khảo phần xác nhận khi 5GHz không hiển thị, cơ bản chọn đường truyền tham khảo cả phần đường truyền Internet tại nhà.
+Việc tách nguyên nhân khi chậm vào ban đêm tham khảo phần [xác nhận khi Wi-Fi chậm vào ban đêm](/sns-affiliate-loop/vi/2026/12/15/wifi-slow-at-night/), khi băng tần không thấy tham khảo phần [xác nhận khi 5GHz không hiển thị](/sns-affiliate-loop/vi/2026/12/15/wifi-5ghz-invisible/), cơ bản chọn đường truyền tham khảo cả phần [đường truyền Internet tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-068-home-internet-line/).
 
-Các bài đọc kèm: Khi xác nhận thời điểm gia hạn hợp đồng đường truyền — xem lần lượt từ tài liệu hợp đồng và My Page; Khi tắt tự động kết nối Wi-Fi của điện thoại — xem từ mạng đã lưu và cấu hình.
+Các bài đọc kèm: [Khi xác nhận thời điểm gia hạn hợp đồng đường truyền — xem lần lượt từ tài liệu hợp đồng và My Page](/sns-affiliate-loop/vi/2026/12/15/internet-contract-renewal-check/); Khi tắt tự động kết nối Wi-Fi của điện thoại — xem từ mạng đã lưu và cấu hình.
 
 ## Tài liệu tham khảo
 

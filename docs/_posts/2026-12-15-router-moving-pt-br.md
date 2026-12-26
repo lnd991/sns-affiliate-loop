@@ -86,7 +86,7 @@ Nao cancele a linha do imovel antigo ate a ativacao e a verificacao de conexao n
 - Anotar as configuracoes e a fiacao do roteador e confirmar a devolucao dos equipamentos alugados
 - Nao cancelar a linha antiga ate concluir a ativacao e a verificacao de conexao
 
-Leia tambem: Tramites de mudanca da fibra optica — da escolha entre transferencia e novo contrato/cancelamento ate a confirmacao de ativacao, Tramites de mudanca do provedor — confirme separadamente troca de operadora, conversao e transferencia de endereco
+Leia tambem: [Tramites de mudanca da fibra optica — da escolha entre transferencia e novo contrato/cancelamento ate a confirmacao de ativacao](/sns-affiliate-loop/pt-br/2026/12/15/fiber-line-moving/), Tramites de mudanca do provedor — confirme separadamente troca de operadora, conversao e transferencia de endereco
 
 ## Referências
 

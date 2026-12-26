@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy nosisz kilka notatników razem, okładki i kartki łatwo się niszczą w torbie. W okładce na notatnik łatwość wyjmowania i wkładania zależy od tego, czy liczba wkładanych notatników i rodzaj zapięcia pasują. Sposób wyboru samego notatnika opisuje artykuł o notatniku przed zakupem, a sposoby noszenia artykuł o torbie na laptopa przed zakupem.
+Gdy nosisz kilka notatników razem, okładki i kartki łatwo się niszczą w torbie. W okładce na notatnik łatwość wyjmowania i wkładania zależy od tego, czy liczba wkładanych notatników i rodzaj zapięcia pasują. Sposób wyboru samego notatnika opisuje [artykuł o notatniku przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a sposoby noszenia [artykuł o torbie na laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-bag-checklist/).
 
 ## Co sprawdzić przed zakupem
 

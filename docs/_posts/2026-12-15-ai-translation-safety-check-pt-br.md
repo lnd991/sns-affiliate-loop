@@ -35,7 +35,7 @@ A tradução por IA traduz rápido colando o original, mas usar sem conferir "o 
 
 ## Antes de colar, divida a entrada em três
 
-Antes de colar o original, classifique as informações em "pode publicar", "só interno" e "não sai". Nomes, contatos, clientes, materiais pré-contrato, dados de pessoal e produtos não divulgados caem nas duas últimas. Em dúvida, coloque no lado que não sai. Se quiser apenas o sentido geral, troque nomes próprios por símbolos, vague valores e datas e passe só os parágrafos necessários. Traduzir por partes e restaurar depois é mais seguro do que colar tudo. A escolha de ferramentas por uso está organizada em "Como dividir o uso da tradução por IA".
+Antes de colar o original, classifique as informações em "pode publicar", "só interno" e "não sai". Nomes, contatos, clientes, materiais pré-contrato, dados de pessoal e produtos não divulgados caem nas duas últimas. Em dúvida, coloque no lado que não sai. Se quiser apenas o sentido geral, troque nomes próprios por símbolos, vague valores e datas e passe só os parágrafos necessários. Traduzir por partes e restaurar depois é mais seguro do que colar tudo. A escolha de ferramentas por uso está organizada em ["Como dividir o uso da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-when-to-use/).
 
 ## Confira o serviço e a versão de destino
 
@@ -43,7 +43,7 @@ Mesmo a mesma ferramenta de tradução pode tratar a entrada diferente nas vers�
 
 ## Veja a tradução por "omissão, acréscimo e inversão"
 
-Quanto mais fluente a tradução, mais difícil notar o erro. Coloque original e tradução lado a lado e procure três coisas. Omissão: condições ou notas caíram? Acréscimo: cresceram explicações ou números fora do original? Inversão: "não fazer", "até" e "no caso de" ficaram ao contrário? Em especial, proibições, prazos, valores, unidades, nomes e negações: não leia só a tradução, volte ao original e compare. A tradução ler naturalmente não prova que está correta. O procedimento detalhado está em "Procedimento de conferência da tradução por IA".
+Quanto mais fluente a tradução, mais difícil notar o erro. Coloque original e tradução lado a lado e procure três coisas. Omissão: condições ou notas caíram? Acréscimo: cresceram explicações ou números fora do original? Inversão: "não fazer", "até" e "no caso de" ficaram ao contrário? Em especial, proibições, prazos, valores, unidades, nomes e negações: não leia só a tradução, volte ao original e compare. A tradução ler naturalmente não prova que está correta. O procedimento detalhado está em ["Procedimento de conferência da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-review-check/).
 
 ## Documentos perigosos se errar: passe para pessoas
 

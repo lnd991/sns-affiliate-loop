@@ -40,7 +40,7 @@ Translation fails less often if you separate the cases where you use the output 
 
 Two weeks after you start, check whether you have brought the number of machine translations sent out unreviewed down to zero. Decide a review pattern (numbers, proper nouns, negatives) to make checking faster.
 
-You may also find these useful: choosing a meeting transcription app, designing smartphone work communication, and choosing a password manager.
+You may also find these useful: [choosing a meeting transcription app](/sns-affiliate-loop/en/2026/12/16/meeting-transcription-apps-checklist/), [designing smartphone work communication](/sns-affiliate-loop/en/2026/12/17/smartphone-work-communication-checklist/), and [choosing a password manager](/sns-affiliate-loop/en/2026/12/17/password-manager-free-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ You may also find these useful: choosing a meeting transcription app, designing 
 - Register technical terms to prevent inconsistency
 - Bring "sending it out as-is" to zero within two weeks
 
-Also worth reading: mind maps
+Also worth reading: [mind maps](/sns-affiliate-loop/en/2026/12/18/mindmap-app-checklist/)
 
 ## References
 

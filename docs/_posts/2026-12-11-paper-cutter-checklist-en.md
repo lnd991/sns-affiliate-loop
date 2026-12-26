@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CVWP6CXQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you want to cut paper evenly, you may consider introducing a paper cutter. Before choosing one, it is important to check the range of paper you will cut and where you will place it. For handling unwanted documents, see the checks before introducing a shredder, and for storing documents, see the checks before introducing a document case.
+If you want to cut paper evenly, you may consider introducing a paper cutter. Before choosing one, it is important to check the range of paper you will cut and where you will place it. For handling unwanted documents, see [the checks before introducing a shredder](/sns-affiliate-loop/en/2026/12/11/shredder-checklist/), and for storing documents, see [the checks before introducing a document case](/sns-affiliate-loop/en/2026/12/11/document-case-checklist/).
 
 ## Before introducing: what to check
 

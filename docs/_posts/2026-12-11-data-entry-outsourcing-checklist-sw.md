@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Kazi za uingizo wa nyaraka zinapoongeza, kuagiza nje kunaweza kuzingatiwa. Kabla ya kuagiza, eneo la kazi, muundo wa uingizo, njia ya uthibitisho zimehubiriwa. Mwelekeo wote wa uagizi, hatua za uthibitisho wakati wa kuagiza kazi, usimamizi wa data, [usimamizi wa data wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-126-home-office-data/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Kazi za uingizo wa nyaraka zinapoongeza, kuagiza nje kunaweza kuzingatiwa. Kabla ya kuagiza, eneo la kazi, muundo wa uingizo, njia ya uthibitisho zimehubiriwa. Mwelekeo wote wa uagizi, [hatua za uthibitisho wakati wa kuagiza kazi](/sns-affiliate-loop/sw/2026/12/11/freelance-work-ordering-checklist/), usimamizi wa data, [usimamizi wa data wa kazi nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-126-home-office-data/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuagiza
 
@@ -33,7 +33,7 @@ Kabla ya kuagiza, vipengele vifuatavyo vihubiriwe.
 
 Uagizi ulianzisha, muundo wa uingizo ulioamuliwa kulinganishwa na utoaji kuhubiriwe. Eneo la kazi kinapobadilika, kabla ya kuagiza eneo na masharti ya bei kuhubiriwe. Nyaraka zishirikishwe kulingana na mahitaji ya kazi, nyaraka zisizohitajika zilahubiriwe tena.
 
-Makala inayohusiana kama vile, hatua za agizo la malipo ya wafanyabiashara huru, hatua za agizo la kutuma barua pepe moja kwa moja, [hatua za agizo la uundaji wa programu](/sns-affiliate-loop/sw/2026/12/11/app-development-ordering-checklist/) pia vinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, hatua za agizo la malipo ya wafanyabiashara huru, [hatua za agizo la kutuma barua pepe moja kwa moja](/sns-affiliate-loop/sw/2026/12/11/direct-mail-shipping-checklist/), [hatua za agizo la uundaji wa programu](/sns-affiliate-loop/sw/2026/12/11/app-development-ordering-checklist/) pia vinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy przechowywaniu pieczątek warto rozważyć zakup etui. Przed wyborem ważne jest sprawdzenie zakresu przechowywanych pieczątek i miejsca ustawienia. O łączeniu dokumentów przeczytasz w artykule o zszywaczu, a o zbijaniu dokumentów w artykule o segregatorze.
+Przy przechowywaniu pieczątek warto rozważyć zakup etui. Przed wyborem ważne jest sprawdzenie zakresu przechowywanych pieczątek i miejsca ustawienia. O łączeniu dokumentów przeczytasz w [artykule o zszywaczu](/sns-affiliate-loop/pl/2026/12/11/stapler-checklist/), a o zbijaniu dokumentów w [artykule o segregatorze](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Co sprawdzić przed zakupem
 

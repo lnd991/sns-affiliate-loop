@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Mwisho wa siku, kwa muda mfupi rekodi imebaki, asubuhi ijayo mpangilio unaweza kufanywa rahisi. Ripoti ya kila siku, wakati gani na nini kinachoweza kuandikwa, na nini kinachobaki kinachopangwa, inasaidia kudumu. Njia ya kugawanya kwa wiki, uthibitisho kabla ya kuingiza ripoti ya wiki, rekodi za mawasiliano, uthibitisho kabla ya kuingiza rekodi za mawasiliano pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Mwisho wa siku, kwa muda mfupi rekodi imebaki, asubuhi ijayo mpangilio unaweza kufanywa rahisi. Ripoti ya kila siku, wakati gani na nini kinachoweza kuandikwa, na nini kinachobaki kinachopangwa, inasaidia kudumu. Njia ya kugawanya kwa wiki, uthibitisho kabla ya kuingiza ripoti ya wiki, rekodi za mawasiliano, [uthibitisho kabla ya kuingiza rekodi za mawasiliano](/sns-affiliate-loop/sw/2026/12/11/minutes-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kumaliza kazi
 

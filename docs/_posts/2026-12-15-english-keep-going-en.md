@@ -47,7 +47,7 @@ Cut each study session into a unit whose end you can see. A good guide is 10 to 
 
 ## Put a fixed daily slot in your calendar
 
-"Study when I have time" usually means no time ever appears. Pick a 10-minute slot at the same time each day, such as around your commute or chores, and put it in your calendar. Listening to a single short language program is real study too. NHK has many language programs, not only English; radio streaming in the app is free and needs no registration, and with Rajiru★Rajiru you can replay a broadcast for a week. The good part is that on a day you miss one, you can go back to the same program the next day. If you want to make listening a habit, see also the pre-start checklist for starting an English listening habit.
+"Study when I have time" usually means no time ever appears. Pick a 10-minute slot at the same time each day, such as around your commute or chores, and put it in your calendar. Listening to a single short language program is real study too. NHK has many language programs, not only English; radio streaming in the app is free and needs no registration, and with Rajiru★Rajiru you can replay a broadcast for a week. The good part is that on a day you miss one, you can go back to the same program the next day. If you want to make listening a habit, see also [the pre-start checklist for starting an English listening habit](/sns-affiliate-loop/en/2026/12/12/english-listening-habit-checklist/).
 
 ## Rotate listening, speaking, reading, and writing one round at a time
 

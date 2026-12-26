@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz poprawić zasięg sieci bezprzewodowej w domu lub w pracy, warto rozważyć wzmacniacz Wi-Fi. Przed wyborem trzeba sprawdzić miejsce jego ustawienia i urządzenia, które będą się z nim łączyć. Pomocne będą też artykuły o sprawdzaniu przed wdrożeniem sieci mesh Wi-Fi i przenośnego routera Wi-Fi.
+Gdy chcesz poprawić zasięg sieci bezprzewodowej w domu lub w pracy, warto rozważyć wzmacniacz Wi-Fi. Przed wyborem trzeba sprawdzić miejsce jego ustawienia i urządzenia, które będą się z nim łączyć. Pomocne będą też artykuły o sprawdzaniu przed wdrożeniem [sieci mesh Wi-Fi](/sns-affiliate-loop/pl/2026/12/11/mesh-wifi-checklist/) i [przenośnego routera Wi-Fi](/sns-affiliate-loop/pl/2026/12/11/mobile-wifi-router-checklist/).
 
 ## Co sprawdzić przed zakupem
 

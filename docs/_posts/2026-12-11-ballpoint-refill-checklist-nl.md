@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/ballpoint-refill-checklist/
 ---
 
-Als de inkt na lang schrijven dun wordt, bestaat er een methode om alleen de navulling te vervangen zonder het lichaam te veranderen. Bij een navulling bepaalt de overeenkomst tussen het lichaamsmodel en de navullingslengte of deze goed past. Voor de keuze van het lichaam raadpleeg [controle vóór invoering van balpen](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/), en voor inktnavulling [controle vóór invoering van vulpeninkt](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/).
+Als de inkt na lang schrijven dun wordt, bestaat er een methode om alleen de navulling te vervangen zonder het lichaam te veranderen. Bij een navulling bepaalt de overeenkomst tussen het lichaamsmodel en de navullingslengte of deze goed past. Voor de keuze van het lichaam raadpleeg [controle vóór invoering van balpen](/sns-affiliate-loop/nl/2026/12/11/ballpoint-pen-checklist/), en voor inktnavulling [controle vóór invoering van vulpeninkt](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/).
 
 ## Controlepunten vóór invoering
 

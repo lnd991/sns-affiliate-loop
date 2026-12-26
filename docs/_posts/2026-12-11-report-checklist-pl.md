@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy przekazujemy krótkie podsumowanie wyników, czytelnik nie zgubi się, jeśli struktura raportu jest ustalona. Łatwiej się pisze, gdy najpierw zdecydujemy, czy wniosek umieścić na początku, czy podstawy na końcu. O zapisie z przebiegu spotkania przeczytasz w artykule o protokole, a o formie propozycji w artykule o ofercie.
+Gdy przekazujemy krótkie podsumowanie wyników, czytelnik nie zgubi się, jeśli struktura raportu jest ustalona. Łatwiej się pisze, gdy najpierw zdecydujemy, czy wniosek umieścić na początku, czy podstawy na końcu. O zapisie z przebiegu spotkania przeczytasz w [artykule o protokole](/sns-affiliate-loop/pl/2026/12/11/minutes-checklist/), a o formie propozycji w [artykule o ofercie](/sns-affiliate-loop/pl/2026/12/11/proposal-checklist/).
 
 ## Co sprawdzić przed napisaniem
 

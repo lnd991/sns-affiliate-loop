@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy porządkujesz książki na regale lub biurku, warto rozważyć podpórki do książek. Przed wyborem ważne jest sprawdzenie rozmiaru książek i miejsca ustawienia. Zobacz też artykuły [Stojak na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/) i „Stojak na dokumenty przed zakupem”.
+Gdy porządkujesz książki na regale lub biurku, warto rozważyć podpórki do książek. Przed wyborem ważne jest sprawdzenie rozmiaru książek i miejsca ustawienia. Zobacz też artykuły [Stojak na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/book-stand-checklist/) i „[Stojak na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie sprawdź, czy książki ustawione przy podpórce się nie przechylają. Jeśli się przechylają, przejrzyj sposób ułożenia książek i pozycję podpórki.
 
-Powiązane artykuły: [Regał na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/bookshelf-checklist/), „Kosz na śmieci na biurko przed zakupem”, „Podpórki do książek na biurko przed zakupem”.
+Powiązane artykuły: [Regał na książki przed zakupem](/sns-affiliate-loop/pl/2026/12/11/bookshelf-checklist/), „[Kosz na śmieci na biurko przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-trash-bin-checklist/)”, „Podpórki do książek na biurko przed zakupem”.
 
 ## Podsumowanie
 

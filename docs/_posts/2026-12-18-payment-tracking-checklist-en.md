@@ -40,7 +40,7 @@ Missed payments happen when you rely on remembering. Choose by letting the tool 
 
 After a month, check whether follow-ups go out on schedule automatically. Shift everything to the tool until verbal management is zero.
 
-See also: choosing an expense and household record app, how to read e-Tax and tax filing data, and [managing boilerplate text](/sns-affiliate-loop/en/2026/12/18/template-manager-checklist/).
+See also: [choosing an expense and household record app](/sns-affiliate-loop/en/2026/12/17/expense-record-app-checklist/), [how to read e-Tax and tax filing data](/sns-affiliate-loop/en/2026/12/17/etax-home-filing-data/), and [managing boilerplate text](/sns-affiliate-loop/en/2026/12/18/template-manager-checklist/).
 
 ## Summary
 

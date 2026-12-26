@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%A8%E5%B7%A5%E7%94%A8%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Ao unir tábuas ou ripas de madeira, decidir antes o que vai colar e onde e como aplicar evita desvios no trabalho. Para confirmar o alcance de aplicação e a forma de prensar, veja também a verificação antes de comprar um bastão de cola; para prender temporariamente a posição da colagem, veja também a verificação antes de comprar fita dupla face. Como o resultado da cola muda conforme os preparos entre a aplicação e a fixação, veja também o tempo de secagem e a manutenção dos instrumentos.
+Ao unir tábuas ou ripas de madeira, decidir antes o que vai colar e onde e como aplicar evita desvios no trabalho. Para confirmar o alcance de aplicação e a forma de prensar, veja também [a verificação antes de comprar um bastão de cola](/sns-affiliate-loop/pt-br/2026/12/11/glue-stick-checklist/); para prender temporariamente a posição da colagem, veja também [a verificação antes de comprar fita dupla face](/sns-affiliate-loop/pt-br/2026/12/11/double-sided-tape-checklist/). Como o resultado da cola muda conforme os preparos entre a aplicação e a fixação, veja também o tempo de secagem e a manutenção dos instrumentos.
 
 ## Itens a confirmar antes da compra
 

@@ -18,12 +18,12 @@ I když je mnoho lidí, kteří získávají příjmy při práci z domova a ved
 ## Příprava před zahájením vedlejší práce
 
 - **Účel a cíle vedlejší práce": ujasněte účel vedlejší práce (zvýšení příjmů, zkušenosti, získání dovedností), nastavte cílovou částku.
-- **Ověření dovedností a zdrojů": aktuální dovednosti využijte pro směr vedlejší práce, ověřte potřebné zařízení (předchozí článek 105 periferie, 112 akscesory, 115 výdaje).
+- **Ověření dovedností a zdrojů": aktuální dovednosti využijte pro směr vedlejší práce, ověřte potřebné zařízení ([předchozí článek 105 periferie](/sns-affiliate-loop/cs/2026/12/09/iteration-105-home-office-peripherals/), [112 akscesory](/sns-affiliate-loop/cs/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [115 výdaje](/sns-affiliate-loop/cs/2026/12/09/iteration-115-home-office-freelance-business/)).
 - **Právní a daňové ověření": při zahájení vedlejší práce ověřte daňové zacházení s příjmy podle typu (obchodní příjem či jiné příjem). Požadavek na registraci a ohlášení potvrďte u odborníka.
 
 ## Uspořádání domovského prostředí
 
-- **Pracovní prostor": zajistěte pracovní prostor pro vedlejší práci, jasně oddělte od hlavní práce (předchozí článek 113 work-life balance). Uspořádejte prostředí pro koncentraci (předchozí článek 117).
+- **Pracovní prostor": zajistěte pracovní prostor pro vedlejší práci, jasně oddělte od hlavní práce ([předchozí článek 113 work-life balance](/sns-affiliate-loop/cs/2026/12/09/iteration-113-home-office-work-life-balance/)). Uspořádejte prostředí pro koncentraci ([předchozí článek 117](/sns-affiliate-loop/cs/2026/12/09/iteration-117-home-office-focus/)).
 - **Stůl a zařízení": připravte potřebné zařízení pro vedlejší práci (předchozí článek 105, 112), uspořádejte prostředí, kde lze oddělit použití pro hlavní a vedlejší práci.
 - **Správa času": plánově proveďte rozdělení času hlavní a vedlejší práce, zajistěte časový blok pro vedlejší práci.
 

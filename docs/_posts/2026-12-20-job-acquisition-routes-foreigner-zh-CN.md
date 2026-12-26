@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-接项目的方式分为4种。各自的长处不同，<u>按照阶段组合才是正解</u>。指南整体请参阅「日本企业文化不合的外国人指南」。
+接项目的方式分为4种。各自的长处不同，<u>按照阶段组合才是正解</u>。指南整体请参阅「[日本企业文化不合的外国人指南](/sns-affiliate-loop/zh-cn/2026/12/20/foreigner-corporate-culture-remote-work/)」。
 
 ## 速见表
 
@@ -49,19 +49,19 @@ affiliate_advertiser: "Amazon"
 
 ## 众包平台
 
-是从实绩为零开始最容易的入口。详情请参阅「众包平台的开始方法」。
+是从实绩为零开始最容易的入口。详情请参阅「[众包平台的开始方法](/sns-affiliate-loop/zh-cn/2026/12/20/crowdsourcing-start-foreigner/)」。
 
 ## 中介
 
-需要材料和面谈，但能遇到单价高的项目和远程职位。详情请参阅「中介的使用方法」。
+需要材料和面谈，但能遇到单价高的项目和远程职位。详情请参阅「[中介的使用方法](/sns-affiliate-loop/zh-cn/2026/12/20/agent-service-foreigner/)」。
 
 ## 直营
 
-没有手续费、容易抬高单价，但这是回复很少的世界。详情请参阅「直营的邮件营销」。
+没有手续费、容易抬高单价，但这是回复很少的世界。详情请参阅「[直营的邮件营销](/sns-affiliate-loop/zh-cn/2026/12/20/direct-sales-foreigner/)」。
 
 ## 介绍
 
-是有了实绩之后的最短路径。详情请参阅「通过介绍·社区获取项目」。
+是有了实绩之后的最短路径。详情请参阅「[通过介绍·社区获取项目](/sns-affiliate-loop/zh-cn/2026/12/20/referral-community-foreigner/)」。
 
 ## 推荐的顺序
 

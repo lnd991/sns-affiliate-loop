@@ -47,7 +47,7 @@ Antes de emitir y antes de conservar, compruebe en el siguiente orden.
 4. Conserve una copia de las facturas emitidas y guarde también las facturas recibidas
 5. Compruebe si puede deducirse el impuesto y si se aplica alguna excepción en la información de la Agencia Tributaria Nacional, según la forma de cada transacción
 
-Como referencia, consulte también [qué comprobar antes de abrir una página web en un trabajo secundario](/sns-affiliate-loop/es/2026/12/09/iteration-080-home-office-website-checklist/) y la contabilidad de gastos y los trámites de facturación para autónomos.
+Como referencia, consulte también [qué comprobar antes de abrir una página web en un trabajo secundario](/sns-affiliate-loop/es/2026/12/09/iteration-080-home-office-website-checklist/) y [la contabilidad de gastos y los trámites de facturación para autónomos](/sns-affiliate-loop/es/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Resumen
 

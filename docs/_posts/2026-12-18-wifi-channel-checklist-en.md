@@ -40,7 +40,7 @@ In apartment buildings, your Wi-Fi overlaps with neighbors' on the same channels
 
 One week after you start, record speeds by time of day and switch to a setting that prioritizes 5GHz. If it does not improve, fix the channel width at 20MHz for stability.
 
-You may also find these useful: how to read speed tests, where to place your router, and updating router firmware.
+You may also find these useful: [how to read speed tests](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/), [where to place your router](/sns-affiliate-loop/en/2026/12/18/router-placement-checklist/), and [updating router firmware](/sns-affiliate-loop/en/2026/12/18/router-firmware-checklist/).
 
 ## Summary
 

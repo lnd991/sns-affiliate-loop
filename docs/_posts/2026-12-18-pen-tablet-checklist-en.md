@@ -40,7 +40,7 @@ With a pen tablet, the learning cost is the time it takes to get used to the han
 
 Two weeks in, check whether you can keep up 15 minutes of practice a day. Use the mouse alongside it at first so you don't get stuck; within two weeks the division of use settles.
 
-See also: choosing free apps for video design, a work environment with a smartphone and external keyboard, and choosing an OCR and document scanning app.
+See also: [choosing free apps for video design](/sns-affiliate-loop/en/2026/12/16/video-design-free-apps-checklist/), [a work environment with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), and [choosing an OCR and document scanning app](/sns-affiliate-loop/en/2026/12/17/ocr-scan-app-checklist/).
 
 ## Summary
 

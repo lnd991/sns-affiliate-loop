@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Po powrocie z delegacji zestaw harmonogram podróży z zebranymi wydatkami, aby móc wyjaśnić odwiedzone miejsca, daty i poniesione kwoty. Raport czyta się łatwiej, gdy zapis przejazdów i zapis wydatków można śledzić w tej samej kolejności. Zestawienie kosztów podróży opisano w artykule „Rozliczenie wydatków przed złożeniem”, a porządkowanie paragonów w artykule „Teczka na paragony przed zakupem”.
+Po powrocie z delegacji zestaw harmonogram podróży z zebranymi wydatkami, aby móc wyjaśnić odwiedzone miejsca, daty i poniesione kwoty. Raport czyta się łatwiej, gdy zapis przejazdów i zapis wydatków można śledzić w tej samej kolejności. Zestawienie kosztów podróży opisano w artykule „[Rozliczenie wydatków przed złożeniem](/sns-affiliate-loop/pl/2026/12/11/expense-sheet-checklist/)”, a porządkowanie paragonów w artykule „[Teczka na paragony przed zakupem](/sns-affiliate-loop/pl/2026/12/11/receipt-file-checklist/)”.
 
 ## Co sprawdzić przed przygotowaniem
 

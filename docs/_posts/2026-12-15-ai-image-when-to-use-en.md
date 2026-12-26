@@ -63,7 +63,7 @@ For a desk, a device port, packaging, or what is shown on a screen, use real pho
 
 ## Checking before publishing, and what to try when unsure
 
-Before publishing, check rights and personal information. The Agency for Cultural Affairs publishes its approach on AI and copyright along with a checklist. The Personal Information Protection Commission has issued advisories on using generative AI services, and when you use photos of people or customer information as material, you also need to check the destination service's terms. Items to check before using it for work are gathered in the AI image generation work checklist, and pre-publication rights checks in the safety checklist for making images with AI.
+Before publishing, check rights and personal information. The Agency for Cultural Affairs publishes its approach on AI and copyright along with a checklist. The Personal Information Protection Commission has issued advisories on using generative AI services, and when you use photos of people or customer information as material, you also need to check the destination service's terms. Items to check before using it for work are gathered in [the AI image generation work checklist](/sns-affiliate-loop/en/2026/12/13/ai-image-generation-work-checklist/), and pre-publication rights checks in [the safety checklist for making images with AI](/sns-affiliate-loop/en/2026/12/12/ai-image-generation-safety-checklist/).
 
 When unsure, a good small experiment is to try one image with AI first, and add text and numbers with another tool afterward.
 

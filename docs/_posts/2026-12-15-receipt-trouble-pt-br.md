@@ -48,7 +48,7 @@ Mesmo sendo "problema com recibo", a resposta muda se e defeito do documento, di
 
 Mesmo com o nome em branco, nem sempre e defeito. Nas faturas qualificadas simplificadas de varejo, restaurantes e taxis, e permitido omitir o nome do destinatario e escrever apenas a aliquota ou apenas o valor do imposto (Agencia Nacional de Impostos do Japao). Primeiro veja o setor e o formato e determine se e fatura normal ou simplificada.
 
-Se o numero de registro intrigar, busque no site de publicacao de emissores de fatura qualificada o numero de 13 digitos sem o T. Se nao encontrar, determine se e erro de copia dos digitos ou emissor sem registro, e depois pergunte ao emissor. Os detalhes da correcao estao resumidos em [o que fazer ao notar um erro no recibo].
+Se o numero de registro intrigar, busque no site de publicacao de emissores de fatura qualificada o numero de 13 digitos sem o T. Se nao encontrar, determine se e erro de copia dos digitos ou emissor sem registro, e depois pergunte ao emissor. Os detalhes da correcao estao resumidos em [o que fazer ao notar um erro no recibo](/sns-affiliate-loop/pt-br/2026/12/15/receipt-mistake/).
 
 ## Divergencia de valor e dupla contabilizacao: confronte os registros
 
@@ -56,7 +56,7 @@ Se o valor nao bate, alinhe recibo, extrato do cartao, caderneta e e-mail de con
 
 ## Confirme os dados eletronicos e o periodo de guarda
 
-Recibos recebidos por anexo de e-mail ou download devem ser guardados como dados eletronicos, e nao apenas impressos, conforme a Lei de Conservacao de Livros Contabeis Eletronicos do Japao. De ao arquivo um nome que mostre a data da transacao e a contraparte, e separe pastas para facilitar a busca. Os requisitos concretos estao organizados em [digitalizacao de recibos].
+Recibos recebidos por anexo de e-mail ou download devem ser guardados como dados eletronicos, e nao apenas impressos, conforme a Lei de Conservacao de Livros Contabeis Eletronicos do Japao. De ao arquivo um nome que mostre a data da transacao e a contraparte, e separe pastas para facilitar a busca. Os requisitos concretos estao organizados em [digitalizacao de recibos](/sns-affiliate-loop/pt-br/2026/12/15/receipt-digitization/).
 
 Sobre o periodo de guarda, faturas e recibos criados ou recebidos no negocio sao guardados por 5 anos, e os livros legais por 7 anos (Agencia Nacional de Impostos do Japao No.2080). Para nao descartar ou apagar antes do prazo, separe por pasta de ano.
 
@@ -64,7 +64,7 @@ Sobre o periodo de guarda, faturas e recibos criados ou recebidos no negocio sao
 
 Quando voce for o lado que emite o recibo, guarde copia de data, valor, nome e numero de emissao para atender pedidos de reemissao. A forma de escrever valor e imposto sobre o consumo e a necessidade do selo fiscal (inshi) sao confirmadas na orientacao sobre imposto de selo da Agencia Nacional de Impostos do Japao.
 
-Se nao der para decidir, consulte o balcao da reparticao fiscal, o call center da aliquota reduzida e do sistema de fatura qualificada (Instoboce) ou um contador (zeirishi). Reunindo copia do recibo, trecho correspondente do livro e e-mails com a contraparte, a conversa avanca rapido. Para a relacao com faturas, veja tambem [faturas e o sistema de fatura qualificada (Instoboce)].
+Se nao der para decidir, consulte o balcao da reparticao fiscal, o call center da aliquota reduzida e do sistema de fatura qualificada (Instoboce) ou um contador (zeirishi). Reunindo copia do recibo, trecho correspondente do livro e e-mails com a contraparte, a conversa avanca rapido. Para a relacao com faturas, veja tambem [faturas e o sistema de fatura qualificada (Instoboce)](/sns-affiliate-loop/pt-br/2026/12/09/iteration-071-invoice-practice/).
 
 ## Resumo
 

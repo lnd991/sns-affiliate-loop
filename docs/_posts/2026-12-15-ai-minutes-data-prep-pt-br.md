@@ -35,7 +35,7 @@ Se você passar o áudio e os materiais da reunião tal como estão para a ata p
 
 ## Decida primeiro "o que será guardado"
 
-Antes de passar à IA, defina em uma linha o objetivo da reunião e o que quer conservar. Decisões, tarefas, fluxo da discussão ou texto literal das falas: os dados necessários mudam conforme isso. Se houver pauta (agenda), os próprios títulos servem como unidades de separação. Avisar os participantes "esta reunião será registrada por IA" também reduz conferências depois. A adequação por tipo de reunião está organizada em "Como dividir o uso das atas com IA".
+Antes de passar à IA, defina em uma linha o objetivo da reunião e o que quer conservar. Decisões, tarefas, fluxo da discussão ou texto literal das falas: os dados necessários mudam conforme isso. Se houver pauta (agenda), os próprios títulos servem como unidades de separação. Avisar os participantes "esta reunião será registrada por IA" também reduz conferências depois. A adequação por tipo de reunião está organizada em ["Como dividir o uso das atas com IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-minutes-when-to-use/).
 
 ## Reúna áudio e transcrição
 

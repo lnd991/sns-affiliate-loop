@@ -63,7 +63,7 @@ Finally, keep the questions you got wrong in a notebook. Splitting the reason in
 - Check answers and explanations against materials, and don't use sources that won't open
 - Keep the reasons you got things wrong separately, and narrow the questions to review next
 
-For checking sources, see also [How to make source-checking AI answers a habit](/sns-affiliate-loop/en/2026/12/15/ai-source-verification-habit/), for keeping mistakes, how to keep a mistake notebook, and for learning records, [Recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/).
+For checking sources, see also [How to make source-checking AI answers a habit](/sns-affiliate-loop/en/2026/12/15/ai-source-verification-habit/), for keeping mistakes, [how to keep a mistake notebook](/sns-affiliate-loop/en/2026/12/15/learn-mistake-note-method/), and for learning records, [Recording study time](/sns-affiliate-loop/en/2026/12/15/learn-study-time-recording/).
 
 ## References
 

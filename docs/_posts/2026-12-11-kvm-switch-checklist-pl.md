@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Rozważając zakup przełącznika KVM, przed wyborem sprawdź podłączane urządzenia i sposób przełączania. Podłączanie urządzeń peryferyjnych opisuje artykuł o hubie USB-C przed zakupem, a podłączanie obrazu artykuł o kablu HDMI przed zakupem.
+Rozważając zakup przełącznika KVM, przed wyborem sprawdź podłączane urządzenia i sposób przełączania. Podłączanie urządzeń peryferyjnych opisuje artykuł o [hubie USB-C przed zakupem](/sns-affiliate-loop/pl/2026/12/11/usb-c-hub-checklist/), a podłączanie obrazu artykuł o [kablu HDMI przed zakupem](/sns-affiliate-loop/pl/2026/12/11/hdmi-cable-checklist/).
 
 ## Co sprawdzić przed zakupem
 

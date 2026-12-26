@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=technical%20course%20learning%20ha
 affiliate_advertiser: "Amazon"
 ---
 
-Ao estudar cursos técnicos ou cursos a distância nos intervalos do trabalho em casa, confirmar de antemão o período de estudo e como avançar no material didático ajuda a não parar no meio. Aqui organizamos os itens a confirmar antes de se inscrever e o método de registro para continuar. Para organizar o tempo de estudo, consulte também o plano de estudo para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Ao estudar cursos técnicos ou cursos a distância nos intervalos do trabalho em casa, confirmar de antemão o período de estudo e como avançar no material didático ajuda a não parar no meio. Aqui organizamos os itens a confirmar antes de se inscrever e o método de registro para continuar. Para organizar o tempo de estudo, consulte também [o plano de estudo para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de se inscrever
 

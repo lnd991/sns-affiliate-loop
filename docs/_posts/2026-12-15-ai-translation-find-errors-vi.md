@@ -68,7 +68,7 @@ Tương ứng từng câu một, chép các yếu tố của văn bản gốc v�
 
 ## Điểm yếu bằng cách dịch khác
 
-Dịch ngược cùng một câu về ngôn ngữ gốc (back-translation) là phương pháp dễ đưa ra mặt sự lệch nghĩa. Tuy nhiên, dịch ngược cũng nhầm cùng loại, nên không trở thành bằng chứng của tính đúng đắn. Hãy dùng như công cụ hỗ trợ phát hiện, và phán đoán cuối cùng thực hiện bằng văn bản gốc. Ở công cụ có thể cố định thuật ngữ, hãy cài bảng thuật ngữ để cùng một từ không dao động. Tài liệu của Azure Translator có hướng dẫn dịch tài liệu giữ bố cục hay Custom Translator tạo hệ thống dịch riêng dùng bộ nhớ dịch. Dù chức năng của công cụ tăng, việc đối chiếu văn bản gốc và bản dịch vẫn còn lại. Thủ tục chi tiết xác nhận được tổng hợp trong bài Thủ tục xác nhận bản dịch AI.
+Dịch ngược cùng một câu về ngôn ngữ gốc (back-translation) là phương pháp dễ đưa ra mặt sự lệch nghĩa. Tuy nhiên, dịch ngược cũng nhầm cùng loại, nên không trở thành bằng chứng của tính đúng đắn. Hãy dùng như công cụ hỗ trợ phát hiện, và phán đoán cuối cùng thực hiện bằng văn bản gốc. Ở công cụ có thể cố định thuật ngữ, hãy cài bảng thuật ngữ để cùng một từ không dao động. Tài liệu của Azure Translator có hướng dẫn dịch tài liệu giữ bố cục hay Custom Translator tạo hệ thống dịch riêng dùng bộ nhớ dịch. Dù chức năng của công cụ tăng, việc đối chiếu văn bản gốc và bản dịch vẫn còn lại. Thủ tục chi tiết xác nhận được tổng hợp trong [bài Thủ tục xác nhận bản dịch AI](/sns-affiliate-loop/vi/2026/12/15/ai-translation-review-check/).
 
 ## Tóm tắt
 
@@ -77,7 +77,7 @@ Dịch ngược cùng một câu về ngôn ngữ gốc (back-translation) là p
 - Lỗi chia thành "đảo nghĩa, thiếu, thừa, thuật ngữ, hình thức" để ghi lại
 - Dịch ngược dùng làm công cụ hỗ trợ phát hiện, phán đoán cuối cùng bằng văn bản gốc
 
-Chuẩn bị trước khi đưa văn bản gốc hãy tham khảo bài Danh mục kiểm tra xác nhận trước khi dùng dịch AI.
+Chuẩn bị trước khi đưa văn bản gốc hãy tham khảo [bài Danh mục kiểm tra xác nhận trước khi dùng dịch AI](/sns-affiliate-loop/vi/2026/12/12/ai-translation-review-checklist/).
 
 Đọc thêm: Tìm lỗi trong biên bản họp AI — thủ tục đối chiếu quyết định, số liệu, tên, phủ định với văn bản gốc
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Do zapisywania zdjęć, dokumentów i innych danych warto rozważyć zewnętrzny HDD. Przed wyborem sprawdź zakres danych i sposób podłączenia. Porównanie zewnętrznych nośników opisuje [artykuł o zewnętrznym SSD przed zakupem](/sns-affiliate-loop/pl/2026/12/11/external-ssd-checklist/), a obróbkę danych w komputerze artykuł o kopii zapasowej PC przy pracy zdalnej.
+Do zapisywania zdjęć, dokumentów i innych danych warto rozważyć zewnętrzny HDD. Przed wyborem sprawdź zakres danych i sposób podłączenia. Porównanie zewnętrznych nośników opisuje [artykuł o zewnętrznym SSD przed zakupem](/sns-affiliate-loop/pl/2026/12/11/external-ssd-checklist/), a obróbkę danych w komputerze artykuł o [kopii zapasowej PC przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-081-home-office-backup/).
 
 ## Co sprawdzić przed zakupem
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy rysowaniu okręgów warto rozważyć zakup cyrkla. Przed wyborem trzeba sprawdzić, jak duże okręgi chcesz rysować i gdzie będziesz go używać. W powiązanych sprawdzeniach pomocne będą też artykuły o linijce przed zakupem i o ołówku automatycznym przed zakupem.
+Przy rysowaniu okręgów warto rozważyć zakup cyrkla. Przed wyborem trzeba sprawdzić, jak duże okręgi chcesz rysować i gdzie będziesz go używać. W powiązanych sprawdzeniach pomocne będą też artykuły o [linijce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/) i o [ołówku automatycznym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/mechanical-pencil-checklist/).
 
 ## Elementy do sprawdzenia przed zakupem
 

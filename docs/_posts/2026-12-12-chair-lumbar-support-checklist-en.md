@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=chair%20lumbar%20support&tag=loopb
 affiliate_advertiser: "Amazon"
 ---
 
-When you notice your lower back rounding while you work at your chair, you may consider adding lumbar support. But if the height or firmness doesn't match your chair and posture, it can actually make sitting less comfortable. Before buying, measure the shape of the backrest and where your lower back sits when you are seated. For choosing the chair itself, see also [Choosing a chair for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for strain on your wrists, Before adding a keyboard wrist rest; and for the height at your feet, [Before choosing a footrest](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/).
+When you notice your lower back rounding while you work at your chair, you may consider adding lumbar support. But if the height or firmness doesn't match your chair and posture, it can actually make sitting less comfortable. Before buying, measure the shape of the backrest and where your lower back sits when you are seated. For choosing the chair itself, see also [Choosing a chair for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-077-home-office-chair/); for strain on your wrists, [Before adding a keyboard wrist rest](/sns-affiliate-loop/en/2026/12/12/keyboard-wrist-rest-checklist/); and for the height at your feet, [Before choosing a footrest](/sns-affiliate-loop/en/2026/12/11/footrest-checklist/).
 
 ## What to check before buying
 
@@ -38,7 +38,7 @@ For price, compare the total including shipping and accessories, not just the pr
 
 Once it's fitted, check whether it shifts every time you sit down again and whether it presses on the same spot on your lower back each time. Start with the belt loose and tighten gradually, so you don't overtighten it and deform the backrest. If it shifts, move the belt or switch to a type with a non-slip surface. When using it for long periods, stand up every hour and check how it presses and how firm it feels. If discomfort continues, adjust by lowering the height or reducing the thickness, and if lower-back pain persists, don't force yourself to keep using it; consult a specialist.
 
-Related articles: [Before adding a headrest to your chair](/sns-affiliate-loop/en/2026/12/12/chair-headrest-checklist/) and Before adding a seat cushion to your chair are also worth a look.
+Related articles: [Before adding a headrest to your chair](/sns-affiliate-loop/en/2026/12/12/chair-headrest-checklist/) and [Before adding a seat cushion to your chair](/sns-affiliate-loop/en/2026/12/12/desk-chair-cushion-checklist/) are also worth a look.
 
 ## Summary
 

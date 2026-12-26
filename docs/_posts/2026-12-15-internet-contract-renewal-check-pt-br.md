@@ -65,7 +65,7 @@ Sabendo o período de renovação, reúna o material para julgar se continua. So
 - Anote o meio de contato e o prazo em caso de não renovação e coloque no calendário
 - Nos pontos ambíguos, confirme com o operador e deixe a resposta no registro
 
-Para o básico da escolha de linha, consulte também o artigo da internet de casa; e para a revisão da rede de toda a casa, o artigo da rede do home office.
+Para o básico da escolha de linha, consulte também o [artigo da internet de casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/); e para a revisão da rede de toda a casa, o [artigo da rede do home office](/sns-affiliate-loop/pt-br/2026/12/09/iteration-139-home-office-network/).
 
 Leia também: [Ao confirmar o consumo de dados do celular — veja pela exibição do terminal e pelo detalhamento por aplicativo](/sns-affiliate-loop/pt-br/2026/12/15/mobile-data-usage-check/)
 

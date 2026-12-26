@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W domu, w którym są dzieci lub zwierzęta, chce się zasłonić nieużywane gniazda. Przy osłonce na gniazdka łatwiej wybrać, gdy najpierw sprawdzi się, czy kształt zakrywanych gniazd i łatwość otwierania pasują. O porządkowaniu zasilania przeczytasz w artykule o listwie zasilającej przed zakupem, a o porządkowaniu okablowania w artykule o osłonie na kable przed zakupem.
+W domu, w którym są dzieci lub zwierzęta, chce się zasłonić nieużywane gniazda. Przy osłonce na gniazdka łatwiej wybrać, gdy najpierw sprawdzi się, czy kształt zakrywanych gniazd i łatwość otwierania pasują. O porządkowaniu zasilania przeczytasz w [artykule o listwie zasilającej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/power-tap-checklist/), a o porządkowaniu okablowania w [artykule o osłonie na kable przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cable-cover-checklist/).
 
 ## Co sprawdzić przed zakupem
 

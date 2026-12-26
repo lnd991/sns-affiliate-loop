@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Kurz zebrany w szczelinach klawiatury lub otworach wentylacyjnych bywa trudny do usunięcia samym przetarciem. Jeśli przy sprężonym powietrzu najpierw ustalisz, gdzie dmuchać i w którą stronę skierować dyszę, kurz będzie mniej rozpraszał się wokół. Obsługę klawiatury opisuje artykuł o osłonie na klawiaturę przed zakupem, a sprzątanie wokół biurka artykuł o środku do czyszczenia monitora przed zakupem.
+Kurz zebrany w szczelinach klawiatury lub otworach wentylacyjnych bywa trudny do usunięcia samym przetarciem. Jeśli przy sprężonym powietrzu najpierw ustalisz, gdzie dmuchać i w którą stronę skierować dyszę, kurz będzie mniej rozpraszał się wokół. Obsługę klawiatury opisuje artykuł o [osłonie na klawiaturę przed zakupem](/sns-affiliate-loop/pl/2026/12/11/keyboard-cover-checklist/), a sprzątanie wokół biurka artykuł o [środku do czyszczenia monitora przed zakupem](/sns-affiliate-loop/pl/2026/12/11/monitor-cleaner-checklist/).
 
 ## Co sprawdzić przed zakupem
 

@@ -80,7 +80,7 @@ The trick is to make it something you can judge as done yourself. Try it for a w
 
 Separate from the per-session review, roughly check your English level once a month. The Common European Framework of Reference for Languages (CEFR) expresses language ability in six levels, A1 to C2, each defined by what a learner "can do." The official site also publishes a self-assessment table for organizing your skills.
 
-As a Japanese guide, Eiken's "Eiken Can-do list" works. Based on CEFR and the course of study, it shows the English skills required by grade and skill, so you can compare it with your current level when setting goals. Neither matches a test score exactly, so don't take a lower result as failure; use the imbalance across skills as a hint for the next study. This check also helps decide whether to change materials. Choosing English study materials summarizes how to narrow materials from your purpose and where you are.
+As a Japanese guide, Eiken's "Eiken Can-do list" works. Based on CEFR and the course of study, it shows the English skills required by grade and skill, so you can compare it with your current level when setting goals. Neither matches a test score exactly, so don't take a lower result as failure; use the imbalance across skills as a hint for the next study. This check also helps decide whether to change materials. [Choosing English study materials](/sns-affiliate-loop/en/2026/12/15/english-materials/) summarizes how to narrow materials from your purpose and where you are.
 
 ## Summary
 
@@ -90,7 +90,7 @@ As a Japanese guide, Eiken's "Eiken Can-do list" works. Based on CEFR and the co
 - Decide just one next move, as an action you can judge as done
 - Check where you are once a month. Use Can-do results not as a score but as a hint about imbalance
 
-Also worth reading: how to review a qualification exam — turning results and impressions into your next study, and [how to keep records of English study — write five items in one line and review once a week](/sns-affiliate-loop/en/2026/12/15/english-record/)
+Also worth reading: [how to review a qualification exam — turning results and impressions into your next study](/sns-affiliate-loop/en/2026/12/15/exam-review/), and [how to keep records of English study — write five items in one line and review once a week](/sns-affiliate-loop/en/2026/12/15/english-record/)
 
 ## References
 

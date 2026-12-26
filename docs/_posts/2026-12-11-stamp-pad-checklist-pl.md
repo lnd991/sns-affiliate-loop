@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy pieczętowaniu dokumentów warto rozważyć zakup poduszki do pieczątek. Przed wyborem ważne jest sprawdzenie zakresu używanych pieczątek i miejsca ustawienia. Przy powiązanych zakupach zob. też artykuł o zszywaczu, a przy łączeniu dokumentów artykuł o segregatorze.
+Przy pieczętowaniu dokumentów warto rozważyć zakup poduszki do pieczątek. Przed wyborem ważne jest sprawdzenie zakresu używanych pieczątek i miejsca ustawienia. Przy powiązanych zakupach zob. też artykuł o [zszywaczu](/sns-affiliate-loop/pl/2026/12/11/stapler-checklist/), a przy łączeniu dokumentów artykuł o [segregatorze](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Co sprawdzić przed zakupem
 

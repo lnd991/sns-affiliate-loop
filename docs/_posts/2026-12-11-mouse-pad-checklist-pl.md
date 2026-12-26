@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy ruch myszy jest niestabilny, przy precyzyjnych operacjach cel się przesuwa. W podkładce pod mysz komfort używania zależy od tego, czy materiał powierzchni i warstwa antypoślizgowa pod spodem pasują do biurka. Rozmieszczenie na biurku opisuje artykuł o macie na biurko przed zakupem, a wybór urządzeń wejściowych artykuł o myszy i klawiaturze do pracy zdalnej.
+Gdy ruch myszy jest niestabilny, przy precyzyjnych operacjach cel się przesuwa. W podkładce pod mysz komfort używania zależy od tego, czy materiał powierzchni i warstwa antypoślizgowa pod spodem pasują do biurka. Rozmieszczenie na biurku opisuje [artykuł o macie na biurko przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-mat-checklist/), a wybór urządzeń wejściowych artykuł o myszy i klawiaturze do pracy zdalnej.
 
 ## Co sprawdzić przed zakupem
 

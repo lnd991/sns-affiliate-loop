@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/book-stand-checklist/
 ---
 
-Wanneer u werkt met open boeken en materialen, kunt u overwegen een boekenstandaard in te voeren. Vóór de keuze is het belangrijk de grootte van te plaatsen materialen en de opslagplaats op het bureau te controleren. Raadpleeg voor plaatsing rond het scherm de [controle vóór invoering van smartphonestandaard](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/), en voor de aanpak van leren de [leergewoonten voor thuiswerk en bijwerk](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/).
+Wanneer u werkt met open boeken en materialen, kunt u overwegen een boekenstandaard in te voeren. Vóór de keuze is het belangrijk de grootte van te plaatsen materialen en de opslagplaats op het bureau te controleren. Raadpleeg voor plaatsing rond het scherm de [controle vóór invoering van smartphonestandaard](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/), en voor de aanpak van leren de [leergewoonten voor thuiswerk en bijwerk](/sns-affiliate-loop/nl/2026/12/09/iteration-114-home-office-learning/).
 
 ## Controlepunten vóór invoering
 

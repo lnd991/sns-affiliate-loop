@@ -69,7 +69,7 @@ Wooden tops, as IKEA advises, can be cared for with wood oil, and if damage spre
 
 Once a month, check for lifting at edges and corners, loose tops or fittings, water or mold near windows, ring stains under coasters, and leftover moisture from wiping.
 
-If you find something abnormal, protect it so it doesn't spread, note photos and the model number, and consult. Repair of shallow scratches is organized in [Repairing scratches and peeling on a desk top]. If you use the desk for long hours at home, the work environment checklist (for workers) in the Ministry of Health, Labour and Welfare's telework guidelines is useful. If the top or fittings wobble, stop using it and consult the seller or manufacturer. Kokuyo provides a repair request service and a support desk for office furniture.
+If you find something abnormal, protect it so it doesn't spread, note photos and the model number, and consult. Repair of shallow scratches is organized in [Repairing scratches and peeling on a desk top](/sns-affiliate-loop/en/2026/12/15/iteration-154-desk-surface-repair/). If you use the desk for long hours at home, the work environment checklist (for workers) in the Ministry of Health, Labour and Welfare's telework guidelines is useful. If the top or fittings wobble, stop using it and consult the seller or manufacturer. Kokuyo provides a repair request service and a support desk for office furniture.
 
 ## Summary
 

@@ -40,7 +40,7 @@ With multiple monitors, efficiency depends on layout, not on the number of scree
 
 One week in, fix where each app lives (main screen for writing, second screen for reference). If any window gets lost, redesign the layout.
 
-See also: a work environment with a smartphone and external keyboard, app combinations for getting work done on a smartphone, and choosing a screen recording tool.
+See also: [a work environment with a smartphone and external keyboard](/sns-affiliate-loop/en/2026/12/17/smartphone-keyboard-accessory-checklist/), [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/), and [choosing a screen recording tool](/sns-affiliate-loop/en/2026/12/16/screen-recording-free-tools-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: a work environment with a smartphone and external keyboard, app combin
 - Match resolution and scaling
 - Fix where apps live within a week
 
-Also worth reading: choosing a standing desk
+Also worth reading: [choosing a standing desk](/sns-affiliate-loop/en/2026/12/18/standing-desk-checklist/)
 
 ## References
 

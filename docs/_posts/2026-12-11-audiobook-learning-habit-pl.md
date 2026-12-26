@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Audiobooki to sposób na słuchanie treści książek w czasie podróży lub w przerwach między zadaniami. Aby nie kończyć na samym słuchaniu, ustal z góry czas słuchania i sposób notowania, a łatwiej wykorzystasz treści w pracy. Nawyki czytania papierowych i elektronicznych książek opisuje artykuł o kontynuowaniu nauki z ebookami, a plan nauki artykuł o [planie nauki przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-140-home-office-learning-plan/).
+Audiobooki to sposób na słuchanie treści książek w czasie podróży lub w przerwach między zadaniami. Aby nie kończyć na samym słuchaniu, ustal z góry czas słuchania i sposób notowania, a łatwiej wykorzystasz treści w pracy. Nawyki czytania papierowych i elektronicznych książek opisuje artykuł o [kontynuowaniu nauki z ebookami](/sns-affiliate-loop/pl/2026/12/11/ebook-learning-habit/), a plan nauki artykuł o [planie nauki przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Co sprawdzić przed słuchaniem
 

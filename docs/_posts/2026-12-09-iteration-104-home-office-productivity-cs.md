@@ -17,7 +17,7 @@ Při zvyšování pracovní efektivity při práci z domova se snáze udrží ro
 
 ## Rutina před začátkem práce
 
-- **Uspořádání stolu": uložíte psací potřeby a dokumenty z předchozí práce, připravíte čisté pracovní prostředí pro další práci. Metoda z předchozího článku (103 správa zásuvek) udrží stůl minimální.
+- **Uspořádání stolu": uložíte psací potřeby a dokumenty z předchozí práce, připravíte čisté pracovní prostředí pro další práci. Metoda z předchozího článku ([103 správa zásuvek](/sns-affiliate-loop/cs/2026/12/09/iteration-103-home-office-drawer-organization/)) udrží stůl minimální.
 - **Stanovení cílů": prioritní úkoly dne zúžíte na maximálně 3, upřesníte, co do kdy co dokončíte. Velké úkoly rozdělíte na malé kroky, vizualizujete pokrok.
 - **Plánování časových bloků": do kalendáře naplánujete pracovní čas a přestávky. Souvislá 90minutová práce následovaná 10–15 minutovou přestávkou, klasická pomodoro technika, usnadňuje kontinuitu.
 

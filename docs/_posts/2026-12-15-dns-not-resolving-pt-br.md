@@ -65,7 +65,7 @@ Se a obtenção do endereço IP for automática, normalmente os servidores DNS t
 - Confirme a resposta do servidor DNS com o `nslookup`
 - Se acontece em todos os aparelhos, confirme a configuração e a reinicialização do roteador
 
-Para confirmar a linha em si, consulte também o artigo sobre como escolher a internet residencial; e para o ambiente de rede de toda a casa, o artigo sobre a rede do home office no trabalho remoto.
+Para confirmar a linha em si, consulte também o [artigo sobre como escolher a internet residencial](/sns-affiliate-loop/pt-br/2026/12/09/iteration-068-home-internet-line/); e para o ambiente de rede de toda a casa, o [artigo sobre a rede do home office no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-139-home-office-network/).
 
 Leia também: Quando não consegue conectar à VPN — separe a causa na ordem: linha, dados de login, configuração do aplicativo e contato interno, Quando o LED do cabo LAN não acende — veja na ordem: encaixe, porta, cabo e configuração, Separando a lentidão da área de trabalho remota — veja na ordem: linha, PC do destino, carga de exibição e horário, Quando não conecta por IPv6 — separe linha, roteador e terminal, Quando o SSID de 5GHz não aparece — confirme o terminal e o roteador
 

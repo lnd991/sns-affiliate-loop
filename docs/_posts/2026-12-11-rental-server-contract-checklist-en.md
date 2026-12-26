@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=rental%20server%20contract&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-When opening a side-business website, check the contract terms for the rental server where it will be hosted, together with obtaining a domain. For points to check for the website itself, see what to check before opening a website for a side business; for the steps to obtain a domain, see obtaining a domain for a side-business website.
+When opening a side-business website, check the contract terms for the rental server where it will be hosted, together with obtaining a domain. For points to check for the website itself, see [what to check before opening a website for a side business](/sns-affiliate-loop/en/2026/12/09/iteration-080-home-office-website-checklist/); for the steps to obtain a domain, see [obtaining a domain for a side-business website](/sns-affiliate-loop/en/2026/12/11/domain-registration-checklist/).
 
 ## Before you sign up: what to check
 

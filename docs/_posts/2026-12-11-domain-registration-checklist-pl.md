@@ -36,7 +36,7 @@ Rejestracja domen JP odbywa się za pośrednictwem wyznaczonych usługodawców. 
 
 ## Zarządzanie chroniące przed utratą ważności
 
-Domena nie kończy się na rejestracji. Po przekroczeniu terminu odnowienia może przestać działać, dlatego zarządzaj terminem, zapisując go. Nawet przy włączonym automatycznym odnawianiu regularnie sprawdzaj, czy termin ważności metody płatności się nie kończy i czy dane rejestracyjne się nie zmieniły. Jeśli rozważasz przeniesienie (transfer), sprawdź z wyprzedzeniem, czy aktualne dane rejestracyjne i kontaktowe są bieżące oraz czy potrzebne są procedury, takie jak blokada. Przygotowanie samej strony opisują też artykuły: Co sprawdzić przed otwarciem strony internetowej w działalności dodatkowej oraz Tworzenie strony i strony pozyskiwania klientów.
+Domena nie kończy się na rejestracji. Po przekroczeniu terminu odnowienia może przestać działać, dlatego zarządzaj terminem, zapisując go. Nawet przy włączonym automatycznym odnawianiu regularnie sprawdzaj, czy termin ważności metody płatności się nie kończy i czy dane rejestracyjne się nie zmieniły. Jeśli rozważasz przeniesienie (transfer), sprawdź z wyprzedzeniem, czy aktualne dane rejestracyjne i kontaktowe są bieżące oraz czy potrzebne są procedury, takie jak blokada. Przygotowanie samej strony opisują też artykuły: [Co sprawdzić przed otwarciem strony internetowej w działalności dodatkowej](/sns-affiliate-loop/pl/2026/12/09/iteration-080-home-office-website-checklist/) oraz [Tworzenie strony i strony pozyskiwania klientów](/sns-affiliate-loop/pl/2026/12/09/iteration-141-home-office-hp/).
 
 ## Podsumowanie
 

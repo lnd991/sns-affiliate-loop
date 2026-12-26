@@ -33,7 +33,7 @@ Kabla ya kuingiza, vipengele vifuatavyo vihubiriwe.
 
 Kuingizwa, vifaa vinavyolingana vinaunganishwa, sauti inatoka na kuvaa kinawezekana kuhubiriwe. Haunganishiki, vifaa vinavyolingana na njia ya uunganisho lilahubiriwe tena. Eneo la kuhifadhi halilingani, eneo la kusakina lileazwe.
 
-Makala inayohusiana kama vile, [uthibitisho kabla ya kuingiza adapter — mstari na vifaa vinavyolingana](/sns-affiliate-loop/sw/2026/12/11/adapter-checklist/), uthibitisho kabla ya kuingiza tebuleti ya grafiki — vifaa vinavyolingana na njia ya uunganisho, [uthibitisho kabla ya kuingiza mgawanyo wa HDMI](/sns-affiliate-loop/sw/2026/12/11/hdmi-splitter-checklist/) pia vinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, [uthibitisho kabla ya kuingiza adapter — mstari na vifaa vinavyolingana](/sns-affiliate-loop/sw/2026/12/11/adapter-checklist/), [uthibitisho kabla ya kuingiza tebuleti ya grafiki — vifaa vinavyolingana na njia ya uunganisho](/sns-affiliate-loop/sw/2026/12/11/graphics-tablet-checklist/), [uthibitisho kabla ya kuingiza mgawanyo wa HDMI](/sns-affiliate-loop/sw/2026/12/11/hdmi-splitter-checklist/) pia vinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

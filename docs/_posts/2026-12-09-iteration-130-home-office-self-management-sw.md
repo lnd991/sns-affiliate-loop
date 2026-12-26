@@ -24,14 +24,14 @@ Katika kazi ya nyumbani na kazi za ziada zinazofanyika nyumbani, usimamizi wa ki
 
 ## Usimamizi wa kibinafsi katika kazi ya nyumbani
 
-- **Vipande vya muda**: Gawanya muda wa kazi vipande vipande na utofautishe wazi muda wa kujikita na muda wa mapumziko (rejelea pia usimamizi wa muda katika kazi ya nyumbani).
-- **Kuonyesha kazi**: Onyesha kazi kwa orodha ya ToDo au ubao wa kanban n.k., na ufahamu maendeleo (rejelea pia usimamizi wa data katika kazi ya nyumbani).
+- **Vipande vya muda**: Gawanya muda wa kazi vipande vipande na utofautishe wazi muda wa kujikita na muda wa mapumziko (rejelea pia [usimamizi wa muda katika kazi ya nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-108-home-office-scheduling/)).
+- **Kuonyesha kazi**: Onyesha kazi kwa orodha ya ToDo au ubao wa kanban n.k., na ufahamu maendeleo (rejelea pia [usimamizi wa data katika kazi ya nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-126-home-office-data/)).
 - **Tathmini na kuboresha**: Fanya tathmini mara kwa mara na utambue mambo ya kuboresha katika usimamizi wa kibinafsi.
 
 ## Kuunganisha mazingira ya nyumbani na usimamizi wa kibinafsi
 
-- **Mazingira ya nyumbani na usimamizi wa kibinafsi**: Unganisha mazingira ya nyumbani (rejelea pia muundo wa jumla wa mazingira ya kazi ya nyumbani) na usimamizi wa kibinafsi, kusaidia usimamizi wa kibinafsi.
-- **Usimamizi wa msongo wa mawazo na usimamizi wa kibinafsi**: Unganisha usimamizi wa msongo wa mawazo (rejelea pia usimamizi wa msongo wa mawazo katika kazi ya nyumbani) na usimamizi wa kibinafsi, na uweke sawa afya ya mwili na akili na tija.
+- **Mazingira ya nyumbani na usimamizi wa kibinafsi**: Unganisha mazingira ya nyumbani (rejelea pia [muundo wa jumla wa mazingira ya kazi ya nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-122-home-office-environment/)) na usimamizi wa kibinafsi, kusaidia usimamizi wa kibinafsi.
+- **Usimamizi wa msongo wa mawazo na usimamizi wa kibinafsi**: Unganisha usimamizi wa msongo wa mawazo (rejelea pia [usimamizi wa msongo wa mawazo katika kazi ya nyumbani](/sns-affiliate-loop/sw/2026/12/09/iteration-124-home-office-stress/)) na usimamizi wa kibinafsi, na uweke sawa afya ya mwili na akili na tija.
 
 ## Muhtasari
 

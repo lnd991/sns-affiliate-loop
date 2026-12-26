@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Jeśli piszesz dużo tekstu, zmęczenie zależy od tego, czy układ klawiszy pasuje do palców. Przy wyborze klawiatury łatwiej zdecydować, gdy najpierw ustalisz układ i odstępy między klawiszami. Sposób wyboru modelu bezprzewodowego opisuje artykuł o klawiaturze bezprzewodowej przed zakupem, a podparcie nadgarstków artykuł o macie na biurko i podkładce pod nadgarstki.
+Jeśli piszesz dużo tekstu, zmęczenie zależy od tego, czy układ klawiszy pasuje do palców. Przy wyborze klawiatury łatwiej zdecydować, gdy najpierw ustalisz układ i odstępy między klawiszami. Sposób wyboru modelu bezprzewodowego opisuje [artykuł o klawiaturze bezprzewodowej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/wireless-keyboard-checklist/), a podparcie nadgarstków artykuł o macie na biurko i podkładce pod nadgarstki.
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie napisz kilka zdań i sprawdź, czy palce dosięgają zamierzonych klawiszy i czy nadgarstki się nie unoszą. Jeśli trudno dosięgnąć, przejrzyj, czy odstępy między klawiszami są odpowiednie. Jeśli nadgarstki się unoszą, dostosuj wysokość ustawienia.
 
-Powiązany artykuł: Klawiatura numeryczna przed zakupem — rozmieszczenie klawiszy i sposób podłączenia.
+Powiązany artykuł: [Klawiatura numeryczna przed zakupem — rozmieszczenie klawiszy i sposób podłączenia](/sns-affiliate-loop/pl/2026/12/11/numeric-keypad-checklist/).
 
 ## Podsumowanie
 

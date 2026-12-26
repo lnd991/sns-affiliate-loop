@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 도입한 뒤 태블릿을 놓고 각도와 안정성을 확인합니다. 넘어지기 쉬운 경우에는 두는 장소를 조정합니다. 충전 케이블이 방해가 되는 경우에는 배치를 다시 검토합니다.
 
-관련 글로 [메모 스탠드 도입 전 확인 — 세울 메모와 두는 장소 확인](/sns-affiliate-loop/2026/12/11/memo-stand-checklist/), [책상용 휴지통 도입 전 확인 — 크기와 두는 장소 확인](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/), [헤드셋 스탠드 도입 전 확인 — 걸 위치와 케이블 확인](/sns-affiliate-loop/ko/2026/12/11/headset-stand-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [메모 스탠드 도입 전 확인 — 세울 메모와 두는 장소 확인](/sns-affiliate-loop/ko/2026/12/11/memo-stand-checklist/), [책상용 휴지통 도입 전 확인 — 크기와 두는 장소 확인](/sns-affiliate-loop/ko/2026/12/11/desk-trash-bin-checklist/), [헤드셋 스탠드 도입 전 확인 — 걸 위치와 케이블 확인](/sns-affiliate-loop/ko/2026/12/11/headset-stand-checklist/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

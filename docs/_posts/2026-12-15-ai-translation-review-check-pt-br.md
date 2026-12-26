@@ -59,7 +59,7 @@ Originais com informação confidencial ou dados pessoais: confira as regras int
 - Números, datas e unidades: volte à tabela do original e compare
 - Antes de colar dados confidenciais, confira o tratamento; documentos importantes, confirme na fonte primária
 
-Para a etapa de rascunho, veja "Checklist de escrita com IA"; após arrumar, a revisão veja em "Conferência de revisão de escrita com IA".
+Para a etapa de rascunho, veja ["Checklist de escrita com IA"](/sns-affiliate-loop/pt-br/2026/12/11/ai-article-writing-checklist/); após arrumar, a revisão veja em "Conferência de revisão de escrita com IA".
 
 ## Referências
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%A8%E3%81%98%E8%BE%BC%E3%81%
 affiliate_advertiser: "Amazon"
 ---
 
-Há situações em que você quer manter documentos de arquivo agrupados sem abrir e fechar. Na pasta com cordão, a facilidade de preservar os documentos muda conforme o manuseio do cordão e a direção de inserção se correspondem. Para a versão com fecho, veja também a verificação antes de comprar uma pasta com fecho; para dividir documentos em detalhe, veja também a verificação antes de comprar índices adesivos.
+Há situações em que você quer manter documentos de arquivo agrupados sem abrir e fechar. Na pasta com cordão, a facilidade de preservar os documentos muda conforme o manuseio do cordão e a direção de inserção se correspondem. Para a versão com fecho, veja também [a verificação antes de comprar uma pasta com fecho](/sns-affiliate-loop/pt-br/2026/12/11/case-file-checklist/); para dividir documentos em detalhe, veja também [a verificação antes de comprar índices adesivos](/sns-affiliate-loop/pt-br/2026/12/11/index-tab-checklist/).
 
 ## Itens a confirmar antes da compra
 

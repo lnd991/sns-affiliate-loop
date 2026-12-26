@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Para transferir fotos e dados de um cartão SD para um dispositivo, você pode considerar a adoção de um leitor de cartão SD. Antes de escolher, é importante confirmar o tipo de cartão a ler e o método de conexão. Para preparar o destino de armazenamento, veja também o guia do SSD externo; para verificar o dispositivo de conexão, veja também o [guia do tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
+Para transferir fotos e dados de um cartão SD para um dispositivo, você pode considerar a adoção de um leitor de cartão SD. Antes de escolher, é importante confirmar o tipo de cartão a ler e o método de conexão. Para preparar o destino de armazenamento, veja também [o guia do SSD externo](/sns-affiliate-loop/pt-br/2026/12/11/external-ssd-checklist/); para verificar o dispositivo de conexão, veja também o [guia do tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

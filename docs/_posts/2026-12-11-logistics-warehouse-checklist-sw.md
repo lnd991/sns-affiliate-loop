@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Katika biashara inayouza bidhaa, kutunza na kutuma kutoka nyumbani kunaweza kuwa mzigo. Ukipanga kutumia ghala la usafirishaji, ni muhimu kukagua bidhaa zitakazotunzwa, mtiririko wa kuingiza na kutoa, na masharti ya mkataba mapema. Kwa kufungua duka, rejea hatua za kukagua kufungua duka la mtandaoni, na kwa maandalizi ya anwani, rejea ukaguzi kabla ya kutumia ofisi ya mtandaoni. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Katika biashara inayouza bidhaa, kutunza na kutuma kutoka nyumbani kunaweza kuwa mzigo. Ukipanga kutumia ghala la usafirishaji, ni muhimu kukagua bidhaa zitakazotunzwa, mtiririko wa kuingiza na kutoa, na masharti ya mkataba mapema. Kwa kufungua duka, rejea [hatua za kukagua kufungua duka la mtandaoni](/sns-affiliate-loop/sw/2026/12/11/online-shop-setup-checklist/), na kwa maandalizi ya anwani, rejea ukaguzi kabla ya kutumia ofisi ya mtandaoni. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kutumia
 
@@ -33,7 +33,7 @@ Kabla ya kutumia, kagua mambo yafuatayo.
 
 Utumiaji ukianza, kagua kama mtiririko wa kuingiza na kutoa unafaa na mtiririko wa oda. Aina au kiasi cha bidhaa za kutunza kikibadilika, kagua masharti kabla ya kuendelea kutumia. Taarifa za mahali pa kufikisha zishughulikiwe kwa wigo unaohitajika kwenye kazi, na kagua tena jinsi taarifa zisizohitajika tena zinavyoshughulikiwa.
 
-Kama makala zinazohusiana, ukaguzi kabla ya kutumia mkataba wa kielektroniki — utaratibu wa kazi za mikataba na mambo ya kukagua, ukaguzi kabla ya kutumia nafasi ya kukodisha — kutafuta mahali pa mikusanyo midogo, na utunzaji na kufutwa kwa marekodi, sauti na maandishi ya mikutano ya Web pia yanaweza kukaguliwa pamoja.
+Kama makala zinazohusiana, [ukaguzi kabla ya kutumia mkataba wa kielektroniki — utaratibu wa kazi za mikataba na mambo ya kukagua](/sns-affiliate-loop/sw/2026/12/11/electronic-contract-checklist/), ukaguzi kabla ya kutumia nafasi ya kukodisha — kutafuta mahali pa mikusanyo midogo, na utunzaji na kufutwa kwa marekodi, sauti na maandishi ya mikutano ya Web pia yanaweza kukaguliwa pamoja.
 
 ## Muhtasari
 

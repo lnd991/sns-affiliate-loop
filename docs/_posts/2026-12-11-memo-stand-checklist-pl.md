@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Rozważając zakup stojaka na notatki, przed wyborem sprawdź zakres wkładanych notatek i miejsce ustawienia. Powiązane sprawdzenia opisują też artykuł o karteczkach samoprzylepnych przed zakupem i artykuł o tablicy białej na biurko przed zakupem.
+Rozważając zakup stojaka na notatki, przed wyborem sprawdź zakres wkładanych notatek i miejsce ustawienia. Powiązane sprawdzenia opisują też artykuł o [karteczkach samoprzylepnych przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sticky-notes-checklist/) i artykuł o [tablicy białej na biurko przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-whiteboard-checklist/).
 
 ## Co sprawdzić przed zakupem
 

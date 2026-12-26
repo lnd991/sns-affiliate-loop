@@ -38,7 +38,7 @@ No texto do pedido, escreva de forma concisa o objetivo, o entregável, os requi
 
 ## Conferência durante o andamento
 
-Quando a produção começar, confira os entregáveis em cada etapa e comunique dentro do prazo se há necessidade de revisão. Se surgir trabalho adicional, confirme o impacto no custo e no prazo antes de solicitar. Sobre a organização das transações e dos registros, «Contabilização de despesas e procedimentos de cobrança para autônomos» também pode servir de referência.
+Quando a produção começar, confira os entregáveis em cada etapa e comunique dentro do prazo se há necessidade de revisão. Se surgir trabalho adicional, confirme o impacto no custo e no prazo antes de solicitar. Sobre a organização das transações e dos registros, «[Contabilização de despesas e procedimentos de cobrança para autônomos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-115-home-office-freelance-business/)» também pode servir de referência.
 
 ## Resumo
 

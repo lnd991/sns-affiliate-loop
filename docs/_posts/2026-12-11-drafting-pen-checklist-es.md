@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-El estilógrafo es una herramienta que permite trazar líneas de distintos grosores, así que primero anote qué grosores necesita, desde la línea fina hasta la gruesa. Muchos se usan durante mucho tiempo recargando tinta, por lo que, si confirma el tipo y el procedimiento de recarga, no se alarmará aunque la línea salga tenue a mitad de camino. La base para trazar líneas rectas es la regla, lo básico del dibujo técnico, y para trazar líneas paralelas, si lee también la escuadra, le resultará más fácil decidir el grosor. Este artículo contiene publicidad de afiliación (enlaces a productos).
+El estilógrafo es una herramienta que permite trazar líneas de distintos grosores, así que primero anote qué grosores necesita, desde la línea fina hasta la gruesa. Muchos se usan durante mucho tiempo recargando tinta, por lo que, si confirma el tipo y el procedimiento de recarga, no se alarmará aunque la línea salga tenue a mitad de camino. La base para trazar líneas rectas es [la regla, lo básico del dibujo técnico](/sns-affiliate-loop/es/2026/12/11/ruler-checklist/), y para trazar líneas paralelas, si lee también [la escuadra](/sns-affiliate-loop/es/2026/12/11/triangle-ruler-checklist/), le resultará más fácil decidir el grosor. Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

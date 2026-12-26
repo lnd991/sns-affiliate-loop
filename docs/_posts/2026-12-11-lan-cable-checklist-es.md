@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si va a conectar equipos por cable, la longitud del cable LAN y el recorrido del cableado afectan a la comodidad de uso. Antes de elegirlo, es importante confirmar la distancia entre el equipo que se va a conectar y su ubicación. Consulte también la selección de línea y la Wi-Fi para el trabajo en casa y [las comprobaciones antes de instalar un cable USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-cable-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si va a conectar equipos por cable, la longitud del cable LAN y el recorrido del cableado afectan a la comodidad de uso. Antes de elegirlo, es importante confirmar la distancia entre el equipo que se va a conectar y su ubicación. Consulte también [la selección de línea y la Wi-Fi para el trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-139-home-office-network/) y [las comprobaciones antes de instalar un cable USB-C](/sns-affiliate-loop/es/2026/12/11/usb-c-cable-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Comprobaciones antes de la instalación
 

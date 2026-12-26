@@ -50,7 +50,7 @@ Os termos do original ficam entre aspas como citação e, ao lado, escreva a par
 | Sobram pontos que não entende | Escreveu a dúvida e ficou | Marcar no próximo dia de revisão |
 | A revisão não continua | Falta plano | Decidir antes o dia de rever |
 
-No plano de revisão, escreva no fim do caderno a data da próxima. Para a montagem do estudo em casa, veja também o artigo do plano de estudo no trabalho remoto; e para arrumar o ambiente, o artigo de como começar a estudar em casa.
+No plano de revisão, escreva no fim do caderno a data da próxima. Para a montagem do estudo em casa, veja também o [artigo do plano de estudo no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/); e para arrumar o ambiente, o [artigo de como começar a estudar em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/).
 
 ## Resumo
 

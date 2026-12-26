@@ -30,7 +30,7 @@ For a side job done at home, a website becomes your base for publishing informat
 ## Working from home and website operation
 
 - **Making updates a habit**: Update content regularly so the site does not become neglected.
-- **Security**: Implement basic security measures such as SSL support and backups (see also the security policy for working from home).
+- **Security**: Implement basic security measures such as SSL support and backups (see also the [security policy for working from home](/sns-affiliate-loop/en/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Analysis and improvement**: Check visitor trends and improve the pages little by little.
 
 ## Steps for review after publication

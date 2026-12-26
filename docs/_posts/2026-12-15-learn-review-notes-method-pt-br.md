@@ -50,7 +50,7 @@ Em vez de "foi difícil", escreva em qual questão, qual termo, qual passo parou
 | O tropeço se repete | O registro é abstrato | Concretizar questão e passo |
 | Falta tempo para rever | Não está na agenda | Colocar no bloco fixo semanal |
 
-O dia da revisão fica posto antes no calendário. Para a combinação com o plano de estudo, veja também o artigo do plano de estudo no trabalho remoto; e para a forma de começar, o artigo de como começar a estudar em casa.
+O dia da revisão fica posto antes no calendário. Para a combinação com o plano de estudo, veja também o [artigo do plano de estudo no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-140-home-office-learning-plan/); e para a forma de começar, o [artigo de como começar a estudar em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-114-home-office-learning/).
 
 ## Resumo
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Wycena to dokument, który na jednej stronie przekazuje rozbicie pozycji i kwot, adresata oraz termin ważności. Gdy najpierw ustalisz, co wpisać, zmniejszysz ryzyko braków w rozbiciu i zapomnienia o terminie. Ustal, czy termin ważności podajesz jako liczbę dni od daty wystawienia, czy jako konkretną datę. Sposób przedstawiania kwot opisuje artykuł o fakturach i systemie invoice, a porządkowanie otrzymanych dokumentów artykuł o segregatorze na paragony przed zakupem.
+Wycena to dokument, który na jednej stronie przekazuje rozbicie pozycji i kwot, adresata oraz termin ważności. Gdy najpierw ustalisz, co wpisać, zmniejszysz ryzyko braków w rozbiciu i zapomnienia o terminie. Ustal, czy termin ważności podajesz jako liczbę dni od daty wystawienia, czy jako konkretną datę. Sposób przedstawiania kwot opisuje artykuł o [fakturach i systemie invoice](/sns-affiliate-loop/pl/2026/12/09/iteration-071-invoice-practice/), a porządkowanie otrzymanych dokumentów artykuł o [segregatorze na paragony przed zakupem](/sns-affiliate-loop/pl/2026/12/11/receipt-file-checklist/).
 
 ## Co sprawdzić przed przygotowaniem
 

@@ -67,7 +67,7 @@ When publishing or selling a translation, also check the rights to the original 
 - Compare the translation with the source from three angles: omissions, additions, inversions
 - Hand risky documents to a person, and keep rights and records before publishing
 
-For general cautions about chat tools, the checklist for using AI chat safely while working from home is also worth reading.
+For general cautions about chat tools, [the checklist for using AI chat safely while working from home](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) is also worth reading.
 
 ## References
 

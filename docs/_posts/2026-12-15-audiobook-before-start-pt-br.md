@@ -35,7 +35,7 @@ Você assina querendo "testar audiolivros" e não tem tempo de ouvir, ou o volum
 
 ## Decida o objetivo e o "tempo de escuta"
 
-O audiolivro permite acompanhar o conteúdo só pelos ouvidos, sem os olhos. Combina com horários em que as mãos estão ocupadas: deslocamento, tarefas de casa, caminhada; ao contrário, ouvir enquanto lê materiais facilita perder conteúdo. Primeiro decida um horário de escuta e divida cada sessão em 10 a 20 minutos. Acumular títulos com objetivo vago termina em "só ouvi". Para dividir com a leitura, veja também "Conferências antes de começar a leitura".
+O audiolivro permite acompanhar o conteúdo só pelos ouvidos, sem os olhos. Combina com horários em que as mãos estão ocupadas: deslocamento, tarefas de casa, caminhada; ao contrário, ouvir enquanto lê materiais facilita perder conteúdo. Primeiro decida um horário de escuta e divida cada sessão em 10 a 20 minutos. Acumular títulos com objetivo vago termina em "só ouvi". Para dividir com a leitura, veja também "[Conferências antes de começar a leitura](/sns-affiliate-loop/pt-br/2026/12/15/reading-before-start/)".
 
 | Item de conferência | Onde ver | O que decidir |
 | --- | --- | --- |
@@ -55,11 +55,11 @@ O preço se confirma na página oficial e nos termos, não em resultados de busc
 
 ## Arrume fone e volume
 
-Confira a forma de conexão (cabo ou Bluetooth), a carga e o conforto do fone ou fone de ouvido. Em escutas longas, não leve o volume ao máximo: deixe no ponto em que os sons ao redor ainda são ouvíveis. A Organização Mundial da Saúde (OMS) cita a exposição a volume alto como fator de perda auditiva, e estima que mais de 1 bilhão de jovens adultos estão em risco de perda auditiva permanente, mas evitável, por hábitos de escuta inseguros. Defina cortes: alguns minutos de pausa por hora e timer antes de dormir. Para escolher o fone, veja também "Conferências antes do fone de ouvido".
+Confira a forma de conexão (cabo ou Bluetooth), a carga e o conforto do fone ou fone de ouvido. Em escutas longas, não leve o volume ao máximo: deixe no ponto em que os sons ao redor ainda são ouvíveis. A Organização Mundial da Saúde (OMS) cita a exposição a volume alto como fator de perda auditiva, e estima que mais de 1 bilhão de jovens adultos estão em risco de perda auditiva permanente, mas evitável, por hábitos de escuta inseguros. Defina cortes: alguns minutos de pausa por hora e timer antes de dormir. Para escolher o fone, veja também "[Conferências antes do fone de ouvido](/sns-affiliate-loop/pt-br/2026/12/11/headphone-checklist/)".
 
 ## Defina como guardar notas e o escopo de compartilhamento
 
-Só ouvir não guarda o conteúdo. Decida antes o método: uma linha com "o que usar" no fim do capítulo, marcar trechos de interesse, confirmar no livro impresso se necessário. Prefira notas curtas, mas reutilizáveis no trabalho depois. Truques de escuta e notas estão em "Truques para aprender com audiolivros".
+Só ouvir não guarda o conteúdo. Decida antes o método: uma linha com "o que usar" no fim do capítulo, marcar trechos de interesse, confirmar no livro impresso se necessário. Prefira notas curtas, mas reutilizáveis no trabalho depois. Truques de escuta e notas estão em "[Truques para aprender com audiolivros](/sns-affiliate-loop/pt-br/2026/12/11/audiobook-learning-habit/)".
 
 Confira também o tratamento do áudio ouvido. Ouvir e anotar para si é uso privado; copiar e distribuir o áudio ou publicar a transcrição é outra história. Ao citar, escreva a fonte e não ultrapasse o alcance. Em dúvida, confira o básico na página geral da Agência de Assuntos Culturais sobre direitos autorais.
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Zakładka do stron to cienkie narzędzie, które wsuwa się w wybraną stronę książki lub dokumentu, aby ją oznaczyć. Jeśli przed pierwszym użyciem ustalisz, na których stronach będziesz je wsuwać i jak je przechowasz, gdy nie używasz, mniej się pogubisz. Podobne narzędzia do oznaczania papieru opisują artykuły o zakładkach do książek przed zakupem i karteczkach samoprzylepnych przed zakupem.
+Zakładka do stron to cienkie narzędzie, które wsuwa się w wybraną stronę książki lub dokumentu, aby ją oznaczyć. Jeśli przed pierwszym użyciem ustalisz, na których stronach będziesz je wsuwać i jak je przechowasz, gdy nie używasz, mniej się pogubisz. Podobne narzędzia do oznaczania papieru opisują [artykuły o zakładkach do książek przed zakupem](/sns-affiliate-loop/pl/2026/12/11/bookmark-checklist/) i [karteczkach samoprzylepnych przed zakupem](/sns-affiliate-loop/pl/2026/12/11/sticky-notes-checklist/).
 
 ## Co sprawdzić przed zakupem
 

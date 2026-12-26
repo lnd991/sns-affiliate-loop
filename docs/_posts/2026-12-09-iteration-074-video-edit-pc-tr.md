@@ -38,7 +38,7 @@ Seçenekleri daraltmadan önce aşağıdaki sırayla kontrol edilir.
 3. İşin içeriğine göre minimum gereksinimin üzerine çıkmanız gerekip gerekmediğini tahmin edin
 4. İkinci el bilgisayar için uyumluluğun yanı sıra garanti ve iade koşullarını da satın almadan önce teyit edin
 
-Ayrıca [evden çalışma bilgisayarının güncellemesi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) ve ikinci el bilgisayarı iş için kullanmadan önce kontrolü yazılarına da bakabilirsiniz.
+Ayrıca [evden çalışma bilgisayarının güncellemesi ve bakımı](/sns-affiliate-loop/tr/2026/12/09/iteration-079-home-office-pc-maintenance/) ve [ikinci el bilgisayarı iş için kullanmadan önce kontrolü](/sns-affiliate-loop/tr/2026/12/09/iteration-066-used-pc-windows11/) yazılarına da bakabilirsiniz.
 
 ## Özet
 

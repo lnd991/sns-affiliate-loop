@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Agrupar pequenos itens no espaço sob o monitor amplia a parte da frente da tábua da mesa. Primeiro, meça a altura dos itens que quer guardar e a altura da borda inferior do monitor até a tábua. Para pensar a altura, veja também a verificação antes de comprar um suporte de monitor; para organizar a parte da frente, veja também a verificação antes de comprar uma bandeja de mesa.
+Agrupar pequenos itens no espaço sob o monitor amplia a parte da frente da tábua da mesa. Primeiro, meça a altura dos itens que quer guardar e a altura da borda inferior do monitor até a tábua. Para pensar a altura, veja também [a verificação antes de comprar um suporte de monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-riser-checklist/); para organizar a parte da frente, veja também [a verificação antes de comprar uma bandeja de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-tray-checklist/).
 
 ## Itens a confirmar antes da compra
 

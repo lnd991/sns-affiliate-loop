@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/cable-box-checklist/
 ---
 
-Při seskupování kabelů kolem stolu můžete zvažovat zavenené kabelového boxu. Před výběrem je důležité ověřit rozsah kabelů k vložení a místo uložení. Pro upevnění kabelů se podívejte na [kontrolu před zavenením kabelového držáku](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/), pro připojení napájení na [kontrolu před zavenením prodlužovacího kabelu](/sns-affiliate-loop/2026/12/11/power-tap-checklist/).
+Při seskupování kabelů kolem stolu můžete zvažovat zavenené kabelového boxu. Před výběrem je důležité ověřit rozsah kabelů k vložení a místo uložení. Pro upevnění kabelů se podívejte na [kontrolu před zavenením kabelového držáku](/sns-affiliate-loop/cs/2026/12/11/cable-holder-checklist/), pro připojení napájení na [kontrolu před zavenením prodlužovacího kabelu](/sns-affiliate-loop/2026/12/11/power-tap-checklist/).
 
 ## Položky kontroly před zavenením
 

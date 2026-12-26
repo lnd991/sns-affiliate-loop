@@ -17,7 +17,7 @@ Als de werkefficiëntie bij thuiswerk verbetert, wordt de balans tussen werk en 
 
 ## Routine voor aanvang van het werk
 
-- **Bureau opruimen": ruimt de kantoorbenodigdheden en documenten van het vorige werk op, maakt een schone bureaumgeving klaar voor het volgende werk. De methode uit het vorige artikel (103 ladebeheer) houdt het bureau minimaal.
+- **Bureau opruimen": ruimt de kantoorbenodigdheden en documenten van het vorige werk op, maakt een schone bureaumgeving klaar voor het volgende werk. De methode uit het vorige artikel ([103 ladebeheer](/sns-affiliate-loop/nl/2026/12/09/iteration-103-home-office-drawer-organization/)) houdt het bureau minimaal.
 - **Doelstellingen stellen": beperk de prioriteitstaken van de dag tot maximaal 3, maak duidelijk wat en wanneer voltooid moet zijn. Grote taken verdeel je in kleinere stappen, visualiseer de voortgang.
 - **Tijdblokken plannen": in de agenda plan je werktijd en pauzes. Aaneengesloten 90 minuten werken gevolgd door 10–15 minuten pauze, de klassieke Pomodoro-techniek, maakt volhouden makkelijker.
 

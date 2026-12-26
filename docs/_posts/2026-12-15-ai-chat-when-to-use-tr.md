@@ -65,7 +65,7 @@ Yapay zekâ sohbetini kullanmaya karar verdikten sonra bile isteme şekli sonucu
 - Yapay zekâ sohbetinde bile amaç, malzeme ve biçim verip isteme şeklini değiştirin
 - Kişisel bilgi girişi ile üretilenlerin yayımı koşulların ve hakların kontrolünden geçer
 
-İlgili yazılar: yapay zekâ görsel üretiminin kullanım ayrımı — illüstrasyon, şema, fotoğraf ve ekran görüntüsü seçimi; yapay zekâ toplantı tutanağının kullanım ayrımı — uygun toplantılar ile insanın yazması gereken toplantılar; yapay zekâ kodlamanın kullanım ayrımı — devredilecek işler ile insanın kontrol edeceği işler.
+İlgili yazılar: [yapay zekâ görsel üretiminin kullanım ayrımı — illüstrasyon, şema, fotoğraf ve ekran görüntüsü seçimi](/sns-affiliate-loop/tr/2026/12/15/ai-image-when-to-use/); [yapay zekâ toplantı tutanağının kullanım ayrımı — uygun toplantılar ile insanın yazması gereken toplantılar](/sns-affiliate-loop/tr/2026/12/15/ai-minutes-when-to-use/); yapay zekâ kodlamanın kullanım ayrımı — devredilecek işler ile insanın kontrol edeceği işler.
 
 ## Kaynaklar
 

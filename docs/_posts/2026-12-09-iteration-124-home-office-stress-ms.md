@@ -23,19 +23,19 @@ Dalam kerja di rumah dan kerja sampingan, faktor stres berbeza dari pejabat. Ker
 
 ## Peningkatan Wellness
 
-- **Rehat dan Pemulihan": selepas kerja lama, laksanakan rehat dan pemulihan yang sesuai (artikel sebelum ini 111 rehat, 102 regangan).
+- **Rehat dan Pemulihan": selepas kerja lama, laksanakan rehat dan pemulihan yang sesuai (artikel sebelum ini 111 rehat, [102 regangan](/sns-affiliate-loop/ms/2026/12/09/iteration-102-home-office-stretch/)).
 - **Senaman dan Ritma": senaman berkala dan aktiviti fizikal untuk mengekalkan kesihatan badan dan mind.
 - **Mindfulness": mindfulness, meditasi dll. teknik dilaksanakan, urus stres.
 
 ## Persekitaran dan Wellness
 
 - **Kesesuaian Persekitaran": pencahayaan, hingar, suhu dll., persekitaran kerja mempengaruhi wellness, sedari hal ini. Pastikan persekitaran yang selesa.
-- **Penyediaan Ruang Peribadi": dalam kerja di rumah ruang peribadi kekurangan. Sediakan ruang untuk rehat (artikel sebelum ini 113 work-life balance).
+- **Penyediaan Ruang Peribadi": dalam kerja di rumah ruang peribadi kekurangan. Sediakan ruang untuk rehat ([artikel sebelum ini 113 work-life balance](/sns-affiliate-loop/ms/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Integrasi Persekitaran Rumah dan Pengurusan Stres
 
-- **Persekitaran dan Stres": persekitaran rumah (artikel sebelum ini 122 rekabentuk keseluruhan) dan pengurusan stres integrasikan, pastikan persekitaran yang mengurangkan stres.
-- **Kerja dan Wellness": rekabentuk kerja (artikel sebelum ini 123 produktiviti dan kualiti) dan wellness integrasikan, sekakkan produktiviti dan kesihatan.
+- **Persekitaran dan Stres": persekitaran rumah ([artikel sebelum ini 122 rekabentuk keseluruhan](/sns-affiliate-loop/ms/2026/12/09/iteration-122-home-office-environment/)) dan pengurusan stres integrasikan, pastikan persekitaran yang mengurangkan stres.
+- **Kerja dan Wellness": rekabentuk kerja ([artikel sebelum ini 123 produktiviti dan kualiti](/sns-affiliate-loop/ms/2026/12/09/iteration-123-home-office-productivity/)) dan wellness integrasikan, sekakkan produktiviti dan kesihatan.
 
 ## Ringkasan
 

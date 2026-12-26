@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 ## Trước tiên quyết định vị trí ngồi
 
-Ngồi sâu vào ghế, đặt lòng bàn chân lên sàn, và đặt bàn phím ở chiều cao khuỷu tay gần như vuông góc. Nếu chỗ này chưa quyết, dù khớp chiều cao màn hình, tư thế sẽ sụp sau đó và phải làm lại cùng một điều chỉnh. Cách suy nghĩ về cách ngồi cũng được sắp xếp trong bài tư thế khi làm việc tại nhà. Sau khi quyết vị trí ngồi, nhìn màn hình giữ nguyên tư thế đó, và đo chiều cao tầm mắt là điểm xuất phát.
+Ngồi sâu vào ghế, đặt lòng bàn chân lên sàn, và đặt bàn phím ở chiều cao khuỷu tay gần như vuông góc. Nếu chỗ này chưa quyết, dù khớp chiều cao màn hình, tư thế sẽ sụp sau đó và phải làm lại cùng một điều chỉnh. Cách suy nghĩ về cách ngồi cũng được sắp xếp trong bài [tư thế khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-106-home-office-posture/). Sau khi quyết vị trí ngồi, nhìn màn hình giữ nguyên tư thế đó, và đo chiều cao tầm mắt là điểm xuất phát.
 
 ## Khớp mép trên màn hình với tầm mắt
 
@@ -55,7 +55,7 @@ Màn hình quá gần hay quá xa đều mỏi. Chuẩn là khi thả lỏng vai
 
 ## Xem lại dây và phần cố định
 
-Khi động tay nâng, dây bị kéo nhiều hơn tưởng tượng. Dùng đường đi dây trong tay nâng, để phần dư chùng trong phạm vi động lớn nhất rồi buộc lại. Nếu dán nhãn như bài sắp xếp dây, khi thay sau này cũng không bối rối. Cuối cùng xác nhận phần kẹp. Nếu vặn thêm mà vẫn lắc lư, xem lại độ dày và độ bền của mặt bàn, và vị trí kẹp. Nếu vặn quá chặt, mặt bàn có khi bị lõm, nên dùng đệm hay tấm lót kèm theo đúng hướng dẫn, và đừng vặn thêm ép.
+Khi động tay nâng, dây bị kéo nhiều hơn tưởng tượng. Dùng đường đi dây trong tay nâng, để phần dư chùng trong phạm vi động lớn nhất rồi buộc lại. Nếu dán nhãn như bài [sắp xếp dây](/sns-affiliate-loop/vi/2026/12/09/iteration-085-home-office-cable-management/), khi thay sau này cũng không bối rối. Cuối cùng xác nhận phần kẹp. Nếu vặn thêm mà vẫn lắc lư, xem lại độ dày và độ bền của mặt bàn, và vị trí kẹp. Nếu vặn quá chặt, mặt bàn có khi bị lõm, nên dùng đệm hay tấm lót kèm theo đúng hướng dẫn, và đừng vặn thêm ép.
 
 ## Danh mục kiểm tra xem lại
 
@@ -67,7 +67,7 @@ Khi động tay nâng, dây bị kéo nhiều hơn tưởng tượng. Dùng đư
 | Màn hình rung | Phần cố định | Xác nhận kẹp lỏng và trạng thái mặt bàn |
 | Dây căng | Đi dây | Để phần dư trong phạm vi động, cố định lại |
 
-Tải trọng và kích thước tương ứng của từng tay nâng khác nhau theo sản phẩm, nên bài này không chỉ ra số liệu. Vui lòng xác nhận hướng dẫn của sản phẩm đang dùng. Cách chọn bản thân tay nâng cũng tham khảo được bài tay nâng màn hình.
+Tải trọng và kích thước tương ứng của từng tay nâng khác nhau theo sản phẩm, nên bài này không chỉ ra số liệu. Vui lòng xác nhận hướng dẫn của sản phẩm đang dùng. Cách chọn bản thân tay nâng cũng tham khảo được bài [tay nâng màn hình](/sns-affiliate-loop/vi/2026/12/09/iteration-086-home-office-monitor-arm/).
 
 ## Tóm tắt
 
@@ -76,7 +76,7 @@ Tải trọng và kích thước tương ứng của từng tay nâng khác nhau
 - Khoảng cách xác nhận bằng duỗi nhẹ cánh tay, nếu quá gần thì động ghế hay tay nâng
 - Dây để phần dư, và kẹp cố định trong phạm vi không làm hỏng mặt bàn
 
-Các bài đọc kèm: Xem lại vị trí đế màn hình — xác nhận lần lượt chiều cao, khoảng cách, độ ổn định; Xem lại vị trí khay bàn phím — xác nhận theo thứ tự chiều cao, góc, chiều rộng, chân; Xem lại vị trí kệ sách — sắp xếp theo thứ tự dễ lấy, độ nặng, lối đi.
+Các bài đọc kèm: [Xem lại vị trí đế màn hình — xác nhận lần lượt chiều cao, khoảng cách, độ ổn định](/sns-affiliate-loop/vi/2026/12/15/monitor-stand-layout/); [Xem lại vị trí khay bàn phím — xác nhận theo thứ tự chiều cao, góc, chiều rộng, chân](/sns-affiliate-loop/vi/2026/12/15/keyboard-tray-layout/); [Xem lại vị trí kệ sách — sắp xếp theo thứ tự dễ lấy, độ nặng, lối đi](/sns-affiliate-loop/vi/2026/12/15/bookshelf-layout/).
 
 ## Tài liệu tham khảo
 

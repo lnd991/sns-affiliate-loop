@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy rozważasz trackball do obsługi komputera, przed wyborem warto sprawdzić miejsce ustawienia i sposób podłączenia. Warto też zajrzeć do artykułu o wskaźniku bezprzewodowym i artykułu o mikrofonie do komputera. Elementy kontrolne sprawdzaj po kolei, dopasowując je do miejsca na biurku i środowiska połączeń.
+Gdy rozważasz trackball do obsługi komputera, przed wyborem warto sprawdzić miejsce ustawienia i sposób podłączenia. Warto też zajrzeć do artykułu o [wskaźniku bezprzewodowym](/sns-affiliate-loop/pl/2026/12/11/wireless-pointer-checklist/) i artykułu o [mikrofonie do komputera](/sns-affiliate-loop/pl/2026/12/11/pc-microphone-checklist/). Elementy kontrolne sprawdzaj po kolei, dopasowując je do miejsca na biurku i środowiska połączeń.
 
 ## Co sprawdzić przed zakupem
 

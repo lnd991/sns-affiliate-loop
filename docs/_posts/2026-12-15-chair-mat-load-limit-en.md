@@ -48,7 +48,7 @@ However, this is an explanation of testing per product, not a meaning that any w
 
 ## Total the load placed on it
 
-What you compare isn't just body weight. The weight of the chair itself, bags or documents on the seat, and furniture or fixtures placed on the mat also add up. How to think about the chair's own limit is organized in checking the seat load capacity of a chair.
+What you compare isn't just body weight. The weight of the chair itself, bags or documents on the seat, and furniture or fixtures placed on the mat also add up. How to think about the chair's own limit is organized in [checking the seat load capacity of a chair](/sns-affiliate-loop/en/2026/12/15/chair-seat-load-limit/).
 
 Further, more force is applied when you sit down forcefully, stand up, lean your weight to one side, or when a caster rolls over a step at the edge than when sitting quietly. If the total is close to the stated figure, consider that there's not enough margin: switch to a thicker, higher-capacity mat or reduce what's placed on it.
 
@@ -56,7 +56,7 @@ Further, more force is applied when you sit down forcefully, stand up, lean your
 
 Load capacity also changes with the floor condition and caster combination. OSHA advises choosing casters that match the workstation's floor type. Choose a backing that fits the pile depth for carpet, and a smooth backing for hard floors. Using a short-pile mat on deep pile can crack it for lack of support.
 
-Floortex's care guide for AFS-TEX asks users not to fix the mat with furniture or heavy objects and not to use a caster chair on a standing mat. Even if the chair's capacity is satisfied, the mat can't be used if its purpose differs. Reviewing edge position and orientation is covered in rethinking chair mat placement.
+Floortex's care guide for AFS-TEX asks users not to fix the mat with furniture or heavy objects and not to use a caster chair on a standing mat. Even if the chair's capacity is satisfied, the mat can't be used if its purpose differs. Reviewing edge position and orientation is covered in [rethinking chair mat placement](/sns-affiliate-loop/en/2026/12/15/chair-mat-layout/).
 
 ## Signs of wear and when to replace
 

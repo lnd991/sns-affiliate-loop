@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy piszesz dalej i tusz staje się blady, możesz wymienić sam wkład, nie zmieniając korpusu. To, czy wkład będzie dobrze pasować, zależy od zgodności modelu korpusu i długości wkładu. Wybór długopisu opisuje [długopis przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ballpoint-pen-checklist/), a uzupełnianie tuszu artykuł o tuszu do pióra wiecznego przed zakupem.
+Gdy piszesz dalej i tusz staje się blady, możesz wymienić sam wkład, nie zmieniając korpusu. To, czy wkład będzie dobrze pasować, zależy od zgodności modelu korpusu i długości wkładu. Wybór długopisu opisuje [długopis przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ballpoint-pen-checklist/), a uzupełnianie tuszu artykuł o [tuszu do pióra wiecznego przed zakupem](/sns-affiliate-loop/pl/2026/12/11/fountain-pen-ink-checklist/).
 
 ## Co sprawdzić przed zakupem
 

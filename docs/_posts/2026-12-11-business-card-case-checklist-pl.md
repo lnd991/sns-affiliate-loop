@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przed wyborem etui na wizytówki warto sprawdzić wkładane wizytówki i miejsce przechowywania. Zamawianie wizytówek opisano w artykule [Zamawianie wizytówek do pracy](/sns-affiliate-loop/pl/2026/12/11/business-card-ordering-checklist/), a przechowywanie dokumentów w artykule „Etui na dokumenty przed zakupem”.
+Przed wyborem etui na wizytówki warto sprawdzić wkładane wizytówki i miejsce przechowywania. Zamawianie wizytówek opisano w artykule [Zamawianie wizytówek do pracy](/sns-affiliate-loop/pl/2026/12/11/business-card-ordering-checklist/), a przechowywanie dokumentów w artykule „[Etui na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/)”.
 
 ## Co sprawdzić przed zakupem
 

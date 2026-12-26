@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W przypadku taśmy tekstylnej używanej do zaklejania kartonów czy prowizorycznego mocowania kabli na podłodze wcześniejsze ustalenie rodzaju powierzchni i tego, czy będziesz ją rwać ręcznie, czy ciąć narzędziem, zmniejsza liczbę poprawek. Taśma na bazie tkaniny daje się rwać ręcznie, ale krawędź cięcia łatwo wychodzi ukośna, dlatego przed użyciem ustal kierunek cięcia i orientacyjną długość. Przed pakowaniem przeczytaj artykuł o papierze pakowym przed zakupem, a o opakowaniu do wysyłki artykuł o kopertach przed zakupem.
+W przypadku taśmy tekstylnej używanej do zaklejania kartonów czy prowizorycznego mocowania kabli na podłodze wcześniejsze ustalenie rodzaju powierzchni i tego, czy będziesz ją rwać ręcznie, czy ciąć narzędziem, zmniejsza liczbę poprawek. Taśma na bazie tkaniny daje się rwać ręcznie, ale krawędź cięcia łatwo wychodzi ukośna, dlatego przed użyciem ustal kierunek cięcia i orientacyjną długość. Przed pakowaniem przeczytaj artykuł o [papierze pakowym przed zakupem](/sns-affiliate-loop/pl/2026/12/11/kraft-paper-checklist/), a o opakowaniu do wysyłki artykuł o [kopertach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/envelope-checklist/).
 
 ## Elementy do sprawdzenia przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem ustal po kolei następujące elementy.
 
 Po przyklejeniu sprawdź palcami, czy brzegi nie odstają. Przy ręcznym cięciu sprawdź, czy krawędź nie jest ukośna; jeśli jest, następnym razem zmień kierunek rwania. Przy odklejaniu ciągnij powoli pod niskim kątem, aby nie uszkodzić powierzchni.
 
-Jako powiązane artykuły można też sprawdzić: taśmę maskującą przed zakupem, taśmę przezroczystą przed zakupem, klej płynny przed zakupem i szydło przed zakupem.
+Jako powiązane artykuły można też sprawdzić: [taśmę maskującą przed zakupem](/sns-affiliate-loop/pl/2026/12/11/masking-film-tape-checklist/), [taśmę przezroczystą przed zakupem](/sns-affiliate-loop/pl/2026/12/11/cellophane-tape-checklist/), [klej płynny przed zakupem](/sns-affiliate-loop/pl/2026/12/11/liquid-glue-checklist/) i [szydło przed zakupem](/sns-affiliate-loop/pl/2026/12/11/awl-checklist/).
 
 ## Podsumowanie
 

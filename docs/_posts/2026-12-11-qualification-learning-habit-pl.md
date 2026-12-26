@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz zdobyć certyfikat, najpierw warto zdecydować, do jakiego egzaminu się uczysz i jak rozłożyć czas nauki. Przed zapisaniem się sprawdzamy materiał, warunki cenowe i procedurę rezygnacji. Jeśli chodzi o kursy techniczne, zob. artykuł o nauce na kursach technicznych w domu; przy układaniu planu nauki pomocny będzie artykuł o planie nauki przy pracy zdalnej.
+Gdy chcesz zdobyć certyfikat, najpierw warto zdecydować, do jakiego egzaminu się uczysz i jak rozłożyć czas nauki. Przed zapisaniem się sprawdzamy materiał, warunki cenowe i procedurę rezygnacji. Jeśli chodzi o kursy techniczne, zob. [artykuł o nauce na kursach technicznych w domu](/sns-affiliate-loop/pl/2026/12/11/technical-course-learning-habit/); przy układaniu planu nauki pomocny będzie [artykuł o planie nauki przy pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Co sprawdzić przed rozpoczęciem
 

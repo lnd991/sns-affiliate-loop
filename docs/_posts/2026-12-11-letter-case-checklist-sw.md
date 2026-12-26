@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Ukitaka kuweka pamoja barua na bahasha, kunaweza kuzingatiwa kuanza kutumia sanduku la barua. Kabla ya kuchagua, ni muhimu kukagua wigo wa barua zinazowekwa na mahali pa kuweka. Kuhusu kuhifadhi nyaraka zikiwa zimesimama, ukaguzi kabla ya kuanza kutumia kituo cha faili, na kuhusu mahali pa kuweka vidude, ukaguzi kabla ya kuanza kutumia trey ya dawati pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
+Ukitaka kuweka pamoja barua na bahasha, kunaweza kuzingatiwa kuanza kutumia sanduku la barua. Kabla ya kuchagua, ni muhimu kukagua wigo wa barua zinazowekwa na mahali pa kuweka. Kuhusu kuhifadhi nyaraka zikiwa zimesimama, [ukaguzi kabla ya kuanza kutumia kituo cha faili](/sns-affiliate-loop/sw/2026/12/11/file-stand-checklist/), na kuhusu mahali pa kuweka vidude, [ukaguzi kabla ya kuanza kutumia trey ya dawati](/sns-affiliate-loop/sw/2026/12/11/desk-tray-checklist/) pia vinasaidia. Huu nipangiwa wa Kiswahili hauna viungo vya uhusiano vya toleo la Kijapani.
 
 ## Mambo ya kukagua kabla ya kuanza kutumia
 

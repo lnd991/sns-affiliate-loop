@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy wyznaczaniu miejsca na laptopa warto rozważyć zamek do laptopa. Przed wyborem sprawdź położenie gniazda i długość kabla. Przydadzą się też artykuły: o bezpieczeństwie informacji w pracy zdalnej oraz o [podstawce pod laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/).
+Przy wyznaczaniu miejsca na laptopa warto rozważyć zamek do laptopa. Przed wyborem sprawdź położenie gniazda i długość kabla. Przydadzą się też artykuły: o [bezpieczeństwie informacji w pracy zdalnej](/sns-affiliate-loop/pl/2026/12/09/iteration-075-home-office-security/) oraz o [podstawce pod laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/).
 
 ## Co sprawdzić przed zakupem
 

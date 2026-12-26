@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você usa um tablet para leitura e entrada de dados, pode considerar adquiri-lo. Antes de escolher, é importante confirmar o tamanho e o método de conexão. Para a forma de posicionar, consulte também o guia de verificação antes de adquirir um suporte para tablet; para posicionar dispositivos menores, consulte também o guia de verificação antes de adquirir um suporte para smartphone. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você usa um tablet para leitura e entrada de dados, pode considerar adquiri-lo. Antes de escolher, é importante confirmar o tamanho e o método de conexão. Para a forma de posicionar, consulte também [o guia de verificação antes de adquirir um suporte para tablet](/sns-affiliate-loop/pt-br/2026/12/11/tablet-stand-checklist/); para posicionar dispositivos menores, consulte também [o guia de verificação antes de adquirir um suporte para smartphone](/sns-affiliate-loop/pt-br/2026/12/11/smartphone-stand-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da aquisição
 

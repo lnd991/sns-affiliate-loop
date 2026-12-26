@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=business%20card%20ordering&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Si hay errores en la información indicada en las tarjetas de visita para el trabajo o deficiencias en los datos de entrega, será necesario rehacerlas. Si decide de antemano los puntos que comprobará antes de encargarlas, será más fácil gestionar la corrección de pruebas y el plazo de entrega. El procedimiento para encargar impresos también se trata en el [procedimiento de comprobación para la impresión de tarjetas de Año Nuevo para el trabajo](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si hay errores en la información indicada en las tarjetas de visita para el trabajo o deficiencias en los datos de entrega, será necesario rehacerlas. Si decide de antemano los puntos que comprobará antes de encargarlas, será más fácil gestionar la corrección de pruebas y el plazo de entrega. [El procedimiento para encargar impresos](/sns-affiliate-loop/es/2026/12/11/online-printing-checklist/) también se trata en el [procedimiento de comprobación para la impresión de tarjetas de Año Nuevo para el trabajo](/sns-affiliate-loop/es/2026/12/11/business-new-year-card-printing/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos que comprobar antes de encargar
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-Se, durante o trabalho, o apontador desconectar ou ficar sem carga, o trabalho tende a parar. Antes de escolher, é importante confirmar o método de conexão e como carregar. Para verificações em torno de reuniões na web, consulte também a verificação de áudio para reuniões na web; para a configuração da câmera, consulte também a webcam para trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Se, durante o trabalho, o apontador desconectar ou ficar sem carga, o trabalho tende a parar. Antes de escolher, é importante confirmar o método de conexão e como carregar. Para verificações em torno de reuniões na web, consulte também [a verificação de áudio para reuniões na web](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/); para a configuração da câmera, consulte também [a webcam para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-092-home-office-webcam/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

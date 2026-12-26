@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=mail%20delivery&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-When publishing for remote work or a side job, you may deliver announcements to readers or customers by email. Before using email delivery, it is important to check how you obtained your recipient list and how you obtained consent, and the unsubscribe procedure. For planning your publishing, see How to proceed with content marketing, and for recording customer correspondence, see Client communication for remote work.
+When publishing for remote work or a side job, you may deliver announcements to readers or customers by email. Before using email delivery, it is important to check how you obtained your recipient list and how you obtained consent, and the unsubscribe procedure. For planning your publishing, see [How to proceed with content marketing](/sns-affiliate-loop/en/2026/12/09/iteration-132-home-office-content-marketing/), and for recording customer correspondence, see [Client communication for remote work](/sns-affiliate-loop/en/2026/12/09/iteration-127-home-office-client/).
 
 ## What to check before you start using it
 

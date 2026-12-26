@@ -59,9 +59,9 @@ Nếu receiver ở vị trí bị bàn hay kim loại che như mặt sau PC, só
 
 Cùng chuột cắm vào máy khác mà hết thì tách được phía PC hay phía chuột. Ngược lại, thử chuột khác ở PC hiện tại cũng hiệu quả. Nếu cùng triệu chứng ở máy nào, khả năng bản thân chuột cao, nên tư vấn với hỗ trợ của nhà sản xuất. Khi cân nhắc thay mới, chọn sau khi xác nhận cách kết nối và độ bền pin.
 
-Cách chọn thiết bị ngoại vi tham khảo cả phần chọn thiết bị ngoại vi khi làm việc tại nhà, bảo dưỡng bản thân PC tham khảo cả phần bảo dưỡng PC làm việc tại nhà.
+Cách chọn thiết bị ngoại vi tham khảo cả phần [chọn thiết bị ngoại vi khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-105-home-office-peripherals/), bảo dưỡng bản thân PC tham khảo cả phần [bảo dưỡng PC làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-079-home-office-pc-maintenance/).
 
-Các bài đọc kèm: Khi con trỏ chuột tự động di chuyển — xác nhận theo thứ tự từ cảm biến và cấu hình; Khi ồn hay tiếng hum của loa ngại — xác nhận theo thứ tự từ cáp và nguồn; Khi bàn phím nhập lặp lại — xác nhận từ cấu hình repeat và kẹt phím; Khi cuộn chuột bay — xác nhận theo thứ tự từ cấu hình, kết nối, quanh bánh xe; Khi click chuột thành đúp — xác nhận lần lượt bằng cấu hình và chuột khác; Khi đồng hồ PC lệch — xác nhận theo thứ tự từ tự động cấu hình và múi giờ.
+Các bài đọc kèm: Khi con trỏ chuột tự động di chuyển — xác nhận theo thứ tự từ cảm biến và cấu hình; [Khi ồn hay tiếng hum của loa ngại — xác nhận theo thứ tự từ cáp và nguồn](/sns-affiliate-loop/vi/2026/12/15/speaker-hum-noise/); Khi bàn phím nhập lặp lại — xác nhận từ cấu hình repeat và kẹt phím; Khi cuộn chuột bay — xác nhận theo thứ tự từ cấu hình, kết nối, quanh bánh xe; Khi click chuột thành đúp — xác nhận lần lượt bằng cấu hình và chuột khác; Khi đồng hồ PC lệch — xác nhận theo thứ tự từ tự động cấu hình và múi giờ.
 
 ## Tài liệu tham khảo
 

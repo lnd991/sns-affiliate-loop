@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Zdarzają się sytuacje, w których trzeba ręcznie narysować krzywą, której nie da się narysować prosto, jak na mapie czy wykresie. W przypadku krzywika, gdy ustalisz położenie przykładania i dopiero potem poprowadzisz linię, miejsce łączenia staje się gładkie. O narzędziu do rysowania prostych linii przeczytasz w artykule o linijce przed zakupem, a o narzędziu do sprawdzania kątów w artykule o ekierce przed zakupem.
+Zdarzają się sytuacje, w których trzeba ręcznie narysować krzywą, której nie da się narysować prosto, jak na mapie czy wykresie. W przypadku krzywika, gdy ustalisz położenie przykładania i dopiero potem poprowadzisz linię, miejsce łączenia staje się gładkie. O narzędziu do rysowania prostych linii przeczytasz w artykule o [linijce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ruler-checklist/), a o narzędziu do sprawdzania kątów w artykule o [ekierce przed zakupem](/sns-affiliate-loop/pl/2026/12/11/triangle-ruler-checklist/).
 
 ## Elementy do sprawdzenia przed zakupem
 

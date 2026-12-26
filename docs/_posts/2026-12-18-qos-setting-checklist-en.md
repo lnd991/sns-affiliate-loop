@@ -40,7 +40,7 @@ When family video streaming overlaps with your meetings, only the meeting drops.
 
 One week in, compare how often meetings dropped before and after. If it doesn't improve, the next step is to connect the meeting PC by cable.
 
-See also: how to read a speed test, dealing with Wi-Fi channel congestion, and app combinations for getting work done on a smartphone.
+See also: [how to read a speed test](/sns-affiliate-loop/en/2026/12/18/speed-test-checklist/), [dealing with Wi-Fi channel congestion](/sns-affiliate-loop/en/2026/12/18/wifi-channel-checklist/), and [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: how to read a speed test, dealing with Wi-Fi channel congestion, and a
 - A wired connection is the surest option for the meeting PC
 - Compare drop counts before and after over one week
 
-Also worth reading: duplicating your line
+Also worth reading: [duplicating your line](/sns-affiliate-loop/en/2026/12/18/backup-internet-checklist/)
 
 ## References
 

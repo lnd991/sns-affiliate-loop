@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao conectar o monitor ao PC, o formato do conector determina se a imagem aparece. Com o cabo DisplayPort, é mais tranquilo confirmar antes se o formato do conector e o comprimento do cabo são adequados ao local de instalação. Para cabos de outro tipo de conector, consulte também a verificação antes de comprar o cabo HDMI; para monitores antigos, consulte também a verificação antes de comprar o cabo VGA. Este artigo contém anúncios de afiliados (links de produtos).
+Ao conectar o monitor ao PC, o formato do conector determina se a imagem aparece. Com o cabo DisplayPort, é mais tranquilo confirmar antes se o formato do conector e o comprimento do cabo são adequados ao local de instalação. Para cabos de outro tipo de conector, consulte também [a verificação antes de comprar o cabo HDMI](/sns-affiliate-loop/pt-br/2026/12/11/hdmi-cable-checklist/); para monitores antigos, consulte também [a verificação antes de comprar o cabo VGA](/sns-affiliate-loop/pt-br/2026/12/11/vga-cable-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da compra
 

@@ -43,7 +43,7 @@ There are three points to read from this.
 | Side work alongside | Check how well remote side work suits people in their sixties |
 | Redesigning spending | Review fixed costs to match the wage drop |
 
-You may also find these useful: age-wage curve data, [tenure data](/sns-affiliate-loop/en/2026/12/18/tenure-wage-data/), and data on the 31.9% of elderly households.
+You may also find these useful: [age-wage curve data](/sns-affiliate-loop/en/2026/12/17/age-wage-curve-data/), [tenure data](/sns-affiliate-loop/en/2026/12/18/tenure-wage-data/), and [data on the 31.9% of elderly households](/sns-affiliate-loop/en/2026/12/17/elderly-household-data/).
 
 ## Summary
 
@@ -51,7 +51,7 @@ You may also find these useful: age-wage curve data, [tenure data](/sns-affiliat
 - Men are about 87 thousand yen below the peak
 - Design to close the gap with re-employment terms and side work
 
-Also worth reading: 2.594 million yen per person
+Also worth reading: [2.594 million yen per person](/sns-affiliate-loop/en/2026/12/18/per-person-income-data/)
 
 ## References
 

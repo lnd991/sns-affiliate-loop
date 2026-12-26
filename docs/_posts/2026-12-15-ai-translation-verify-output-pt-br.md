@@ -35,7 +35,7 @@ A tradução por IA pode parecer natural e ainda inverter o sentido ou deixar es
 
 ## Defina antes o critério de "aprovado"
 
-Primeiro, defina os critérios de avaliação. Quem lê o documento, o que acontece se errar e até que erro se admite: verbalize antes de ver a tradução. Documentos de contrato, saúde e segurança: reprovado com um erro grave; e-mails de aviso, até alguns erros leves. Se o critério for definido depois, a linha se move conforme a impressão da tradução. A forma de passar o original está organizada em "Checklist de conferência antes de usar tradução por IA".
+Primeiro, defina os critérios de avaliação. Quem lê o documento, o que acontece se errar e até que erro se admite: verbalize antes de ver a tradução. Documentos de contrato, saúde e segurança: reprovado com um erro grave; e-mails de aviso, até alguns erros leves. Se o critério for definido depois, a linha se move conforme a impressão da tradução. A forma de passar o original está organizada em ["Checklist de conferência antes de usar tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/12/ai-translation-review-checklist/).
 
 ## Classifique e conte os erros
 
@@ -67,7 +67,7 @@ Em cada avaliação, guarde nome e versão do modelo, data, prompt, glossário e
 - Basear-se apenas na semelhança da frase na retrotradução
 - Mudar o conjunto de teste a cada vez e perder a comparação de melhora
 
-No fim, finalize como em "Procedimento de conferência da tradução por IA": original e tradução lado a lado.
+No fim, finalize como em ["Procedimento de conferência da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-review-check/): original e tradução lado a lado.
 
 ## Resumo
 

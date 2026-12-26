@@ -66,7 +66,7 @@ Sau khi lau, làm khô hoàn toàn bề mặt, và xác nhận không còn dịc
 
 Cách xử lý cồn chia hướng dẫn theo mục đích. Trong hướng dẫn lau chung của Dell, có nêu hỗn hợp cồn isopropyl 70% và nước, trong khi hướng dẫn dành cho màn hình lại chỉ dẫn tránh cồn. EIZO cũng coi ethanol khử trùng là "nguy cơ nhỏ", nhưng nói rằng dùng thường xuyên dẫn đến thay đổi độ bóng hay đổi màu. Tách lau khử trùng với lau hằng ngày, và cuối cùng ưu tiên hướng dẫn sử dụng của sản phẩm đó.
 
-Trình tự lau màn hình tham khảo danh mục kiểm tra lau màn hình màn hình và máy tính xách tay, chọn công cụ tham khảo xác nhận trước khi dùng bộ lau màn hình, lau xung quanh tham khảo cả lau và bảo dưỡng đèn bàn.
+Trình tự lau màn hình tham khảo danh mục kiểm tra lau màn hình màn hình và máy tính xách tay, chọn công cụ tham khảo xác nhận trước khi dùng bộ lau màn hình, lau xung quanh tham khảo cả [lau và bảo dưỡng đèn bàn](/sns-affiliate-loop/vi/2026/12/15/desk-light-cleaning/).
 
 ## Tóm tắt
 
@@ -76,7 +76,7 @@ Trình tự lau màn hình tham khảo danh mục kiểm tra lau màn hình màn
 - Tránh thuốc cấm, và làm khô hoàn toàn rồi mới bật nguồn
 - Khi hướng dẫn chia hai, ưu tiên hướng dẫn sử dụng của sản phẩm đó
 
-Các bài đọc kèm: Mẹo lau loa thông minh mà không làm hỏng — cách lau không cho dịch vào lưới; Mẹo lau máy chiếu mà không làm hỏng — trình tự ống kính, bộ lọc khí, vỏ ngoài; Mẹo lau HDD ngoài mà không làm hỏng — trình tự bảo dưỡng bắt đầu từ lau khô.
+Các bài đọc kèm: Mẹo lau loa thông minh mà không làm hỏng — cách lau không cho dịch vào lưới; [Mẹo lau máy chiếu mà không làm hỏng — trình tự ống kính, bộ lọc khí, vỏ ngoài](/sns-affiliate-loop/vi/2026/12/15/projector-cleaning/); [Mẹo lau HDD ngoài mà không làm hỏng — trình tự bảo dưỡng bắt đầu từ lau khô](/sns-affiliate-loop/vi/2026/12/15/external-hdd-cleaning/).
 
 ## Tài liệu tham khảo
 

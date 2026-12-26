@@ -30,12 +30,12 @@ En el trabajo desde casa y las actividades secundarias, los factores de estrés 
 ## Entorno y bienestar
 
 - **Comodidad del entorno**: se reconoce que el entorno de trabajo, como la iluminación, el ruido y la temperatura, influye en el bienestar. Se garantiza un entorno cómodo.
-- **Garantía de espacio privado**: en el trabajo desde casa suele faltar espacio privado. Se garantiza un espacio para descansar (véase también «Equilibrio entre trabajo y vida personal en el teletrabajo»).
+- **Garantía de espacio privado**: en el trabajo desde casa suele faltar espacio privado. Se garantiza un espacio para descansar (véase también «[Equilibrio entre trabajo y vida personal en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-113-home-office-work-life-balance/)»).
 
 ## Integración del entorno en casa y la gestión del estrés
 
-- **Entorno y estrés**: se integran el entorno en casa (véase también «Diseño integral del entorno de trabajo en casa») y la gestión del estrés, y se garantiza un entorno para reducir el estrés.
-- **Trabajo y bienestar**: se integran el diseño del trabajo (véase también «Productividad y calidad en el teletrabajo») y el bienestar, y se equilibra la productividad con la salud.
+- **Entorno y estrés**: se integran el entorno en casa (véase también «[Diseño integral del entorno de trabajo en casa](/sns-affiliate-loop/es/2026/12/09/iteration-122-home-office-environment/)») y la gestión del estrés, y se garantiza un entorno para reducir el estrés.
+- **Trabajo y bienestar**: se integran el diseño del trabajo (véase también «[Productividad y calidad en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-123-home-office-productivity/)») y el bienestar, y se equilibra la productividad con la salud.
 
 ## Resumen
 

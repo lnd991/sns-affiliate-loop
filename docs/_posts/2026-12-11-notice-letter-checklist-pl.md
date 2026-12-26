@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy wysyłamy informację o spotkaniu lub procedurze, od czytelności terminu i adresu odpowiedzi zależy, jak odbiorca zareaguje. W piśmie informacyjnym łatwiej uniknąć przeoczeń, gdy ustali się kolejność treści. O podziękowaniach przeczytasz w artykule o liście z podziękowaniem, a o wysyłce w artykule o piśmie przewodnim.
+Gdy wysyłamy informację o spotkaniu lub procedurze, od czytelności terminu i adresu odpowiedzi zależy, jak odbiorca zareaguje. W piśmie informacyjnym łatwiej uniknąć przeoczeń, gdy ustali się kolejność treści. O podziękowaniach przeczytasz w [artykule o liście z podziękowaniem](/sns-affiliate-loop/pl/2026/12/11/thank-you-letter-checklist/), a o wysyłce w [artykule o piśmie przewodnim](/sns-affiliate-loop/pl/2026/12/11/cover-letter-checklist/).
 
 ## Co sprawdzić przed napisaniem
 

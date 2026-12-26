@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/book-light-checklist/
 ---
 
-Apabila mempertimbangkan pelaksanaan lampu bacaan, penting untuk menyemak tempat pemasangan dan pelarasan kecerahan sebelum memilih. Ikut kedudukan buku diletakkan, rujuk juga [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/2026/12/11/book-stand-checklist/). Untuk idea pencahayaan keseluruhan meja rujuk [pencahayaan meja kerja di rumah](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/).
+Apabila mempertimbangkan pelaksanaan lampu bacaan, penting untuk menyemak tempat pemasangan dan pelarasan kecerahan sebelum memilih. Ikut kedudukan buku diletakkan, rujuk juga [semakan sebelum pelaksanaan rak buku](/sns-affiliate-loop/ms/2026/12/11/book-stand-checklist/). Untuk idea pencahayaan keseluruhan meja rujuk [pencahayaan meja kerja di rumah](/sns-affiliate-loop/ms/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

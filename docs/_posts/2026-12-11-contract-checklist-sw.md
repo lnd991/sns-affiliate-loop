@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Fomu ya mkataba, maudhui yaliyolingana yaliyopatikana baadaye kwa ajili ya kuhakikisha. Kabla ya kuhifadhi, "nilisaidini nini" na "niliyachukua vipi" kuhubiriwe. Nafasi ya sahihi na tarehe zilipangwa, nakala zilizopelekea mwenyewe zilizobaki kwenye mkono zikulinganishwa. Kabla ya kuamua sanduku au eneo la kuhifadhi, uthibitisho kabla ya kuingiza sanduku la faili na uthibitisho kabla ya kuingiza keshi ya nyaraka kwa njia ya kuweka na kusakinisha nyaraka kinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Fomu ya mkataba, maudhui yaliyolingana yaliyopatikana baadaye kwa ajili ya kuhakikisha. Kabla ya kuhifadhi, "nilisaidini nini" na "niliyachukua vipi" kuhubiriwe. Nafasi ya sahihi na tarehe zilipangwa, nakala zilizopelekea mwenyewe zilizobaki kwenye mkono zikulinganishwa. Kabla ya kuamua sanduku au eneo la kuhifadhi, [uthibitisho kabla ya kuingiza sanduku la faili](/sns-affiliate-loop/sw/2026/12/11/file-box-checklist/) na [uthibitisho kabla ya kuingiza keshi ya nyaraka](/sns-affiliate-loop/sw/2026/12/11/document-case-checklist/) kwa njia ya kuweka na kusakinisha nyaraka kinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuhifadhi
 

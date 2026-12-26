@@ -18,10 +18,10 @@ Langdurig bureawerk thuis, wanneer de instelling niet optimaal is, leidt tot sch
 ## Controlelijst voor werkstationbeoordeling
 
 - **Bureaubuigte**: controleer of de ellebogen in zittende houding ongeveer 90 graden zijn. Bouten aan de bureau-poten stellen de hoogte fijn in. Als de ellebogen te laag zijn, gaan de schouders omhoog, als ze te hoog zijn, hangen de armen.
-- **Monitorpositie**: de bovenrand van de monitor op ooghoogte of iets lager. Een monitorarm (vorig artikel 086) maakt flexibele hoogte-instelling mogelijk. De afstand van de ogen tot de monitor van 50-80 cm wordt aanbevolen.
+- **Monitorpositie**: de bovenrand van de monitor op ooghoogte of iets lager. Een monitorarm ([vorig artikel 086](/sns-affiliate-loop/nl/2026/12/09/iteration-086-home-office-monitor-arm/)) maakt flexibele hoogte-instelling mogelijk. De afstand van de ogen tot de monitor van 50-80 cm wordt aanbevolen.
 - **Stoelinstelling**: controleer de stoelhoogte zodat de knieën ongeveer 90 graden zijn. Een lendenkussen of -rol ondersteunt de natuurlijke vorm van de rug. Armsteunhoogte zodat de ellebogen in rust zijn.
 - **Plaatsing van de voeten**: wanneer de voetzolen de vloer raken, zijn de knieën ongeveer 90 graden, wat de bloedcirculatie bevordert. Als de voeten de vloer niet raken, gebruikt u een voetsteun (footrest) om te voorkomen dat de knieën onder hun hoogte zakken.
-- **Toetsenbord- en muispositie**: plaats het toetsenbord voor het lichaam, de muis in een intuïtieve positie naast het toetsenbord. Een polssteun (vorig artikel 103) ondersteunt zodat de polsen niet hangen.
+- **Toetsenbord- en muispositie**: plaats het toetsenbord voor het lichaam, de muis in een intuïtieve positie naast het toetsenbord. Een [polssteun](/sns-affiliate-loop/nl/2026/12/09/iteration-093-home-office-wrist-rest/) (vorig artikel 103) ondersteunt zodat de polsen niet hangen.
 
 ## Specifieke aanpassingen voor verbetering
 

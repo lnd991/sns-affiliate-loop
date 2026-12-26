@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy długiej pracy na siedząco wystarczy niewielka różnica wysokości siedziska, by inaczej odczuwać plecy i kolana. Poduszka podnosi siedzisko, dlatego najpierw warto sprawdzić jej wysokość w połączeniu z biurkiem. Jeśli chcesz zadbać o stopy, przeczytaj artykuł o podnóżku, a o podparciu dłoni artykuł o macie na biurko i podkładce pod nadgarstki.
+Przy długiej pracy na siedząco wystarczy niewielka różnica wysokości siedziska, by inaczej odczuwać plecy i kolana. Poduszka podnosi siedzisko, dlatego najpierw warto sprawdzić jej wysokość w połączeniu z biurkiem. Jeśli chcesz zadbać o stopy, przeczytaj artykuł o [podnóżku](/sns-affiliate-loop/pl/2026/12/11/footrest-checklist/), a o podparciu dłoni artykuł o macie na biurko i podkładce pod nadgarstki.
 
 ## Co sprawdzić przed zakupem
 

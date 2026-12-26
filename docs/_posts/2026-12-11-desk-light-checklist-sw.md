@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Mwanga wa meza, kazi ya mkono na nyaraka zinazotakiwa kumwagiliwa, eneo la kumwagilia na eneo la kusakina kinabadilisha. Kwanza eneo lililotakiwa kumwagiliwa kwenye meza kuhubiriwa, na nafasi ya mwanga mwenyewe kupatikana. Mwanga sawa wa meza, skrini, uthibitisho kabla ya kuingiza mwanga wa skrini, kusoma mkono, [uthibitisho kabla ya kuingiza mwanga wa kusoma](/sns-affiliate-loop/sw/2026/12/11/book-light-checklist/) na matumizi tofauti.
+Mwanga wa meza, kazi ya mkono na nyaraka zinazotakiwa kumwagiliwa, eneo la kumwagilia na eneo la kusakina kinabadilisha. Kwanza eneo lililotakiwa kumwagiliwa kwenye meza kuhubiriwa, na nafasi ya mwanga mwenyewe kupatikana. Mwanga sawa wa meza, skrini, [uthibitisho kabla ya kuingiza mwanga wa skrini](/sns-affiliate-loop/sw/2026/12/11/monitor-light-bar-checklist/), kusoma mkono, [uthibitisho kabla ya kuingiza mwanga wa kusoma](/sns-affiliate-loop/sw/2026/12/11/book-light-checklist/) na matumizi tofauti.
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

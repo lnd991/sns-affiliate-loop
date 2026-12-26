@@ -40,7 +40,7 @@ The value of a whiteboard is that everyone can write at the same time. More than
 
 Measure "time until export" over the first two meetings. Check whether simply putting the agenda template in place first shortens the meeting.
 
-You may also find these useful: choosing a scheduling and booking app, choosing a meeting transcription app, and choosing a task management app.
+You may also find these useful: [choosing a scheduling and booking app](/sns-affiliate-loop/en/2026/12/17/calendar-booking-app-checklist/), [choosing a meeting transcription app](/sns-affiliate-loop/en/2026/12/16/meeting-transcription-apps-checklist/), and [choosing a task management app](/sns-affiliate-loop/en/2026/12/16/task-management-app-checklist/).
 
 ## Summary
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przewracając gruby dokument, szybciej znajdujesz rozdział, gdy wiesz, gdzie jest który. W przypadku zakładek-indeksów łatwość przewracania zależy od tego, czy kolejność i wysokość są równe. Sposoby rozdzielania dokumentów opisuje artykuł o indeksach przed zakupem, a sposoby zszywania artykuł o segregatorze przed zakupem.
+Przewracając gruby dokument, szybciej znajdujesz rozdział, gdy wiesz, gdzie jest który. W przypadku zakładek-indeksów łatwość przewracania zależy od tego, czy kolejność i wysokość są równe. Sposoby rozdzielania dokumentów opisuje artykuł o [indeksach przed zakupem](/sns-affiliate-loop/pl/2026/12/11/index-tab-checklist/), a sposoby zszywania artykuł o [segregatorze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Co sprawdzić przed zakupem
 

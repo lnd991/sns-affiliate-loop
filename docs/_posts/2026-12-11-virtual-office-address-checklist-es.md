@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=virtual%20office%20address&tag=loo
 affiliate_advertiser: "Amazon"
 ---
 
-Si trabaja desde casa, puede sentir reparos a la hora de indicar su dirección domiciliaria como dirección profesional. Una oficina virtual se utiliza para la indicación de la dirección y la recepción de correo, pero es importante comprobar antes de contratarla el alcance en el que puede utilizarse. Para el uso de salas de reuniones, consulte también [Comprobaciones antes de usar una oficina en alquiler y una sala de reuniones](/sns-affiliate-loop/es/2026/12/11/rental-office-meeting-checklist/); y para la atención a clientes, consulte también la atención a clientes en el teletrabajo. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si trabaja desde casa, puede sentir reparos a la hora de indicar su dirección domiciliaria como dirección profesional. Una oficina virtual se utiliza para la indicación de la dirección y la recepción de correo, pero es importante comprobar antes de contratarla el alcance en el que puede utilizarse. Para el uso de salas de reuniones, consulte también [Comprobaciones antes de usar una oficina en alquiler y una sala de reuniones](/sns-affiliate-loop/es/2026/12/11/rental-office-meeting-checklist/); y para la atención a clientes, consulte también la [atención a clientes en el teletrabajo](/sns-affiliate-loop/es/2026/12/09/iteration-127-home-office-client/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la utilización
 

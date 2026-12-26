@@ -38,7 +38,7 @@ No registro do estudo de inglês, se o próprio ato de registrar virar o objetiv
 
 ## Reduza a 5 os itens a registrar
 
-O que entra na linha são 5: data, tempo de estudo, habilidade, material e alcance, e a sensação de resultado. Só "inglês 30 minutos" não permite decidir o que fazer no dia seguinte. Se escrever como "12/15 20min ouvir curso de rádio lição 3, 2ª vez, entendi 80%", dá para julgar se continua o mesmo material ou passa para outra habilidade. Quando quiser aumentar os itens, volte primeiro a esses 5. Em períodos com o estudo parado, como está no artigo sobre a retomada do estudo de inglês depois de desistir, primeiro defina pequena a unidade da retomada.
+O que entra na linha são 5: data, tempo de estudo, habilidade, material e alcance, e a sensação de resultado. Só "inglês 30 minutos" não permite decidir o que fazer no dia seguinte. Se escrever como "12/15 20min ouvir curso de rádio lição 3, 2ª vez, entendi 80%", dá para julgar se continua o mesmo material ou passa para outra habilidade. Quando quiser aumentar os itens, volte primeiro a esses 5. Em períodos com o estudo parado, como está no [artigo sobre a retomada do estudo de inglês depois de desistir](/sns-affiliate-loop/pt-br/2026/12/15/english-restart/), primeiro defina pequena a unidade da retomada.
 
 ## Guarde separado por habilidade
 
@@ -54,7 +54,7 @@ Se houver vários lugares para o registro, aumenta o tempo de procurar onde escr
 
 ## Uma vez por semana, decida a próxima ação a partir do registro
 
-No fim de semana, leia de volta o registro da semana por 15 minutos. O que ver não é o tempo total, e sim o que não conseguiu, o material em que parou sempre no mesmo lugar e o desequilíbrio entre as habilidades. A lista Can-do do Eiken da Sociedade Japonesa de Avaliação de Inglês indica, por nível, metas por habilidade com base nas ideias do CEFR e dos currículos. Junto com as descrições can-do do CEFR, serve de referência para posicionar suas metas. Porém, esses materiais são referências de nível de alcance e não substituem os seus registros. Cotejando com o registro, mude só um item do plano da semana seguinte. Para a estrutura de continuar, consulte também o artigo sobre truques para continuar o estudo de inglês.
+No fim de semana, leia de volta o registro da semana por 15 minutos. O que ver não é o tempo total, e sim o que não conseguiu, o material em que parou sempre no mesmo lugar e o desequilíbrio entre as habilidades. A lista Can-do do Eiken da Sociedade Japonesa de Avaliação de Inglês indica, por nível, metas por habilidade com base nas ideias do CEFR e dos currículos. Junto com as descrições can-do do CEFR, serve de referência para posicionar suas metas. Porém, esses materiais são referências de nível de alcance e não substituem os seus registros. Cotejando com o registro, mude só um item do plano da semana seguinte. Para a estrutura de continuar, consulte também o [artigo sobre truques para continuar o estudo de inglês](/sns-affiliate-loop/pt-br/2026/12/15/english-keep-going/).
 
 ## Ajustes quando o registro não continua
 

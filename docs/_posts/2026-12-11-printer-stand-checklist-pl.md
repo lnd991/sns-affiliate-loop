@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy potrzebujesz miejsca na drukarkę, warto rozważyć stojak pod drukarkę. Przed wyborem sprawdź rozmiar drukarki i miejsce ustawienia. Przy niepotrzebnych dokumentach zob. artykuł o niszczarce przed zakupem, a przy przechowywaniu dokumentów artykuł o teczce na dokumenty przed zakupem.
+Gdy potrzebujesz miejsca na drukarkę, warto rozważyć stojak pod drukarkę. Przed wyborem sprawdź rozmiar drukarki i miejsce ustawienia. Przy niepotrzebnych dokumentach zob. artykuł o niszczarce przed zakupem, a przy przechowywaniu dokumentów [artykuł o teczce na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/document-case-checklist/).
 
 ## Co sprawdzić przed zakupem
 

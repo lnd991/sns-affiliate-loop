@@ -66,7 +66,7 @@ Cuộc gọi kết thúc xong, để lại thời gian gọi, tên đối phươ
 - Truyền đạt 4 điểm: số tiền, ngày yêu cầu, số yêu cầu, số tài khoản chuyển khoản như sự thật
 - Sau cuộc gọi ghi lại nội dung hứa hẹn và ngày xác nhận kế, chia sẻ cả qua email
 
-Quy trình phát hành hóa đơn tham khảo bài Danh sách kiểm tra phát hành hóa đơn (invoice), cách chỉnh quanh việc thu tiền tham khảo bài Ứng phó hóa đơn khi làm việc tại nhà.
+Quy trình phát hành hóa đơn tham khảo bài Danh sách kiểm tra phát hành hóa đơn (invoice), cách chỉnh quanh việc thu tiền tham khảo bài [Ứng phó hóa đơn khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-134-home-office-invoicing/).
 
 Đọc kèm: Xác nhận trước khi chuyển đổi phần mềm kế toán.
 

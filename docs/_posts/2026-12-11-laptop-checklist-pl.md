@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy wyborze laptopa warto najpierw wypisać, do czego będzie służył i dokąd będziesz go nosić: łatwiej wtedy zawęzić wymagania. Zastosowanie wpływa na rozmiar ekranu i rodzaj złączy, a częstotliwość noszenia zmienia priorytet wagi i ładowania. O ustawieniu na biurku przeczytasz w artykule o podstawce pod laptopa, a o używaniu go przez długi czas w artykule o podkładce chłodzącej pod laptopa.
+Przy wyborze laptopa warto najpierw wypisać, do czego będzie służył i dokąd będziesz go nosić: łatwiej wtedy zawęzić wymagania. Zastosowanie wpływa na rozmiar ekranu i rodzaj złączy, a częstotliwość noszenia zmienia priorytet wagi i ładowania. O ustawieniu na biurku przeczytasz w artykule o [podstawce pod laptopa](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/), a o używaniu go przez długi czas w artykule o [podkładce chłodzącej pod laptopa](/sns-affiliate-loop/pl/2026/12/11/laptop-cooling-pad-checklist/).
 
 ## Co sprawdzić przed zakupem
 

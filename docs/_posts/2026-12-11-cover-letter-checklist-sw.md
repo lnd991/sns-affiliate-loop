@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Nyaraka zinapotumwa, barua ya upelelezi kunaonyesha nini kilitumiwa kwa hitimisho. Anwani na vitu vya pamoja zinazolingana kuhubiriwa awali ili kupunguza kutokana baada ya kutuma. Njia ya kuchambua nyaraka, uthibitisho kabla ya kuingiza chamba, upangaji wa nyaraka kabla ya kutuma, [uthibitisho kabla ya kuingiza faili wazi](/sns-affiliate-loop/sw/2026/12/11/clear-file-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Nyaraka zinapotumwa, barua ya upelelezi kunaonyesha nini kilitumiwa kwa hitimisho. Anwani na vitu vya pamoja zinazolingana kuhubiriwa awali ili kupunguza kutokana baada ya kutuma. Njia ya kuchambua nyaraka, [uthibitisho kabla ya kuingiza chamba](/sns-affiliate-loop/sw/2026/12/11/envelope-checklist/), upangaji wa nyaraka kabla ya kutuma, [uthibitisho kabla ya kuingiza faili wazi](/sns-affiliate-loop/sw/2026/12/11/clear-file-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuandika
 

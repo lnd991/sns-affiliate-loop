@@ -65,7 +65,7 @@ Apos a limpeza, seque bem a superficie, confirme que nao restou liquido e so ent
 
 O tratamento do alcool tambem varia conforme o uso. A orientacao geral de limpeza da Dell cita mistura de alcool isopropilico a 70% com agua, enquanto a orientacao para monitores pede para evitar alcool. A EIZO tambem classifica o etanol para desinfeccao como "risco pequeno", mas avisa que o uso frequente pode levar a mudanca de brilho e de cor. Separe desinfeccao e limpeza do dia a dia e, por ultimo, priorize o manual do seu produto.
 
-Para o procedimento de limpeza da tela, veja o checklist de limpeza das telas de monitor e notebook; para a escolha das ferramentas, o guia de confirmacao antes do kit de limpeza de monitor; e para a limpeza do entorno, o artigo de limpeza e cuidados da luz de mesa.
+Para o procedimento de limpeza da tela, veja o checklist de limpeza das telas de monitor e notebook; para a escolha das ferramentas, o guia de confirmacao antes do kit de limpeza de monitor; e para a limpeza do entorno, o [artigo de limpeza e cuidados da luz de mesa](/sns-affiliate-loop/pt-br/2026/12/15/desk-light-cleaning/).
 
 ## Resumo
 
@@ -75,7 +75,7 @@ Para o procedimento de limpeza da tela, veja o checklist de limpeza das telas de
 - Evite produtos proibidos e ligue so depois de secar bem
 - Quando as orientacoes divergem, priorize o manual do seu produto
 
-Leia tambem: Como limpar a caixa de som inteligente sem quebra-la — sem por liquido na malha, Como limpar o projetor sem quebra-lo — procedimento de lente, filtro de ar e carcaca, Como limpar o HD externo sem quebra-lo — comecando pela limpeza seca
+Leia tambem: Como limpar a caixa de som inteligente sem quebra-la — sem por liquido na malha, [Como limpar o projetor sem quebra-lo — procedimento de lente, filtro de ar e carcaca](/sns-affiliate-loop/pt-br/2026/12/15/projector-cleaning/), [Como limpar o HD externo sem quebra-lo — comecando pela limpeza seca](/sns-affiliate-loop/pt-br/2026/12/15/external-hdd-cleaning/)
 
 ## Referências
 

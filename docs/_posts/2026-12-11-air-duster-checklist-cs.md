@@ -32,7 +32,7 @@ Před zavedením ověřte následující položky.
 
 Po použití otřete, zda se poblíž nenahromadil prach. Pokud se prach vrací, před foukáním lehce vypouštějte vysavačem. Když spadne tryska, zapojte ji znovu a použijte.
 
-Jako související článek lze společně ověřit i [kontrolu před zavedením jehly — ověření použití a zacházení s hrotem](/sns-affiliate-loop/2026/12/11/awl-checklist/).
+Jako související článek lze společně ověřit i [kontrolu před zavedením jehly — ověření použití a zacházení s hrotem](/sns-affiliate-loop/cs/2026/12/11/awl-checklist/).
 
 ## Shrnutí
 

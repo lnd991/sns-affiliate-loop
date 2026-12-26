@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Bài viết này có chứa liên kết tiếp thị (liên kết sản phẩm).
 
 
-Khi dùng băng dính hằng ngày, có thể cân nhắc mua hộp cắt băng dính. Trước khi chọn, điều quan trọng là xác nhận phạm vi băng dính sử dụng và nơi đặt. Về dụng cụ gom giấy tờ, bạn có thể tham khảo bài kiểm tra trước khi mua bìa còng; về dụng cụ dán ghi chú, [bài kiểm tra trước khi mua giấy nhớ](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/).
+Khi dùng băng dính hằng ngày, có thể cân nhắc mua hộp cắt băng dính. Trước khi chọn, điều quan trọng là xác nhận phạm vi băng dính sử dụng và nơi đặt. Về dụng cụ gom giấy tờ, bạn có thể tham khảo [bài kiểm tra trước khi mua bìa còng](/sns-affiliate-loop/vi/2026/12/11/binder-checklist/); về dụng cụ dán ghi chú, [bài kiểm tra trước khi mua giấy nhớ](/sns-affiliate-loop/vi/2026/12/11/sticky-notes-checklist/).
 
 ## Những điểm cần kiểm tra trước khi mua
 

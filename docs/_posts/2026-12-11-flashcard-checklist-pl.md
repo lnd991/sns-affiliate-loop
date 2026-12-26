@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy rozdzielisz materiał do zapamiętania na małe kartki, łatwiej je nosić i przeglądać. W fiszkach wygoda zależy od tego, czy ustalono, ile zapisywać na jednej kartce i jak je spinać. Sposób porządkowania w zeszycie opisuje artykuł o zeszycie przed zakupem, a oznaczanie i powtarzanie materiału artykuł o zakreślaczu przed zakupem.
+Gdy rozdzielisz materiał do zapamiętania na małe kartki, łatwiej je nosić i przeglądać. W fiszkach wygoda zależy od tego, czy ustalono, ile zapisywać na jednej kartce i jak je spinać. Sposób porządkowania w zeszycie opisuje artykuł o [zeszycie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/), a oznaczanie i powtarzanie materiału artykuł o zakreślaczu przed zakupem.
 
 ## Co sprawdzić przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Przewróć kartki i sprawdź, czy można wrócić do nich w kolejności spięcia. Jeśli trudno wrócić, przed spięciem ułóż je i sprawdź kolejność. Jeśli zapis jest ciasny, zmniejsz ilość treści na jednej kartce.
 
-Powiązane artykuły: [karty do zapamiętywania przed zakupem](/sns-affiliate-loop/pl/2026/12/11/flash-card-checklist/) i słownik języka japońskiego przed zakupem.
+Powiązane artykuły: [karty do zapamiętywania przed zakupem](/sns-affiliate-loop/pl/2026/12/11/flash-card-checklist/) i [słownik języka japońskiego przed zakupem](/sns-affiliate-loop/pl/2026/12/11/highlighter-checklist/).
 
 ## Podsumowanie
 

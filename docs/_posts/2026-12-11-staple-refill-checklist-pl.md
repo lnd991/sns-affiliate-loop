@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-W przypadku zszywek, jeśli oznaczenie rozmiaru i długość nóżek nie pasują do zszywacza, mogą nie wejść prawidłowo. Przed uzupełnieniem sprawdź rozmiar na pustym pudełku lub oznaczeniu zszywacza i zdecyduj, gdzie przechowasz zapas, żeby następnym razem się nie zastanawiać. Sprawdzenie samego zszywacza opisuje artykuł o zszywaczu przed zakupem, a usuwanie zszywek [artykuł o rozszywaczu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/staple-remover-checklist/).
+W przypadku zszywek, jeśli oznaczenie rozmiaru i długość nóżek nie pasują do zszywacza, mogą nie wejść prawidłowo. Przed uzupełnieniem sprawdź rozmiar na pustym pudełku lub oznaczeniu zszywacza i zdecyduj, gdzie przechowasz zapas, żeby następnym razem się nie zastanawiać. Sprawdzenie samego zszywacza opisuje artykuł o [zszywaczu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/stapler-checklist/), a usuwanie zszywek [artykuł o rozszywaczu przed zakupem](/sns-affiliate-loop/pl/2026/12/11/staple-remover-checklist/).
 
 ## Co sprawdzić przed zakupem
 

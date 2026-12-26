@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você usa vídeos para apresentar ou explicar o seu negócio, pode contratar a produção com terceiros. Antes de fazer o pedido, é importante definir o objetivo, os materiais necessários, a duração e o prazo. Sobre o andamento geral de trabalhos terceirizados, veja também o guia de verificação ao terceirizar um trabalho; sobre o planejamento da comunicação, veja o guia sobre como conduzir o marketing de conteúdo. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você usa vídeos para apresentar ou explicar o seu negócio, pode contratar a produção com terceiros. Antes de fazer o pedido, é importante definir o objetivo, os materiais necessários, a duração e o prazo. Sobre o andamento geral de trabalhos terceirizados, veja também [o guia de verificação ao terceirizar um trabalho](/sns-affiliate-loop/pt-br/2026/12/11/freelance-work-ordering-checklist/); sobre o planejamento da comunicação, veja [o guia sobre como conduzir o marketing de conteúdo](/sns-affiliate-loop/pt-br/2026/12/09/iteration-132-home-office-content-marketing/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes do pedido
 

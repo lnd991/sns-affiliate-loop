@@ -63,7 +63,7 @@ Se o fone tem modo de baixo atraso ou configuração em app dedicado, ative conf
 - Remova o pareamento, reconecte e revise distância e carga
 - Confira configurações do aplicativo e atualização de driver; sem solução, consulte o fabricante
 
-Se entra ruído, veja também "Quando o ruído e o zumbido do alto-falante incomodam"; para a escuta na reunião, "Checagem de áudio em reuniões por web".
+Se entra ruído, veja também "[Quando o ruído e o zumbido do alto-falante incomodam](/sns-affiliate-loop/pt-br/2026/12/15/speaker-hum-noise/)"; para a escuta na reunião, "[Checagem de áudio em reuniões por web](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/)".
 
 ## Referências
 

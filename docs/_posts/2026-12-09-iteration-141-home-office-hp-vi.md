@@ -32,7 +32,7 @@ Trong công việc phụ tại nhà, trang web trở thành điểm phát thông
 ## Làm việc tại nhà và vận hành trang web
 
 - **Biến cập nhật thành thói quen**: Cập nhật nội dung định kỳ, tránh để trang bị bỏ rơi.
-- **Bảo mật**: Thực hiện các biện pháp bảo mật tối thiểu như hỗ trợ SSL và sao lưu (xem thêm bài về chính sách bảo mật khi làm việc tại nhà).
+- **Bảo mật**: Thực hiện các biện pháp bảo mật tối thiểu như hỗ trợ SSL và sao lưu (xem thêm [bài về chính sách bảo mật khi làm việc tại nhà](/sns-affiliate-loop/vi/2026/12/09/iteration-135-home-office-security-policy/)).
 - **Phân tích và cải thiện**: Kiểm tra xu hướng người truy cập và cải thiện trang dần dần.
 
 ## Quy trình xem lại sau khi công bố

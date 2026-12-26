@@ -71,7 +71,7 @@ O orçamento é a base da cobrança, então inspecione também a exibição dos 
 
 Depois de corrigir, não apague a versão antiga e reúna em ordem de data o e-mail de envio, a resposta do cliente e a versão corrigida. Com uma tabela de histórico (data, versão, mudanças, confirmação do cliente), responde logo os valores anteriores e posteriores em uma consulta.
 
-Transforme a confirmação antes do envio em um procedimento fixo: tirar o total na planilha, ver a olho a alíquota de cada linha, e confrontar destinatário e número de registro com o e-mail original. Só ler o valor em voz alta já reduz erros de transcrição. Ao reemitir a fatura, consulte também o artigo sobre quando pedem a reemissão da fatura.
+Transforme a confirmação antes do envio em um procedimento fixo: tirar o total na planilha, ver a olho a alíquota de cada linha, e confrontar destinatário e número de registro com o e-mail original. Só ler o valor em voz alta já reduz erros de transcrição. Ao reemitir a fatura, consulte também o [artigo sobre quando pedem a reemissão da fatura](/sns-affiliate-loop/pt-br/2026/12/15/iteration-175-business-reissue-invoice/).
 
 Quando a conversa não se fecha pela redução ou inadimplência da remuneração, é possível usar canais de consulta gratuitos como o Freelance Trouble 110 (projeto contratado pelo Ministério da Saúde, Trabalho e Bem-Estar do Japão).
 

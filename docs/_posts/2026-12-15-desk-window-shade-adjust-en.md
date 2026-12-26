@@ -69,7 +69,7 @@ If you shade too much and the room gets dark, the contrast with the screen grows
 - Since sunlight changes between morning and afternoon, switch the opening by time of day
 - Don't shade too much; light your hands with a desk light to reduce the contrast
 
-Also see [Summer measures for a window-side desk] and [Reviewing the layout on the desk](/sns-affiliate-loop/en/2026/12/15/desk-top-layout/).
+Also see [Summer measures for a window-side desk](/sns-affiliate-loop/en/2026/12/15/window-desk-summer/) and [Reviewing the layout on the desk](/sns-affiliate-loop/en/2026/12/15/desk-top-layout/).
 
 ## References
 

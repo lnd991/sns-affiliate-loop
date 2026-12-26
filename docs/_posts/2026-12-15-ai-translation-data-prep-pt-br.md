@@ -35,7 +35,7 @@ Quando o resultado da tradução por IA fica estranho, a causa frequentemente n�
 
 ## Decida antes o objetivo e o leitor
 
-Escreva em uma frase "para que traduzir". Para apenas ler um material, o sentido geral basta; e-mail para cliente ou aviso público exige exatidão pronta para uso. Interno e para cliente diferem em como complementar a explicação. Estilo de escrita, forma de datas e moedas e nomes de produtos em dúvida de traduzir: decidir nesta etapa reduz correções. A escolha de ferramentas por uso está organizada em "Como dividir o uso da tradução por IA".
+Escreva em uma frase "para que traduzir". Para apenas ler um material, o sentido geral basta; e-mail para cliente ou aviso público exige exatidão pronta para uso. Interno e para cliente diferem em como complementar a explicação. Estilo de escrita, forma de datas e moedas e nomes de produtos em dúvida de traduzir: decidir nesta etapa reduz correções. A escolha de ferramentas por uso está organizada em ["Como dividir o uso da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-when-to-use/).
 
 ## Retire do original o que não precisa traduzir
 
@@ -74,7 +74,7 @@ A agência de proteção de dados do Japão emitiu alertas sobre serviços de IA
 - Monte antes glossário e regras de escrita e proteja símbolos de inserção com tokens
 - Confira dados pessoais antes de enviar e, após traduzir, compare lado a lado com o original
 
-Para organização geral de dados antes da IA, veja "Organizar os dados passados ao chat de IA"; para conferir a tradução, "Procedimento de conferência da tradução por IA".
+Para organização geral de dados antes da IA, veja "Organizar os dados passados ao chat de IA"; para conferir a tradução, ["Procedimento de conferência da tradução por IA"](/sns-affiliate-loop/pt-br/2026/12/15/ai-translation-review-check/).
 
 ## Referências
 

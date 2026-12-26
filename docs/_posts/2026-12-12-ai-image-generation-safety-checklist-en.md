@@ -34,7 +34,7 @@ If you load reference images or face photos, you need a basis for using that mat
 - Whether it can be used commercially, and whether credit notation is required
 - Who owns the rights to the generated image
 
-Under OpenAI's consumer terms of use, the user owns the output, and OpenAI assigns to the user any rights it holds in the output. For input, the user represents that they have the necessary rights and permissions. Corporate contracts and the API may be subject to different agreements, so check your own plan ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)). Checks before sending data are summarized in the checklist for using AI chat safely (Japanese edition).
+Under OpenAI's consumer terms of use, the user owns the output, and OpenAI assigns to the user any rights it holds in the output. For input, the user represents that they have the necessary rights and permissions. Corporate contracts and the API may be subject to different agreements, so check your own plan ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)). Checks before sending data are summarized in the [checklist for using AI chat safely](/sns-affiliate-loop/en/2026/12/13/ai-chat-work-safety-checklist/) (Japanese edition).
 
 ## 3. Avoid real people, trademarks, and characters
 
@@ -51,7 +51,7 @@ Even AI-generated images can raise issues of portrait rights or publicity rights
 - Credits the tool requires, and the license of reference material (such as CC BY)
 - The rules of the client or the place of publication
 
-The Agency for Cultural Affairs says that AI and copyright must be considered separately at the training stage and at the generation and use stage. If the output resembles an existing work, being made with AI does not excuse infringement. For details, see the copyright checklist for AI-assisted work and the Agency for Cultural Affairs' [AI and copyright](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html).
+The Agency for Cultural Affairs says that AI and copyright must be considered separately at the training stage and at the generation and use stage. If the output resembles an existing work, being made with AI does not excuse infringement. For details, see the [copyright checklist for AI-assisted work](/sns-affiliate-loop/en/2026/12/13/ai-copyright-work-checklist/) and the Agency for Cultural Affairs' [AI and copyright](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html).
 
 ## 5. Keep a record of generation
 
@@ -63,7 +63,7 @@ Before publication, check reverse image search, unnatural fingers or text, real 
 
 After publication, to prepare for changes to terms or contact from rights holders, make an image list so you can quickly replace or delete images, and keep records for as long as needed.
 
-Decide the purpose and rights first, avoid people and trademarks, and keep notations and records. Checking in this order makes the range you can use with confidence clear. For organizing photo material, the photo organizing checklist is also useful.
+Decide the purpose and rights first, avoid people and trademarks, and keep notations and records. Checking in this order makes the range you can use with confidence clear. For organizing photo material, the [photo organizing checklist](/sns-affiliate-loop/en/2026/12/12/photo-organizing-checklist/) is also useful.
 
 ## References
 

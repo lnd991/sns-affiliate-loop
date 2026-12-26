@@ -44,7 +44,7 @@ Nội dung nhớ ra, dùng một lần qua bài tập hay sản phẩm nhỏ. B�
 
 ## Bản ghi thu hẹp còn 3 dòng
 
-Cố định thành 3 dòng "việc làm hôm nay, điều hiểu được, việc làm tiếp". Viết dài thì không tiếp nổi, nên chỉ kèm thuật ngữ hay số bài bị vấp. Định dạng được tổng hợp trong bài cách tiếp tục sổ nhìn lại học tập.
+Cố định thành 3 dòng "việc làm hôm nay, điều hiểu được, việc làm tiếp". Viết dài thì không tiếp nổi, nên chỉ kèm thuật ngữ hay số bài bị vấp. Định dạng được tổng hợp trong bài [cách tiếp tục sổ nhìn lại học tập](/sns-affiliate-loop/vi/2026/12/15/learn-review-notes-method/).
 
 ## Xem lại sau 1 tuần
 
@@ -52,7 +52,7 @@ Tuần kế sau buổi học, đặt khung 30 phút vào lịch, thay vì đọc
 
 ## Xác nhận điều kiện hoàn thành
 
-Có bài kiểm tra hoàn thành hay bài tập hay không, xác nhận ở trang tóm tắt khóa học. Trợ cấp đào tạo giáo dục của Bộ Y tế, Lao động và Phúc lợi Nhật Bản là chế độ cấp một phần chi phí khi hoàn thành đào tạo giáo dục chỉ định, thủ tục tiếp nhận ở Hello Work (trung tâm việc làm công). Khóa có đối tượng cấp hay không tra được ở "Hệ thống tìm kiếm khóa đào tạo giáo dục" của Bộ Y tế, Lao động và Phúc lợi, giáo dục đào tạo chuyên nghiệp thực tiễn cấp trong khi học mỗi 6 tháng, giáo dục đào tạo đặc định chung và giáo dục đào tạo chung cấp sau khi hoàn thành. Bỏ dở giữa chừng thì không đối tượng, nên phá điểm yếu sớm cũng dẫn đến hoàn thành. Xác nhận đến khi hoàn thành tham khảo bài Xác nhận hoàn thành khóa học trực tuyến đến cùng.
+Có bài kiểm tra hoàn thành hay bài tập hay không, xác nhận ở trang tóm tắt khóa học. Trợ cấp đào tạo giáo dục của Bộ Y tế, Lao động và Phúc lợi Nhật Bản là chế độ cấp một phần chi phí khi hoàn thành đào tạo giáo dục chỉ định, thủ tục tiếp nhận ở Hello Work (trung tâm việc làm công). Khóa có đối tượng cấp hay không tra được ở "Hệ thống tìm kiếm khóa đào tạo giáo dục" của Bộ Y tế, Lao động và Phúc lợi, giáo dục đào tạo chuyên nghiệp thực tiễn cấp trong khi học mỗi 6 tháng, giáo dục đào tạo đặc định chung và giáo dục đào tạo chung cấp sau khi hoàn thành. Bỏ dở giữa chừng thì không đối tượng, nên phá điểm yếu sớm cũng dẫn đến hoàn thành. Xác nhận đến khi hoàn thành tham khảo bài [Xác nhận hoàn thành khóa học trực tuyến đến cùng](/sns-affiliate-loop/vi/2026/12/15/learn-course-finish-check/).
 
 | Hiện tượng | Nguyên nhân thường gặp | Cách sửa |
 | --- | --- | --- |

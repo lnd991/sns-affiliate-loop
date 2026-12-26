@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Reviewing contracts once a year — checking the list, deadlines and terms together"
+title: "[Reviewing contracts once a year](/sns-affiliate-loop/en/2026/12/15/year-end-business-review/) — checking the list, deadlines and terms together"
 description: "To review contracts once a year, this article organizes the procedure in the order of making a contract list, deadlines, amounts and payment terms, decisions on renewal or termination, who to consult, and storage."
 category: business
 translation_key: contract-annual-review
@@ -35,11 +35,11 @@ Contracts tend to be read once when signed and then left on a shelf or in a fold
 
 ## Decide the review day and make a contract list
 
-Decide the review day at the same time every year: around the fiscal year end or tax filing, or at the end of the year. Gather paper contracts, PDFs attached to emails, cloud shared folders, and copies from e-signature services in one place. Next, write into a list table the contract name, counterparty, contract date, contract period, renewal date, payment date, amount, the notice deadline for not renewing or cancelling, and where it's stored. A table makes it easier to notice contracts with near deadlines or duplicates with the same counterparty. Do the whole-business stocktake together with the year-end business review and next year's preparation.
+Decide the review day at the same time every year: around the fiscal year end or tax filing, or at the end of the year. Gather paper contracts, PDFs attached to emails, cloud shared folders, and copies from e-signature services in one place. Next, write into a list table the contract name, counterparty, contract date, contract period, renewal date, payment date, amount, the notice deadline for not renewing or cancelling, and where it's stored. A table makes it easier to notice contracts with near deadlines or duplicates with the same counterparty. Do the whole-business stocktake together with [the year-end business review and next year's preparation](/sns-affiliate-loop/en/2026/12/15/year-end-business-review/).
 
 ## Check deadlines, amounts and payment terms
 
-While looking at the list, first check whether there's auto-renewal and by when you must notify if you won't renew. Match whether the amount includes tax, the payment due date, and the invoice cutoff date against the contract, invoices, and bankbook records. If you outsource work, also check the disclosure obligations under the Freelance Act (Act on the Optimization of Transactions between Freelancers and Businesses). The Japan Fair Trade Commission and the Small and Medium Enterprise Agency state that transaction terms must be disclosed in writing or electronically, and that the payment due date must be set within 60 days of receiving the deliverable. A payment date expressed as "by" or "within" is not considered specific. If you're the one taking the order, look at what was disclosed; if you're the one placing it, look at how payment is operated. Pre-renewal checks are gathered in what to check before renewing a contract.
+While looking at the list, first check whether there's auto-renewal and by when you must notify if you won't renew. Match whether the amount includes tax, the payment due date, and the invoice cutoff date against the contract, invoices, and bankbook records. If you outsource work, also check the disclosure obligations under the Freelance Act (Act on the Optimization of Transactions between Freelancers and Businesses). The Japan Fair Trade Commission and the Small and Medium Enterprise Agency state that transaction terms must be disclosed in writing or electronically, and that the payment due date must be set within 60 days of receiving the deliverable. A payment date expressed as "by" or "within" is not considered specific. If you're the one taking the order, look at what was disclosed; if you're the one placing it, look at how payment is operated. Pre-renewal checks are gathered in [what to check before renewing a contract](/sns-affiliate-loop/en/2026/12/15/contract-renewal-check/).
 
 ## Look at the counterparty, contacts, and termination conditions
 
@@ -51,7 +51,7 @@ For each contract, choose one of three: continue, end, or review the terms. Unus
 
 ## Organize records and storage
 
-Put the contract itself, change agreements, quotes, purchase orders, and the emails exchanged into one folder per contract. Standardize file names to show counterparty, contract name, date, and version, and keep old versions instead of deleting them. If both paper and electronic exist, decide which is authoritative. For storing contracts received electronically, check the National Tax Agency's guidance on the Electronic Bookkeeping Act. Save the list table somewhere you can use it next year, put the next review day on your calendar, and you're done. For how to make copies, what to check before keeping a contract copy is also useful.
+Put the contract itself, change agreements, quotes, purchase orders, and the emails exchanged into one folder per contract. Standardize file names to show counterparty, contract name, date, and version, and keep old versions instead of deleting them. If both paper and electronic exist, decide which is authoritative. For storing contracts received electronically, check the National Tax Agency's guidance on the Electronic Bookkeeping Act. Save the list table somewhere you can use it next year, put the next review day on your calendar, and you're done. For how to make copies, [what to check before keeping a contract copy](/sns-affiliate-loop/en/2026/12/15/contract-record-copy/) is also useful.
 
 | Column to check | Points to look at | What to decide |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Put the contract itself, change agreements, quotes, purchase orders, and the ema
 - Decide to continue, end, or review; for ending, notify before the deadline in a way that leaves a record
 - Consolidate into one folder per contract, and save the list and the next review day
 
-Also worth reading: reviewing estimates once a year (checking unit prices, items, terms and versions together)
+Also worth reading: [reviewing estimates once a year (checking unit prices, items, terms and versions together)](/sns-affiliate-loop/en/2026/12/15/estimate-annual-review/)
 
 ## References
 

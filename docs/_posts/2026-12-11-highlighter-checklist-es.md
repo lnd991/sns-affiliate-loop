@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Al marcar documentos y cuadernos, a veces se considera comprar un subrayador. Antes de elegirlo, conviene comprobar el alcance de las marcas y el lugar donde se guardará. Para comprobaciones relacionadas, puede consultar también las comprobaciones antes de comprar un cuaderno y las comprobaciones antes de comprar notas adhesivas. Este artículo contiene publicidad de afiliación (enlaces a productos).
+Al marcar documentos y cuadernos, a veces se considera comprar un subrayador. Antes de elegirlo, conviene comprobar el alcance de las marcas y el lugar donde se guardará. Para comprobaciones relacionadas, puede consultar también [las comprobaciones antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/) y [las comprobaciones antes de comprar notas adhesivas](/sns-affiliate-loop/es/2026/12/11/sticky-notes-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de comprarlo
 

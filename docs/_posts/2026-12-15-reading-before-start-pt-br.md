@@ -44,7 +44,7 @@ Primeiro, escreva em uma linha "o que quero ganhar com este livro". Pode ser qua
 | Lugar | Sobre a mesa, longe da janela | Postura e iluminacao nao se firmam |
 | Livro | So o 1 volume que le agora | Fica parado diante da pilha de livros, escolhendo de novo a cada vez |
 
-Depois de definir o tempo, decida tambem como tratar os dias em que nao leu. Em vez de acumular tudo no dia seguinte, retomar dos proximos 10 minutos continua melhor. As ideias para continuar estao detalhadas no artigo sobre como continuar a leitura.
+Depois de definir o tempo, decida tambem como tratar os dias em que nao leu. Em vez de acumular tudo no dia seguinte, retomar dos proximos 10 minutos continua melhor. As ideias para continuar estao detalhadas no [artigo sobre como continuar a leitura](/sns-affiliate-loop/pt-br/2026/12/15/reading-keep-going/).
 
 ## Arrume o lugar e a iluminacao
 
@@ -52,7 +52,7 @@ Depois, decida onde ler. Ler sentado em cadeira ou no sofa muda a iluminacao nec
 
 ## Confirme antes de escolher o livro
 
-Definido o livro, confirme como obte-lo. Antes de comprar, pesquisar se ha na biblioteca publica ou versao digital reduz o custo. A estrutura das bibliotecas e os criterios de operacao estao reunidos, junto com as leis relacionadas, na pagina de promocao das bibliotecas do Ministerio da Educacao, Cultura, Esportes, Ciencia e Tecnologia do Japao. Para buscar por titulo ou autor, o NDL Search (busca da Biblioteca Nacional da Dieta do Japao) e util. Para conferir informacoes bibliograficas detalhadas, tambem e util o artigo sobre como guardar os registros de leitura.
+Definido o livro, confirme como obte-lo. Antes de comprar, pesquisar se ha na biblioteca publica ou versao digital reduz o custo. A estrutura das bibliotecas e os criterios de operacao estao reunidos, junto com as leis relacionadas, na pagina de promocao das bibliotecas do Ministerio da Educacao, Cultura, Esportes, Ciencia e Tecnologia do Japao. Para buscar por titulo ou autor, o NDL Search (busca da Biblioteca Nacional da Dieta do Japao) e util. Para conferir informacoes bibliograficas detalhadas, tambem e util o [artigo sobre como guardar os registros de leitura](/sns-affiliate-loop/pt-br/2026/12/15/reading-record/).
 
 Ao escolher, veja junto o ano da primeira edicao e a edicao. Livros tecnicos e explicacoes de sistemas podem ter revisoes, e ler edicao antiga pode deixar o conteudo desatualizado. Veja antes o indice e o indice remissivo, confirme se o que quer saber esta la e so entao comece a ler.
 

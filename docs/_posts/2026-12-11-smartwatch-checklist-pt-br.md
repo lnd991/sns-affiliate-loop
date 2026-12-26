@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0HNN8LBQJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Poder conferir horários e notificações no pulso reduz o número de vezes que você troca de tela durante o trabalho. No smartwatch, a facilidade de continuar usando muda conforme o tamanho da tela e o método de recarga combinam com sua rotina. Para um relógio de mesa, veja também a verificação antes de comprar um relógio de mesa; para rever o ambiente de trabalho, veja também o guia de postura para trabalho em casa.
+Poder conferir horários e notificações no pulso reduz o número de vezes que você troca de tela durante o trabalho. No smartwatch, a facilidade de continuar usando muda conforme o tamanho da tela e o método de recarga combinam com sua rotina. Para um relógio de mesa, veja também [a verificação antes de comprar um relógio de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-clock-checklist/); para rever o ambiente de trabalho, veja também [o guia de postura para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/).
 
 ## Itens a confirmar antes da compra
 

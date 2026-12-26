@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy wkładaniu dokumentów do segregatora zdarza się dziurkować kartki. W dziurkaczu o tym, czy otwory będą równe, decyduje dopasowanie położenia otworów i liczby arkuszy do dokumentów. Przybor do spinania dokumentów opisuje artykuł o segregatorze z pierścieniami przed zakupem, a sposoby porządkowania przedziurkowanych dokumentów artykuł o binderze przed zakupem.
+Przy wkładaniu dokumentów do segregatora zdarza się dziurkować kartki. W dziurkaczu o tym, czy otwory będą równe, decyduje dopasowanie położenia otworów i liczby arkuszy do dokumentów. Przybor do spinania dokumentów opisuje artykuł o [segregatorze z pierścieniami przed zakupem](/sns-affiliate-loop/pl/2026/12/11/ring-file-checklist/), a sposoby porządkowania przedziurkowanych dokumentów artykuł o [binderze przed zakupem](/sns-affiliate-loop/pl/2026/12/11/binder-checklist/).
 
 ## Co sprawdzić przed zakupem
 

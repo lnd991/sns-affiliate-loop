@@ -77,7 +77,7 @@ Khóa nhận hỗ trợ công, có khi hoàn thành là điều kiện cấp. Tr
 
 Ngày đầu bắt đầu lại, quyết "chỉ 10 phút" rồi mở khóa. Một trong: xem 1 mục, đọc lại ghi chú lần trước, giải 1 bài tập là đủ. Dù có vẻ tiếp nổi, kết thúc ở đó thì ngày mai rào cản mở nhỏ lại.
 
-Cuối mỗi lần, để lại 1 dòng vị trí bắt đầu tiếp. Nếu để lại tên khóa, phạm vi đã xem, thời gian, vị trí bắt đầu lần sau, thuật ngữ bị vấp, lần sau có thể bắt đầu lại ngay không phân vân. Cách tổng hợp vở tham khảo cả bài về cách làm sổ học tập.
+Cuối mỗi lần, để lại 1 dòng vị trí bắt đầu tiếp. Nếu để lại tên khóa, phạm vi đã xem, thời gian, vị trí bắt đầu lần sau, thuật ngữ bị vấp, lần sau có thể bắt đầu lại ngay không phân vân. Cách tổng hợp vở tham khảo cả bài về [cách làm sổ học tập](/sns-affiliate-loop/vi/2026/12/15/learn-study-note-method/).
 
 ## Tóm tắt
 
@@ -86,7 +86,7 @@ Cuối mỗi lần, để lại 1 dòng vị trí bắt đầu tiếp. Nếu đ�
 - Đưa khung cố định ngắn vào lịch, xác nhận hạn và điều kiện hoàn thành
 - Ngày đầu chỉ 10 phút, cuối cùng để lại vị trí bắt đầu lần sau
 
-Các bài đọc kèm: Bắt đầu lại sau khi bỏ dở kỳ thi chứng chỉ — quy trình bắt đầu lại nhỏ sau khi học dừng; Bắt đầu lại sau khi bỏ dở biên tập video — quy trình lấy lại dòng chảy từ sản phẩm 1 phút; Xác nhận hoàn thành khóa học trực tuyến đến cùng.
+Các bài đọc kèm: [Bắt đầu lại sau khi bỏ dở kỳ thi chứng chỉ — quy trình bắt đầu lại nhỏ sau khi học dừng](/sns-affiliate-loop/vi/2026/12/15/exam-restart/); Bắt đầu lại sau khi bỏ dở biên tập video — quy trình lấy lại dòng chảy từ sản phẩm 1 phút; [Xác nhận hoàn thành khóa học trực tuyến đến cùng](/sns-affiliate-loop/vi/2026/12/15/learn-course-finish-check/).
 
 ## Tài liệu tham khảo
 

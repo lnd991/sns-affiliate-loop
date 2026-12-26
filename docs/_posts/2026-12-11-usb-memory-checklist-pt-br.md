@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao usar um pendrive USB para transferir ou armazenar dados, é importante confirmar o tipo de conector de conexão e o escopo dos dados a armazenar. Para a confirmação do destino de armazenamento, veja também a verificação antes de introduzir um SSD externo; para o procedimento de backup, veja também backup e recuperação do PC. Este artigo contém anúncios de afiliados (links de produtos).
+Ao usar um pendrive USB para transferir ou armazenar dados, é importante confirmar o tipo de conector de conexão e o escopo dos dados a armazenar. Para a confirmação do destino de armazenamento, veja também [a verificação antes de introduzir um SSD externo](/sns-affiliate-loop/pt-br/2026/12/11/external-ssd-checklist/); para o procedimento de backup, veja também [backup e recuperação do PC](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da introdução
 

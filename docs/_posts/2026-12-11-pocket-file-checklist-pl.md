@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Teczka z kieszeniami służy do tego, by jeden dokument leżał w jednej kieszeni i można było od razu wyjąć potrzebną kartkę. Przed zakupem sprawdź, czy liczba kieszeni wystarczy dla dokumentów, które chcesz rozdzielić, i w jakim ułożeniu wychodzą dokumenty — potem nie będziesz się gubić. O zbiorczym spinaniu dokumentów przeczytasz w artykule Teczka z koszulkami przed zakupem, a o noszeniu po jednym dokumencie w artykule Koszulka na dokumenty przed zakupem.
+Teczka z kieszeniami służy do tego, by jeden dokument leżał w jednej kieszeni i można było od razu wyjąć potrzebną kartkę. Przed zakupem sprawdź, czy liczba kieszeni wystarczy dla dokumentów, które chcesz rozdzielić, i w jakim ułożeniu wychodzą dokumenty — potem nie będziesz się gubić. O zbiorczym spinaniu dokumentów przeczytasz w [artykule Teczka z koszulkami przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-book-checklist/), a o noszeniu po jednym dokumencie w [artykule Koszulka na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/clear-file-checklist/).
 
 ## Co sprawdzić przed zakupem
 

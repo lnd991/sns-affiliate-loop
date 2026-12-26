@@ -17,15 +17,15 @@ Bagi freelancer yang memperolehi pendapatan dalam kerja di rumah dan kerja sampi
 
 ## Asas Perbelanjaan Boleh Dapatkan Potongan Cukai
 
-- **Penjejakan Perbelanjaan": dalam kerja di rumah meja, kerusi, PC, peranti pinggir, monitor, pencahayaan, buku, perisian dll., perbelanjaan berkaitan perniagaan jejakkan. Sudut pandang "boleh dapat potongan cukai" sebelum pembelian (artikel sebelum ini 112 aksesori, 105 peranti pinggir) adalah penting.
+- **Penjejakan Perbelanjaan": dalam kerja di rumah meja, kerusi, PC, peranti pinggir, monitor, pencahayaan, buku, perisian dll., perbelanjaan berkaitan perniagaan jejakkan. Sudut pandang "boleh dapat potongan cukai" sebelum pembelian ([112 aksesori](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/), [105 peranti pinggir](/sns-affiliate-loop/ms/2026/12/09/iteration-105-home-office-peripherals/)) adalah penting.
 - **Penyimpanan Resit": mengenai perbelanjaan berkaitan kerja, susun dan simpan resit dan rekod pembayaran. Perbelanjaan tanpa resit sukar untuk mendapat potongan cukai.
 - **Klasifikasi Perbelanjaan": kos acuan, percutian, kos komunikasi, bahan habis pakai dll., bahagikan kepada kategori perbelanjaan cukai. Pertimbangkan penggunaan perisian perakaunan atau spreadsheet.
 
 ## Pengurusan Perbelanjaan dalam Kerja di Rumah
 
-- **Perbelanjaan Persekitaran Meja": PC, monitor, kerusi, meja, aksesori (artikel sebelum ini 112) dibeli dalam kerja di rumah, semak sama ada untuk perniagaan, penilai sama ada boleh mendapat potongan cukai.
+- **Perbelanjaan Persekitaran Meja": PC, monitor, kerusi, meja, aksesori ([artikel sebelum ini 112](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/)) dibeli dalam kerja di rumah, semak sama ada untuk perniagaan, penilai sama ada boleh mendapat potongan cukai.
 - **Pembelian Elektrodomestik dan Perabitan": sama ada perbelanjaan untuk penambahbaikan perniagaan mendapat potongan cukai, dinilai mengikut nisbah gunaan peribadi dan perniagaan. Kiraan bahagi (apportionment) mungkin dikehendaki.
-- **Kos Komunikasi": persekitaran komunikasi tinggi (artikel sebelum ini 068 fiber optik), sambungan internet, komunikasi mudah alih untuk gunaan perniagaan mendapat potongan cukai.
+- **Kos Komunikasi": persekitaran komunikasi tinggi ([artikel sebelum ini 068 fiber optik](/sns-affiliate-loop/ms/2026/12/09/iteration-068-home-internet-line/)), sambungan internet, komunikasi mudah alih untuk gunaan perniagaan mendapat potongan cukai.
 
 ## Proses Bil Amali
 

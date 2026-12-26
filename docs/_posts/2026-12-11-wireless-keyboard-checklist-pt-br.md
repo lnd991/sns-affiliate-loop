@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando você não quer lidar com o cabo do teclado, pode considerar usar um teclado sem fio. Antes de escolher, é importante confirmar o método de conexão e onde vai colocá-lo. Para ajustar a posição, veja também o guia de bandeja de teclado; para proteger o teclado, veja o guia de capa de teclado. Este artigo contém anúncios de afiliados (links de produtos).
+Quando você não quer lidar com o cabo do teclado, pode considerar usar um teclado sem fio. Antes de escolher, é importante confirmar o método de conexão e onde vai colocá-lo. Para ajustar a posição, veja também [o guia de bandeja de teclado](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-tray-checklist/); para proteger o teclado, veja [o guia de capa de teclado](/sns-affiliate-loop/pt-br/2026/12/11/keyboard-cover-checklist/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes de usar
 

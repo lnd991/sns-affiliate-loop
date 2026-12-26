@@ -68,7 +68,7 @@ Se não resolver nem atualizando o driver, no gerenciador de dispositivos clique
 - No Bluetooth, reemparelhe e confirme a permissão de microfone e a entrada do aplicativo
 - Se não é reconhecido em nenhum PC, suspeite do aparelho e contate o fabricante
 
-Para a escolha do headset, consulte também o artigo da escolha de headset para trabalho em casa; para a separação da conexão USB, o artigo de quando o aparelho USB não é reconhecido; e para a confirmação do áudio antes da reunião, a checagem de áudio de reunião por vídeo.
+Para a escolha do headset, consulte também o [artigo da escolha de headset para trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-098-home-office-headset/); para a separação da conexão USB, o [artigo de quando o aparelho USB não é reconhecido](/sns-affiliate-loop/pt-br/2026/12/15/usb-device-not-recognized/); e para a confirmação do áudio antes da reunião, a [checagem de áudio de reunião por vídeo](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Referências
 

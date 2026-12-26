@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DZG8LNHT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando o áudio das reuniões on-line ecoa no ambiente, pode-se considerar a instalação de painéis acústicos de absorção sonora. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para verificar o áudio como um todo, veja também a verificação de áudio para reuniões on-line; para separar o ambiente de trabalho, veja também o guia de concentração no trabalho em casa. Este artigo contém anúncios de afiliados (links de produtos).
+Quando o áudio das reuniões on-line ecoa no ambiente, pode-se considerar a instalação de painéis acústicos de absorção sonora. Antes de escolher, é importante confirmar o local de instalação e o tamanho. Para verificar o áudio como um todo, veja também [a verificação de áudio para reuniões on-line](/sns-affiliate-loop/pt-br/2026/12/11/iteration-144-web-meeting-audio-check/); para separar o ambiente de trabalho, veja também [o guia de concentração no trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-117-home-office-focus/). Este artigo contém anúncios de afiliados (links de produtos).
 
 ## Itens a confirmar antes da instalação
 

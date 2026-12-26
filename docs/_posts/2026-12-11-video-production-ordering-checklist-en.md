@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=video%20production%20ordering&tag=
 affiliate_advertiser: "Amazon"
 ---
 
-If you use video to introduce or explain your business, you may ask an outside party to produce it. Before ordering, it is important to decide the purpose and the materials needed, and the length and delivery date. Also refer to the steps for checking when outsourcing work and to how to carry out content marketing.
+If you use video to introduce or explain your business, you may ask an outside party to produce it. Before ordering, it is important to decide the purpose and the materials needed, and the length and delivery date. Also refer to the [steps for checking when outsourcing work](/sns-affiliate-loop/en/2026/12/11/freelance-work-ordering-checklist/) and to how to carry out [content marketing](/sns-affiliate-loop/en/2026/12/09/iteration-132-home-office-content-marketing/).
 
 ## Items to check before ordering
 

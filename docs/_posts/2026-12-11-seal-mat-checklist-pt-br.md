@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012RAGBI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Ao carimbar documentos, uma mesa dura facilita que a impressão saia borrada. Na base de carimbo, a facilidade de carimbar muda conforme o tamanho dos documentos e a espessura da base se correspondem. Para o modo de carimbar, veja também a verificação antes de comprar almofada de carimbo; para guardar os selos, veja também a verificação antes de comprar um porta-selos.
+Ao carimbar documentos, uma mesa dura facilita que a impressão saia borrada. Na base de carimbo, a facilidade de carimbar muda conforme o tamanho dos documentos e a espessura da base se correspondem. Para o modo de carimbar, veja também [a verificação antes de comprar almofada de carimbo](/sns-affiliate-loop/pt-br/2026/12/11/stamp-pad-checklist/); para guardar os selos, veja também [a verificação antes de comprar um porta-selos](/sns-affiliate-loop/pt-br/2026/12/11/seal-case-checklist/).
 
 ## Itens a confirmar antes da compra
 

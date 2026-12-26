@@ -33,7 +33,7 @@ Kabla ya kuingiza, vipengele vifuatavyo vihubiriwe.
 
 Kuingizwa, kamba zimeunganishwa, hazikunwa sana na zinaingia kwenye eneo la kusakina uhubiriwe. Zikikunwa, nguvu ya kufunga lilahubiriwe tena. Urefu ukiwa mwingi, eneo la kukata lileazwe.
 
-Makala inayohusiana kama vile, uthibitisho kabla ya kuingiza bungi ya mouse, [uthibitisho kabla ya kuingiza ringi ya kadi](/sns-affiliate-loop/sw/2026/12/11/card-ring-checklist/) pia vinaweza kuhakikishwa pamoja.
+Makala inayohusiana kama vile, [uthibitisho kabla ya kuingiza bungi ya mouse](/sns-affiliate-loop/sw/2026/12/11/mouse-bungee-checklist/), [uthibitisho kabla ya kuingiza ringi ya kadi](/sns-affiliate-loop/sw/2026/12/11/card-ring-checklist/) pia vinaweza kuhakikishwa pamoja.
 
 ## Muhtasari
 

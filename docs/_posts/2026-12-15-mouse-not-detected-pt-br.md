@@ -66,11 +66,11 @@ Quando o cursor nao aparece, clique com o botao direito no menu Iniciar, abra o 
 - Codigo 43: parou por reportar um problema → reinstalar
 - Codigo 22: desativado → ativar
 
-Atualize o driver por "Atualizar driver" ou pelo Windows Update e, se nao melhorar, desinstale e execute "Verificar alteracoes de hardware". Se o mesmo sintoma ocorrer com dispositivos USB em geral, confira primeiro o artigo sobre quando dispositivos USB nao sao reconhecidos.
+Atualize o driver por "Atualizar driver" ou pelo Windows Update e, se nao melhorar, desinstale e execute "Verificar alteracoes de hardware". Se o mesmo sintoma ocorrer com dispositivos USB em geral, confira primeiro [o artigo sobre quando dispositivos USB nao sao reconhecidos](/sns-affiliate-loop/pt-br/2026/12/15/usb-device-not-recognized/).
 
 ## Separar com outro PC e outro mouse
 
-Teste o mesmo mouse em outro PC. Se nao funcionar la tambem, o problema e o mouse; se funcionar, e o lado do PC. Ao contrario, teste outro mouse no PC atual: se funcionar, o problema e o mouse original; se nao funcionar, e o lado do PC. Se o cursor aparece mas corta ou pula, verifique em "Configuracoes > Bluetooth e dispositivos > Mouse" a velocidade do ponteiro e a "Aumentar a precisao do ponteiro"; para mais detalhes, veja o artigo sobre quando o mouse desconecta. Se o teclado tambem nao responde, veja tambem o artigo sobre quando o teclado nao e reconhecido.
+Teste o mesmo mouse em outro PC. Se nao funcionar la tambem, o problema e o mouse; se funcionar, e o lado do PC. Ao contrario, teste outro mouse no PC atual: se funcionar, o problema e o mouse original; se nao funcionar, e o lado do PC. Se o cursor aparece mas corta ou pula, verifique em "Configuracoes > Bluetooth e dispositivos > Mouse" a velocidade do ponteiro e a "Aumentar a precisao do ponteiro"; para mais detalhes, veja [o artigo sobre quando o mouse desconecta](/sns-affiliate-loop/pt-br/2026/12/15/mouse-disconnects/). Se o teclado tambem nao responde, veja tambem o artigo sobre quando o teclado nao e reconhecido.
 
 ## Resumo
 
@@ -80,7 +80,7 @@ Teste o mesmo mouse em outro PC. Se nao funcionar la tambem, o problema e o mous
 - Compare com outro PC e outro mouse para separar o aparelho do lado do PC
 - Antes de contatar o suporte, anote o sintoma, o que ja tentou e os codigos de erro
 
-Leia tambem: Ordem de verificacao quando o microfone nao e reconhecido — separando entrada, permissoes, aplicativos e drivers em etapas
+Leia tambem: [Ordem de verificacao quando o microfone nao e reconhecido — separando entrada, permissoes, aplicativos e drivers em etapas](/sns-affiliate-loop/pt-br/2026/12/15/microphone-not-detected/)
 
 ## Referências
 

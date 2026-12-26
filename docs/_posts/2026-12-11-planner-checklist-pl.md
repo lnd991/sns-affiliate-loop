@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz zarządzać planami, warto rozważyć zakup terminarza. Przed wyborem ważne jest sprawdzenie, jakie plany będziesz zapisywać i jakiego rozmiaru potrzebujesz. O sprawdzaniu dat przeczytasz w artykule Kalendarz biurkowy przed zakupem, a o papierze do zapisów w artykule Notes przed zakupem.
+Gdy chcesz zarządzać planami, warto rozważyć zakup terminarza. Przed wyborem ważne jest sprawdzenie, jakie plany będziesz zapisywać i jakiego rozmiaru potrzebujesz. O sprawdzaniu dat przeczytasz w [artykule Kalendarz biurkowy przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-calendar-checklist/), a o papierze do zapisów w [artykule Notes przed zakupem](/sns-affiliate-loop/pl/2026/12/11/notebook-checklist/).
 
 ## Co sprawdzić przed zakupem
 

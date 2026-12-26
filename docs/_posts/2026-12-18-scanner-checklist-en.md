@@ -40,7 +40,7 @@ A scanner is a tool for reducing paper. Choose by the speed of duplex feeding an
 
 Two weeks in, try searching the scanned PDFs. If they can't be found, fix the file naming to "date_type".
 
-See also: choosing an OCR and document scanning app, choosing free cloud storage, and app combinations for getting work done on a smartphone.
+See also: [choosing an OCR and document scanning app](/sns-affiliate-loop/en/2026/12/17/ocr-scan-app-checklist/), [choosing free cloud storage](/sns-affiliate-loop/en/2026/12/16/free-cloud-storage-checklist/), and [app combinations for getting work done on a smartphone](/sns-affiliate-loop/en/2026/12/17/smartphone-work-setup-apps-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing an OCR and document scanning app, choosing free cloud storage
 - Fix the file naming rule after scanning
 - Check searchability after two weeks
 
-Also worth reading: multi-monitor design
+Also worth reading: [multi-monitor design](/sns-affiliate-loop/en/2026/12/18/multi-monitor-setup-checklist/)
 
 ## References
 

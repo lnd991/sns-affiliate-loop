@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07D7XLCC1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando há muitas ocasiões de carimbar, a tinta vermelha vai ficando rala. Na tinta de carimbo, a durabilidade do uso muda conforme a facilidade de reposição e como a tampa fecha. Para a base onde se carimba, veja também a verificação antes de comprar uma base de carimbo; para guardar os selos, veja também a verificação antes de comprar um porta-selos.
+Quando há muitas ocasiões de carimbar, a tinta vermelha vai ficando rala. Na tinta de carimbo, a durabilidade do uso muda conforme a facilidade de reposição e como a tampa fecha. Para a base onde se carimba, veja também [a verificação antes de comprar uma base de carimbo](/sns-affiliate-loop/pt-br/2026/12/11/seal-mat-checklist/); para guardar os selos, veja também [a verificação antes de comprar um porta-selos](/sns-affiliate-loop/pt-br/2026/12/11/seal-case-checklist/).
 
 ## Itens a confirmar antes da compra
 
@@ -32,7 +32,7 @@ Antes de comprar, confirme os itens a seguir.
 
 Abra a tampa, carimbe e veja se a impressão não está rala. Se estiver rala, repõe a tinta seguindo as orientações. Se sujar ao redor, limpe antes de fechar a tampa.
 
-Como artigo relacionado, você também pode conferir a verificação antes de comprar grampos — o tamanho dos grampos e o armazenamento.
+Como artigo relacionado, você também pode conferir [a verificação antes de comprar grampos — o tamanho dos grampos e o armazenamento](/sns-affiliate-loop/pt-br/2026/12/11/staple-refill-checklist/).
 
 ## Resumo
 

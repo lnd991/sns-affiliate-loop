@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Herufi au mistari zinapokuwa zinahitaji urekebisho, kisu cha kufuta kinaweza kuingizwa. Kabla ya kuchagua, maudhui ya urekebisho na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, uthibitisho kabla ya kuingiza daftari, [uthibitisho kabla ya kuingiza kalamu ya fluorensenti](/sns-affiliate-loop/sw/2026/12/11/highlighter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Herufi au mistari zinapokuwa zinahitaji urekebisho, kisu cha kufuta kinaweza kuingizwa. Kabla ya kuchagua, maudhui ya urekebisho na eneo la kusakina kuhubiriwe. Uthibitisho unayohusiana, [uthibitisho kabla ya kuingiza daftari](/sns-affiliate-loop/sw/2026/12/11/notebook-checklist/), [uthibitisho kabla ya kuingiza kalamu ya fluorensenti](/sns-affiliate-loop/sw/2026/12/11/highlighter-checklist/) pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuingiza
 

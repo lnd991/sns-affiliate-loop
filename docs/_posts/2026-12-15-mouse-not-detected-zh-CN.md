@@ -67,7 +67,7 @@ affiliate_advertiser: "Catchy"
 - 代码 43: 报告问题并停止 → 重新安装
 - 代码 22: 已禁用 → 启用
 
-驱动程序用"更新驱动程序"或 Windows Update 更新，没有改善时卸载后执行"扫描检测硬件改动"。USB 设备整体都是同样症状时，请先看《USB 设备不被识别时的确认》。
+驱动程序用"更新驱动程序"或 Windows Update 更新，没有改善时卸载后执行"扫描检测硬件改动"。USB 设备整体都是同样症状时，请先看《[USB 设备不被识别时的确认](/sns-affiliate-loop/zh-cn/2026/12/15/usb-device-not-recognized/)》。
 
 ## 用别的 PC・别的鼠标切分
 
@@ -81,7 +81,7 @@ affiliate_advertiser: "Catchy"
 - 用另 PC・另鼠标比较，区分本体还是 PC 一侧
 - 咨询之前记下症状、试过的事、错误代码
 
-相关阅读: 麦克风不被识别时的确认顺序 — 按输入处・许可・应用・驱动程序依次切分。
+相关阅读: [麦克风不被识别时的确认顺序 — 按输入处・许可・应用・驱动程序依次切分](/sns-affiliate-loop/zh-cn/2026/12/15/microphone-not-detected/)。
 
 ## 参考资料
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-If you handle documents you no longer need at home, you may consider introducing a shredder. Before choosing one, it is important to check the range of documents you will shred and where you will place it. For handling information, please also refer to Home office information security, and for placement on the desk, Home office desk organization.
+If you handle documents you no longer need at home, you may consider introducing a shredder. Before choosing one, it is important to check the range of documents you will shred and where you will place it. For handling information, please also refer to [Home office information security](/sns-affiliate-loop/en/2026/12/09/iteration-075-home-office-security/), and for placement on the desk, [Home office desk organization](/sns-affiliate-loop/en/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Before you buy: what to check
 

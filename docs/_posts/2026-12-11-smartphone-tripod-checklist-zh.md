@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=smartphone%20tripod&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-为了拍摄或录制视频，可能会考虑导入智能手机三脚架。在选择之前，确认放置方式和高度的调整很重要。桌面上的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)，拍摄环境可参考居家办公的网络摄像头。本文章包含联盟广告（产品链接）。
+为了拍摄或录制视频，可能会考虑导入智能手机三脚架。在选择之前，确认放置方式和高度的调整很重要。桌面上的放置方式可参考[智能手机支架导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/smartphone-stand-checklist/)，拍摄环境可参考[居家办公的网络摄像头](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-092-home-office-webcam/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认项目
 

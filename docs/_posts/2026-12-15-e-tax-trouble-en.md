@@ -87,7 +87,7 @@ The right desk also depends on your purpose.
 - JPKI client software: "Public Personal Authentication Service User Help Desk"
 - Return content or the processing status of sent data: tax office or telephone consultation center
 
-Payment methods themselves are organized in [Checking tax payment methods].
+Payment methods themselves are organized in [Checking tax payment methods](/sns-affiliate-loop/en/2026/12/15/tax-payment-method-check/).
 
 ## Summary
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz przechowywać dokumenty razem, czasem rozważa się zakup pudła na dokumenty. Przed wyborem warto sprawdzić zakres i rozmiar wkładanych dokumentów. Przechowywanie dokumentów w pionie opisuje artykuł o stojaku na dokumenty przed zakupem, a postępowanie z niepotrzebnymi dokumentami artykuł o niszczarce przed zakupem.
+Gdy chcesz przechowywać dokumenty razem, czasem rozważa się zakup pudła na dokumenty. Przed wyborem warto sprawdzić zakres i rozmiar wkładanych dokumentów. Przechowywanie dokumentów w pionie opisuje artykuł o [stojaku na dokumenty przed zakupem](/sns-affiliate-loop/pl/2026/12/11/file-stand-checklist/), a postępowanie z niepotrzebnymi dokumentami artykuł o niszczarce przed zakupem.
 
 ## Punkty do sprawdzenia przed zakupem
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%8A%E7%A4%BC%E7%8A%B6&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-A carta de agradecimento é um documento para lembrar concretamente o que foi feito por você e transmitir a gratidão por esse acontecimento sem atraso. Antes de começar a escrever, anote o acontecimento alvo da gratidão, a forma de escrever o destinatário e a época de enviar; assim o texto e a preparação do envio se encaixam. Para montar mensagens de saudação, veja também a verificação antes de escrever um cartão de saudação; para o manuseio dos documentos anexos, veja também a verificação antes de escrever uma carta de apresentação.
+A carta de agradecimento é um documento para lembrar concretamente o que foi feito por você e transmitir a gratidão por esse acontecimento sem atraso. Antes de começar a escrever, anote o acontecimento alvo da gratidão, a forma de escrever o destinatário e a época de enviar; assim o texto e a preparação do envio se encaixam. Para montar mensagens de saudação, veja também [a verificação antes de escrever um cartão de saudação](/sns-affiliate-loop/pt-br/2026/12/11/greeting-letter-checklist/); para o manuseio dos documentos anexos, veja também [a verificação antes de escrever uma carta de apresentação](/sns-affiliate-loop/pt-br/2026/12/11/cover-letter-checklist/).
 
 ## Itens a confirmar antes da elaboração
 

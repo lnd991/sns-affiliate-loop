@@ -36,7 +36,7 @@ Bản dịch của dịch AI dù trông tự nhiên vẫn có thể nghĩa bị 
 
 ## Quyết định trước tiêu chuẩn "đạt"
 
-Trước hết quyết định tiêu chuẩn đánh giá. Trước khi xem bản dịch, nói rõ bằng lời: tài liệu do ai đọc, sai thì điều gì xảy ra, cho phép lỗi đến mức nào. Với văn bản liên quan đến hợp đồng, y tế, an toàn, một lỗi nghiêm trọng là không đạt; với email hướng dẫn thì vài lỗi nhẹ được chấp nhận — vẽ ranh giới như vậy. Nếu quyết định tiêu chuẩn sau, ranh giới sẽ dịch chuyển theo ấn tượng về bản dịch. Cách đưa văn bản gốc được sắp xếp trong bài Danh mục kiểm tra xác nhận trước khi dùng dịch AI.
+Trước hết quyết định tiêu chuẩn đánh giá. Trước khi xem bản dịch, nói rõ bằng lời: tài liệu do ai đọc, sai thì điều gì xảy ra, cho phép lỗi đến mức nào. Với văn bản liên quan đến hợp đồng, y tế, an toàn, một lỗi nghiêm trọng là không đạt; với email hướng dẫn thì vài lỗi nhẹ được chấp nhận — vẽ ranh giới như vậy. Nếu quyết định tiêu chuẩn sau, ranh giới sẽ dịch chuyển theo ấn tượng về bản dịch. Cách đưa văn bản gốc được sắp xếp trong [bài Danh mục kiểm tra xác nhận trước khi dùng dịch AI](/sns-affiliate-loop/vi/2026/12/12/ai-translation-review-checklist/).
 
 ## Phân loại và đếm lỗi
 

@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/air-purifier-checklist/
 ---
 
-Wanneer u invoering van een kleine luchtzuiveraar rond het bureau overweegt, is het vóór de keuze belangrijk de plaatsing en de onderhoudsmethode te controleren. Raadpleeg als gerelateerde controles de [controle vóór invoering van bureauluchtbevochtiger](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) en de [bureau-organisatie bij thuiswerk](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
+Wanneer u invoering van een kleine luchtzuiveraar rond het bureau overweegt, is het vóór de keuze belangrijk de plaatsing en de onderhoudsmethode te controleren. Raadpleeg als gerelateerde controles de [controle vóór invoering van bureauluchtbevochtiger](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) en de [bureau-organisatie bij thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Controlepunten vóór invoering
 

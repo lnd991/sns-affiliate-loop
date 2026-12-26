@@ -40,7 +40,7 @@ For a meeting, preparation is everything. We organize a structure that finishes 
 
 Over the next three meetings, record the duration and the number of decisions. Meetings with zero decisions become evidence for replacing them with chat.
 
-See also: choosing a chat tool, [choosing template management for boilerplate text](/sns-affiliate-loop/en/2026/12/18/template-manager-checklist/), and choosing a time tracker.
+See also: [choosing a chat tool](/sns-affiliate-loop/en/2026/12/18/chat-tool-checklist/), [choosing template management for boilerplate text](/sns-affiliate-loop/en/2026/12/18/template-manager-checklist/), and [choosing a time tracker](/sns-affiliate-loop/en/2026/12/17/time-tracker-app-checklist/).
 
 ## Summary
 
@@ -48,7 +48,7 @@ See also: choosing a chat tool, [choosing template management for boilerplate te
 - Write decisions in the chat on the spot
 - Review the time taken after three meetings
 
-Also worth reading: handling orders over chat
+Also worth reading: [handling orders over chat](/sns-affiliate-loop/en/2026/12/18/chat-reception-checklist/)
 
 ## References
 

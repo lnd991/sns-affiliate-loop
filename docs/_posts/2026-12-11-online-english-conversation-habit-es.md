@@ -26,7 +26,7 @@ En primer lugar, decida los siguientes puntos.
 | Entorno | Si puede disponer de un lugar tranquilo y un entorno de comunicación estable |
 | Equipo | Si ha comprobado el funcionamiento del micrófono y los altavoces (o los auriculares con micrófono) |
 
-Para el procedimiento de comprobación del audio, consulte también Comprobación de audio en reuniones web.
+Para el procedimiento de comprobación del audio, consulte también [Comprobación de audio en reuniones web](/sns-affiliate-loop/es/2026/12/11/iteration-144-web-meeting-audio-check/).
 
 ## Comprobaciones durante las clases
 

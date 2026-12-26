@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Przy długiej pracy z laptopem warto rozważyć podkładkę chłodzącą. Przed wyborem sprawdź położenie wylotów powietrza laptopa i miejsce ustawienia. Wysokość i ustawienie opisuje artykuł o [podstawce pod laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/), a podłoże pod miejsce ustawienia artykuł o macie biurkowej przed zakupem.
+Przy długiej pracy z laptopem warto rozważyć podkładkę chłodzącą. Przed wyborem sprawdź położenie wylotów powietrza laptopa i miejsce ustawienia. Wysokość i ustawienie opisuje artykuł o [podstawce pod laptopa przed zakupem](/sns-affiliate-loop/pl/2026/12/11/laptop-stand-checklist/), a podłoże pod miejsce ustawienia artykuł o [macie biurkowej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/desk-mat-checklist/).
 
 ## Co sprawdzić przed zakupem
 

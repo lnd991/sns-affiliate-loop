@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Bywa, że dokumenty do przechowywania chcemy trzymać razem bez otwierania i zamykania. W teczce wiązanej łatwość nieuszkodzenia dokumentów zależy od tego, czy obchodzenie się ze sznurkiem i kierunek wkładania pasują. O formacie z zapięciem przeczytasz w artykule o teczce na dokumenty, a o dzieleniu dokumentów na mniejsze części w artykule o indeksach.
+Bywa, że dokumenty do przechowywania chcemy trzymać razem bez otwierania i zamykania. W teczce wiązanej łatwość nieuszkodzenia dokumentów zależy od tego, czy obchodzenie się ze sznurkiem i kierunek wkładania pasują. O formacie z zapięciem przeczytasz w artykule o [teczce na dokumenty](/sns-affiliate-loop/pl/2026/12/11/case-file-checklist/), a o dzieleniu dokumentów na mniejsze części w artykule o [indeksach](/sns-affiliate-loop/pl/2026/12/11/index-tab-checklist/).
 
 ## Co sprawdzić przed zakupem
 

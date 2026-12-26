@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=screen%20film&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-导入屏幕保护膜时，在选择前先确认适配设备和粘贴方法很重要。同时确认大小、取下方法和保管场所，也更容易掌握导入后的步骤。与外围设备的摆放关系请参考平板电脑保护套导入前确认和网络摄像头盖导入前确认。本文章包含联盟广告（产品链接）。
+导入屏幕保护膜时，在选择前先确认适配设备和粘贴方法很重要。同时确认大小、取下方法和保管场所，也更容易掌握导入后的步骤。与外围设备的摆放关系请参考[平板电脑保护套导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/tablet-case-checklist/)和[网络摄像头盖导入前确认](/sns-affiliate-loop/zh-cn/2026/12/11/webcam-cover-checklist/)。本文章包含联盟广告（产品链接）。
 
 ## 导入前确认事项
 

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0012OPELI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si divide lo que quiere aprender en tarjetas pequeñas, le resultará más fácil llevarlas consigo y repasarlas. En las tarjetas de vocabulario, la facilidad de uso cambia según si están definidos la cantidad que se escribe en cada tarjeta y la forma de encuadernarlas. Para resumir en un cuaderno, puede ver también Antes de comprar un cuaderno; para marcar y repasar, [Antes de comprar un resaltador](/sns-affiliate-loop/es/2026/12/11/highlighter-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+Si divide lo que quiere aprender en tarjetas pequeñas, le resultará más fácil llevarlas consigo y repasarlas. En las tarjetas de vocabulario, la facilidad de uso cambia según si están definidos la cantidad que se escribe en cada tarjeta y la forma de encuadernarlas. Para resumir en un cuaderno, puede ver también [Antes de comprar un cuaderno](/sns-affiliate-loop/es/2026/12/11/notebook-checklist/); para marcar y repasar, [Antes de comprar un resaltador](/sns-affiliate-loop/es/2026/12/11/highlighter-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la compra
 

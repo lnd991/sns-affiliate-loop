@@ -65,7 +65,7 @@ Se o ruído resta após reapertar, procure lugares onde madeira e madeira ou met
 - Remova enrolamentos das rodinhas e corrija folgas na base
 - Se não resolve, suspeite do atrito de peças e consulte o fabricante
 
-A relação cadeira e postura veja em "Postura no trabalho remoto"; o ambiente do quarto, em "Construção do ambiente no trabalho remoto".
+A relação cadeira e postura veja em "[Postura no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-106-home-office-posture/)"; o ambiente do quarto, em "[Construção do ambiente no trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-122-home-office-environment/)".
 
 Leia também: [Conferências quando o umidificador de mesa não faz névoa — veja na ordem: energia, água e filtro](/sns-affiliate-loop/pt-br/2026/12/15/desk-humidifier-no-mist/), [Conferências ao etiquetar o conteúdo das gavetas — a partir da classificação do conteúdo e do lugar de colar](/sns-affiliate-loop/pt-br/2026/12/15/desk-drawer-labeling/), Conferências ao replantar plantas de interior — a partir de raízes, época, vaso e terra
 

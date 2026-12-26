@@ -34,8 +34,8 @@ affiliate_advertiser: "Amazon"
 
 ## 整合居家环境与压力管理
 
-- **环境与压力**：将居家环境（参见“远程办公作业环境的[远程办公作业环境的综合设计 — 兼顾专注与创造的场所](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/”）与压力管理整合，确保有利于减轻压力的环境。
-- **工作与身心健康状态**：将工作设计（参见“远程办公的[远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-123-home-office-productivity/”）与身心健康状态整合，在生产力和健康之间取得平衡。
+- **环境与压力**：将居家环境（参见“远程办公作业环境的[远程办公作业环境的综合设计 — 兼顾专注与创造的场所](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-122-home-office-environment/)与压力管理整合，确保有利于减轻压力的环境。
+- **工作与身心健康状态**：将工作设计（参见“远程办公的[远程办公的生产力与质量 — 面向成果的工作设计](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-123-home-office-productivity/)与身心健康状态整合，在生产力和健康之间取得平衡。
 
 ## 总结
 

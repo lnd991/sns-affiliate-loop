@@ -65,7 +65,7 @@ When fixing a discount or rounding, always say whether it's from the pre-tax or 
 
 In the corrected version, include the original number and a version number (such as Rev.2), the issue date, a line saying "the previous version is void," and the changes and the difference. If you change the number, state clearly "reissued as No.124; No.123 is void."
 
-For quotes that serve as the basis of billing, also check the tax display. A qualified invoice must show the issuer's name and registration number, the transaction date, and for each tax rate the amount, the applicable rate, and the consumption tax (NTA No.6625). Having these in place first makes it less likely that a correction carries over into billing. For checking before ordering, see the guide to checking quote documents, and for sending a revised version, the checklist before resending a revised quote.
+For quotes that serve as the basis of billing, also check the tax display. A qualified invoice must show the issuer's name and registration number, the transaction date, and for each tax rate the amount, the applicable rate, and the consumption tax (NTA No.6625). Having these in place first makes it less likely that a correction carries over into billing. For checking before ordering, see [the guide to checking quote documents](/sns-affiliate-loop/en/2026/12/15/estimate-document-check/), and for sending a revised version, [the checklist before resending a revised quote](/sns-affiliate-loop/en/2026/12/12/estimate-revision-checklist/).
 
 ## Keep the old version and prevent repeats
 

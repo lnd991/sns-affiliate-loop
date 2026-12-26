@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0C32G33NM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Quando se quer escrever com a página aberta plana, o caderno de argolas fica prático. A sensação de escrita muda conforme a posição das argolas e o tamanho do papel combinam. Para a escolha do caderno, veja também o guia dos cadernos; para cadernos substituíveis, veja o guia das folhas soltas.
+Quando se quer escrever com a página aberta plana, o caderno de argolas fica prático. A sensação de escrita muda conforme a posição das argolas e o tamanho do papel combinam. Para a escolha do caderno, veja também [o guia dos cadernos](/sns-affiliate-loop/pt-br/2026/12/11/notebook-checklist/); para cadernos substituíveis, veja [o guia das folhas soltas](/sns-affiliate-loop/pt-br/2026/12/11/loose-leaf-checklist/).
 
 ## Itens a confirmar antes da compra
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 
 
-Gdy chcesz skleić coś ze sobą, czasem rozważa się zakup taśmy dwustronnej. Przed wyborem warto sprawdzić zakres rzeczy do sklejenia i miejsce przechowywania. Sposób przyklejania i oznaczania opisuje artykuł o taśmie maskującej przed zakupem, a sposób smarowania i przyklejania artykuł o kleju w sztyfcie przed zakupem.
+Gdy chcesz skleić coś ze sobą, czasem rozważa się zakup taśmy dwustronnej. Przed wyborem warto sprawdzić zakres rzeczy do sklejenia i miejsce przechowywania. Sposób przyklejania i oznaczania opisuje artykuł o [taśmie maskującej przed zakupem](/sns-affiliate-loop/pl/2026/12/11/masking-tape-checklist/), a sposób smarowania i przyklejania artykuł o [kleju w sztyfcie przed zakupem](/sns-affiliate-loop/pl/2026/12/11/glue-stick-checklist/).
 
 ## Punkty do sprawdzenia przed zakupem
 
@@ -34,7 +34,7 @@ Przed zakupem sprawdź następujące elementy.
 
 Po zakupie przyklej coś naprawdę i sprawdź, czy łatwo się przykleja i czy taśma mieści się w miejscu przechowywania. Jeśli trudno przykleić, przejrzyj zakres rzeczy do sklejenia. Jeśli miejsce przechowywania nie pasuje, dostosuj je.
 
-Warto też sprawdzić powiązane artykuły: Taśma klejąca przezroczysta przed zakupem — co przyklejasz i na jaką powierzchnię; Drukarka etykiet przed zakupem — co drukujesz i jaka taśma; Taśma ochronna przed zakupem — powierzchnia i okres przyklejania.
+Warto też sprawdzić powiązane artykuły: [Taśma klejąca przezroczysta przed zakupem — co przyklejasz i na jaką powierzchnię](/sns-affiliate-loop/pl/2026/12/11/cellophane-tape-checklist/); [Drukarka etykiet przed zakupem — co drukujesz i jaka taśma](/sns-affiliate-loop/pl/2026/12/11/label-printer-checklist/); [Taśma ochronna przed zakupem — powierzchnia i okres przyklejania](/sns-affiliate-loop/pl/2026/12/11/masking-film-tape-checklist/).
 
 ## Podsumowanie
 

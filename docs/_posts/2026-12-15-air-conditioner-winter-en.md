@@ -35,7 +35,7 @@ Winter remote work tends to pile up complaints like "only my feet are cold," "my
 
 ## Check heating from room temperature and airflow
 
-The air conditioner display is the set temperature, not the actual room temperature. Put the thermometer-hygrometer near your desk, away from PC exhaust and direct sunlight, and record before work and in the evening. Warm air gathers at the top, so the basic approach for heating is to point the airflow downward and warm from the floor. Daikin also recommends pointing the louver down and mixing the air with a circulator to reduce temperature unevenness. Aim for a set temperature of 20°C (up to 22°C), and adjust with warmer clothes when it's cold. If the airflow feels stagnant, see also checking airflow around the desk.
+The air conditioner display is the set temperature, not the actual room temperature. Put the thermometer-hygrometer near your desk, away from PC exhaust and direct sunlight, and record before work and in the evening. Warm air gathers at the top, so the basic approach for heating is to point the airflow downward and warm from the floor. Daikin also recommends pointing the louver down and mixing the air with a circulator to reduce temperature unevenness. Aim for a set temperature of 20°C (up to 22°C), and adjust with warmer clothes when it's cold. If the airflow feels stagnant, see also [checking airflow around the desk](/sns-affiliate-loop/en/2026/12/15/desk-airflow-check/).
 
 ## Maintain the filter and outdoor unit
 
@@ -43,11 +43,11 @@ A clogged filter lowers heating efficiency and uses extra electricity. Daikin re
 
 ## Measure humidity before humidifying
 
-Heating dries the air easily, but over-humidifying then causes window condensation and mold. Daikin says 40–60% humidity is comfortable for both people and homes, so adjust the humidifier while watching a hygrometer. Where to place the humidifier, changing the water, and maintaining the filter are organized in winter measures for humidifiers. When dryness bothers you, review not just humidity but the set temperature and how often you ventilate.
+Heating dries the air easily, but over-humidifying then causes window condensation and mold. Daikin says 40–60% humidity is comfortable for both people and homes, so adjust the humidifier while watching a hygrometer. Where to place the humidifier, changing the water, and maintaining the filter are organized in [winter measures for humidifiers](/sns-affiliate-loop/en/2026/12/15/humidifier-winter/). When dryness bothers you, review not just humidity but the set temperature and how often you ventilate.
 
 ## Ventilate briefly after warming the room
 
-The air conditioner only heats the room's air; it can't ventilate. Daikin also explains that ventilation has to be done another way. In winter, warming the room with the heater first, then opening the window while the heater stays on, keeps the room temperature from dropping as much. Choose a window away from the air conditioner, aim for 5 minutes of ventilation twice an hour, and when it's cold, do two shorter rounds. Keep 24-hour ventilation on; ventilating before bed also helps suppress condensation. Measures for cold air and condensation at windows are summarized in winter measures for a desk by the window.
+The air conditioner only heats the room's air; it can't ventilate. Daikin also explains that ventilation has to be done another way. In winter, warming the room with the heater first, then opening the window while the heater stays on, keeps the room temperature from dropping as much. Choose a window away from the air conditioner, aim for 5 minutes of ventilation twice an hour, and when it's cold, do two shorter rounds. Keep 24-hour ventilation on; ventilating before bed also helps suppress condensation. Measures for cold air and condensation at windows are summarized in [winter measures for a desk by the window](/sns-affiliate-loop/en/2026/12/15/window-desk-winter/).
 
 ## Use leaving it on and turning it off appropriately
 

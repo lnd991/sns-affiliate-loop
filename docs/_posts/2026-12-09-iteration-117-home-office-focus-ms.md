@@ -17,13 +17,13 @@ Dengan peralihan ke kerja di rumah, persekitaran fizikal pejabat yang menekan fo
 
 ## Pembinaan Persekitaran untuk Fokus
 
-- **Minimumkan Meja": atas meja hanya letakkan yang diguna serentak, yang lain disimpan (artikel sebelum ini 105 penyusunan peranti pinggir, 112 aksesori ergonomik). Semakin sedikit di atas meja, minda semakin tidak terpesong.
+- **Minimumkan Meja": atas meja hanya letakkan yang diguna serentak, yang lain disimpan ([105 penyusunan peranti pinggir](/sns-affiliate-loop/ms/2026/12/09/iteration-105-home-office-peripherals/), [112 aksesori ergonomik](/sns-affiliate-loop/ms/2026/12/09/iteration-112-home-office-ergonomics-accessories/)). Semakin sedikit di atas meja, minda semakin tidak terpesong.
 - **Pemisahan Notifikasi": pada masa fokus, blok notifikasi untuk sementara, pastikan masa untuk kerja mendalam. Susun jenis dan kekerapan notifikasi.
-- **Pemisahan Visual": persekitaran kerja dan peribadi dipisahkan secara visual, penukaran ke fokus menjadi lebih lancar (artikel sebelum ini 113 work-life balance).
+- **Pemisahan Visual": persekitaran kerja dan peribadi dipisahkan secara visual, penukaran ke fokus menjadi lebih lancar ([artikel sebelum ini 113 work-life balance](/sns-affiliate-loop/ms/2026/12/09/iteration-113-home-office-work-life-balance/)).
 
 ## Amalan Fokus
 
-- **Teknik Pomodoro": kitaran 25 minit kerja + 5 minit rehat meningkatkan fokus (artikel sebelum ini 108 pengurusan masa). Dengan unit pendek boleh menukar fokus.
+- **Teknik Pomodoro": kitaran 25 minit kerja + 5 minit rehat meningkatkan fokus ([artikel sebelum ini 108 pengurusan masa](/sns-affiliate-loop/ms/2026/12/09/iteration-108-home-office-scheduling/)). Dengan unit pendek boleh menukar fokus.
 - **Tenggelam dalam Satu Tugasan": hentikan multitasking, tetapkan masa untuk fokus pada satu tugasan. Elakkan penurunan perhatian pada penukaran tugasan.
 - **Tetapan Masa Fokus Berkala": setiap hari blok masa yang boleh diluangkan untuk fokus, tetapkan sebagai pelan. Masa fokus yang tidak terganggu dengan rasa pencapaian adalah penting.
 - **Semakan Persekitaran untuk Fokus": sebelum fokus semak persekitaran (pencahayaan, hingar, notifikasi), sama ada tidak menghalang fokus.
@@ -31,12 +31,12 @@ Dengan peralihan ke kerja di rumah, persekitaran fizikal pejabat yang menekan fo
 ## Amalan Pencegahan Multitasking
 
 - **Keutamaan Tugasan": dari idea ke pelaksanaan bahagikan ke fasa, sokong fokus mendalam.
-- **Kongsi Masa Fokus": dengan keluarga atau pasangan kongsi zon fokus, pada masa itu jangan biarkan gangguan kerja (artikel sebelum ini 113 work-life balance).
+- **Kongsi Masa Fokus": dengan keluarga atau pasangan kongsi zon fokus, pada masa itu jangan biarkan gangguan kerja ([artikel sebelum ini 113 work-life balance](/sns-affiliate-loop/ms/2026/12/09/iteration-113-home-office-work-life-balance/)).
 - **Tetapan Self-Kompanion": dalam sesi fokus gunakan kawalan diri untuk memasuki "mod fokus" (headphone, paparan status).
 
 ## Pemulihan Selepas Fokus
 
-- **Rehat Mendalam": selepas fokus lama, laksanakan rehat yang sesuai (artikel sebelum ini 111 rehat) dan senaman (artikel sebelum ini 102 regangan), reset fokus.
+- **Rehat Mendalam": selepas fokus lama, laksanakan rehat yang sesuai (artikel sebelum ini 111 rehat) dan senaman ([artikel sebelum ini 102 regangan](/sns-affiliate-loop/ms/2026/12/09/iteration-102-home-office-stretch/)), reset fokus.
 - **Menilai Kembali": nilai kesan sesi fokus, gunakan untuk penambahbaikan fokus.
 
 ## Ringkasan

@@ -30,7 +30,7 @@ Trabajar muchas horas desde casa tiende a aumentar la carga visual y a alterar l
 
 ## Combinación con la gestión de cables
 
-- Al introducir un brazo para monitor, los cables tienden a deslizarse, así que fíjelos con una bandeja para cables o con clips. Combinado con los métodos tratados en el artículo sobre la organización de cables, puede mantener un entorno de escritorio ordenado.
+- Al introducir un brazo para monitor, los cables tienden a deslizarse, así que fíjelos con una bandeja para cables o con clips. Combinado con los métodos tratados en el [artículo sobre la organización de cables](/sns-affiliate-loop/es/2026/12/09/iteration-085-home-office-cable-management/), puede mantener un entorno de escritorio ordenado.
 
 ## Resumen
 

@@ -50,7 +50,7 @@ Capa e difusor se limpam com pano umedecido e bem torcido. Gotas deixam marca; f
 
 ## Inspecione também articulações, garra e cabo
 
-Aproveitando a limpeza, confira as partes de costume não vistas. Se os parafusos das articulações do braço e da garra afrouxaram, se balança com a fixação, e se o cabo tem dano ou dobradura e o plugue deformado. Com anomalia, pare o uso e consulte o fabricante. Ao mudar a disposição do desk, confira também as ideias de brilho e ofuscamento no artigo de iluminação do trabalho remoto.
+Aproveitando a limpeza, confira as partes de costume não vistas. Se os parafusos das articulações do braço e da garra afrouxaram, se balança com a fixação, e se o cabo tem dano ou dobradura e o plugue deformado. Com anomalia, pare o uso e consulte o fabricante. Ao mudar a disposição do desk, confira também as ideias de brilho e ofuscamento no [artigo de iluminação do trabalho remoto](/sns-affiliate-loop/pt-br/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Cuidados que não se devem fazer
 
@@ -70,7 +70,7 @@ No tipo que troca lâmpada, use lâmpada compatível com o equipamento. Confira 
 - Não jogue água e detergente diretos; solventes só se o manual indicar
 - Confira de passagem anomalias de cabo e garra; com anomalia, pare o uso
 
-O manual traz o modo de cuidado e as proibições de cada equipamento. O que aqui se apresentou é ideia geral: priorize o manual em mãos. Ao redor do desk, veja o "Checklist da mesa de trabalho em casa"; periféricos além da iluminação, o artigo de acessórios ergonômicos.
+O manual traz o modo de cuidado e as proibições de cada equipamento. O que aqui se apresentou é ideia geral: priorize o manual em mãos. Ao redor do desk, veja o "[Checklist da mesa de trabalho em casa](/sns-affiliate-loop/pt-br/2026/12/09/iteration-067-home-desk-checklist/)"; periféricos além da iluminação, o [artigo de acessórios ergonômicos](/sns-affiliate-loop/pt-br/2026/12/09/iteration-112-home-office-ergonomics-accessories/).
 
 ## Referências
 

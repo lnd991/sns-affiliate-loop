@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/business-opening-notification-checklist/
 ---
 
-Když začínáte práci jako samostatně výdělečně činný, je nutná příprava ohlášení spojeného s otevřením podnikání. Před podáním, pokud ověříte uváděné položky, místo podání a způsob uložení kopie, postup je snazší. Pro začátek vedlejší práce z domova se podívejte na [začátek vedlejší práce z domova](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), pro uspořádání kolem fakturace na [účtování nákladů a fakturační postupy freelancera](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/).
+Když začínáte práci jako samostatně výdělečně činný, je nutná příprava ohlášení spojeného s otevřením podnikání. Před podáním, pokud ověříte uváděné položky, místo podání a způsob uložení kopie, postup je snazší. Pro začátek vedlejší práce z domova se podívejte na [začátek vedlejší práce z domova](/sns-affiliate-loop/cs/2026/12/09/iteration-118-home-office-side-business/), pro uspořádání kolem fakturace na [účtování nákladů a fakturační postupy freelancera](/sns-affiliate-loop/cs/2026/12/09/iteration-115-home-office-freelance-business/).
 
 ## Položky kontroly před podáním
 

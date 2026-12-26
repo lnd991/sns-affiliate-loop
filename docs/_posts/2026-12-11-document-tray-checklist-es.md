@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-La bandeja de documentos permite separar los documentos por niveles, así que si escribe primero los tipos y la cantidad de documentos que va a colocar, resulta más fácil decidir el número de niveles. Después de decidir qué poner en cada nivel, compare la profundidad y si hay o no antideslizante al elegir. Como candidato para el lugar de almacenamiento, consulte también la revisión previa del organizador de cajones y, si la coloca sobre el escritorio, [la revisión previa de la bandeja de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-tray-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
+La bandeja de documentos permite separar los documentos por niveles, así que si escribe primero los tipos y la cantidad de documentos que va a colocar, resulta más fácil decidir el número de niveles. Después de decidir qué poner en cada nivel, compare la profundidad y si hay o no antideslizante al elegir. Como candidato para el lugar de almacenamiento, consulte también [la revisión previa del organizador de cajones](/sns-affiliate-loop/es/2026/12/11/drawer-organizer-checklist/) y, si la coloca sobre el escritorio, [la revisión previa de la bandeja de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-tray-checklist/). Este artículo contiene publicidad de afiliación (enlaces a productos).
 
 ## Puntos a comprobar antes de la instalación
 

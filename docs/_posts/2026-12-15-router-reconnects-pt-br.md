@@ -70,7 +70,7 @@ Por ultimo, o lado do roteador. Os cinco pontos que o guia do Ministerio de Assu
 - Conferir se o endereco IP esta sendo obtido e investigar duplicidade de DHCP e o lease
 - Se continuar, atualize firmware e criptografia para as versoes mais recentes
 
-Para as configuracoes do Wi-Fi domestico como um todo, veja tambem o artigo sobre as configuracoes de seguranca do Wi-Fi domestico.
+Para as configuracoes do Wi-Fi domestico como um todo, veja tambem o artigo sobre as [configuracoes de seguranca do Wi-Fi domestico](/sns-affiliate-loop/pt-br/2026/12/09/iteration-073-home-wifi-security/).
 
 Leia tambem: Quando o Wi-Fi parece lento so a noite — ordem para conferir nas mesmas condicoes
 

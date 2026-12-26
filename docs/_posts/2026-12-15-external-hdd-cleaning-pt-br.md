@@ -39,7 +39,7 @@ O manual da I-O DATA adverte que, antes de transportar ou cuidar do aparelho, de
 
 ## A poeira começa com o pano macio seco
 
-Para tirar a sujeira, limpe com pano macio seco. A poeira da superfície sai com um toque leve, sem esfregar com força. A volta das entradas e saídas de ar é lugar de acumular poeira. A Buffalo explica que, se fechar as entradas de ar, não é possível refrigerar o interior e isso acelera falha e fim da vida útil. Não coloque nada em cima e, mantendo espaço ao redor, retire só a poeira externa. As medidas contra poeira em volta da mesa estão no artigo de limpeza e cuidado embaixo da mesa, e o cuidado do corpo do PC no artigo de manutenção do PC.
+Para tirar a sujeira, limpe com pano macio seco. A poeira da superfície sai com um toque leve, sem esfregar com força. A volta das entradas e saídas de ar é lugar de acumular poeira. A Buffalo explica que, se fechar as entradas de ar, não é possível refrigerar o interior e isso acelera falha e fim da vida útil. Não coloque nada em cima e, mantendo espaço ao redor, retire só a poeira externa. As medidas contra poeira em volta da mesa estão no [artigo de limpeza e cuidado embaixo da mesa](/sns-affiliate-loop/pt-br/2026/12/15/under-desk-cleaning/), e o cuidado do corpo do PC no [artigo de manutenção do PC](/sns-affiliate-loop/pt-br/2026/12/09/iteration-100-home-office-pc-maintenance/).
 
 ## Sujeira forte: detergente neutro diluído
 
@@ -60,7 +60,7 @@ A Buffalo recomenda evitar lugares com sol direto ou onde o calor se acumula. Ev
 
 ## Com ruído ou defeito, backup antes da limpeza
 
-Ruídos como "crrr" e "tique tique" podem ser sinal de falha interna, não de poeira. A Buffalo também recomenda, ao ouvir ruído, examinar o estado com o software de diagnóstico e providenciar um HDD externo novo. Não tente resolver com limpeza; primeiro, com referência ao artigo de backup, evacue os dados.
+Ruídos como "crrr" e "tique tique" podem ser sinal de falha interna, não de poeira. A Buffalo também recomenda, ao ouvir ruído, examinar o estado com o software de diagnóstico e providenciar um HDD externo novo. Não tente resolver com limpeza; primeiro, com referência ao [artigo de backup](/sns-affiliate-loop/pt-br/2026/12/09/iteration-081-home-office-backup/), evacue os dados.
 
 ## Resumo
 

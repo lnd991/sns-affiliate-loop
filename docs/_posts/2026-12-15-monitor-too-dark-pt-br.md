@@ -67,9 +67,9 @@ Se continuar escuro ate ai, separe testando em outro PC ou outro monitor e, por 
 - Confira o menu e os pre-ajustes do monitor e a troca de entrada
 - Revise cabo e alimentacao e, se nao resolver, separe com outro aparelho
 
-Para o basico da escolha de monitor, veja a verificacao antes de introduzir o monitor; se nao aparece nada, tela preta, veja tambem quando o monitor nao e reconhecido.
+Para o basico da escolha de monitor, veja [a verificacao antes de introduzir o monitor](/sns-affiliate-loop/pt-br/2026/12/11/monitor-checklist/); se nao aparece nada, tela preta, veja tambem quando o monitor nao e reconhecido.
 
-Leia tambem: Quando a resolucao da tela muda sozinha — confirme a partir das configuracoes e das conexoes, Quando nao sai som das caixas de som internas do monitor — confirme a partir do destino de saida e das conexoes
+Leia tambem: [Quando a resolucao da tela muda sozinha — confirme a partir das configuracoes e das conexoes](/sns-affiliate-loop/pt-br/2026/12/15/display-resolution-changed/), Quando nao sai som das caixas de som internas do monitor — confirme a partir do destino de saida e das conexoes
 
 ## Referências
 

@@ -38,7 +38,7 @@ Sebelum mempersempit kandidat, periksa dengan urutan berikut.
 3. Sesuaikan dengan isi pekerjaan, perkirakan apakah perlu peningkatan dari persyaratan minimum
 4. Untuk PC bekas, selain kompatibilitas, periksa garansi dan ketentuan pengembalian sebelum membeli
 
-Terkait hal ini, silakan juga merujuk pada Pembaruan dan perawatan PC untuk kerja dari rumah dan Sebelum menggunakan PC bekas untuk pekerjaan.
+Terkait hal ini, silakan juga merujuk pada [Pembaruan dan perawatan PC untuk kerja dari rumah](/sns-affiliate-loop/id/2026/12/09/iteration-079-home-office-pc-maintenance/) dan [Sebelum menggunakan PC bekas untuk pekerjaan](/sns-affiliate-loop/id/2026/12/09/iteration-066-used-pc-windows11/).
 
 ## Ringkasan
 

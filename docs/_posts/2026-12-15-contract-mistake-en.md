@@ -59,7 +59,7 @@ The correction method depends on the size of the error and the form of the docum
 | Amended contract | Changing important terms such as the amount or scope of work | Make the post-change terms understandable in one document |
 | Recreating the contract | Many errors and confused versions | Don't discard the old version; save it with a version number such as "2nd edition" |
 
-The items to review before sealing are also covered in What to check before sealing a contract. Memoranda and amended contracts may also be subject to stamp duty depending on their content. The National Tax Agency's Tax Answer also states that whether a document is taxable is judged by the substance of what is written, not by its name.
+The items to review before sealing are also covered in [What to check before sealing a contract](/sns-affiliate-loop/en/2026/12/15/contract-stamp-check/). Memoranda and amended contracts may also be subject to stamp duty depending on their content. The National Tax Agency's Tax Answer also states that whether a document is taxable is judged by the substance of what is written, not by its name.
 
 ## When the corrected version arrives, reconcile and store it
 

@@ -14,7 +14,7 @@ affiliate_advertiser: "Amazon"
 
 ---
 
-Bada ya kurudi kutoka kwa safari ya kazi, ratiba na matumizi ya mkono zilinganishwe, mahali pa kwenda, tarehe, na kiasi cha matumizi haliwezi kueleweka. Ripoti, rekodi ya usafiri na rekodi ya matumizi zinazokuwa kwa mpangilio sawa, msomaji anaweza kuhubiri kwa urahisi. Hisabu ya matumizi ya safari, uthibitisho kabla ya kuingiza fomu ya hisabu ya matumizi, upangaji wa risiti, uthibitisho kabla ya kuingiza faili ya risiti pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
+Bada ya kurudi kutoka kwa safari ya kazi, ratiba na matumizi ya mkono zilinganishwe, mahali pa kwenda, tarehe, na kiasi cha matumizi haliwezi kueleweka. Ripoti, rekodi ya usafiri na rekodi ya matumizi zinazokuwa kwa mpangilio sawa, msomaji anaweza kuhubiri kwa urahisi. Hisabu ya matumizi ya safari, [uthibitisho kabla ya kuingiza fomu ya hisabu ya matumizi](/sns-affiliate-loop/sw/2026/12/11/expense-sheet-checklist/), upangaji wa risiti, uthibitisho kabla ya kuingiza faili ya risiti pia vinaweza kusaidia. Makala hii inahusisha matangazo ya uhusiano (viungo vya bidhaa).
 
 ## Vipengele vya uthibitisho kabla ya kuandika
 

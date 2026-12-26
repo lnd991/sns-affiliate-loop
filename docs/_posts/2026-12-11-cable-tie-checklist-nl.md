@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/cable-tie-checklist/
 ---
 
-Wanneer u kabels onder het bureau bundelt, kunt u overwegen een kabelbinder in te voeren. Vóór de keuze is het belangrijk het bereik van te groeperen kabels en de lengtekeuze te controleren. Raadpleeg voor kabelbevestiging de [controle vóór invoering van kabelhouder](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/), en voor kabelopslag de [controle vóór invoering van kabelbox](/sns-affiliate-loop/2026/12/11/cable-box-checklist/).
+Wanneer u kabels onder het bureau bundelt, kunt u overwegen een kabelbinder in te voeren. Vóór de keuze is het belangrijk het bereik van te groeperen kabels en de lengtekeuze te controleren. Raadpleeg voor kabelbevestiging de [controle vóór invoering van kabelhouder](/sns-affiliate-loop/nl/2026/12/11/cable-holder-checklist/), en voor kabelopslag de [controle vóór invoering van kabelbox](/sns-affiliate-loop/nl/2026/12/11/cable-box-checklist/).
 
 ## Controlepunten vóór invoering
 
