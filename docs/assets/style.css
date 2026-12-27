@@ -253,6 +253,11 @@ header.site .brand .brand-mark {
 header.site nav { display:flex; gap:20px; align-items: center; }
 header.site nav a { color: var(--muted); font-size: 0.9rem; text-decoration: none; }
 
+/* Hide raw language links before language.js collapses them into a dropdown.
+   Prevents FOUC: links are shown only after .lang-switch-menu wraps them. */
+nav > a[data-loop-lang] {
+  display: none;
+}
 /* Language dropdown (built from the inline language links by language.js) */
 .lang-switch { position: relative; display: inline-flex; }
 .lang-switch-toggle {
