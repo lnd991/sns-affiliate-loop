@@ -379,6 +379,31 @@
 - 残り: 記事53件（/live/2026/12/21/venue-meal-break-checklist.html から）＋ Loop Blog外国語カテゴリ52件
 - GSC操作メモ（安定フロー）: 検索comboboxへ click→fill→Enter→7秒待ち→未インデックス確認→evalでaria-label「インデックス登録をリクエスト」の[role=button]をクリック→20秒待ち→全文検索で「リクエスト済み」判定。「リクエスト済み」ダイアログはEscapeで閉じる（「表示しない」は押さない）
 
+## SEO / GSC インデックス登録状況（2026-12-26）
+
+### ルートページ（https://lnd991.github.io/）の対応（ユーザー依頼 12-25「後日でよい」）
+- GSCにルートプロパティ `https://lnd991.github.io/` が存在を確認（12/25に作成済み・検証済み。検証ファイル `google44c74d66b418b0bc.html` と sitemap index は別セッション/ユーザーがコミット済み: `bfd9b31`・`7298f95`）
+- **ルートページ本体はインデックス済み確認済み**（URL検査 12-26）→ リクエスト不要
+- ルートプロパティのサイトマップ3件（/sitemap.xml・/oshi-katsu-guide/sitemap.xml・/sns-affiliate-loop/sitemap.xml）はすべて「取得できませんでした・0件」表示。**liveは全て200＋application/xml確認済み**（Google側取得遅延の既知問題）。12-26に /sitemap.xml を再送信し最終読み込み日時を更新（ステータス更新は後日）
+
+### Loop Blog 外国語カテゴリ: リクエスト11件実施（クオータ上限）
+- ar 全5件: desk・device・network・learn・business
+- fr 全5件: desk・device・network・learn・business
+- pt-br 1件: desk
+- 全件「インデックス登録をリクエスト済み」（優先クロールキュー追加）を確認。12件目は試さず停止（ Yesterday 12件目で超過確認済み）
+- **残り41件**: pt-br残4（device/network/learn/business）＋ru・id・de・it・ur・bn・am各5＋tr・ko各1
+- GSC操作メモ improved: 検索comboboxへのref操作の代わりに **evalで native value setter＋inputイベント＋Enter keydown dispatch** が有効（ref再取得不要で高速）。ただしタブが途中で閉じる事故が1回あり（1件目の送信はカウント済み）。閉じたら新タブでinspect URLから再開
+
+## SEO / GSC インデックス登録状況（2026-12-27）
+
+### Loop Blog 外国語カテゴリ: リクエスト11件実施（クオータ上限）
+- pt-br 残4件完了: device・network・learn・business（pt-br 全5件完了）
+- ru 全5件: desk・device・network・learn・business
+- id 2件: desk・device
+- 全件「インデックス登録をリクエスト済み」（優先クロールキュー追加）を確認。12件目は試さず停止
+- **残り30件**: id残3（network/learn/business）＋de・it・ur・bn・am各5＋tr・ko各1（**tr・koはdeskのみ存在を確認済み**: サイトマップgrepで両言語とも /categories/desk/ のみ）
+- tr・koのdeskは明日の残り枠（2件）で消化できる見込み
+
 ## GA4 内部トラフィック除外設定（2026-12-23 完了）
 
 - Loop Blog GA4プロパティ（`G-K4MZLQ3E15`・property 566463703・アカウント 417873227）で自分のアクセス除外を設定済み
@@ -432,3 +457,22 @@
 - **運用ルール**: 他言語（tl, ne, zh-TW など）は個別追加不要。現地語訳を用意できたら ui/<lang>.yml に glossary セクションを追加すれば自動優先表示。追加しなくても en/ja にフォールバックして壊れない
 - **レビューでの活用**: 記事レビュー時に「翻訳困難な語句が無理に訳されていないか」をチェックし、見つけたら glossary.yml に追加していく（用語集が育つサイクル）
 - **ja.yml に ai カテゴリ追加済み**: 12/26 に `ai: AI活用` を追加し、en.yml とキー数を揃えた（コミット 442042f00）
+
+### 推し活手帳SNSアップロード状況（2026-12-27 22:52 / 推し活ハンドル @oshikatsu_techo）
+- 詳細MD: `C:\Users\chi\Downloads\oshi-katsu-guide\research\sns-upload-status.md`（全セッション共有用。投稿前に必ず実アカウント表示と同MDを再確認すること）
+- **Instagram: 100/100投稿済み**（照合で特定した未投稿8件を追加投稿完了。グリッド全件で100ユニーク・重複0を確認）
+- **YouTube: 49/100**（`videos/youtube_upload_results.json` 22:52時点）。アップロード中セッションと同時実行禁止。実行前に件数を再確認すること
+- **TikTok: 総数未計数**（プロフィール読み込み分16件表示を確認）。投稿前に総数を再確認すること
+
+### Loop Blog 動画アップロード台帳（2026-12-28 03:17 / ユーザー指示で整備）
+- **正本MD: `C:\Users\chi\Downloads\blog-videos\scripts\UPLOAD_RECORD.md`** ＋ JSON: 同フォルダ `upload_record.json`。YouTube/TikTok/Instagram それぞれの投稿済み動画（タイトル・slug・動画ID・種類[ショート/通常]）を記録。**動画を投稿したら必ずこのMDとJSONを更新すること**（ユーザー指示・2026-12-28）
+- 現状: YouTube ショート227本＋通常（長編）65本公開済み / TikTok ショート207本投稿済み / **Instagram リール112本投稿済み**（2026-12-28 プロフィール「投稿112件」確認・すべてリール）
+- 注意: 3本のforeigner長編（foreigner-corporate-culture・remote-job-catalog・remote-work-4-models）は upload14/15/16 と upload_long の二重記録 → 同一動画の再アップロードが疑われるためチャンネルで重複確認のこと
+
+## video-preview の git 追跡削除（2026-12-28）
+
+- **video-preview/ を git 管理外に変更**（コミット 60fdc7203）。1.3 GB の mp4 58ファイル + index.html を git から外し、.gitignore に ideo-preview/ を追加
+- **退避先: C:\Users\chi\Downloads\loop-videos-backup\**（1,525.9 MB・70ファイル）。ワークツリーの ideo-preview/ にも同じ内容が残存（1,346.7 MB・59ファイル＋未追跡の character-catalog-v3_final.mp4）
+- **GitHub 上のリポジトリサイズは push 後も一時的に 1,378 MB のまま**表示される（GitHub 側のサイズ再計算は遅延あり）。今後の push・clone が軽量化される
+- **理由**: GitHub Pages 配信には docs/ のみ使用（ソース約 103 MB）。動画の公開は YouTube 経由（docs/_data/videos.yml に URL 一覧）のため、git 内動画は不要
+- **再アップロード方法**: 動画を git に戻す場合は git add -f video-preview/<file>。ただし LFS 非使用・1.3 GB はストレージ枠超過のため非推奨
