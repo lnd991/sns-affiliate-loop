@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホで作るポートフォリオ ? 実績を見せて単価を上げる方法"
+title: "スマホで作るポートフォリオ — 実績を見せて単価を上げる方法"
 description: "スマホだけで実績（ポートフォリオ）を作り、見せる方法を整理します。SNSと簡易ページの使い分け、見せる内容の選び方、更新の運用。"
 category: business
 translation_key: smartphone-portfolio-checklist

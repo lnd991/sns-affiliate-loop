@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "完全失業率の10年をデータで読む ? 労働力調査の推移と読み取り方"
+title: "完全失業率の10年をデータで読む — 労働力調査の推移と読み取り方"
 description: "総務省「労働力調査」をもとに、完全失業率の10年間の推移を整理します。コロナ禍の一時上昇と戻り、低水準が続く雇用環境を、副業・転職の判断にどう使うか。"
 category: market
 translation_key: unemployment-long-term-data

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホ副業の税務入門 ? 20万円ルールと記録の始め方"
+title: "スマホ副業の税務入門 — 20万円ルールと記録の始め方"
 description: "スマホで副業を始めるときの税務の基本を整理します。副業20万円ルール、経費の記録、e-Taxでの申告（スマホ対応）と、最初に決めておくこと。"
 category: business
 translation_key: smartphone-side-job-tax-checklist

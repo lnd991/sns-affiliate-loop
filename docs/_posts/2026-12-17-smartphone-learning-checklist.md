@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホで学び直しの設計 ? 隙間時間をスキルに変える方法"
+title: "スマホで学び直しの設計 — 隙間時間をスキルに変える方法"
 description: "スマホで学び直しを進めるときの設計を整理します。講座アプリと音声学習の使い分け、隙間時間の設計、1か月ごとの確認運用。"
 category: learn
 translation_key: smartphone-learning-checklist

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "経費・家計の記録アプリの選び方 ? 確定申告の時期に慌てない記録習慣"
+title: "経費・家計の記録アプリの選び方 — 確定申告の時期に慌てない記録習慣"
 description: "在宅ワークの経費と家計を記録するアプリを選ぶときの確認事項をまとめます。レシート読み取り・事業用の分離・CSVの持ち出し・無料枠の確認ポイント。"
 category: apps
 translation_key: expense-record-app-checklist

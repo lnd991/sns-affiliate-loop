@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "アンケート・モニター系アプリの実態 ? スマホで始まる副業の正しい位置づけ"
+title: "アンケート・モニター系アプリの実態 — スマホで始まる副業の正しい位置づけ"
 description: "アンケートやモニター系アプリの報酬水準（月数百円〜数千円が現実）と、換金の手順、続け方の位置づけを整理します。期待値を正しく持つための確認事項。"
 category: business
 translation_key: survey-monitoring-app-checklist

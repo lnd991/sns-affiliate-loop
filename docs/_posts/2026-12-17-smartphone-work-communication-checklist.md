@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホで仕事の連絡を守る設計 ? 通知とアカウント分離の運用"
+title: "スマホで仕事の連絡を守る設計 — 通知とアカウント分離の運用"
 description: "スマホで在宅ワークの連絡を扱うときの設計を整理します。業務用アカウントの分離、通知の優先度設計、不在時の返信ルール、定期的な見直し。"
 category: network
 translation_key: smartphone-work-communication-checklist

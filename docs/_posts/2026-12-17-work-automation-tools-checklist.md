@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "定型作業の自動化ツールの選び方 ? 通知・転送・記録を組み合わせる"
+title: "定型作業の自動化ツールの選び方 — 通知・転送・記録を組み合わせる"
 description: "在宅ワークの定型作業を自動化ツールで組み合わせるときの確認事項をまとめます。無料枠の実行回数、連携数、エラー通知、レシピ編集のしやすさの確認ポイント。"
 category: apps
 translation_key: work-automation-tools-checklist

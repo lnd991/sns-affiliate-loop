@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホで仕事を回すアプリの組み合わせ ? 最小構成の運用を設計する"
+title: "スマホで仕事を回すアプリの組み合わせ — 最小構成の運用を設計する"
 description: "スマホで在宅ワークを回すための、最小構成のアプリ組み合わせを整理します。タスク・メモ・ファイル・通信の4つをどう分担し、PCへどう移すか。"
 category: apps
 translation_key: smartphone-work-setup-apps-checklist

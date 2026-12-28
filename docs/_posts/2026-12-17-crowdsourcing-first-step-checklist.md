@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "クラウドソーシングの初めの一歩 ? スマホでも始められる案件の順番"
+title: "クラウドソーシングの初めの一歩 — スマホでも始められる案件の順番"
 description: "クラウドソーシングをスマホで始めるときの、案件の選び方と順番を整理します。アンケート・データ入力から始めて、文字系へ移る流れと税務の注意。"
 category: business
 translation_key: crowdsourcing-first-step-checklist

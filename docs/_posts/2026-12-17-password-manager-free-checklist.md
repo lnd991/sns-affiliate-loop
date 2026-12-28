@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "無料パスワード管理アプリの選び方 ? 在宅ワークのアカウント整理を安全に始める"
+title: "無料パスワード管理アプリの選び方 — 在宅ワークのアカウント整理を安全に始める"
 description: "在宅ワークで増えるログイン情報を、無料で使えるパスワード管理アプリに整理するための確認事項をまとめます。端末数・同期・復旧手段・2段階認証の確認ポイント。"
 category: apps
 translation_key: password-manager-free-checklist

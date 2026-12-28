@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "OCR・文書スキャンアプリの選び方 ? 書類をデータ化して紙を減らす"
+title: "OCR・文書スキャンアプリの選び方 — 書類をデータ化して紙を減らす"
 description: "在宅ワークの紙の書類をデータ化するOCR・スキャンアプリを選ぶときの確認事項をまとめます。日本語の認識精度、複数ページの扱い、出力形式と無料枠の確認ポイント。"
 category: apps
 translation_key: ocr-scan-app-checklist

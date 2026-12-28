@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホで始められる副業の種類と選び方 ? 在宅ワークの入口を整理する"
+title: "スマホで始められる副業の種類と選び方 — 在宅ワークの入口を整理する"
 description: "スマホで始められる副業の種類を、音声オペレーター・文字起こし・アンケート・SNS運用補助など方向別に整理します。単価の現実と、種類を選ぶときの確認事項。"
 category: business
 translation_key: smartphone-side-job-types-checklist

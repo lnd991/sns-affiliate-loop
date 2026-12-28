@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅音声オペレーターの始め方 ? スマホでも始められる通話系の仕事"
+title: "在宅音声オペレーターの始め方 — スマホでも始められる通話系の仕事"
 description: "在宅で通話を使う仕事（音声オペレーター）の始め方を整理します。スマホとイヤホンで始められる形態、環境の確認事項、勤務形態と待遇の違い。"
 category: business
 translation_key: voice-operator-work-checklist

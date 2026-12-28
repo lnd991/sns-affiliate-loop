@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホ＋外付けキーボードの作業環境 ? 購入前の確認事項"
+title: "スマホ＋外付けキーボードの作業環境 — 購入前の確認事項"
 description: "スマホに外付けキーボードをつないで作業効率を上げるときの、購入前の確認事項を整理します。接続方式・レイアウト・電源・折りたたみ・ショートカット対応。"
 category: device
 translation_key: smartphone-keyboard-accessory-checklist

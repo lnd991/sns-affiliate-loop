@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "年間休日112.4日のデータ ? 就労条件総合調査で読む休日の実態"
+title: "年間休日112.4日のデータ — 就労条件総合調査で読む休日の実態"
 description: "厚生労働省「就労条件総合調査」（令和7年）をもとに、年間休日総数の推移を読み解きます。企業平均112.4日が過去最多であることの意味と、休日の設計に使う考え方。"
 category: market
 translation_key: annual-holidays-data

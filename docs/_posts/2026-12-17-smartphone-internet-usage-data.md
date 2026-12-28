@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホ中心のインターネット利用データ ? 通信が「個人持ち」になった構造"
+title: "スマホ中心のインターネット利用データ — 通信が「個人持ち」になった構造"
 description: "総務省「通信利用動向調査」をもとに、スマホで仕事を始める前提となる通信のデータを読み解きます。個人利用率85.7%、外出先利用52.5%が職場45.5%を上回る構造。"
 category: market
 translation_key: smartphone-internet-usage-data
