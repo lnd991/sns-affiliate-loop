@@ -33,6 +33,14 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rebuild posts index
+        run: python scripts/build-posts-index.py
+
       - name: Cache Jekyll build
         uses: actions/cache@v4
         with:
