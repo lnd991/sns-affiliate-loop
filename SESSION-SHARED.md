@@ -476,3 +476,12 @@
 - **GitHub 上のリポジトリサイズは push 後も一時的に 1,378 MB のまま**表示される（GitHub 側のサイズ再計算は遅延あり）。今後の push・clone が軽量化される
 - **理由**: GitHub Pages 配信には docs/ のみ使用（ソース約 103 MB）。動画の公開は YouTube 経由（docs/_data/videos.yml に URL 一覧）のため、git 内動画は不要
 - **再アップロード方法**: 動画を git に戻す場合は git add -f video-preview/<file>。ただし LFS 非使用・1.3 GB はストレージ枠超過のため非推奨
+
+### video-preview 等の git 履歴削除 完了（2026-12-28 10:37 / filter-repo + force push）
+
+- **git filter-repo --invert-paths** を実行し、履歴から ideo-preview/・sns-ops/・cool_frames/・cute_frames/・check-output*.txt・check-final.txt を除去（コミット fdf635a12 として force push 済み）
+- **GitHub リポジトリサイズ: 1,378 MB → 83.1 MB**（GC 完了後に API で確認）
+- **ローカル .git: 1,601 MB → 104 MB**
+- 削除の原因: 2026-12-21 のコミット bb1a95b5f（並行セッション取り込み時の全ファイル add）で作業中の生成物（動画・音声・フレーム PNG・デバッグ出力）が混入
+- ワークツリーの ideo-preview/・sns-ops/ 等のファイルはそのまま残存（git 管理外・.gitignore 済み）。バックアップ: C:\Users\chi\Downloads\loop-videos-backup\
+- **再 clone 時は最新から取得**（古いクローンが存在する場合は再クローンまたは fetch + reset --hard が必要）
