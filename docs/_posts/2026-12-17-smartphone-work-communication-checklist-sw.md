@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Mpangilio wa ulinzi wa mawasiliano ya kazi kwa simu — Arifa na ugawanyiko wa akaunti"
+title: "Mpangilio wa ulinzi wa mawasiliano ya kazi kwa simu ? Arifa na ugawanyiko wa akaunti"
 description: "Simu inapotumia mawasiliano ya kazi nyumbani, mpangilio huhusishwa. Ugawanyiko wa akaunti za kazi, mpangilio wa kipaumbele cha arifa, kanuni za majibu wakati hapo, na kuhubiriwa mara kwa mara."
 category: network
 translation_key: smartphone-work-communication-checklist
