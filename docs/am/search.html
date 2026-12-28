@@ -35,7 +35,7 @@ sitemap: false
       <nav><a href="{{ '/am/privacy.html' | relative_url }}">የግላዊነት መመሪያ</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign am_posts = site.posts | where: "lang", "am" %}
+  {% assign am_posts = site.data.posts_index.by_lang["am"] %}
   <main id="main">
     <div class="hero search-hero">
       <h1>ጽሑፎችን ይፈልጉ</h1>

@@ -70,7 +70,7 @@ permalink: /fa/
     </div>
   </header>
 
-  {% assign fa_posts = site.posts | where: "lang", "fa" %}
+  {% assign fa_posts = site.data.posts_index.by_lang["fa"] %}
   <main id="main">
     <div class="hero fade-in">
       <div class="hero-deco" aria-hidden="true">

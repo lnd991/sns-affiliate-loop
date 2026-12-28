@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/cs/search.html' | relative_url }}">Hledat články</a><a href="{{ '/cs/privacy.html' | relative_url }}">Zásady ochrany osobních údajů</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign cs_posts = site.posts | where: "lang", "cs" %}
+  {% assign cs_posts = site.data.posts_index.by_lang["cs"] %}
   <main id="main">
     <div class="hero">
       <h1>Průvodce domácím pracovním prostorem</h1>

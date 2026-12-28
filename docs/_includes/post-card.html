@@ -1,6 +1,6 @@
 {% assign card_post = include.post %}
 {% assign card_topic = card_post.category | default: site.data.editorial.default_category %}
-{% assign card_minutes = card_post.content | strip_html | size | divided_by: 500 | plus: 1 %}
+{% assign card_minutes = card_post.minutes | default: 1 %}
 {% assign card_topic_label = card_topic %}
 {% for card_category in site.data.editorial.categories %}
   {% if card_category.key == card_topic %}{% assign card_topic_label = card_category.label %}{% break %}{% endif %}

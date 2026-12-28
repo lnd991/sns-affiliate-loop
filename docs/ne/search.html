@@ -35,7 +35,7 @@ sitemap: false
       <nav><a href="{{ '/ne/privacy.html' | relative_url }}">गोपनीयता नीति</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign ne_posts = site.posts | where: "lang", "ne" %}
+  {% assign ne_posts = site.data.posts_index.by_lang["ne"] %}
   <main id="main">
     <div class="hero search-hero">
       <h1>लेख खोज्नुहोस्</h1>

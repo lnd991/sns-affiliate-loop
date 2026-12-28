@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/ur/search.html' | relative_url }}">مضامین تلاش کریں</a><a href="{{ '/ur/privacy.html' | relative_url }}">پرائیویسی پالیسی</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign ur_posts = site.posts | where: "lang", "ur" %}
+  {% assign ur_posts = site.data.posts_index.by_lang["ur"] %}
   <main id="main">
     <div class="hero">
       <h1>گھر پر کام کرنے کی جگہ قائم کرنے کا رہنما</h1>

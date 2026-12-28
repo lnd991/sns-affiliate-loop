@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/ru/search.html' | relative_url }}">Поиск статей</a><a href="{{ '/ru/privacy.html' | relative_url }}">Политика конфиденциальности</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign ru_posts = site.posts | where: "lang", "ru" %}
+  {% assign ru_posts = site.data.posts_index.by_lang["ru"] %}
   <main id="main">
     <div class="hero">
       <h1>Руководство по организации рабочего места дома</h1>

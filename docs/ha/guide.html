@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/ha/search.html' | relative_url }}">Binciken labarai</a><a href="{{ '/ha/privacy.html' | relative_url }}">Manufar sirri</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign ha_posts = site.posts | where: "lang", "ha" %}
+  {% assign ha_posts = site.data.posts_index.by_lang["ha"] %}
   <main id="main">
     <div class="hero">
       <h1>Jagoran saita wurin aiki a gida</h1>

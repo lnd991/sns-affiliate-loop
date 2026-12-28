@@ -72,7 +72,7 @@ permalink: /zh-tw/
     </div>
   </header>
 
-  {% assign zh_tw_posts = site.posts | where: "lang", "zh-TW" %}
+  {% assign zh_tw_posts = site.data.posts_index.by_lang["zh-TW"] %}
   <main id="main">
     <div class="hero fade-in">
       <div class="hero-deco" aria-hidden="true">

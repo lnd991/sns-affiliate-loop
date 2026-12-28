@@ -78,7 +78,7 @@ permalink: /pt-br/
     </div>
   </header>
 
-  {% assign pt_posts = site.posts | where: "lang", "pt-BR" %}
+  {% assign pt_posts = site.data.posts_index.by_lang["pt-BR"] %}
   <main id="main">
     <div class="hero fade-in">
       <div class="hero-deco" aria-hidden="true">

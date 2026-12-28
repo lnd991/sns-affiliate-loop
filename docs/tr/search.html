@@ -35,7 +35,7 @@ sitemap: false
       <nav><a href="{{ '/tr/privacy.html' | relative_url }}">Gizlilik Politikası</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign tr_posts = site.posts | where: "lang", "tr" %}
+  {% assign tr_posts = site.data.posts_index.by_lang["tr"] %}
   <main id="main">
     <div class="hero search-hero">
       <h1>Makale ara</h1>

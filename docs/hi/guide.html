@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/hi/search.html' | relative_url }}">लेख खोजें</a><a href="{{ '/hi/privacy.html' | relative_url }}">गोपनीयता नीति</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign hi_posts = site.posts | where: "lang", "hi" %}
+  {% assign hi_posts = site.data.posts_index.by_lang["hi"] %}
   <main id="main">
     <div class="hero">
       <h1>घर से काम की जगह की व्यवस्था की गाइड</h1>

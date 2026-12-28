@@ -2,7 +2,7 @@
 {% assign lang_path = lang_code | downcase %}
 {% assign loc = site.data.locales | where: "code", lang_code | first %}
 {% assign ui = site.data.ui[lang_code] | default: site.data.ui.ja %}
-{% assign lang_posts = site.posts | where: "lang", lang_code | where_exp: "post", "post.title != nil" %}
+{% assign lang_posts = site.data.posts_index.by_lang[lang_code] %}
 # {{ site.title }} - {{ loc.label }}
 
 > {{ site.title }} in {{ loc.label }} ({{ lang_code }}). Articles from this site in this language, listed by category with links to each article.
@@ -24,7 +24,7 @@ llms.txt (all languages): {{ '/llms.txt' | absolute_url }}
 
 - [{{ cat_label }}]({{ lang_path | prepend: "/" | append: "/categories/" | append: category.key | append: "/" | absolute_url }}): {{ cat_posts.size }} articles
 {% for post in cat_posts limit: 100 %}
-- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
+- [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
 {% endif %}
 {% endunless %}

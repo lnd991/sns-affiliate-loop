@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/de/search.html' | relative_url }}">Artikel suchen</a><a href="{{ '/de/privacy.html' | relative_url }}">Datenschutzerklärung</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign de_posts = site.posts | where: "lang", "de" %}
+  {% assign de_posts = site.data.posts_index.by_lang["de"] %}
   <main id="main">
     <div class="hero">
       <h1>Ratgeber zum Einrichten des Homeoffice</h1>

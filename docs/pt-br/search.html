@@ -35,7 +35,7 @@ sitemap: false
       <nav><a href="{{ '/pt-br/privacy.html' | relative_url }}">Política de privacidade</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign pt_posts = site.posts | where: "lang", "pt-BR" %}
+  {% assign pt_posts = site.data.posts_index.by_lang["pt-BR"] %}
   <main id="main">
     <div class="hero search-hero">
       <h1>Pesquisar artigos</h1>

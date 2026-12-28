@@ -82,7 +82,7 @@ permalink: /id/
     </div>
   </header>
 
-  {% assign id_posts = site.posts | where: "lang", "id" %}
+  {% assign id_posts = site.data.posts_index.by_lang["id"] %}
   <main id="main">
     <div class="hero fade-in">
       <div class="hero-deco" aria-hidden="true">

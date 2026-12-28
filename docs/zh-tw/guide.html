@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/zh-tw/search.html' | relative_url }}">搜尋文章</a><a href="{{ '/zh-tw/privacy.html' | relative_url }}">隱私權政策</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign zh_tw_posts = site.posts | where: "lang", "zh-TW" %}
+  {% assign zh_tw_posts = site.data.posts_index.by_lang["zh-TW"] %}
   <main id="main">
     <div class="hero">
       <h1>居家工作空間佈置指南</h1>

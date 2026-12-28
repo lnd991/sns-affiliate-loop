@@ -37,7 +37,7 @@
   <meta name="twitter:image:alt" content="{{ site.title }}">
   {% if page.translation_key %}
     {% assign x_default_url = page.url %}
-    {% assign counterparts = site.posts | where: "translation_key", page.translation_key %}
+    {% assign counterparts = site.data.posts_index.by_key[page.translation_key] %}
     {% for cp in counterparts %}
       {% assign cp_lang = cp.lang | default: "ja" %}
       {% assign cp_hreflang = cp_lang %}
@@ -330,27 +330,22 @@
       {% endunless %}
       {% endif %}
 
-      {% comment %}Same-language list only (ja via _config.yml defaults). where_exp conditions cannot use or/nil in Jekyll 3, so filter with where instead. Newest first, so older = index+1, newer = index-1.{% endcomment %}
-      {% assign lang_posts = site.posts | where: "lang", page_lang %}
+      {% comment %}Same-language prev/next from precomputed posts_index.by_url (O(1) lookup).{% endcomment %}
+      {% assign nav = site.data.posts_index.by_url[page.url] %}
+      {% assign lang_posts = site.data.posts_index.by_lang[page_lang] %}
       {% assign cur_idx = -1 %}
-      {% for p in lang_posts %}{% if p.url == page.url %}{% assign cur_idx = forloop.index0 %}{% break %}{% endif %}{% endfor %}
-      {% assign prev_post = nil %}{% assign next_post = nil %}
-      {% if cur_idx >= 0 %}
-        {% assign older_idx = cur_idx | plus: 1 %}{% assign prev_post = lang_posts[older_idx] %}
-        {% assign newer_idx = cur_idx | minus: 1 %}{% if newer_idx >= 0 %}{% assign next_post = lang_posts[newer_idx] %}{% endif %}
-      {% endif %}
-      {% if prev_post or next_post %}
+      {% if nav %}
       <nav class="post-nav" aria-label="{{ ui.prev_article }} / {{ ui.next_article }}">
-        {% if prev_post %}
-        <a class="post-nav-item prev" href="{{ prev_post.url | relative_url }}">
+        {% if nav.prev_url %}
+        <a class="post-nav-item prev" href="{{ nav.prev_url | relative_url }}">
           <span class="post-nav-label">← {{ ui.prev_article }}</span>
-          <span class="post-nav-title">{{ prev_post.title }}</span>
+          <span class="post-nav-title">{{ nav.prev_title }}</span>
         </a>
         {% else %}<span class="post-nav-item disabled" aria-hidden="true"></span>{% endif %}
-        {% if next_post %}
-        <a class="post-nav-item next" href="{{ next_post.url | relative_url }}">
+        {% if nav.next_url %}
+        <a class="post-nav-item next" href="{{ nav.next_url | relative_url }}">
           <span class="post-nav-label">{{ ui.next_article }} →</span>
-          <span class="post-nav-title">{{ next_post.title }}</span>
+          <span class="post-nav-title">{{ nav.next_title }}</span>
         </a>
         {% endif %}
       </nav>
@@ -367,6 +362,8 @@
     </nav>
 
     {% comment %}Rotate from the current post so every article is surfaced by its neighbours instead of always showing the first 3 of the language.{% endcomment %}
+    {% assign cur_idx = -1 %}
+    {% for p in lang_posts %}{% if p.url == page.url %}{% assign cur_idx = forloop.index0 %}{% break %}{% endif %}{% endfor %}
     {% if cur_idx < 0 %}{% assign rot_idx = 0 %}{% else %}{% assign rot_idx = cur_idx %}{% endif %}
     {% assign rot_start = rot_idx | plus: 1 %}
     {% assign after_count = lang_posts.size | minus: rot_start %}

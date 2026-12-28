@@ -48,7 +48,7 @@
   </script>
 </head>
 <body>
-  {% assign lang_posts = site.posts | where: "lang", page_lang %}
+  {% assign lang_posts = site.data.posts_index.by_lang[page_lang] %}
   {% assign cat_key = page.category | default: page.title %}
   {% assign cat_posts = lang_posts | where: "category", cat_key %}
   {% assign display_limit = 36 %}

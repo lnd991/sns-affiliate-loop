@@ -20,7 +20,7 @@ Language detection setup. Emits __LOOP_I18N__ for assets/js/language.js.
 {% endfor %}
 {% assign counterpart_pairs = "" %}
 {% if page.translation_key %}
-  {% assign counterparts = site.posts | where: "translation_key", page.translation_key %}
+  {% assign counterparts = site.data.posts_index.by_key[page.translation_key] %}
   {% for cp in counterparts %}
     {% assign cp_lang = cp.lang | default: "ja" %}
     {% if cp_lang != current_lang %}

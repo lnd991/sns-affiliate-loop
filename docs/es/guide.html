@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/es/search.html' | relative_url }}">Buscar artículos</a><a href="{{ '/es/privacy.html' | relative_url }}">Política de privacidad</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign es_posts = site.posts | where: "lang", "es" %}
+  {% assign es_posts = site.data.posts_index.by_lang["es"] %}
   <main id="main">
     <div class="hero">
       <h1>Guía para montar tu espacio de trabajo en casa</h1>

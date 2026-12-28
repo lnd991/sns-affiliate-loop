@@ -8,7 +8,7 @@ sitemap: false
 > {{ site.data.editorial.description }}。対象読者は「{{ site.data.editorial.audience }}」です。
 
 Base URL: {{ site.url }}{{ site.baseurl }}/
-{% assign latest_ja_post = site.posts | where: "lang", "ja" | where_exp: "post", "post.title != nil" | first %}
+{% assign latest_ja_post = site.data.posts_index.by_lang["ja"] | first %}
 最終更新記事: {{ latest_ja_post.date | date: "%Y-%m-%d" }} [{{ latest_ja_post.title }}]({{ latest_ja_post.url | absolute_url }})
 サイトマップ: {{ '/sitemap.xml' | absolute_url }}
 RSS: {{ '/feed.xml' | absolute_url }}
@@ -40,16 +40,16 @@ RSS: {{ '/feed.xml' | absolute_url }}
 
 {{ category.description }}
 
-{% assign ja_posts = site.posts | where: "lang", "ja" | where_exp: "post", "post.title != nil" %}
+{% assign ja_posts = site.data.posts_index.by_lang["ja"] %}
 {% assign cat_posts = ja_posts | where: "category", category.key %}
 {% for post in cat_posts limit: 100 %}
-- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
+- [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
 {% endfor %}
 
 ## 全記事タイトル（日本語）
 
-{% assign all_ja_posts = site.posts | where: "lang", "ja" %}
+{% assign all_ja_posts = site.data.posts_index.by_lang["ja"] %}
 {% for post in all_ja_posts %}
 - [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
@@ -64,9 +64,9 @@ RSS: {{ '/feed.xml' | absolute_url }}
 - [llms.txt]({{ loc.code | downcase | prepend: "/" | append: "/llms.txt" | absolute_url }})
 - [RSS]({{ loc.code | downcase | prepend: "/" | append: "/feed.xml" | absolute_url }})
 
-{% assign loc_posts = site.posts | where: "lang", loc.code %}
+{% assign loc_posts = site.data.posts_index.by_lang[loc.code] %}
 {% for post in loc_posts limit: 50 %}
-- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
+- [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
 {% endif %}
 {% endfor %}

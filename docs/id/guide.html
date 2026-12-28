@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/id/search.html' | relative_url }}">Cari artikel</a><a href="{{ '/id/privacy.html' | relative_url }}">Kebijakan privasi</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign id_posts = site.posts | where: "lang", "id" %}
+  {% assign id_posts = site.data.posts_index.by_lang["id"] %}
   <main id="main">
     <div class="hero">
       <h1>Panduan menata ruang kerja di rumah</h1>

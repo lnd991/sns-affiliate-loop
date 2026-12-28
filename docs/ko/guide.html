@@ -34,7 +34,7 @@ sitemap: false
       <nav><a href="{{ '/ko/search.html' | relative_url }}">기사 검색</a><a href="{{ '/ko/privacy.html' | relative_url }}">개인정보 처리방침</a>{% include lang-switch.html %}</nav>
     </div>
   </header>
-  {% assign ko_posts = site.posts | where: "lang", "ko" %}
+  {% assign ko_posts = site.data.posts_index.by_lang["ko"] %}
   <main id="main">
     <div class="hero">
       <h1>홈 작업 공간 구성 가이드</h1>
