@@ -5,7 +5,7 @@ description: "AI에 청구서 초안을 만들게 할 때 넘겨도 되는 정�
 category: "ai"
 translation_key: "ai-invoice-creation-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-invoice-creation-checklist/"
+permalink: "/ko/2026/12/13/ai-invoice-creation-checklist/"
 date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1414.svg"
 affiliate: true

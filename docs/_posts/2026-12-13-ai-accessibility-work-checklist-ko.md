@@ -7,7 +7,7 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1399.svg"
 translation_key: "ai-accessibility-work-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-accessibility-work-checklist/"
+permalink: "/ko/2026/12/13/ai-accessibility-work-checklist/"
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20accessibility%20work&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

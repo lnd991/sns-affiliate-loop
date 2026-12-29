@@ -3,6 +3,8 @@ layout: post
 title: "Voor buitenlanders bij wie de Japanse bedrijfscultuur niet past | de optie om thuis te verdienen zonder bij een organisatie te horen"
 description: "Voor buitenlanders bij wie anciënniteit, informeel vooroverleg, vergaderingen en borrels niet passen: een overzicht van de opties om thuis te verdienen zonder bij een organisatie te horen, inclusief vergelijking van de 4 modellen, stappen om met 50.000 tot 100.000 yen per maand te beginnen en praktische tips om de cultuur te vermijden."
 category: learn
+lang: nl
+permalink: /nl/2026/12/20/foreigner-remote-work-guide-overview/
 translation_key: foreigner-remote-work-guide-overview
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60493.svg

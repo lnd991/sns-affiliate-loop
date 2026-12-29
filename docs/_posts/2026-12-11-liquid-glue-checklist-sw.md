@@ -5,7 +5,7 @@ description: "Kabla ya kuingiza gumu ya mvuto, eneo la kukamba, kiasi cha kukamb
 category: desk
 translation_key: liquid-glue-checklist
 lang: sw
-permalink: /sw/2026-12-11/liquid-glue-checklist/
+permalink: /sw/2026/12/11/liquid-glue-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-386.svg
 affiliate: true

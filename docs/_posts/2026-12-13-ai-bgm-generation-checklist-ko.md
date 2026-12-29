@@ -7,7 +7,7 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-9090.svg"
 translation_key: "ai-bgm-generation-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-bgm-generation-checklist/"
+permalink: "/ko/2026/12/13/ai-bgm-generation-checklist/"
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20bgm%20generation&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "鉛筆キャップの導入前確認 — 大きさと留まり具合の確認"
-description: "鉛筆キャップを導入する前に、付ける鉛筆の範囲、大きさ、留まり具合、色の使い分け、保管方法、料金条件を確認する手順を整理します。"
+title: "Tsarin shiryar da pencil cap kafin za a iya ɗauka — saukarin dumi da mamaki"
+description: "Kada mutum ya tsara pencil cap, saukarin dumi, saukarin dumi, yadda ake tsara, wajen za a yiwa, da sharhi na kuɗi za a iya tabbatar da."
 category: learn
 translation_key: pencil-cap-checklist
 lang: ha
@@ -13,43 +13,30 @@ affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
+Idan mutum yi aiki da [鉛筆の導入前確認] da wajen za a yiwa da [鉛筆削りの導入前確認] za a iya tambayoda.
+
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-、。、。[](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、[](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)。
+## Abubuwan da za a tabbatar kafin saya
 
-## 
+Kafin saya, abubuwan shafuka daga hanyoyin za a tabbatar.
 
-、。
-
-| | |
+| Abubuwa | Hanya za a tabbatar |
 | --- | --- |
-| | |
-| | 、 |
-| | |
-| | |
-| | |
-| | 、 |
+| Saukarin dumi | Saukarin dumi da buƙata da a sha? |
+| Saukarin dumi | Saukarin dumi da buƙata da a sha? |
+| Mamaki | Mamaki da a sha? |
+| Yadda ake tsara | Yadda ake tsara da a sha? |
+| Wajen za a yiwa | Wajen za a yiwa da a sha? |
+| Sharhi na kuɗi | Yadda ake nuna kuɗi da motacin kuɗin da ya biya da kyau su sa? |
 
-## 
+## Bayan ajiye
 
-、、。、。、。
+Idan mutum ya tsara pencil cap, saukarin dumi da mamaki za a iya tabbatar da.
 
-## 
-
-- 、、、、、
-- 、、
-- 、
-
-。
-
-## 
-
-- 「」: [](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (: 2026-12-11)
-- 「」: [](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (: 2026-12-11)
-
-Slug: pencil-cap-checklist
+Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 ## Manazarta
-- 消費者庁「景品表示法等」: [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)
 
+- Consumer Affairs Agency "Fair Labeling Act": [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
+- Waziri of Labor "Telework Guidelines": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)

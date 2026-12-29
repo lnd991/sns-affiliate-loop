@@ -2,7 +2,34 @@ import glob, re, json, os
 
 # リポジトリルートからの相対パスで動作（GitHub Actions でも同じ）
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-files = sorted(glob.glob(os.path.join(ROOT, 'docs', '_posts', '*.md')))
+
+# baseurl を _config.yml から取得（クライアント用 JSON の URL に前置するため）
+def read_baseurl():
+    cfg = os.path.join(ROOT, 'docs', '_config.yml')
+    try:
+        with open(cfg, encoding='utf-8') as fh:
+            m = re.search(r'^baseurl:\s*"?([^"\n]*)"?\s*$', fh.read(), re.M)
+        b = (m.group(1).strip() if m else '').rstrip('/')
+        return b
+    except OSError:
+        return ''
+
+BASEURL = read_baseurl()
+
+def list_post_files():
+    root = os.path.join(ROOT, 'docs', '_posts')
+    out = []
+    for dirpath, dirnames, filenames in os.walk(root):
+        # サブディレクトリは Jekyll が記事として扱わないため除外する
+        # （32=作業残骸、2026-12-11/2026-12-12=重複下書き）
+        if dirpath != root:
+            continue
+        for fn in filenames:
+            if fn.endswith('.md'):
+                out.append(os.path.join(dirpath, fn))
+    return sorted(out)
+
+files = list_post_files()
 by_key = {}
 by_lang = {}
 by_url = {}
@@ -10,7 +37,9 @@ by_url = {}
 def slug_from_filename(name):
     base = os.path.basename(name)
     m = re.match(r'\d{4}-\d{2}-\d{2}-(.+)\.md$', base)
-    return m.group(1) if m else base[:-3]
+    slug = m.group(1) if m else base[:-3]
+    # ファイル名末尾の言語サフィックスは slug から除く（-hi / -pt-br など）
+    return re.sub(r'-(pt-br|zh-cn|zh-tw|ko|hi|ar|tr|ha|sw|en|de|es|fr|id|it|ru|cs|he|ms|nl|sv|uk|ne|th|tl|vi|ur|bn|am|fa|pl)$', '', slug)
 
 def yaml_unquote(s):
     s = s.strip()
@@ -18,26 +47,48 @@ def yaml_unquote(s):
         return s[1:-1]
     return s
 
+def yaml_unquote_keep_inner(s):
+    # 外側の引用符だけ外し、中身（日付など）はそのまま返す
+    return yaml_unquote(s)
+
 for f in files:
     name = os.path.basename(f)
     with open(f, encoding='utf-8') as fh:
         text = fh.read()
-    head = text[:900]
+    head = text[:3000]
     tk = re.search(r'^translation_key: (.+)$', head, re.M)
     lang = re.search(r'^lang: (.+)$', head, re.M)
     pm = re.search(r'^permalink: (.+)$', head, re.M)
-    dt = re.search(r'^date: (\S+)', head, re.M)
+    dt = re.search(r'^date: (.+)$', head, re.M)
     title = re.search(r'^title: (.+)$', head, re.M)
     img = re.search(r'^image: (.+)$', head, re.M)
     cat = re.search(r'^category: (.+)$', head, re.M)
 
     lang_code = yaml_unquote(lang.group(1)) if lang else 'ja'
+    # date は引用符付きでも正しく parse する（例: date: "2026-12-09 00:00:00 +0900"）
+    date_raw = yaml_unquote(dt.group(1)) if dt else ''
+    date_match = re.match(r'(\d{4})-(\d{2})-(\d{2})', date_raw)
+    date_key = date_match.group(0) if date_match else '1970-01-01'
+    # ファイル名に言語サフィックスがあるのに lang: が無い場合は補正する
+    # （例: 2026-12-12-desk-corner-shelf-checklist-hi.md → hi 記事として扱う）
+    suffix = re.search(r'-(pt-br|zh-cn|zh-tw|ko|hi|ar|tr|ha|sw|en|de|es|fr|id|it|ru|cs|he|ms|nl|sv|uk|ne|th|tl|vi|ur|bn|am|fa|pl)\.md$', name)
+    if lang_code == 'ja' and suffix:
+        lang_code = suffix.group(1)
     if pm:
         url = yaml_unquote(pm.group(1))
+        # 言語サフィックス付き slug は正規化する（例: /hi/.../xxx-hi/ → /hi/.../xxx/）
+        if suffix and lang_code != 'ja':
+            seg_prefix = '/' + lang_code.lower() + '/'
+            if url.startswith(seg_prefix):
+                body = url[len(seg_prefix):]
+                if re.search(r'-(pt-br|zh-cn|zh-tw|ko|hi|ar|tr|ha|sw|en|de|es|fr|id|it|ru|cs|he|ms|nl|sv|uk|ne|th|tl|vi|ur|bn|am|fa|pl)/$', body):
+                    body = re.sub(r'-(pt-br|zh-cn|zh-tw|ko|hi|ar|tr|ha|sw|en|de|es|fr|id|it|ru|cs|he|ms|nl|sv|uk|ne|th|tl|vi|ur|bn|am|fa|pl)/$', '/', body)
+                    url = seg_prefix + body
+                elif not url.endswith('/'):
+                    url = url + '/'
     else:
         slug = slug_from_filename(name)
-        d = dt.group(1) if dt else '2026-12-09'
-        y, mo, dd = d.split('-')
+        y, mo, dd = date_key.split('-')
         if lang_code == 'ja':
             url = f'/{y}/{mo}/{dd}/{slug}/'
         else:
@@ -53,18 +104,19 @@ for f in files:
     if cat:
         full['category'] = yaml_unquote(cat.group(1))
     if dt:
-        full['date'] = dt.group(1)
+        full['date'] = date_key
     if img:
         full['image'] = yaml_unquote(img.group(1))
     # 読了分数の概算（post-card.html の content strip_html size / 500 + 1 に近似）
     full['minutes'] = len(text) // 500 + 1
-    by_lang.setdefault(lang_code, []).append((dt.group(1) if dt else '', name, full))
+    by_lang.setdefault(lang_code, []).append((date_key, name, full))
 
-# 日付降順・同日内はファイル名昇順（Jekyll の site.posts 順序に近似）
+# 日付降順・同日内はファイル名降順（Jekyll の site.posts 順序に近似）。
+# ※ 旧実装は「日付降順ソート→ファイル名昇順ソート」の2段ソートで、
+#   後のソートが日付順を上書きして古い順になっていたため修正。
 out_by_lang = {}
 for lang, items in by_lang.items():
-    items.sort(key=lambda x: (x[0], ), reverse=True)
-    items.sort(key=lambda x: x[1])
+    items.sort(key=lambda x: (x[0], x[1]), reverse=True)
     out_by_lang[lang] = [it[2] for it in items]
 
 # by_url: prev（older）/ next（newer）を precompute
@@ -79,7 +131,16 @@ for lang, lst in out_by_lang.items():
             nav['next_title'] = lst[i-1].get('title', '')
         by_url[e['url']] = nav
 
-out = {'by_key': by_key, 'by_lang': out_by_lang, 'by_url': by_url}
+# 言語別の軽量サマリ（トップページの残ページ用 JSON）。本文・絵文字なし。
+slim = {}
+for lang, lst in out_by_lang.items():
+    slim[lang] = [
+        {'u': e['url'], 't': e.get('title', ''), 'c': e.get('category', ''),
+         'd': e.get('date', ''), 'i': e.get('image', ''), 'm': e.get('minutes', 1)}
+        for e in lst
+    ]
+
+out = {'by_key': by_key, 'by_lang': out_by_lang, 'by_url': by_url, 'slim': slim}
 out_path = os.path.join(ROOT, 'docs', '_data', 'posts_index.json')
 with open(out_path, 'w', encoding='utf-8') as fh:
     json.dump(out, fh, ensure_ascii=False, separators=(',', ':'))

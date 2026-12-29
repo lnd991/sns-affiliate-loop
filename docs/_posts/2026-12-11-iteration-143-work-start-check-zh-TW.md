@@ -31,7 +31,7 @@ affiliate_advertiser: "Amazon"
 
 ## 電源與充電的確認
 
-先確認[電源相關部分](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-083-home-office-power)。筆記型電腦不只查看電池剩餘電量，也要確認充電線是否確實連接。桌上型電腦或螢幕不只確認是否顯示，也要查看線材是否卡在桌腳或抽屜。容易發熱的設備，也一併確認進氣口周圍是否放了物品。電源相關的檢查也整理在[電源與插座的確認](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-083-home-office-power/)。
+先確認[電源相關部分](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-083-home-office-power/)。筆記型電腦不只查看電池剩餘電量，也要確認充電線是否確實連接。桌上型電腦或螢幕不只確認是否顯示，也要查看線材是否卡在桌腳或抽屜。容易發熱的設備，也一併確認進氣口周圍是否放了物品。電源相關的檢查也整理在[電源與插座的確認](/sns-affiliate-loop/zh-tw/2026/12/09/iteration-083-home-office-power/)。
 
 ## 通訊與工具的確認
 

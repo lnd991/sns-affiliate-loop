@@ -5,7 +5,7 @@ description: "Kada mutum ya tsara keyboard tray, wajen za a tsara, waje, saukari
 category: desk
 translation_key: keyboard-tray-checklist
 lang: ha
-permalink: /ha/2026-12-11/keyboard-tray-checklist/
+permalink: /ha/2026/12/11/keyboard-tray-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-225.svg
 affiliate: true

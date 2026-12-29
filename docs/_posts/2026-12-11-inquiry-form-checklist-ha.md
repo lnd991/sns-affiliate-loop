@@ -5,7 +5,7 @@ description: "問い合わせフォームを使用する際の確認事項を整
 category: desk
 translation_key: inquiry-form-checklist
 lang: ha
-permalink: /ha/2026-12-11/inquiry-form-checklist/
+permalink: /ha/2026/12/11/inquiry-form-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-172.svg
 affiliate: true

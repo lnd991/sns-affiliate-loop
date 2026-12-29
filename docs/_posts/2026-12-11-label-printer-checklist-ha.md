@@ -5,7 +5,7 @@ description: "Kada mutum ya tsara label printer, abin da za iya samun, yadda tap
 category: desk
 translation_key: label-printer-checklist
 lang: ha
-permalink: /ha/2026-12-11/label-printer-checklist/
+permalink: /ha/2026/12/11/label-printer-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-216.svg
 affiliate: true

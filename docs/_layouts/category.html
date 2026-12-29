@@ -29,11 +29,11 @@
   <meta name="twitter:image" content="{{ '/assets/img/og-default.jpg' | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
-  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{% if page_lang == "ja" %}{{ '/feed.xml' | relative_url }}{% else %}{{ lang_prefix | append: '/feed.xml' | relative_url }}{% endif %}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="describedby" type="text/plain" href="{{ lang_prefix | append: '/llms.txt' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261216">
-  {% comment %}カテゴリページは日本語のみのため、トップページ向け hreflang は出力しない{% endcomment %}
+  {% comment %}言語ごとの hreflang は language-head.html が静的ページとして処理する{% endcomment %}
   {% include language-head.html %}
   {% include analytics.html %}
   <script type="application/ld+json">
@@ -56,14 +56,14 @@
   {% assign remainder = cat_posts.size | modulo: display_limit %}
   {% if remainder > 0 %}{% assign total_pages = total_pages | plus: 1 %}{% endif %}
   {% if total_pages < 1 %}{% assign total_pages = 1 %}{% endif %}
-  <a class="skip-link" href="#main">本文へスキップ</a>
+  <a class="skip-link" href="#main">{{ ui.skip_to_content | default: "本文へスキップ" }}</a>
   <header class="site">
     <div class="inner">
-      <a class="brand" href="{{ site.baseurl }}/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
+      <a class="brand" href="{{ lang_prefix | append: '/' | relative_url }}"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="64" y2="64"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#brandGrad)"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M20 34a12 12 0 1 1 6 10"/><path d="M18 28v6h6"/></g></svg>{{ site.title }}</a>
       <nav>
-        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
-        <a href="{{ site.baseurl }}/privacy.html">プライバシー</a>
-        <a href="{{ '/en/' | relative_url }}" hreflang="en" data-loop-lang="en">English</a>
+        <a href="{{ lang_prefix | append: '/search.html' | relative_url }}">{{ ui.nav_search | default: "記事検索" }}</a>
+        <a href="{{ lang_prefix | append: '/privacy.html' | relative_url }}">{{ ui.nav_privacy | default: "プライバシー" }}</a>
+        {% include lang-switch.html %}
       </nav>
     </div>
   </header>
@@ -79,8 +79,8 @@
       <p>{{ page.description | default: default_category_description }}</p>
       <div class="site-stats" aria-label="カテゴリ状況">
         {% if page.index %}{% assign hero_count = lang_posts | size %}{% else %}{% assign hero_count = cat_posts | size %}{% endif %}
-        <div><strong>{{ hero_count }}</strong><span>記事</span></div>
-        <div><strong>{{ site.data.editorial.categories | size }}</strong><span>カテゴリ</span></div>
+        <div><strong>{{ hero_count }}</strong><span>{% if page_lang == "ja" %}記事{% else %}{{ ui.article_label | default: "articles" }}{% endif %}</span></div>
+        <div><strong>{{ site.data.editorial.categories | size }}</strong><span>{% if page_lang == "ja" %}カテゴリ{% else %}{% if page_lang == "en" %}categories{% else %}{{ ui.article_label | default: "categories" }}{% endif %}{% endif %}</span></div>
       </div>
       {% if page.hero_image %}
       <img class="category-hero-img" src="{{ page.hero_image | relative_url }}" alt="" width="1200" height="360">
@@ -88,13 +88,22 @@
     </div>
 
     <nav class="topic-filter fade-in" aria-label="記事カテゴリー">
-      <a href="{{ site.baseurl }}{{ lang_prefix }}/">{% if page_lang == "ja" %}すべて{% else %}All{% endif %} <span>{{ lang_posts | size }}</span></a>
+      <a href="{{ lang_prefix | append: '/' | relative_url }}">{% if page_lang == "ja" %}すべて{% else %}All{% endif %} <span>{{ lang_posts | size }}</span></a>
       {% for category in site.data.editorial.categories %}
       {% unless category.legacy %}
       {% assign cat_label = category.label %}
       {% for ui_cat in ui.categories %}{% if ui_cat.key == category.key %}{% assign cat_label = ui_cat.label %}{% endif %}{% endfor %}
       {% assign cat_count = lang_posts | where: "category", category.key | size %}
-      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ site.baseurl }}{{ lang_prefix }}/categories/{{ category.key }}/">{{ cat_label }} <span>{{ cat_count }}</span></a>
+      {% comment %}相手言語にカテゴリーページが実在し記事が1本以上のときだけリンクする（なければトップへ）{% endcomment %}
+      {% assign cat_page_url = lang_prefix | append: '/categories/' | append: category.key | append: '/' %}
+      {% assign cat_page_exists = false %}
+      {% assign cat_page_obj = site.pages | where: "url", cat_page_url | first %}
+      {% if cat_page_obj and cat_count > 0 %}{% assign cat_page_exists = true %}{% endif %}
+      {% if cat_page_exists %}
+      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ cat_page_url | relative_url }}">{{ cat_label }} <span>{{ cat_count }}</span></a>
+      {% else %}
+      <a class="category-{{ category.key }} {% if category.key == cat_key %}active{% endif %}" href="{{ lang_prefix | append: '/' | relative_url }}" aria-disabled="true">{{ cat_label }} <span>{{ cat_count }}</span></a>
+      {% endif %}
       {% endunless %}
       {% endfor %}
     </nav>
@@ -103,7 +112,7 @@
     {% if page_lang == "ja" %}
     <p>全{{ lang_posts | size }}記事を{{ site.data.editorial.categories | size }}つのカテゴリーに分けています。カードから各カテゴリーの記事一覧へ移動できます。</p>
     {% else %}
-    <p>{{ lang_posts | size }} articles in {{ site.data.editorial.categories | size }} categories.</p>
+    <p>{{ lang_posts | size }} {% if page_lang == "en" %}articles in{% else %}{{ ui.article_label | default: "articles" }} /{% endif %} {{ site.data.editorial.categories | size }} {% if page_lang == "en" %}categories.{% else %}{{ ui.article_label | default: "categories" }}.{% endif %}</p>
     {% endif %}
     <ul class="category-index fade-in">
       {% for category in site.data.editorial.categories %}
@@ -111,13 +120,22 @@
       {% assign cat_label = category.label %}
       {% for ui_cat in ui.categories %}{% if ui_cat.key == category.key %}{% assign cat_label = ui_cat.label %}{% endif %}{% endfor %}
       {% assign cat_count = lang_posts | where: "category", category.key | size %}
+      {% assign cat_page_url = lang_prefix | append: '/categories/' | append: category.key | append: '/' %}
+      {% assign cat_page_obj = site.pages | where: "url", cat_page_url | first %}
+      {% assign cat_page_exists = false %}
+      {% if cat_page_obj and cat_count > 0 %}{% assign cat_page_exists = true %}{% endif %}
       <li class="category-index-card category-{{ category.key }}">
-        <a href="{{ site.baseurl }}{{ lang_prefix }}/categories/{{ category.key }}/">
+        {% if cat_page_exists %}
+        <a href="{{ cat_page_url | relative_url }}">
           <span class="category-index-label">{{ cat_label }}</span>
-          <span class="category-index-count">{{ cat_count }} 記事</span>
+          <span class="category-index-count">{{ cat_count }} {% if page_lang == "ja" %}記事{% else %}{{ ui.article_label | default: "articles" }}{% endif %}</span>
           {% if page_lang == "ja" %}<span class="category-index-desc">{{ category.description }}</span>{% endif %}
           <span class="category-index-more">{% if page_lang == "ja" %}記事を見る →{% else %}View articles →{% endif %}</span>
         </a>
+        {% else %}
+        <span class="category-index-label">{{ cat_label }}</span>
+        <span class="category-index-count">{{ cat_count }} {% if page_lang == "ja" %}記事{% else %}{{ ui.article_label | default: "articles" }}{% endif %}</span>
+        {% endif %}
       </li>
       {% endunless %}
       {% endfor %}
@@ -126,7 +144,7 @@
     {% if page_lang == "ja" %}
     <p>「{{ page.title }}」の日本語記事 {{ cat_posts | size }} 件を新しい順に表示しています（1ページ {{ display_limit }} 件）。下部のページ送りで切り替えられます。<a href="{{ '/search.html' | relative_url }}?category={{ cat_key }}">キーワードで絞り込む</a></p>
     {% else %}
-    <p>{{ cat_posts | size }} articles in {{ page.title }}, newest first ({{ display_limit }} per page). Use the pagination below to browse.</p>
+    <p>{{ cat_posts | size }} {% if page_lang == "en" %}articles in{% else %}{{ ui.article_label | default: "articles" }} /{% endif %} {{ page.title }}{% if page_lang == "en" %}, newest first ({{ display_limit }} per page). Use the pagination below to browse.{% endif %}</p>
     {% endif %}
 
     {% if cat_key == "ai" and page_lang == "ja" %}
@@ -135,15 +153,15 @@
 
     <ul class="post-list fade-in" id="category-posts" tabindex="-1">
       {% for post in cat_posts %}
-      {% include post-card.html post=post %}
+      {% include post-card.html post=post ui=ui %}
       {% endfor %}
 
       <!-- A8広告は記事一覧の外側に「広告」ラベル付きで表示する。追加・変更時は ADS.md を更新する。 -->
     </ul>
 
     {% assign ad_variant = cat_posts.size | modulo: 7 %}
-    <aside class="inline-sponsor" aria-label="広告">
-      <span class="sponsor-kicker">広告</span>
+    <aside class="inline-sponsor" aria-label="{{ ui.ad_label | default: '広告' }}">
+      <span class="sponsor-kicker">{{ ui.ad_label | default: '広告' }}</span>
       {% case ad_variant %}
         {% when 1 %}{% include sponsor-unit.html variant="dx" %}
         {% when 2 %}{% include sponsor-unit.html variant="fhv" %}
@@ -156,8 +174,8 @@
     </aside>
 
     {% if total_pages > 1 %}
-    <nav class="pagination" id="category-pagination" aria-label="記事ページ">
-      <a class="pagination-prev pagination-disabled" id="category-page-prev" href="{{ page.url | relative_url }}" rel="prev" aria-disabled="true">← 前のページ</a>
+    <nav class="pagination" id="category-pagination" aria-label="{% if page_lang == "ja" %}記事ページ{% else %}Pages{% endif %}">
+      <a class="pagination-prev pagination-disabled" id="category-page-prev" href="{{ page.url | relative_url }}" rel="prev" aria-disabled="true">← {% if page_lang == "ja" %}前のページ{% else %}Prev{% endif %}</a>
       <span class="pagination-pages" id="category-page-numbers">
         {% assign current_page = 1 %}
         {% assign window_start = current_page | minus: 2 %}
@@ -184,7 +202,7 @@
         {% endif %}
       </span>
       <span class="visually-hidden" id="category-page-status" aria-live="polite"></span>
-      <a class="pagination-next" id="category-page-next" href="{{ page.url | relative_url }}?page=2" rel="next">次のページ →</a>
+      <a class="pagination-next" id="category-page-next" href="{{ page.url | relative_url }}?page=2" rel="next">{% if page_lang == "ja" %}次のページ{% else %}Next{% endif %} →</a>
     </nav>
     {% endif %}
     {% endif %}
@@ -193,15 +211,15 @@
   <footer class="site">
     <div class="inner">
       <p class="footer-brand">{{ site.title }}</p>
-      <nav class="footer-nav" aria-label="フッターメニュー">
-        <a href="{{ site.baseurl }}/">記事一覧</a>
-        <a href="{{ '/categories/' | relative_url }}">カテゴリー一覧</a>
-        <a href="{{ '/guide.html' | relative_url }}">ガイド</a>
-        <a href="{{ '/search.html' | relative_url }}">記事検索</a>
-        <a href="{{ '/about.html' | relative_url }}">運営者情報</a>
-        <a href="{{ site.baseurl }}/privacy.html">プライバシーポリシー</a>
+      <nav class="footer-nav" aria-label="{{ ui.footer_menu_aria | default: 'フッターメニュー' }}">
+        <a href="{{ lang_prefix | append: '/' | relative_url }}">{% if page_lang == "ja" %}記事一覧{% else %}{{ ui.nav_articles | default: "Articles" }}{% endif %}</a>
+        <a href="{{ lang_prefix | append: '/categories/' | relative_url }}">{% if page_lang == "ja" %}カテゴリー一覧{% else %}Categories{% endif %}</a>
+        <a href="{{ lang_prefix | append: '/guide.html' | relative_url }}">{% if page_lang == "ja" %}ガイド{% else %}{{ ui.nav_guide | default: "Guide" }}{% endif %}</a>
+        <a href="{{ lang_prefix | append: '/search.html' | relative_url }}">{{ ui.nav_search | default: "記事検索" }}</a>
+        <a href="{{ lang_prefix | append: '/about.html' | relative_url }}">{% if page_lang == "ja" %}運営者情報{% else %}{{ ui.nav_about | default: "About" }}{% endif %}</a>
+        <a href="{{ lang_prefix | append: '/privacy.html' | relative_url }}">{{ ui.nav_privacy | default: "プライバシーポリシー" }}</a>
         <a href="https://www.youtube.com/channel/UCkozCGxJ4StE4i7aso8ua-Q" target="_blank" rel="noopener">YouTube</a>
-        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+        <a href="{% if page_lang == "ja" %}/feed.xml{% else %}{{ lang_prefix | append: '/feed.xml' | relative_url }}{% endif %}">RSS</a>
       </nav>
     </div>
   </footer>

@@ -5,7 +5,7 @@ description: "撰写通知信之前要确认的内容：通知事项的范围、
 category: business
 translation_key: notice-letter-checklist
 lang: zh-CN
-permalink: /zh-cn/2026-12-11/notice-letter-checklist/
+permalink: /zh-cn/2026/12/11/notice-letter-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-415.svg
 affiliate: true

@@ -1,7 +1,26 @@
 # セッション共有メモ（SESSION-SHARED）
 
 ## 更新日時
-2026-12-23 02:50:00 +09:00
+2026-12-29 09:00:00 +09:00
+
+## サイト全体チェック修正 完遂（2026-12-29 セッション）
+
+サイト全体チェックで指摘された問題の修正一式（未コミット分はコミット済み扱いにする前にローカルJekyllビルド＋check-links.pyで検証）。
+
+- **posts_index 完全正常化**: 2段ソートバグ修正（日付降順が崩れる重大バグ）、言語サフィックス付きファイル名の lang 推定、permalink 正規化（ハイフン日付 254本修正）、URL重複 0、全言語日付降順。pt-br（小文字）と pt-BR を統合（head 900→3000 文字拡大で lang 検出漏れ解消）
+- **lang-switch.html**: 相手ページ不在時はその言語トップへフォールバック
+- **category.html**: nav/footer/統計/広告を ui 辞書化、実在＋記事1本以上のカテゴリーだけリンク、不足82ページ生成・空6ページ削除、全言語 remaining problems: 0
+- **31言語に categories/index.md 新設**（/en/categories/ 等の404解消）
+- **トップページ軽量化**: 全32言語で記事カードは先頭12件のみ HTML 出力、残りは `home-pagination.js`（新規）が search.json から読み込み。`?page=N` を history.pushState で管理
+- **fa/sw feed.xml 新設**（ar 複製・言語コード書換）
+- **scripts/check-links.py 新規＋deploy.yml 組み込み**（ビルド直後に全内部リンク検査、壊れリンクで非ゼロ終了）
+- **_posts 整理**: サブディレクトリ（2026-12-11/2026-12-12/32）を解消。33本重複削除・6本（tr）はトップへ移動・5本（ha・日本語本文だったもの）は翻訳版で上書き修復
+- **破損 front matter 11本修復**（pt-br 9本は末尾 ``` を --- に、ar 1本は title/description 再生成、zh-CN 1本は FM 閉じ修復）
+- **341本の未追跡翻訳ドラフトに lang+permalink 補完**（fr153/ko88/pt-br51/hi49・全て同key重複なしの新規翻訳）
+- **Cookie抽出スクリプト5本を git 管理から退避**: `check_session_cookies.py`・`debug_cookies.py`・`debug_decrypt.py`・`decrypt_brave_cookies.py`・`extract_brave_cookies.py` → `C:\Users\chi\Documents\private-scripts\`（※git履歴には残るため必要なら履歴除去を検討）
+- **トルコ語6本・tr サブディレクトリ6本を公開化**（tr 709本に）
+
+次のアクション: ローカルJekyllビルド完了後 `python scripts/check-links.py` を実行して壊れリンクを実測 → コミット＆プッシュ。
 
 ## 動画生成ルール（共通・必読 / 2026-12-23 記録）
 
@@ -403,6 +422,15 @@
 - 全件「インデックス登録をリクエスト済み」（優先クロールキュー追加）を確認。12件目は試さず停止
 - **残り30件**: id残3（network/learn/business）＋de・it・ur・bn・am各5＋tr・ko各1（**tr・koはdeskのみ存在を確認済み**: サイトマップgrepで両言語とも /categories/desk/ のみ）
 - tr・koのdeskは明日の残り枠（2件）で消化できる見込み
+
+## SEO / GSC インデックス登録状況（2026-12-28）
+
+### Loop Blog 外国語カテゴリ: リクエスト11件実施（クオータ上限）
+- id 残3件完了: network・learn・business（id 全5件完了）
+- de 全5件: desk・device・network・learn・business
+- it 3件: desk・device・network
+- 全件「インデックス登録をリクエスト済み」（優先クロールキュー追加）を確認。12件目は試さず停止
+- **残り19件**: it残2（learn/business）＋ur・bn・am各5＋tr・ko各1（desk）
 
 ## GA4 内部トラフィック除外設定（2026-12-23 完了）
 

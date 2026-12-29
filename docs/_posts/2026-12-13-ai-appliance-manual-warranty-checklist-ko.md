@@ -7,7 +7,7 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-50171-ai-appliance-manual-warranty-checklist.svg"
 translation_key: "ai-appliance-manual-warranty-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-appliance-manual-warranty-checklist/"
+permalink: "/ko/2026/12/13/ai-appliance-manual-warranty-checklist/"
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

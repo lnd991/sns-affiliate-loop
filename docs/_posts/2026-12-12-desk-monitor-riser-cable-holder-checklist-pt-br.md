@@ -1,0 +1,75 @@
+---
+layout: post
+title: "Confira antes de comprar um suporte de monitor que acomoda suporte de cabo embaixo"
+description: "Antes de colocar um suporte de cabo embaixo do suporte de monitor, organize a confirmação dos 6 pontos: dimensões do suporte, número e espessura dos cabos que podem ser segurados, método de fixação, peso suportado, tamanho do monitor e da mesa e preço incluindo frete, comparando com medidas reais e indicações do produto."
+category: desk
+lang: pt-BR
+permalink: /pt-br/2026/12/12/desk-monitor-riser-cable-holder-checklist/
+date: 2026-12-12 00:00:00 +0900
+image: /assets/img/post-50044-desk-monitor-riser-cable-holder-checklist.svg
+translation_key: desk-monitor-riser-cable-holder-checklist
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E5%258F%258E%25E7%25B4%258D%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+---
+
+Colocar um suporte de cabo embaixo do suporte de monitor permite agrupar cabos de energia, cabos de vídeo e fiação sobrando, usando amplamente a superfície da mesa. No entanto, apenas "coube" não é suficiente. O suporte comporta vários cabos, o adaptador AC aquece e o peso do monitor recai sobre o suporte. Antes de comprar, meça os cabos, o monitor e as dimensões da mesa que você tem, e compare com as indicações do produto para reduzir o retrabalho após a chegada. A escolha do suporte que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() para diferenças com o tipo bandeja confira [Confira antes de comprar uma bandeja de cabos para monitor]() e para fixar com clipe confira [Confira antes de comprar um suporte de monitor que acomoda clipe de cabo embaixo]() também são úteis.
+
+## Itens a conferir antes da introdução
+
+Decida os cabos a colocar embaixo e o peso do monitor, e verifique os 6 itens a seguir.
+
+| Item a conferir | O que conferir |
+| --- | --- |
+| Dimensões do suporte | Se as dimensões externas cabem entre as pernas do suporte, se as dimensões internas comportam o cabo agrupado e o adaptador, e se a altura da abertura é suficiente para o plugue conectado |
+| Número e espessura que podem ser segurados | Se a base do conector do cabo mais grosso cabe na faixa de diâmetro de cabo suportada, e se o número previsto pode ser segurado ao mesmo tempo |
+| Método de fixação | Se é adesivo, parafuso ou ímã. Se o material da superfície de colagem, a marca ao remover e se o suporte não é danificado foram confirmados |
+| Peso suportado | Se a indicação do suporte se refere ao limite de peso (tampa ou todo) foi lida, e se foi comparada com o total do monitor e do conteúdo do suporte |
+| Tamanho | Se a base cabe na tampa, se a altura da tela corresponde à altura dos olhos e se o espaço à frente do teclado não fica muito estreito por colocar o suporte |
+| Preço | Se o valor total incluindo preço do produto, frete, fita adesiva sobressalente ou abraçadeira de cabo, e o valor ao comprar o suporte separadamente, pode ser sabido |
+
+## As dimensões do suporte são vistas pelas "dimensões internas" e "abertura"
+
+As dimensões externas são usadas para julgar se cabe entre as pernas do suporte, e as dimensões internas para julgar se o grupo de cabos e o adaptador cabem. O que é fácil de esquecer é a altura da abertura. Ao conectar o plugue, a altura aumenta apenas pela parte de resina do conector e pela base do cabo. Meça o espaço da borda do suporte até a parte de trás da tampa e confirme se o plugue mais alto não encosta. Se quiser inserir e remover pela frente, meça também a abertura da frente.
+
+## O número e a espessura que podem ser segurados são decididos pelo "cabo mais grosso"
+
+A espessura do cabo deve ser medida com uma régua ou paquímetro pelo diâmetro externo da cobertura, não apenas pela aparência. A base do conector é mais grossa que a cobertura e fica dura ao dobrar, então o julgamento de se passa deve ser baseado na base. Leia e distinga se o diâmetro suportado indicado no produto é "por cabo" ou "total do grupo". Entre energia, vídeo e USB, os cabos trocados frequentemente podem ficar de fora para facilitar o manuseio. Encher à força danifica a cobertura ou faz o cabo quebrar na base.
+
+## O método de fixação é confirmado pela "superfície de colagem" e "ao remover"
+
+O tipo adesivo adere de forma diferente em superfícies de madeira, pintura ou ásperas. Antes de colar, limpe com um pano seco e pressione até que a fita se adapte. A parte de baixo do suporte acumula calor facilmente, então evite locais perto do adaptador de energia ou onde está quente ao tocar. Confira também a marca de cola ao remover e o método de limpeza. Se o suporte permitir parafusos, decida com antecedência se é permitido fazer furos e se não afeta a garantia. No tipo magnético, confirme se o material do suporte atrai ímãs.
+
+## O peso suportado deve ser considerado separadamente para o suporte e o suporte de cabo
+
+O peso suportado do suporte de monitor pode se referir ao monitor sobre a tampa, ao todo ou à bandeja incluída, e as unidades kg ou lb devem ser alinhadas para leitura. Colocar um protetor contra surtos ou adaptador no suporte de cabo faz com que esse peso recaia tanto no suporte de cabo quanto no suporte. Some o total do monitor, base, suporte de cabo e conteúdo, deixando uma margem acima do limite. Exceder leva a problemas como afundar, soltar ou empenar a tampa.
+
+## O tamanho é decidido pelo monitor e pela mesa
+
+A altura do suporte deve ser escolhida dentro do intervalo onde a borda superior da tela fica abaixo da altura dos olhos. A OSHA recomenda que o centro da tela fique 15-20 graus abaixo da altura dos olhos como referência. Elevar demais faz com que a postura levante o pescoço. Meça também se a base cabe na tampa, se a largura do suporte não sobressai da mesa e se o espaço à frente do teclado não fica muito estreito por colocar o suporte de cabo. Se o espaço entre as pernas for mais estreito que a largura do suporte de cabo, não pode ser colocado.
+
+## Preço
+
+Compare pelo valor total incluindo frete, impostos, acessórios, cabos de extensão ou abraçadeiras de cabo vendidas separadamente, e confirme também as condições de devolução.
+
+## Confirmação após a instalação
+
+- Coloque o monitor e verifique se não balança ao pressionar
+- O suporte ou a fita não estão flutuando ou amolecidos pelo calor
+- Os cabos não estão esticados ou quebrados na base
+- O cabo que deseja trocar fica ao alcance da mão
+- A altura da tela corresponde à altura dos olhos
+
+## Resumo
+
+- O suporte deve ser medido pelas dimensões externas e internas, além da altura da abertura com o plugue conectado
+- O número e a espessura devem ser julgados pela base do cabo mais grosso, lendo e distinguindo se a indicação é por cabo ou total do grupo
+- O método de fixação deve ser confirmado pela superfície de colagem, calor e marca ao remover, e o furo de parafuso deve ser verificado quanto ao impacto na garantia
+- O peso suportado deve ser deixado com margem pelo total do monitor, base, suporte e conteúdo
+- O preço deve ser comparado pelo valor total incluindo frete e acessórios
+
+## Referências
+
+- Ministério da Saúde, Trabalho e Previdência "Diretrizes para Promoção da Introdução e Implementação Adequadas do Teletrabalho": [página](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (verificado em: 2026-12-13)
+- Organização Nacional de Avaliação de Tecnologia de Produtos (NITE) "Segurança de produtos": [página](https://www.nite.go.jp/jiko/index.html) (verificado em: 2026-12-13)
+- Administração de Segurança e Saúde Ocupacional dos EUA (OSHA) "Computer Workstations eTool: Monitors": [página](https://www.osha.gov/etools/computer-workstations/components/monitors) (verificado em: 2026-12-13)

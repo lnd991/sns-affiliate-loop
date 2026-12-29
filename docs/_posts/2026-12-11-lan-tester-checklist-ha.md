@@ -5,7 +5,7 @@ description: "Kada mutum ya tsara LAN tester, abin da za iya tabbatar da yadda a
 category: network
 translation_key: lan-tester-checklist
 lang: ha
-permalink: /ha/2026-12-11/lan-tester-checklist/
+permalink: /ha/2026/12/11/lan-tester-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-257.svg
 affiliate: true

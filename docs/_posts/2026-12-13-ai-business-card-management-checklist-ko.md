@@ -5,7 +5,7 @@ description: "AI로 명함을 전자화하여 연락처를 관리할 때 목적,
 category: "ai"
 translation_key: "ai-business-card-management-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-business-card-management-checklist/"
+permalink: "/ko/2026/12/13/ai-business-card-management-checklist/"
 date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1402.svg"
 affiliate: true

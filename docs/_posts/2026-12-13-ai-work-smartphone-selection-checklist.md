@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ai-work-smartphone-selection-checklist"
+title: "仕事用スマホの選び方 — AIに任せる判断と渡さない情報の確認"
 description: "仕事用のスマホを選ぶために、使う場面、仕事と私用を分けるか、OS と更新、容量、バッテリー、カメラと音声、セキュリティ、料金、家族と使う場合、AIに頼めること、AIに渡さない情報、半年ごとの見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900

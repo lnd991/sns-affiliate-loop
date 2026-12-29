@@ -5,7 +5,7 @@ description: "Kabla ya kuingiza karatasi ya kerafti, vitu vinazokamba, uzito wa 
 category: desk
 translation_key: kraft-paper-checklist
 lang: sw
-permalink: /sw/2026/12-11/kraft-paper-checklist/
+permalink: /sw/2026/12/11/kraft-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-375.svg
 affiliate: true

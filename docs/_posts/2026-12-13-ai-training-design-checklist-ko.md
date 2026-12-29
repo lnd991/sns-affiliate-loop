@@ -5,7 +5,7 @@ description: "사내 연수를 AI로 설계할 때 목적, 대상자, 학습 목
 category: "ai"
 translation_key: "ai-training-design-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-training-design-checklist/"
+permalink: "/ko/2026/12/13/ai-training-design-checklist/"
 date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-9087.svg"
 affiliate: true
@@ -87,7 +87,7 @@ AI는 연수의 구성안이나 연습 문제 초안에 도움이 되지만, 현
 - 그림에만 의존하지 않는다
 - 읽어주기에 대응한다
 - 수화나 자막이 필요한가
-- 자세한 내용은 [AI로 접근성을 확인하는 체크리스트](/sns-affiliate-loop/ko/2026-12-13-ai-accessibility-work-checklist/)
+- 자세한 내용은 [AI로 접근성을 확인하는 체크리스트](/sns-affiliate-loop/ko/2026/12/13/ai-accessibility-work-checklist/)
 
 ## 10. 실시하고 회고한다
 

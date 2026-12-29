@@ -3,6 +3,8 @@ layout: post
 title: "Untuk warga asing yang tidak serasi dengan budaya syarikat Jepun — Pilihan memperoleh pendapatan dari rumah tanpa terikat pada organisasi"
 description: "Untuk warga asing yang tidak serasi dengan budaya senioriti, nemawashi, mesyuarat dan majlis makan minum, kami menyusun pilihan untuk memperoleh pendapatan dari rumah tanpa terikat pada organisasi. Merangkum perbandingan 4 model, langkah bermula dengan 50,000-100,000 yen sebulan, dan tip praktikal untuk mengelakkan budaya tersebut."
 category: learn
+lang: ms
+permalink: /ms/2026/12/20/foreigner-remote-work-guide-overview/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60491.svg
 translation_key: foreigner-remote-work-guide-overview

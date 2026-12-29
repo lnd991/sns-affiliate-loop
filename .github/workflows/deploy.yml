@@ -55,6 +55,9 @@ jobs:
           source: ./docs
           destination: ./_site
 
+      - name: Check internal links
+        run: python scripts/check-links.py
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

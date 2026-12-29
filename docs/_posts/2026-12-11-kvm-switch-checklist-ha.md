@@ -5,7 +5,7 @@ description: "Kada mutum ya tsara KVM switch, abin da za a tsara, yadda ake tsar
 category: device
 translation_key: kvm-switch-checklist
 lang: ha
-permalink: /ha/2026-12-11/kvm-switch-checklist/
+permalink: /ha/2026/12/11/kvm-switch-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-248.svg
 affiliate: true

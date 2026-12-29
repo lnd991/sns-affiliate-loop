@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ai-desk-mat-selection-checklist"
+title: "デスクマットの選び方 — AIに任せる確認と自分で決める項目"
 description: "机と床を守りながら作業しやすくするために、デスクマットの用途、大きさ、素材、滑り止め、掃除、椅子のキャスター、冬の寒さ、配線との関係、AIに頼めること、AIに渡さない情報、1か月後の見直しをまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900

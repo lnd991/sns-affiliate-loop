@@ -5,7 +5,7 @@ description: "Kada mutum ya tsara LAN cable, abin da za a tsara, saukarin dumi, 
 category: device
 translation_key: lan-cable-checklist
 lang: ha
-permalink: /ha/2026-12-11/lan-cable-checklist/
+permalink: /ha/2026/12/11/lan-cable-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-205.svg
 affiliate: true

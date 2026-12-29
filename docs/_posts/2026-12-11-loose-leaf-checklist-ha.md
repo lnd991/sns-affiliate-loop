@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "ルーズリーフの導入前確認 — 穴の間隔ととじ具の組み合わせ"
-description: "ルーズリーフを導入する前に、穴の間隔、紙の大きさ、とじ具との組み合わせ、書く内容の範囲、差し替える順番、料金条件を確認する手順を整理します。"
+title: "Tsarin shiryar da loose leaf kafin za a iya ɗauka — saukarin dumi da yadda ake tsara"
+description: "Kada mutum ya tsara loose leaf, saukarin dumi, dumi da buƙata, da yadda ake tsara, da sharhi na kuɗi za a iya tabbatar da."
 category: learn
 translation_key: loose-leaf-checklist
 lang: ha
@@ -13,43 +13,30 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
+Idan mutum yi aiki da notebook, loose leaf zai iya amfani da. Kada mutum ya tsara, saukarin dumi da yadda ake tsara za a iya tabbatar da kyau ne. Yadda ake yiwa da [ノートの導入前確認] da wajen za a yiwa da [ボールペンの導入前確認] za a iya tambayoda.
+
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-、。、。[](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、[](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)。
+## Abubuwan da za a tabbatar kafin saya
 
-## 
+Kafin saya, abubuwan shafuka daga hanyoyin za a tabbatar.
 
-、。
-
-| | |
+| Abubuwa | Hanya za a tabbatar |
 | --- | --- |
-| | 、 |
-| | A5B5、 |
-| | |
-| | 1 |
-| | |
-| | 、 |
+| Saukarin dumi | Saukarin dumi da buƙata da a sha? |
+| Dumi da buƙata | Dumi da buƙata da buƙata da a sha? |
+| Yadda ake tsara | Yadda ake tsara da a sha? |
+| Yadda ake yiwa | Yadda ake yiwa da a sha? |
+| Yadda ake tsara | Yadda ake tsara da a sha? |
+| Sharhi na kuɗi | Yadda ake nuna kuɗi da motacin kuɗin da ya biya da kyau su sa? |
 
-## 
+## Bayan ajiye
 
-、。、。、1。
+Idan mutum ya tsara loose leaf, saukarin dumi da yadda ake tsara za a iya tabbatar da.
 
-## 
-
-- 、、、、
-- 
-- 、
-
-。
-
-## 
-
-- 「」: [](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (: 2026-12-11)
-- 「」: [](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (: 2026-12-11)
-
-Slug: loose-leaf-checklist
+Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 ## Manazarta
-- 消費者庁「景品表示法等」: [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)
 
+- Consumer Affairs Agency "Fair Labeling Act": [Shafi](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (ranar tabbatarwa: 2026-12-11)
+- Waziri of Labor "Telework Guidelines": [Shafi](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (ranar tabbatarwa: 2026-12-11)

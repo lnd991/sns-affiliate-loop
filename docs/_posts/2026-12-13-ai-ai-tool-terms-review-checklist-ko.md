@@ -7,7 +7,7 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-50170-ai-ai-tool-terms-review-checklist.svg"
 translation_key: "ai-ai-tool-terms-review-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-ai-tool-terms-review-checklist/"
+permalink: "/ko/2026/12/13/ai-ai-tool-terms-review-checklist/"
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=ai%20ai%20tool%20terms%20review&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
@@ -60,7 +60,7 @@ AI 도구는 편리하지만, 입력한 문장이나 이미지가 어떻게 취�
 - 해지 방법
 - 환불
 - 요금 변경
-- 자세한 내용은 [AI로 AI 도구의 요금과 계약을 관리하는 체크리스트](/sns-affiliate-loop/ko/2026-12-13-ai-tool-cost-management-checklist/)
+- 자세한 내용은 [AI로 AI 도구의 요금과 계약을 관리하는 체크리스트](/sns-affiliate-loop/ko/2026/12/13/ai-tool-cost-management-checklist/)
 
 ## 6. 계정과 보안
 

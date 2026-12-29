@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ai-work-pc-slowness-troubleshooting-checklist"
+title: "仕事用PCが遅いときの対処 — AIに任せる切り分けと確認項目"
 description: "パソコンの動作が遅いときに、最近の変化、同時に開いているアプリ、空き容量、更新、ブラウザのタブ、起動時に動くソフト、熱と電源、ウイルスの疑い、AIに頼めること、AIに渡さない情報をまとめます。"
 category: ai
 date: 2026-12-13 00:00:00 +0900

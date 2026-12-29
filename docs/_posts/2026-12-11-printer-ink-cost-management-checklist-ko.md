@@ -7,7 +7,7 @@ description: "     ,     , , ,     ."
 category: "business"
 translation_key: "printer-ink-cost-management-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-11/printer-ink-cost-management-checklist/"
+permalink: /ko/2026/12/11/printer-ink-cost-management-checklist/
 date: "2026-12-11 00:00:00 +0900"
 image: "/assets/img/post-148.svg"
 affiliate: true

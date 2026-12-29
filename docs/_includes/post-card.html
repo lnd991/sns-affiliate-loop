@@ -1,8 +1,12 @@
 {% assign card_post = include.post %}
+{% assign card_ui = include.ui | default: site.data.ui[card_post.lang] | default: site.data.ui.ja %}
 {% assign card_topic = card_post.category | default: site.data.editorial.default_category %}
 {% assign card_minutes = card_post.minutes | default: 1 %}
 {% assign card_topic_label = card_topic %}
 {% for card_category in site.data.editorial.categories %}
+  {% if card_category.key == card_topic %}{% assign card_topic_label = card_category.label %}{% break %}{% endif %}
+{% endfor %}
+{% for card_category in card_ui.categories %}
   {% if card_category.key == card_topic %}{% assign card_topic_label = card_category.label %}{% break %}{% endif %}
 {% endfor %}
 <li class="post-card category-{{ card_topic }}">
@@ -20,7 +24,7 @@
       <div class="card-meta">
         <time datetime="{{ card_post.date | date_to_xmlschema }}">{{ card_post.date | date: "%Y-%m-%d" }}</time>
         <span aria-hidden="true">·</span>
-        <span>{{ card_minutes }}分</span>
+        <span>{{ card_minutes }}{{ card_ui.reading_suffix | default: "分" }}</span>
       </div>
     </div>
   </a>

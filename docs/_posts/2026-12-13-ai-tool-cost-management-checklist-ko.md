@@ -5,7 +5,7 @@ description: "사용 중인 AI 도구의 요금과 계약을 관리하기 위해
 category: "ai"
 translation_key: "ai-tool-cost-management-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-tool-cost-management-checklist/"
+permalink: "/ko/2026/12/13/ai-tool-cost-management-checklist/"
 date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-9085.svg"
 affiliate: true
@@ -100,7 +100,7 @@ AI 도구는 무료로 시험해 봐도 계속 사용하면 요금이 늘어납�
 - 연 1회: 도구 전체
 - 재검토 결과를 기록한다
 
-관련 기사로 [AI로 AI 도구 이용약관을 확인하는 체크리스트](/sns-affiliate-loop/ko/2026-12-13-ai-ai-tool-terms-review-checklist/), [AI 도구의 요금 개정이 도착했을 때의 재검토 절차](/sns-affiliate-loop/2026/12/15/iteration-182-ai-price-review/)도 함께 확인할 수 있습니다.
+관련 기사로 [AI로 AI 도구 이용약관을 확인하는 체크리스트](/sns-affiliate-loop/ko/2026/12/13/ai-ai-tool-terms-review-checklist/), [AI 도구의 요금 개정이 도착했을 때의 재검토 절차](/sns-affiliate-loop/2026/12/15/iteration-182-ai-price-review/)도 함께 확인할 수 있습니다.
 
 ## 정리
 

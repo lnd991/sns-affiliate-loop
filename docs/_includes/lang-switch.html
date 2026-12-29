@@ -2,12 +2,12 @@
 Server-side language switcher for static pages (guide/about/privacy/
 search/index under each language prefix, and the Japanese root pages).
 Renders one link per published language (locales.yml `published: true`),
-pointing to the same page in that language when available, otherwise to
-that language's home. Mirrors the switcher in post.html and the hreflang
-alternates emitted by language-head.html. language.js collapses these
-links into a dropdown; because every published language is already
-present, completeSwitcher has nothing left to add (and the links work
-without JavaScript).
+pointing to the same page in that language when it exists, otherwise to
+that language's home page (fallback) so the link never 404s. Mirrors the
+switcher in post.html and the hreflang alternates emitted by
+language-head.html. language.js collapses these links into a dropdown;
+because every published language is already present, completeSwitcher has
+nothing left to add (and the links work without JavaScript).
 {% endcomment %}
 {% assign current_lang = page.lang | default: site.lang | default: "ja" %}
 {% assign static_path = page.url | split: "?" | first %}
@@ -33,6 +33,23 @@ without JavaScript).
     {% else %}
       {% assign target_url = static_path | prepend: loc_lower | prepend: "/" %}
     {% endif %}
+    {% comment %}
+      相手ページがその言語に存在する場合だけ同じページへ張り、
+      存在しない場合は 404 にならないようその言語のトップへフォールバックする。
+    {% endcomment %}
+    {% assign target_page = site.pages | where: "url", target_url | first %}
+    {% unless target_page %}
+      {% assign alt_url = target_url | append: "index.html" %}
+      {% assign target_page = site.pages | where: "url", alt_url | first %}
+      {% if target_page %}{% assign target_url = alt_url %}{% endif %}
+    {% endunless %}
+    {% unless target_page %}
+      {% if loc.code == "ja" %}
+        {% assign target_url = "/" %}
+      {% else %}
+        {% assign target_url = loc_lower | prepend: "/" | append: "/" %}
+      {% endif %}
+    {% endunless %}
     <a href="{{ target_url | relative_url }}" hreflang="{{ loc.code }}" data-loop-lang="{{ loc.code }}">{{ loc.label }}</a>
   {% endif %}
 {% endfor %}

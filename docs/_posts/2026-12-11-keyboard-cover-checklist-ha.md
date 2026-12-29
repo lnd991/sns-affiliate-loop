@@ -5,7 +5,7 @@ description: "Kada mutum ya tsara keyboard cover, saukarin dumi, yadda ake tsara
 category: desk
 translation_key: keyboard-cover-checklist
 lang: ha
-permalink: /ha/2026-12-11/keyboard-cover-checklist/
+permalink: /ha/2026/12/11/keyboard-cover-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-230.svg
 affiliate: true

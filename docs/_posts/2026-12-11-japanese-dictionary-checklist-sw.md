@@ -5,7 +5,7 @@ description: "Kabla ya kuingiza kamusi ya Kijapani, maneno yanayotafutwa, njia y
 category: learn
 translation_key: japanese-dictionary-checklist
 lang: sw
-permalink: /sw/2026-12-11/japanese-dictionary-checklist/
+permalink: /sw/2026/12/11/japanese-dictionary-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-431.svg
 affiliate: true

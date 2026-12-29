@@ -7,7 +7,7 @@ date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1401.svg"
 translation_key: "ai-brand-name-trademark-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-brand-name-trademark-checklist/"
+permalink: "/ko/2026/12/13/ai-brand-name-trademark-checklist/"
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%85%AD%E6%B3%95&tag=loopbg-22"
 affiliate_advertiser: "Amazon"

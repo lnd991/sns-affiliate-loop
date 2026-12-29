@@ -5,7 +5,7 @@ description: "Kabla ya kuingiza karatasi ya mweupe, umbali wa macho, ukubwa wa k
 category: learn
 translation_key: graph-paper-checklist
 lang: sw
-permalink: /sw/2026-12-11/graph-paper-checklist/
+permalink: /sw/2026/12/11/graph-paper-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-373.svg
 affiliate: true

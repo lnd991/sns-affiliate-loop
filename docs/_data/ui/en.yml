@@ -41,6 +41,8 @@ categories:
     label: AI tools
   - key: market
     label: Market & Data
+  - key: apps
+    label: Handy apps
 
 glossary:
   - id: wabi_sabi

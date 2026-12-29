@@ -5,7 +5,7 @@ description: "AI로 사업 계획을 정리할 때 목적과 읽는 사람, AI�
 category: "ai"
 translation_key: "ai-business-plan-drafting-checklist"
 lang: "ko"
-permalink: "/ko/2026-12-13-ai-business-plan-drafting-checklist/"
+permalink: "/ko/2026/12/13/ai-business-plan-drafting-checklist/"
 date: "2026-12-13 00:00:00 +0900"
 image: "/assets/img/post-1403.svg"
 affiliate: true
