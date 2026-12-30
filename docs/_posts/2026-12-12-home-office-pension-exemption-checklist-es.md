@@ -9,8 +9,8 @@ translation_key: home-office-pension-exemption-checklist
 lang: es
 permalink: /es/2026/12/12/home-office-pension-exemption-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Los freelancers tienen ingresos que varían mes a mes, y puede haber momentos en los que sea difícil pagar las cuotas del seguro nacional de pensiones. La Organización Japonesa de Pensiones tiene un sistema de exención y un sistema de aplazamiento del pago para personas en dificultad económica. Sin embargo, la exención y el aplazamiento se reflejan de forma diferente en el monto de la pensión futura. Confirma primero la diferencia entre los sistemas.

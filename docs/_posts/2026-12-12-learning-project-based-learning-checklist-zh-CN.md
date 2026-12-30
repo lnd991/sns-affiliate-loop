@@ -4,7 +4,7 @@ title: "基于项目的学习开始前的确认事项"
 description: "开始基于项目的学习之前，按项目的选择、目标的确定、步骤的拆分、所需资源的准备、进度的确认、记录的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-project-based-learning-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%A1%B9%E7%9B%AE%E5%9E%AB&tag=loopbg-22"

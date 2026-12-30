@@ -4,7 +4,7 @@ title: "HDMI采集卡选购前确认"
 description: "在购买HDMI采集卡之前，核对输入接口、输出接口、支持分辨率与刷新率、延迟、驱动程序、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-837.svg"
 translation_key: hdmi-capture-card-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E9%87%87%E9%9B%86%E5%8D%A1&tag=loopbg-22"

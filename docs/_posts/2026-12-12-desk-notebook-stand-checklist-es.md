@@ -9,8 +9,8 @@ translation_key: desk-notebook-stand-checklist
 lang: es
 permalink: /es/2026/12/12/desk-notebook-stand-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20noteb&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al trabajar en el escritorio escribiendo en un cuaderno, si lo dejas colocado plano, la línea de visión baja, y también hace falta la mano que sujeta la página. El atril de cuaderno es una herramienta que reduce esa carga, pero si el tamaño compatible o el ángulo no encajan, el cuaderno sobresale o resulta difícil de pasar las páginas. Antes de comprar, anota el tamaño y el grosor del cuaderno que uses a menudo, y el lugar donde quieras colocarlo. Para las bases de la herramienta que sostiene libros en pie, consulta las verificaciones previas para un atril de libros; para el uso de leer documentos de papel, las verificaciones previas para un atril de documentos; y para el concepto de poner la pantalla en pie, las verificaciones previas para un portatabletas.

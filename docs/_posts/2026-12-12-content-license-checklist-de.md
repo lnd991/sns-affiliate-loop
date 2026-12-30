@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/content-license-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-842.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bilder und Texte sind leicht aus Suchergebnissen oder Verteilungsseiten zu erhalten. „Sichtbar“ oder „herunterladbar“ zu sein, bedeutet jedoch nicht, dass sie in den eigenen Materialien oder auf der eigenen Website verwendet werden dürfen. Bevor Sie sie nutzen, öffnen Sie die AGB und Lizenz des Verteilers und bestätigen Sie die Bedingungen für Verwendung, Bearbeitung und Namensnennung, um Nachbesserungen oder Entschuldigungen nach der Veröffentlichung zu reduzieren. Wenn Sie Material für Videovorschaubilder oder Thumbnails verwenden, lesen Sie auch die Checkliste vor der Erstellung von Videovorschaubildern, bei Arbeiten, bei denen Sie Material von Auftraggebern erhalten, auch die Vorvertrags-Checkliste für Freelancer.

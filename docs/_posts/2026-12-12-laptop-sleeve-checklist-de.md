@@ -9,7 +9,7 @@ translation_key: laptop-sleeve-checklist
 lang: de
 permalink: /de/2026/12/12/laptop-sleeve-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%2520%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20sle&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

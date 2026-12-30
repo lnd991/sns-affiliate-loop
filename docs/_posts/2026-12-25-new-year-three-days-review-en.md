@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/new-year-three-days-review/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60877.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=new%20year%20three%20days%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Setting aside just one hour during the three New Year holidays to lightly review your year of remote work can yield hints for how to work next year. A full annual stocktake (kept separate from the existing year-end business stocktake article) extends to tallying documents and reviewing contracts, but this post lays out the steps for a simplified review — "one hour over the holidays" — focused on three things: income, work hours, and client notes. The National Tax Agency's guidance on bookkeeping and record retention stresses organizing and keeping records of income and expenses, so this light review can serve as a first step in that direction.

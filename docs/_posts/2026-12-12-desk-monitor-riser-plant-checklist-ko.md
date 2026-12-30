@@ -9,8 +9,8 @@ image: /assets/img/post-1310.svg
 translation_key: desk-monitor-riser-plant-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-plant-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2583%258B%25E5%258F%25A3%25E8%25A3%2585%25E5%2588%259B%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래에 화분을 두면, 책상 위에 식물을 두면서 공간을 넓게 쓸 수 있습니다. 다만, 대 아래는 공간이 제한되어 화분이 들어가지 않거나, 물을 줄 때 흙이나 물이 천판에 닿기 쉽습니다. 구매 전에, 화분과 책상의 치수를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대의 기본은 모니터 스탠드의 도입 전 확인을, 화분의 선택 방법은 데스크 화분 확인을, 아래의 배치는 화분 자리 확인을 참고하세요.

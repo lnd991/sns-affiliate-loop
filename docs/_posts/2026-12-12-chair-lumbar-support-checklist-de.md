@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/chair-lummar-support-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-586.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2585%25B0%25E5%25BD%2593%25E3%2581%25A6%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20lumb&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie beim Sitzen und Arbeiten empfinden, dass sich Ihr Rücken leicht rund macht, erwägen Sie die Anschaffung einer Lordosenstütze (Rückenstütze). Allerdings kann es, wenn die Höhe oder Härte nicht zu Ihrem Stuhl und Ihrer Haltung passen, das Sitzen erschweren. Messen Sie vor dem Kauf die Form der Rückenlehne und die Position Ihres Rückens im Sitzen und vergewissern Sie sich. Zur Auswahl des Stuhls selbst lesen Sie den Artikel über Stühle für Telearbeit, zur Handgelenksbelastung die Checkliste vor der Anschaffung einer Handballenauflage für Tastaturen, zur Fußhöhe die Checkliste vor der Anschaffung einer Fußstütze.

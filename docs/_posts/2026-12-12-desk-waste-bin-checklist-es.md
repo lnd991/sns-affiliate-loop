@@ -9,8 +9,8 @@ translation_key: desk-waste-bin-checklist
 lang: es
 permalink: /es/2026/12/12/desk-waste-bin-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%259F%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20waste&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al colocar una papelera al lado del escritorio, se pueden desechar en el momento los recortes de papel o los envoltorios, y el escritorio se desordena menos. Sin embargo, si la capacidad o el tipo de tapa no encajan, tiende a desbordarse de inmediato o a que sea molesto abrir y cerrar. Para la superficie del escritorio, consulta las verificaciones previas para una bandeja organizadora de escritorio; para el almacenamiento, las verificaciones previas para un estante de escritorio; y para la superficie de trabajo, las verificaciones previas para una alfombrilla de escritorio.

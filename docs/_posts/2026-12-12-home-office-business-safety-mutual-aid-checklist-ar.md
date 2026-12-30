@@ -7,9 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-732.svg
 translation_key: home-office-business-safety-mutual-aid-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEthernet%25E3%2583%25A2%25E3%2583%258D%25E3%2582%25B9%25E3%2583%2588&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
 lang: ar
 permalink: /ar/2026/12/12/home-office-business-safety-mutual-aid-checklist/
+affiliate_advertiser: "Amazon"
 ---
 
 عند الانضمام إلى نظام الحماية المتبادل للعمل المنزلي، من المهم التحقق من نطاق التغطية والرسوم وشروط التعويض وإجراءات المطالبة والمدة والإلغاء. إذا لم يتم التحقق من الشروط بشكل صحيح، قد لا يتم الحصول على التغطية اللازمة عند حدوث مشكلة. قبل الانضمام، حدد أي نظام ستنضم إليه وأي تغطية تحتاجها.

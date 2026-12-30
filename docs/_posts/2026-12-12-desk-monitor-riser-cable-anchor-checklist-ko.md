@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50027-desk-monitor-riser-cable-anchor-checklist.svg
 translation_key: desk-monitor-riser-cable-anchor-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25EB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래에 케이블 앵커를 붙이면, 전원 케이블이나 영상 케이블을 천판에서 띄워 고정할 수 있어 청소나 교체가 쉬워집니다. 앵커는 클립보다 고정력이 강한 반면, 나사 고정이나 접착 자국, 결속 밴드의 조임이 받침대에 영향을 줍니다. 구매 전에, 앵커의 치수, 접착, 통과시킬 수 있는 케이블의 두께, 내하중, 받침대와의 사이즈, 가격을확인해 두면, 배송 후 "들어가지 않는다", "받침대가 흔들린다"를 피할 수 있습니다. 받침대 선택 방법은 모니터 받침대 도입 전 확인, 아래에 클립을 붙이는 경우는 케이블 클립을 아래에 둘 수 있는 모니터 받침대 도입 전 확인, 화면을 지지하는 타입은 모니터 스탠드 도입 전 확인, 클립 자체의 선택 방법은 모니터용 케이블 클립 도입 전 확인도 참고하세요.

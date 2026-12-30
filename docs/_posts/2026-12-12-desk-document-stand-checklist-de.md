@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-document-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-707.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie Papierunterlagen betrachten und gleichzeitig am PC eingeben, senkt sich der Blick, wenn die Unterlagen flach liegen, und der Nacken neigt dazu, nach vorne zu ragen. Ein Dokumentenständer ist ein Werkzeug, um Unterlagen aufzustellen und dem Blick näherzubringen, aber wenn Winkel oder Größe nicht passen, ist der Text schwer zu lesen oder die Schreibtischfläche wird erneut eng. Schreiben Sie vor dem Kauf die Größe und Anzahl der häufig verwendeten Dokumente sowie den gewünschten Aufstellort auf. Zur Organisation von Dokumenten lesen Sie die Checkliste vor der Anschaffung von Dokumentenhaltern, als Referenz zum Aufstellen von Büchern die Checkliste vor der Anschaffung von Buchständern, zur Organisation des gesamten Tisches mit Kleinteilen die Checkliste vor der Anschaffung von Schreibtisch-Organisationstablen.

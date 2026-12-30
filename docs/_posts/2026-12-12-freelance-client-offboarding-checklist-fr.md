@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-891.svg
 translation_key: freelance-client-offboarding-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La fin d'une transaction ne signifie pas seulement envoyer le livrable. En réglant d'un coup le livrable final, le solde de facturation, les comptes prêtés et le contact ultérieur, vous réduisez la peine de devoir tout retrouver plus tard. Pour les conditions du contrat, consultez Vérification avant l'introduction de la checklist avant contrat freelance, pour les éléments avant facturation, Vérification avant l'introduction de la checklist avant émission de facture, et pour l'enregistrement des échanges, Vérification avant l'introduction des notes de réunion avec le client.

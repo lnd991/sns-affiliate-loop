@@ -9,8 +9,8 @@ translation_key: invoice-number-management-checklist
 lang: de
 permalink: /de/2026/12/12/invoice-number-management-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20nu&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie viele Rechnungen ausstellen, führen Dubletten oder fehlende Nummern zu Aufwand bei der Zahlungsbestätigung. Wenn Sie die Art der Nummerierung von vornherein festlegen, können Sie später leichter nachverfolgen: „Zu welcher Rechnung gehört dieser Zahlungseingang?“. Für die Art des Schreibens der Rechnung ist die Prüfung von Rechnungen und Rechnungswesen hilfreich, für die Aufbewahrung die Checkliste vor der Aufbewahrung von Verträgen.

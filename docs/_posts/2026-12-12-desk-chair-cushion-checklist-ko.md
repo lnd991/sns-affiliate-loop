@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-977.svg
 translation_key: desk-chair-cushion-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%25A7%25E5%25B8%2583%25E5%259B%25A3%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 의자에 장시간 앉아 있으면, 좌판이 단단해 엉덩이가 아프거나, 반대로 너무 깊게 빠져 자세가 무너질 때가 있습니다. 이때 의자용 쿠션을 고려합니다만, 단단함이나 두께가 자신의 좌판과 맞지 않으면, 오히려 앉기 어려워집니다. 구매 전에, 현재의 좌판 상태와, 앉았을 때의 높이를 재어 둡시다. 허리의 부담은 의자 럼바 서포트 도입 전 확인을, 팔의 부담은 의자 암레스트 패드 도입 전 확인을, 발 아래의 높이는 풋레스트 선택 방법의 도입 전 확인을 참고하세요.

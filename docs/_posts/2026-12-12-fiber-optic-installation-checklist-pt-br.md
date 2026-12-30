@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-729.svg
 translation_key: fiber-optic-installation-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20optic%20installation%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: pt-BR
 permalink: /pt-br/2026/12-12/fiber-optic-installation-checklist/
 ---

@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/holiday-skim-learning/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60878.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=holiday%20skim%20learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 During the year-end and New Year holidays, setting aside just one hour a day to learn skills that help with remote work makes things a little easier once you are back at work. Cramming in too much does not last, so the trick is to cap it at a short "one hour a day" and move forward without straining yourself. This post lays out how to choose what to learn, how to use the hour, how to keep notes on what you learn, and how to decide what not to do. The Ministry of Internal Affairs and Communications' telework pages and the Ministry of Health, Labour and Welfare's telework guidelines encourage skill development and environment improvements for remote work, so you can use them as the basis for your learning.

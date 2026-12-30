@@ -9,8 +9,8 @@ translation_key: estimate-followup-checklist
 lang: es
 permalink: /es/2026/12/12/estimate-followup-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20f&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un presupuesto no termina con su envío; cómo te comunicas durante el proceso de evaluación del otro, y cómo registras las respuestas, puede cambiar la probabilidad de cierre y las decisiones de revisión. Antes de escribir el texto del seguimiento (seguimiento posterior al envío), si primero organizas los fundamentos de las comunicaciones en las verificaciones previas para la plantilla de correo electrónico de negocios, el trabajo de redactar cada vez se reducirá. Si es probable que las condiciones cambien, las verificaciones previas para revisar y reenviar el presupuesto; los elementos que se incluyen en el presupuesto original, las verificaciones previas para la plantilla de presupuesto de freelance.

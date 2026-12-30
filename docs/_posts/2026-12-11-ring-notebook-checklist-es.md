@@ -9,8 +9,8 @@ translation_key: ring-notebook-checklist
 lang: es
 permalink: /es/2026/12/11/ring-notebook-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=ring%20noteb&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando se quiere escribir dejando la página plana, una libreta de anillas es fácil de usar. La comodidad al escribir cambia según si la posición de los anillos y el tamaño del papel coinciden. La elección de la libreta se puede consultar en Verificación antes de introducir una libreta, y la libreta reemplazable en Verificación antes de introducir un bloc de notas suelto.

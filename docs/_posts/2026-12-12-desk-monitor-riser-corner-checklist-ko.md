@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1074.svg
 translation_key: desk-monitor-riser-corner-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크의 모서리는, 정면의 작업 공간을 넓게 쓸 수 있는 대신, 대의 바닥면이 벽이나 천판의 가장자리에 가까워지기 쉬운 장소입니다. 코너용 모니터 대는, 모서리에 맞춘 형태로 화면을 조금 높이고, 아래에 키보드나 소품을 둘 공간을 만드는 도구이지만, 치수를 재지 않고 사면, 튀어나오거나 덜렁대는 원인이 됩니다. 화면을 대 위에 올리는 기본은 모니터 스탠드의 도입 전 확인을, 나무제 대의 선택 방법은 나무제 모니터 대의 도입 전 확인을, 모서리의 수납은 데스크 코너 선반의 도입 전 확인을 참고하세요.

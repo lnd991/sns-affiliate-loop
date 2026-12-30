@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/holiday-closure-notice-templates/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60875.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=holiday%20closure%20notice%20templates&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sending advance notice of your closure to clients and business partners over the year-end holidays makes it easier to manage their expectations. Without notice, they may keep waiting for a reply or have no idea whom to contact in an emergency. This article organizes the order in which to send closure notices and template wording for email, chat, and SNS. Separate from the existing "year-end greeting email" article, you can use it as templates dedicated to announcing your closure period.

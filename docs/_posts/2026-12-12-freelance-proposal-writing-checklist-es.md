@@ -9,8 +9,8 @@ translation_key: freelance-proposal-writing-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-proposal-writing-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La propuesta es un documento que comunica en una página cómo comprendes el problema del otro, y hasta dónde y qué se puede cambiar. El lector juzga no solo por el contenido de la propuesta, sino cotejándolo también con tu presupuesto y las condiciones del contrato. Para el argumento del importe, consulta las verificaciones previas para un presupuesto; para el orden de la forma, la revisión previa de la plantilla de presupuesto; y leyéndola junto con la lista de comprobación antes del contrato para las condiciones posteriores al inicio, reduces las omisiones.

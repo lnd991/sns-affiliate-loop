@@ -9,8 +9,8 @@ translation_key: learning-flashcard-drawing-checklist
 lang: es
 permalink: /es/2026/12/12/learning-flashcard-drawing-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20f&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Las tarjetas de memoria con dibujos o ilustraciones escritas a mano permiten conservar la forma o el flujo que quieres recordar sin perder tiempo buscando fotos. Sin embargo, si dedicas demasiado tiempo a dibujar, puede que no te quede tiempo para la repaso importante. Antes de empezar a crear, asienta el principio de una pregunta por tarjeta en las «verificaciones previas antes de empezar a crear tarjetas de memoria», la división de roles entre imagen y texto en las «verificaciones previas antes de crear tarjetas de memoria con imagen», y la forma de usar diagramas en las «verificaciones previas para el uso de ilustraciones en el aprendizaje»: así reduces el trabajo de redibujar después.

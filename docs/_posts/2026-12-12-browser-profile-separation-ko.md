@@ -9,8 +9,8 @@ permalink: /ko/2026/12/12/browser-profile-separation/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-841.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=browser%20profile%20separation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택 근무와 개인 용도를 같은 브라우저로 사용하면, 로그인의 착오나 확장 기능, 동기화의 혼선이 발생합니다. 프로필을 나누면, 북마크, 기록, 비밀번호를 용도별로 보관할 수 있습니다.

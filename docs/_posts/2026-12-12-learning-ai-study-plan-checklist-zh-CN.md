@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1317.svg
 translation_key: learning-ai-study-plan-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C4ER76+5VEK+5YRHE"
-affiliate_advertiser: "DMM 生成AI CAMP"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-study-plan-checklist/
 ---

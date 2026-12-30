@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-658.svg
 translation_key: estimate-tax-display-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20t&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'indication de la taxe sur le devis n'est pas une simple opération consistant à ajouter une ligne de montant. Le montant lu par le destinataire varie selon s'il regarde le montant hors taxe ou le total TTC, comment l'arrondi a été effectué, et si la retenue à la source est déduite ou non. Décider à l'avance permet de réduire le nombre de questions « quel montant » après l'envoi. Pour les éléments de base à inscrire sur le devis, consultez Vérification avant l'introduction du devis, pour le choix du modèle, Vérification avant l'introduction du modèle de devis freelance, et pour la relation entre réduction et taxe, Vérification avant l'introduction de la checklist avant d'inscrire une réduction ou un ajustement sur la facture.

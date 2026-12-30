@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-lamp-arm-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-550.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Masa üstü ışığının kolu, tabanını koyan türe göre farklı olarak masa kenarını klemeli sistemle sabitlemediğinden, masa üstü kalınlığı ve derinliği önceden ölçülmelidir. Yer belirlendikten sonra, kol hareket ettirildiğinde el alanı, ekran ve belgelerin hangisine kadar ulaştığı kontrol edilir. El alanı genel aydınlatma için Masa Üstü Işığının Kullanıma Öncesi Kontrolü (デスクライトの導入前確認), ekran etrafındaki aydınlatma için Monitör Işığı Çubuğunun Kullanıma Öncesi Kontrolü (モニターライトバーの導入前確認), rafta monte edilen aydınlatma için Raf Altı Işığının Kullanıma Öncesi Kontrolü (デスク棚下ライトの導入前確認) yararlı olabilir.

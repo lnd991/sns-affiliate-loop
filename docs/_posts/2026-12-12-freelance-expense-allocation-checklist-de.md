@@ -9,8 +9,8 @@ translation_key: freelance-expense-allocation-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-expense-allocation-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie zu Hause arbeiten, wird ein Teil der Miete und Stromkosten auch für die Arbeit genutzt. Die Aufteilung ist die Denkweise, diesen Anteil nach vernünftigen Gründen zu teilen und nur den geschäftlichen Anteil als Aufwendung zu erfassen.

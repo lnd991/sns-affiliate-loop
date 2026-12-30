@@ -9,8 +9,8 @@ translation_key: ai-meeting-notes-checklist
 lang: es
 permalink: /es/2026/12/12/ai-meeting-notes-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20meeting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al pasar la grabación o la transcripción de una reunión a la IA, se puede crear un borrador de actas en poco tiempo. Por otro lado, grabar sin consentimiento o compartir la transcripción con errores tal cual puede causar trabajo de corrección posterior o filtraciones de información. Se decide que la IA sea la encargada de crear borradores, y se verifican los siguientes 6 puntos desde el lado humano.

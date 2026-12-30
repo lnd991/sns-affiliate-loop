@@ -9,8 +9,8 @@ translation_key: electronic-bookkeeping-storage-checklist
 lang: es
 permalink: /es/2026/12/12/electronic-bookkeeping-storage-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al decidir si guardar facturas y recibos en papel o guardarlos como datos digitales, la eficiencia y la capacidad de búsqueda de la contabilidad cambian directamente. La Ley de Contabilidad Electrónica Japonesa tiene requisitos diferentes según el objeto y el método de conservación.

@@ -9,8 +9,8 @@ translation_key: client-meeting-notes-checklist
 lang: es
 permalink: /es/2026/12/12/client-meeting-notes-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20mee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Las actas de reunión no son simplemente escribir lo que se dijo, sino un registro que permite verificar después «qué se decidió, quién hace qué y hasta cuándo». Si se empieza a tomar notas sin un formato definido, los acuerdos y las tareas pendientes se mezclan en la misma columna, y en el próximo contacto se vuelve a verificar lo mismo. El formato de texto para enviar las actas se puede consultar en Verificación antes de introducir plantillas de correo electrónico comercial, la organización de condiciones en Lista de verificación antes de contratar, y la forma de resumir las revisiones de presupuestos en Lista de verificación antes de revisar y reenviar presupuestos.

@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-ordering-checklist
 lang: es
 permalink: /es/2026/12/12/learning-ai-flashcard-ordering-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La IA puede crear rápidamente tarjetas para preguntar el orden si le entregas un manual de procedimiento o una cronología. Sin embargo, si usas las preguntas tal cual están, pueden ocurrir cosas como que haya dos o más respuestas, que sea solo memorización de números, o que se mezclen órdenes similares. Antes de crear, si asientas las bases para las tarjetas para memorizar el orden en las «verificaciones previas antes de crear tarjetas para memorizar el orden» y la forma de dividir los procedimientos en las «verificaciones previas antes de crear tarjetas para memorizar procesos», las instrucciones a la IA se vuelven más concretas. Para confirmar las respuestas de la IA, consulta también las «verificaciones previas antes de usar un asistente de estudio de IA en el aprendizaje».

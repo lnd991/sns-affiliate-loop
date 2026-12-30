@@ -5,12 +5,12 @@ title: "3대 모니터용 대의 도입 전 확인"
 description: "모니터 3대를 두는 대를 사기 전에, 설치 폭·내하중·휘어짐·높이·미끄럼 방지·가격의 6항목을, 모니터와 천판의 실측값에 대조하여確かめる 절차를 정리합니다."
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1570.svg
+image: "/assets/img/post-1122.svg"
 translation_key: desk-monitor-riser-trio-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-trio-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 3대를 1대의 대에 올리면, 책상 위의 화면이 3개로 늘어나고 작업 공간이 넓어집니다. 다만, 3대의 무게가 천판에 집중되어 휘어지거나, 너비가 부족하여 화면이 튀어나오거나, 아래에 두는 키보드를 넣고 빼기 어려워집니다. 구매 전에, 3대의 모니터와 책상의 치수와 무게를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대의 기본은 모니터 스탠드의 도입 전 확인을, 3대 모니터용 대의 선택 방법은 3대 모니터 대 확인을, 설치면의 배치는 모니터 자리 확인을 참고하세요.

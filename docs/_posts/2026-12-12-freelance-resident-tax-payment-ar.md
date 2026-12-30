@@ -7,9 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-727.svg
 translation_key: freelance-resident-tax-payment
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEthernet%25E3%2583%25A2%25E3%2583%258D%25E3%2582%25B9%25E3%2583%2588&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20resident%20tax%20payment&tag=loopbg-22"
 lang: ar
 permalink: /ar/2026/12/12/freelance-resident-tax-payment/
+affiliate_advertiser: "Amazon"
 ---
 
 عند دفع ضريبة الإقامة للمستقلين، من المهم التحقق من المبلغ وتاريخ الاستحقاق وطريقة الدفع والإيصال والموعد النهائي والتسجيل الضريبي. إذا لم يتم الدفع قبل الموعد النهائي، قد تُفرض رسوم تأخير. قبل الدفع، حدد أي ضريبة ستدفع وأي سنة ضريبية تخص الدفعة.

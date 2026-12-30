@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-aluminum-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1070.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur en aluminium a pour caractéristique d'être léger avec une plaque fine, donc même à la même hauteur, il est moins oppressant et facile à soulever pour nettoyer. Cependant, sa légèreté signifie également qu'il est facile à déplacer, donc vous voulez vérifier l'antidérapant et le contact des pieds avant l'achat. La finition de surface, l'anodisation ou la peinture, varie selon le produit, et le traitement des coins et la facilité de rayures diffèrent également. Les bases de la hauteur de l'écran se réfèrent à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), les différences avec le support métallique à [Vérification avant l'introduction d'un support de moniteur en métal](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-metal-checklist/), et pour comparer la texture du bois [Vérification avant l'introduction d'un support de moniteur en bois](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-wood-checklist/).

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-drawer-organizer-box-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-991.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E6%2595%25B4%25E7%2590%2586%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 À l'intérieur du tiroir, les stylos, trombones, notes adhésives, câbles, ciseaux, etc. se mélangent facilement, et vos mains s'arrêtent chaque fois que vous cherchez l'objet souhaité. Une boîte d'organisation de tiroir est un outil pour diviser le tiroir en compartiments et créer un emplacement défini pour les objets. Cependant, si les dimensions extérieures ne conviennent pas, elle peut coincer à l'avant, ou le couvercle ou les séparateurs peuvent heurter et empêcher la fermeture. Avant l'achat, mesurez les dimensions intérieures du tiroir et les objets à placer, afin de réduire le désaccord de « ça ne rentre pas » après la livraison.

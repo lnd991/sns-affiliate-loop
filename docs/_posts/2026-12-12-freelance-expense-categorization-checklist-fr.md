@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-846.svg
 translation_key: freelance-expense-categorization-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lors de la préparation de la déclaration finale et du tri des dépenses, il arrive souvent de s'arrêter pour savoir dans quel compte placer le même achat. Le choix du compte n'est pas une décision unique ; il est important de conserver la raison de la décision afin de pouvoir répéter le même jugement l'année suivante. Pour la méthode de conservation des reçus, consultez Vérification avant l'introduction d'une gestion des reçus freelance, et pour le déroulement général de la déclaration, Vérification avant l'introduction d'une préparation de déclaration fiscale freelance. La méthode pour estimer le montant de l'impôt à partir du chiffre d'affaires et des dépenses est traitée dans l'article de simulation fiscale freelance.

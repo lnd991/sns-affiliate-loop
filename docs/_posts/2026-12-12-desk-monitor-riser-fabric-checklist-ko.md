@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1058.svg
 translation_key: desk-monitor-riser-fabric-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 천 소재의 모니터 대는, 나무나 금속의 대에 비해 손맛이 부드럽고, 책상 위의 인상을 차분하게 하고 싶을 때 후보가 됩니다. 한편, 천은 먼지나 음료 오염을 쉽게 빨아들이고, 바느질 자국이나 끝의 마감이 엉망이면, 사용하면서 올이 나갈 수 있습니다. 화면을 두는 대이므로, 외관만 보고 고르지 않고, 크기와 내하중을 먼저確かめます. 화면 높이 조절은 모니터 스탠드의 도입 전 확인을, 재료별 차이는 나무제 모니터 대의 도입 전 확인을, 수납을 늘리고 싶을 때는 서랍이 있는 모니터 대의 도입 전 확인을 참고하세요.

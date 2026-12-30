@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/client-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20mee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Besprechungsnotizen sind keine wörtliche Aufzeichnung des Gesprächs, sondern ein Nachweis, um später zu bestätigen, „was beschlossen wurde, wer was bis wann tut“. Wenn Sie ohne festgelegtes Format beginnen, vermischen sich Beschlüsse und mitgebrachte Aufgaben in derselben Spalte, und Sie müssen bei der nächsten Kontaktaufnahme dieselbe Bestätigung wiederholen. Zur Formulierung des Begleitschreibens für den Versand der Notizen lesen Sie die Checkliste zur Einführung von Business-E-Mail-Vorlagen, zur organisatorischen Klärung der Konditionen die Vorvertrags-Checkliste, zur Zusammenfassung bei Kostenvoranschlagsänderungen die Checkliste vor der Überarbeitung und erneuten Zusendung des Kostenvoranschlags.

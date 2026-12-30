@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-626.svg
 translation_key: docking-station-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=docking%20st&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En télétravail, connecter un moniteur, un clavier, un réseau filaire et un stockage externe à un ordinateur portable augmente les câbles et rend le branchement et le débranchement fastidieux. Une station d'accueil est un appareil qui permet de regrouper ces connexions et d'organiser le bureau, mais si vous choisissez uniquement en fonction du nombre de ports, des décalages peuvent survenir : le moniteur connecté ne s'affiche pas, la charge est insuffisante, le transfert est lent. Avant l'achat, écrivez tous les appareils que vous souhaitez connecter, et décidez des ports côté ordinateur portable et de ce que vous priorisez. Pour les bases de la connexion USB, consultez Vérification avant l'introduction du choix d'un concentrateur USB, pour la forme des ports, Vérification avant l'introduction d'un concentrateur USB-C, et pour le choix autour de l'écran, Vérification avant l'introduction du choix d'un moniteur externe.

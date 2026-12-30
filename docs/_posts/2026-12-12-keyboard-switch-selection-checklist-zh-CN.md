@@ -4,11 +4,11 @@ title: "键盘轴选购前确认"
 description: "在购买键盘轴之前，核对轴类型、操作力、行程、轴心材质、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-615.svg"
 translation_key: keyboard-switch-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%82%AD%E3%83%BC%E3%83%96%E3%83%89%E8%BB%A8%E9%81%B8%E6%8A%9E&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/keyboard-switch-selection-checklist/
 ---

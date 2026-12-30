@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50038-desk-monitor-riser-cable-clamp-checklist.svg
 translation_key: desk-monitor-riser-cable-clamp-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래에 케이블 클램프를 붙이면, 전원 케이블이나 영상 케이블을 천판에서 분리해 고정할 수 있어 청소나 교체가 쉬워집니다. 클램프는 클립보다 단단히 고정할 수 있는 반면, 입구 넓이가 맞지 않으면 받침대를 집지 못하고, 너무 조이면 케이블을 압박합니다. 구매 전에, 치수, 고정 가능한 케이블의 두께, 접착 또는 나사 고정인지, 내하중, 사이즈, 가격을 확인해 두십시오. 받침대 선택 방법은 모니터 받침대 도입 전 확인, 클립으로 고정하는 경우는 케이블 클립을 아래에 둘 수 있는 모니터 받침대 도입 전 확인, 화면을 지지하는 타입은 모니터 스탠드 도입 전 확인도 참고하세요.

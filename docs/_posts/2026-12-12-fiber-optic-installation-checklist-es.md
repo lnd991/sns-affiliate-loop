@@ -9,8 +9,8 @@ translation_key: fiber-optic-installation-checklist
 lang: es
 permalink: /es/2026/12/12/fiber-optic-installation-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%BA%B6%E5%AD%90%E7%B6%B2%E7%B5%A1&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20opti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La fibra óptica permite una comunicación de Internet de alta velocidad y gran capacidad. Al instalarla, es necesario confirmar el proveedor de servicios, el tipo de cable y el método de instalación con antelación. Para el cableado de la pared, consulta las verificaciones previas para el cableado de red de la pared; y para el enrutador, las verificaciones previas para elegir un enrutador Wi-Fi.

@@ -9,8 +9,8 @@ translation_key: freelance-client-testimonial-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-client-testimonial-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Kundenstimmen sind Materialien, die die Atmosphäre der Arbeit vermitteln können, aber wenn Sie sie veröffentlichen, ohne den Genehmigungsumfang oder die Behandlung personenbezogener Daten zu klären, werden später Korrekturen oder Rückzüge nötig. In der Phase der Auswahl der zu veröffentlichenden Fälle denken Sie wie bei der Checkliste vor der Veröffentlichung eines Portfolios getrennt: „Ist es Information, die veröffentlicht werden darf?“ und „Dürfen Zahlen genannt werden?“ Da die Geheimhaltungspflicht und die Handhabung des Urheberrechts durch die in der Checkliste vor Vertragsprüfung festgelegten Inhalte als Maßstab gelten, lesen Sie vor der Veröffentlichung der Stimme den Vertrag und den Austausch noch einmal durch. Auch ob die Erklärung der Serviceleistungen und der Inhalt der Stimme nicht widersprechen, möchten Sie gleichzeitig prüfen.

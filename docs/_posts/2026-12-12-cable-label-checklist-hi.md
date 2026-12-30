@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-522.svg
 translation_key: cable-label-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20labe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 डेस्क के पीछे केबल उलझ जाते हैं तो, बदलने के हर समय कौन-सा कौन-सा है समझ नहीं आता, और गलती से निकाल देने की स्थिति होती है। लेबल लगा रखें तो, चार्जर है या मॉनिटर, एक नज़र में अलग कर सकते हैं। लेकिन लगाने की स्थिति या सामग्री सोचे बिना लगाएँगे तो, जल्दी छूट जाता है, या अक्षर छोटे होने से पढ़ नहीं पाते। वायरिंग समेटने से पहले "केबल होल्डर अपनाने से पहले की जाँच" देखें, डेस्क पर की वायरिंग छिपानी है तो "डेस्क केबल बॉक्स अपनाने से पहले की जाँच", और बिजली के आसपास के लिए "पावर टैप अपनाने से पहले की जाँच" भी देखें।

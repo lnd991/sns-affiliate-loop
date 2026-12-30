@@ -9,8 +9,8 @@ translation_key: home-network-slow-troubleshooting
 lang: de
 permalink: /de/2026/12/12/home-network-slow-troubleshooting/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIOXN+4BZL9U+3SPO+3MZKSY"
-affiliate_advertiser: "SoftBank Air"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20slow%20troubleshooting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Im Homeoffice wird „langsam“ – unterbrochene Webkonferenzen, Dateiuploads, die nicht fertig werden – oft unklar gelassen, ob die Leitung, das WLAN oder der Computer die Ursache ist. Ändern Sie zuerst nur eine Bedingung nach der anderen und grenzen Sie ein, wo die Geschwindigkeit abfällt.

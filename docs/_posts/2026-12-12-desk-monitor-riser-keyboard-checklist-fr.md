@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-keyboard-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1252.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur permettant de placer un clavier en dessous permet de garder le dessus du bureau plus large en relevant l'écran, mais des échecs surviennent tels que le clavier ne rentre pas, ou le support tremble à chaque frappe. Avant l'achat, mesurez votre propre clavier, moniteur et bureau, et confrontez-les avec l'indication du produit pour réduire les reprises après la livraison. Le réglage de la hauteur de l'écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), pour le cas où vous réfléchissez également aux ports et à l'alimentation à [Vérification avant l'introduction d'un support de moniteur avec station d'accueil](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-dock-checklist/), et pour un moniteur large à [Vérification avant l'introduction d'un support de moniteur pour écran large](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-wide-checklist/).

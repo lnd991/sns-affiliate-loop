@@ -9,8 +9,8 @@ translation_key: blue-return-bookkeeping-checklist
 lang: es
 permalink: /es/2026/12/12/blue-return-bookkeeping-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20retur&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La declaración azul es un sistema que permite recibir beneficios como deducciones y el traspaso de pérdidas al llevar los libros contables correctamente. Si se decide de antemano el orden de los plazos y los registros, no se entra en pánico en la temporada de declaración anual.

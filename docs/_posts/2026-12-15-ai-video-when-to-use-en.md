@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-video-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52251.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20video%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 AI video generation can now create seconds-long footage from text or images, lowering the barrier to making videos. That said, not everything should be left to AI. Operation procedures, real products, and accurate numbers change meaning with the slightest distortion. Here, we sort out the means starting from "what you want to show."

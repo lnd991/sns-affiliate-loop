@@ -21,11 +21,11 @@ Cloze-Deletion (Lückentext) verbirgt einen Teil eines Satzes und lässt das Wor
 
 ## Pro Karte nicht zu viele Lücken
 
-Bei Anki-Cloze-Karten erstellen Sie mit `{{c1::…}}` und `{{c2::…}}` separate Karten für jede Nummer; wenn Sie dieselbe Nummer verwenden, gelangen mehrere Lücken auf eine Karte. Verbergen Sie pro Karte höchstens ein oder zwei Stellen. Werden drei oder mehr Stellen verborgen, ist unklar, wo geantwortet werden soll, und wenn eines falsch ist, brechen auch die anderen Lücken ein. Verbergen Sie mehrere Stellen mit derselben Nummer, prüfen Sie, ob eine Antwort nicht aus der anderen Lücke erschlossen werden kann. Verbergen Sie die Einheiten wortweise, nicht den gesamten Satz.
+Bei Anki-Cloze-Karten erstellen Sie mit `\\&#123;&#123;c1::…&#125;&#125;` und `\\&#123;&#123;c2::…&#125;&#125;` separate Karten für jede Nummer; wenn Sie dieselbe Nummer verwenden, gelangen mehrere Lücken auf eine Karte. Verbergen Sie pro Karte höchstens ein oder zwei Stellen. Werden drei oder mehr Stellen verborgen, ist unklar, wo geantwortet werden soll, und wenn eines falsch ist, brechen auch die anderen Lücken ein. Verbergen Sie mehrere Stellen mit derselben Nummer, prüfen Sie, ob eine Antwort nicht aus der anderen Lücke erschlossen werden kann. Verbergen Sie die Einheiten wortweise, nicht den gesamten Satz.
 
 ## Kontext erhalten
 
-Behalten Sie direkt vor und nach der Lücke Hinweise bei, die auf die Antwort schließen lassen. Werden auch Subjekt oder Objekt entfernt, kann grammatikalisch alles hineingepasst werden, und es fehlen Hinweise, sodass nicht beantwortet werden kann. Umgekehrt, wenn zu viel Erklärung erhalten bleibt, kann man raten, ohne nachzudenken. Bei langen Sätzen behalten Sie nur den zu lernenden Teil bei und kürzen den Rest. Anki-Hinweise wie `{{c1::Canberra::city}}` verwenden Sie als Hilfestellung, wenn Sie wirklich nicht weiterkommen, schreiben Sie die Antwort aber nicht von vornherein hinein.
+Behalten Sie direkt vor und nach der Lücke Hinweise bei, die auf die Antwort schließen lassen. Werden auch Subjekt oder Objekt entfernt, kann grammatikalisch alles hineingepasst werden, und es fehlen Hinweise, sodass nicht beantwortet werden kann. Umgekehrt, wenn zu viel Erklärung erhalten bleibt, kann man raten, ohne nachzudenken. Bei langen Sätzen behalten Sie nur den zu lernenden Teil bei und kürzen den Rest. Anki-Hinweise wie `\\&#123;&#123;c1::Canberra::city&#125;&#125;` verwenden Sie als Hilfestellung, wenn Sie wirklich nicht weiterkommen, schreiben Sie die Antwort aber nicht von vornherein hinein.
 
 ## Eindeutigkeit der Antwort bestätigen
 

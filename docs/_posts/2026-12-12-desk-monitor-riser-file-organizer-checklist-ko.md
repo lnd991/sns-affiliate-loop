@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9004.svg
 translation_key: desk-monitor-riser-file-organizer-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래의 틈새에 파일 오거나이저를 넣으면, 화면을 올리면서 서류를 손 아래에 모을 수 있습니다. 다만 대 아래는 "들어갔는가"만으로 결정하면, 넣고 빼는 때마다 대를 들어 올려야 하거나, 서류의 무게로 대가 기울 수 있습니다. 사기 전에, 넣고 싶은 서류와 오거나이저를 실제로 재어, 대의 명세와 대조해 두세요. 대 자체의 기본은 모니터 대의 도입 전 확인을, 서류의 정리는 서류 트레이의 도입 전 확인을, 폴더의 선택 방법은 서류 폴더의 도입 전 확인을 참고하세요.

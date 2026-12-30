@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-771.svg
 translation_key: desk-drawer-lock-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 घर से काम करते रहेंगे तो, दस्तावेज़, छोटी चीज़ें, बाहरी मीडिया दराज़ में सँभालकर ही सीट से दूर जाना होता है। दराज़ के लिए लॉक, ऐसे संग्रहण को सरल रूप से सुरक्षित करने वाला उपकरण है। लेकिन, ख़रीदने के बाद "बोर्ड पतला है तय नहीं कर सकते", "ताला नहीं घूमता", "दराज़ बंद नहीं होती" पता चलेगा तो, छेद खोलने के बाद का प्रबंध मेहनत वाला हो जाता है। पहले, लगाने वाली दराज़ तय करें, और आकार व संरचना मापने के बाद चुनें।

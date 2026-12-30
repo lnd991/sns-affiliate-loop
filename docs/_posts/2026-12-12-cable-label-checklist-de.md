@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/cable-label-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-522.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20labe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn sich Kabel hinter dem Schreibtisch verheddern, weiß man beim Austausch nicht mehr, welches welches ist, und zieht möglicherweise versehentlich das falsche heraus. Mit Beschriftungen lässt sich auf einen Blick erkennen, ob es sich um ein Ladegerät oder einen Monitor handelt. Wird jedoch ohne Berücksichtigung der Anbringungsstelle oder des Materials angebracht, lösen sie sich schnell ab oder die Beschriftung ist zu klein zum Lesen. Vor dem Bündeln der Verkabelung lesen Sie auch die Checkliste vor der Anschaffung von Kabelhaltern, zur Verbergung der Verkabelung auf dem Schreibtisch die Checkliste vor der Anschaffung von Schreibtischverkabelungsboxen, zur Stromversorgung die Checkliste vor der Anschaffung von Steckdosenleisten.

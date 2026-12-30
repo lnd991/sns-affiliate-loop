@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-clock-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-645.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BD%25AE%25E3%2581%258D%25E6%2599%2582%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20clock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Während der Telearbeit fällt es schwer, den Zeitablauf zu bemerken, wenn Sie nur den Bildschirm des PCs betrachten. Nicht wenige legen eine Uhr auf den Schreibtisch, um den Zeitpunkt für Arbeitsunterbrechungen oder Pausen zu erfahren. Allerdings kann ein Werkzeug, das man täglich sieht, bei unpassender Größe oder Aufstellort die Konzentration stören. Zur Auswahl der Schreibtischlampe lesen Sie die Checkliste vor der Anschaffung von Schreibtischlampen, zur Aufbewahrung von Kleinteilen die Checkliste vor der Anschaffung von Schreibtisch-Aufbewahrungstabletts. Wenn Sie bereits die Grundlagen von Tischuhren überprüfen möchten, finden Sie unter der Checkliste vor der Anschaffung von Tischuhren eine Zusammenfassung der Überlegungen zu Aufstellort und Anzeige.

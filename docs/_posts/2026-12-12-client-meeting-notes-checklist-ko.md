@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
 translation_key: client-meeting-notes-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20mee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 미팅 메모는, 말한 내용을 그대로 적어 두는 것이 아니라, 나중에 "무엇이 결정되고, 누가 무엇을 언제까지 하는지"를 확인할 수 있는 기록입니다. 틀을 정하지 않고 시작하면, 결정 사항과 가지고 갈 과제가 같은 칸에 섞여, 다음 연락에서 같은 확인을 다시 하게 됩니다. 메모를 보내는 문안은 비즈니스 메일 템플릿 도입 전 체크를, 조건면의 정리는 계약 전 체크리스트를, 견적 변경이 나온 회의의 정리 방법은 견적서를 개정하여 재송부하기 전의 체크리스트도 참고하세요.

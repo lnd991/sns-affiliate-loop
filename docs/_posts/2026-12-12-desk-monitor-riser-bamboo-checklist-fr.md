@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-bamboo-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1038.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur en bambou convient pour relever un peu l'écran et créer un espace pour placer un clavier ou des petits objets dessous. Le bambou a un grain droit et de nombreux produits sont en plaques superposées, mais comme l'épaisseur et le traitement de surface varient selon le produit, choisir uniquement sur l'apparence peut entraîner un jeu ou une difficulté d'entretien une fois placé. Le choix du support pour soutenir l'écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), les différences avec le support en bois à [Vérification avant l'introduction d'un support de moniteur en bois](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-wood-checklist/), et la réflexion sur la hauteur à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/).

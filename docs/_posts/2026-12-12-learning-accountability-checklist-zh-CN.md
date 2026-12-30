@@ -4,11 +4,11 @@ title: "学习责任制选购前确认"
 description: "在确立学习责任制之前，核对目标设定、进度追踪、反馈机制、奖惩制度、记录保存这6点的步骤。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-717.svg"
 translation_key: learning-accountability-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%AD%A6%E7%BF%92&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-accountability-checklist/
 ---

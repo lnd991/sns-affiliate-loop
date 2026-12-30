@@ -4,11 +4,11 @@ title: "键盘 PCB 热插拔选购前确认"
 description: "在购买键盘 PCB 热插拔之前，核对插座类型、兼容性、安装难度、耐用性、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-1016.svg"
 translation_key: keyboard-pcb-hotswap-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%82%AD%E3%83%BC%E3%83%96%E3%83%89%20PCB%E7%82%B9%E6%B3%A8%E6%8A%98&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20p&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/keyboard-pcb-hotswap-checklist/
 ---

@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-mcq-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-flashcard-mcq-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie KI eine Liste von Begriffen und Erklärungen übergeben, erstellt sie sofort Karten mit Optionen. Allerdings führt das direkte Auswendiglernen der fertigen Fragen zu Problemen: Es können zwei richtige Antworten vorhanden sein, offensichtlich seltsame Optionen lassen sich durch Ausschlussverfahren ausschließen oder die Richtigkeitsgrundlage weicht vom Original ab. Klären Sie zuvor die Grundlagen der Optionen unter Auswahl-Flashcards vor dem Start und die Art der Anweisungen an die KI unter KI-Flashcards erstellen – Prüfpunkte, um den zu prüfenden Bereich hier einzugrenzen. Auch wichtig ist, wie bei KI-Lernassistent-Checkliste vor der Nutzung des KI-Lernassistenten, die Antworten nicht kritiklos zu übernehmen.

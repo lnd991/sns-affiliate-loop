@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-677.svg
 translation_key: home-office-disaster-blackout-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AA%E3%83%8E%E3%82%B9%E3%82%B9%E3%82%8A%E3%83%BC%E3%81%97%E3%83%BC&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Une panne de courant peut interrompre le travail, perdre des données non enregistrées et rendre les équipements inutilisables. Sans mesures de protection, une panne prolongée peut entraîner des pertes importantes.

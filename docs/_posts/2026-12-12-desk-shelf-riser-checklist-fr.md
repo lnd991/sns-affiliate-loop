@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-519.svg
 translation_key: desk-shelf-riser-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Empiler des étagères sur le bureau permet d'augmenter le rangement sous le moniteur ou l'imprimante, et d'utiliser efficacement la surface de la plaque. Cependant, si la hauteur ou la capacité de charge ne convient pas, les objets placés s'inclinent ou la planche se fléchit. Le riser est un outil où il est important de décider d'abord « quoi placer », de mesurer les dimensions et le poids, puis de choisir, ce qui réduit les échecs. Pour le choix de l'étagère elle-même, consultez Vérification avant l'introduction d'une étagère de bureau, pour la hauteur du moniteur, Vérification avant l'introduction d'un support de moniteur, et pour le rangement des petits objets, Vérification avant l'introduction d'un plateau d'organisation de bureau.

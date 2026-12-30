@@ -9,8 +9,8 @@ translation_key: ipv6-connection-checklist
 lang: de
 permalink: /de/2026/12/12/ipv6-connection-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=ipv6%20conne&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Auch wenn es „IPv6-fähig“ heißt, kommunizieren Sie nicht tatsächlich über IPv6. Bestätigen Sie die Anzeige des Routers und die Messergebnisse getrennt.

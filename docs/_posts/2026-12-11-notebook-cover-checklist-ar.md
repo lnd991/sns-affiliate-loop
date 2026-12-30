@@ -9,8 +9,8 @@ translation_key: notebook-cover-checklist
 lang: ar
 permalink: /ar/2026/12/11/notebook-cover-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=notebook%20c&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 إذا حملت عدة دفاتر معًا، يسهل تضرر الأغلفة والصفحات الداخلية داخل الحقيبة. ويحدد غلاف الدفتر سهولة الإخراج والإدخال بحسب مدى ملاءمة عدد الدفاتر المراد حفظها ونوع الإغلاق. راجع أيضًا [قبل استخدام دفتر الملاحظات](/sns-affiliate-loop/ar/2026/12/11/notebook-checklist/) لطريقة اختيار الدفتر نفسه، و[قبل اختيار حقيبة حاسوب محمول](/sns-affiliate-loop/ar/2026/12/11/laptop-bag-checklist/) لحيل الحمل.

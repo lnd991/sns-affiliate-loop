@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-document-camera-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-963.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E7%2594%25BB%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Eine Dokumentenkamera, um Dokumente, handschriftliche Notizen oder Lehrbuchseiten auf dem Tisch aufzunehmen, kann auch mit einem Smartphone ersetzt werden, aber wenn Sie wiederholt von derselben Position aufnehmen, ist ein spezielles Gerät geeignet. Wenn Sie jedoch allein aufgrund der Zahlen der Bildqualität wählen, treten später Probleme auf wie „große Dokumente passen nicht hinein“, „kleine Schrift ist unleserlich“ oder „kein Aufstellort“. Schreiben Sie vor dem Kauf die Größe der aufzunehmenden Objekte, das Format der Speicherung oder Weitergabe und den Aufstellort auf. Zur Überprüfung der Videoqualität lesen Sie die Checkliste vor der Auswahl einer Webcam, zur Speicherung und Texterkennung der gelesenen Daten die Checkliste vor der Anschaffung einer Dokumentenscanner-App, zum Prozess der Digitalisierung von Papierdokumenten die Checkliste vor der Anschaffung eines Scanners.

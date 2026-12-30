@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-458.svg
 translation_key: freelance-business-bank-account
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business%20bank%20account&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsqu'on démarre en tant que freelance ou entrepreneur individuel, on se demande souvent « est-il nécessaire d'avoir un compte bancaire professionnel » et « peut-on mettre le nom commercial sur le nom du compte ». En conclusion, il n'y a pas d'obligation d'ouvrir un compte professionnel pour un entrepreneur individuel. Cependant, si les ventes et les dépenses de vie sont mélangées sur le même compte, la tenue des livres et la gestion des flux de trésorerie deviennent difficiles. Même la banque Mitsubishi UFJ explique que, bien qu'il n'y ait pas d'obligation de distinguer, si on connecte un logiciel de comptabilité, les entrées et sorties privées entrent également dans les livres, et des écritures « prêt du propriétaire » et « emprunt du propriétaire » deviennent nécessaires.

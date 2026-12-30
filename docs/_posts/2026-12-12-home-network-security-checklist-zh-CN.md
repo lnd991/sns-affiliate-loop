@@ -4,7 +4,7 @@ title: "家庭网络安全选购前确认"
 description: "在加强家庭网络安全之前，核对Wi-Fi加密、默认密码更改、访客网络、固件更新、防火墙、设备访问控制这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-600.svg"
 translation_key: home-network-security-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

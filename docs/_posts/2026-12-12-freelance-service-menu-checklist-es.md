@@ -9,8 +9,8 @@ translation_key: freelance-service-menu-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-service-menu-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El menú de servicios para autónomos es una lista de los servicios ofrecidos y sus precios, utilizada para presentar a los clientes potenciales. Antes de crearlo, es importante confirmar el propósito, los servicios ofrecidos y los precios.

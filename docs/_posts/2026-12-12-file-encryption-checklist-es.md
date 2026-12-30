@@ -9,8 +9,8 @@ translation_key: file-encryption-checklist
 lang: es
 permalink: /es/2026/12/12/file-encryption-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%8A%A0%E5%AF%86&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=file%20encry&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El cifrado de archivos es un medio para proteger la confidencialidad de los datos al cifrar el contenido de los archivos para que no puedan ser leídos por personas no autorizadas. Antes de cifrar, es importante confirmar el propósito del cifrado, el algoritmo y la gestión de contraseñas. Para la gestión de contraseñas, consulta las verificaciones previas para un gestor de contraseñas; y para la copia de seguridad, las verificaciones previas para una copia de seguridad de datos.

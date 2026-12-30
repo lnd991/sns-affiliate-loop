@@ -5,12 +5,12 @@ title: "모니터 암을 아래에 둘 수 있는 모니터 대의 도입 전 �
 description: "모니터 대 아래에 모니터 암을 고정하기 전에, 암의 치수와 무게, 내하중, 클램프 두께, 배선, 대의 크기, 가격을 실측값으로 확인하는 절차를 정리합니다."
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1385.svg
+image: "/assets/img/post-1369.svg"
 translation_key: desk-monitor-riser-monitor-arm-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-monitor-arm-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래에 모니터 암을 고정하면, 책상 위를 넓게 쓸 수 있습니다. 다만, 대 아래는 높이가 제한되어 암의 움직임이 천판이나 다리에 닿기 쉽고, 화면의 무게가 대에 직접 걸립니다. 구매 전에, 모니터 암과 모니터, 책상의 치수와 무게를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대의 기본은 모니터 스탠드의 도입 전 확인을, 암은 모니터 암 선택 방법의 도입 전 확인을, 아래의 배선은 모니터용 케이블 트레이의 도입 전 확인을 참고하세요.

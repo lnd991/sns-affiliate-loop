@@ -9,13 +9,13 @@ translation_key: desk-label-maker-checklist
 lang: es
 permalink: /es/2026/12/12/desk-label-maker-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20label&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si pones etiquetas en los cajones del escritorio, las carpetas de documentos o el almacenamiento de cables y pequeños objetos, reduces el tiempo de búsqueda y te cuesta menos volver a colocar cada cosa en su sitio. La rotuladora de etiquetas es una herramienta que imprime el texto en una cinta para pegarla, pero después de comprarla es frecuente encontrarse con que «no hay cinta del ancho que quiero», «no se conecta al móvil ni al PC» o «la pila se agota enseguida». Antes de la compra, anota en qué vas a pegar las etiquetas: así reduces los errores de elección.
 
-Primero, saca a la mesa los objetos en los que vas a pegar etiquetas y anota el lugar donde las pegarás y la longitud del texto. Si quieres agrupar los pequeños objetos del escritorio, consulta también las verificaciones previas para instalar una bandeja organizadora de escritorio; si vas a separar documentos, las [verificaciones previas para un portadocumentos de escritorio](/es/2026/12/12/desk-file-holder-checklist/); y si vas a etiquetar recibos o documentos de gastos, las verificaciones previas para la gestión de recibos de freelancers.
+Primero, saca a la mesa los objetos en los que vas a pegar etiquetas y anota el lugar donde las pegarás y la longitud del texto. Si quieres agrupar los pequeños objetos del escritorio, consulta también las verificaciones previas para instalar una bandeja organizadora de escritorio; si vas a separar documentos, las [verificaciones previas para un portadocumentos de escritorio](/sns-affiliate-loop/es/2026/12/12/desk-file-holder-checklist/); y si vas a etiquetar recibos o documentos de gastos, las verificaciones previas para la gestión de recibos de freelancers.
 
 ## Elementos a comprobar antes de la instalación
 
@@ -38,7 +38,7 @@ La durabilidad de la etiqueta depende de la superficie donde la pegues y del ent
 
 Cuando llegue, imprime una prueba con la cinta incluida y comprueba tres puntos: si el texto se lee bien sin borronear, si los márgenes y la posición de corte son cómodos de usar, y si se despega poco de la superficie donde la pegaste. Antes de pegarla, limpia el polvo y la grasa de la superficie: así se despega con más dificultad. En superficies curvas o rugosas se levanta más fácilmente que en superficies planas, así que córtala corta, pégala y aprieta los bordes. Si usa pilas, prepara repuestos, y retíralas si no lo vas a usar mucho tiempo. Guarda las cintas lejos de la luz solar directa y sepáralas por anchos: así no dudarás la próxima vez que las uses.
 
-Como artículos relacionados, puedes consultar también las [verificaciones previas para una rotuladora de etiquetas —comprobación de lo que vas a imprimir y de la cinta](/es/2026/12/11/label-printer-checklist/), las [verificaciones previas para un monitor de calidad del aire de escritorio](/es/2026/12/12/desk-air-quality-monitor-checklist/), las [verificaciones previas para un dispensador de cinta de escritorio](/es/2026/12/12/desk-tape-dispenser-checklist/), las verificaciones previas para un panel de privacidad de escritorio, y las [verificaciones previas para una plastificadora de escritorio —tamaño compatible, grosor de la película, tiempo de calentamiento, uso continuo, acabado y precio](/es/2026/12/12/desk-laminator-checklist/).
+Como artículos relacionados, puedes consultar también las [verificaciones previas para una rotuladora de etiquetas —comprobación de lo que vas a imprimir y de la cinta](/sns-affiliate-loop/es/2026/12/11/label-printer-checklist/), las [verificaciones previas para un monitor de calidad del aire de escritorio](/sns-affiliate-loop/es/2026/12/12/desk-air-quality-monitor-checklist/), las [verificaciones previas para un dispensador de cinta de escritorio](/sns-affiliate-loop/es/2026/12/12/desk-tape-dispenser-checklist/), las verificaciones previas para un panel de privacidad de escritorio, y las [verificaciones previas para una plastificadora de escritorio —tamaño compatible, grosor de la película, tiempo de calentamiento, uso continuo, acabado y precio](/sns-affiliate-loop/es/2026/12/12/desk-laminator-checklist/).
 
 ## Resumen
 

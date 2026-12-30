@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-811.svg
 translation_key: desk-mouse-bungee-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20mouse&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si le câble de la souris accroche sur le bureau, une force inutile entre dans la main à chaque mouvement. Le tendeur pour câble de souris est un outil qui fait flotter et soutient le câble, pour rendre le mouvement de la souris plus facile. Cependant, si l'épaisseur du câble ou la force de traction ne convient pas, cela peut au contraire rendre le mouvement plus difficile. Avant l'achat, consultez Vérification avant l'introduction d'une souris pour vérifier le câble et le mode de connexion du corps de la souris, et Vérification avant l'introduction d'un tapis de souris pour vérifier la largeur de la surface de déplacement, ce qui facilite la décision de l'emplacement. Pour organiser le câblage du bureau, Vérification avant l'introduction d'un clip de câble peut également être consulté.

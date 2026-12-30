@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-675.svg
 translation_key: hdmi-to-vga-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FHDMI%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=hdmi%20to%20vg&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un adaptateur HDMI vers VGA permet de connecter une source HDMI moderne (ordinateur, lecteur multimédia, console) à un écran ou projecteur plus ancien équipé d'un port VGA. Comme HDMI transmet un signal numérique et VGA un signal analogique, un simple adaptateur passif ne fonctionne pas : un circuit de conversion est nécessaire.

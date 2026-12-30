@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-589.svg
 translation_key: client-contract-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20con&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 계약은, 일의 범위와 돈의 조건을 나중에 확인할 수 있는 형태로 해 두는 약속입니다. 견적서나 구두 의뢰, 채팅만으로 시작하면, 납품 후 "이것이 포함되어 있었나"로 의견이 어긋날 수 있습니다. 계약서의 서명과 사본의 확인은 계약서 보관 전 확인을, 착수 후 추가 의뢰는 견적서 도입 전 확인을, 보수에서 원천징수되는 경우의 취급은 프리랜서·부업의 원천징수도 참고하세요.

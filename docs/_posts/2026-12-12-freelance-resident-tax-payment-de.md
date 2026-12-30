@@ -9,8 +9,8 @@ translation_key: freelance-resident-tax-payment
 lang: de
 permalink: /de/2026/12/12/freelance-resident-tax-payment/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20resident%20tax%20payment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Die persönliche Wohnsteuer ist eine Steuer, die von der Stadt, dem Dorf oder dem Bezirk Ihres Wohnsitzes am 1. Januar auf der Grundlage des Einkommens des Vorjahres festgesetzt und erhoben wird. Da sie zusätzlich zur Einkommensteuer gezahlt werden muss, hilft es bei Nebenberufen und Freelancern, Zahlungsvergessen zu vermeiden, zu wissen „wann, von wo und was kommt“.

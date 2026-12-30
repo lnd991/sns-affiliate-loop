@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-air-quality-monitor-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-994.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20q&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie lange im selben Raum im Homeoffice verbringen, nehmen Sie Luftveränderungen selbst schwer wahr. Ein Luftqualitätsmonitor macht Kohlendioxid, Staub (PM2.5 usw.), flüchtige organische Verbindungen, Temperatur und Luftfeuchtigkeit als Zahlen sichtbar und liefert Anhaltspunkte, um den Zeitpunkt für Lüften oder Befeuchten zu beurteilen. Allerdings unterscheiden sich messbare Parameter und Genauigkeit stark je nach Modell, und „ein Wert wird angezeigt“ bedeutet nicht dasselbe wie „es wird genau gemessen“. Legen Sie vor der Einführung fest, was Sie messen möchten und wie Sie Anzeige und Benachrichtigung nutzen möchten. Zur allgemeinen Verbesserung der Luftqualität lesen Sie die Checkliste vor der Einführung der Luftqualität im Homeoffice, zur Staubbekämpfung die Checkliste vor der Anschaffung eines Tischluftreinigers, zur Heizung im Winter die Checkliste vor der Anschaffung eines Tischheizgeräts.

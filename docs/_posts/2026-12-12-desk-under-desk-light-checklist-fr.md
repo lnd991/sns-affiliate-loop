@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-973.svg
 translation_key: desk-under-desk-light-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLED%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La lampe sous le bureau est un petit éclairage installé sous le dos de la plaque ou sous une étagère, pour éclairer la main, les pieds et autour du clavier. Contrairement au type placé sur la plaque, comme le lieu d'installation lui-même se décide à partir de la structure du bureau, il y a moins d'échecs si la vérification avant l'achat commence non pas par « quelle est la luminosité » mais par « où et comment cela se fixe ». Pour l'installation au dos du bureau, consultez Vérification avant l'introduction d'une fixation sous le bureau, pour l'éclairage se serrant au bord de la plaque, Vérification avant l'introduction d'une lampe de bureau à pince, et pour le choix de l'éclairage de bureau en général, Vérification avant l'introduction d'une lampe de bureau.

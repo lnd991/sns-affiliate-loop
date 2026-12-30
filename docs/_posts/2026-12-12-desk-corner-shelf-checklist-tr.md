@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-523.svg
 translation_key: desk-corner-shelf-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20corne&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Masa köşesi, belgelerin ve küçük eşyaların yığılması kolay olduğu halde masa yüzeyinin merkezine göre kullanımı zor bir yerdir. Köşe rafı, o köşeye raf dikerek dikey depolamayı artıran bir araçtır; ancak boyut veya ağırlık tahmini yanlışsa masa yüzeyi daralır veya raf eğilir. Masa üzerindeki depolamanın tümünü düşünmek için masa rafı satın alma öncesi kontrol makalesine, küçük eşyaların ayırımı için masa düzenleme tepsisi satın alma öncesi kontrol makalesine, ekran yüksekliğini yükseltmek isterseniz ise dizüstü riseri satın alma öncesi kontrol makalesine de göz atabilirsiniz. Burada, satın almadan önce kâğıda yazmak istediğiniz 6 öğeyi sırayla açıklıyoruz.

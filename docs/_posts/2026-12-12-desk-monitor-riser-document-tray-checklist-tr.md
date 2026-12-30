@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-monitor-riser-document-tray-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50137-desk-monitor-riser-document-tray-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Monitör tablosunun alanı belge tebiri koymak için uygun bir aralıktır. Ekranı yüksek tutarken, işlem bekleyen posta veya faturaları el altında birleştirebilirsiniz. Ancak tebiri yüksekliği, belge kalınlığı ve parmak boşluğuna eklendiğinde yetersiz çıkabilir, belgelerin ağırlığı tabloyu sallayabilir. Satın almadan önce, tebiri, belge, monitör ve masa boyutlarını ölçüp gerçek ölçüyle doğrulayın. Tablo temeli Monitör Tablaasının Kullanıma Öncesi Kontrolü (モニタースタンドの導入前確認), tebiri tek başına seçimi Belge Tebirin Kullanıma Öncesi Kontrolü (書類トレーの導入前確認), kablolama düzeni Monitör Kablo Tepsisinin Kullanıma Öncesi Kontrolü (モニター用ケーブルトレーの導入前確認) ile ilgili diğer makaleler de faydalı olabilir.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50038-desk-monitor-riser-cable-clamp-checklist.svg
 translation_key: desk-monitor-riser-cable-clamp-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20clamp%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Fixar uma abraçadeira de cabo embaixo do suporte de monitor permite flutuar cabos de energia e cabos de vídeo da tampa, fixando-os, facilitando a limpeza e a troca. No entanto, diferente de um clipe, se a abertura da boca não corresponder, não dá para prender o suporte, e apertar demais comprime o cabo. Antes de comprar, verifique as dimensões, a espessura do cabo que pode ser fixada, adesão ou parafuso, peso suportado, tamanho e preço. A escolha do suporte confira [Confira antes de comprar um suporte de monitor]() para fixar com clipe confira [Confira antes de comprar um suporte de monitor que acomoda clipe de cabo embaixo]() para o tipo que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() também são úteis.

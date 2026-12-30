@@ -9,8 +9,8 @@ translation_key: freelance-project-kickoff-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-project-kickoff-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Auch nach Vertragsabschluss und Auftragsannahme treten, wenn Sie ohne erneute Prüfung der Bedingungen unmittelbar vor Beginn in die Arbeit einsteigen, kurz vor der Ablieferung Unstimmigkeiten auf wie „war das im Vertrag enthalten?“ oder „die Materialien sind noch nicht da“. Die bei der Vertragsphase zu prüfenden Punkte sind in der Kundenvertrags-Checkliste, die Art der Aufzeichnung von Besprechungen in der Checkliste vor der Einführung von Besprechungsnotizen mit Geschäftspartnern, und der Austausch nach dem Versenden des Kostenvoranschlags in der Checkliste vor der Nachverfolgung von Kostenvoranschlägen zusammengefasst. In diesem Artikel fassen wir die Schritte zusammen, die Voraussetzungen nach der Auftragserteilung unmittelbar vor Projektbeginn in sechs Punkten zu bestätigen.

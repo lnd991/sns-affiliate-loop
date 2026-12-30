@@ -9,8 +9,8 @@ translation_key: desk-paper-shredder-checklist
 lang: es
 permalink: /es/2026/12/12/desk-paper-shredder-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25A7%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20paper&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 No quieres tirar directamente a la basura papeles que contienen información personal o contenido de transacciones, como recibos, albaranes o copias de facturas. Si tienes una trituradora, puedes triturarlos cerca del escritorio y desecharlos. Sin embargo, si el modo de corte o el ancho de entrada no encajan, puede que se detenga a medio camino, o que el papel que quieres meter no entre. Antes de elegir el tamaño o el tiempo de uso continuo como referencia, primero anota el tipo y el número de papeles que quieres triturar en una semana. Para organizar los recibos acumulados de autónomos, consulta las verificaciones previas para la gestión de recibos de autónomos; para el destino de los residuos triturados, las verificaciones previas para una papelera de escritorio; y para el lugar de los documentos, las verificaciones previas para una bandeja organizadora de escritorio.

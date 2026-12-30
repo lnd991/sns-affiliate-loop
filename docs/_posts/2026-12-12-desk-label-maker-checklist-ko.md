@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-719.svg
 translation_key: desk-label-maker-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20label&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크의 서랍, 서류 파일, 케이블이나 소품 수납에 라벨을 붙이면 찾는 시간이 줄고, 정리한 물건의 되돌려 놓는 곳도 헤매기 어려워집니다. 라벨 라이터는 테이프에 문자를 인쇄해 붙이는 도구이지만, 사고 나면 "원하는 폭의 테이프가 없다", "스마트폰이나 PC에 연결되지 않는다", "배터리가 금방 닳는다"가 되기 쉽습니다. 구매 전에, 어디에 붙일지 적어 두면 선택 실수를 줄일 수 있습니다.

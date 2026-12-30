@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9033.svg
 translation_key: desk-monitor-riser-cable-sleeve-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20sleeve%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Colocar uma manga de cabo embaixo do suporte de monitor reduz os fios expostos na superfície da mesa. No entanto, depois de passar os cabos pela manga, é difícil adicionar ou remover, e o embaixo do suporte é um local onde o calor se acumula facilmente. Antes de comprar, meça os cabos a serem agrupados, a manga, o suporte e as dimensões e o peso da mesa para reduzir o retrabalho após a chegada. A escolha do suporte confira [Confira antes de comprar um suporte de monitor]() para a manga individual confira [Confira antes de comprar uma manga de cabo]() para o tipo que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() e para organização de fiação confira [Confira antes de comprar um kit de gerenciamento de cabos]() também são úteis.

@@ -9,8 +9,8 @@ translation_key: estimate-tax-display-checklist
 lang: es
 permalink: /es/2026/12/12/estimate-tax-display-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20t&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al escribir el impuesto en un presupuesto, no se trata solo de sumar el impuesto en una línea; la forma de pensar si el monto total se muestra sin impuestos o con impuestos cambia la cantidad que el otro percibe. Antes de decidirlo, si se decide cómo se muestra cada uno, se reducen las consultas posteriores como «¿a qué monto se refiere?». Para las bases de los elementos a escribir, consulta las verificaciones previas para un presupuesto; para elegir la plantilla, las verificaciones previas para una plantilla de presupuesto de freelance; y para la relación entre el descuento y el impuesto, las verificaciones previas para una factura con descuentos y ajustes.

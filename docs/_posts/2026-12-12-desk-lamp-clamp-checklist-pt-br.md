@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
 translation_key: desk-lamp-clamp-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp%20clamp%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 A luminária de mesa com abraçadeira, diferente do tipo com base fixa, não ocupa espaço na superfície da mesa, mas fixa-se na borda da tampa com uma abraçadeira. Por isso, antes de comprar, é melhor começar não por "a luz é clara?", mas sim por "pode ser instalada na minha mesa?", reduzindo falhas. A escolha geral da luminária de mesa confira [Confira antes de comprar uma luminária de mesa](), a troca da lâmpada confira [Confira antes de escolher a lâmpada da luminária de mesa]() e a iluminação ao redor da tela confira [Confira antes de comprar uma barra de luz para monitor]() também são úteis.

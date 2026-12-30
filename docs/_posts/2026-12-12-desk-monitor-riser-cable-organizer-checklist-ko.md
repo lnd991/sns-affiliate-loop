@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1312.svg
 translation_key: desk-monitor-riser-cable-organizer-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래를 배선함의 설치 장소로 하면, 책상 위의 전원 타프나 어댑터를 모아두어 외관을 정리할 수 있습니다. 다만, "들어갔다"는 것만으로는 충분하지 않습니다. 함에는 케이블이 출입하고, 어댑터는 열을 냅니다, 모니터의 무게는 받침대에 부담이 됩니다. 구매 전에, 가지고 있는 함과 모니터, 책상의 치수를 재어, 상품의 표시와 대조해 두면, 배송 후의 다시 하는 일을 줄일 수 있습니다. 받침대 선택 방법은 모니터 받침대 도입 전 확인, 화면을 지지하는 타입은 모니터 스탠드 도입 전 확인, 배선의 정리는 배선 관리 키트 도입 전 확인, 함 자체의 선택 방법은 데스크 배선 함 도입 전 확인도 참고하세요.

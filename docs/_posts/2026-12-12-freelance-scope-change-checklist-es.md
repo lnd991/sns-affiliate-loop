@@ -9,8 +9,8 @@ translation_key: freelance-scope-change-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-scope-change-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El cambio de alcance para autónomos es el proceso de modificar el alcance del trabajo acordado en un proyecto. Antes de aceptar un cambio de alcance, es importante confirmar el propósito, el contenido del cambio y el impacto en el precio y el plazo.

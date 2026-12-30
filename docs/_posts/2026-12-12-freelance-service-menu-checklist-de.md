@@ -9,8 +9,8 @@ translation_key: freelance-service-menu-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-service-menu-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Service-Menü ist keine bloße Liste dessen, was Sie können – es ist ein Entscheidungsgrundlage für den Auftraggeber, „was, für wie viel und bis wann erhalten werden kann“. Bevor Sie beginnen, ermitteln Sie mit der Checkliste vor der Stundensatzberechnung Ihre eigene Untergrenze, stimmen Sie die Darstellungsweise des Betrags mit der Checkliste vor der Einführung einer Kostenvoranschlagsvorlage ab und gleichen Sie die Bedingungen mit der Vertragsprüfung ab, dann entstehen später weniger Streitigkeiten über „war das enthalten?“.

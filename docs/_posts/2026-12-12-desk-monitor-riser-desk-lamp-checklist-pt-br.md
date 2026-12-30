@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50166-desk-monitor-riser-desk-lamp-checklist.svg
 translation_key: desk-monitor-riser-desk-lamp-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20desk%20lamp%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Colocar uma luz de mesa embaixo do suporte de monitor permite iluminar as mãos enquanto deixa a frente da tampa livre. No entanto, escolher apenas pela aparência de que "parece que cabe" pode causar falhas como a cabeça da luz bater na tampa, o cabo ser puxado toda vez que o braço se move ou a luz refletir na tela. A escolha da base em si confira [Confira antes de comprar um suporte de monitor]() para a verificação individual da luz confira [Confira antes de comprar o braço da luminária de mesa]() e para organização de fiação confira [Confira antes de comprar uma bandeja de cabos para monitor]() também são úteis.

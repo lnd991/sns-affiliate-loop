@@ -9,8 +9,8 @@ translation_key: freelance-expense-categorization-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-expense-categorization-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie bei der Vorbereitung der Steuererklärung mit der Ordnung der Aufwendungen beginnen, bleiben Sie oft an der Frage hängen, in welches Konto derselbe Einkauf gehört. Die Kontenzuordnung endet nicht mit einer einmaligen Festlegung; wichtig ist, die Begründung festzuhalten, damit Sie im nächsten Jahr dieselbe Entscheidung wiederholen können. Für die Aufbewahrungsmethode der Belege ist die Checkliste vor der Einführung der Belegverwaltung für Freelancer hilfreich, für die Gesamtabfolge der Erklärung die Checkliste vor der Einführung der Vorbereitung der Steuererklärung für Freelancer. Die Methode zur Schätzung der Steuern aus Umsatz und Aufwendungen wird im Artikel zur Steuersimulation für Freelancer behandelt.

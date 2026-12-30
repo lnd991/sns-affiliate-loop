@@ -9,8 +9,8 @@ translation_key: desk-under-desk-organizer-checklist
 lang: de
 permalink: /de/2026/12/12/desk-under-desk-organizer-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Unterbau-Organizer ist eine Methode, Tabletts und Fächer unter der Tischplatte zu montieren, um Stifte, Notizbücher, Kabel und andere Kleinteile zu verstauen. Wenn Sie erst nach der Montage feststellen, „dass die Tischplatte zu dünn zum Befestigen ist“ oder „dass der Stuhl beim Zurückziehen an den Knien stößt“, müssen Sie die Position unter Zurücklassen von Bohrspuren ändern. Schreiben Sie deshalb vor dem Kauf auf, wo Sie es platzieren möchten und was hinein soll. Zum Thema Montage unter dem Schreibtisch finden Sie auch unsere Checkliste zur Anschaffung einer Unterbau-Mounting-Platte, zur Aufbewahrung auf der Tischplatte die Checkliste zur Anschaffung eines Schreibtisch-Ordnungstabletts und zur Schubladenaufbewahrung die Checkliste zur Anschaffung einer Unterbau-Schublade.

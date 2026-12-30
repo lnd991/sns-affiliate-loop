@@ -9,8 +9,8 @@ image: /assets/img/post-50144-desk-monitor-riser-headphone-stand-checklist.svg
 translation_key: desk-monitor-riser-headphone-stand-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-headphone-stand-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%259B%25E3%2583%25B3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래를 헤드폰의 두는 곳으로 하면, 책상 위가 넓어지고, 걸어 둔 채로 배선을 정리할 수 있습니다. 다만, 안쪽의 높이나 다리의 위치, 스탠드의 모양이 맞지 않으면, 헤드폰이 부딪히거나 케이블이 끼이거나 합니다. 사기 전에, 헤드폰과 스탠드, 모니터, 책상의 치수를 재어, 상품 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대는 모니터 스탠드의 도입 전 확인을, 헤드폰 쪽의 두는 곳은 헤드폰 스탠드의 도입 전 확인을, 아래의 배선은 모니터용 케이블 트레이의 도입 전 확인을 참고하세요.

@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-monitor-riser-desk-lamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50166-desk-monitor-riser-desk-lamp-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Monitör tablosunun altına masa üstü ışığı yerleştirildiğinde, el alanını ışıklandırırken masa üstünün ön tarafını boşaltabilirsiniz. Ancak sadece "sığar gibi görünüyor" diye seçilirse, ışığın başlığı masa üstüne temas eder, kolu hareket ettirdiğinde kablo çekilir, ekran üzerinden ışık yansıma gibi hatalar yaşanabilir. Tablo seçimi Monitör Tablaasının Kullanıma Öncesi Kontrolü (モニター台の導入前確認), ışık tek başına seçimi Masa Üstü Işığının Kolunun Kullanıma Öncesi Kontrolü (デスクランプのアームの導入前確認), kablolama düzeni Monitör Kablo Tepsisinin Kullanıma Öncesi Kontrolü (モニター用ケーブルトレーの導入前確認) ile ilgili diğer makaleler de faydalı olabilir.

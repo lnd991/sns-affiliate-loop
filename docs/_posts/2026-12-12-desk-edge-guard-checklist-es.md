@@ -9,8 +9,8 @@ translation_key: desk-edge-guard-checklist
 lang: es
 permalink: /es/2026/12/12/desk-edge-guard-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A8%25E3%2583%2583%25E3%2582%25B8%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20edge&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando el brazo o la muñeca duelen al chocar con la esquina del escritorio, existe el método de pegar un protector de borde. Sin embargo, como el grosor de la superficie y la redondez de la esquina varían según el escritorio, pegar uno que no coincida puede hacer que flote o que queden marcas al despegarlo. Antes de pegar, se mide la propia superficie.

@@ -9,8 +9,8 @@ translation_key: home-office-meals-snacks-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-meals-snacks-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%25AD%2598%25E5%25AE%25B9%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Beim Homeoffice entscheiden Sie Menge und Zeit der Mahlzeiten selbst. Hier fassen wir es ein: Essensmenge, Zwischenmahlzeiten, Flüssigkeit, Hygiene am Schreibtisch, Vorbereitungszeit.

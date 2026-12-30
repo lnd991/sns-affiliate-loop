@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1046.svg
 translation_key: desk-notebook-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20noteb&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous travaillez sur le bureau en écrivant dans un carnet, si celui-ci est posé à plat, votre ligne de vue s'abaisse et votre main est nécessaire pour tenir la page. Le support de carnet est un outil qui réduit cette charge, mais si la taille compatible ou l'angle ne convient pas, le carnet peut déborder ou être difficile à tourner. Avant l'achat, notez la taille et l'épaisseur du carnet que vous utilisez souvent, et le lieu où vous voulez le placer. Pour la base des outils pour tenir les livres, consultez Vérification avant l'introduction d'un porte-livres, pour l'usage de lecture de documents papier, Vérification avant l'introduction d'un porte-documents, et pour la façon de penser à tenir l'écran, Vérification avant l'introduction d'un porte-tablette.

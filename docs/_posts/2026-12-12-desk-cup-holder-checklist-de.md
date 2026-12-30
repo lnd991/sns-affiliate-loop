@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-cup-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-821.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20cup%20h&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie während des Telearbeitens häufig Getränke zu sich nehmen möchten, bringt das direkte Aufstellen der Tasse Dokumente und Tastatur in Gefahr, und bei einem Umkippen ist der Schaden größer. Ein Getränkehalter für den Schreibtisch ist ein kleines Zubehör, das die Tasse etwas über dem Tisch schwebend fixiert, aber es kommen auch Fehler vor wie „die Tasse passt nicht hinein“, „es wackelt“ oder „es kann nicht montiert werden“. Bevor Sie den Bereich um den Schreibtisch organisieren, lesen Sie die Checkliste vor der Anschaffung eines Schreibtisch-Organizers, um die aufzulegenden Gegenstände und den Platz zu ordnen, für warme Getränke die Checkliste vor der Anschaffung eines Tassenwärmers, zum Schutz des Tisches die Checkliste vor der Anschaffung einer Schreibtischunterlage.

@@ -4,11 +4,11 @@ title: "键盘轴拉出器选购前确认"
 description: "在购买键盘轴拉出器之前，核对材质、握感、兼容性、防滑效果、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-998.svg"
 translation_key: keyboard-switch-puller-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%82%AD%E3%83%BC%E3%83%96%E3%83%89%E8%BB%A8%E6%8A%98%E5%87%BA%E5%99%A8&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/keyboard-switch-puller-checklist/
 ---

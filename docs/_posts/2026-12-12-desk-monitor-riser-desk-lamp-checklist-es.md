@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-desk-lamp-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-desk-lamp-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al colocar una lámpara de escritorio debajo del elevador de monitor, puedes iluminar tus manos mientras aprovechas más ampliamente la superficie de la mesa. Sin embargo, como el espacio debajo del elevador es estrecho, ocurren problemas como que la cabeza de la lámpara choque con la tapa, que el cable sea tirado al mover el brazo, o que la luz se refleje en la pantalla. Antes de comprar, si mide las dimensiones de la lámpara, el monitor y la mesa, y las coteja con la indicación del producto, reduce el ajuste de posición después de que llegue. Para elegir el elevador, consulta las verificaciones previas para un elevador de monitor; para confirmar la lámpara en sí, las verificaciones previas para el brazo de una lámpara de escritorio; y para la forma de colocar la luz bajo escritorio, las verificaciones previas para una luz bajo escritorio.

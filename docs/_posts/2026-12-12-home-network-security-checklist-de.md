@@ -9,8 +9,8 @@ translation_key: home-network-security-checklist
 lang: de
 permalink: /de/2026/12/12/home-network-security-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20netwo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Im Homeoffice wird das Heimnetzwerk zum Kommunikationsweg für die Arbeit. Wenn Sie den Router austauschen oder das Gerät des Providers erneuern, ist es ratsam, die Sicherheitseinstellungen vorher festzulegen, um die Arbeit nach der Aufstellung zu reduzieren. In der Auswahlphase des Geräts ist die Checkliste vor dem Austausch des Routers hilfreich, für den Aufstellort die Checkliste zur Überprüfung des Aufstellorts des WLAN-Routers, und für die Passwortverwaltung die Checkliste vor der Einführung eines Passwort-Managers.

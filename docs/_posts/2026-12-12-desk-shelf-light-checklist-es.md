@@ -9,8 +9,8 @@ translation_key: desk-shelf-light-checklist
 lang: es
 permalink: /es/2026/12/12/desk-shelf-light-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Una luz bajo estante ilumina los documentos de la zona de trabajo y el teclado, y ayuda a liberar el lugar donde se coloca la iluminación sobre el escritorio. Sin embargo, si no confirmas primero el grosor y la profundidad de la tabla del estante, y el recorrido del cable, puede ocurrir que después de instalarla te quedes sin lugar donde colocarla. Para la iluminación general de tu zona de trabajo, consulta las verificaciones previas para una lámpara de escritorio; para la iluminación alrededor de la pantalla, las verificaciones previas para una barra de luz de monitor; y para elegir el estante en sí, las verificaciones previas para un estante de escritorio.

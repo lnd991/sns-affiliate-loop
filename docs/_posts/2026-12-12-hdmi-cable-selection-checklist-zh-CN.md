@@ -4,7 +4,7 @@ title: "HDMI线缆选购前确认"
 description: "在购买HDMI线缆之前，核对版本与带宽、分辨率与刷新率、长度、连接器形状、与显示器的兼容性、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-712.svg"
 translation_key: hdmi-cable-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"

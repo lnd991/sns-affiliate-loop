@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1008.svg
 translation_key: freelance-tax-deduction-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Les freelances ne bénéficient pas d'un ajustement de fin d'année, donc ils doivent rassembler eux-mêmes les déductions fiscales et les refléter dans la déclaration de revenus. Comme les types de déductions sont nombreux et que les justificatifs peuvent être introuvables si on s'y prend trop tard, établissez une liste avant de commencer à remplir la déclaration. Pour le déroulement général de la déclaration, consultez Vérification avant l'introduction de la préparation de la déclaration de revenus freelance, pour l'estimation du montant d'impôt, Vérification avant l'introduction de la simulation fiscale freelance, et pour les reçus justifiant les dépenses professionnelles, Vérification avant l'introduction de la gestion des reçus freelance.

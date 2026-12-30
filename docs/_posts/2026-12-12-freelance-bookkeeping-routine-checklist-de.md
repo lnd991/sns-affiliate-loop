@@ -9,8 +9,8 @@ translation_key: freelance-bookkeeping-routine-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-bookkeeping-routine-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Der Grund, warum die Buchhaltung nicht lange anhält, liegt oft nicht an mangelnder Motivation, sondern daran, dass „nichts entschieden wurde“. Wo legt man Belege ab, wann tut man was, woran hält man sich, wenn man bei den Konten unsicher ist. Wenn Sie diese im Voraus entscheiden, verringert sich die Zeit, in der Sie jedes Mal innehalten. Für die Behandlung von Belegen ist die Checkliste vor der Einführung der Belegverwaltung für Freelancer hilfreich, für die Entscheidung der Konten die Checkliste vor der Kategorisierung der Aufwendungen für Freelancer, und für die Datenspeicherung die Checkliste zur elektronischen Speicherung gemäß dem Gesetz zur elektronischen Buchführung.

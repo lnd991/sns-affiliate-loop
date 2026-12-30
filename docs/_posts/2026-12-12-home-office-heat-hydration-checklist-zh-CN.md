@@ -4,7 +4,7 @@ title: "居家办公中暑补水选购前确认"
 description: "在预防居家办公期间中暑之前，核对室温、湿度、补水量、补水时机、空调使用、休息间隔这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-465.svg"
 translation_key: home-office-heat-hydration-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

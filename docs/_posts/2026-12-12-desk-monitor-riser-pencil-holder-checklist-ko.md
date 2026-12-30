@@ -9,8 +9,8 @@ image: /assets/img/post-1280.svg
 translation_key: desk-monitor-riser-pencil-holder-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-pencil-holder-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%25A8%25B1%25E5%25BE%258C%25E3%2583%259A%25E3%2583%25B3%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2589%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래에 연필 홀더를 두면, 연필을 손 아래에 두면서 책상 위를 넓게 쓸 수 있습니다. 다만, 대 아래는 공간이 제한되어 연필 홀더가 들어가지 않거나, 연필을 넣고 뺄 때 천판에 닿기 쉽습니다. 구매 전에, 연필 홀더와 연필, 책상의 치수를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대의 기본은 모니터 스탠드의 도입 전 확인을, 연필 홀더의 선택 방법은 데스크 정리 트레이 도입 전 확인을, 아래의 배치는 연필 자리 확인을 참고하세요.

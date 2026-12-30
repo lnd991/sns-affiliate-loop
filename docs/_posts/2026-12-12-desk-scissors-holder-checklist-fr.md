@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-753.svg
 translation_key: desk-scissors-holder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%25AF%25E3%2581%2595%25E3%2581%25BF%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20sciss&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Les ciseaux sont des outils fréquemment utilisés dans les travaux de bureau, mais si vous les laissez tels quels, les lames touchent le bureau ou les documents, et le temps pour les chercher à chaque utilisation augmente. Le porte-ciseaux est un outil qui range les lames dans un endroit fixe tout en les protégeant, mais si la taille ou l'emplacement ne convient pas, cela conduit à des insatisfactions comme « cela n'entre pas », « cela tombe », ou « c'est au contraire plus difficile à sortir ». Avant l'introduction, décider concrètement les ciseaux à ranger et l'emplacement est le moyen le plus rapide pour réduire les erreurs de choix.

@@ -9,8 +9,8 @@ translation_key: cable-sleeve-checklist
 lang: es
 permalink: /es/2026/12/12/cable-sleeve-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20slee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Agrupar los cables detrás del escritorio en un solo haz dificulta la acumulación de polvo y facilita moverlos al limpiar. Sin embargo, como una funda hace difícil agregar o quitar cables una vez pasados, se decide el contenido y la longitud del haz antes de comprar. La fijación de cables se puede consultar en Verificación antes de introducir soportes para cables, el almacenamiento debajo del escritorio en Verificación antes de introducir cajas de cableado de escritorio, y la forma de asegurar haces cortos en Verificación antes de introducir bridas para cables.

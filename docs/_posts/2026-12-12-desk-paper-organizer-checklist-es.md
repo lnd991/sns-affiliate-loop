@@ -9,8 +9,8 @@ translation_key: desk-paper-organizer-checklist
 lang: es
 permalink: /es/2026/12/12/desk-paper-organizer-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20paper&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando las facturas, los recibos, los contratos y los materiales de trabajo se acumulan sobre el escritorio, aumentan tanto el tiempo de búsqueda como el esfuerzo de ordenar. La bandeja organizadora de documentos es una herramienta que agrupa los documentos sin dejarlos apilados en plano, separándolos por niveles o secciones. Sin embargo, si el número de niveles o el tamaño no se ajustan a la cantidad de documentos, ocurren cosas como que no quepan, que sean difíciles de sacar y meter, o que no haya lugar para colocarlos. Antes de comprar, si sacas todos los documentos que guardarás sobre la mesa, y anotas el número de hojas y el tamaño del papel por tipo, es más fácil juzgar.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-637.svg
 translation_key: chair-armrest-pad-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armr&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 कुर्सी बैठकर काम करते रहने पर, एल्बो रेस्ट सख़्त होने से कोहनी दर्द होती है, या पसीने से बाँह फिसलती है ऐसा हो सकता है। ऐसे समय आर्मरेस्ट पैड (एल्बो रेस्ट के लिए कुशन) पर विचार करते हैं, लेकिन आकार या तय करने की विधि मेल न खाए तो, उलटा कोहनी की स्थिति अस्थिर हो जाती है। ख़रीदने से पहले, अपनी कुर्सी का एल्बो रेस्ट मापकर जाँच लें। कुर्सी ही चुनने की विधि "वर्क फ्रॉम होम की कुर्सी" देखें, कमर का बोझ "कुर्सी का लंबर सपोर्ट अपनाने से पहले की जाँच", और कलाई का बोझ "कीबोर्ड के पाम रेस्ट अपनाने से पहले की जाँच" भी देखें।

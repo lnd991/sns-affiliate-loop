@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-723.svg
 translation_key: desk-hole-punch-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20hole&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 청구서나 계약서를 파일에 바인딩할 때, 종이 끝에 구멍을 뚫는 도구가 2구 펀치입니다. 문구점이나 온라인 쇼핑에서도 구할 수 있지만, 구멍 간격이 가지고 있는 파일과 맞지 않거나, 두꺼운 묶음이 뚫리지 않거나, 가이드가 없어 매번 삐뚤어지는 등 불일치가 일어나기 쉬운 도구이기도 합니다. 구매 전에, 바인딩하고 싶은 파일과 구멍을 뚫고 싶은 종이를 책상에 꺼내어 확인해 두면 선택 실수를 줄일 수 있습니다.

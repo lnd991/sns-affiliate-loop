@@ -9,8 +9,8 @@ translation_key: content-license-checklist
 lang: es
 permalink: /es/2026/12/12/content-license-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Las imágenes y los textos son fáciles de obtener de los resultados de búsqueda o las páginas de distribución. Sin embargo, «ser visible» o «ser descargable» es diferente de «poder usarlo en mis propios materiales o sitio». Abrir los términos y la licencia del distribuidor antes de usarlo, y confirmar las condiciones de uso, modificación y atribución, reduce las reemplazos y disculpas después de la publicación. Si se usan materiales en videos o miniaturas, se puede consultar Lista de verificación antes de crear miniaturas de video, y en trabajos donde se reciben materiales de clientes, Lista de verificación antes de contratar para freelancers.

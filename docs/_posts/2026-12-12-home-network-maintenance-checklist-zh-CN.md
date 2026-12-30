@@ -4,7 +4,7 @@ title: "家庭网络维护选购前确认"
 description: "在进行家庭网络维护之前，核对设备清单、固件更新、线缆检查、Wi-Fi频道、安全设置、维护周期这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-897.svg"
 translation_key: home-network-maintenance-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

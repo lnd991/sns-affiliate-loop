@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/year-end-job-category-review/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60883.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20job%20category%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The year-end and New Year holidays are a good opportunity to look back at the remote-work projects you currently take on and decide how to approach next year. Sorting projects into three groups — "continue", "end", and "seek new ones" — and clarifying the criteria for each judgment makes the direction of next year's work come into view. This article does not deal with specific figures such as income amounts or deadlines; it only organizes how to think about the judgment. Referencing the National Tax Agency's information on final income tax returns and the Ministry of Health, Labour and Welfare's telework guidelines, it points you toward what to confirm with official information.

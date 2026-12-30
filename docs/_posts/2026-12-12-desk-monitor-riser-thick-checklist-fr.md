@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1162.svg
 translation_key: desk-monitor-riser-thick-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258E%259A%25E5%259E%258B%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le support de moniteur épais est un support avec une plaque supérieure épaisse ou une hauteur de type boîte, qui peut soulever grandement l'écran, mais l'influence du poids de l'endroit d'installation et des objets placés devient également importante. Contrairement à un support qui soutient seulement l'écran par en dessous, il y a de la place pour ranger le clavier en dessous ou superposer des petits objets, donc il est plus facile de choisir en mesurant d'abord la profondeur du bureau et la capacité de charge. La façon de penser au support pour écran se réfère à Vérification avant l'introduction d'un support de moniteur, la différence avec le type à plaque mince à Vérification avant l'introduction d'un support de moniteur plat, et si vous voulez réduire la hauteur, consultez Vérification avant l'introduction d'un support de moniteur fin.

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-printer-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50110-desk-monitor-riser-printer-stand-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer une imprimante sous le support de moniteur permet d'utiliser largement le dessus du bureau. Cependant, l'imprimante est plus imposante qu'elle n'en a l'air, et l'ouverture du tiroir de papier avant et arrière s'étend, l'impression fait vibrer l'imprimante, et elle dégage de la chaleur pendant le fonctionnement. Avant l'achat, mesurez à l'avance à la fois le poids du moniteur placé sur le plateau et les dimensions et le mouvement de l'imprimante, afin d'éviter le désaccord de « ne peut pas être placé » après la livraison. Le principe de base du support pour soutenir l'écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), le câblage en dessous à [Vérification avant l'introduction d'un plateau de câble pour moniteur](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/), et le choix de l'imprimante à [Vérification avant le choix d'une imprimante pour télétravail](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/).

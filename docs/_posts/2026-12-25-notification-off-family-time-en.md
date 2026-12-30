@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/notification-off-family-time/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60881.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=notification%20off%20family%20time&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 To spend the three New Year holidays with your family, turn off work notifications and prepare to separate work accounts from private ones. When notifications keep ringing, you end up glancing at your phone or PC, and family time gets eaten away. This post lays out how to configure things so only emergency contacts get through while work and private life stay separated. The Ministry of Health, Labour and Welfare's telework guidelines and occupational safety and health information recommend drawing clear lines between working and resting, and notification management can be part of that.

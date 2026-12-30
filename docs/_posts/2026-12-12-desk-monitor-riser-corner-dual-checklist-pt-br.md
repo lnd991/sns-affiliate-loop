@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1126.svg
 translation_key: desk-monitor-riser-corner-dual-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BA%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20corner%20dual%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Colocar 2 monitores lado a lado no canto da mesa permite usar tanto a frente quanto o lado, ampliando o espaço de trabalho. No entanto, no canto a borda da tampa está próxima, e o peso e a largura de 2 monitores são colocados de uma vez, então, se escolher com a sensação de suporte para 1 monitor, são fáceis de ocorrer sobressalência, empenamento e desvio do ângulo da tela. O básico para colocar 1 monitor no canto confira [Confira antes de comprar um suporte de monitor para canto]() para a ideia de suporte para 2 monitores confira [Confira antes de comprar um suporte para 2 monitores]() e para o básico da altura da tela confira [Confira antes de comprar um suporte para monitor]() também são úteis.

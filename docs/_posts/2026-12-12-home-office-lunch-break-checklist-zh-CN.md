@@ -4,7 +4,7 @@ title: "居家办公午休选购前确认"
 description: "在制定居家办公午休习惯之前，核对午休时长、午休时机、午休地点、闹钟设置、午休后恢复、工作影响这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-466.svg"
 translation_key: home-office-lunch-break-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

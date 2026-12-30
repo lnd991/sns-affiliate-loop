@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1000.svg
 translation_key: desk-phone-charger-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%258E%25E3%2582%25B9%25E3%2582%25BA%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20phone&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si vous regardez l'écran tout en chargeant votre smartphone sur le bureau, ou vérifiez les notifications et le calendrier, un support de charge est un outil pour décider de l'emplacement sans éparpiller les câbles. Cependant, « placer ne signifie pas toujours charger », et selon la taille du terminal, la position du port de charge et le câble utilisé, il peut être difficile à placer. Avant tout, en maîtrisant la réflexion sur l'angle et la stabilité de Vérification avant l'introduction d'un support de smartphone de bureau, et la méthode de vérification du chargeur et du câble de Vérification avant l'introduction des habitudes de charge de smartphone, les critères de choix ne vacillent pas. Si vous voulez charger simplement en posant, lisez également Vérification avant l'introduction d'un chargeur sans fil de bureau.

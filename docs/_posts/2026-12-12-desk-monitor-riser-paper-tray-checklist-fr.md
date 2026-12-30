@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-paper-tray-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9021.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25A9%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer un bac à documents sous le support de moniteur permet de rassembler à portée de main les factures et courriers en attente de traitement tout en relevant l'écran. Cependant, le bac à documents a une hauteur par niveau, et le poids augmente lorsqu'on y place des documents. Même si cela rentre dans l'interstice, vous devrez peut-être soulever le support à chaque sortie et entrée, ou le bac peut basculer et les documents s'effondrer. Avant l'achat, mesurez le bac que vous utilisez, les documents à ranger, le moniteur et le bureau, et confrontez-les avec l'indication de la page du produit. Les bases du support se réfèrent à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), l'organisation des documents à [Vérification avant l'introduction d'un organisateur de documents de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-paper-organizer-checklist/), pour les ranger debout [Vérification avant l'introduction d'un porte-documents de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-file-holder-checklist/), et le choix du bac seul à [Vérification avant l'introduction d'un bac à documents](/sns-affiliate-loop/fr/2026/12/11/document-tray-checklist/).

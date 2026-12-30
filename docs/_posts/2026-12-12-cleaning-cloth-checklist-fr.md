@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/cleaning-cloth-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-510.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cleaning%20c&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous essuyez les empreintes digitales ou la poussière de l'écran, tout tissu à portée de main ne convient pas. Frotter avec un tissu contenant des débris durs raye l'écran, et un détergent qui ne convient pas peut décolorer le revêtement de surface. Vérifiez d'abord les manuels d'utilisation de l'objet à essuyer et du tissu. L'élimination de la poussière se réfère à [Vérification avant l'introduction d'un dépoussiéreur à air comprimé](/sns-affiliate-loop/fr/2026/12/11/air-duster-checklist/), l'entretien autour du clavier à [Vérification avant l'introduction d'un clavier](/sns-affiliate-loop/fr/2026/12/11/keyboard-checklist/), et la visibilité de l'écran à Vérification avant l'introduction de l'étalonnage de couleur du moniteur.

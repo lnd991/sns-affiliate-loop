@@ -9,8 +9,8 @@ translation_key: desk-phone-stand-magnetic-checklist
 lang: es
 permalink: /es/2026/12/12/desk-phone-stand-magnetic-checklist/
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=MagSafe%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20phone&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si usas el teléfono sobre el escritorio para mostrar notificaciones o el calendario, un soporte de teléfono magnético que se fija solo al colocarlo es cómodo. Sin embargo, el mecanismo de adsorción magnética tiene compatibilidad según el peso del terminal y el material de la funda. Si eliges solo por «se adhiere», puede ocurrir que se deslice al inclinarlo, o que se tape el puerto de carga.

@@ -9,8 +9,8 @@ translation_key: document-scanner-app-checklist
 lang: de
 permalink: /de/2026/12/12/document-scanner-app-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=document%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie geschäftliche Dokumente mit einem Smartphone oder Computer digitalisieren, kann die Wahl einer App allein aufgrund der Einfachheit später zu Problemen bei Speicherformat und Weitergabe führen. Eine Dokumentenscanner-App ist ein Werkzeug, das nicht nur das Einlesen, sondern den gesamten Ablauf von Speicherung, Suche, Weitergabe und Löschung festlegt. Wenn Sie vor der Einführung die zu bearbeitenden Dokumente und die Empfänger aufschreiben, lassen sich die benötigten Funktionen leichter eingrenzen.

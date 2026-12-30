@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 translation_key: desk-anti-fatigue-mat-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 खड़े होकर काम या लंबे समय के डेस्कवर्क में पैरों की स्थिति ध्यान आने के समय, डेस्क के नीचे कुशन वाली मैट बिछाते हैं भी। लेकिन, बहुत मोटी मैट डेस्क से की ऊँचाई का संतुलन बिगाड़ती है, और फिसलने वाली चीज़ काम के दौरान खिसकती है। ख़रीदने से पहले, अपनी काम की पोज़िशन और पैरों की स्थिति का वातावरण लिख रखें। खड़े होकर काम जारी रखने की कुंजी "स्टैंडिंग डेस्क आदत शुरू करने की विधि अपनाने से पहले की जाँच" देखें, डेस्क की काम की सतह "डेस्क मैट अपनाने से पहले की जाँच", और पैरों का सहारा "फुटरेस्ट चुनने की विधि - अपनाने से पहले की जाँच" भी देखें।

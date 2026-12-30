@@ -9,8 +9,8 @@ translation_key: freelance-client-offboarding-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-client-offboarding-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Das Ende einer Transaktion bedeutet nicht, dass es mit dem Versand der Lieferung abgeschlossen ist. Wenn Sie Endergebnisse, offene Rechnungen, geliehene Konten und die nächste Kontaktaufnahme auf einmal erledigen, verringern Sie den Aufwand für das spätere Nachsuchen. Gehen Sie unter Abgleich mit der Checkliste vor Vertragsprüfung für Freelancer, der Checkliste vor der Rechnungsstellung und den Meeting-Notizen mit Geschäftspartnern vor.

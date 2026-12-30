@@ -7,9 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-751.svg
 translation_key: ipv6-connection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEthernet%25E3%2583%25A2%25E3%2583%258D%25E3%2582%25B9%25E3%2583%2588&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://www.amazon.co.jp/s?k=ipv6%20conne&tag=loopbg-22"
 lang: ar
 permalink: /ar/2026/12/12/ipv6-connection-checklist/
+affiliate_advertiser: "Amazon"
 ---
 
 عند الاتصال بشبكة IPv6 في المنزل، من المهم التحقق من دعم الراوتر وعنوان IPv6 والجدار الناري والتوافق والاختبار والتسجيل بعد الاتصال. إذا لم يتم الاتصال بشكل صحيح، قد لا تصل الأجهزة إلى الإنترنت أو قد تحدث مشكلات في التوجيه. قبل الاتصال، حدد أي راوتر سيُستخدم وأي أجهزة ستتصل بشبكة IPv6.

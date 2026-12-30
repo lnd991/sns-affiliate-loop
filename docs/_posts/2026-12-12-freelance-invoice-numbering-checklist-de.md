@@ -9,8 +9,8 @@ translation_key: freelance-invoice-numbering-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-invoice-numbering-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Eine Rechnung, die einmal ausgestellt wurde, ist ein Dokument, das man später nicht leicht neu nummerieren kann. Wenn Sie erst nach der Ausstellung bemerken „die Nummer war doppelt vergeben“ oder „die Behandlung der Neuaustellung war nicht festgelegt“, entsteht bei der Zahlungsabgleichung und der Vorbereitung der Steuererklärung zusätzlicher Aufwand. Für die Prüfung vor der Ausstellung ist die Checkliste vor der Rechnungsausstellung für Freelancer hilfreich, für die Organisation der empfangenen Dokumente die Checkliste vor der Einführung der Belegverwaltung für Freelancer, und für die Grundlagen der Nummerverwaltung die Checkliste vor der Einführung der Verwaltung von Rechnungsnummern.

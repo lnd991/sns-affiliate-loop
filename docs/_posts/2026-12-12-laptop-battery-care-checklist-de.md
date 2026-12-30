@@ -9,8 +9,8 @@ translation_key: laptop-battery-care-checklist
 lang: de
 permalink: /de/2026/12/12/laptop-battery-care-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%2520%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20bat&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Notebooks werden oft am Stromnetz verwendet, und der Akkuzustand wird leicht vernachlässigt. Da Lithium-Ionen-Akkus durch Hitze und durch einen über lange Zeit extrem hohen oder niedrigen Ladezustand leichter altern, überprüfen Sie vor der Neubesinnung der Handhabung die Ladegewohnheiten, den Aufstellort und die Energieeinstellungen. Auch die Checkliste vor den Ladegewohnheiten des Smartphones, die Gedanken zur Wärmeabgabe mit dem Checkliste vor der Anschaffung eines Notebook-Ständer-Lüfters und die Checkliste vor der Anschaffung eines USB-C-Ladegeräts können hilfreich sein.

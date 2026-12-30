@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-cable-tie-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9043.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Faire passer les câbles sous le support de moniteur permet de cacher les câbles d'alimentation et de vidéo au-dessus du bureau. Le lien de serrage est bon marché et fixe solidement, mais une fois serré, il ne peut pas être desserré tant qu'il n'est pas coupé, et un serrage trop fort peut endommager les câbles. Dans l'espace étroit sous le support, vérifier à l'avance les dimensions du lien de serrage, l'ouverture du support et le nombre de câbles à regrouper permet de réduire les reprises après la livraison. Le choix du support se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), pour le type qui soutient l'écran à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), le lien de serrage seul à [Vérification avant l'introduction de liens de serrage pour câble](/sns-affiliate-loop/fr/2026/12/12/cable-ties-checklist/), et l'organisation des câblages à [Vérification avant l'introduction d'un kit de gestion des câbles](/sns-affiliate-loop/fr/2026/12/12/desk-cable-management-kit-checklist/).

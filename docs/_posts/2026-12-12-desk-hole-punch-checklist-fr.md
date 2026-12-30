@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-hole-punch-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-723.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20hole&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous classez des factures ou des contrats dans un classeur, une perforeuse 2 trous est l'outil qui perce des trous sur le bord du papier. Elle est disponible dans les papeteries et par vente par correspondance, mais c'est aussi un outil où les désaccords surviennent facilement : l'espacement des trous ne correspond pas à votre classeur, la liasse épaisse ne peut pas être perforée, ou sans guide, elle se décale à chaque fois. Avant l'achat, sortez le classeur et le papier à perforer sur le bureau pour confirmer, afin de réduire les erreurs de choix.

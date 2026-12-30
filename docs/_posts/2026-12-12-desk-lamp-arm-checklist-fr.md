@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-lamp-arm-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-550.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25A4%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le bras de lampe de bureau, contrairement au type à socle qui se pose, est fixé en pinçant le bord du bureau avec une pince, il est donc nécessaire de mesurer à l'avance l'épaisseur et la profondeur du plateau. Une fois la position d'installation décidée, vérifiez où le bras peut éclairer lorsqu'il est déplacé : les mains, l'écran, les documents. L'éclairage de l'ensemble des mains se réfère à [Vérification avant l'introduction d'une lampe de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-light-checklist/), l'éclairage autour de l'écran à [Vérification avant l'introduction d'une barre lumineuse pour moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-light-bar-checklist/), et l'éclairage fixé sur une étagère à Vérification avant l'introduction d'un éclairage sous étagère.

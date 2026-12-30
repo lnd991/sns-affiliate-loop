@@ -9,8 +9,8 @@ translation_key: invoice-late-fee-checklist
 lang: de
 permalink: /de/2026/12/12/invoice-late-fee-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20la&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bleibt die Zahlung trotz Fristablauf aus, wanken die Entscheidungen, wenn Sie auf der Stelle festlegen: wie viel Verzugszinsen Sie fordern, wann Sie erstmals Kontakt aufnehmen und wie weit Sie Aufzeichnungen hinterlassen. Es ist sicher, vor der Kontaktaufnahme Vertrag und Rechnung zu öffnen und die Tatsachen auf einem Memo zu ordnen. Für die Erstellung der Mahnung ist die Checkliste vor der Zahlungserinnerung hilfreich, für die erneute Lektüre des Vertrags die Checkliste vor der Aufbewahrung von Verträgen, und für die Bestätigung der Vereinbarungen mit dem Geschäftspartner die Checkliste vor der Einführung einer Geheimhaltungsvereinbarung.

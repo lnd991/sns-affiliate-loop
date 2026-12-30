@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-737.svg
 translation_key: desk-power-strip-capacity-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FOA%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20power&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: ar
 permalink: /ar/2026/12/12/desk-power-strip-capacity-checklist/
 ---
@@ -58,5 +58,5 @@ permalink: /ar/2026/12/12/desk-power-strip-capacity-checklist/
 
 ## المراجع
 
-- وكالة تقييم التكنولوجيا للمنتجات (NITE): [الصفحة](https://www.nite.go.jp/) (تاريخ التتحقق: 2026-12-12)
-- وكالة خدمات المستهلك: [الصفحة](https://www.caa.go.jp/) (تاريخ التتحقق: 2026-12-12)
+- وكالة تقييم التكنولوجيا للمنتجات (NITE): [الصفحة](https://www.nite.go.jp/) (تاريخ التتحقق: 2026-12-12) (تاريخ التحقق: 2026-12-12)
+- وكالة خدمات المستهلك: [الصفحة](https://www.caa.go.jp/) (تاريخ التتحقق: 2026-12-12) (تاريخ التحقق: 2026-12-12)

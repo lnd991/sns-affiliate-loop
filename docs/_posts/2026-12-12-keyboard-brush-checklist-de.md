@@ -9,8 +9,8 @@ translation_key: keyboard-brush-checklist
 lang: de
 permalink: /de/2026/12/12/keyboard-brush-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20b&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Um den zwischen den Tasten der Tastatur angesammelten Staub zu entfernen, erwägen Sie den Kauf einer Tastaturbürste. Die Handhabung ändert sich je nachdem, ob die Borsten zwischen die Tasten gelangen; vergleichen Sie daher vor dem Kauf die Form Ihrer eigenen Tastatur und den Verwendungszweck der Bürste. Lesen Sie die Bedienungsanleitung und bestätigen Sie unbekannte Punkte bei der Anleitung des Herstellers. Auch die Checkliste vor der Einführung eines Tastatur-Reinigungssets kann als Referenz für die Reinigung insgesamt dienen, und die Checkliste vor der Einführung eines Druckluftsprays für den Staub in den Zwischenräumen.

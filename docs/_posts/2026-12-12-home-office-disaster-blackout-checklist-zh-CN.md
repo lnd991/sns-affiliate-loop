@@ -4,7 +4,7 @@ title: "居家办公灾害停电选购前确认"
 description: "在停电发生前，核对备用电源、设备保护、通信手段、照明、应急物资、检查周期这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-848.svg"
 translation_key: home-office-disaster-blackout-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

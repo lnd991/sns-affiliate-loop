@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-adjustable-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1078.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur réglable en hauteur permet d'ajuster facilement la position de l'écran à votre posture, mais si la plage de réglage ou la capacité de charge ne convient pas, il devient difficile à utiliser après l'achat. D'abord, mesurez la hauteur de votre ligne de regard et les dimensions de votre bureau. Pour la réflexion sur le réglage de la hauteur de l'écran, consultez [Points de vérification du réglage de la hauteur du moniteur](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/), et pour les bases du choix du support, [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/). Si vous hésitez entre un support avec tiroir, lisez également [Vérification avant l'introduction d'un support de moniteur avec tiroir](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-drawer-checklist/) pour organiser les différences d'usage.

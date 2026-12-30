@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-corner-shelf-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-523.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%258A%25E3%2583%25BC%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20corne&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'angle du bureau est un endroit où les documents et les petits objets s'accumulent facilement, mais c'est aussi un endroit moins pratique que le centre du plateau. Une étagère d'angle est un outil pour augmenter le rangement vertical en plaçant une étagère dans cet angle, mais si vous vous trompez dans l'estimation de la taille et du poids, le plateau devient étroit ou l'étagère bascule. Pour réfléchir à l'ensemble du rangement sur le bureau, consultez [Vérification avant l'introduction d'une étagère de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-shelf-checklist/), pour le tri des petits objets Vérification avant l'introduction d'un organisateur de bureau, et pour relever la hauteur de l'écran Vérification avant l'introduction d'un rehausseur de PC portable. Ici, nous expliquons dans l'ordre les 6 éléments que vous souhaitez écrire sur du papier avant l'achat.

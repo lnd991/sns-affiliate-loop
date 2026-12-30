@@ -7,9 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-729.svg
 translation_key: home-network-speed-test-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEthernet%25E3%2583%25A2%25E3%2583%258D%25E3%2582%25B9%25E3%2583%2588&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20netwo&tag=loopbg-22"
 lang: ar
 permalink: /ar/2026/12/12/home-network-speed-test-checklist/
+affiliate_advertiser: "Amazon"
 ---
 
 عند اختبار سرعة الشبكة المنزلية، من المهم اختيار أداة الاختبار والهدف ووقت الاختبار ونوع الاتصال والسرعة المتوقعة وتكرار الاختبار. إذا لم يتم الاختبار في ظروف مناسبة، قد لا تعكس النتيجة السرعة الفعلية. قبل الاختبار، حدد أي جهاز ستقوم باختباره وأي خادم سيكون الهدف.

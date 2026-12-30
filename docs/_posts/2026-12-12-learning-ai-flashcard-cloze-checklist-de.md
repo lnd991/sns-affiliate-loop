@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-cloze-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-flashcard-cloze-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Die KI erledigt die Aufgabe, einen Teil eines übergebenen Textes zu verbergen und Lückentextkarten zu erstellen, sofort. Wenn man die entstandenen Lücken jedoch so auswendig lernt, entstehen leicht Karten, bei denen der Kontext zu sehr entfernt wurde und die nicht beantwortet werden können, oder unklare Karten, bei denen mehrere Begriffe passen könnten. Bevor Sie beginnen, festigen Sie die Grundlagen des Erstellens von Lückentextkarten in der Checkliste vor dem Beginn des Erstellens von Lückentextkarten, und vergleichen Sie sie mit der Checkliste vor dem Erstellen von Lückentextkarten (Fill-in-the-blank) – dann wird klar, was Sie der KI überlassen und was Sie selbst korrigieren. Verwenden Sie die KI wie in der Checkliste vor der Verwendung des KI-Lernassistenten beschrieben unter der Prämisse, die Antworten nicht blind zu glauben.

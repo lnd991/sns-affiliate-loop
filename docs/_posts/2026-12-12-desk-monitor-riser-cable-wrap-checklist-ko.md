@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50005.svg
 translation_key: desk-monitor-riser-cable-wrap-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259D%25A2%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25B9%25E3%2583%258A%25E3%2583%25BC%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래에 케이블을 두면, 책상 위가 정리됩니다. 매직 테잎(면 벨크로)의 감는 테이프는, 여러 번 열고 닫을 수 있고, 배선을 추가하거나 빼는 장소에 적합합니다. 다만, 폭과 길이가 맞지 않으면 고정되지 않고, 너무 조이면 케이블을 상하게 하는 경우가 있습니다. 받침대 아래의 개구부와 묶음의 두께를 먼저 재어 두면, 배송 후의 다시 하는 일을 줄일 수 있습니다. 받침대 선택 방법은 모니터 스탠드 도입 전 확인, 결속 밴드 단독은 결속 밴드 도입 전 확인, 배선의 정리는 배선 관리 키트 도입 전 확인도 참고하세요.

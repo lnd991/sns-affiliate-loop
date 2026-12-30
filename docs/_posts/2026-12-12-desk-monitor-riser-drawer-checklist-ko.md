@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-662.svg
 translation_key: desk-monitor-riser-drawer-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대에 서랍이 붙은 타입은, 화면의 높이를 조금 올리면서 펜이나 메모 등의 소품을 손 아래에 수납할 수 있습니다. 다만 대 위에 모니터를 올리는 제품이므로, 외관만 보고 고르면 무게나 크기가 맞지 않을 수 있습니다. 화면 높이 조절은 모니터 스탠드의 도입 전 확인을, 책상 위의 정리는 데스크 정리 트레이의 도입 전 확인을, 선반과의 조합은 데스크 선반의 도입 전 확인을 참고하세요.

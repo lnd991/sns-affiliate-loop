@@ -9,8 +9,8 @@ permalink: /ko/2026/12/12/blue-return-bookkeeping-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-741.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20retur&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 청색 신고는, 장부를 제대로 쓰는 것으로 공제나 손실의 이월 등의 취급이 받는 제도입니다. 기한과 기록의 순서를 정해두면, 확정 신고의 시기에 당황하지 않습니다.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-821.svg
 translation_key: desk-cup-holder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20cup%20h&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택 작업 중에 음료를 자주 마시고 싶을 때, 머그를 직접 두면 서류나 키보드에 가까워져, 엎었을 때의 피해가 커집니다. 데스크용 컵홀더는 머그를 책상에서조금 띄워서 고정하는 소품이지만, 컵이 들어가지 않거나, 덜렁대거나, 부착할 수 없는 실패가 많은 것도 사실입니다. 책상 주위를 정리하기 전에, [데스크 오거나이저의 도입 전 확인]으로 두는 것과 장소를 정리하고, 따뜻한 음료를 중심으로 한다면 [머그 워머의 도입 전 확인]을, 책상의 보호는 [데스크 매트의 도입 전 확인]을 함께 참고하세요.

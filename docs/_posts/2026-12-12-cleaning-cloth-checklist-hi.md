@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-510.svg
 translation_key: cleaning-cloth-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cleaning%20c&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 स्क्रीन के उँगलियों के निशान या धूल पोंछते समय, हाथ के पास का कपड़ा कुछ भी चल जाएगा ऐसा नहीं है। सख़्त गंदगी लिपटे कपड़े से रगड़ेंगे तो स्क्रीन पर निशान लगता है, और सफ़ाई करने वाला मेल न खाए तो सतह की कोटिंग रंग बदल सकती है। पहले, पोंछने वाले प्राप्तकर्ता और कपड़े दोनों का मैनुअल जाँचें। धूल निकालने के लिए "एयर डस्टर अपनाने से पहले की जाँच" देखें, कीबोर्ड के आसपास की देखभाल "कीबोर्ड अपनाने से पहले की जाँच", और स्क्रीन की दिखावट "मॉनिटर का रंग समायोजन अपनाने से पहले की जाँच" भी देखें।

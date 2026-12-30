@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-foot-hammock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-530.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%258F%25E3%2583%25B3%25E3%2583%25A2%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20foot&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Otururken ayaklarını dinlendirebilen ayak yastığı, ayağını koymak için uygun bir yer bulunamadığında bir seçenek olabilir. Ancak, genellikle masa üstüne kemer veya metal takviye ile sabitleme yöntemi kullandığından, satın almadan önce kendi masanız ve sandalyenizle kullanılabilir olduğundan emin olmanız gerekir. Ayak yerini önce düzenlemek isterseniz [Ayak Yastığının (Foot Rest) Kullanıma Öncesi Kontrolü](/sns-affiliate-loop/tr/2026/12/11/footrest-checklist/), soğuk mevsimlerde [Ayak Isıtıcısının Kullanıma Öncesi Kontrolü](/sns-affiliate-loop/tr/2026/12/11/foot-warmer-checklist/), masa üstü altına montaj genelinde ise Masa Üstü Altı Takviyesinin Kullanıma Öncesi Kontrolü (机下マウントの導入前確認) yararlı olabilir.

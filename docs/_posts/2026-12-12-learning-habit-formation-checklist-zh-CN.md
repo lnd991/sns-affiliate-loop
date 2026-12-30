@@ -4,7 +4,7 @@ title: "习惯养成开始前的确认事项"
 description: "开始习惯养成之前，按目标习惯的确定、触发行为的设定、微小步骤的设定、记录方式、奖励设定、复查的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-habit-formation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"

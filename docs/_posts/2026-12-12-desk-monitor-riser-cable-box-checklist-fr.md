@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-cable-box-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50144-desk-monitor-riser-cable-box-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'espace sous le support de moniteur est adapté pour rassembler les multiprises, les adaptateurs secteur et les câbles excédentaires. Cependant, le fait que « la boîte rentre » ne suffit pas. Des problèmes tels que « le couvercle ne s'ouvre pas », « la prise heurte le plateau » ou « la chaleur de l'adaptateur s'accumule » sont souvent découverts après la livraison. Avant l'achat, mesurez la boîte et son contenu, le poids du moniteur et les dimensions du bureau, et confrontez-les avec l'indication du produit. Les bases du support se réfèrent à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), pour le type qui soutient l'écran [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), pour le câblage en dessous [Vérification avant l'introduction d'un plateau de câble pour moniteur](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/), et pour la boîte seule [Vérification avant l'introduction d'une boîte de câblage de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-cable-box-checklist/).

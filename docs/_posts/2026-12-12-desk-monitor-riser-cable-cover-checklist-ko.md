@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50032-desk-monitor-riser-cable-cover-checklist.svg
 translation_key: desk-monitor-riser-cable-cover-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래에 케이블 커버를 두면, 늘어뜨린 배선을 숨길 수 있어 발밑이나 청소의 방해가 줄어듭니다. 다만, 커버는 "받침대 아래에 들어갔다"는 것만으로는 충분하지 않습니다. 케이블은 끝에서 통과시키는 경우가 많고, 커넥터는 케이블 본체보다 두껍고, AC 어댑터는 발열합니다. 구매 전에, 묶을 케이블, 커버, 받침대, 책상의 치수를 재어 두면, 배송 후의 다시 끼우는 일을 줄일 수 있습니다. 받침대 선택 방법은 모니터 받침대 도입 전 확인, 화면을 지지하는 타입은 모니터 스탠드 도입 전 확인, 묶기만 하는 타입은 케이블 슬리브 도입 전 확인, 트레이는 모니터용 케이블 트레이 도입 전 확인도 참고하세요.

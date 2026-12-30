@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-document-tray-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50137-desk-monitor-riser-document-tray-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'espace sous le support de moniteur est un interstice pratique pour placer un bac à documents. Vous pouvez rassembler à portée de main le courrier et les factures en attente de traitement tout en gardant l'écran relevé. Cependant, si l'épaisseur des documents et la marge pour les doigts sont ajoutées à la hauteur du bac, cela peut ne pas suffire, et le support peut tanguer sous le poids des documents. Avant l'achat, mesurez le bac, les documents, le moniteur et le bureau. Les bases du support se réfèrent à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), le choix du bac seul à [Vérification avant l'introduction d'un bac à documents](/sns-affiliate-loop/fr/2026/12/11/document-tray-checklist/), et l'organisation des câblages à [Vérification avant l'introduction d'un plateau de câble pour moniteur](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/).

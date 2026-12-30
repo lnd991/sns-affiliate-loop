@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-475.svg
 translation_key: client-onboarding-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20onb&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 नए व्यापारिक साझेदार के साथ पहला आदान-प्रदान, बाद की असंगति कम करने वाला महत्वपूर्ण अवसर है। विज़िटिंग कार्ड बदलकर समाप्त नहीं, कौन क्या तय करेगा, बिल कहाँ भेजेंगे, पहले सुसज्जित रखेंगे तो, काम आगे बढ़ने के बाद फिर से जाँचने की बार कम होती है। अनुबंध का संरक्षण "अनुबंध दस्तावेज़ सुरक्षित रखने से पहले की जाँच" देखें, और बिल की तैयारी "बिल के व्यावहारिक कार्यान्वयन की जाँच" भी देखें।

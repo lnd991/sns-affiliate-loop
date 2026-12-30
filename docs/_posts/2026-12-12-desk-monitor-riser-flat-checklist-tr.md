@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-monitor-riser-flat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1153.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BA%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Düz tip monitör tablosu, ekranı biraz yükseltir, altına klavye veya küçük eşya koyabilen düz bir pano tablosudur. Ayaklar düşük, masa üstüne koyulur türler sıklıkla bulunan karşın, pano inceyse merkeze ağırlık geldiğinde kıvrılır, kenara yaslanınca kararsızlaşır. Satın almadan önce, masa genişliği, koyulacak nesnenin ağırlığı, otururken göz seviyesi, tablo kayma veya tavşan gerilme gibi değerler gerçek ölçüyle karşılaştırılır ve kurulum sonrası tekrar işlemi azaltılır. Ekranı yükseltme yaklaşımı Monitör Tablaasının Kullanıma Öncesi Kontrolü (モニター台の導入前確認), masa çevresindeki ağırlık ve güç Masa Üstü Taşınma Kapasitesi ve Güç Kontrol Listesi (デスク周りの耐荷重と電源チェックリスト), ekranı koymak için tablo seçimi Monitör Tutucusunun Kullanıma Öncesi Kontrolü (モニタースタンドの導入前確認) ile ilgili diğer makaleler de faydalı olabilir.

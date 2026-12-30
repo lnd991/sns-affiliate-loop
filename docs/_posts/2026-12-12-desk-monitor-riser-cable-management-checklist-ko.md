@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50068-desk-monitor-riser-cable-management-checklist.svg
 translation_key: desk-monitor-riser-cable-management-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259E%25E3%2583%258D%25E3%2582%25B8%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 배면이나 아래에 케이블을 통과시킬 수 있는 모니터 받침대는, 책상 위에 나오는 배선을 줄여, 청소나 교체를 쉽게 해줍니다. 다만, "수납할 수 있다"고 쓰여 있어도, 들어가는 본수나 두께, 고정 방식, 싣을 수 있는 무게는 상품마다 다릅니다. 구매 전에, 가지고 있는 케이블과 모니터, 책상의 치수를 재어, 상품의 표시와 대조해 두면, 배송 후의 다시 하는 일을 줄일 수 있습니다. 화면을 지지하는 타입은 모니터 스탠드 도입 전 확인, 아래에 배선 트레이를 추가하는 방법은 모니터용 케이블 트레이 도입 전 확인, 묶는 방식을 고민하는 경우는 케이블 슬리브 도입 전 확인도 참고하세요.

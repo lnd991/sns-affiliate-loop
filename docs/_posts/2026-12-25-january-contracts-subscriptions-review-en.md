@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/january-contracts-subscriptions-review/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60887.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=january%20contracts%20subscriptions%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 January is a good time to review the bills, contracts, and subscriptions you use for remote work. When recurring-billing services pile up, costs can keep accruing for things you no longer use. This post lays out the steps for taking stock of recurring charges, and where to turn when you run into trouble with cancellations or billing. It draws on the National Tax Agency's guidance on bookkeeping and record retention and information from the National Consumer Affairs Center of Japan, and encourages checking official sources.

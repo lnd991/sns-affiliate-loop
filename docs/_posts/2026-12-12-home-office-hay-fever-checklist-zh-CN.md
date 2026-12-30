@@ -4,7 +4,7 @@ title: "居家办公花粉症选购前确认"
 description: "在居家办公期间对策花粉症之前，核对室内防花粉、空气净化器、口罩、药物、清洁频率、就医时机这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-851.svg"
 translation_key: home-office-hay-fever-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%8A%B1%E7%B2%BE%E7%97%87&tag=loopbg-22"

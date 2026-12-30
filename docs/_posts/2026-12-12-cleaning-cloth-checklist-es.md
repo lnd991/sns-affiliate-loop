@@ -9,8 +9,8 @@ translation_key: cleaning-cloth-checklist
 lang: es
 permalink: /es/2026/12/12/cleaning-cloth-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cleaning%20c&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al limpiar las huellas dactilares y el polvo de la pantalla, no sirve cualquier tela a mano. Frotar con un tela que tenga polvo o duros adheridos puede rayar la pantalla, y si el detergente no es adecuado, el revestimiento de la superficie puede decolorarse. Primero, se confirman los manuales tanto del objeto a limpiar como del paño. La eliminación de polvo se puede consultar en Verificación antes de introducir un soplador de aire, el cuidado alrededor del teclado en Verificación antes de introducir un teclado, y la visibilidad de la pantalla en Verificación antes de introducir calibración de color de monitor.

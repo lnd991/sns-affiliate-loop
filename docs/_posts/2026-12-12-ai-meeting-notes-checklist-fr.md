@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/ai-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1305.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20meeting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Confier l'enregistrement ou la transcription de la réunion à l'IA permet de créer rapidement un brouillon de compte rendu. En revanche, enregistrer sans consentement ou partager tels quels les erreurs de transcription peut entraîner des corrections ultérieures ou des fuites d'informations. Définissez l'IA comme chargée du brouillon, et vérifiez les 6 points suivants du côté humain.

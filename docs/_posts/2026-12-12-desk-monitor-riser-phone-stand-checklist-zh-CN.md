@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50002.svg
 translation_key: desk-monitor-riser-phone-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-monitor-riser-phone-stand-checklist/
 ---
@@ -34,7 +34,7 @@ permalink: /zh-cn/2026/12/12/desk-monitor-riser-phone-stand-checklist/
 
 收到后，先在放置显示器前将支架放在支架表面，按压四个角确认没有晃动。将支架放入下方，连外壳放置智能手机确认出入便利性、充电线根部是否不会强烈弯曲。边充电边使用约30分钟，确认智能手机和充电器是否不至于过热、画面是否出现温度警告。如果感觉发热，将智能手机从支架下方取出移到通风良好的位置，冷却后再继续充电。还要查看坐着时是否能读取通知、是否有反光，使用数天后检查防滑垫偏移、螺丝松动、电缆松弛。
 
-还可参考以下相关文章：[可放置麦克风支架的显示器支架选购前确认](/zh-cn/2026/12/12/desk-monitor-riser-microphone-stand-checklist/)、[可放置网络摄像头支架的显示器支架选购前确认]、[可放置耳机支架的显示器支架选购前确认](/zh-cn/2026/12/12/desk-monitor-riser-headphone-stand-checklist/)。
+还可参考以下相关文章：[可放置麦克风支架的显示器支架选购前确认](/sns-affiliate-loop/zh-cn/2026/12/12/desk-monitor-riser-microphone-stand-checklist/)、[可放置网络摄像头支架的显示器支架选购前确认]、[可放置耳机支架的显示器支架选购前确认](/sns-affiliate-loop/zh-cn/2026/12/12/desk-monitor-riser-headphone-stand-checklist/)。
 
 ## 小结
 

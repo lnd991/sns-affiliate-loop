@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50166-desk-monitor-riser-desk-lamp-checklist.svg
 translation_key: desk-monitor-riser-desk-lamp-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래에 탁상 조명을 두면, 손 아래를 비추면서 천판의 앞쪽을 비울 수 있습니다. 다만 "들어갈 것 같아" 보이는 것만으로 고르면, 조명의 머리가 천판에 닿거나, 암을 움직일 때마다 코드가 당겨지거나, 화면에 빛이 비치는 등의 실패가 일어납니다. 대 자체의 선택 방법은 모니터 대의 도입 전 확인을, 조명 단체의 확인은 데스크 램프 암의 도입 전 확인을, 배선의 정리는 모니터용 케이블 트레이의 도입 전 확인을 참고하세요.

@@ -9,8 +9,8 @@ translation_key: desk-chair-cushion-checklist
 lang: es
 permalink: /es/2026/12/12/desk-chair-cushion-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%25A7%25E5%25B8%2583%25E5%259B%25A3%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al sentarse en una silla durante mucho tiempo, el asiento puede estar duro y doler las nalgas, o al contrario, hundirse demasiado y romper la postura. En ese caso, se considera un cojín para silla, pero si la dureza o el grosor no coinciden con el propio asiento, puede resultar más difícil sentarse. Antes de comprar, se mide el estado actual del asiento y la altura al sentarse. La carga en la zona lumbar se puede consultar en Verificación antes de introducir soporte lumbar para silla, la carga en los codos en Verificación antes de introducir un reposabrazos acolchado para silla, y la altura de los pies en Cómo elegir un reposapiés: verificación antes de la introducción.

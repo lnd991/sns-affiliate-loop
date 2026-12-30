@@ -9,8 +9,8 @@ translation_key: freelance-resident-tax-payment
 lang: es
 permalink: /es/2026/12/12/freelance-resident-tax-payment/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20resident%20tax%20payment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El pago del impuesto de residente para autónomos es el impuesto local que se paga según los ingresos del año anterior. Antes de pagarlo, es importante confirmar el propósito, el método de cálculo y el plazo de pago.

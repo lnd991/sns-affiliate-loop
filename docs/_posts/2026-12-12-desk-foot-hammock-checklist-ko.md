@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-530.svg
 translation_key: desk-foot-hammock-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%258F%25E3%2583%25B3%25E3%2583%25A2%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20foot&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 앉아 있는 채로 발을 올려둘 수 있는 풋 해먹은, 바닥에 발을 대는 위치가 맞지 않을 때의 선택지가 됩니다. 다만, 천판에 벨트나 금속 부품으로 고정하는 방식이 많으므로, 구매 전에 자신의 데스크와 의자에서 사용할 수 있는지 확인할 필요가 있습니다. 발밑의 설치 장소를 미리 정리하려면 [풋 레스트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/footrest-checklist/), 추위가 신경 쓰이는 계절은 [발 온열기 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/foot-warmer-checklist/), 천판 뒤의 설치 전체는 책상 아래 마운트 도입 전 확인도 참고하세요.

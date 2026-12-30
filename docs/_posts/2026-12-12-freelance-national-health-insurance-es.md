@@ -9,8 +9,8 @@ translation_key: freelance-national-health-insurance
 lang: es
 permalink: /es/2026/12/12/freelance-national-health-insurance/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20health%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El seguro médico nacional para autónomos es un sistema de seguro médico para personas que trabajan de forma independiente. Antes de inscribirse, es importante confirmar la elegibilidad, el procedimiento de inscripción y la prima.

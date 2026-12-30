@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1114.svg
 translation_key: desk-monitor-riser-curved-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 만곡 모니터는 화면의 중심이 앞으로 튀어나와 있기 때문에, 평평한 대에 올리면 양쪽 끝만 닿아 중심이 뜨거나, 반대로 중심에 부하가 집중됩니다. 대를 선택하기 전에는, 모니터의 다리나 받침대의 모양, 화면의 만곡 방향, 천판의 깊이를 실측하고, 상품 페이지의 기재와 대조하는 것이 확실합니다. 높이 조절의 기본은 모니터 대의 도입 전 확인을, 화면을 두는 대의 생각은 모니터 스탠드의 도입 전 확인을, 모니터 본체의 선택은 외부 모니터 선택 방법의 도입 전 확인을 참고하세요.

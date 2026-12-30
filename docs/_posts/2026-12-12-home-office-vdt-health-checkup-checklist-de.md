@@ -9,8 +9,8 @@ translation_key: home-office-vdt-health-checkup-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-vdt-health-checkup-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Auch bei der Telearbeit gibt es Regeln zum Gesundheitsmanagement für Arbeiten mit langer Nutzung von Computer oder Tablet. In den „Leitlinien für das Arbeitshygienemanagement bei der Arbeit mit Informationsgeräten“ des Gesundheitsministeriums sind die Gesundheitsuntersuchung der betroffenen Personen durch den Arbeitgeber sowie das Management von Arbeitszeit, Haltung, Beleuchtung usw. festgelegt. Hier prüfen Sie der Reihe nach, ob Sie betroffen sind und was Sie untersuchen lassen sollten.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-555.svg
 translation_key: desk-pad-organizer-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pad%20o&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer un tapis de bureau permet d'utiliser le clavier et la souris sur la même surface et d'ordonner la main. Y placer un organisateur pour petits objets rassemblant stylos, notes adhésives, trombones, câbles de charge, etc. facilite encore plus le retrait. Cependant, le dessus du tapis est différent d'un plateau ordinaire, avec une surface douce, une épaisseur et une différence de hauteur au bord. Si vous ne vérifiez pas la compatibilité avec le tapis avant de placer, cela peut glisser, s'enfoncer, ou rendre le nettoyage difficile. Pour le choix du corps du tapis, consultez Vérification avant l'introduction d'un tapis de bureau, pour l'organisation générale du bureau, Vérification avant l'introduction d'un plateau d'organisation de bureau, et pour la différence avec le tapis, Vérification avant l'introduction d'un tapis de bureau.

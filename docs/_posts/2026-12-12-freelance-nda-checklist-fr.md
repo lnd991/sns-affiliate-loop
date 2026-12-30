@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-674.svg
 translation_key: freelance-nda-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AF%2586%25E4%25BF%259D%25E5%258C%2585%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un accord de confidentialité (NDA) est un contrat qui oblige à ne pas divulguer à des tiers les informations confidentielles obtenues dans le cadre d'un travail. En tant que freelance, vous pouvez être amené à signer un NDA avant de commencer un projet. Si vous ne vérifiez pas le contenu avant la signature, vous pourriez restreindre inutilement vos activités futures ou être en violation du contrat.

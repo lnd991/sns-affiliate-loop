@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-921.svg
 translation_key: freelance-lead-generation-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La collecte de prospects ne dure pas si vous commencez par augmenter le nombre de diffusions. Décidez d'abord « où diffuser, d'où viennent les consultations et comment conserver la réponse », et vous pourrez répondre sans paniquer lorsqu'une demande arrive. Pour organiser l'entrée de diffusion, consultez Vérification avant l'introduction de la préparation du portfolio, pour décider de ce que vous offrez à l'avance, Vérification avant l'introduction de la confirmation du menu de services freelance, et pour maintenir un contact régulier, Vérification avant l'introduction de la newsletter freelance.

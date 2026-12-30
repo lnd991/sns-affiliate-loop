@@ -7,9 +7,10 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-771.svg
 translation_key: keyboard-shortcut-learning
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEthernet%25E3%2583%25A2%25E3%2583%258D%25E3%2582%25B9%25E3%2583%2588&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20shortcut%20learning&tag=loopbg-22"
 lang: ar
 permalink: /ar/2026/12/12/keyboard-shortcut-learning/
+affiliate_advertiser: "Amazon"
 ---
 
 عند تعلم اختصارات لوحة المفاتيح، من المهم التحقق من نوع الاختصارات والبرنامج المستهدف والمستوى والوقت المخصص والتدريب والتسجيل بعد التعلم. إذا لم يتم التعلم بشكل صحيح، قد لا تُستخدم الاختصارات بشكل فعال أو قد تُنسى بسرعة. قبل التعلم، حدد أي نوع اختصارات ستتعلم وأي برنامج ستستخدمه.

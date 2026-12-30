@@ -9,8 +9,8 @@ translation_key: home-office-noise-control
 lang: es
 permalink: /es/2026/12/12/home-office-noise-control/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%2584%25E3%2583%25BC%25E3%2583%259E%25E3%2583%2595%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20noise%20control&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Las medidas contra el ruido en el teletrabajo son más eficientes si confirmas la fuente de sonido y la forma de propagación antes de comprar productos. Según la «Contaminación acústica de la vida diaria» de la Oficina Ambiental de Tokio, el sonido se refleja, se absorbe y se transmite en las paredes, y también existe la «propagación por vías secundarias» a través de rendijas y el techo. Lo básico es la fuente de sonido, la distancia y el aislamiento.

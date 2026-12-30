@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
 translation_key: desk-lamp-clamp-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 클램프식 데스크 라이트는 받침대를 두는 타입과 달리 책상 위의 면적을 차지하지 않는 대신, 천판 끝을 집어서 고정합니다. 그러므로 구매 전 확인은 "빛이 밝은지"보다는 "자신의 책상에 설치할 수 있는지"에서 시작하는 것이 실수가 적습니다. 데스크 라이트 전체 선택 방법은 데스크 라이트 도입 전 확인, 전구 교체는 데스크 라이트 전구 선택, 화면 주변의 조명은 모니터 라이트 바 설치 전 확인도 참고하세요.

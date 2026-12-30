@@ -9,8 +9,8 @@ translation_key: learning-reflection-journal-checklist
 lang: es
 permalink: /es/2026/12/12/learning-reflection-journal-checklist/
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20r&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Incluso si escribes lo que aprendiste en un diario, si no lo revisas para convertirlo en la siguiente acción, solo se acumulan registros. El propósito de la reflexión no es «escribir», sino «aprovechar las ideas para lo siguiente». Antes de empezar, si decides qué conservar y cómo volver a leerlo, continuará más tiempo. Para la forma de pensar sobre la reflexión de aprendizaje, consulta las verificaciones previas para comenzar la reflexión de aprendizaje; para la forma de resumir lo aprendido, las verificaciones previas para tomar notas en el aprendizaje en línea; y para el ejemplo de registros diarios, las verificaciones previas para registrar el registro de aprendizaje de edición de video.

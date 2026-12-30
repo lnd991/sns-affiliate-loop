@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-t-shape-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-t-shape-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FT%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El elevador de monitor en forma de T tiene una columna o patas en el centro, y la tapa sobresale hacia la izquierda y la derecha desde ahí. Como no hay apoyos en los extremos izquierdo y derecho, si acercas el monitor o los objetos pequeños hacia los extremos, la tapa se hunde con facilidad, y la columna central también estrecha el lugar donde colocar el teclado. Comprar sin medir las dimensiones conduce a problemas como que sobresalga, se combe o que lo que quieras colocar no entre. Primero, anota en papel el ancho y la profundidad de la tapa, las dimensiones de las patas o de la base del monitor, y el peso de lo que quieras colocar. Para las bases del elevador que sostiene la pantalla, sirve de referencia las verificaciones previas para un soporte de monitor; para cómo medir un elevador ancho, las verificaciones previas para un elevador de monitor de gran formato; y para la visión global de la elección del elevador, las verificaciones previas para un elevador de monitor.

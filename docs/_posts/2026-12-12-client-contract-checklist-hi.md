@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-589.svg
 translation_key: client-contract-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20con&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 अनुबंध, काम का दायरा और पैसे की शर्तें बाद में जाँच सकने वाले रूप में रखने की व्यवस्था है। कोटेशन या मौखिक अनुरोध, चैट के आदान-प्रदान ही से शुरू करेंगे तो, डिलीवरी के बाद "यह शामिल था या नहीं" में राय बँट सकती है। अनुबंध दस्तावेज़ के हस्ताक्षर और प्रति की जाँच "अनुबंध दस्तावेज़ सुरक्षित रखने से पहले की जाँच" देखें, शुरुआत के बाद का अतिरिक्त अनुरोध "कोटेशन अपनाने से पहले की जाँच", और पारिश्रमिक से रोक रखे जाने की स्थिति का प्रबंधन "फ़्रीलांस या साइड जॉब का रोक रखा" भी देखें।

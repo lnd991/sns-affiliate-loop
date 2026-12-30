@@ -4,7 +4,7 @@ title: "居家办公桌子地震安全选购前确认"
 description: "在地震发生前，核对桌子固定、设备防坠落、避难路径、应急物资、家具布局、检查周期这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-905.svg"
 translation_key: home-office-desk-earthquake-safety-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

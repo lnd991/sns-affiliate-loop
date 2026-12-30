@@ -4,11 +4,11 @@ title: "键盘快捷键学习选购前确认"
 description: "在学习键盘快捷键之前，核对常用功能、按键组合、记忆方法、练习频率、价格这5点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-861.svg"
 translation_key: keyboard-shortcut-learning
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%82%AD%E3%83%BC%E3%83%96%E3%83%89%E5%BF%AB%E8%A1%9C%E9%8E%96&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20shortcut%20learning&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/keyboard-shortcut-learning/
 ---

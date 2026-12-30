@@ -9,8 +9,8 @@ translation_key: docking-station-selection-checklist
 lang: es
 permalink: /es/2026/12/12/docking-station-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=docking%20st&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En el trabajo en casa, al conectar al portátil un monitor, un teclado, una LAN con cable y un almacenamiento externo, aumentan los cables y se vuelve molesto conectarlos y desconectarlos. La estación de acoplamiento es un equipo que agrupa estas conexiones y ordena la superficie de la mesa, pero si eliges mirando solo el número de puertos, ocurren desajustes como que el monitor conectado no se vea, que la carga no llegue, o que la transferencia sea lenta. Antes de comprar, escribe todos los equipos que quieras conectar, y decide los puertos del lado del portátil y qué priorizarás. Para las bases de la conexión USB, consulta las verificaciones previas para la elección de un hub USB; para la forma de los puertos, las verificaciones previas para un hub USB-C; y para la elección alrededor de la pantalla, las verificaciones previas para la elección de un monitor externo.

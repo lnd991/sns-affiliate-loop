@@ -9,8 +9,8 @@ translation_key: freelance-business-bank-account
 lang: es
 permalink: /es/2026/12/12/freelance-business-bank-account/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20business%20bank%20account&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Una cuenta bancaria comercial para autónomos es una cuenta bancaria separada de la cuenta personal para gestionar los ingresos y gastos del trabajo independiente. Antes de abrirla, es importante confirmar el propósito, el tipo de cuenta y las tarifas.

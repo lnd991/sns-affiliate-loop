@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/chair-armrest-pad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-637.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25A9%25E3%2583%25BC%25E3%2583%2584%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armr&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie auf einem Stuhl sitzen und arbeiten, kann es vorkommen, dass die Armlehne hart ist und die Ellenbogen schmerzen oder die Arme vor Schweiß verrutschen. In einem solchen Fall erwägen Sie eine Armlehnenauflage (ein Kissen für die Armlehne), aber wenn die Maße oder die Befestigungsart nicht passen, wird die Ellenbogenposition instabiler. Messen Sie vor dem Kauf Ihre Stuhl-Armlehne und vergewissern Sie sich. Zur Auswahl des Stuhls selbst lesen Sie den Artikel über Stühle für Telearbeit, zur Rückenbelastung die Checkliste vor der Anschaffung einer Lordosenstütze für Stühle, zur Handgelenksbelastung die Checkliste vor der Anschaffung einer Handgelenkauflage für Tastaturen.

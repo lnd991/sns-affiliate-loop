@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1134.svg
 translation_key: desk-monitor-riser-u-shape-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FU%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le support de moniteur en forme de U a un espace vide entre les pieds gauche et droite, ce qui facilite le rangement du clavier ou du carnet en dessous. En revanche, le poids se concentre facilement au centre de la plaque supérieure, et les pieds gauche et droite arrivent près du bord de la plaque, donc acheter sans mesurer les dimensions peut causer un débordement ou une déflexion. Notez d'abord sur papier la largeur et la profondeur de la plaque supérieure, les dimensions des pieds ou de la base du moniteur, et le poids des objets à placer. La base du support pour écran se réfère à Vérification avant l'introduction d'un support de moniteur, la mesure des supports pour coin à Vérification avant l'introduction d'un support de moniteur pour coin, et la façon de penser au poids à Vérification de la capacité de charge du plateau de bureau.

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-anti-slip-pad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-783.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25BB%2591%25E3%2582%258A%25E6%25AD%25A2%25E3%2582%2581%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un tapis antidérapant est un petit article qui empêche le glissement en s'intercalant entre le plateau et l'objet placé. Bien qu'il semble simplement coller, l'efficacité de l'adhérence et la facilité de laisser des traces lors du retrait varient selon le matériau du plateau. Définir clairement l'endroit et l'objectif avant l'achat facilite le choix. La différence avec le tapis couvrant tout le bureau se réfère à [Vérification avant l'introduction d'un tapis de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-mat-checklist/), pour couvrir une large surface à Vérification avant l'introduction d'un tapis de bureau (desk pad), et l'exemple d'utilisation sous le serre-joint à Vérification avant l'introduction d'un tapis de serre-joint pour bras de moniteur.

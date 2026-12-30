@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-728.svg
 translation_key: electronic-bookkeeping-storage-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Que vous conserviez des factures et des reçus sur papier ou en données, cela a un impact direct sur la charge de travail comptable et la capacité de recherche. La loi sur la conservation des livres et documents électroniques a des exigences différentes selon la cible et la méthode de conservation.

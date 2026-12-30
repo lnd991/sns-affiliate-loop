@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-image-occlusion-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-flashcard-image-occlusion-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bildversteckte-Karten (Image Occlusion) sind Karten, bei denen ein Teil eines Diagramms oder Fotos verborgen wird und der Name oder die Position des Verborgenen abgefragt wird. Mit KI werden die Erstellung des Grundbildes, der Entwurf von Beschriftungen und das Auflisten von Verbergungskandidaten schneller. Allerdings sind KI-ausgelieferte Bilder oder Texte dem Anschein nach, haben aber abweichende Anzahl oder Richtung. Wenn Sie sie so auswendig lernen, prägt sich die falsche Form ein. Bevor Sie beginnen, klären Sie mit Checkliste vor dem Erstellen von Bild-Lückekarten die Grundlagen des Verbergens, mit Vor dem Erstellen von Flashcard-Diagrammen die im Diagramm zu verbleibenden Informationen und mit KI-Lernassistent-Checkliste vor der Nutzung des KI-Lernassistenten, um die Gewohnheit zu haben, Ausgaben zu verifizieren. Dadurch verringert sich die Anzahl der Karten, die Sie neu erstellen müssen.

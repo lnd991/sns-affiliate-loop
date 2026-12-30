@@ -4,11 +4,11 @@ title: "自由职业者工作范围变更选购前确认"
 description: "在变更自由职业者项目工作范围之前，核对变更理由、变更内容、单价变更、交货期变更、合同变更文件、客户同意这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-454.svg"
 translation_key: freelance-scope-change-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12-12/freelance-scope-change-checklist/
 ---

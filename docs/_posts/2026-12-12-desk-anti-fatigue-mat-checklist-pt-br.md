@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 translation_key: desk-anti-fatigue-mat-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti%20fatigue%20mat%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Quando os pés incomodam ao trabalhar em pé ou passar longas horas sentado, coloca-se um tapete com almofada embaixo da mesa. No entanto, um tapete muito grosso desequilibra a altura com a mesa, e um escorregadio se move durante o trabalho. Antes de comprar, anote sua postura de trabalho e o ambiente dos pés. Para dicas de continuar trabalhando em pé confira [Confira antes de começar o hábito de mesa em pé]() para a superfície de trabalho da mesa confira [Confira antes de comprar um protetor de mesa]() e para o apoio dos pés confira [Confira antes de escolher um apoio para pés]() também são úteis.

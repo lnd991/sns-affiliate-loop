@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-interleave-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-flashcard-interleave-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie KI „Erstelle Flashcards, in denen diese beiden Einheiten gemischt sind“ beauftragen, sind in kurzer Zeit viele Karten erstellt. Allerdings bedeutet Interleaving nicht einfach, verschiedene Einheiten aneinanderzureihen. Sie mischen ähnliche, leicht zu verwechselnde Dinge und üben dabei, „welches zu verwenden ist“ zu beurteilen. Ohne festgelegten Zweck gibt die KI leichtfertig Karten mit vielen Hinweisen oder eine auf Einheiten sortierte Reihenfolge aus. Die Grundidee des Interleavings finden Sie unter Interleaving (Interlernen) – vor dem Start die zu beachtenden Punkte, für das Mischen von Formaten die Checkliste vor dem Beginn des gemischten Decks und für die Haltung zur Verifizierung von KI-Antworten die KI-Lernassistent-Checkliste vor der Nutzung des KI-Lernassistenten.

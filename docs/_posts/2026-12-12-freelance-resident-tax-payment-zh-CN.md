@@ -4,11 +4,11 @@ title: "自由职业者居民税缴纳选购前确认"
 description: "在办理自由职业者居民税缴纳之前，核对缴纳义务、税额计算、通知书确认、缴纳期限、支付方式、申告关联这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-461.svg"
 translation_key: freelance-resident-tax-payment
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20resident%20tax%20payment&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/freelance-resident-tax-payment/
 ---

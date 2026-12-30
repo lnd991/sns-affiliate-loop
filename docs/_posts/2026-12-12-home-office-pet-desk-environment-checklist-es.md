@@ -9,8 +9,8 @@ translation_key: home-office-pet-desk-environment-checklist
 lang: es
 permalink: /es/2026/12/12/home-office-pet-desk-environment-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%2583%25E3%2583%2588%25E3%2583%2599%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando pasas mucho tiempo trabajando en casa con mascotas, no solo son adorables, sino que también aumentan los pequeños problemas como que muerdan los cables, se suban al teclado o que el pelo entre en los equipos. Aquí organizamos el orden de inspección del entorno del escritorio para proteger tanto la seguridad de la mascota como la concentración del trabajo. Sobre la salud y el adiestramiento de los animales, consulta también a tu veterinario de confianza o a la oficina municipal.

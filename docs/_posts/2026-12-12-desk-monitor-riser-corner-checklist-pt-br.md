@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1074.svg
 translation_key: desk-monitor-riser-corner-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BA%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20corner%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O canto da mesa amplia o espaço de trabalho na frente, mas é um local onde a parte inferior do suporte tende a ficar perto da parede ou da borda da tampa. O suporte de monitor para canto é uma ferramenta que, com um formato adequado ao canto, eleva um pouco a tela e cria um espaço embaixo para colocar teclado e itens pequenos, mas comprar sem medir as dimensões causa sobressalência ou balanço. O básico para colocar a tela na tampa confira [Confira antes de comprar um suporte para monitor]() para a escolha de suportes de madeira confira [Confira antes de comprar um suporte de monitor de madeira]() e para armazenamento no canto confira [Confira antes de comprar uma prateleira de canto para mesa]() também são úteis.

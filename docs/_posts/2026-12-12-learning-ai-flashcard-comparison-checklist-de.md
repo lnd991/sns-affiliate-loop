@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-comparison-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-flashcard-comparison-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie der KI sagen: „Erstelle Flashcards zum Unterschied zwischen A und B“, erstellt sie schnell einen plausiblen Vergleich. Wenn jedoch die Vergleichspunkte vermischt sind, nur die Unterschiede lang aufgereiht sind oder Unterschiede enthalten sind, die im Originalinhalt nicht stehen, lernen Sie unter Umständen falsche Formen. Zuerst die Grundlagen des Lernens mit Vergleichskarten in der Checkliste vor dem Beginn des Erstellens von Vergleichskarten festigen, und für die Angleichung von Zeilen und Spalten die Checkliste zur Überprüfung von Tabellenkarten, sowie für die Unterscheidung von KI-Antworten die Checkliste vor der Verwendung des KI-Lernassistenten – dann können Sie die erstellten Karten nicht ungeprüft auswendig lernen.

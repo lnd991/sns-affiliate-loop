@@ -9,8 +9,8 @@ translation_key: desk-tape-dispenser-checklist
 lang: es
 permalink: /es/2026/12/12/desk-tape-dispenser-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2586%25E3%2583%25BC%25E3%2583%2597%25E3%2583%2597%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B5%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cerrar sobres, unir documentos, cerrar cajas de devolución: cortar y pegar cinta es una tarea que, aunque cada vez sea rápida, se interrumpe cada vez que tienes que buscar las tijeras. El dispensador es una herramienta que estira la cinta con una mano y la corta, pero después de comprarlo suelen aparecer problemas como «no cabe la cinta que tengo», «es tan ligero que se mueve sobre el escritorio» o «el corte no es bueno y los bordes quedan irregulares». Antes de comprarlo, anota qué cinta vas a usar y dónde lo colocarás: así reduces los errores de elección.

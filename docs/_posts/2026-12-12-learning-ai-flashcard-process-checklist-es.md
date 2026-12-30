@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-process-checklist
 lang: es
 permalink: /es/2026/12/12/learning-ai-flashcard-process-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2587%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Los procedimientos que quieres memorizar están cerca de ti: tareas de configuración, creación de facturas, exportación de videos, etc. Si le entregas el manual a la IA, creará rápidamente tarjetas para preguntar el orden, pero si memorizas tal cual está el resultado, se convierte en una memorización que no sirve para el trabajo real. Antes de crear, si asientas las bases para la forma de dividir los pasos en las «verificaciones previas antes de crear tarjetas para memorizar procesos», y las pistas del orden en las «verificaciones previas antes de crear tarjetas para memorizar el orden», las instrucciones a la IA se vuelven más concretas. Para confirmar las respuestas de la IA, consulta también las «verificaciones previas antes de usar un asistente de estudio de IA en el aprendizaje».

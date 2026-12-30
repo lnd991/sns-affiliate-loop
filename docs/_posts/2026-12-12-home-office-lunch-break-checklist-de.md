@@ -9,8 +9,8 @@ translation_key: home-office-lunch-break-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-lunch-break-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2581%25E5%25BD%2593%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Beim Homeoffice wird die Mittagspause vage: Man isst vor dem Bildschirm oder macht in der Pause Hausarbeit und trägt die Müdigkeit in den Nachmittag. Hier eine kurze Anleitung.

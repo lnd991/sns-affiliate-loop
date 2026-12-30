@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-610.svg
 translation_key: chair-caster-wheels-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25A2%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20cast&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 कुर्सी का कैस्टर हिलना कठिन हो जाता है, या हर स्थानांतरण में फ़्लोर पर निशान लगता है, ऐसे समय कैस्टर बदलने पर विचार करते हैं। लेकिन धुरी की मोटाई या घुसाने की गहराई मेल न खाए तो, आने पर भी कुर्सी में लगा नहीं सकते। पहले अभी लगा हुआ कैस्टर 1 टुकड़ा निकालकर, आकार मापकर शर्तें लिख रखें। कुर्सी के नीचे का फ़्लोर सुरक्षित करना है तो "चेयर मैट अपनाने से पहले की जाँच" देखें, डेस्क की सतह का निशान ध्यान आए तो "डेस्क मैट अपनाने से पहले की जाँच", और बैठने का अनुभव फिर से देखना है तो "कुर्सी का लंबर सपोर्ट अपनाने से पहले की जाँच" भी साथ देखें।

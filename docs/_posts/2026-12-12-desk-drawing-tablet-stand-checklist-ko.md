@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-816.svg
 translation_key: desk-drawing-tablet-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%2596%2520%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawi&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 액정 태블릿(펜 태블릿)을 책상에서 사용할 때, 본체를 평평하게 놓아둔 채 그대로 두면 그리기 자세가 앞쪽으로 쏠리기 쉽습니다. 화면을 세울 수 있는 스탠드를 검토하기 전에, 자신의 기종과 책상 환경에서 무엇을 확인해야 할지 정리해 두면 배송 후 발생할 수 있는 오해를 줄일 수 있습니다. 태블릿을 세우는 도구의 기본은 [태블릿 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/tablet-stand-checklist/), PC 화면을 높이는 방법은 [노트북 스탠드 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/laptop-stand-checklist/), 책상 위 배치 방법은 데스크 태블릿 홀더 도입 전 확인도 참고하세요.

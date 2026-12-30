@@ -9,8 +9,8 @@ translation_key: english-pronunciation-checklist
 lang: de
 permalink: /de/2026/12/12/english-pronunciation-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20pr&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Auch wenn Sie die englische Aussprache üben möchten, wird es schwer zu bestätigen, ob Sie Fortschritte machen, wenn Sie nur Laute nachahmen, ohne zu wissen, was Sie zuerst korrigieren sollten. Wenn Sie vor dem Beginn das Ziel und die schwierigen Laute klären und die Methode zum Aufzeichnen des Übens festlegen, können Sie Fortschritte auch in kurzer Zeit bestätigen. Wenn Sie es mit Hörübungen kombinieren möchten, ist die Checkliste vor der Anschaffung zum Beginn des Englisch-Schattenlesens hilfreich; wenn Sie es beim Sprechen mit Menschen korrigieren möchten, die Checkliste zu Tricks für die Fortsetzung des Online-Englischunterrichts; für tägliche Übungsgewohnheiten die Checkliste zu Tipps für die Fortsetzung des Übens mit Englisch-Apps.

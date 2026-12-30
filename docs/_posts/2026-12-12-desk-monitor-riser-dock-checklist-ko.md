@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1178.svg
 translation_key: desk-monitor-riser-dock-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 도크가 있는 모니터 대는, 모니터를 올리는 대에 도킹 스테이션의 기능을 결합한 제품입니다. 책상 위에서 배선을 모을 수 있는 반면, 단자의 수나 급전 능력이 자신의 PC나 주변 기기에 충분하지 않으면, 사둔 후에 변환 어댑터를 추가하게 됩니다. 화면을 올리는 기본의 생각은 모니터 스탠드의 도입 전 확인을, 도크 단체의 선택 방법은 도킹 스테이션 선택 방법의 도입 전 확인을, 노트북을 올리는 타입은 노트북 스탠드一体형 허브의 도입 전 확인을 참고하세요.

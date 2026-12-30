@@ -9,8 +9,8 @@ translation_key: document-scanner-app-checklist
 lang: es
 permalink: /es/2026/12/12/document-scanner-app-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A3%25E3%2583%258A%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=document%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al digitalizar documentos de trabajo con un teléfono inteligente o un ordenador, si eliges la aplicación solo por su comodidad, después puedes tener problemas con el formato de guardado o los destinos de compartición. Una aplicación de escaneo de documentos es una herramienta que decide el flujo, no solo de leer, sino hasta guardar, buscar, compartir y eliminar. Antes de introducirla, si anota los documentos que vas a tratar y los destinatarios, es más fácil acotar las funciones necesarias.

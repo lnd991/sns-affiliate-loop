@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/chair-armrest-pad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-637.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25A9%25E3%2583%25BC%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armr&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous travaillez assis sur une chaise, il peut arriver que le coude fasse mal parce que l'accoudoir est dur, ou que le bras glisse à cause de la sueur. Dans ce cas, vous envisagez un coussin d'accoudoir (coussin pour accoudoir), mais si les dimensions et la méthode de fixation ne conviennent pas, la position du coude peut devenir instable. Avant l'achat, mesurez l'accoudoir de votre chaise et vérifiez. Le choix de la chaise elle-même se réfère à [Chaise de télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-077-home-office-chair/), la charge sur le dos à [Vérification avant l'introduction d'un support lombaire pour chaise](/sns-affiliate-loop/fr/2026/12/12/chair-lumbar-support-checklist/), et la charge sur le poignet à Vérification avant l'introduction d'un repose-poignet pour clavier.

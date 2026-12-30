@@ -9,8 +9,8 @@ translation_key: ai-image-generation-safety-checklist
 lang: es
 permalink: /es/2026/12/12/ai-image-generation-safety-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20image%20g&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Las imágenes generadas por IA se pueden volver a crear, pero una vez publicadas quedan en los resultados de búsqueda, las redes sociales y los entregables. Separar la verificación antes de crear y antes de publicar facilita explicar el origen y el alcance de uso.

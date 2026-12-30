@@ -9,8 +9,8 @@ translation_key: browser-profile-separation
 lang: es
 permalink: /es/2026/12/12/browser-profile-separation/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=browser%20profile%20separation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si se usa el mismo navegador para el trabajo remoto y el uso personal, ocurren confusiones de inicio de sesión y de extensiones y sincronización. Al separar los perfiles, se pueden conservar los marcadores, el historial y las contraseñas por propósito.

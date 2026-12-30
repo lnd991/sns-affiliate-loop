@@ -9,8 +9,8 @@ image: /assets/img/post-1054.svg
 translation_key: desk-monitor-riser-metal-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-metal-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 금속제의 모니터 대는, 판 두께가 얇은 천판과 다리로 화면을 지지하므로, 같은 높이라도 나무제나 아크릴제보다 튼튼해 보이지만, 모서리나 용접부, 도장의 상태가 제품마다 다릅니다. 위에 모니터를 올리고, 때로는 키보드나 소품도 아래에 넣는 대이므로, 외관으로 고르기 전에 치수와 무게를 대조해 두면, 설치 후의 재작업을 줄일 수 있습니다. 화면 높이 조정의 기본은 모니터 스탠드의 도입 전 확인을, 재료별 비교는 나무제 모니터 대의 도입 전 확인을, 수납을 겸하는 타입은 모니터 대 겸 서랍의 도입 전 확인을 참고하세요.

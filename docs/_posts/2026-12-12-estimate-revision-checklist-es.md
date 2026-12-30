@@ -9,8 +9,8 @@ translation_key: estimate-revision-checklist
 lang: es
 permalink: /es/2026/12/12/estimate-revision-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20r&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al enviar un presupuesto, no termina con una sola entrega; a veces el monto y el plazo cambian debido a encargos adicionales o cambios en los materiales. Sin embargo, si simplemente envías el nuevo monto después de revisarlo, el otro tiene que comparar qué cambió y por qué por sí mismo. La revisión no es un trabajo de «sobrescribir el presupuesto original», sino una labor de «explicar las diferencias con la versión anterior». Antes de hacer el trabajo, si anotas el motivo de la revisión, qué cambiará, y hasta cuándo quieres que respondan, en una sola nota, no te confundirás al redactar el texto. Para los elementos básicos del presupuesto, consulta las verificaciones previas para un presupuesto; para elegir la plantilla, las verificaciones previas para una plantilla de presupuesto de freelance; y para confirmar las condiciones, las verificaciones previas para un contrato con el cliente.

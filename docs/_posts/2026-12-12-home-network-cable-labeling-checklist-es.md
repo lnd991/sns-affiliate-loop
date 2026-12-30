@@ -9,8 +9,8 @@ translation_key: home-network-cable-labeling-checklist
 lang: es
 permalink: /es/2026/12/12/home-network-cable-labeling-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%83%8B%E3%83%83%E3%83%97%E3%83%A9%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20netwo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El etiquetado de cables de red en una instalación doméstica permite identificar fácilmente cada cable y facilitar el mantenimiento y la solución de problemas. Antes de etiquetar, es importante confirmar el propósito, el método de etiquetado y los tipos de cables.

@@ -9,8 +9,8 @@ translation_key: english-pronunciation-checklist
 lang: es
 permalink: /es/2026/12/12/english-pronunciation-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20pr&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Incluso si quieres practicar la pronunciación en inglés, si no sabes por dónde empezar y simplemente intentas imitar el sonido, es difícil saber si has mejorado. Antes de empezar, si decides claramente el objetivo y los sonidos difíciles, y decides un método para guardar el registro de la práctica, podrás confirmar los cambios incluso en poco tiempo. Para combinar con la práctica de comprensión auditiva, consulta las verificaciones previas para comenzar el shadowing en inglés; para practicar hablando con personas, las verificaciones previas para continuar las clases de inglés en línea; para el hábito de práctica diaria, las verificaciones previas para continuar practicando con una aplicación de inglés.

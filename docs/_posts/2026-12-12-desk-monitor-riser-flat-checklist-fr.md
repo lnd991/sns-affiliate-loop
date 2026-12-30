@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-flat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1153.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur plat est un support en forme de planche plate qui permet de relever un peu l'écran et de placer un clavier ou des petits objets en dessous. Bien que de nombreux types aient des pieds bas et se placent simplement sur le plateau, si la planche est mince, elle peut se fléchir lorsque du poids est appliqué au centre, et si les objets sont placés sur les bords, elle peut devenir instable. Avant l'achat, mesurez réellement la superficie du bureau, le poids des objets à placer, la ligne de regard en position assise et la facilité de glissement du support pour réduire les reprises après l'installation. La réflexion pour relever l'écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), le poids et l'alimentation autour du bureau à [Vérification de la capacité de charge et de l'alimentation autour du bureau](/sns-affiliate-loop/fr/2026/12/12/desk-load-capacity-checklist/), et le choix du support pour écran à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/).

@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/blue-return-bookkeeping-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-741.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20retur&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei der blauen Steuererklärung können durch ordnungsgemäße Buchführung Abzüge oder Verlustvorträge in Anspruch genommen werden. Wenn Sie Frist und Reihenfolge der Aufzeichnungen festlegen, geraten Sie zur Zeit der Einkommensteuererklärung nicht in Zeitnot.

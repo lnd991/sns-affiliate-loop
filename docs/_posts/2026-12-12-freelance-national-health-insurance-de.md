@@ -9,8 +9,8 @@ translation_key: freelance-national-health-insurance
 lang: de
 permalink: /de/2026/12/12/freelance-national-health-insurance/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20health%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie ein Unternehmen verlassen und Freelancer werden, wechselt die Krankenversicherung von der Krankenversicherung des Arbeitgebers zur nationalen Krankenversicherung. Die nationale Krankenversicherung ist ein System für Einwohner, die keiner anderen Krankenversicherung angehören; Beitritt, Austritt und Beitrag werden vom Fenster der Gemeinde (einschließlich Sonderbezirke) bearbeitet (mit Ausnahme der nationalen Krankenversicherungsverbände). Da das Verfahren eine Frist hat, ist es beruhigend, die Anleitung des Rathauses zu bestätigen, sobald das Kündigungsdatum feststeht.

@@ -9,8 +9,8 @@ image: /assets/img/post-50090-desk-monitor-riser-laptop-checklist.svg
 translation_key: desk-monitor-riser-laptop-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-laptop-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래에 노트북을 두면, 화면이 눈의 높이에 가까워지고, 책상 위가 넓어집니다. 다만, 크기와 틈새를 재지 않고 사면, 노트북의 화면이 열리지 않거나, 배출구가 막히거나, 케이블이 끼이는 어긋남이 생깁니다. 대의 기본은 모니터 대의 도입 전 확인을, 화면을 지탱하는 타입은 모니터 스탠드의 도입 전 확인을, 아래의 배선은 모니터용 케이블 트레이의 도입 전 확인을, 노트북의 두는 방법은 노트북 스탠드의 도입 전 확인을 참고하세요.

@@ -44,5 +44,5 @@ permalink: /ar/2026/12/12/desk-pencil-sharpener-checklist/
 
 ## المراجع
 
-- وكالة خدمات المستهلك «قانون تمثيل المنتجات»: [الصفحة](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (تاريخ التتحقق: 2026-12-12)
-- وزارة الصحة والعمل والسكان «الإرشادات المتعلقة بالتطبيق الملائم للعمل عن بعد وتنفيذه»: [الصفحة](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاريخ التتحقق: 2026-12-12)
+- وكالة خدمات المستهلك «قانون تمثيل المنتجات»: [الصفحة](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (تاريخ التتحقق: 2026-12-12) (تاريخ التحقق: 2026-12-12)
+- وزارة الصحة والعمل والسكان «الإرشادات المتعلقة بالتطبيق الملائم للعمل عن بعد وتنفيذه»: [الصفحة](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (تاريخ التتحقق: 2026-12-12) (تاريخ التحقق: 2026-12-12)

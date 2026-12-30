@@ -9,8 +9,8 @@ translation_key: ring-notebook-checklist
 lang: fr
 permalink: /fr/2026/12/11/ring-notebook-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=ring%20noteb&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque l'on veut écrire sur des pages ouvertes à plat, le carnet à anneaux est pratique. Le confort d'écriture dépend de la compatibilité entre la position des anneaux et la taille du papier. Pour le choix d'un carnet, consultez la [vérification avant achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/) ; pour les carnets à feuillets remplaçables, la [vérification avant achat de feuillets perforés](/sns-affiliate-loop/fr/2026/12/11/loose-leaf-checklist/).

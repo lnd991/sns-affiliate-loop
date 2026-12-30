@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-678.svg
 translation_key: home-office-electricity-cost-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%9B%BB%E6%B0%97%E8%B2%A1%E6%96%99&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Les coûts d'électricité du bureau à domicile peuvent augmenter considérablement avec l'utilisation d'ordinateurs, de moniteurs, de climatiseurs et d'autres équipements. Sans suivi, il est difficile de savoir quels appareils consomment le plus et comment réduire les coûts.

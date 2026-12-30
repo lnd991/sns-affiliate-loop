@@ -9,8 +9,8 @@ translation_key: freelance-quote-template-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-quote-template-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La plantilla de presupuesto no termina al elegir el modelo: es necesario confirmar primero si los conceptos y la notación se adaptan a tu trabajo. En particular, la indicación del impuesto de consumo y la forma de escribir los descuentos afectan directamente a la lectura del importe total, así que coteja los cálculos una vez antes de empezar a usarla. Para las bases de los conceptos a escribir, consulta las verificaciones previas para un presupuesto; para el tratamiento de los impuestos, la factura y el sistema de facturación; y para la relectura de las condiciones, la confirmación antes de almacenar el contrato.

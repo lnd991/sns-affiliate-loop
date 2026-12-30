@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-air-quality-monitor-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-994.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20q&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lors d'un long séjour dans la même pièce en télétravail, les changements dans l'air sont difficiles à remarquer soi-même. Un moniteur de qualité de l'air visualise le dioxyde de carbone, la poussière (PM2.5, etc.), les composés organiques volatils, la température et l'humidité sous forme numérique, et fournit une indication pour juger le moment de la ventilation et de l'humidification. Cependant, les éléments mesurables et la précision varient considérablement selon le modèle, et « afficher une valeur » et « mesurer avec précision » sont différents. Avant l'introduction, décidez ce que vous voulez mesurer et comment utiliser l'affichage et la notification. La méthode globale d'organisation de l'air se réfère à Vérification avant l'introduction de la qualité de l'air pour le télétravail, les mesures contre la poussière à [Vérification avant l'introduction d'un purificateur d'air de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-air-purifier-checklist/), et le chauffage d'hiver à Vérification avant le choix d'un chauffage de bureau.

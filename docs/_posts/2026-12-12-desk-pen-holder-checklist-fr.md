@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-527.svg
 translation_key: desk-pen-holder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pen%20h&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous voulez prendre un stylo rapidement sur le bureau, un porte-stylos est un candidat. Avant l'achat, en écrivant le nombre et la longueur des stylos à insérer, et l'emplacement, vous pouvez réduire les décalages après la livraison comme « cela n'entre pas » ou « cela bascule ». Pour ranger les instruments d'écriture profondément debout, Vérification avant l'introduction d'un pot à stylos, pour l'organisation des petits objets sur le bureau, Vérification avant l'introduction d'un plateau d'organisation de bureau, et pour la distinction avec un plateau à plat, Vérification avant l'introduction d'un plateau de bureau peuvent être consultés.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-675.svg
 translation_key: freelance-withholding-tax
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20withholding%20tax&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La retenue à la source est un mécanisme par lequel le payeur d'une rémunération retient une partie de l'impôt sur le revenu au moment du paiement et le verse à l'administration fiscale. Pour un freelance, ce mécanisme concerne à la fois les rémunérations que vous recevez (si vous êtes le bénéficiaire) et les rémunérations que vous versez à d'autres prestataires (si vous êtes le payeur).

@@ -9,8 +9,8 @@ translation_key: desk-heater-selection-checklist
 lang: es
 permalink: /es/2026/12/12/desk-heater-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2593%25E4%25B8%258A%25E3%2583%2592%25E3%2583%25BC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20heate&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando en el teletrabajo de invierno se te enfrían los pies y las manos, la concentración se interrumpe. El calentador de escritorio es un electrodoméstico pequeño pero de alto consumo, así que comprobar antes de comprar la alimentación y el espacio alrededor del escritorio ayuda a evitar problemas como «no me quedan enchufes» o «no tengo dónde ponerlo». Para el entorno del escritorio, consulta también las verificaciones previas para elegir un ventilador de escritorio y las verificaciones previas para elegir una lámpara de escritorio; para el planteamiento de la alimentación, el artículo sobre alimentación y enchufes en el trabajo desde casa.

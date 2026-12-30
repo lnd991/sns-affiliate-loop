@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/content-license-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-842.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Les images et les textes sont facilement obtenus à partir des résultats de recherche ou des pages de distribution. Cependant, « pouvoir voir » et « pouvoir télécharger » est différent de « pouvoir utiliser dans vos propres documents ou site ». Ouvrez le règlement de distribution et la licence avant utilisation, et confirmez les conditions d'utilisation, de modification et de crédit, afin de réduire les remplacements et les excuses après la publication. Pour utiliser des documents dans des vidéos ou des vignettes, consultez Vérification avant l'introduction de la liste de contrôle de vérification avant la création de vignettes vidéo, et pour le travail recevant des documents d'un client, consultez [Liste de contrôle avant contrat de freelance](/sns-affiliate-loop/fr/2026/12/12/client-contract-checklist/).

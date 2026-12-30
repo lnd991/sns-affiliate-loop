@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50161-desk-monitor-riser-webcam-stand-checklist.svg
 translation_key: desk-monitor-riser-webcam-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer un pied de webcam sous le support de moniteur permet d'utiliser largement le dessus du bureau. Cependant, si la hauteur du support est insuffisante, la caméra a un angle regardant le visage par le bas, et le bord avant du support peut apparaître dans le cadre, cachant la moitié inférieure du visage. La vérification du support pour élever l'écran se réfère à Vérification avant l'introduction d'un support de moniteur, le côté caméra à Vérification avant l'introduction d'un pied de webcam, et le câblage à Vérification avant l'introduction d'un porte-câbles pour moniteur.

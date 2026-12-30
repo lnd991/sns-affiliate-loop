@@ -9,8 +9,8 @@ translation_key: learning-accountability-checklist
 lang: de
 permalink: /de/2026/12/12/learning-accountability-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Der Grund, warum das Lernen nicht fortgesetzt wird, liegt nicht nur an schwachem Willen. Wenn die Art der Aufzeichnung, die Frist, der Berichtsempfänger, die Belohnung und die Wiederaufbauweise nach einem Rückschlag nicht festgelegt sind, ist es schwer, nach einem einmaligen Planabriss in den ursprünglichen Zustand zurückzukehren. Denken Sie beim Aufbau des Mechanismus nicht daran, Willenskraft hinzuzufügen, sondern daran, im Voraus eine fortsetzbare Form zu schaffen – dann lässt sich das leichter aufbauen. Für die Erstellung des Lernplans ist die Checkliste vor der Erstellung des Lernzeitplans hilfreich, für die Wahl der Kameraden die Checkliste zur Auswahl der Lerngemeinschaft und für die Einstellung des Lernens die Checkliste zur Bestätigung des Lernmindsets.

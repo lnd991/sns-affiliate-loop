@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/client-meeting-notes-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20mee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un compte rendu de réunion n'est pas un enregistrement tel quel de ce qui a été dit, mais un enregistrement permettant de confirmer ultérieurement « ce qui a été décidé, qui fait quoi et d'ici quand ». Commencer sans modèle fait se mêler les décisions et les tâches à ramener dans la même colonne, et vous devrez refaire la même confirmation lors du prochain contact. La formulation pour envoyer le compte rendu se réfère à [Vérification avant l'introduction d'un modèle de courriel professionnel](/sns-affiliate-loop/fr/2026/12/12/business-email-template-checklist/), l'organisation des conditions à [Liste de contrôle avant contrat de freelance](/sns-affiliate-loop/fr/2026/12/12/client-contract-checklist/), et la manière de résumer les révisions de devis à Vérification avant l'introduction de la liste de contrôle avant réenvoi du devis révisé.

@@ -9,8 +9,8 @@ translation_key: invoice-issuance-checklist
 lang: de
 permalink: /de/2026/12/12/invoice-issuance-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20is&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Eine Rechnung ist kein Dokument, das nur den Betrag vermittelt, sondern zeigt auf einem Blatt: an wen, was und bis wann die Zahlung zu erfolgen hat. Wenn Sie sich angewöhnen, bei jeder Ausstellung dieselben Punkte zu prüfen, finden Sie Empfängerfehler oder Betragsabweichungen vor dem Versand. Für die Prüfung in der Kostenvoranschlagsphase ist die Checkliste vor der Einführung eines Kostenvoranschlags hilfreich, für die Auswahl der Vorlage die Checkliste vor der Einführung einer Kostenvoranschlagsvorlage für Freelancer, und für die Nummernverwaltung nach der Ausstellung die Checkliste vor der Einführung der Verwaltung von Rechnungsnummern.

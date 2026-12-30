@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-monitor-riser-u-shape-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1134.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FU%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein U-förmiger Monitorständer hat einen Zwischenraum zwischen den linken und rechten Beinen, was die Unterstellung von Tastatur oder Notizbuch erleichtert. Da sich die Last jedoch leicht auf die Mitte der Standplatte konzentriert und die linken und rechten Beine nahe an der Tischplattenkante liegen, können Sie ohne Messung leicht Überstehen oder Durchhängen verursachen. Schreiben Sie zuerst die Breite und Tiefe der Standplatte, die Maße der Monitorfüße oder des Standfußes sowie das Gewicht der zu platzierenden Gegenstände auf Papier. Zur Grundidee des Platzierens von Monitoren auf dem Ständer lesen Sie die Checkliste vor der Anschaffung von Monitorständern, zur Maßnahme von Eckenständern die Checkliste vor der Anschaffung von Eck-Monitorständern, zur Gewichtsüberlegung die Überprüfung der Tragfähigkeit der Tischplatte.

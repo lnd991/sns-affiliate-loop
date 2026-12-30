@@ -9,8 +9,8 @@ translation_key: footrest-selection-checklist
 lang: es
 permalink: /es/2026/12/12/footrest-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%B6%B3%E8%A1%8C%E5%85%85&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=footrest%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un reposapiés es un accesorio para apoyar los pies mientras se está sentado y mantener una postura adecuada. Antes de comprarlo, es importante confirmar el propósito de uso, la altura y el ángulo adecuados. Para elegir una silla de oficina, consulta las verificaciones previas para elegir una silla de oficina.

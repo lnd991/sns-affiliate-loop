@@ -9,8 +9,8 @@ translation_key: home-office-pension-voluntary-join-checklist
 lang: es
 permalink: /es/2026/12/12/home-office-pension-voluntary-join-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Los freelancers y autónomos son asegurados del Tipo 1 del seguro nacional de pensiones y pagan las cuotas hasta los 60 años. Sin embargo, si hay períodos de impago o de exención, es posible que no se cumplan los 40 años (480 meses) de período de pago y la pensión básica de vejez no sea completa. En ese caso, se puede inscribirse voluntariamente después de los 60 años y aumentar el monto de la pensión.

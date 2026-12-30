@@ -4,7 +4,7 @@ title: "记忆宫殿学习开始前的确认事项"
 description: "开始记忆宫殿学习之前，按记忆宫殿的选择、要点的分配、路径的设定、形象的生成、回忆的练习、复查的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-memory-palace-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8E%BB%E5%8E%BB%E5%AE%B4&tag=loopbg-22"

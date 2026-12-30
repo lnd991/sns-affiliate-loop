@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50144-desk-monitor-riser-cable-box-checklist.svg
 translation_key: desk-monitor-riser-cable-box-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20box%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O espaço embaixo do suporte de monitor é adequado para agrupar protetores contra surtos, adaptadores AC e cabos sobrando. No entanto, apenas "a caixa coube" não é suficiente. É comum perceber apenas após a chegada que a tampa não abre, o plugue encosta na tampa ou o calor do adaptador se acumula. Antes de comprar, meça a caixa, o conteúdo, o peso do monitor e as dimensões da mesa, e compare com as indicações do produto. O básico do suporte confira [Confira antes de comprar um suporte de monitor]() para o tipo que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() para a fiação embaixo confira [Confira antes de comprar uma bandeja de cabos para monitor]() e para a caixa individual confira [Confira antes de comprar uma caixa de fiação para mesa]() também são úteis.

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-mousepad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1253.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%25E3%2583%2591%25E3%2583%2583%25E3%2582%2589%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Utiliser l'espace sous le support de moniteur comme emplacement pour le tapis de souris permet d'utiliser largement le dessus du bureau. Cependant, si la hauteur de l'ouverture est insuffisante, la souris heurte le dessous du plateau, et si la profondeur est insuffisante, le tapis déborde. Avant l'achat, mesurez vos propres tapis de souris et souris, moniteur et bureau, et confrontez-les avec les spécifications de la page du produit. La décision de la hauteur du support se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), le choix du tapis de souris lui-même à [Vérification avant le choix d'un tapis de souris](/sns-affiliate-loop/2026/12/12/mousepad-selection-checklist/), et le choix du support pour écran à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/).

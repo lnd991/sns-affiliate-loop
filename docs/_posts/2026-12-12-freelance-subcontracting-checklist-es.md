@@ -9,8 +9,8 @@ translation_key: freelance-subcontracting-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-subcontracting-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Encargar trabajo a un subcontratista permite delegar tareas que no puedes hacer tú mismo, pero si avanzas con instrucciones ambiguas, pueden surgir desajustes en los estándares de los entregables o las condiciones de pago. Antes de encargar, anota qué, a quién, por cuánto y hasta cuándo encargarás, y deja el mismo contenido visible para ambas partes: ese es el punto de partida. Para confirmar el contrato en general, consulta la lista de comprobación antes del contrato de freelance; para pasar información confidencial, las verificaciones previas para el acuerdo de confidencialidad (NDA) de freelance; y para la remuneración y los pagos, las verificaciones previas para las condiciones de pago y la confirmación del ingreso de freelance.

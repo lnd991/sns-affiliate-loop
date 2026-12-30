@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-550.svg
 translation_key: desk-lamp-arm-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크 램프 암은, 받침대를 두는 타입과 달리 책상의 끝을 클램프로 집어서 고정하므로, 천판의 두께와 깊이를 미리 재어 두는 것이 필요합니다. 설치 위치를 정한 후, 팔을 움직였을 때 손끝, 화면, 서류의 어디까지 닿는지확인합니다. 손끝 전체의 조명은 데스크 라이트 도입 전 확인, 화면 주변의 조명은 모니터 라이트 바 도입 전 확인, 선반에 설치하는 조명은 선반 하단 라이트 도입 전 확인도 참고하세요.

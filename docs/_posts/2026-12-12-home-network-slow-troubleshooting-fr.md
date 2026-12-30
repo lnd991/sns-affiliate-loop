@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-676.svg
 translation_key: home-network-slow-troubleshooting
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%83%E3%83%88&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20network%20slow%20troubleshooting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un réseau domestique lent peut nuire à la productivité du télétravail et provoquer des interruptions lors des réunions en ligne. Sans dépannage systématique, il est difficile d'identifier si la lenteur provient du Wi-Fi, du routeur, de la connexion Internet ou d'un appareil spécifique.

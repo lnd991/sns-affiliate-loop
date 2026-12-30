@@ -4,11 +4,11 @@ title: "键盘帐篷腕托选购前确认"
 description: "在购买键盘帐篷腕托之前，核对高度、角度、尺寸兼容性、防滑效果、材质、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-733.svg"
 translation_key: keyboard-tenting-wrist-comfort-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%82%AD%E3%83%BC%E3%83%96%E3%83%89%E5%B8%98%E8%86%9A%E8%85%B3%E6%89%98&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20t&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/keyboard-tenting-wrist-comfort-checklist/
 ---

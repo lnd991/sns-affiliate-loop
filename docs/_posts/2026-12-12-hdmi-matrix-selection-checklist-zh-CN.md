@@ -4,7 +4,7 @@ title: "HDMI矩阵选购前确认"
 description: "在购买HDMI矩阵之前，核对输入端口数量、输出端口数量、支持分辨率、切换方式、遥控与控制、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-817.svg"
 translation_key: hdmi-matrix-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E7%9F%A9%E9%98%B5&tag=loopbg-22"

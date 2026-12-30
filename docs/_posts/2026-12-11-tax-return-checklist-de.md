@@ -9,8 +9,8 @@ permalink: /de/2026/12/11/tax-return-checklist/
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=tax%20return&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei der Vorbereitung der Steuererklärung bleiben Lücken und Dopplungen leicht zurück, wenn Sie die Unterlagen nur zusammenstellen, wenn Ihnen etwas einfällt. Es geht leichter voran, wenn Sie zunächst die Unterlagen eines ganzen Jahres vollständig zusammentragen, sie mit den Aufzeichnungen von Einkünften und Ausgaben abgleichen und dann den Ort festlegen, an dem sie gesammelt aufbewahrt werden. Für das Ordnen der Belege lesen Sie auch die Checks vor der Anschaffung einer Belegdatei, und für den Umgang mit Rechnungen die Rechnung und das Invoice-System.

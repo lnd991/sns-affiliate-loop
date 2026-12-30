@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1038.svg
 translation_key: desk-monitor-riser-bamboo-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 대나무 모니터 받침대는 화면을 약간 높게 하고, 아래에 키보드나 소품을 둘 공간을 만드는 데 적합합니다. 대나무는 나무결이 곧고, 판을 겹친 제품이 많은 반면, 제품마다 두께나 표면 가공이 다르기 때문에, 외관만 보고 고르면 올릴 때 덜컹거리거나 관리가 어려워질 수 있습니다. 받침대를 고르는 방법은 모니터 스탠드 도입 전 확인, 목재 받침대와의 차이는 목재 모니터 받침대 도입 전 확인, 높이는 모니터 받침대 도입 전 확인도 참고하세요.

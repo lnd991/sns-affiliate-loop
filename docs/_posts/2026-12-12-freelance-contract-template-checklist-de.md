@@ -9,8 +9,8 @@ translation_key: freelance-contract-template-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-contract-template-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Eine Vorlage für einen Auftragsvertrag ist ein Ausgangspunkt, um das Gerüst des Vertrags zu ordnen. Die vertriebenen Vorlagen sind jedoch nach allgemeinen Grundsätzen erstellt; wenn Sie sie unverändert verwenden, passt sie nicht zwangsläufig zu Ihrer eigenen Arbeit. Für die Kernpunkte des gesamten Vertrags ist die Checkliste vor Vertragsprüfung für Freelancer hilfreich, für die Behandlung vertraulicher Informationen die Checkliste vor der Einführung einer Geheimhaltungsvereinbarung (NDA) für Freelancer, und für die Kopie nach der Unterschrift die Checkliste vor der Aufbewahrung von Verträgen. Hier ordnen wir die Reihenfolge der Prüfung vom Erhalt der Vorlage bis zur Unterschrift.

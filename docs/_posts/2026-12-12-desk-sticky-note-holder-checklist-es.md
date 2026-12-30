@@ -9,8 +9,8 @@ translation_key: desk-sticky-note-holder-checklist
 lang: es
 permalink: /es/2026/12/12/desk-sticky-note-holder-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20stick&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Las notas adhesivas son adecuadas para dejar tareas que no quieres olvidar o notas de teléfono en un lugar visible. Sin embargo, si las colocas dispersas sobre el escritorio, cuando quieras usarlas no encontrarás una hoja, y los bordes se doblan o ensucian. El portanotas adhesivas es una herramienta para agrupar las notas adhesivas y sacar una a una cuando las necesites. Antes de comprar, si decides cuántas guardar, dónde colocarlas y cómo sacarlas, es menos probable que después de colocarlas sientas que «son difíciles de usar». Para la organización de los objetos pequeños del escritorio, consulta las verificaciones previas para una bandeja organizadora de escritorio; para visualizar el calendario, las verificaciones previas para un tablero de calendario; y para la protección de la superficie de trabajo, las verificaciones previas para una alfombrilla de escritorio.

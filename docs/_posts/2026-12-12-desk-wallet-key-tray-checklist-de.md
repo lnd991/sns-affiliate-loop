@@ -9,8 +9,8 @@ translation_key: desk-wallet-key-tray-checklist
 lang: de
 permalink: /de/2026/12/12/desk-wallet-key-tray-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20walle&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Brieftasche, Schlüssel, Visitenkarten, Ohrhörer, USB-Stick. Die Kleinteile, die man beim Arbeiten auf dem Schreibtisch ablegt, sind mehr, als man denkt. Ein Kleinteile-Tablett ist ein Werkzeug, das ihnen feste Plätze zuweist; sind Tiefe und Fächer nicht passend, vermischen sich die Gegenstände oder fallen vom Rand, und es wird stattdessen zur Ursache von Unordnung. Wenn Sie vor dem Kauf festlegen, was Sie ablegen und wohin Sie es stellen, lassen sich Abweichungen nach der Lieferung reduzieren. Zur Ordnung auf dem Schreibtisch ist auch die Checkliste vor der Anschaffung eines Ordnungstabletts für den Schreibtisch hilfreich, zur Aufbewahrung von Haftnotizen die Checkliste vor der Anschaffung eines Haftnotizhalters für den Schreibtisch und zur Entsorgung von Papierabfällen die Checkliste vor der Anschaffung eines Mülleimers für den Schreibtisch.

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-drawer-lock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-771.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lors du télétravail, vous pouvez quitter votre siège en laissant des documents, des petits objets ou des supports externes dans le tiroir. Un verrou de tiroir est un outil pour protéger simplement ce rangement. Cependant, si après l'achat vous vous rendez compte que « la planche est trop fine pour être fixée », « la clé ne tourne pas » ou « le tiroir ne se ferme pas », le traitement après avoir percé un trou est difficile. D'abord, décidez du tiroir sur lequel installer, mesurez les dimensions et la structure, puis choisissez.

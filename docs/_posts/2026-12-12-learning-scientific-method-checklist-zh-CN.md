@@ -4,7 +4,7 @@ title: "科学方法学习开始前的确认事项"
 description: "开始科学方法学习之前，按问题的提出、假设的形成、实验的设计、数据的收集、结论的得出、记录的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-scientific-method-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"

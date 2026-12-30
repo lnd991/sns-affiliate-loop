@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-676.svg
 translation_key: headset-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%A9%E3%83%83%E3%82%BF%E3%83%BC&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=headset%20se&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un casque est essentiel pour le télétravail, les réunions en ligne et la concentration. Le choix dépend du type d'arceau (sur-oreille, circum-auriculaire, intra-auriculaire), de la réduction de bruit, de la qualité du microphone, de la connectivité (filaire ou sans fil), de l'autonomie et du prix.

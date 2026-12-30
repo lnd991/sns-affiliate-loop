@@ -9,11 +9,11 @@ translation_key: desk-lamp-arm-checklist
 lang: es
 permalink: /es/2026/12/12/desk-lamp-arm-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-El brazo de la lámpara de escritorio, a diferencia del tipo de base que se apoya, se fija abrazando el borde de la mesa con una pinza, por lo que hay que medir antes el grosor y la profundidad de la tapa. Una vez decidido el lugar de instalación, comprueba hasta dónde llega la luz cuando mueves el brazo: si ilumina tus manos, la pantalla o los documentos. Para la iluminación general de tu zona de trabajo, consulta las [verificaciones previas para una lámpara de escritorio](/es/2026/12/11/desk-light-checklist/); para la iluminación alrededor de la pantalla, las [verificaciones previas para una barra de luz de monitor](/es/2026/12/11/monitor-light-bar-checklist/); y para la iluminación bajo estanterías, las verificaciones previas para una luz de estante.
+El brazo de la lámpara de escritorio, a diferencia del tipo de base que se apoya, se fija abrazando el borde de la mesa con una pinza, por lo que hay que medir antes el grosor y la profundidad de la tapa. Una vez decidido el lugar de instalación, comprueba hasta dónde llega la luz cuando mueves el brazo: si ilumina tus manos, la pantalla o los documentos. Para la iluminación general de tu zona de trabajo, consulta las [verificaciones previas para una lámpara de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-light-checklist/); para la iluminación alrededor de la pantalla, las [verificaciones previas para una barra de luz de monitor](/sns-affiliate-loop/es/2026/12/11/monitor-light-bar-checklist/); y para la iluminación bajo estanterías, las verificaciones previas para una luz de estante.
 
 ## Elementos a comprobar antes de la instalación
 

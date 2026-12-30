@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-monitor-riser-desk-lamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50166-desk-monitor-riser-desk-lamp-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie einen Tischleuchter unter dem Monitorständer platzieren, können Sie den Arbeitsplatz beleuchten und gleichzeitig den Bereich vor der Tischplatte freihalten. Wenn Sie jedoch allein aufgrund des optischen Eindrucks „es passt wahrscheinlich“ wählen, können Fehler auftreten wie „der Leuchterkopf stößt an die Standplatte“, „das Kabel wird jedes Mal beim Bewegen des Armes gezogen“ oder „das Licht spiegelt sich auf dem Bildschirm“. Zur Wahl des Ständers selbst lesen Sie die Checkliste vor der Anschaffung von Monitorständern, zur Überprüfung der Lampe allein die Checkliste vor der Anschaffung von Schreibtischlampen-Armen, zur Verkabelungsorganisation die Checkliste vor der Anschaffung von Monitor-Kabeltrögen.

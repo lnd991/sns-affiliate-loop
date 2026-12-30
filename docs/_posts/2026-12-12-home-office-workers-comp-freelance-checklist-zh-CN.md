@@ -4,11 +4,11 @@ title: "居家办公自由职业者工伤补偿选购前确认"
 description: "在确认居家办公自由职业者工伤补偿之前，核对适用判定、补偿范围、申请时机、所需文件、补偿金额、办理场所这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-909.svg"
 translation_key: home-office-workers-comp-freelance-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/home-office-workers-comp-freelance-checklist/
 ---

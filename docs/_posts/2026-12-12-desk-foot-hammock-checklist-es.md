@@ -9,8 +9,8 @@ translation_key: desk-foot-hammock-checklist
 lang: es
 permalink: /es/2026/12/12/desk-foot-hammock-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%258F%25E3%2583%25B3%25E3%2583%25A2%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20foot&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Una hamaca para pies que permite apoyar los pies mientras se está sentado es una opción cuando la posición para apoyar los pies en el suelo no coincide. Sin embargo, como muchos tipos se sujetan con cintas o herrajes en la parte inferior de la superficie, es necesario verificar antes de comprar si se puede usar con el propio escritorio y silla. Para ordenar primero el lugar de apoyar los pies, se puede consultar Verificación antes de introducir un reposapiés, para las estaciones en las que preocupa el frío, Verificación antes de introducir un calentador de pies, y para la instalación en general en la parte inferior de la superficie, Verificación antes de introducir un soporte debajo del escritorio.

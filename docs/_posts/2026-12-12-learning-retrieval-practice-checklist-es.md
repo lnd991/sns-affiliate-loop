@@ -9,8 +9,8 @@ translation_key: learning-retrieval-practice-checklist
 lang: es
 permalink: /es/2026/12/12/learning-retrieval-practice-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20r&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Leer solo el contenido aprendido hace que sea fácil tener la ilusión de haberlo entendido, e intentarlo después resulta difícil de recordar. Repasar de forma de cuestionario, ocultando la respuesta y pidiéndose a uno mismo que recuerde, es un método conocido para que la memoria se fije más fácilmente. Sin embargo, si comienzas sin decidir la forma de crear las preguntas o el momento de ver la respuesta, terminas abriendo la respuesta de inmediato o repitiendo las preguntas incorrectas de la misma manera. Antes de empezar, si decides los siguientes puntos, será más fácil comparar los registros y ajustarlos después. Para dar forma a las preguntas de salida, consulta las verificaciones previas para el repaso en formato de cuestionario; para el intervalo de repaso, las verificaciones previas para comenzar el repaso espaciado; y para convertir las preguntas en tarjetas, las verificaciones previas para crear tarjetas de memoria.

@@ -4,7 +4,7 @@ title: "反思性写作开始前的确认事项"
 description: "开始反思性写作之前，按写作目的、写作项目、写作频率、反思深度、与后续行动的联系、保存方式的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-reflective-writing-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1114.svg
 translation_key: desk-monitor-riser-curved-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BA%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20curved%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Como a parte central da tela de um monitor curvo salienta para a frente, colocar em uma base plana pode fazer com que apenas as bordas encostem e o centro fique flutuando, ou inversamente a carga se concentre no centro. Antes de escolher a base, meça o formato das pernas ou base do monitor, a direção da curvatura da tela e a profundidade da tampa, e compare com as descrições da página do produto para ter certeza. O básico de ajuste de altura confira [Confira antes de comprar um suporte de monitor]() para a ideia de base para colocar a tela confira [Confira antes de comprar um suporte para monitor]() e para a seleção do próprio monitor confira [Confira antes de comprar um monitor externo]() também são úteis.

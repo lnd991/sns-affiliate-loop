@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50054-desk-monitor-riser-cable-guide-checklist.svg
 translation_key: desk-monitor-riser-cable-guide-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래에 케이블 가이드를 두면, 전원·영상·USB 배선을 정해진 경로에 따라 배치할 수 있어 책상 위가 깔끔해집니다. 다만, 가이드는 "들어가는지 여부"만으로 고르면, 나중에 케이블을 추가할 수 없거나, 플러그의 밑동에서 막힐 수 있습니다. 구매 전에, 가지고 있는 케이블, 모니터, 책상을 재어, 상품 표시와 대조해 두면, 배송 후의 다시 하는 일을 줄일 수 있습니다. 화면을 지지하는 받침대 선택 방법은 모니터 스탠드 도입 전 확인, 트레이 타입과의 차이는 모니터용 케이블 트레이 도입 전 확인, 묶어서 통과시키는 경우는 케이블 슬리브 도입 전 확인도 참고하세요.

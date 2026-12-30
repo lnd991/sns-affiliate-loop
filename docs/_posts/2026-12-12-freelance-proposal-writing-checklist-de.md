@@ -9,8 +9,8 @@ translation_key: freelance-proposal-writing-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-proposal-writing-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Angebot ist ein Dokument, das auf einer Seite vermittelt, wie Sie die Herausforderung des Gegenübers verstehen und was Sie in welchem Umfang ändern können. Der Leser urteilt nicht nur nach dem Inhalt des Angebots, sondern gleicht es auch mit Ihrem Kostenvoranschlag und den Vertragsbedingungen ab. Wenn Sie die Grundlage des Betrags mit der Checkliste vor der Einführung eines Kostenvoranschlags, die Gestaltung des Formats mit der Checkliste vor der Einführung einer Kostenvoranschlagsvorlage und die Bedingungen nach dem Beginn mit der Checkliste vor Vertragsprüfung lesen, reduzieren Sie Lücken.

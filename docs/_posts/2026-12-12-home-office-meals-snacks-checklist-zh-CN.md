@@ -4,7 +4,7 @@ title: "居家办公饮食零食选购前确认"
 description: "在居家办公期间选择饮食和零食之前，核对营养均衡、零食种类、饮水量、用餐时机、咖啡因摄入、垃圾处理这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-467.svg"
 translation_key: home-office-meals-snacks-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

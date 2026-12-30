@@ -9,8 +9,8 @@ translation_key: freelance-project-kickoff-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-project-kickoff-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Incluso después de firmar el contrato y recibir el encargo, si se entra al trabajo sin hacer una «verificación previa» releyendo las condiciones justo antes de empezar, aparecen desajustes cuando ya se va a entregar: «¿esto estaba incluido en el contrato?» o «aún no han llegado los materiales». Los puntos a confirmar en la fase de contrato están organizados en la lista de comprobación del contrato con el cliente; la forma de dejar registro de las reuniones, en las verificaciones previas para las notas de reunión con los clientes; y el intercambio después de enviar el presupuesto, en las verificaciones previas para el seguimiento del presupuesto. En este artículo, organizamos los pasos para confirmar en seis puntos las premisas tras la aceptación, justo antes de iniciar el encargo.

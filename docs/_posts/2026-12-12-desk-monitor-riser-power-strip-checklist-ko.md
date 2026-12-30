@@ -5,12 +5,12 @@ title: "멀티탭을 아래에 둘 수 있는 모니터 대의 도입 전 확인
 description: "모니터 대 아래에 멀티탭을 두기 전에, 멀티탭의 치수, 내하중, 통풍구, 배선, 대의 크기, 가격을 실측값으로 확인하는 절차를 정리합니다."
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1480.svg
+image: "/assets/img/post-1290.svg"
 translation_key: desk-monitor-riser-power-strip-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-power-strip-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AB%25E3%2583%25B3%25E3%2583%259B%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2588%25E3%2583%25A2%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래에 멀티탭을 두면, 멀티탭을 손 아래에 두면서 책상 위를 넓게 쓸 수 있습니다. 다만, 대 아래는 공간이 제한되어 멀티탭이 들어가지 않거나, 통풍구가 막혀 열이 고이기 쉽습니다. 구매 전에, 멀티탭과 책상의 치수를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대의 기본은 모니터 스탠드의 도입 전 확인을, 멀티탭의 선택 방법은 데스크 멀티탭 확인을, 아래의 배치는 멀티탭 자리 확인을 참고하세요.

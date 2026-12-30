@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-538.svg
 translation_key: desk-shelf-light-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La lampe éclairant sous l'étagère rend lumineux les documents à portée de main et le clavier, et aide à libérer la place de l'éclairage placé sur le bureau. Cependant, si vous ne vérifiez pas au préalable l'épaisseur de la planche de l'étagère, la profondeur, et le passage du câble, vous pouvez être en difficulté pour l'emplacement après l'installation. Pour l'éclairage de l'ensemble de la main, consultez Vérification avant l'introduction d'une lampe de bureau, pour l'éclairage autour de l'écran, Vérification avant l'introduction d'une barre lumineuse de moniteur, et pour le choix de l'étagère elle-même, Vérification avant l'introduction d'une étagère de bureau.

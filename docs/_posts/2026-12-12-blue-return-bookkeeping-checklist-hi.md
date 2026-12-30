@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-741.svg
 translation_key: blue-return-bookkeeping-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20retur&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ब्लू रिटर्न (अजुरा रिटर्न) एक ऐसी व्यवस्था है जिसमें बहीखाता ठीक से बनाने पर कटौती या घाटे को अगले वर्ष में ले जाने जैसे लाभ मिलते हैं। समय-सीमा और रिकॉर्डिंग का क्रम पहले से तय कर लें तो टैक्स रिटर्न (ककुतेई शिनकोकु) के समय घबराहट नहीं होती।

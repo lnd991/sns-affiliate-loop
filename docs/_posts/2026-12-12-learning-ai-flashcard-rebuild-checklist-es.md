@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-rebuild-checklist
 lang: es
 permalink: /es/2026/12/12/learning-ai-flashcard-rebuild-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Si le pides a la IA que organice las tarjetas, puede reescribir preguntas y respuestas en poco tiempo. Sin embargo, recrear es también una labor de «aumentar tarjetas nuevas». Si borras las tarjetas originales, corres el riesgo de perder también el registro de repaso acumulado. Las bases al crear están organizadas en las verificaciones previas para crear tarjetas con IA; la forma de pedirle a la IA, en las verificaciones previas para usar un asistente de estudio de IA en el aprendizaje; y el manejo de las tarjetas que fallan repetidamente, en las verificaciones previas para manejar las tarjetas leech (tarjetas problemáticas).

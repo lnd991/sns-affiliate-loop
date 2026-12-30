@@ -4,7 +4,7 @@ title: "居家办公业务安全共济选购前确认"
 description: "在加入居家办公业务安全共济之前，核对保障范围、保费、免赔额、索赔流程、承保公司、加入条件这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-875.svg"
 translation_key: home-office-business-safety-mutual-aid-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BA%8B%E6%A5%AD%E5%AE%A4%E5%8B%9F%E5%8E%9F&tag=loopbg-22"

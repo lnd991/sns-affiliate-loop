@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-pencil-holder-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-pencil-holder-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El elevador de monitor es una herramienta que sube la pantalla y crea un hueco debajo para poner el teclado y objetos pequeños. Si colocas un portaplápices ahí, la superficie de la mesa queda más amplia, pero si la altura es insuficiente, la punta del lápiz choca con la cara inferior de la tapa, y si lo colocas al fondo, tienes que estirar la mano cada vez que lo sacas. Antes de comprar, si mides tus lápices, el portaplápices y las medidas interiores del elevador y las cotejas, reduces los desajustes después de que llegue. Para las bases del elevador en sí, consulta las verificaciones previas para un soporte de monitor; para el recipiente que agrupa instrumentos de escritura, las verificaciones previas para un portaplumas de taza; y para elegir el portaplápices en sí, las verificaciones previas para un portaplumas.

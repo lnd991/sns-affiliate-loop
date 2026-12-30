@@ -9,8 +9,8 @@ translation_key: english-listening-habit-checklist
 lang: es
 permalink: /es/2026/12/12/english-listening-habit-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Escuchar inglés de fondo no basta para entenderlo. Si no decides qué quieres poder escuchar antes de comenzar, terminas comprando materiales sin sentido y no sabes si has mejorado. Antes de empezar, anota los siguientes puntos. Para el shadowing en inglés, consulta las verificaciones previas para comenzar el shadowing en inglés; para aprender con notas de audio, las verificaciones previas para aprender con notas de audio; y para el plan de aprendizaje en general, las verificaciones previas para el plan de aprendizaje de certificaciones.

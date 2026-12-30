@@ -4,7 +4,7 @@ title: "HDMI切换器选购前确认"
 description: "在购买HDMI切换器之前，核对输入端口数量、输出端口数量、支持分辨率与刷新率、切换方式、远程控制、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-773.svg"
 translation_key: hdmi-switch-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%E5%88%87%E6%8D%A2%E5%99%A8&tag=loopbg-22"

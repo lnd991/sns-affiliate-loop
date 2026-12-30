@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9052.svg
 translation_key: desk-monitor-riser-cable-label-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래는, 전원 타프나 AC 어댑터, 남은 케이블을 모아두기에 편리한 장소입니다. 여기에 라벨을 붙여 두면, 교체할 때마다 케이블을 쫓지 않아도 됩니다. 다만, 받침대 아래는 어둡고, 케이블은 움직이며, 어댑터는 열을 냅니다. 라벨을 사기 전에, 붙일 케이블과 받침대의 치수를 재어, 상품 표시와 대조해 두면, 배송 후의 다시 붙이는 일을 줄일 수 있습니다. 받침대 선택 방법은 모니터 받침대 도입 전 확인, 라벨 단독의 선택 방법은 케이블 라벨 도입 전 확인, 배선의 정리는 배선 관리 키트 도입 전 확인도 참고하세요.

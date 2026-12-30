@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1259.svg
 translation_key: desk-monitor-riser-webcam-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWeb%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer une webcam sous le support de moniteur permet de filmer à une hauteur plus proche de l'écran que si elle est placée directement sur le bureau, et libère de l'espace devant le clavier. Cependant, si les dimensions intérieures de l'étagère ou l'angle ne conviennent pas, l'objectif peut être caché par la plaque avant, ou l'image peut être prise par le bas. Avant l'achat, en écrivant les mesures réelles de la caméra et du support, et en les comparant, vous pouvez réduire les corrections après l'installation. Le choix du support pour élever l'écran lui-même se réfère à Vérification avant l'introduction d'un support de moniteur, le choix du corps de la caméra à Vérification avant l'introduction d'une webcam, et la méthode de fixation de la caméra à Vérification avant l'introduction d'un support de webcam, donc en lisant également ceux-ci, la différence de rôle devient claire.

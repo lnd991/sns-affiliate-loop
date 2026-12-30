@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-printer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1182.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer une imprimante sous le support de moniteur permet d'utiliser largement le dessus du bureau. Cependant, l'imprimante est plus imposante qu'elle n'en a l'air et produit des vibrations lors de l'impression. Il est nécessaire de mesurer à l'avance à la fois le poids du moniteur placé sur le plateau et les dimensions de l'imprimante placée en dessous. Le choix du support se réfère à [Vérification avant l'introduction d'un support de moniteur en bois](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-wood-checklist/), le réglage de la hauteur de l'écran à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), et le choix de l'imprimante à [Vérification avant le choix d'une imprimante pour télétravail](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/).

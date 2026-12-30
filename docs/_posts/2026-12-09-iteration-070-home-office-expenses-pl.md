@@ -9,8 +9,8 @@ permalink: /pl/2026/12/09/iteration-070-home-office-expenses/
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20office%20expenses&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 Ten artykuł zawiera linki afiliacyjne (linki do produktów).
 

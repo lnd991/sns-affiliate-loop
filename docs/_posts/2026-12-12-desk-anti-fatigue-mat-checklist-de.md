@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-anti-fatigue-mat-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei Steharbeit oder längerem Schreibtisch-Arbeiten, wenn der Fußbereich auffällt, legen Sie manchmal eine Matte mit Polsterung unter den Schreibtisch. Allerdings kann eine zu dicke Matte das Höhenverhältnis zum Schreibtisch stören, und eine leicht rutschende Matte verrutscht während der Arbeit. Schreiben Sie vor dem Kauf Ihre Arbeitshaltung und die Fußumgebung auf. Zur Fortsetzung der Steharbeit lesen Sie die Checkliste vor der Einführung der Gewohnheit des Steharbeitens, zur Arbeitsfläche des Schreibtischs die Checkliste vor der Anschaffung einer Schreibtischunterlage, zur Fußstütze die Checkliste vor der Auswahl einer Fußstütze.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-641.svg
 translation_key: desk-calendar-board-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%25E3%2583%258A%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20calen&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 일정이나 마감을 눈에 띄는 곳에 두어 두면, 수첩을 여는 수고가 줄고, 잊어버림도 막기 쉬워집니다. 캘린더 보드는 달의 일정을 써서 지울 수 있는 도구지만, 크기나 설치 방법이 맞지 않으면, 책상 위를 막거나, 쓰기 어려워집니다. 소품 정리는 데스크 정리 트레이 도입 전 확인을, 일정 기록은 노트 앱 선택 방법의 도입 전 확인을, 작업면 보호는 데스크 매트 도입 전 확인을 참고하세요.

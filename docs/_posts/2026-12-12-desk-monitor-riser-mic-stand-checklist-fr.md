@@ -7,7 +7,7 @@ translation_key: desk-monitor-riser-mic-stand-checklist
 lang: fr
 permalink: /fr/2026/12/12/desk-monitor-riser-mic-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-50152-desk-monitor-riser-mic-stand-checklist.svg
+image: "/assets/img/post-066.svg"
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"

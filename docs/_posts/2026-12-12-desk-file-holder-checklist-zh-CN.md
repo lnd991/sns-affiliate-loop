@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-654.svg
 translation_key: desk-file-holder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-file-holder-checklist/
 ---
@@ -36,7 +36,7 @@ permalink: /zh-cn/2026/12/12/desk-file-holder-checklist/
 
 收到后，先暂时放入实际使用的文件，确认以下几点。最常用的文件是否在取出方便的位置，放入文件后是否能不倒立直，寻找里面的文件时是否不需要全部抽出，这3点。一次放入较重的文件时前面可能会倾斜，所以重的东西放在下层或里面。开始使用后，给每个区域贴上标签并决定放回的地方，第二天的整理时间会变短。
 
-还可参考以下相关文章：[桌面杯架的选购前确认](/zh-cn/2026/12/12/desk-cup-holder-checklist/)、[智能手机支架选购前确认——放在办公桌前要看的要点]。
+还可参考以下相关文章：[桌面杯架的选购前确认](/sns-affiliate-loop/zh-cn/2026/12/12/desk-cup-holder-checklist/)、[智能手机支架选购前确认——放在办公桌前要看的要点]。
 
 ## 小结
 

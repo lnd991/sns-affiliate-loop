@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-673.svg
 translation_key: freelance-contract-template-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le modèle de contrat de mandataire est un point de départ pour organiser la charpente du contrat. Cependant, les modèles distribués sont conçus sur des bases générales, et leur utilisation telle qu'elle ne correspond pas nécessairement à votre propre travail. Pour l'ensemble des points de discussion du contrat, consultez Vérification avant l'introduction d'une checklist avant contrat freelance, pour le traitement des informations confidentielles, Vérification avant l'introduction d'un accord de confidentialité (NDA) freelance, et pour les exemplaires après signature, Vérification avant l'introduction d'une conservation de contrat. Ici, nous organisons l'ordre de vérification depuis la prise en main du modèle jusqu'à la signature.

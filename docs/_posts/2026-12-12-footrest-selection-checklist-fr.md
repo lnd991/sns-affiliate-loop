@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-579.svg
 translation_key: footrest-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=footrest%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque, lors du travail de bureau, vos pieds ne touchent pas le sol et se balancent, ou au contraire vos genoux sont comprimés, vous pouvez envisager un repose-pieds. Cependant, si la hauteur ou l'angle ne convient pas, cela peut au contraire peser sur le dos et les jambes. Commencez par régler la hauteur de la chaise et la posture assise, et réexaminez également l'environnement du bureau si nécessaire. Pour le choix de la chaise, consultez La chaise pour le télétravail, pour l'environnement du bureau, Vérification avant l'introduction d'un tapis de bureau, et pour la hauteur des mains, Vérification avant l'introduction d'un repose-poignet de clavier.

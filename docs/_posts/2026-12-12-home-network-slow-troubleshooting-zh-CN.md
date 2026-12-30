@@ -4,7 +4,7 @@ title: "家庭网络变慢排查"
 description: "在排查家庭网络变慢之前，核对测量工具、有线与无线对比、设备重启、Wi-Fi干扰、回线问题、联系ISP这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-463.svg"
 translation_key: home-network-slow-troubleshooting
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

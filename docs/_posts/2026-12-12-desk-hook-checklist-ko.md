@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-499.svg
 translation_key: desk-hook-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20hook&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크 후크는 가방이나 헤드폰을 데스크 옆에 걸어두고 싶을 때 고려하는 아이템입니다. 바닥에 두지 않아도 되므로 발밑을 넓게 쓸 수 있지만, 천판을 집는 형태나 붙이는 형태 등 설치 방법이 여러 가지 있어서, 데스크에 따라 사용할 수 없는 경우도 있습니다. 거는 물건의 무게와 위치도 사람마다 다르므로, 사기 전에 자신의 데스크와 사용 방법을 확인해 두십시오. 헤드폰의 놓는 곳은 헤드폰 스탠드 도입 전 확인, 수납 전체는 데스크 선반 도입 전 확인, 케이블 정리는 케이블 홀더 도입 전 확인도 참고하세요.

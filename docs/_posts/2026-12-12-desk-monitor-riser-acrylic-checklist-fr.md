@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-acrylic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1034.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur en acrylique est transparent, peu oppressant, et permet de relever un peu l'écran tout en plaçant un clavier ou des petits objets dessous. Cependant, comme l'acrylique est une résine, il peut se fissurer en cas de chocs ou de force excessive, et les rayures de surface sont visibles. Choisir uniquement sur l'apparence peut entraîner des problèmes d'instabilité ou de rayures après la pose, donc vérifiez à l'avance avec les mesures réelles de votre propre bureau et moniteur. Le réglage de la hauteur de l'écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), pour comparer la texture du bois [Vérification avant l'introduction d'un support de moniteur en bois](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-wood-checklist/), et le rangement sur le bureau à [Vérification avant l'introduction d'une étagère de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-shelf-checklist/).

@@ -9,8 +9,8 @@ translation_key: freelance-withholding-tax
 lang: es
 permalink: /es/2026/12/12/freelance-withholding-tax/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20withholding%20tax&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El impuesto retenido en la fuente para autónomos es el impuesto que se retiene de los pagos recibidos por servicios profesionales. Antes de manejar este impuesto, es importante confirmar el propósito, la aplicabilidad y la tasa de retención.

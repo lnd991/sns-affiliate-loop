@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-746.svg
 translation_key: desk-tape-dispenser-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch%2Frakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2586%25E3%2583%25BC%25E3%2583%2597%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%259E%25E3%2583%2583%25E3%2582%25B5%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20tape&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sceller une enveloppe, coller des documents, fermer une boîte de retour. Même si chaque opération de couper du ruban et le coller est courte, s'arrêter pour chercher des ciseaux à chaque fois fait perdre du temps. Le dévidant à ruban adhésif est un outil pour tirer et couper le ruban d'une seule main, mais après l'achat, il devient souvent « le ruban que j'ai ne rentre pas », « c'est trop léger et ça bouge sur le bureau », « le tranchant est mauvais et le bord est dentelé ». Avant l'achat, en écrivant le ruban à utiliser et l'emplacement, vous pouvez réduire les erreurs de choix.

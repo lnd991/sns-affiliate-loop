@@ -9,8 +9,8 @@ translation_key: learning-procrastination-checklist
 lang: es
 permalink: /es/2026/12/12/learning-procrastination-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20p&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La procrastinación no es solo un problema de motivación, sino que ocurre cuando algo no encaja en el método de inicio, el entorno o el registro. Si añades medidas al azar, terminas aumentando los pasos y haciendo más difícil empezar, así que es más realista primero identificar la razón y cambiar una cosa a la vez. La duración de una sesión de aprendizaje está organizada en las verificaciones previas para comenzar el método Pomodoro; la incorporación al flujo diario, en las verificaciones previas para comenzar el aprendizaje mediante la acumulación de hábitos; y la forma de orientar el ánimo, en las verificaciones previas para mantener la motivación en el aprendizaje.

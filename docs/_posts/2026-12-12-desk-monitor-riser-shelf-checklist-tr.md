@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-monitor-riser-shelf-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50084-desk-monitor-riser-shelf-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Raflı monitör standı, ekranı biraz yükseltirken rafın üzerine hoparlör, küçük eşyalar veya dizüstü bilgisayar koyabilen bir standdır. Tek katmanlı standlardan daha fazla saklama kapasitesine sahip olur, ancak her katmanın ölçüleri ve yük kapasitesi belirlidir. Konulacak eşyaları önceden belirlemezseniz teslimden sonra "girmedi" veya "çok ağır oldu" durumları yaşanır. Yalnızca ekran yüksekliğini ayarlamak için Monitör Standının Kullanıma Öncesi Kontrolü, masa altı kabloları Monitör Kablo Tepsisinin Kullanıma Öncesi Kontrolü, ekranı konma yüksekliği ilkesini Monitör Standının Kullanıma Öncesi Kontrolü makaleleri de faydalı olabilir.

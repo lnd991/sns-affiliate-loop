@@ -9,8 +9,8 @@ translation_key: english-shadowing-checklist
 lang: de
 permalink: /de/2026/12/12/english-shadowing-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20sh&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Schattenlesen ist eine Übung, bei der Sie leicht verzögert Ihre Stimme über das ablaufende englische Audio legen. Wenn Sie ohne Zweck und Vorgehen beginnen, wird es nur ein blindes Verfolgen der Laute, und es wird auch schwer zu erkennen, ob Sie Fortschritte machen. Wenn Sie es mit dem Besuch eines Englischkurses kombinieren, ist die Checkliste zu Tricks für die Fortsetzung des Online-Englischunterrichts hilfreich; für den Plan des gesamten Lernens die Checkliste zum Vorgehen beim Qualifikationslernen; für die Aufzeichnung von Übungen die Checkliste zum Notieren beim Online-Lernen.

@@ -9,8 +9,8 @@ translation_key: freelance-rate-calculation-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-rate-calculation-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En la tarifa, calcula antes que el mercado tu propio límite inferior con tus números. Si no están decididos el tiempo de trabajo, los gastos e impuestos, los días laborables y la reserva, no se puede juzgar si el precio propuesto es alto o bajo. Para los aumentos de precio, consulta las verificaciones previas para la forma de proceder del aumento de precio; para el presupuesto, las verificaciones previas de la plantilla de presupuesto; y para los impuestos, las verificaciones previas para la preparación de la declaración de impuestos.

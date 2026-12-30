@@ -9,8 +9,8 @@ image: /assets/img/post-1062.svg
 translation_key: desk-monitor-riser-leather-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-leather-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 가죽調 모니터 대는, 표면이 천이나 나무와 다르게 매끄러워 먼지를 닦아내기 쉬운 것이 특징입니다. 한편, 인조가죽이나 폴리우레탄 등 재료는 제품마다 다르고, 모서리의 바느질 자국이나 뒷면의 처리도 다양하므로, 외관만 보고 고르면, 올렸을 때의 안정성이나 관리의 용이성에서 망설일 수 있습니다. 화면 높이 조절은 모니터 스탠드의 도입 전 확인을, 나무제 대는 나무제 모니터 대의 도입 전 확인을, 서랍이 있는 대는 모니터 대 겸 서랍의 도입 전 확인을 참고하세요.

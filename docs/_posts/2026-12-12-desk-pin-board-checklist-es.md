@@ -9,8 +9,8 @@ translation_key: desk-pin-board-checklist
 lang: es
 permalink: /es/2026/12/12/desk-pin-board-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2594%25E3%2583%25B3%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pin%20b&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando quieres pegar en la pared calendarios, notas de plazos, tarjetas de visita, materiales de referencia, etc., el tablero de corcho se convierte en una herramienta que agrupa la información a mano en un lugar visible. Sin embargo, si lo compras sin decidir el método de instalación, ocurren problemas como que «no se pueda hacer un agujero en la pared», «los alfileres se caigan» o «obstruya el campo visual». Antes de introducirlo, decidir antes el lugar de colocación y el método de fijación reduce los errores de elección.

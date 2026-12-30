@@ -9,8 +9,8 @@ permalink: /en/2026/12/15/ai-music-when-to-use/
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52252.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "Creators Japan"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20music%20when%20to%20use&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Scenes where you want sound — "video BGM," "stream intro jingles," "draft songs with lyrics" — vary, and the means needed for each differs. AI music generation's strength is producing a plausible song quickly from text instructions, but depending on length, lyrics, ease of editing, and rights handling, existing free sources or recordings may be better. Here we organize the order of writing down the use case before choosing a means.

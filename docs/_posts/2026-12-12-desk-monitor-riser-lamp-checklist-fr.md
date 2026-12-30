@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-lamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50166-desk-monitor-riser-desk-lamp-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer une lampe de bureau sous le support de moniteur permet d'éclairer les mains tout en utilisant largement le dessus du bureau. Cependant, choisir uniquement sur l'apparence « semble pouvoir rentrer » peut entraîner des problèmes : la tête de la lampe heurte le plateau, le câble est tiré à chaque mouvement du bras, ou la lumière se reflète sur l'écran. Avant l'achat, décidez provisoirement de la lampe et du support à utiliser, et confrontez les éléments suivants avec un mètre et l'indication du produit. Le choix du support lui-même se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), le choix de la lampe seule à [Vérification avant l'introduction d'un bras de lampe de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-lamp-arm-checklist/) ou [Vérification avant l'introduction d'une lampe sous le bureau](/sns-affiliate-loop/fr/2026/12/12/desk-under-desk-light-checklist/), et l'organisation des câblages à [Vérification avant l'introduction d'un plateau de câble pour moniteur](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/).

@@ -9,8 +9,8 @@ translation_key: freelance-time-tracking-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-time-tracking-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El registro del tiempo de trabajo no continúa solo con presionar un temporizador. Si decides de antemano qué contar como una unidad, a qué proyecto asignarlo y para qué se usarán los datos acumulados, evitas el estado de «se obtuvo el total a fin de mes, pero no tiene utilidad». Para calcular la tarifa a partir del tiempo, consulta las verificaciones previas para el cálculo de tarifa de freelance; para el flujo de reflejar las horas de trabajo en la facturación, la lista de comprobación previa a la emisión de la factura de freelance; y para crear presupuestos, la revisión previa de la plantilla de presupuesto de freelance.

@@ -9,8 +9,8 @@ translation_key: home-office-nisa-start-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-nisa-start-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNISA%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 NISA ist ein System, bei dem Gewinne aus Investitionen steuerfrei sind. Normalerweise fallen auf Veräußerungsgewinne und Dividenden von Aktien und Investmentfonds etwa 20 % Steuern an, aber Gewinne aus Produkten, die in einem NISA-Konto investiert wurden, sind steuerfrei (Finanzbehörde „NISA kennenlernen“). Da Freiberufler starke Einkommensschwankungen haben, ist es wichtig, die Rücklagen für Lebenshaltungskosten und Altersvorsorge getrennt zu betrachten und die Grenzen des Systems sowie die einfache Verfügbarkeit zu verstehen, bevor sie beginnen.

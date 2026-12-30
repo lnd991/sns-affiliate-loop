@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-963.svg
 translation_key: desk-document-camera-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E7%2594%25BB%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 서류나 손글씨 메모, 교과서의 페이지를 책상 위에서 촬영하는 서화 카메라는, 스마트폰으로 대체할 수도 있지만, 같은 위치에서 촬영을 반복한다면 전용 기기가 적합합니다. 다만, 화질의 숫자만으로 고르면, 큰 서류가 다 담기지 않고, 가는 글자가 뭉개지고, 둘 곳이 없다는 문제가 나중에 생깁니다. 사기 전에, 촬영할 것의 크기, 저장이나 송출의 형식, 둘 곳을 적어 두세요. 영상의 확인 항목은 웹캠 선택 방법의 도입 전 확인을, 읽어들인 데이터의 저장과 문자 인식은 서류 스캐너 앱의 도입 전 확인을, 종이 서류의 전자화 흐름은 스캐너 도입 전 확인을 참고하세요.

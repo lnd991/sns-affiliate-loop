@@ -9,8 +9,8 @@ translation_key: freelance-subcontracting-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-subcontracting-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Outsourcing ermöglicht es, Arbeiten anzuvertrauen, für die die eigenen Hände nicht reichen, aber wenn Sie mit vagen Anweisungen fortfahren, entstehen Unstimmigkeiten bei den Standards der Ergebnisse und den Zahlungsbedingungen. Schreiben Sie vor dem Auftrag auf: „Was, an wen, für wie viel, bis wann“ und legen Sie es in einer Form an, die der Gegenüber einsehen kann – das ist der Ausgangspunkt. Für die Prüfung des gesamten Vertrags ist die Checkliste vor Vertragsprüfung für Freelancer hilfreich, für die Weitergabe vertraulicher Informationen die Checkliste vor der Einführung einer Geheimhaltungsvereinbarung (NDA) für Freelancer, und für Vergütung und Zahlungseingang die Checkliste für Zahlungsbedingungen und Zahlungseingangsbestätigung für Freelancer.

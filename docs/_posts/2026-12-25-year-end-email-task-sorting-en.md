@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/year-end-email-task-sorting/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60871.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20email%20task%20sorting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Before the year-end and New Year holidays, sort out the unanswered emails and unfinished tasks that have piled up in your inbox and task list. Doing so helps keep work from piling up in January. If you leave them as they are, you will return from the holidays unsure of what to handle first, which can lead to delayed replies and missed deadlines. This article lays out a procedure for sorting unanswered emails and unfinished tasks into three groups, along with tips for getting back up to speed smoothly in the new year. The Ministry of Health, Labour and Welfare's telework guidelines recommend making work visible and clarifying communication arrangements, which you can use as the basis for this sorting.

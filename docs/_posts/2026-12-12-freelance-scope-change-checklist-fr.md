@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-679.svg
 translation_key: freelance-scope-change-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dans un projet freelance, le client peut demander un changement de spécifications (ajout de fonctionnalités, modification du livrable, changement de deadline, etc.). Si vous acceptez ces changements sans procédure claire, des problèmes peuvent survenir : surcharge de travail, non-paiement du travail supplémentaire, ou conflits sur le périmètre.

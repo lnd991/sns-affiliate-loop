@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9002.svg
 translation_key: desk-monitor-riser-card-holder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%2590%258D%25E5%2588%25BA%25E5%2585%25A5%25E3%2582%258C%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20card%20holder%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O embaixo do suporte de monitor é um espaço onde pode-se colocar teclado e itens pequenos. Colocar um porta-cartões de visita permite ter à mão os cartões recebidos e os que serão entregues, deixando a superfície da mesa organizada. No entanto, se a altura do porta-cartões não corresponder, pode encostar na parte de trás da tampa, e se o ângulo for raso, os cartões escorregam. Como os cartões de visita são papéis que contêm nome e informações de contato, o local de colocação deve ser decidido considerando também a visibilidade. Antes de comprar, meça o porta-cartões, os cartões, o monitor e as dimensões da mesa, e compare com as indicações do produto para reduzir problemas após a chegada. O básico da base que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() a ideia de acomodar itens pequenos embaixo confira [Confira antes de comprar um suporte de monitor que acomoda porta-canetas embaixo]() o armazenamento de cartões confira [Confira antes de comprar um estojo de cartões de visita]() a organização de itens pequenos na mesa confira [Confira antes de comprar uma bandeja organizadora de mesa]() e para guardar na gaveta confira [Confira antes de comprar uma caixa organizadora de gaveta]() também são úteis.

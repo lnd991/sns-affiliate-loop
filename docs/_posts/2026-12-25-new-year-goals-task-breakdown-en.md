@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/new-year-goals-task-breakdown/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60886.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=new%20year%20goals%20task%20breakdown&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Even when you set goals for the new year, it is easy to stall out wondering "what am I supposed to do?" If you break goals down in the order of year, quarter, month, and week, what to do each week becomes clear, and progress stays sustainable even with remote work. This post lays out the steps for turning goals into tasks. It lightly ties in the Ministry of Health, Labour and Welfare's telework guidelines and the Ministry of Internal Affairs and Communications' telework pages as grounding for the approach to workload management.

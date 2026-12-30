@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20transla&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La traduction par IA peut créer rapidement des brouillons de documents et de courriels, mais des manques de sens, des fluctuations terminologiques et des expressions peu naturelles subsistent. Pour les documents envoyés à des partenaires commerciaux ou les textes publiés, décider de l'ordre de vérification avant l'utilisation réduit les omissions. Le choix de l'outil se réfère à [Vérification avant l'introduction du choix d'un outil d'écriture par IA], et la gestion des informations confidentielles à [Vérification avant l'utilisation sécurisée de l'IA de chat au travail].

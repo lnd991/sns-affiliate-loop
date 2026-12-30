@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1012.svg
 translation_key: desk-wrist-pad-gel-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%258A%25E3%2583%25BC%25E3%2583%25AD%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20wrist&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous passez longtemps à utiliser le clavier ou la souris, vous avez tendance à utiliser en laissant votre poignet en l'air au-dessus du bureau. Un repose-poignet en gel est un petit coussin qui soutient doucement le poignet, mais si la hauteur ou la dureté ne convient pas, le poignet peut se cambrer ou, au contraire, le bras peut être soulevé. Avant l'achat, pour le côté clavier, consultez Vérification avant l'introduction d'un repose-poignet de clavier, pour le côté souris, Vérification avant l'introduction d'un repose-poignet de souris, et pour le fond autour du bureau, Vérification avant l'introduction d'un tapis de bureau, en les lisant également, il devient plus facile d'organiser ce dont votre propre environnement de travail a besoin.

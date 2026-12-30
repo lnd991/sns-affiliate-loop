@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/ai-prompt-basics-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1306.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque l'instruction à l'IA ne fonctionne pas bien, la cause réside bien plus souvent dans « l'insuffisance des informations transmises » que dans les capacités de l'IA. Avant d'appuyer sur le bouton d'envoi, confirmez les 6 points suivants dans l'ordre, et les remaniements diminueront.

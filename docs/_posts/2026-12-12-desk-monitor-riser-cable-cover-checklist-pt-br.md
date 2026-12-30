@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50032-desk-monitor-riser-cable-cover-checklist.svg
 translation_key: desk-monitor-riser-cable-cover-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20cover%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Colocar uma capa de cabo embaixo do suporte de monitor esconde os cabos pendurados, tornando menos provável atrapalhar os pés ou a limpeza. No entanto, apenas "a capa coube embaixo" não é suficiente. Muitos cabos são passados pela ponta, os conectores são mais grossos que o corpo do cabo e os adaptadores AC esquentam. Antes de comprar, meça os cabos a serem agrupados, a capa, o suporte e a mesa para reduzir o retrabalho após a chegada. A escolha do suporte confira [Confira antes de comprar um suporte de monitor]() para o tipo que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() para o tipo apenas de agrupamento confira [Confira antes de comprar uma manga de cabo]() e para a bandeja confira [Confira antes de comprar uma bandeja de cabos para monitor]() também são úteis.

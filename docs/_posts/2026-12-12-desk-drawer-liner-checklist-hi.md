@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1018.svg
 translation_key: desk-drawer-liner-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 दराज़ की नीचे की सतह में बिछाने वाला लाइनर, छोटी चीज़ों का फिसलना, नीचे का निशान, बंद करने के समय की आवाज़ नरम करने वाला आसान संग्रहण सामान है। लेकिन, मोटाई या सामग्री मेल न खाए तो दराज़ बंद करना कठिन हो जाता है, या खोलने के समय की गंध भीतर की सामग्री में जा जाती है। विभाजक का अपनाना [दराज़ के लिए विभाजक ट्रे अपनाने से पहले की जाँच](/sns-affiliate-loop/hi/2026/12/12/desk-drawer-divider-checklist/), दराज़ पूरे की व्यवस्था "दराज़ व्यवस्था ट्रे अपनाने से पहले की जाँच", डेस्क पर की व्यवस्था "डेस्क संगठन ट्रे अपनाने से पहले की जाँच" भी संदर्भ बनता है।

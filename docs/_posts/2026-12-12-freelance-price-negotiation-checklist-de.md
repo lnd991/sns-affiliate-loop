@@ -9,8 +9,8 @@ translation_key: freelance-price-negotiation-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-price-negotiation-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Die Preisverhandlung scheint mit der Mitteilung des Betrags zu beginnen, aber die tatsächliche Vorbereitung wird davor entschieden. Wenn Sie bei unklarer eigener Untergrenze einem Rabatt zustimmen, wird es später durch den Arbeitsumfang eng; ohne vorbereitete Begründung werden Sie leicht durch einen Satz wie „ein bisschen günstiger“ überrollt. Für die Berechnung des Stundensatzes ist die Checkliste vor der Stundensatzberechnung hilfreich, für die Darstellung des angebotenen Betrags die Checkliste vor der Einführung einer Kostenvoranschlagsvorlage, und für die erneute Lektüre der Bedingungen die Checkliste vor Vertragsprüfung.

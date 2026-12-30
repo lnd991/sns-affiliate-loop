@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-707.svg
 translation_key: desk-document-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 कागज़ की सामग्री देखते हुए PC में इनपुट करते समय, दस्तावेज़ सीधा रखे रहने देंगे तो, दृष्टि नीचे जाकर गर्दन आगे निकलना आसान हो जाता है। दस्तावेज़ स्टैंड, सामग्री खड़ा करके दृष्टि के पास लाने वाला उपकरण है, लेकिन कोण या आकार मेल न खाए तो, अक्षर पढ़ना कठिन होता है, या उलटा डेस्क पर सिमट जाता है। ख़रीदने से पहले, बार-बार उपयोग करने वाले दस्तावेज़ का आकार व टुकड़ों की संख्या, रखना चाहने वाली जगह लिख रखें। दस्तावेज़ों की व्यवस्था "दस्तावेज़ फ़ोल्डर अपनाने से पहले की जाँच", किताब खड़ा करने का संदर्भ "बुकस्टैंड अपनाने से पहले की जाँच", छोटी चीज़ें शामिल डेस्क की व्यवस्था "डेस्क संगठन ट्रे अपनाने से पहले की जाँच" भी संदर्भ बनता है।

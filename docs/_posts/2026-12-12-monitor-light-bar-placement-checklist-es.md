@@ -9,8 +9,8 @@ translation_key: monitor-light-bar-placement-checklist
 lang: es
 permalink: /es/2026/12/12/monitor-light-bar-placement-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=monitor%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La barra de luz para monitor es una iluminación que se coloca sobre la pantalla. La elección del brillo y la temperatura de color se resume en las verificaciones previas para una barra de luz para monitor; aquí revisamos en orden el grosor del monitor, la interferencia con la cámara, la dirección de la luz, el reflejo, la estabilidad del soporte y el precio. Para la apariencia en videoconferencias, consulta las verificaciones previas para la iluminación en videoconferencias; y para la iluminación de las manos, las verificaciones previas para la elección de la bombilla de la lámpara de escritorio.

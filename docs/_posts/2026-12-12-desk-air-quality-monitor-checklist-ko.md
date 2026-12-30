@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-994.svg
 translation_key: desk-air-quality-monitor-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20q&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택으로 같은 방에 오래 있으면, 공기의 변화는 자신도 알기 어려운 것입니다. 공기 품질 모니터는, 이산화탄소, 먼지(PM2.5 등), 휘발성 유기 화합물, 온도·습도를 수치로 가시화하고, 환기나 가습의 타이밍을 판단하는 단서가 됩니다. 다만, 측정할 항목과 정확성은 기종에 따라 차이가 크고, "수치가 나온다" 것과 "정확하게 측정한다"는 별개입니다. 도입 전에, 무엇을 측정할지, 표시나 알림을 어떻게 쓸지 결정해 두세요. 공기를 정리하는 방법 전체는 재택 근무의 공기 품질 도입 전 확인을, 먼지 대책은 데스크용 공기청정기 도입 전 확인을, 겨울 난방은 데스크용 히터 도입 전 확인을 참고하세요.

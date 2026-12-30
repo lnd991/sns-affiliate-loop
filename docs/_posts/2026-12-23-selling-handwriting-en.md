@@ -9,8 +9,8 @@ permalink: /en/2026/12/23/selling-handwriting/
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60869.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=selling%20handwriting&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Handwritten lettering has small pockets of demand everywhere: name writing, cards, menus, and more. The key to running it smoothly is not "beautiful penmanship" but <u>deciding how to take requests and in what format you deliver, at the very start</u>.

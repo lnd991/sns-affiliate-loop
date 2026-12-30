@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-645.svg
 translation_key: desk-clock-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BD%25AE%25E3%2581%258D%25E6%2599%2582%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20clock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택 근무 중에는, PC 화면만 보고 있으면 시간의 흐름을 알기 어렵게 됩니다. 작업의 구분이나 휴식의 타이밍을 알기 위해, 책상 위에 시계를 두는 사람은 적지 않습니다. 다만, 매일 눈에 들어가는 도구이므로, 크기나 설치 장소가 맞지 않으면 집중을 방해할 수 있습니다. 데스크 라이트의 선택 방법은 데스크 라이트 도입 전 확인을, 소품의 수납은 데스크 수납 트레이 도입 전 확인을 참고하세요. 이미 탁상 시계의 기본을 확인하고 싶은 경우는, 탁상 시계 도입 전 확인에 설치 장소와 표시의 생각을 정리하고 있습니다.

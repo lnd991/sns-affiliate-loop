@@ -9,8 +9,8 @@ translation_key: desk-under-desk-light-checklist
 lang: de
 permalink: /de/2026/12/12/desk-under-desk-light-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLED%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Unterbau-Licht ist eine kleine Lampe, die Sie unter die Tischplatte oder unter ein Regal schrauben und die den Arbeitsbereich, die Beine und die Umgebung der Tastatur ausleuchtet. Da anders als bei Modellen für die Tischplatte der Aufstellort durch die Struktur des Schreibtisches vorgegeben ist, lohnt es sich, die Prüfung vor dem Kauf nicht bei „wie hell ist es“ beginnen zu lassen, sondern bei „wo und wie befestigen Sie es“. Zur Montage an der Unterseite des Schreibtisches finden Sie auch unsere Checkliste zur Anschaffung einer Unterbau-Mounting-Platte,Für Klemmleuchten finden Sie auch unsere Checkliste zur Anschaffung einer Klemmschreibtischlampe und zur Auswahl der gesamten Schreibtischbeleuchtung die Checkliste zur Anschaffung einer Schreibtischlampe.

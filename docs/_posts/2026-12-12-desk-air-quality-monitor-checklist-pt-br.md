@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-994.svg
 translation_key: desk-air-quality-monitor-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20quality%20monitor%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ao ficar por um longo tempo no mesmo cômodo em casa, é difícil perceber por si mesmo as mudanças no ar. O monitor de qualidade do ar visualiza em números dióxido de carbono, poeira (como PM2.5), compostos orgânicos voláteis, temperatura e umidade, tornando-se uma pista para julgar o momento de ventilação e umidificação. No entanto, os itens que podem ser medidos e a precisão variam muito por modelo, e "sair números" e "medir com precisão" são coisas diferentes. Antes da introdução, decida o que deseja medir e como usará a exibição ou notificação. Para métodos gerais de organizar o ar confira [Confira antes de comprar a qualidade do ar para trabalho em casa]() para medidas contra poeira confira [Confira antes de comprar um purificador de ar para mesa]() e para aquecimento no inverno confira [Confira antes de comprar um aquecedor de mesa]() também são úteis.

@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-paper-tray-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-paper-tray-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al colocar una bandeja de documentos debajo del elevador de monitor, puedes agrupar facturas pendientes de procesamiento y correspondencia a mano mientras subes la pantalla. Sin embargo, como la bandeja de documentos tiene altura por nivel y el peso aumenta al meter documentos, aunque entre en el hueco, puedes acabar levantando el elevador cada vez que saques o metas, o la bandeja se inclina y los documentos se dispersan. Antes de comprar, mide la bandeja que usarás, los documentos que quieras guardar, el monitor y la mesa, y coteja con la indicación de la página del producto. Para las bases del elevador, consulta las verificaciones previas para un soporte de monitor; para organizar documentos, las verificaciones previas para una bandeja organizadora de documentos de escritorio; para guardar en vertical, las verificaciones previas para un portadocumentos; y para elegir la bandeja en sí, las verificaciones previas para una bandeja de documentos.

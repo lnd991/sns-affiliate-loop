@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-514.svg
 translation_key: desk-drawer-divider-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E4%25BB%2595%25E5%2588%2587%25E3%2582%258A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 서랍 안에 펜, 클립, 케이블, 포스트잇이 섞이면, 찾고 싶은 것을 찾을 때마다 손이 멈춥니다. 칸막이 트레이는, 소품을 구역으로 나누어 정위치를 만드는 도구이지만, 크기가 맞지 않으면 서랍 안쪽에서 뜨거나, 서랍의 가장자리나 본체에 부딪혀 닫히지 않게 됩니다. 구매 전에, 서랍의 내부 치수와 넣고 싶은 것을 재어 두면, 이런 실패를 줄일 수 있습니다.

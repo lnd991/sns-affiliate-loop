@@ -4,11 +4,11 @@ title: "发票折扣选购前确认"
 description: "在开具带折扣的发票之前，核对折扣理由、折扣金额、税额计算、发票注明、客户确认、记录保存这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-629.svg"
 translation_key: invoice-discount-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20di&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/invoice-discount-checklist/
 ---

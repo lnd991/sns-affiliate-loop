@@ -9,8 +9,8 @@ permalink: /en/2026/12/23/handwriting-portfolio/
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60866.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "【楽ピク】"
+affiliate_link: "https://www.amazon.co.jp/s?k=handwriting%20portfolio&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Being "good at handwriting" alone does not bring commissions. The role of a portfolio is <u>a bundle of samples that lets a client judge "I can entrust this to them"</u>.

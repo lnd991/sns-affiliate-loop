@@ -9,8 +9,8 @@ translation_key: learning-skill-assessment-checklist
 lang: es
 permalink: /es/2026/12/12/learning-skill-assessment-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando piensas en «evaluar tu propia habilidad de aprendizaje», es fácil pensar en «dar una nota», pero el propósito no es clasificar, sino decidir qué aprender a continuación. Antes de la evaluación, consulta las verificaciones previas para establecer metas de aprendizaje para decidir adónde apuntar; las verificaciones previas para comenzar el registro de errores de aprendizaje para la forma de guardar los puntos atascados; y las verificaciones previas para revisar los hitos de aprendizaje para la reflexión en puntos de inflexión.

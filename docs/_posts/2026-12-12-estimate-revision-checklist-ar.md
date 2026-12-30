@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-716.svg
 translation_key: estimate-revision-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%82%E3%82%84%E3%82%84%E3%82%B5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20r&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: ar
 permalink: /ar/2026/12/12/estimate-revision-checklist/
 ---

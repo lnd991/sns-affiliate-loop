@@ -9,8 +9,8 @@ translation_key: desk-waste-bin-checklist
 lang: de
 permalink: /de/2026/12/12/desk-waste-bin-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%259F%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20waste&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Stellen Sie einen Mülleimer neben den Schreibtisch, lassen sich Papierabfälle und Verpackungspapier direkt vor Ort entsorgen, und die Schreibtischfläche gerät weniger in Unordnung. Passen jedoch Kapazität oder Deckelart nicht, läuft er schnell über, oder das Öffnen und Schließen wird lästig. Zur Ordnung auf dem Schreibtisch ist auch die Checkliste vor der Anschaffung eines Ordnungstabletts für den Schreibtisch hilfreich, zur Aufbewahrung die Checkliste vor der Anschaffung eines Schreibtischregals und zur Arbeitsfläche die Checkliste vor der Anschaffung einer Schreibtischunterlage.

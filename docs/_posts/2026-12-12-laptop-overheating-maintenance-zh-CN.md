@@ -4,11 +4,11 @@ title: "笔记本电脑散热维护选购前确认"
 description: "在进行笔记本电脑散热维护之前，核对散热垫、清洁频率、环境温度、使用习惯、检查周期这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-470.svg"
 translation_key: laptop-overheating-maintenance-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%83%AB%E3%83%89%E9%9B%BB%E8%83%8C%E6%95%B0%E5%AE%B3&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20overheating%20maintenance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/laptop-overheating-maintenance-checklist/
 ---

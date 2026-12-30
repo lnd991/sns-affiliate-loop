@@ -5,12 +5,12 @@ title: "플라스틱 모니터 대의 도입 전 확인"
 description: "플라스틱 모니터 대를 사기 전에, 크기·내하중·높이·미끄럼 방지·오염 관리·가격의 6점을, 자신의 책상과 모니터의 실측값으로確かめる 절차를 정리합니다."
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-1470.svg
+image: "/assets/img/post-1050.svg"
 translation_key: desk-monitor-riser-plastic-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-plastic-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A3%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 플라스틱 모니터 대는, 표면이 가볍고 저렴한 플라스틱 소재를 사용한 대입니다. 크기가 모니터의 다리와 맞는지, 내하중이 모니터의 무게에 충분한지, 높이가 적절한지, 미끄럼 방지가 있는지, 오염 관리가 용이한지 확인하는 것이 중요합니다. 구매 전에, 모니터와 대의 치수와 무게를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대의 기본은 모니터 스탠드의 도입 전 확인을, 플라스틱 소재의 특성은 데스크 매트 확인을, 설치면의 배치는 모니터 자리 확인을 참고하세요.

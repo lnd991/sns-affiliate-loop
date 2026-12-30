@@ -4,7 +4,7 @@ title: "家庭网络延迟选购前确认"
 description: "在排查家庭网络延迟之前，核对测量工具、测量目标、延迟来源、有线与无线对比、改善措施、记录保存这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-978.svg"
 translation_key: home-network-latency-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

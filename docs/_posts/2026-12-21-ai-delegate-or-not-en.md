@@ -9,8 +9,8 @@ permalink: /en/2026/12/21/ai-delegate-or-not/
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60775.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20delegate%20or%20not&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The skill is not whether to use AI, but "what you delegate to it." Here is a summary of the criteria for drawing that line.

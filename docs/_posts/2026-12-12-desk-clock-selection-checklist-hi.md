@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-645.svg
 translation_key: desk-clock-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BD%25AE%25E3%2581%258D%25E6%2599%2582%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20clock&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 वर्क फ्रॉम होम के दौरान, PC की स्क्रीन ही देखते रहेंगे तो समय बीतने का पता लगाना कठिन हो जाता है। काम के खंड या ब्रेक का समय जानने के लिए, डेस्क पर घड़ी रखने वाले लोग कम नहीं हैं। लेकिन, रोज़ आँखों में आने वाला उपकरण है, इसलिए आकार या रखने की जगह मेल न खाए तो एकाग्रता में बाधा डालता है भी होता है। डेस्क लाइट चुनने की विधि "डेस्क लाइट अपनाने से पहले की जाँच" देखें, छोटी चीज़ों का संग्रहण "डेस्क संग्रहण ट्रे अपनाने से पहले की जाँच" भी देखें। पहले से ही डेस्क घड़ी की आधार जाँचना चाहेंगे तो "डेस्क घड़ी अपनाने से पहले की जाँच" में रखने की जगह और प्रदर्शन सोचने का तरीका संक्षेप में रखा है।

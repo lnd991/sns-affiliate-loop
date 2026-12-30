@@ -9,8 +9,8 @@ image: /assets/img/post-1153.svg
 translation_key: desk-monitor-riser-flat-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-flat-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 플랫형 모니터 대는, 화면을 조금 높이고, 아래에 키보드나 소품을 둘 수 있는 평평한 판의 대입니다. 다리가 낮고 천판에 두기만 하는 타입이 많은 반면, 판이 얇으면 중앙에 무게가 걸렸을 때 휘고, 끝으로 치우치면 불안정해집니다. 사기 전에, 책상의 넓이, 올릴 것의 무게, 앉았을 때의 시선, 대의 미끄러지기 쉬움을 실측값으로 대조해 두면, 설치 후의 재작업을 줄일 수 있습니다. 화면을 올리는 생각은 모니터 대의 도입 전 확인을, 책상 주위의 무게와 전원은 데스크 주위의 내하중과 전원 체크리스트를, 화면을 두는 대의 선택 방법은 모니터 스탠드의 도입 전 확인을 참고하세요.

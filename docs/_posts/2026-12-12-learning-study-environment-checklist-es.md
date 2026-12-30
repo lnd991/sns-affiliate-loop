@@ -9,8 +9,8 @@ translation_key: learning-study-environment-checklist
 lang: es
 permalink: /es/2026/12/12/learning-study-environment-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La razón por la que no puedes concentrarte en el estudio suele ser más el entorno que la falta de fuerza de voluntad. Si hay objetos pequeños esparcidos sobre la mesa o la silla no es adecuada y tienes que cambiar de postura constantemente, la atención se gasta en ajustar el entorno en lugar del aprendizaje. Antes de comenzar a aprender, si revisas el lugar de trabajo, reducirás las interrupciones después de comenzar. Para la iluminación alrededor de la mesa, consulta las verificaciones previas para una lámpara de escritorio; para el soporte lumbar de la silla, las verificaciones previas para un soporte lumbar de silla; y para la forma de dividir el tiempo de estudio, las verificaciones previas para el método Pomodoro.

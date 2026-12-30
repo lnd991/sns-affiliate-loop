@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50013-desk-monitor-riser-cable-tube-checklist.svg
 translation_key: desk-monitor-riser-cable-tube-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래에 케이블 튜브를 두면, 책상 위에 나오는 배선을 줄이고, 청소할 때 함께 옮길 수 있습니다. 다만, 튜브는 내경이 정해져 있으면 나중에 케이블을 추가하기 어렵고, 받침대 아래는 열이 고이기 쉬운 장소입니다. 구매 전에, 묶을 케이블, 튜브, 받침대, 책상의 치수와 무게를 재어 두면, 배송 후의 다시 하는 일을 줄일 수 있습니다. 받침대 선택 방법은 모니터 받침대 도입 전 확인, 슬리브와의 차이는 케이블 슬리브 도입 전 확인, 화면을 지지하는 타입은 모니터 스탠드 도입 전 확인, 배선의 정리는 배선 관리 키트 도입 전 확인도 참고하세요.

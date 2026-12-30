@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/chair-gas-cylinder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-736.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%2585%25E5%25AD%2590%2520%25E3%2582%25AC%25E3%2582%25B9%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20gas&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Der Gasfederzylinder ist das Bauteil, das die Sitzhöhe des Stuhls stützt. Wenn er sich bei jedem Hinsetzen senkt, nach dem Loslassen des Hebels absinkt oder Geräusche macht, verwenden Sie ihn nicht gewaltsam weiter, sondern prüfen Sie die Ursachen getrennt.

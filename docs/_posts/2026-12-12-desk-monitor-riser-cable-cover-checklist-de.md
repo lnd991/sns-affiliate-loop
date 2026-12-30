@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-monitor-riser-cable-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50032-desk-monitor-riser-cable-cover-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie unter dem Monitorständer einen Kabelkanal platzieren, können Sie herabhängende Verkabelung verbergen, sodass der Fußbereich und die Reinigung nicht behindert werden. Allerdings reicht es nicht, nur „den Kanal unter den Ständer zu legen“. Viele Kabel werden von den Enden eingefädelt, die Stecker sind dicker als das Kabel selbst, und Netzteile werden warm. Wenn Sie vor dem Kauf die zu bündelnden Kabel, den Kanal, den Ständer und die Tischmaße messen, reduzieren Sie das erneute Einfädeln nach der Lieferung. Zur Ständerwahl lesen Sie die Checkliste vor der Anschaffung von Monitorständern, zur stützenden Art die Checkliste vor der Anschaffung von Monitorständern, zum rein bündelnden Typ die Checkliste vor der Anschaffung von Kabelschutzschläuchen, zum Kabeltrog die Checkliste vor der Anschaffung von Monitor-Kabeltrögen.

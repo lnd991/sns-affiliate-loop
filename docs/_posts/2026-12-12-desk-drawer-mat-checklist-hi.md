@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-777.svg
 translation_key: desk-drawer-mat-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 दराज़ की नीचे की सतह में मैट बिछाएँगे तो, वस्तु का फिसलना या नीचे का निशान, आवाज़ ध्यान आना कठिन हो जाता है, और खोलने के समय की दिखावट भी ठीक हो जाती है। लेकिन, आकार मेल न खाए तो किनारा ऊपर उठता है, या मोटाई से दराज़ बंद करना कठिन हो जाता है, इसलिए ख़रीदने से पहले मापना चाहने वाले बिंदु अचानक बहुत हैं। छोटी चीज़ों का विभाजन [दराज़ के लिए विभाजक ट्रे अपनाने से पहले की जाँच](/sns-affiliate-loop/hi/2026/12/12/desk-drawer-divider-checklist/), डेस्क पर की व्यवस्था "डेस्क संगठन ट्रे अपनाने से पहले की जाँच", शेल्फ का संग्रहण [डेस्क शेल्फ अपनाने से पहले की जाँच](/sns-affiliate-loop/hi/2026/12/11/desk-shelf-checklist/) भी संदर्भ बनता है।

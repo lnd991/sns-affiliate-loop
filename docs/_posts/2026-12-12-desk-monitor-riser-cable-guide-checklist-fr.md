@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-cable-guide-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50054-desk-monitor-riser-cable-guide-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Passer un guide-câble sous le support de moniteur permet d'aligner le câblage d'alimentation, de vidéo et d'USB le long d'un chemin défini, rendant le bureau bien rangé. Cependant, choisir uniquement en fonction de « s'il rentre » peut entraîner des problèmes ultérieurs tels que l'impossibilité d'ajouter des câbles ou un blocage à la racine des fiches. Avant l'achat, mesurez vos propres câbles, moniteur et bureau, et confrontez-les avec l'indication du produit pour réduire les reprises après la livraison. Le choix du support pour soutenir l'écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), les différences avec le type plateau à [Vérification avant l'introduction d'un plateau de câble pour moniteur](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/), et pour passer après avoir regroupé à [Vérification avant l'introduction d'un manchon de câble](/sns-affiliate-loop/fr/2026/12/12/cable-sleeve-checklist/).

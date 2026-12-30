@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-695.svg
 translation_key: desk-sticky-note-holder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BB%2598%25E7%25AE%258B%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20stick&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Les notes adhésives conviennent pour laisser des choses à ne pas oublier ou des mémos téléphoniques à un endroit visible. Cependant, si elles sont éparpillées sur le bureau, il est difficile de trouver une feuille lorsqu'on en a besoin, et les bords peuvent se plier ou se salir. Le porte-notes adhésives est un outil pour rassembler les notes et les sortir une par une lorsque nécessaire. Avant l'achat, décider combien de notes, où les placer, et comment les sortir rend moins probable de se sentir « difficile à utiliser » après l'installation. Pour l'organisation des petits objets de bureau, consultez Vérification avant l'introduction d'un plateau d'organisation de bureau, pour la visualisation des plannings, Vérification avant l'introduction d'un tableau de calendrier, et pour la protection de la surface de travail, Vérification avant l'introduction d'un tapis de bureau.

@@ -9,8 +9,8 @@ translation_key: desk-pen-holder-checklist
 lang: es
 permalink: /es/2026/12/12/desk-pen-holder-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20pen%20h&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando quieres coger un bolígrafo rápidamente sobre el escritorio, el portaplumas es una opción. Antes de comprar, si anotas el número y el largo de los bolígrafos que quieras guardar, y el lugar de colocación, reduces los desajustes como que «no quepan» o que «se caigan» después de que llegue. Para guardar los instrumentos de escritura en profundidad, consulta las verificaciones previas para un portaplumas profundo; para organizar los objetos pequeños sobre el escritorio, las verificaciones previas para una bandeja organizadora de escritorio; y para la diferencia con la bandeja plana, las verificaciones previas para una bandeja de escritorio.

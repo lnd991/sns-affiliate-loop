@@ -9,8 +9,8 @@ translation_key: learning-ai-concept-explanation-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-concept-explanation-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Die KI gibt Konzept-Erklärungen mit ihren Stärken und Schwächen in derselben Form zurück. Auch wenn die Erklärung lesbar und schlüssig ist, können im Detail Abweichungen vorliegen oder Begriffe nur anders ausgedrückt sein. Bevor Sie die Erklärung entgegennehmen, bestärken Sie den grundlegenden Umgang mit der KI in der Checkliste vor der Verwendung des KI-Lernassistenten, und kombinieren Sie das „Nacherklären in eigenen Worten“ mit der Checkliste vor der Einführung der Elaborierten Wiederholung und der Checkliste vor der Einführung der Feynman-Lernmethode – dann endet es nicht mit bloßem Lesen.

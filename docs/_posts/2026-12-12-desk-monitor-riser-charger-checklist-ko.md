@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1272.svg
 translation_key: desk-monitor-riser-charger-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E5%2585%2585%25E9%259B%25BB%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래를 충전기의 두는 곳으로 하면, 책상 위를 넓게 쓸 수 있습니다. 다만 "들어갔다"만으로는 부족합니다. 충전기는 열을 가지고, 케이블은 꺾이고, 모니터의 무게는 대에 걸립니다. 사기 전에, 가지고 있는 충전기와 모니터, 책상의 치수를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 대의 선택 방법은 모니터 대의 도입 전 확인을, 화면을 지탱하는 타입은 모니터 스탠드의 도입 전 확인을, 충전기의 선택 방법은 데스크 무선 충전기의 도입 전 확인을, 급전의 재는 방법은 USB-C 전력계의 도입 전 확인을 참고하세요.

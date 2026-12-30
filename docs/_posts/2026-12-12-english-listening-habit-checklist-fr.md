@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-599.svg
 translation_key: english-listening-habit-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La voix anglaise, même si on l'écoute en arrière-plan, entre aux oreilles, mais si vous commencez sans décider ce que vous voulez être capable de comprendre, vous changez de matériel les uns après les autres et il devient difficile de vérifier les progrès. Pour la méthode de pratique à voix haute, consultez Vérification avant l'introduction du shadowing en anglais, pour augmenter les occasions de parler avec quelqu'un, consultez Les astuces pour continuer les cours d'anglais en ligne, et pour le plan général de l'apprentissage, consultez La méthode pour progresser dans l'apprentissage des qualifications.

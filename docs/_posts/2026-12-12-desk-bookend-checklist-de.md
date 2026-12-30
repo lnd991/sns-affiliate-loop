@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-bookend-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-772.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20booke&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Buchstützen, die Bücher vor dem Umfallen stützen, machen den Schreibtisch weniger unübersichtlich, wenn sie der Buchmenge und der Regaltiefe entsprechend gewählt werden. Messen Sie vor dem Kauf die Gesamtdicke der aufzustellenden Bücher und die Breite und Höhe des Aufstellortes, um Fehler nach der Lieferung wie „es passt nicht hin“ zu reduzieren. Zur Organisation von Schreibtischregalen lesen Sie die Checkliste vor der Anschaffung von Schreibtischregalen, zum Aufstellen von Büchern, die Sie gerade lesen, die Checkliste vor der Anschaffung eines Buchständers, zur Aufbewahrung von Schreibwaren die Checkliste vor der Anschaffung von Schreibtischaufbewahrung.

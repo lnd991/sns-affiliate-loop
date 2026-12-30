@@ -4,7 +4,7 @@ title: "家庭网络设备清单选购前确认"
 description: "在整理家庭网络设备清单之前，核对设备种类、设备数量、设备位置、设备型号、设备状态、清单更新周期这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-847.svg"
 translation_key: home-network-device-inventory-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

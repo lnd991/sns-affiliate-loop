@@ -9,8 +9,8 @@ translation_key: freelance-annual-tax-schedule
 lang: de
 permalink: /de/2026/12/12/freelance-annual-tax-schedule/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20annual%20tax%20schedule&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei der Steuer von Freelancern und Nebenberuflern können Lücken bei Mitteilungen und Zahlungen leicht entstehen, wenn man sich nur auf die Zeit der Steuererklärung konzentriert. Wenn Sie ein Jahr als Wiederholung von „Aufzeichnungen machen → Mitteilungen prüfen → Steuererklärung und Zahlung“ betrachten und die monatlichen Termine eintragen, fällt das Handeln leichter. Bei der Anwendung des Systems und der Beurteilung von Beträgen bestätigen Sie bitte bei Fachleuten wie dem Finanzamt oder Steuerberatern.

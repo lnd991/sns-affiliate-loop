@@ -9,8 +9,8 @@ translation_key: estimate-followup-checklist
 lang: de
 permalink: /de/2026/12/12/estimate-followup-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20f&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Kostenvoranschlag endet nicht mit dem Versand; wie Sie kontaktieren, während der Gegenpart prüft, und wie Sie die Antwort aufzeichnen, verändert das Urteil über den nächsten Auftrag oder die Überarbeitung. Bevor Sie den Text der Nachverfolgung (Kontakt nach dem Versand) entwerfen, ist es hilfreich, die Grundlagen von Betreff und Anrede mit der Checkliste vor der Einführung von Vorlagen für geschäftliche E-Mails zu ordnen, dann reduziert sich der Aufwand des Umschreibens bei jedem Kontakt. Wenn sich die Bedingungen ändern können, ist auch die Checkliste vor der Überarbeitung und dem erneuten Senden eines Kostenvoranschlags hilfreich; für die im ursprünglichen Kostenvoranschlag aufzunehmenden Punkte die Checkliste vor der Einführung einer Kostenvoranschlagsvorlage.

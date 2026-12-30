@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/year-end-handover-checklist/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60870.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20h&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Before the year-end and New Year holidays, there are times when you need to hand over your remote-work progress to someone else (a family member, partner, teammate, and so on). If you take leave with the handover left vague, you risk unexpected contact during the holidays or work stalling. This article organizes the items to confirm on both sides — the person taking leave and the person taking over — in a form you can use as a checklist. The Ministry of Health, Labour and Welfare's "Guidelines for promoting appropriate introduction and implementation of telework" emphasize deciding and operating labor management and information management in advance, which also applies to preparing before a holiday.

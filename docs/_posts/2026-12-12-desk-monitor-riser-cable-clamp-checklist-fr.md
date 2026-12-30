@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-cable-clamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50038-desk-monitor-riser-cable-clamp-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Installer une pince à câble sous le support de moniteur permet de fixer les câbles d'alimentation et de vidéo en les éloignant du plateau, facilitant ainsi le nettoyage et le remplacement. Cependant, si l'ouverture de la pince ne convient pas, elle ne peut pas pincer le support, et un serrage trop fort peut comprimer les câbles. Avant l'achat, vérifiez les dimensions, l'épaisseur des câbles pouvant être fixés, l'adhésif ou le vissage, la capacité de charge, la taille et le prix. Le choix du support se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), pour le cas où vous fixez un clip à [Vérification avant l'introduction d'un support de moniteur avec clip pour câble en dessous](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-cable-clip-checklist/), et pour le type qui soutient l'écran à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/).

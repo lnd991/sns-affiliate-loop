@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-pen-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1300.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur est un outil qui relève l'écran et crée un espace pour placer un clavier ou des petits objets en dessous. Si vous y placez un pot à stylos, le dessus du bureau est plus largement utilisable, mais si la hauteur est insuffisante, les stylos peuvent heurter, ou votre main peut être difficile à atteindre à chaque sortie et entrée. Avant l'achat, mesurez le pot à stylos et les dimensions intérieures du support afin de réduire les désaccords après la livraison. Le principe de base du support pour écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), le choix du pot à stylos seul à [Vérification avant l'introduction d'un porte-stylos de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-pen-holder-checklist/), et le récipient pour rassembler les instruments d'écriture à [Vérification avant l'introduction d'un gobelet à crayons de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-pencil-cup-checklist/).

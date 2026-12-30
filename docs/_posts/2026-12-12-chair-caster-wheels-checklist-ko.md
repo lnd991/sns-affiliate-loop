@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-610.svg
 translation_key: chair-caster-wheels-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25A2%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20cast&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 의자 캐스터가 부드럽게 움직이지 않거나 이동할 때마다 바닥에 상처가 생길 때, 캐스터 교체를 고려합니다. 다만, 축 두께나 삽입 깊이가 맞지 않으면 배송되어도 의자에 장착할 수 없습니다. 지금 붙어 있는 캐스터를 1개 떼어내어 치수를 재고 조건을 적어 두세요. 의자 아래 바닥을 보호하려면 체어매트 도입 전 확인을, 데스크 표면의 상처가 신경 쓰인다면 데스크매트 도입 전 확인을, 앉는 느낌을 다시 본다면 의자 럼바 서포트 도입 전 확인을 함께 참고하세요.

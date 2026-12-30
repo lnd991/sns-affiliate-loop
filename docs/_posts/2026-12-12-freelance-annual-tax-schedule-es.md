@@ -9,8 +9,8 @@ translation_key: freelance-annual-tax-schedule
 lang: es
 permalink: /es/2026/12/12/freelance-annual-tax-schedule/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20annual%20tax%20schedule&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El calendario fiscal anual para autónomos es un esquema para gestionar los plazos de declaración y pago de impuestos a lo largo del año. Antes de crearlo, es importante confirmar el período de declaración, los plazos de pago y los documentos necesarios.

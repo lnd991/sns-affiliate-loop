@@ -9,8 +9,8 @@ translation_key: freelance-invoice-software-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-invoice-software-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Rechnungssoftware ist ein Werkzeug, um den Aufwand zu reduzieren, Rechnungen einzeln zu erstellen, und Nummer, Zahlungseingang und Speicherung an einem Ort zusammenzuführen. Auch mit Tabellenkalkulation lassen sich Rechnungen erstellen, aber bei zunehmender Anzahl steigt die Suchzeit für „wo habe ich diese Rechnung gespeichert?“ „war die Zahlung bereits eingegangen?“. Schreiben Sie vor der Entscheidung zur Einführung Ihre eigene Rechnungsform und den monatlichen Arbeitsablauf auf, dann lassen sich die benötigten Funktionen eingrenzen. Für die Prüfung vor dem Versand der Rechnung ist die Checkliste vor der Rechnungsausstellung für Freelancer hilfreich, für die Art der Nummerierung die Checkliste vor der Verwaltung von Rechnungsnummern für Freelancer, und für die Dokumente der Aufwendungsseite die Checkliste vor der Einführung der Belegverwaltung für Freelancer.

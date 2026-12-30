@@ -9,8 +9,8 @@ translation_key: desk-pencil-cup-checklist
 lang: es
 permalink: /es/2026/12/12/desk-pencil-cup-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20penci&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La taza portaplumas es una herramienta para agrupar bolígrafos, lápices, reglas, tijeras, etc., en un solo lugar. Si los instrumentos de escritura se dispersan sobre el escritorio, se tarda en buscar cuando se quieren usar, y las puntas pueden golpearse y dañarse. Sin embargo, si la profundidad o el diámetro de la boca no encajan, los bolígrafos cortos se entierran en el fondo, o las reglas largas se inclinan y se caen. Antes de comprar, si decides el número y el largo de los instrumentos de escritura que quieras guardar, y el lugar de colocación, reduces los desajustes después de que llegue.

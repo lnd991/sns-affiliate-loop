@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50137-desk-monitor-riser-document-tray-checklist.svg
 translation_key: desk-monitor-riser-document-tray-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래는, 서류 트레이를 두기에 적당한 틈새입니다. 화면을 올린 채로, 처리 대기 중인 우편물이나 청구서를 손 아래에 모을 수 있습니다. 다만, 트레이의 높이에 서류의 두께와 손가락의 여유를 더하면 모자라거나, 서류의 무게로 대가 덜렁대게 됩니다. 사기 전에, 트레이·서류·모니터·책상을 재어 둡니다. 대의 기본은 모니터 스탠드의 도입 전 확인을, 트레이 단체의 선택 방법은 서류 트레이의 도입 전 확인을, 배선의 정리는 모니터용 케이블 트레이의 도입 전 확인을 참고하세요.

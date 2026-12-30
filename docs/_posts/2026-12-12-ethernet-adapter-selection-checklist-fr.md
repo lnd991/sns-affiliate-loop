@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-724.svg
 translation_key: ethernet-adapter-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-LAN%25E3%2582%25A2%25E3%2583%2580%25E3%2583%2597%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ethernet%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pendant le télétravail, si le Wi-Fi se coupe ou si l'écran se fige, vous voudrez peut-être passer à une connexion LAN filaire. Si votre ordinateur portable n'a pas de port LAN, un adaptateur USB vers LAN filaire est un candidat. Cependant, si vous choisissez uniquement parce qu'il est « compatible filaire », des problèmes peuvent survenir : la vitesse ne sort pas, il n'est pas reconnu, ou il chauffe. Avant de réduire vos choix, écrivez le port USB de votre PC et la vitesse de votre ligne. Pour le câble LAN, consultez Vérification avant l'introduction d'un câble LAN, pour la méthode de mesure, Vérification avant l'introduction d'une mesure de vitesse de réseau domestique, et pour les ports, Vérification avant l'introduction du choix d'un concentrateur USB.

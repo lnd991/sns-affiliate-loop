@@ -7,13 +7,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1050.svg
 translation_key: desk-monitor-riser-plastic-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-monitor-riser-plastic-checklist/
 ---
 
-塑料制显示器支架相比木制或亚克力支架更轻巧易用，价格低廉的产品很多，但刚性和成型方式会改变，放置重型显示器时可能会出现下垂。如果只看外观和价格选择，使用过程中可能会在意稳定性，因此购买前要与自己桌子和显示器的实际测量值进行对照。抬高画面的其他方法可参考[显示器支架选购前确认]；比较质感时可参考[木制显示器支架选购前确认]或[亚克力制显示器支架选购前确认](/zh-cn/2026/12/12/desk-monitor-riser-acrylic-checklist/)。
+塑料制显示器支架相比木制或亚克力支架更轻巧易用，价格低廉的产品很多，但刚性和成型方式会改变，放置重型显示器时可能会出现下垂。如果只看外观和价格选择，使用过程中可能会在意稳定性，因此购买前要与自己桌子和显示器的实际测量值进行对照。抬高画面的其他方法可参考[显示器支架选购前确认]；比较质感时可参考[木制显示器支架选购前确认]或[亚克力制显示器支架选购前确认](/sns-affiliate-loop/zh-cn/2026/12/12/desk-monitor-riser-acrylic-checklist/)。
 
 ## 购买前的确认项目
 

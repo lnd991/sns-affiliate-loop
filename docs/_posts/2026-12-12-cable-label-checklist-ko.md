@@ -9,8 +9,8 @@ permalink: /ko/2026/12/12/cable-label-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-522.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20labe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 책상 뒤에서 케이블이 엉키면, 교체할 때마다 어떤 것이 어떤 것인지 알 수 없어 잘못 빼버리는 일이 생깁니다. 라벨을 붙여두면, 충전기인지 모니터인지 한눈에 구별할 수 있습니다. 다만, 붙이는 위치나 소재를 생각하지 않고 붙이면, 곧 떨어지거나 글자가 작아 읽을 수 없게 됩니다. 배선을 정리하기 전에 케이블 홀더 도입 전 확인, 책상 위의 배선을 숨길 때는 데스크 배선 박스 도입 전 확인, 전원 주변은 전원 탭 도입 전 확인도 참고하세요.

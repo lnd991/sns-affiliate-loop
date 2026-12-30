@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-836.svg
 translation_key: freelance-tax-simulation-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La simulation fiscale permet d'obtenir une estimation en entrant quelques chiffres, mais si vous avancez avec des chiffres dont le fondement est imprécis, le résultat peut s'écarter considérablement du montant réel à payer. Avant la simulation, rassemblez l'estimation des ventes et des dépenses pour l'année, et identifiez les déductions applicables, afin de savoir comment interpréter le résultat. Pour le déroulement général de la déclaration, consultez Vérification avant l'introduction de la préparation de la déclaration de revenus freelance, pour les documents justifiant les dépenses, Vérification avant l'introduction de la gestion des reçus freelance, et pour la base des ventes, Vérification avant l'introduction de la checklist avant émission de facture freelance, afin que l'origine des chiffres utilisés dans la simulation soit claire.

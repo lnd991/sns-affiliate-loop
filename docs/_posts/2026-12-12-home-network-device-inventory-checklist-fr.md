@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-678.svg
 translation_key: home-network-device-inventory-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%83%E3%83%88%E3%82%92%E6%9B%B8%E3%81%8D%E5%85%A5%E3%82%8C&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20netwo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'inventaire des appareils réseau domestique permet de garder une trace de tous les appareils connectés au réseau (routeur, commutateur, point d'accès, imprimante, etc.) et de faciliter la gestion et le dépannage. Sans inventaire, il est difficile de savoir quels appareils sont connectés et quelles sont leurs configurations.

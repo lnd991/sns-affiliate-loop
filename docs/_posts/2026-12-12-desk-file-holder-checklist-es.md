@@ -9,8 +9,8 @@ translation_key: desk-file-holder-checklist
 lang: es
 permalink: /es/2026/12/12/desk-file-holder-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20file&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando las facturas en papel, los contratos y los materiales de trabajo se apilan sobre el escritorio, aumentan el tiempo de búsqueda y la molestia de organizar. Un portadocumentos es una herramienta para reunir los documentos en un solo lugar colocándolos de pie o dividiéndolos en compartimentos, pero después de comprar tiende a ocurrir «no cabe», «difícil de sacar y meter» o «no hay lugar para colocarlo». Antes de comprar, se escribe la cantidad y la forma de los documentos a guardar para reducir los errores de elección.

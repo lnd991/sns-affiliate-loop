@@ -9,8 +9,8 @@ translation_key: keyboard-keycap-puller-checklist
 lang: de
 permalink: /de/2026/12/12/keyboard-keycap-puller-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2597%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20k&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie Tastenkappen zum Reinigen entfernen oder die Tastenfarbe wechseln möchten, ist zuerst ein Keycap-Puller nötig. Ein Keycap-Puller ist ein Werkzeug, das die Tastenkappen greift und herauszieht; je nach Form des Tastenschalters und der Greifmethode unterscheiden sich jedoch die nutzbaren Tasten und die Wahrscheinlichkeit von Kratzern. Bestätigen Sie vor dem Kauf in der Bedienungsanleitung, ob Sie eine Taste Ihrer eigenen Tastatur entfernen dürfen und worauf Sie beim Entfernen achten müssen. Auch die Checkliste vor der Einführung eines Tastatur-Reinigungssets, die Checkliste vor der Anschaffung einer Tastaturbürste für den Staub in den Zwischenräumen und die Checkliste vor der Auswahl eines Tastenschalters können hilfreich sein.

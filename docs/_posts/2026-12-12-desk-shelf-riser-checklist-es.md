@@ -9,8 +9,8 @@ translation_key: desk-shelf-riser-checklist
 lang: es
 permalink: /es/2026/12/12/desk-shelf-riser-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al apilar un estante sobre el escritorio, se aumenta el almacenamiento debajo del monitor o de la impresora, y se aprovecha más la superficie de la tapa. Sin embargo, si la altura o la capacidad de carga no encajan, ocurre que lo colocado se inclina, o el estante se comba. El elevador es una herramienta que conviene decidir «qué colocar» primero, medir sus dimensiones y peso, y luego elegirlo. Para elegir el estante en sí, consulta las verificaciones previas para un estante de escritorio; para la altura del monitor, las verificaciones previas para un elevador de monitor; y para el almacenamiento de objetos pequeños, las verificaciones previas para una bandeja organizadora de escritorio.

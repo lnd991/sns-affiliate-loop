@@ -4,7 +4,7 @@ title: "家庭网络线缆标记选购前确认"
 description: "在对家庭网络线缆进行标记之前，核对标记目的、标记方式、标记位置、标记材质、标记内容、维护周期这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-892.svg"
 translation_key: home-network-cable-labeling-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

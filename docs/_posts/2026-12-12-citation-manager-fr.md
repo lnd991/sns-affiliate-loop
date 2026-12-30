@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/citation-manager/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-932.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=citation%20manager&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dans un rapport, les sources augmentent autant que les arguments. Rassembler les références après avoir terminé l'écriture rend difficile de savoir sur quelle source repose chaque argument. La base est d'enregistrer au moment de la lecture et de pouvoir revenir à la source originale lors de la citation.

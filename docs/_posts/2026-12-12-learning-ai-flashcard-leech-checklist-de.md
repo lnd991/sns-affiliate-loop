@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-leech-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-flashcard-leech-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Karten, die Sie trotz wiederholten Wiederholens immer noch falsch beantworten, werden „Leech“ genannt; sie saugen die Wiederholungszeit auf und machen den Lerntempo schwerfällig. KI kann schnell Entwürfe für das Umschreiben von Fragen und die Aufteilung erstellen, liefert aber manchmal gut formulierte Texte, bei denen die Bedeutung falsch erfasst wurde. Bevor Sie die KI beauftragen, klären Sie mit dem Umgang mit Flashcard-Leeches (schwierigen Karten) vor der Bearbeitung den Umgang mit Leeches, mit dem Start des Flashcard-Wiederholungsplans vor der Überprüfung die Wiederholungsweise und mit KI-Lernassistent-Checkliste vor der Nutzung des KI-Lernassistenten die Art der Anfrage an die KI. Dadurch unterscheidet sich der Bereich, den Sie selbst korrigieren, von dem, den Sie anvertrauen.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-783.svg
 translation_key: desk-anti-slip-pad-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25BB%2591%25E3%2582%258A%25E6%25AD%25A2%25E3%2582%2581%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 미끄럼 방지 패드는, 상판과 올려놓은 물건 사이에 끼워 미끄러짐을 억제하는 작은 아이템입니다. 붙이는 것만 같아도, 상판의 재료에 따라 점착의 효력의 정도나, 떼었을 때의 자국 남는 정도는 다릅니다. 구매 전에, 붙이는 장소와 목적을 분명히 해 두면 고르기 쉬워집니다. 데스크 전체를 덮는 매트와의 차이는 데스크 매트 도입 전 확인을, 넓은 면을 까는 경우는 데스크 패드 도입 전 확인을, 클램프 아래에 사용하는 예는 모니터 암용 클램프 패드 도입 전 확인을 참고하세요.

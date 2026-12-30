@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-912.svg
 translation_key: freelance-time-tracking-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'enregistrement du temps de travail ne se poursuit pas simplement en appuyant sur un chronomètre. Si vous ne décidez pas à l'avance quoi compter comme une tâche, à quel projet l'attribuer et à quoi serviront les chiffres accumulés, vous vous retrouverez à la fin du mois avec un total mais sans utilisation possible. Pour la réflexion sur le calcul du tarif à partir du temps, consultez Vérification avant l'introduction du calcul du tarif freelance, pour le flux de reflétage des heures dans la facture, Vérification avant l'introduction de la checklist avant émission de facture freelance, et pour la méthode de création du devis, Vérification avant l'introduction du modèle de devis freelance.

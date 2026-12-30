@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-598.svg
 translation_key: desk-fan-selection-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2593%25E4%25B8%258A%25E6%2589%2587%25E9%25A2%25A8%25E6%25A9%259F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20fan%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 여름이나 난방이 잘 된 방에서 작업할 때, 손끝에 바람을 쐬고 싶은 경우가 늘어납니다. 데스크 팬은 작은 상품이라도 바람의 세기와 소음, 전원 연결 방식에 따라 사용 편의성이 크게 달라집니다. 구매 전에 자신의 책상 넓이와 전원 위치를 확인해 두면, 배송 후 "놓을 수 없다", "소음이 신경 쓰인다"라는 불일치를 줄일 수 있습니다. 데스크 조명은 [데스크 라이트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-light-checklist/), 노트북 발열 대책은 노트북 스탠드 팬 도입 전 확인, 책상 표면 보호는 [데스크 매트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-mat-checklist/)도 함께 참고하세요.

@@ -9,8 +9,8 @@ translation_key: focus-bgm-white-noise
 lang: de
 permalink: /de/2026/12/12/focus-bgm-white-noise/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259B%25E3%2583%25AF%25E3%2582%25A4%25E3%2583%2588%25E3%2583%258E%25E3%2582%25A4%25E3%2582%25BA%25E3%2583%259E%25E3%2582%25B7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus%20bgm%20white%20noise&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Im Homeoffice stören Alltagsgeräusche der Familie, Geräusche der Nachbarschaft oder ein zu leises Zimmer. Ob man Geräusche hinzufügt oder entfernt, scheint Geschmackssache zu sein, aber in der Forschung ändern sich die Ergebnisse je nach Bedingungen. Realistisch ist, es je nach Arbeitsart auszuprobieren und auszuwählen.

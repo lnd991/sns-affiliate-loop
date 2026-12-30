@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-review-checklist
 lang: es
 permalink: /es/2026/12/12/learning-ai-flashcard-review-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando las tarjetas aumentan, hay situaciones donde es más rápido decirle a la IA «revisa este grupo» que leer una por una. Sin embargo, si reflejas tal cual las propuestas de corrección que aparecen, la pregunta puede alejarse de la intención original, o puede quedar una respuesta incorrecta redactada de forma elegante. Para la forma de hacer el repaso, consulta las verificaciones previas para iniciar un calendario de repaso de tarjetas; para el manejo de las tarjetas problemáticas, las verificaciones previas para manejar las tarjetas problemáticas (leech); y para el trato con la IA, las verificaciones previas para usar un asistente de estudio de IA en el aprendizaje. El procedimiento para crear tarjetas nuevas está organizado en las verificaciones previas para crear tarjetas con IA.

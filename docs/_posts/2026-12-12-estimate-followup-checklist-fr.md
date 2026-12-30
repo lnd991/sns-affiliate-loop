@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-680.svg
 translation_key: estimate-followup-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20f&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un devis ne se termine pas au moment de l'envoi. Pendant que le destinataire examine, la manière dont vous faites le suivi et enregistrez la réponse influence le jugement pour la prochaine commande ou la révision. Avant de rédiger le texte du suivi (contact après envoi), organisez d'abord les bases de l'objet et du destinataire dans Vérification avant l'introduction du modèle d'e-mail professionnel, afin de réduire la peine de réécrire à chaque contact. Si les conditions risquent de changer, consultez Vérification avant l'introduction de la révision et de l'envoi d'un devis, et pour les éléments à inclure dans le devis original, Vérification avant l'introduction du modèle de devis freelance.

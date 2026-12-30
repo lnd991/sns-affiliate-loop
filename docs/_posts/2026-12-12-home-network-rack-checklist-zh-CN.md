@@ -4,7 +4,7 @@ title: "家庭网络机架选购前确认"
 description: "在选择家庭网络机架之前，核对安装位置、机架尺寸、设备数量、负载能力、散热与布线、价格这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-713.svg"
 translation_key: home-network-rack-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-457.svg
 translation_key: freelance-annual-tax-schedule
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20annual%20tax%20schedule&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Pour le travail indépendant ou l'activité secondaire, si vous ne vous concentrez que sur la période de déclaration, il est facile de manquer des notifications ou des paiements. Considérez l'année comme une répétition de « enregistrement → vérification des notifications → déclaration et paiement », et inscrivez-la dans le calendrier mensuel, cela deviendra plus facile à gérer. Pour l'application du système ou le jugement des montants, confirmez auprès d'un spécialiste comme le bureau des impôts ou un comptable.

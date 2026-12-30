@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-518.svg
 translation_key: desk-privacy-panel-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2590%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2591%25E3%2583%258D%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20priva&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque l'espace de travail en télétravail donne sur un passage familial, ou que l'écran est facilement visible par les autres, vous pouvez envisager un panneau de confidentialité pour bureau. Avant l'achat, en confirmant la surface du bureau et le flux d'air environnant, vous pouvez réduire le « ne convient pas » après l'installation. Pour la séparation sur le bureau, consultez Vérification avant l'introduction d'une cloison de bureau, pour l'organisation autour du rangement, Vérification avant l'introduction d'une étagère de bureau, et pour la protection contre le regard sur l'écran, Vérification avant l'introduction d'un filtre de confidentialité pour moniteur.

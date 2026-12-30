@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50059-desk-monitor-riser-cable-route-checklist.svg
 translation_key: desk-monitor-riser-cable-route-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20route%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Passar uma passagem de cabo embaixo do suporte de monitor permite esconder a fiação de energia, vídeo e USB no fundo da mesa, deixando a superfície da tampa limpa. No entanto, apenas "o cabo passou" não é suficiente. O percurso tem curvas, o plugue é mais grosso que a cobertura e o cabo se danifica quando dobrado. Antes de comprar, meça os cabos, o monitor e a mesa que você tem, e compare com as indicações do produto para reduzir o retrabalho após a chegada. Para o suporte que sustenta a tela, confira [Confira antes de comprar um suporte para monitor]() para diferenças com o tipo bandeja confira [Confira antes de comprar uma bandeja de cabos para monitor]() e para passar após agrupar confira [Confira antes de comprar uma manga de cabo]() também são úteis.

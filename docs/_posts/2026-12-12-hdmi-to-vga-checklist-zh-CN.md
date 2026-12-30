@@ -4,7 +4,7 @@ title: "HDMI转VGA选购前确认"
 description: "在购买HDMI转VGA转换器之前，核对输入接口、输出接口、支持分辨率、音频处理、供电方式、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-804.svg"
 translation_key: hdmi-to-vga-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI+VGA%E5%A4%89%E6%8F%9B%E5%99%A8&tag=loopbg-22"

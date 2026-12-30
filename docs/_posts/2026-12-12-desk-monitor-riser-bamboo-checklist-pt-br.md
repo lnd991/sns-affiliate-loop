@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1038.svg
 translation_key: desk-monitor-riser-bamboo-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BA%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20bamboo%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O suporte de monitor de bambu é adequado para elevar um pouco a tela e criar um espaço embaixo para colocar teclado e itens pequenos. O bambu tem veios retos e muitos produtos são feitos de placas empilhadas, mas, como a espessura e o acabamento da superfície variam de produto para produto, escolher apenas pela aparência pode resultar em balanço ao colocar ou dificuldade de manutenção. A escolha do suporte que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() para diferenças com suportes de madeira confira [Confira antes de comprar um suporte de monitor de madeira]() e para a ideia sobre a altura confira [Confira antes de comprar um suporte de monitor]() também são úteis.

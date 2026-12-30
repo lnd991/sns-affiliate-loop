@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1098.svg
 translation_key: desk-monitor-riser-ventilated-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2580%259A%25E6%25B0%2597%25E5%25AD%2594%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le support de moniteur est un outil pour élever l'écran et créer un espace en dessous pour le clavier ou l'ordinateur portable. Les produits avec trous de ventilation sont conçus pour évacuer la chaleur des équipements placés en dessous, mais si la position ou la taille des trous ne correspond pas à l'orifice d'évacuation, l'effet est limité. Avant l'achat, décidez ce que vous placez en dessous, et alignez les orifices d'évacuation des équipements avec les trous du support, ce qui facilite l'évitement de l'accumulation de chaleur après l'installation. Pour le réglage de la hauteur de l'écran, consultez Vérification avant l'introduction d'un support de moniteur, pour le refroidissement de l'ordinateur portable, Vérification avant l'introduction d'un support pour ordinateur portable : efficacité de refroidissement, et pour le choix des supports en bois, Vérification avant l'introduction d'un support de moniteur en bois.

@@ -9,8 +9,8 @@ translation_key: ai-prompt-basics-checklist
 lang: es
 permalink: /es/2026/12/12/ai-prompt-basics-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20prompt&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando las instrucciones para IA no funcionan bien, la causa suele ser «falta de información transmitida» más que la capacidad de la IA. Antes de presionar el botón de enviar, verificar los siguientes 6 puntos de arriba a abajo reduce las repeticiones.

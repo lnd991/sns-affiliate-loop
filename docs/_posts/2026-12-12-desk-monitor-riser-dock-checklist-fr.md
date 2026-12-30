@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-dock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1178.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur avec station d'accueil intégrée est un produit qui combine la fonction d'une station d'accueil avec un support pour poser le moniteur. Cela permet de regrouper les câbles sur le bureau, mais si le nombre de ports ou la capacité d'alimentation ne convient pas à votre PC et à vos périphériques, vous devrez ajouter des adaptateurs de conversion après l'achat. La réflexion de base pour relever l'écran se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), le choix de la station d'accueil seule à [Vérification avant le choix d'une station d'accueil](/sns-affiliate-loop/fr/2026/12/12/docking-station-selection-checklist/), et pour le type avec PC portable [Vérification avant l'introduction d'un support de PC portable avec hub intégré](/sns-affiliate-loop/fr/2026/12/12/desk-laptop-hub-stand-checklist/).

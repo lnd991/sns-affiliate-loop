@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-chair-cushion-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-977.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%25A7%25E5%25B8%2583%25E5%259B%25A3%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20chair&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie lange auf einem Stuhl sitzen, kann es sein, dass die Sitzfläche zu hart ist und das Gesäß schmerzt, oder umgekehrt, dass man zu tief einsinkt und die Haltung zusammenfällt. In einem solchen Fall erwägen Sie ein Stuhlkissen, aber wenn die Härte oder Dicke nicht zu Ihrem Sitz passen, wird das Sitzen erschwert. Messen Sie vor dem Kauf den Zustand Ihrer aktuellen Sitzfläche und die Höhe im Sitzen. Zur Rückenbelastung lesen Sie die Checkliste vor der Anschaffung einer Lordosenstütze für Stühle, zur Ellenbogenbelastung die Checkliste vor der Anschaffung einer Armlehnenauflage für Stühle, zur Fußhöhe die Checkliste vor der Auswahl einer Fußstütze.

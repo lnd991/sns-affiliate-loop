@@ -4,7 +4,7 @@ title: "学习复盘开始前的确认事项"
 description: "开始学习复盘之前，按复盘频率、复盘范围、保留内容、丢弃内容、改进计划、继续方式的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-review-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"

@@ -9,7 +9,7 @@ translation_key: laptop-stand-fan-checklist
 lang: de
 permalink: /de/2026/12/12/laptop-stand-fan-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%2520%25E5%2586%25B7%25E5%258D%25B4%25E3%2583%2595%25E3%2582%25A1%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20sta&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 

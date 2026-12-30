@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/year-end-fatigue-reset/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60882.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20fatigue%20reset&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 During the year-end and New Year holidays, many of us want to reset at least some of the fatigue built up from working from home. This article organizes ways to reset as general habits, from three angles: sleep, exercise, and resting your eyes. It does not make any medical claims about effects or benefits, and assumes you will consult a medical institution if you feel unwell. The Ministry of Health, Labour and Welfare's occupational safety and health information and telework guidelines recommend health management and rest for workers, which you can use as a reference for how to think about resetting.

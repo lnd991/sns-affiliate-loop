@@ -9,8 +9,8 @@ translation_key: learning-ai-flashcard-matching-checklist
 lang: de
 permalink: /de/2026/12/12/learning-ai-flashcard-matching-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie KI eine Liste von Begriffen und Definitionen übergeben, erstellt sie sofort Paare im Zuordnungsformat. Wenn Sie die herausgekommenen Paare jedoch unverändert verwenden, sind die linken und rechten Seiten nicht 1:1 zugeordnet, es gibt doppelte richtige Antworten oder Erklärungen, die nicht in der ursprünglichen Quelle enthalten sind, sind vermischt. Klären Sie zuvor mit den Grundlagen der Paareerstellung vor dem Beginn des Flashcard-Zuordnungsformats, mit der Auswahl der Kandidaten vor dem Beginn des Auswahl-Flashcard-Formats und mit der Gewohnheit, die KI-Ausgabe selbst zu verifizieren, wie unter KI-Lernassistent-Checkliste vor der Nutzung des KI-Lernassistenten beschrieben, um das erneute Erstellen zu reduzieren.

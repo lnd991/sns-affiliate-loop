@@ -9,8 +9,8 @@ image: /assets/img/post-1130.svg
 translation_key: desk-monitor-riser-l-shape-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-l-shape-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L자형 모니터 대는, 데스크의 모서리를 따라 양 방향으로 대면이 넓어지므로, 모니터와 키보드를 동시에 올리거나, 소품을 좌우로 나누어 두기 쉬운 형태입니다. 한편, 한쪽만 치우치면 휘기 쉽고, 코너의 형태가 맞지 않으면 벽과의 틈새나 간섭이 생깁니다. 화면을 대 위에 올리는 기본은 모니터 스탠드의 도입 전 확인을, 코너에 둘 때의 치수 읽는 방법은 코너용 모니터 대의 도입 전 확인을, 너비가 넓은 대의 선택 방법은 와이드 모니터 대의 도입 전 확인을 참고하세요.

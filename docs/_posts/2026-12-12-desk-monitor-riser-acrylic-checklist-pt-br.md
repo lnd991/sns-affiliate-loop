@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1034.svg
 translation_key: desk-monitor-riser-acrylic-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20acrylic%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O suporte de monitor de acrílico é transparente e causa menos sensação de opressão, com a característica de elevar um pouco a tela enquanto permite colocar teclado e itens pequenos embaixo. No entanto, o acrílico é um material de resina e pode rachar com impacto ou força excessiva, e riscos na superfície são visíveis. Escolher apenas pela aparência pode causar problemas de instabilidade ou riscos após colocar, então verifique com antecedência comparando com as medidas reais da sua mesa e monitor. O ajuste de altura da tela confira [Confira antes de comprar um suporte para monitor]() para comparar a textura da madeira confira [Confira antes de comprar um suporte de monitor de madeira]() e para armazenamento em cima da mesa confira [Confira antes de comprar uma estante de mesa](/sns-affiliate-loop/pt-br/2026/12/11/desk-shelf-checklist/) também são úteis.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-558.svg
 translation_key: desk-shelf-bracket-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous ajoutez une étagère sur le bureau, la méthode de choix de l'équerre (attache métallique) soutenant la planche change la stabilité après l'installation. Les équerres comprennent le type se serrant au bord de la plaque, le type soutenant par le dessous de la plaque, et le type fixé au mur ou au pilier recevant la planche, et pour toutes, « comment fixer à la plaque » est la première bifurcation. Pour le choix de l'étagère elle-même, consultez Vérification avant l'introduction d'une étagère de bureau, si vous voulez changer la hauteur de l'étagère, Vérification avant l'introduction d'un riser d'étagère de bureau, et pour fixer sous la plaque, Vérification avant l'introduction d'une fixation sous le bureau.

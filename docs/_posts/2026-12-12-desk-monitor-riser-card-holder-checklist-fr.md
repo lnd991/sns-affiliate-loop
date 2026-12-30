@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-card-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9002.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%2590%258D%25E5%2588%25BA%25E5%2585%25A5%25E3%2582%258C%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'espace sous le support de moniteur est un interstice où l'on peut placer un clavier ou des petits objets. Y placer un porte-cartes de visite permet de garder à portée de main les cartes de visite reçues et celles à distribuer, et de ranger le bureau. Cependant, si la hauteur du porte-cartes ne convient pas, il touche le dessous du plateau, et si l'angle est trop plat, les cartes glissent. Comme les cartes de visite contiennent des noms et des coordonnées, décidez de l'emplacement en tenant compte également de la visibilité. Avant l'achat, mesurez les dimensions du porte-cartes, des cartes de visite, du moniteur et du bureau, et confrontez-les avec l'indication du produit pour réduire les désaccords après la livraison. Les bases du support pour écran se réfèrent à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), la réflexion pour ranger des petits objets en dessous à [Vérification avant l'introduction d'un porte-stylo en dessous du support de moniteur](/sns-affiliate-loop/fr/2026/12/12/desk-monitor-riser-pen-holder-checklist/), la conservation des cartes de visite à [Vérification avant l'introduction d'un étui à cartes de visite](/sns-affiliate-loop/fr/2026/12/11/business-card-case-checklist/), l'organisation des petits objets sur le bureau à Vérification avant l'introduction d'un organisateur de bureau, et pour les ranger dans un tiroir à [Vérification avant l'introduction d'une boîte d'organisation de tiroir](/sns-affiliate-loop/fr/2026/12/12/desk-drawer-organizer-box-checklist/).

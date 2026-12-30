@@ -4,7 +4,7 @@ title: "知识产权学习开始前的确认事项"
 description: "开始知识产权学习之前，按知识点的范围、保护类型、使用许可、侵权风险、记录方式、复查的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-intellectual-property-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%9F%A5%E5%8F%B7%E7%AB%99%E4%BC%9A%E5%99%83&tag=loopbg-22"

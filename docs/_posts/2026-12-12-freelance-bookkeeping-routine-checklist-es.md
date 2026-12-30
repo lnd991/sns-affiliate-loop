@@ -9,8 +9,8 @@ translation_key: freelance-bookkeeping-routine-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-bookkeeping-routine-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La rutina de contabilidad para autónomos es un flujo de trabajo para registrar ingresos y gastos de forma continua y preparar la declaración de impuestos. Antes de establecerla, es importante confirmar el propósito, el método de registro y la frecuencia.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50049-desk-monitor-riser-cable-winder-checklist.svg
 translation_key: desk-monitor-riser-cable-winder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래에 케이블 권취기를 두면, 남은 배선을 느슨하게 하지 않고 정리할 수 있습니다. 다만 권취기는 "들어가는가"만으로 선택할 수 없습니다. 드럼에는 감을 수 있는 양의 한도가 있고, 고정 방법에 따라서는 당길 때마다 대가 움직이며, 모니터의 무게도 대에 걸립니다. 사기 전에, 감고 싶은 케이블, 대, 모니터를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 대의 선택 방법은 모니터 대의 도입 전 확인을, 배선의 받침은 모니터 케이블 트레이의 도입 전 확인을, 묶는 방법은 케이블 슬리브의 도입 전 확인을, 화면을 지탱하는 타입은 모니터 스탠드의 도입 전 확인을 참고하세요.

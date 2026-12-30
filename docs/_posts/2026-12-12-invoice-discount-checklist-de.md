@@ -9,8 +9,8 @@ translation_key: invoice-discount-checklist
 lang: de
 permalink: /de/2026/12/12/invoice-discount-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=invoice%20di&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie Rabatte oder Anpassungen in eine Rechnung aufnehmen, genügt es nicht, eine Zeile zum Betrag hinzuzufügen. Damit der Empfänger auf einem Blatt nachverfolgen kann, warum Sie gesenkt haben, ob vom Betrag ohne oder mit Steuer abgezogen wurde und welcher Betrag des Kostenvoranschlags entspricht, halten Sie dies fest. Für die Grundlagen der Rechnung ist die Checkliste vor der Rechnungsausstellung hilfreich, für Abweichungen zum Kostenvoranschlag die Checkliste vor der Überarbeitung von Kostenvoranschlägen, und für das Rabattfeld die Checkliste vor der Einführung einer Kostenvoranschlagsvorlage.

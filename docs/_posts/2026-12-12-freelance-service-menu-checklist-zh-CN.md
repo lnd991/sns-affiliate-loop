@@ -4,11 +4,11 @@ title: "自由职业者服务菜单选购前确认"
 description: "在制定自由职业者服务菜单之前，核对服务项目、定价体系、交付物范围、工期标准、附加选项、客户适用性这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-874.svg"
 translation_key: freelance-service-menu-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12-12/freelance-service-menu-checklist/
 ---

@@ -9,8 +9,8 @@ permalink: /en/2026/12/23/antiques-dealer-license/
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60861.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=antiques%20dealer%20license&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The first stumbling block in trading used goods is the question "does this need a license?" This article is general information, not legal advice. If you are unsure how to judge your case, check with the responsible office.

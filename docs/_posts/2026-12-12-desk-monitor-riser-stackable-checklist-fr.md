@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1090.svg
 translation_key: desk-monitor-riser-stackable-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A9%258D%25E3%2581%25BF%25E9%2587%258D%25E3%2581%25AD%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le support de moniteur empilable permet d'augmenter les niveaux pour changer la hauteur ou d'utiliser l'étage inférieur comme rangement, mais plus vous en empilez, plus le centre de gravité monte, et les glissements ou tremblements deviennent faciles à se produire. Si vous choisissez uniquement par l'apparence ou le nombre de niveaux, il peut être instable lorsque vous placez le moniteur, ou déborder de la profondeur du bureau. Avant l'achat, en mesurant les dimensions du bureau et le poids du moniteur, et en notant les objets à placer, vous pouvez réduire les corrections après l'installation. La méthode de base du choix du support se réfère à Vérification avant l'introduction d'un support de moniteur, et si vous voulez changer la hauteur, consultez également Vérification avant l'introduction d'un support de moniteur réglable. Si vous hésitez avec le type réglable en angle, il est plus facile de choisir en organisant d'abord les différences d'utilisation de chacun.

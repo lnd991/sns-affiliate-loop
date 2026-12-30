@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-653.svg
 translation_key: desk-bookstand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20books&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크에서 책을 보면서 작업을 하고 있으면, 평평하게 놓아두면 시선이 아래로 내려가고 페이지를 누르는 손도 필요해집니다. 북 스탠드는 그 수고를 줄여 주지만, 각도나 크기가 맞지 않으면 책이 넘어지거나 책상이 좁아집니다. 사기 전에, 사용할 책과 설치 장소를 구체적으로 결정해 두세요.

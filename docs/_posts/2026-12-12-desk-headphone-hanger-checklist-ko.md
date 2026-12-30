@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-684.svg
 translation_key: desk-headphone-hanger-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%259B%25E3%2583%25B3%25E3%2583%258F%25E3%2583%25B3%25E3%2582%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20headp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크의 헤드폰 행거는 헤드폰이나 헤드셋의 설치 장소를 만드는 작은 도구입니다. 천판의 끝에 꽂는 것, 천판의 아래에 나사로 고정하는 것, 점착으로 붙이는 것 등 형태가 다르며, 설치 방법이 맞지 않으면 배송 후 attach할 수 없는 경우가 있습니다. 사기 전에, 설치하고 싶은 장소의 천판의 두께와, 걸 물건의 무게를 재어 두면 선택 실수를 줄일 수 있습니다. 데스크 위의 소품 정리는 데스크 정리 트레이 도입 전 확인, 헤드셋의 선택 방법은 헤드셋 선택 방법 도입 전 확인, 천판 주위의 수납은 [데스크 선반 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-shelf-checklist/)도 참고하세요.

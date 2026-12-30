@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-pen-holder-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-pen-holder-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E7%25AB%258B%25E3%2581%25A6%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El elevador de monitor es una herramienta que sube la pantalla y crea un espacio debajo para poner el teclado y objetos pequeños. Si colocas un portaplumas debajo, la superficie de la mesa queda más amplia, pero pueden ocurrir problemas como que la pluma choque por falta de altura o que te cueste llegar cada vez que la sacas o metes. Antes de la compra, si mides el portaplumas y las medidas interiores del elevador y las cotejas, reduces los desajustes después de que llegue. Para las bases del elevador que sostiene la pantalla, consulta las verificaciones previas para un soporte de monitor; para elegir el portaplumas en sí, las verificaciones previas para un portaplumas; y para el recipiente que agrupa instrumentos de escritura, las verificaciones previas para un portaplumas de taza.

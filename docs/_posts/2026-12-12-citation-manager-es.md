@@ -9,8 +9,8 @@ translation_key: citation-manager
 lang: es
 permalink: /es/2026/12/12/citation-manager/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=citation%20manager&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 En los informes, las fuentes aumentan según la cantidad de afirmaciones. Si se recolectan las referencias bibliográficas después de terminar de escribir, ya no se sabe qué afirmación se basa en qué material. Lo básico es registrar en el momento de la lectura y crear un estado en el que se pueda volver al material original al citar.

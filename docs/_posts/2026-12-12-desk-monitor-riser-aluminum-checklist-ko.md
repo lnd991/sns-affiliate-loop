@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1070.svg
 translation_key: desk-monitor-riser-aluminum-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BA%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 알루미늄 모니터 받침대는 판이 얇고 가벼워, 같은 높이라도 압박감이 적고, 들어 올려 청소하기 쉬운 것이 특징입니다. 다만 가벼움은 그대로 "움직이기 쉬움"으로 이어지므로, 미끄럼 방지와 다리의 접지를 구매 전에 확인해 두고 싶습니다. 표면은 양극 산화 피막이나 도장 등 마감이 제품마다 다르고, 모서리 처리나 상처가 생기기 쉬움도 다릅니다. 화면 높이의 기본은 모니터 스탠드 도입 전 확인, 금속 받침대와의 차이는 금속 모니터 받침대 도입 전 확인, 나무 질감을 비교하려면 목재 모니터 받침대 도입 전 확인도 참고하세요.

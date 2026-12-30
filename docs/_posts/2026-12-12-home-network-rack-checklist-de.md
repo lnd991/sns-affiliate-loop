@@ -9,8 +9,8 @@ translation_key: home-network-rack-checklist
 lang: de
 permalink: /de/2026/12/12/home-network-rack-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258D%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2582%25A9%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20netwo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn im Homeoffice Router, Hub, NAS usw. zunehmen, verstreuen sich die Geräte auf Boden oder Regale und die Kabel verheddern sich leicht. Wenn Sie vor der Zusammenfassung im Rack nicht die untergebrachten Geräte und den Aufstellort festlegen, entstehen Mangel an Tiefe, Hitzestau oder zu wenige Steckdosen. Schreiben Sie zuerst die Verbindungen mit der Checkliste vor der Erstellung eines Netzwerkplans auf und bestätigen Sie die Erweiterungspläne mit der Checkliste vor dem Austausch des Routers und der Auswahl eines Netzwerkswitches (Hub) – dann lassen sich Größe und Stromversorgung leichter abschätzen.

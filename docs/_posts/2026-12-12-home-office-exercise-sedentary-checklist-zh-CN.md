@@ -4,7 +4,7 @@ title: "居家办公运动久坐选购前确认"
 description: "在预防居家办公久坐对健康的影响之前，核对起身间隔、伸展动作、站立办公、运动设备、长时间坐姿、健康记录这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-850.svg"
 translation_key: home-office-exercise-sedentary-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

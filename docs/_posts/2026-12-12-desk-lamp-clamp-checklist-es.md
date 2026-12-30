@@ -9,11 +9,11 @@ translation_key: desk-lamp-clamp-checklist
 lang: es
 permalink: /es/2026/12/12/desk-lamp-clamp-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
-La lámpara de escritorio de pinza, a diferencia del tipo de base, no ocupa espacio sobre la mesa, a cambio de fijarse abrazando el borde de la tapa. Por eso, antes de comprarla, es menos probable fallar si empiezas comprobando «si se puede instalar en tu mesa» en lugar de «si la luz es brillante». Para elegir la lámpara de escritorio en general, consulta las [verificaciones previas para una lámpara de escritorio](/es/2026/12/11/desk-light-checklist/); para cambiar la bombilla, la [elección de la bombilla de una lámpara de escritorio](/es/2026/12/12/desk-lamp-bulb-checklist/); y para la luz alrededor de la pantalla, las verificaciones previas para colocar una barra de luz de monitor.
+La lámpara de escritorio de pinza, a diferencia del tipo de base, no ocupa espacio sobre la mesa, a cambio de fijarse abrazando el borde de la tapa. Por eso, antes de comprarla, es menos probable fallar si empiezas comprobando «si se puede instalar en tu mesa» en lugar de «si la luz es brillante». Para elegir la lámpara de escritorio en general, consulta las [verificaciones previas para una lámpara de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-light-checklist/); para cambiar la bombilla, la [elección de la bombilla de una lámpara de escritorio](/sns-affiliate-loop/es/2026/12/12/desk-lamp-bulb-checklist/); y para la luz alrededor de la pantalla, las verificaciones previas para colocar una barra de luz de monitor.
 
 ## Elementos a comprobar antes de la instalación
 
@@ -32,7 +32,7 @@ Primero mide con una regla el grosor de la tapa y mira si debajo de la posición
 
 Una vez instalada, sujeta primero la tapa con la pinza totalmente apretada y comprueba que no tambalee al empujarla un poco con la mano. Después mueve las articulaciones despacio arriba, abajo, izquierda y derecha, y mira que no pase que la mesa se mueva por estar demasiado dura, o que la cabeza caiga por estar demasiado blanda. Enciende la luz y comprueba si cae sombra en la posición donde lees el texto y en la donde pones los documentos, y si el resplandor entra en tus ojos. Como el apriete puede aflojarse con el uso prolongado, reaprieta la pinza cada pocos días y comprueba también que la parte sujeta no tenga arañazos ni marcas de presión.
 
-Como artículos relacionados, puedes consultar también las [verificaciones previas para una lámpara de escritorio magnética](/es/2026/12/12/desk-lamp-magnetic-checklist/) y las verificaciones previas para la comprobación de seguridad de las lámparas de escritorio —cable, calor, lámpara y años de instalación, por ese orden.
+Como artículos relacionados, puedes consultar también las [verificaciones previas para una lámpara de escritorio magnética](/sns-affiliate-loop/es/2026/12/12/desk-lamp-magnetic-checklist/) y las verificaciones previas para la comprobación de seguridad de las lámparas de escritorio —cable, calor, lámpara y años de instalación, por ese orden.
 
 ## Resumen
 

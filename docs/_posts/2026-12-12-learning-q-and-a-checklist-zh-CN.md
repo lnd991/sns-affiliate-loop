@@ -4,7 +4,7 @@ title: "问答式学习开始前的确认事项"
 description: "开始问答式学习之前，按问题的设定、答案的核对、问答的轮换、记录的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-q-and-a-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E7%AD%94%E5%BC%8F&tag=loopbg-22"

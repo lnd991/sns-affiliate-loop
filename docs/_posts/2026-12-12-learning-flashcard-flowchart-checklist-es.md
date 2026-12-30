@@ -9,8 +9,8 @@ translation_key: learning-flashcard-flowchart-checklist
 lang: es
 permalink: /es/2026/12/12/learning-flashcard-flowchart-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20f&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El conocimiento como «si ocurre un error, volver atrás» o «si la entrada está vacía, ir a la pantalla de confirmación», donde la siguiente acción cambia según la condición, tiende a quedar incompleta solo con preguntas y respuestas de frente y reverso. La tarjeta de memoria tipo diagrama de flujo permite confirmar de forma resumida qué camino tomar en cada condición siguiendo las ramas de la decisión en un diagrama. Para la forma de dividir todo el procedimiento, consulta las «verificaciones previas para crear tarjetas de memoria de procedimiento o proceso»; para organizar las conexiones de palabras, las «verificaciones previas para comenzar el aprendizaje organizando con un mapa conceptual»; y para los trucos de memorización, las «verificaciones previas para crear tarjetas de memoria usando mnemotecnia».

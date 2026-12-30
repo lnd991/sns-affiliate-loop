@@ -9,8 +9,8 @@ translation_key: blue-light-glasses-checklist
 lang: es
 permalink: /es/2026/12/12/blue-light-glasses-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al mirar pantallas hasta la noche, se puede considerar la introducción de gafas de filtro de luz azul para reducir la fatiga visual. En lugar de seguir solo el número de tasa de corte, es más fácil elegir si se decide de antemano en qué escenario se usarán y si se necesita graduación. El brillo de la pantalla se puede consultar en Verificación antes de introducir una barra de luz para monitor, y el entorno de trabajo en Verificación antes de introducir una lámpara de escritorio.

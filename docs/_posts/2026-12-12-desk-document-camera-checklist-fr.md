@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-document-camera-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-963.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E7%2594%25BB%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Une caméra de visualisation de documents qui filme des documents, des notes manuscrites ou des pages de manuels sur le bureau peut être remplacée par un smartphone, mais un équipement dédié est plus approprié si vous répétez les prises de vue depuis la même position. Cependant, choisir uniquement en fonction du chiffre de la qualité d'image peut entraîner des problèmes ultérieurs : les grands documents ne rentrent pas dans le cadre, les petits caractères sont illisibles, ou il n'y a pas de place pour l'installer. Avant l'achat, notez la taille des objets à filmer, le format d'enregistrement ou de diffusion, et l'emplacement. Les éléments de vérification vidéo se réfèrent à [Vérification avant le choix d'une webcam](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/), l'enregistrement et la reconnaissance optique des caractères des données lues à [Vérification avant l'introduction d'une application de scan de documents](/sns-affiliate-loop/fr/2026/12/12/document-scanner-app-checklist/), et le flux de numérisation des documents papier à [Vérification avant l'introduction d'un scanner](/sns-affiliate-loop/fr/2026/12/11/scanner-checklist/).

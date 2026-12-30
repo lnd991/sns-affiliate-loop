@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/cable-ties-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-486.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20ties&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Kabel hinter dem Schreibtisch oder hinter dem Monitor sich verheddern, ist jedes Mal beim Austausch oder Putzen das Entwirren mit Mühe verbunden. Kabelbinder sind günstig und einfach, aber zu festes Anziehen kann Kabel beschädigen, daher werden vorher die Anzahl und Stärke der zu bündelnden Kabel geprüft. Zur Kabelordnung lesen Sie auch die Checkliste vor der Anschaffung von Kabelhaltern, zur Überprüfung der Stromversorgung die Checkliste vor der Anschaffung von Steckdosenleisten.

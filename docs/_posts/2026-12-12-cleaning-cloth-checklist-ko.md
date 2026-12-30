@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-510.svg
 translation_key: cleaning-cloth-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25AF%25E3%2583%25AD%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cleaning%20c&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 화면의 지문이나 먼지를 닦을 때, 손에 닿는 천이라면 무엇이든 좋은 것은 아닙니다. 딱딱한 이물을 품은 천으로 문지르면 화면에 상처가 나고, 세제가 맞지 않으면 표면의 코팅이 변색될 수 있습니다. 먼저, 닦을 대상과 천 양쪽의 취급 설명서를 확인하세요. 먼지 제거는 에어더스터 도입 전 확인을, 키보드 주위의 손질은 키보드 도입 전 확인을, 화면의 보임은 모니터 색 조정의 도입 전 확인도 참고하세요.

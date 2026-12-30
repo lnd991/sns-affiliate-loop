@@ -9,8 +9,8 @@ image: /assets/img/post-1252.svg
 translation_key: desk-monitor-riser-keyboard-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-keyboard-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 키보드를 아래에 둘 수 있는 모니터 대는, 화면을 높이면서 작업면을 넓게 쓸 수 있는 반면, 키보드가 들어가지 않거나, 타이핑할 때마다 대가 흔들리는 실패도 있습니다. 사기 전에, 가지고 있는 키보드와 모니터, 책상의 치수를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면의 높이 조절의 기본은 모니터 스탠드의 도입 전 확인을, 단자나 급전도 생각한다면 도크가 있는 모니터 대의 도입 전 확인을, 와이드 모니터를 올린다면 와이드 모니터용 모니터 대의 도입 전 확인을 참고하세요.

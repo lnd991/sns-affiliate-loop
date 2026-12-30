@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-759.svg
 translation_key: desk-pencil-cup-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20penci&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le porte-crayons est un outil pour rassembler en un seul endroit des instruments d'écriture tels que stylos, crayons, règles, ciseaux, etc. S'ils sont éparpillés sur le bureau, cela prend du temps de les chercher quand on en a besoin, et les pointes peuvent s'entrechoquer et s'abîmer. Cependant, si la profondeur ou le diamètre de l'ouverture ne convient pas, les crayons courts peuvent s'enfoncer au fond, ou les longues règles peuvent basculer. Avant l'achat, en décidant la longueur et le nombre d'instruments d'écriture à insérer, et l'emplacement, vous pouvez réduire les décalages après la livraison.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-625.svg
 translation_key: chair-headrest-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20head&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택 작업으로 의자에 오래 앉아 있으면, 목과 뒷머리가 피로해져 헤드레스트 도입을 고려하게 됩니다. 다만, 헤드레스트는 등받이에 고정하는 부품이므로, 모양이나 치수가 맞지 않으면 장착이 안 되거나, 앉았을 때 머리를 밀어낼 수 있습니다. 사기 전에, 자신의 의자 등받이를 재고, 앉은 자세에서 머리의 위치를 확인해 두세요. 의자 본체의 선택 방법은 원격 근무용 의자를, 허리 받침은 의자 럼바 서포트 도입 전 확인을, 발 아래의 높이는 풋레스트 선택 방법의 도입 전 확인을 참고하세요.

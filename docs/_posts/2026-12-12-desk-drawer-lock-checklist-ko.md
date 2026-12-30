@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-771.svg
 translation_key: desk-drawer-lock-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 재택으로 일하면, 서류나 소품, 외부 미디어를 서랍에 넣은 채로 자리를 떠나는 일이 있습니다. 서랍용 잠금장치는, 이런 수납을 간이적으로 지키기 위한 도구입니다. 다만, 사고 나서 "판이 얇아 고정할 수 없다" "열쇠가 돌지 않는다" "서랍이 닫히지 않는다"라고 알게 되면, 구멍을 낸 후의 대응이 힘들어집니다. 먼저 부착할 서랍을 정하고, 치수와 구조를 재고 나서 선택합니다.

@@ -4,11 +4,11 @@ title: "居家办公小型事业共济选购前确认"
 description: "在加入居家办公小型事业共济之前，核对保障范围、保费、免赔额、索赔流程、承保公司、加入条件这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-859.svg"
 translation_key: home-office-small-business-mutual-aid-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12-12/home-office-small-business-mutual-aid-checklist/
 ---

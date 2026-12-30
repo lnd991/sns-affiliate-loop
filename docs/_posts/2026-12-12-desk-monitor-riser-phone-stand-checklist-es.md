@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-phone-stand-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-phone-stand-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El espacio debajo del elevador de monitor es fácil de usar como lugar para colocar un teléfono inteligente, por un lado, pero por otro, la altura y la profundidad son limitadas, y al colocar el soporte, la pantalla puede quedar mirando demasiado hacia arriba o el cable de carga puede doblarse. Primero decide el propósito: «revisar notificaciones y calendario», «usar como pantalla de espera de videoconferencia» o «colocar mientras se carga», y elige la combinación de soporte y elevador que se adapte a ese uso. Para el concepto de la altura de elevar la pantalla, consulta las verificaciones previas para un soporte de monitor; para elegir el soporte en sí, las verificaciones previas para un soporte de teléfono de escritorio; y para usar mientras se carga, las verificaciones previas para un soporte cargador de teléfono.

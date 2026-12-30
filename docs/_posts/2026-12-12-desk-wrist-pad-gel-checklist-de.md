@@ -9,8 +9,8 @@ translation_key: desk-wrist-pad-gel-checklist
 lang: de
 permalink: /de/2026/12/12/desk-wrist-pad-gel-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20wrist&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn die Zeit mit Tastatur und Maus länger wird, neigt man dazu, die Handgelenke schwebend über dem Schreibtisch zu halten. Eine Gel-Handgelenkauflage ist ein kleines Kissen, das die Handgelenke weich stützt; sind Höhe und Härte nicht passend, knickt das Handgelenk nach oben, oder umgekehrt hebt sich der Arm an. Lesen Sie vor dem Kauf zusätzlich die Checkliste vor der Anschaffung einer Handgelenkauflage für Tastaturen für die Stütze auf der Tastaturseite, die Checkliste vor der Anschaffung einer Maus-Handgelenkauflage für die Mausseite und die Checkliste vor der Anschaffung einer Schreibtischunterlage für den Untergrund rund um den Schreibtisch – dann lässt sich leichter ordnen, was Ihre Arbeitsumgebung benötigt.

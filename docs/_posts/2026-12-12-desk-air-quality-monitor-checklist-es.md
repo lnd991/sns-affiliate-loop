@@ -9,8 +9,8 @@ translation_key: desk-air-quality-monitor-checklist
 lang: es
 permalink: /es/2026/12/12/desk-air-quality-monitor-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch%2Fmall%2F%25E4%25BA%258C%25E9%2585%25B8%25E5%258C%2596%25E7%2582%25AD%25E7%25B4%25A0%2520%25E6%25BF%2583%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20q&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al estar mucho tiempo en la misma habitación durante el teletrabajo, los cambios en el aire son difíciles de notar por uno mismo. Un monitor de calidad del aire visualiza en números el dióxido de carbono, el polvo (PM2.5, etc.), los compuestos orgánicos volátiles, la temperatura y la humedad, y sirve como pista para juzgar el momento de la ventilación o la humidificación. Sin embargo, los elementos medibles y la precisión varían mucho según el modelo, y «mostrar un número» y «medir con precisión» son cosas diferentes. Antes de introducirlo, se decide qué se quiere medir y cómo usar la pantalla y las notificaciones. El método general para ajustar el aire se puede consultar en Verificación antes de introducir la calidad del aire para teletrabajo, las medidas contra el polvo en Verificación antes de introducir un purificador de aire para escritorio, y la calefacción de invierno en Verificación antes de introducir un calentador de escritorio.

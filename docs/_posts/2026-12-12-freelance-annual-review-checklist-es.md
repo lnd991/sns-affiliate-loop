@@ -9,8 +9,8 @@ translation_key: freelance-annual-review-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-annual-review-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La revisión anual de autónomos es un proceso para revisar el trabajo y las finanzas del año anterior y planificar el próximo año. Antes de realizar la revisión, es importante confirmar el propósito, el período de revisión y los elementos a revisar.

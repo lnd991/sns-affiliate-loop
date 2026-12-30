@@ -9,8 +9,8 @@ translation_key: desk-shelf-bracket-checklist
 lang: es
 permalink: /es/2026/12/12/desk-shelf-bracket-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A3%259A%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20shelf&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al añadir un estante sobre el escritorio, la estabilidad tras la instalación cambia según cómo elijas el soporte (herraje metálico) que sostiene el estante. Los soportes son del tipo que se sujeta al borde de la tapa, del tipo que se apoya desde debajo de la tapa, o del tipo que se fija a la pared o a un poste y recibe el estante, y el primer punto de división es «cómo se fija a la tapa». Para elegir el estante en sí, consulta las verificaciones previas para un estante de escritorio; para cambiar la altura del estante, las verificaciones previas para un elevador de estante de escritorio; y si se coloca debajo de la tapa, las verificaciones previas para un montaje bajo escritorio.

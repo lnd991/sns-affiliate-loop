@@ -4,7 +4,7 @@ title: "家庭网络构成图选购前确认"
 description: "在绘制家庭网络构成图之前，核对图示目的、设备范围、连接关系、IP地址范围、图示工具、更新周期这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-674.svg"
 translation_key: home-network-diagram-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

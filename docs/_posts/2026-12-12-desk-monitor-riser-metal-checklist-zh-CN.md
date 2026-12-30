@@ -7,13 +7,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1054.svg
 translation_key: desk-monitor-riser-metal-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-monitor-riser-metal-checklist/
 ---
 
-金属制显示器支架，用板厚较薄的支架表面和桌脚支撑画面，即使在相同高度下也比木制或亚克力支架显得更结实，但角、焊接部、涂装状态因产品而异。因为是放置显示器、有时在下方放置键盘或小物品的支架，购买前不要只看外观，要先核对尺寸和重量，这样可以减少安装后的返工。画面高度调整的基础可参考[显示器支架选购前确认]；材质比较可参考[木制显示器支架选购前确认]；兼具收纳功能的类型可参考[带抽屉的显示器支架选购前确认](/zh-cn/2026/12/12/desk-monitor-riser-drawer-checklist/)。
+金属制显示器支架，用板厚较薄的支架表面和桌脚支撑画面，即使在相同高度下也比木制或亚克力支架显得更结实，但角、焊接部、涂装状态因产品而异。因为是放置显示器、有时在下方放置键盘或小物品的支架，购买前不要只看外观，要先核对尺寸和重量，这样可以减少安装后的返工。画面高度调整的基础可参考[显示器支架选购前确认]；材质比较可参考[木制显示器支架选购前确认]；兼具收纳功能的类型可参考[带抽屉的显示器支架选购前确认](/sns-affiliate-loop/zh-cn/2026/12/12/desk-monitor-riser-drawer-checklist/)。
 
 ## 购买前的确认项目
 

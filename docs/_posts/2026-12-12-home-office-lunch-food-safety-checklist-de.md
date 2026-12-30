@@ -9,8 +9,8 @@ translation_key: home-office-lunch-food-safety-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-lunch-food-safety-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E4%25BF%259D%25E5%2586%25B7%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Beim Homeoffice kochen Sie manchmal selbst, und manchmal erledigen Sie es mit Vorratskäufen oder Lieferung. Das Gesundheitsministerium warnt, dass Lebensmittelvergiftungen nicht nur in Restaurants, sondern auch bei häuslichen Mahlzeiten auftreten und bei leichten Symptomen leicht mit Erkältung oder Kälte verwechselt werden. Hier fassen wir die Prüfpunkte in einer Reihenfolge zusammen, die sich beim täglichen Mittagessen leicht umsetzen lässt.

@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-flat-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-flat-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El elevador de monitor plano es una plataforma plana que sube un poco la pantalla y permite poner el teclado y pequeños objetos debajo. Muchos son tipos de patas bajas que solo se ponen sobre la tapa, pero si la tabla es fina, se combea cuando el peso cae en el centro y se vuelve inestable si lo acercas al borde. Antes de comprar, si cotejas con medidas reales el tamaño de la mesa, el peso de lo que vayas a colocar, tu línea de visión sentado y lo resbaladizo del elevador, reduces las repeticiones tras la instalación. Para el concepto de subir la pantalla, consulta las verificaciones previas para un elevador de monitor; para el peso y la alimentación alrededor de la mesa, la lista de comprobación de capacidad de carga y alimentación del escritorio; y para elegir el elevador para colocar la pantalla, las verificaciones previas para un soporte de monitor.

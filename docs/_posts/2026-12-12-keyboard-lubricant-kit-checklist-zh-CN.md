@@ -4,11 +4,11 @@ title: "键盘润滑套件选购前确认"
 description: "在购买键盘润滑套件之前，核对润滑脂类型、适用轴类、涂抹工具、清洁效果、安全性、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-918.svg"
 translation_key: keyboard-lubricant-kit-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%82%AD%E3%83%BC%E3%83%96%E3%83%89%E6%B6%89%E6%BB%91%E5%A5%97%E4%BB%98&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=keyboard%20l&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/keyboard-lubricant-kit-checklist/
 ---

@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/back-to-work-first-day/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60884.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=back%20to%20work%20first%20day&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 On the first day back from the year-end holidays, work often cannot start smoothly: emails have piled up, and system updates take time. If you line up the first day's tasks in the order "check your schedule → sort important email → update systems → regular work", you can reduce the confusion. This article organizes the steps for restarting and the preparation for points where things tend to get stuck. It also includes points for restarting safely, drawing on the Ministry of Health, Labour and Welfare's telework guidelines and IPA's "10 Major Information Security Threats".

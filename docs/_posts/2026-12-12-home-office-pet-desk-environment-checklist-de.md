@@ -9,8 +9,8 @@ translation_key: home-office-pet-desk-environment-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-pet-desk-environment-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%2583%25E3%2583%2588%25E3%2583%2599%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie lange Zeit mit Haustieren im Homeoffice arbeiten, kommen nicht nur niedliche Momente vor, sondern auch kleine Probleme wie angeknagte Kabel, Tiere auf der Tastatur oder Tierhaare in den Geräten nehmen zu. Hier werden die Schritte zusammengefasst, um die Schreibtischumgebung zu überprüfen, um sowohl die Sicherheit der Haustiere als auch die Konzentration bei der Arbeit zu schützen. Zur Gesundheit und Erziehung der Tiere konsultieren Sie bitte Ihren Tierarzt oder das zuständige Amt.

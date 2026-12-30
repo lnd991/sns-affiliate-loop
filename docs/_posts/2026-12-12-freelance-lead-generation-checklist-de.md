@@ -9,8 +9,8 @@ translation_key: freelance-lead-generation-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-lead-generation-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Das Sammeln von Interessenten dauert nicht lange an, wenn man mit der Erhöhung der Veröffentlichungsanzahl beginnt. Wenn Sie vorher entscheiden, „wo Sie veröffentlichen, woher Beratungsanfragen kommen und wie Sie Antworten aufbewahren“, können Sie reagieren, ohne in Panik zu geraten, wenn Anfragen eintreffen. Um den Einstieg der Veröffentlichung zu ordnen, ist die Checkliste vor der Portfolio-Vorbereitung hilfreich; um im Voraus zu entscheiden, was Sie anbieten, die Überprüfung des Service-Menüs; und um regelmäßige Kontakte zu halten, die Checkliste vor der Einführung des Newsletters.

@@ -9,8 +9,8 @@ translation_key: desk-anti-fatigue-mat-checklist
 lang: es
 permalink: /es/2026/12/12/desk-anti-fatigue-mat-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Cuando el área de los pies preocupa durante el trabajo de pie o el trabajo prolongado en el escritorio, se coloca una alfombrilla con acolchado debajo del escritorio. Sin embargo, una alfombrilla demasiado gruesa rompe el equilibrio de altura con el escritorio, y las que se deslizan fácilmente se mueven durante el trabajo. Antes de comprar, se escribe la propia postura de trabajo y el entorno de los pies. Los consejos para continuar trabajando de pie se pueden consultar en Cómo empezar el hábito de escritorio de pie: verificación antes de la introducción, la superficie de trabajo del escritorio en Verificación antes de introducir un tapete de escritorio, y el apoyo de los pies en Cómo elegir un reposapiés: verificación antes de la introducción.

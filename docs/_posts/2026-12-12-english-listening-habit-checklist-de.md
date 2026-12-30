@@ -9,8 +9,8 @@ translation_key: english-listening-habit-checklist
 lang: de
 permalink: /de/2026/12/12/english-listening-habit-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Englische Audios dringen auch beim Nebenbei-Hören ins Ohr, aber wenn Sie ohne Entscheidung beginnen, was Sie verstehen möchten, wechseln Sie die Lernmaterialien immer wieder und es wird schwer zu bestätigen, ob Sie Fortschritte machen. Für die Methode des lauten Übens kann die Checkliste vor der Anschaffung des Englisch-Schattenlesens hilfreich sein, um die Gelegenheiten zu erhöhen, mit Menschen zu sprechen, die Checkliste zu Tricks für die Fortsetzung des Online-Englischunterrichts, und für den Plan des gesamten Lernens die Checkliste zum Vorgehen beim Qualifikationslernen.

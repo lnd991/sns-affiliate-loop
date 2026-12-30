@@ -9,8 +9,8 @@ translation_key: freelance-annual-review-checklist
 lang: de
 permalink: /de/2026-12/12/freelance-annual-review-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Eine Jahresrückschau führt eher zu Entscheidungen für das nächste Jahr, wenn Sie mit der Zusammenfassung von Zahlen beginnen, anstatt spontan Reflexionen niederzuschreiben. In der Phase der Zusammenfassung von Umsatz und Ausgaben ist die Checkliste vor der Steuersimulation für Freelancer hilfreich, für die Organisation der Steuerunterlagen die Checkliste vor der Einführung der Vorbereitung der Steuererklärung für Freelancer. Wenn Sie auch die Annahmeweise für das nächste Jahr festlegen möchten, lesen Sie auch die Checkliste vor der Kapazitätsplanung für Freelancer.

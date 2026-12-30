@@ -9,8 +9,8 @@ translation_key: freelance-invoice-reminder-template-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-invoice-reminder-template-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie eine Erinnerung an einen Gegenüber mit verspäteter Zahlung senden, können starke Worte von vornherein den weiteren Austausch erschweren. Legen Sie zuerst die Rechnungskopie und den Vertragsinhalt bereit, ordnen Sie die zu übermittelnden Tatsachen und erstellen Sie dann den Text. Für das Vorgehen der Mahnung ist die Checkliste vor der Zahlungserinnerung hilfreich, für die Behandlung bei Verzögerung die Checkliste für Verzugszinsen, und für die E-Mail-Vorlage die Checkliste vor der Einführung von Geschäftse-Mail-Vorlagen.

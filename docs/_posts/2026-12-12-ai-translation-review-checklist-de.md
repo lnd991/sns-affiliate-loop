@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/ai-translation-review-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1307.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20transla&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 KI-Übersetzung ermöglicht zwar die schnelle Erstellung von Entwürfen für Unterlagen oder E-Mails, lässt jedoch Weglassungen, Terminologieunterschiede und unnatürliche Formulierungen zurück. Bei Dokumenten für Geschäftspartner oder veröffentlichten Texten reduziert eine festgelegte Prüfreihenfolge vor der Nutzung Übersehenes. Zur Tool-Auswahl lesen Sie auch die Checkliste zur Auswahl von KI-Schreibwerkzeugen, zum Umgang mit vertraulichen Informationen die Checkliste zur sicheren Nutzung von KI-Chat.

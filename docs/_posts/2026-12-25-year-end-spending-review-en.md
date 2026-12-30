@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/year-end-spending-review/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60888.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20spending%20review&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 The year-end and New Year period is when spending tends to grow. Review a full year of spending, including costs related to remote work, and put it to use in next year's household budget. This article organizes the steps for reviewing spending in three categories: "communication costs, entertainment costs, and remote-work expenses". Statistics such as the Ministry of Internal Affairs and Communications Statistics Bureau's Family Income and Expenditure Survey are used only "as a starting point to look at", and no figures are quoted. The National Tax Agency's information on various expenses (necessary expenses) encourages confirming expense categories against official information.

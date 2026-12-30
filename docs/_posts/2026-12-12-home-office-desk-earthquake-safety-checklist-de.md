@@ -9,8 +9,8 @@ translation_key: home-office-desk-earthquake-safety-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-desk-earthquake-safety-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2580%2590%25E9%259C%2587%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei der Telearbeit verbringen Sie lange Zeit rund um den Schreibtisch. Bei einem Erdbeben besteht die Gefahr, sich durch umgestürzte Möbel oder herabfallende Gegenstände zu verletzen. Die Feuerwehrbehörde weist darauf hin, dass selbst bei einer Intensität von 5-stark Schränke umstürzen können, und führt als Beispiel an, dass in etwa 60 % der Räume Möbel umgestürzt und verstreut waren. Gehen Sie zunächst davon aus, dass „Möbel immer umstürzen können“, und prüfen Sie Ihre Schreibtischumgebung.

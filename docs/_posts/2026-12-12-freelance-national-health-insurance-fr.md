@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-459.svg
 translation_key: freelance-national-health-insurance
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance%20national%20health%20insurance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous démissionnez d'une entreprise pour devenir freelance, votre assurance maladie passe de l'assurance maladie de l'employeur à l'assurance maladie nationale. L'assurance maladie nationale est un système destiné aux résidents qui ne sont pas inscrits à une autre assurance maladie, et l'adhésion, le retrait et les cotisations sont gérés par le guichet de votre ville, arrondissement ou ville spéciale (à l'exception des unions d'assurance maladie nationale). Comme la déclaration a un délai, il est rassurant de confirmer le guide de la mairie dès que la date de démission est décidée.

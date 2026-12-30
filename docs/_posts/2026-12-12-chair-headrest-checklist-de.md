@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/chair-headrest-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-625.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20head&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie bei Telearbeit lange auf dem Stuhl sitzen, ermüden Nacken oder Hinterkopf, und Sie erwägen die Anschaffung einer Kopfstütze. Allerdings ist die Kopfstütze ein Teil, das an der Rückenlehne befestigt wird, und wenn Form oder Maße nicht passen, kann sie möglicherweise nicht montiert werden oder drückt beim Sitzen den Kopf nach vorne. Messen Sie vor dem Kauf Ihre Stuhl-Rückenlehne und vergewissern Sie sich der Kopfposition im Sitz. Zur Auswahl des Stuhlkörpers lesen Sie den Artikel über Stühle für Telearbeit, zur Rückenstütze die Checkliste vor der Anschaffung einer Lordosenstütze für Stühle, zur Fußhöhe die Checkliste vor der Anschaffung einer Fußstütze.

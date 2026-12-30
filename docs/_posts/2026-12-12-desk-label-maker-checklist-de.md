@@ -9,8 +9,8 @@ translation_key: desk-label-maker-checklist
 lang: de
 permalink: /de/2026/12/12/desk-label-maker-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%25A9%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20label&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie Schubladen Ihres Schreibtisches, Dokumentenmappen sowie Kabel- und Kleinteile-Aufbewahrungen mit Etiketten versehen, brauchen Sie weniger Suchzeit und finden den Rückkehrort der aufgeräumten Dinge schneller. Ein Etikettiergerät bedruckt Buchstaben auf Band und macht das Anbringen einfach; nach dem Kauf kommt es aber oft vor, dass „das gewünschte Band in der Breite fehlt“, „das Gerät sich nicht mit Smartphone oder PC verbindet“ oder „der Akku schnell leer ist“. Schreiben Sie vor dem Kauf auf, worauf Sie Etiketten kleben möchten, um Fehlkäufe zu vermeiden.

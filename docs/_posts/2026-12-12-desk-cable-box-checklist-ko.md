@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-481.svg
 translation_key: desk-cable-box-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20cable&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 전원タップ이나 어댑터가 책상 위에 흩어지면, 청소할 때나 케이블을 바꿀 때에 수고가 들었습니다. 배선 박스에 모으면 정리가 되지만, 방열이나 출납을 고려하지 않고 꽉꽉 채우면, 열이 고이거나 케이블이 빠지지 않게 됩니다. 케이블 정리는 케이블 홀더 도입 전 확인을, 전원 확보는 전원タップ 도입 전 확인을 참고하세요.

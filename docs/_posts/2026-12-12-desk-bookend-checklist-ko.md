@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-772.svg
 translation_key: desk-bookend-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20booke&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 책이 넘어지지 않게 지탱하는 북엔드는, 지탱할 책의 양과 선반의 깊이에 맞는 것을 고르면, 데스크 위의 정리가 무너지기 어렵습니다. 사기 전에, 세울 책의 두께의 총합과 설치 장소의 너비·높이를 재어 두면, 배송 후 놓지 못한다는 실패를 줄일 수 있습니다. 데스크 선반의 정리는 데스크 선반 도입 전 확인을, 읽고 있는 책의 세우는 방법은 북 스탠드 도입 전 확인을, 문구 수납은 데스크 수납 도입 전 확인을 참고하세요.

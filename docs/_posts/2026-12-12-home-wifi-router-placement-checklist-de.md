@@ -9,8 +9,8 @@ translation_key: home-wifi-router-placement-checklist
 lang: de
 permalink: /de/2026/12/12/home-wifi-router-placement-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcd2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%25E3%2583%25AB%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20wifi&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie zu Hause im Homeoffice arbeiten, hängt der Aufstellort des WLAN-Routers direkt mit dem Arbeitskomfort zusammen. Wenn Sie ihn nicht an dem gewünschten Ort, sondern rückwärts vom tatsächlich genutzten Schreibtisch aus festlegen, müssen Sie später die Verkabelung nicht neu machen. Wenn Sie mehrere Räume abdecken möchten, ist die Checkliste vor der Einführung eines Mesh-WLAN hilfreich; für das kabelgebundene Teil die Prüfung des LAN-Kabels; und wenn Sie unsicher zwischen Außenkommunikation sind, die Prüfung des mobilen WLAN-Routers.

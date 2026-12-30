@@ -9,8 +9,8 @@ translation_key: chair-armrest-pad-checklist
 lang: es
 permalink: /es/2026/12/12/chair-armrest-pad-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armr&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al sentarse en una silla para trabajar, puede ocurrir que el apoyabrazos esté duro y duela el codo, o que el brazo resbale con el sudor. En ese caso, se considera un reposabrazos acolchado (cojín para el apoyabrazos), pero si las dimensiones o el método de fijación no coinciden, la posición del codo puede volverse inestable en lugar de mejorarlo. Antes de comprar, se mide el apoyabrazos de la propia silla para verificarlo. La elección de la silla en sí se puede consultar en Silla para teletrabajo, la carga en la zona lumbar en Verificación antes de introducir soporte lumbar para silla, y la carga en la muñeca en Verificación antes de introducir reposamuñecas para teclado.

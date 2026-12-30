@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1126.svg
 translation_key: desk-monitor-riser-corner-dual-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크의 모서리에 2대의 모니터를 나란히 두면, 정면과 양쪽을 모두 쓸 수 있어 작업 공간을 넓게 잡을 수 있습니다. 다만 모서리는 천판의 가장자리가 가깝고, 2대의 무게와 너비가 한 번에 실리기 때문에, 1대용의 감각으로 고르면, 튀어나오거나 휘어짐, 화면 각도의ずれ가 일어나기 쉽습니다. 모서리에 1대를 두는 경우의 기본은 코너용 모니터 대의 도입 전 확인을, 2대를 두는 대의 생각은 2대 모니터용 대의 도입 전 확인을, 화면 높이의 기본은 모니터 스탠드의 도입 전 확인을 참고하세요.

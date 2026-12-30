@@ -9,8 +9,8 @@ translation_key: ethernet-adapter-selection-checklist
 lang: de
 permalink: /de/2026/12/12/ethernet-adapter-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-LAN%25E3%2582%25A2%25E3%2583%2580%25E3%2583%2597%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=ethernet%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn das WLAN beim Homeoffice abbricht oder der Bildschirm einfriert, möchte man auf kabelgebundenes LAN umschalten. Hat das Notebook keinen LAN-Anschluss, ist ein USB-LAN-Adapter ein Kandidat. Wählt man jedoch allein nach „kabelgebunden unterstützt“, entstehen Diskrepanzen wie keine Geschwindigkeit, keine Erkennung, Überhitzung. Schreiben Sie den USB-Anschluss des PCs und die Geschwindigkeit der Leitung auf und grenzen Sie dann ein. Auch die Checkliste vor der Anschaffung eines LAN-Kabels kann als Referenz für das LAN-Kabel dienen, die Checkliste vor der Geschwindigkeitsmessung für die Messmethode, und die Checkliste vor der Auswahl eines USB-Hubs für den Anschlussbereich.

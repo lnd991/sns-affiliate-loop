@@ -9,8 +9,8 @@ permalink: /ko/2026/12/12/cable-sleeve-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-526.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20slee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 책상 뒤의 케이블을 한 번의 뭉치로 모으면 먼지가 잘 쌓이지 않고, 청소할 때 움직이기 쉬워집니다. 하지만 슬리브는 한 번 통과시키면 케이블을 추가하거나 빼기 어려우므로, 사기 전에 뭉치의 내용과 길이를 미리 정해 둡니다. 케이블 고정은 케이블 홀더 도입 전 확인도 참고하고, 책상 아래 수납은 데스크 배선 박스 도입 전 확인도 참고하며, 짧은 묶음 고정 방법은 케이블 타이 도입 전 확인도 참고하세요.

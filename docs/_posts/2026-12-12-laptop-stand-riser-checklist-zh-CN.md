@@ -4,11 +4,11 @@ title: "笔记本电脑支架垫选购前确认"
 description: "在购买笔记本电脑支架垫之前，核对高度、角度、尺寸兼容性、防滑效果、材质、价格这6点的步骤。"
 category: device
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-531.svg"
 translation_key: laptop-stand-riser-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%83%AB%E3%83%89%E9%9B%BB%E8%83%8C%E6%94%AF%E6%8A%98&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20sta&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/laptop-stand-riser-checklist/
 ---

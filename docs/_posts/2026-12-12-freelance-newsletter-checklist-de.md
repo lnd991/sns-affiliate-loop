@@ -9,8 +9,8 @@ translation_key: freelance-newsletter-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-newsletter-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Newsletter ist ein Mittel, um regelmäßig Kontakt zu Interessenten und bestehenden Kunden zu halten. Wenn der Versand einmal begonnen hat, ist er schwer zu beenden, und Sie übernehmen die Adressen der registrierten Personen; daher entscheiden Sie vor dem Start, „zu welchem Zweck, an wen und in welchem Abstand Sie senden“. Für die Grundlagen des Textes ist die Checkliste vor der Einführung von Geschäftse-Mail-Vorlagen hilfreich, für die Art, Leser zu finden, die Checkliste vor der Einführung der Kundenumfrage für Freelancer, und für den Einstieg der Veröffentlichung die Checkliste vor der Portfolio-Vorbereitung.

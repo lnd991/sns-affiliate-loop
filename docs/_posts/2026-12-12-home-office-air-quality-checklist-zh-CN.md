@@ -4,7 +4,7 @@ title: "居家办公空气质量选购前确认"
 description: "在改善居家办公空气质量之前，核对通风、空气净化器、湿度、温度、二氧化碳、清洁频率这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-543.svg"
 translation_key: home-office-air-quality-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%A9%BA%E6%B0%97%E6%A1%88%E5%86%85%E8%B3%AA&tag=loopbg-22"

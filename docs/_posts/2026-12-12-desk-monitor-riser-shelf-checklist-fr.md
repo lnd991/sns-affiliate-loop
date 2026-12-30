@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-shelf-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50084-desk-monitor-riser-shelf-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un support de moniteur avec étagère est un support qui permet de placer des haut-parleurs, petits objets ou ordinateurs portables sur l'étagère tout en relevant un peu l'écran. Il a plus de capacité de rangement qu'un support à un seul étage, mais les dimensions et la capacité de charge sont fixées pour chaque étagère. Si vous ne décidez pas à l'avance ce que vous souhaitez placer, des problèmes tels que « ça ne rentre pas » ou « c'est trop lourd » peuvent survenir après la livraison. Pour ajuster uniquement la hauteur de l'écran, consultez [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), pour le câblage sous le bureau [Vérification avant l'introduction d'un plateau de câble pour moniteur](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/), et pour la réflexion sur la hauteur pour soutenir l'écran [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/).

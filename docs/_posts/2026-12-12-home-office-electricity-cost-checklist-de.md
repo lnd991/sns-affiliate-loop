@@ -9,8 +9,8 @@ translation_key: home-office-electricity-cost-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-electricity-cost-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25AF%2580%25E9%259B%25BB%25E3%2582%25BF%25E3%2583%2583%25E3%2583%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Bei der Telearbeit nimmt die Pendelzeit ab, aber da PC, Monitor, Beleuchtung und Klimaanlage zu Hause lange genutzt werden, steigen die Stromkosten leicht. Hier fassen wir die Schritte zur Überprüfung zusammen, die auf Aufzeichnungen basieren, statt auf Gefühl Strom zu sparen. Dieser Artikel ist nicht dazu da, Hitze oder Kälte zu ertragen. Es ist eine Checkliste, um Verschwendung unter Wahrung von Sicherheit und Komfort zu reduzieren.

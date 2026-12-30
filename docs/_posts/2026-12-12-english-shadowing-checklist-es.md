@@ -9,8 +9,8 @@ translation_key: english-shadowing-checklist
 lang: es
 permalink: /es/2026/12/12/english-shadowing-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=english%20sh&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El shadowing es una práctica en la que repites la voz en inglés apenas un momento después de escucharla. Si comienzas sin decidir el propósito y el método de progreso, puede terminar siendo solo imitar el sonido, y será difícil saber si has mejorado. Para combinar con las clases de inglés en línea, consulta las verificaciones previas para continuar las clases de inglés en línea; para el plan de aprendizaje en general, las verificaciones previas para el avance del aprendizaje de certificaciones; para la forma de guardar los registros de práctica, las verificaciones previas para tomar notas en el aprendizaje en línea.

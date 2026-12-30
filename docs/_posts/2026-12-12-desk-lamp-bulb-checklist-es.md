@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=LED%E9%9B%BB%E7%90%83&tag=loopbg-2
 affiliate_advertiser: "Amazon"
 ---
 
-Cuando cambies la bombilla de una lámpara de escritorio, lo primero que hay que comprobar es la forma del casquillo y si la luz que usas admite regulador. Aunque la forma encaje, si pones una bombilla no compatible en una lámpara con regulador, puede parpadear o encenderse demasiado oscura. Para elegir la lámpara en sí, consulta las [verificaciones previas para una lámpara de escritorio](/es/2026/12/11/desk-light-checklist/); para la luz bajo el monitor, las verificaciones previas para una luz bajo el monitor; y para cómo se ve uno en las videoconferencias, las verificaciones previas para ordenar la iluminación de las videoconferencias.
+Cuando cambies la bombilla de una lámpara de escritorio, lo primero que hay que comprobar es la forma del casquillo y si la luz que usas admite regulador. Aunque la forma encaje, si pones una bombilla no compatible en una lámpara con regulador, puede parpadear o encenderse demasiado oscura. Para elegir la lámpara en sí, consulta las [verificaciones previas para una lámpara de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-light-checklist/); para la luz bajo el monitor, las verificaciones previas para una luz bajo el monitor; y para cómo se ve uno en las videoconferencias, las verificaciones previas para ordenar la iluminación de las videoconferencias.
 
 ## Elementos a comprobar antes de la instalación
 

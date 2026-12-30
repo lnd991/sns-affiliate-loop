@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-monitor-riser-pencil-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1441.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25AB%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Monitör standı ekranı yükseltir ve altında klavye ile küçük eşyalar için bir boşluk oluşturur. Buraya kurşun kalem tutucuyu koyduğunuzda masa üstünü geniş kullanabilirsiniz; ancak yükseklik yetersizse kurşun kalemin ucu üst tabakanın altına çarpar, derine konulduğunda ise her alışta elinizi uzatmanız gerekir. Satın almadan önce elinizdeki kurşun kalemleri, tutucuyu ve standın iç ölçülerini karşılaştırarak ölçmek sonradan yaşanabilecek uyuşmazlıkları azaltır. Standın kendisinin temeli Monitör Standının Kullanıma Öncesi Kontrolü, yazma araçlarını toplayan kaplar Kalem Kupağının Kullanıma Öncesi Kontrolü, tutucunun tek başına seçimi Kalem Tutucunun Kullanıma Öncesi Kontrolü makaleleri de faydalı olabilir.

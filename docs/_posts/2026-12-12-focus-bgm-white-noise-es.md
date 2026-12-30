@@ -9,8 +9,8 @@ translation_key: focus-bgm-white-noise
 lang: es
 permalink: /es/2026/12/12/focus-bgm-white-noise/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%83%9B%E3%82%A8%E3%83%AB%E9%9F%B3%E6%97%8F&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=focus%20bgm%20white%20noise&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La música de fondo y el ruido blanco son medios para crear un entorno que facilite la concentración. Sin embargo, si se elige el tipo o el volumen incorrectos, pueden tener el efecto contrario y dificultar la concentración. Antes de usarlos, confirma el propósito, el tipo de sonido y el volumen.

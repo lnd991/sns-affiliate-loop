@@ -9,8 +9,8 @@ translation_key: electronic-bookkeeping-storage-checklist
 lang: de
 permalink: /de/2026/12/12/electronic-bookkeeping-storage-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=electronic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ob Sie Rechnungen und Belege auf Papier aufbewahren oder als Daten speichern, wirkt sich direkt auf den Arbeitsaufwand der Buchhaltung und die Durchsuchbarkeit aus. Das Gesetz zur elektronischen Buchführung hat unterschiedliche Anforderungen je nach Aufbewahrungsgegenstand und -methode.

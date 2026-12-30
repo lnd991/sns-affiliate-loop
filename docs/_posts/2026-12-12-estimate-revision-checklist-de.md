@@ -9,8 +9,8 @@ translation_key: estimate-revision-checklist
 lang: de
 permalink: /de/2026/12/12/estimate-revision-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20r&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Kostenvoranschlag endet nicht mit dem einmaligen Versand; durch Hinzufügen des Arbeitsumfangs oder Änderung von Materialien können sich Betrag und Lieferfrist ändern. Wenn Sie in diesem Moment nur den neuen Betrag senden, muss der Gegenpart selbst vergleichen, „was sich wo und warum geändert hat“. Für die grundlegenden Punkte vor der Überarbeitung ist die Checkliste vor der Anschaffung eines Kostenvoranschlags hilfreich, für die Auswahl des Formats die Checkliste vor der Einführung einer Kostenvoranschlagsvorlage, und für die Prüfung der Bedingungen die Checkliste vor dem Vertrag.

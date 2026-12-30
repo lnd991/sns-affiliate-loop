@@ -4,11 +4,11 @@ title: "自由职业者价格谈判选购前确认"
 description: "在与客户进行价格谈判之前，核对市场行情、自身价值、谈判目标、让步范围、谈判话术、替代方案这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-896.svg"
 translation_key: freelance-price-negotiation-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/freelance-price-negotiation-checklist/
 ---

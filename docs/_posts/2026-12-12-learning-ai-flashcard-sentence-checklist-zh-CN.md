@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9057.svg
 translation_key: learning-ai-flashcard-sentence-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20a&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-sentence-checklist/
 ---
@@ -63,6 +63,10 @@ AI会对同单词量产类似句子，请也排列确认同单词无多张卡片
 
 ## 参考資料
 
-- Dunlosky, J. et al. (2013)「提升学生学习效果的有效学习技巧」: [页面](https://doi.org/10.1177/1529100612453266) (确认日: 2026-12-13)
-- Nation, I. S. P. (2001)「Learning Vocabulary in Another Language」: [页面](https://doi.org/10.1017/cbo9781139524759) (确认日: 2026-12-13)
-- Roediger, H. L. & Karpicke, J. D. (2006)「Test-Enhanced Learning」: [页面](https://doi.org/10.1111/j.1467-9280.2006.01693.x) (确认日: 2026-12-13)
+- Dunlosky, J. et al. (2013)「提升学生学习效果的有效学习技巧」: [页面](https://doi.org/10.1177/1529100612453266) (确认日: 2026-12-13) (تاريخ التحقق: 2026-12-12) (确认日期: 2026-12-12)
+- Nation, I. S. P. (2001)「Learning Vocabulary in Another Language」: [页面](https://doi.org/10.1017/cbo9781139524759) (确认日: 2026-12-13) (تاريخ التحقق: 2026-12-12) (确认日期: 2026-12-12)
+- Roediger, H. L. & Karpicke, J. D. (2006)「Test-Enhanced Learning」: [页面](https://doi.org/10.1111/j.1467-9280.2006.01693.x) (确认日: 2026-12-13) (تاريخ التحقق: 2026-12-12) (确认日期: 2026-12-12)
+
+## 参考资料
+- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12) (تاريخ التحقق: 2026-12-12) (确认日期: 2026-12-12)
+- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12) (تاريخ التحقق: 2026-12-12) (确认日期: 2026-12-12)

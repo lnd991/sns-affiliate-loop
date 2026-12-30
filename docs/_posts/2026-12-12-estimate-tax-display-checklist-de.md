@@ -9,8 +9,8 @@ translation_key: estimate-tax-display-checklist
 lang: de
 permalink: /de/2026/12/12/estimate-tax-display-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20t&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Die Steuerangabe in einem Kostenvoranschlag ist keine Arbeit, die nur eine Zeile zum Betrag hinzufügt. Je nachdem, ob der Gegenpart nach dem Betrag ohne Steuer oder der Summe inklusive Steuer urteilt, wie die Rundung behandelt wurde und ob die Quellensteuer abgezogen wird, ändert sich der Betrag, den der Gegenpart liest. Wenn Sie es vorab festlegen, reduzieren Sie die Anzahl der Anfragen nach dem Versand wie „Welcher Betrag ist gemeint?“. Für die Grundlagen der aufzuschreibenden Punkte ist die Checkliste vor der Anschaffung eines Kostenvoranschlags hilfreich, für die Auswahl der Vorlage die Checkliste vor der Einführung einer Kostenvoranschlagsvorlage für Freelancer, und für das Verhältnis von Rabatt und Steuer die Checkliste vor dem Aufnehmen von Rabatten und Anpassungen in einer Rechnung.

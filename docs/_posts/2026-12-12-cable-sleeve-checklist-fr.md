@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/cable-sleeve-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-526.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20slee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Regrouper les câbles derrière le bureau en un seul faisceau empêche la poussière de s'accumuler et facilite le déplacement lors du nettoyage. Cependant, une fois passé dans un manchon, il est difficile d'ajouter ou de retirer des câbles, donc décidez du contenu du faisceau et de la longueur avant l'achat. La fixation des câbles se réfère à [Vérification avant l'introduction d'un support de câble](/sns-affiliate-loop/fr/2026/12/11/cable-holder-checklist/), le rangement sous le bureau à [Vérification avant l'introduction d'une boîte de câblage de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-cable-box-checklist/), et la méthode de fixation des faisceaux courts à [Vérification avant l'introduction de liens de serrage de câble](/sns-affiliate-loop/fr/2026/12/12/cable-ties-checklist/).

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-991.svg
 translation_key: desk-drawer-organizer-box-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E6%2595%25B4%25E7%2590%2586%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 दराज़ के भीतर, पेन, क्लिप, पोस्ट-इट, केबल, कैंची आदि मिलना आसान है, और चाहने वाली वस्तु ढूँढने के हर बार हाथ रुक जाता है। व्यवस्था बॉक्स, दराज़ को वर्ग में बाँटकर वस्तु की स्थिर स्थिति बनाने वाला उपकरण है। लेकिन, बाहरी आकार मेल न खाए तो सामने अटक जाता है, या ढक्कन या विभाजक टकराकर बंद नहीं हो जाता। ख़रीदने से पहले, दराज़ का आंतरिक आकार और डालना चाहने वाली वस्तु माप रखेंगे तो, आने के बाद "समाता नहीं" वाला मतभेद कम कर सकते हैं।

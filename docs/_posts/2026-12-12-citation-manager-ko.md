@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-932.svg
 translation_key: citation-manager
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=citation%20manager&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 보고서에서는, 주장의 수만큼 출처가 늘어납니다. 쓴 뒤에 참고문헌을 다시 모으면, 어떤 주장이 어떤 자료에 근거하는지 모르게 됩니다. 읽은 그 자리에서 기록하고, 인용할 때 원래 자료로 돌아갈 수 있는 상태를 만들어 두는 것이 기본입니다.

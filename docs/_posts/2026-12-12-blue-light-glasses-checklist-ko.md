@@ -9,8 +9,8 @@ permalink: /ko/2026/12/12/blue-light-glasses-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-479.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%2520%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=blue%20light&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 밤까지 화면을 볼 때, 눈의 피로를 줄이기 위해 블루라이트 차단 안경을 검토하는 경우가 있습니다. 차단률의 수치만 쫓기보다는, 어떤 장면에서 사용하는지, 도수가 필요한지를 먼저 정하면 선택하기 쉬워집니다. 화면의 밝기는 [모니터 라이트 바 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/monitor-light-bar-checklist/), 작업 환경은 [데스크 라이트 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/desk-light-checklist/)도 참고하세요.

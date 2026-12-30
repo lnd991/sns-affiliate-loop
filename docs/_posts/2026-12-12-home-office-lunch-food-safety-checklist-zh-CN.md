@@ -4,7 +4,7 @@ title: "居家办公午餐食品安全选购前确认"
 description: "在居家办公期间处理午餐之前，核对食材保存、加热时间、交叉污染、保质期、厨房清洁、洗手习惯这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-853.svg"
 translation_key: home-office-lunch-food-safety-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

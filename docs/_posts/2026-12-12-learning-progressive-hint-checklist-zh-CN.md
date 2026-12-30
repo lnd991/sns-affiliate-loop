@@ -4,7 +4,7 @@ title: "渐进式提示学习开始前的确认事项"
 description: "开始渐进式提示学习之前，按问题的确定、提示的层级、提示的提供时机、自己思考的时间、答案的核对、记录的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-progressive-hint-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%9B%E8%BF%9B%E5%BC%8F%E6%8F%90%E7%A4%BA&tag=loopbg-22"

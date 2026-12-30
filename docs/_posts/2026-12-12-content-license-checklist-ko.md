@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-842.svg
 translation_key: content-license-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20li&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 이미지나 문장은, 검색 결과나 배포 페이지에서 쉽게 구할 수 있습니다. 다만 "보인다" "다운로드할 수 있다"와 "자신의 자료나 사이트에 쓸 수 있다"는 별개입니다. 쓰기 전에 배포처의 약관과 라이선스를 열고, 용도·가공·크레딧 조건을 확인해 두면, 공개 후 교체나 사과를 줄일 수 있습니다. 소재를 동영상이나 썸네일에 쓰는 경우는 동영상 썸네일 만들기 전 확인 체크리스트를, 거래처에서 소재를 받는 일에서는 프리랜서 계약 전 체크리스트도 참고하세요.

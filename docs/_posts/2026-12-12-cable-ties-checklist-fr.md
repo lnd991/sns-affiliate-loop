@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/cable-ties-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-486.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20ties&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque les câbles s'emmêlent derrière le bureau ou derrière le moniteur, il faut du temps pour les dénouer à chaque remplacement ou nettoyage. Les liens de serrage sont bon marché et faciles, mais serrer trop fort peut endommager les câbles, donc vérifiez le nombre et l'épaisseur des câbles à regrouper à l'avance. L'organisation des câbles se réfère à [Vérification avant l'introduction d'un support de câble](/sns-affiliate-loop/fr/2026/12/11/cable-holder-checklist/), et la vérification autour de l'alimentation à [Vérification avant l'introduction d'une multiprise](/sns-affiliate-loop/fr/2026/12/11/power-tap-checklist/).

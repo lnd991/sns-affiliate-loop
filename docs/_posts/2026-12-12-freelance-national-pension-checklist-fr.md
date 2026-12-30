@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-460.svg
 translation_key: freelance-national-pension-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%9B%B3%E4%BF%9D%E9%99%BA%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous démissionnez d'une entreprise pour devenir freelance, votre assurance retraite passe de l'assurance retraite des employés à l'assurance nationale. L'assurance nationale est un système destiné aux résidents du Japon âgés de 20 à 59 ans qui ne sont pas inscrits à l'assurance retraite des employés. Vous devenez un assuré de première classe de l'assurance nationale. Comme la déclaration a un délai, il est recommandé de confirmer le guide de l'organisme des retraites dès que la date de démission est décidée.

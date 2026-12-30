@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-514.svg
 translation_key: desk-drawer-divider-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E4%25BB%2595%25E5%2588%2587%25E3%2582%258A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 दराज़ के भीतर पेन, क्लिप, केबल, पोस्ट-इट मिल जाएँगे तो, चाहने वाली वस्तु ढूँढने के हर बार हाथ रुक जाता है। विभाजक ट्रे, छोटी चीज़ें वर्ग में बाँटकर स्थिर स्थिति बनाने वाला उपकरण है, लेकिन आकार मेल न खाए तो दराज़ की गहराई में तैरता है, या दराज़ के किनारे या मुख्य भाग से टकराकर बंद नहीं हो जाता। ख़रीदने से पहले, दराज़ का आंतरिक आकार और डालना चाहने वाली वस्तु माप रखेंगे तो, ऐसी विफलता कम कर सकते हैं।

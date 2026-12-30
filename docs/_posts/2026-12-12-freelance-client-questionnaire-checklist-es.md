@@ -9,8 +9,8 @@ translation_key: freelance-client-questionnaire-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-client-questionnaire-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El cuestionario para clientes de autónomos es una herramienta para recopilar información sobre las necesidades, expectativas y retroalimentación de los clientes. Antes de crearlo, es importante confirmar el propósito, los elementos de la pregunta y el método de recopilación.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-917.svg
 translation_key: freelance-subcontracting-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
-affiliate_advertiser: "EMEAO!"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La sous-traitance permet de confier des travaux que vous ne pouvez pas traiter vous-même, mais si vous avancez avec des instructions imprécises, des désaccords peuvent survenir sur les critères des livrables et les conditions de paiement. Avant de passer commande, notez quoi, à qui, pour combien et pour quand vous confiez le travail, et assurez-vous que le prestataire voit le même contenu. Pour la vérification du contrat dans son ensemble, consultez Vérification avant l'introduction de la checklist avant contrat freelance, pour la transmission d'informations confidentielles, Vérification avant l'introduction de l'accord de confidentialité (NDA) freelance, et pour la rémunération et le paiement, Vérification avant l'introduction des conditions de paiement et de confirmation de paiement freelance.

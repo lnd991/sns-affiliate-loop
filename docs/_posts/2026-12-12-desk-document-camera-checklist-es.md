@@ -9,8 +9,8 @@ translation_key: desk-document-camera-checklist
 lang: es
 permalink: /es/2026/12/12/desk-document-camera-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E7%2594%25BB%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Una cámara de documentos para grabar documentos, notas manuscritas o páginas de libros de texto sobre el escritorio se puede sustituir con un smartphone, pero si se va a grabar repetidamente desde la misma posición, un dispositivo dedicado es más adecuado. Sin embargo, elegir solo por los números de calidad de imagen puede causar problemas posteriores como que los documentos grandes no quepan, los caracteres pequeños se vean borrosos o que no haya lugar para colocarlo. Antes de comprar, se escriben el tamaño de lo que se va a grabar, el formato de guardado o transmisión y el lugar de colocación. Los elementos de verificación de video se pueden consultar en Verificación antes de introducir una webcam, el guardado de datos leídos y el reconocimiento óptico de caracteres en Verificación antes de introducir una aplicación escáner de documentos, y el flujo de digitalización de documentos en papel en Verificación antes de introducir un escáner.

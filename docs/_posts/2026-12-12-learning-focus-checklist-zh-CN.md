@@ -4,7 +4,7 @@ title: "学习专注力开始前的确认事项"
 description: "开始专注力学习之前，按目标设定、环境整理、时间分配、休息方式、干扰对策、复查的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-focus-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"

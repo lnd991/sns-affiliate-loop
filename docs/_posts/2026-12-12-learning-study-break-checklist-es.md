@@ -9,8 +9,8 @@ translation_key: learning-study-break-checklist
 lang: es
 permalink: /es/2026/12/12/learning-study-break-checklist/
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El descanso durante el estudio es un tiempo para recuperar la concentración. Sin embargo, si solo decides «descansar un poco», el descanso puede alargarse sin darse cuenta o, por el contrario, puedes comenzar el siguiente aprendizaje sin haber descansado adecuadamente. Antes de empezar, si decides «qué descansar», el descanso será más efectivo. Para el ajuste de trabajo y descanso, consulta las verificaciones previas para comenzar el método Pomodoro; para el ajuste de la distancia y la iluminación con la pantalla, las verificaciones previas para las medidas contra la fatiga visual durante el teletrabajo.

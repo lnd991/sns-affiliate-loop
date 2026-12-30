@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1070.svg
 translation_key: desk-monitor-riser-aluminum-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BA%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20aluminum%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O suporte de monitor de alumínio é fino e leve, então, mesmo na mesma altura, causa menos sensação de opressão e é fácil de limpar levantando-o. Por outro lado, a leveza também significa "facilidade de movimento", então é importante verificar o antiderrapante e o contato das pernas com antecedência. A superfície varia de acordo com o produto, com acabamentos como anodização ou pintura, e o tratamento das arestas e a facilidade de riscar também diferem. O básico sobre a altura da tela confira [Confira antes de comprar um suporte para monitor]() para diferenças com suportes de metal confira [Confira antes de comprar um suporte de monitor de metal]() e para comparar a textura da madeira confira [Confira antes de comprar um suporte de monitor de madeira]() também são úteis.

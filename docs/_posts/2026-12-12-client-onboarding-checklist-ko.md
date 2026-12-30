@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-475.svg
 translation_key: client-onboarding-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20onb&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 새 거래처와의 첫 교류는, 나중의 엇갈림을 줄이는 소중한 장면입니다. 명함을 교환하고 끝이 아니라, 누가 무엇을 결정하는지, 청구는 어디에 내는지를 처음에 맞추어 두면, 일이 진행된 후 다시 확인하는 횟수가 줄어듭니다. 계약의 보관은 계약서 보관 전 확인을, 청구의 준비는 청구서 실천의 확인도 참고하세요.

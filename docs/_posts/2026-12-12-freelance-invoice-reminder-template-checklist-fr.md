@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-981.svg
 translation_key: freelance-invoice-reminder-template-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsqu'on envoie un rappel de paiement à un destinataire dont le paiement est en retard, si on commence par des mots trop forts, les échanges ultérieurs deviennent difficiles. D'abord, placez devant vous la copie de la facture et le contenu du contrat, organisez les faits à transmettre, puis rédigez le message. Pour la méthode de relance, consultez Vérification avant l'introduction du checklist de relance de paiement, pour le traitement en cas de retard, Vérification avant l'introduction de la vérification des intérêts de retard, et pour le modèle d'e-mail professionnel, Vérification avant l'introduction du checklist du modèle d'e-mail professionnel.

@@ -9,8 +9,8 @@ translation_key: displayport-cable-selection-checklist
 lang: es
 permalink: /es/2026/12/12/displayport-cable-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FDisplayPort%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=displaypor&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al conectar un monitor externo, el DisplayPort es un puerto que se ve con frecuencia tanto en el PC como en el monitor. Aunque la forma sea la misma, no siempre el contenido es igual, y con las normas antiguas puede que no se pueda elegir la resolución o la frecuencia de actualización deseadas. Para el puerto, consulta las verificaciones previas para la elección de los puertos de conexión de un monitor; para el monitor en sí, las verificaciones previas para la elección de un monitor externo; y para el HDMI, las verificaciones previas para un cable HDMI.

@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-monitor-riser-acrylic-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1034.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Monitorständer aus Acryl ist durch die Transparenz und das geringe Drückgefühl gekennzeichnet, den Bildschirm etwas höher zu positionieren und darunter Tastatur oder Kleinteile zu platzieren. Da Acryl jedoch ein Kunstharz ist, kann es bei Stößen oder übermäßiger Kraft Risse geben, und Oberflächenkratzer fallen leicht auf. Wenn Sie allein aufgrund des Aussehens wählen, kann es nach dem Aufstellen zu Unstabilität oder Kratzern kommen. Vergleichen Sie daher vor dem Kauf die tatsächlichen Maße Ihres eigenen Tisches und Monitors. Zur Bildschirmhöhenverstellung lesen Sie die Checkliste vor der Anschaffung von Monitorständern, zum Vergleich der Holzoptik die Checkliste vor der Anschaffung von hölzernen Monitorständern, zur Aufbewahrung auf dem Tisch die Checkliste vor der Anschaffung von Schreibtischregalen.

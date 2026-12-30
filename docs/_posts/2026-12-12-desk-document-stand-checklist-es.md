@@ -9,8 +9,8 @@ translation_key: desk-document-stand-checklist
 lang: es
 permalink: /es/2026/12/12/desk-document-stand-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al ingresar datos en la computadora mientras se miran documentos en papel, dejarlos planos hace que la línea de vista baje y la cabeza se incline hacia adelante con facilidad. Un portadocumentos es una herramienta para colocar los documentos de pie y acercar la vista, pero si el ángulo o el tamaño no coinciden, el texto puede ser difícil de leer o el escritorio se vuelve más estrecho. Antes de comprar, se escriben el tamaño y la cantidad de documentos que se usan con frecuencia, y el lugar donde se quiere colocar. La organización de documentos se puede consultar en Verificación antes de introducir un portafolios de documentos, la referencia para colocar libros en Verificación antes de introducir un atril para escritorio, y la organización del escritorio incluyendo objetos pequeños en Verificación antes de introducir una bandeja organizadora de escritorio.

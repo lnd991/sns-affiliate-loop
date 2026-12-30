@@ -9,8 +9,8 @@ translation_key: home-network-latency-checklist
 lang: de
 permalink: /de/2026/12/12/home-network-latency-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20netwo&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Unregelmäßigkeiten wie abgebrochene Sprache in Webkonferenzen oder eine um einen Takt verzögerte Bedienung sind allein mit Download- und Upload-Geschwindigkeit nicht erklärbar. Zu betrachten ist die Verzögerung (Ping-Wert) und deren Streuung (Jitter). Der Ping-Wert drückt die Hin- und Rückfahrzeit kleiner Daten in Millisekunden (ms) aus; je kleiner, desto schneller die Reaktion. Für das Verfahren der Geschwindigkeitsmessung lesen Sie auch die Checkliste vor der Geschwindigkeitsmessung des Heimnetzwerks, für die Eingrenzung von Störungen die Checkliste vor der Eingrenzung bei Störungen des Heimnetzwerks, und wenn das WLAN verdächtig ist, die Checkliste zur Überprüfung der Funkstörung des WLAN.

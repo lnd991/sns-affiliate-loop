@@ -9,8 +9,8 @@ translation_key: learning-flashcard-fill-in-blank-checklist
 lang: es
 permalink: /es/2026/12/12/learning-flashcard-fill-in-blank-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20f&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La tarjeta de hueco (fill-in-the-blank) es una herramienta para practicar recordar qué palabra encaja ocultando una parte de una frase o pregunta corta. A diferencia de las tarjetas de frente y reverso que preguntan solo el término, permite aprender también el uso en el contexto y las condiciones. Sin embargo, si la posición del hueco o la forma de dejar el contexto es inadecuada, puede ocurrir que se adivine la respuesta solo por el contexto, o por el contrario que no haya suficientes pistas y no se pueda responder. Antes de empezar a crear, asienta los fundamentos de las tarjetas de hueco en las «verificaciones previas antes de empezar a crear tarjetas de hueco», y el intervalo de repaso en las «verificaciones previas antes de empezar el repaso tipo prueba». El principio de una pregunta por tarjeta está organizado en las «verificaciones previas antes de empezar a crear tarjetas de memoria».

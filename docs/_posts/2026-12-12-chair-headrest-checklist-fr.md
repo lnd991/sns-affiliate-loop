@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/chair-headrest-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-625.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20head&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lors du travail à domicile assis longtemps sur une chaise, le cou et l'arrière de la tête se fatiguent, et vous pouvez envisager l'introduction d'un appuie-tête. Cependant, l'appuie-tête est une pièce fixée au dossier, donc si la forme ou les dimensions ne conviennent pas, il peut ne pas être possible de l'installer, ou pousser la tête vers l'avant en position assise. Avant l'achat, mesurez le dossier de votre chaise et vérifiez la position de la tête en position assise. Le choix de la chaise elle-même se réfère à [Chaise de télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-077-home-office-chair/), le soutien du dos à [Vérification avant l'introduction d'un support lombaire pour chaise](/sns-affiliate-loop/fr/2026/12/12/chair-lumbar-support-checklist/), et la hauteur du repose-pieds à Vérification avant le choix d'un repose-pieds.

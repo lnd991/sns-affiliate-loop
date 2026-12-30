@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1122.svg
 translation_key: desk-monitor-riser-trio-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F3%25E5%258F%25B0%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Regrouper trois moniteurs sur un seul support facilite l'alignement du bord inférieur des écrans et permet d'utiliser largement le bureau. Cependant, si vous choisissez avec le ressenti pour un ou deux moniteurs, la plaque supérieure s'enfonce avec le poids total, la largeur des trois moniteurs déborde de la plaque, ou seul le moniteur central n'a pas la bonne hauteur. La base est de peser d'abord le poids et les dimensions des pieds de vos trois moniteurs, et de les comparer aux indications du produit. La base du support se réfère à Vérification avant l'introduction d'un support de moniteur, la façon de penser aux supports larges à Vérification avant l'introduction d'un support de moniteur pour moniteur large, et le cas d'aligner avec des bras à Vérification avant l'introduction d'une utilisation double de bras de moniteur.

@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-lamp-clamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La lampe de bureau à pince, contrairement au type à socle qui occupe de la surface sur le bureau, se fixe en pinçant le bord du plateau. Par conséquent, commencer la vérification avant l'achat par « ma bureau peut-il accueillir la fixation » plutôt que « la lumière est-elle claire » réduit les échecs. Le choix de la lampe de bureau dans son ensemble se réfère à [Vérification avant l'introduction d'une lampe de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-light-checklist/), le remplacement de l'ampoule à [Choix d'ampoule pour lampe de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-lamp-bulb-checklist/), et l'éclairage autour de l'écran à Vérification avant l'installation d'une barre lumineuse pour moniteur.

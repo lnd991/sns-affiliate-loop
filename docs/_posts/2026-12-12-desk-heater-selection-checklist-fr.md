@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-heater-selection-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-618.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2593%25E4%25B8%258A%25E3%2583%2592%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20heate&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lors du travail en télétravail en hiver, si les pieds ou les mains ont froid, la concentration est interrompue. Un chauffage de bureau, même petit, est un appareil électroménager qui consomme beaucoup d'électricité, donc vérifier l'alimentation et l'emplacement autour du bureau avant l'achat réduit les problèmes tels que « il n'y a pas assez de prises » ou « il n'y a pas de place pour le placer ». L'environnement autour du bureau se réfère également à [Vérification avant le choix d'un ventilateur de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-fan-selection-checklist/) et [Vérification avant l'introduction d'une lampe de bureau](/sns-affiliate-loop/fr/2026/12/11/desk-light-checklist/), et la réflexion sur l'alimentation à [Alimentation électrique et prises pour le télétravail](/sns-affiliate-loop/fr/2026/12/09/iteration-083-home-office-power/).

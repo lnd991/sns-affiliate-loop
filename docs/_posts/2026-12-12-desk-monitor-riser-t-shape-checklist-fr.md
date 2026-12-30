@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1138.svg
 translation_key: desk-monitor-riser-t-shape-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FT%25E5%25AD%2597%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Le support de moniteur en forme de T a un pilier ou des pieds au centre, et la plaque supérieure s'étend vers la gauche et la droite. Comme il n'y a pas de support aux extrémités gauche et droite, si vous rapprochez le moniteur ou des petits objets vers les bords, la plaque supérieure a tendance à s'enfoncer, et le pilier central peut réduire la place pour le clavier. Acheter sans mesurer les dimensions conduit à des problèmes tels que le débordement, la déflexion, ou le fait que les objets à placer ne rentrent pas. Notez d'abord sur papier la largeur et la profondeur de la plaque supérieure, les dimensions des pieds ou de la base du moniteur, et le poids des objets à placer. La base du support pour écran se réfère à Vérification avant l'introduction d'un support de moniteur, la mesure des supports larges à Vérification avant l'introduction d'un support de moniteur large, et la vue d'ensemble du choix du support à Vérification avant l'introduction d'un support de moniteur.

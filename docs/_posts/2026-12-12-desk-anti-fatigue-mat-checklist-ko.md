@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-633.svg
 translation_key: desk-anti-fatigue-mat-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%2596%25B2%25E5%258A%25B4%25E8%25BB%25BD%25E6%25B8%259B%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 서 있는 작업이나 장시간 데스크 작업으로 발 아래가 신경 쓰일 때, 데스크 아래에 쿠션이 있는 매트를 까는 경우가 있습니다. 다만, 너무 두꺼운 매트는 책상과의 높이 균형을 깨고, 미끄러운 것은 작업 중에 밀려버립니다. 사기 전에, 자신의 작업 자세와 발 아래의 환경을 적어 두세요. 서 있는 작업을 계속하는 요령은 스탠딩 데스크 습관 시작 방법의 도입 전 확인을, 책상 작업면은 데스크 매트 도입 전 확인을, 발 지지대는 풋레스트 선택 방법의 도입 전 확인을 참고하세요.

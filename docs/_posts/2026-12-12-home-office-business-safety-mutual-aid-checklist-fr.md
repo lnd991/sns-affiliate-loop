@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-675.svg
 translation_key: home-office-business-safety-mutual-aid-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E4%BB%A3%E7%90%86%E4%BF%9D%E9%99%BA&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'aide mutuelle de sécurité commerciale est un système d'assurance mutuelle pour les travailleurs indépendants et les freelances, couvrant les accidents, les maladies et les responsabilités liées à l'activité professionnelle. Sans couverture appropriée, un accident ou une maladie peut entraîner une perte de revenus importante.

@@ -9,8 +9,8 @@ permalink: /ko/2026/12/12/chair-armrest-pad-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-637.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AF%25E3%2582%25A9%25E3%2583%25AD%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2591%25E3%2583%2583%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=chair%20armr&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 의자에 앉아 일을 할 때, 팔걸이가 딱딱해 팔이 아프거나, 팔이 땀으로 미끄러지는 경우가 있습니다. 그럴 때는 팔걸이 패드(팔걸이용 쿠션)를 고려하지만, 치수나 고정 방법이 맞지 않으면 차라리 팔 위치가 불안정해집니다. 구매 전에 자신의 의자 팔걸이를 재어 확인해 둡니다. 의자 자체의 선택 방법은 재택 근무 의자도 참고하고, 허리 부담은 의자 럼버 서포트 도입 전 확인도 참고하며, 손목 부담은 키보드용 팔걸이 도입 전 확인도 참고하세요.

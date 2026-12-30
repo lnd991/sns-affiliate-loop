@@ -9,8 +9,8 @@ permalink: /de/2026/12/12/desk-lamp-arm-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-550.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25BC%25E3%2583%2589%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Schreibtischlampen-Arm unterscheidet sich vom Sockel-Typ dadurch, dass er mit einer Klemme an der Tischkante festgeklammert wird, daher müssen Sie vorab die Tischplattenstärke und -tiefe messen. Nachdem Sie die Aufstellposition festgelegt haben, vergewissern Sie sich, wie weit der Arm den Arbeitsplatz, den Bildschirm und Dokumente ausleuchten kann, wenn Sie ihn bewegen. Zur allgemeinen Tischbeleuchtung lesen Sie die Checkliste vor der Anschaffung von Schreibtischlampen, zur Beleuchtung um den Bildschirm die Checkliste vor der Anschaffung von Monitorleisten, zur Beleuchtung von Regalen die Checkliste vor der Anschaffung von Regalunterleuchten.

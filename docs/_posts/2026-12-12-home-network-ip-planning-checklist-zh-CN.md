@@ -4,7 +4,7 @@ title: "家庭网络IP规划选购前确认"
 description: "在进行家庭网络IP规划之前，核对IP地址段、DHCP范围、静态IP设备、子网掩码、网关地址、IP记录保存这6点的步骤。"
 category: network
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-793.svg"
 translation_key: home-network-ip-planning-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

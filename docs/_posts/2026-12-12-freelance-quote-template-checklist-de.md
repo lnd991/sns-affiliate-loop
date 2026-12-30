@@ -9,8 +9,8 @@ translation_key: freelance-quote-template-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-quote-template-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Eine Kostenvoranschlagsvorlage endet nicht mit der Auswahl einer Schablone; Sie müssen zuerst prüfen, ob die Punkte und Schreibweisen zu Ihrer eigenen Arbeit passen. Besonders die Darstellung der Mehrwertsteuer und die Art des Rabatts stehen in direktem Zusammenhang mit dem Ablesen des Gesamtbetrags; gleichen Sie vor der ersten Nutzung einmal die Berechnung ab. Für die Grundlagen der aufzuschreibenden Punkte ist die Checkliste vor der Einführung eines Kostenvoranschlags hilfreich, für die Behandlung der Steuer die Rechnung und das Rechnungswesen, und für die erneute Lektüre der Bedingungen die Checkliste vor der Aufbewahrung von Verträgen.

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1382.svg
 translation_key: desk-monitor-riser-cable-tray-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20tray%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Colocar uma bandeja de cabos embaixo do suporte de monitor permite agrupar protetores contra surtos, adaptadores AC e cabos sobrando, usando amplamente a superfície da mesa. No entanto, apenas "a bandeja coube" não é suficiente. A bandeja tem cabos entrando e saindo, o adaptador aquece e o peso do monitor recai sobre o suporte. Antes de comprar, meça o monitor, a bandeja e as dimensões e o peso da mesa, e compare com as indicações do produto para reduzir o retrabalho após a chegada. A escolha do suporte confira [Confira antes de comprar um suporte de monitor]() para o tipo que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() para a bandeja individual confira [Confira antes de comprar uma bandeja de cabos para monitor]() e para organização de fiação confira [Confira antes de comprar um kit de gerenciamento de cabos]() também são úteis.

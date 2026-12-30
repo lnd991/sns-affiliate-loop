@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1018.svg
 translation_key: desk-drawer-liner-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 서랍의 바닥에 까는 라이너는, 소품의 미끄러짐이나 바닥의 상처, 닫을 때의 소리를 부드럽게 하는 손쉬운 수납용품입니다. 다만, 두께나 소재가 맞지 않으면 서랍이 닫히기 어려워지거나, 열었을 때의 냄새가 내용물에 옮겨갑니다. 칸막이의 도입은 서랍용 칸막이 트레이의 도입 전 확인을, 서랍 전체의 정리는 서랍 정리 트레이의 도입 전 확인을, 데스크 위의 정리는 데스크 정리 트레이의 도입 전 확인을 참고하세요.

@@ -9,8 +9,8 @@ translation_key: tax-return-checklist
 lang: fr
 permalink: /fr/2026/12/11/tax-return-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=tax%20return&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Dans la préparation de la déclaration de revenus, se contenter de rassembler les documents au fur et à mesure des souvenirs laisse facilement des omissions et des doublons. Il est plus aisé d'avancer en rassemblant d'abord une année complète de documents, en les confrontant aux enregistrements de revenus et de charges, puis en décidant d'un lieu de conservation groupé. Pour l'organisation des reçus, consultez la [vérification avant achat d'un classeur de reçus](/sns-affiliate-loop/fr/2026/12/11/receipt-file-checklist/) ; pour le traitement des factures, [factures et système invoice](/sns-affiliate-loop/fr/2026/12/09/iteration-071-invoice-practice/).

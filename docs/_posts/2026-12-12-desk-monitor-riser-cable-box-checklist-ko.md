@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50144-desk-monitor-riser-cable-box-checklist.svg
 translation_key: desk-monitor-riser-cable-box-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 받침대 아래는 전원 타프나 AC 어댑터, 남은 케이블을 모아두기에 적합한 공간입니다. 다만 "박스가 들어갔다"는 것만으로는 충분하지 않습니다. 뚜껑이 열리지 않거나, 플러그가 천판에 닿거나, 어댑터의 열이 고이거나 하는 일은 배송 후에 눈치채기 쉽습니다. 구매 전에, 박스와 내용물, 모니터의 무게, 책상의 치수를 재어, 상품 표시와 대조해 둡니다. 받침대의 기본은 모니터 받침대 도입 전 확인, 화면을 지지하는 타입은 모니터 스탠드 도입 전 확인, 아래의 배선은 모니터용 케이블 트레이 도입 전 확인, 박스 단독은 데스크 배선 박스 도입 전 확인도 참고하세요.

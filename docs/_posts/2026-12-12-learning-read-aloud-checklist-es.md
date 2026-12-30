@@ -9,8 +9,8 @@ translation_key: learning-read-aloud-checklist
 lang: es
 permalink: /es/2026/12/12/learning-read-aloud-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9B%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20r&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La lectura en voz alta es una forma de leer en voz alta para confirmar la pronunciación de las palabras y las divisiones de las oraciones que se pasan por alto al leer en silencio. Si comienzas sin un propósito, el objetivo se convierte en leer rápido y no sabes qué corregir. Para la práctica similar, consulta las verificaciones previas para comenzar el shadowing en inglés; y para usar la grabación en el aprendizaje, las verificaciones previas para aprender con notas de audio.

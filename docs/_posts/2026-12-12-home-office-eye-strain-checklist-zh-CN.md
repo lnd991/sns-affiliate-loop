@@ -4,7 +4,7 @@ title: "居家办公眼睛疲劳选购前确认"
 description: "在预防居家办公眼睛疲劳之前，核对显示器距离、显示器高度、蓝光、休息间隔、照明、眼科检查这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-464.svg"
 translation_key: home-office-eye-strain-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

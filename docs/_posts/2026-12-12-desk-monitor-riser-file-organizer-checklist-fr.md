@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-file-organizer-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9004.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25AC%25E3%2583%258A%25E3%2582%25A4%25E3%2582%25B6%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer un organisateur de fichiers sous le support de moniteur vous permet de rassembler les documents à portée de main tout en relevant l'écran. Cependant, si vous décidez simplement de « si cela rentre », vous devrez soulever le support à chaque sortie et entrée, ou le support peut basculer sous le poids des documents. Avant l'achat, mesurez réellement les documents à ranger et l'organisateur, et confrontez-les avec les spécifications du support. Les bases du support lui-même se réfèrent à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), l'organisation des documents à Vérification avant l'introduction d'un bac à documents, et le choix des dossiers à [Vérification avant l'introduction d'un porte-documents de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-file-holder-checklist/).

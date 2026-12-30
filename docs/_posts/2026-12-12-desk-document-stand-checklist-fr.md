@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-document-stand-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-707.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque vous saisissez des informations sur l'ordinateur tout en regardant des documents papier, si vous laissez les documents à plat, votre regard descend et votre cou a tendance à s'avancer. Un porte-documents est un outil qui place les documents debout et les rapproche de votre regard, mais si l'angle ou la taille ne convient pas, les caractères peuvent être difficiles à lire ou le bureau peut devenir plutôt étroit. Avant l'achat, notez la taille et le nombre de documents que vous utilisez fréquemment, ainsi que l'emplacement où vous souhaitez les placer. Pour l'organisation des documents, consultez [Vérification avant l'introduction d'un porte-documents de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-file-holder-checklist/), pour la manière de placer des livres debout [Vérification avant l'introduction d'un porte-livre](/sns-affiliate-loop/fr/2026/12/12/desk-bookstand-checklist/), et pour l'organisation du bureau y compris les petits objets [Vérification avant l'introduction d'un organisateur de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-organizer-checklist/).

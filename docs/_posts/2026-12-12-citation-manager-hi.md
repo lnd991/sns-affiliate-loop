@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-932.svg
 translation_key: citation-manager
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=citation%20manager&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 रिपोर्ट में, दावों की संख्या के बराबर स्रोत बढ़ते हैं। लिखना समाप्त करने के बाद संदर्भ साहित्य फिर से इकट्ठा करेंगे तो, कौन-सा दावा किस सामग्री पर आधारित है समझ नहीं आता। पढ़ने के समय रिकॉर्ड करें, और उद्धृत करते समय मूल सामग्री में वापस लौट सकने वाली स्थिति बना रखना आधार है।

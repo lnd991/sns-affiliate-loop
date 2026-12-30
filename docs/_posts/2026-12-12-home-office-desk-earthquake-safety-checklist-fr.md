@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-676.svg
 translation_key: home-office-desk-earthquake-safety-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%9B%A3%E5%8A%9B%E5%AE%A4%E6%8A%80%E5%88%A9&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La sécurité sismique du bureau à domicile permet de protéger les occupants et les équipements en cas de séisme. Sans mesures appropriées, les meubles peuvent basculer, les vitres peuvent se briser et les issues de secours peuvent être bloquées.

@@ -9,8 +9,8 @@ permalink: /en/2026/12/23/retro-used-goods-selling/
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60868.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=retro%20used%20goods%20selling&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 With used goods, success comes down to sourcing and judging condition. This article organizes the basics to grasp when starting from home.

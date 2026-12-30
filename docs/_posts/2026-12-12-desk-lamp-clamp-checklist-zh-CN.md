@@ -7,13 +7,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
 translation_key: desk-lamp-clamp-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-lamp-clamp-checklist/
 ---
 
-夹板式办公桌灯与放置台座的类型不同，不占用桌面面积，而是夹在桌面边缘固定。因此，购买前的确认应从“自己的桌子能否安装”开始，而不是“光线是否明亮”，这样失败较少。办公桌灯整体的选择方法可参考[办公桌灯选购前确认]；灯泡更换可参考[办公桌灯灯泡选择](/zh-cn/2026/12/12/desk-lamp-bulb-checklist/)；屏幕周围照明可参考[显示器灯条安装前确认]。
+夹板式办公桌灯与放置台座的类型不同，不占用桌面面积，而是夹在桌面边缘固定。因此，购买前的确认应从“自己的桌子能否安装”开始，而不是“光线是否明亮”，这样失败较少。办公桌灯整体的选择方法可参考[办公桌灯选购前确认]；灯泡更换可参考[办公桌灯灯泡选择](/sns-affiliate-loop/zh-cn/2026/12/12/desk-lamp-bulb-checklist/)；屏幕周围照明可参考[显示器灯条安装前确认]。
 
 ## 购买前的确认项目
 

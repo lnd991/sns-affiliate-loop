@@ -9,8 +9,8 @@ translation_key: freelance-expense-allocation-checklist
 lang: es
 permalink: /es/2026/12/12/freelance-expense-allocation-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La asignación de gastos para autónomos es el proceso de clasificar y asignar los gastos relacionados con el trabajo independiente para la declaración de impuestos y la gestión financiera. Antes de realizarla, es importante confirmar el propósito, los tipos de gastos y el método de asignación.

@@ -9,8 +9,8 @@ translation_key: desk-monitor-riser-document-tray-checklist
 lang: es
 permalink: /es/2026/12/12/desk-monitor-riser-document-tray-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 El espacio debajo del elevador de monitor es un lugar adecuado para colocar una bandeja de documentos. Mientras subes la pantalla, puedes agrupar el correo y las facturas pendientes de procesamiento a mano. Sin embargo, si no consideras el grosor de los documentos y el espacio para los dedos al sacarlos, ocurre que no cabe, que es difícil de sacar o que la bandeja se tambalea. Antes de comprar, mide el tamaño del bandeja, los documentos, el monitor y la mesa, y coteja con la descripción del producto. Para elegir el elevador, consulta las verificaciones previas para un elevador de monitor; para la bandeja en sí, las verificaciones previas para una bandeja de documentos; y para el cableado de abajo, las verificaciones previas para una bandeja de cables de monitor.

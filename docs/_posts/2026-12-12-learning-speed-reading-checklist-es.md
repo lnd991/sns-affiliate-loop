@@ -9,8 +9,8 @@ translation_key: learning-speed-reading-checklist
 lang: es
 permalink: /es/2026/12/12/learning-speed-reading-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=learning%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La lectura rápida no es solo aumentar la velocidad de seguir el texto con la vista; hay que pensar en ella junto con cuánto del contenido leído queda en la memoria. Si comienzas a practicar con un propósito ambiguo, es fácil terminar en un estado donde «parece que leí rápido» pero no puedes explicar el contenido. El marco de aprendizaje está organizado en las verificaciones previas para comenzar el método Pomodoro; la forma de conservar el contenido leído, en las verificaciones previas para tomar notas en el aprendizaje en línea; y los descansos frecuentes son esenciales para mantener la concentración.

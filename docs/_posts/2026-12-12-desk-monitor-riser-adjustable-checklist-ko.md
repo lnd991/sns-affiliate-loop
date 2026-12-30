@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1078.svg
 translation_key: desk-monitor-riser-adjustable-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 높이 조절 모니터 받침대는 화면 위치를 자신의 자세에 맞추기 쉬운 반면, 조절 범위나 내하중이 맞지 않으면 사고 나면 사용하기 어려워집니다. 먼저 자신의 시선 높이와 책상 치수를 재고, 화면 높이 조절의 선택 방법은 모니터 높이 조절의 확인 포인트, 받침대 선택의 기본은 모니터 스탠드 도입 전 확인도 참고하세요. 서랍 있는 받침대와 고민하는 경우 모니터 받침대 서랍 도입 전 확인도 함께 읽으면 용도의 차이를 정리할 수 있습니다.

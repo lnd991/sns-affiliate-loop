@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-691.svg
 translation_key: desk-waste-bin-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%259F%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20waste&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer une poubelle à côté du bureau permet de jeter les déchets de papier et d'emballage sur place, ce qui rend le dessus du bureau moins encombré. Cependant, si la capacité ou le mode de couvercle ne convient pas, elle peut rapidement déborder, ou l'ouverture et la fermeture peuvent devenir fastidieuses. Pour le dessus du bureau, consultez Vérification avant l'introduction d'un plateau d'organisation de bureau, pour le rangement, Vérification avant l'introduction d'une étagère de bureau, et pour la surface de travail, Vérification avant l'introduction d'un tapis de bureau.

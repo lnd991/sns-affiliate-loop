@@ -9,8 +9,8 @@ translation_key: freelance-payment-terms-checklist
 lang: de
 permalink: /de/2026/12/12/freelance-payment-terms-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn die Arbeitsleistung und die Zahlung nicht zusammenhängen, treten Verzögerungen bei der Zahlung oder Betragsabweichungen auf. Bestätigen Sie bei drei Gelegenheiten: Vertragsschluss, Ablieferung und Zahlungseingang.

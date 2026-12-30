@@ -4,11 +4,11 @@ title: "自由职业者通讯选购前确认"
 description: "在发送自由职业者通讯之前，核对发送目的、发送对象、内容结构、发送频率、退订处理、效果衡量这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-887.svg"
 translation_key: freelance-newsletter-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/freelance-newsletter-checklist/
 ---

@@ -7,13 +7,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9001.svg
 translation_key: desk-monitor-riser-note-holder-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-monitor-riser-note-holder-checklist/
 ---
 
-将备忘录支架放置于显示器支架下方后，可以将电话备忘或ToDo立在画面附近，让桌面变得整洁。不过，支架下方较暗、容易积热，可能会出现备忘录难以阅读、支架碰到而倾斜等情况。购买前先测量备忘录、显示器、桌子尺寸，并与商品标示进行核对。[显示器支架](/zh-cn/2026/12/12/desk-monitor-riser-stand-mount-checklist/)、[便利贴支架]的选购前确认也可参考。
+将备忘录支架放置于显示器支架下方后，可以将电话备忘或ToDo立在画面附近，让桌面变得整洁。不过，支架下方较暗、容易积热，可能会出现备忘录难以阅读、支架碰到而倾斜等情况。购买前先测量备忘录、显示器、桌子尺寸，并与商品标示进行核对。[显示器支架](/sns-affiliate-loop/zh-cn/2026/12/12/desk-monitor-riser-stand-mount-checklist/)、[便利贴支架]的选购前确认也可参考。
 
 ## 购买前的确认项目
 

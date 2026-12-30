@@ -9,8 +9,8 @@ permalink: /en/2026/12/23/craft-pricing-hours-materials/
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60862.svg
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=craft%20pricing%20hours%20materials&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Sell at "whatever feels right, say 1,000 yen," and the more you make, the more you can lose. <u>Deciding prices by calculation, not by feeling</u> is the trick to keeping it going for a long time.

@@ -9,8 +9,8 @@ translation_key: desk-drawer-lock-checklist
 lang: es
 permalink: /es/2026/12/12/desk-drawer-lock-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20drawe&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Al trabajar desde casa, a veces se deja el asiento con documentos, objetos pequeños o medios externos guardados en el cajón. Una cerradura para cajón es una herramienta para proteger dicho almacenamiento de forma sencilla. Sin embargo, si después de comprar se nota «la tabla es demasiado delgada para fijar», «la llave no gira» o «el cajón no cierra», el manejo después de abrir un agujero es complicado. Primero se decide el cajón a instalar, se miden las dimensiones y la estructura, y luego se elige.

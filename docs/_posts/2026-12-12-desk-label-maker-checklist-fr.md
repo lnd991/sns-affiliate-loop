@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-label-maker-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-719.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20label&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Coller des étiquettes sur les tiroirs de bureau, les dossiers, les câbles et le rangement des petits objets permet de réduire le temps de recherche et de ne plus se perdre sur l'endroit où remettre les objets rangés. Une étiqueteuse est un outil qui imprime des caractères sur un ruban et le colle, mais il arrive souvent d'acheter et de se retrouver avec « pas de ruban de la largeur souhaitée », « ne se connecte pas au smartphone ou au PC », ou « la batterie se vide rapidement ». Avant l'achat, notez sur quoi vous allez coller, pour réduire les erreurs de choix.

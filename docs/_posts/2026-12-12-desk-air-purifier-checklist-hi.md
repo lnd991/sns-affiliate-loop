@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-687.svg
 translation_key: desk-air-purifier-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A9%25BA%25E6%25B0%2597%25E6%25B8%2585%25E6%25B5%2584%25E6%25A9%259F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20air%20p&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 काम के दौरान धूल या गंध ध्यान आए तो, डेस्क के लिए एयर प्यूरीफ़ायर पर विचार करना चाहने लगते हैं। लेकिन छोटे उत्पाद में लागू पैमाना या चालन की आवाज़ का लेबल समझना कठिन होता है, और रखने की जगह तय किए बिना ख़रीदेंगे तो डेस्क पर तंग होने लगता है। ख़रीदने से पहले, अपने कमरे का आकार और डेस्क के आकार, बिजली की स्थिति जाँच रखेंगे तो, आने के बाद की असंगति कम कर सकते हैं। डेस्क के आसपास हवा का उपाय "डेस्क फ़ैन अपनाने से पहले की जाँच" देखें, सर्दी की हीटिंग "डेस्क हीटर अपनाने से पहले की जाँच", और डेस्क पर की व्यवस्था "डेस्क संगठन ट्रे अपनाने से पहले की जाँच" भी साथ देखें।

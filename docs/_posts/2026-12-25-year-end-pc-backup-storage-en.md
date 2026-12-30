@@ -9,8 +9,8 @@ permalink: /en/2026/12/25/year-end-pc-backup-storage/
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60873.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
-affiliate_advertiser: "UGREEN NAS"
+affiliate_link: "https://www.amazon.co.jp/s?k=year%20end%20pc%20backup%20storage&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Before the year-end and New Year holidays, checking your PC's backup status and free storage space reduces the risk if a failure or data loss happens after the holidays. In remote work, working files tend to pile up on the PC, so recovery takes time if backups are not in place. This article organizes the steps for checking backups and tidying up storage. IPA's "10 Major Information Security Threats" lists data encryption and loss from ransomware among the most representative threats, which shows how important regular backups are.

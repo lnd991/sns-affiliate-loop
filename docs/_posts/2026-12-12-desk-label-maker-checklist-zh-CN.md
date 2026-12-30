@@ -7,15 +7,15 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-719.svg
 translation_key: desk-label-maker-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25BF%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20label&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-label-maker-checklist/
 ---
 
 在抽屉、文件夹、电缆和小物件收纳上贴标签，可以减少查找时间，也让收纳好的物品更容易找到放回的位置。标签机是在胶带上打印文字后贴上的工具，但购买后常出现“没有想要宽度的胶带”“无法连接手机或电脑”“电池很快耗尽”等情况。购买前先列出要贴在什么上面，可以减少选错的可能。
 
-首先，把想贴标签的物品放到桌上，数出贴的位置和文字长度。整理办公桌小物件可参考[桌面整理托盘选购前确认]；分类文件可参考[办公桌文件夹选购前确认](/zh-cn/2026/12/12/desk-file-holder-checklist/)；在收据或费用文件上贴标签可参考[自由职业者收据管理选购前确认]。
+首先，把想贴标签的物品放到桌上，数出贴的位置和文字长度。整理办公桌小物件可参考[桌面整理托盘选购前确认]；分类文件可参考[办公桌文件夹选购前确认](/sns-affiliate-loop/zh-cn/2026/12/12/desk-file-holder-checklist/)；在收据或费用文件上贴标签可参考[自由职业者收据管理选购前确认]。
 
 ## 购买前的确认项目
 
@@ -38,7 +38,7 @@ permalink: /zh-cn/2026/12/12/desk-label-maker-checklist/
 
 收到后，先用附带的胶带试打印，确认以下几点。文字是否清晰可读、余白和裁切位置是否好用、贴在表面上是否不易脱落，这3点。贴之前先擦掉贴面的灰尘和油脂，就不易脱落。弧形或粗糙表面比平面更容易翘起，所以剪短后贴上，压住边缘。电池式的情况下准备备用电池，长期不使用时取出电池。胶带避免阳光直射保管，按宽度分开放，下次使用时不会迷惑。
 
-还可参考以下相关文章：[标签机选购前确认——确认打印对象和胶带]、[办公桌用空气质量监测器选购前确认]、[办公桌用胶带分配器选购前确认]、[办公桌用遮挡面板选购前确认]、[办公桌用覆膜机选购前确认——适用尺寸、薄膜厚度、预热时间、连续使用、完成度、价格](/zh-cn/2026/12/12/desk-laminator-checklist/)。
+还可参考以下相关文章：[标签机选购前确认——确认打印对象和胶带]、[办公桌用空气质量监测器选购前确认]、[办公桌用胶带分配器选购前确认]、[办公桌用遮挡面板选购前确认]、[办公桌用覆膜机选购前确认——适用尺寸、薄膜厚度、预热时间、连续使用、完成度、价格](/sns-affiliate-loop/zh-cn/2026/12/12/desk-laminator-checklist/)。
 
 ## 小结
 

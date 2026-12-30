@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-679.svg
 translation_key: desk-plant-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A4%258D%25E6%259C%25A8%25E9%2589%25A2%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20plant&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer une plante d'intérieur sur le bureau crée un endroit pour reposer les yeux entre les travaux et change l'impression de la pièce. Le support de plante est un outil pour élever la hauteur en faisant flotter le pot, mais si vous choisissez uniquement par l'apparence en pensant au poids du pot et à l'eau d'arrosage, il devient facilement instable sur le bureau. Avant l'introduction, vérifiez numériquement la combinaison du pot que vous voulez placer et du support.

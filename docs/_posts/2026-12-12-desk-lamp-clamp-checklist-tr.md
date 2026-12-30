@@ -9,8 +9,8 @@ permalink: /tr/2026/12/12/desk-lamp-clamp-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-669.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20lamp&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Klemeli masa üstü ışığı, tabanını koyan türe göre farklı olarak masa üstü alanı kaplamaz ancak masa üstü kenarını sıkarak sabitler. Bu nedenle, satın alınmadan önce "ışık mı parlak" yerine "kendi masamıza monte edilebilir mi" ile başlamak daha az hata yapılır. Işığın genel seçimi Masa Üstü Işığının Kullanıma Öncesi Kontrolü (デスクライトの導入前確認), ampul değişimi Masa Üstü Işığı Ampul Seçimi (デスクライトの電球選び), ekran etrafındaki ışık için Monitör Işığı Çubuğunun Yerleştirilmesinin Öncesi Kontrolü (モニターライトバーの設置前確認) ile ilgili diğer makaleler de faydalı olabilir.

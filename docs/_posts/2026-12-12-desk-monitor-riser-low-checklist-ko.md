@@ -9,8 +9,8 @@ image: /assets/img/post-1158.svg
 translation_key: desk-monitor-riser-low-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-low-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 로우 타입 모니터 대는, 천판에서의 높이가 낮고, 화면을 조금만 올리고 싶을 때나, 아래에 키보드를 수납하고 싶을 때 쓰는 대입니다. 낮은 만큼 무게중심이 안정하기 쉬운 반면, 아래의 공간이 제한되므로, 두고 싶은 것의 높이를 먼저 재지 않으면, 사둔 후에 들어가지 않게 됩니다. 화면을 올리는 생각은 모니터 대의 도입 전 확인을, 평평한 판의 대는 플랫형 모니터 대의 도입 전 확인을, 화면을 지탱하는 대의 선택 방법은 모니터 스탠드의 도입 전 확인을 참고하세요.

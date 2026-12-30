@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-842.svg
 translation_key: content-license-checklist
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
-affiliate_advertiser: "イメージマート"
+affiliate_link: "https://www.amazon.co.jp/s?k=content%20license%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Imagens e textos são fáceis de obter a partir dos resultados de busca e páginas de distribuição. No entanto, "ser visto" e "poder ser baixado" são diferentes de "poder ser usado em seus materiais ou site". Antes de usar, abra os termos de uso e a licença da fonte de distribuição e confirme as condições de uso, processamento e créditos para reduzir correções e desculpas após a publicação. Ao usar materiais em vídeos ou miniaturas, confira [Confirmação antes de criar miniatura de vídeo]() e, em trabalhos que recebem materiais de parceiros comerciais, confira [Confirmação prévia a contrato para freelancer](/sns-affiliate-loop/2026/12/12/client-contract-checklist/) também são úteis.

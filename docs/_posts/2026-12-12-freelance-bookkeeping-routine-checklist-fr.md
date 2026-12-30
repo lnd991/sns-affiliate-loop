@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-937.svg
 translation_key: freelance-bookkeeping-routine-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La raison pour laquelle la comptabilité ne dure pas tient plus souvent à « ce qui n'a pas été décidé » qu'à la motivation. Où mettre les reçus, quand faire quoi, quoi regarder en cas d'hésitation sur le compte. Décider de ces points à l'avance réduit le temps d'arrêt à chaque fois. Pour le traitement des pièces justificatives, consultez Vérification avant l'introduction de la gestion des reçus freelance, pour le jugement du compte, Vérification avant l'introduction de la classification des comptes de dépenses freelance, et pour la conservation des données, Vérification avant l'introduction du stockage électronique (loi sur la conservation des livres et documents électroniques).

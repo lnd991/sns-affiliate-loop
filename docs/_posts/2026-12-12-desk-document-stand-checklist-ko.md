@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-707.svg
 translation_key: desk-document-stand-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20docum&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 종이 자료를 보면서 컴퓨터로 입력할 때, 서류를 평평하게 놓아두면, 시선이 내려가서 목이 앞으로 나오기 쉽습니다. 서류 스탠드는, 자료를 세워서 시선에 가깝게 하는 도구이지만, 각도나 크기가 맞지 않으면, 글자가 읽기 어렵거나, 책상 위가 오히려 좁아집니다. 사기 전에, 자주 쓰는 서류의 크기와 매수, 두고 싶은 장소를 적어둡니다. 서류의 정리는 서류 폴더 도입 전 확인을, 책의 세우는 방법 참고에는 북 스탠드 도입 전 확인을, 소품을 포함한 책상의 정리는 데스크 정리 트레이 도입 전 확인을 참고하세요.

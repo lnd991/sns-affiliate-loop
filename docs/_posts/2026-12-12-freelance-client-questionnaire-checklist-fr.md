@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-803.svg
 translation_key: freelance-client-questionnaire-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=freelance&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 L'entretien initial est l'occasion de saisir la vue d'ensemble du projet d'un coup. Cependant, si vous alignez simplement les questions dans l'ordre où elles vous viennent à l'esprit, l'interlocuteur sera embarrassé, et vous devrez lui redemander la même chose plus tard. Avant de créer la fiche, décider quoi demander, dans quel ordre, et comment conserver les réponses permet de réduire le nombre d'échanges.

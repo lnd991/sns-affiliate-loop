@@ -9,8 +9,8 @@ image: /assets/img/post-1389.svg
 translation_key: desk-monitor-riser-headset-hook-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-headset-hook-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 모니터 대 아래는, 헤드셋의 두는 곳으로 눈에 들어가기 쉬운 장소입니다. 다만, 후크가 붙었을 뿐으로는 사용하기 어려울 수 있습니다. 헤드셋에는 마이크의 붐이나 두께 있는 이어컵이 있고, 걸어 둔 채로 충전 케이블을 연결하면, 뗄 때마다 당겨지기 쉽습니다. 사기 전에, 헤드셋과 후크, 대 아래의 공간, 모니터와 책상의 치수를 재어, 상품 표시와 대조해 두세요. 대의 선택 방법은 모니터 대의 도입 전 확인을, 화면을 지탱하는 타입은 모니터 스탠드의 도입 전 확인을, 천판의 후크는 데스크 헤드폰 행거의 도입 전 확인을, 헤드셋의 선택 방법은 헤드셋 선택 방법의 도입 전 확인을 참고하세요.

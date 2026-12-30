@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50126-desk-monitor-riser-organizer-checklist.svg
 translation_key: desk-monitor-riser-organizer-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B0%258F%25E7%2589%25A9%25E5%2585%25A5%25E3%2582%258C%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20organizer%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: pt-BR
 permalink: /pt-br/2026/12/12/desk-monitor-riser-organizer-checklist/
 ---

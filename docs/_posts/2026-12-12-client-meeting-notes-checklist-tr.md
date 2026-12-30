@@ -7,8 +7,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
 translation_key: client-meeting-notes-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20mee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 permalink: /tr/2026/12/12/client-meeting-notes-checklist/
 lang: tr
 ---

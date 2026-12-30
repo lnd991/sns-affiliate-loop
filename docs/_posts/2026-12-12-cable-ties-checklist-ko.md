@@ -9,8 +9,8 @@ permalink: /ko/2026/12/12/cable-ties-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-486.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=cable%20ties&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 책상 뒤나 모니터 뒤에서 케이블이 엉키면, 교체하거나 청소할 때마다 푸는 수고가 듭니다. 결속 밴드는 저렴하고 간편하지만, 너무 조이면 케이블을 상하게 할 수 있으므로, 묶을 개수와 두께를 먼저 살펴 봅니다. 케이블 정리는 케이블 홀더 도입 전 확인도 참고하고, 전원 주변 확인은 전원 탭 도입 전 확인도 참고하세요.

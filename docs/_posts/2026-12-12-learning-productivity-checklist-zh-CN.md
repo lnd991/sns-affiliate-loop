@@ -4,7 +4,7 @@ title: "生产力学习开始前的确认事项"
 description: "开始生产力学习之前，按目标的确定、任务的拆分、时间的分配、工具的选择、集中力的维持、记录的确认步骤进行整理。"
 category: learn
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-066.svg"
 translation_key: learning-productivity-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%94%9F%E7%94%A2%E5%8A%9B&tag=loopbg-22"

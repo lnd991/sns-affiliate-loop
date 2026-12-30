@@ -9,8 +9,8 @@ translation_key: footrest-selection-checklist
 lang: de
 permalink: /de/2026/12/12/footrest-selection-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=footrest%20s&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn die Füße bei der Schreibtischarbeit nicht den Boden erreichen oder die Füße baumeln oder umgekehrt die Knie gequetscht werden, erwägt man eine Fußstütze. Allerdings kann eine unpassende Höhe oder ein unpassender Winkel wiederum die Lendenwirbelsäule oder die Beine belasten. Passen Sie zuerst die Höhe der Stuhl und die Sitzposition an, und überdenken Sie bei Bedarf auch die Schreibtischumgebung. Auch die Wahl des Stuhls (Checkliste für den Homeoffice-Stuhl), die Schreibtischumgebung (Checkliste vor der Anschaffung einer Schreibtischunterlage) und die Höhe der Hände (Checkliste vor der Anschaffung einer Tastatur-Palmstütze) können hilfreich sein.

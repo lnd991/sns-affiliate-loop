@@ -9,8 +9,8 @@ image: /assets/img/post-1330.svg
 translation_key: desk-monitor-riser-portable-dual-checklist
 permalink: /ko/2026/12/12/desk-monitor-riser-portable-dual-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 휴대용 2대 모니터 대는, 2대의 모니터를 휴대 가능한 형태로 두기 위한 대입니다. 접었을 때의 크기가 가방에 들어가고, 무게가 가벼운지, 2대의 모니터 무게에 내하중이 충분한지, 설치면이 2대의 모니터 다리에 맞는지 확인하는 것이 중요합니다. 구매 전에, 2대의 모니터와 대의 치수와 무게를 재어, 상품의 표시와 대조해 두면, 배송 후의 재작업을 줄일 수 있습니다. 화면을 지탱하는 대의 기본은 모니터 스탠드의 도입 전 확인을, 휴대용 대의 선택 방법은 휴대용 모니터 대 확인을, 설치면의 배치는 모니터 자리 확인을 참고하세요.

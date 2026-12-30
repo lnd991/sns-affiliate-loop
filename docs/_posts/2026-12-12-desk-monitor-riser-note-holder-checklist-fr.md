@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-note-holder-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9001.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%259B%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer un porte-mémos sous le support de moniteur permet de placer verticalement les mémos téléphoniques et les tâches à faire à proximité de l'écran, rendant le bureau bien rangé. Cependant, sous le support, il fait sombre et la chaleur s'accumule facilement, donc les mémos peuvent être difficiles à lire ou le porte-mémos peut heurter et pencher. Avant l'achat, mesurez les dimensions du mémo, du moniteur et du bureau, et confrontez-les avec l'indication du produit. [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/) et [Vérification avant l'introduction d'un support de notes adhésives](/sns-affiliate-loop/fr/2026/12/12/desk-sticky-note-holder-checklist/) sont également des références.

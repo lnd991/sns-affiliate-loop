@@ -4,11 +4,11 @@ title: "居家办公iDeCo加入选购前确认"
 description: "在开始iDeCo（个人型确定拠出年金）之前，核对加入资格、缴费金额、运营产品、税务优惠、领取时机、办理场所这6点的步骤。"
 category: business
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-852.svg"
 translation_key: home-office-ideco-start-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/home-office-ideco-start-checklist/
 ---

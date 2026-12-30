@@ -7,13 +7,13 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1062.svg
 translation_key: desk-monitor-riser-leather-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 lang: zh-CN
 permalink: /zh-cn/2026/12/12/desk-monitor-riser-leather-checklist/
 ---
 
-仿皮显示器支架表面与布料或木材不同，光滑顺滑，容易擦拭灰尘，这是其特点。不过，合成皮革或聚氨酯等材质因产品而异，角的缝合线或背面处理也各不相同，如果只看外观选择，可能会在放置后的稳定性和保养便利性上犹豫。画面高度调整可参考[显示器支架选购前确认]；木制支架可参考[木制显示器支架选购前确认]；带抽屉的支架可参考[带抽屉的显示器支架选购前确认](/zh-cn/2026/12/12/desk-monitor-riser-drawer-checklist/)。
+仿皮显示器支架表面与布料或木材不同，光滑顺滑，容易擦拭灰尘，这是其特点。不过，合成皮革或聚氨酯等材质因产品而异，角的缝合线或背面处理也各不相同，如果只看外观选择，可能会在放置后的稳定性和保养便利性上犹豫。画面高度调整可参考[显示器支架选购前确认]；木制支架可参考[木制显示器支架选购前确认]；带抽屉的支架可参考[带抽屉的显示器支架选购前确认](/sns-affiliate-loop/zh-cn/2026/12/12/desk-monitor-riser-drawer-checklist/)。
 
 ## 购买前的确认项目
 

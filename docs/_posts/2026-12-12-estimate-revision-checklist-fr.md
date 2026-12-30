@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-614.svg
 translation_key: estimate-revision-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=estimate%20r&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un devis ne se termine pas une fois envoyé. Le montant et le délai peuvent changer en raison d'ajouts au champ d'application ou de modifications de matériaux. Si vous envoyez seulement le nouveau montant, le destinataire doit comparer lui-même « quoi a changé et pourquoi ». Pour les éléments de base avant le devis, consultez Vérification avant l'introduction du devis, pour le choix du format, Vérification avant l'introduction du modèle de devis freelance, et pour la confirmation des conditions, Vérification avant l'introduction de la checklist avant contrat.

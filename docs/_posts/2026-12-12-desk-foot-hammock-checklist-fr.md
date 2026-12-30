@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-foot-hammock-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-530.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2583%2588%25E3%2583%258F%25E3%2583%25B3%25E3%2583%25A2%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20foot&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Un hamac de pied qui permet de poser les pieds tout en restant assis est une option lorsque la position pour poser les pieds au sol ne convient pas. Cependant, comme de nombreux types sont fixés sous le plateau avec une sangle ou des pièces métalliques, vous devez vérifier avant l'achat s'il est utilisable avec votre propre bureau et chaise. Pour organiser l'emplacement des pieds d'abord, consultez [Vérification avant l'introduction d'un repose-pieds](/sns-affiliate-loop/fr/2026/12/11/footrest-checklist/), pour la saison où le froid vous préoccupe [Vérification avant l'introduction d'un chauffe-pieds](/sns-affiliate-loop/fr/2026/12/11/foot-warmer-checklist/), et pour l'installation sous le plateau en général Vérification avant l'introduction d'un support sous le bureau.

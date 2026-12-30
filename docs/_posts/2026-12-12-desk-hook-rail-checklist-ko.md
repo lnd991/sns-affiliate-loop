@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-535.svg
 translation_key: desk-hook-rail-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20hook&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 데스크 후크 레일은, 여러 개의 후크가 달린 막대를 데스크에 설치하여, 가방이나 헤드폰, 케이블 등을 함께 거는 아이템입니다. 단독 후크와 달리, 거는 곳을 선택할 수 있고, 여러 물건을 나란히 걸 수 있지만, 레일의 길이나 설치 방법이 데스크에 맞지 않으면, 배송 후 사용하기 어려워집니다. 1개만 거는 경우에는 [데스크 후크 도입 전 확인](데스크 후크 도입 전 확인), 천판의 뒤에 고정하는 경우에는 책상 아래 마운트 도입 전 확인, 케이블을 모으는 경우에는 [케이블 홀더 도입 전 확인](/sns-affiliate-loop/ko/2026/12/11/cable-holder-checklist/)도 함께 읽으면 판단하기 쉬워집니다.

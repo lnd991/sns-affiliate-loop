@@ -4,7 +4,7 @@ title: "居家办公暴雨避难选购前确认"
 description: "在暴雨发生前，核对灾害风险、避难场所、避难路径、应急物资、通信手段、检查周期这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-928.svg"
 translation_key: home-office-heavy-rain-evacuation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

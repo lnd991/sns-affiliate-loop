@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-683.svg
 translation_key: client-meeting-notes-checklist
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=client%20mee&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 बैठक का नोट, बात की सामग्री जैसी है वैसी ही लिखकर छोड़ने वाली नहीं, बाद में "क्या तय हुआ, कौन क्या कब तक करेगा" जाँच सकने वाला रिकॉर्ड है। ढाँचा तय किए बिना शुरू करेंगे तो, तय हुए और ले जाने वाले विषय उसी मद में मिल जाते हैं, और अगले संपर्क में उसी जाँच दोहरानी पड़ती है। नोट भेजने का लेखन "व्यावसायिक ईमेल टेम्पलेट अपनाने से पहले की जाँच" देखें, शर्तों की ओर की व्यवस्था "अनुबंध से पहले की चेकलिस्ट", और कोटेशन का बदलाव निकले वाली बार का संक्षेप करने का तरीका "कोटेशन संशोधित करके दोबारा भेजने से पहले की चेकलिस्ट" भी देखें।

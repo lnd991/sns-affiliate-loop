@@ -9,8 +9,8 @@ permalink: /fr/2026/12/12/desk-monitor-riser-cable-cover-checklist/
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50032-desk-monitor-riser-cable-cover-checklist.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E3%2582%25AB%25E3%2583%2590%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Placer un couvre-câble sous le support de moniteur permet de cacher les câbles pendants et de ne plus les gêner pour les pieds ou le nettoyage. Cependant, le couvre-câble ne suffit pas simplement à « rentrer sous le support ». De nombreux câbles sont passés par l'extrémité, les connecteurs sont plus épais que le corps du câble, et les adaptateurs secteur chauffent. Avant l'achat, mesurez les dimensions des câbles à regrouper, du couvre-câble, du support et du bureau, afin de réduire le besoin de les repasser après la livraison. Le choix du support se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/fr/2026/12/11/monitor-riser-checklist/), pour le type qui soutient l'écran à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), pour le type qui regrouperait seulement à [Vérification avant l'introduction d'un manchon de câble](/sns-affiliate-loop/fr/2026/12/12/cable-sleeve-checklist/), et pour le plateau à [Vérification avant l'introduction d'un plateau de câble pour moniteur](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/).

@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1178.svg
 translation_key: desk-monitor-riser-dock-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2583%2589%25E3%2583%2583%25E3%2582%25AF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20dock%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 O suporte de monitor com dock é um produto que combina a função de uma estação de docking na base onde o monitor é colocado. Embora permita organizar os cabos na superfície da mesa, se o número de terminais ou a capacidade de alimentação não forem suficientes para o seu PC e periféricos, será necessário adicionar adaptadores depois. A ideia básica para elevar a tela confira [Confira antes de comprar um suporte para monitor]() para a escolha individual do dock confira [Confira antes de escolher uma estação de docking]() e para o tipo que coloca notebook confira [Confira antes de comprar um suporte de notebook integrado a hub]() também são úteis.

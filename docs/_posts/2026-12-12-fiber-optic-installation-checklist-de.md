@@ -9,8 +9,8 @@ translation_key: fiber-optic-installation-checklist
 lang: de
 permalink: /de/2026/12/12/fiber-optic-installation-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate_link: "https://www.amazon.co.jp/s?k=fiber%20opti&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Ein Glasfaseranschluss ist nicht „sofort nutzbar nach der Bestellung“; er wird erst stabil, wenn Wohnung, Leitung, Installationstermin, Routereinstellung und Kündigung der alten Leitung zusammenkommen. Prüfen Sie getrennt vor und nach der Installation.

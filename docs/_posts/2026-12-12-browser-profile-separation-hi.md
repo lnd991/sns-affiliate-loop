@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-841.svg
 translation_key: browser-profile-separation
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://www.amazon.co.jp/s?k=browser%20profile%20separation&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 घर से किया गया काम और निजी उपयोग एक ही ब्राउज़र में करने पर, लॉगिन आपस में मिल जाना या एक्सटेंशन, सिंक का मिल जाना होता है। प्रोफ़ाइल अलग करने से, बुकमार्क, इतिहास, पासवर्ड को उद्देश्य के अनुसार रख सकते हैं।

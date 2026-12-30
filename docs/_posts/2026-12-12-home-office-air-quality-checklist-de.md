@@ -9,8 +9,8 @@ translation_key: home-office-air-quality-checklist
 lang: de
 permalink: /de/2026/12/12/home-office-air-quality-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258A%25A0%25E6%25B9%25BF%25E5%2599%25A8%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=home%20offic&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Wenn Sie lange Zeit zu Hause verbringen, beeinflussen abgestandene Luft, Trockenheit und Staub nach und nach die Konzentration bei der Arbeit. Wenn Sie vor dem Kauf von Luftqualitätsgeräten zuerst entscheiden, „ob Sie lüften, die Luftfeuchtigkeit regeln oder Staub reduzieren möchten“, verringern Sie unnötige Käufe. Bei der Senkung der Luftfeuchtigkeit ist die Checkliste vor der Einführung eines Luftentfeuchters hilfreich, bei Trockenheit die Checkliste vor der Einführung eines Tischbefeuchters und bei Staubschutz die Checkliste vor der Einführung eines kompakten Luftreinigers.

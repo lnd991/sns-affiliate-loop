@@ -9,8 +9,8 @@ translation_key: desk-under-desk-drawer-checklist
 lang: de
 permalink: /de/2026/12/12/desk-under-desk-drawer-checklist/
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E4%25B8%258B%2520%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20under&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Eine Schreibtischunterbau-Schublade ist eine Methode, Stifte, Notizbücher und kleine Geräte unter der Tischplatte zu verstauen und die Arbeitsfläche frei zu halten. Wenn Sie erst nach der Montage feststellen, „dass die Schublade gegen die Tischplatte stößt“ oder „dass die Platte unter dem Gewicht durchbiegt“, müssen Sie die Position ändern oder Löcher reparieren. Schreiben Sie deshalb vor der Montage auf, wo Sie sie platzieren möchten und was hinein soll. Zum Thema Montage unter dem Schreibtisch finden Sie auch unsere Checkliste zur Anschaffung einer Unterbau-Mounting-Platte, zur Aufbewahrung auf der Tischplatte die Checkliste zur Anschaffung eines Schreibtisch-Ordnungstabletts und zur Regalauswahl die Checkliste zur Anschaffung eines Schreibtischregals.

@@ -4,7 +4,7 @@ title: "居家办公腰部护理选购前确认"
 description: "在预防居家办公腰部疼痛之前，核对椅子高度、显示器位置、键盘位置、起身伸展、腰垫、运动习惯这6点的步骤。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
-image: /assets/img/post-000.svg
+image: "/assets/img/post-731.svg"
 translation_key: home-office-lower-back-care-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%83%E3%82%AF%E3%83%84%E3%83%83%E3%82%AF%E3%83%AB&tag=loopbg-22"

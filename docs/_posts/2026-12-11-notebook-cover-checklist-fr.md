@@ -9,8 +9,8 @@ translation_key: notebook-cover-checklist
 lang: fr
 permalink: /fr/2026/12/11/notebook-cover-checklist/
 affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate_link: "https://www.amazon.co.jp/s?k=notebook%20c&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Lorsque l'on transporte plusieurs carnets ensemble, la couverture et les pages intérieures s'abîment facilement dans le sac. Le confort d'insertion et de retrait d'une couverture de carnet dépend de la compatibilité entre le nombre de carnets à ranger et le type de fermeture. Pour le choix du carnet lui-même, consultez la [vérification avant achat d'un carnet](/sns-affiliate-loop/fr/2026/12/11/notebook-checklist/) ; pour les astuces de transport, la [vérification avant achat d'une sacoche d'ordinateur portable](/sns-affiliate-loop/fr/2026/12/11/laptop-bag-checklist/).

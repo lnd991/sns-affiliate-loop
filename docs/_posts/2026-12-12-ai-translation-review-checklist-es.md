@@ -9,8 +9,8 @@ translation_key: ai-translation-review-checklist
 lang: es
 permalink: /es/2026/12/12/ai-translation-review-checklist/
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate_link: "https://www.amazon.co.jp/s?k=ai%20transla&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 La traducción con IA puede crear borradores de documentos y correos electrónicos en poco tiempo, pero quedan omisiones de significado, variaciones de términos y expresiones antinaturales. Para documentos enviados a clientes o textos publicados, decidir de antemano el orden de verificación antes de usarlo reduce los descuidos. La elección de herramientas también se puede consultar en Cómo elegir herramientas de escritura con IA, y el manejo de información confidencial en Lista de verificación para usar el chat de IA de forma segura.

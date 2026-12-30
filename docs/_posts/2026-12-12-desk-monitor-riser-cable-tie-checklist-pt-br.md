@@ -9,8 +9,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-9043.svg
 translation_key: desk-monitor-riser-cable-tie-checklist
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monitor%20riser%20cable%20tie%20checklist%20pt%20br&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 Passar cabos embaixo do suporte de monitor permite esconder cabos de energia e cabos de vídeo da superfície da mesa. A abraçadeira de cabo é barata e prende firmemente, mas, uma vez apertada, não pode ser afrouxada a menos que seja cortada, e apertar demais pode danificar os cabos. No espaço estreito embaixo do suporte, é importante verificar com antecedência as dimensões da abraçadeira, a abertura do suporte e o número a serem agrupados para reduzir o retrabalho após a chegada. A escolha do suporte confira [Confira antes de comprar um suporte de monitor]() para o tipo que sustenta a tela confira [Confira antes de comprar um suporte para monitor]() para a abraçadeira individual confira [Confira antes de comprar uma abraçadeira de cabo]() e para organização de fiação confira [Confira antes de comprar um kit de gerenciamento de cabos]() também são úteis.
