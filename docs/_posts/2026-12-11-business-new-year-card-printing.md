@@ -7,8 +7,8 @@ translation_key: business-new-year-card-printing
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-147.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+E80T0Y+2UOY+BZO4H"
-affiliate_advertiser: "Rakpo"
+affiliate_link: "https://yahoo.jp/PXTYqV"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 仕事の年賀状は、年末の忙しい時期にまとめて準備することになります。印刷を外注する場合、データの間違いや納期の見落としがそのまま届け先への印象に影響します。ここでは、外注する前に宛名・文面・枚数・納期を確認する手順を整理します。

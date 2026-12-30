@@ -7,8 +7,8 @@ translation_key: iteration-103-home-office-drawer-organization
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-103.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 デスクの上を広く保つには、引き出しの使い方が影響します。何でもしまい込むと必要なものが見つからず、逆に収納を増やしすぎると、かえって探す時間が長くなります。ここでは、引き出しを整理する手順と、維持するためのルールを整理します。

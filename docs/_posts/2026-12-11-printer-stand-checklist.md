@@ -7,8 +7,8 @@ translation_key: printer-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-267.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://yahoo.jp/PXTYqV"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 プリンターを置く場所を確保する場合、プリンタースタンドの導入を検討することがあります。選ぶ前に、置くプリンターの大きさと置き場所を確認しておくことが大切です。不要な書類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)、書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。

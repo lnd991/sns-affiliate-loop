@@ -7,8 +7,8 @@ translation_key: bookend-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-235.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 本棚やデスク上で本を並べ直すとき、ブックエンドの導入を検討することがあります。選ぶ前に、置く本の大きさと置き場所を確認しておくことが大切です。あわせて、[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。

@@ -7,8 +7,8 @@ translation_key: wireless-keyboard-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-262.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07PJW2X2F/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://yahoo.jp/rgv2rw"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 キーボードのケーブルを取り回さない場合、ワイヤレスキーボードの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。置き方の調整は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)、キーボードの保護は[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)も参考にしてください。

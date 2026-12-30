@@ -7,8 +7,8 @@ translation_key: scanner-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-215.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://yahoo.jp/PXTYqV"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 書類を電子データとして扱う場合、スキャナーの導入を検討することがあります。選ぶ前に、接続方法と置き場所の確認をしておくことが大切です。扱うデータの保存については[PCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、接続まわりの機器については[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。

@@ -7,8 +7,8 @@ translation_key: book-stand-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-196.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0H3JNFMFZ/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 書籍や資料を開いて作業する場合、ブックスタンドの導入を検討することがあります。選ぶ前に、置く資料の大きさとデスク上の置き場所を確認しておくことが大切です。画面まわりの置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、学習の進め方は[在宅ワークと副業の学習習慣](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。

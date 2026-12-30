@@ -7,8 +7,8 @@ date: 2026-12-11 00:00:00 +0900
 translation_key: bookshelf-checklist
 image: /assets/img/post-283.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/dp/B0DR2636HS/?tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://yahoo.jp/RWtvHG"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 本をまとめて置く場合、本棚の導入を検討することがあります。選ぶ前に、置く本の範囲と置き場所を確認しておくことが大切です。本を立てる道具は[ブックエンドの導入前確認](/sns-affiliate-loop/2026/12/11/bookend-checklist/)、書類を立てる収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。

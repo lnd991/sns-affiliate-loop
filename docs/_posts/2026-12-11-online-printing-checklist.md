@@ -7,8 +7,8 @@ translation_key: online-printing-checklist
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-180.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5C+DOZOY+4JZ2+5ZMCH"
-affiliate_advertiser: "いろぷり"
+affiliate_link: "https://yahoo.jp/PXTYqV"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 チラシなどの印刷物を発注する場合、ネット印刷を利用することがあります。注文する前に、原稿データの準備と仕上がりの確認方法を決めておくことが大切です。年賀状の印刷は[仕事向け年賀状印刷の確認手順](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/)、名刺の発注は[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)も参考にしてください。
