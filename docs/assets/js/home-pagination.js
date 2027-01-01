@@ -39,7 +39,7 @@
     var img = item.image
       ? '<img class="thumb" src="' + esc(item.image) + '" alt="" loading="lazy" width="720" height="405">'
       : '';
-    var minutes = item.minutes || Math.max(1, Math.round((item.content || item.excerpt || '').length / 500));
+    var minutes = item.minutes || Math.floor((item.content || item.excerpt || '').length / 500) + 1;
     return '<li class="post-card category-' + esc(item.category) + '">' +
       '<a href="' + esc(item.url) + '">' + img +
       '<div class="body"><span class="card-cat">' + esc(item.category_label) + '</span>' +

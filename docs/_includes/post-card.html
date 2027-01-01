@@ -1,7 +1,7 @@
 {% assign card_post = include.post %}
 {% assign card_ui = include.ui | default: site.data.ui[card_post.lang] | default: site.data.ui.ja %}
 {% assign card_topic = card_post.category | default: site.data.editorial.default_category %}
-{% assign card_minutes = card_post.minutes | default: 1 %}
+{% assign card_reading_chars = 500 %}{% for loc in site.data.locales %}{% if loc.code == card_post.lang and loc.reading_chars_per_minute %}{% assign card_reading_chars = loc.reading_chars_per_minute %}{% endif %}{% endfor %}{% assign card_minutes = card_post.content | strip_html | size | divided_by: card_reading_chars | plus: 1 %}
 {% assign card_topic_label = card_topic %}
 {% for card_category in site.data.editorial.categories %}
   {% if card_category.key == card_topic %}{% assign card_topic_label = card_category.label %}{% break %}{% endif %}
