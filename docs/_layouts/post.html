@@ -167,7 +167,10 @@
       {% endfor %}
       <div class="meta">
         <span class="category-label">{{ category_label }}</span>
+        {% if page_lang == "ja" %}<span class="meta-author">著者: Loop Blog編集部</span><span class="meta-divider" aria-hidden="true">·</span><span>公開日:</span>{% endif %}
         <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+        {% assign meta_updated = page.last_modified_at | default: page.updated %}
+        {% if page_lang == "ja" and meta_updated and meta_updated != page.date %}<span class="meta-divider" aria-hidden="true">·</span><span>更新日: <time datetime="{{ meta_updated | date_to_xmlschema }}">{{ meta_updated | date: "%Y-%m-%d" }}</time></span>{% endif %}
         <span class="meta-divider" aria-hidden="true">·</span>
         <span class="meta-reading">{{ minutes }} {{ ui.reading_suffix }}</span>
       </div>
@@ -194,7 +197,7 @@
         {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad = true %}{% endunless %}
       {% endif %}
       {% if has_ad %}
-      <p class="ad-promo">{{ ui.ad_promotion | default: ui.ad_details }}</p>
+      <p class="ad-promo">{{ ui.ad_promotion | default: ui.ad_details }} <span class="cta-pr">(PR)</span></p>
       {% endif %}
 
       {% if page.description %}
