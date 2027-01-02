@@ -6,9 +6,7 @@ category: business
 translation_key: small-business-ai-support
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60848.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 AIを使いたい中小企業は多いのに、何から始めればよいかを決められる人が少ないのが現状です。<u>業務整理から運用までを在宅で支援できます</u>。

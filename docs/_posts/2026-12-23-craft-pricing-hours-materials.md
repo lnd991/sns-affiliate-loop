@@ -6,9 +6,7 @@ category: business
 translation_key: craft-pricing-hours-materials
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60862.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 「なんとなく1,000円」で売ると、作るほど損をすることがあります。<u>価格は感情ではなく計算で決める</u>のが長く続けるコツです。

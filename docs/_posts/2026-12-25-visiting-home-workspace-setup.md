@@ -73,5 +73,4 @@ A. マイクをミュートにし、発言時だけオンにするなど、会�
 
 ## 参考資料
 
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-25)
 - IPA「情報セキュリティ10大脅威」: [ページ](https://www.ipa.go.jp/security/vuln/10threats.html) (確認日: 2026-12-25)

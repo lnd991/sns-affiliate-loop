@@ -6,9 +6,7 @@ category: business
 translation_key: six-month-emergency-fund
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60846.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅ワークは案件の波があります。<u>生活費の数か月分があると、焦って安い仕事を受ける必要がなくなります</u>。

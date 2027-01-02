@@ -37,3 +37,4 @@ User-agent: Bytespider
 Disallow: /
 
 Sitemap: https://lnd991.github.io/sns-affiliate-loop/sitemap.xml
+Sitemap: https://lnd991.github.io/sns-affiliate-loop/sitemap-ja.xml

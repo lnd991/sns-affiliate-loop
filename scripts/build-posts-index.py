@@ -56,6 +56,9 @@ for f in files:
     with open(f, encoding='utf-8') as fh:
         text = fh.read()
     head = text[:3000]
+    # published: false の記事は索引・hreflang対象から外す（2027-01-02 剪定対応）
+    if re.search(r'^published:\s*false\s*$', head, re.M):
+        continue
     tk = re.search(r'^translation_key: (.+)$', head, re.M)
     lang = re.search(r'^lang: (.+)$', head, re.M)
     pm = re.search(r'^permalink: (.+)$', head, re.M)

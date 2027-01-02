@@ -6,9 +6,7 @@ category: business
 translation_key: selling-handwriting
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60869.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 手書き文字は、名前書き・カード・メニューなど小さな需要が各地にあります。うまく回すコツは「字のうまさ」より、<u>依頼の受け方と納品形式を最初に決めること</u>です。

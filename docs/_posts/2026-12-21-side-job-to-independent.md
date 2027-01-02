@@ -6,9 +6,7 @@ category: business
 translation_key: side-job-to-independent
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60844.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 独立は勢いより、準備で決まります。辞める前に確認したい5項目をまとめます。

@@ -74,4 +74,3 @@ A. メモアプリやノートに「日付・学んだこと・次に試すこ�
 ## 参考資料
 
 - 総務省「テレワーク関連ページ」: [ページ](https://www.soumu.go.jp/main_sosiki/joho_tsusin/telework/) (確認日: 2026-12-25)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-25)

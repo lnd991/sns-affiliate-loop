@@ -6,9 +6,7 @@ category: business
 translation_key: january-contracts-subscriptions-review
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60887.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 1月は、在宅ワークで使っている請求・契約・サブスクリプションを見直す良い時期です。継続課金のサービスが増えすぎると、使っていないのに費用がかかり続けることがあります。ここでは、継続課金の棚卸し手順と、解約や請求で困ったときの相談先を整理します。国税庁の記帳・帳簿等保存に関する案内や独立行政法人国民生活センターの情報を参考に、公式情報で確認すべき点を促す形にしています。

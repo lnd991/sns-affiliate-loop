@@ -6,9 +6,7 @@ category: business
 translation_key: new-year-three-days-review
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60877.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 年末年始の三が日に、在宅ワークの1年を軽く振り返る時間を1時間だけ設けると、来年の働き方のヒントが見つかります。本格的な年次棚卸し（既存の「年末に事業の棚卸し」記事とは別枠）は書類の集計や契約の見直しまで含みますが、ここでは「三が日に1時間でできる簡易版」として、収入・作業時間・顧客メモの3点に絞って振り返る手順を整理します。国税庁の記帳・帳簿等保存に関する案内では、収入と経費の記録を整理して保存することが重要とされており、簡易版の振り返りもその第一歩として活用できます。

@@ -69,5 +69,4 @@ A. 短期間だけ必要な機器や、高価で購入を躊躇している機�
 
 ## 参考資料
 
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-25)
 - IPA「情報セキュリティ10大脅威」: [ページ](https://www.ipa.go.jp/security/vuln/10threats.html) (確認日: 2026-12-25)

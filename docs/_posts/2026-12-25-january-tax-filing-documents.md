@@ -6,9 +6,7 @@ category: business
 translation_key: january-tax-filing-documents
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60885.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 1月は確定申告の準備を始める時期です。1年の収入と経費を整理し、申告に必要な書類を回収する手順を整理します。ここでは「1月に集める書類」に絞り、申告期限や控除額などの具体的な数値は断定せず、国税庁の公式情報で確認するよう促します。既存の「確定申告の準備チェックリスト」記事とは別に、1月の回収手続きに特化した内容です。

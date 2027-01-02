@@ -6,9 +6,7 @@ category: network
 translation_key: year-end-network-power-security-check
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60874.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%ABWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 年末年始は在宅ワークを休む人が多く、自宅のネットワーク機器やPCが長時間不在になる期間です。回線や電源のトラブル、セキュリティ上の問題を事前に点検しておくと、休暇明けに作業がスムーズに再開できます。ここでは、年末年始前に確認しておきたい回線・電源・セキュリティの点検リストを整理します。IPAの情報セキュリティ10大脅威では、ソフトウェアの脆弱性を突いた攻撃などが代表的な脅威として挙げられており、更新の重要性を示しています。

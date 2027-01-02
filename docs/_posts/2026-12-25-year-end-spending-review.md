@@ -6,9 +6,7 @@ category: market
 translation_key: year-end-spending-review
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60888.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 年末年始は支出が増えやすい時期です。在宅ワークにかかわる費用を含め、1年の支出を振り返って来年の家計に活かします。ここでは、支出を「通信費・交際費・在宅ワーク費」の3つに分類して振り返る手順を整理します。総務省統計局の家計調査などの統計は「入口として確認する」程度に留め、数値は引用しません。国税庁の各種費用（必要経費）に関する情報では、経費の区分を公式情報で確認するよう促しています。

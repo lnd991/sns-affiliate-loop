@@ -6,9 +6,7 @@ category: learn
 translation_key: year-end-fatigue-reset
 date: 2026-12-25 00:00:00 +0900
 image: /assets/img/post-60882.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 年末年始の休暇中に、在宅ワークでたまった疲れを少しでもリセットしたいものです。ここでは、睡眠・運動・目の休め方の3つの観点から、一般的な習慣としてのリセット方法を整理します。医学的な効果効能を断定するものではなく、体調が優れない場合は医療機関に相談することを前提としています。厚生労働省の労働安全衛生に関する情報やテレワークガイドラインでは、働く人の健康管理と休息が推奨されており、リセットの考え方の参考にできます。

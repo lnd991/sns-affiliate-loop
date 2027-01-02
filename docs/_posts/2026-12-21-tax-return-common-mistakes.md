@@ -6,9 +6,7 @@ category: business
 translation_key: tax-return-common-mistakes
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60851.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 確定申告は1年に1回なので、毎回初心者に戻りがちです。よくある失敗を先に知っておくと安全です。
