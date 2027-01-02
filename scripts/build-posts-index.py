@@ -1,4 +1,5 @@
 import glob, re, json, os
+from bisect import bisect_right
 
 # リポジトリルートからの相対パスで動作（GitHub Actions でも同じ）
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -122,28 +123,40 @@ for lang, items in by_lang.items():
     items.sort(key=lambda x: (x[0], x[1]), reverse=True)
     out_by_lang[lang] = [it[2] for it in items]
 
-# by_url: prev（older）/ next（newer）を precompute
+# by_url: prev（older）/ next（newer）/ related を precompute
 for lang, lst in out_by_lang.items():
+    # カテゴリ別の位置リスト（関連記事の同カテゴリ優先を二分探索で引く）
+    cat_positions = {}
+    for idx, e in enumerate(lst):
+        cat_positions.setdefault(e.get('category', ''), []).append(idx)
+    n = len(lst)
     for i, e in enumerate(lst):
-        nav = {'lang': lang}
+        nav = {'lang': lang, 'title': e.get('title', ''), 'image': e.get('image', '')}
         if i + 1 < len(lst):
             nav['prev_url'] = lst[i+1]['url']
             nav['prev_title'] = lst[i+1].get('title', '')
         if i - 1 >= 0:
             nav['next_url'] = lst[i-1]['url']
             nav['next_title'] = lst[i-1].get('title', '')
+        # 関連記事3件: 自分以降→先頭へ回転した順で同カテゴリ優先、不足分は他カテゴリ。
+        # 旧レイアウトの言語内全件走査 O(n^2) をここで O(log n) に置き換える。
+        positions = cat_positions.get(e.get('category', ''), [])
+        start = bisect_right(positions, i)
+        same_idx = (positions[start:] + positions[:start])[:3]
+        related = [lst[j] for j in same_idx]
+        if len(related) < 3 and n > 1:
+            chosen = set(same_idx) | {i}
+            k = 1
+            while len(related) < 3 and k < n:
+                j = (i + k) % n
+                if j not in chosen:
+                    related.append(lst[j])
+                k += 1
+        if related:
+            nav['related'] = [r['url'] for r in related]
         by_url[e['url']] = nav
 
-# 言語別の軽量サマリ（トップページの残ページ用 JSON）。本文・絵文字なし。
-slim = {}
-for lang, lst in out_by_lang.items():
-    slim[lang] = [
-        {'u': e['url'], 't': e.get('title', ''), 'c': e.get('category', ''),
-         'd': e.get('date', ''), 'i': e.get('image', ''), 'm': e.get('minutes', 1)}
-        for e in lst
-    ]
-
-out = {'by_key': by_key, 'by_lang': out_by_lang, 'by_url': by_url, 'slim': slim}
+out = {'by_key': by_key, 'by_lang': out_by_lang, 'by_url': by_url}
 out_path = os.path.join(ROOT, 'docs', '_data', 'posts_index.json')
 with open(out_path, 'w', encoding='utf-8') as fh:
     json.dump(out, fh, ensure_ascii=False, separators=(',', ':'))

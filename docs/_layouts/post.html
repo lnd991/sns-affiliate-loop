@@ -336,7 +336,6 @@
 
       {% comment %}Same-language prev/next from precomputed posts_index.by_url (O(1) lookup).{% endcomment %}
       {% assign nav = site.data.posts_index.by_url[page.url] %}
-      {% assign lang_posts = site.data.posts_index.by_lang[page_lang] %}
       {% assign cur_idx = -1 %}
       {% if nav %}
       <nav class="post-nav" aria-label="{{ ui.prev_article }} / {{ ui.next_article }}">
@@ -365,25 +364,15 @@
       <button id="print-page" type="button">{{ ui.print }}</button>
     </nav>
 
-    {% comment %}Rotate from the current post so every article is surfaced by its neighbours instead of always showing the first 3 of the language.{% endcomment %}
-    {% assign cur_idx = -1 %}
-    {% for p in lang_posts %}{% if p.url == page.url %}{% assign cur_idx = forloop.index0 %}{% break %}{% endif %}{% endfor %}
-    {% if cur_idx < 0 %}{% assign rot_idx = 0 %}{% else %}{% assign rot_idx = cur_idx %}{% endif %}
-    {% assign rot_start = rot_idx | plus: 1 %}
-    {% assign after_count = lang_posts.size | minus: rot_start %}
-    {% assign after_posts = lang_posts | slice: rot_start, after_count %}
-    {% assign before_posts = lang_posts | slice: 0, rot_idx %}
-    {% assign others = after_posts | concat: before_posts %}
-    {% assign same_cat = others | where: "category", page.category %}
-    {% assign other_cat = others | where_exp: "p", "p.category != page.category" %}
-    {% assign related = same_cat | concat: other_cat %}
+    {% comment %}Related posts are precomputed in posts_index.by_url (O(1)); see scripts/build-posts-index.py.{% endcomment %}
+    {% assign related = nav.related %}
     {% if related.size > 0 %}
     <nav class="related">
       <h2>{{ ui.related_title }}</h2>
       <ul>
-        {% for p in related limit: 3 %}
+        {% for rel_url in related limit: 3 %}{% assign p = site.data.posts_index.by_url[rel_url] %}{% assign p_url = rel_url %}
         <li class="related-card">
-          <a href="{{ p.url | relative_url }}">
+          <a href="{{ p_url | relative_url }}">
             {% if p.image %}
             <img class="related-thumb" src="{{ p.image | relative_url }}?v=20261211" alt="" loading="lazy" width="320" height="180">
             {% else %}

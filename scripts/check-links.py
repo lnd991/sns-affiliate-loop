@@ -7,7 +7,6 @@ deploy.yml の Build site 直後に実行し、切れリンクがあれば非ゼ
 import os
 import re
 import sys
-from html.parser import HTMLParser
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -24,32 +23,29 @@ SKIP_PREFIXES = (
 )
 
 
-class LinkParser(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.links = []
+# HTMLParser は18kページで遅いため正規表現で抽出する（対象は a[href] と
+# link[rel=alternate|describedby][href] のみ、従来と同じ）。
+_A_RE = re.compile(r'<a\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|' + "'([^']*)'" + r')', re.I)
+_LINK_RE = re.compile(r'<link\b[^>]*>', re.I)
+_HREF_RE = re.compile(r'\bhref\s*=\s*(?:"([^"]*)"|' + "'([^']*)'" + r')', re.I)
+_REL_RE = re.compile(r'\brel\s*=\s*(?:"([^"]*)"|' + "'([^']*)'" + r')', re.I)
 
-    def handle_starttag(self, tag, attrs):
-        if tag == 'a':
-            for k, v in attrs:
-                if k == 'href' and v:
-                    self.links.append(v)
-        elif tag in ('link',):
-            rel = dict(attrs).get('rel', '')
-            if rel in ('alternate', 'describedby'):
-                for k, v in attrs:
-                    if k == 'href' and v:
-                        self.links.append(v)
+
+def _extract(html):
+    links = [a or b for a, b in _A_RE.findall(html)]
+    for tag in _LINK_RE.findall(html):
+        rel_m = _REL_RE.search(tag)
+        rel = (rel_m.group(1) or rel_m.group(2) or '') if rel_m else ''
+        if rel in ('alternate', 'describedby'):
+            href_m = _HREF_RE.search(tag)
+            if href_m:
+                links.append(href_m.group(1) or href_m.group(2) or '')
+    return links
 
 
 def internal_links(html):
-    parser = LinkParser()
-    try:
-        parser.feed(html)
-    except Exception:
-        return []
     out = []
-    for href in parser.links:
+    for href in _extract(html):
         href = href.strip()
         if not href or href.startswith(('#', 'mailto:', 'tel:', 'javascript:', 'http://', 'https://', '//')):
             continue
@@ -64,22 +60,39 @@ def internal_links(html):
     return out
 
 
+_EXISTING = None
+_RESOLVE_CACHE = {}
+
+
+def _existing():
+    global _EXISTING
+    if _EXISTING is None:
+        found = set()
+        for dirpath, _dirnames, filenames in os.walk(SITE):
+            for fn in filenames:
+                found.add(os.path.relpath(os.path.join(dirpath, fn), SITE))
+        _EXISTING = found
+    return _EXISTING
+
+
 def resolve(path):
     """URL パスを実ファイルに解決する。存在すればそのパス、しなければ None。"""
+    if path in _RESOLVE_CACHE:
+        return _RESOLVE_CACHE[path]
+    rel = path.lstrip('/')
     if path.endswith('/'):
-        cands = [os.path.join(SITE, path.lstrip('/'), 'index.html')]
+        cands = [os.path.join(rel, 'index.html')]
     elif path.endswith('.html'):
-        cands = [os.path.join(SITE, path.lstrip('/'))]
+        cands = [rel]
     else:
-        # 拡張子なし（/feed.xml 等は実拡張子あり、/search は無し想定）
-        cands = [os.path.join(SITE, path.lstrip('/'))]
+        cands = [rel]
         if not path.endswith('.xml') and not path.endswith('.txt'):
-            cands.append(os.path.join(SITE, path.lstrip('/') + '.html'))
-            cands.append(os.path.join(SITE, path.lstrip('/'), 'index.html'))
-    for c in cands:
-        if os.path.isfile(c):
-            return c
-    return None
+            cands.append(rel + '.html')
+            cands.append(os.path.join(rel, 'index.html'))
+    existing = _existing()
+    result = next((c for c in cands if c in existing), None)
+    _RESOLVE_CACHE[path] = result
+    return result
 
 
 def main():
