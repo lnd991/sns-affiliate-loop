@@ -7,9 +7,9 @@ permalink: /categories/desk/
 sitemap: true
 pillar_links:
   - title: "在宅ワークの椅子で腰を守る安全策｜座りっぱなし対策の基本"
-    url: "/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/"
+    url: "/2026/12/09/iteration-077-home-office-chair/"
   - title: "マルチモニターの配置と配線｜買う前に決める6項目"
-    url: "/sns-affiliate-loop/2026/12/18/multi-monitor-setup-checklist/"
+    url: "/2026/12/18/multi-monitor-setup-checklist/"
   - title: "モニターアームが傾く・グラつく｜荷重と固定部の見直し"
-    url: "/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/"
+    url: "/2026/12/15/iteration-156-desk-monitor-arm-loose/"
 ---
