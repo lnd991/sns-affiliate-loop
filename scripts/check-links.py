@@ -110,8 +110,7 @@ def main():
         for path in sorted(broken)[:100]:
             print(f'  BROKEN {path}  <- {len(broken[path])} pages, e.g. {broken[path][0]}')
             print(f'::error title=Broken internal link::{path} <- {len(broken[path])} pages, e.g. {broken[path][0]}')
-        print('::warning title=check-links::broken links reported above; deploy not blocked (see annotations)')
-        return 0
+        return 1
     print(f'check-links: OK ({checked} internal links checked)')
     return 0
 
