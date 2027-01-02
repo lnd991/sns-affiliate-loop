@@ -9,6 +9,7 @@ translation_key: home-office-fixed-sum-pension-addon-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 フリーランスや個人事業主は国民年金の第1号被保険者として、定額の保険料を納めています。付加保険料を上乗せすると、将来の老齢基礎年金を増やせます。ただし、免除を受けている期間は納付できず、iDeCoなど他の制度との関係にも注意が必要です。順に確認してください。

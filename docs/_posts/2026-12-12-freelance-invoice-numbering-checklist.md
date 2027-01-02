@@ -9,6 +9,7 @@ translation_key: freelance-invoice-numbering-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 請求書は一度発行すると、あとから番号を付け直すのが難しい書類です。発行してから「番号が重複していた」「再発行分の扱いを決めていなかった」と気づくと、入金の照合や確定申告の準備で余計な手間がかかります。発行前の確認は[フリーランスの請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、受け取る書類の整理は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、番号管理の基本は[請求書番号の管理の導入前確認](/sns-affiliate-loop/2026/12/12/invoice-number-management-checklist/)も参考にしてください。

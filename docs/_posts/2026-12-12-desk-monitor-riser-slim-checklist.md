@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-slim-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 スリム型のモニター台は、天板が薄く、足元が省スペースなのが特徴です。そのぶん、重さを支える構造と接地面が限られるため、見た目だけで選ぶと、ぐらつきやたわみが出ることがあります。買う前に机とモニターを測っておくと、届いてからのやり直しを減らせます。画面を台に載せて高さを上げる方法は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、木製の台は[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)、画面の高さの決め方は[モニターの高さ調整の確認](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)も参考にしてください。

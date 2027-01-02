@@ -9,6 +9,7 @@ translation_key: freelance-client-offboarding-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 取引の終わりは、納品物を送って終わりではありません。最終の成果物、請求の残り、借りたアカウント、次の連絡までを一度に片付けると、後から探し直す手間が減ります。契約時の条件は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、請求前の項目は[請求書発行前チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、やり取りの記録は[取引先との打ち合わせメモ](/sns-affiliate-loop/2026/12/12/client-meeting-notes-checklist/)と照合しながら進めます。

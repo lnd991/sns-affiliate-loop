@@ -9,6 +9,7 @@ translation_key: learning-mind-palace-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 買い物リストや用語の一覧のように、順番のある情報は、頭の中の「場所」に置いてたどる方法（記憶の宮殿・場所法）で思い出しやすくなります。家の中の見慣れた道のりを歩くように、玄関、廊下、机の上といった地点に覚えたい内容を置いていくイメージです。特別な道具は要りませんが、覚える内容があいまいなまま場所だけを決めると、たどれても中身が出てこないことがあります。まずは[記憶術（ニーモニック）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚えたい情報を短い単位に分け、[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)と組み合わせて思い出す日を決めておくと続けやすくなります。覚える前の頭の整理には[ブレインダンプの確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-brain-dump-checklist/)も役立ちます。

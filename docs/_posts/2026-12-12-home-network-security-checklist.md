@@ -9,6 +9,7 @@ translation_key: home-network-security-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワークでは、自宅のネットワークが仕事用の通信経路になります。ルーターを買い替えたり、プロバイダの機器を新しくしたりする前に、安全設定をどうするか決めておくと、設置後の作業が減ります。機器を選ぶ段階では[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)を、置き場所は[Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)を、パスワードの管理は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)をあわせて参考にしてください。

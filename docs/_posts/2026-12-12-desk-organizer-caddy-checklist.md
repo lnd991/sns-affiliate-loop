@@ -9,6 +9,7 @@ translation_key: desk-organizer-caddy-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 デスクの上で文房具、ケーブル、付箋、電卓などが散らばると、探す時間と片付ける手間が増えます。オーガナイザーカディは、取っ手付きの箱や仕切りで小物をまとめ、必要に応じて持ち運べる収納です。しかし大きさや区画が合わないと「入らない」「重くて運べない」「置き場所に困る」となりがちです。購入前に、しまう物と置き場所を書き出しておくと、届いてからの行き違いを減らせます。

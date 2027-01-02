@@ -9,6 +9,7 @@ translation_key: freelance-referral-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 紹介で回ってきた案件は、条件があいまいなまま話が進みやすいものです。最初に依頼内容を文書にし、[業務範囲・報酬・著作権を確認する契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)の項目と照らし合わせます。金額のやり取りの前に、[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)で回答期限を決め、見積書は[フリーランスの見積書テンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)で整えます。お礼の扱いも先に決めておきます。

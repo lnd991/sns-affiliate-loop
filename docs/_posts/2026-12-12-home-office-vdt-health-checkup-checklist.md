@@ -9,6 +9,7 @@ translation_key: home-office-vdt-health-checkup-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E3%2582%25AB%25E3%2583%2583%25E3%2583%2588%25E3%2583%25A1%25E3%2582%25AC%25E3%2583%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワークでも、パソコンやタブレットを長時間使う作業には、健康管理の決まりがあります。厚生労働省の「情報機器作業における労働衛生管理のためのガイドライン」では、事業者が対象者に健康診断を行うことや、作業時間・姿勢・照明などの管理が示されています。ここでは、自分が対象になるか、何を受ければよいかを順に確認します。

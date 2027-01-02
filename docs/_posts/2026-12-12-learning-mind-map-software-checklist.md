@@ -9,6 +9,7 @@ translation_key: learning-mind-map-software-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 マインドマップは、ひとつのテーマから言葉を枝分かれさせて、考えの広がりを1枚の図に残す方法です。無料で試せるソフトが多いため、見た目だけで選ぶと、使い始めてから「ノードが増えると探せない」「別の端末で開けない」「書き出せない」と気づくことがあります。何を記録し、どの端末で使うのかを先に決めておくと、選ぶ基準がぶれません。図の作り方の基本は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、下書きやメモの置き場所は[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: podcast-learning-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 ポッドキャストは、通勤や家事の合間に耳だけで学べるため、始めるまでの手間がほとんどありません。一方で、聞き流すだけでは「聞いた気になる」状態で終わり、後から内容を思い出せないことが多くあります。何を学びたいのか、聞いた後にどうするのかを先に決めておくと、同じ時間でも身につき方が変わります。英語の聞き取りを伸ばしたいなら[英語リスニング習慣の始め方](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/)、学んだ内容を残すコツは[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、学習を続ける計画は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。

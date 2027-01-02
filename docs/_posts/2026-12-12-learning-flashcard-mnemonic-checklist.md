@@ -9,6 +9,7 @@ translation_key: learning-flashcard-mnemonic-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 用語や人名のように意味のつながりが薄い情報は、語呂合わせや情景と結びつけると覚えやすくなります。ただし、記憶術を使ったカードは、語呂が面白いほど中身が抜けやすく、作りっぱなしでは効果が出ません。まずは[記憶術を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で語呂の基本を押さえ、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)の「1枚に1問」と合わせて、カード1枚の役割を決めておきます。復習は[想起練習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)のように、答えを見る前に思い出す時間を取るのが前提です。

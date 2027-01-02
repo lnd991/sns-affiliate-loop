@@ -9,6 +9,7 @@ translation_key: keyboard-pcb-hotswap-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%88%E3%82%B9%E3%83%AF%E3%83%83%E3%83%97%20%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キースイッチをはんだ付けなしで交換できるホットスワップ基板は、スイッチの打鍵感を試しながら自分好みに変えたい人に向いています。ただし、どのスイッチでもそのまま挿せるわけではなく、基板側のソケットとスイッチのピンの組み合わせを確認する必要があります。交換用スイッチの選び方は[キーボードスイッチの選び方の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)で、実際に抜き差しする道具は[スイッチプラーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-puller-checklist/)で押さえてから、基板を選ぶと判断しやすくなります。

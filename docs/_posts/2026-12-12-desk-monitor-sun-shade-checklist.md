@@ -9,6 +9,7 @@ translation_key: desk-monitor-sun-shade-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%83%95%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニター遮光フードは、画面の上と左右を囲んで外からの光を遮る道具です。窓の光や天井の照明が画面に映り込むと、文字が見にくくなるため、反射を減らしたいときに候補になります。ただし、画面の外形に沿って付くものなので、型番と実寸を確かめずに買うと、はみ出したりカメラをふさいだりします。画面を高さ調整する場合は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、画面まわりの明かりは[モニターライトバーの設置前確認](/sns-affiliate-loop/2026/12/12/monitor-light-bar-placement-checklist/)、会議での見え方は[Web会議の照明の整え方](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/)も参考にしてください。

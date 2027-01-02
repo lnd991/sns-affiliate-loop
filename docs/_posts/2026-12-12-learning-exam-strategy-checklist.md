@@ -9,6 +9,7 @@ translation_key: learning-exam-strategy-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 試験対策は、教材をそろえてから「どう進めるか」を考え始めると、範囲の広さに圧倒されて手が止まりがちです。先に、何をどこまでやるかと、間違いをどう扱うかを決めておくと、毎回の学習で迷う時間が減ります。資格そのものの選び方は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、勉強時間の枠の取り方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)、覚えた内容の確認方法は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)も参考にしてください。

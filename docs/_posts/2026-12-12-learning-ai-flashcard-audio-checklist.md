@@ -9,6 +9,7 @@ translation_key: learning-ai-flashcard-audio-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6258457%2Fk239aoubs00826%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 音声合成は、テキストを渡すだけで自然な読み上げを作ってくれます。ただし、表の文字をそのまま読ませると、記号や数式が意図と違う読み方になったり、速すぎて聞き取れなかったり、聞き直すときに手がかりが消えていたりします。前に[音声付きフラッシュカードの作り方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-audio-checklist/)で録音と再生の基本を、[音声ノートで学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-audio-notes-checklist/)で聞き直す前提の残し方を押さえておくと、AIに任せる範囲がはっきりします。AI学習アシスタント全体の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。

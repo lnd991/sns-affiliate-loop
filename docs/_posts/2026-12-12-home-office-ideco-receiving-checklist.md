@@ -9,6 +9,7 @@ translation_key: home-office-ideco-receiving-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=iDeCo&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 iDeCoは、掛け金を積み立てて老後に受け取る制度です。受け取りを始める前に、いつから、どの方法で受け取るかを確認しておきます。ただし、原則として中途解約はできません。生活費の見通しと、受け取り時期の税の扱いを考えて決めてください。

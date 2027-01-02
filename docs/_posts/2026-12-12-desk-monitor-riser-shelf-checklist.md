@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-shelf-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 棚付きモニター台は、画面を少し高くしながら、棚にスピーカーや小物、ノートPCを置ける台です。1段だけの台より収納力がある一方、棚ごとに寸法と耐荷重が決まっています。載せたい物を先に決めておかないと、届いてから「入らない」「重すぎた」ということが起きます。画面の高さだけを調整するなら[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、机の下の配線は[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、画面を載せる高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。

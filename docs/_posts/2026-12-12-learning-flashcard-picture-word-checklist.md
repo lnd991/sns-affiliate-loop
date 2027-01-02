@@ -9,6 +9,7 @@ translation_key: learning-flashcard-picture-word-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 絵と単語を組み合わせたフラッシュカードは、形や場面を思い出しながら語彙を定着させるのに向いています。ただし目立つ絵ほど覚えやすいわけではなく、絵が意味を1つに絞って示しているかで復習のしやすさが変わります。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像と文字の役割分担を、[手書き・イラスト付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-drawing-checklist/)で描く手間の見積もりを、[学習の図解の使い方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-visual-aids-checklist/)で図を単純に保つコツを確認しておきます。

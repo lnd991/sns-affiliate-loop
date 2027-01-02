@@ -9,6 +9,7 @@ translation_key: learning-flashcard-fill-in-blank-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 穴あきカード（fill-in-the-blank）は、短い文や問いの一部を空欄にして、入る語を思い出す練習です。用語だけを問う表裏のカードと違い、文の中での使い方や条件まで一緒に覚えられます。ただし、穴の位置や文脈の残し方を誤ると、文脈だけで答えが分かったり、逆に手がかりが足りず答えられなくなったりします。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の基本を押さえ、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を決めておくと、後から作り直す手間が減ります。1枚に1問という原則は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考になります。

@@ -9,6 +9,7 @@ translation_key: pop-filter-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259D%25E3%2583%2583%25E3%2583%2597%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 録音やWeb会議でマイクを使うと、息がマイクに当たって「パ」「バ」行の発音が強く出ることがあります。ポップフィルターは、口とマイクの間に置く網状のカバーで、こうした破裂音を和らげるための道具です。買う前に、マイクとの組み合わせと取り付け方法を確認しておくと、届いてから付けられないという失敗を避けられます。マイクを支える道具の確認は[マイクアームの導入前確認](/sns-affiliate-loop/2026/12/11/microphone-arm-checklist/)、音声全体の確認は[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)も参考にしてください。

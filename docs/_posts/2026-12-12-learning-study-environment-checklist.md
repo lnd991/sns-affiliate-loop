@@ -9,6 +9,7 @@ translation_key: learning-study-environment-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
+published: false
 ---
 
 学習に集中できない原因は、意志の弱さより環境にあることが多いものです。机の上に物が散らかっていたり、椅子が合わずに姿勢を変え続けたりすると、注意力は学習ではなく環境の調整に使われます。学習を始める前に作業場所を見直しておくと、始めたあとの中断が減ります。机まわりの照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、椅子の腰まわりは[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、学習時間の区切り方は[ポモドーロ式学習の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: meeting-recording-retention-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=IC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 会議を録画しておくと、欠席した人の共有や議事録の確認に役立ちます。一方で、残す期間や見られる人を決めずに置いておくと、不要な録画がたまり、共有の事故も起きやすくなります。残す目的と消す時期を最初に決めておきます。顧客情報の扱いは[顧客データの取扱いの確認](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/)、漏えい時の対応は[セキュリティ事故の初動対応](/sns-affiliate-loop/2026/12/12/security-incident-first-response-checklist/)も参考にしてください。

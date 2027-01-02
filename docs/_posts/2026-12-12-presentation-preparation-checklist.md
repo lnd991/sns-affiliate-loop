@@ -9,6 +9,7 @@ translation_key: presentation-preparation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 プレゼンの準備は、スライドを開いた瞬間からではなく、何を伝えるかを決めるところから始まります。作りながら目的を考えると、資料は増えるのに話がぼやけがちです。先に目的と聞き手を書き出し、構成と枚数を決めてから手を動かすと、練習と時間配分もしやすくなります。会議の記録を残す方法は[Web会議のメモと記録](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/)、オンライン登壇での音声の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。

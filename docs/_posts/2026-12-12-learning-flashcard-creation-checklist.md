@@ -9,6 +9,7 @@ translation_key: learning-flashcard-creation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 覚えたい内容をカードに分けておくと、すきま時間に見返せます。ただし、1枚に複数の問いを詰めたり、答えを長く書きすぎたりすると、思い出す練習にならず、ただ読み返すだけのカードになります。作り始める前に、[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)で紙のカードに何を書くかを整理し、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で保存先を決めておくと、後から作り直す手間が減ります。復習の間隔は[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)を参考に、作る枚数とあわせて考えておきます。

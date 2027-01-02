@@ -9,6 +9,7 @@ translation_key: pc-sleep-settings-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=UPS&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 作業中に画面が消える、外付け機器が切れる、朝に電源が入らない。これらは電源設定の1項目で直ることがあります。まず何分後に何が起きるかを確認します。

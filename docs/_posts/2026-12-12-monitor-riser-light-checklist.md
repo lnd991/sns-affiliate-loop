@@ -9,6 +9,7 @@ translation_key: monitor-riser-light-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E5%8F%B0%E4%B8%8B%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニターの下を照らすライトは、キーボードや手元の資料を明るくし、机の上に置く照明の場所を空けるのに役立ちます。ただし、モニター台の板の厚みや脚の位置、コードの通り道を先に確かめておかないと、取り付けてから置き場所に困ることがあります。モニター台そのものの選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面まわりの照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、棚下に付けるタイプは[棚下ライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-shelf-light-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: ethernet-wall-port-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0875NB89J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 賃貸や中古住宅では、壁にLANの差込口（情報コンセント）があっても、そのまま差せば使えるとは限りません。差込口の形が合っていても、裏側の配線がつながっていなかったり、電話線として使われていたりすることがあるためです。まずは[自宅ネットワークの構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)と[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)を読み、使う機器と回線の全体像を紙に書き出しておくと、後の切り分けが楽になります。ケーブル自体の選び方は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: learning-flashcard-suspend-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 フラッシュカードを続けていると、今は復習したくないカードや、内容が古くなったカードが出てきます。そのたびに削除してしまうと、後で必要になったときに作り直すことになります。一時停止（suspended）は、カードを消さずに復習の出題から外しておく機能です。アプリの設定項目に含まれることが多く、使い方を決めておかないと、止めたまま忘れてしまうカードも増えます。アプリごとの機能差は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、カードが増えたときの整理は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)、復習の間隔は[復習スケジュールを始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。

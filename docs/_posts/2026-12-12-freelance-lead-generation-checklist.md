@@ -9,6 +9,7 @@ translation_key: freelance-lead-generation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 見込み客集めは、発信の回数を増やすことから始めると長続きしません。先に「どこで発信し、どこから相談が来て、返信をどう残すか」を決めておくと、問い合わせが来たときに慌てずに対応できます。発信の入り口を整えるなら[ポートフォリオ準備の導入前確認](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)、何を提供するかを先に決めるなら[サービスメニューの確認](/sns-affiliate-loop/2026/12/12/freelance-service-menu-checklist/)、定期的な接点を持つなら[ニュースレター導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-newsletter-checklist/)も参考にしてください。

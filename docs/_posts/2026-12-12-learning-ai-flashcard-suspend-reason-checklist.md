@@ -9,6 +9,7 @@ translation_key: learning-ai-flashcard-suspend-reason-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIに頼むと、フラッシュカードは短時間で何十枚も増えます。そのぶん、何度復習しても落とすカードや、内容が古くなったカードも混ざりやすくなります。止める操作そのものは数クリックで終わりますが、理由を残さないと、数週間後に自分でも「なぜ止めたのか」が分からなくなります。停止の基本は[AIで一時停止するフラッシュカードを見極めるときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-checklist/)、苦手カードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: keyboard-brush-checklist
 affiliate: true
 affiliate_link: "https://yahoo.jp/rgv2rw"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 キーボードのキーの隙間にたまるほこりを払うために、ブラシの購入を検討することがあります。毛先がキーの間に届くかどうかで使い勝手が変わるため、買う前に手持ちのキーボードの形状とブラシの用途を照らし合わせておきます。説明書を読み、分からない点はメーカーの案内を確認してください。掃除全般は[キーボード清掃キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cleaning-kit-checklist/)、隙間のほこりは[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-light-bar-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G5YPH9SG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニター台の下にライトバーを置くと、手元を照らしながら机の上を広く使えます。ただし、台の下の高さが足りない、光が目や画面に入る、モニターの熱がこもるといった失敗が起きやすい場所でもあります。買う前に、手持ちのライトバー、モニター、机をメジャーで測り、商品の表示と突き合わせておきましょう。台そのものの選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面まわりの照明は[モニターライトバーの設置前確認](/sns-affiliate-loop/2026/12/12/monitor-light-bar-placement-checklist/)、画面を上げる高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、棚の下に付ける照明は[棚下ライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-shelf-light-checklist/)も参考にしてください。

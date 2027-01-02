@@ -9,6 +9,7 @@ translation_key: docking-station-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%89%E3%83%83%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCにドッキングステーションを追加すると、画面やキーボード、マウス、ネットワークなどをまとめて接続でき、作業のたびにケーブルを抜き差しする手間を減らせます。ただし、すべてのノートPCとドッキングステーションの組み合わせで同じように使えるわけではありません。まずは、ノートPCの端子と、つなぎたい機器を書き出しておくことが大切です。端子まわりの基本は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、画面の接続は[DisplayPortケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/)、電源まわりは[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)も参考にしてください。

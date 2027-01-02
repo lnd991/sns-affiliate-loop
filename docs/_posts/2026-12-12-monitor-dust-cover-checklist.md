@@ -9,6 +9,7 @@ translation_key: monitor-dust-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E9%98%B2%E5%A1%B5%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニターは使わない間もほこりを集めます。防塵カバーは画面と本体を覆う道具ですが、寸法が合わないと台座に引っかかり、通気をふさぐと熱がこもります。掛ける前に形と置き方を測っておくと、選び直しを減らせます。画面の高さを変えるなら[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、設置方法によっては[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、置き場所を整えるなら[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。

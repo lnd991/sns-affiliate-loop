@@ -9,6 +9,7 @@ translation_key: network-switch-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 有線でつなぐ機器が増えてくると、ルーターの空きポートが足りなくなります。そんなときに追加するのがネットワークスイッチ（ハブ）です。ただし、台数を数えずに買うとポートが余るか足りなくなり、速度や給電の条件を見落とすとつないだ機器が思ったように動かないことがあります。選ぶ前に、つなぎたい機器と置き場所を書き出しておきましょう。上流の機器が決まっていない場合は[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、ケーブルの長さは[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、全体の構成は[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)と合わせて確認すると、買い足し後のつながりが想像しやすくなります。

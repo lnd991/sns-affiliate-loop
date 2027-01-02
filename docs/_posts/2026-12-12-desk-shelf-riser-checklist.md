@@ -9,6 +9,7 @@ translation_key: desk-shelf-riser-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 デスクの上に棚を重ねると、モニターやプリンターの下に収納が増え、天板の面積を有効に使えます。ただし、高さや耐荷重が合わないと、載せた物が傾いたり、棚板がたわんだりします。ライザーは「何を載せるか」を先に決め、その寸法と重さを測ってから選ぶと失敗が減ります。棚そのものの選び方は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、モニターの高さは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、小物の収納は[デスク収納トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)も参考にしてください。

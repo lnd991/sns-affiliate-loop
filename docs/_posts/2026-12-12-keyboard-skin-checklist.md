@@ -9,6 +9,7 @@ translation_key: keyboard-skin-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B9%E3%82%AD%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードの上に薄いシリコンを被せるタイプのカバーは、ほこりや飲み物の飛び散りを防ぎたいときに候補になります。ただし、キーの形に沿って成形されているため、手持ちのキーボードと配列や寸法が少しでも違うと、キーが押しにくくなったり、端が浮いたりします。買う前に、自分のキーボードの機種名と配列を書き出しておきましょう。使わないときにかけるタイプは[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)、隙間の掃除は[キーボード掃除キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cleaning-kit-checklist/)、ほこりの吹き飛ばし方は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)も参考にしてください。

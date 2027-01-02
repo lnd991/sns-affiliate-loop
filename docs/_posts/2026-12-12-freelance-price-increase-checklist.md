@@ -9,6 +9,7 @@ translation_key: freelance-price-increase-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 値上げは、金額を伝える瞬間だけを見がちですが、実際に揉めやすいのはその前の準備です。手元の単価が案件ごとにばらばらなまま、あるいは根拠が「感覚」だけのまま伝えると、相手は判断の材料を持てず、値上げそのものが交渉の対象になりやすくなります。見積もりの書き方は[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、契約条件の読み返しは[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、改訂時の伝え方は[見積書の改訂前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: portfolio-preparation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ポートフォリオは、作って終わりではなく、何を載せて誰に見せるかを先に決めたほうが後が楽になります。掲載する実績を選ぶ段階で、見積もりの書き方や契約の保管方法が分かっていると、事例に書ける数字と書けない数字の区別もしやすくなります。見積もりの項目は[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、事例を発表資料にまとめるなら[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)、守秘義務の確認は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。

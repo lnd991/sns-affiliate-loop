@@ -9,6 +9,7 @@ translation_key: learning-listen-and-repeat-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 音声を聞いて同じ部分を繰り返す学習は、短い区間を何度も往復するうちに、聞き取れる音と発音できる音が少しずつ増えていきます。ただし、素材や回数を決めずに始めると、ただ聞き流す時間になり、上達したかどうかも分かりにくくなります。英語の音に慣れるところから始めるなら[英語リスニング習慣の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-listening-habit-checklist/)、声に重ねる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、練習した内容を残す方法は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。

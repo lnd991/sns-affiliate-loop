@@ -9,6 +9,7 @@ translation_key: learning-ai-debate-partner-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 AIを討論相手にすると、一人では思いつかない反論や別の観点を出してくれるので、考えを鍛える相手になります。ただし、曖昧に「どう思う？」と聞くだけでは、もっともらしい賛同が返ってきて終わりがちです。問いの立て方を[ソクラテス式問答で学ぶ前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-socratic-questioning-checklist/)で練習し、返ってきた指摘の扱い方は[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)に沿い、会話の記録と要約は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の手順で残すと、討論がその場限りにならずに済みます。

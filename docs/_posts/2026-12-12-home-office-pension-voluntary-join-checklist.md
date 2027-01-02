@@ -9,6 +9,7 @@ translation_key: home-office-pension-voluntary-join-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%B9%B4%E9%87%91%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 フリーランスや個人事業主は国民年金の第1号被保険者として、60歳まで保険料を納めます。しかし、未納期間や免除期間があると、40年（480月）の納付済期間を満たせず、老齢基礎年金が満額にならないことがあります。この場合、60歳以降も任意加入して、年金額を増やせます。

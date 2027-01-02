@@ -9,6 +9,7 @@ translation_key: keyboard-pcb-cleaner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A5%E7%82%B9%E5%BE%A9%E6%B4%BB%E5%89%A4&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードの内部にほこりがたまったり、キーの反応が不安定になったりすると、基板用のクリーナーで掃除したくなります。ただし基板クリーナーは、プラスチックを溶かす成分を含むことがあり、使い方を誤るとキーボードを壊してしまいます。まず機種の説明書とメーカーの案内を読み、分解を許可しているかを確認してから作業を決めてください。日常の掃除は[キーボード清掃キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cleaning-kit-checklist/)、隙間のほこりは[キーボードブラシの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-brush-checklist/)、スイッチの手入れは[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)も参考になります。

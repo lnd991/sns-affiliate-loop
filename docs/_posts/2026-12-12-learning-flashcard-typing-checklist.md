@@ -9,6 +9,7 @@ translation_key: learning-flashcard-typing-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 入力式フラッシュカードは、答えを自分で打ち込むぶん、覚えていないのか打ち間違えたのかが分かりにくくなります。作る前に、何を正解とみなすかを決めておくと、学習の記録がぶれません。カードの基本の作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、スペルを問う形は[スペルを覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-spelling-checklist/)、入力の速さと正確さは[タッチタイピング練習の導入前確認](/sns-affiliate-loop/2026/12/12/typing-practice-checklist/)も参考にしてください。

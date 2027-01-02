@@ -9,6 +9,7 @@ translation_key: mouse-switch-replacement-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A6%E3%82%B9%20%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークで毎日使うマウスのクリックが不調になると、買い替えるべきか迷います。ただし、その症状がスイッチの劣化とは限りません。交換用スイッチを買う前に、本当に必要か、交換するなら何をそろえるかを確かめておくと、無駄な出費や失敗を減らせます。本体の選び直しは[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)、底面の滑りは[マウスソール交換前の確認事項](/sns-affiliate-loop/2026/12/12/mouse-skates-checklist/)、キーボード側は[キーボードのスイッチプラーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-puller-checklist/)も参考にしてください。

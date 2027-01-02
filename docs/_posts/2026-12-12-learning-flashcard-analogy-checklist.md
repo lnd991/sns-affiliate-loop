@@ -9,6 +9,7 @@ translation_key: learning-flashcard-analogy-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 例え話は、抽象的な用語を身近な経験に置き換えて覚える助けになります。ただし例えは分かりやすさと引き換えに細部を落とすので、フラッシュカードに載せる前に「何を伝え、何を伝えないか」を決めておく必要があります。説明の練習の進め方は[精緻化リハーサルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で、仕組みの理解は[メンタルモデルを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mental-model-checklist/)で整理できます。物語で覚える方法と組み合わせたいときは、フラッシュカードにストーリーを使う考え方も参考になります。

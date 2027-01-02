@@ -9,6 +9,7 @@ translation_key: learning-flashcard-sync-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 スマートフォンで作ったフラッシュカードを、PCやタブレットでも復習したいとき、同期は便利な仕組みです。ただし、同じカードを二つの端末で編集してしまったり、通信が切れた状態で学習したりすると、データが思ったとおりに残らないことがあります。使い始める前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で同期と書き出しの機能を、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)でデッキの分け方を確かめておくと、同期する範囲がはっきりします。複数人でカードを渡す場合は、[フラッシュカードを共有する前に確認したい6項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-sharing-checklist/)もあわせて読むと、更新の扱いで迷いません。

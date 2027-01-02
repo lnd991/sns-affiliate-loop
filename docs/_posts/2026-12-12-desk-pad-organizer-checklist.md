@@ -9,6 +9,7 @@ translation_key: desk-pad-organizer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 デスクパッドを敷くと、キーボードとマウスを同じ面で使えて手元が整います。そこへペン、付箋、クリップ、充電ケーブルなどをまとめる小物オーガナイザーを置くと、さらに取り出しやすくなります。ただし、パッドの上は普通の天板と違い、柔らかい面・厚み・端の段差があります。置く前に、パッドとの相性を確かめておかないと、ずれたり、へこんだり、掃除が面倒になったりします。パッド本体の選び方は[デスクパッドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pad-checklist/)、机上の整理全般は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、マットとの違いは[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)も参考にしてください。

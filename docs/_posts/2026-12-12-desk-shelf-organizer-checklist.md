@@ -9,6 +9,7 @@ translation_key: desk-shelf-organizer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E6%25A3%259A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 棚の上は、書類や小物をまとめて置ける反面、奥に押し込むと取り出しにくく、気づくと物がたまります。棚上収納オーガナイザーは、棚板の上に置いて区画を分ける道具ですが、棚板の寸法と耐荷重が合わないと、載せた物ごと傾いたり、はみ出したりします。導入前に、自分の棚を測り、何をどの区画へ置くかを決めておくと、選び間違いを減らせます。

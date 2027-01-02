@@ -9,6 +9,7 @@ translation_key: pdf-reading-workflow-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 PDFは配布しやすい反面、長い資料では「どこを読んだか」「何をメモしたか」が散らかりやすい形式です。読む前の整理と、読んだ後の記録を決めておきます。

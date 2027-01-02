@@ -9,6 +9,7 @@ translation_key: learning-chunking-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 電話番号や英文を覚えるとき、一文字ずつではなく数文字ずつのまとまりで区切ると覚えやすい、という経験はないでしょうか。チャンク化は、ばらばらの情報を意味のあるまとまりに分け、一度に扱う数を減らして覚える方法です。人の記憶は、短い時間に保持できる「まとまりの数」に限界があるとされ、中の要素を増やすより、まとまりの数を減らすほうが効きやすいと考えられています。始める前に、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の日を決め、[記憶術（ニーモニック）を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で思い出しやすい手がかりの作り方を押さえておくと、覚えたまとまりを長く保ちやすくなります。仕組みとして理解したい場合は、[メンタルモデルとして学ぶための導入前確認](/sns-affiliate-loop/2026/12/12/learning-mental-model-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: learning-flashcard-audio-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 音声付きのフラッシュカードは、単語や例文の発音を耳で確かめながらくり返せるため、文字だけのカードより記憶に残りやすい学習方法です。ただし、音声をただ貼るだけでは、聞き取れないまま次へ進んだり、同じ録音が増えたりします。作る前に、どこで音を使うのか、聞き取れないときにどうするのかを決めておくと、あとから直す手間が減ります。カードアプリの基本機能は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、発音の練習と組み合わせるなら[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)、音声メモの扱いは[音声ノートで学ぶときの導入前確認](/sns-affiliate-loop/2026/12/12/learning-audio-notes-checklist/)も参考にしてください。

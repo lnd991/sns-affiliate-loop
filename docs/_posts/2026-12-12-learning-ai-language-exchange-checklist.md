@@ -9,6 +9,7 @@ translation_key: learning-ai-language-exchange-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B5A6IA+428Q+62U36"
 affiliate_advertiser: "キャンブリー"
+published: false
 ---
 
 AIを語学の会話相手にすると、相手の都合を気にせず何度でも話せます。ただし指示が曖昧なままだと「なんとなく通じた」会話で終わり、何が身についたのか分かりません。英語の音に慣れる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、聞いて繰り返す練習は[聞いて繰り返す学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-listen-and-repeat-checklist/)、学習全体の進め方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と組み合わせると、会話を記録と復習につなげやすくなります。

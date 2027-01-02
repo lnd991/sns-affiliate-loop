@@ -9,6 +9,7 @@ translation_key: learning-audio-notes-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKLCFT92/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 音声ノートは、手を止めずに考えを残せるため、動画講義や読書の途中でも使いやすい記録方法です。ただし録音しただけで満足すると、後から聞き直す時間が膨らみ、使わないファイルが増えてしまいます。何のために録るのか、どう話すのかを先に決めておくと、聞き直しと復習が短く済みます。音声で学ぶ習慣づくりは[ポッドキャスト学習の始め方](/sns-affiliate-loop/2026/12/12/podcast-learning-checklist/)、学んだ内容を文字で残すコツは[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、会議の録音と文字起こしの扱いは[Web会議のメモと記録](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/)も参考にしてください。

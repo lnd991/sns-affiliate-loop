@@ -9,6 +9,7 @@ translation_key: monitor-speaker-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークの机にスピーカーを置くと、ヘッドセットを外したまま会議の音や作業用の音楽を聞けます。ただし、大きさと置き場所、PCとのつなぎ方、電源の取り方が合わないと、届いてから机の配置を作り直すことになります。会議の音を一人で拾う機器は[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)、複数人で話すときの機器は[Web会議用スピーカーフォンの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-speakerphone-checklist/)、机の上の配置は[外部モニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)も参考にしてください。

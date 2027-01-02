@@ -9,6 +9,7 @@ translation_key: home-office-small-business-mutual-aid-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BC%81%E6%A5%AD%E5%85%B1%E6%B8%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 小規模企業共済は、独立行政法人中小企業基盤整備機構（中小機構）が運営する、小規模企業の経営者や役員、個人事業主などのための積み立てによる退職金制度です（[中小機構「制度の概要」](https://www.smrj.go.jp/kyosai/skyosai/features/index.html)）。フリーランスには会社の退職金がないため、老後資金や廃業時の資金を自分で用意する手段の一つになります。加入を決める前に、次の順で確認してください。

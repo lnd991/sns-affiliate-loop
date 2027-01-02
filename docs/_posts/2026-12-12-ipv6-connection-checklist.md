@@ -9,6 +9,7 @@ translation_key: ipv6-connection-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
 affiliate_advertiser: "GMOとくとくBB"
+published: false
 ---
 
 「IPv6対応」と聞いても、実際にIPv6で通信しているとは限りません。ルーターの表示と測定結果を分けて確認します。

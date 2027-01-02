@@ -9,6 +9,7 @@ translation_key: mousepad-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークでマウスを長く動かすなら、マウス本体だけでなく、その下に敷くマウスパッドも作業のしやすさに関わります。机と手元の環境をまとめて考えるために、[マウスの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/mouse-selection-checklist/)、[マウス用リストレストの導入前確認](/sns-affiliate-loop/2026/12/12/wrist-rest-mouse-checklist/)、[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)もあわせて読むと、机の上で手を使う範囲を決めやすくなります。

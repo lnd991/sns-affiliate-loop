@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-projector-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F5GQLNWP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニター台の下の空間にプロジェクターを置くと、机の上が広く使えますが、本体が入らない、熱がこもる、ファンの振動で映像が揺れるといった問題が起きやすいです。買う前に、台の内寸とプロジェクターの実測値、置く場所の空気の通り道を突き合わせておくと、設置後のやり直しを減らせます。画面の高さ調整は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、排熱の考え方は[通気孔付きモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-ventilated-checklist/)、幅の測り方は[ワイドモニター用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: learning-flashcard-definition-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 用語の定義を覚えるとき、説明を長く書きすぎると、カードをめくっても何が要点か分かりません。逆に短くしすぎると、似た用語との区別がつかず、答えを丸暗記するだけになります。定義カードは、用語を見て説明を思い出す往復で使うものなので、作る前に「1枚で何を答えさせたいか」を決めておくことが大切です。

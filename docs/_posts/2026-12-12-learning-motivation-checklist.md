@@ -9,6 +9,7 @@ translation_key: learning-motivation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 学習を始めたばかりのときは気持ちが高くても、仕事や家事が重なると、次第に手が止まりがちです。モチベーションは気合いで補うものではなく、目的・達成感・環境・記録といった続けられる形を先に整えておくことで保ちやすくなります。目標の決め方は[学習目標を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-goal-setting-checklist/)、記録と締切の仕組みは[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)、気持ちの向け方は[学習のマインドセットの確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)も参考にしてください。

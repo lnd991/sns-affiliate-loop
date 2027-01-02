@@ -9,6 +9,7 @@ translation_key: keyboard-cable-aviation-connector-checklist
 affiliate: true
 affiliate_link: "https://yahoo.jp/rgv2rw"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 キーボードのケーブルを着脱できるようにしたいとき、途中に丸型のコネクタを挟む方法があります。航空機のコネクタに由来する形状からアビエーションコネクタと呼ばれますが、同じ見た目でも端子の数や配列、ねじの向きが違うことがあります。まずは今のキーボードの差し込み口とケーブルの配線を確認し、基本は[キーボードケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-checklist/)、見た目を整えたいときは[コイル状ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-coiled-cable-checklist/)、端子の形状そのものは[キーボードケーブルのコネクタ形状の選び方](/sns-affiliate-loop/2026/12/12/keyboard-cable-connector-checklist/)もあわせて読むと、確認する順番が分かります。

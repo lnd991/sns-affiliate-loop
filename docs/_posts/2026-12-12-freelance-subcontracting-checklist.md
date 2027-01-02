@@ -9,6 +9,7 @@ translation_key: freelance-subcontracting-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
 affiliate_advertiser: "EMEAO!"
+published: false
 ---
 
 外注は、自分の手が回らない作業を任せられる一方で、指示があいまいなまま進めると、納品物の基準や支払いの条件で行き違いが起きます。発注の前に、何を・誰に・いくらで・いつまでに頼むのかを書き出し、相手と同じ内容を見られる形にしておくのが出発点です。契約全体の確認は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、秘密情報を渡すときの[フリーランスの秘密保持契約（NDA）の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-nda-checklist/)、報酬と入金は[フリーランスの支払い条件と入金確認チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-payment-terms-checklist/)も参考にしてください。

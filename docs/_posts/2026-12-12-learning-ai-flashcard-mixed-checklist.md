@@ -9,6 +9,7 @@ translation_key: learning-ai-flashcard-mixed-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2598%25E8%25AA%259E%25E3%2582%25AB%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIは「この範囲を穴埋めと選択式と表で作って」と頼めば、複数の形式のカードを一度に作ってくれます。形式を混ぜると復習が単調になりにくい一方、目的を決めずに混ぜると、同じ内容のカードが形式を変えて何度も出てきたり、形式の読み替えに時間を取られたりします。AIでデッキ全体を作る手順は[AIでフラッシュカードのデッキを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-deck-checklist/)で、科目をまたいで混ぜるときは[混在デッキを使い始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-mixed-deck-checklist/)、AIの答えを確かめる姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を参考にしてください。

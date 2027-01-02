@@ -9,6 +9,7 @@ translation_key: learning-schedule-planning-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 学習を始めるとき、教材を用意してから「いつ勉強するか」を考えると、予定が合わずに途中で止まりがちです。先にスケジュールの枠を決めておけば、忙しい週でも何を優先するかがはっきりします。学習そのものの進め方は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、動画編集の計画例は[動画編集の学習計画の確認事項](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、学んだ内容の残し方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。

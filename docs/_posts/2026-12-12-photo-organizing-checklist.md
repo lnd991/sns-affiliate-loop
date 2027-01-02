@@ -9,6 +9,7 @@ translation_key: photo-organizing-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B091FS79T8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 写真が増えると端末の空き容量が減り、必要な1枚を探すのにも時間がかかります。整理アプリやクラウドを入れる前に「どこに残すか」「何を消すか」を決めておくと、後から戻せない削除を避けられます。仕事で使う端末なら、写真に書類や連絡先が写り込むこともあるため、扱いは慎重にします。端末と写真の保護は[スマートフォンの安全設定チェックリスト](/sns-affiliate-loop/2026/12/12/smartphone-security-settings-checklist/)、仕事のファイルの保管は[クラウドストレージの共有前の確認](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)、バックアップ先の考え方は[自宅NASの導入前確認](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)も参考にしてください。

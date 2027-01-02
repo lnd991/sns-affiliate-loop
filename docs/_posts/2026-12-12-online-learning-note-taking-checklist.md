@@ -9,6 +9,7 @@ translation_key: online-learning-note-taking-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AA%25E3%2583%25B3%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%25B3%25E5%25AD%25A6%25E7%25BF%2592%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 オンライン学習は、講義の動画や配布資料がそのまま手元に残るため、ノートを取らなくても進められてしまいます。しかし後から振り返ると、どこが要点だったか思い出せないことが多くあります。取り方のルールを先に決めておくと、学習のたびに迷わず、復習もしやすくなります。使う道具の確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、覚え直しの工夫は[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)、学習全体の続け方は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。

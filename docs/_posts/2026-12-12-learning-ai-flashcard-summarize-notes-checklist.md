@@ -9,6 +9,7 @@ translation_key: learning-ai-flashcard-summarize-notes-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 手書きやアプリのノートをそのままAIに渡すだけで、フラッシュカードは驚くほど短時間でできます。ただし出来上がったカードをそのまま復習すると、ノートの抜けや書き間違いがカードに写り、覚える価値の低い断片だけが増えていきます。[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で扱った基本のうえに、ここでは「ノートから作る」場面に絞って、渡し方と確かめ方を整理します。

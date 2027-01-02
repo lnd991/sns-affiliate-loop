@@ -9,6 +9,7 @@ translation_key: keyboard-feet-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E8%B6%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードの角度を変えると、打ちやすさが変わることがあります。ただし角度を上げれば必ず楽になるわけではなく、手首の反りや肩の上がりにつながることもあります。買い足す前に、今のキーボードの高さと机の環境を測っておくと判断しやすくなります。キーボードの位置は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)、手首の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、角度を変える台は[ノートPCライザーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-riser-checklist/)も参考にしてください。

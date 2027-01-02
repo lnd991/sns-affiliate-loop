@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-writing-pad-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%259E%25E3%2583%2583%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 モニター台の下にライティングパッドを敷くと、メモや請求書への記入を、画面を見たまま手元で済ませられます。ただし「台の下に入った」だけでは、書くたびにパッドがずれたり、台の脚がパッドに沈んで画面が揺れたりします。買う前に、パッドの用途、机の天板、モニター台の脚の位置を確かめ、寸法と厚みを実測しておくと、敷いた後の置き直しを減らせます。台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、机全体に敷くパッドは[デスクパッドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-pad-checklist/)、滑り止めだけを足す場合は[デスク用滑り止めパッドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-anti-slip-pad-checklist/)も参考にしてください。

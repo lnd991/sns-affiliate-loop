@@ -9,6 +9,7 @@ translation_key: keyboard-coiled-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%82%A4%E3%83%AB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボード周りの配線をすっきりさせたいときに候補になるのが、コイル状に巻かれたケーブルです。見た目の印象で選びたくなりますが、コイルの硬さや長さが合わないと、キーボードが動きやすくなったり、端子に力がかかったりします。まずは今使っているケーブルの端子と長さを確認し、配線の整理は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)、ケーブルの固定は[キーボードケーブル用クリップの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-clip-checklist/)、ケーブル自体の基本は[キーボードケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-checklist/)もあわせて参考にしてください。

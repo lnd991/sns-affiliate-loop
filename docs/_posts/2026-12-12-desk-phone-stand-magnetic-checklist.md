@@ -9,6 +9,7 @@ translation_key: desk-phone-stand-magnetic-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=MagSafe%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 机の上でスマホを通知やカレンダーの表示に使うなら、置くだけで固定できるマグネット式のスタンドは手軽です。ただし、磁力でくっつく仕組みは、端末の重さやケースの材質によって相性が分かれます。「くっついた」だけで選ぶと、傾けたときにずり落ちたり、充電口が塞がったりすることがあります。

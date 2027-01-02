@@ -9,6 +9,7 @@ translation_key: learning-speed-reading-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 速読は、文字を追う速さを上げるだけではなく、読んだ内容をどれだけ残せるかとセットで考えます。目的が曖昧なまま練習を始めると、速く読めた気がしても内容を説明できない、という状態になりがちです。学習の区切り方は[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で、読んだ内容の残し方は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)で整理しています。合間にこまめな休憩を挟むことも、集中を保つうえでは欠かせません。

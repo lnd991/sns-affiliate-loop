@@ -9,6 +9,7 @@ translation_key: desk-paper-organizer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 請求書、領収書、契約書、作業中の資料が机に重なると、探す時間も片付ける手間も増えます。書類整理トレーは、書類を平らに重ねたままにせず、段や区画に分けてまとめる道具です。ただし、段数やサイズが書類の量に合っていないと、入りきらない、出し入れしにくい、置き場所がない、といったことが起きます。買う前に、しまう書類を全部机に出し、種類ごとの枚数と用紙の大きさを書き出しておくと判断しやすくなります。

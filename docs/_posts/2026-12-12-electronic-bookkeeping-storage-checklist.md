@@ -9,6 +9,7 @@ translation_key: electronic-bookkeeping-storage-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 請求書や領収書を紙で保管するか、データで保存するかは、経理の作業量と検索性に直結します。電子帳簿保存法は、保存する対象と方法で要件が異なります。

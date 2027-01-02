@@ -9,6 +9,7 @@ translation_key: laptop-stand-riser-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%20%E9%AB%98%E3%81%95%E8%AA%BF%E6%95%B4&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCスタンドを使っていても、画面の高さが椅子や机に合わず、見下ろす姿勢が残ることがあります。高さ調整パーツは、スタンドに追加して高さを細かく合わせるための部品ですが、すべてのスタンドに取り付けられるわけではありません。スタンド本体の選び方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、画面と手元のバランスは[ノートPCライザーの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-riser-checklist/)も参考にしてください。購入前に6つの項目を確認しておくと、届いてから取り付けられない、という行き違いを減らせます。

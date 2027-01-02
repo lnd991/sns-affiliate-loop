@@ -9,6 +9,7 @@ translation_key: learning-reflection-journal-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 学習した内容をジャーナルに書いても、読み返して次の行動に変えられなければ、記録が増えるだけになります。振り返りは「書くこと」ではなく「気づきを次に活かすこと」が目的なので、始める前に何を残し、どう見返すのかを決めておくと長続きします。振り返りを習慣にする考え方は[学習の振り返りを始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)、学んだ内容のまとめ方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、日々の記録の例は[動画編集の学習ログを記録する前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: monitor-color-temperature-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DDYDLPJ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 色温度は「画面が青っぽいか、オレンジっぽいか」の指標です。作業の種類と部屋の照明によって合う値が変わるので、数値を固定するより、変更して数日比べる方が合いやすい設定もあります。

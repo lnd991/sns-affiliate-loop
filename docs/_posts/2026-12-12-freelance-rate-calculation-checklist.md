@@ -9,6 +9,7 @@ translation_key: freelance-rate-calculation-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 単価は相場より先に、自分の数字で下限を出します。作業時間・経費と税・稼働日数・予備費が決まっていないと、提示額の高低は判断できません。値上げは[値上げの進め方の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-price-increase-checklist/)、見積もりは[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、税は[確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。

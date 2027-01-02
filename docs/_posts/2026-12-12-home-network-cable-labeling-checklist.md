@@ -9,6 +9,7 @@ translation_key: home-network-cable-labeling-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A9%E3%83%99%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ルーターやスイッチ、NAS、デスク周りの機器が増えると、LANケーブルは似た見た目で束ねられ、どれがどことつながっているのか分からなくなります。ラベルは貼って終わりではなく、後から読み解ける形で残すことが大切です。作業の前に、[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)と[自宅ネットワーク機器の棚卸し前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-device-inventory-checklist/)、[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)を読んでおくと、機器の名前と配線の全体像を同じ言葉で揃えられます。

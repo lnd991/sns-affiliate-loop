@@ -9,6 +9,7 @@ translation_key: learning-flashcard-deck-organization-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 カードが増えると、どのデッキに何が入っているか分からなくなったり、同じ内容が重複したりします。整理の前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で書き出しと同期の手段を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で「1枚に1問」の原則を確かめておくと、分けるかどうかの判断がぶれません。復習の順番は[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)と合わせて決めます。

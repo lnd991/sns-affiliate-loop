@@ -9,6 +9,7 @@ translation_key: freelance-price-negotiation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 価格交渉は金額を伝える場面から始まるように見えて、実際の準備はその前に決まります。自分の下限が曖昧なまま値引きに応じると後から作業量で苦しくなり、根拠を用意していないと「もう少し安く」の一言で押し切られやすくなります。単価の出し方は[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)、提示額の書き方は[見積書テンプレートの導入前確認](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、条件の読み返しは[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)も参考にしてください。

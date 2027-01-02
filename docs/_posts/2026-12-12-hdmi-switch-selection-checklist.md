@@ -9,6 +9,7 @@ translation_key: hdmi-switch-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R868KSZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークで会社のPCと個人のPC、ゲーム機などを1台のモニターに集めると、ケーブルを抜き差しする手間がなくなります。HDMI切替器は複数の機器の映像を1つの画面にまとめる機器ですが、端子の数だけで選ぶと、4Kの画面が出ない、HDRにならない、給電が足りない、自動切替が意図せず働くといった食い違いが起きます。まず、モニター側の端子は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブル自体は[HDMIケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-cable-selection-checklist/)で確かめ、キーボードとマウスも共有するなら[USB切替器の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-switch-selection-checklist/)を合わせて読んでください。

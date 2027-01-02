@@ -9,6 +9,7 @@ translation_key: freelance-payment-terms-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 仕事の成果と支払いが結びつかないまま進むと、入金の遅れや金額の食い違いが起きます。契約時・納品時・入金時の3つの場面で確認します。

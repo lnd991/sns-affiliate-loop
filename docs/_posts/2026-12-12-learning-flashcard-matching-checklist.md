@@ -9,6 +9,7 @@ translation_key: learning-flashcard-matching-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 一致形式のフラッシュカードは、左に用語、右に説明や意味を並べ、正しい組を線で結ぶか、順に選んでいく形式です。1問1答のカードと違い、同じ画面に複数の候補が並ぶため、似た用語どうしの区別を練習しやすい一方で、組の作り方を誤ると、消去法で当たったり、紛らわしい組み合わせに引っかかった理由が残りません。作り始める前に、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で出題の考え方を整理し、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚に1問の原則を押さえ、復習の間隔は[フラッシュカードの復習スケジュールの確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)を参考にしておくと、後から組を作り直す手間が減ります。

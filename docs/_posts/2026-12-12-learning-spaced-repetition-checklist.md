@@ -9,6 +9,7 @@ translation_key: learning-spaced-repetition-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 一度覚えた内容も、時間が経つと忘れていきます。忘れかけたころに思い出すと記憶に残りやすいので、同じ内容を何度も続けて読むより、間隔を空けて復習するほうが効率よく感じられます。復習を始める前に、[単語カードの導入前確認](/sns-affiliate-loop/2026/12/11/flashcard-checklist/)でカードに何を書くかを整理し、[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で復習の日を予定に入れておくと、途中で止まりにくくなります。

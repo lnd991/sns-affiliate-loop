@@ -9,6 +9,7 @@ translation_key: learning-ai-presentation-practice-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIは、プレゼンの聞き手役や質問役を気軽に頼める相手です。ただし「プレゼンを添削して」とだけ頼むと、どの場面にも当てはまる感想が返り、自分の課題は残りません。先に[プレゼン準備のチェックリスト](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)で目的と聞き手を固め、[AIでプレゼン資料を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-presentation-slides-checklist/)で資料を整えておくと、練習で見るべき点が絞れます。話す速さや言いにくい言葉が気になる場合は[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)の録音して聞き返す考え方も参考になります。

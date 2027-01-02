@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-speaker-pair-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニター台の下にスピーカーを左右2台収められれば、天板の上を書類や小物に使えて机の上がすっきりします。ただし2台分の幅と奥行きが必要になり、片方だけが脚に当たったり、低音で台とモニターが一緒に揺れたりしやすくなります。台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スピーカーの選び方は[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)、天板の上に載せる場合は[スピーカーを載せるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-speaker-checklist/)を参考にしてください。

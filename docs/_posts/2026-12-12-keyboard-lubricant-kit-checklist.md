@@ -9,6 +9,7 @@ translation_key: keyboard-lubricant-kit-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%20%E3%83%AB%E3%83%96&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キースイッチの打鍵感を調整したいとき、潤滑剤と道具がそろったキットの購入を検討することがあります。ただし、潤滑はスイッチを分解して作業する場合もあり、道具選びを誤ると逆に不具合を招きます。まず自分のキーボードが対応しているかを確認し、分からない点はメーカーの案内を読んでから作業してください。日々の手入れは[キーボード清掃キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cleaning-kit-checklist/)、スイッチの選び方は[キーボードスイッチの選び方の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)、細部の掃除は[キーボードブラシの確認](/sns-affiliate-loop/2026/12/12/keyboard-brush-checklist/)も参考になります。

@@ -9,6 +9,7 @@ translation_key: learning-elaboration-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 精緻化リハーサルは、覚えたい内容をただ読み返すのではなく、自分の言葉で説明し直す復習方法です。説明しようとすると、理解が浅い部分や言い淀む箇所がはっきりするので、暗記だけでは抜けやすい「なぜそうなるのか」を確かめやすくなります。始める前に、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で思い出す練習の形を決め、[間隔反復を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の間隔を決めておくと、説明する日が自然に予定に入ります。説明を人に見てもらう場合は、[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で依頼の仕方を整理しておくと、指摘が具体的になります。

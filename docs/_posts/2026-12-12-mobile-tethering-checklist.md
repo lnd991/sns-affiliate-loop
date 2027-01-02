@@ -9,6 +9,7 @@ translation_key: mobile-tethering-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
 affiliate_advertiser: "即モバ"
+published: false
 ---
 
 テザリングは、スマートフォンの回線をPCなどに分ける機能です。設定自体は簡単ですが、通信量・バッテリー・セキュリティを見落とすと、気づかないうちに使いすぎたり、接続が不安定になったりします。

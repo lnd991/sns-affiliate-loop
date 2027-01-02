@@ -9,6 +9,7 @@ translation_key: learning-study-playlist-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 動画講座やポッドキャスト、記事など、学びたい教材が増えると「どれから手を付けるか」で迷いがちです。学習プレイリストは、教材をひとつの流れに並べておく仕組みで、開くたびに次に何をするかを考えずに済みます。作る前に、使える時間の枠を[学習スケジュールの組み方](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で決めておき、耳だけで学ぶ教材が多いなら[ポッドキャスト学習の始め方](/sns-affiliate-loop/2026/12/12/podcast-learning-checklist/)、動画編集を学ぶなら[動画編集の学習リソースの選び方](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/)も合わせて読むと、教材の種類ごとの注意点が分かります。

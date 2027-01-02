@@ -9,6 +9,7 @@ translation_key: keyboard-tenting-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%81%E3%83%AB%E3%83%88%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードの中央を高くしたり、左右を外側に傾けたりすると、手首の向きを変えられます。チルティングスタンドはその角度を作るための台ですが、対応サイズや安定性が合わないと、打鍵のたびにずれたり、かえって打ちにくくなったりします。手首の支えは[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、小さな角度の調整は[キーボードの脚の導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-feet-checklist/)、高さを変える台は[キーボードスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-stand-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: learning-concept-map-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 コンセプトマップは、学習した内容を単語だけでなく、単語どうしの関係まで図にして残す方法です。中心になるテーマを紙や画面の真ん中に書き、関連する言葉を線でつないでいきます。手順を決めずに始めると、線が増えるほど読みにくくなり、図を作ること自体が目的になってしまいます。講義のメモを整理する場合は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、書き込み先を選ぶ場合は[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)、学習を続けるコツは[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)も参考にしてください。

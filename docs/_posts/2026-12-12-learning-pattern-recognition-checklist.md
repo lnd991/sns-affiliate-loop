@@ -9,6 +9,7 @@ translation_key: learning-pattern-recognition-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 数学の問題、英文法、動画編集の手順など、同じ形がくり返し出てくる分野では、一つずつ暗記するより、「この条件のときはこうなる」というパターンとして捉えるほうが、初めて見る問題にも当てはめやすくなります。パターン認識で学ぶとは、複数の例から共通する形を見つけ、ルールとして言葉にし、当てはまらない例で確かめることです。始める前に、[メンタルモデルとして学ぶための導入前確認](/sns-affiliate-loop/2026/12/12/learning-mental-model-checklist/)で「何が何に影響するか」を捉える練習を、[チャンク化で覚える学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-chunking-checklist/)で情報をまとまりに分ける方法を押さえておくと、パターンの単位を決めやすくなります。見つけたルールを試す場面では、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)の出題の作り方も参考にしてください。

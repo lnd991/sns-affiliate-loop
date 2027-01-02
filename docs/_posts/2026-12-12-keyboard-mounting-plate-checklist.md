@@ -9,6 +9,7 @@ translation_key: keyboard-mounting-plate-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 マウントプレートは、スイッチを支えてキーボードの内部構造を決める板です。同じキーボードでも、プレートを交換すると打鍵の感触や音の出方が変わることがあります。ただし相性の確認を怠ると、穴の位置が合わずに組み付けられなかったり、ケースが閉まらなかったりします。まずキーボード本体の基本は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)で押さえてください。プレートと基板の間に挟む緩衝材は[キーボードのプレートフォームの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-plate-foam-checklist/)、スイッチの違いは[キーボードのスイッチ選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-selection-checklist/)を参考にすると、交換する部品の役割が整理しやすくなります。

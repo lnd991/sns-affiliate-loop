@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-portable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 持ち運べるモニター台は、使わないときに折りたたんで収納でき、別の部屋や外出先でも画面を上げられる道具です。ただし、軽さを優先すると耐荷重に余裕がなかったり、折りたたみの機構が緩かったりします。買う前に、画面の重さと台の耐荷重、広げたときの寸法を突き合わせておくと、届いてから置けないという行き違いを減らせます。据え置きの台は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、スタンド型は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、持ち運ぶ画面の選び方は[ポータブルモニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/portable-monitor-selection-checklist/)も参考にしてください。

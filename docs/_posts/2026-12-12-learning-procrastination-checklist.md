@@ -9,6 +9,7 @@ translation_key: learning-procrastination-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 先延ばしは、やる気の問題だけではなく、始め方や環境、記録のどれかが噛み合っていないときに起こります。対策を思いつきで足すと、かえって手順が増えて始めにくくなるため、まず理由を見分けてから一つずつ変えるのが現実的です。1回の学習の長さは[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)、毎日の流れへの組み込みは[習慣の積み重ねで学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-habit-stacking-checklist/)、気持ちの向け方は[学習のモチベーションを保つ前の確認事項](/sns-affiliate-loop/2026/12/12/learning-motivation-checklist/)で整理しています。

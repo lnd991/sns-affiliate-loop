@@ -9,6 +9,7 @@ translation_key: learning-flashcard-hint-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ヒント付きのカードは、答えを思い出せないときに手がかりを出して、最後は自分で答えを言い切る練習です。ヒントの中身や順番を決めずに作ると、答えをそのまま見せてしまったり、ヒントに頼りきりになったりします。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-fill-in-blank-checklist/)で空欄と文脈の残し方を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の基本を、[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)で復習の間隔を押さえておくと、後から作り直す手間が減ります。

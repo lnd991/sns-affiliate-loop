@@ -9,6 +9,7 @@ translation_key: freelance-proposal-writing-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 提案書は、相手の課題をどう理解し、何をどこまで変えられるのかを一枚で伝える文書です。読み手は提案の中身だけでなく、こちらの見積りや契約条件とも突き合わせて判断します。金額の根拠は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、書式の整え方は[見積書テンプレートの導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-quote-template-checklist/)、着手後の条件は[契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)と合わせて読むと、抜けを減らせます。

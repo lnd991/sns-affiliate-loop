@@ -9,6 +9,7 @@ translation_key: keyboard-dust-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードは使っていない間もほこりを集めます。防塵カバーはキーの上を覆う道具ですが、形が合わないと端が浮いたり、キーが押しにくくなったりします。掛ける前に、自分のキーボードの機種名と配列を書き出しておきましょう。使わないときにかける布タイプは[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)、キーに密着するシリコンタイプは[キーボードのシリコンカバー導入前チェック](/sns-affiliate-loop/2026/12/12/keyboard-skin-checklist/)、隙間のほこりを吹き飛ばす方法は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)も参考にしてください。

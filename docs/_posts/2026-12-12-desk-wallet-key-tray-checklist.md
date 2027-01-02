@@ -9,6 +9,7 @@ translation_key: desk-wallet-key-tray-checklist
 affiliate: true
 affiliate_link: "https://yahoo.jp/rgv2rw"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 財布、鍵、名刺、イヤホン、USBメモリ。作業中に机へ置く小物は、思っているより多くあります。小物トレーはそれらに定位置を与える道具ですが、深さや区画が合わないと、物が混ざったり端から落ちたりして、かえって散らかりの原因になります。買う前に、何を載せ、どこに置くのかを決めておくと、届いてからの行き違いを減らせます。机の上の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、付箋の収納は[付箋ホルダーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-sticky-note-holder-checklist/)、紙くずの処理は[デスク用ゴミ箱の導入前確認](/sns-affiliate-loop/2026/12/12/desk-waste-bin-checklist/)も参考にしてください。

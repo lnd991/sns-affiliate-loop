@@ -9,6 +9,7 @@ translation_key: displayport-cable-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FDisplayPort%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 外部モニターをつなぐとき、DisplayPortはPC側にもモニター側にもよく見かける端子です。形が同じでも中身は同じとは限らず、古い規格では希望の解像度やリフレッシュレートを選べないことがあります。端子は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、モニター本体は[外部モニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)、HDMIは[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。

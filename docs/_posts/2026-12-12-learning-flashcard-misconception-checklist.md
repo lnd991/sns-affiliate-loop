@@ -9,6 +9,7 @@ translation_key: learning-flashcard-misconception-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 「よくある誤解」を正すカードは、間違った理解をただ否定するのではなく、「なぜ間違えやすいのか」と「正しくはどう考えるのか」をセットで思い出す練習になります。ただし、誤解の書き方が曖昧だったり、正しい説明と対になっていなかったりすると、かえって混乱を定着させてしまいます。作る前に、カードの目的と形を決めておくと、後から直す手間が減ります。間違いを記録して見直す習慣は[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)、問いかけて思い出す練習は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、表と裏の基本は[フラッシュカードの用語と定義の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)も参考にしてください。

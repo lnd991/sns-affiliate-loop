@@ -9,6 +9,7 @@ translation_key: english-shadowing-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A4%25E3%2583%25A4%25E3%2583%259B%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 シャドーイングは、流れてくる英語の音声に少し遅れて声を重ねる練習です。目的と進め方を決めずに始めると、何となく音を追うだけになり、上達したかどうかも分かりにくくなります。英会話の受講と組み合わせるなら[オンライン英会話を続ける工夫](/sns-affiliate-loop/2026/12/11/online-english-conversation-habit/)、学習全体の計画は[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、練習記録の残し方は[オンライン学習のノートの取り方](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)も参考にしてください。

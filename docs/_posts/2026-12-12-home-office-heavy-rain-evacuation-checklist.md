@@ -9,6 +9,7 @@ translation_key: home-office-heavy-rain-evacuation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%2581%25BD%25E3%2583%25A9%25E3%2582%25B8%25E3%2582%25AA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワーク中に大雨や台風が近づくと、仕事を続けながら避難の判断もしなければなりません。避難は「警戒レベル4」までに終えるのが基本です。レベル5を待つと、すでに災害が発生・切迫している状態になります。まず情報の意味を確認してください。

@@ -9,6 +9,7 @@ translation_key: keyboard-cable-connector-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードの調子が悪いときや、配線をすっきりさせたいときに迷うのがケーブルの買い替えです。同じUSB-Cでも、端子の向きや樹脂部分の大きさ、ケーブルの硬さが違うと、届いてから差し込めないことがあります。まずは今の接続方法を確認し、基本は[キーボードケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-cable-checklist/)、見た目を整えたいときは[コイル状ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-coiled-cable-checklist/)、USB-Cの規格そのものは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)もあわせて読むと、確認する順番が分かります。

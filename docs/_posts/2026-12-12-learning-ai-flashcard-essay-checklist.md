@@ -9,6 +9,7 @@ translation_key: learning-ai-flashcard-essay-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 記述式・論述式の問題は、選択式のように正解が一つではありません。何をどこまで書くかで点が変わるため、AIに下書きを作らせたり採点させたりするときも、範囲と基準を先に決めておくことが答案の質を左右します。AIを学習に使う前の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、一問一答の作り方は[AIでフラッシュカードを作るときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で整理しています。ここでは記述式に絞り、次の6点を上から順に確かめます。

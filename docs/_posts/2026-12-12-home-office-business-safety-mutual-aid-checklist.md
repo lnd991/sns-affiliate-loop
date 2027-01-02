@@ -9,6 +9,7 @@ translation_key: home-office-business-safety-mutual-aid-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%B5%8C%E5%96%B6%E3%82%BB%E3%83%BC%E3%83%95%E3%83%86%E3%82%A3%E5%85%B1%E6%B8%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 取引先が突然倒産し、売掛金が回収できなくなると、フリーランスや個人事業主も連鎖的に資金繰りが苦しくなります。経営セーフティ共済（中小企業倒産防止共済制度）は、そうした事態に備えるための制度です。掛金を積み立て、いざというときに借入れができる仕組みで、掛金は事業の経費にもできます。

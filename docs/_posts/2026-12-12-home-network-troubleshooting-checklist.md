@@ -9,6 +9,7 @@ translation_key: home-network-troubleshooting-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワーク中にWeb会議が途切れる、ファイル転送が遅い、特定の部屋だけWi-Fiが弱い、といった不調は、原因が回線なのか、ルーターなのか、端末なのかで対処が変わります。先に再起動を繰り返すと、症状の手がかりが消えてしまうこともあります。切り分けの前に、何が起きているかを書き出しておくと、後の判断がぐっと楽になります。速度を測る段階になったら[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、ルーターの再起動を検討するときは[ルーターの再起動の判断と手順チェックリスト](/sns-affiliate-loop/2026/12/12/router-reboot-checklist/)、6GHz帯だけつながらないときは[Wi-Fi 6GHz帯がつながらないときの確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-6ghz-troubleshooting-checklist/)も参考にしてください。

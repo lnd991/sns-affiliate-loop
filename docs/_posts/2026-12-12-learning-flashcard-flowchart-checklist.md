@@ -9,6 +9,7 @@ translation_key: learning-flashcard-flowchart-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 「エラーが出たら元に戻す」「入力が空なら確認画面へ」のように、条件によって次の行動が変わる知識は、表裏の一問一答だけでは抜けやすいところが残ります。フローチャート型のフラッシュカードは、判断の枝を図でたどる形なので、どの条件でどの道に進むかをまとめて確認できます。手順全体の分け方は[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)、言葉のつながりを整理する場合は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)、覚え方の工夫は[記憶術を使うフラッシュカードを作る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-mnemonic-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: home-office-nisa-start-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNISA%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 NISAは、投資で得た運用益が非課税になる制度です。通常、株式や投資信託の売却益や配当には約20%の税金がかかりますが、NISA口座で投資した商品の利益は非課税になります（[金融庁「NISAを知る」](https://www.fsa.go.jp/policy/nisa2/know/)）。フリーランスは収入の変動が大きいため、生活費の備えと老後の資金を分けて考えながら、制度の枠と引き出しやすさを理解してから始めるのが大切です。

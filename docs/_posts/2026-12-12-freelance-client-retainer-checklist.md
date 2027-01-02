@@ -9,6 +9,7 @@ translation_key: freelance-client-retainer-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A5%2591%25E7%25B4%2584%25E6%259B%25B8%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 顧問契約や月次の継続契約は、単発の案件と違って関係が何か月も続きます。始めるときに範囲や上限を決めておかないと、依頼が少しずつ増えて稼働が膨らみ、報酬が見合わなくなります。単発の仕事の条件は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、入金の確認は[支払い条件と入金確認](/sns-affiliate-loop/2026/12/12/freelance-payment-terms-checklist/)、時間の見積もりは[稼働計画の前確認](/sns-affiliate-loop/2026/12/12/freelance-capacity-planning-checklist/)にまとめています。

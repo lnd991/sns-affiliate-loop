@@ -9,6 +9,7 @@ translation_key: desk-pin-board-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2594%25E3%2583%25B3%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 予定表、締め切りのメモ、名刺、参考資料などを壁に貼っておきたいとき、ピンボードは手元の情報を見える場所にまとめる道具になります。ただし、取り付け方を決めずに買うと「壁に穴を開けられない」「画鋲が落ちる」「視界を遮る」といった問題が起きます。導入前に、置く場所と固定の方法を先に決めておくと選び間違いを減らせます。

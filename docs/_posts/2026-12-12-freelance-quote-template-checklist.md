@@ -9,6 +9,7 @@ translation_key: freelance-quote-template-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 見積書のテンプレートは、雛形を選んで終わりではなく、自分の仕事に合う項目と表記になっているかを先に確かめる必要があります。とくに消費税の表示と値引きの書き方は、合計金額の読み取りに直結するので、使い始める前に一度計算を突き合わせておきます。書く項目の基本は[見積書の導入前確認](/sns-affiliate-loop/2026/12/11/estimate-sheet-checklist/)、税の扱いは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、条件面の読み返しは[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。

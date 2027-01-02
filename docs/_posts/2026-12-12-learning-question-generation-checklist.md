@@ -9,6 +9,7 @@ translation_key: learning-question-generation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%95%8F%E9%A1%8C%E9%9B%86&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 教材を読み返すだけでは、どこを分かっていないのかに気づきにくいことがあります。自分で問題を作って解くと、あいまいなまま覚えていた部分が問いの形で表れます。ただし、問題の作り方や答えの決め方を曖昧にしたまま始めると、答えが複数ある問いや、簡単すぎる問いばかりになりがちです。始める前に、次の点を決めておくと、後から見直しやすくなります。出題の形は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、答えを隠して思い出す練習は[想起練習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-retrieval-practice-checklist/)、カードにまとめる方法は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)も参考にしてください。

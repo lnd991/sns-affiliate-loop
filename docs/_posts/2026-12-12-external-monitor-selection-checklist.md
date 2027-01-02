@@ -9,6 +9,7 @@ translation_key: external-monitor-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCに外部モニターを足すと、資料と作業画面を並べられ、ウィンドウを切り替える回数が減ります。ただ、サイズや端子が合わないと、買った後に変換アダプターを足したり、置き場所を作り直したりすることになります。基本の確認は[モニターの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、高さや台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)と[モニターの高さ調整の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)も参考にしてください。

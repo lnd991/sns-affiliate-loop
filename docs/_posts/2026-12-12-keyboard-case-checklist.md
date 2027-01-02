@@ -9,6 +9,7 @@ translation_key: keyboard-case-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードを持ち歩くとき、裸のままカバンに入れるとキーに物が当たり、角が傷つくことがあります。ケースはその保護のために選びますが、サイズが合わないと入らなかったり、中で動いて逆に負担をかけたりします。まず本体の選び方は[キーボードの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-checklist/)、配列ごとの違いは[キーボードの配列選びの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-layout-selection-checklist/)を参考にしてください。ノートPCスタンドなど他の道具をまとめるときの考え方は[ノートPCスタンド用収納バッグの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-stand-storage-bag-checklist/)にまとめています。

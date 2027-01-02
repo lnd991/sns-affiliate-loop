@@ -9,6 +9,7 @@ translation_key: keyboard-cleaning-kit-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードのキーとキーの間にたまったほこりや、手あかによる照りの汚れが気になり、清掃キットの購入を検討することがあります。キーボードは毎日の入力で触れる機器なので、掃除の前に、手持ちの機種とキットの内容が合っているかを確認しておくと、キーの誤操作や故障を避けやすくなります。まず説明書を読み、分からない点はメーカーの案内を確認してから作業を始めてください。キーボード周りの掃除は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)、キーの保護は[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)も参考にしてください。

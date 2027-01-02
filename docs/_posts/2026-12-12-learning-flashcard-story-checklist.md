@@ -9,6 +9,7 @@ translation_key: learning-flashcard-story-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 覚えたい用語の並びは、そのままでは覚えにくくても、小さな物語にすると思い出しやすくなります。ただし、要素を詰め込みすぎた物語は、作った本人でも途中で分からなくなります。作り始める前に、[記憶術（ニーモニック）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚える対象を短い単位に分け、[記憶の宮殿（場所法）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mind-palace-checklist/)で場面の置き方を決めておくと、物語の骨組みがぶれません。カードの形に落とす前に、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)もあわせて読むと、1枚に詰め込みすぎるのを防げます。

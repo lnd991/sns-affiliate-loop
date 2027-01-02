@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-stackable-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A9%258D%25E3%2581%25BF%25E9%2587%258D%25E3%2581%25AD%2520%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 積み重ね式のモニター台は、段を増やして高さを変えたり、下の段を収納に使ったりできる一方、上に載せるほど重心が高くなり、ずれやぐらつきが起きやすくなります。見た目や段数だけで選ぶと、モニターを載せたときに不安定だったり、机の奥行きからはみ出したりします。買う前に、机の寸法とモニターの重さを測り、載せたい物を書き出しておくと、設置後のやり直しを減らせます。台の基本の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、高さを変えたい場合は[高さ調整できるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-adjustable-checklist/)も参考にしてください。角度を変えられるタイプと迷うときは、それぞれの用途の違いを先に整理しておくと選びやすくなります。

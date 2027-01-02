@@ -9,6 +9,7 @@ translation_key: desk-tape-dispenser-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2586%25E3%2583%25BC%25E3%2583%2597%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25B5%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 封筒の封をする、書類を貼り合わせる、返送用の箱を閉じる。テープを切って貼る作業は、ひとつひとつは短くても、はさみを探して切るたびに手が止まります。ディスペンサーはテープを片手で引き出して切れる道具ですが、買った後に「手持ちのテープが入らない」「軽すぎて机の上で動く」「切れ味が悪くて端がぎざぎざになる」となりがちです。購入前に、使うテープと置き場所を書き出しておくと、選び間違いを減らせます。

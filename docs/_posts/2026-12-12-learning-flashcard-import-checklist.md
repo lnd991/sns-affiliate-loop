@@ -9,6 +9,7 @@ translation_key: learning-flashcard-import-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 フラッシュカードを別のアプリや表計算ソフトから取り込めると、手で作り直す手間を省けます。ただし、元データの形が崩れていると、問いと答えが1枚にまとまったり、文字化けしたりして、後から直すのに時間がかかります。取り込みの前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で取り込みと書き出しの手段を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で「1枚に1問」の原則を確かめ、[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)で取り込み先を決めておくと、作業がぶれません。

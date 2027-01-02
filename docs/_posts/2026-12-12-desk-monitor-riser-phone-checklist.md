@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-phone-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニター台の下にスマートフォンを収めると、机の上を広く使えて、通知やカレンダーを目線の近くで確認できます。ただし、台の下の高さが足りなかったり、充電中の熱がこもったりすると、置き場所として使いにくくなります。買う前に、手持ちのスマホとモニター、机の寸法を測り、商品の表示と突き合わせておきましょう。画面を上げる高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、スマホを立てて使うなら[デスクのスマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-stand-checklist/)、充電しながら置くなら[スマホ充電スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-phone-charger-stand-checklist/)も参考にしてください。

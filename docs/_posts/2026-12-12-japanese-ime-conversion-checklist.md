@@ -9,6 +9,7 @@ translation_key: japanese-ime-conversion-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 日本語入力の速さは、タイピングだけでなく「変換して、直して、確定する」回数で決まります。誤変換を減らし、よく使う言葉を登録すると、同じ文章でも打鍵数とストレスが変わります。

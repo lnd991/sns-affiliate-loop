@@ -9,6 +9,7 @@ translation_key: desk-phone-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09LV2MVMH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワーク中、スマホをサブ画面として通知やカレンダーを表示したり、ビデオ会議の待機中に机へ置いたりする場面は少なくありません。平らに置いたままだと画面を見下ろす姿勢になり、充電ケーブルも机の上で絡みがちです。スタンドはその置き方を整える道具ですが、角度やサイズが合わないと、載せたまま操作しにくかったり、ケーブルが曲がって抜けたりします。

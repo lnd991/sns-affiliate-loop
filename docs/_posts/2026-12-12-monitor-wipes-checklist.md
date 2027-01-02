@@ -9,6 +9,7 @@ translation_key: monitor-wipes-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニターの指紋やほこりは、乾いた布だけでは落としにくいことがあります。ウェットワイパーは手軽な一方、成分が画面の表面処理に合わないと、変色やムラの原因になるおそれがあります。まずは取扱説明書で、その画面に何を使ってよいかを確認しましょう。画面用の洗浄液は[画面クリーナーの導入前確認](/sns-affiliate-loop/2026/12/12/screen-cleaner-checklist/)、布の選び方は[クリーニングクロスの導入前確認](/sns-affiliate-loop/2026/12/12/cleaning-cloth-checklist/)、一式でそろえる場合は[モニター清掃キットの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cleaning-kit-checklist/)も参考にしてください。

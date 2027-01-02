@@ -9,6 +9,7 @@ translation_key: learning-ai-mock-exam-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E9%81%8E%E5%8E%BB%E5%95%8F%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 模擬試験は、本番に近い条件で解いて初めて練習になります。AIは短時間で問題を用意できますが、範囲を伝えなければ一般知識を混ぜ、形式を決めなければ記述式と選択式が混ざります。解いている最中に答えが見える形では、テストではなく読み返しになってしまいます。[試験対策全体の進め方](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)で決めた範囲と時間の目安をもとに、[自己テストのやり方](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)と組み合わせると、練習の質を保ちやすくなります。

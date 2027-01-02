@@ -9,6 +9,7 @@ translation_key: learning-feynman-technique-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 フェインマン式学習は、覚えたいテーマを「人に教えるつもりで説明する」ことで理解を確かめる方法です。説明しようとすると、言葉に詰まる箇所や、曖昧なまま覚えていた部分が表に出るので、読み返すだけより穴に気づきやすくなります。始める前に、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)で説明の基本の形を押さえ、人に説明を聞いてもらう場合は[学習の相互レビューを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-peer-review-checklist/)で依頼の仕方を整えておくと、もらえる指摘が具体的になります。

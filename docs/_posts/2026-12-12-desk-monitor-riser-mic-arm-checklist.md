@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-mic-arm-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 マイクアームをモニター台に固定すると、天板を傷つけずにマイクを口元へ寄せられます。ただしアームは先端にマイクを載せた「てこの棒」で、台の上に物を置くのとは違う力がクランプと天板にかかります。台は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームは[マイクアームの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/microphone-arm-selection-checklist/)、置き型は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)も参考にしてください。

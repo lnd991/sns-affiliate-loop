@@ -9,6 +9,7 @@ translation_key: learning-flashcard-process-sequence-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 設定作業、請求書の作成、動画の書き出しなど、覚えたい手順は身近にあります。手順書をそのまま1枚ずつカードにすると、1枚が長すぎてどこを答えればよいか分からなくなります。逆に細かく分けすぎると、全体の流れが見えなくなります。順序そのものの覚え方は[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)、自己テストの形は[クイズ式の復習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)、復習の間隔は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)を合わせて読むと、作り方の見通しが立ちます。

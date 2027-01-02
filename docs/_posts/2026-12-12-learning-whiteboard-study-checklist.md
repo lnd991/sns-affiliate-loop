@@ -9,6 +9,7 @@ translation_key: learning-whiteboard-study-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ホワイトボードは、ノートと違って書いては消せるため、考えを広げながら整理する学習に向いています。一方で、消すのが簡単なぶん、残すべき内容まで消してしまったり、色や図が増えて読みにくくなったりしやすい道具でもあります。板書を整理する感覚で使う場合は[オンライン学習のノートの取り方の導入前確認](/sns-affiliate-loop/2026/12/12/online-learning-note-taking-checklist/)、覚えていることを書き出す学習に使う場合は[ブレインダンプ学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-brain-dump-checklist/)、書き出した内容を関係づけたい場合は[コンセプトマップで整理する学習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/learning-concept-map-checklist/)も参考にしてください。

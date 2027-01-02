@@ -9,6 +9,7 @@ translation_key: freelance-client-testimonial-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 お客様の声は、仕事の雰囲気を伝える材料になる一方、許可の範囲や個人情報の扱いをあいまいにしたまま載せると、後から修正や取り下げの対応が必要になります。掲載する事例を選ぶ段階では、[ポートフォリオを公開する前の確認](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)と同じように、「公開してよい情報か」「数字を出してよいか」を分けて考えます。守秘義務や著作権の扱いは[契約前の確認](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)で決めた内容が基準になるので、声を掲載する前に契約書ややり取りを読み返しておきます。サービスメニューの説明と声の内容が食い違わないかも、あわせて見ておきたいところです。

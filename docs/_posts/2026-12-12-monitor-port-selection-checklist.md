@@ -9,6 +9,7 @@ translation_key: monitor-port-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニターは画面の大きさや色で選びたくなりますが、届いてから最初につまずきやすいのは接続の部分です。端子の形が合わない、変換アダプタの向きが違う、USB-Cが映像に対応していない、といった理由で画面が映らないことがあります。モニター全体の選び方は[外部モニターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)、端子をまとめる機器は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、ケーブル自体は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)も参考にしてください。

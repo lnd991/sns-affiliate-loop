@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-mini-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07ST84PF5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ミニモニター台は、モニターを少しだけ高くしたいときや、画面の下にキーボードや小物を置きたいときに使う小さめの台です。机の奥行きが限られていると、台の底面がはみ出したり、モニターの脚が載りきらなかったりします。買う前に、モニターと机の寸法、載せる物の重さを測っておくと、届いてから置けないという失敗を減らせます。画面を上げる基本の考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)で、素材ごとの違いは[木製モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wood-checklist/)や[積み重ね式モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-stackable-checklist/)も参考にしてください。

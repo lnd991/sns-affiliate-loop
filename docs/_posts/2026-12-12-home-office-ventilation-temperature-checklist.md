@@ -9,6 +9,7 @@ translation_key: home-office-ventilation-temperature-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B8%25A9%25E5%25BA%25A6%25E8%25A8%2588%2520%25E6%25B9%25BF%25E5%25BA%25A6%25E8%25A8%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワークでは、部屋の空気と温度を自分で管理します。厚生労働省のテレワークガイドラインには、自宅等で作業する際の作業環境を確認するための労働者用チェックリストが用意されています。まずはチェックリストに沿って、いまの環境を一度見直します。

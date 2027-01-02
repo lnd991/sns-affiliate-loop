@@ -9,6 +9,7 @@ translation_key: home-network-security-monitoring-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 自宅ネットワークの監視は、高価な機器をそろえることより「何を正常とみなすか」を先に決めることが大切です。基準がないと、通知が来るたびに判断がぶれ、やがて見なくなりがちです。まずは[自宅ネットワーク機器の棚卸し前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-device-inventory-checklist/)で今つながっている機器を書き出し、[自宅Wi-Fiのセキュリティ点検を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-security-audit-checklist/)で設定の現状を記録しておくと、比較する土台ができます。ログの残し方は[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)も参考にしてください。

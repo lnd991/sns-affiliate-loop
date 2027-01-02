@@ -9,6 +9,7 @@ translation_key: learning-habit-stacking-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 学習を続けるには、気力に頼るより、毎日の流れの中に学習の場所を作るほうが安定します。既にある習慣の直後に小さな学習を置く「習慣の積み重ね」は、そのための一つの方法です。ただし、結び付ける習慣ときっかけを決めずに始めると、忙しい日に流れが崩れたまま戻れなくなります。先に[学習を続ける仕組みを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-accountability-checklist/)で記録と見直しの方法を整え、[ポモドーロ式の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-pomodoro-checklist/)で1回の長さを決めておくと、組み合わせやすくなります。時間帯から決めたい場合は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)も参考にしてください。
