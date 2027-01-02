@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅ワークの「お金の現実」｜国民年金・国保・確定申告の基本"
+title: "在宅ワークのお金、会社員と何が違う？年金・国保・申告の話"
 description: "会社員と違う在宅ワーカーのお金の基本を整理。国民年金・国民健康保険・確定申告・収入の波への備えを、公的情報をもとにまとめます。"
 category: business
 translation_key: remote-work-money-reality
@@ -81,8 +81,13 @@ affiliate: false
 - 確定申告と経費の記録を最初から
 - 生活費6か月分の備えで収入の波に耐える
 
+## あわせて読みたい
+
+- [稼働上限の設計｜在宅ワークの過労を予防する6項目](/sns-affiliate-loop/2026/12/18/burnout-prevention-checklist/)
+- [外国人の在宅ワーク｜ビザ・税金・保険の最低ライン](/sns-affiliate-loop/2026/12/20/visa-tax-insurance-foreigner/)
+- [青色申告と白色申告、結局どっちが得？控除額で比べる選び方](/sns-affiliate-loop/2026/12/21/blue-vs-white-tax-return/)
+
 ## 参考資料
 
 - 日本年金機構: [日本年金機構](https://www.nenkin.go.jp/)（確認日: 2026-12-21）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-21）
 - 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-21）

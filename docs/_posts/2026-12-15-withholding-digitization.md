@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "源泉徴収のデジタル化 — 年末調整・法定調書・源泉徴収票の電子提出を整理"
+title: "源泉徴収の電子化で変わる年末調整と保存"
 description: "源泉徴収にまつわる年末調整・法定調書・源泉徴収票の電子化を、国税庁の案内をもとに、在宅ワークや副業の人が準備したいことから整理します。"
 category: business
 translation_key: withholding-digitization
@@ -72,6 +72,12 @@ affiliate: false
 - 年末調整は年調ソフトとマイナポータル連携で入力と提出が変わる
 - 法定調書はe-Taxで提出でき、令和9年から源泉徴収票のみなし提出が始まる
 - 受け取った電子書類は、電子帳簿保存法に沿って保存する
+
+## あわせて読みたい
+
+- [電子契約・スキャン・電子取引、3つの保存を混ぜない](/sns-affiliate-loop/2026/12/15/contract-digitization/)
+- [見積書デジタル化、作る・送る・残すの6項目](/sns-affiliate-loop/2026/12/15/estimate-digitization/)
+- [請求書デジタル化は3つに分けると進む、作成・送付・保存](/sns-affiliate-loop/2026/12/15/invoice-digitization/)
 
 ## 参考資料
 

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "若年層の賃金のデータ — 20〜24歳242.8千円は+4.4%の伸び"
+title: "20〜24歳242.8千円、賃金+4.4%は何を示す？"
 description: "厚生労働省「賃金構造基本統計調査」（令和7年）をもとに、20〜24歳の賃金（242.8千円・対前年+4.4%）を整理します。若年層の伸び率が高いことの読み方と初職の選び方も解説します。"
 category: market
 translation_key: young-wage-growth-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60034.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 「若い世代の給料は低い」という固定観念の裏で、若年層の賃金は伸びています。厚生労働省「賃金構造基本統計調査」（令和7年）で20〜24歳の数字を確認します。

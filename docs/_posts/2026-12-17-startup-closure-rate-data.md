@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "開業率と廃業率のデータ — 中小企業白書で読む参入と撤退"
+title: "開業率と廃業率、白書の数字で参入と撤退を読む"
 description: "中小企業庁「2026年版中小企業白書」をもとに、開業率・廃業率・倒産件数・休廃業件数の数字を整理します。独立や副業を検討するときの確認項目付き。"
 category: market
 translation_key: startup-closure-rate-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2121.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 独立や開業を考えるとき、「毎年どれくらいの会社が生まれて、どれくらいがやめているか」が市場の回転の速さを示します。ここでは、中小企業庁「2026年版中小企業白書」（2025年度動向）の数字を使って、開業と撤退のデータを読み解きます。
@@ -51,6 +49,12 @@ affiliate_advertiser: "楽天市場"
 - 開業率3.8%・廃業率3.7%で、市場は参入と撤退がほぼ釣り合う置き換わりの状態
 - 倒産は10,300件と増加基調、休廃業7,949件は黒字でも起きる
 - 独立・副業は「置き換え競争に勝つ差別化」と「続けられる収支計画」の2点で確認する
+
+## あわせて読みたい
+
+- [相対的貧困率15.0%が示す、所得の下側と家計の現実](/sns-affiliate-loop/2026/12/17/poverty-rate-data/)
+- [新卒離職率、宿泊・飲食は高卒61.6%という数字](/sns-affiliate-loop/2026/12/18/graduate-turnover-industry-data/)
+- [高齢者世帯は総世帯の31.9%、親世代の家計をどう読む？](/sns-affiliate-loop/2026/12/17/elderly-household-data/)
 
 ## 参考資料
 

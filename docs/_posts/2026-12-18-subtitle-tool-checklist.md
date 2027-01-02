@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "字幕作成ツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
+title: "字幕作成ツール、無料で足りる？有料が要るのはどんなとき"
 description: "動画や講習資料に付ける字幕の作成を、文字起こしとの分離・編集の手間・書き出し形式の判断軸で整理します。修正が少ない運用の作り方も解説します。"
 category: apps
 translation_key: subtitle-tool-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60003.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 字幕は「正確な文字起こし」より「編集のしやすさ」で選ぶと手間が減ります。音声認識の結果は必ず直す前提で、直しやすい表示と形式の書き出しを確認します。

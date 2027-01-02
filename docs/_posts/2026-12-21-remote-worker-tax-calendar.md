@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅ワーカーの税金カレンダー｜1年の流れ"
+title: "在宅ワーカーの税金、1年の流れを月ごとに追う"
 description: "1月から12月まで、確定申告・住民税・保険の年間スケジュールを整理。見落としやすい期限をまとめます。"
 category: business
 translation_key: remote-worker-tax-calendar
@@ -67,7 +67,12 @@ affiliate: false
 - <u>毎月の記帳が期限を守るコツ</u>
 - 毎年繰り返しの予定として登録する
 
+## あわせて読みたい
+
+- [在宅ワーカーの住民税｜会社員と何が違う？](/sns-affiliate-loop/2026/12/21/resident-tax-remote-worker/)
+- [青色申告と白色申告、結局どっちが得？控除額で比べる選び方](/sns-affiliate-loop/2026/12/21/blue-vs-white-tax-return/)
+- [外国人の在宅ワーク｜ビザ・税金・保険の最低ライン](/sns-affiliate-loop/2026/12/20/visa-tax-insurance-foreigner/)
+
 ## 参考資料
 
 - 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-21）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-21）

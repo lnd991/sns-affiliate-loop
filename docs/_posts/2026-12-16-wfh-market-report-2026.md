@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "在宅ワーク市場レポート2026 — 政府統計で読む働き方の変化"
+title: "在宅ワークは増えている？2026年の政府統計で読む変化"
 description: "雇用・賃金・労働時間の政府統計をもとに、在宅ワークを取り巻く市場環境を整理します。非正規の増加、実質賃金の動き、労働時間の減少という3つの変化を確認します。"
 category: market
 translation_key: wfh-market-report-2026
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2108.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 在宅ワークを続ける・始める判断には、「市場がどう動いているか」を数字で押さえておくと迷いが減ります。ここでは、総務省・厚生労働省の政府統計（2026年10〜11月に公表された分）をもとに、働き方と所得環境の変化を整理します。
@@ -96,6 +94,12 @@ affiliate_advertiser: "Amazon"
 - [相対的貧困率15.0%のデータ](/sns-affiliate-loop/2026/12/17/poverty-rate-data/) ? 所得の下側の構造
 - スマホ中心のインターネット利用データ ? 通信は個人持ちに
 - [単独世帯は総世帯の35.4%のデータ](/sns-affiliate-loop/2026/12/17/single-household-data/) ? 一人で働く世帯
+
+## あわせて読みたい
+
+- [在宅ワークの椅子で腰を守る安全策｜座りっぱなし対策の基本](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)
+- [平均給与487万円｜在宅ワークの収入環境を数字で読む](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)
+- [首都圏41.4%は地方の2.5倍、テレワーク地域差を読む](/sns-affiliate-loop/2026/12/18/telework-region-gap-data/)
 
 ## 参考資料
 

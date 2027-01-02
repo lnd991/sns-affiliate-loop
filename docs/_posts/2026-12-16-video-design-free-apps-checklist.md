@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "デザイン・動画編集の無料アプリの選び方 — テンプレートとAI機能を確認する"
+title: "無料でも足りない？デザイン・動画編集アプリの選び方"
 description: "在宅ワークで資料や動画を作るときに、無料で使えるデザイン・動画編集アプリのテンプレート、字幕・文字起こし、書き出し条件を確認する手順を整理します。"
 category: apps
 translation_key: video-design-free-apps-checklist

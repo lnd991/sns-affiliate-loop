@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "無料のタスク管理アプリの選び方 — 在宅ワークで続く条件を確認する"
+title: "無料タスク管理アプリ、続くか飽きるか？在宅で選ぶ条件"
 description: "在宅ワークで無料のタスク管理アプリを選ぶときに、入力のしやすさ・通知・同期・データの持ち出し・無料プランの制限を確認する手順を整理します。"
 category: apps
 translation_key: task-management-app-checklist

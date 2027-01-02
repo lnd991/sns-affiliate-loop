@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "フリーランス・フルリモート正社員・自前商品・ハイブリッド｜外国人が選ぶ4モデル比較"
+title: "外国人が選ぶ働き方4モデル、収入と自由はどちらを取る？"
 description: "組織に属さず在宅で稼ぐ4モデル（フリーランス・フルリモート正社員・自前商品・ハイブリッド）を、初期コスト・収入の安定・自由度・向いている人の観点で比較します。"
 category: business
 translation_key: foreigner-remote-work-4-models
@@ -87,7 +87,12 @@ affiliate: false
 - 時間をかけられるなら自前商品
 - どのモデルでも、<u>在留資格の確認が最初の一歩</u>
 
+## あわせて読みたい
+
+- [会社員＋在宅副業、週5時間で回せる？](/sns-affiliate-loop/2026/12/20/hybrid-work-side-job-foreigner/)
+- [自前商品・自作サービスで稼ぐ｜外国人の在宅ビジネス入門](/sns-affiliate-loop/2026/12/20/own-product-business-foreigner/)
+- [フリーランスの税務は1年で何が起きる？月順スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)
+
 ## 参考資料
 
 - 出入国在留管理庁: [出入国在留管理庁](https://www.moj.go.jp/isa/)（確認日: 2026-12-20）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-20）

@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "椅子クッションの選び方｜座面の高さと素材の確認6項目"
+title: "椅子クッション、2時間座って疲れない高さと素材は"
 description: "長時間の座り仕事に使う椅子クッションの選び方を、高さの調整・素材・通気性・洗濯など6項目で整理します。腰の負担との関係も解説します。"
 category: desk
 translation_key: chair-cushion-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60095.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
+
+結論から言うと、長時間の座り仕事に使う椅子クッションの選び方を、高さの調整・素材・通気性・洗濯など6項目で整理します。
 
 椅子が合っていないとき、最初の一手はクッションです。座面の高さと素材で、腰の負担を減らします。
 

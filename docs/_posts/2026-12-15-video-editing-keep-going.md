@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "動画編集を続けるコツ — 小さな習慣で学習を途切れさせない"
+title: "動画編集は30分1テーマ、続かない3つを小さく回す"
 description: "動画編集が長続きしないときに、原因の整理、30分・1テーマの作業、週の固定枠、小さな完成品、学習ログと休む日、公式教材と公的支援の使い方までを順にまとめます。"
 category: learn
 translation_key: video-editing-keep-going

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スプレッドシートで案件管理表｜列の設計と自動集計"
+title: "スプレッドシート案件管理、列は7つで回る？"
 description: "在宅案件を管理する表の作り方。列の設計、状態、締切、金額、SUMIFによる集計をまとめます。"
 category: apps
 translation_key: project-tracker-sheet
@@ -74,6 +74,12 @@ affiliate: false
 - 列は7つ程度に絞る
 - 状態と日付で管理する
 - SUMIF/COUNTIFSで自動集計
+
+## あわせて読みたい
+
+- [無料でも足りない？デザイン・動画編集アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)
+- [30分の打ち合わせ、日程調整アプリにどこまで任せる？](/sns-affiliate-loop/2026/12/17/calendar-booking-app-checklist/)
+- [無料ノートアプリは用途で選ぶ？迷いを減らす選び方](/sns-affiliate-loop/2026/12/18/note-app-checklist/)
 
 ## 参考資料
 

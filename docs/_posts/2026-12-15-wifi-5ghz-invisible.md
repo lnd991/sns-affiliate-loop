@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "5GHzのSSIDが見えないとき — 端末とルーターの両方を確認する"
+title: "5GHzのSSIDが見えない、端末が対応していないだけかも？"
 description: "5GHzのSSIDが端末の一覧に出ないときに、端末の対応、SSIDの名前と設定、ルーター側の無線設定、距離と再起動の順で確認する手順を整理します。"
 category: network
 translation_key: wifi-5ghz-invisible
@@ -66,6 +66,12 @@ SSID名やパスワードを変更した場合は、つながっている端末�
 - 近くに寄せて一覧を更新し、必要に応じて再起動する
 
 設定全体の見直しは[ルーター設定の見直し](/sns-affiliate-loop/2026/12/15/router-settings-review/)、届きにくさはメッシュWi-Fiの確認リスト、自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+
+## あわせて読みたい
+
+- [IPv6でつながらない、回線かルーターか端末か](/sns-affiliate-loop/2026/12/15/ipv6-connection-trouble/)
+- [ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)
+- [光回線の速度が出ない｜原因の切り分けと対処](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)
 
 ## 参考資料
 

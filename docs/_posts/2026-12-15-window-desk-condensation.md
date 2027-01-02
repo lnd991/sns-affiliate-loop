@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "窓際のデスクの結露・カビ対策 — 窓から天板へ伝う水分を断つ手順"
+title: "窓の結露がデスクへ回る前に、水分を断つ配置とは"
 description: "窓際のデスクで結露やカビを見つけたときに、窓ガラス・サッシ・窓台・壁・天板の順に水滴の道をたどり、拭き取りと消毒、配置と湿度の見直しまでを整理します。"
 category: desk
 translation_key: window-desk-condensation
@@ -71,6 +71,12 @@ affiliate_advertiser: "Amazon"
 - 天板の端、マットの下、背板、引き出しの底板まで触る。
 - カビはエタノールで消毒し、布は袋ごと捨てる。
 - 完全に乾くまで物を戻さず、壁から離して湿度60%以下を保つ。
+
+## あわせて読みたい
+
+- [デスク天板に水滴がたまる場所、カビになる前に乾かすコツ](/sns-affiliate-loop/2026/12/15/desk-top-condensation/)
+- [デスク下の結露とカビ、湿気をためない乾かし方](/sns-affiliate-loop/2026/12/15/under-desk-condensation/)
+- [壁際の湿気がカビになる前に、収納ラックを乾かす](/sns-affiliate-loop/2026/12/15/storage-rack-condensation/)
 
 ## 参考資料
 

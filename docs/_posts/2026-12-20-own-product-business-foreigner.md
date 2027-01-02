@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "自前商品・自作サービスで稼ぐ｜外国人の在宅ビジネス入門"
+title: "自前商品で稼ぐ外国人の在宅ビジネス、まず1つ作る"
 description: "外国人が在宅で自前商品や自作サービスを作って販売するための入門。商品の種類、小さく作る手順、販売先、税務と在留資格の注意点をまとめます。"
 category: business
 translation_key: foreigner-own-product-business
@@ -88,6 +88,12 @@ affiliate: false
 - 小さく作り、3人に売ってから改善する
 - 販売ページと税務・法務の最低ラインを整える
 - 在留資格の範囲は必ず公式情報を確認する
+
+## あわせて読みたい
+
+- [フリーランス・フルリモート正社員・自前商品・ハイブリッド｜外国人が選ぶ4モデル比較](/sns-affiliate-loop/2026/12/20/remote-work-4-models-foreigner/)
+- [外国人の在宅ワーク｜ビザ・税金・保険の最低ライン](/sns-affiliate-loop/2026/12/20/visa-tax-insurance-foreigner/)
+- [会社員＋在宅副業、週5時間で回せる？](/sns-affiliate-loop/2026/12/20/hybrid-work-side-job-foreigner/)
 
 ## 参考資料
 

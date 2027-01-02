@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "自宅サーバーでJellyfinを始める前に確認すること — 無料メディアサーバーの選び方"
+title: "Jellyfinを無料で始める前に、自宅サーバーの向き不向き"
 description: "自宅サーバーに無料のメディアサーバーJellyfinを置くときに、保存先・バックアップ・公開範囲・再生する端末を確認する手順を整理します。"
 category: apps
 translation_key: jellyfin-home-server-checklist

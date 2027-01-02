@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "外国人フリーランスが在宅で始める手順｜開業・案件獲得・確定申告まで"
+title: "外国人フリーランス在宅開始、職種は1つに絞る？"
 description: "外国人がフリーランスとして在宅で働き始める手順を、在留資格の確認から、職種選び、案件獲得、契約書、開業届、確定申告まで順番に解説します。"
 category: business
 translation_key: foreigner-freelance-remote-start
@@ -101,8 +101,13 @@ affiliate: false
 - 小さい案件から評価を貯め、契約の型を決める
 - 開業届・青色申告・確定申告を最初の1年で整える
 
+## あわせて読みたい
+
+- [源泉徴収10.21%は戻る？報酬・請求書・確定申告の精算](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
+- [フリーランスの稼働計画｜受けすぎを防ぐ上限の決め方](/sns-affiliate-loop/2026/12/12/freelance-capacity-planning-checklist/)
+- [在宅でエンジニア副業を始める｜学習の順番と最初の案件](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
+
 ## 参考資料
 
 - 出入国在留管理庁: [出入国在留管理庁](https://www.moj.go.jp/isa/)（確認日: 2026-12-20）
 - 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-20）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-20）

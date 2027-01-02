@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "女性の労働移動のデータ — 入職率16.1%が男性13.4%を上回る"
+title: "女性の入職率16.1%、男性13.4%を上回る労働移動"
 description: "厚生労働省「雇用動向調査」（令和7年）をもとに、女性の入職率16.1%・離職率15.1%を整理します。女性の方が動きが速い市場の読み方も解説します。"
 category: market
 translation_key: female-mobility-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60036.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 雇用市場の流れは男女で速さが違います。厚生労働省「雇用動向調査」（令和7年）で、女性の入職・離職の数字を確認し、転職の判断に使います。

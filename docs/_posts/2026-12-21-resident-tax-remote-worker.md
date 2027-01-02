@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅ワーカーの住民税｜会社員と何が違う？"
+title: "在宅の住民税は会社員と違う？5月と6月に何が来る"
 description: "住民税の仕組みと、会社員の給与天引き（特別徴収）から在宅ワーカー（普通徴収）になったときの違い、申告の注意点をまとめます。"
 category: business
 translation_key: resident-tax-remote-worker
@@ -57,6 +57,12 @@ affiliate: false
 - 住民税は前年所得に対して6月〜翌5月に納める
 - 在宅ワーカーは自分で納付することが多い
 - 少額の副業でも住民税の申告が必要な場合がある
+
+## あわせて読みたい
+
+- [在宅ワーカーの税金、1年の流れを月ごとに追う](/sns-affiliate-loop/2026/12/21/remote-worker-tax-calendar/)
+- [青色申告と白色申告、結局どっちが得？控除額で比べる選び方](/sns-affiliate-loop/2026/12/21/blue-vs-white-tax-return/)
+- [在宅ワーク初月は250円、時給で見るとどう立て直す？](/sns-affiliate-loop/2026/12/21/first-month-income-reality/)
 
 ## 参考資料
 

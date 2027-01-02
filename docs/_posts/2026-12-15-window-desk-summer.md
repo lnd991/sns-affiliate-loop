@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "窓際のデスクの夏の対策 — 日射を遮り、熱を逃がし、体と機器を守る順序"
+title: "窓際デスクの夏、日射を遮る順番を間違えると暑い"
 description: "窓際のデスクが暑い夏に、日当たりと室温の記録、窓の内外での遮光、朝夕の通風、冷房と水分補給、PCの置き場所を順に整える手順を整理します。"
 category: desk
 translation_key: window-desk-summer
@@ -72,6 +72,12 @@ PCやモニターも、窓辺の熱の影響を受けます。Appleは、Macノ�
 - 遮光は窓の外側を優先し、内側と併用するときは部屋の明るさも保つ
 - 朝夕の涼しい時間に空気を入れ替え、日中は冷房と水分で体を守る
 - 機器は直射の当たらない通気の良い場所に置き、異常な熱が続く場合はメーカーに相談する
+
+## あわせて読みたい
+
+- [窓際デスクの冬、結露・冷気・日差しを朝から整える](/sns-affiliate-loop/2026/12/15/window-desk-winter/)
+- [窓の結露がデスクへ回る前に、水分を断つ配置とは](/sns-affiliate-loop/2026/12/15/window-desk-condensation/)
+- [冬の静電気で機器が壊れる？触れる前に逃がす方法](/sns-affiliate-loop/2026/12/15/iteration-160-desk-static-electricity/)
 
 ## 参考資料
 

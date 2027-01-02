@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "未経験から在宅で稼ぐロードマップ｜3か月の進め方"
+title: "未経験から在宅で稼ぐ3か月、決める・応募・納品の順番"
 description: "未経験から在宅ワークで稼ぐまでの3か月ロードマップ。職種選び、見本作品、応募、納品、改善の順にまとめます。"
 category: learn
 translation_key: beginner-remote-roadmap
@@ -72,7 +72,12 @@ affiliate: false
 - <u>職種は1つに絞る</u>
 - 記録して改善する
 
+## あわせて読みたい
+
+- [日本企業の文化が合わない外国人へ｜組織に属さず在宅で稼ぐ選択肢](/sns-affiliate-loop/2026/12/20/foreigner-corporate-culture-remote-work/)
+- [最初の1万円をアナログで稼ぐ｜週末2日プラン](/sns-affiliate-loop/2026/12/23/first-10000-yen-analog/)
+- [在宅ワーク初月は250円、時給で見るとどう立て直す？](/sns-affiliate-loop/2026/12/21/first-month-income-reality/)
+
 ## 参考資料
 
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-21）
 - 出入国在留管理庁: [出入国在留管理庁](https://www.moj.go.jp/isa/)（確認日: 2026-12-21）

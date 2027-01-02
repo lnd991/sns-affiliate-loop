@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "源泉徴収を年1回見直す — 引かれる側・支払う側の年間点検"
+title: "源泉徴収、年1回の見直しで納め過ぎに気づける？"
 description: "フリーランスや副業の源泉徴収を年1回まとめて見直す手順。入金記録と支払調書の突き合わせ、確定申告での精算、納め過ぎの還付、自分が支払う側の納期の特例と対象範囲を、国税庁の案内に沿って整理します。"
 category: business
 translation_key: withholding-annual-review
@@ -70,6 +70,12 @@ affiliate: false
 - 入金明細と支払調書を照合し、差額の内訳をメモする
 - 確定申告で過不足を精算し、納め過ぎは5年の時効に注意して早めに請求する
 - 支払う側は納期の特例の期限と対象、10人以上の届出を確認する
+
+## あわせて読みたい
+
+- [請求書は年1回見直す｜ひな形・登録番号・保存・支払条件](/sns-affiliate-loop/2026/12/15/invoice-annual-review/)
+- [契約書は年1回見直す｜期限と条件をまとめて点検](/sns-affiliate-loop/2026/12/15/contract-annual-review/)
+- [年1回、見積書の単価と条件を見直すと何が変わる？](/sns-affiliate-loop/2026/12/15/estimate-annual-review/)
 
 ## 参考資料
 

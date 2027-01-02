@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wi-Fiの設定を元に戻せるようにする — 変更前の控えと切り戻しの順序"
+title: "Wi-Fi設定を変える前に、元に戻せる控えは取れている？"
 description: "Wi-FiのSSIDやパスワード、暗号化方式を変える前に控えておく項目と、端末がつながらなくなったときに元へ戻す手順を整理します。"
 category: network
 translation_key: wifi-rollback
@@ -68,6 +68,12 @@ Appleは、変更前のバックアップと、変更後に各端末でネット
 - 作業は有線LANのPCから、一度に一つの変更だけ
 - つながらないときは端末で「忘れる」→有線で管理画面→初期化の順
 - 戻したあとに接続を確認し、メモと設定ファイルを更新する
+
+## あわせて読みたい
+
+- [ルーター設定を変える前に、元に戻せる記録を残す](/sns-affiliate-loop/2026/12/15/router-rollback/)
+- [有線LAN設定、元に戻せないと困る3つの控え](/sns-affiliate-loop/2026/12/15/wired-lan-rollback/)
+- [メッシュWi-Fi、ノード配置でローミングは変わる？](/sns-affiliate-loop/2026/12/15/mesh-device-settings-review/)
 
 ## 参考資料
 

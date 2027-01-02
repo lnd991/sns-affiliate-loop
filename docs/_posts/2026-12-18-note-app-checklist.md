@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "無料ノートアプリの選び方｜判断軸で選ぶ（サービスの紹介なし）"
+title: "無料ノートアプリは用途で選ぶ？迷いを減らす選び方"
 description: "議事録や作業メモに使う無料ノートアプリの選び方を、検索・階層・添付・書き出しの判断軸で整理します。メモが散らばらないための運用も解説します。"
 category: apps
 translation_key: note-app-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60001.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 メモは「書いて終わり」ではなく、あとから探せる状態にしてこそ価値があります。無料ノートアプリを選ぶときは、機能の多さより「検索と整理の設計」が自分の使い方に合うかで判断します。

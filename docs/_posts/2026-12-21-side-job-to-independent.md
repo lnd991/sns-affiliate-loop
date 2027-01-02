@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業から独立する判断基準｜辞める前に確認する5項目"
+title: "副業から独立、辞める前に見る5項目とは"
 description: "会社を辞めて独立する前に確認したい基準。収入、案件の分散、生活費、在留資格、家族の同意をまとめます。"
 category: business
 translation_key: side-job-to-independent
@@ -69,8 +69,13 @@ affiliate: false
 - 1社依存のまま辞めない
 - <u>辞める基準を先に決める</u>
 
+## あわせて読みたい
+
+- [副業HPのレンタルサーバー｜契約前に比べるポイント](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)
+- [AIへのプロンプトが伝わらない理由｜書く前に決める6つのこと](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
+- [Jellyfinを無料で始める前に、自宅サーバーの向き不向き](/sns-affiliate-loop/2026/12/16/jellyfin-home-server-checklist/)
+
 ## 参考資料
 
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-21）
 - 出入国在留管理庁: [出入国在留管理庁](https://www.moj.go.jp/isa/)（確認日: 2026-12-21）
 - 日本年金機構: [日本年金機構](https://www.nenkin.go.jp/)（確認日: 2026-12-21）

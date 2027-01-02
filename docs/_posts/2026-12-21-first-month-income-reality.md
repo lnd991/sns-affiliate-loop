@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅ワーク初月のリアルな収入記録｜250円から"
+title: "在宅ワーク初月は250円、時給で見るとどう立て直す？"
 description: "実績ゼロから在宅ワークを始めた初月の現実を整理。収入が少ない理由、入金までの時間、時給換算の低さ、そこからどう立て直すかをまとめます。"
 category: business
 translation_key: first-month-income-reality
@@ -63,7 +63,12 @@ affiliate: false
 - 入金までの時間と時給換算を確認する
 - 実績1件から、<u>単価が上がる仕事に移る</u>
 
+## あわせて読みたい
+
+- [稼働上限の設計｜在宅ワークの過労を予防する6項目](/sns-affiliate-loop/2026/12/18/burnout-prevention-checklist/)
+- [外国人の在宅ワーク｜ビザ・税金・保険の最低ライン](/sns-affiliate-loop/2026/12/20/visa-tax-insurance-foreigner/)
+- [在宅ワークの「お金の現実」｜国民年金・国保・確定申告の基本](/sns-affiliate-loop/2026/12/21/remote-work-money-reality/)
+
 ## 参考資料
 
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-21）
 - 中小企業庁: [中小企業庁](https://www.chusho.meti.go.jp/)（確認日: 2026-12-21）

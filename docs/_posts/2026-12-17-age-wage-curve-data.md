@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "年齢別賃金のカーブは55〜59歳でピーク — 賃金構造基本統計調査の読み方"
+title: "賃金ピークは55〜59歳、年齢別カーブの読み方"
 description: "厚生労働省「賃金構造基本統計調査」（令和7年）をもとに、年齢階級別賃金のカーブ、企業規模別の差、男女間賃金格差を整理します。在宅ワークと収入設計の確認項目付き。"
 category: market
 translation_key: age-wage-curve-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2118.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 転職や副業で収入を考えるとき、「今の年齢で市場の賃金はどの水準か」が判断の基準になります。ここでは、厚生労働省「賃金構造基本統計調査」（令和7年、2025年賃金）の数字を使って、年齢別の賃金カーブと差の構造を読み解きます。
@@ -56,6 +54,12 @@ affiliate_advertiser: "楽天市場"
 - 賃金は340.6千円（+3.1%）で、女性の伸びが男性を上回り格差は縮小方向
 - 男性の賃金カーブは55〜59歳がピーク（20代の1.8倍、60歳以降は下降）、女性は緩やかな上昇
 - 企業規模で約80千円の差があり、収入設計は自分の層の水準で行う
+
+## あわせて読みたい
+
+- [平均給与487万円｜在宅ワークの収入環境を数字で読む](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)
+- [有給休暇取得率66.9%｜就労条件総合調査の読み方](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/)
+- [自宅申告が中心に？e-Tax利用データの読み方](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/)
 
 ## 参考資料
 

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "がん検診の受診率のデータ — 肺がん検診は男55.2%・女49.5%"
+title: "肺がん検診の受診率、男55.2%・女49.5%のデータ"
 description: "厚生労働省「国民生活基礎調査」（2025年調査）をもとに、がん検診の受診率（肺がん男55.2%など）を整理します。在宅ワークの生活習慣と健診の設計も解説します。"
 category: market
 translation_key: cancer-screening-rate-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60046.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 在宅ワークは自分で健康の計画を立てる仕事です。厚生労働省「国民生活基礎調査」（2025年調査）で、がん検診の受診率の現在地を確認します。

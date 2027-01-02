@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "e-Tax利用率はどこまで伸びた？自宅申告の広がりを数字で読む"
+title: "自宅申告が中心に？e-Tax利用データの読み方"
 description: "国税庁「令和7年分の所得税等、消費税及び贈与税の確定申告状況等」をもとに、e-Tax利用率・自宅からの申告・スマホ申告の数字を整理します。確定申告シーズン前の準備確認付き。"
 category: market
 translation_key: etax-home-filing-data
@@ -58,6 +58,12 @@ affiliate: false
 - 令和8年分から会場の休日相談が終了するため、自宅環境での申告準備を事前に整える
 
 副業をスマホで始めた場合の税務まわりは、[スマホ副業の税務入門](/sns-affiliate-loop/2026/12/17/smartphone-side-job-tax-checklist/) も参考にしてください。
+
+## あわせて読みたい
+
+- [有給休暇取得率66.9%｜就労条件総合調査の読み方](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/)
+- [平均給与487万円｜在宅ワークの収入環境を数字で読む](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)
+- [開業率と廃業率、白書の数字で参入と撤退を読む](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/)
 
 ## 参考資料
 

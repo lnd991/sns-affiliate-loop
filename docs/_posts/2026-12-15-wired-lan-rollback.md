@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "有線LANの設定を元に戻せるようにする — PC側アダプター設定の控え方と切り戻し"
+title: "有線LAN設定、元に戻せないと困る3つの控え"
 description: "有線LANの設定を変える前に控えておく項目と、DHCP・メトリック・MTUなどを元の値に戻すときの注意点と順序を整理します。"
 category: network
 translation_key: wired-lan-rollback
@@ -75,6 +75,12 @@ Microsoftのドキュメントでも、Get-NetAdapterはアダプターの基本
 - Set-NetIPInterfaceは対象を絞り、-WhatIfで確認してから実行する
 - メトリックを戻すときはAutomaticMetricの状態も戻す
 - 戻した値と結果を記録し、次の切り分けに使う
+
+## あわせて読みたい
+
+- [Wi-Fi設定を変える前に、元に戻せる控えは取れている？](/sns-affiliate-loop/2026/12/15/wifi-rollback/)
+- [ルーター設定を変える前に、元に戻せる記録を残す](/sns-affiliate-loop/2026/12/15/router-rollback/)
+- [有線LANが遅いとき、リンク速度と省電力のどちらを見る？](/sns-affiliate-loop/2026/12/15/wired-lan-settings-review/)
 
 ## 参考資料
 

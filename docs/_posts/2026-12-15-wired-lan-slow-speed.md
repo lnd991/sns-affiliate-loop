@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "有線LANの速度が出ないときに確認すること"
+title: "有線LAN速度が出ない、ケーブルかポートか設定か"
 description: "有線LANなのに速度が出ないときに、測定条件のそろえ方から、リンク速度、ケーブルとポート、PC側の設定、回線側の上限の順に切り分ける手順を整理します。"
 category: network
 translation_key: wired-lan-slow-speed
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52088.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 有線LANは無線より安定しやすい一方で、「ケーブルを挿しているのに遅い」と感じることはあります。インターネット全体が遅いのか、PCとルーターの間だけが遅いのかを分けずに機器を替えると、原因を見失います。まずは測り方をそろえ、リンク速度、ケーブル、PC側の設定、回線側の上限の順に確認します。
@@ -85,6 +83,12 @@ PC側に問題がなければ、ルーターや回線側を確認します。ル
 - ケーブルはカテゴリー5e以上、機器はすべて1000BASE-T対応かを確認する
 - PC側の設定は一度に一つ変え、元の値と結果を記録する
 - 回線はベストエフォート。条件をそろえて測り、日時と数値を残して相談する
+
+## あわせて読みたい
+
+- [光回線の速度が出ない｜原因の切り分けと対処](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)
+- [有線LANが遅いとき、リンク速度と省電力のどちらを見る？](/sns-affiliate-loop/2026/12/15/wired-lan-settings-review/)
+- [5GHzのSSIDが見えない、端末が対応していないだけかも？](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)
 
 ## 参考資料
 

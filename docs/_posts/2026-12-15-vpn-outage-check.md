@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "VPNの障害かどうかを確かめる — 切り分けの順番と記録する項目"
+title: "VPN障害か回線か、切り分けで迷わない順番"
 description: "VPNが使えないときに、提供元の障害なのか自宅回線や端末の問題なのかを、VPNなしの確認、別端末・別回線での比較、公式の障害情報、記録して問い合わせる順に切り分ける手順を整理します。"
 category: network
 translation_key: vpn-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52079.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 VPNが突然つながらなくなると、設定を変えたくなります。しかし先に「障害かどうか」を確かめれば、触る必要のない箇所を変えずに済みます。材料は、VPNなしの回線、別の端末や回線での再現、提供元や勤務先の障害情報の3つです。仕事用のVPNは、所属組織の案内を最優先にします。
@@ -79,6 +77,12 @@ VPNはインターネット回線の上に作る接続です。最初に、Wi-Fi
 - 別の端末・回線で再現するかで、端末側かVPN側かを分ける
 - 公式の障害情報を確認し、会社のVPNは管理者の案内に従う
 - エラー文と試した手順を記録し、設定の変更は一度に一つにする
+
+## あわせて読みたい
+
+- [中継機の障害か回線か、親機から順に切り分ける](/sns-affiliate-loop/2026/12/15/repeater-outage-check/)
+- [ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)
+- [有線LANがつながらない、ケーブルか回線か順に切り分ける](/sns-affiliate-loop/2026/12/15/wired-lan-outage-check/)
 
 ## 参考資料
 

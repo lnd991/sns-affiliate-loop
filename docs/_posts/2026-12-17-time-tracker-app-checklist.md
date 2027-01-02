@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "タイムトラッカーの選び方 — 作業時間を記録して在宅ワークの実態を知る"
+title: "作業の実態を知るために、タイムトラッカーを選ぶ"
 description: "在宅ワークの作業時間を記録するタイムトラッカーを選ぶときの確認事項をまとめます。手動・自動の記録方式、レポートの粒度、無料枠の履歴保持の確認ポイント。"
 category: apps
 translation_key: time-tracker-app-checklist

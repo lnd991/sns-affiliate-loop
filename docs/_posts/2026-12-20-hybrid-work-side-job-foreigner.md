@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "会社員を続けながら在宅副業を始める｜外国人のハイブリッド働き方"
+title: "会社員＋在宅副業、週5時間で回せる？"
 description: "安定収入を残したまま在宅副業で稼ぐハイブリッドモデルを解説。副業規定・在留資格・時間の作り方から、最初の案件、独立の判断基準までまとめます。"
 category: business
 translation_key: foreigner-hybrid-side-job
@@ -66,8 +66,13 @@ affiliate: false
 - 副業規定と在留資格を最初に確認する
 - <u>小さな案件を1件納品してから次の段階に進む</u>
 
+## あわせて読みたい
+
+- [在宅でエンジニア副業を始める｜学習の順番と最初の案件](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
+- [フリーランス・フルリモート正社員・自前商品・ハイブリッド｜外国人が選ぶ4モデル比較](/sns-affiliate-loop/2026/12/20/remote-work-4-models-foreigner/)
+- [在宅で副業を始めるには？開業準備と最初の一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)
+
 ## 参考資料
 
 - 出入国在留管理庁: [出入国在留管理庁](https://www.moj.go.jp/isa/)（確認日: 2026-12-20）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-20）
 - 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-20）

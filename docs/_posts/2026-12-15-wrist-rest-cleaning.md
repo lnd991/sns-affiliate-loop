@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "リストレストの掃除と手入れ — 素材別の拭き方と乾かし方"
+title: "リストレスト掃除、濡らしすぎると傷む素材の拭き方"
 description: "ゲル・布・木製など素材別に、リストレストのほこり取り、皮脂汚れの拭き取り、乾かし方、交換のサインを整理します。"
 category: desk
 translation_key: wrist-rest-cleaning

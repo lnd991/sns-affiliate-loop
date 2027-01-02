@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "高齢者世帯は総世帯の31.9%｜親世代の家計を数字で読む"
+title: "高齢者世帯は総世帯の31.9%、親世代の家計をどう読む？"
 description: "厚生労働省「2025年国民生活基礎調査」をもとに、高齢者世帯の数と構造を読み解きます。1754.6万世帯・31.9%という構成比、単独世帯53.2%、年金に依存する収入構造の確認。"
 category: market
 translation_key: elderly-household-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2138.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 在宅ワークの長期設計を考えるとき、親世代の家計構造は自分自身の将来の姿です。ここでは、厚生労働省「2025年国民生活基礎調査」（2025年6月3日現在）をもとに、高齢者世帯の数と構造を読み解きます。
@@ -54,6 +52,12 @@ affiliate_advertiser: "楽天市場"
 - 収入は年金61.3%が中心で、平均所得は336.1万円と非高齢世帯（700.7万円）の半分弱
 
 高齢期の就業側のデータは [雇用動向調査のデータ](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/)、世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/) も参考にしてください。
+
+## あわせて読みたい
+
+- [相対的貧困率15.0%が示す、所得の下側と家計の現実](/sns-affiliate-loop/2026/12/17/poverty-rate-data/)
+- [有給休暇取得率66.9%｜就労条件総合調査の読み方](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/)
+- [所得の種類｜稼働所得74.1%、高齢世帯は年金61.3%](/sns-affiliate-loop/2026/12/18/income-source-data/)
 
 ## 参考資料
 

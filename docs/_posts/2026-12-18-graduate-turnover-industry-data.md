@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "産業別の新卒離職率のデータ — 宿泊・飲食は高卒61.6%"
+title: "新卒離職率、宿泊・飲食は高卒61.6%という数字"
 description: "厚生労働省「新規学卒就職者の離職状況」（令和5年3月卒業者）をもとに、産業別の3年以内離職率（宿泊・飲食 高卒61.6%／大卒49.9%）を整理します。業種選びの視点も解説します。"
 category: market
 translation_key: graduate-turnover-industry-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60047.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 離職率は「学歴」だけでなく「産業」で大きく変わります。厚生労働省の新規学卒離職状況で、産業別の3年以内離職率を確認します。

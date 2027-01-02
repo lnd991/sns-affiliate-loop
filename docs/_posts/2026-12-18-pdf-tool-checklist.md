@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "無料PDF結合・編集ツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
+title: "無料PDF結合・編集、1回で済む？失敗しない選び方"
 description: "納品書や契約書を扱うための無料PDFツールの選び方を、結合・分割・文字入れ・セキュリティの判断軸で整理します。紙の書類をPDF化したあとの運用も解説します。"
 category: apps
 translation_key: pdf-tool-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60002.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 PDFは「見てもらうための最終形」なので、結合・分割・文字入れの作業は発生前に終わっているのが理想です。無料ツールを選ぶときは、アップロード先の扱いと、編集後に文字が潰れないかを中心に確認します。

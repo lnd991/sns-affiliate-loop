@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "テレワークの男女差のデータ — 雇用型31.7%対17.8%、自営型は逆転"
+title: "テレワーク雇用型31.7%対17.8%、男女差と自営型の逆転"
 description: "国土交通省「テレワーク人口実態調査」（令和7年度）をもとに、テレワーカー率の男女差（雇用型男31.7%対女17.8%）と自営型の逆転（女35.1%）を整理します。"
 category: market
 translation_key: telework-gender-gap-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60038.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 テレワークの割合は男女で形が違います。国土交通省「テレワーク人口実態調査」（令和7年度）で、雇用型と自営型の男女差を確認します。

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "会議メモ・文字起こしアプリの選び方 — 録画から要約までの一気通貫を確認する"
+title: "同意の扱いから要約まで、会議の文字起こしアプリで見る点"
 description: "在宅ワークの会議で録画・文字起こし・要約までを一つのアプリで行うときに、入力方法・共有範囲・保存期間と、会議ボットを使う場合の同意確認を整理します。"
 category: apps
 translation_key: meeting-transcription-apps-checklist

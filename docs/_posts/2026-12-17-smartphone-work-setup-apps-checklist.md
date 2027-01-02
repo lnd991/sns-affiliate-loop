@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "スマホで仕事を回すアプリの組み合わせ — 最小構成の運用を設計する"
+title: "スマホで仕事を回す最小構成は4つの役割で考える"
 description: "スマホで在宅ワークを回すための、最小構成のアプリ組み合わせを整理します。タスク・メモ・ファイル・通信の4つをどう分担し、PCへどう移すか。"
 category: apps
 translation_key: smartphone-work-setup-apps-checklist
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2155.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 スマホで在宅ワークを始めるとき、アプリを増やしすぎると管理が先に壊れます。必要なのは「役割を分担した最小構成」です。ここでは、タスク・メモ・ファイル・通信の4つの役割に分けて、組み合わせの考え方を整理します。

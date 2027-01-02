@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wi-Fiの障害かどうかを確かめる — 無線区間・ルーター・回線を順に切り分ける"
+title: "Wi-Fi障害は3つの層で分ける、無線・ルーター・回線"
 description: "インターネットが止まったときに、Wi-Fi（無線区間）の障害か、ルーターや回線側の問題かを切り分ける確認手順を整理します。"
 category: network
 translation_key: wifi-outage-check
@@ -71,6 +71,12 @@ NTT東日本などは、通信サービスの故障・障害・災害に関す�
 - 別端末と別の帯域で試し、1台だけか全部かを確かめる
 - 接続済みでも、IPアドレス取得と有線での通信可否を見て外側かどうかを判断する
 - 回線事業者とプロバイダの障害情報を確認し、Wi-Fiだけなら干渉と設定を1つずつ変える
+
+## あわせて読みたい
+
+- [ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)
+- [中継機の障害か回線か、親機から順に切り分ける](/sns-affiliate-loop/2026/12/15/repeater-outage-check/)
+- [有線LANがつながらない、ケーブルか回線か順に切り分ける](/sns-affiliate-loop/2026/12/15/wired-lan-outage-check/)
 
 ## 参考資料
 

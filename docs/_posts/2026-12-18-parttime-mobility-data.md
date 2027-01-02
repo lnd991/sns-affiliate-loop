@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "パートタイムの流動性のデータ — 入職率21.7%が示す柔らかい市場"
+title: "パート入職率21.7%、仕事を移りやすい市場なのか？"
 description: "厚生労働省「雇用動向調査」（令和7年）をもとに、パートタイム労働者の入職率21.7%（一般労働者12.0%）を整理します。雇用の流れが速い層の読み方も解説します。"
 category: market
 translation_key: parttime-mobility-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60035.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 雇用市場の「流れ」は層によって速さが違います。厚生労働省「雇用動向調査」（令和7年）で、パートタイムと一般労働者の入職・離職の差を確認します。

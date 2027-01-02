@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "有線LANの設定を見直す — リンク速度・IP取得・省電力を順に確認する"
+title: "有線LANが遅いとき、リンク速度と省電力のどちらを見る？"
 description: "有線LANが遅い・不安定なときに、現状の記録、リンク速度とケーブル、IPアドレスの取得方法、速度・省電力・ドライバー、変更後の確認を順に整理します。"
 category: network
 translation_key: wired-lan-settings-review

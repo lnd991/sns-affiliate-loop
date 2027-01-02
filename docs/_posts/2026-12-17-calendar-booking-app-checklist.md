@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "日程調整・予約アプリの選び方 — 打ち合わせの調整を自動化する"
+title: "30分の打ち合わせ、日程調整アプリにどこまで任せる？"
 description: "在宅ワークの打ち合わせ調整を自動化する日程調整・予約アプリの選び方をまとめます。カレンダー連携、空き時間の公開、変更とキャンセルの扱いの確認ポイント。"
 category: apps
 translation_key: calendar-booking-app-checklist

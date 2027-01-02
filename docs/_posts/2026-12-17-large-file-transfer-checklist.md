@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "大容量ファイルの送信・受け渡しの選び方 — 在宅ワークでデータを安全に渡す"
+title: "送る前と受け取った後、大容量ファイルの渡し方を選ぶ"
 description: "在宅ワークで重いデータを渡すときの、ファイル送信サービスと共有方法の選び方をまとめます。容量上限・保存期間・暗号化・受け取り側の手間の確認ポイント。"
 category: apps
 translation_key: large-file-transfer-checklist

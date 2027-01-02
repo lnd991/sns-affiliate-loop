@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "外国人の在宅ワーク｜ビザ・税金・保険の最低ライン"
+title: "外国人の在宅ワーク、ビザ・税金・保険で外せない最低ライン"
 description: "在宅で働く外国人が最初に押さえるべき在留資格の範囲、確定申告、国民健康保険・国民年金、インボイス制度のポイントをまとめます。"
 category: business
 translation_key: foreigner-visa-tax-insurance
@@ -76,6 +76,12 @@ affiliate: false
 - 確定申告と青色申告を1年目から整える
 - 保険・年金とインボイスは必要になったら深く学ぶ
 - 迷ったら専門家に相談する
+
+## あわせて読みたい
+
+- [今週末から始める最初の1万円｜在宅ワーク行動プラン](/sns-affiliate-loop/2026/12/20/first-10000-yen-action-plan-foreigner/)
+- [自前商品・自作サービスで稼ぐ｜外国人の在宅ビジネス入門](/sns-affiliate-loop/2026/12/20/own-product-business-foreigner/)
+- [在宅ワークの「お金の現実」｜国民年金・国保・確定申告の基本](/sns-affiliate-loop/2026/12/21/remote-work-money-reality/)
 
 ## 参考資料
 

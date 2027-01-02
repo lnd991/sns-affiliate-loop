@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "相対的貧困率15.0%のデータ — 国民生活基礎調査で読む所得の下側"
+title: "相対的貧困率15.0%が示す、所得の下側と家計の現実"
 description: "厚生労働省「2025年国民生活基礎調査」をもとに、相対的貧困率を読み解きます。全体15.0%、子ども11.0%、ひとり親世帯44.7%という数値から、収入の複数化を考える視点を整理します。"
 category: market
 translation_key: poverty-rate-data
@@ -50,6 +50,12 @@ affiliate: false
 世帯所得の分布は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/)、貯蓄と借入の構造は [貯蓄あり82.1%・借入あり23.5%のデータ](/sns-affiliate-loop/2026/12/17/savings-debt-household-data/) も参考にしてください。
 
 この記事にはアフィリエイト広告が含まれています。
+
+## あわせて読みたい
+
+- [高齢者世帯は総世帯の31.9%、親世代の家計をどう読む？](/sns-affiliate-loop/2026/12/17/elderly-household-data/)
+- [母子世帯の所得345.3万円｜児童のいる世帯の4割](/sns-affiliate-loop/2026/12/18/mother-household-income-data/)
+- [開業率と廃業率、白書の数字で参入と撤退を読む](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "集中力を保つアプリの選び方 — タイマーとブロックの確認手順"
+title: "タイマーとブロック、集中を守るアプリの選び方"
 description: "在宅ワークで集中時間を守るために、タイマー、アプリ・サイトのブロック、記録を確認する手順を整理します。無料で使える範囲と有料プランの違いも確認日を明記します。"
 category: apps
 translation_key: focus-apps-checklist

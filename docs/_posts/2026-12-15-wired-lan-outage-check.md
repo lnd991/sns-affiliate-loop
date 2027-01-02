@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "有線LANの障害かどうかを確かめる — ケーブル・ポート・回線を順に切り分ける"
+title: "有線LANがつながらない、ケーブルか回線か順に切り分ける"
 description: "有線LANでつながらないときに、症状の分け方から、ランプとリンク状態、ケーブルとポート、別端末・別経路での比較、回線事業者の障害情報まで順に確認する手順を整理します。"
 category: network
 translation_key: wired-lan-outage-check
@@ -88,6 +88,12 @@ affiliate_advertiser: "Amazon"
 - ケーブル、ポート、ハブを一つずつ替えて比べる
 - Wi-FiやONU直結と比較し、ルーター側か回線側かを絞る
 - 障害情報を確認し、だめなら型番と経緯を添えて相談する
+
+## あわせて読みたい
+
+- [中継機の障害か回線か、親機から順に切り分ける](/sns-affiliate-loop/2026/12/15/repeater-outage-check/)
+- [Wi-Fi障害は3つの層で分ける、無線・ルーター・回線](/sns-affiliate-loop/2026/12/15/wifi-outage-check/)
+- [ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)
 
 ## 参考資料
 
