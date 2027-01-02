@@ -56,6 +56,8 @@ affiliate: false
 
 あわせて読みたい: [在宅音声オペレーターの始め方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-tax-checklist/)
 
+関連: [在宅ワークの案件はどこで受ける？クラウドワークス・ランサーズ・ココナラ比較](/sns-affiliate-loop/2027/01/02/crowdsourcing-coconala-comparison/)
+
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [厚生労働省](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)（確認日: 2026-12-17）

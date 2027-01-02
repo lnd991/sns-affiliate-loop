@@ -69,6 +69,8 @@ affiliate: false
 - [外国人の在宅ワーク｜ビザ・税金・保険の最低ライン](/sns-affiliate-loop/2026/12/20/visa-tax-insurance-foreigner/)
 - [在宅ワークの「お金の現実」｜国民年金・国保・確定申告の基本](/sns-affiliate-loop/2026/12/21/remote-work-money-reality/)
 
+関連: [在宅ワークの案件はどこで受ける？クラウドワークス・ランサーズ・ココナラ比較](/sns-affiliate-loop/2027/01/02/crowdsourcing-coconala-comparison/)
+
 ## 参考資料
 
 - 中小企業庁: [中小企業庁](https://www.chusho.meti.go.jp/)（確認日: 2026-12-21）

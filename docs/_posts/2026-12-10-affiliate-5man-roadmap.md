@@ -49,6 +49,8 @@ revival: "2027-01-02書き起こし（原文はリポジトリ履歴に未発見
 
 関連: [SNSアフィリエイトが稼げない理由7つ](/sns-affiliate-loop/posts/2026-12-12-sns-affiliate-failure/) / [ASPの選び方比較](/sns-affiliate-loop/posts/2026-12-11-affiliate-asp-comparison/)
 
+関連: [在宅ワークの案件はどこで受ける？クラウドワークス・ランサーズ・ココナラ比較](/sns-affiliate-loop/2027/01/02/crowdsourcing-coconala-comparison/)
+
 ## 参考資料
 
 - 消費者庁「令和5年10月1日からステルスマーケティングは景品表示法違反となります。」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing)（確認日: 2027-01-02）

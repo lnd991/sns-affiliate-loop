@@ -79,6 +79,8 @@ affiliate_advertiser: "クラウディア"
 - [会社員を続けながら在宅副業を始める｜外国人のハイブリッド働き方](/sns-affiliate-loop/2026/12/20/hybrid-work-side-job-foreigner/)
 - [外国人フリーランスが在宅で始める手順｜開業・案件獲得・確定申告まで](/sns-affiliate-loop/2026/12/20/freelance-start-foreigner/)
 
+関連: [在宅ワークの案件はどこで受ける？クラウドワークス・ランサーズ・ココナラ比較](/sns-affiliate-loop/2027/01/02/crowdsourcing-coconala-comparison/)
+
 ## 参考資料
 
 - 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)
