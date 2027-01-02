@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "プロジェクターを夏に使うときの熱対策 — 置き場所・通気・室温・手入れの順に整える"
+title: "プロジェクターの熱がこもる4つ、夏の置き場所と通気"
 description: "夏にプロジェクターが熱くなる、映像が暗くなる、電源が切れるときに、置き場所と通気、室温と日射、フィルターとランプの状態を順に確認する手順を整理します。"
 category: device
 translation_key: projector-summer-heat
@@ -65,6 +65,12 @@ affiliate_advertiser: "Amazon"
 - フィルターは電源を切ってから手入れし、内部の掃除は分解しない
 - 急に暗くなる・切れるときは温度保護を疑い、休ませてから再投入する
 - 異臭・煙・破裂音があれば使用をやめてメーカーに相談する
+
+## あわせて読みたい
+
+- [ノートPCの夏の熱、原因4つと置き場所・通気の対策](/sns-affiliate-loop/2026/12/15/laptop-summer-heat/)
+- [タブレットが熱い夏、充電しながら使うと何が危ない？](/sns-affiliate-loop/2026/12/15/tablet-summer-heat/)
+- [観葉植物の夏、弱る症状3つと置き場所・水やり](/sns-affiliate-loop/2026/12/15/plant-summer/)
 
 ## 参考資料
 

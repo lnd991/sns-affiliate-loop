@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "収納ラックの結露・カビ対策 — 壁際にたまる湿気を見つけて乾かす手順"
+title: "壁際の湿気がカビになる前に、収納ラックを乾かす"
 description: "収納ラックの背板や棚板に結露が出たときに、水滴のたまる場所の探し方、拭き取りとカビの消毒、壁とのすき間の取り方、収納物の詰め方と湿度の見直しを順に整理します。"
 category: desk
 translation_key: storage-rack-condensation
@@ -76,6 +76,12 @@ affiliate_advertiser: "オフィスコム"
 - 見つけたら拭き、カビはエタノールで消毒し、布は袋に入れて捨てる
 - 壁から離して空気を通し、密閉箱は乾燥剤と時々の開放で乾かす
 - 湿度は60%以下を目標に測り、冬も温度差の境界とよどみを疑う
+
+## あわせて読みたい
+
+- [デスク天板に水滴がたまる場所、カビになる前に乾かすコツ](/sns-affiliate-loop/2026/12/15/desk-top-condensation/)
+- [デスク下の結露とカビ、湿気をためない乾かし方](/sns-affiliate-loop/2026/12/15/under-desk-condensation/)
+- [窓の結露がデスクへ回る前に、水分を断つ配置とは](/sns-affiliate-loop/2026/12/15/window-desk-condensation/)
 
 ## 参考資料
 

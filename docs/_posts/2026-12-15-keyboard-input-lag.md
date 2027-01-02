@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "キーボード入力が遅れる・勝手に繰り返すとき — 接続から順に切り分ける"
+title: "キーボードが遅れる・繰り返す、電池か設定か接続か"
 description: "キーボード入力が遅れる、勝手に繰り返すときに、接続と電池、リピート設定、ポートや別のキーボードでの切り分け、ドライバーの順で確認する手順を整理します。"
 category: device
 translation_key: keyboard-input-lag

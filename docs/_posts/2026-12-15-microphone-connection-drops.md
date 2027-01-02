@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "マイクの接続が切れるときの切り分け"
+title: "マイクが切れるのはUSBか省電力か、切れ方で切り分ける"
 description: "会議中にマイクだけ切れる、スリープ復帰後に使えなくなるといった症状を、切れ方の記録、接続方式、Windowsの省電力とドライバー、アプリ設定の順に切り分ける手順を整理します。"
 category: device
 translation_key: microphone-connection-drops
@@ -93,6 +93,12 @@ Bluetoothのマイクは、ほかのPCやスマートフォンと接続された
 - 接続方式ごとにポート・端子・Bluetoothを確認する
 - 省電力、ドライバー、アプリ、Bluetooth接続先の順に見る
 - 別マイク・別PC・ハブで、機器側かPC側かを分ける
+
+## あわせて読みたい
+
+- [ヘッドセットが切れる原因、接続方式2つで切り分ける](/sns-affiliate-loop/2026/12/15/headset-connection-drops/)
+- [マウス接続が3回切れたら、方式ごとに原因を絞る](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/)
+- [Wi-Fiが何度も切れる、再接続と再起動はどう違う？](/sns-affiliate-loop/2026/12/15/router-reconnects/)
 
 ## 参考資料
 

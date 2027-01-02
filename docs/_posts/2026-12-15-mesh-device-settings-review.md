@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "メッシュWi-Fi機器の設定を見直す — ノードの配置からローミングまで点検する"
+title: "メッシュWi-Fi、ノード配置でローミングは変わる？"
 description: "メッシュWi-Fiの設定を見直すとき、現状の記録、ノードの配置と接続方式、SSIDと周波数帯、ローミング、IPアドレス、更新と保護の順に確認する手順を整理します。"
 category: network
 translation_key: mesh-device-settings-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52226.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 メッシュWi-Fiは、複数の機器がひとつのネットワークとして動く仕組みです。ノードを増やしたとき、引っ越しや模様替えで置き場所が変わったとき、ファームウェアが更新されたとき、設定はいつの間にか「今の住まい」と合わなくなります。見直しの目的は全部を初期化することではなく、現状を残したまま、効いていない設定と危ない設定を一つずつ直すことです。
@@ -65,6 +63,12 @@ Wi-Fi Allianceは、Wi-Fi EasyMeshが複数のアクセスポイントを連携�
 - SSIDと帯域の役割を決め、ローミングは接続先と電波強度で確認する
 - DHCPを配る機器を1台に絞り、固定割り当てを一覧化する
 - 全ノードを更新し、管理者パスワードと暗号化方式をそろえる
+
+## あわせて読みたい
+
+- [DNSの設定見直し、戻せるように控えてから点検する](/sns-affiliate-loop/2026/12/15/dns-settings-review/)
+- [VPN設定の見直し、接続先・認証・通信範囲を点検](/sns-affiliate-loop/2026/12/15/vpn-settings-review/)
+- [ルーター設定の見直し、残す設定と消す設定を分ける理由](/sns-affiliate-loop/2026/12/15/router-settings-review/)
 
 ## 参考資料
 

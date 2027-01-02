@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "ノートを始める前の確認 — 目的・範囲・道具を先に決める"
+title: "手書きかデジタルか、ノートを始める前に決めること"
 description: "ノートを始めるときに、書く目的の決め方、範囲と粒度、手書きかデジタルかの選び方、読み返す日を先に決める準備をまとめます。"
 category: learn
 translation_key: note-before-start
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52118.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 ノートを取ろうとして、最初の数分で手が止まる。何を書けばいいか迷う、道具選びで悩む、書いたのに一度も読み返さない。こうしたつまずきは、書き始めてからではなく、始める前の決めごとを減らしておくことで防げます。ここでは、学習のためのノートを始める前に確認しておきたい項目を整理します。

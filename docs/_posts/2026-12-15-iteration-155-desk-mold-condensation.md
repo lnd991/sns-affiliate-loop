@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "デスク周りのカビ・結露対策 — 湿気の源を減らして乾かす順番"
+title: "デスク周りのカビ・結露、湿度80%は危険信号？"
 description: "在宅ワークのデスク周りで結露やカビを見つけたときに、湿気の発生源を減らし、換気・拭き取り・湿度管理の順で確認する手順を整理します。"
 category: desk
 translation_key: iteration-155-desk-mold-condensation
@@ -67,6 +67,12 @@ affiliate_advertiser: "Amazon"
 - 結露・カビは、湿気の源、換気、拭き取りと乾燥の順で確認する
 - 加湿器は窓から離し、暖房は20℃前後を目安にして上げすぎない
 - 湿度は60%以下を意識し、湿度計はデスクの高さに置く
+
+## あわせて読みたい
+
+- [デスク下の結露とカビ、湿気をためない乾かし方](/sns-affiliate-loop/2026/12/15/under-desk-condensation/)
+- [デスク天板に水滴がたまる場所、カビになる前に乾かすコツ](/sns-affiliate-loop/2026/12/15/desk-top-condensation/)
+- [壁際の湿気がカビになる前に、収納ラックを乾かす](/sns-affiliate-loop/2026/12/15/storage-rack-condensation/)
 
 ## 参考資料
 

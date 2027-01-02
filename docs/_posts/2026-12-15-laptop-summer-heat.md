@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ノートPCを夏に使うときの熱対策 — 置き場所・通気・室温・充電の順に整える"
+title: "ノートPCの夏の熱、原因4つと置き場所・通気の対策"
 description: "夏にノートPCが熱くなるとき、置き場所と通気、室温と日射、充電と負荷の重なり、異常のサインを順に確認する手順を整理します。"
 category: device
 translation_key: laptop-summer-heat

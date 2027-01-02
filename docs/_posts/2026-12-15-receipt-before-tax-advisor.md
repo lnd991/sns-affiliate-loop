@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "領収書を税理士に相談する前に整理しておきたいこと"
+title: "領収書の保存は5年？7年？税理士相談前に分けておく期限"
 description: "領収書の扱いを税理士に相談する前に、目的の絞り込み、明細との突き合わせ、一覧表、保存期間と電子保存の確認までを順に準備する方法をまとめます。"
 category: business
 translation_key: receipt-before-tax-advisor
@@ -69,6 +69,12 @@ affiliate: false
 - 保存期間と電子保存の要件を公式情報で確認してから相談する
 
 金額や税率の判断、個別の申告の可否は状況によって変わります。この記事では一般的な確認手順だけを扱い、最終的な判断は税理士や税務署に確認してください。
+
+## あわせて読みたい
+
+- [税理士へ請求書を出す前にそろえる資料、質問は先に書く](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)
+- [副業から独立、辞める前に見る5項目とは](/sns-affiliate-loop/2026/12/21/side-job-to-independent/)
+- [領収書の控え、原本と分けないと困る理由](/sns-affiliate-loop/2026/12/15/receipt-record-copy/)
 
 ## 参考資料
 

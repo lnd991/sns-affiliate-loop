@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "キーボードに水をこぼしたときの対応 — 電源を切って乾かすまでの手順"
+title: "キーボードに水をこぼしたら、乾く前に充電するとどうなる？"
 description: "キーボードに水をこぼしたときに、拭く前に電気を止め、ケーブルや電池を外して自然乾燥させ、再び使う前に確認する手順を、メーカーの案内をもとに整理します。"
 category: device
 translation_key: iteration-152-device-keyboard-wet
@@ -74,6 +74,12 @@ Appleは、Macやアクセサリの液体による損傷は1年限定保証やAp
 - 乾くまで充電や周辺機器の接続をせず、ポートに異物を差し込まない
 - 熱源・エアダスター・米は使わず、1日以上かけて自然乾燥させる
 - 乾いた後も反応や異臭を確認し、異変があればメーカーに相談する
+
+## あわせて読みたい
+
+- [キーボード清掃は液体を布に取る、壊さない拭き方](/sns-affiliate-loop/2026/12/15/keyboard-cleaning/)
+- [キーボードが遅れる・繰り返す、電池か設定か接続か](/sns-affiliate-loop/2026/12/15/keyboard-input-lag/)
+- [Wi-Fiが切れるのは1台だけ？全部かで原因が変わる](/sns-affiliate-loop/2026/12/15/iteration-147-device-wifi-drops/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書の再発行を頼まれたとき — 二重請求を防ぐ確認手順"
+title: "請求書の再発行で二重請求しないために、番号はどうする？"
 description: "取引先から請求書の再発行を頼まれたときに、依頼の確認、控えとの照合、番号の扱い、再発行の表記、送付と保存を順に整理します。"
 category: business
 translation_key: iteration-175-business-reissue-invoice
@@ -88,6 +88,12 @@ affiliate: false
 - 「再発行」と元の番号を明記し、上書きせず、送付メールも保存する
 
 請求書とインボイス制度の基本は請求書とインボイス制度の記事も参考にしてください。
+
+## あわせて読みたい
+
+- [請求書を間違えたら？修正版の出し方と保存の順番](/sns-affiliate-loop/2026/12/15/invoice-mistake/)
+- [請求書トラブル、未入金か宛先違いか二重請求か](/sns-affiliate-loop/2026/12/15/invoice-trouble/)
+- [請求書の支払期日、60日ルールと入金までの流れ](/sns-affiliate-loop/2026/12/15/invoice-deadline/)
 
 ## 参考資料
 

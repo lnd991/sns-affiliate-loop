@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "プリンターのインク詰まり・かすれを切り分ける手順"
+title: "プリンターのかすれ、インク詰まりかどうかを分ける"
 description: "印刷がかすれる・色が出ない・白紙で出るときに、インク残量、ノズルチェック、ヘッドクリーニング、用紙と設定の順で原因を切り分ける手順を整理します。"
 category: device
 translation_key: iteration-150-device-printer-ink-clog

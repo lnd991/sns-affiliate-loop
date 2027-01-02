@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ルーターを買い替える前に — 原因の切り分けと設定の引き継ぎ準備"
+title: "ルーター買い替え前、本当に故障か切り分ける方法"
 description: "ルーターの調子が悪いときに、買い替えが必要かを切り分け、サポート期間・設定の控え・交換後の確認までを順に整理します。"
 category: network
 translation_key: router-replacement

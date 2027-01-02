@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "領収書の控えの残し方 — 原本と分けて照合できる形にする"
+title: "領収書の控え、原本と分けないと困る理由"
 description: "領収書の控えを残す目的を分け、紙と電子データそれぞれの控えの取り方、ファイル名と対応表、バックアップ、定期点検と廃棄までを整理します。"
 category: business
 translation_key: receipt-record-copy
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52152.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 領収書は、確定申告や経費の確認のときに「原本がどこにあるか」だけでなく、「その金額を何の取引として記録したか」までたどれると便利です。ところが、手元に残した控えがフォルダに散らばっていたり、感熱紙の文字が消えていたりすると、いざというときに役立ちません。ここでは、原本を保存する場所とは別に、日々の確認に使う控えをどう残すかを整理します。
@@ -68,6 +66,12 @@ affiliate_advertiser: "DMMブックス"
 - 紙は読めるうちにコピーし、電子は受け取った元データを残す
 - 一覧表で原本と控えを対応させ、別の場所にも複製を置く
 - 月に一度は実際に開いて、保存期間とあわせて見直す
+
+## あわせて読みたい
+
+- [契約書の控え、原本と写しを分けて保管する方法](/sns-affiliate-loop/2026/12/15/contract-record-copy/)
+- [見積書の控え、5年と7年どちらまで残す？版と番号で保存](/sns-affiliate-loop/2026/12/15/estimate-record-copy/)
+- [請求書の控え、5年？7年？紙とデータの残し方](/sns-affiliate-loop/2026/12/15/invoice-record-copy/)
 
 ## 参考資料
 

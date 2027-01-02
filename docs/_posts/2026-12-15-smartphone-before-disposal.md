@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマートフォンを手放す前のデータ整理 — 認証の移行・退避・消去の順に進める"
+title: "スマホを手放す前に認証を移す、初期化で詰まらない順番"
 description: "スマートフォンを下取り・譲渡・回収に出す前に、認証アプリと二段階認証の移行、必要データの退避と復元確認、アカウント解除、初期化と手放し先ごとの確認を順に整理します。"
 category: device
 translation_key: smartphone-before-disposal
@@ -68,6 +68,12 @@ Googleは、リセットで全データが消えるため、先にGoogleアカ�
 - 初期化の前に、SMS・認証アプリ・パスキー・リカバリーコードを新しい環境へ移す
 - 残すデータは2か所へ退避し、別の端末で復元まで確認する
 - アカウント、サブスクリプション、eSIM、電子マネーを整理してから消去し、元のアカウントが残っていないか確認する
+
+## あわせて読みたい
+
+- [ノートPCを手放す前、データ退避とサインアウトの順番](/sns-affiliate-loop/2026/12/15/laptop-before-disposal/)
+- [タブレットを手放す前、データ消去より先にやること](/sns-affiliate-loop/2026/12/15/tablet-before-disposal/)
+- [外付けSSDを手放す前のデータ整理 — 移す・確かめる・消すの順に進める](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/)
 
 ## 参考資料
 

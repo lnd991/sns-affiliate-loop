@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "マウスの清掃で壊さないコツ — 拭く前に外すもの、避ける洗剤"
+title: "マウス清掃、洗剤を直接かけると壊れる？避けたい拭き方"
 description: "マウスを拭く前に外すケーブルや電池、使ってよい布と洗剤、避けたい溶剤、すき間とセンサー周りの確認、拭いたあとの動作チェックまでを整理します。"
 category: device
 translation_key: mouse-cleaning
@@ -70,6 +70,12 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 漂白剤・アセトン・強溶剤・研磨剤は避ける
 - すき間とセンサーは乾いたブラシで、押し込まずに掃除する
 - 拭いたあとは乾かし、クリック・スクロール・カーソルを確認する
+
+## あわせて読みたい
+
+- [マイク清掃で壊す人、素子に触れていない？](/sns-affiliate-loop/2026/12/15/microphone-cleaning/)
+- [外付けHDDの清掃、濡れた布で拭く前に知りたい順番](/sns-affiliate-loop/2026/12/15/external-hdd-cleaning/)
+- [キーボード清掃は液体を布に取る、壊さない拭き方](/sns-affiliate-loop/2026/12/15/keyboard-cleaning/)
 
 ## 参考資料
 

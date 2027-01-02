@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "キーボードトレーを長持ちさせる — 固定・可動部・清掃の順に点検する"
+title: "キーボードトレーがぐらつく前に、固定と可動部を見る順番"
 description: "キーボードトレーのクランプやネジの緩み、高さ・角度の可動部、ほこりと手あかの清掃を順に点検し、無理に動かさず長く使うための手順を整理します。"
 category: desk
 translation_key: keyboard-tray-long-life

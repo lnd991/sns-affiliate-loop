@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "メッシュWi-Fi機器の障害かどうかを確かめる — 子機オフラインと回線停止を分ける手順"
+title: "メッシュWi-Fi、子機だけ落ちる？全部止まる？見分け方"
 description: "メッシュWi-Fiの子機がオフラインと表示されるときに、機器の故障か、置き場所・配線・回線やサービスの停止かを順に切り分ける確認手順を整理します。"
 category: network
 translation_key: mesh-device-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52224.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 メッシュWi-Fiで「子機がオフライン」「ネットワークにつながりません」と表示されると、まず機器の故障を疑いたくなります。しかし実際には、子機の電源や置き場所、親機との距離、回線事業者の停止、アプリ側のサービス停止など、原因はいくつかに分かれます。ここでは、1台だけか家全体かを見分けながら、機器の障害かどうかを確かめる順番を整理します。アプリの名称やメニューはメーカーごとに違うため、操作は利用中の機器の公式ヘルプに読み替えてください。
@@ -82,6 +80,12 @@ affiliate_advertiser: "楽天市場"
 - アプリのオフライン表示だけで故障と断定せず、メッシュテストと公式状況ページを合わせて見る
 - 再起動はモデム→親機→子機の順。設定変更は一つずつ記録する
 - 初期化は最後の手段にし、停止中は行わない
+
+## あわせて読みたい
+
+- [Wi-Fi障害は3つの層で分ける、無線・ルーター・回線](/sns-affiliate-loop/2026/12/15/wifi-outage-check/)
+- [中継機の障害か回線か、親機から順に切り分ける](/sns-affiliate-loop/2026/12/15/repeater-outage-check/)
+- [ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "消費税を請求するときの表示 — 税率ごとの区分と端数処理の整え方"
+title: "10%と8%、請求書の端数処理は税率ごとに1回"
 description: "請求書に消費税を表示するとき、税率ごとの対価と税額の分け方、端数処理、総額表示、登録番号の確認を国税庁の資料に沿って整理します。"
 category: business
 translation_key: iteration-174-business-consumption-tax-billing
@@ -80,6 +80,12 @@ affiliate: false
 - 税率ごとに対価と税額を分け、軽減税率の品目はその旨を示す
 - 端数処理は請求書ごと・税率ごとに1回。明細ごとに丸めない
 - 免税事業者の請求など個別の扱いは、税理士・税務署に確認する
+
+## あわせて読みたい
+
+- [税理士へ請求書を出す前にそろえる資料、質問は先に書く](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)
+- [請求書デジタル化は3つに分けると進む、作成・送付・保存](/sns-affiliate-loop/2026/12/15/invoice-digitization/)
+- [請求書の再発行で二重請求しないために、番号はどうする？](/sns-affiliate-loop/2026/12/15/iteration-175-business-reissue-invoice/)
 
 ## 参考資料
 

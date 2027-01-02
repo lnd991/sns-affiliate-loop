@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "マウスの接続が切れるときの切り分け — 切れ方と接続方式から原因を絞る"
+title: "マウス接続が3回切れたら、方式ごとに原因を絞る"
 description: "マウスの接続が切れるときに、切れ方（すぐ戻る・戻らない・スリープ後だけ）と接続方式（有線・レシーバー・Bluetooth）から原因を絞る確認手順を整理します。"
 category: device
 translation_key: mouse-connection-drops
@@ -76,6 +76,12 @@ Microsoftは原因として省電力設定、古いドライバー、一時的�
 - 切れ方を記録してから確認する
 - 接続方式ごとに見る場所を分ける
 - 別のマウス・別のPC・ハブの有無で切り分ける
+
+## あわせて読みたい
+
+- [Wi-Fiが切れるのは1台だけ？全部かで原因が変わる](/sns-affiliate-loop/2026/12/15/iteration-147-device-wifi-drops/)
+- [マイクが切れるのはUSBか省電力か、切れ方で切り分ける](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)
+- [ヘッドセットが切れる原因、接続方式2つで切り分ける](/sns-affiliate-loop/2026/12/15/headset-connection-drops/)
 
 ## 参考資料
 

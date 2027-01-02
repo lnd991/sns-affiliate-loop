@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "開業届のあとにやる手続きを期限順に｜青色申告・年金・保険"
+title: "開業届のあと14日以内に何する？青色・年金・保険"
 description: "開業届を出した後に待つ、青色申告承認申請書、国民年金・国民健康保険の切り替え、地方税の申告、事業用口座と帳簿の準備を、期限の早い順に整理します。"
 category: business
 translation_key: iteration-173-business-post-opening-procedures
@@ -68,6 +68,12 @@ affiliate: false
 - 青色申告承認申請書は開業日から2か月以内が目安、年金は退職日の翌日から14日以内
 - 健康保険・地方税・インボイスは必要な場合だけ。期限は自治体の案内で確認する
 - 事業用口座と帳簿は開業日から分けて整える
+
+## あわせて読みたい
+
+- [領収書、12月31日に慌てない期限の分け方](/sns-affiliate-loop/2026/12/15/receipt-deadline/)
+- [副業の経費記録｜分けて残すと申告が楽になる](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)
+- [e-Tax期限、申告と納付はいつ？予定納税は年2回](/sns-affiliate-loop/2026/12/15/e-tax-deadline/)
 
 ## 参考資料
 

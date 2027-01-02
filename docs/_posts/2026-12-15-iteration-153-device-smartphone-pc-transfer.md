@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホとPCの間でファイルを移す方法 — USB・クラウド・近距離共有の使い分け"
+title: "スマホとPCの移動、条件3つでUSBかクラウドか選ぶ"
 description: "スマホとPCの間でファイルを移すとき、USBケーブル・クラウドストレージ・近距離の無線共有を、量・相手の端末・機密性で選び分ける手順を整理します。"
 category: device
 translation_key: iteration-153-device-smartphone-pc-transfer
@@ -85,6 +85,12 @@ Windows の「スマートフォン連携」アプリは、Android や iPhone �
 - Android と Windows は Quick Share、Apple 同士は AirDrop、写真中心なら連携アプリ
 - クラウドは空き容量と同名ファイルの上書き、共有範囲に注意する
 - 移した後は件数とサイズを確認してから元のファイルを消す
+
+## あわせて読みたい
+
+- [把握・判断・共有で違う、AI要約の任せ方を3つの用途で分ける](/sns-affiliate-loop/2026/12/15/ai-summary-when-to-use/)
+- [請求書は郵送・メール・PDFのどれ？210円と期日で使い分け](/sns-affiliate-loop/2026/12/15/iteration-172-business-invoice-sending/)
+- [AIチャットに聞くほど良い？任せる作業と避ける作業の分け方](/sns-affiliate-loop/2026/12/15/ai-chat-when-to-use/)
 
 ## 参考資料
 

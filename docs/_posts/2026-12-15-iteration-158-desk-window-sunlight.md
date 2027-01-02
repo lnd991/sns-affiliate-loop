@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "窓際デスクの日差しと機器への影響 — 熱・映り込み・配置の見直し方"
+title: "窓際デスクの日差し、まぶしさと熱を分けて対策"
 description: "窓際のデスクに日差しが当たるとき、PCや周辺機器の熱、画面の映り込み、置き場所の3点を順に確認する手順を整理します。"
 category: desk
 translation_key: iteration-158-desk-window-sunlight
@@ -94,6 +94,12 @@ iPhoneやiPadについても、充電は0〜35℃の環境で行い、直射日�
 - Macノートブックは10〜35℃、バッテリーは35℃を超える環境を避けるのが目安
 - 直射を避け、排気口をふさがず、熱が下がってから充電する
 - 遮光と配置を変えても続く場合は、機器の異常も疑いサポートに相談する
+
+## あわせて読みたい
+
+- [窓際デスクの冬、結露・冷気・日差しを朝から整える](/sns-affiliate-loop/2026/12/15/window-desk-winter/)
+- [窓際デスクの夏、日射を遮る順番を間違えると暑い](/sns-affiliate-loop/2026/12/15/window-desk-summer/)
+- [在宅ワークの椅子で腰を守る安全策｜座りっぱなし対策の基本](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)
 
 ## 参考資料
 

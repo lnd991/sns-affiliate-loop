@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ノートPCを手放す前のデータ整理 — 退避・サインアウト・消去の順に進める"
+title: "ノートPCを手放す前、データ退避とサインアウトの順番"
 description: "ノートPCを売却・譲渡・回収に出す前に、中身の棚卸し、必要データの退避と復元確認、アカウントの整理、ストレージの消去方法の選び方を順に整理します。"
 category: device
 translation_key: laptop-before-disposal
@@ -68,6 +68,12 @@ affiliate_advertiser: "Amazon"
 - アカウントとライセンスを外し、パスワードの控えは端末の外に置く
 - 削除やフォーマットだけに頼らず、暗号消去・専用ソフト・物理破壊から状況に合う方法を選ぶ
 - 手放し方に合わせて、最後に確認項目を点検する
+
+## あわせて読みたい
+
+- [タブレットを手放す前、データ消去より先にやること](/sns-affiliate-loop/2026/12/15/tablet-before-disposal/)
+- [スマホを手放す前に認証を移す、初期化で詰まらない順番](/sns-affiliate-loop/2026/12/15/smartphone-before-disposal/)
+- [外付けSSDを手放す前のデータ整理 — 移す・確かめる・消すの順に進める](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/)
 
 ## 参考資料
 

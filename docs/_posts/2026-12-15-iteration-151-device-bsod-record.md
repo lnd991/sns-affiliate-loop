@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ブルースクリーンが出たときの記録の残し方"
+title: "ブルースクリーンが出たら、まず何を記録する？"
 description: "ブルースクリーン（停止コードエラー）が出たときに、画面の情報・イベントログ・ダンプファイルを残して原因の切り分けに使う手順を整理します。"
 category: device
 translation_key: iteration-151-device-bsod-record
@@ -91,6 +91,12 @@ Microsoft の分析では、停止エラーの原因はサードパーティ製�
 - 停止コードの画面は、日時・直前の操作とあわせて撮影して控える
 - 自動再起動を止め、`MEMORY.DMP` や `Minidump` のダンプを残す
 - イベントログと記録メモをそろえてから、ドライバー・ハードウェア・空き容量の順に切り分ける
+
+## あわせて読みたい
+
+- [契約書の間違い、100,000円か110,000円か](/sns-affiliate-loop/2026/12/15/contract-mistake/)
+- [読書記録は項目5つに絞る、1冊1枚のメモ術](/sns-affiliate-loop/2026/12/15/reading-record/)
+- [動画講座の記録、章ごとに3行でまとめる復習メモ](/sns-affiliate-loop/2026/12/15/video-course-record/)
 
 ## 参考資料
 

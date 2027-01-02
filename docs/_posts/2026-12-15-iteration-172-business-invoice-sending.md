@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書の送付方法とタイミング — 郵送・メール・PDFの使い分け"
+title: "請求書は郵送・メール・PDFのどれ？210円と期日で使い分け"
 description: "請求書を郵送・メール・PDFで送るときの使い分けと、発行日・支払期日・再送のタイミングを整理します。送付記録の残し方と、届かないときの確認手順もまとめます。"
 category: business
 translation_key: iteration-172-business-invoice-sending
@@ -68,6 +68,12 @@ affiliate: false
 - 特定記録は引受けと配達状況を確認できるが、補償や土日祝の配達はない
 - メールで送った請求書も送信控えと電子データの保存を残す
 - 締め日と支払期日から逆算し、期日の1週間前にも一度確認する
+
+## あわせて読みたい
+
+- [請求書デジタル化は3つに分けると進む、作成・送付・保存](/sns-affiliate-loop/2026/12/15/invoice-digitization/)
+- [請求書トラブル、未入金か宛先違いか二重請求か](/sns-affiliate-loop/2026/12/15/invoice-trouble/)
+- [請求書の再発行で二重請求しないために、番号はどうする？](/sns-affiliate-loop/2026/12/15/iteration-175-business-reissue-invoice/)
 
 ## 参考資料
 

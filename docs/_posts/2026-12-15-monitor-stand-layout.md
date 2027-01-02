@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "モニター台の配置を見直す — 高さ・距離・安定性を順に確かめる"
+title: "モニター台、高さと距離が合わないと首がつらい？"
 description: "モニター台を置いたまま画面の高さや距離がしっくりこないときに、座り位置とデスクの奥行き、台の置き場所、画面の高さ、目との距離と角度、安定性の順に見直す手順を整理します。"
 category: desk
 translation_key: monitor-stand-layout
@@ -83,6 +83,12 @@ affiliate_advertiser: "Amazon"
 - 画面の上端を目の高さか少し下に合わせ、傾きで代用しない
 - 目との距離は50〜100cmを目安にし、椅子の位置から調整する
 - 最後にぐらつき、はみ出し、通気とケーブルの余長を確かめる
+
+## あわせて読みたい
+
+- [モニターアーム、画面の高さが合わないと首がつらい理由](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)
+- [本棚の配置、重い本は下？取りやすさと通路の整え方](/sns-affiliate-loop/2026/12/15/bookshelf-layout/)
+- [チェアマットの配置｜椅子の可動範囲から端の位置を決める](/sns-affiliate-loop/2026/12/15/chair-mat-layout/)
 
 ## 参考資料
 

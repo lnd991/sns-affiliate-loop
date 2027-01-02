@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "モニターの清掃で壊さないコツ — 布・液・拭き方をメーカー案内から整理"
+title: "モニター清掃で画面を傷めない布・液・拭き方"
 description: "モニターのほこりや指紋を落とすときに、傷や変色を避けるための布と液の選び方、拭く順番、やってはいけないことをメーカーの案内から整理します。"
 category: device
 translation_key: monitor-cleaning

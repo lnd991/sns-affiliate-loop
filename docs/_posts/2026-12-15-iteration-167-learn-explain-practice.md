@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "人に説明する練習で理解を深める"
+title: "人に3分で説明できない所が、理解の穴になっている"
 description: "覚えたつもりで終わらせないために、説明練習の準備、3分でできる手順、詰まったときの戻り方、一人での練習方法、記録の残し方を整理します。"
 category: learn
 translation_key: iteration-167-learn-explain-practice
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51023.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
+
+結論から言うと、覚えたつもりで終わらせないために、説明練習の準備、3分でできる手順、詰まったときの戻り方、一人での練習方法、記録の残し方を整理します。
 
 教材を読んで「わかった」と感じても、いざ人に説明しようとすると言葉に詰まることがあります。説明するには、内容を思い出し、自分の言葉に置き換え、筋道を立てて並べ直す必要があるため、理解があいまいな部分が表に出やすいからです。ここでは、相手がいる場合も一人の場合も使える、説明練習の進め方をまとめます。
 
@@ -85,6 +85,12 @@ affiliate_advertiser: "楽天市場"
 - 詰まったら印を付け、種類ごとに戻る場所を変える
 - 一人のときは録音か書く方法で続け、結果を一行で記録する
 - 説明の効果は条件によって変わるため、繰り返しと記録で自分の苦手を確かめる
+
+## あわせて読みたい
+
+- [副業から独立、辞める前に見る5項目とは](/sns-affiliate-loop/2026/12/21/side-job-to-independent/)
+- [手書きかデジタルか、ノートを始める前に決めること](/sns-affiliate-loop/2026/12/15/note-before-start/)
+- [今週末から始める最初の1万円｜在宅ワーク行動プラン](/sns-affiliate-loop/2026/12/20/first-10000-yen-action-plan-foreigner/)
 
 ## 参考資料
 

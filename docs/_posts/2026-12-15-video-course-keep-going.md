@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "動画講座を続けるコツ — 見るだけで終わらせない視聴の組み立て"
+title: "動画講座は10分見たら止める？続ける視聴の組み立て"
 description: "動画講座を続けるために、1本の区切り方、止めて手を動かすタイミング、時刻付きメモ、週の視聴枠、見直す範囲の絞り方を整理します。"
 category: learn
 translation_key: video-course-keep-going
@@ -79,6 +79,12 @@ affiliate_advertiser: "Amazon"
 - 1本を1つの操作に絞り、10分見たら止めて1回やる
 - メモは時刻と次に試すことだけ。見直しは止まった所に絞る
 - 週の固定枠と1日の上限を決め、修了条件と給付の有無も確認する
+
+## あわせて読みたい
+
+- [動画編集は30分1テーマ、続かない3つを小さく回す](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)
+- [オンライン講座が続く人、週の固定枠と10分の記録](/sns-affiliate-loop/2026/12/15/online-course-keep-going/)
+- [資格勉強が続かない週、15分に区切ると止まらずに済む](/sns-affiliate-loop/2026/12/15/exam-keep-going/)
 
 ## 参考資料
 

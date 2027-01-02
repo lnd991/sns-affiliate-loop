@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ノートPCの買い替え時期の見極め"
+title: "ノートPCの買い替え、修理と新品どちらが得？時期の見極め"
 description: "ノートPCを買い替えるか迷ったとき、遅さの原因の切り分け、OSのサポート期限、バッテリーや発熱のサイン、修理との比較、移行準備の順に確認する手順を整理します。"
 category: device
 translation_key: laptop-replacement-timing
@@ -76,6 +76,12 @@ Macの場合も同じ考え方です。Appleは、販売終了から5年超7年�
 - バッテリーの膨らみや異音は安全を優先し、メーカーに相談する
 - 修理費は残りのサポート期間とあわせて比較する
 - 購入前にバックアップと周辺機器の互換性を確かめる
+
+## あわせて読みたい
+
+- [プロジェクター買い替え、20,000時間は目安になる？](/sns-affiliate-loop/2026/12/15/projector-replacement-timing/)
+- [ノートPCを手放す前、データ退避とサインアウトの順番](/sns-affiliate-loop/2026/12/15/laptop-before-disposal/)
+- [ノートPCが充電されない、ケーブルか温度か設定か切り分ける](/sns-affiliate-loop/2026/12/15/iteration-148-device-laptop-not-charging/)
 
 ## 参考資料
 

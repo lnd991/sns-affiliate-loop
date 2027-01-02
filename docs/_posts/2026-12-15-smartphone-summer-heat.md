@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマートフォンが夏に熱くなるときの対策 — 置き場所・充電・負荷を分けて整える"
+title: "スマホが夏に熱い、置き場所か充電か負荷か"
 description: "夏にスマホが熱くなるとき、正常な発熱と保護機能による変化を見分け、直射日光や車内を避ける、充電中の様子を見る、負荷と通気を整える、温度警告が出たときの手順を整理します。"
 category: device
 translation_key: smartphone-summer-heat

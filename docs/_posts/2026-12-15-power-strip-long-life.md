@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "電源タップを長持ちさせる使い方 — 発熱・ホコリ・コードの負担を減らす点検の習慣"
+title: "電源タップの発熱とホコリ、長持ちさせる使い方"
 description: "電源タップの定格確認、たこ足配線の見直し、ホコリと湿気の対策、コードへの負担、異常サインの見分け方を順に整理します。"
 category: device
 translation_key: power-strip-long-life
@@ -76,6 +76,12 @@ PCやモニターは比較的消費電力が小さく、ドライヤー、電気
 - 発熱・変形・焦げ臭・ぐらつきがあれば交換する
 
 選び方とコンセント全体の考え方は[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、周辺機器のノイズ対策は[スピーカーのノイズ・ハム音](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)も参考にしてください。
+
+## あわせて読みたい
+
+- [電源コード長持ち、折れ・熱・ホコリを避ける扱い方](/sns-affiliate-loop/2026/12/15/power-cord-long-life/)
+- [プロジェクター長持ち、熱とほこりをためない置き方](/sns-affiliate-loop/2026/12/15/projector-long-life/)
+- [モバイルバッテリー長持ち、保管は50%前後がいい？](/sns-affiliate-loop/2026/12/15/mobile-battery-long-life/)
 
 ## 参考資料
 

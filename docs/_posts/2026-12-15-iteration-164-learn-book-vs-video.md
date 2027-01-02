@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "本と動画講座の使い分け — 目的と内容から選ぶ判断軸"
+title: "本と動画講座、どちらが向いている？目的で選ぶ"
 description: "本と動画講座のどちらで学ぶかを、目的、内容の性質、教材の確認項目、費用、復習の観点から整理します。"
 category: learn
 translation_key: iteration-164-learn-book-vs-video
@@ -72,6 +72,12 @@ affiliate_advertiser: "いつでも書店"
 - 動画は操作の流れ、本は読み返しと整理に向く。必要なら併用する
 - 買う前に、対応バージョン、視聴期限、演習、費用と支援制度を確認する
 - 学んだ後は要約、再演習、用語の思い出しで定着させる
+
+## あわせて読みたい
+
+- [把握・判断・共有で違う、AI要約の任せ方を3つの用途で分ける](/sns-affiliate-loop/2026/12/15/ai-summary-when-to-use/)
+- [AIチャットに聞くほど良い？任せる作業と避ける作業の分け方](/sns-affiliate-loop/2026/12/15/ai-chat-when-to-use/)
+- [AI動画生成の使い分け — 雰囲気はAI、実演と証拠は撮影・画面収録で](/sns-affiliate-loop/2026/12/15/ai-video-when-to-use/)
 
 ## 参考資料
 

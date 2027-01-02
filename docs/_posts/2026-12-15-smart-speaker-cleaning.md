@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマートスピーカーの清掃で壊さないコツ — メッシュに液体を入れない拭き方"
+title: "スマートスピーカー掃除、メッシュに液体を入れると壊れる？"
 description: "スマートスピーカーのほこりや手あかを落とすときに、電源の抜き方、乾いた布での払い方、アルコールや洗剤の可否、乾かし方を、Google Home・HomePodの公式案内から整理します。"
 category: device
 translation_key: smart-speaker-cleaning

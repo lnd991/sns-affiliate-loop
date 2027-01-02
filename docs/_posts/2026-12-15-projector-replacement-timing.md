@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "プロジェクターの買い替え時期の見極め — 光源の種類と症状から判断する"
+title: "プロジェクター買い替え、20,000時間は目安になる？"
 description: "プロジェクターの買い替えを考える前に、故障かどうかの切り分け、ランプ・LED・レーザーという光源の違い、映りの劣化の確認順、修理と後継機種・処分の比較、安全上のサインを整理します。"
 category: device
 translation_key: projector-replacement-timing
@@ -92,6 +92,12 @@ affiliate_advertiser: "Amazon"
 - 光源の種類（ランプ/LED・レーザー）で、見るポイントと交換の選択肢が違う
 - 修理見積り、後継機種、処分方法を同時に比べてから決める
 - 異臭・過熱・落下のおそれがあるときは、買い替えの検討より先に使用を中止しメーカーへ相談する
+
+## あわせて読みたい
+
+- [ノートPCの買い替え、修理と新品どちらが得？時期の見極め](/sns-affiliate-loop/2026/12/15/laptop-replacement-timing/)
+- [プロジェクター清掃でレンズを傷つけない、乾いた布から始める](/sns-affiliate-loop/2026/12/15/projector-cleaning/)
+- [プロジェクター長持ち、熱とほこりをためない置き方](/sns-affiliate-loop/2026/12/15/projector-long-life/)
 
 ## 参考資料
 

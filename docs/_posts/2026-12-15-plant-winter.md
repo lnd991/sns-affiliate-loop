@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "観葉植物の冬の対策 — 寒さ・水やり・乾燥を順に整える"
+title: "観葉植物の冬枯れ、水やりは午前中が正解？"
 description: "観葉植物が冬に弱る原因を寒さ・過湿・乾燥に分け、窓辺の冷えと暖房の風の避け方、土の乾きを確認した水やり、葉水と換気・結露対策、冬に控えたい肥料と植え替えを整理します。"
 category: desk
 translation_key: plant-winter
@@ -85,6 +85,12 @@ affiliate_advertiser: "楽天市場"
 - 肥料と植え替えは控え、春の生育期まで休ませる
 
 夏の手入れとの違いは[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)でも整理しています。
+
+## あわせて読みたい
+
+- [観葉植物の夏、弱る症状3つと置き場所・水やり](/sns-affiliate-loop/2026/12/15/plant-summer/)
+- [加湿器の冬、湿度40%と60%のあいだで使うには](/sns-affiliate-loop/2026/12/15/humidifier-winter/)
+- [窓際デスクの冬、結露・冷気・日差しを朝から整える](/sns-affiliate-loop/2026/12/15/window-desk-winter/)
 
 ## 参考資料
 

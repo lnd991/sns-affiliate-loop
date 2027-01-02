@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "読書を始める前の確認 — 目的・時間・環境を決めてから本を選ぶ"
+title: "本を選ぶ前に目的と時間を決める、10分読書の始め方"
 description: "読書を始めるときに、目的と時間の決め方、読む場所と明るさの整え方、本を選ぶ前の確認、引用とメモのルールをまとめます。"
 category: learn
 translation_key: reading-before-start
@@ -68,6 +68,12 @@ affiliate_advertiser: "いつでも書店"
 - メモと引用のルールを先に決めておく
 
 準備は5分もあれば終わります。本を開く前にこれだけ決めておくと、途中で止まったときも、どこから再開すればよいかが分かります。
+
+## あわせて読みたい
+
+- [手書きかデジタルか、ノートを始める前に決めること](/sns-affiliate-loop/2026/12/15/note-before-start/)
+- [オーディオブック開始前、目的・端末・料金・音量の4つ](/sns-affiliate-loop/2026/12/15/audiobook-before-start/)
+- [電子書籍を始める前、端末と料金で後悔しないために](/sns-affiliate-loop/2026/12/15/ebook-before-start/)
 
 ## 参考資料
 

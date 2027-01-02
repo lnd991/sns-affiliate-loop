@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ルーターの設定を見直す — 定期的な点検で残す設定・消す設定を整理する"
+title: "ルーター設定の見直し、残す設定と消す設定を分ける理由"
 description: "ルーターの設定を定期的に見直すとき、現状の記録、優先して確認する項目、Wi-Fiとネットワーク全体の設定、使わなくなった機能の整理、変更してはいけない箇所を順にまとめます。"
 category: network
 translation_key: router-settings-review

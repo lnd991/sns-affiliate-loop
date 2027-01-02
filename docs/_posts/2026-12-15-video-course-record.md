@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "動画講座の記録の残し方 — 見ただけにしないメモと復習の整理"
+title: "動画講座の記録、章ごとに3行でまとめる復習メモ"
 description: "動画講座の記録を、タイムスタンプ付きメモ、章ごとのまとめ、演習の成果物、復習リストの順に残す方法を整理します。"
 category: learn
 translation_key: video-course-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52234.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 動画講座は、見ている間は分かったつもりになれますが、数日たつと「どこで何を説明していたか」だけが残りがちです。動画は流れていくので、あとで使えるのは自分で残した記録だけです。ここでは、見ながら・見終わった後に、無理なく続けられる記録の残し方を整理します。
@@ -70,6 +68,12 @@ affiliate_advertiser: "楽天市場"
 - 章ごとに「できた・不明・次に試す」の3行を書く
 - 演習の成果物はファイル名と設定まで記録する
 - 見終えたら復習リストに移し、週に一度1章だけ見直す
+
+## あわせて読みたい
+
+- [読書記録は項目5つに絞る、1冊1枚のメモ術](/sns-affiliate-loop/2026/12/15/reading-record/)
+- [オンライン講座の修了証と領収書、1か所に残すと困らない](/sns-affiliate-loop/2026/12/15/online-course-record/)
+- [動画編集の記録は5項目、1回分を残すメモの作り方](/sns-affiliate-loop/2026/12/15/video-editing-record/)
 
 ## 参考資料
 

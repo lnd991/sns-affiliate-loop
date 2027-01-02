@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "冬の静電気からデスク機器を守る — 帯電を減らし、触れる前に逃がす"
+title: "冬の静電気で機器が壊れる？触れる前に逃がす方法"
 description: "空気が乾燥する冬に静電気が起きやすい理由と、PC・周辺機器を扱う前にできる除電の手順、デスクまわりの帯電を減らす工夫を整理します。"
 category: desk
 translation_key: iteration-160-desk-static-electricity
@@ -74,6 +74,12 @@ ESD Associationは、静電気敏感な部品を、低帯電で導電性・静�
 - 乾燥した季節は、加湿と摩擦を減らす
 - 機器を触る前は金属に触れて逃がし、端子には直接触れない
 - 部品は帯電防止袋に入れ、静電気を帯びにくい面で作業する
+
+## あわせて読みたい
+
+- [窓際デスクの夏、日射を遮る順番を間違えると暑い](/sns-affiliate-loop/2026/12/15/window-desk-summer/)
+- [デスク周りのカビ・結露、湿度80%は危険信号？](/sns-affiliate-loop/2026/12/15/iteration-155-desk-mold-condensation/)
+- [デスク天板を長持ちさせる、水・熱・摩擦の減らし方](/sns-affiliate-loop/2026/12/15/desk-top-long-life/)
 
 ## 参考資料
 

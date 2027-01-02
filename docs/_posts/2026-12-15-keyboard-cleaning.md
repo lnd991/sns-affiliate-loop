@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "キーボードの清掃で壊さないコツ — 電源を切り、液体は布に取って使う"
+title: "キーボード清掃は液体を布に取る、壊さない拭き方"
 description: "キーボードを掃除するときに、電源の切り方、エアダスターの可否、アルコールの濃度、キーキャップを外す判断を、メーカーの案内から整理します。"
 category: device
 translation_key: keyboard-cleaning
@@ -71,6 +71,12 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - キーキャップは説明書に手順がある場合だけ外す
 
 手元まわりをまとめて掃除する場合は、[リストレストの清掃](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)もあわせて参考にしてください。
+
+## あわせて読みたい
+
+- [マウス清掃、洗剤を直接かけると壊れる？避けたい拭き方](/sns-affiliate-loop/2026/12/15/mouse-cleaning/)
+- [スマートスピーカー掃除、メッシュに液体を入れると壊れる？](/sns-affiliate-loop/2026/12/15/smart-speaker-cleaning/)
+- [マイク清掃で壊す人、素子に触れていない？](/sns-affiliate-loop/2026/12/15/microphone-cleaning/)
 
 ## 参考資料
 

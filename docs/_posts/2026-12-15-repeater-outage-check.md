@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "中継機の障害かどうかを確かめる — 親機・中継機・回線を順に切り分ける"
+title: "中継機の障害か回線か、親機から順に切り分ける"
 description: "Wi-Fiの中継機が不調なときに、接続先の確認、設置場所、中継機の設定、親機や回線側の障害を順に切り分ける手順を整理します。"
 category: network
 translation_key: repeater-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52223.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E4%B8%AD%E7%B6%99%E6%A9%9F%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 家中のWi-Fiを延ばすために置いた中継機が不調になると、親機も回線も疑いたくなります。しかし中継機は「親機と端末の間」に挟まった1ホップにすぎません。切り分けは、中継機につながっているのか、親機から電波を受けられているのか、回線側なのか、の順に進めると近道です。

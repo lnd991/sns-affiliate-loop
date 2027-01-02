@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "スマホのWi-Fi設定を見直す — 保存ネットワーク・自動接続・プライベートアドレス"
+title: "スマホのWi-Fi自動接続、保存ネットワークを整理する"
 description: "スマホのWi-Fi設定を、保存ネットワークの整理、自動接続、プライベートWi-Fiアドレスの順に見直す手順をまとめます。在宅ワーク中の切断やつながらないときの切り分けも整理します。"
 category: network
 translation_key: smartphone-wifi-settings-review
@@ -70,6 +70,12 @@ Appleのサポート情報では、iOS 18以降は「オフ」「固定」「ロ
 - プライベートWi-Fiアドレスは理解し、つながらないときだけオフを検討する
 - 自宅はルーターの暗号化・ファームウェア・電波帯も点検する
 - 設定は1つずつ変え、接続し直して効果を確認する
+
+## あわせて読みたい
+
+- [メッシュWi-Fi、ノード配置でローミングは変わる？](/sns-affiliate-loop/2026/12/15/mesh-device-settings-review/)
+- [VPN設定の見直し、接続先・認証・通信範囲を点検](/sns-affiliate-loop/2026/12/15/vpn-settings-review/)
+- [DNSの設定見直し、戻せるように控えてから点検する](/sns-affiliate-loop/2026/12/15/dns-settings-review/)
 
 ## 参考資料
 

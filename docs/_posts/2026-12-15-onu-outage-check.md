@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ONUの障害かどうかを確かめる — 電源・ランプ・ケーブルを順に点検する"
+title: "ONUの障害か？電源・ランプ・ケーブルで切り分ける"
 description: "光回線がつながらないときに、ONU本体の不調か、ケーブルや回線側の問題かを順に切り分ける手順を整理します。電源の再起動、ランプの状態別の動き、差し込みの確認、相談先までをまとめます。"
 category: network
 translation_key: onu-outage-check

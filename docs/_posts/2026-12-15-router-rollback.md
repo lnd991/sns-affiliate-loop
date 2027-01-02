@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ルーターの設定を元に戻せるようにする — 変更前の記録とバックアップ、戻し方の順序"
+title: "ルーター設定を変える前に、元に戻せる記録を残す"
 description: "ルーターの設定を変える前に、元に戻せる状態を作っておく手順を、現状の記録、設定ファイルの保存、変更を一つに絞る方法、つながらないときの戻し方の順に整理します。"
 category: network
 translation_key: router-rollback
@@ -74,6 +74,12 @@ affiliate_advertiser: "Amazon"
 - 変更は一度に一つ、影響の小さい項目から進める
 - つながらないときは有線で入り直し、復元か初期化と再設定に備える
 - 戻したあとも接続と設定を確認し、記録を更新する
+
+## あわせて読みたい
+
+- [Wi-Fi設定を変える前に、元に戻せる控えは取れている？](/sns-affiliate-loop/2026/12/15/wifi-rollback/)
+- [有線LAN設定、元に戻せないと困る3つの控え](/sns-affiliate-loop/2026/12/15/wired-lan-rollback/)
+- [ルーター設定の見直し、残す設定と消す設定を分ける理由](/sns-affiliate-loop/2026/12/15/router-settings-review/)
 
 ## 参考資料
 

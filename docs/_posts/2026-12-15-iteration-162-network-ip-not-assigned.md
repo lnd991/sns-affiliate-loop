@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "IPアドレスが取得できないときの切り分け手順"
+title: "IPアドレスが取得できない、端末側かルーター側か"
 description: "169.254で始まるアドレスが付いたときに、接続・ルーターのDHCP・端末設定の順で確認し、原因を絞り込む手順をまとめます。"
 category: network
 translation_key: iteration-162-network-ip-not-assigned
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51018.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 在宅ワーク中にWeb会議へ入ろうとしたら「インターネットなし」と表示され、接続情報を見ると169.254.で始まるアドレスが付いていた、ということがあります。Microsoftのサポート情報でも、169.254.x.xは「WindowsがルーターからIPアドレスを取得できなかった」ことを示すと説明されています。機器を買い替える前に、確認する順序を決めておくと、原因の切り分けが早くなります。

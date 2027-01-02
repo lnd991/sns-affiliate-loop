@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "モバイルルーターの再接続が頻発するときの切り分け手順"
+title: "モバイルルーターが再接続を繰り返す、回線かWi-Fiか"
 description: "モバイルルーターが頻繁につながり直すときに、回線側かWi-Fi側かを分け、置き場所・接続台数・省電力・IPアドレス・設定とファームウェアの順で確認する手順を整理します。"
 category: network
 translation_key: mobile-router-reconnects
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52102.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 モバイルルーターは、携帯回線を受けて手元の機器にWi-Fiを配ります。数分おきに切れてつながり直すと、Web会議や作業が止まります。原因が回線側かWi-Fi側かで対処が変わるため、症状の記録から始め、負担の少ない順に切り分けます。
@@ -83,6 +81,12 @@ DHCPでは、機器は一定のリース期間でアドレスを借り、期限�
 - 「インターネットなし」はIPアドレスを取り直す
 - 暗号化・パスワード・ファームウェアを最新にする
 - 直らないときは症状のメモを添えて相談する
+
+## あわせて読みたい
+
+- [Wi-Fiが何度も切れる、再接続と再起動はどう違う？](/sns-affiliate-loop/2026/12/15/router-reconnects/)
+- [マイクが切れるのはUSBか省電力か、切れ方で切り分ける](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)
+- [モニターに「信号なし」と出たら、PCと画面どちらが悪い？](/sns-affiliate-loop/2026/12/15/iteration-145-device-monitor-no-signal/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "オンライン英会話の記録の残し方 — 直された表現を次の1回につなげる"
+title: "オンライン英会話、直された表現を3つ残すと次の回が変わる"
 description: "オンライン英会話の記録を、レッスン中・直後・週次・月次の4段階に分け、残す項目、書式の固定、見直し方、録音する場合の確認事項を整理します。"
 category: learn
 translation_key: online-english-record
@@ -92,6 +92,12 @@ affiliate_advertiser: "Amazon"
 - レッスン中はメモ3件まで、直後の5分で1行ずつ書き直す
 - 週に一度は同じ直しだけを見て、条件を1つ変える
 - 月に一度はCEFRや英検Can-doリストの「できること」で現在地を確認する
+
+## あわせて読みたい
+
+- [オンライン講座の修了証と領収書、1か所に残すと困らない](/sns-affiliate-loop/2026/12/15/online-course-record/)
+- [読書記録は項目5つに絞る、1冊1枚のメモ術](/sns-affiliate-loop/2026/12/15/reading-record/)
+- [電子書籍の記録、読み終えたら1冊1行に書き出す](/sns-affiliate-loop/2026/12/15/ebook-record/)
 
 ## 参考資料
 

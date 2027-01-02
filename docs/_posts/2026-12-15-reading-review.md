@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "読書の振り返り方 — 思い出す・使う・見返すを短く回す"
+title: "読書の振り返り、5分で思い出すと記憶に残る理由"
 description: "読書後に長い感想文を書かず、思い出す・一行で残す・使う・見返すの四つを短く回して、読んだ内容を自分の知識と行動に変える振り返り方を整理します。"
 category: learn
 translation_key: reading-review

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "デスク下の結露・カビ対策 — 足元の冷気とこもった湿気を乾かす手順"
+title: "デスク下の結露とカビ、湿気をためない乾かし方"
 description: "デスクの下で結露やカビを見つけたときに、濡れやすい場所の探し方、拭き取りと乾燥、壁とのすき間と換気、湿度と温度の見直し、カビの手当てを順に整理します。"
 category: desk
 translation_key: under-desk-condensation
@@ -72,6 +72,12 @@ affiliate_advertiser: "Amazon"
 - 壁から離し、換気とサーキュレーターで風を通す
 - 湿度は60%以下を目安にし、湿度計は足元の高さで読む
 - カビはエタノールで拭き、使った布は袋ごと捨てる
+
+## あわせて読みたい
+
+- [デスク天板に水滴がたまる場所、カビになる前に乾かすコツ](/sns-affiliate-loop/2026/12/15/desk-top-condensation/)
+- [壁際の湿気がカビになる前に、収納ラックを乾かす](/sns-affiliate-loop/2026/12/15/storage-rack-condensation/)
+- [窓の結露がデスクへ回る前に、水分を断つ配置とは](/sns-affiliate-loop/2026/12/15/window-desk-condensation/)
 
 ## 参考資料
 

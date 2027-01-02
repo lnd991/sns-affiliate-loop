@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "オンライン英会話を続けるコツ — 予約・準備・復習を小さく回す"
+title: "オンライン英会話が続かない4つ、予約と復習を小さく回す"
 description: "オンライン英会話が続かない原因を、予約の迷い・準備過多・聞き返せない・復習なし・見直しなしに分け、1回のレッスンを短く回す手順を整理します。"
 category: learn
 translation_key: online-english-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52230.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 オンライン英会話が続かないとき、原因は「やる気」だけではありません。予約のたびに時間を探す、レッスン前に準備しすぎる、終わった後に何も残らない、といった小さな摩擦が積み重なっています。ここでは、1回のレッスンを予約から復習まで短く回して、長く続けるためのコツを整理します。
@@ -83,6 +81,12 @@ affiliate_advertiser: "楽天市場"
 - 分からないときは、その場で聞き返す定型文を使う
 - 終わったら3行のメモを残し、次のレッスンで使う
 - 講師や教材は、1か月の記録を見てから1つだけ変える
+
+## あわせて読みたい
+
+- [オンライン講座が続く人、週の固定枠と10分の記録](/sns-affiliate-loop/2026/12/15/online-course-keep-going/)
+- [読書が続かない、10分に減らすと続く理由](/sns-affiliate-loop/2026/12/15/reading-keep-going/)
+- [動画編集は30分1テーマ、続かない3つを小さく回す](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)
 
 ## 参考資料
 

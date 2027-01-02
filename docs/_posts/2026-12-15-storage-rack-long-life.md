@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "収納ラックを長持ちさせる手入れ — 拭く・締める・支える・乾かす順番"
+title: "収納ラックを長持ちさせる、拭く・締める・支える順番"
 description: "収納ラックを長持ちさせるために、棚板とフレームの素材ごとの弱点を知り、乾拭き、増し締め、荷重と転倒の点検、湿気対策を順に続ける方法を整理します。"
 category: desk
 translation_key: storage-rack-long-life
@@ -74,6 +74,12 @@ affiliate_advertiser: "オフィスコム"
 - 物を降ろしてから軽く増し締めする
 - 耐荷重を守り、重い物は下に置く
 - 壁から離し、固定とキャスターを点検する
+
+## あわせて読みたい
+
+- [本棚を長持ちさせるほこり・湿気・重さの手入れ](/sns-affiliate-loop/2026/12/15/bookshelf-long-life/)
+- [チェアマットを長持ちさせる｜選び方・敷き方・手入れ](/sns-affiliate-loop/2026/12/15/chair-mat-long-life/)
+- [デスク天板を長持ちさせる、水・熱・摩擦の減らし方](/sns-affiliate-loop/2026/12/15/desk-top-long-life/)
 
 ## 参考資料
 

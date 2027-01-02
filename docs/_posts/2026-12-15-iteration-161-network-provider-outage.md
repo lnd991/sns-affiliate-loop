@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "プロバイダ障害かどうかを確かめる手順"
+title: "プロバイダ障害かどうか、まずどこまでつながる？"
 description: "インターネットがつながらないときに、自分側の機器・回線事業者・プロバイダの順で切り分け、公式の工事・故障情報を確認する手順を整理します。"
 category: network
 translation_key: iteration-161-network-provider-outage
@@ -87,6 +87,12 @@ NTT西日本のページでは、都道府県・市区町村とサービスを�
 - 端末・ルーター・回線のどこまでが影響範囲かを分けて記録する
 - 回線事業者とプロバイダの公式情報は別々に確認する
 - 情報がなくても断定せず、記録をそろえてサポートに相談する
+
+## あわせて読みたい
+
+- [中継機の障害か回線か、親機から順に切り分ける](/sns-affiliate-loop/2026/12/15/repeater-outage-check/)
+- [VPN障害か回線か、切り分けで迷わない順番](/sns-affiliate-loop/2026/12/15/vpn-outage-check/)
+- [メッシュWi-Fi、子機だけ落ちる？全部止まる？見分け方](/sns-affiliate-loop/2026/12/15/mesh-device-outage-check/)
 
 ## 参考資料
 

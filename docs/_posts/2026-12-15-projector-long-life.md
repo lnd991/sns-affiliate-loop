@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "プロジェクターを長持ちさせる使い方 — 熱・ほこり・設置環境を整える"
+title: "プロジェクター長持ち、熱とほこりをためない置き方"
 description: "プロジェクターの不調は、熱・ほこり・油煙と置き方の重なりで起きやすくなります。吸排気口とフィルター、レンズとランプ、天吊り金具の順に、公式案内で確認できる注意点と日常の手入れを整理します。"
 category: device
 translation_key: projector-long-life
@@ -65,6 +65,12 @@ affiliate_advertiser: "楽天市場"
 - 金具とランプは純正品・説明書を基準に点検する
 
 長く使う考え方は[ノートPCを長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/laptop-long-life/)にも共通します。置き場所と空気の通り道を見直すと、不調の原因を絞りやすくなります。
+
+## あわせて読みたい
+
+- [モバイルバッテリー長持ち、保管は50%前後がいい？](/sns-affiliate-loop/2026/12/15/mobile-battery-long-life/)
+- [電源コード長持ち、折れ・熱・ホコリを避ける扱い方](/sns-affiliate-loop/2026/12/15/power-cord-long-life/)
+- [電源タップの発熱とホコリ、長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)
 
 ## 参考資料
 

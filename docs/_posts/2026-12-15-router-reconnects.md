@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wi-Fiの再接続が頻発するときの切り分け手順"
+title: "Wi-Fiが何度も切れる、再接続と再起動はどう違う？"
 description: "Wi-Fiが頻繁に切れて再接続されるときに、端末の省電力設定、電波とチャンネル、IPアドレスの取得、ルーターの設定とファームウェアの順で確認する手順を整理します。"
 category: network
 translation_key: router-reconnects

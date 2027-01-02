@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "タブレットを手放す前のデータ整理 — 退避・アカウント整理・消去の順に進める"
+title: "タブレットを手放す前、データ消去より先にやること"
 description: "タブレットを下取り・譲渡・回収に出す前に、中身の棚卸し、必要データの退避と復元確認、アカウントの整理、消去と手放し先ごとの確認を順に整理します。"
 category: device
 translation_key: tablet-before-disposal

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "読書を続けるコツ — 読む量・時間・記録を小さく保つ"
+title: "読書が続かない、10分に減らすと続く理由"
 description: "読書を長く続けるために、読む量と時間の決め方、読む本の絞り方、失速したときの戻し方、記録の残し方を整理します。"
 category: learn
 translation_key: reading-keep-going

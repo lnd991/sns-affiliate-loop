@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "オンライン講座を続けるコツ — 週のリズムと小さな達成で学習を途切れさせない"
+title: "オンライン講座が続く人、週の固定枠と10分の記録"
 description: "オンライン講座を続けるために、1回の大きさの調整、週の固定枠、進み具合の記録、途切れた週の戻し方、講座との相性の見直しを順に整理します。"
 category: learn
 translation_key: online-course-keep-going
@@ -76,6 +76,12 @@ affiliate_advertiser: "Amazon"
 - 週2〜3回の固定枠をカレンダーに入れ、休んだ週もゼロに戻さない
 - 終わりに次回の開始位置を1行で記録する
 - 月に1回、目的と講座の相性を見直し、修了条件も確認する
+
+## あわせて読みたい
+
+- [動画編集は30分1テーマ、続かない3つを小さく回す](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)
+- [オンライン英会話が続かない4つ、予約と復習を小さく回す](/sns-affiliate-loop/2026/12/15/online-english-keep-going/)
+- [動画講座は10分見たら止める？続ける視聴の組み立て](/sns-affiliate-loop/2026/12/15/video-course-keep-going/)
 
 ## 参考資料
 

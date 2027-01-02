@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "領収書の期限管理 — 取得・記帳・申告・保存の期限を一覧にする"
+title: "領収書、12月31日に慌てない期限の分け方"
 description: "領収書は取得、再発行、記帳と申告、保存と期限が続きます。期限を種類ごとに分け、一覧とリマインダーで管理する手順を整理します。"
 category: business
 translation_key: receipt-deadline

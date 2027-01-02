@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "単価表の書類チェック — 単位・税・範囲・版をそろえる手順"
+title: "単価表で揉めないために単位・税・範囲をそろえる"
 description: "単価表を、単位の統一、税と源泉徴収の表示、作業範囲、有効期限と版、見積書・請求書との整合の順に点検する手順を、国税庁の案内をもとに整理します。"
 category: business
 translation_key: rate-card-document-check
@@ -65,6 +65,12 @@ affiliate: false
 - 行ごとに単位を書き、時給換算の列と「含まれる作業」を添える
 - 税抜き・税込みのラベル、登録番号、源泉徴収の前後の別を明記する
 - 有効期限と版番号を付け、見積書・請求書と行単位で突き合わせる
+
+## あわせて読みたい
+
+- [領収書は日付と金額から読む、税率10%と8%の見分け](/sns-affiliate-loop/2026/12/15/receipt-document-check/)
+- [業務マニュアル、配布前に版がずれていると何が起きる？](/sns-affiliate-loop/2026/12/15/work-manual-document-check/)
+- [請求書の登録番号と金額、送る前と受け取った後](/sns-affiliate-loop/2026/12/15/invoice-document-check/)
 
 ## 参考資料
 

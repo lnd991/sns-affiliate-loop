@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "モニターアームの配置を見直す — 画面の高さ・距離・干渉を順に確認する"
+title: "モニターアーム、画面の高さが合わないと首がつらい理由"
 description: "モニターアームの位置がしっくりこないときに、座り位置、画面の高さ、目との距離、可動域と配線、クランプの固定を順に見直す手順を整理します。"
 category: desk
 translation_key: monitor-arm-layout

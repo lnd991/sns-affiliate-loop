@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "デスク天板の傷・はげの補修 — 種類を見分けて無理なく直す"
+title: "デスク天板の傷とはげ、直せる傷と悪化する傷の見分け方"
 description: "デスク天板の浅い傷、化粧板のはげ、角の欠けを、清掃・応急処置・メーカー相談の順に整理します。素材を傷めない確認手順と、直す前に決めておきたい判断軸をまとめました。"
 category: desk
 translation_key: iteration-154-desk-surface-repair
@@ -80,6 +80,12 @@ affiliate_advertiser: "オフィスコム"
 - 浅い木部の傷は薄く重ねて調整し、化粧板は研磨しすぎない
 - はげ・欠けは悪化を止め、保証書と型番を揃えて相談する
 - ぐらつきや広がるはがれは、使用を控えてメーカーへ
+
+## あわせて読みたい
+
+- [デスク天板に水滴がたまる場所、カビになる前に乾かすコツ](/sns-affiliate-loop/2026/12/15/desk-top-condensation/)
+- [デスク天板を長持ちさせる、水・熱・摩擦の減らし方](/sns-affiliate-loop/2026/12/15/desk-top-long-life/)
+- [在宅ワークの椅子で腰を守る安全策｜座りっぱなし対策の基本](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)
 
 ## 参考資料
 

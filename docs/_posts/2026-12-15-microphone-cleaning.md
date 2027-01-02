@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "マイクの清掃で壊さないコツ — 素子に触れず、外せる部品だけ洗う"
+title: "マイク清掃で壊す人、素子に触れていない？"
 description: "マイクの汚れを落とすときに、外してよい部品と避ける洗剤、素子を守る拭き方、完全に乾かす手順を、Shureの公式クリーニング案内から整理します。"
 category: device
 translation_key: microphone-cleaning
@@ -70,6 +70,12 @@ Shureは、製品を液体でびしょびしょにしないこと、透明なプ
 - 洗った部品は完全に乾かしてから戻す
 
 ヘッドセットのイヤーパッドやメッシュの手入れは[ヘッドセットの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/headset-cleaning/)に、掃除のあと音が聞き取りにくいときは[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)にまとめています。マイクの置き場所を見直すならマイクアームの導入前確認も参考にしてください。
+
+## あわせて読みたい
+
+- [マウス清掃、洗剤を直接かけると壊れる？避けたい拭き方](/sns-affiliate-loop/2026/12/15/mouse-cleaning/)
+- [外付けHDDの清掃、濡れた布で拭く前に知りたい順番](/sns-affiliate-loop/2026/12/15/external-hdd-cleaning/)
+- [キーボード清掃は液体を布に取る、壊さない拭き方](/sns-affiliate-loop/2026/12/15/keyboard-cleaning/)
 
 ## 参考資料
 

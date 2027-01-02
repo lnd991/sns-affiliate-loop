@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "オンライン講座の教材の選び方 — 中身・形式・利用条件を確認する"
+title: "オンライン講座の教材、中身か形式か利用条件かで選ぶ"
 description: "オンライン講座の教材を選ぶときに、教材の種類、サンプルとシラバス、自分の環境での再生、演習と添削、視聴期限や利用条件、更新日とサポートを順に確認する手順を整理します。"
 category: learn
 translation_key: online-course-materials
@@ -78,6 +78,12 @@ affiliate_advertiser: "いつでも書店"
 - サンプルは序盤ではなく中盤を見て、自分の環境で開けるかを確かめる
 - 添削や質問は回数・期限の上限を読む
 - 受講期間・視聴期限・修了条件は申込ページと利用規約の両方で確認する
+
+## あわせて読みたい
+
+- [無料タスク管理アプリ、続くか飽きるか？在宅で選ぶ条件](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)
+- [資格試験の教材、公式情報から逆算すると無駄買いが減る](/sns-affiliate-loop/2026/12/15/exam-materials/)
+- [動画編集教材、全部買う前に工程で足りない部分を探す](/sns-affiliate-loop/2026/12/15/video-editing-materials/)
 
 ## 参考資料
 

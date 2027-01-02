@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "領収書の書類チェック — 日付・金額・発行者・税率の順に確認する"
+title: "領収書は日付と金額から読む、税率10%と8%の見分け"
 description: "受け取った領収書やレシートを経費の根拠として残すために、日付・金額・発行者と登録番号・内容と税率・明細との照合の順に点検する手順を、国税庁の案内をもとに整理します。"
 category: business
 translation_key: receipt-document-check
@@ -72,6 +72,12 @@ affiliate: false
 - カード明細や帳簿と並べ、重複と支払日のずれを確認する
 - 私用と混ざる費用は按分の根拠を一覧に残す
 - 保存期間は申告区分ごとに公式の案内で確認する
+
+## あわせて読みたい
+
+- [請求書の登録番号と金額、送る前と受け取った後](/sns-affiliate-loop/2026/12/15/invoice-document-check/)
+- [単価表で揉めないために単位・税・範囲をそろえる](/sns-affiliate-loop/2026/12/15/rate-card-document-check/)
+- [業務マニュアル、配布前に版がずれていると何が起きる？](/sns-affiliate-loop/2026/12/15/work-manual-document-check/)
 
 ## 参考資料
 

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "オンライン講座の挫折からの再開 — 止まった位置から小さくやり直す手順"
+title: "オンライン講座で止まったら、10分だけ再開する手順"
 description: "オンライン講座が途中で止まったときに、原因の整理から範囲の縮小、固定枠の確保、期限の確認までを順に進め、無理なく再開するための手順をまとめます。"
 category: learn
 translation_key: online-course-restart
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52121.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 オンライン講座は、仕事や家事の合間に見ていると、数週間で開かなくなることがあります。気合で最初からやり直すのではなく、どこで止まったかを確かめ、再開できる大きさに切り直すのが近道です。挫折後に再開するまでの手順を整理します。

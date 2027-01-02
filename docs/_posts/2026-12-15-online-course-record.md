@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "オンライン講座の記録の残し方 — 修了証・領収書・学習メモを1か所にまとめる"
+title: "オンライン講座の修了証と領収書、1か所に残すと困らない"
 description: "オンライン講座の受講記録を、講座情報、学習メモ、修了証、領収書、保存場所とバックアップの順に整理する方法をまとめます。"
 category: learn
 translation_key: online-course-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52111.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 オンライン講座は、修了証はメール、領収書はカードの明細、ノートは別のアプリ、という状態になりがちです。後で「何を学んだか」を仕事や申告の説明に使うとき、記録が散らばっていると探すだけで時間がかかります。残すものを先に決め、受講前・受講中・修了後の順に整理します。

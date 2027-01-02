@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "リモートデスクトップの遅延の切り分け — 回線・相手先PC・表示負荷・時間帯の順に見る"
+title: "リモートデスクトップが遅い、回線か相手先PCか"
 description: "リモートデスクトップの操作が遅れるときに、自宅の回線、接続先PCの状態、画面表示の負荷、使う時間帯の順で切り分け、遅延の出る条件を特定する手順を整理します。"
 category: network
 translation_key: remote-desktop-lag
@@ -62,6 +62,12 @@ affiliate_advertiser: "Amazon"
 - 日時と条件を記録して、問い合わせに使える形にする
 
 回線そのものの見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、自宅ネットワークは[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+
+## あわせて読みたい
+
+- [ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)
+- [夜だけ回線が遅い、有線とWi-Fiどちらが遅い？](/sns-affiliate-loop/2026/12/15/evening-internet-slow/)
+- [IPv6でつながらない、回線かルーターか端末か](/sns-affiliate-loop/2026/12/15/ipv6-connection-trouble/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "電源コードを長持ちさせる使い方 — 折れ・熱・ホコリから守る日常の扱い"
+title: "電源コード長持ち、折れ・熱・ホコリを避ける扱い方"
 description: "電源コードを長持ちさせるために、抜き差しの仕方、家具やキャスターからの保護、束ね方と収納、ACアダプターの扱い、交換を考えるサインを順に整理します。"
 category: device
 translation_key: power-cord-long-life
@@ -70,6 +70,12 @@ affiliate_advertiser: "楽天市場"
 - ホコリと湿気を取り、熱・変色・においがあれば交換する
 
 電源タップ側の点検は[電源タップを長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)、机まわりの配線は[在宅ワークのケーブル整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)、買い替えの判断は[電源タップの買い替え時期](/sns-affiliate-loop/2026/12/15/power-strip-replacement-timing/)も参考にしてください。
+
+## あわせて読みたい
+
+- [電源タップの発熱とホコリ、長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)
+- [プロジェクター長持ち、熱とほこりをためない置き方](/sns-affiliate-loop/2026/12/15/projector-long-life/)
+- [モバイルバッテリー長持ち、保管は50%前後がいい？](/sns-affiliate-loop/2026/12/15/mobile-battery-long-life/)
 
 ## 参考資料
 

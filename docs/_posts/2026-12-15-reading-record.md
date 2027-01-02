@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "読書の記録の残し方 — 1冊1枚、未来の自分に残すメモ"
+title: "読書記録は項目5つに絞る、1冊1枚のメモ術"
 description: "読書の記録が続かない人向けに、目的の決め方、残す5項目、読みながらの印の付け方、読み終わりの3行メモ、週に一度の見返し方を整理します。"
 category: learn
 translation_key: reading-record
@@ -77,6 +77,12 @@ affiliate_advertiser: "いつでも書店"
 - 1冊1枚に5項目、読みながらは印だけ
 - 読み終わりは本を閉じて3行書き、そのあと本文で照合する
 - 週に一度見返し、次に使うものを1つ決める
+
+## あわせて読みたい
+
+- [動画講座の記録、章ごとに3行でまとめる復習メモ](/sns-affiliate-loop/2026/12/15/video-course-record/)
+- [動画編集の記録は5項目、1回分を残すメモの作り方](/sns-affiliate-loop/2026/12/15/video-editing-record/)
+- [電子書籍の記録、読み終えたら1冊1行に書き出す](/sns-affiliate-loop/2026/12/15/ebook-record/)
 
 ## 参考資料
 
