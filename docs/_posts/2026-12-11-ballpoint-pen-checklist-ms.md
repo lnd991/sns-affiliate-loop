@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/ballpoint-pen-checklist/
 ---
 
-Apabila menulis pada nota atau dokumen, anda mungkin mempertimbangkan pelaksanaan pen bola. Sebelum memilih, penting untuk menyemak skop kandungan tulisan dan tempat simpanan. Untuk persediaan tempat menulis, rujuk [semakan sebelum pelaksanaan buku nota](/sns-affiliate-loop/2026/12/11/notebook-checklist/), dan untuk simpanan alat tulis [semakan sebelum pelaksanaan kotak pen](/sns-affiliate-loop/2026/12/11/pen-case-checklist/).
+Apabila menulis pada nota atau dokumen, anda mungkin mempertimbangkan pelaksanaan pen bola. Sebelum memilih, penting untuk menyemak skop kandungan tulisan dan tempat simpanan. Untuk persediaan tempat menulis, rujuk semakan sebelum pelaksanaan buku nota, dan untuk simpanan alat tulis semakan sebelum pelaksanaan kotak pen.
 
 ## Item Semakan Sebelum Pelaksanaan
 
@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, tulis sebenarnya dan semak keselesaan menulis dan sama ada muat ke tempat simpanan. Jika sukar menulis, semak semula skop kandungan tulisan. Jika tempat simpanan tidak sesuai, laraskan tempat meletakkan.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan pen lukisan teknikal — ketebalan garisan dan pengisian dakwat](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama semakan sebelum pelaksanaan pen lukisan teknikal — ketebalan garisan dan pengisian dakwat.
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/binder-clip-checklist/
 ---
 
-Když svazujete a seskupujete dokumenty, můžete zvažovat zavedení svorky (binder clip). Před výběrem je důležité ověřit rozsah seskupovaných dokumentů a místo uložení. Pro uložení spon se podívejte na [kontrolu před zavedením obalu na sponky](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), pro způsob uchopení dokumentů na [kontrolu před zavedením sešívačky](/sns-affiliate-loop/2026/12/11/stapler-checklist/).
+Když svazujete a seskupujete dokumenty, můžete zvažovat zavedení svorky (binder clip). Před výběrem je důležité ověřit rozsah seskupovaných dokumentů a místo uložení. Pro uložení spon se podívejte na kontrolu před zavedením obalu na sponky, pro způsob uchopení dokumentů na kontrolu před zavedením sešívačky.
 
 ## Položky kontroly před zavedením
 
@@ -32,7 +32,7 @@ Před zavedením ověřte následující položky.
 
 Po zavedení upněte dokumenty a ověřte snadnost seskupení a to, zda se vejde na místo uložení. Pokud je seskupování obtížné, přehodnoťte rozsah seskupovaných dokumentů. Pokud je odstranění obtížné, přehodnoťte způsob odstranění.
 
-Jako související články lze společně ověřit i [kontrolu před zavedením kancelářské sponky — ověření seskupovaných dokumentů a místa uložení](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/) a [kontrolu před zavedením papírové závaží — ověření přitlačovaných dokumentů a místa uložení](/sns-affiliate-loop/2026/12/11/paperweight-checklist/).
+Jako související články lze společně ověřit i kontrolu před zavedením kancelářské sponky — ověření seskupovaných dokumentů a místa uložení a kontrolu před zavedením papírové závaží — ověření přitlačovaných dokumentů a místa uložení.
 
 ## Shrnutí
 

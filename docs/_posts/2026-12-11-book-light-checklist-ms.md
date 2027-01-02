@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, semak sama ada tempat pemasangan stabil. Semak kaedah melaras kecerahan dan jika sukar dilihat, laraskan arah atau tempat simpanan. Jika kabel tersangkut, semak semula cara penyaluran.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan lampu klip — semakan tempat pengapitan dan skop penyinaran](/sns-affiliate-loop/2026/12/11/clip-light-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama semakan sebelum pelaksanaan lampu klip — semakan tempat pengapitan dan skop penyinaran.
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/cable-clip-checklist/
 ---
 
-När en kabel faller från skrivbordskanten gör fästning med kabelklämma föringen lättare. Att i förväg kontrollera överensstämmelsen mellan klisterytans material och genomförda kablers tjocklek minskar fel. Se [kontrollen före införande av kabelbinders](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) och [kontrollen före införande av kabelbricka](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
+När en kabel faller från skrivbordskanten gör fästning med kabelklämma föringen lättare. Att i förväg kontrollera överensstämmelsen mellan klisterytans material och genomförda kablers tjocklek minskar fel. Se kontrollen före införande av kabelbinders och kontrollen före införande av kabelbricka.
 
 ## Kontrollpunkter före införande
 

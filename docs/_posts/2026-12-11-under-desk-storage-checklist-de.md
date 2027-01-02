@@ -38,7 +38,7 @@ Nach der Installation öffnen und schließen Sie die Schublade im Sitzen und seh
 - Nach der Installation im Sitzen die Schublade öffnen und schließen und sehen, ob sie nicht an Knie oder Zehenspitzen anstößt
 - Wenn sie anstößt, die Position oder Höhe des Stauraums ändern und nach außen der Beine leiten
 
-Zusammen lesenswert: [Prüfung vor der Behebung des Wackelns des Schreibtischs – Kontaktstellen von Beinen und Boden der Reihe nach sehen](/sns-affiliate-loop/2026/12/15/desk-wobble-fix/)
+Zusammen lesenswert: Prüfung vor der Behebung des Wackelns des Schreibtischs – Kontaktstellen von Beinen und Boden der Reihe nach sehen
 
 ## Quellen
 

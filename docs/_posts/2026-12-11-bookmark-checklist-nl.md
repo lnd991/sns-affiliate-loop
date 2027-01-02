@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/bookmark-checklist/
 ---
 
-Wanneer u de leesplaats in een boek wilt kennen, kunt u overwegen een bladwijzer (bookmark) in te voeren. Vóór de keuze is het belangrijk het bereik van boeken om in te schuiven en de opslagplaats te controleren. Raadpleeg voor het voorbereiden van de schrijflocatie de [controle vóór invoering van notitieboek](/sns-affiliate-loop/2026/12/11/notebook-checklist/), en voor lezen met een staand boek de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/nl/2026/12/11/book-stand-checklist/).
+Wanneer u de leesplaats in een boek wilt kennen, kunt u overwegen een bladwijzer (bookmark) in te voeren. Vóór de keuze is het belangrijk het bereik van boeken om in te schuiven en de opslagplaats te controleren. Raadpleeg voor het voorbereiden van de schrijflocatie de controle vóór invoering van notitieboek, en voor lezen met een staand boek de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/nl/2026/12/11/book-stand-checklist/).
 
 ## Controlepunten vóór invoering
 

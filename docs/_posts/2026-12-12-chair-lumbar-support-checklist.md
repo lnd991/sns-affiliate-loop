@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-椅子に座って作業していると腰が丸まりやすいと感じたとき、ランバーサポート（腰当て）の導入を検討することがあります。ただし、高さや硬さが自分の椅子と姿勢に合わないと、かえって座りにくくなります。購入前に、背もたれの形と、座ったときの腰の位置を測って確かめておきましょう。椅子そのものの選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、手首の負担は[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)、足元の高さは[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)も参考にしてください。
+椅子に座って作業していると腰が丸まりやすいと感じたとき、ランバーサポート（腰当て）の導入を検討することがあります。ただし、高さや硬さが自分の椅子と姿勢に合わないと、かえって座りにくくなります。購入前に、背もたれの形と、座ったときの腰の位置を測って確かめておきましょう。椅子そのものの選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、手首の負担はキーボード用パームレストの導入前確認、足元の高さはフットレストの導入前確認も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -44,7 +44,3 @@ affiliate_advertiser: "楽天市場"
 - 高さは深く座ったときの腰のくびれに合わせ、ベルトは弱めから締める
 - 使って違和感が続くなら高さや厚みを見直し、痛みが続くなら専門家に相談する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

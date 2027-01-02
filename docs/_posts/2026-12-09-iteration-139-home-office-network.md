@@ -54,4 +54,3 @@ affiliate_advertiser: "とくとくBB光 mini"
 ## 参考資料
 
 - IPA「中小企業の情報セキュリティ対策ガイドライン」: [ページ](https://www.ipa.go.jp/security/guide/sme/about.html) (確認日: 2026-12-10)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-10)

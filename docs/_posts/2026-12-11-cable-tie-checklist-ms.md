@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, ikatkan kabel dan semak sama ada boleh dikuatkan tanpa terlalu ketat dan muat ke tempat simpanan. Jika terlalu ketat, semak semula kekuatan mengikat. Jika panjang berlebihan, laraskan kedudukan potongan.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan bungee tetikus — semakan kabel dikuatkan dan tempat simpanan](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) dan [semakan sebelum pelaksanaan gelang kad — semakan kad dikumpulkan dan diameter](/sns-affiliate-loop/2026/12/11/card-ring-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama semakan sebelum pelaksanaan bungee tetikus — semakan kabel dikuatkan dan tempat simpanan dan semakan sebelum pelaksanaan gelang kad — semakan kad dikumpulkan dan diameter.
 
 ## Ringkasan
 

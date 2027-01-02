@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/bookshelf-checklist/
 ---
 
-När man ställer böcker samlade kan införande av bokhylla övervägas. Före valet är det viktigt att kontrollera omfånget av böcker att ställa och förvaringsplatsen. Se [kontroll före införande av bokstöd](/sns-affiliate-loop/2026/12/11/bookend-checklist/) för verktyg att ställa böcker upprätt och [kontroll före införande av filställning](/sns-affiliate-loop/2026/12/11/file-stand-checklist/) för stående dokumentförvaring.
+När man ställer böcker samlade kan införande av bokhylla övervägas. Före valet är det viktigt att kontrollera omfånget av böcker att ställa och förvaringsplatsen. Se kontroll före införande av bokstöd för verktyg att ställa böcker upprätt och kontroll före införande av filställning för stående dokumentförvaring.
 
 ## Kontrollpunkter före införande
 

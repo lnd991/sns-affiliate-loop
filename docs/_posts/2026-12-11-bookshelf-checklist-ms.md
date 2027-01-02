@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/bookshelf-checklist/
 ---
 
-Apabila meletakkan buku secara berkumpulan, anda mungkin mempertimbangkan pelaksanaan rak buku. Sebelum memilih, penting untuk menyemak skop buku diletakkan dan tempat simpanan. Untuk alat menegakkan buku rujuk [semakan sebelum pelaksanaan penahan buku](/sns-affiliate-loop/ms/2026/12/11/bookend-checklist/), dan untuk simpanan dokumen berdiri [semakan sebelum pelaksanaan rak fail](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Apabila meletakkan buku secara berkumpulan, anda mungkin mempertimbangkan pelaksanaan rak buku. Sebelum memilih, penting untuk menyemak skop buku diletakkan dan tempat simpanan. Untuk alat menegakkan buku rujuk [semakan sebelum pelaksanaan penahan buku](/sns-affiliate-loop/ms/2026/12/11/bookend-checklist/), dan untuk simpanan dokumen berdiri semakan sebelum pelaksanaan rak fail.
 
 ## Item Semakan Sebelum Pelaksanaan
 

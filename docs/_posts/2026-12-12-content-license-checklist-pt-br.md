@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=content%20license%20checklist%20pt
 affiliate_advertiser: "Amazon"
 ---
 
-Imagens e textos são fáceis de obter a partir dos resultados de busca e páginas de distribuição. No entanto, "ser visto" e "poder ser baixado" são diferentes de "poder ser usado em seus materiais ou site". Antes de usar, abra os termos de uso e a licença da fonte de distribuição e confirme as condições de uso, processamento e créditos para reduzir correções e desculpas após a publicação. Ao usar materiais em vídeos ou miniaturas, confira [Confirmação antes de criar miniatura de vídeo]() e, em trabalhos que recebem materiais de parceiros comerciais, confira [Confirmação prévia a contrato para freelancer](/sns-affiliate-loop/2026/12/12/client-contract-checklist/) também são úteis.
+Imagens e textos são fáceis de obter a partir dos resultados de busca e páginas de distribuição. No entanto, "ser visto" e "poder ser baixado" são diferentes de "poder ser usado em seus materiais ou site". Antes de usar, abra os termos de uso e a licença da fonte de distribuição e confirme as condições de uso, processamento e créditos para reduzir correções e desculpas após a publicação. Ao usar materiais em vídeos ou miniaturas, confira [Confirmação antes de criar miniatura de vídeo]() e, em trabalhos que recebem materiais de parceiros comerciais, confira Confirmação prévia a contrato para freelancer também são úteis.
 
 ## Itens a conferir antes da introdução
 

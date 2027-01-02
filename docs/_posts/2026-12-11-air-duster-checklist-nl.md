@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/air-duster-checklist/
 ---
 
-Stof dat zich verzamelt in de tussenruimtes van het toetsenbord en ventilatieopeningen is soms moeilijk te verwijderen door alleen af te vegen. Een luchtblazer verspreidt minder in de omgeving als u vóór gebruik de blaaslocatie en de richting van de tuit bepaalt. Raadpleeg voor toetsenbordbehandeling de [controle vóór invoering van toetsenbordhoes](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/), en voor schoonmaak rond het bureau de [controle vóór invoering van monitorenreiniger](/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/).
+Stof dat zich verzamelt in de tussenruimtes van het toetsenbord en ventilatieopeningen is soms moeilijk te verwijderen door alleen af te vegen. Een luchtblazer verspreidt minder in de omgeving als u vóór gebruik de blaaslocatie en de richting van de tuit bepaalt. Raadpleeg voor toetsenbordbehandeling de controle vóór invoering van toetsenbordhoes, en voor schoonmaak rond het bureau de controle vóór invoering van monitorenreiniger.
 
 ## Controlepunten vóór invoering
 

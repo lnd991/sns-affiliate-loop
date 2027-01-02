@@ -55,5 +55,4 @@ affiliate_advertiser: "PC WRAP"
 
 ## 参考資料
 
-- 厚生労働省「情報機器作業における労働衛生管理のためのガイドライン」: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (確認日: 2026-12-09)
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-09)

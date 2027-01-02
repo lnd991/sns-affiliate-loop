@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/box-file-checklist/
 ---
 
-Als u documenten samengevat in een doos opbergt en op de plank plaatst, neemt dat minder ruimte in dan plat neerleggen. Bij een archiefbox verandert het gebruiksgemak naar gelang de overeenkomst van de assemblageafmetingen met de opslagplaats. Raadpleeg voor staande opslag de [controle vóór invoering van bestandsdoos](/sns-affiliate-loop/2026/12/11/file-box-checklist/), en voor het inbinden van documenten de [controle vóór invoering van binder](/sns-affiliate-loop/nl/2026/12/11/binder-checklist/).
+Als u documenten samengevat in een doos opbergt en op de plank plaatst, neemt dat minder ruimte in dan plat neerleggen. Bij een archiefbox verandert het gebruiksgemak naar gelang de overeenkomst van de assemblageafmetingen met de opslagplaats. Raadpleeg voor staande opslag de controle vóór invoering van bestandsdoos, en voor het inbinden van documenten de [controle vóór invoering van binder](/sns-affiliate-loop/nl/2026/12/11/binder-checklist/).
 
 ## Controlepunten vóór invoering
 

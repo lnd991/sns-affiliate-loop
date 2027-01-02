@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/air-duster-checklist/
 ---
 
-Damm som samlats i tangentbordets springor och ventilationsöppningar är ibland svårt att avlägsna genom att bara torka. En luftpustare sprids lättare omkring om man före användning bestämmer blåsplats och munstyckets riktning. Se [kontroll före införande av tangentbordsskydd](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/) för tangentbordshantering och [kontroll före införande av monitorenrengörare](/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/) för städning runt skrivbordet.
+Damm som samlats i tangentbordets springor och ventilationsöppningar är ibland svårt att avlägsna genom att bara torka. En luftpustare sprids lättare omkring om man före användning bestämmer blåsplats och munstyckets riktning. Se kontroll före införande av tangentbordsskydd för tangentbordshantering och kontroll före införande av monitorenrengörare för städning runt skrivbordet.
 
 ## Kontrollpunkter före införande
 
@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Torka efter användning av om damm samlats i närheten. Om dammet kommer tillbaka, sug lätt med dammsugare före blåsning. När munstycket lossnar, sätt i det igen och använd.
 
-Som relaterad artikel kan även [kontroll före införande av sticknål — kontroll av användningssituationer och hantering av spetsen](/sns-affiliate-loop/2026/12/11/awl-checklist/) kontrolleras.
+Som relaterad artikel kan även kontroll före införande av sticknål — kontroll av användningssituationer och hantering av spetsen kontrolleras.
 
 ## Sammanfattning
 

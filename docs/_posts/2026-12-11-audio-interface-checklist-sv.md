@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/audio-interface-checklist/
 ---
 
-Innan du köper ett ljudkort skriver du först ut vad du ska ansluta. Med antagandet att mikrofoner och instrument ansluts till ingångskontakter och högtalare och hörlurar till utgångskontakter, kontrollera om antalet och formen på kontakterna räcker — valet blir då lättare. Se [kontroll före införande av PC-mikrofon](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/) för grunderna i inmatning och [kontroll före införande av hörlurar](/sns-affiliate-loop/2026/12/11/earphone-checklist/) för kontroll vid örat.
+Innan du köper ett ljudkort skriver du först ut vad du ska ansluta. Med antagandet att mikrofoner och instrument ansluts till ingångskontakter och högtalare och hörlurar till utgångskontakter, kontrollera om antalet och formen på kontakterna räcker — valet blir då lättare. Se kontroll före införande av PC-mikrofon för grunderna i inmatning och kontroll före införande av hörlurar för kontroll vid örat.
 
 ## Kontrollpunkter före införande
 

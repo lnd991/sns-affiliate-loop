@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/adapter-checklist/
 ---
 
-Vid anslutning av datorer och periferienheter kan införande av omvandlingsadapter övervägas. Före valet är det viktigt att kontrollera typ av anslutningskontakter och kompatibla enheter. Se även [kontroll före införande av USB-C Hub](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/) för anslutningskontroll och [kontroll före införande av HDMI-kabel](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/) för videoanslutning.
+Vid anslutning av datorer och periferienheter kan införande av omvandlingsadapter övervägas. Före valet är det viktigt att kontrollera typ av anslutningskontakter och kompatibla enheter. Se även kontroll före införande av USB-C Hub för anslutningskontroll och kontroll före införande av HDMI-kabel för videoanslutning.
 
 ## Kontrollpunkter före införande
 

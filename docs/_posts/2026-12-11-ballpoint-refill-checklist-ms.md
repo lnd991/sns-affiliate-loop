@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/ballpoint-refill-checklist/
 ---
 
-Apabila dakwat menjadi nipis selepas menulis lama, ada kaedah menukar isi sahaja tanpa menukar badan. Bagi isi gantian, sama ada muat dengan betul bergantung kepada kesesuaian model badan dan panjang isi. Untuk pemilihan badan rujuk [semakan sebelum pelaksanaan pen bola](/sns-affiliate-loop/ms/2026/12/11/ballpoint-pen-checklist/), dan untuk pengisian dakwat [semakan sebelum pelaksanaan dakwat pen mata air](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/).
+Apabila dakwat menjadi nipis selepas menulis lama, ada kaedah menukar isi sahaja tanpa menukar badan. Bagi isi gantian, sama ada muat dengan betul bergantung kepada kesesuaian model badan dan panjang isi. Untuk pemilihan badan rujuk [semakan sebelum pelaksanaan pen bola](/sns-affiliate-loop/ms/2026/12/11/ballpoint-pen-checklist/), dan untuk pengisian dakwat semakan sebelum pelaksanaan dakwat pen mata air.
 
 ## Item Semakan Sebelum Pelaksanaan
 

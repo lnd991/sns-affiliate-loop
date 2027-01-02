@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/adapter-checklist/
 ---
 
-Při připojování počítačů a periferních zařízení může být zvažováno zavedení konverzního adaptéru. Před výběrem je důležité ověřit typ připojovaných konektorů a kompatibilní zařízení. Pro kontrolu připojení se podívejte také na [kontrolu před zavedením USB-C hubu](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/), pro video připojení na [kontrolu před zavedením HDMI kabelu](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/).
+Při připojování počítačů a periferních zařízení může být zvažováno zavedení konverzního adaptéru. Před výběrem je důležité ověřit typ připojovaných konektorů a kompatibilní zařízení. Pro kontrolu připojení se podívejte také na kontrolu před zavedením USB-C hubu, pro video připojení na kontrolu před zavedením HDMI kabelu.
 
 ## Položky kontroly před zavedením
 

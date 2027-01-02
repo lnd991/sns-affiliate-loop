@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Saat bekerja dari rumah, kita kadang meninggalkan kursi dengan dokumen, barang kecil, atau media eksternal tersimpan di laci. Kunci laci adalah alat untuk melindungi penyimpanan seperti itu secara sederhana. Namun, jika setelah membeli baru sadar bahwa "papannya terlalu tipis sehingga tidak bisa dipasang", "kuncinya tidak berputar", atau "laci tidak tertutup", menanganinya setelah lubang dibuat akan merepotkan. Tentukan dulu laci yang akan dipasangi, ukur dimensi dan strukturnya, baru pilih.
 
-Jika ingin merapikan di atas meja, lihat [Pemeriksaan sebelum memasang nampan penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); jika ingin menambah penyimpanan, lihat [Pemeriksaan sebelum memasang rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/); untuk pemasangan di bawah permukaan meja, [Pemeriksaan sebelum memasang mount bawah meja](/sns-affiliate-loop/2026/12/12/under-desk-mount-checklist/) juga bisa diperiksa. Artikel ini berisi iklan afiliasi (tautan produk).
+Jika ingin merapikan di atas meja, lihat [Pemeriksaan sebelum memasang nampan penata meja](/sns-affiliate-loop/id/2026/12/12/desk-organizer-checklist/); jika ingin menambah penyimpanan, lihat [Pemeriksaan sebelum memasang rak meja](/sns-affiliate-loop/id/2026/12/11/desk-shelf-checklist/); untuk pemasangan di bawah permukaan meja, Pemeriksaan sebelum memasang mount bawah meja juga bisa diperiksa. Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Butir pemeriksaan sebelum pemasangan
 

@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-、。、。[](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)[](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)。
+、。、。。
 
 ## 
 
@@ -34,7 +34,7 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 、、。、。
 
-、[ — ](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/)、[ — ](/sns-affiliate-loop/2026/12/11/card-ring-checklist/)。
+、 — 、 — 。
 
 ## 
 

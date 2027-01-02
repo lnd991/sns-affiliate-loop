@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-、。、。[](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)、[](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)。
+、。、。、。
 
 ## 
 

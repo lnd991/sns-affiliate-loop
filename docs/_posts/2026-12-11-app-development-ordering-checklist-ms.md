@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/app-development-ordering-checklist/
 ---
 
-Apabila memesan pembangunan aplikasi kepada pihak luar sebagai medium maklumat kerja sampingan atau perniagaan, penting untuk menyusun fungsi diperlukan, persekitaran gunaan dan skop penyelenggaraan sebelum memesan. Untuk pesanan luar secara amnya rujuk [prosedur semakan ketika memesan kerja kepada pihak luar](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/), dan untuk kontrak pelayan [prosedur semakan sebelum kontrak pelayan sewa untuk HP sampingan](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
+Apabila memesan pembangunan aplikasi kepada pihak luar sebagai medium maklumat kerja sampingan atau perniagaan, penting untuk menyusun fungsi diperlukan, persekitaran gunaan dan skop penyelenggaraan sebelum memesan. Untuk pesanan luar secara amnya rujuk prosedur semakan ketika memesan kerja kepada pihak luar, dan untuk kontrak pelayan [prosedur semakan sebelum kontrak pelayan sewa untuk HP sampingan](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
 
 ## Item Semakan Sebelum Pesanan
 

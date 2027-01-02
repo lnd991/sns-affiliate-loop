@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Bundel na invoering de kabels en controleer of ze te bevestigen zijn zonder te strak aan te halen en of ze in de opslagplaats passen. Als te strak aangehaald wordt, herzie de aanhaalkracht. Als er lengte overblijft, stel de snijpositie bij.
 
-Als gerelateerde artikelen kunt u ook [controle vóór invoering van muisbungee — controle van te bevestigen kabel en opslagplaats](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) en [controle vóór invoering van kaartring — controle van te groeperen kaarten en diameter](/sns-affiliate-loop/2026/12/11/card-ring-checklist/) controleren.
+Als gerelateerde artikelen kunt u ook controle vóór invoering van muisbungee — controle van te bevestigen kabel en opslagplaats en controle vóór invoering van kaartring — controle van te groeperen kaarten en diameter controleren.
 
 ## Samenvatting
 

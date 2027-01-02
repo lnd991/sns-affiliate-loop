@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/cable-box-checklist/
 ---
 
-Vid samling av kablar runt skrivbordet kan införande av kabelbox övervägas. Före valet är det viktigt att kontrollera omfånget av kablar att lägga in och förvaringsplatsen. Se [kontrollen före införande av kabelhållare](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/) för fästning av kablar och [kontrollen före införande av grenuttag](/sns-affiliate-loop/2026/12/11/power-tap-checklist/) för strömanslutning.
+Vid samling av kablar runt skrivbordet kan införande av kabelbox övervägas. Före valet är det viktigt att kontrollera omfånget av kablar att lägga in och förvaringsplatsen. Se kontrollen före införande av kabelhållare för fästning av kablar och kontrollen före införande av grenuttag för strömanslutning.
 
 ## Kontrollpunkter före införande
 

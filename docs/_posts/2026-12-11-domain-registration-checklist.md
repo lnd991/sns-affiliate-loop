@@ -43,4 +43,3 @@ JPドメイン名の登録は、指定事業者を通じて行う仕組みにな
 ## 参考資料
 
 - JPRS（株式会社日本レジストリサービス）「JPドメイン名のサービス案内」: [ページ](https://jprs.jp/) (確認日: 2026-12-11)
-- 消費者庁「景品表示法」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

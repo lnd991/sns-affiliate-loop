@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/awl-checklist/
 ---
 
-När man gör små hål i papper eller gör viktlinjer kan en sticknål användas. Beroende på balansen mellan spetsens tunnhet och greppsättet ändras lättigheten att träffa den avsedda positionen. Se [kontroll före införande av hålslagare](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/) för hålgörande verktyg och [kontroll före införande av matkniv](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/) för skärverktyg.
+När man gör små hål i papper eller gör viktlinjer kan en sticknål användas. Beroende på balansen mellan spetsens tunnhet och greppsättet ändras lättigheten att träffa den avsedda positionen. Se kontroll före införande av hålslagare för hålgörande verktyg och kontroll före införande av matkniv för skärverktyg.
 
 ## Kontrollpunkter före införande
 

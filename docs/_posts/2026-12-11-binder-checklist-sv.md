@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/binder-checklist/
 ---
 
-När man binder in och förvarar dokument kan införande av pärm övervägas. Före valet är det viktigt att kontrollera omfånget och storleken på de dokument som ska bindas in. Se [kontroll före införande av dokumentväska](/sns-affiliate-loop/2026/12/11/document-case-checklist/) för dokumentförvaring och [kontroll före införande av filställning](/sns-affiliate-loop/2026/12/11/file-stand-checklist/) för stående dokumentförvaring.
+När man binder in och förvarar dokument kan införande av pärm övervägas. Före valet är det viktigt att kontrollera omfånget och storleken på de dokument som ska bindas in. Se kontroll före införande av dokumentväska för dokumentförvaring och kontroll före införande av filställning för stående dokumentförvaring.
 
 ## Kontrollpunkter före införande
 

@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/book-stand-checklist/
 ---
 
-Při práci s otevřenými knihami a materiály můžete zvažovat zavedení stojanu na knihy. Před výběrem je důležité ověřit velikost umísťovaných materiálů a místo uložení na stole. Pro umístění kolem obrazovky se podívejte na [kontrolu před zavedením stojanu na mobilní telefon](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/), pro postup učení na [návyky učení pro práci z domova a vedlejší práci](/sns-affiliate-loop/cs/2026/12/09/iteration-114-home-office-learning/).
+Při práci s otevřenými knihami a materiály můžete zvažovat zavedení stojanu na knihy. Před výběrem je důležité ověřit velikost umísťovaných materiálů a místo uložení na stole. Pro umístění kolem obrazovky se podívejte na kontrolu před zavedením stojanu na mobilní telefon, pro postup učení na [návyky učení pro práci z domova a vedlejší práci](/sns-affiliate-loop/cs/2026/12/09/iteration-114-home-office-learning/).
 
 ## Položky kontroly před zavenením
 

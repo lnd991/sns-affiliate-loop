@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/cable-box-checklist/
 ---
 
-Bij het bundelen van kabels rond het bureau kunt u overwegen een kabelbox in te voeren. Vóór de keuze is het belangrijk het bereik van in te voegen kabels en de opslagplaats te controleren. Raadpleeg voor het vastzetten van kabels de [controle vóór invoering van kabelhouder](/sns-affiliate-loop/nl/2026/12/11/cable-holder-checklist/), en voor stroomaansluiting de [controle vóór invoering van stekkerdoos](/sns-affiliate-loop/2026/12/11/power-tap-checklist/).
+Bij het bundelen van kabels rond het bureau kunt u overwegen een kabelbox in te voeren. Vóór de keuze is het belangrijk het bereik van in te voegen kabels en de opslagplaats te controleren. Raadpleeg voor het vastzetten van kabels de [controle vóór invoering van kabelhouder](/sns-affiliate-loop/nl/2026/12/11/cable-holder-checklist/), en voor stroomaansluiting de controle vóór invoering van stekkerdoos.
 
 ## Controlepunten vóór invoering
 

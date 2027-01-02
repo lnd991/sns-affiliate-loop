@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/audio-interface-checklist/
 ---
 
-Vóór aankoop van een audio-interface schrijft u eerst op wat u gaat aansluiten. Met de aanname dat microfoons en instrumenten op inputconnectoren en speakers en koptelefoons op outputconnectoren worden aangesloten, controleert u of het aantal en de vorm van de connectoren toereikend is — kiezen wordt dan makkelijker. Voor de basis van input raadpleeg [controle vóór invoering van pc-microfoon](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), en voor controle bij het oor [controle vóór invoering van oordopjes](/sns-affiliate-loop/2026/12/11/earphone-checklist/).
+Vóór aankoop van een audio-interface schrijft u eerst op wat u gaat aansluiten. Met de aanname dat microfoons en instrumenten op inputconnectoren en speakers en koptelefoons op outputconnectoren worden aangesloten, controleert u of het aantal en de vorm van de connectoren toereikend is — kiezen wordt dan makkelijker. Voor de basis van input raadpleeg controle vóór invoering van pc-microfoon, en voor controle bij het oor controle vóór invoering van oordopjes.
 
 ## Controlepunten vóór invoering
 

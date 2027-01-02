@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/business-card-ordering-checklist/
 ---
 
-Vid arbetsvisitkort krävs ny tillverkning om det finns fel i angiven information eller brister i inmatningsdata. Att bestämma kontrollpunkter före beställning i förväg underlättar korrekturläsning och hantering av leveranstider. Beställningsförfarandet för trycksaker behandlas även i [kontrollförfarandet för tryckning av nyårskort för arbete](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/).
+Vid arbetsvisitkort krävs ny tillverkning om det finns fel i angiven information eller brister i inmatningsdata. Att bestämma kontrollpunkter före beställning i förväg underlättar korrekturläsning och hantering av leveranstider. Beställningsförfarandet för trycksaker behandlas även i kontrollförfarandet för tryckning av nyårskort för arbete.
 
 ## Kontrollpunkter före beställning
 
@@ -38,7 +38,7 @@ När inmatningsdata skapas kontrollera följande punkter. Förstora på skärmen
 
 Om korrekturdata visas, kontrollera före tryck stavningen av namn, kontakt, tillhörighet tecken för tecken. Om rättelse behövs, meddela tidigt inom det omfång som inte påverkar leveranstiden. Använd de mottagna visitkorten efter kontroll av angiven information och utförande. Kontaktuppgifter på visitkort kan vara personuppgifter, därför var försiktig vid förvaring och förstöring. Se även Personuppgiftsskyddsnämndens material för tankar om personuppgifter.
 
-Som relaterade artiklar kan även [beställningsförfarande för online-tryck — förberedelse av manuskriptdata och kontrollpunkter](/sns-affiliate-loop/2026/12/11/online-printing-checklist/) och [beställningsförfarande för datainmatningsuppdrag — kontroll av arbetsomfång och tillvägagångssätt](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/) kontrolleras.
+Som relaterade artiklar kan även beställningsförfarande för online-tryck — förberedelse av manuskriptdata och kontrollpunkter och beställningsförfarande för datainmatningsuppdrag — kontroll av arbetsomfång och tillvägagångssätt kontrolleras.
 
 ## Sammanfattning
 

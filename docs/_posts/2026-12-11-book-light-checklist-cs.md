@@ -32,7 +32,7 @@ Před zavedením ověřte následující položky.
 
 Po zavedení ověřte, zda je instalované místo stabilní. Ověřte způsob nastavení jasu a pokud je špatně vidět, upravte směr či místo uložení. Pokud se kabel zachytává, přehodnoťte vedení.
 
-Jako související článek lze společně ověřit i [kontrolu před zavedením kancelářské svorky — ověření upínacího místa a rozsahu osvětlení](/sns-affiliate-loop/2026/12/11/clip-light-checklist/).
+Jako související článek lze společně ověřit i kontrolu před zavedením kancelářské svorky — ověření upínacího místa a rozsahu osvětlení.
 
 ## Shrnutí
 

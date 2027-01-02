@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/business-card-folder-checklist/
 ---
 
-Kad nama yang diterima daripada rakan perniagaan patut disusun supaya boleh dicari kemudian. Dalam pemilihan fail kad nama, selain sama ada kad muat dan bilangan lapisan mencukupi, baik untuk menentukan susunan penambahan. Untuk keluarkan kad dengan cepat rujuk [semakan sebelum pelaksanaan kotak kad nama](/sns-affiliate-loop/ms/2026/12/11/business-card-case-checklist/), dan untuk simpanan mengikut dokumen [semakan sebelum pelaksanaan fail telus](/sns-affiliate-loop/2026/12/11/clear-file-checklist/).
+Kad nama yang diterima daripada rakan perniagaan patut disusun supaya boleh dicari kemudian. Dalam pemilihan fail kad nama, selain sama ada kad muat dan bilangan lapisan mencukupi, baik untuk menentukan susunan penambahan. Untuk keluarkan kad dengan cepat rujuk [semakan sebelum pelaksanaan kotak kad nama](/sns-affiliate-loop/ms/2026/12/11/business-card-case-checklist/), dan untuk simpanan mengikut dokumen semakan sebelum pelaksanaan fail telus.
 
 ## Item Semakan Sebelum Pelaksanaan
 

@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/ballpoint-pen-checklist/
 ---
 
-Vid skrivning i anteckningsböcker eller dokument kan införande av kulspetspenna övervägas. Före valet är det viktigt att kontrollera omfånget av skriffinnehållet och förvaringsplatsen. Se [kontroll före införande av anteckningsbok](/sns-affiliate-loop/2026/12/11/notebook-checklist/) för förberedelse av skrivplats och [kontroll före införande av pennfodral](/sns-affiliate-loop/2026/12/11/pen-case-checklist/) för förvaring av skrivdon.
+Vid skrivning i anteckningsböcker eller dokument kan införande av kulspetspenna övervägas. Före valet är det viktigt att kontrollera omfånget av skriffinnehållet och förvaringsplatsen. Se kontroll före införande av anteckningsbok för förberedelse av skrivplats och kontroll före införande av pennfodral för förvaring av skrivdon.
 
 ## Kontrollpunkter före införande
 
@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Skriv efter införandet faktiskt och kontrollera skrivkomforten och om den ryms på förvaringsplatsen. Om skrivandet är svårt, ompröva omfånget av skriffinnehållet. Om förvaringsplatsen inte passar, justera läggplatsen.
 
-Som relaterad artikel kan även [kontroll före införande av ritpenna — linjetjocklek och bläckpåfyllning](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/) kontrolleras.
+Som relaterad artikel kan även kontroll före införande av ritpenna — linjetjocklek och bläckpåfyllning kontrolleras.
 
 ## Sammanfattning
 

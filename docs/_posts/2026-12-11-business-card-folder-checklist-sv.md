@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/business-card-folder-checklist/
 ---
 
-Visitkort som tagits emot från affärsförbindelser bör organiseras så att de kan hittas senare. Vid val av visitkortsmapp är det, utöver att korten ryms och att antal rader räcker, klokt att bestämma tilläggsordningen. Se [kontroll före införande av visitkortsask](/sns-affiliate-loop/2026/12/11/business-card-case-checklist/) för snabb uttagning av kort och [kontroll före införande av genomskinlig mapp](/sns-affiliate-loop/2026/12/11/clear-file-checklist/) för förvaring per dokument.
+Visitkort som tagits emot från affärsförbindelser bör organiseras så att de kan hittas senare. Vid val av visitkortsmapp är det, utöver att korten ryms och att antal rader räcker, klokt att bestämma tilläggsordningen. Se kontroll före införande av visitkortsask för snabb uttagning av kort och kontroll före införande av genomskinlig mapp för förvaring per dokument.
 
 ## Kontrollpunkter före införande
 

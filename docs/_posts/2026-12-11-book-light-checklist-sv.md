@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/book-light-checklist/
 ---
 
-När man överväger införande av läslampa är det före valet viktigt att kontrollera monteringsplats och ljusstyrkeregelering. Efter bokens placering se även [kontrollen före införande av bokstöd](/sns-affiliate-loop/2026/12/11/book-stand-checklist/). För tanken om hel belysning av skrivbordet se [bordsbelysning vid hemarbete](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/).
+När man överväger införande av läslampa är det före valet viktigt att kontrollera monteringsplats och ljusstyrkeregelering. Efter bokens placering se även kontrollen före införande av bokstöd. För tanken om hel belysning av skrivbordet se [bordsbelysning vid hemarbete](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/).
 
 ## Kontrollpunkter före införande
 
@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Kontrollera efter införandet om den monterade platsen är stabil. Kontrollera sättet att reglera ljusstyrkan och om synen är svår, justera riktning eller förvaringsplats. Om kabeln fastnar, ompröva föringen.
 
-Som relaterad artikel kan även [kontroll före införande av klämlampa — kontroll av klämplats och belysningsområde](/sns-affiliate-loop/2026/12/11/clip-light-checklist/) kontrolleras.
+Som relaterad artikel kan även kontroll före införande av klämlampa — kontroll av klämplats och belysningsområde kontrolleras.
 
 ## Sammanfattning
 

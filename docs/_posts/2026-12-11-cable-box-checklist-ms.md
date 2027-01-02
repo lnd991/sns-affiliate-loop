@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/cable-box-checklist/
 ---
 
-Apabila mengumpulkan kabel di sekitar meja, anda mungkin mempertimbangkan pelaksanaan kotak kabel. Sebelum memilih, penting untuk menyemak skop kabel dimasukkan dan tempat simpanan. Untuk pemasangan kabel rujuk [semakan sebelum pelaksanaan pemegang kabel](/sns-affiliate-loop/ms/2026/12/11/cable-holder-checklist/), dan untuk sambungan kuasa [semakan sebelum pelaksanaan palam kuasa](/sns-affiliate-loop/2026/12/11/power-tap-checklist/).
+Apabila mengumpulkan kabel di sekitar meja, anda mungkin mempertimbangkan pelaksanaan kotak kabel. Sebelum memilih, penting untuk menyemak skop kabel dimasukkan dan tempat simpanan. Untuk pemasangan kabel rujuk [semakan sebelum pelaksanaan pemegang kabel](/sns-affiliate-loop/ms/2026/12/11/cable-holder-checklist/), dan untuk sambungan kuasa semakan sebelum pelaksanaan palam kuasa.
 
 ## Item Semakan Sebelum Pelaksanaan
 

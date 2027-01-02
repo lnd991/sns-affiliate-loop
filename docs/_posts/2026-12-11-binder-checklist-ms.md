@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/binder-checklist/
 ---
 
-Apabila mengikat dan menyimpan dokumen, anda mungkin mempertimbangkan pelaksanaan pengikat (binder). Sebelum memilih, penting untuk menyemak skop dan saiz dokumen yang diikat. Untuk simpanan dokumen rujuk [semakan sebelum pelaksanaan kes dokumen](/sns-affiliate-loop/2026/12/11/document-case-checklist/), dan untuk simpanan dokumen berdiri [semakan sebelum pelaksanaan rak fail](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Apabila mengikat dan menyimpan dokumen, anda mungkin mempertimbangkan pelaksanaan pengikat (binder). Sebelum memilih, penting untuk menyemak skop dan saiz dokumen yang diikat. Untuk simpanan dokumen rujuk semakan sebelum pelaksanaan kes dokumen, dan untuk simpanan dokumen berdiri semakan sebelum pelaksanaan rak fail.
 
 ## Item Semakan Sebelum Pelaksanaan
 

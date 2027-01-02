@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/awl-checklist/
 ---
 
-Když děláte do papíru malé díry nebo děláte přehyby, můžete použít jehlu (awl). Podle toho, zda odpovídá rovnováha mezi tenkou špičkou a způsobem držení, se mění snadnost zásahu zamýšlené pozice. Pro nástroje na díry se podívejte na [kontrolu před zavedením děrovačky](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), pro nástroje na řezání na [kontrolu před zavedením řezacího nože](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/).
+Když děláte do papíru malé díry nebo děláte přehyby, můžete použít jehlu (awl). Podle toho, zda odpovídá rovnováha mezi tenkou špičkou a způsobem držení, se mění snadnost zásahu zamýšlené pozice. Pro nástroje na díry se podívejte na kontrolu před zavedením děrovačky, pro nástroje na řezání na kontrolu před zavedením řezacího nože.
 
 ## Položky kontroly před zavedením
 

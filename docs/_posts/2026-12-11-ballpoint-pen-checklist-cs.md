@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/ballpoint-pen-checklist/
 ---
 
-Při psaní do zápisníků nebo dokumentů můžete zvažovat zavedení kuličkového pera. Před výběrem je důležité ověřit rozsah psaného obsahu a místo uložení. Pro přípravu místa psaní se podívejte na [kontrolu před zavedením zápisníku](/sns-affiliate-loop/2026/12/11/notebook-checklist/), pro uložení psacích potřeb na [kontrolu před zavedením penálu](/sns-affiliate-loop/2026/12/11/pen-case-checklist/).
+Při psaní do zápisníků nebo dokumentů můžete zvažovat zavedení kuličkového pera. Před výběrem je důležité ověřit rozsah psaného obsahu a místo uložení. Pro přípravu místa psaní se podívejte na kontrolu před zavedením zápisníku, pro uložení psacích potřeb na kontrolu před zavedením penálu.
 
 ## Položky kontroly před zavedením
 
@@ -32,7 +32,7 @@ Před zavedením ověřte následující položky.
 
 Po zavedení napište skutečně a ověřte pohodlnost psaní a to, zda se vejde na místo uložení. Pokud je psaní obtížné, přehodnoťte rozsah psaného obsahu. Pokud místo uložení nesedí, upravte místo položení.
 
-Jako související článek lze společně ověřit i [kontrolu před zavedením kreslicího pera — tloušťka čáry a doplňování inkoustu](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/).
+Jako související článek lze společně ověřit i kontrolu před zavedením kreslicího pera — tloušťka čáry a doplňování inkoustu.
 
 ## Shrnutí
 

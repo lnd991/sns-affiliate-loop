@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/binder-checklist/
 ---
 
-Wanneer u documenten inbindt en opbergt, kunt u overwegen een binder in te voeren. Vóór de keuze is het belangrijk het bereik en formaat van de in te binden documenten te controleren. Raadpleeg voor documentopslag de [controle vóór invoering van documentkoffer](/sns-affiliate-loop/2026/12/11/document-case-checklist/), en voor staande documentopslag de [controle vóór invoering van bestandenstandaard](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Wanneer u documenten inbindt en opbergt, kunt u overwegen een binder in te voeren. Vóór de keuze is het belangrijk het bereik en formaat van de in te binden documenten te controleren. Raadpleeg voor documentopslag de controle vóór invoering van documentkoffer, en voor staande documentopslag de controle vóór invoering van bestandenstandaard.
 
 ## Controlepunten vóór invoering
 

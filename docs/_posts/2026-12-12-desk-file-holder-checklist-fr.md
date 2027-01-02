@@ -38,7 +38,7 @@ La taille se juge non seulement par les documents à stocker mais aussi par le f
 
 ## Articles associés
 
-Vous pouvez également consulter [Vérification avant l'introduction d'un porte-gobelet de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-cup-holder-checklist/) et [Vérification avant l'introduction d'un support de smartphone — Points à vérifier avant de placer sur le bureau](/sns-affiliate-loop/2026/12/12/phone-holder-checklist/).
+Vous pouvez également consulter [Vérification avant l'introduction d'un porte-gobelet de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-cup-holder-checklist/) et Vérification avant l'introduction d'un support de smartphone — Points à vérifier avant de placer sur le bureau.
 
 ## Résumé
 

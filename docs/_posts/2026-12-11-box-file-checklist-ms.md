@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/box-file-checklist/
 ---
 
-Apabila mengumpulkan dokumen dalam kotak dan menyimpan di rak, ia tidak mengambil ruang berbanding letakan rata. Bagi kotak fail, kemudahan guna berubah mengikut kesesuaian dimensi semasa pemasangan dengan tempat simpanan. Untuk simpanan berdiri rujuk [semakan sebelum pelaksanaan kotak fail](/sns-affiliate-loop/2026/12/11/file-box-checklist/), dan untuk kaedah mengikat dokumen [semakan sebelum pelaksanaan pengikat](/sns-affiliate-loop/ms/2026/12/11/binder-checklist/).
+Apabila mengumpulkan dokumen dalam kotak dan menyimpan di rak, ia tidak mengambil ruang berbanding letakan rata. Bagi kotak fail, kemudahan guna berubah mengikut kesesuaian dimensi semasa pemasangan dengan tempat simpanan. Untuk simpanan berdiri rujuk semakan sebelum pelaksanaan kotak fail, dan untuk kaedah mengikat dokumen [semakan sebelum pelaksanaan pengikat](/sns-affiliate-loop/ms/2026/12/11/binder-checklist/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

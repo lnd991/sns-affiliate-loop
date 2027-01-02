@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/awl-checklist/
 ---
 
-Wanneer u kleine gaten in papier maakt of vouwlijnen aanbrengt, kunt u een priknaald gebruiken. Naar gelang de balans tussen de dunheid van de punt en de vasthoudwijze verandert de gemakkelijkheid om de beoogde positie te raken. Voor gatgereedschap raadpleeg [controle vóór invoering van een nietmachinepons](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), en voor snijgereedschap [controle vóór invoering van een stanleymes](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/).
+Wanneer u kleine gaten in papier maakt of vouwlijnen aanbrengt, kunt u een priknaald gebruiken. Naar gelang de balans tussen de dunheid van de punt en de vasthoudwijze verandert de gemakkelijkheid om de beoogde positie te raken. Voor gatgereedschap raadpleeg controle vóór invoering van een nietmachinepons, en voor snijgereedschap controle vóór invoering van een stanleymes.
 
 ## Controlepunten vóór invoering
 

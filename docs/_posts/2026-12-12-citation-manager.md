@@ -62,7 +62,7 @@ affiliate_advertiser: "楽天市場"
 | スタイル | 提出先指定の形式と一致している |
 | リンク | すべて開けて、内容と閲覧日が合っている |
 
-参考文献の整理は、[仕事のPDF書類を整理する](/sns-affiliate-loop/2026/12/12/pdf-file-organization/) の保存規則や、[文章の推敲と校正の手順](/sns-affiliate-loop/2026/12/11/proofreading-writing-checklist/) の最終確認と組み合わせると、提出前の見落としを減らせます。
+参考文献の整理は、[仕事のPDF書類を整理する](/sns-affiliate-loop/2026/12/12/pdf-file-organization/) の保存規則や、文章の推敲と校正の手順 の最終確認と組み合わせると、提出前の見落としを減らせます。
 
 ## 参考資料
 

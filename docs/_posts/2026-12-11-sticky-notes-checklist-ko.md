@@ -33,7 +33,7 @@ affiliate_advertiser: "Amazon"
 
 도입한 뒤 붙일 장소와 크기를 확인합니다. 붙일 장소에 맞지 않는 경우에는 붙일 장소를 조정합니다. 남은 양이 적으면 매수를 확인합니다.
 
-관련 글로 [레드시트 도입 전 확인 — 가릴 범위와 크기 확인](/sns-affiliate-loop/ko/2026/12/11/red-sheet-checklist/), [플래너 도입 전 확인 — 쓸 일정과 크기 확인](/sns-affiliate-loop/ko/2026/12/11/planner-checklist/), [색연필 도입 전 확인 — 쓰는 색 수와 심의 경도 확인](/sns-affiliate-loop/ko/2026/12/12/colored-pencil-checklist/), [도형 템플릿 도입 전 확인 — 쓰는 도형과 구멍 크기 확인](/sns-affiliate-loop/ko/2026/12/11/drawing-template-checklist/), [모래시계 도입 전 확인 — 잴 시간과 모래 양 보는 방법](/sns-affiliate-loop/ko/2026/12/12/hourglass-checklist/), [영상 스토리보드 작성 도입 전 확인 — 목적과 컷 나눔의 단위를 먼저 정하기](/sns-affiliate-loop/2026/12/12/video-editing-storyboard-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [레드시트 도입 전 확인 — 가릴 범위와 크기 확인](/sns-affiliate-loop/ko/2026/12/11/red-sheet-checklist/), [플래너 도입 전 확인 — 쓸 일정과 크기 확인](/sns-affiliate-loop/ko/2026/12/11/planner-checklist/), [색연필 도입 전 확인 — 쓰는 색 수와 심의 경도 확인](/sns-affiliate-loop/ko/2026/12/12/colored-pencil-checklist/), [도형 템플릿 도입 전 확인 — 쓰는 도형과 구멍 크기 확인](/sns-affiliate-loop/ko/2026/12/11/drawing-template-checklist/), [모래시계 도입 전 확인 — 잴 시간과 모래 양 보는 방법](/sns-affiliate-loop/ko/2026/12/12/hourglass-checklist/), 영상 스토리보드 작성 도입 전 확인 — 목적과 컷 나눔의 단위를 먼저 정하기도 함께 확인할 수 있습니다.
 
 ## 정리
 

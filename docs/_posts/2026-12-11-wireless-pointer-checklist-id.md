@@ -32,7 +32,7 @@ Sebelum dipakai, periksa hal-hal berikut.
 
 Setelah dipakai, periksa apakah pointer dapat tersambung ke perangkat yang dipakai dan cara pengisian dayanya. Jika sulit dioperasikan, sesuaikan tempat meletakkan dan cara memegangnya. Jika tombol sulit ditekan, periksa kembali tata letaknya.
 
-Artikel terkait: [Pemeriksaan sebelum memakai presenter nirkabel](/sns-affiliate-loop/2026/12/12/wireless-presenter-checklist/) juga bisa diperiksa.
+Artikel terkait: Pemeriksaan sebelum memakai presenter nirkabel juga bisa diperiksa.
 
 ## Ringkasan
 

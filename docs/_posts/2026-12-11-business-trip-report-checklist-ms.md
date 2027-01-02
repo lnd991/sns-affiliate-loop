@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/business-trip-report-checklist/
 ---
 
-Selepas kembali dari perjalanan dinas, kami menyusun jadual perjalanan dan perbelanjaan di tangan kepada keadaan yang boleh menjelaskan tempat dilawati, tarikh dan jumlah dibelanjakan. Jika rekod pergerakan dan rekod perbelanjaan boleh dijejak dalam susunan yang sama, pembacaan mudah untuk pembaca. Untuk jumlahan kos perjalanan rujuk [semakan sebelum pelaksanaan kira-kira perbelanjaan](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), dan untuk susunan resit [semakan sebelum pelaksanaan fail resit](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/).
+Selepas kembali dari perjalanan dinas, kami menyusun jadual perjalanan dan perbelanjaan di tangan kepada keadaan yang boleh menjelaskan tempat dilawati, tarikh dan jumlah dibelanjakan. Jika rekod pergerakan dan rekod perbelanjaan boleh dijejak dalam susunan yang sama, pembacaan mudah untuk pembaca. Untuk jumlahan kos perjalanan rujuk semakan sebelum pelaksanaan kira-kira perbelanjaan, dan untuk susunan resit semakan sebelum pelaksanaan fail resit.
 
 ## Item Semakan Sebelum Penciptaan
 

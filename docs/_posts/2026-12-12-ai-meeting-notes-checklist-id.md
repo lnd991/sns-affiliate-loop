@@ -67,7 +67,7 @@ Sebelum catatan dibagikan secara luas, hapus informasi yang tidak perlu dibaca.
 - Informasi autentikasi dan pembayaran seperti kata sandi, kunci API, nomor rekening
 - Syarat kontrak yang tidak boleh keluar perusahaan dan rencana yang belum diumumkan
 
-Hal yang sama berlaku saat menempelkan transkripsi ke AI chat. Pengaturan dan prosedur agar tidak memasukkan informasi pelanggan atau informasi rahasia dirangkum dalam [daftar periksa penggunaan AI chat secara aman di rumah](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/). Cakupan yang disimpan berbeda tergantung apakah tujuan berbagi bersifat internal atau eksternal.
+Hal yang sama berlaku saat menempelkan transkripsi ke AI chat. Pengaturan dan prosedur agar tidak memasukkan informasi pelanggan atau informasi rahasia dirangkum dalam daftar periksa penggunaan AI chat secara aman di rumah. Cakupan yang disimpan berbeda tergantung apakah tujuan berbagi bersifat internal atau eksternal.
 
 ## 6. Tinjau ulang
 

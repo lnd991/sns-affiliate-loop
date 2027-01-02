@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/book-stand-checklist/
 ---
 
-När man arbetar med öppna böcker och material kan införande av bokstöd övervägas. Före valet är det viktigt att kontrollera storleken på material att ställa och förvaringsplatsen på skrivbordet. Se [kontroll före införande av smartphonestöd](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/) för placering runt skärmen och [inlärningsvanor för hemarbete och side business](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/) för lärandets gång.
+När man arbetar med öppna böcker och material kan införande av bokstöd övervägas. Före valet är det viktigt att kontrollera storleken på material att ställa och förvaringsplatsen på skrivbordet. Se kontroll före införande av smartphonestöd för placering runt skärmen och [inlärningsvanor för hemarbete och side business](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/) för lärandets gång.
 
 ## Kontrollpunkter före införande
 

@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/bookshelf-checklist/
 ---
 
-Když knihy souhrnně umísťujete, můžete zvažovat zavedení knihovny. Před výběrem je důležité ověřit rozsah umísťovaných knih a místo uložení. Pro nástroj na stavění knih se podívejte na [kontrolu před zavedením knižních zábran](/sns-affiliate-loop/cs/2026/12/11/bookend-checklist/), pro stojaté uložení dokumentů na [kontrolu před zavedením stojanu na soubory](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Když knihy souhrnně umísťujete, můžete zvažovat zavedení knihovny. Před výběrem je důležité ověřit rozsah umísťovaných knih a místo uložení. Pro nástroj na stavění knih se podívejte na [kontrolu před zavedením knižních zábran](/sns-affiliate-loop/cs/2026/12/11/bookend-checklist/), pro stojaté uložení dokumentů na kontrolu před zavedením stojanu na soubory.
 
 ## Položky kontroly před zavedením
 

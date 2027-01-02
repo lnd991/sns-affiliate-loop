@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/book-stand-checklist/
 ---
 
-Apabila bekerja dengan buku dan bahan terbuka, anda mungkin mempertimbangkan pelaksanaan rak buku (book stand). Sebelum memilih, penting untuk menyemak saiz bahan diletakkan dan tempat simpanan di atas meja. Untuk letakan sekitar skrin rujuk [semakan sebelum pelaksanaan rak telefon pintar](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/), dan untuk pengurusan pembelajaran [amalan pembelajaran kerja di rumah dan kerja sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-114-home-office-learning/).
+Apabila bekerja dengan buku dan bahan terbuka, anda mungkin mempertimbangkan pelaksanaan rak buku (book stand). Sebelum memilih, penting untuk menyemak saiz bahan diletakkan dan tempat simpanan di atas meja. Untuk letakan sekitar skrin rujuk semakan sebelum pelaksanaan rak telefon pintar, dan untuk pengurusan pembelajaran [amalan pembelajaran kerja di rumah dan kerja sampingan](/sns-affiliate-loop/ms/2026/12/09/iteration-114-home-office-learning/).
 
 ## Item Semakan Sebelum Pelaksanaan
 

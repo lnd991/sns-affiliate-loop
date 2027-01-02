@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-椅子に座って作業していると、肘置きが硬くて肘が痛くなったり、腕が汗で滑ったりすることがあります。そんなときはアームレストパッド（肘置き用のクッション）を検討しますが、寸法や固定方法が合わないと、かえって肘の位置が不安定になります。購入前に、自分の椅子の肘置きを測って確かめておきましょう。椅子そのものの選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、腰の負担は[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、手首の負担は[キーボード用パームレストの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-wrist-rest-checklist/)も参考にしてください。
+椅子に座って作業していると、肘置きが硬くて肘が痛くなったり、腕が汗で滑ったりすることがあります。そんなときはアームレストパッド（肘置き用のクッション）を検討しますが、寸法や固定方法が合わないと、かえって肘の位置が不安定になります。購入前に、自分の椅子の肘置きを測って確かめておきましょう。椅子そのものの選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、腰の負担は[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、手首の負担はキーボード用パームレストの導入前確認も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -42,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 
 取り付けたら、まず肘置きにしっかり密着しているかを見ます。腕を置いてみて、パッドが前後にずれたり、端がめくれたりしないか確かめます。高さ調整を端まで動かし、引っかかりがないかも確認します。数日使ってみて、肘に当たる位置が毎回同じか、汗で滑らないかを見直し、必要ならベルトの締め方や位置を変えます。違和感が続く場合は無理に使い続けず、厚みの違うものや固定方法の違うものに替えることも検討します。
 
-関連する記事として、[椅子のヘッドレスト導入前確認](/sns-affiliate-loop/2026/12/12/chair-headrest-checklist/)、[ゲル素材のリストパッドの導入前確認](/sns-affiliate-loop/2026/12/12/desk-wrist-pad-gel-checklist/)、[椅子のアームレスト調整の確認 — 高さ・幅・前後で腕の置き場を見直す](/sns-affiliate-loop/2026/12/15/chair-armrest-adjust/)も合わせて確認できます。
+関連する記事として、[椅子のヘッドレスト導入前確認](/sns-affiliate-loop/2026/12/12/chair-headrest-checklist/)、ゲル素材のリストパッドの導入前確認、[椅子のアームレスト調整の確認 — 高さ・幅・前後で腕の置き場を見直す](/sns-affiliate-loop/2026/12/15/chair-armrest-adjust/)も合わせて確認できます。
 
 ## まとめ
 
@@ -50,7 +50,3 @@ affiliate_advertiser: "楽天市場"
 - サイズは肘置きを実測し、可動範囲の端まで動かして干渉を見る
 - 取り付けたあとは密着と滑りを確かめ、合わなければ無理せず交換する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

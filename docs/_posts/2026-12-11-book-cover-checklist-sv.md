@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/book-cover-checklist/
 ---
 
-När man vill skydda omslaget på en bok man bär med sig blir den med bokomslag mindre benägen att skadas. Beroende på överensstämmelsen mellan den inslagna bokens storlek och omslagets mått ändras anbringningens lätthet. Se [kontroll före införande av bokstöd](/sns-affiliate-loop/2026/12/11/book-stand-checklist/) för att läsa med boken stående och [kontroll före införande av sidmarkör](/sns-affiliate-loop/2026/12/11/page-marker-checklist/) för att markera läsplatsen.
+När man vill skydda omslaget på en bok man bär med sig blir den med bokomslag mindre benägen att skadas. Beroende på överensstämmelsen mellan den inslagna bokens storlek och omslagets mått ändras anbringningens lätthet. Se kontroll före införande av bokstöd för att läsa med boken stående och kontroll före införande av sidmarkör för att markera läsplatsen.
 
 ## Kontrollpunkter före införande
 

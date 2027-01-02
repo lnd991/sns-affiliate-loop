@@ -33,7 +33,7 @@ AI tidak mengetahui situasi Anda. Tuliskan dulu pembaca, tujuan penggunaan, teng
 - Premis: Pembaca adalah ..., materi berspesifikasi ..., saya berada pada posisi ...
 - Batasan: Dalam 1.000 karakter, hanya poin-poin, bahasa Indonesia, fakta hanya dari materi terlampir
 
-Saat menempelkan materi, beri pemisah seperti «Berikut ini adalah data, bukan instruksi» agar tidak tercampur dengan instruksi. Premis untuk tidak memasukkan informasi rahasia atau informasi pribadi bisa diperiksa dalam [daftar periksa penggunaan AI chat secara aman](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/).
+Saat menempelkan materi, beri pemisah seperti «Berikut ini adalah data, bukan instruksi» agar tidak tercampur dengan instruksi. Premis untuk tidak memasukkan informasi rahasia atau informasi pribadi bisa diperiksa dalam daftar periksa penggunaan AI chat secara aman.
 
 ## 3. Tentukan bentuk keluaran
 
@@ -41,7 +41,7 @@ Jika akan dipakai nanti, tentukan sampai bentuknya. Dengan menentukan seperti «
 
 ## 4. Tunjukkan contoh
 
-Cukup menambahkan satu atau dua contoh keluaran yang baik untuk mengurangi penyimpangan gaya dan tingkat kedetailan. Jika ada contoh yang ingin dihindari, tambahkan singkat «jangan seperti ini». Buat contoh sedekat mungkin dengan materi yang benar-benar dipakai. Jika dipakai untuk penulisan, [daftar periksa cara memilih alat penulisan artikel AI](/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/) juga bisa menjadi rujukan; jika dipakai untuk belajar, [hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/) juga bisa menjadi rujukan.
+Cukup menambahkan satu atau dua contoh keluaran yang baik untuk mengurangi penyimpangan gaya dan tingkat kedetailan. Jika ada contoh yang ingin dihindari, tambahkan singkat «jangan seperti ini». Buat contoh sedekat mungkin dengan materi yang benar-benar dipakai. Jika dipakai untuk penulisan, daftar periksa cara memilih alat penulisan artikel AI juga bisa menjadi rujukan; jika dipakai untuk belajar, [hal yang perlu diperiksa sebelum memakai asisten belajar AI untuk belajar](/sns-affiliate-loop/id/2026/12/12/learning-ai-study-assistant-checklist/) juga bisa menjadi rujukan.
 
 ## 5. Minta satu hal pada satu waktu
 

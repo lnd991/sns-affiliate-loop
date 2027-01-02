@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/business-trip-report-checklist/
 ---
 
-Efter återkomst från tjänsteresa ordnar vi resplanen och kostnaderna i handen till ett tillstånd där besökta platser, datum och utgifna belopp kan förklaras. Om rörelseregistrering och utgiftsregistrering kan följas i samma ordning är läsningen lätt för läsaren. Se [kontrollen före införande av kostnadsräkning](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/) för sammanställning av resekostnader och [kontrollen före införande av kvittofil](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/) för ordning av kvitton.
+Efter återkomst från tjänsteresa ordnar vi resplanen och kostnaderna i handen till ett tillstånd där besökta platser, datum och utgifna belopp kan förklaras. Om rörelseregistrering och utgiftsregistrering kan följas i samma ordning är läsningen lätt för läsaren. Se kontrollen före införande av kostnadsräkning för sammanställning av resekostnader och kontrollen före införande av kvittofil för ordning av kvitton.
 
 ## Kontrollpunkter före skapandet
 

@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/adapter-checklist/
 ---
 
-Apabila menyambung komputer dan peranti pinggir, anda mungkin mempertimbangkan pelaksanaan penyesuai penukaran. Sebelum memilih, adalah penting untuk menyemak jenis terminal sambungan dan peranti padanan. Untuk semakan sambungan, rujuk juga [semakan sebelum pelaksanaan USB-C Hub](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/), dan untuk sambungan video [semakan sebelum pelaksanaan kabel HDMI](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/).
+Apabila menyambung komputer dan peranti pinggir, anda mungkin mempertimbangkan pelaksanaan penyesuai penukaran. Sebelum memilih, adalah penting untuk menyemak jenis terminal sambungan dan peranti padanan. Untuk semakan sambungan, rujuk juga semakan sebelum pelaksanaan USB-C Hub, dan untuk sambungan video semakan sebelum pelaksanaan kabel HDMI.
 
 ## Item Semakan Sebelum Pelaksanaan
 

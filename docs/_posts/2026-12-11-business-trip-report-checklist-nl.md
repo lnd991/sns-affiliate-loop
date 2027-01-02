@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/business-trip-report-checklist/
 ---
 
-Na terugkeer van een zakenreis ordenen we het reisplan en de kosten bij de hand naar een toestand waarin bezochte plaatsen, data en uitgegeven bedragen verklaarbaar zijn. Als bewegingsregistratie en uitgaveregistratie in dezelfde volgorde te volgen zijn, is het lezen gemakkelijk voor de lezer. Raadpleeg voor het totaal van reiskosten de [controle vóór invoering van kostenafrekening](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), en voor het ordenen van bonnen de [controle vóór invoering van bonnenbestand](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/).
+Na terugkeer van een zakenreis ordenen we het reisplan en de kosten bij de hand naar een toestand waarin bezochte plaatsen, data en uitgegeven bedragen verklaarbaar zijn. Als bewegingsregistratie en uitgaveregistratie in dezelfde volgorde te volgen zijn, is het lezen gemakkelijk voor de lezer. Raadpleeg voor het totaal van reiskosten de controle vóór invoering van kostenafrekening, en voor het ordenen van bonnen de controle vóór invoering van bonnenbestand.
 
 ## Controlepunten vóór creatie
 

@@ -32,7 +32,7 @@ Před zavenením ověřte následující položky.
 
 Po zavenení svažte kabely a ověřte, zda lze upevnit bez přílišného utažení, a zda se vejde na místo uložení. Když je utažení příliš silné, přehodnoťte sílu utažení. Když délka zbytuje, upravte pozici řezání.
 
-Jako související články lze společně ověřit i [kontrolu před zavenením bungee myši — ověření upevňovaného kabelu a místa uložení](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) a [kontrolu před zavenením kroužku na karty — ověření seskupovaných karet a průměru](/sns-affiliate-loop/2026/12/11/card-ring-checklist/).
+Jako související články lze společně ověřit i kontrolu před zavenením bungee myši — ověření upevňovaného kabelu a místa uložení a kontrolu před zavenením kroužku na karty — ověření seskupovaných karet a průměru.
 
 ## Shrnutí
 

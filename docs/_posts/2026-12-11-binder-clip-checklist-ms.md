@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/binder-clip-checklist/
 ---
 
-Apabila mengumpulkan dan merapatkan dokumen, anda mungkin mempertimbangkan pelaksanaan klip binder. Sebelum memilih, penting untuk menyemak skop dokumen dikumpulkan dan tempat simpanan. Untuk simpanan klip rujuk [semakan sebelum pelaksanaan kes klip](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), dan untuk kaedah menahan dokumen [semakan sebelum pelaksanaan pengokot](/sns-affiliate-loop/2026/12/11/stapler-checklist/).
+Apabila mengumpulkan dan merapatkan dokumen, anda mungkin mempertimbangkan pelaksanaan klip binder. Sebelum memilih, penting untuk menyemak skop dokumen dikumpulkan dan tempat simpanan. Untuk simpanan klip rujuk semakan sebelum pelaksanaan kes klip, dan untuk kaedah menahan dokumen semakan sebelum pelaksanaan pengokot.
 
 ## Item Semakan Sebelum Pelaksanaan
 
@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, apitkan dokumen dan semak kemudahan mengumpulkan dan sama ada muat ke tempat simpanan. Jika sukar dikumpulkan, semak semula skop dokumen dikumpulkan. Jika sukar dikeluarkan, semak semula cara keluarkan.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan klip kertas — semakan dokumen dikumpulkan dan tempat simpanan](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/) dan [semakan sebelum pelaksanaan pemberat kertas — semakan dokumen ditekan dan tempat simpanan](/sns-affiliate-loop/2026/12/11/paperweight-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama semakan sebelum pelaksanaan klip kertas — semakan dokumen dikumpulkan dan tempat simpanan dan semakan sebelum pelaksanaan pemberat kertas — semakan dokumen ditekan dan tempat simpanan.
 
 ## Ringkasan
 

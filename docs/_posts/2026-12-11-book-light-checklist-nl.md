@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Controleer na invoering of de montageplaats stabiel is. Controleer de helderheidsregeling en als het moeilijk te zien is, stel de richting of opslagplaats bij. Als de kabel blijft haken, herzie de geleidingsroute.
 
-Als gerelateerd artikel kunt u ook [controle vóór invoering van klemmlamp — controle van klemplaats en verlichtingsbereik](/sns-affiliate-loop/2026/12/11/clip-light-checklist/) controleren.
+Als gerelateerd artikel kunt u ook controle vóór invoering van klemmlamp — controle van klemplaats en verlichtingsbereik controleren.
 
 ## Samenvatting
 

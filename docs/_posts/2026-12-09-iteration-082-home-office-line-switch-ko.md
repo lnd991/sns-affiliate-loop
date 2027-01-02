@@ -60,7 +60,7 @@ affiliate_advertiser: "Comu"
 
 관련하여 [재택근무의 전원과 콘센트](/sns-affiliate-loop/ko/2026/12/09/iteration-083-home-office-power/)와 [재택근무의 정보 보안 대책](/sns-affiliate-loop/ko/2026/12/09/iteration-075-home-office-security/)도 참고하세요.
 
-관련 글로 [회선 전환의 위약금·해지금 체크리스트](/sns-affiliate-loop/2026/12/13/internet-contract-penalty-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 회선 전환의 위약금·해지금 체크리스트도 함께 확인할 수 있습니다.
 
 ## 정리
 

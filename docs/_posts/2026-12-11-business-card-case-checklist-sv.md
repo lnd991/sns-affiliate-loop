@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/business-card-case-checklist/
 ---
 
-Innan val av visitkortsask är det viktigt att kontrollera visitkort att förvara och förvaringsplatsen. Se [beställningsförfarandet för arbetsvisitkort](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/) för visitkortsbeställning och [kontrollen före införande av dokumentväska](/sns-affiliate-loop/2026/12/11/document-case-checklist/) för dokumentförvaring.
+Innan val av visitkortsask är det viktigt att kontrollera visitkort att förvara och förvaringsplatsen. Se beställningsförfarandet för arbetsvisitkort för visitkortsbeställning och kontrollen före införande av dokumentväska för dokumentförvaring.
 
 ## Kontrollpunkter före införande
 

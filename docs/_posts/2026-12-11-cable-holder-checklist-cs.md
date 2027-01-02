@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/cable-holder-checklist/
 ---
 
-Když se kabely rozhazují na stole, můžete zvažovat zavenení kabelového držáku. Před výběrem je důležité ověřit rozsah kabelů k upevnění a místo. Pro uspořádání kolem nabíjení se podívejte na [kontrolu před zavenením nabíjecí stanice](/sns-affiliate-loop/2026/12/11/charging-station-checklist/), pro výběr kabelů na [kontrolu před zavenením kabelu USB-C](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/).
+Když se kabely rozhazují na stole, můžete zvažovat zavenení kabelového držáku. Před výběrem je důležité ověřit rozsah kabelů k upevnění a místo. Pro uspořádání kolem nabíjení se podívejte na kontrolu před zavenením nabíjecí stanice, pro výběr kabelů na kontrolu před zavenením kabelu USB-C.
 
 ## Položky kontroly před zavenením
 
@@ -32,7 +32,7 @@ Před zavenením ověřte následující položky.
 
 Po zavenení upevněte kabely a ověřte, zda se neposouvají a zda lze odstranit. Když se posouvají, upravte místo upevnění. Když počet nesedí, přehodnoťte rozsah kabelů k upevnění.
 
-Jako související články lze společně ověřit i [kontrolu před zavenením bungee myši — ověření upevňovaného kabelu a místa uložení](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) a [kontrolu před zavenením krytu zásuvky — ověření zakryvaných zásuvek a otevírání](/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/).
+Jako související články lze společně ověřit i kontrolu před zavenením bungee myši — ověření upevňovaného kabelu a místa uložení a kontrolu před zavenením krytu zásuvky — ověření zakryvaných zásuvek a otevírání.
 
 ## Shrnutí
 

@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/bookend-checklist/
 ---
 
-När man ordnar om böcker på bokhyllan eller skrivbordet kan införande av bokstöd (bookend) övervägas. Före valet är det viktigt att kontrollera storleken på böcker att ställa och förvaringsplatsen. Se även [kontroll före införande av bokstöd](/sns-affiliate-loop/2026/12/11/book-stand-checklist/) och [kontroll före införande av filställning](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+När man ordnar om böcker på bokhyllan eller skrivbordet kan införande av bokstöd (bookend) övervägas. Före valet är det viktigt att kontrollera storleken på böcker att ställa och förvaringsplatsen. Se även kontroll före införande av bokstöd och kontroll före införande av filställning.
 
 ## Kontrollpunkter före införande
 
@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Kontrollera efter införandet om det inte är lutning när böcker ställs. Om den lutar, ompröva sättet att ställa böckerna och installationspositionen.
 
-Som relaterade artiklar kan även [kontroll före införande av bokhylla — kontroll av böcker att ställa och förvaringsplats](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/), [kontroll före införande av skrivbordskorg — kontroll av storlek och förvaringsplats](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/) och [kontroll före införande av skrivbordsbokstöd — urvalsmetod efter bokmängd och förvaringsplats](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/) kontrolleras.
+Som relaterade artiklar kan även kontroll före införande av bokhylla — kontroll av böcker att ställa och förvaringsplats, kontroll före införande av skrivbordskorg — kontroll av storlek och förvaringsplats och kontroll före införande av skrivbordsbokstöd — urvalsmetod efter bokmängd och förvaringsplats kontrolleras.
 
 ## Sammanfattning
 

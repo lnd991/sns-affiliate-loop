@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/ballpoint-refill-checklist/
 ---
 
-När bläcket blir tunnare efter långt skrivande finns en metod att bara byta påfyllning utan att byta höljet. Vid en påfyllning avgör överensstämmelsen mellan höljets modell och påfyllnadslängden om den ryms ordentligt. Se [kontroll före införande av kulspetspenna](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/) för val av hölje och [kontroll före införande av bläck till reservoarpenna](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/) för bläckpåfyllning.
+När bläcket blir tunnare efter långt skrivande finns en metod att bara byta påfyllning utan att byta höljet. Vid en påfyllning avgör överensstämmelsen mellan höljets modell och påfyllnadslängden om den ryms ordentligt. Se kontroll före införande av kulspetspenna för val av hölje och kontroll före införande av bläck till reservoarpenna för bläckpåfyllning.
 
 ## Kontrollpunkter före införande
 

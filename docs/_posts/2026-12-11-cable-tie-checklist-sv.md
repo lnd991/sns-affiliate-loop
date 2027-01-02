@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/cable-tie-checklist/
 ---
 
-När man samlar kablar under skrivbordet kan införande av kabelbinders övervägas. Före valet är det viktigt att kontrollera omfånget av kablar att gruppera och längdvalet. Se [kontrollen före införande av kabelhållare](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/) för kabelfästning och [kontrollen före införande av kabelbox](/sns-affiliate-loop/2026/12/11/cable-box-checklist/) för kabelförvaring.
+När man samlar kablar under skrivbordet kan införande av kabelbinders övervägas. Före valet är det viktigt att kontrollera omfånget av kablar att gruppera och längdvalet. Se kontrollen före införande av kabelhållare för kabelfästning och kontrollen före införande av kabelbox för kabelförvaring.
 
 ## Kontrollpunkter före införande
 
@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Bind efter införandet samman kablarna och kontrollera om de kan fästas utan för hård åtdragning och om de ryms på förvaringsplatsen. Om åtdragningen är för hård, ompröva åtdragningskraften. Om längden återstår, justera skärpositionen.
 
-Som relaterade artiklar kan även [kontroll före införande av musbungee — kontroll av kabel att fästa och förvaringsplats](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) och [kontroll före införande av kortring — kontroll av kort att gruppera och diameter](/sns-affiliate-loop/2026/12/11/card-ring-checklist/) kontrolleras.
+Som relaterade artiklar kan även kontroll före införande av musbungee — kontroll av kabel att fästa och förvaringsplats och kontroll före införande av kortring — kontroll av kort att gruppera och diameter kontrolleras.
 
 ## Sammanfattning
 

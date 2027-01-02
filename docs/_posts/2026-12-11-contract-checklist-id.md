@@ -38,9 +38,9 @@ Setelah menyimpan, tempelkan label bertuliskan nama pihak lain dan tanggal kontr
 - Setelah menyimpan, catat tempatnya dengan label dan daftar isi, lalu buka dan pastikan lampiran ada dalam berkas yang sama
 - Samakan salinan kertas dan elektronik dengan nama yang sama, lalu tentukan mana yang dianggap asli
 
-Bacaan terkait: [konfirmasi masa penyimpanan dan penataan kuitansi — pisahkan menurut jenisnya](/sns-affiliate-loop/2026/12/15/receipt-retention-period/), [konfirmasi cara membuat catatan kerja — bentuk catatan harian yang bisa dipakai nanti](/sns-affiliate-loop/2026/12/15/work-record-diary/), [konfirmasi cara menyimpan kuitansi kertas — menata menurut tanggal dan memastikan masa penyimpanannya](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/).
+Bacaan terkait: [konfirmasi masa penyimpanan dan penataan kuitansi — pisahkan menurut jenisnya](/sns-affiliate-loop/2026/12/15/receipt-retention-period/), konfirmasi cara membuat catatan kerja — bentuk catatan harian yang bisa dipakai nanti, [konfirmasi cara menyimpan kuitansi kertas — menata menurut tanggal dan memastikan masa penyimpanannya](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/).
 
-Artikel terkait: [Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga](/sns-affiliate-loop/2026/12/12/estimate-tax-display-checklist/), [Daftar periksa penyimpanan elektronik menurut UU Penyimpanan Buku Elektronik](/sns-affiliate-loop/id/2026/12/12/electronic-bookkeeping-storage-checklist/), [Daftar periksa sebelum kontrak retainer atau kontrak berkelanjutan](/sns-affiliate-loop/2026/12/12/freelance-client-retainer-checklist/)
+Artikel terkait: Daftar periksa sebelum mengirim tampilan pajak pada penawaran harga, [Daftar periksa penyimpanan elektronik menurut UU Penyimpanan Buku Elektronik](/sns-affiliate-loop/id/2026/12/12/electronic-bookkeeping-storage-checklist/), Daftar periksa sebelum kontrak retainer atau kontrak berkelanjutan
 
 ## Referensi
 

@@ -39,5 +39,4 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 参考資料
 
-- 消費者庁「景品表示法」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-10)
 - 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

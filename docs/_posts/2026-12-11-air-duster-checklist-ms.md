@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/air-duster-checklist/
 ---
 
-Habuk yang terkumpul di celah papan kekunci dan lubang pengudaraan kadangkala sukar ditanggalkan hanya dengan lap. Peniup udara lebih sukar tersebar di sekitar jika anda menentukan tempat tiupan dan arah muncung sebelum menggunakan. Untuk pengendalian papan kekunci, rujuk [semakan sebelum pelaksanaan penutup papan kekunci](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/), dan untuk pembersihan sekitar meja [semakan sebelum pelaksanaan pembersih monitor](/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/).
+Habuk yang terkumpul di celah papan kekunci dan lubang pengudaraan kadangkala sukar ditanggalkan hanya dengan lap. Peniup udara lebih sukar tersebar di sekitar jika anda menentukan tempat tiupan dan arah muncung sebelum menggunakan. Untuk pengendalian papan kekunci, rujuk semakan sebelum pelaksanaan penutup papan kekunci, dan untuk pembersihan sekitar meja semakan sebelum pelaksanaan pembersih monitor.
 
 ## Item Semakan Sebelum Pelaksanaan
 

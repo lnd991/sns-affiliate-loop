@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/app-development-ordering-checklist/
 ---
 
-Když zadáváte vývoj aplikace externě jako prostředek informování o vedlejší práci nebo podnikání, je před objednávkou důležité uspořádat potřebné funkce, uživatelské prostředí a rozsah údržby. Pro obecné zadávání zakázek se podívejte na [postup kontroly při zadávání práce externě](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/), pro smlouvy o serveru na [postup kontroly před smlouvou o pronájmu serveru pro vedlejší HP](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
+Když zadáváte vývoj aplikace externě jako prostředek informování o vedlejší práci nebo podnikání, je před objednávkou důležité uspořádat potřebné funkce, uživatelské prostředí a rozsah údržby. Pro obecné zadávání zakázek se podívejte na postup kontroly při zadávání práce externě, pro smlouvy o serveru na [postup kontroly před smlouvou o pronájmu serveru pro vedlejší HP](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
 
 ## Položky kontroly před objednávkou
 

@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/app-development-ordering-checklist/
 ---
 
-När man beställer apputveckling utåt som informationsmedel för side business eller företag är det före beställningen viktigt att ordna nödvändiga funktioner, användningsmiljö och underhållsomfång. För utläggning i allmänhet se [kontrollförfarande vid beställning av arbete utåt](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/), och för serveravtal [kontrollförfarande före hyresserveravtal för side business-HP](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
+När man beställer apputveckling utåt som informationsmedel för side business eller företag är det före beställningen viktigt att ordna nödvändiga funktioner, användningsmiljö och underhållsomfång. För utläggning i allmänhet se kontrollförfarande vid beställning av arbete utåt, och för serveravtal [kontrollförfarande före hyresserveravtal för side business-HP](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
 
 ## Kontrollpunkter före beställning
 

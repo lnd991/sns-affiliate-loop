@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/air-purifier-checklist/
 ---
 
-När man överväger införande av liten luftrenare runt skrivbordet är det före valet viktigt att kontrollera placeringsplats och underhållsmetod. Som relaterade kontroller se [kontroll före införande av bordsluftfuktare](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/) och [skrivbordsorganisation vid hemarbete](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
+När man överväger införande av liten luftrenare runt skrivbordet är det före valet viktigt att kontrollera placeringsplats och underhållsmetod. Som relaterade kontroller se kontroll före införande av bordsluftfuktare och [skrivbordsorganisation vid hemarbete](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/).
 
 ## Kontrollpunkter före införande
 

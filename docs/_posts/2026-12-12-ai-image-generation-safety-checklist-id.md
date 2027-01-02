@@ -34,7 +34,7 @@ Jika memasukkan gambar referensi atau foto wajah, diperlukan dasar bahwa materi 
 - Apakah boleh digunakan secara komersial, dan apakah perlu mencantumkan kredit
 - Kepada siapa hak atas gambar hasil generasi berada
 
-Dalam Ketentuan Penggunaan OpenAI untuk individu, pengguna memiliki keluaran, dan OpenAI mengalihkan hak terkait keluaran yang dipegangnya. Untuk masukan, pengguna menyatakan memiliki hak dan izin yang diperlukan. Karena kontrak korporat atau API dapat tunduk pada perjanjian lain, periksa paket Anda ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)). Pemeriksaan sebelum mengirim data dirangkum dalam [daftar periksa penggunaan AI chat secara aman](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/).
+Dalam Ketentuan Penggunaan OpenAI untuk individu, pengguna memiliki keluaran, dan OpenAI mengalihkan hak terkait keluaran yang dipegangnya. Untuk masukan, pengguna menyatakan memiliki hak dan izin yang diperlukan. Karena kontrak korporat atau API dapat tunduk pada perjanjian lain, periksa paket Anda ([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)). Pemeriksaan sebelum mengirim data dirangkum dalam daftar periksa penggunaan AI chat secara aman.
 
 ## 3. Hindari orang, merek dagang, dan karakter
 
@@ -51,7 +51,7 @@ Meskipun dihasilkan AI, jika menyerupai orang sungguhan, hal ini bisa menjadi ma
 - Kredit yang diminta alat, lisensi materi referensi (seperti CC BY)
 - Aturan klien atau tempat pemuatan
 
-Badan Urusan Kebudayaan Jepang menyatakan bahwa mengenai AI dan hak cipta, tahap pembelajaran perlu dibedakan dari tahap generasi dan penggunaan. Jika hasilnya menyerupai karya yang sudah ada, tidak berarti pelanggaran menjadi lepas hanya karena dibuat dengan AI. Untuk detailnya, lihat [daftar periksa hak cipta dalam pekerjaan dengan AI](/sns-affiliate-loop/2026/12/13/ai-copyright-work-checklist/) dan halaman [Badan Urusan Kebudayaan Jepang «Tentang AI dan Hak Cipta»](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html).
+Badan Urusan Kebudayaan Jepang menyatakan bahwa mengenai AI dan hak cipta, tahap pembelajaran perlu dibedakan dari tahap generasi dan penggunaan. Jika hasilnya menyerupai karya yang sudah ada, tidak berarti pelanggaran menjadi lepas hanya karena dibuat dengan AI. Untuk detailnya, lihat daftar periksa hak cipta dalam pekerjaan dengan AI dan halaman [Badan Urusan Kebudayaan Jepang «Tentang AI dan Hak Cipta»](https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html).
 
 ## 5. Simpan catatan pembuatan
 

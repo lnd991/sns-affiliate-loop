@@ -32,7 +32,7 @@ affiliate_advertiser: "Amazon"
 
 도입한 뒤에는 책을 꽂았을 때 기울기가 없는지 확인합니다. 기우는 경우 꽂을 책의 배열과 설치 위치를 다시 점검합니다.
 
-관련 글로 [책장의 도입 전 확인 — 꽂을 책과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/bookshelf-checklist/), [책상용 쓰레기통의 도입 전 확인 — 크기와 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/desk-trash-bin-checklist/), [책상 북엔드의 도입 전 확인 — 책의 양과 두는 장소에 맞춘 고르는 방법](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/)도 함께 확인할 수 있습니다.
+관련 글로 [책장의 도입 전 확인 — 꽂을 책과 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/bookshelf-checklist/), [책상용 쓰레기통의 도입 전 확인 — 크기와 두는 장소의 확인](/sns-affiliate-loop/ko/2026/12/11/desk-trash-bin-checklist/), 책상 북엔드의 도입 전 확인 — 책의 양과 두는 장소에 맞춘 고르는 방법도 함께 확인할 수 있습니다.
 
 ## 정리
 

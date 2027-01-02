@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/business-card-case-checklist/
 ---
 
-Sebelum memilih kotak kad nama, penting untuk menyemak kad nama disimpan dan tempat simpanan. Untuk pesanan kad nama rujuk [prosedur pesanan kad nama kerja](/sns-affiliate-loop/ms/2026/12/11/business-card-ordering-checklist/), dan untuk simpanan dokumen [semakan sebelum pelaksanaan kes dokumen](/sns-affiliate-loop/2026/12/11/document-case-checklist/).
+Sebelum memilih kotak kad nama, penting untuk menyemak kad nama disimpan dan tempat simpanan. Untuk pesanan kad nama rujuk [prosedur pesanan kad nama kerja](/sns-affiliate-loop/ms/2026/12/11/business-card-ordering-checklist/), dan untuk simpanan dokumen semakan sebelum pelaksanaan kes dokumen.
 
 ## Item Semakan Sebelum Pelaksanaan
 

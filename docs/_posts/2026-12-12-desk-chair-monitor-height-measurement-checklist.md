@@ -56,5 +56,4 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 厚生労働省「テレワークの適切な導入及び実施のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)
 - 厚生労働省「テレワーク（在宅勤務）を導入する事業者の方へ」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/telework.html) (確認日: 2026-12-12)

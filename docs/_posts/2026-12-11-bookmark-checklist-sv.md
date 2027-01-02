@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/bookmark-checklist/
 ---
 
-När man vill veta läsplatsen i en bok kan införande av bokmärke (bookmark) övervägas. Före valet är det viktigt att kontrollera omfånget av böcker att skjuta in och förvaringsplatsen. Se [kontroll före införande av anteckningsbok](/sns-affiliate-loop/2026/12/11/notebook-checklist/) för förberedelse av skrivplats och [kontroll före införande av bokstöd](/sns-affiliate-loop/2026/12/11/book-stand-checklist/) för att läsa med boken stående.
+När man vill veta läsplatsen i en bok kan införande av bokmärke (bookmark) övervägas. Före valet är det viktigt att kontrollera omfånget av böcker att skjuta in och förvaringsplatsen. Se kontroll före införande av anteckningsbok för förberedelse av skrivplats och kontroll före införande av bokstöd för att läsa med boken stående.
 
 ## Kontrollpunkter före införande
 

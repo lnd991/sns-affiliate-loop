@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/business-trip-report-checklist/
 ---
 
-Po návratu z pracovní cesty uspořádáme itinerář a náklady po ruce do stavu, kdy lze vysvětlit navštívená místa, data a vynaložené částky. Pokud lze záznam o pohybu a záznam o výdaji sledovat stejným pořadím, je čtení pro čtenáře snazší. Pro souhrn cestovních nákladů se podívejte na [kontrolu před zavenením vyúčtování nákladů](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/), pro uspořádání účtenek na [kontrolu před zavenením souboru účtenek](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/).
+Po návratu z pracovní cesty uspořádáme itinerář a náklady po ruce do stavu, kdy lze vysvětlit navštívená místa, data a vynaložené částky. Pokud lze záznam o pohybu a záznam o výdaji sledovat stejným pořadím, je čtení pro čtenáře snazší. Pro souhrn cestovních nákladů se podívejte na kontrolu před zavenením vyúčtování nákladů, pro uspořádání účtenek na kontrolu před zavenením souboru účtenek.
 
 ## Položky kontroly před vytvořením
 

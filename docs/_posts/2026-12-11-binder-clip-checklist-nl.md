@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/binder-clip-checklist/
 ---
 
-Wanneer u documenten bundelt en groepeert, kunt u overwegen een binderclip in te voeren. Vóór de keuze is het belangrijk het bereik van te groeperen documenten en de opslagplaats te controleren. Raadpleeg voor clipopslag de [controle vóór invoering van clipkoffer](/sns-affiliate-loop/2026/12/11/clip-case-checklist/), en voor de methode om documenten vast te zetten de [controle vóór invoering van nietmachine](/sns-affiliate-loop/2026/12/11/stapler-checklist/).
+Wanneer u documenten bundelt en groepeert, kunt u overwegen een binderclip in te voeren. Vóór de keuze is het belangrijk het bereik van te groeperen documenten en de opslagplaats te controleren. Raadpleeg voor clipopslag de controle vóór invoering van clipkoffer, en voor de methode om documenten vast te zetten de controle vóór invoering van nietmachine.
 
 ## Controlepunten vóór invoering
 
@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Klem na invoering de documenten en controleer het gemak van groeperen en of het in de opslagplaats past. Als groeperen moeilijk is, herzie het bereik van te groeperen documenten. Als verwijderen moeilijk is, herzie de verwijderwijze.
 
-Als gerelateerde artikelen kunt u ook [controle vóór invoering van paperclip — controle van te groeperen documenten en opslagplaats](/sns-affiliate-loop/2026/12/11/paper-clip-checklist/) en [controle vóór invoering van papiergewicht — controle van vast te zetten documenten en opslagplaats](/sns-affiliate-loop/2026/12/11/paperweight-checklist/) controleren.
+Als gerelateerde artikelen kunt u ook controle vóór invoering van paperclip — controle van te groeperen documenten en opslagplaats en controle vóór invoering van papiergewicht — controle van vast te zetten documenten en opslagplaats controleren.
 
 ## Samenvatting
 

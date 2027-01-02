@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/ballpoint-pen-checklist/
 ---
 
-Bij schrijven in notitieboeken of documenten kunt u overwegen een balpen in te voeren. Vóór de keuze is het belangrijk het bereik van de schrijfinhoud en de opslagplaats te controleren. Voor het voorbereiden van de schrijflocatie raadpleeg [controle vóór invoering van notitieboek](/sns-affiliate-loop/2026/12/11/notebook-checklist/), en voor opslag van schrijfgerei [controle vóór invoering van etui](/sns-affiliate-loop/2026/12/11/pen-case-checklist/).
+Bij schrijven in notitieboeken of documenten kunt u overwegen een balpen in te voeren. Vóór de keuze is het belangrijk het bereik van de schrijfinhoud en de opslagplaats te controleren. Voor het voorbereiden van de schrijflocatie raadpleeg controle vóór invoering van notitieboek, en voor opslag van schrijfgerei controle vóór invoering van etui.
 
 ## Controlepunten vóór invoering
 
@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Schrijf na invoering werkelijk en controleer het schrijfcomfort en of het in de opslagplaats past. Als schrijven moeilijk is, herzie het bereik van de schrijfinhoud. Als de opslagplaats niet past, stel de neerlegplaats bij.
 
-Als gerelateerd artikel kunt u ook [controle vóór invoering van tekenpen — lijndikte en inktnavulling](/sns-affiliate-loop/2026/12/11/drafting-pen-checklist/) controleren.
+Als gerelateerd artikel kunt u ook controle vóór invoering van tekenpen — lijndikte en inktnavulling controleren.
 
 ## Samenvatting
 

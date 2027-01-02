@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-、。、。[](/sns-affiliate-loop/2026/12/11/electronic-memo-pad-checklist/)、[](/sns-affiliate-loop/2026/12/11/binder-checklist/)。
+、。、。、。
 
 ## 
 
@@ -34,7 +34,7 @@ Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
 、、、。、。、。
 
-、[ — ](/sns-affiliate-loop/2026/12/11/ring-notebook-checklist/)、[ — ](/sns-affiliate-loop/2026/12/11/planner-checklist/)、[ — ](/sns-affiliate-loop/2026/12/11/red-sheet-checklist/)、[ — ](/sns-affiliate-loop/2026/12/11/drawing-template-checklist/)、[ — ](/sns-affiliate-loop/2026/12/11/notebook-cover-checklist/)、[ — ](/sns-affiliate-loop/2026/12/12/hourglass-checklist/)。
+、 — 、 — 、 — 、 — 、 — 、 — 。
 
 ## 
 

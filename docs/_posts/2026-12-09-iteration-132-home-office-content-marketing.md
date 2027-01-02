@@ -52,5 +52,4 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 参考資料
 
-- 消費者庁「景品表示法」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-10)
 - 政府統計の総合窓口（e-Stat）: [ページ](https://www.e-stat.go.jp/) (確認日: 2026-12-10)

@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Si decide de antemano cuánto pegamento líquido aplicará con el pincel, puede reducir los excesos y las zonas que tardan más en secarse. Compruebe el material y el tamaño del objeto que va a pegar, y aplique el producto poco a poco sin extenderlo por una superficie demasiado amplia. Para un envase con pincel, consulte [qué comprobar antes de usar una barra de pegamento](/sns-affiliate-loop/es/2026/12/11/glue-stick-checklist/); para unir piezas de madera, vea [qué comprobar antes de usar cola para madera](/sns-affiliate-loop/2026/12/11/wood-glue-checklist/).
+Si decide de antemano cuánto pegamento líquido aplicará con el pincel, puede reducir los excesos y las zonas que tardan más en secarse. Compruebe el material y el tamaño del objeto que va a pegar, y aplique el producto poco a poco sin extenderlo por una superficie demasiado amplia. Para un envase con pincel, consulte [qué comprobar antes de usar una barra de pegamento](/sns-affiliate-loop/es/2026/12/11/glue-stick-checklist/); para unir piezas de madera, vea qué comprobar antes de usar cola para madera.
 
 ## Qué comprobar antes de empezar
 

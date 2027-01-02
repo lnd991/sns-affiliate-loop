@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-PC、、、。、。[PC](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、[](/sns-affiliate-loop/2026/12/11/laptop-cooling-pad-checklist/)。
+PC、、、。、。PC、。
 
 ## 
 

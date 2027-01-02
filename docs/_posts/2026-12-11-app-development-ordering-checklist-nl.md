@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/app-development-ordering-checklist/
 ---
 
-Wanneer u app-ontwikkeling extern opdraagt als informatiemiddel voor bijwerk of bedrijf, is het vóór de bestelling belangrijk de benodigde functies, gebruikersomgeving en onderhoudsbereik te ordenen. Voor uitbesteding in het algemeen raadpleeg [controleprocedure bij uitbesteden van werk](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/), en voor servercontracten [controleprocedure vóór huurservercontract voor bijwerk-HP](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
+Wanneer u app-ontwikkeling extern opdraagt als informatiemiddel voor bijwerk of bedrijf, is het vóór de bestelling belangrijk de benodigde functies, gebruikersomgeving en onderhoudsbereik te ordenen. Voor uitbesteding in het algemeen raadpleeg controleprocedure bij uitbesteden van werk, en voor servercontracten [controleprocedure vóór huurservercontract voor bijwerk-HP](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/).
 
 ## Controlepunten vóór bestelling
 

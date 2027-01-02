@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/binder-checklist/
 ---
 
-Když svazujete a ukládáte dokumenty, můžete zvažovat zavedení pořadače. Před výběrem je důležité ověřit rozsah a velikost svazovaných dokumentů. Pro uložení dokumentů se podívejte na [kontrolu před zavedením obalu na dokumenty](/sns-affiliate-loop/2026/12/11/document-case-checklist/), pro stojaté uložení dokumentů na [kontrolu před zavedením stojanu na soubory](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Když svazujete a ukládáte dokumenty, můžete zvažovat zavedení pořadače. Před výběrem je důležité ověřit rozsah a velikost svazovaných dokumentů. Pro uložení dokumentů se podívejte na kontrolu před zavedením obalu na dokumenty, pro stojaté uložení dokumentů na kontrolu před zavedením stojanu na soubory.
 
 ## Položky kontroly před zavedením
 

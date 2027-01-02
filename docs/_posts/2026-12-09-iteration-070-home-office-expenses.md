@@ -6,9 +6,7 @@ category: business
 translation_key: iteration-070-home-office-expenses
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-070.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅ワークの経費は「業務に必要だったか」で判断します。とはいえ、自宅の費用は生活と仕事が混ざります。国税庁の情報をもとに、PC、デスク、通信費の扱いを整理します。
@@ -39,7 +37,7 @@ PC、デスク、椅子がどの扱いになるかは、取得価額と取得時
 
 領収書や請求書、購入日、用途、按分の根拠をセットで残します。現金で買った少額の備品も、業務用と説明できるように記録します。確定申告の前にまとめて整理するのではなく、購入した月に記録します。
 
-関連して、[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)や[テレワークの労働時間管理と長時間労働の防止](/sns-affiliate-loop/2026/12/09/iteration-072-telework-work-hours/)も参考にしてください。
+関連して、請求書とインボイス制度や[テレワークの労働時間管理と長時間労働の防止](/sns-affiliate-loop/2026/12/09/iteration-072-telework-work-hours/)も参考にしてください。
 
 ## まとめ
 

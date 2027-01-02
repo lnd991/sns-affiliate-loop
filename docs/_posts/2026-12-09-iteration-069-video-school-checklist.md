@@ -6,9 +6,7 @@ category: learn
 translation_key: iteration-069-video-school-checklist
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-069.svg
-affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "CJ School"
+affiliate: false
 ---
 
 動画編集を学ぶ方法は、独学、書籍、オンライン講座、スクールなどさまざまです。講座は申込み後の解約や返金でトラブルになりやすいため、申込ボタンを押す前に確認する項目を決めておきます。

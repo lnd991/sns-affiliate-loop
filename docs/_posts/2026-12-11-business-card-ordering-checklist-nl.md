@@ -38,7 +38,7 @@ Bij het maken van invoerdata controleert u de volgende punten. Vergroot op het s
 
 Als proefdata getoond worden, controleer vóór het drukken de spelling van naam, contact, functie teken voor teken. Als correctie nodig is, meld dit vroeg in het bereik dat de levertermijn niet beïnvloedt. Gebruik de ontvangen visitekaartjes na controle van de vermelde informatie en afwerking. Contactgegevens op visitekaartjes kunnen persoonlijke informatie zijn, dus wees voorzichtig bij opslag en vernietiging. Raadpleeg voor denkbeelden over persoonlijke informatie ook de materialen van de Persoonsgegevensbeschermingscommissie.
 
-Als gerelateerde artikelen kunt u ook [bestelprocedure van online druk — voorbereiding van kopijdata en controlepunten](/sns-affiliate-loop/2026/12/11/online-printing-checklist/) en [bestelprocedure van data-invoeruitbesteding — controle van werkgebied en aanpak](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/) controleren.
+Als gerelateerde artikelen kunt u ook bestelprocedure van online druk — voorbereiding van kopijdata en controlepunten en bestelprocedure van data-invoeruitbesteding — controle van werkgebied en aanpak controleren.
 
 ## Samenvatting
 

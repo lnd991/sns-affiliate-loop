@@ -38,7 +38,7 @@ Při vytváření vstupních dat ověřte následující body. Písmena a symbol
 
 Pokud se zobrazují korekturní data, ověřte před tiskem pravopis jména, kontaktu, příslušnosti po jednom znaku. Pokud je nutná oprava, sdělte co nejdříve v rozsahu, který neovlivní dodací lhůtu. Obdržené vizitky používejte po ověření uvedených informací a vyhotovení. Kontaktní údaje na vizitkách mohou být osobními údaji, proto při ukládání a likvidaci zacházejte opatrně. Pro myšlenky osobních údajů se podívejte i na materiály Komise pro ochranu osobních údajů.
 
-Jako související články lze společně ověřit i [postup objednávání online tisku — příprava dat předlohy a položky kontroly](/sns-affiliate-loop/2026/12/11/online-printing-checklist/) a [postup objednávání vstupu dat na zakázku — ověření rozsahu práce a postupu](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/).
+Jako související články lze společně ověřit i postup objednávání online tisku — příprava dat předlohy a položky kontroly a postup objednávání vstupu dat na zakázku — ověření rozsahu práce a postupu.
 
 ## Shrnutí
 

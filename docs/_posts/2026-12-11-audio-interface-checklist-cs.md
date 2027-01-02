@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/audio-interface-checklist/
 ---
 
-Před nákupem audio rozhraní si nejprve vypište, co chcete připojit. S představou, že mikrofony a nástroje připojíte ke vstupním konektorům a reproduktory a sluchátka k výstupním, ověřte si počet a tvar konektorů — výběr pak bude snazší. Základy vstupu naleznete v [kontrole před zavedením PC mikrofonu](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), kontrola u ucha v [kontrole před zavedením sluchátek](/sns-affiliate-loop/2026/12/11/earphone-checklist/).
+Před nákupem audio rozhraní si nejprve vypište, co chcete připojit. S představou, že mikrofony a nástroje připojíte ke vstupním konektorům a reproduktory a sluchátka k výstupním, ověřte si počet a tvar konektorů — výběr pak bude snazší. Základy vstupu naleznete v kontrole před zavedením PC mikrofonu, kontrola u ucha v kontrole před zavedením sluchátek.
 
 ## Položky kontroly před zavedením
 

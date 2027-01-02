@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/air-duster-checklist/
 ---
 
-Prus v mezerách klávesnice a větracích otvorech je někdy obtížné odstranit pouze otřením. Vzduchový čistič se lépe rozptyluje do okolí, když si před použitím určíte místo foukání a směr trysky. Pro zacházení s klávesnicí se podívejte na [kontrolu před zavedením krytu klávesnice](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/), pro úklid kolem stolu na [kontrolu před zavedením čističe monitoru](/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/).
+Prus v mezerách klávesnice a větracích otvorech je někdy obtížné odstranit pouze otřením. Vzduchový čistič se lépe rozptyluje do okolí, když si před použitím určíte místo foukání a směr trysky. Pro zacházení s klávesnicí se podívejte na kontrolu před zavedením krytu klávesnice, pro úklid kolem stolu na kontrolu před zavedením čističe monitoru.
 
 ## Položky kontroly před zavedením
 

@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/bookend-checklist/
 ---
 
-Wanneer u boeken op een boekenkast of bureau herschikt, kunt u overwegen boekensteunen (bookend) in te voeren. Vóór de keuze is het belangrijk de grootte van te plaatsen boeken en de opslagplaats te controleren. Raadpleeg ook de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/nl/2026/12/11/book-stand-checklist/) en de [controle vóór invoering van bestandenstandaard](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Wanneer u boeken op een boekenkast of bureau herschikt, kunt u overwegen boekensteunen (bookend) in te voeren. Vóór de keuze is het belangrijk de grootte van te plaatsen boeken en de opslagplaats te controleren. Raadpleeg ook de [controle vóór invoering van boekenstandaard](/sns-affiliate-loop/nl/2026/12/11/book-stand-checklist/) en de controle vóór invoering van bestandenstandaard.
 
 ## Controlepunten vóór invoering
 
@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Controleer na invoering of er geen kanteling is bij het neerzetten van boeken. Als het kantelt, herzie de rangschikking van te plaatsen boeken en de installatiepositie.
 
-Als gerelateerde artikelen kunt u ook [controle vóór invoering van boekenkast — controle van te plaatsen boeken en opslagplaats](/sns-affiliate-loop/nl/2026/12/11/bookshelf-checklist/), [controle vóór invoering van bureauprullenbak — controle van formaat en opslagplaats](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/) en [controle vóór invoering van bureauboekensteun — selectiemethode naar boekhoeveelheid en opslagplaats](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/) controleren.
+Als gerelateerde artikelen kunt u ook [controle vóór invoering van boekenkast — controle van te plaatsen boeken en opslagplaats](/sns-affiliate-loop/nl/2026/12/11/bookshelf-checklist/), controle vóór invoering van bureauprullenbak — controle van formaat en opslagplaats en controle vóór invoering van bureauboekensteun — selectiemethode naar boekhoeveelheid en opslagplaats controleren.
 
 ## Samenvatting
 

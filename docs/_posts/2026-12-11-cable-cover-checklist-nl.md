@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/cable-cover-checklist/
 ---
 
-Wanneer u een kabel langs de muur leidt, is de voetenruimte netjes en is schoonmaken gemakkelijker. Bij een kabelafdekking verandert de aanhechting naar gelang de overeenkomst van het aantal doorgevoerde kabels en het materiaal van het te beplakken oppervlak. Zie de [controle vóór invoering van kabelbinder](/sns-affiliate-loop/nl/2026/12/11/cable-tie-checklist/) en de [controle vóór invoering van kabelbak](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
+Wanneer u een kabel langs de muur leidt, is de voetenruimte netjes en is schoonmaken gemakkelijker. Bij een kabelafdekking verandert de aanhechting naar gelang de overeenkomst van het aantal doorgevoerde kabels en het materiaal van het te beplakken oppervlak. Zie de [controle vóór invoering van kabelbinder](/sns-affiliate-loop/nl/2026/12/11/cable-tie-checklist/) en de controle vóór invoering van kabelbak.
 
 ## Controlepunten vóór invoering
 

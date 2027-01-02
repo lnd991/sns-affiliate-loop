@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/cable-cover-checklist/
 ---
 
-Apabila mengalirkan kabel sepanjang dinding, kawasan kaki kemas dan mudah dibersihkan. Bagi penutup pendawaian, kelekatan berubah mengikut kesesuaian bilangan kabel dilalukan dan bahan permukaan tampal. Rujuk [semakan sebelum pelaksanaan ikat kabel](/sns-affiliate-loop/ms/2026/12/11/cable-tie-checklist/) dan [semakan sebelum pelaksanaan dulang kabel](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
+Apabila mengalirkan kabel sepanjang dinding, kawasan kaki kemas dan mudah dibersihkan. Bagi penutup pendawaian, kelekatan berubah mengikut kesesuaian bilangan kabel dilalukan dan bahan permukaan tampal. Rujuk [semakan sebelum pelaksanaan ikat kabel](/sns-affiliate-loop/ms/2026/12/11/cable-tie-checklist/) dan semakan sebelum pelaksanaan dulang kabel.
 
 ## Item Semakan Sebelum Pelaksanaan
 

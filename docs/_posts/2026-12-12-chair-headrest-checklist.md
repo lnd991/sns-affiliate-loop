@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-在宅作業で椅子に長く座っていると、首や後頭部が疲れて、ヘッドレストの導入を検討することがあります。ただし、ヘッドレストは背もたれに固定する部品なので、形や寸法が合わないと取り付けられなかったり、座ったときに頭を押し出したりします。買う前に、自分の椅子の背もたれを測り、座った姿勢で頭の位置を確かめておきましょう。椅子本体の選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、腰の支えは[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、足元の高さは[フットレストの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)も参考にしてください。
+在宅作業で椅子に長く座っていると、首や後頭部が疲れて、ヘッドレストの導入を検討することがあります。ただし、ヘッドレストは背もたれに固定する部品なので、形や寸法が合わないと取り付けられなかったり、座ったときに頭を押し出したりします。買う前に、自分の椅子の背もたれを測り、座った姿勢で頭の位置を確かめておきましょう。椅子本体の選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、腰の支えは[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)、足元の高さはフットレストの選び方の導入前確認も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -44,7 +44,3 @@ affiliate_advertiser: "楽天市場"
 - 高さは後頭部か首の付け根に当たる位置にし、角度は頭を押し出さないように調整する
 - 取り付け後はぐらつきを確かめ、痛みやしびれが続くときは使用をやめて相談する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

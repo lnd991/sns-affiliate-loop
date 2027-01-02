@@ -6,12 +6,10 @@ category: business
 date: 2026-12-11 00:00:00 +0900
 image: /assets/img/post-402.svg
 translation_key: tax-return-checklist
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
-確定申告の準備は、書類を思いついたときに集めるだけでは、抜けや重複が残りやすくなります。まず一年分の書類を集めきり、収入と経費の記録と突き合わせてから、まとめて保管する場所を決めると進めやすくなります。領収書の整理は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)、請求書の扱いは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)も参考にしてください。
+確定申告の準備は、書類を思いついたときに集めるだけでは、抜けや重複が残りやすくなります。まず一年分の書類を集めきり、収入と経費の記録と突き合わせてから、まとめて保管する場所を決めると進めやすくなります。領収書の整理は領収書ファイルの導入前確認、請求書の扱いは請求書とインボイス制度も参考にしてください。
 
 ## 準備で確認する項目
 
@@ -38,7 +36,3 @@ affiliate_advertiser: "DMMブックス"
 
 あわせて読みたい: [副業で確定申告が必要かどうかの確認 — 収入と区分から調べる手順](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/)、[国民健康保険への切り替え手続きの確認 — 届出先と書類の準備](/sns-affiliate-loop/2026/12/15/health-insurance-switching/)、[年末に事業の棚卸しと来年の準備 — 書類・契約・記録を見直す](/sns-affiliate-loop/2026/12/15/year-end-business-review/), [年金事務所への相談準備の確認 — 窓口と持ち物を先に調べる](/sns-affiliate-loop/2026/12/15/pension-consultation-prep/)
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-11)

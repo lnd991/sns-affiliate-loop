@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/awl-checklist/
 ---
 
-Apabila membuat lubang kecil pada kertas atau membuat garisan lipatan, penusuk jarum boleh digunakan. Bergantung kepada keseimbangan antara ketipan hujung dan cara pegangan, kemudahan mengenai kedudukan sasaran berubah. Untuk alat membuat lubang rujuk [semakan sebelum pelaksanaan pemungkah](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/), dan untuk alat memotong [semakan sebelum pelaksanaan pisau pemotong](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/).
+Apabila membuat lubang kecil pada kertas atau membuat garisan lipatan, penusuk jarum boleh digunakan. Bergantung kepada keseimbangan antara ketipan hujung dan cara pegangan, kemudahan mengenai kedudukan sasaran berubah. Untuk alat membuat lubang rujuk semakan sebelum pelaksanaan pemungkah, dan untuk alat memotong semakan sebelum pelaksanaan pisau pemotong.
 
 ## Item Semakan Sebelum Pelaksanaan
 

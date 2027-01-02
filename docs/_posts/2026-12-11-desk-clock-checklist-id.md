@@ -32,7 +32,7 @@ Sebelum membeli, periksa hal-hal berikut.
 
 Setelah membeli, periksa apakah waktu terlihat dari posisi duduk dan apakah waktunya sudah tepat. Jika sulit dilihat, sesuaikan tempat meletakkannya. Jika mudah jatuh, tinjau kembali cara meletakkannya.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [pemeriksaan sebelum memasang jam dinding — posisi pemasangan dan tampilannya](/sns-affiliate-loop/2026/12/12/wall-clock-checklist/).
+Sebagai artikel terkait, Anda juga dapat memeriksa pemeriksaan sebelum memasang jam dinding — posisi pemasangan dan tampilannya.
 
 ## Ringkasan
 

@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/ballpoint-refill-checklist/
 ---
 
-Když inkoust zeslábne po dlouhém psaní, existuje způsob, jak vyměnit pouze náplň bez výměny těla. U náhradní náplně se podle shody typu těla a délky náplně mění, zda se správně usadí. Pro výběr těla se podívejte na [kontrolu před zavedením kuličkového pera](/sns-affiliate-loop/cs/2026/12/11/ballpoint-pen-checklist/), pro doplňování inkoustu na [kontrolu před zavedením inkoustu do plnícího pera](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/).
+Když inkoust zeslábne po dlouhém psaní, existuje způsob, jak vyměnit pouze náplň bez výměny těla. U náhradní náplně se podle shody typu těla a délky náplně mění, zda se správně usadí. Pro výběr těla se podívejte na [kontrolu před zavedením kuličkového pera](/sns-affiliate-loop/cs/2026/12/11/ballpoint-pen-checklist/), pro doplňování inkoustu na kontrolu před zavedením inkoustu do plnícího pera.
 
 ## Položky kontroly před zavedením
 

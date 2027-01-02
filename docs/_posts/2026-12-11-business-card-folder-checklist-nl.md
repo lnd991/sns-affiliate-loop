@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/business-card-folder-checklist/
 ---
 
-Visitekaartjes die u van zakenrelaties heeft ontvangen, wilt u ordenen zodat ze later te vinden zijn. Bij de keuze van een visitekaartenmap is het, naast dat de kaartjes passen en het aantal rijen voldoende is, verstandig de toevoegvolgorde te bepalen. Raadpleeg voor snel uittrekken van kaartjes de [controle vóór invoering van visitekaarthouder](/sns-affiliate-loop/nl/2026/12/11/business-card-case-checklist/), en voor opslag per document de [controle vóór invoering van doorzichtige rapport](/sns-affiliate-loop/2026/12/11/clear-file-checklist/).
+Visitekaartjes die u van zakenrelaties heeft ontvangen, wilt u ordenen zodat ze later te vinden zijn. Bij de keuze van een visitekaartenmap is het, naast dat de kaartjes passen en het aantal rijen voldoende is, verstandig de toevoegvolgorde te bepalen. Raadpleeg voor snel uittrekken van kaartjes de [controle vóór invoering van visitekaarthouder](/sns-affiliate-loop/nl/2026/12/11/business-card-case-checklist/), en voor opslag per document de controle vóór invoering van doorzichtige rapport.
 
 ## Controlepunten vóór invoering
 

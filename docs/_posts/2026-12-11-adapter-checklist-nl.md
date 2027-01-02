@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/adapter-checklist/
 ---
 
-Bij het aansluiten van computers en randapparatuur kunt u overwegen een conversieadapter in te voeren. Vóór de keuze is het belangrijk het type aan te sluiten connectoren en compatibele apparaten te controleren. Raadpleeg voor verbindingscontrole ook de [controle vóór invoering van USB-C Hub](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/), en voor videoaansluiting de [controle vóór invoering van HDMI-kabel](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/).
+Bij het aansluiten van computers en randapparatuur kunt u overwegen een conversieadapter in te voeren. Vóór de keuze is het belangrijk het type aan te sluiten connectoren en compatibele apparaten te controleren. Raadpleeg voor verbindingscontrole ook de controle vóór invoering van USB-C Hub, en voor videoaansluiting de controle vóór invoering van HDMI-kabel.
 
 ## Controlepunten vóór invoering
 

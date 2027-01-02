@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-椅子のキャスターが動きにくくなったり、移動のたびに床へ傷が付いたりするとき、キャスターの交換を検討します。ただし、軸の太さや差し込みの深さが合わないと、届いても椅子に取り付けられません。まずは今付いているキャスターを1個外し、寸法を測って条件を書き出しておきましょう。椅子の下の床を保護するなら[チェアマットの導入前確認](/sns-affiliate-loop/2026/12/11/chair-mat-checklist/)、デスク面の傷が気になるなら[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、座り心地を見直すなら[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)もあわせて参考にしてください。
+椅子のキャスターが動きにくくなったり、移動のたびに床へ傷が付いたりするとき、キャスターの交換を検討します。ただし、軸の太さや差し込みの深さが合わないと、届いても椅子に取り付けられません。まずは今付いているキャスターを1個外し、寸法を測って条件を書き出しておきましょう。椅子の下の床を保護するならチェアマットの導入前確認、デスク面の傷が気になるならデスクマットの導入前確認、座り心地を見直すなら[椅子のランバーサポート導入前確認](/sns-affiliate-loop/2026/12/12/chair-lumbar-support-checklist/)もあわせて参考にしてください。
 
 ## 導入前の確認項目
 
@@ -46,7 +46,3 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [椅子のキャスターが固い・回らないときの切り分け](/sns-affiliate-loop/2026/12/15/iteration-157-desk-caster-stuck/)
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

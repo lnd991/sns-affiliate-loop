@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/bookshelf-checklist/
 ---
 
-Wanneer u boeken samengevat plaatst, kunt u overwegen een boekenkast in te voeren. Vóór de keuze is het belangrijk het bereik van te plaatsen boeken en de opslagplaats te controleren. Raadpleeg voor een gereedschap om boeken rechtop te zetten de [controle vóór invoering van boekensteunen](/sns-affiliate-loop/nl/2026/12/11/bookend-checklist/), en voor staande documentopslag de [controle vóór invoering van bestandenstandaard](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Wanneer u boeken samengevat plaatst, kunt u overwegen een boekenkast in te voeren. Vóór de keuze is het belangrijk het bereik van te plaatsen boeken en de opslagplaats te controleren. Raadpleeg voor een gereedschap om boeken rechtop te zetten de [controle vóór invoering van boekensteunen](/sns-affiliate-loop/nl/2026/12/11/bookend-checklist/), en voor staande documentopslag de controle vóór invoering van bestandenstandaard.
 
 ## Controlepunten vóór invoering
 

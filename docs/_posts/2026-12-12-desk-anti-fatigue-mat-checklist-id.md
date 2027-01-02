@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20anti%20fatigue%20mat&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-Ketika kaki terasa tidak nyaman saat bekerja berdiri atau duduk lama di meja, kita kadang meletakkan mat berlapis empuk di bawah meja. Namun, mat yang terlalu tebal dapat merusak keseimbangan tinggi dengan meja, dan yang mudah selip akan bergeser saat digunakan. Sebelum membeli, tuliskan dulu postur kerja dan kondisi area kaki Anda. Untuk tips melanjutkan pekerjaan berdiri, lihat [Pemeriksaan sebelum memulai kebiasaan meja berdiri](/sns-affiliate-loop/2026/12/12/standing-desk-habit-checklist/); untuk permukaan kerja meja, [Pemeriksaan sebelum memakai mat meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); dan untuk penopang kaki, [Persiapan sebelum memilih footrest](/sns-affiliate-loop/id/2026/12/12/footrest-selection-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
+Ketika kaki terasa tidak nyaman saat bekerja berdiri atau duduk lama di meja, kita kadang meletakkan mat berlapis empuk di bawah meja. Namun, mat yang terlalu tebal dapat merusak keseimbangan tinggi dengan meja, dan yang mudah selip akan bergeser saat digunakan. Sebelum membeli, tuliskan dulu postur kerja dan kondisi area kaki Anda. Untuk tips melanjutkan pekerjaan berdiri, lihat Pemeriksaan sebelum memulai kebiasaan meja berdiri; untuk permukaan kerja meja, [Pemeriksaan sebelum memakai mat meja](/sns-affiliate-loop/id/2026/12/11/desk-mat-checklist/); dan untuk penopang kaki, [Persiapan sebelum memilih footrest](/sns-affiliate-loop/id/2026/12/12/footrest-selection-checklist/). Artikel ini berisi iklan afiliasi (tautan produk).
 
 ## Hal yang diperiksa sebelum penggunaan
 

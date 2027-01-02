@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/business-card-case-checklist/
 ---
 
-Před výběrem pouzdra na vizitky je důležité ověřit ukládané vizitky a místo uložení. Pro objednávání vizitek se podívejte na [postup objednávání pracovních vizitek](/sns-affiliate-loop/cs/2026/12/11/business-card-ordering-checklist/), pro ukládání dokumentů na [kontrolu před zavenením obalu na dokumenty](/sns-affiliate-loop/2026/12/11/document-case-checklist/).
+Před výběrem pouzdra na vizitky je důležité ověřit ukládané vizitky a místo uložení. Pro objednávání vizitek se podívejte na [postup objednávání pracovních vizitek](/sns-affiliate-loop/cs/2026/12/11/business-card-ordering-checklist/), pro ukládání dokumentů na kontrolu před zavenením obalu na dokumenty.
 
 ## Položky kontroly před zavenením
 

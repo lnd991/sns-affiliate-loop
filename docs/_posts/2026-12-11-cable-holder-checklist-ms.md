@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/cable-holder-checklist/
 ---
 
-Apabila kabel bertaburan di atas meja, anda mungkin mempertimbangkan pelaksanaan pemegang kabel. Sebelum memilih, penting untuk menyemak skop kabel dikuatkan dan tempat. Untuk susunan sekitar pengecasan rujuk [semakan sebelum pelaksanaan stesen pengecas](/sns-affiliate-loop/2026/12/11/charging-station-checklist/), dan untuk pemilihan kabel [semakan sebelum pelaksanaan kabel USB-C](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/).
+Apabila kabel bertaburan di atas meja, anda mungkin mempertimbangkan pelaksanaan pemegang kabel. Sebelum memilih, penting untuk menyemak skop kabel dikuatkan dan tempat. Untuk susunan sekitar pengecasan rujuk semakan sebelum pelaksanaan stesen pengecas, dan untuk pemilihan kabel semakan sebelum pelaksanaan kabel USB-C.
 
 ## Item Semakan Sebelum Pelaksanaan
 
@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, kuatkan kabel dan semak sama ada tidak beralih dan boleh dikeluarkan. Jika beralih, laraskan tempat pemasangan. Jika bilangan tidak sepadan, semak semula skop kabel dikuatkan.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [semakan sebelum pelaksanaan bungee tetikus — semakan kabel dikuatkan dan tempat simpanan](/sns-affiliate-loop/2026/12/11/mouse-bungee-checklist/) dan [semakan sebelum pelaksanaan penutup soket — semakan soket dilindungi dan buka-tutup](/sns-affiliate-loop/2026/12/11/outlet-cover-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama semakan sebelum pelaksanaan bungee tetikus — semakan kabel dikuatkan dan tempat simpanan dan semakan sebelum pelaksanaan penutup soket — semakan soket dilindungi dan buka-tutup.
 
 ## Ringkasan
 

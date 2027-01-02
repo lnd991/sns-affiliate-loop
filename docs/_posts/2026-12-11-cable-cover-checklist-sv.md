@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/cable-cover-checklist/
 ---
 
-När man leder en kabel längs väggen är fotutrymmet städat och städningen enklare. Vid kabelskydd ändras vidhäftningen beroende på överensstämmelsen mellan antal genomförda kablar och klisterytans material. Se [kontrollen före införande av kabelbinders](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/) och [kontrollen före införande av kabelbricka](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/).
+När man leder en kabel längs väggen är fotutrymmet städat och städningen enklare. Vid kabelskydd ändras vidhäftningen beroende på överensstämmelsen mellan antal genomförda kablar och klisterytans material. Se kontrollen före införande av kabelbinders och kontrollen före införande av kabelbricka.
 
 ## Kontrollpunkter före införande
 

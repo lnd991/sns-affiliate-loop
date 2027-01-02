@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0DCJ7LY9M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Antes de usar imanes para sujetar papel u objetos pequeños, compruebe tanto lo que quiere sujetar como la superficie donde los colocará. Asegúrese de que el objeto sea atraído por el imán y de que la superficie sea metálica. Para otras formas de fijar cosas, consulte [qué comprobar antes de usar chinchetas](/sns-affiliate-loop/2026/12/11/push-pin-checklist/) y [qué comprobar antes de usar una pizarra blanca de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/).
+Antes de usar imanes para sujetar papel u objetos pequeños, compruebe tanto lo que quiere sujetar como la superficie donde los colocará. Asegúrese de que el objeto sea atraído por el imán y de que la superficie sea metálica. Para otras formas de fijar cosas, consulte qué comprobar antes de usar chinchetas y [qué comprobar antes de usar una pizarra blanca de escritorio](/sns-affiliate-loop/es/2026/12/11/desk-whiteboard-checklist/).
 
 ## Qué comprobar antes de elegirlos
 

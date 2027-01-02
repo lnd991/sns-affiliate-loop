@@ -38,7 +38,7 @@ Apabila mencipta data masukan, semak perkara berikut. Besarkan pada skrin dan se
 
 Jika data pembacaan dipaparkan, semak penulisan nama, hubungan, penyertaan perkataan demi perkataan sebelum cetakan. Jika pembetulan diperlukan, maklumkan awal dalam lingkungan yang tidak menjejaskan tarikh penghantaran. Kad nama yang diterima gunakan selepas semak maklumat tertulis dan hasil akhir. Maklumat hubungan yang tertulis pada kad nama mungkin termasuk maklumat peribadi, oleh itu berhati-hati semasa menyimpan dan membuang. Untuk pemikiran maklumat peribadi rujuk juga bahan Suruhanjaya Perlindungan Data Peribadi.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [prosedur pesanan cetakan dalam talian — persediaan data manuskrip dan item semakan](/sns-affiliate-loop/2026/12/11/online-printing-checklist/) dan [prosedur pesanan perkhidmatan kemasukan data — semakan skop kerja dan cara melaksanakan](/sns-affiliate-loop/2026/12/11/data-entry-outsourcing-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama prosedur pesanan cetakan dalam talian — persediaan data manuskrip dan item semakan dan prosedur pesanan perkhidmatan kemasukan data — semakan skop kerja dan cara melaksanakan.
 
 ## Ringkasan
 

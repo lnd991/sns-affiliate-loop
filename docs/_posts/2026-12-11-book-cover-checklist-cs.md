@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/book-cover-checklist/
 ---
 
-Když chcete chránit obal knihy, kterou nosíte s sebou, s obalem knihy je méně náchylná k poškození. Podle shody velikosti balené knihy a rozměrů obalu se mění snadnost nasazení. Pro čtení s knihou postavenou vzhůru se podívejte na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/cs/2026/12/11/book-stand-checklist/), pro označení čteného místa na [kontrolu před zavedením záložky](/sns-affiliate-loop/2026/12/11/page-marker-checklist/).
+Když chcete chránit obal knihy, kterou nosíte s sebou, s obalem knihy je méně náchylná k poškození. Podle shody velikosti balené knihy a rozměrů obalu se mění snadnost nasazení. Pro čtení s knihou postavenou vzhůru se podívejte na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/cs/2026/12/11/book-stand-checklist/), pro označení čteného místa na kontrolu před zavedením záložky.
 
 ## Položky kontroly před zavedením
 

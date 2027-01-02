@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/bookmark-checklist/
 ---
 
-Když chcete vědět místo čtení knihy, můžete zvažovat zavedení záložky. Před výběrem je důležité ověřit rozsah knih, do kterých se vkládá, a místo uložení. Pro přípravu místa psaní se podívejte na [kontrolu před zavedením zápisníku](/sns-affiliate-loop/2026/12/11/notebook-checklist/), pro čtení s knihou postavenou vzhůru na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/cs/2026/12/11/book-stand-checklist/).
+Když chcete vědět místo čtení knihy, můžete zvažovat zavedení záložky. Před výběrem je důležité ověřit rozsah knih, do kterých se vkládá, a místo uložení. Pro přípravu místa psaní se podívejte na kontrolu před zavedením zápisníku, pro čtení s knihou postavenou vzhůru na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/cs/2026/12/11/book-stand-checklist/).
 
 ## Položky kontroly před zavedením
 

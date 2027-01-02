@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/box-file-checklist/
 ---
 
-När man samlar dokument i en låda och ställer på hyllan tar det mindre plats än plattläggning. Vid en arkivask ändras användbarheten beroende på överensstämmelsen mellan monteringsmåtten och förvaringsplatsen. Se [kontroll före införande av filask](/sns-affiliate-loop/2026/12/11/file-box-checklist/) för stående förvaring och [kontroll före införande av pärm](/sns-affiliate-loop/2026/12/11/binder-checklist/) för inbindning av dokument.
+När man samlar dokument i en låda och ställer på hyllan tar det mindre plats än plattläggning. Vid en arkivask ändras användbarheten beroende på överensstämmelsen mellan monteringsmåtten och förvaringsplatsen. Se kontroll före införande av filask för stående förvaring och kontroll före införande av pärm för inbindning av dokument.
 
 ## Kontrollpunkter före införande
 

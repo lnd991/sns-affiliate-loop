@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/bookend-checklist/
 ---
 
-Když na knihovně nebo na stole znovu uspořádáváte knihy, můžete zvažovat zavedení knižních zábran (bookend). Před výběrem je důležité ověřit velikost umísťovaných knih a místo uložení. Podívejte se také na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/cs/2026/12/11/book-stand-checklist/) a [kontrolu před zavedením stojanu na soubory](/sns-affiliate-loop/2026/12/11/file-stand-checklist/).
+Když na knihovně nebo na stole znovu uspořádáváte knihy, můžete zvažovat zavedení knižních zábran (bookend). Před výběrem je důležité ověřit velikost umísťovaných knih a místo uložení. Podívejte se také na [kontrolu před zavedením stojanu na knihy](/sns-affiliate-loop/cs/2026/12/11/book-stand-checklist/) a kontrolu před zavedením stojanu na soubory.
 
 ## Položky kontroly před zavedením
 
@@ -32,7 +32,7 @@ Před zavedením ověřte následující položky.
 
 Po zavedení ověřte, zda při položení knihy není naklonění. Pokud se naklání, přehodnoťte způsob řazení umísťovaných knih a pozici instalace.
 
-Jako související články lze společně ověřit i [kontrolu před zavedením knihovny — ověření umísťovaných knih a místa uložení](/sns-affiliate-loop/cs/2026/12/11/bookshelf-checklist/), [kontrolu před zavedením koše na stole — ověření velikosti a místa uložení](/sns-affiliate-loop/2026/12/11/desk-trash-bin-checklist/) a [kontrolu před zavedením knižní zábrany na stole — způsob výběru podle množství knih a místa uložení](/sns-affiliate-loop/2026/12/12/desk-bookend-checklist/).
+Jako související články lze společně ověřit i [kontrolu před zavedením knihovny — ověření umísťovaných knih a místa uložení](/sns-affiliate-loop/cs/2026/12/11/bookshelf-checklist/), kontrolu před zavedením koše na stole — ověření velikosti a místa uložení a kontrolu před zavedením knižní zábrany na stole — způsob výběru podle množství knih a místa uložení.
 
 ## Shrnutí
 

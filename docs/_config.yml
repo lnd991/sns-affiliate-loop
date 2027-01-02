@@ -37,3 +37,13 @@ defaults:
       # languages set `lang:` explicitly and use a /<code>/ permalink.
       # See I18N.md and docs/_data/locales.yml.
       lang: "ja"
+
+# 運用ファイルは公開配信しない（2027-01-02 メンテナンス）
+exclude:
+  - GA4_CUSTOM_DIMENSIONS_SETUP.md
+  - GA4_SNS_DASHBOARD.json
+  - SNS_PRODUCTION_TRACKER.csv
+  - SNS_SCHEDULE_TEMPLATE.csv
+  - SNS_UTM.md
+  - SNS_UTM_URLS.csv
+  - SNS_WORKFLOW_QUICKREF.md

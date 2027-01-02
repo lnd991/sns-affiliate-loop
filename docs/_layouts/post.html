@@ -192,9 +192,10 @@
 
       {% comment %}Ads are shown in every language (policy change 2026-12-17): an explicit affiliate_link, otherwise the category sponsor fallback, plus the AdMax unit below.{% endcomment %}
       {% assign has_ad = false %}
-      {% if page.affiliate_link %}{% assign has_ad = true %}{% endif %}
+      {% if page.affiliate == false %}{% assign ads_off = true %}{% endif %}
+      {% if page.affiliate_link and ads_off != true %}{% assign has_ad = true %}{% endif %}
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
-        {% unless page.url contains 'affiliate-advertising-checklist' %}{% assign has_ad = true %}{% endunless %}
+        {% unless page.url contains 'affiliate-advertising-checklist' or ads_off == true %}{% assign has_ad = true %}{% endunless %}
       {% endif %}
       {% if has_ad %}
       <p class="ad-promo">{{ ui.ad_promotion | default: ui.ad_details }} <span class="cta-pr">(PR)</span></p>
@@ -227,7 +228,7 @@
 
       {{ intro_part }}
 
-      {% unless page.url contains 'affiliate-advertising-checklist' %}
+      {% unless page.url contains 'affiliate-advertising-checklist' or ads_off == true %}
       {% if intro_part != body_main %}
         {% if page.affiliate_link %}
       <aside class="cta-strip" aria-label="{{ ui.ad_label | default: '広告' }}">
@@ -267,7 +268,7 @@
       {% endunless %}
       {% else %}
       {% if page.category == 'desk' or page.category == 'device' or page.category == 'network' or page.category == 'learn' or page.category == 'business' %}
-      {% unless page.url contains 'affiliate-advertising-checklist' %}
+      {% unless page.url contains 'affiliate-advertising-checklist' or ads_off == true %}
       <aside class="inline-sponsor article-sponsor" aria-label="{{ ui.ad_label | default: '広告' }}">
         <span class="sponsor-kicker">{{ ui.ad_label | default: '広告' }}</span>
         {% case page.category %}
@@ -323,7 +324,7 @@
 
       {% comment %}表示広告は忍者AdMax手動ユニット（728x90）。Google AdSenseのサイト承認待ちの間は代替としてこちらを利用する（2026-12-13決定）。承認完了時はこのブロックを adsense-unit.html に戻す（AdSense設定は _config.yml に温存）。全言語の広告対象記事に表示する（2026-12-17変更）。{% endcomment %}
       {% if has_ad %}
-      {% unless page.url contains 'affiliate-advertising-checklist' %}
+      {% unless page.url contains 'affiliate-advertising-checklist' or ads_off == true %}
       <aside class="admax-unit" aria-label="{{ ui.ad_label | default: '広告' }}">
         <span class="sponsor-kicker">{{ ui.ad_label | default: '広告' }}</span>
         <!-- admax -->

@@ -13,7 +13,7 @@ lang: cs
 permalink: /cs/2026/12/11/box-file-checklist/
 ---
 
-Když dokumenty souhrnně uložíte do krabice a umístíte na polici, nezabírá to více místa než položení naplocho. U boxového souboru se podle shody rozměrů při sestavení s místem uložení mění snadnost použití. Pro stojaté uložení se podívejte na [kontrolu před zavenením souborové krabice](/sns-affiliate-loop/2026/12/11/file-box-checklist/), pro svazování dokumentů na [kontrolu před zavenením pořadače](/sns-affiliate-loop/cs/2026/12/11/binder-checklist/).
+Když dokumenty souhrnně uložíte do krabice a umístíte na polici, nezabírá to více místa než položení naplocho. U boxového souboru se podle shody rozměrů při sestavení s místem uložení mění snadnost použití. Pro stojaté uložení se podívejte na kontrolu před zavenením souborové krabice, pro svazování dokumentů na [kontrolu před zavenením pořadače](/sns-affiliate-loop/cs/2026/12/11/binder-checklist/).
 
 ## Položky kontroly před zavenením
 

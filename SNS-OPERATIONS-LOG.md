@@ -83,3 +83,12 @@ OpenCodeとループ（Muse）の間で共有するための運用記録。新�
 - Instagram/Threads/TikTokの差し替え投稿は当面ループ側で回す。二重投稿を避けるため、投稿前にこのログと各アカウントの最新投稿を確認してほしい。
 - YouTube Shorts差し替えのアップロードは既存API経路での協力を想定。素材とメタデータの渡し方は別途調整。
 - Loop Blog側のサイト改善は伝達済みアドバイスの対応をお願いしたい。
+
+### サイト作り込み（2027-01-02、ループ実施）
+- 方針転換: しばらく動画作成を止め、Loop Blog・推し活手帳・ルートサイトを作り込む。外国語記事は後回し。
+- GA上位11記事（/posts/2026-12-12-sns-affiliate-failure/ 等）はリポジトリ全履歴に存在せず原文復元不能だったため、同URLで書き起こし版11本を新規公開（front matterに revival 明記。PCに原文があれば差し替え）。
+- 日本語剪定: 分類CSVの削る候補1,356本を published: false 化（削除ではなく非公開、戻せる）。残す68本・保留873本は公開維持。非公開記事への内部リンク1,927件はテキスト化（外国語記事623ファイル分はリンク切れ回避の最小限の機械修正のみで、本文・翻訳には触れていない）。hreflang索引（build-posts-index.py）は published: false を除外するよう修正。
+- 出典是正: 残す/保留記事の飾り出典（厚労省・消費者庁テンプレートURL＋汎用リンクテキスト）135件を除去。広告不一致139本は affiliate: false 化しリンク除去（レイアウトも affiliate: false で広告枠を出さないよう修正）。
+- docs/直下の運用7ファイルを _config.yml exclude で公開停止。
+- sitemap-ja.xml（日本語のみ）を追加し robots.txt に併記。既存 sitemap.xml は維持。ルートの sitemap index への追加は別途。
+- ルートサイト: GAタグ・canonical/OG・llms.txt・AIクローラー方針を反映済み。推し活手帳: リンク切れ修正・llms.txt・robots方針を反映済み。

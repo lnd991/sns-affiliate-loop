@@ -13,7 +13,7 @@ lang: ms
 permalink: /ms/2026/12/11/audio-interface-checklist/
 ---
 
-Sebelum membeli antara muka audio, tuliskan dahulu apa yang akan disambung. Dengan andaian mikrofon dan alat muzik disambung ke terminal input, dan pembesar suara dan fon telinga ke terminal output, semak bilangan dan bentuk terminal — pilihan menjadi lebih mudah. Asas input rujuk [semakan sebelum pelaksanaan mikrofon PC](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/), dan semakan di telinga [semakan sebelum pelaksanaan fon telinga](/sns-affiliate-loop/2026/12/11/earphone-checklist/).
+Sebelum membeli antara muka audio, tuliskan dahulu apa yang akan disambung. Dengan andaian mikrofon dan alat muzik disambung ke terminal input, dan pembesar suara dan fon telinga ke terminal output, semak bilangan dan bentuk terminal — pilihan menjadi lebih mudah. Asas input rujuk semakan sebelum pelaksanaan mikrofon PC, dan semakan di telinga semakan sebelum pelaksanaan fon telinga.
 
 ## Item Semakan Sebelum Pelaksanaan
 
