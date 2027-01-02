@@ -9,6 +9,7 @@ translation_key: printer-ink-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+7DJCKY+34XA+669JM"
 affiliate_advertiser: "インク革命.com"
+published: false
 ---
 
 在宅ワークで書類を印刷するとき、インク切れは作業を止めます。買う前に、本体の型番、よく印刷する書類、使っているインクの色と型番をメモします。インク代は[プリンターインクのコスト管理](/sns-affiliate-loop/2026/12/11/printer-ink-cost-management/)、本体は[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)、書類の電子化は[書類スキャナーアプリの導入前確認](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-dns-leak-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 WireGuardでトンネルを張れていても、DNSの問い合わせだけがトンネルの外へ出ることがあります。これをDNS漏えいと呼び、名前解決に使われたサーバーが意図したものと違う状態です。接続前にDNSの指定場所を整理するなら[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、ルーター側の変更は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、回線全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)をあわせて参考にしてください。

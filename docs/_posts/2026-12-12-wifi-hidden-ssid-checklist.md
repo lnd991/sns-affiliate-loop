@@ -9,6 +9,7 @@ translation_key: wifi-hidden-ssid-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 SSID非表示は、ルーターが自分のネットワーク名を周囲に知らせないようにする設定です。管理画面から切り替えられますが、「名前が見えなくなる」ことと「安全になる」ことは別なので、切り替える前に目的と副作用を整理しておきます。ルーター管理画面の基本は[ルーター管理画面の初期設定チェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、来客用の回線は[ゲストWi-Fi設定前の確認](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、家全体の守り方は[自宅ネットワークの安全設定](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。

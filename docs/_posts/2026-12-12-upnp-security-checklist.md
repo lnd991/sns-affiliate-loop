@@ -9,6 +9,7 @@ translation_key: upnp-security-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 UPnPは、家庭内の機器がルーターに「このポートを開けてほしい」と自動で依頼できる仕組みです。設定なしで通信を始められる一方、何が開いているかを把握しにくい面もあります。ルーター全体の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、管理画面の初期設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を参考にしてください。

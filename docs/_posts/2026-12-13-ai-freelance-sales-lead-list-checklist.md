@@ -9,6 +9,7 @@ translation_key: ai-freelance-sales-lead-list-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%90%8D%E5%88%BA%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 営業先リストは、数を増やすより一件ずつ確かめる方が成果につながります。AIは項目の整理や下調べの効率化に使えますが、連絡先の正確さと送ってよい相手かどうかは自分で確認してください。

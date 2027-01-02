@@ -9,6 +9,7 @@ translation_key: router-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 自宅のWi-Fiが遅い、古いと感じたときは買い替えを考えますが、型番や価格だけで選ぶと「つながらない」「設定を一からやり直す」ことになりがちです。まずは今のルーターの管理画面と契約内容を確認し、必要な機能を書き出してから候補を絞ります。置き場所から見直す場合は[自宅Wi-Fiルーターの設置場所の確認](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/)、複数の部屋をカバーしたい場合は[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、通信が途切れる場合は[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)も参考にしてください。

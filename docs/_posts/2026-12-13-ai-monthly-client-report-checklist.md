@@ -9,6 +9,7 @@ translation_key: ai-monthly-client-report-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 月次レポートは、仕事の進み具合を顧客と共有する資料です。AIは文章の整理や比較の下書きに使えますが、数字と事実は元の記録で確認してください。

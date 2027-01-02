@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-ssm-filter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 SSMの映像が再生できないのに参加は出ている、というときは、フィルタモードと送信元リストをセットで確認します。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[送信元指定](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)、[EXCLUDEの扱い](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)です。

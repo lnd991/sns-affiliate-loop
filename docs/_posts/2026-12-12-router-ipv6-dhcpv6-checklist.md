@@ -9,6 +9,7 @@ translation_key: router-ipv6-dhcpv6-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 IPv6のアドレスやDNSを端末に配るとき、ルーター広告（RA）と並んで関係するのがDHCPv6です。どちらが何を配るのかを決めずに設定を変えると、端末によってアドレスが取れない、DNSだけ届かないといった差が出ます。RAの意味は[IPv6ルーター広告（RA）の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、DNSの配布方法は[IPv6用DNS設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、アドレス範囲の考え方は[自宅ネットワークのIPアドレス設計の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)もあわせて読むと、変更する場所が整理できます。

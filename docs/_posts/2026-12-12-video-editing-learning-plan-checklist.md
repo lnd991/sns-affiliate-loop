@@ -9,6 +9,7 @@ translation_key: video-editing-learning-plan-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+60WN6"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画編集を学ぶときは、編集ソフトを入れてから何となく触り始めるより、先に「何を作れるようになりたいか」「いつ練習するか」を書き出しておくほうが続きやすくなります。使うPCの確認は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)、スクールに申し込むか迷っている場合は[動画編集スクールの導入前確認](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、学習時間の組み立ては[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。

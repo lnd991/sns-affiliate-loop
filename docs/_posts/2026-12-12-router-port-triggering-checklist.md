@@ -9,6 +9,7 @@ translation_key: router-port-triggering-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ポートトリガリングは、家庭内の機器が特定のポートへ通信を始めたときだけ、ルーターが決まった受信ポートを一時的に開ける仕組みです。開放中は外部から接続できるため、目的と戻し方を決めて設定します。[ポート開放の前確認](/sns-affiliate-loop/2026/12/12/port-forwarding-basics-checklist/)との違いを押さえ、[UPnPの安全設定](/sns-affiliate-loop/2026/12/12/upnp-security-checklist/)と[ファイアウォール設定](/sns-affiliate-loop/2026/12/12/router-firewall-rules-checklist/)も確認して重複を避けます。

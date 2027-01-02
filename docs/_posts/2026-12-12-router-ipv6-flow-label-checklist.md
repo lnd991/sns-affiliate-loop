@@ -9,6 +9,7 @@ translation_key: router-ipv6-flow-label-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6のヘッダーには「フローラベル」という20ビットの欄があります。名前だけを見ると設定が必要そうに感じますが、通常の自宅利用では0のままで問題ありません。ここでは、役割の確認から変更の判断、戻し方までを整理します。設定画面を触る前に[Wi-FiのQoS（優先設定）を導入する前の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)と[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)を読み、IPv6全体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で見直しておくと、変更する範囲を絞れます。

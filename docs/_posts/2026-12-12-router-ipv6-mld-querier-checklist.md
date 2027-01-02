@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-querier-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 IPv6のマルチキャストでは、受信したい端末がまだいるかを定期的に問い合わせる機器が必要です。この役割がMLDクエリアで、スヌーピングを有効にしたスイッチと組み合わせて初めて、参加情報が正しく維持されます。ここでは、クエリアの役割、ルーターとスイッチのどちらが担うか、複数あるときの選出、スヌーピングとの関係、確認方法、元に戻す手順を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、スイッチ側の設定は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)、IPv4側の考え方は[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)も参考にしてください。

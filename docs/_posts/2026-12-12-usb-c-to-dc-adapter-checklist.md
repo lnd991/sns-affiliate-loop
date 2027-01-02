@@ -9,6 +9,7 @@ translation_key: usb-c-to-dc-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20DC%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 手持ちのUSB-C充電器を、DCプラグで動くルーターやスピーカー、小型家電にも使いたいとき、USB-C→DC変換アダプターは選択肢になります。ただし、電圧・電流・プラグの形・極性のどれか一つが合わないと、動かないだけでなく機器を壊すおそれがあります。まず充電器側の能力は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、使うケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)で確かめ、電源まわりの扱いは[ノートPCバッテリーの扱い方の導入前確認](/sns-affiliate-loop/2026/12/12/laptop-battery-care-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-ssm-max-response-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 SSMで映像を止めたのに（S,G）が残る、といった症状は、MLDv2クエリの最大応答コード（MRC）と端末の待ち時間の関係で説明できることがあります。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの読み方は[MLDv2クエリを受けたときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、タイマーは[MLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-timer-checklist/)と合わせて読むとつながります。

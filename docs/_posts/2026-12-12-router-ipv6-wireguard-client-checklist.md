@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-client-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 外出先や自宅の端末からWireGuardへつなぐとき、クライアント側の設定は数行で済みます。一行の誤りが「つながらない」「名前が引けない」に直結するため、全体像は[WireGuardの基本確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、外出先からの構成は[自宅へつなぐ構成の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)、入口の許可は[IPv6ファイアウォール設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で押さえておきます。

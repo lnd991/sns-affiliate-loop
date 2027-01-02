@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs232-adapter-case-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは小さな筐体に変換基板とコネクタを収めた製品が多く、見た目が同じでも筐体の素材、ネジ、ケーブルの保持、絶縁の扱いが違います。通信の設定は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁の考え方は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)、給電は[USB-C→RS-232アダプターの電源確認チェックリスト](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-power-checklist/)と合わせて確認してください。

@@ -9,6 +9,7 @@ translation_key: ai-photo-organizing-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 仕事の資料写真やスクリーンショットが増えると、目的の画像を探すのに時間がかかります。AIの自動分類は便利ですが、顔や位置情報などの個人情報も扱います。整理の前にバックアップを取ってください。

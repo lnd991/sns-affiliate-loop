@@ -9,6 +9,7 @@ translation_key: usb-c-to-pos-printer-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20POS%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 USB-C端子付きのレシートプリンターは、手持ちのケーブルや充電器を使えそうに見えます。ただしUSB-Cは端子の形の規格で、データ通信・給電・対応機器は製品ごとに異なります。しかも多くのPOSプリンターは本体側がUSB Type-Bやシリアル、有線LANで、USB-Cはパソコンやハブ側だけという構成もあります。買う前に、何を印刷し、どの機器からつなぎ、どこに置くのかを書き出しておきます。プリンター全般の確認項目は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)、発行したレシートの保存は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、請求書の発行は[フリーランス向け請求書ソフトの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-invoice-software-checklist/)も参考にしてください。

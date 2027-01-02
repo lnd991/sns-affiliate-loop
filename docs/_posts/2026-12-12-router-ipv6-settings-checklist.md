@@ -9,6 +9,7 @@ translation_key: router-ipv6-settings-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 IPv6は「対応している」だけで自動的に快適になるわけではなく、契約の方式、ルーターの設定、端末側の対応がそろって初めて使えます。設定を変える前に目的と戻し方を決めておくと、つながらなくなったときの切り分けが楽になります。実際にIPv6で通信しているかの確かめ方は[IPv6接続になっているか確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ipv6-connection-checklist/)、管理画面の基本的な見直しは[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、安全設定の全体は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて参考にしてください。

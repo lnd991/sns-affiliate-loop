@@ -10,6 +10,7 @@ translation_key: ai-home-office-monitor-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 モニターは、作業の内容と机の広さに合うかを先に決めると選びやすくなります。AIは用途の整理や比較表の作成に使えますが、実際の見え方は店頭や返品条件を確認し、目の不調が続くときは医師に相談してください。

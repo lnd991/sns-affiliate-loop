@@ -9,6 +9,7 @@ translation_key: usb-c-to-smart-card-reader-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 確定申告のe-Tax、マイナポータル、各種の電子申請では、マイナンバーカードに搭載された電子証明書を読み取る場面があります。USB-CでつながるICカードリーダーなら何でもよいわけではなく、対応カード、読み取り方式、OSとドライバー、用途、セキュリティ、料金を購入前に確認しておくと、届いてから「使えない」という行き違いを避けられます。

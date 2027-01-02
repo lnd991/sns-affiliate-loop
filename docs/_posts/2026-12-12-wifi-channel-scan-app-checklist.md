@@ -9,6 +9,7 @@ translation_key: wifi-channel-scan-app-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅でテレビ会議が途切れる、動画が止まるといったとき、周囲のWi-Fiがどのチャンネルで混み合っているかを見える化するのがチャンネルスキャンアプリです。ただしアプリは「測る道具」であり、入れただけで通信が速くなるわけではありません。まずは原因の切り分けとして[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)を読み、機器を買い替える前に[自宅Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)を確認し、部屋をまたぐ構成なら[メッシュWi-Fiの置き場所の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)と合わせて考えると、必要な測定がはっきりします。

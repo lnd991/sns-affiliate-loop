@@ -9,6 +9,7 @@ translation_key: ai-agent-delegation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIエージェントは、調べる、下書きする、ファイルを操作するなど、複数の手順をまとめて実行できます。便利な反面、誤った操作や情報の扱いに注意が必要です。任せる前に範囲と権限を決めてください。

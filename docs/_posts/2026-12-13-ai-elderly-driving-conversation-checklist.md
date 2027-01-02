@@ -9,6 +9,7 @@ translation_key: ai-elderly-driving-conversation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 運転をやめるかどうかは、本人の自由と安全の両方に関わります。AIは話し合いの論点や選択肢の整理に使えますが、免許の手続きや認知機能検査は警察庁や免許センターの公式情報で確認してください。

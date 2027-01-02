@@ -9,6 +9,7 @@ translation_key: ai-childcare-support-research-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%AF%8D%E5%AD%90%E6%89%8B%E5%B8%B3%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 子育ての支援は、住んでいる市区町村によって名前も条件も違います。AIは「どんな制度があるか」の候補を出すのに便利ですが、条件・期限・必要書類は、自治体の窓口や公式サイトで確認してください。

@@ -9,6 +9,7 @@ translation_key: ai-document-summary-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AIは、長い資料を短時間で要約できます。ただし、都合よく簡略化したり、条件や否定を落としたりすることがあります。要約を「読む前の地図」として使い、重要な部分は原文で確認してください。

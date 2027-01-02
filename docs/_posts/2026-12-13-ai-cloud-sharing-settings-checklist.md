@@ -10,6 +10,7 @@ translation_key: ai-cloud-sharing-settings-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNAS%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 共有は便利ですが、一度リンクを広げると止めにくくなります。誰に何を見せたいかを先に決め、共有した後も定期的に確認してください。

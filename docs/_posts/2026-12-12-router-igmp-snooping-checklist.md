@@ -9,6 +9,7 @@ translation_key: router-igmp-snooping-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 映像配信や端末の検出など、一台の送信元から複数の機器へ同時に届ける通信をマルチキャストと呼びます。IGMPスヌーピングは、スイッチが受信希望のメッセージを聞き取り、必要なポートにだけマルチキャストを流すための機能です。むやみに有効化すると、かえって機器が見つからなくなることがあるため、変更前に影響範囲を書き出しておきます。ルーターの設定画面の入り方は[ルーターの管理画面の確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、通信の優先度は[Wi-FiのQoS設定の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)、有線の機器構成は[ネットワークスイッチの選び方](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: router-ipv6-slaac-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 SLAACは、IPv6で端末がルーターの広告するプレフィックスから自分のアドレスを自動で作る仕組みです。配布サーバーなしでつながる反面、広告と端末設定がかみ合わないと通信できません。触る前に[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で全体像を、[IPv6接続になっているか確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ipv6-connection-checklist/)で現状を確認し、固定割り当ては[ルーターのDHCP固定割り当ての確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)も見ておきます。

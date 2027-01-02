@@ -9,6 +9,7 @@ translation_key: video-editing-text-animation-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 テロップ（画面に出す文字）にアニメーションを付けると、話の切り替わりや強調したい言葉に視線を集められます。一方で、動きの意味を決めずに付け足していくと、画面が忙しくなり、肝心の文字が読みにくくなることがあります。付け始める前に「何を伝えたいときに動かすか」を書き出しておくと、後の見直しが簡単になります。編集の学び方を整理したいなら[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、字幕の基礎は[動画編集の字幕チェックリスト](/sns-affiliate-loop/2026/12/12/video-editing-subtitles-checklist/)、書き出し前の注意は[動画編集の書き出し設定の確認](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。

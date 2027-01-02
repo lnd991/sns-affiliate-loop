@@ -9,6 +9,7 @@ translation_key: router-ipv6-ra-dns-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 IPv6では、DNSサーバーの情報もルーター広告（RA）に載せて配れます。アドレスやゲートウェイと同じ広告にDNSを入れておくと、端末ごとの設定なしで名前解決の設定がそろう一方、意図しない値が広まると切り分けが難しくなります。RAの基本は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)、DNS全般は[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、アドレスの自動設定は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)、DHCPv6側の設定は[ルーターのIPv6 DHCPv6設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)も参考にしてください。

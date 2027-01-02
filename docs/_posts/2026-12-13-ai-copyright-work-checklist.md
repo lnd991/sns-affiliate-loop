@@ -9,6 +9,7 @@ translation_key: ai-copyright-work-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B2B0HE+3Q2O+HYFLU"
 affiliate_advertiser: "文賢"
+published: false
 ---
 
 生成AIで作った文章や画像を仕事で使うときは、著作権の確認が必要です。文化庁は2024年3月に「AIと著作権に関する考え方について」を取りまとめ、2024年7月にはチェックリスト＆ガイダンスを公表しています。入力する素材と出力される成果物は、別々に考えると整理しやすくなります。

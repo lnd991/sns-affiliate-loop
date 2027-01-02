@@ -9,6 +9,7 @@ translation_key: ai-pet-adoption-preparation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9A%E3%83%83%E3%83%88%E7%94%A8%E5%93%81%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 ペットを迎えるのは、長い間の責任が始まることです。AIは種類の比較や必要な物の抜けの指摘に使えますが、最後は家族で話し合い、住まいの規則と費用を確認してください。

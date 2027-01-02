@@ -9,6 +9,7 @@ translation_key: wifi-interference-check-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅でテレビ会議やファイル転送をしていると、回線は契約しているのに通信が途切れることがあります。原因のひとつが電波干渉です。[メッシュWi-Fiの導入前確認](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)や[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)とあわせて、[Wi-Fi中継機の導入前確認](/sns-affiliate-loop/2026/12/11/wifi-repeater-checklist/)も読んでおくと、機器を増やす前に整理すべき点が見えてきます。ルーターの置き場所は、新しい機器を買う前に見直せる基本のポイントです。

@@ -9,6 +9,7 @@ translation_key: ai-food-loss-reduction-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E4%BF%9D%E5%AD%98%E5%AE%B9%E5%99%A8%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 食品ロスは、買いすぎ、保存の失敗、作りすぎ、期限切れから生まれます。AIは在庫の整理や献立の提案に使えますが、傷んだ食品の判断やアレルギーへの対応は自分で確認してください。

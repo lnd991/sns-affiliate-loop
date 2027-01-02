@@ -9,6 +9,7 @@ translation_key: webcam-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 Web会議や動画の収録にウェブカメラを使う場合、画質の数字だけで選ぶと、届いてから置き場所やソフトとの組み合わせで困ることがあります。買う前に、何に使うか、どこに置くか、どのアプリで使うかを書き出し、商品の案内と突き合わせておきます。音声は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、高さと角度は[ウェブカメラスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-stand-checklist/)、ケーブルと端子は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。

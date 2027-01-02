@@ -9,6 +9,7 @@ translation_key: ai-email-drafting-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 メールの返信は、AIに下書きを作らせると時間を短縮できます。ただし、宛先・金額・日付・約束事は人が確認しなければなりません。送信前に、次の流れで確認してください。

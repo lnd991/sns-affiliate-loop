@@ -9,6 +9,7 @@ translation_key: router-spanning-tree-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 有線のスイッチを2台つないだり、同じ機器にケーブルを2本差したりすると、フレームが経路を回り続ける「ループ」が起きることがあります。一度ループができると、数秒で通信が極端に遅くなり、全体が止まることもあります。STP（スパニングツリー）は、スイッチ同士の経路の一部を自動的に止めて、こうしたループを防ぐ仕組みです。

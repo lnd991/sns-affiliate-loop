@@ -9,6 +9,7 @@ translation_key: ai-interview-practice-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIは、面接官の役を演じたり、回答の弱点を指摘したりする練習相手になります。ただし、AIの評価は参考です。最終的には自分の言葉で話せるようにしてください。

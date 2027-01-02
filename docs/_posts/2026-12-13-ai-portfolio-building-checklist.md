@@ -9,6 +9,7 @@ translation_key: ai-portfolio-building-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIPPT+75SPPU+348+4SNX5E"
 affiliate_advertiser: "ロリポップ！AIホームページ"
+published: false
 ---
 
 ポートフォリオは、依頼する人に「この人に頼むとどうなるか」を伝える資料です。AIは文章の整理や構成の提案に役立ちますが、実績の誇張や顧客情報の公開には注意が必要です。

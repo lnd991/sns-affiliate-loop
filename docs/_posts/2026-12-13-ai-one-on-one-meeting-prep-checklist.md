@@ -9,6 +9,7 @@ translation_key: ai-one-on-one-meeting-prep-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 1on1は、評価の場というより、相手が話しやすい場を作るための時間です。AIは論点の整理や質問の下書きに使えますが、個人の評価や悩みの内容をそのまま渡すのは避けてください。

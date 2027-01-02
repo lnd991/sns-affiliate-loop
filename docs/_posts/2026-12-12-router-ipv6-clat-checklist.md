@@ -9,6 +9,7 @@ translation_key: router-ipv6-clat-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6だけでつながる回線では、IPv4しか話せないアプリのためにCLAT（464XLAT）が働くことがあります。名前は難しそうですが、変換の役割を分けて考えれば、確認する場所はそれほど多くありません。IPv6自体の設定は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、名前解決の扱いは[ルーターのIPv6用DNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)、つながらないときの切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)もあわせて参考にしてください。

@@ -9,6 +9,7 @@ translation_key: ai-health-information-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BD%93%E6%B8%A9%E8%A8%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIは、体調や医療の情報を調べる助けになります。ただし、診断や処方はできません。緊急性があるときは、AIではなく救急や医療機関に連絡してください。

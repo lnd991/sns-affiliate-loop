@@ -9,6 +9,7 @@ translation_key: ai-accessibility-work-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIツールは、読み上げ・字幕・音声入力など、使い方によっては作業を大きく助けます。一方で、操作できない画面や読み上げにくい表示もあります。購入・契約の前に、実際の操作で確認してください。確認の目安として、W3CのWCAG 2.2の基準（A・AA）を参考にします。

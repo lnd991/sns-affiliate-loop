@@ -10,6 +10,7 @@ translation_key: ai-home-office-lighting-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 照明は、画面が見やすいことと、目が疲れにくいことの両方が大切です。明るすぎても暗すぎても負担になるので、時間帯や作業に合わせて調整し、目の不調が続くときは医師に相談してください。

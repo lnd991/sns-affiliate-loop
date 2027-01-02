@@ -9,6 +9,7 @@ translation_key: usb-c-power-meter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E9%9B%BB%E5%8A%9B%E8%A8%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 充電器やケーブルを替えたとき、実際に何ワットで給電されているのかを知りたいことがあります。USB-C電力計は、充電器と機器の間に挟んで電圧・電流・電力を表示する小さな機器です。ただし表示される数字は、測れる範囲と対応する給電規格、精度によって意味が変わります。充電器側の確認は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、スマートフォン側の充電の考え方は[スマートフォンの充電習慣の導入前確認](/sns-affiliate-loop/2026/12/12/smartphone-battery-charging-checklist/)、ノートPCの扱いは[ノートPCバッテリーの扱いの導入前確認](/sns-affiliate-loop/2026/12/12/laptop-battery-care-checklist/)も参考にしてください。

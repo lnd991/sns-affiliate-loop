@@ -9,6 +9,7 @@ translation_key: usb-c-to-dmx-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20DMX%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 照明の明るさや色、動きをPCから操作したいとき、USB-C→DMX変換アダプターを使うと、USBとDMX512の間をつなげます。DMX512は舞台照明やイベント照明で広く使われる制御規格で、RS-485をベースにした通信と、5ピンXLR端子が基本です。ただし端子の形だけを見て買うと、制御ソフトが認識しない、チャンネルが足りない、照明機材を傷めることがあります。買う前に、使う照明機器と制御ソフトの説明書を並べて確認しましょう。USB-Cの変換アダプター全般は[USB-C→シリアル変換アダプターの選び方](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、DMXの土台になる差動通信は[USB-C→RS485変換アダプターの選び方](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)、USBポートの増やし方は[USBハブの選び方](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)も参考にしてください。

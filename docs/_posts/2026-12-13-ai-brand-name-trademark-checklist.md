@@ -9,6 +9,7 @@ translation_key: ai-brand-name-trademark-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%85%AD%E6%B3%95&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIは、屋号や商品名の候補をたくさん出せます。ただし、既存の商標や店名と似ていると、後から変更が必要になることがあります。候補を出した後に、必ず検索と確認をしてください。

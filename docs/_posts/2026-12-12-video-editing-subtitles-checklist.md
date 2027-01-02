@@ -9,6 +9,7 @@ translation_key: video-editing-subtitles-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 字幕は、音声を聞けない人への情報保障だけでなく、音を出せない場所で見る人や、内容を早くつかみたい人にも役立ちます。先に「誰に、何のために見せるか」を決めると、必要な精度と作業量が変わります。動画編集を学び始めたばかりなら[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、操作を減らしたいなら[動画編集のショートカット](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/)、使うソフトは[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も参考にしてください。

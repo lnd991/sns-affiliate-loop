@@ -9,6 +9,7 @@ translation_key: router-backup-config-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CBPF2ZJ1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ルーターの設定は、一度書き出しておくと数か月後に役立ちます。引っ越しや機器の入れ替え、ファームウェア更新の失敗に備えて、何かを変更する前に現状を保存しておくのが基本です。管理画面の基本設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、更新の手順は[ルーターのファームウェア更新前チェックリスト](/sns-affiliate-loop/2026/12/12/router-firmware-update-checklist/)、アドレスの設計は[自宅ネットワークのIPアドレス設計チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)もあわせて参考にしてください。

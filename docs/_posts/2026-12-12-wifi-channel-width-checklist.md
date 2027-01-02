@@ -9,6 +9,7 @@ translation_key: wifi-channel-width-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 自宅のWi-Fiが遅い、または会議中に切れると感じたら、次に目を付けるのがチャンネル幅（帯域幅）です。変更する前に、[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で原因を切り分け、複数端末をまとめているなら[バンドステアリングの導入前確認](/sns-affiliate-loop/2026/12/12/wifi-band-steering-checklist/)、設定画面の探し方に迷うなら[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)もあわせて読んでください。

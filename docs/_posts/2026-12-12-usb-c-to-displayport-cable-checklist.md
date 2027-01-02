@@ -9,6 +9,7 @@ translation_key: usb-c-to-displayport-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20DisplayPort%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCのUSB-C端子から外部モニターへ映像を出すとき、USB-C→DisplayPortのケーブルは、アダプターとケーブルが一体になった手軽な選択肢です。ただし、形が合っていてもPC側の端子が映像出力に対応していなければ画面は映りません。端子の見分け方は[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、アダプターとの違いは[USB-C→DisplayPort変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-dp-adapter-checklist/)、モニター側のケーブルは[DisplayPortケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/displayport-cable-selection-checklist/)も参考にしてください。

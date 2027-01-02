@@ -9,6 +9,7 @@ translation_key: ai-deliverable-disclosure-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%A1%E3%83%A2%E3%83%AA&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIを使って成果物を作るときは、作る技術よりも「納品できるか」の確認が重要です。契約、開示、権利、品質の順に確認してください。

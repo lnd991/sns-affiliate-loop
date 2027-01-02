@@ -9,6 +9,7 @@ translation_key: video-editing-podcast-workflow-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 ポッドキャストは映像がないぶん、音の質がそのまま聞きやすさになります。動画編集ソフトで作った音声を配信するときは、映像の書き出し設定を使い回さず、音声だけの形式に合わせて見直します。声の調整は[動画編集の音声調整](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)、書き出し全般は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)、聞き方の工夫は[ポッドキャスト学習の始め方](/sns-affiliate-loop/2026/12/12/podcast-learning-checklist/)も参考にしてください。

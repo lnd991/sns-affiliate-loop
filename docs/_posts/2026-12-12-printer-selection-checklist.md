@@ -9,6 +9,7 @@ translation_key: printer-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%20%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークで書類を印刷したり、契約書や領収書をスキャンして送ったりする機会があると、プリンターの購入を検討します。ただ、本体価格の安さだけで選ぶと、インク代や置き場所、接続方法で後から困ることがあります。買う前に、何を印刷し、どこに置き、どの機器につなぐのかを書き出しておくと、比較する軸がはっきりします。基本的な確認項目は[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)にまとめています。書類の電子化を併用する場合は[書類スキャナーアプリの導入前確認](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)、接続まわりの機器は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。

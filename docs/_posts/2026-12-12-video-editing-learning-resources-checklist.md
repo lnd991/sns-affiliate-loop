@@ -9,6 +9,7 @@ translation_key: video-editing-learning-resources-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画編集の学びは、教材をひとつ買えば終わりではなく、書籍で基礎を押さえ、動画講座で操作を見て、コミュニティで詰まった点を聞き、公式ドキュメントで正確な仕様を確かめる、という組み合わせで進みます。何をどこから始めるかは[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)で決め、講座を比べるときは[オンライン講座の選び方](/sns-affiliate-loop/2026/12/12/online-course-selection-checklist/)、使うソフトがまだ決まっていない場合は[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も先に読んでおくと、教材の内容が自分に必要か判断しやすくなります。

@@ -9,6 +9,7 @@ translation_key: router-ipv6-tunnel-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6トンネルは、IPv6を直接提供していない回線でも、IPv4回線の上にIPv6の通信を通す仕組みです。現在は国内の多くの回線でIPoEによるIPv6が使えるため、まずネイティブIPv6の有無を確認し、トンネルは必要な場合だけ検討します。IPv6設定全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、遮断設定は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)も参考にしてください。

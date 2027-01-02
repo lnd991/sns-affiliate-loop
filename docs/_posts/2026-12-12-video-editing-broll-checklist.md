@@ -9,6 +9,7 @@ translation_key: video-editing-broll-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 Bロールとは、話している人の映像や画面の上に差し込む補助的な映像のことです。操作する手元、商品の全体、説明している場所など、言葉だけでは伝わりにくい部分を短い映像で補います。ただ、思いつくままに素材を集めてから並べると、利用条件の確認や音量の調整で手が止まりがちです。編集を始める前に[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)で作業の順番を決め、[音声調整の確認](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)で音量の基準を押さえておくと、Bロールの作業だけに集中できます。使うソフトがまだ決まっていない場合は[動画編集ソフトの導入前確認](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)も参考にしてください。

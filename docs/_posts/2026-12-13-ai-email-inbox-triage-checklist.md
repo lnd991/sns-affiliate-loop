@@ -9,6 +9,7 @@ translation_key: ai-email-inbox-triage-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 受信箱が増えると、大事なメールを見落としやすくなります。AIは分類や要約を手伝えますが、顧客情報や添付ファイルの扱いには注意してください。

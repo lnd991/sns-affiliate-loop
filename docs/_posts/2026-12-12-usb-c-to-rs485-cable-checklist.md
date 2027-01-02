@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs485-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS485%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 計測器、PLC、電力計、センサーなどを、ノートPCのUSB-C端子からRS-485でつなぐとき、変換アダプターの代わりにケーブル一体型の製品を選ぶことがあります。RS-485は2本1組の差動信号で通信するバス規格です。ケーブル型は配線が固定されているぶん、買った後にピン配置を変えられません。端子の形と商品名だけで選ぶと、2線式と4線式を取り違える、終端が入れられない、ドライバが入らないといった食い違いが起きます。買う前に、接続機器とケーブルの説明書を並べて確認しましょう。アダプター型との違いは[USB-C→RS485変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)、4線式の規格は[USB-C→RS422変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs422-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。

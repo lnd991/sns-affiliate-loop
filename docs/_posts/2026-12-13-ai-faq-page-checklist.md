@@ -9,6 +9,7 @@ translation_key: ai-faq-page-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
+published: false
 ---
 
 FAQは、問い合わせを減らし、顧客が自分で解決できるようにするページです。AIは質問の整理や回答の下書きに役立ちますが、料金、期限、条件は古くなりやすいので、公式情報と照らし合わせてください。

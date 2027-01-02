@@ -9,6 +9,7 @@ translation_key: router-ntp-settings-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークでは、ルーターのログ、接続機器の一覧、オンライン会議やクラウドの操作履歴を突き合わせて「いつ何が起きたか」を確かめる場面があります。このとき基準になるのがルーターの時計です。まず[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で管理画面の全体像を押さえ、[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)と[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて読むと、時刻を直したあとに何を見るかが決めやすくなります。

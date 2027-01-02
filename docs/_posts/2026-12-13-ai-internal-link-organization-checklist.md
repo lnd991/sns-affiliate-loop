@@ -9,6 +9,7 @@ translation_key: ai-internal-link-organization-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
+published: false
 ---
 
 内部リンクは、読者が次に読む記事へ移動しやすくする仕組みです。AIは記事同士の関連を見つけるのに役立ちますが、リンク先が実際に存在するか、内容が合っているかは人が確認してください。

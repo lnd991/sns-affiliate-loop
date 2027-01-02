@@ -9,6 +9,7 @@ translation_key: ai-pet-training-plan-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%81%97%E3%81%A4%E3%81%91%E7%94%A8%E5%93%81%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 しつけは、動物を罰することではなく、安心して暮らすための約束を伝えることです。AIは手順や記録の整理に使えますが、かみつきや体調の心配は、獣医師や専門の訓練士に相談してください。

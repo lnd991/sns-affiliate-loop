@@ -9,6 +9,7 @@ translation_key: ai-car-cost-management-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%82%A4%E3%83%A4%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 車は、保険・税金・駐車場・燃料・修理と、思った以上にお金がかかります。AIは費用の分類や比較の下書きに使えますが、契約や税の判断は、保険会社・販売店・公的機関に確認してください。

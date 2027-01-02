@@ -9,6 +9,7 @@ translation_key: usb-c-to-midi-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20MIDI%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークの机でMIDI鍵盤やシンセサイザーをノートPCにつなぐとき、USB-C→MIDIケーブルは両者の間を取り持ちます。見た目が似ていても、IN/OUTの向き、端子の形状、ケーブルの長さが合わないと、つないでも音が出ない、片方向しか通信できないといった食い違いが起きます。まずは[USB-C→MIDI変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-midi-adapter-checklist/)でアダプターとの違いを整理し、音声まわりは[USBオーディオインターフェースの導入前確認](/sns-affiliate-loop/2026/12/12/usb-audio-interface-checklist/)、USB端子を増やす場合は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)も参考にしてください。

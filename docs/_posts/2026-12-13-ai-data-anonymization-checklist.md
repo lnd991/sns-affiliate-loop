@@ -9,6 +9,7 @@ translation_key: ai-data-anonymization-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%83%80%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIに資料を渡すと便利ですが、個人情報が含まれていると漏えいのリスクがあります。匿名化は「名前を消すだけ」では不十分です。渡す前に次の項目を確認してください。

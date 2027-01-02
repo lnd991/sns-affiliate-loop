@@ -9,6 +9,7 @@ translation_key: video-editing-learning-challenge-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画編集は、機能の数が多いぶん「何から手をつけるか」で迷いやすい学習です。一度に大きな作品を作ろうとすると途中で止まりやすいので、小さな課題を1つずつ終わらせるほうが進みます。学習全体の組み立ては[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、練習の記録は[動画編集の学習ログの確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)、教材の選び方は[動画編集の学習教材の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-resources-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: video-editing-shortcut-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画編集はマウスだけでも進められますが、同じ操作を繰り返すなら、ショートカットで作業時間が変わります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、使うソフトは[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)、動作の重さが気になる場合は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。

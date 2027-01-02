@@ -9,6 +9,7 @@ translation_key: usb-c-to-pcie-enclosure-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20PCIe%20%E5%A4%96%E4%BB%98%E3%81%91%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCのUSB-C端子1本で、外付けGPUやキャプチャカード、NVMe、ネットワークカードなどを増設したいときに候補になるのがPCIe拡張ボックスです。端子の形が同じでも、PCIeの信号を送れるのはThunderbolt、またはPCIeトンネリングに対応したUSB4のポートで、映像出力だけのUSB-C端子ではカードは認識されません。買う前に、PCの端子、入れたいカード、電源、使うOSを書き出しておきましょう。ドック全体の確認は[ドッキングステーションの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/docking-station-selection-checklist/)、Thunderbolt／USB4ドックの基本は[USB-C→Thunderboltドックの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-thunderbolt-dock-checklist/)、キャプチャカードは[HDMIキャプチャーカードの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/hdmi-capture-card-checklist/)も参考にしてください。

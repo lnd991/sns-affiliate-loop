@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs232-female-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%A1%E3%82%B9%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。DB9側がメス（穴）のケーブルは、機器側のオス（ピン）端子に差し込む形です。同じDB9でも配線、変換チップ、対応OSは製品ごとに異なるため、つなぐ機器が決まった時点で仕様を突き合わせます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)、ルーター側の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。

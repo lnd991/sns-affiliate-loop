@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-mtu-discovery-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 WireGuardは内側のパケットを暗号化して、外側のIPパケットで包んで送ります。包んだ後のパケットが経路上のMTUを超えると、通信はそこで止まります。IPv6では途中のルーターがパケットを分割しないため、経路の最小MTUを知らせるPMTUD（経路MTU探索）とICMPv6の「Packet Too Big」が重要な役割を持ちます。トンネルのMTU値そのものは[WireGuardのMTUを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-mtu-checklist/)、IPv6全体のMTUとMSSは[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、不調の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)と合わせて読むと整理しやすいです。

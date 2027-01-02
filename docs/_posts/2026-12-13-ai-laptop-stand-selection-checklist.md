@@ -10,6 +10,7 @@ affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588PC%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
 
+published: false
 ---
 
 ノートパソコンを机に置いたまま作業すると、画面が低く首が前に出やすくなります。スタンドで画面を上げ、キーボードは別に使うと姿勢を整えやすくなります。痛みが続くときは医師や専門家に相談してください。

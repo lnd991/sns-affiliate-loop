@@ -9,6 +9,7 @@ translation_key: speaker-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクトップスピーカーは、デスクに直接置くと音が机に反射しやすく、耳の位置ともずれます。スタンドに載せて高さと向きを整えると、聞こえ方が変わりやすくなります。ただし、スピーカーの大きさや重さにスタンドが合わないと、ぐらつきや落下の原因になります。購入前に、自分のスピーカーとデスクで使えるかを確認しておきましょう。スピーカー本体の選び方は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)、デスク上の置き場所は[デスク棚の導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)、ヘッドホンの置き場所は[ヘッドホンスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/)も参考にしてください。

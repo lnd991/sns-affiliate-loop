@@ -9,6 +9,7 @@ translation_key: router-ipv6-multicast-routing-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 IPv6のマルチキャストは、ff02::のリンクローカルな通信であればスイッチ内で完結し、ルーターをまたぐ必要はありません。しかし、VLANや別のサブネットを越えて映像配信を届けたい、離れたセグメントの端末検出を中継したい、といった場面では、ルーター側でマルチキャストルーティングを動かす必要が出てきます。ここでは、設定前後に確認したい項目を、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IGMP/MLDプロキシの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-igmp-proxy-checklist/)、[IGMPスヌーピングの確認](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)と合わせて整理します。

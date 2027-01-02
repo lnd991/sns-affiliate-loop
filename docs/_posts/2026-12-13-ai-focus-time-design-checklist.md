@@ -9,6 +9,7 @@ translation_key: ai-focus-time-design-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%259E%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワークでは、会議と作業が同じ場所で混ざりやすくなります。AIは予定の整理や作業の分解に使えますが、集中の仕方は人によって違うため、1週間試して自分に合う形に調整してください。

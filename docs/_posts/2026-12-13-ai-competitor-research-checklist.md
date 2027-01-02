@@ -9,6 +9,7 @@ translation_key: ai-competitor-research-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 競合調査では、AIは情報の整理や比較表の作成を助けてくれます。ただし、古い料金や不確かな口コミを混ぜると判断を誤ります。公式情報を優先してください。

@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-snooping-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 IPv6のマルチキャストを扱うスイッチには「MLD Snooping」という項目があります。有効にすると不要な複製を減らせる一方、設定を取りこぼすとIPv6の基本通信まで止まることがあります。触る前に、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)、無線側の帯域の考え方は[Wi-Fiのエアタイムを見直す前の確認](/sns-affiliate-loop/2026/12/12/wifi-airtime-fairness-checklist/)も合わせて読んでおくと、変更する目的がはっきりします。

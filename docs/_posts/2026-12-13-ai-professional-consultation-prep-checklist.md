@@ -9,6 +9,7 @@ translation_key: ai-professional-consultation-prep-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 専門家への相談は時間が限られます。AIで事前に整理しておくと、聞きたいことを短く伝えられます。ただし、AIは専門家の代わりではありません。相談の前に次の項目をまとめてください。

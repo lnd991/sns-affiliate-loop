@@ -9,6 +9,7 @@ translation_key: usb-c-to-usb-a-cable-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB-C%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 USB-Cの端子を持つ機器に、USB-Aのポートから給電したりデータをやり取りしたりするときは、両端の規格が異なるケーブルが必要になります。USB-C→USB-Aケーブルは、USB-C側を機器に、USB-A側を充電器やパソコンに挿す向きで使うのが基本です。まずは接続する機器とポートの組み合わせを書き出しておきます。USB-Cケーブル全般の確認は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、充電器側の確認は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)も参考にしてください。

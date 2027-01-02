@@ -9,6 +9,7 @@ translation_key: wifi-power-saving-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCのバッテリー持ちを良くしたい、使っていない時間の電気代を抑えたい、といった動機から省電力設定を触ることがあります。ただしWi-Fiに関わる省電力は、通信の安定性と引き換えになる場合があります。設定を変える前に、接続の切り替えの仕組みは[Wi-Fiローミングの設定前確認](/sns-affiliate-loop/2026/12/12/wifi-roaming-checklist/)、通信品質の考え方は[自宅Wi-FiのQoS（優先設定）を導入する前の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)、ノートPC側の電源設定は[ノートPCバッテリーの扱い方の導入前確認](/sns-affiliate-loop/2026/12/12/laptop-battery-care-checklist/)をあわせて読むと、どこを変えるべきか整理しやすくなります。

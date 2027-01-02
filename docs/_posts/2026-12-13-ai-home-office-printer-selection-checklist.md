@@ -10,6 +10,7 @@ affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
 
+published: false
 ---
 
 プリンターは、本体の価格よりインクや紙の費用がかさむことがあります。在宅ワークでは、印刷する物と置き場所を先に決めると選びやすくなり、Wi-Fi の設定も安全に行えます。

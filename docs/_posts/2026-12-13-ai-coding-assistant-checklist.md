@@ -9,6 +9,7 @@ translation_key: ai-coding-assistant-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
+published: false
 ---
 
 AIは、小さなサイトの修正やエラーの原因の説明に役立ちます。ただし、生成されたコードをそのまま公開すると、表示の崩れやセキュリティの問題が起きることがあります。修正の前後で確認してください。

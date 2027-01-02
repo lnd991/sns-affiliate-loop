@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-dns-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 WireGuardで自宅や拠点のネットワークにつなぐとき、DNSの設定は「つながるかどうか」だけでなく「名前解決がどこで行われているか」を左右します。トンネルが上がっていてもDNSの問い合わせが外に出てしまうと、社内や自宅の機器名が引けなかったり、意図したのとは別のリゾルバを使ったりします。接続そのものの確認は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、DNSを切り替える目的と戻し方は[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)にまとめています。ここでは、接続の前後でDNSをどう確かめるかに絞って整理します。

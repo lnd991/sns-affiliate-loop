@@ -9,6 +9,7 @@ translation_key: ai-outsourcing-vendor-selection-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CY6FG2+5LPO+5ZMCI"
 affiliate_advertiser: "発注ナビ"
+published: false
 ---
 
 外注は、仕事を減らせる一方で、連絡や品質の確認が増えることもあります。AIは候補の比較表や質問の整理に使えますが、契約と支払いの判断は人が行ってください。

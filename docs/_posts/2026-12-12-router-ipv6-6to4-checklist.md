@@ -9,6 +9,7 @@ translation_key: router-ipv6-6to4-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 6to4はIPv4回線でIPv6を通す初期の移行方式です。現在は多くの回線でネイティブIPv6が使えるため、まずその有無を確認し、目的がある場合だけ使います。トンネル全体は[IPv6トンネル接続を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、上流機器に任せる方式は[IPv6パススルーを使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-passthrough-checklist/)、自宅の防御は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)も参考にしてください。

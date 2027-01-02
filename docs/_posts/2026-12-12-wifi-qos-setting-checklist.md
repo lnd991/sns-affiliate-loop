@@ -9,6 +9,7 @@ translation_key: wifi-qos-setting-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 テレビ会議が途切れる、動画の読み込みが遅いと感じたとき、ルーターのQoS（Quality of Service、優先設定）を試すことがあります。QoSは特定の通信を優先して帯域を配分する機能で、契約している回線の速度そのものを上げるものではありません。まずは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で原因を切り分け、買い替えを考える場合は[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。管理画面を触るついでに安全設定も見直すなら、[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)をあわせて読むと、変更する項目を整理できます。

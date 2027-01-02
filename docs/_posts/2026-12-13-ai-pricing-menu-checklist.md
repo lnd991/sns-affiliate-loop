@@ -9,6 +9,7 @@ translation_key: ai-pricing-menu-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 料金表は、依頼する人が「何をいくらで頼めるか」を判断する資料です。AIはプランの整理や説明文の下書きに使えますが、原価と相場、税の扱いは自分で確認してください。

@@ -9,6 +9,7 @@ translation_key: usb-c-to-label-printer-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%83%A9%E3%83%99%E3%83%AB%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 USB-C端子付きのラベルプリンターは、手持ちのケーブルや充電器を使えそうに見えます。ただしUSB-Cは端子の形の規格で、データ通信・給電・対応機器は製品ごとに異なります。印刷はBluetoothや専用アプリ経由という機種もあるため、何に貼り、どの機器からつなぐのかを先に書き出します。テープの選び方は[デスク用ラベルライターの導入前確認](/sns-affiliate-loop/2026/12/12/desk-label-maker-checklist/)、設置場所は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)、配線は[ケーブルラベルの導入前確認](/sns-affiliate-loop/2026/12/12/cable-label-checklist/)も参考にしてください。

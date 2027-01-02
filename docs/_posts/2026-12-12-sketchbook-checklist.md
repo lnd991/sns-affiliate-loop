@@ -9,6 +9,7 @@ image: /assets/img/post-445.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%83%96%E3%83%83%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 学んだことを図でまとめるとき、順番を気にせず1冊に書きためられるノートがあると整理が楽になります。スケッチブックは、使う画材と紙の厚みが合っているかで書き心地が変わるので、先に決めておきます。紙の下に敷く道具は[下敷きの導入前確認](/sns-affiliate-loop/2026/12/11/writing-board-checklist/)、書きかけの紙を留める道具は[クリップボードの導入前確認](/sns-affiliate-loop/2026/12/11/clipboard-checklist/)も参考にしてください。

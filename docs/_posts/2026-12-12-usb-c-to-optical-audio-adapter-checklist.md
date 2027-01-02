@@ -9,6 +9,7 @@ translation_key: usb-c-to-optical-audio-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E5%85%89%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクトップスピーカーやアンプ、テレビの音をノートPCから送りたいとき、USB-Cの1口を光デジタル（TOSLINK）に変換するアダプターが候補になります。ただし同じ見た目の製品でも、音を出す向き、扱える音声形式、対応するサンプリングレートが異なり、届いてから「音が出ない」「一部の音源だけ無音になる」といった差が出ます。まずつなぐ予定のスピーカーを[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)、会議で使う音の入口を[ヘッドセットの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/headset-selection-checklist/)、USB-Cの音声まわりを[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)で整理しておくと、必要な項目が絞り込めます。

@@ -10,6 +10,7 @@ translation_key: ai-parcel-delivery-management-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%85%E9%85%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワーク中は、会議中にインターホンが鳴る、家族の荷物が混ざる、といったことが起きます。荷物の予定を1か所にまとめ、置き配や宅配ボックスを安全に使うと受け取りやすくなります。

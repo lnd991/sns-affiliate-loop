@@ -9,6 +9,7 @@ translation_key: wifi-roaming-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 部屋を移動するたびにWi-Fiが切れる、オンライン会議で一瞬止まる、というときは、複数のアクセスポイント（AP）の間を端末が切り替える「ローミング」の挙動を疑います。設定を触る前に、電波の届く範囲を[メッシュWi-Fiの子機の置き方の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)で整理し、中継機を使っているなら[Wi-Fi中継機の購入前確認](/sns-affiliate-loop/2026/12/12/wifi-extender-checklist/)、帯域ごとの設定は[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)もあわせて読んでください。

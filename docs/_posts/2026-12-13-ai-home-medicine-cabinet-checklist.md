@@ -9,6 +9,7 @@ translation_key: ai-home-medicine-cabinet-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2595%2591%25E6%2580%25A5%25E7%25AE%25B1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 家の薬は、気づかないうちに期限が切れていたり、同じ種類が増えていたりします。AIは一覧の整理や質問の下書きに使えますが、飲み方ややめ方の判断は、医師や薬剤師に確認してください。

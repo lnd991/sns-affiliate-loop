@@ -9,6 +9,7 @@ translation_key: video-editing-client-brief-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画編集の依頼は、見積りを出す前にどこまで聞けるかで、後の修正量が変わります。相手の言葉をそのまま作業に移すと、尺や形式の違いで作り直しになったり、素材が揃わずに納期が押したりします。台本が決まっている依頼なら[動画の台本を作る前の確認項目](/sns-affiliate-loop/2026/12/12/video-editing-script-writing-checklist/)、契約条件の確認は[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)、これから編集を学ぶ場合は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)もあわせて参考にしてください。

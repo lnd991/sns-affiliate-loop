@@ -9,6 +9,7 @@ translation_key: screen-distance-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 自宅のデスクは、オフィスのように誰かが配置を点検してくれません。画面が近すぎたり高すぎたりしても気づきにくく、首肩のこりや目の疲れとして後から出てきます。ここでは距離・高さ・角度の順に、測って直す手順をまとめます。これは一般的な作業環境の情報で、診断や治療の代わりにはなりません。

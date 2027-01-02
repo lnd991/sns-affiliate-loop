@@ -9,6 +9,7 @@ translation_key: ai-document-digitization-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G13HG3V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 紙の書類をAIで読み取り、データとして保存すると、検索や集計が楽になります。ただし、読み取りの誤りや個人情報の扱いに注意が必要です。原本と照合しながら進めてください。

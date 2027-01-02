@@ -9,6 +9,7 @@ translation_key: router-ipv6-dhcpv6-rapid-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 DHCPv6でIPv6アドレスやDNSが届くまでに時間がかかるときは、設定値を変える前に原因を切り分けます。まず「どのメッセージまで進んでいるか」を確認します。DHCPv6全体の設定項目は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、貸出期間は[DHCPのリース期間を変更する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-lease-time-checklist/)、家庭内の切り分けは[自宅ネットワークのトラブルシューティング](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で整理しています。

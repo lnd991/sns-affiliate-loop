@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-site-to-site-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 自宅と事務所のように2つの拠点のLAN同士をつなぐ使い方を「拠点間接続（site-to-site）」と呼びます。各拠点のルーターや常時起動の端末がWireGuardのゲートウェイになり、その間の通信を中継します。1台の端末からつなぐ場合と違い、どちらの拠点でも「相手側のどの範囲宛ての通信をトンネルに流すか」を設計する必要があります。基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)にまとめています。複数回線を使うなら[IPv6で複数回線を使う前に確認すること](/sns-affiliate-loop/2026/12/12/router-ipv6-multi-wan-checklist/)、アドレスの割り振りを先に整理するなら[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)もあわせて読んでください。

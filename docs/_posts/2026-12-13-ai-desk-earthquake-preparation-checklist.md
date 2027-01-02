@@ -10,6 +10,7 @@ translation_key: ai-desk-earthquake-preparation-checklist
 affiliate: true
 affiliate_link: "https://yahoo.jp/RWtvHG"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 在宅ワークの机まわりには、モニター、プリンター、本棚、配線など倒れたり落ちたりする物があります。固定は大きな地震の前に少しずつ進め、分からないことは管理会社や専門店に相談してください。

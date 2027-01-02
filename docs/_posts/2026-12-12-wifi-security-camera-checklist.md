@@ -9,6 +9,7 @@ translation_key: wifi-security-camera-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07YG7RNF2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 防犯カメラは、設置後に「夜は見えない」「通知が多すぎる」「録画が残っていない」と気づいても、買い替えの手間が大きい機器です。Wi-Fiタイプは、カメラ本体だけでなく自宅の回線とスマホアプリも含めて使い方を決めておきます。設置場所の電波は[自宅ネットワークの安全設定のチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、来客用の回線分けは[ゲストWi-Fiの設定前チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)、回線の見直しは[Wi-Fiルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)で確認できます。

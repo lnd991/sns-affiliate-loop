@@ -9,6 +9,7 @@ translation_key: router-ipv6-ipsec-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPsecは、通信する2つの機器やネットワークの間で暗号化と認証を行う仕組みで、拠点間の接続や外出先から自宅への接続などに使われます。IPv6では各機器にグローバルアドレスが付くことが多く、接続元と接続先をアドレスで直接指定する場面が増えます。入口をどう絞るかは[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。あわせて、鍵の扱いは[WireGuardをIPv6で使う前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、自宅全体の方針は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)が参考になります。

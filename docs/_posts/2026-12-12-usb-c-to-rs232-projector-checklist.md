@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs232-projector-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 プロジェクターの電源や入力切替をパソコンから操作するには、映像端子とは別の制御用シリアル端子を使います。端子の見分けは[モニターの接続端子の確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブルは[USB-C→RS-232ケーブルの確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、テレビ制御との違いは[USB-C→RS-232（テレビ制御）の確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-tv-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: webcam-ring-light-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 Web会議や動画収録で顔を明るく見せたいとき、リングライトは手軽な選択肢になります。ただし、大きさや色だけを見て選ぶと、届いてから机に収まらない、まぶしすぎる、カメラの映りに縞が出るといった困り方が起きます。買う前に、置き場所と使う時間帯を書き出しておくと、必要な機能が絞れます。カメラ側の設定は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、部屋全体の明かりは[Web会議の照明の整え方の導入前確認](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/)、デスクの照明は[デスクライトの電球選びの導入前確認](/sns-affiliate-loop/2026/12/12/desk-lamp-bulb-checklist/)も参考にしてください。

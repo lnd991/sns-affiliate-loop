@@ -9,6 +9,7 @@ translation_key: usb-c-to-component-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%8D%E3%83%B3%E3%83%88%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 古いテレビのコンポーネント入力（緑・青・赤の映像端子）に、USB-C端子のノートPCの画面を映したいときは、USB-C→コンポーネントの変換アダプターを探すことになります。ただしUSB-Cは形が同じでも映像を出せる端子とそうでない端子があり、コンポーネントは音声を含まないアナログ映像の規格です。まずPC側の端子を[モニターの接続端子の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)と[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)で確かめ、変換の向きや給電の考え方は[VGA→HDMI変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/vga-to-hdmi-adapter-checklist/)も参考にしてください。

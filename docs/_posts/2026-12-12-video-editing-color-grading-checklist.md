@@ -9,6 +9,7 @@ translation_key: video-editing-color-grading-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 カラー調整は、明るさや色を勘で動かす前に「見える環境」と「直す順番」を決めておくと迷いにくくなります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、操作の効率は[動画編集のショートカット](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/)、画面の見え方は[モニターの色調整](/sns-affiliate-loop/2026/12/12/monitor-calibration-checklist/)も参考にしてください。

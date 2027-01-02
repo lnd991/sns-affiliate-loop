@@ -9,6 +9,7 @@ translation_key: ai-kpi-design-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 KPIは、頑張りを見せるための数字ではなく、次に何をするかを決めるための目印です。AIに候補を出させるときも、最終的に選ぶのは、自分の仕事をよく知っている人です。

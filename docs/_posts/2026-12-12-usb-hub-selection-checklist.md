@@ -9,6 +9,7 @@ translation_key: usb-hub-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FUSB%25E3%2583%258F%25E3%2583%2596%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワークでノートPCの端子が足りなくなると、USBハブで接続先を増やしたくなります。ただし端子の数だけで選ぶと、つないだ機器が動かない、充電できない、画面が出ない、転送が遅いといった食い違いが起きます。まず、つなぎたい機器とノートPCの端子を書き出し、何を優先するかを決めてから候補を絞りましょう。端子の基本は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、ケーブルの選び方は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、充電まわりは[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)も参考にしてください。

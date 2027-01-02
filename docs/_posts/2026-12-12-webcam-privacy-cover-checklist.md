@@ -9,6 +9,7 @@ translation_key: webcam-privacy-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ビデオ会議が終わるたびにカメラを物理的に覆いたい、という場面は在宅ワークでも少なくありません。プライバシーカバーは小さな部品ですが、貼ってからサイズが合わない、レンズを隠してしまうと気づくと、剥がす手間がかかります。貼る前に、カメラの外形とレンズの位置を定規で測っておくことが出発点です。カバーの取り付けの基本は[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、カメラの設置まわりは[ウェブカメラスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-stand-checklist/)、映り込みの明るさは[ウェブカメラライトの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-light-checklist/)も参考にしてください。

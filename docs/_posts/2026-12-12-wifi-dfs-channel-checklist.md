@@ -9,6 +9,7 @@ translation_key: wifi-dfs-channel-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 5GHz帯のWi-Fiが、決まった時間帯だけ突然切れ、しばらくすると別のチャンネルで復帰することがあります。故障ではなく、DFS（Dynamic Frequency Selection）がレーダー波を検出してチャンネルを退避した可能性があります。設定を触る前に、まず[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)で他の原因を切り分け、帯域幅を広げる予定なら[Wi-Fiのチャンネル幅の設定前確認](/sns-affiliate-loop/2026/12/12/wifi-channel-width-checklist/)、複数の機器を切り替えて使うなら[Wi-Fiローミングの設定前確認](/sns-affiliate-loop/2026/12/12/wifi-roaming-checklist/)もあわせて読んでください。

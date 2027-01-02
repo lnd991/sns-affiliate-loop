@@ -9,6 +9,7 @@ translation_key: ai-incident-communication-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 障害やクレームの連絡文は、速さと正確さの両方が必要です。AIは下書きや言い換えに使えますが、事実確認と最終判断は人が行ってください。

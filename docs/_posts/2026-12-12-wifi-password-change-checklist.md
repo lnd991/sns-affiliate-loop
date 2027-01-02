@@ -9,6 +9,7 @@ translation_key: wifi-password-change-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワーク中にWi-Fiのパスワードを変えると、作業中のPCやスマートフォンが切断され、家族の端末や家電もまとめてつながらなくなることがあります。変更そのものは数分で終わりますが、「どの機器がつながらないのか」をあとから追う作業が一番時間を取ります。管理画面の場所とログイン方法は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、日々の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、新しいパスワードの保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)もあわせて参考にしてください。

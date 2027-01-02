@@ -9,6 +9,7 @@ translation_key: router-ipv6-igmp-proxy-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6で映像配信や端末検出のマルチキャストを扱うとき、ルーターの管理画面に「IGMPプロキシ」「MLDプロキシ」「マルチキャストプロキシ」といった項目があることがあります。これは下流の受信者の参加情報をまとめて上流へ伝え、上流から届いたデータを必要な下流ポートへ複製する機能です。設定の前後で何を見るかを、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)、[自宅ネットワークのトラブル切り分け](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)と合わせて整理します。

@@ -9,6 +9,7 @@ translation_key: router-ipv6-nptv6-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6では原則として各端末にグローバルアドレスが付くため、IPv4のようなアドレス変換は本来不要です。しかし、回線の切り替えや複数のISPの併用などで、内部のアドレスを上流のプレフィックスに合わせて振り直したくない場面があります。そこで候補になるのが、IPv6のプレフィックスだけを変換するNPTv6（Network Prefix Translation for IPv6）です。IPv6設定の全体像は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、上流からプレフィックスを受け取る仕組みは[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、家庭内のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)で押さえられます。

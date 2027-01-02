@@ -9,6 +9,7 @@ translation_key: ai-home-security-family-review-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E7%258A%25AF%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 防犯は、高い機器を買うよりも、当たり前のことを家族で続ける方が効果的です。AIは対策の抜けの整理に使えますが、緊急時は警察に連絡してください。

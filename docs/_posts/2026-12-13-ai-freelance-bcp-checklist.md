@@ -9,6 +9,7 @@ translation_key: ai-freelance-bcp-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ひとりで仕事をしていると、自分が止まるとすべてが止まります。BCPは大きな会社だけのものではありません。AIは「何が起きたら何が困るか」の整理に使えますが、最終的な備えは自分の環境に合わせて決めてください。

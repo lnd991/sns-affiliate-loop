@@ -9,6 +9,7 @@ translation_key: ai-meeting-minutes-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AY4Z8Y+5988+5YJRM"
 affiliate_advertiser: "Notta"
+published: false
 ---
 
 AIの文字起こし・要約は、会議の記録を短時間で作れます。ただし、録音や発言には個人情報や機密情報が含まれます。会議の前・最中・後で、次の項目を確認してください。

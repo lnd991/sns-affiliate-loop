@@ -9,6 +9,7 @@ translation_key: video-editing-music-selection-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画のBGMは、作品の雰囲気を決めるだけでなく、場面の切り替わりや内容の理解を助ける役割も持ちます。一方で、好きな曲をそのまま使うと、公開後に著作権の指摘を受けることがあります。BGMを選ぶ前に「何に使うか」「どんな印象にしたいか」「使ってよい音源か」を書き出しておくと、選曲も確認も迷いません。音声の整え方は[動画編集の音声調整の確認](/sns-affiliate-loop/2026/12/12/video-editing-audio-mixing-checklist/)、映像の素材の扱いは[Bロールの確認](/sns-affiliate-loop/2026/12/12/video-editing-broll-checklist/)、学びの順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)も参考にしてください。

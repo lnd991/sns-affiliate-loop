@@ -9,6 +9,7 @@ translation_key: ai-business-process-mapping-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 業務フロー図は、手順の抜けや無駄を見つけるための道具です。AIは文章を手順に分解したり、図の記法に変換したりできますが、実際の現場と合っているかは、業務を知る人に確認してもらう必要があります。

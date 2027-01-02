@@ -10,6 +10,7 @@ translation_key: ai-desk-mat-selection-checklist
 affiliate: true
 affiliate_link: "https://yahoo.jp/RWtvHG"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 デスクマットは、机の傷やマウスの動き、床の保護に役立ちます。小さな物ですが、大きさと素材を間違えると使いにくくなるので、置く場所を測ってから選んでください。

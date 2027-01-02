@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-roadwarrior-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 外出先のノートPCやスマートフォンから自宅の機器へつなぐWireGuardの使い方を、ロードウォリアーと呼ぶことがあります。接続元のアドレスが決まらないため、自宅側は「待ち受ける」、外出先は「接続先を指定する」という役割の違いを意識すると、設定の見直しがしやすくなります。WireGuardの基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、鍵の保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)で整理しています。

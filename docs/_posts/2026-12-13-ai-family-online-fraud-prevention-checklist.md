@@ -10,6 +10,7 @@ translation_key: ai-family-online-fraud-prevention-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%BD%E3%83%95%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 オンライン詐欺は、知識より「一人で判断しない」仕組みが効きます。AIは手口の説明や家族向けの資料づくりに使えますが、怪しい連絡に対する最終判断は、家族と公式の窓口に相談してください。

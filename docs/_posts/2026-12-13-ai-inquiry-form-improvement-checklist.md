@@ -9,6 +9,7 @@ translation_key: ai-inquiry-form-improvement-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
+published: false
 ---
 
 問い合わせフォームは、相手が最初に触れる窓口です。項目が多すぎたり、書き方が分からなかったりすると、途中でやめてしまいます。AIは文言の改善や項目の整理に使えますが、実際に送信して確かめてください。

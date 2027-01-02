@@ -9,6 +9,7 @@ translation_key: ai-complaint-response-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 クレームへの返信は、早さと正確さの両方が求められます。AIは文面を整えるのに使えますが、事実の確認、謝罪する範囲、金銭の対応は人が判断してください。感情的になった文面や、根拠のない約束は後でトラブルになります。

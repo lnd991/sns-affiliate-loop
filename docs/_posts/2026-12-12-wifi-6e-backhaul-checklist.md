@@ -9,6 +9,7 @@ translation_key: wifi-6e-backhaul-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 メッシュWi-Fiの親機と子機をつなぐ区間をバックホールと呼びます。Wi-Fi 6EはWi-Fi 6を6GHz帯に広げた規格で、この帯域をバックホールに使えると、混雑の少ない広いチャネルを確保しやすくなる一方、距離や障害物に弱いという性質があります。買い替え前の端末確認は[Wi-Fi 6E/7への買い替え前確認](/sns-affiliate-loop/2026/12/12/wifi-6e-compatibility-checklist/)、子機の置き場所は[メッシュWi-Fiの子機を置く前の確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-placement-checklist/)、無線と有線の違いは[メッシュWi-Fiのバックホール確認](/sns-affiliate-loop/2026/12/12/mesh-wifi-backhaul-checklist/)で整理しています。

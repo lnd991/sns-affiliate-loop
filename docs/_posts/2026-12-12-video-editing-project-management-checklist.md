@@ -9,6 +9,7 @@ translation_key: video-editing-project-management-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画編集は、撮影素材、音声、テロップ、書き出したファイルが増えるほど、どれが最新か分からなくなります。作業を始める前に保存のルールを決めておくと、後からの探し直しや上書きを減らせます。編集の全体像は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、書き出しの数値は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)、保存先の選び方は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)も参考にしてください。

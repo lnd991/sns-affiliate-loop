@@ -10,6 +10,7 @@ translation_key: ai-emergency-supplies-management-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%98%B2%E7%81%BD%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 備蓄は、買って終わりではなく、期限と量を見直すことが大切です。AIは一覧の整理や買い足しの計算に使えますが、必要な量と避難の方法は、自治体や防災庁の公式情報で確認してください。

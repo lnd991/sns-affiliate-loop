@@ -9,6 +9,7 @@ translation_key: router-log-review-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 ルーターは、何かあったときに「いつ、どの機器が、どこへ接続したか」を後から確かめる手がかりになります。ただし家庭用ルーターはログの保持期間が短く、再起動で消えることもあるため、見る項目と残し方を先に決めておきます。まずは[ルーター管理画面の設定確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で初期設定を整え、[自宅ネットワークの安全設定の確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)とあわせて読むと、見守る項目が決めやすくなります。

@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs232-isolation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB%20%E3%82%A2%E3%82%A4%E3%82%BD%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ルーターのコンソール操作、PLCの保守、測定器のログ取りなど、RS-232の機器は在宅の作業でも使います。RS-232はGND（信号グランド）基準の信号なので、パソコンと機器のグランドが離れると通信が不安定になります。絶縁型アダプターはこの経路を断つために選ばれます。全体像は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、配線の読み方は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。

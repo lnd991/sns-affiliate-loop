@@ -9,6 +9,7 @@ translation_key: ai-legal-research-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%85%AD%E6%B3%95&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIは法令の用語を説明したり、条文を要約したりできます。ただし、古い情報や誤った解釈を出すことがあります。最終判断は、公式の法令検索の原文と専門家で確認してください。

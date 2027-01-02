@@ -10,6 +10,7 @@ translation_key: ai-freelance-consumption-tax-registration-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 消費税は、売上や取引先との関係で扱いが変わります。基準や制度は改正されることがあるため、AIの説明は参考にとどめ、最終的には国税庁の案内や税務署、税理士に確認してください。

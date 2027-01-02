@@ -10,6 +10,7 @@ translation_key: ai-ai-tool-terms-review-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%9B%8D%E5%85%89%E3%83%9A%E3%83%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIツールは便利ですが、入力した文章や画像がどう扱われるかはサービスごとに違います。短い規約でも、仕事のデータを入れる前に確認し、分からない点は公式の窓口に問い合わせてください。

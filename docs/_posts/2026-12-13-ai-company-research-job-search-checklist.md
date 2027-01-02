@@ -9,6 +9,7 @@ translation_key: ai-company-research-job-search-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B1%A5%E6%AD%B4%E6%9B%B8%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 企業研究は、応募するかどうかと、面接で聞くことを決めるために行います。AIは情報の整理や質問の作成に役立ちますが、会社の公式情報や一次資料で確認してください。

@@ -9,6 +9,7 @@ translation_key: router-admin-settings-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 ルーターを新しく設置したときや、プロバイダの機器を交換したとき、管理画面の初期設定は最初の数分で決まります。初期パスワードのままにしたり、設定を控えずに変更したりすると、あとで戻すのが大変になります。日々の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、ファームウェア更新の手順は[ルーターのファームウェア更新前チェックリスト](/sns-affiliate-loop/2026/12/12/router-firmware-update-checklist/)、来客用の回線は[自宅のゲストWi-Fiを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/wifi-guest-network-checklist/)もあわせて参考にしてください。

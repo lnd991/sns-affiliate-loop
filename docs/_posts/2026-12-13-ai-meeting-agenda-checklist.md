@@ -9,6 +9,7 @@ translation_key: ai-meeting-agenda-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 アジェンダは、会議で何を決めるかを示す設計図です。AIは、議題の抜けを確認したり、短い文に整えたりするのに使えます。最後は主催者が確認してください。

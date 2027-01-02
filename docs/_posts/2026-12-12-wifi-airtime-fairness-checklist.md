@@ -9,6 +9,7 @@ translation_key: wifi-airtime-fairness-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅でWeb会議をしながら家族が動画を見ると、急に音声が途切れることがあります。回線に余裕があるのに遅く感じるなら、Wi-Fiの電波を複数の機器で共有していることが原因かもしれません。この記事では、電波の使用時間であるエアタイムの考え方と、設定を変える前の確認項目を整理します。原因の切り分けは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)、数値の取り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、優先設定との違いは[自宅Wi-FiのQoS（優先設定）を導入する前の確認](/sns-affiliate-loop/2026/12/12/wifi-qos-setting-checklist/)もあわせて読むと、変更する項目を絞りやすくなります。

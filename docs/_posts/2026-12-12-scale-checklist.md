@@ -9,6 +9,7 @@ image: /assets/img/post-447.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%8B%E3%82%8A&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 送る書類や荷物の重さを先に量っておくと、切手や送料をいくつも貼り足す手間が減ります。はかりは、計る物の重さと表示の単位が合っているかで使い勝手が変わるため、置く前に何を量るのかを書き出しておきます。書類をまとめる方法は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、割れ物を送る方法は[クッション封筒の導入前確認](/sns-affiliate-loop/2026/12/11/cushion-envelope-checklist/)も参考にしてください。

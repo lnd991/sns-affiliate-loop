@@ -9,6 +9,7 @@ translation_key: ai-moving-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E8%25B6%258A%25E3%2581%2597%2520%25E8%25B3%2587%25E6%259D%2590%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 引っ越しは、手続きの種類が多く、期限のあるものが混ざります。AIに一覧を作らせて抜けを減らせますが、期限や必要書類は各機関の公式ページで確認してください。

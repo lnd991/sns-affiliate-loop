@@ -9,6 +9,7 @@ translation_key: ai-business-risk-assessment-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 リスクを先に洗い出すと、トラブルが起きたときの対応が早くなります。AIは漏れの指摘に使えますが、実際の契約・法律・お金の判断は専門家に確認してください。

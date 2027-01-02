@@ -10,6 +10,7 @@ translation_key: ai-home-office-usb-c-dock-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB%E3%83%8F%E3%83%96&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 USB-Cドックは、モニター・プリンター・キーボードなどを1か所にまとめられます。AIは端子の整理に使えますが、パソコンと機器の対応は説明書で確認してください。

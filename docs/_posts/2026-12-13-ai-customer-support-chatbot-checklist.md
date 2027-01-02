@@ -9,6 +9,7 @@ translation_key: ai-customer-support-chatbot-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
 affiliate_advertiser: "EMEAO!"
+published: false
 ---
 
 AIチャットボットは、問い合わせの一次対応や受付を自動化できます。ただし、誤った案内は顧客との信頼を損ないます。導入前に「何を任せ、何を任せないか」を決めてください。

@@ -9,6 +9,7 @@ translation_key: ai-credit-check-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%25AC%25E3%2583%2583%25E3%2583%2580%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 与信の確認は、売ったお金が回収できるかを見積もる作業です。AIは公開情報の整理や質問の洗い出しに使えますが、与信の可否は金額とリスクを踏まえて人が決め、必要なら専門家に相談してください。

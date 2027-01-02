@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-robustness-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6のマルチキャストでは、端末の参加・離脱の連絡が1回失われるだけで、映像が途中で止まったり、逆に不要な配信が続いたりします。その連絡を何回送り直すかを決めるのが「ロバストネス変数」です。ここでは、意味と既定値、パケットロスが多い回線での考え方、クエリ間隔との関係、変えたときの影響、確認方法、戻し方を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、ロスの原因の切り分けは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)も参考にしてください。

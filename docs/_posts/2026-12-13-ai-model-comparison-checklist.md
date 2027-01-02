@@ -9,6 +9,7 @@ translation_key: ai-model-comparison-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 同じ質問でも、AIモデルによって答え方や誤りが違います。大事な作業では、一つの回答をそのまま信じず、複数を比べて確認してください。

@@ -9,6 +9,7 @@ translation_key: ai-local-ai-privacy-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 クラウドのAIに送れない資料を扱うとき、自分のPCで動くローカルAIが選択肢になります。ただし、性能や安全性はモデルと設定に左右されます。導入前に確認してください。

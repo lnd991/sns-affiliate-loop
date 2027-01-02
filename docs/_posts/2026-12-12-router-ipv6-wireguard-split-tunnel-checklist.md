@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-split-tunnel-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 外出先から自宅のNASやプリンターにはつなぎたいが、インターネットは普段の回線のまま使いたい、というときは、必要な行き先だけを通すスプリットトンネルが向いています。WireGuardでは、この振り分けをAllowedIPsで決めます。IPv6の入口は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、自宅側のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、名前解決は[ルーターのIPv6 DNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)で整理しています。

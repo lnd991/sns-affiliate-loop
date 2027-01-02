@@ -9,6 +9,7 @@ translation_key: ai-data-analysis-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIは、表データの集計や傾向の整理を手伝ってくれます。ただし、数字をもっともらしく間違えることがあります。AIの出力は「下書き」として扱い、人が検算してください。

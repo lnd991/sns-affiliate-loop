@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-fast-leave-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6のマルチキャスト映像や会議が、チャンネルを変えた直後や、別の端末が視聴をやめたときに途切れることがあります。原因の一つが、スイッチやアクセスポイントにある「MLD Snooping Fast Leave（ファストリーブ）」です。仕組みと副作用を押さえるため、[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)、[IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、基本用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)も合わせて読むと分かりやすいです。

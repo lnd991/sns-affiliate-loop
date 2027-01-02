@@ -9,6 +9,7 @@ translation_key: usb-c-to-coaxial-audio-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20%E5%90%8C%E8%BB%B8%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 USB-Cから同軸デジタル入力のスピーカーやAVアンプへ音を送りたいとき、同じ「USB-C→同軸」の形でも、扱える音声形式やサンプリングレートは製品ごとに異なります。届いてからテレビの音が片方しか出ない、映画の音がずれる、といった差が出やすいので、先にPC側の音声出力を[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)で整理し、出力先の機器は[デスクトップスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-speaker-selection-checklist/)と照らし合わせておくと、必要な項目が絞れます。

@@ -9,6 +9,7 @@ translation_key: usb-c-to-pcmcia-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20PCMCIA%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 古いノートPCのスロットに入っていたLANカード、モデム、SCSIカード、CompactFlashアダプターなどを、USB-C端子しかない今のPCで読みたい。そんな場面で候補になるのがUSB-C→PCカード変換アダプターです。ただし、この手の製品は「挿せば動く」単純な変換ではなく、内部のブリッジチップとドライバーに依存します。買う前に、手元のカードとPCの情報を書き出して突き合わせておくと、届いてから動かないといった行き違いを減らせます。メモリーカードの読み取りが目的なら[USB-Cカードリーダーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-card-reader-checklist/)、シリアル機器の接続なら[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、端子を増やすなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)もあわせて参考にしてください。

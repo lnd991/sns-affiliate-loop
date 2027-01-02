@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-snooping-table-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 MLDスヌーピングを有効にすると、スイッチはグループごとに「どのポートへ流すか」をテーブルで管理します。映像が途中で止まる、端末が見つからない、といった症状は、このテーブルの中身で切り分けられます。仕組みの前提は[IPv6のMLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)、クエリアの確認は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、IPv4側は[IGMPスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-igmp-snooping-checklist/)も参考にしてください。

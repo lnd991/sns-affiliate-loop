@@ -10,6 +10,7 @@ translation_key: ai-hometown-tax-donation-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 ふるさと納税は、寄附する自治体を選べる仕組みです。返礼品だけで選ばず、寄附の用途と自分の手続きのしやすさを見て選んでください。控除の限度や条件は所得によって違うため、最終的には国税庁や自治体の公式情報で確認してください。

@@ -9,6 +9,7 @@ translation_key: ai-negotiation-prep-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 交渉は、話し方よりも準備で決まることが多いです。AIに相手の立場や反論を出させると、見落としに気づけます。ただし、最終判断と合意は自分で行ってください。

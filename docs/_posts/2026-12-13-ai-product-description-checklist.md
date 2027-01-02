@@ -9,6 +9,7 @@ translation_key: ai-product-description-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AIは、商品説明文の下書きを短時間で作れます。ただし、事実と違う説明や、実際より良く見せる表現が混ざることがあります。表示は法律の対象になるため、公開前に人が確認してください。

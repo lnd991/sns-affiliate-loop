@@ -9,6 +9,7 @@ translation_key: router-syslog-server-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 ルーターのログは、再起動や一定期間で消えることが多く、トラブルや不審な接続を後から調べたいときに残っていないことがあります。syslogで外部の機器に送っておけば記録を長く残せますが、送信先の用意や保存期間を決めずに始めると、容量不足や個人情報の置き忘れにつながります。まずは[ルーターのログ確認の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/router-log-review-checklist/)で見る項目を決め、[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)で管理画面の設定を整理し、[自宅ネットワークの監視を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-monitoring-checklist/)とあわせて、何を残すかを決めておきましょう。

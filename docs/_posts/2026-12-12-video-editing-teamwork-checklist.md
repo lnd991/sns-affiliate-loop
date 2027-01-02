@@ -9,6 +9,7 @@ translation_key: video-editing-teamwork-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 動画編集は一人でも工程が多い作業ですが、撮影・編集・テロップ・確認を分担すると、待ち時間を減らせます。一方で、誰が何をしているか、どのファイルが最新かを決めていないと、同じ作業の重複や上書きが起きます。分担を始める前に、ルールを話し合ってメモに残しておくのが近道です。編集全体の段取りは[動画編集のプロジェクト管理](/sns-affiliate-loop/2026/12/12/video-editing-project-management-checklist/)、修正依頼の回し方は[動画編集のフィードバック対応](/sns-affiliate-loop/2026/12/12/video-editing-feedback-handling-checklist/)、受け渡し後の書き出しは[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)も参考にしてください。

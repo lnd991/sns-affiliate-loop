@@ -9,6 +9,7 @@ translation_key: ai-chat-work-safety-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AIチャットは、文章の下書きや要約、調べ物に便利です。一方で、入力した内容がサービス側に保存・利用される可能性があります。在宅ワークでは、勤務先や取引先の情報を扱う機会も多いため、使う前にデータの扱いを確認してください。

@@ -9,6 +9,7 @@ translation_key: ai-bgm-generation-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 BGMは動画の印象を大きく変えます。AIで作れますが、商用利用の条件や、既存の曲に似ていないかの確認が必要です。利用規約を確認してから公開してください。

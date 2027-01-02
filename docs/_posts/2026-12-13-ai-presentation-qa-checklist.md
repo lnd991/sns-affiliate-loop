@@ -9,6 +9,7 @@ translation_key: ai-presentation-qa-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 想定質問を事前に考えると、発表が落ち着きます。AIは質問を大量に出すのが得意ですが、回答の根拠は自分で確認してください。

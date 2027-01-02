@@ -9,6 +9,7 @@ translation_key: ai-decision-support-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIは、選択肢を並べたり、比較表を作ったり、反対意見を出したりするのに役立ちます。ただし、最終判断は人が行います。AIに決めさせるのではなく、考える材料にしてください。

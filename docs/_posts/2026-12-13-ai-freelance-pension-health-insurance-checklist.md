@@ -10,6 +10,7 @@ translation_key: ai-freelance-pension-health-insurance-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AE%B6%E8%A8%88%E7%B0%BF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 フリーランスは、年金と健康保険の手続きを自分で行うことが多くなります。制度や金額は人によって違うため、AIの説明は参考にとどめ、最終的には日本年金機構や市区町村の窓口で確認してください。

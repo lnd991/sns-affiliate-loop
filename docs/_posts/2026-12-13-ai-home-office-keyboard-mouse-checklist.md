@@ -10,6 +10,7 @@ affiliate: true
 affiliate_link: "https://yahoo.jp/rgv2rw"
 affiliate_advertiser: "Yahoo!ショッピング"
 
+published: false
 ---
 
 キーボードとマウスは、毎日何時間も触る道具です。見た目より手に合うかが大切なので、できるだけ実際に触って選び、痛みが続くときは医師や専門家に相談してください。

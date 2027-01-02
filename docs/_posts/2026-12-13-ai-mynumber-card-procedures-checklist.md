@@ -9,6 +9,7 @@ translation_key: ai-mynumber-card-procedures-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 マイナンバーカードは、本人確認や行政の手続きに使う大切なカードです。AIは「どんな流れか」「何を持っていくか」を整理するには便利ですが、期限や窓口は変わることがあります。最後はデジタル庁や自治体の公式ページで確認してください。

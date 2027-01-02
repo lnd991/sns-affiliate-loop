@@ -10,6 +10,7 @@ translation_key: ai-pet-disaster-preparation-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9A%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ペットの避難は、当日に決めることが多すぎます。元気なうちに、家族の役割と持ち出し品を決めておくと、いざというときに迷いません。避難所はペットの受け入れ条件が場所ごとに違うため、自治体の公式情報を確認してください。

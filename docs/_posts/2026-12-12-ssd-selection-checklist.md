@@ -9,6 +9,7 @@ translation_key: ssd-selection-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSSD%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 外付けSSDは、写真や動画の保管、仕事ファイルの持ち運び、PCのバックアップなどに使えます。同じ容量でも接続方式や速度の表記が異なり、目的を決めずに選ぶと、あとから「思ったより転送が遅い」「ケーブルが合わない」といったずれが出ます。まず何を保存し、どこへ持ち運ぶのかを書き出してから候補を絞ります。バックアップ用に選ぶ場合は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)が、大容量を安くまとめたい場合は[外付けHDDの導入前確認](/sns-affiliate-loop/2026/12/11/external-hdd-checklist/)が参考になります。接続ケーブル自体の選び方は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)で確認できます。

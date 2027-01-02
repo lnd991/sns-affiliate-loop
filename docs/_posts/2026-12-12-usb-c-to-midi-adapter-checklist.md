@@ -9,6 +9,7 @@ translation_key: usb-c-to-midi-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20MIDI%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークの机で、MIDI鍵盤やシンセサイザーをノートPCにつないで作曲や録音をするとき、USB-C→MIDI変換アダプターは両者の間を取り持ちます。見た目が似ていても、IN/OUTの数、端子の形状、ドライバの要否が異なるため、先に確認しないと、つないでも音が出ない、片方向しか通信できない、といった食い違いが起きます。音声機器の基本は[USBオーディオインターフェースの導入前確認](/sns-affiliate-loop/2026/12/12/usb-audio-interface-checklist/)、USB端子を増やすなら[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)も参考にしてください。

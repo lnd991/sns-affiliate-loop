@@ -9,6 +9,7 @@ translation_key: usb-c-to-profibus-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20Profibus%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCのUSB-C端子から、生産設備や計測機器の制御ネットワークであるProfibusへつなぐとき、USB-C→Profibus変換アダプターを検討します。ただし、多くのアダプターはUSB-Cをシリアル信号やRS-485へ変換する部品であり、それだけでPCがProfibusのマスタになるわけではありません。プロトコルを扱うソフトや機器側の設定が別に必要です。端子の形だけで選ぶと通信が安定しない、機器を認識しない、バスを止めてしまうことがあります。USBまわりの基本は[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)、シリアル変換の考え方は[USB-C→RS485変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)も参考にしてください。

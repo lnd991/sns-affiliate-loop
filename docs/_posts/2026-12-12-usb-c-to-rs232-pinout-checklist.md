@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs232-pinout-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ルーターのコンソール操作、PLCの保守、測定器のログ取りなど、RS-232機器は在宅の作業でも使います。USB-C→RS-232アダプターはコネクタが合えばつながるわけではなく、ピン配置が機器と噛み合っているかで通信の成否が決まります。ここでは購入前に、ピン配置表と配線図を自分で読めるようになるための確認順をまとめます。ケーブル全体の選び方は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、機器の役割は[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-adapter-checklist/)も参考にしてください。

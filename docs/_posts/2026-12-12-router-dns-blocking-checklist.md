@@ -9,6 +9,7 @@ translation_key: router-dns-blocking-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 DNSフィルタリングは、ルーターがドメイン名を解決する段階で、指定したカテゴリやサイトへの接続を止める仕組みです。アプリごとの制限と違い、Wi-Fiと有線につながるすべての端末にまとめて効きます。便利な反面、仕事に必要なサイトまで止まったり、解除の方法が分からず困ったりします。設定前に、目的と戻し方を書き出しておきます。DNSの基本は[ルーターのDNS設定の確認](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)、時間帯の制限は[アクセス制限の確認](/sns-affiliate-loop/2026/12/12/router-access-schedule-checklist/)、家全体の安全設定は[自宅ネットワークの安全設定](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)もあわせて読んでください。

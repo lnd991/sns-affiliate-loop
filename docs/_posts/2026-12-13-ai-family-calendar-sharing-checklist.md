@@ -10,6 +10,7 @@ translation_key: ai-family-calendar-sharing-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 予定が家族それぞれのスマホや紙に分かれていると、送迎や締め切りを忘れやすくなります。AIは予定の整理や確認の文面づくりに使えますが、個人情報の扱いと共有の範囲は家族で決めてください。

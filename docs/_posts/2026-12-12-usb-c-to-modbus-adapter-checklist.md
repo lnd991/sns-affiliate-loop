@@ -9,6 +9,7 @@ translation_key: usb-c-to-modbus-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20Modbus%20%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 計測器、PLC、電力計、センサーなど、Modbusで通信する機器をノートPCのUSB-C端子から扱いたいとき、変換アダプターが必要になります。Modbusには、シリアル回線を使うModbus RTUと、Ethernetを使うModbus TCPがあり、USB-C→Modbusアダプターの多くはUSB-CをRS485などのシリアルに変換するものです。端子の形だけで選ぶと、TCPの機器につながらない、配線が合わない、通信が途切れるといった食い違いが起きます。買う前に、接続機器とアダプターの説明書を並べて確認しましょう。RS485まわりの基本は[USB-C→RS485変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs485-adapter-checklist/)、シリアル変換全般は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、端子を増やすときは[USBハブの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-hub-selection-checklist/)も参考にしてください。

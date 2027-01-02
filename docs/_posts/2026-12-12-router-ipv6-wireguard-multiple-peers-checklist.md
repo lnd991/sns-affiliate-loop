@@ -9,6 +9,7 @@ translation_key: router-ipv6-wireguard-multiple-peers-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 1台の端末をつなぐだけなら設定は短く済みますが、ノートPC、スマホ、事務所のルーターと相手が増えると、どのピアに何を書いたか分からなくなりがちです。基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)、拠点をまたぐ場合は[拠点間接続を組む前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-site-to-site-checklist/)で整理しています。

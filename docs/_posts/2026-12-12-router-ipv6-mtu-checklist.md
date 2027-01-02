@@ -9,6 +9,7 @@ translation_key: router-ipv6-mtu-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 IPv6では途中のルーターがパケットを分割しません。経路上で通せる大きさを超えた通信は、送信元が自分で小さくしない限り届かないため、PMTUD（経路MTU探索）が重要になります。設定を触る前に[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、不調の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)、遅延は[自宅ネットワークの遅延（ping値）の測り方と読み方の前確認](/sns-affiliate-loop/2026/12/12/home-network-latency-checklist/)も参考にしてください。

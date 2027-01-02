@@ -9,6 +9,7 @@ translation_key: ai-phone-call-practice-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 電話は相手の様子が見えず、聞き返しやメモが難しい手段です。AIに電話の相手役をしてもらい、落ち着いて話す練習ができます。実際の顧客情報は使わないでください。

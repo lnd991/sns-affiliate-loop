@@ -9,6 +9,7 @@ translation_key: ai-presentation-slides-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AIは、スライドの構成案や文章、図の説明を短時間で作れます。ただし、数字や出典が正しいとは限りません。作る順番と確認事項を決めておくと、手戻りが減ります。

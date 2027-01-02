@@ -9,6 +9,7 @@ image: /assets/img/post-440.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A3%81%E6%8E%9B%E3%81%91%E6%99%82%E8%A8%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 壁掛け時計は、作業をしながら顔を上げるだけで時刻が分かるので、机の上を広く使いたい人に向いています。ただし、取り付ける高さや向きを決めておかないと、光が反射して読みにくくなることがあります。手元で時刻を見る道具は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、1日の時間の組み立ては[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: ai-handover-documentation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%90%E3%82%A4%E3%83%B3%E3%83%80%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 引き継ぎは、仕事の中身だけでなく、どこまで進んでいるか、誰に確認するか、何に注意するかを伝える作業です。AIは資料の構成や抜けの指摘に使えますが、顧客情報やパスワードは渡さないでください。

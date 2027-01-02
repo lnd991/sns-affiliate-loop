@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs232-dte-dce-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20DTE%20DCE&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ルーターのコンソール操作、PLCの保守、測定器のログ取りなど、RS-232機器は在宅の作業でも使います。USB-C→RS-232アダプターを選ぶ前に、つなぐ機器がDTE（端末側）かDCE（通信機器側）かを確定させます。ここを取り違えると、コネクタが合っていても送受信が入れ替わり、無応答や文字化けになります。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、DB25の機器は[USB-C→RS-232（DB25）アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-db25-checklist/)、シリアル接続の基礎は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。

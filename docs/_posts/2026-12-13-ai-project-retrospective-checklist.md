@@ -9,6 +9,7 @@ translation_key: ai-project-retrospective-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 振り返りは、反省会ではなく、次の仕事を少し楽にするための時間です。AIは事実の整理や、質問の抜けの指摘に使えますが、人の気持ちや責任の話は、参加者が直接話すべきです。

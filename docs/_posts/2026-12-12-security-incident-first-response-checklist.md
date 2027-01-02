@@ -9,6 +9,7 @@ translation_key: security-incident-first-response-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AD%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークでは、異変に気づくのも、その場で判断するのも自分ひとりになりがちです。だからこそ、慌てて何かを消したり、そのまま使い続けたりせず、決まった順番で動けるようにしておきます。ここでは「不審なメールの添付を開いた」「端末や書類をなくした」「アカウントの漏えいが疑われる」の3つを、時系列で整理します。

@@ -9,6 +9,7 @@ translation_key: wifi-security-audit-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CDWRJ32Q/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークでは、自宅のWi-Fiが仕事の通信経路になります。セキュリティ点検と聞くと設定をあれこれ変えたくなりますが、最初にやるべきことは変更ではなく現状の記録です。何が今どうなっているかを残しておけば、変更でつながらなくなったときにも戻せます。日々の安全設定の考え方は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、管理画面の見方は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、パスワードの保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)もあわせて参考にしてください。

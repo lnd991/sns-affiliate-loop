@@ -9,6 +9,7 @@ image: /assets/img/post-443.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ひとつのタスクや学習ブロックにどれだけ時間がかかったかは、終わってみるまで分かりにくいものです。ストップウォッチなら、始めた時点から止めるまでをそのまま計れるうえ、区間ごとのラップも残せるので、見積もりと実績の差を後から振り返れます。計った時間を習慣づくりに生かすなら、[在宅ワークと副業の学習習慣](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)や[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)と合わせて読むと、記録の使い道を決めやすくなります。

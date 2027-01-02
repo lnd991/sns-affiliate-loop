@@ -9,6 +9,7 @@ translation_key: usb-c-to-rs232-serial-console-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ルーターやスイッチ、サーバー、NASの設定は、ネットワークが使えないときでもシリアルコンソールから行えます。USB-C→RS-232アダプターは見た目が似ていても、電圧、ピン配置、チップ、対応OSが異なります。全体像は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ルーター側は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: ai-client-onboarding-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CIP5PU+5UY6+5YJRM"
 affiliate_advertiser: "freee予約"
+published: false
 ---
 
 新規顧客の受け入れは、初回のやり取りで信頼が決まります。AIは、ヒアリング項目の抜けを確認したり、案内文を整えたりするのに使えます。顧客情報の扱いと最終確認は人が行ってください。

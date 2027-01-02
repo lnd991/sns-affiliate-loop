@@ -10,6 +10,7 @@ affiliate: true
 affiliate_link: "https://yahoo.jp/RWtvHG"
 affiliate_advertiser: "Yahoo!ショッピング"
 
+published: false
 ---
 
 収納は、物をしまう場所というより、作業を始めやすくするための仕組みです。まず何をどこで使うかを決め、机の寸法に合う物を選ぶと、片付けが続きます。

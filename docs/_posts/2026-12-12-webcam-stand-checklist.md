@@ -9,6 +9,7 @@ translation_key: webcam-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Web%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ウェブカメラを机に直接置くと、画面の高さに合わず、顔が下から映ったり、キーボードに隠れたりすることがあります。スタンドに載せれば高さと角度を合わせやすくなりますが、買う前にカメラとスタンドの接続方法、置く場所の寸法を突き合わせておかないと、届いてから使えないことがあります。取り付けまわりは[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、照明は[ウェブカメラライトの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-light-checklist/)、画面の高さは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。

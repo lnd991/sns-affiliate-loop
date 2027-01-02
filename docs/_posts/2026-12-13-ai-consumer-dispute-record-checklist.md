@@ -9,6 +9,7 @@ translation_key: ai-consumer-dispute-record-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 消費者トラブルは、記録が残っているほど相談が進みます。AIはメモの整理や文章の下書きに使えますが、法律上の判断や期限は、消費者ホットラインや自治体の相談窓口で確認してください。

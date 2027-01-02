@@ -9,6 +9,7 @@ translation_key: screen-cleaner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B6%B2%E6%99%B6%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 画面には、ほこり、指紋、皮脂など性質の異なる汚れが付きます。何も確認せずに拭き始めると、ほこりを巻き込んで画面に傷を付けたり、コーティングに合わない洗浄液で変色したりするおそれがあります。まずは取扱説明書で、その画面に何を使ってよいかを確認しましょう。ほこりの除去は[エアダスターの導入前確認](/sns-affiliate-loop/2026/12/11/air-duster-checklist/)、キーボード周りの保護は[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)も参考にしてください。

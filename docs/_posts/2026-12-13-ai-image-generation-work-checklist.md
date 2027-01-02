@@ -9,6 +9,7 @@ translation_key: ai-image-generation-work-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AI画像生成は、資料の挿絵やSNS用の画像を短時間で作れます。文章と違って、見た目の不自然さや権利の問題が画像に現れるため、公開前の確認が重要です。画像ならではの観点を中心に整理します。

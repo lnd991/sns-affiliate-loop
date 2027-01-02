@@ -9,6 +9,7 @@ translation_key: ai-patent-idea-organization-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 アイデアを整理しておくと、出願するかどうかを決めやすくなり、専門家に相談するときも話が早くなります。AIは言葉の整理や比較の下書きに使えますが、特許になるかどうかの判断は、特許庁の情報と弁理士などの専門家に確認してください。

@@ -9,6 +9,7 @@ translation_key: router-reboot-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 在宅ワーク中にWeb会議が途切れる、スマートフォンだけWi-Fiにつながらない、といったとき、まずルーターの再起動が思い浮かびます。ただし、原因が回線の混雑や電波干渉、ファームウェアの古さにある場合は、繰り返すだけで解決しません。症状の範囲を確かめ、再起動が必要かを決めてから作業します。回線速度の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)、管理画面の基本設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、更新の判断は[ルーターのファームウェア更新前チェックリスト](/sns-affiliate-loop/2026/12/12/router-firmware-update-checklist/)も参考にしてください。

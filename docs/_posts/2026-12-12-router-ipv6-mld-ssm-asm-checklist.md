@@ -9,6 +9,7 @@ translation_key: router-ipv6-mld-ssm-asm-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWi-Fi%20%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 MLDv2では、ASM（Any-Source Multicast）とSSM（Source-Specific Multicast）が混在すると、グループごとにモードも転送経路も変わります。アドレス範囲・レコード種別・ランデブーポイント（RP）の有無をグループごとに確認し、混線させないことが要点です。

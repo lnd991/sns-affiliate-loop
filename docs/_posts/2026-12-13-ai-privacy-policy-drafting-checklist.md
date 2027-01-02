@@ -9,6 +9,7 @@ translation_key: ai-privacy-policy-drafting-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 プライバシーポリシーは、個人情報をどのように扱うかを利用者に示す文書です。AIは項目の抜けを指摘したり下書きを整えたりできますが、最終的な内容は個人情報保護法や実際の運用に合わせて、専門家が確認する必要があります。
