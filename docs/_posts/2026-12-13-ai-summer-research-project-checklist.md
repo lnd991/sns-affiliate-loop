@@ -99,7 +99,7 @@ published: false
 - 数字と写真が合っているか
 - 子どもの言葉か
 - 出典があるか
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 - 公式: [文部科学省](https://www.mext.go.jp/)
 
 ## まとめ

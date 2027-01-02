@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スキルシートを準備するときの確認 — 経験に根拠を添えて言い換えすぎない"
 description: "スキルシートを準備するときに、経験の棚卸し、使用ツールの根拠、担当範囲の切り分け、証明できる資格の確認を行う手順を整理します。"
@@ -48,7 +49,7 @@ affiliate_advertiser: "Amazon"
 | 資格の証明が出せない | 取得状況の混在 | 証明書で確認できるものだけ |
 | 期間が前後する | 記憶違い | 書類で日付を照合 |
 
-学習の記録は、振り返りの習慣として[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)と合わせて見直すと、書く材料がそろいます。環境づくりは[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
+学習の記録は、振り返りの習慣として[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)と合わせて見直すと、書く材料がそろいます。環境づくりは[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## まとめ
 

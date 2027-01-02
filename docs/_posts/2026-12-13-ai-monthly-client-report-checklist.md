@@ -83,7 +83,7 @@ published: false
 - 顧客名・日付
 - 事実と推測の区別
 - 誤字・文字化け
-- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 10. 送付して記録する
 

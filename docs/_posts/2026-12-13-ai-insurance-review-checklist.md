@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIで家計の保険を見直すチェックリスト"
 description: "保険を見直すときに、目的、今の保険の一覧、生活の変化、AIに渡してよい情報、保障の重複と不足、保険料、貯蓄と保障の区別、解約前の確認、相談先、記録をまとめます。"
@@ -65,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 年収に対する割合
 - 更新で上がる年齢
 - 払い続けられるか
-- 詳しくは[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 詳しくはAIで家計・経費を整理するチェックリスト
 
 ## 7. 貯蓄と保障を分けて考える
 

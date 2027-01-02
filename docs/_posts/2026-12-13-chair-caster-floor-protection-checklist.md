@@ -51,7 +51,7 @@ published: false
 - 規格を確認せずにキャスターを買う。
 - マットの上を走るように移動する。
 
-関連する記事として、[椅子のキャスター交換前チェック](/sns-affiliate-loop/2026/12/12/chair-caster-wheels-checklist/)、[椅子のガスシリンダーが下がるときのチェックリスト](/sns-affiliate-loop/2026/12/12/chair-gas-cylinder-checklist/)も合わせて確認できます。
+関連する記事として、椅子のキャスター交換前チェック、[椅子のガスシリンダーが下がるときのチェックリスト](/sns-affiliate-loop/2026/12/12/chair-gas-cylinder-checklist/)も合わせて確認できます。
 
 ## まとめ
 

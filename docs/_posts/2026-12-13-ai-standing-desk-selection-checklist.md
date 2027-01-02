@@ -116,7 +116,7 @@ published: false
 - 揺れ
 - 配線
 - 1か月後に見直す
-- 関連して[AIで在宅ワーク用の椅子を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-chair-selection-checklist/)も参考にする
+- 関連してAIで在宅ワーク用の椅子を選ぶチェックリストも参考にする
 - 公式: [厚生労働省 テレワークの適切な導入及び実施の推進のためのガイドライン](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
 
 ## まとめ

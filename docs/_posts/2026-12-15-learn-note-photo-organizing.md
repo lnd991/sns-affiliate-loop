@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "学習メモを写真に撮って残すときの確認 — 読める・探せる・見返せる形にする"
 description: "学習メモを写真に撮って残すときに、明るさと角度、全体と部分の撮影、ファイル名と保存場所、見返し確認の順に整理する方法をまとめます。"
@@ -61,7 +62,7 @@ affiliate_advertiser: "楽天市場"
 - 日付・科目・内容が分かる名前で、そろえて保存する
 - 保存後に見返し、読めない写真はその場で撮り直す
 
-学習時間の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、間違いの残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)も参考にしてください。
+学習時間の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、間違いの残し方は間違いノートの付け方も参考にしてください。
 
 ## 参考資料
 

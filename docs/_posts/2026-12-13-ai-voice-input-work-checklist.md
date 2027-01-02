@@ -68,7 +68,7 @@ published: false
 - 音声ファイルの保存先
 - テキストの保存先とバックアップ
 - 共有する範囲
-- 保存ファイルは[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)する
+- 保存ファイルは暗号化する
 
 ## 8. 会議の記録に使う場合
 

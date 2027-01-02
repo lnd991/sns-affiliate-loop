@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "夕方の部屋の暗さと照明の工夫 — 手元の明るさから整える"
 description: "夕方の部屋の暗さに対して、手元の照明、部屋全体の明かり、画面の明るさとの兼ね合い、照明の位置を順に確認して整える方法を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "楽天市場"
 - 夕方は画面の明るさも下げて、まぶしさを抑える
 - 照明器具を替える前に、位置と影の入り方を見直す
 
-部屋全体の環境は[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢との関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+部屋全体の環境は[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、姿勢との関係は在宅ワークの姿勢も参考にしてください。
 
 ## 参考資料
 

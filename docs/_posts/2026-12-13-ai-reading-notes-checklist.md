@@ -51,7 +51,7 @@ AIは要約や用語の説明を手伝ってくれますが、本に書かれて
 - 引用の言葉をそのまま写す
 - AIが作った引用は疑う
 - 本に戻って探す
-- 数字や年表は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)も参考にする
+- 数字や年表は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)も参考にする
 
 ## 6. 要約を確認する
 

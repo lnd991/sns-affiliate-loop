@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIチャットの履歴を整理する — 残す・消す・持ち出すを分ける手順"
 description: "AIチャットの履歴を、通常会話・一時チャット・記憶に分けて整理する手順をまとめます。設定の確認、残す・消す・持ち出すの判断、月1回の見直し、避けたい失敗を整理します。"
@@ -59,7 +60,7 @@ ChatGPTの Settings > Data controls では、「Improve the model for everyone�
 4. Memoryの内容を確認し、古い記憶や不要な記憶を削除する
 5. 顧客情報などを誤って入力した場合は、会話を削除して勤務先や管理者に報告する
 
-よく使う依頼文は、[プロンプトをまとめるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/)のように手元のメモに残しておくと、履歴を消しても再利用できます。
+よく使う依頼文は、[プロンプトをまとめるチェックリスト](/sns-affiliate-loop/2026/12/15/iteration-178-ai-prompt-library/)のように手元のメモに残しておくと、履歴を消しても再利用できます。
 
 ## 整理で避けたい失敗
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "契約書の押印前に確認すること — 内容・印紙・保管先を順に見る"
 description: "契約書への押印前に、文書の内容と当事者、印紙税の課税文書かどうか、日付と署名欄、控えの保管先を順に確認する手順を整理します。"
@@ -65,7 +66,7 @@ affiliate_advertiser: "楽天市場"
 
 請求書まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)、発行手順はインボイス発行チェックリストも参考にしてください。
 
-あわせて読みたい: [発送伝票に書く前の確認 — 宛先・差出人・内容品を順に見る](/sns-affiliate-loop/2026/12/15/shipping-label-check/)、[仕事の締切忘れを防ぐ確認 — 一覧化と前倒しの順に見る](/sns-affiliate-loop/2026/12/15/deadline-miss-prevention/)
+あわせて読みたい: 発送伝票に書く前の確認 — 宛先・差出人・内容品を順に見る、仕事の締切忘れを防ぐ確認 — 一覧化と前倒しの順に見る
 
 ## 参考資料
 

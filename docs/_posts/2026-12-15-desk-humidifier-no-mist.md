@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "卓上加湿器から霧が出ないときの確認 — 電源・水まわり・フィルターの順に見る"
 description: "卓上加湿器から霧が出ないときに、電源と運転モード、水量とタンクの設置、フィルターや吹出口の汚れ、置き場所の順に切り分ける手順を整理します。"
@@ -67,9 +68,9 @@ affiliate_advertiser: "Amazon"
 - フィルターや吹出口の汚れは、機種ごとの手入れ手順に従って清掃する
 - 直らないときは無理に分解せず、型番を控えてメーカーに相談する
 
-あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)も参考にしてください。
+あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、デスク上の配置の見直しも参考にしてください。
 
-あわせて読みたい: [加湿器の水タンクのぬめり対策の確認 — 水の交換と説明書どおりの手入れから見る](/sns-affiliate-loop/2026/12/15/humidifier-tank-slime-check/)
+あわせて読みたい: 加湿器の水タンクのぬめり対策の確認 — 水の交換と説明書どおりの手入れから見る
 
 ## 参考資料
 

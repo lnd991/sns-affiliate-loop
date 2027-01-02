@@ -68,7 +68,7 @@ affiliate_advertiser: "Comu"
 
 밤에 느려질 때의 가려내기는 [밤에 Wi-Fi가 느릴 때의 확인](/sns-affiliate-loop/ko/2026/12/15/wifi-slow-at-night/) 글, 대역이 안 보이면 [5GHz가 안 보일 때의 확인](/sns-affiliate-loop/ko/2026/12/15/wifi-5ghz-invisible/) 글, 회선 고르기의 기본은 [집 인터넷 회선](/sns-affiliate-loop/ko/2026/12/09/iteration-068-home-internet-line/) 글도 참고하세요.
 
-함께 읽을 거리: [회선 계약의 갱신 시기를 확인할 때 — 계약 서면과 마이페이지부터 보는 글](/sns-affiliate-loop/ko/2026/12/15/internet-contract-renewal-check/), [스마트폰의 Wi-Fi 자동 연결을 끌 때의 확인 — 저장된 네트워크와 설정에서 보는 글](/sns-affiliate-loop/2026/12/15/smartphone-wifi-auto-connect-off/)
+함께 읽을 거리: [회선 계약의 갱신 시기를 확인할 때 — 계약 서면과 마이페이지부터 보는 글](/sns-affiliate-loop/ko/2026/12/15/internet-contract-renewal-check/), 스마트폰의 Wi-Fi 자동 연결을 끌 때의 확인 — 저장된 네트워크와 설정에서 보는 글
 
 ## 출처
 

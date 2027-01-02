@@ -75,7 +75,7 @@ published: false
 - 引用の範囲
 - 出典と日付
 - 数字の元の資料
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 9. 記録する
 

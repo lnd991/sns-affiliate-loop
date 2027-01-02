@@ -81,7 +81,7 @@ published: false
 - 試したこと
 - 誰に話したか
 - 守秘の約束
-- ファイルは[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)も考え、[AIでメモを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-notes-organization-checklist/)の方法でまとめる
+- ファイルは暗号化も考え、[AIでメモを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-notes-organization-checklist/)の方法でまとめる
 
 ## 9. 専門家に相談する
 

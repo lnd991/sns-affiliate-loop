@@ -62,7 +62,7 @@ published: false
 - 生活費
 - いつ黒字になるか
 - 資金が足りなくなるときは
-- 家計の整理は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 家計の整理はAIで家計・経費を整理するチェックリストも参考にする
 
 ## 7. スケジュールを作る
 
@@ -88,7 +88,7 @@ published: false
 - 月ごとの合計
 - 表計算で別に計算する
 - 単位（円・千円・万円）をそろえる
-- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 10. 説明と提出前の確認
 

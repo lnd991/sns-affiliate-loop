@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "経費の領収書が見つからないときの確認 — 代替記録の探し方を順に試す"
 description: "経費の領収書が見つからないときに、財布やメール、カード明細、支払先への再発行依頼の順に探し、代替記録をそろえる手順を整理します。"
@@ -52,7 +53,7 @@ affiliate: false
 - カード明細や通帳で支払いを裏付け、内容メモと一式にする
 - 支払先へ再発行できるか確認し、探した経緯をメモに残す
 
-領収書の書式は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、紙の保管は[領収書の保管方法](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/)、経費の考え方は[在宅ワークの経費](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
+領収書の書式は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、紙の保管は領収書の保管方法、経費の考え方は在宅ワークの経費も参考にしてください。
 
 ## 参考資料
 

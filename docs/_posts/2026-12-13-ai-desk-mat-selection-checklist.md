@@ -81,7 +81,7 @@ published: false
 - 椅子の重さ
 - マットがずれないか
 - 冬の寒さ
-- 詳しくは[AIで在宅ワーク用の椅子を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-chair-selection-checklist/)
+- 詳しくはAIで在宅ワーク用の椅子を選ぶチェックリスト
 
 ## 8. 配線と一緒に考える
 

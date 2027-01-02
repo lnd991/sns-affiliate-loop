@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIで請求書の下書きを作るときの確認チェックリスト"
 description: "AIに請求書の下書きを作らせるときに、渡してよい情報、AIに任せる範囲、金額の検算、税と登録番号の確認先、宛先と振込先、送付前の確認、入金記録、保存を整理します。"
@@ -82,14 +83,14 @@ affiliate_advertiser: "楽天市場"
 - 入金の記録
 - 契約書や納品物
 - 保存期間を確認する
-- ファイルは[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)して管理する
+- ファイルは暗号化して管理する
 
 ## 10. テンプレートを見直す
 
 - 項目の更新
 - 年度ごとの集計
 - 確定申告のスケジュール（[フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)）
-- 経費の整理は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 経費の整理はAIで家計・経費を整理するチェックリスト
 
 ## まとめ
 
@@ -99,7 +100,7 @@ affiliate_advertiser: "楽天市場"
 - 登録番号・電子保存・税の判断は公式情報と専門家に確認する
 - 送付・入金・保存の記録を残す
 
-あわせて読みたい: [AIでメール返信の下書きを作るときの確認 — 要件と宛先を自分で締める](/sns-affiliate-loop/2026/12/15/ai-email-reply-draft-check/)、[AIに表を作らせるときの確認 — 元データと合計を検算する](/sns-affiliate-loop/2026/12/15/ai-data-table-check/)、[AIでプレゼン資料の構成を作るときの確認 — 目的と根拠を自分で並べる](/sns-affiliate-loop/2026/12/15/ai-presentation-outline-check/)
+あわせて読みたい: AIでメール返信の下書きを作るときの確認 — 要件と宛先を自分で締める、AIに表を作らせるときの確認 — 元データと合計を検算する、AIでプレゼン資料の構成を作るときの確認 — 目的と根拠を自分で並べる
 
 ## 参考資料
 

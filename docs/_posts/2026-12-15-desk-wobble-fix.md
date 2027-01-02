@@ -64,7 +64,7 @@ published: false
 - 天板下の金具と横桟の緩みを点検する
 - 締め直しても直らない場合は、交換部品やメーカー相談を検討する
 
-机と椅子の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢との関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+机と椅子の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、姿勢との関係は在宅ワークの姿勢も参考にしてください。
 
 ## 参考資料
 

@@ -33,7 +33,7 @@ published: false
 - 家賃や光熱費の按分
 - 領収書の有無
 - インボイスがあるか
-- 詳しくは[AIで経費の仕訳と精算を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)
+- 詳しくはAIで経費の仕訳と精算を整理するチェックリスト
 
 ## 3. 免税事業者か課税事業者かを確認する
 
@@ -53,7 +53,7 @@ published: false
 - 事務の負担
 - 免税事業者のままとの違い
 - 登録の時期
-- 詳しくは[AIで請求書の下書きを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/13/ai-invoice-creation-checklist/)
+- 詳しくはAIで請求書の下書きを作るときの確認チェックリスト
 
 ## 5. 簡易課税を比べる
 

@@ -68,7 +68,7 @@ affiliate_advertiser: "Amazon"
 
 의자와 자세의 관계는 [재택근무의 자세](/sns-affiliate-loop/ko/2026/12/09/iteration-106-home-office-posture/) 글, 방 전체의 환경은 [재택근무의 환경 만들기](/sns-affiliate-loop/ko/2026/12/09/iteration-122-home-office-environment/) 글도 참고하세요.
 
-아울러 읽고 싶은 글: [책상 가습기에서 안개가 나오지 않을 때의 확인 — 전원·물 주변·필터의 순으로 본다](/sns-affiliate-loop/ko/2026/12/15/desk-humidifier-no-mist/), [서랍 안의 물건에 라벨을 붙일 때의 확인 — 내용물의 분류와 붙이는 위치부터 본다](/sns-affiliate-loop/ko/2026/12/15/desk-drawer-labeling/), [관엽식물을 갈아심을 때의 확인 — 뿌리 뭉침·시기·화분과 흙부터 본다](/sns-affiliate-loop/2026/12/15/plant-repotting-check/)
+아울러 읽고 싶은 글: [책상 가습기에서 안개가 나오지 않을 때의 확인 — 전원·물 주변·필터의 순으로 본다](/sns-affiliate-loop/ko/2026/12/15/desk-humidifier-no-mist/), [서랍 안의 물건에 라벨을 붙일 때의 확인 — 내용물의 분류와 붙이는 위치부터 본다](/sns-affiliate-loop/ko/2026/12/15/desk-drawer-labeling/), 관엽식물을 갈아심을 때의 확인 — 뿌리 뭉침·시기·화분과 흙부터 본다
 
 ## 출처
 

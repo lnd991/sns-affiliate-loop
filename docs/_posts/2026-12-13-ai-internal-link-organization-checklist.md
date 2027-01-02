@@ -83,7 +83,7 @@ published: false
 - リンクの重複
 - リンク先の内容
 - スマートフォンでの見やすさ
-- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 - 記事の書き方全般は[AIでブログ記事を書くチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)
 
 ## 10. 定期的に見直す

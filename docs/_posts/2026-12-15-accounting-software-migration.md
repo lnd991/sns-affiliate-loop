@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "会計ソフトを乗り換える前に確認すること"
 description: "会計ソフトを乗り換える前に、切り替え時期、書き出せるデータ、e-Taxと電子帳簿保存の対応、移行後の試算表の突き合わせ、旧ソフトの保管を確認する手順を整理します。"
@@ -69,7 +70,7 @@ e-Tax は、会計ソフトから申告書を作成・送信する使い方が�
 - 1か月の並行運用で試算表を突き合わせる
 - 解約前に最終出力を残し、保存期間を意識して保管する
 
-関連記事: 確定申告の準備チェックリスト、[領収書のデジタル化](/sns-affiliate-loop/2026/12/15/receipt-digitization/)、[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
+関連記事: 確定申告の準備チェックリスト、領収書のデジタル化、[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
 ## 参考資料
 

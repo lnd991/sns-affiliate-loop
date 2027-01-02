@@ -64,7 +64,7 @@ published: false
 - 返金・解約・自動更新の条件を申込み前に公式で確認する
 - 必要機材と週の学習時間を確保してから申し込む
 
-学習の始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+学習の始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

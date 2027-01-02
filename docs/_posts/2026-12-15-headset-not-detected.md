@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ヘッドセットが認識されないときの確認順"
 description: "ヘッドセットが認識されないときに、接続方式の整理、ポートとケーブル、Windowsのデバイス認識、Bluetoothとアプリのマイク権限の順で切り分ける手順をまとめます。"
@@ -66,7 +67,7 @@ Bluetoothのヘッドセットは、電源が入り、充電され、PCの近く
 - Bluetoothは再ペアリング、アプリのマイク権限と入力先を確認する
 - どのPCでも認識しない場合は機器側を疑い、メーカーに問い合わせる
 
-ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、USB接続の切り分けは[USB機器が認識しないとき](/sns-affiliate-loop/2026/12/15/usb-device-not-recognized/)、会議前の音声確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、USB接続の切り分けはUSB機器が認識しないとき、会議前の音声確認はWeb会議の音声チェックも参考にしてください。
 
 ## 参考資料
 

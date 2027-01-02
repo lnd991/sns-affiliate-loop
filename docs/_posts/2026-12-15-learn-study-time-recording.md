@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "学習時間の記録方法の確認 — 続けるための最小記録"
 description: "学習時間を正確に記録しようとして続かなくならないよう、開始と終了の記録方法、科目別の付け方、週次で見直す手順を整理します。"
@@ -59,7 +60,7 @@ affiliate_advertiser: "Amazon"
 - 集計と見直しは週に1回、翌週の予定調整に使う
 - 続かなければ記録を減らし、正確さより継続を優先する
 
-学習の始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+学習の始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

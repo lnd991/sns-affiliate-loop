@@ -85,7 +85,7 @@ AIは、やりたい集計を伝えると関数や数式の候補を出してく
 - 数式の目的をコメントやメモに残す
 - 元データと結果を分けて保存する
 - 変更履歴を残す
-- 表計算の基本は[表計算の基本チェックリスト](/sns-affiliate-loop/2026/12/12/spreadsheet-basics-checklist/)も参考にする
+- 表計算の基本は表計算の基本チェックリストも参考にする
 
 （[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)）
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ケーブルに引っ掛けて落とさない配線の工夫 — 余裕と固定の順に整える"
 description: "ケーブルに引っ掛けて機器を落とさないために、配線の余裕、固定の仕方、足元の通り道、充電ケーブルの置き場所を順に整える方法を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 足元、特に椅子のキャスターの通り道にケーブルを置かない
 - 充電中の機器は机の奥に置き、縁から垂らさない
 
-デスク周りの環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、回線まわりの配線は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+デスク周りの環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、回線まわりの配線は在宅ワークのホームオフィスネットワークも参考にしてください。
 
 ## 参考資料
 

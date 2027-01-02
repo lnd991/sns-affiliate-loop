@@ -62,7 +62,7 @@ published: false
 - 発生日時と復旧時刻
 - 影響した件数や範囲
 - サービス名・バージョン
-- AIが書いた数字は必ず元の記録で確認する（[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)）
+- AIが書いた数字は必ず元の記録で確認する（[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)）
 
 ## 7. 法的・契約的な確認
 

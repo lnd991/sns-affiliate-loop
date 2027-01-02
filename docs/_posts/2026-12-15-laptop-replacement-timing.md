@@ -67,7 +67,7 @@ Macの場合も同じ考え方です。Appleは、販売終了から5年超7年�
 - 画面サイズ・重さ・バッテリーの持ちなど、持ち運びの条件
 - 古い端末の売却・回収の区分とデータ消去の手順
 
-ノートPCとデスクトップの選び分けは[在宅ワークのノートPCとデスクトップPC](/sns-affiliate-loop/2026/12/09/iteration-078-home-office-pc-choice/)、旧端末を手放すときの手順は[ノートPCを手放す前のデータ整理](/sns-affiliate-loop/2026/12/15/laptop-before-disposal/)も参考にしてください。
+ノートPCとデスクトップの選び分けは[在宅ワークのノートPCとデスクトップPC](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、旧端末を手放すときの手順は[ノートPCを手放す前のデータ整理](/sns-affiliate-loop/2026/12/15/laptop-before-disposal/)も参考にしてください。
 
 ## まとめ
 

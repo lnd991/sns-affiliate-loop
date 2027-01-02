@@ -63,7 +63,7 @@ affiliate_advertiser: "Amazon"
 - 생활비
 - 언제 흑자가 되는가
 - 자금이 부족해질 때는
-- 가계 정리는 [AI로 가계·경비를 정리하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)도 참고한다
+- 가계 정리는 AI로 가계·경비를 정리하는 체크리스트도 참고한다
 
 ## 7. 일정을 만든다
 
@@ -89,7 +89,7 @@ affiliate_advertiser: "Amazon"
 - 월별 합계
 - 스프레드시트로 별도 계산한다
 - 단위(엔·천 엔·만 엔)를 맞춘다
-- 사실 확인은 [AI 출력을 사실 확인하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 사실 확인은 [AI 출력을 사실 확인하는 체크리스트](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 10. 설명과 제출 전 확인
 

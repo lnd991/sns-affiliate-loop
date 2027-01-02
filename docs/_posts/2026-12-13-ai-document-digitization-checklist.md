@@ -58,14 +58,14 @@ published: false
 - 年月、取引先、書類の種類で整理する
 - タグやメタデータを付ける
 - 重複したファイルを除く
-- 集計する場合は[表計算の基本](/sns-affiliate-loop/2026/12/12/spreadsheet-basics-checklist/)も参考にする
+- 集計する場合は表計算の基本も参考にする
 
 ## 7. 権限と共有
 
 - アクセスできる人を限定する
 - 共有リンクの期限
 - 外部に送る場合の確認
-- ファイルは[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)して保存する
+- ファイルは暗号化して保存する
 
 ## 8. バックアップ
 
@@ -78,7 +78,7 @@ published: false
 
 - 原本の保管期間を決める
 - 法令上の保存義務を確認する
-- 廃棄する場合は[安全なデータ廃棄](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/)に従う
+- 廃棄する場合は[安全なデータ廃棄](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)に従う
 - シュレッダーや溶解など、用途に合った方法を選ぶ
 
 ## 10. 作業の記録

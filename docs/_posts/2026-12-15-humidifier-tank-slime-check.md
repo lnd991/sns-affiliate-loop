@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "加湿器の水タンクのぬめり対策の確認 — 水の交換と説明書どおりの手入れから見る"
 description: "加湿器の水タンクのぬめりを確かめるときに、電源を抜いて水を捨てること、タンクと給水部とフィルターを見ること、説明書どおりの洗い方と乾かし方、湿度と置き場所を順に確認する手順を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "楽天市場"
 - 洗浄剤やフィルターの交換は、品番ごとの説明書どおりに行う
 - 洗った部品は乾かしてから戻し、湿度と置き場所も見直す
 
-霧の出方が弱いときは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)、冬の湿度と結露は[観葉植物の冬の対策](/sns-affiliate-loop/2026/12/15/plant-winter/)も参考にしてください。
+霧の出方が弱いときは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、冬の湿度と結露は[観葉植物の冬の対策](/sns-affiliate-loop/2026/12/15/plant-winter/)も参考にしてください。
 
 ## 参考資料
 

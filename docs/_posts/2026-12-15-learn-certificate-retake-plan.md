@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "資格試験の再受験準備の確認 — 成績と要項から見直す"
 description: "資格試験の再受験に向けて、公式要項の再確認、成績結果からの弱点特定、出題範囲の更新確認、学習計画の立て直しを確認する手順を整理します。"
@@ -45,7 +46,7 @@ affiliate_advertiser: "楽天市場"
 
 ## 学習計画を立て直す
 
-試験日から逆算し、弱点分野の学習と、模試の実施日をカレンダーに入れます。学習時間を記録し、週に一度、進み具合を見直します。計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)の考え方も参考になります。直前期に新しい教材へ手を出すより、弱点の復習に集中します。
+試験日から逆算し、弱点分野の学習と、模試の実施日をカレンダーに入れます。学習時間を記録し、週に一度、進み具合を見直します。計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)の考え方も参考になります。直前期に新しい教材へ手を出すより、弱点の復習に集中します。
 
 ## 状況別に直す場所を変える
 
@@ -63,7 +64,7 @@ affiliate_advertiser: "楽天市場"
 - 出題範囲と教材の版が最新かを確認する
 - 試験日から逆算して、模試を含む計画を立てる
 
-学習計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
+学習計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

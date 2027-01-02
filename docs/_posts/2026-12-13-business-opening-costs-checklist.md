@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "開業時の初期費用を整理するチェックリスト"
 description: "個人事業を始めるときに、届出、銀行口座、PC・ソフト、名刺・HP、会計、保険、予備費の順で、開業までにかかる費用と後回しにできる費用を分けます。"
@@ -58,7 +59,7 @@ affiliate_advertiser: "GVA 会社設立"
 - 予備費を用意せず、入金前に資金が尽きる。
 - 補助金ありきで、自己負担を計算しない。
 
-関連する記事として、[副業の経費を分けて記録するチェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[IMEの単語登録で定型文をすぐ入力する — 読み方・整理・バックアップの手順](/sns-affiliate-loop/2026/12/12/ime-dictionary-snippets/)も合わせて確認できます。
+関連する記事として、[副業の経費を分けて記録するチェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、IMEの単語登録で定型文をすぐ入力する — 読み方・整理・バックアップの手順も合わせて確認できます。
 
 ## まとめ
 

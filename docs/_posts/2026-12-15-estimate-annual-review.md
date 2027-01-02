@@ -56,7 +56,7 @@ affiliate: false
 - 記載事項と登録番号、有効期限、支払条件を契約と突き合わせる
 - 版を分けて保存し、受注・失注を翌年に引き継ぐ
 
-あわせて読みたい: [請求書を年1回見直す](/sns-affiliate-loop/2026/12/15/invoice-annual-review/)、[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、見積書の作り方チェックリスト
+あわせて読みたい: [請求書を年1回見直す](/sns-affiliate-loop/2026/12/15/invoice-annual-review/)、見積書の書類チェック、見積書の作り方チェックリスト
 
 ## 参考資料
 

@@ -51,7 +51,7 @@ AIは文章の誤りや分かりにくい部分を指摘できます。ただし
 - 固有名詞
 - 引用
 - 元の資料と照合する
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 6. 構成を確認する
 

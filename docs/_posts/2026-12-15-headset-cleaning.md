@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ヘッドセットの清掃で壊さないコツ — アルコールの可否はメーカーで確認"
 description: "ヘッドセットを掃除するときに、電源の切り方、イヤーパッドやメッシュの拭き方、アルコールの可否、乾かし方を、Logicool・Apple・Sonyの公式案内から整理します。"
@@ -76,7 +77,7 @@ Appleは、AirPodsが水分に触れたら、充電ケースに入れるなど�
 - アルコールの可否はメーカーで違うため、説明書を優先する
 - 開口部に液体を入れず、完全に乾かしてから使う
 
-手元の道具をまとめて手入れするなら、[キーボードの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/keyboard-cleaning/)や[リストレストの掃除と手入れ](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)も参考にしてください。ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)にまとめています。
+手元の道具をまとめて手入れするなら、[キーボードの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/keyboard-cleaning/)や[リストレストの掃除と手入れ](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)も参考にしてください。ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)にまとめています。
 
 ## 参考資料
 

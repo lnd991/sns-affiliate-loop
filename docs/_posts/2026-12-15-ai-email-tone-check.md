@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIで書いたメール文の口調を直すときの確認 — 相手・事実・約束の順に見る"
 description: "AIで書いたメール文を送る前に、相手との立場、口調と敬語、名前や日付などの事実、約束する内容の順に確認し、自分の言葉に直す手順を整理します。"
@@ -54,7 +55,7 @@ AIが書いたメール文は、ていねいに見えても、相手との立場
 - 名前・日付・数字・引用を、元の資料で照らす
 - 約束する内容を確認し、判断できないことは保留と書く
 
-推敲の見直しはAIライティング推敲チェックリスト、出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、署名の確認は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)も参考にしてください。
+推敲の見直しはAIライティング推敲チェックリスト、出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)、署名の確認は[メール署名の設定](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)も参考にしてください。
 
 ## 参考資料
 

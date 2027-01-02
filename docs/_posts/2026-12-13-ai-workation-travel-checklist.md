@@ -49,7 +49,7 @@ published: false
 - 仕事のデータを旅先に持ち出す範囲
 - 画面のぞき見対策
 - 端末の画面ロック
-- ファイルの[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
+- ファイルの暗号化
 - AIに顧客情報を入れない（[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)）
 
 （[OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)）

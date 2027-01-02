@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "卓上扇風機のほこりを取るときの確認 — 電源を抜いてから羽根とガードを見る"
 description: "卓上扇風機のほこりを取るときに、電源プラグを抜くこと、ガードと羽根の取り外し可否、モーター部やコードの点検、組み立て直しと運転確認の順で確認する手順を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "Amazon"
 - コードの傷みや異臭がある場合は運転に戻さず、点検や相談を優先する
 - 組み立て直したら固定とぐらつきを確認し、離れた場所で運転を見る
 
-デスクまわりの家電の手入れは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/desk-humidifier-no-mist/)、季節の室温対策は[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)も参考にしてください。
+デスクまわりの家電の手入れは[デスクの加湿器の確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、季節の室温対策は[観葉植物の夏の対策](/sns-affiliate-loop/2026/12/15/plant-summer/)も参考にしてください。
 
 ## 参考資料
 

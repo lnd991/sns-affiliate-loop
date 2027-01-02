@@ -63,7 +63,7 @@ affiliate_advertiser: "オフィスコム"
 - 前後の位置は前腕全体が支えられる範囲で選ぶ
 - 調整後は数日使って肩や腕の疲れの変化を見る
 
-姿勢全体の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、作業環境全体は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+姿勢全体の見直しは在宅ワークの姿勢、作業環境全体は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## あわせて読みたい
 

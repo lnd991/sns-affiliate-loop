@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "バッテリーが膨らんだとき — 使用を止めてメーカーに相談する安全な対処"
 description: "ノートPCやスマホのバッテリーが膨らんだときに、まず使用を止めて充電をやめ、押さえたり分解したりせず、メーカーのサポートに連絡する安全な対処を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "Amazon"
 - メーカーまたは購入店のサポートへ早めに連絡する
 - 処分や返送はメーカーや自治体の案内に従う
 
-PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
+PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
 ## 参考資料
 

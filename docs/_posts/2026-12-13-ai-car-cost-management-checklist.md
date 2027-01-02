@@ -98,7 +98,7 @@ published: false
 - ロードサービスの番号
 - 事故のときの順番
 - 写真を撮る
-- 保険の見直しは[AIで家計の保険を見直すチェックリスト](/sns-affiliate-loop/2026/12/13/ai-insurance-review-checklist/)も参考にする
+- 保険の見直しはAIで家計の保険を見直すチェックリストも参考にする
 
 ## 10. 年に一度見直す
 
@@ -106,10 +106,10 @@ published: false
 - 高くなった項目
 - 使っていない保険
 - 走行距離と燃費
-- 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 家計への影響はAIで家計・経費を整理するチェックリスト
 - 公式: [国土交通省](https://www.mlit.go.jp/)
 
-関連する記事として、[AIで名刺・連絡先を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-business-card-management-checklist/)、[AIでごみの分別と回収日を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-waste-sorting-schedule-checklist/)、[AIでプロンプトを管理・再利用するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-prompt-library-checklist/)も合わせて確認できます。
+関連する記事として、[AIで名刺・連絡先を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-business-card-management-checklist/)、[AIでごみの分別と回収日を管理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-waste-sorting-schedule-checklist/)、[AIでプロンプトを管理・再利用するチェックリスト](/sns-affiliate-loop/2026/12/15/iteration-178-ai-prompt-library/)も合わせて確認できます。
 
 ## まとめ
 

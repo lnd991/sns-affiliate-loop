@@ -53,7 +53,7 @@ AIを使って成果物を作るときは、作る技術よりも「納品でき
 - クライアントの情報をAIサービスに入れてよいか
 - 学習に使われない設定か
 - 作業後のデータの削除
-- 保存ファイルの[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
+- 保存ファイルの暗号化
 - 機密情報の扱いは[顧客データの扱い](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/)も参考にする
 
 （[OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)）
@@ -88,7 +88,7 @@ AIを使って成果物を作るときは、作る技術よりも「納品でき
 - 品質とデータの扱いを確認する
 - 記録を残し、修正に対応できるようにする
 
-あわせて読みたい: [AIが作った表の数値を検算する手順 — 合計・件数・単位の確かめ方](/sns-affiliate-loop/2026/12/15/iteration-184-ai-check-table-numbers/), [AIで長い資料を要約するときの確認 — 出典と数字を原文に戻して確かめる](/sns-affiliate-loop/2026/12/15/ai-document-summary-check/)、[AI生成画像の商用利用を確認するときの注意 — サービスごとに規約を見る](/sns-affiliate-loop/2026/12/15/ai-generated-image-commercial-check/)
+あわせて読みたい: AIが作った表の数値を検算する手順 — 合計・件数・単位の確かめ方, [AIで長い資料を要約するときの確認 — 出典と数字を原文に戻して確かめる](/sns-affiliate-loop/2026/12/15/iteration-178-ai-prompt-library/)、[AI生成画像の商用利用を確認するときの注意 — サービスごとに規約を見る](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)
 
 ## 参考資料
 

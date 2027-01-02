@@ -66,7 +66,7 @@ published: false
 - 施設や住まい
 - 手続きにかかる費用
 - 家族の負担
-- 詳しくは[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 詳しくはAIで家計・経費を整理するチェックリストも参考にする
 
 ## 7. 日々の記録をつける
 
@@ -99,7 +99,7 @@ published: false
 
 - 書類のフォルダを一つにする
 - 家族の誰が見てもわかる名前にする
-- 重要書類は[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)も考える
+- 重要書類は暗号化も考える
 - 3か月ごとに見直す
 - 変化があったら更新する
 - メモの整理は[AIでメモを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-notes-organization-checklist/)も参考にする

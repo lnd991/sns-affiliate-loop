@@ -34,7 +34,7 @@ AIは、スライドの構成案や文章、図の説明を短時間で作れま
 - AIが作った数字をそのまま使わない
 - 出典・時点・単位を確認する
 - グラフの元データと一致するか
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 4. 図や画像を作る
 

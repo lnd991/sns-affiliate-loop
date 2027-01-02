@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ヘッドホンの片耳だけ聞こえるとき — 挿し込みと左右バランスから確認する"
 description: "ヘッドホンの片耳だけ聞こえるときに、プラグの挿し込みと左右の装着、Windowsの左右バランス、Bluetoothの再接続、別の機器での確認の順で切り分ける手順を整理します。"
@@ -63,7 +64,7 @@ Bluetoothヘッドホンで片耳だけ聞こえる場合は、Microsoftも専�
 - Bluetoothは再ペアリングし、左右の接続状態を確認する
 - 別の機器でも再現する場合は断線や本体故障を考え、メーカーに問い合わせる
 
-ヘッドホン選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、会議音声の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+ヘッドホン選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、会議音声の確認はWeb会議の音声チェックも参考にしてください。
 
 ## 参考資料
 

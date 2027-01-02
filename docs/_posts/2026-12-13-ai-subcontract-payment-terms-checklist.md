@@ -83,7 +83,7 @@ published: false
 - 入金日
 - 未入金
 - 担当者の変更
-- ファイルは[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)して保管する
+- ファイルは暗号化して保管する
 
 ## 9. 相談先を知る
 
@@ -99,7 +99,7 @@ published: false
 - 振込先
 - 源泉徴収の扱い
 - 再発行を防ぐ番号管理
-- 詳しくは[AIで請求書の下書きを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/13/ai-invoice-creation-checklist/)
+- 詳しくはAIで請求書の下書きを作るときの確認チェックリスト
 
 ## まとめ
 

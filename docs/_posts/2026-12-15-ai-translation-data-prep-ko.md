@@ -75,7 +75,7 @@ AI 번역은, 한 문장이 길고, 주어가 생략되고, 지시어가 많을�
 - 용어집과 표기 규칙을 먼저 만들고, 끼워 넣기 기호는 임시 토큰으로 지킨다
 - 보내기 전에 개인정보를 확인하고, 번역 후에는 원문과 나란히 확인한다
 
-AI에 넘기기 전의 일반적인 데이터 정리는 [AI 채팅에 넘기는 데이터 정리](/sns-affiliate-loop/2026/12/15/ai-chat-data-prep/) 글을, 번역문의 확인은 [AI 번역문의 확인 절차](/sns-affiliate-loop/ko/2026/12/15/ai-translation-review-check/)를 참고하세요.
+AI에 넘기기 전의 일반적인 데이터 정리는 AI 채팅에 넘기는 데이터 정리 글을, 번역문의 확인은 [AI 번역문의 확인 절차](/sns-affiliate-loop/ko/2026/12/15/ai-translation-review-check/)를 참고하세요.
 
 ## 출처
 

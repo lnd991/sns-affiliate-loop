@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "契約更新の前に確認すること — 条件と連絡方法のチェック"
 description: "契約が自動更新されるか、金額や作業範囲が変わるか、更新しない場合の連絡方法を、更新前に確認する手順を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "Amazon"
 
 関連する記事として、請求書の発行前チェック、[在宅ワークの請求実務を確認](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
-あわせて読みたい: [契約書の押印前に確認すること — 内容・印紙・保管先を順に見る](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、[入金督促の電話をする前に確認すること — 請求書と入金状況から順に見る](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)
+あわせて読みたい: 契約書の押印前に確認すること — 内容・印紙・保管先を順に見る、入金督促の電話をする前に確認すること — 請求書と入金状況から順に見る
 
 ## 参考資料
 

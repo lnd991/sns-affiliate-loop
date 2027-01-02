@@ -83,7 +83,7 @@ OS상에서는 연결이 계속되는데 회의 중에만 떨어지는 경우는
 - 저전력, 드라이버, 간섭, 앱 설정의 순서로 확인한다
 - 다른 헤드셋·다른 PC·허브의 유무로 가린다
 
-함께 읽을거리: [마이크의 연결이 끊길 때의 가리기](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/), [마우스의 연결이 끊길 때의 가리기 — 끊기는 방식과 연결 방식에서 원인을 좁힌다](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/), [키보드의 연결이 끊길 때의 가리기 — 유선·무선·저전력의 순서로 확인한다](/sns-affiliate-loop/2026/12/15/keyboard-connection-drops/)
+함께 읽을거리: [마이크의 연결이 끊길 때의 가리기](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/), [마우스의 연결이 끊길 때의 가리기 — 끊기는 방식과 연결 방식에서 원인을 좁힌다](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/), 키보드의 연결이 끊길 때의 가리기 — 유선·무선·저전력의 순서로 확인한다
 
 ## 출처
 

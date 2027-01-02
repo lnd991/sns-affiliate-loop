@@ -119,7 +119,7 @@ published: false
 - 参加者の感想
 - 公式: [IPA 情報セキュリティ安心相談窓口](https://www.ipa.go.jp/security/anshin/index.html)
 
-関連する記事として、[AIでオンライン講座を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-online-course-selection-checklist/)、[AIで文字起こしツールを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-transcription-tool-selection-checklist/)、[ai-work-smartphone-selection-checklist](/sns-affiliate-loop/2026/12/13/ai-work-smartphone-selection-checklist/)も合わせて確認できます。
+関連する記事として、[AIでオンライン講座を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-online-course-selection-checklist/)、[AIで文字起こしツールを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-transcription-tool-selection-checklist/)、[ai-work-smartphone-selection-checklist](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)も合わせて確認できます。
 
 ## まとめ
 

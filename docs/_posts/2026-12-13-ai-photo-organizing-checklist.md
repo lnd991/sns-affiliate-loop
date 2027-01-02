@@ -71,7 +71,7 @@ published: false
 - 暗号化
 - アクセス権
 - 保存容量と料金
-- 詳細は[ファイルの暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
+- 詳細はファイルの暗号化
 
 ## 9. 定期的に整理する
 
@@ -82,7 +82,7 @@ published: false
 ## 10. 削除と廃棄
 
 - 不要な画像を削除する
-- 端末の廃棄・譲渡の前にデータを消す（[安全なデータ廃棄](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/)）
+- 端末の廃棄・譲渡の前にデータを消す（[安全なデータ廃棄](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)）
 - クラウドのゴミ箱も空にする
 
 （[OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)）

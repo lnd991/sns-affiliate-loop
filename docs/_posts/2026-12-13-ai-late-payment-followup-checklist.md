@@ -89,7 +89,7 @@ published: false
 - 前払いの有無
 - 途中払い
 - 発注書の有無
-- 詳しくは[AIで請求書の下書きを作るときの確認チェックリスト](/sns-affiliate-loop/2026/12/13/ai-invoice-creation-checklist/)と[AIで下請けの支払い条件を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-subcontract-payment-terms-checklist/)も参考にする
+- 詳しくはAIで請求書の下書きを作るときの確認チェックリストと[AIで下請けの支払い条件を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-subcontract-payment-terms-checklist/)も参考にする
 
 ## 9. 法的な相談先を確認する
 

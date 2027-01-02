@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "単語ノートを付け直すときの確認 — 意味・例文・出典の順にそろえる"
 description: "単語ノートを付け直すときに、単語のスペルと品詞、意味に合う例文、辞書や教科書での確認、覚えた印と復習日の付け方を整理します。"
@@ -61,7 +62,7 @@ affiliate_advertiser: "楽天市場"
 - 訳は辞書や教科書の文脈で確認し、出典を小さく残す
 - 思い出せた日と迷った日を記録し、次に見る単語を絞る
 
-学習時間の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、間違えた内容の残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)も参考にしてください。
+学習時間の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、間違えた内容の残し方は間違いノートの付け方も参考にしてください。
 
 ## 参考資料
 

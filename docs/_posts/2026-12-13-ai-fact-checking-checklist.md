@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIの出力を事実確認するチェックリスト"
 description: "AIが出した情報を仕事で使う前に、確認が必要な箇所、一次情報への当たり方、数字・引用・日付の確認、専門家への相談、記録の残し方を整理します。"
@@ -94,7 +95,7 @@ AIは、もっともらしい文章で誤った情報を出すことがありま
 - 専門的な判断は専門家に確認する
 - 確認の記録を残す
 
-あわせて読みたい: [AIの回答の出典確認を習慣にする方法 — 一次情報に戻る手順](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)
+あわせて読みたい: [AIの回答の出典確認を習慣にする方法 — 一次情報に戻る手順](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)
 
 ## 参考資料
 

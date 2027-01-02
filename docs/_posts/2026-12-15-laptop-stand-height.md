@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ノートPCスタンドの高さ調整の確認 — 画面・キーボード・外付け機器の順に合わせる"
 description: "ノートPCスタンドを使い始めたときに首や肩がこる場合に、画面の高さ、キーボードの位置、外付けキーボードやマウスの使い方の順で調整を確認する手順を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "楽天市場"
 - ケーブルが排気口をふさがないか、引っ張られないか見る
 - 調整後は座り直して数日使い、首や肩の変化を見る
 
-姿勢全体の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、作業環境は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+姿勢全体の見直しは在宅ワークの姿勢、作業環境は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 参考資料
 

@@ -93,7 +93,7 @@ AIは、商品説明文の下書きを短時間で作れます。ただし、事
 - 誤字・文字化け
 - 別の言語に翻訳した場合の表現
 - 公開後に定期的に見直す
-- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)も参考にする
+- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)も参考にする
 
 関連する記事として、[AIで法令の条文を調べるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-legal-research-checklist/)、[AIで推薦状・紹介文を依頼するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-recommendation-letter-request-checklist/)も合わせて確認できます。
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIを副業に使うチェックリスト"
 description: "副業やフリーランスの仕事にAIを取り入れるときに、効率化する作業、クライアントへの開示、契約と権利、データ管理、経費、請求、時間管理、リスクを整理します。"
@@ -50,14 +51,14 @@ AIは、受注から納品、経理まで副業の作業を短縮できます。
 - 無料枠と有料プランの違い
 - 使っていないツールの解約
 - 領収書の保存
-- [サブスクリプションの棚卸し](/sns-affiliate-loop/2026/12/12/subscription-audit/)で定期的に見直す
+- サブスクリプションの棚卸しで定期的に見直す
 
 ## 6. 請求と入金を整える
 
 - 作業時間と成果物の記録
 - 見積書・請求書の作成
 - 源泉徴収の有無（[源泉徴収の確認](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)）
-- 事業用口座の管理（[事業用銀行口座](/sns-affiliate-loop/2026/12/12/freelance-business-bank-account/)）
+- 事業用口座の管理（[事業用銀行口座](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)）
 - 確定申告の予定（[フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)）
 
 ## 7. 時間を管理する
@@ -76,7 +77,7 @@ AIは、受注から納品、経理まで副業の作業を短縮できます。
 
 ## 9. 健康保険・年金などの書類を整える
 
-- 国民健康保険の手続き（[フリーランスの国民健康保険](/sns-affiliate-loop/2026/12/12/freelance-national-health-insurance/)）
+- 国民健康保険の手続き（[フリーランスの国民健康保険](/sns-affiliate-loop/2026/12/12/freelance-national-pension-checklist/)）
 - 確定申告の書類
 - AIツールの経費の領収書
 

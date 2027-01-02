@@ -94,7 +94,7 @@ published: false
 - 保管場所
 - 売れない商品
 - 資金の余裕
-- バックアップ（[在宅勤務のバックアップ](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)）
+- バックアップ（[在宅勤務のバックアップ](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)）
 - 料金表は[AIでフリーランスの料金表・メニューを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-pricing-menu-checklist/)も参考にする
 
 ## まとめ

@@ -71,7 +71,7 @@ OSHA의 키보드 자료는, 의자 높이와 작업면 높이를 조정해 팔�
 
 작업 환경의 점검 항목 전체는 [재택근무 데스크 환경 체크리스트](/sns-affiliate-loop/ko/2026/12/09/iteration-067-home-desk-checklist/)에 정리했습니다. 통증이 계속되면 스스로 판단하지 말고 의료기관에 상담하세요.
 
-함께 읽을 거리: [키보드 트레이의 청소와 손질 — 먼지·레일·높이를 순서대로 확인하는 글](/sns-affiliate-loop/2026/12/15/keyboard-tray-cleaning/), [키보드 트레이를 오래 쓰는 법 — 고정·가동부·청소 순으로 점검하는 글](/sns-affiliate-loop/ko/2026/12/15/keyboard-tray-long-life/)
+함께 읽을 거리: 키보드 트레이의 청소와 손질 — 먼지·레일·높이를 순서대로 확인하는 글, [키보드 트레이를 오래 쓰는 법 — 고정·가동부·청소 순으로 점검하는 글](/sns-affiliate-loop/ko/2026/12/15/keyboard-tray-long-life/)
 
 ## 출처
 

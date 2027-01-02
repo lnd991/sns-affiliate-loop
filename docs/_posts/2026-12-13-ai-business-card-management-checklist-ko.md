@@ -90,7 +90,7 @@ affiliate_advertiser: "Amazon"
 - 보존 기간이 지난 명함
 - 종이 명함의 처분
 - 데이터 삭제
-- 자세한 내용은 [안전한 데이터 폐기](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/)
+- 자세한 내용은 [안전한 데이터 폐기](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)
 
 ## 정리
 

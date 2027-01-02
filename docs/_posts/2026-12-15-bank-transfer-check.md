@@ -55,7 +55,7 @@ published: false
 - 金額と受取人名義を書類と合わせ、相違があれば依頼前に確認する
 - 確定前に四点を読み上げて再確認し、控えを書類と保管する
 
-請求書の確認は[請求書の発行チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、入金の催促は[入金督促の電話](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)、契約まわりの確認は[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
+請求書の確認は[請求書の発行チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、入金の催促は入金督促の電話、契約まわりの確認は契約書と押印の確認も参考にしてください。
 
 ## 参考資料
 

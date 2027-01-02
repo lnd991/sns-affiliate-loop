@@ -52,7 +52,7 @@ AIは、動画の構成案や話し言葉の下書きを短時間で作れます
 - 日付
 - 引用
 - サービスや商品の仕様
-- 元の資料と照合する（[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)）
+- 元の資料と照合する（[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)）
 
 ## 6. 声に出して読む
 

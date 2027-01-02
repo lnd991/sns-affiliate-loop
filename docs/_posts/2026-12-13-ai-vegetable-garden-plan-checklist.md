@@ -65,7 +65,7 @@ published: false
 - じょうろ
 - 軍手
 - 支柱
-- 費用は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)で管理する
+- 費用はAIで家計・経費を整理するチェックリストで管理する
 
 ## 7. 病害虫に備える
 

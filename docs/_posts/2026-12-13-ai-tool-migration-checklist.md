@@ -43,7 +43,7 @@ published: false
 - 複数の保存先
 - 復元できるか
 - 移行前の状態を残す
-- 詳しくは[在宅勤務のバックアップ](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)
+- 詳しくは[在宅勤務のバックアップ](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)
 
 ## 5. 権限を確認する
 

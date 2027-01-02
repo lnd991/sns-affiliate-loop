@@ -89,7 +89,7 @@ published: false
 - 見られて困る物
 - 保存期間
 - 消すときのルール
-- 詳しくは[AIで家族のパスワード管理の方法を決めるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-family-password-management-checklist/)
+- 詳しくはAIで家族のパスワード管理の方法を決めるチェックリスト
 
 ## 9. AIに頼むこと
 

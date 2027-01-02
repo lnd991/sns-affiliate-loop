@@ -71,7 +71,7 @@ OS上では接続が続いているのに会議中だけ落ちる場合は、ア
 - 同じヘッドセットを別のPCで試す → 切れなければPC側
 - ハブ経由と直接つなぐ場合を比べる → 差があればハブ
 
-どのPCでも切れるならヘッドセット本体を疑い、メーカーに相談します。同じPCで他のBluetooth機器も切れるなら、アダプターやドライバー側です。認識されないときは[ヘッドセットが認識されないときの確認順](/sns-affiliate-loop/2026/12/15/headset-not-detected/)、音が遅れるときは[Bluetoothイヤホンで音が遅れるとき](/sns-affiliate-loop/2026/12/15/bluetooth-audio-delay/)、機器の選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
+どのPCでも切れるならヘッドセット本体を疑い、メーカーに相談します。同じPCで他のBluetooth機器も切れるなら、アダプターやドライバー側です。認識されないときはヘッドセットが認識されないときの確認順、音が遅れるときはBluetoothイヤホンで音が遅れるとき、機器の選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## まとめ
 
@@ -80,7 +80,7 @@ OS上では接続が続いているのに会議中だけ落ちる場合は、ア
 - 省電力、ドライバー、干渉、アプリ設定の順に確認する
 - 別ヘッドセット・別PC・ハブの有無で切り分ける
 
-あわせて読みたい: [マイクの接続が切れるときの切り分け](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)、[マウスの接続が切れるときの切り分け — 切れ方と接続方式から原因を絞る](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/)、[キーボードの接続が切れるときの切り分け — 有線・無線・省電力の順に確認する](/sns-affiliate-loop/2026/12/15/keyboard-connection-drops/)
+あわせて読みたい: [マイクの接続が切れるときの切り分け](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)、[マウスの接続が切れるときの切り分け — 切れ方と接続方式から原因を絞る](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/)、キーボードの接続が切れるときの切り分け — 有線・無線・省電力の順に確認する
 
 ## 参考資料
 

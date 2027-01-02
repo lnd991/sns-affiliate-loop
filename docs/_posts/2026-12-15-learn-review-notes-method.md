@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "学習の振り返りノートを続ける方法 — 短く書く・次の一歩を残す"
 description: "学習の振り返りノートを続けるために、短く書く型、つまずきの記録、次の一歩、週に一度の見返しを確認する手順を整理します。"
@@ -48,7 +49,7 @@ affiliate_advertiser: "楽天市場"
 | つまずきが繰り返される | 記録が抽象的 | 問題と手順を具体化する |
 | 見返す時間がない | 予定に入っていない | 週一の固定枠に入れる |
 
-見返しの日はカレンダーに先に入れておきます。学習計画との組み合わせは[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、学習の始め方は[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
+見返しの日はカレンダーに先に入れておきます。学習計画との組み合わせは[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学習の始め方は[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## まとめ
 

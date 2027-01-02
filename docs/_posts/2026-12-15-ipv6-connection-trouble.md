@@ -65,7 +65,7 @@ IPv6を無効に戻して安定するかも試せますが、戻す前に設定�
 - ルーターのIPv6設定とファームウェアを確認する
 - 契約回線がIPv6に対応しているか事業者に確認する
 
-アドレスの競合は[IPアドレスの競合](/sns-affiliate-loop/2026/12/15/ip-address-conflict/)、有線側の確認は[LANケーブルのリンク状態](/sns-affiliate-loop/2026/12/15/lan-cable-link-light/)、再接続の繰り返しは[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
+アドレスの競合はIPアドレスの競合、有線側の確認はLANケーブルのリンク状態、再接続の繰り返しは[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
 
 ## あわせて読みたい
 

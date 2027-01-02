@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "間違いノートを付けるときの確認"
 description: "間違いノートを作るときに、問題と自分の答え、間違えた理由、正しい考え方、次に確認する問題を1組で記録する手順を整理します。"
@@ -61,7 +62,7 @@ affiliate_advertiser: "Amazon"
 - 直し方は次の問題で使える行動を2〜3行で書く
 - 数日後に類題で確認し、繰り返したら直し方を細かくする
 
-学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)、分からないときの質問の仕方は[質問するときの確認](/sns-affiliate-loop/2026/12/15/learn-question-asking-method/)、再受験の計画は[資格試験の再挑戦の確認](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)も参考にしてください。
+学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、分からないときの質問の仕方は質問するときの確認、再受験の計画は資格試験の再挑戦の確認も参考にしてください。
 
 ## 参考資料
 

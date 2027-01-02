@@ -87,7 +87,7 @@ published: false
 - 相殺の根拠
 - 契約書と照らす
 - 不明な点は書面で質問する
-- 金額は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)で記録する
+- 金額はAIで家計・経費を整理するチェックリストで記録する
 
 ## 9. 鍵・ライフライン・郵便
 

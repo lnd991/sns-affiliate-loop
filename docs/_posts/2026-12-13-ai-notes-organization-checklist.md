@@ -26,7 +26,7 @@ published: false
 - アプリ・クラウド・ローカル
 - 仕事用と私用を分ける
 - 検索できる形式か
-- ファイルの[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
+- ファイルの暗号化
 
 ## 3. 機密情報を確認する
 

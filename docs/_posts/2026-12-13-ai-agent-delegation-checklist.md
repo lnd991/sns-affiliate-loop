@@ -73,7 +73,7 @@ AIエージェントは、調べる、下書きする、ファイルを操作す
 - 数字
 - ファイルの内容
 - 元のデータと比べる
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 9. 定期的に見直す
 
@@ -98,7 +98,7 @@ AIエージェントは、調べる、下書きする、ファイルを操作す
 - 停止と復旧の方法を決めておく
 - 出力を確認し、定期的に権限を見直す
 
-あわせて読みたい: [AIの回答が長すぎるときの頼み方](/sns-affiliate-loop/2026/12/15/iteration-177-ai-answer-too-long/)、[AIに任せる仕事と任せない仕事の分け方](/sns-affiliate-loop/2026/12/15/iteration-185-ai-good-bad-tasks/)、[AIに任せてはいけない仕事の判断 — 任せる範囲を決める基準](/sns-affiliate-loop/2026/12/15/iteration-181-ai-not-delegate/)
+あわせて読みたい: AIの回答が長すぎるときの頼み方、AIに任せる仕事と任せない仕事の分け方、AIに任せてはいけない仕事の判断 — 任せる範囲を決める基準
 
 ## 参考資料
 

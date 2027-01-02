@@ -104,7 +104,7 @@ published: false
 - コピーを安全に保管する
 - 1年に1回見直す
 - 家族構成や財産が変わったら更新する
-- 書類は[AIでファイルを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-file-organization-checklist/)でまとめ、[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)も考える
+- 書類は[AIでファイルを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-file-organization-checklist/)でまとめ、暗号化も考える
 
 ## まとめ
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "話す練習を録音して聞き直すときの確認"
 description: "話す練習を録音して聞き直すときに、マイクの選択と権限、録音前のテスト、聞き直すときの観点、直す練習へのつなげ方を確認する手順を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "Amazon"
 - 聞き直す観点は1〜2点に絞り、気になる時刻をメモする
 - 直した部分だけを録音し直して、前後を聞き比べる
 
-英語の学び直しは[英語をやり直すときの確認](/sns-affiliate-loop/2026/12/15/english-restart/)、学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+英語の学び直しは[英語をやり直すときの確認](/sns-affiliate-loop/2026/12/15/english-restart/)、学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

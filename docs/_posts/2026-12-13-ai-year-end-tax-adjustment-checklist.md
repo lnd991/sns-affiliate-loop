@@ -33,7 +33,7 @@ published: false
 - 介護保険
 - 社会保険料
 - 証明書の金額と記入額を照合する
-- 保険の整理は[AIで家計の保険を見直すチェックリスト](/sns-affiliate-loop/2026/12/13/ai-insurance-review-checklist/)も参考にする
+- 保険の整理はAIで家計の保険を見直すチェックリストも参考にする
 
 ## 3. 扶養を確認する
 

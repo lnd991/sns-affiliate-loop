@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "メールにファイルを添付する前の確認 — ファイル・宛先・容量を順に見る"
 description: "メールにファイルを添付する前に、正しいファイルか、宛先と件名、容量と形式、本文の案内の順に確認し、添付忘れと誤送信を防ぐ手順を整理します。"
@@ -54,9 +55,9 @@ affiliate_advertiser: "楽天市場"
 - 容量と形式を確認し、相手で開ける形にする
 - 本文にファイル名を具体的に書き、送信後の確認まで考える
 
-署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メール全体の整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
+署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、メール全体の整理はメールフォルダの整理も参考にしてください。
 
-あわせて読みたい: [年末の挨拶メールを送る前の確認 — 宛先・日程・署名の順に見る](/sns-affiliate-loop/2026/12/15/year-end-greeting-send-check/)
+あわせて読みたい: 年末の挨拶メールを送る前の確認 — 宛先・日程・署名の順に見る
 
 ## 参考資料
 

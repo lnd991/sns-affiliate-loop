@@ -64,7 +64,7 @@ affiliate: false
 - 紙と電子データは受け取った形に沿って保存し、バックアップを取る
 - 締め日・支払日・送付先と入金を突き合わせ、未入金を早めに拾う
 
-関連する記事として、請求書とインボイス制度、[年末の事業棚卸し](/sns-affiliate-loop/2026/12/15/year-end-business-review/)、[税理士に相談する前の請求書整理](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)も参考にしてください。
+関連する記事として、請求書とインボイス制度、年末の事業棚卸し、[税理士に相談する前の請求書整理](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)も参考にしてください。
 
 ## あわせて読みたい
 

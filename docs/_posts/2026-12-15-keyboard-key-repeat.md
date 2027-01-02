@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "キーボード入力が繰り返されるとき — リピート設定とキーの詰まりから確認する"
 description: "キーボード入力が勝手に繰り返されるときに、症状の分け方、キーリピート設定、キーの状態と接続、ドライバーの順で確認する手順を整理します。"
@@ -65,7 +66,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 特定キーなら汚れと戻り、全体なら接続と別キーボードを確認する
 - 設定と接続で直らないときはドライバーを確認し、メーカーに相談する
 
-周辺機器全体の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+周辺機器全体の見直しは在宅ワークの周辺機器選び、PC側の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 参考資料
 

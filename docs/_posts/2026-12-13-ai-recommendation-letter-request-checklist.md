@@ -80,7 +80,7 @@ published: false
 - 数字
 - 推薦者が知らないことを書いていないか
 - 推薦者の名前・所属
-- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 事実確認は[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 9. お礼とフォローをする
 

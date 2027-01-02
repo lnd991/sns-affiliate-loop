@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPアドレスの競合が疑われるときの確認 — 同じ番号が重なっていないか見る"
 description: "接続が急に切れる、IPアドレスの競合という表示が出る場合に、自宅ネットワーク内で同じIPアドレスが重なっていないか、DHCPの割り当てと固定設定を見直す手順を整理します。"
@@ -59,7 +60,7 @@ affiliate_advertiser: "楽天市場"
 - 固定設定は自動割り当ての範囲外か、アドレス予約に寄せる
 - 設定を変えたら機器を再起動して再接続を確認する
 
-自宅ネットワーク全体の点検は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)、Wi-Fiの安全な使い方は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+自宅ネットワーク全体の点検は在宅ワークのネットワーク環境、Wi-Fiの安全な使い方は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)も参考にしてください。
 
 ## 参考資料
 

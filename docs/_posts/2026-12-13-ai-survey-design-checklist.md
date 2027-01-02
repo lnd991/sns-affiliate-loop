@@ -87,7 +87,7 @@ AIは、アンケートの質問案や選択肢を短時間で作れます。た
 - 「無回答」の扱い
 - 少数の回答を過大に解釈しない
 - 自由記述に個人情報が含まれていないか
-- 集計は[AIでデータ整理・分析](/sns-affiliate-loop/2026/12/13/ai-data-analysis-checklist/)と[表計算の基本](/sns-affiliate-loop/2026/12/12/spreadsheet-basics-checklist/)も参考にする
+- 集計は[AIでデータ整理・分析](/sns-affiliate-loop/2026/12/13/ai-data-analysis-checklist/)と表計算の基本も参考にする
 - AIに分析させる場合も、元の数字で検算する
 
 ## 10. 保存と共有

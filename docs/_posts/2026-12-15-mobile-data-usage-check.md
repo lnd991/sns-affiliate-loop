@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スマホのデータ通信量を確認するとき — 端末の表示とアプリ別内訳から見る"
 description: "スマホのデータ通信量を確認するときに、端末に表示される合計と期間、アプリ別の内訳、通信事業者の表示との違いを順に見る手順を整理します。"
@@ -63,9 +64,9 @@ affiliate_advertiser: "即モバ"
 - 端末表示と事業者表示は測定が異なるため、事業者の表示と照合する
 - 節約策を試すときは、適用前後の内訳を同じ期間で比べる
 
-夜間に遅くなる場合の切り分けは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)、回線選びの基本は[自宅のインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も参考にしてください。
+夜間に遅くなる場合の切り分けは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)、回線選びの基本は[自宅のインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も参考にしてください。
 
-あわせて読みたい: [回線契約の更新時期を確認するとき — 契約書面とマイページから順に見る](/sns-affiliate-loop/2026/12/15/internet-contract-renewal-check/)、[スマホのWi-Fi自動接続を切るときの確認 — 保存済みネットワークと設定から見る](/sns-affiliate-loop/2026/12/15/smartphone-wifi-auto-connect-off/)
+あわせて読みたい: [回線契約の更新時期を確認するとき — 契約書面とマイページから順に見る](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、スマホのWi-Fi自動接続を切るときの確認 — 保存済みネットワークと設定から見る
 
 ## 参考資料
 

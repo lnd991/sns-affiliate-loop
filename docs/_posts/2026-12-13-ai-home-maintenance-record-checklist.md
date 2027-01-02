@@ -73,7 +73,7 @@ published: false
 - 今月中に見てもらうもの
 - 様子を見るもの
 - 見積もりを2社から取る
-- 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 家計への影響はAIで家計・経費を整理するチェックリストも参考にする
 
 ## 8. 写真と日付を残す
 
@@ -95,7 +95,7 @@ published: false
 ## 10. 保管して引き継ぐ
 
 - バックアップする
-- 大事な書類は[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)も考える
+- 大事な書類は暗号化も考える
 - 家族に場所を伝える
 - 引っ越すときは引き継ぎ資料にする
 - 公式: [国土交通省](https://www.mlit.go.jp/)

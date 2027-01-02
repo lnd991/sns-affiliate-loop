@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "デスク周りの空気の流れが止まるときの確認 — 吹き出し・家具・換気の順に見る"
 description: "デスク周りの空気がよどむときに、エアコンの吹き出し方向、家具や物による塞がり、窓とドアの開け方、機器の排熱の順に確認する手順を整理します。"
@@ -67,7 +68,7 @@ PCやモニター、電源タップの熱がデスク周りにこもると、空
 - 窓とドアなど入口と出口をそろえて、短時間でも空気を入れ替える
 - 機器の排気口を塞がず、熱源を直射から離して置く
 
-あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、[窓際のデスクの夏の対策](/sns-affiliate-loop/2026/12/15/window-desk-summer/)も参考にしてください。
+あわせて、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、[窓際のデスクの夏の対策](/sns-affiliate-loop/2026/12/15/window-desk-summer/)も参考にしてください。
 
 ## 参考資料
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "仕事用スマホの選び方 — AIに任せる判断と渡さない情報の確認"
 description: "仕事用のスマホを選ぶために、使う場面、仕事と私用を分けるか、OS と更新、容量、バッテリー、カメラと音声、セキュリティ、料金、家族と使う場合、AIに頼めること、AIに渡さない情報、半年ごとの見直しをまとめます。"
@@ -71,7 +72,7 @@ affiliate_advertiser: "Amazon"
 - 更新の自動化
 - アプリの権限
 - 紛失した時の機能
-- 詳しくは[AIで家族のパスワード管理の方法を決めるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-family-password-management-checklist/)
+- 詳しくはAIで家族のパスワード管理の方法を決めるチェックリスト
 
 ## 7. 料金と契約を比べる
 
@@ -119,7 +120,7 @@ affiliate_advertiser: "Amazon"
 - アプリの権限
 - 公式の相談窓口: [IPA 情報セキュリティ安心相談窓口](https://www.ipa.go.jp/security/anshin/index.html)
 
-関連する記事として、ai-desk-mat-selection-checklist、[ai-work-pc-slowness-troubleshooting-checklist](/sns-affiliate-loop/2026/12/13/ai-work-pc-slowness-troubleshooting-checklist/)も合わせて確認できます。
+関連する記事として、ai-desk-mat-selection-checklist、ai-work-pc-slowness-troubleshooting-checklistも合わせて確認できます。
 
 ## まとめ
 

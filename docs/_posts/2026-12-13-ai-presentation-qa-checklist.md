@@ -44,7 +44,7 @@ published: false
 - 前提条件
 - 古い情報でないか
 - 回答できることとできないことを分ける
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 5. 回答の長さを決める
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "休暇中の自動応答メールの準備と確認 — 期間と連絡先を見直してから有効にする"
 description: "休暇中の自動応答メールを準備するときに、期間、文面、連絡先、停止のタイミングの順に確認し、戻ってきたときに支障がない形にする手順を整理します。"
@@ -54,7 +55,7 @@ affiliate_advertiser: "Amazon"
 - 緊急の連絡先は了解を得たものだけを書き、行動を示す
 - 戻ってきたら自動応答が止まっているか設定画面で確認する
 
-署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
+署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、メールの整理はメールフォルダの整理も参考にしてください。
 
 ## 参考資料
 

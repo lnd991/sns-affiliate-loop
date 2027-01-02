@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "オンライン講座を最後まで終える確認"
 description: "オンライン講座を最後まで終えるために、受講前に全体像と期限、受講中の進み具合の記録、途中で止まったときの戻り方、修了条件の確認手順を整理します。"
@@ -67,7 +68,7 @@ affiliate_advertiser: "楽天市場"
 - 止まった場所と理由を記録し、週末に計画を調整する
 - 最後に修了条件と進捗表示を公式ページで確かめる
 
-受講前の選び方はオンライン講座の申込前確認、止まった講座の再開は[オンライン講座を再開する確認](/sns-affiliate-loop/2026/12/15/online-course-restart/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+受講前の選び方はオンライン講座の申込前確認、止まった講座の再開は[オンライン講座を再開する確認](/sns-affiliate-loop/2026/12/15/online-course-restart/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

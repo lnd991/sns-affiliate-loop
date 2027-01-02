@@ -63,7 +63,7 @@ affiliate_advertiser: "Amazon"
 - ルーターの再起動で改善するかを見る
 - 日時と接続方法を記録し、直らなければ回線業者に相談する
 
-回線選びの基本は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+回線選びの基本は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は在宅ワークのホームオフィスネットワークも参考にしてください。
 
 ## あわせて読みたい
 

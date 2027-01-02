@@ -96,7 +96,7 @@ AIは、面接官の役を演じたり、回答の弱点を指摘したりする
 
 ## 10. 本番環境を準備する
 
-- オンライン面接の接続と音声（[オンライン面接の準備](/sns-affiliate-loop/2026/12/12/online-interview-preparation/)）
+- オンライン面接の接続と音声（オンライン面接の準備）
 - 静かな場所と背景
 - 資料とメモ
 - 応募書類の控え（[AIで職務経歴書・応募書類を作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-resume-application-checklist/)）

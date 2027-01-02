@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "資格試験当日の持ち物と流れの確認 — 受験案内で前日に揃える"
 description: "資格試験当日に向けて、受験票や身分証、会場と開始時刻、持ち物の区分、前日の最終確認を公式の受験案内で揃える手順を整理します。"
@@ -48,7 +49,7 @@ affiliate_advertiser: "楽天市場"
 | 持ち物の可否が不明 | 禁止・許可の区分 | 案内の該当欄を確認 |
 | 当日体調が悪い | 途中退出や再受験の扱い | 公式案内で確認しておく |
 
-当日の流れは、到着、受付、持ち物確認、着席、説明、開始の順に一度頭でなぞります。学習計画の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、学習環境の整え方は[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
+当日の流れは、到着、受付、持ち物確認、着席、説明、開始の順に一度頭でなぞります。学習計画の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学習環境の整え方は[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## まとめ
 
@@ -57,7 +58,7 @@ affiliate_advertiser: "楽天市場"
 - 会場までの時間と受付時刻から逆算して出発時刻を決める
 - 不明点は公式の案内と問い合わせ先で確認する
 
-あわせて読みたい: [資格試験の再受験準備の確認 — 成績と要項から見直す](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)
+あわせて読みたい: 資格試験の再受験準備の確認 — 成績と要項から見直す
 
 ## 参考資料
 

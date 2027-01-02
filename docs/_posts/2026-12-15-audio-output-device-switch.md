@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "音の出力先が勝手に切り替わるとき — 既定デバイスとアプリ側の選択から確認する"
 description: "音の出力先が勝手に切り替わるときに、Windowsの既定の出力デバイス、アプリごとのスピーカー設定、接続のタイミング、Bluetoothの再接続の順で確認する手順を整理します。"
@@ -63,7 +64,7 @@ Bluetoothヘッドセットでは、電源の入り直しやスリープ復帰�
 - 接続の順番を整え、使わない出力は無効にしておく
 - Bluetoothは切断と再接続で既定を固定し直す
 
-ヘッドセット選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、マイク側はPCマイクの導入前確認、全体の点検は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+ヘッドセット選びは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、マイク側はPCマイクの導入前確認、全体の点検はWeb会議の音声チェックも参考にしてください。
 
 ## 参考資料
 

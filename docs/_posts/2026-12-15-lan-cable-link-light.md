@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "LANケーブルのランプがつかないときの確認 — 挿し込み・ポート・ケーブル・設定の順に見る"
 description: "有線LANのリンク信号ランプが点かないときに、ケーブルの挿し込み、ポートの選び方、ケーブル自体、PC側のネットワーク設定の順で切り分ける手順を整理します。"
@@ -61,7 +62,7 @@ affiliate_advertiser: "楽天市場"
 - 予備ケーブルと短いケーブルで直接つないで切り分ける
 - それでも点かなければPC側のアダプター設定とUSBポートを見る
 
-回線全体の見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、ネットワーク環境の確認は[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+回線全体の見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、ネットワーク環境の確認は在宅ワークのネットワーク環境も参考にしてください。
 
 ## 参考資料
 

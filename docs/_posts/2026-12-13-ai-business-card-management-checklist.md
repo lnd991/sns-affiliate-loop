@@ -89,7 +89,7 @@ published: false
 - 保存期間を過ぎた名刺
 - 紙の名刺の処分
 - データの削除
-- 詳しくは[安全なデータ廃棄](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/)
+- 詳しくは[安全なデータ廃棄](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)
 
 ## まとめ
 

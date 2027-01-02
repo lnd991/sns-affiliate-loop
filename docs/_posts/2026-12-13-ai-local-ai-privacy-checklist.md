@@ -50,7 +50,7 @@ published: false
 - モデルファイルの置き場所
 - 会話ログの保存先
 - バックアップ
-- ディスクの[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
+- ディスクの暗号化
 - 共有PCの場合は、他の利用者と分ける
 
 ## 6. ネットワークを確認する
@@ -78,7 +78,7 @@ published: false
 - 小さいモデルは誤りが多い
 - 数字・固有名詞・否定を確認する
 - 重要な判断は人と一次情報で確認する
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 10. 仕事のルールに合わせる
 

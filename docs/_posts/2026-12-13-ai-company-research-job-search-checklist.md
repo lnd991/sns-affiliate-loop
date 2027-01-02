@@ -77,7 +77,7 @@ published: false
 - 訴訟や規制
 - 採用の増減
 - AIに「この会社の公開情報から気になる点は？」と聞く
-- 事実か推測かを分ける（[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)）
+- 事実か推測かを分ける（[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)）
 
 ## 9. 面接で聞くことを作る
 

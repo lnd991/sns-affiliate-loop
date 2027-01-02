@@ -67,7 +67,7 @@ affiliate_advertiser: "Catchy"
 - 바꿀 때는 PSE 마크와 리콜 정보를 확인한다
 - 스마트폰 본체의 전지는 설정 화면의 최대 용량과 성능 표시로 확인한다
 
-함께 읽을 거리: [전원 탭 교체 시기의 가려내기 — 열화 신호를 상태와 쓰는 방법에서 확인하는 글](/sns-affiliate-loop/2026/12/15/power-strip-replacement-timing/), [태블릿 스탠드 교체 시기의 가려내기 글](/sns-affiliate-loop/2026/12/15/tablet-stand-replacement-timing/)
+함께 읽을 거리: 전원 탭 교체 시기의 가려내기 — 열화 신호를 상태와 쓰는 방법에서 확인하는 글, 태블릿 스탠드 교체 시기의 가려내기 글
 
 ## 출처
 

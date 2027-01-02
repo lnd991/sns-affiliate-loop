@@ -84,14 +84,14 @@ affiliate_advertiser: "Amazon"
 - 입금 기록
 - 계약서와 납품물
 - 보존 기간을 확인한다
-- 파일은 [암호화](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)하여 관리한다
+- 파일은 암호화하여 관리한다
 
 ## 10. 템플릿을 재검토한다
 
 - 항목 갱신
 - 연도별 집계
 - 확정신고 일정([프리랜서의 연간 세무 일정](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/))
-- 경비 정리는 [AI로 가계·경비를 정리하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 경비 정리는 AI로 가계·경비를 정리하는 체크리스트
 
 ## 정리
 
@@ -101,7 +101,7 @@ affiliate_advertiser: "Amazon"
 - 등록 번호·전자 보존·세금 판단은 공식 정보와 전문가에게 확인한다
 - 발송·입금·보관 기록을 남긴다
 
-함께 읽고 싶은 글: [AI로 메일 답장 초안을 만들 때의 확인 — 요건과 수신인을 스스로 정한다](/sns-affiliate-loop/2026/12/15/ai-email-reply-draft-check/), [AI에 표를 만들게 할 때의 확인 — 원본 데이터와 합계를 검산한다](/sns-affiliate-loop/2026/12/15/ai-data-table-check/), [AI로 프레젠테이션 자료 구성을 만들 때의 확인 — 목적과 근거를 스스로 나열한다](/sns-affiliate-loop/2026/12/15/ai-presentation-outline-check/)
+함께 읽고 싶은 글: AI로 메일 답장 초안을 만들 때의 확인 — 요건과 수신인을 스스로 정한다, AI에 표를 만들게 할 때의 확인 — 원본 데이터와 합계를 검산한다, AI로 프레젠테이션 자료 구성을 만들 때의 확인 — 목적과 근거를 스스로 나열한다
 
 ## 출처
 

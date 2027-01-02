@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIに作らせた練習問題の答えを確認するときの確認 — 範囲・条件・出典の順に照らす"
 description: "AIに作らせた練習問題を使う前に、出題範囲と難しさ、問題文の条件、答えと解説の出典確認、間違えた問題の残し方を順に整理します。"
@@ -61,7 +62,7 @@ AIに作らせた練習問題は、問題の形が整っていても、答えが
 - 答えと解説は資料で確認し、開けない出典は根拠にしない
 - 間違えた理由を分けて残し、次に見る問題を絞る
 
-出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、間違いの残し方は[間違いノートの付け方](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/)、学習の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+出典確認は[AIの回答の出典確認を習慣にする方法](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)、間違いの残し方は間違いノートの付け方、学習の記録は[学習時間の記録](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

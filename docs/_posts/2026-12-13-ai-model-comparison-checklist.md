@@ -54,7 +54,7 @@ published: false
 - 日付
 - 法律や制度
 - 公式の情報と照らす
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 6. 出力を記録する
 

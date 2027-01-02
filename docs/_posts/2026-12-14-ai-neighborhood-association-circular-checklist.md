@@ -51,7 +51,7 @@ published: false
 - 配る順番
 - 誰が持つか
 - 配り終えたら回収する
-- 詳しくは[AIで家族のパスワード管理の方法を決めるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-family-password-management-checklist/)
+- 詳しくはAIで家族のパスワード管理の方法を決めるチェックリスト
 
 ## 5. 短い文面を作る
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "名前解決ができないときの切り分け — DNSから順に確認する"
 description: "名前解決ができないときに、IPアドレスでつながるか、DNSキャッシュ、DNSサーバーの設定、ルーター側の順で切り分ける手順を整理します。"
@@ -63,9 +64,9 @@ IPアドレスの取得が自動設定の場合、DNSサーバーもルーター
 - `nslookup` でDNSサーバーの応答を確認する
 - 全機器で起きる場合は、ルーター側の設定と再起動を確認する
 
-回線そのものの確認は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体のネットワーク環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+回線そのものの確認は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体のネットワーク環境は在宅ワークのホームオフィスネットワークも参考にしてください。
 
-あわせて読みたい: [VPNに接続できないときの確認 — 回線・ログイン情報・アプリ設定・社内連絡の順に切り分ける](/sns-affiliate-loop/2026/12/15/vpn-connection-fails/)、[LANケーブルのランプがつかないときの確認 — 挿し込み・ポート・ケーブル・設定の順に見る](/sns-affiliate-loop/2026/12/15/lan-cable-link-light/)、[リモートデスクトップの遅延の切り分け — 回線・相手先PC・表示負荷・時間帯の順に見る](/sns-affiliate-loop/2026/12/15/remote-desktop-lag/), [IPv6でつながらないとき — 回線・ルーター・端末を切り分ける](/sns-affiliate-loop/2026/12/15/ipv6-connection-trouble/)、[5GHzのSSIDが見えないとき — 端末とルーターの両方を確認する](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)
+あわせて読みたい: [VPNに接続できないときの確認 — 回線・ログイン情報・アプリ設定・社内連絡の順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)、LANケーブルのランプがつかないときの確認 — 挿し込み・ポート・ケーブル・設定の順に見る、[リモートデスクトップの遅延の切り分け — 回線・相手先PC・表示負荷・時間帯の順に見る](/sns-affiliate-loop/2026/12/15/remote-desktop-lag/), [IPv6でつながらないとき — 回線・ルーター・端末を切り分ける](/sns-affiliate-loop/2026/12/15/ipv6-connection-trouble/)、[5GHzのSSIDが見えないとき — 端末とルーターの両方を確認する](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)
 
 ## 参考資料
 

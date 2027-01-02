@@ -55,7 +55,7 @@ published: false
 - 連絡文面は金額と確認事項に絞り、行動を一つにする
 - 条件変更時は新しい見積書として出し直し、版を分ける
 
-見積もりの有効期間は[見積書の有効期間](/sns-affiliate-loop/2026/12/15/estimate-validity-period/)、発行前の確認は[見積書の発行前チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、支払いの催促は[入金督促の電話](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)も参考にしてください。
+見積もりの有効期間は見積書の有効期間、発行前の確認は見積書の発行前チェック、支払いの催促は入金督促の電話も参考にしてください。
 
 ## 参考資料
 

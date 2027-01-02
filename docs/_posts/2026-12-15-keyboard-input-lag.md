@@ -63,9 +63,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 別のポートや別のPCで症状が再現するか比べる
 - 直らないときはドライバーとBluetoothの再接続を確認し、最後はメーカーに問い合わせる
 
-周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+周辺機器の選び方は在宅ワークの周辺機器選び、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
-あわせて読みたい: [モニターの接続が切れるときの切り分け — 一瞬消える・繰り返す場合の確認順](/sns-affiliate-loop/2026/12/15/monitor-connection-drops/)
+あわせて読みたい: モニターの接続が切れるときの切り分け — 一瞬消える・繰り返す場合の確認順
 
 ## 参考資料
 

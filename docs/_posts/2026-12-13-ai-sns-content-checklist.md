@@ -27,7 +27,7 @@ AIは、SNS投稿の案や文章を短時間で作れます。ただし、誤っ
 - 制度や料金の変更
 - 誇大な効果の表現がないか
 - 出典を示すか
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 3. 広告の表示を確認する
 

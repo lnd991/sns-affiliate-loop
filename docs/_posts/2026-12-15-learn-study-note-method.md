@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "学習ノートの付け方の確認 — 写すより、後で使える形に残す"
 description: "学習ノートを付けるときに、目的の明記、要点の絞り込み、自分の言葉での要約、見返しの予定を付け直す確認手順を整理します。"
@@ -48,7 +49,7 @@ affiliate_advertiser: "楽天市場"
 | 分からない点が残る | 疑問を書いたまま | 次の復習日に印を付ける |
 | 復習が続かない | 計画がない | 見返す日を先に決める |
 
-復習の予定は、ノートの最後に次回日を書いておきます。在宅学習の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、環境の整え方は[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
+復習の予定は、ノートの最後に次回日を書いておきます。在宅学習の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、環境の整え方は[在宅学習の始め方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## まとめ
 
@@ -57,7 +58,7 @@ affiliate_advertiser: "楽天市場"
 - 分からない点には印を付け、資料や質問で後から確認する
 - 見返す日をノートに先に書いて、復習の入口を作る
 
-あわせて読みたい: [単語ノートを付け直すときの確認 — 意味・例文・出典の順にそろえる](/sns-affiliate-loop/2026/12/15/learn-vocabulary-notebook-method/)、[学習メモを写真に撮って残すときの確認 — 読める・探せる・見返せる形にする](/sns-affiliate-loop/2026/12/15/learn-note-photo-organizing/)
+あわせて読みたい: 単語ノートを付け直すときの確認 — 意味・例文・出典の順にそろえる、学習メモを写真に撮って残すときの確認 — 読める・探せる・見返せる形にする
 
 ## 参考資料
 

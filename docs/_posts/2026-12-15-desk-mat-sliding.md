@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "デスクマットがずれて気になるときの確認 — 天板・裏面・置き物の順に見直す"
 description: "デスクマットがずれて気になるときに、天板の汚れと平らさ、裏面の滑り止め、載せる物の重さと引きずり方、サイズの順に確認する手順を整理します。"
@@ -67,7 +68,7 @@ affiliate_advertiser: "楽天市場"
 - 機器は引きずらず持ち上げて置く動きに変える
 - サイズが合わない場合は配置から見直し、粘着での固定は素材を確認してから選ぶ
 
-あわせて、[デスク上の配置の見直し](/sns-affiliate-loop/2026/12/15/desk-top-layout/)、[チェアマットの配置確認](/sns-affiliate-loop/2026/12/15/chair-mat-layout/)、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+あわせて、デスク上の配置の見直し、[チェアマットの配置確認](/sns-affiliate-loop/2026/12/15/chair-mat-layout/)、[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 参考資料
 

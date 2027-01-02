@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "デスク上の書類置き場の工夫 — 入れる場所・出す順序・残す条件を決める"
 description: "デスク上に書類が積み上がるときに、今日使う書類と後で見る書類を分け、置き場の場所、出す順序、残す条件を決めて散らからない置き方を整理します。"
@@ -61,7 +62,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 保留側は先に入れたものから出る形にする
 - 紙として残す条件と期限を決めて量を抑える
 
-デスク全体の整え方は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、座り方の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+デスク全体の整え方は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、座り方の見直しは在宅ワークの姿勢も参考にしてください。
 
 ## 参考資料
 

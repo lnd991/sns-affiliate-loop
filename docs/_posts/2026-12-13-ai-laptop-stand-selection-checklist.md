@@ -31,7 +31,7 @@ published: false
 - 椅子の高さ
 - 机の高さ
 - 高さを変えられるか
-- 詳しくは[AIで在宅ワーク用の椅子を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-chair-selection-checklist/)
+- 詳しくはAIで在宅ワーク用の椅子を選ぶチェックリスト
 
 ## 3. 角度を決める
 

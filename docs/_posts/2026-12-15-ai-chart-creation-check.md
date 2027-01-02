@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIに表からグラフを作らせる前の確認"
 description: "AIに表からグラフを作らせる前に、元の表の範囲と列、グラフの種類、軸の意味、数値の照合方法を確認し、生成後に元のデータと突き合わせる手順を整理します。"
@@ -63,7 +64,7 @@ AIに表からグラフを作らせるときは、作らせる前に元の表の
 - 生成後は軸・凡例・数値を元の表と突き合わせる
 - 数字が合わないときは差異を指摘して修正させる
 
-表の整え方は[AIに表の整備を頼むときの確認](/sns-affiliate-loop/2026/12/15/ai-data-cleaning-check/)、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)も参考にしてください。
+表の整え方はAIに表の整備を頼むときの確認、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)も参考にしてください。
 
 ## 参考資料
 

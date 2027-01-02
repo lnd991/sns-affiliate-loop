@@ -49,7 +49,7 @@ affiliate_advertiser: "いつでも書店"
 
 ## 積読を増やさない買い方
 
-買うほど読まなくなるなら買い方を変えます。試し読みで最初の章を読み、合わなければ買わない。読みかけが3冊を超えたら新規購入を止める。電子貸出が使える地域なら図書館の期限を味方にする。選び方とメモは[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/)、量と時間の設計は[読書を続けるコツ](/sns-affiliate-loop/2026/12/15/reading-keep-going/)、久しぶりに開くときは[読書の挫折からの再開](/sns-affiliate-loop/2026/12/15/reading-restart/)も参考にしてください。
+買うほど読まなくなるなら買い方を変えます。試し読みで最初の章を読み、合わなければ買わない。読みかけが3冊を超えたら新規購入を止める。電子貸出が使える地域なら図書館の期限を味方にする。選び方とメモは[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、量と時間の設計は[読書を続けるコツ](/sns-affiliate-loop/2026/12/15/reading-keep-going/)、久しぶりに開くときは[読書の挫折からの再開](/sns-affiliate-loop/2026/12/15/reading-restart/)も参考にしてください。
 
 ## 症状別の見直し表
 

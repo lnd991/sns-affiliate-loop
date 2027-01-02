@@ -77,7 +77,7 @@ affiliate_advertiser: "Amazon"
 - 재송부는 같은 청구서 번호를 명시하고, 지불 완료는 환불인지 상쇄인지를 협의한다
 - 해결되지 않으면, 기록을 갖추어 일본 사법지원센터(호테라스)나 재판소의 절차를 검토한다
 
-함께 읽을거리: [견적서의 문제 대응 — 추가 비용·발주 어긋남·구두 합의를 정리하는 절차](/sns-affiliate-loop/2026/12/15/estimate-trouble/), [영수증의 문제 대응 — 비고·이중 계상·보존·재발행을 가리는 절차](/sns-affiliate-loop/ko/2026/12/15/receipt-trouble/), [원천징수의 문제 대응 — 납부 지연·납기의 특례·금액의 불일치를 가리는 절차](/sns-affiliate-loop/2026/12/15/withholding-trouble/), [계약서의 문제 대응 — 지불 지연·범위의 어긋남·일방적인 변경을 정리하는 절차](/sns-affiliate-loop/2026/12/15/contract-trouble/), [e-Tax의 문제 대응 — 로그인·송신·전자 증명서의 오류를 가리는 순서](/sns-affiliate-loop/2026/12/15/e-tax-trouble/), [회계 소프트의 문제 대응 — 증상의 가리기부터 데이터 보호, 상담까지](/sns-affiliate-loop/2026/12/15/accounting-software-trouble/)
+함께 읽을거리: 견적서의 문제 대응 — 추가 비용·발주 어긋남·구두 합의를 정리하는 절차, [영수증의 문제 대응 — 비고·이중 계상·보존·재발행을 가리는 절차](/sns-affiliate-loop/ko/2026/12/15/receipt-trouble/), 원천징수의 문제 대응 — 납부 지연·납기의 특례·금액의 불일치를 가리는 절차, [계약서의 문제 대응 — 지불 지연·범위의 어긋남·일방적인 변경을 정리하는 절차](/sns-affiliate-loop/2026/12/15/contract-trouble/), e-Tax의 문제 대응 — 로그인·송신·전자 증명서의 오류를 가리는 순서, 회계 소프트의 문제 대응 — 증상의 가리기부터 데이터 보호, 상담까지
 
 ## 출처
 

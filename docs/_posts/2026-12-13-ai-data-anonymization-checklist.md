@@ -91,7 +91,7 @@ AIに資料を渡すと便利ですが、個人情報が含まれていると漏
 ## 10. 関連する資料
 
 - [顧客データの扱い](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/)
-- [ファイルの暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)
+- ファイルの暗号化
 - [個人情報保護委員会「個人情報保護」](https://www.ppc.go.jp/personalinfo/)
 
 ## まとめ
@@ -102,7 +102,7 @@ AIに資料を渡すと便利ですが、個人情報が含まれていると漏
 - ファイル名・メタデータ・変更履歴も確認する
 - 送信設定と記録・削除まで行う
 
-あわせて読みたい: [AIに前提を共有する頼み方 — 目的・制約・素材を順に渡す](/sns-affiliate-loop/2026/12/15/iteration-183-ai-share-context/)
+あわせて読みたい: AIに前提を共有する頼み方 — 目的・制約・素材を順に渡す
 
 ## 参考資料
 

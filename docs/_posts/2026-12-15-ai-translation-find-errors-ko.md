@@ -79,7 +79,7 @@ MQM은 번역 품질을 평가하기 위한 틀로, 오류를 7개의 큰 분류
 
 원문을 넘기기 전의 준비는 [AI 번역을 쓰기 전의 확인 체크리스트](/sns-affiliate-loop/ko/2026/12/12/ai-translation-review-checklist/) 글을 참고하세요.
 
-함께 읽을 거리: [AI 회의록의 틀림 찾기 — 결정·숫자·이름·부정을 원문과 대조하는 절차](/sns-affiliate-loop/2026/12/15/ai-minutes-find-errors/)
+함께 읽을 거리: AI 회의록의 틀림 찾기 — 결정·숫자·이름·부정을 원문과 대조하는 절차
 
 ## 출처
 

@@ -58,7 +58,7 @@ published: false
 - 用品
 - 旅行や引っ越しのときの預け先
 - 月と年の合計を出す
-- 詳しくは[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)
+- 詳しくはAIで家計・経費を整理するチェックリスト
 
 ## 6. 必要な物をそろえる
 

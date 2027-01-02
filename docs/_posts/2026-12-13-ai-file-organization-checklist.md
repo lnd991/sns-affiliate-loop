@@ -27,7 +27,7 @@ published: false
 - クラウド
 - 整理前の状態を残す
 - 復元できるか確認する
-- 詳しくは[在宅勤務のバックアップ](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)も参考にする
+- 詳しくは[在宅勤務のバックアップ](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)も参考にする
 
 ## 3. AIに渡してよい情報を決める
 
@@ -83,8 +83,8 @@ published: false
 
 - 最初は「整理用」フォルダに移す
 - 数週間後に困らなければ削除を検討する
-- 不要なデータの廃棄は[安全なデータ廃棄](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/)
-- 大事なファイルは[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)して保管する
+- 不要なデータの廃棄は[安全なデータ廃棄](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)
+- 大事なファイルは暗号化して保管する
 
 ## 10. 定期的に見直す
 

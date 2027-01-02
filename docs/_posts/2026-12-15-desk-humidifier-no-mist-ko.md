@@ -72,7 +72,7 @@ affiliate_advertiser: "Amazon"
 
 함께, [재택근무의 작업 환경의 종합 설계](/sns-affiliate-loop/ko/2026/12/09/iteration-122-home-office-environment/), [책상 탁상판의 배치를 다시 보기](/sns-affiliate-loop/ko/2026/12/15/desk-top-layout/)도 참고하세요.
 
-함께 읽을거리: [가습기 물 탱크의 미끈거림 대책의 확인 — 물의 교체와 설명서대로의 손질에서 본다](/sns-affiliate-loop/2026/12/15/humidifier-tank-slime-check/)
+함께 읽을거리: 가습기 물 탱크의 미끈거림 대책의 확인 — 물의 교체와 설명서대로의 손질에서 본다
 
 ## 출처
 

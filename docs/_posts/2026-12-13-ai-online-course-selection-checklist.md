@@ -70,7 +70,7 @@ published: false
 - 締め切り
 - 仕事や家事との両立
 - 無理なく終えられるか
-- 詳しくは[AIに学習計画を作ってもらう前に確認する6つのこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-plan-checklist/)
+- 詳しくはAIに学習計画を作ってもらう前に確認する6つのこと
 
 ## 7. サポートを確認する
 

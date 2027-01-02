@@ -75,7 +75,7 @@ Dellは、清掃の前に製品の電源を切り、電源コードを外し、�
 
 液体を使った後は完全に乾かしてから電源とケーブルを戻します。Dellは、不適切な清掃や禁止薬品による損傷を保証対象外の「顧客起因の損傷」と扱う場合があるとしています。
 
-台の配置や耐荷重の見直しは[モニター台を長持ちさせる](/sns-affiliate-loop/2026/12/15/monitor-stand-long-life/)、画面の拭き方は[モニターの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/monitor-cleaning/)、ケーブル周りの掃除は[ケーブルトレイの掃除](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/)も参考になります。
+台の配置や耐荷重の見直しは[モニター台を長持ちさせる](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、画面の拭き方は[モニターの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/monitor-cleaning/)、ケーブル周りの掃除は[ケーブルトレイの掃除](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/)も参考になります。
 
 ## まとめ
 

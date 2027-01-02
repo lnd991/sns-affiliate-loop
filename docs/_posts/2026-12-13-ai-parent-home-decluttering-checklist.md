@@ -91,7 +91,7 @@ published: false
 - 運搬
 - 掃除
 - 処分
-- 家計への影響は[AIで家計・経費を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-household-budget-checklist/)も参考にする
+- 家計への影響はAIで家計・経費を整理するチェックリストも参考にする
 
 ## 10. 記録して次につなげる
 
@@ -101,7 +101,7 @@ published: false
 - ライフライン
 - 次に片付ける部屋
 - 引っ越しが関わるなら[AIで引っ越しの手続きを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-moving-checklist/)も参考にする
-- 大事な書類は[暗号化](/sns-affiliate-loop/2026/12/12/file-encryption-checklist/)も考える
+- 大事な書類は暗号化も考える
 
 ## まとめ
 

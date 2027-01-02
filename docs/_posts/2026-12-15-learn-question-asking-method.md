@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "仕事で質問をするときの準備の仕方 — 聞く内容を整理する"
 description: "仕事で質問するときに、調べた内容、困っている箇所、具体的な聞きたいこと、締切を整理してから聞く準備の手順をまとめます。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "楽天市場"
 - 聞きたいことは1文に絞り、締切と形式を添える
 - 回答はメモに残し、次回の質問に活かす
 
-学習の進め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学習計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+学習の進め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学習計画の立て方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

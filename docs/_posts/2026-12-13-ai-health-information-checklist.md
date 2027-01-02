@@ -38,7 +38,7 @@ AIは、体調や医療の情報を調べる助けになります。ただし、
 - 厚生労働省など公的機関のページ
 - 医療機関・学会の公式情報
 - AIが示したリンクを実際に開く
-- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 詳しくは[AIの出力を事実確認するチェックリスト](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 （[厚生労働省 健康・医療](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/index.html)）
 

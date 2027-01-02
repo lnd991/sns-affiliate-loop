@@ -55,7 +55,7 @@ published: false
 - 単価・内訳・合計を計算し直し、根拠のない修正をしない
 - 納品場所・納品日・検収方法まで確認してから送る
 
-請求書側の確認は[請求書の発行前チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、領収書側は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、押印まわりの扱いは[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
+請求書側の確認は[請求書の発行前チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、領収書側は[領収書の確認](/sns-affiliate-loop/2026/12/15/receipt-document-check/)、押印まわりの扱いは契約書と押印の確認も参考にしてください。
 
 ## 参考資料
 

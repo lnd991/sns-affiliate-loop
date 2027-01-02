@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "打ち合わせ後のフォロー連絡を送る前の確認 — 決まったことと宿題を分ける"
 description: "打ち合わせ後のフォロー連絡を送る前に、決まった事項、保留事項、担当と期限、次回の予定の順に確認し、記憶頼みの文面にしない手順を整理します。"
@@ -54,7 +55,7 @@ affiliate_advertiser: "Amazon"
 - 数字と日付はメモの原文と見比べ、曖昧な表現を置き換える
 - 次回の予定と返信方法を一つに絞ってから送る
 
-署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
+署名の整え方は[メール署名の設定](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、メールの整理はメールフォルダの整理も参考にしてください。
 
 ## 参考資料
 
