@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-家族の用事と仕事の締切が同じカレンダーに混ざると、見落としや二重予約が起きます。共有は「全部を一つに入れる」のではなく、用途ごとに分けて権限を絞るのが基本です。日程調整は[日程調整の進め方](/sns-affiliate-loop/2026/12/11/meeting-scheduling-checklist/)、チームの共有ルールは[リモートチームのコラボレーション](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)も参考になります。
+家族の用事と仕事の締切が同じカレンダーに混ざると、見落としや二重予約が起きます。共有は「全部を一つに入れる」のではなく、用途ごとに分けて権限を絞るのが基本です。日程調整は日程調整の進め方、チームの共有ルールは[リモートチームのコラボレーション](/sns-affiliate-loop/2026/12/09/iteration-131-home-office-collaboration/)も参考になります。
 
 ## 共有する範囲を先に決める
 

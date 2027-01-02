@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-IPv6の映像配信や端末検出でマルチキャストを使うとき、ルーターの管理画面に「MLDプロキシ」「IGMP/MLDプロキシ」という項目が出てくることがあります。MLDプロキシは、下流の端末が希望するグループへの参加を上流へまとめて伝え、上流から届いたマルチキャストを必要な下流へ複製する機能です。設定の前後で何を見るかを、[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、[IPv6でIGMP/MLDプロキシを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-igmp-proxy-checklist/)、[MLDスヌーピングを有効にする前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)と合わせて整理します。
+IPv6の映像配信や端末検出でマルチキャストを使うとき、ルーターの管理画面に「MLDプロキシ」「IGMP/MLDプロキシ」という項目が出てくることがあります。MLDプロキシは、下流の端末が希望するグループへの参加を上流へまとめて伝え、上流から届いたマルチキャストを必要な下流へ複製する機能です。設定の前後で何を見るかを、IPv6のMLDを確認するチェックリスト、IPv6でIGMP/MLDプロキシを設定する前の確認チェックリスト、MLDスヌーピングを有効にする前の確認チェックリストと合わせて整理します。
 
 ## MLDプロキシとは
 

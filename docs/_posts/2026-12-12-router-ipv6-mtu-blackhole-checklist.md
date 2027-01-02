@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-IPv6では途中のルーターがパケットを分割せず、大きすぎるパケットは黙って捨てられます。捨てたことを知らせるICMPv6の「Packet Too Big」が届かないと、送信元は同じ大きさで送り続け、通信が止まります。これがMTUブラックホールです。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、トンネル内の不調は[WireGuardの経路上のMTU探索を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-mtu-discovery-checklist/)、ICMPv6の許可範囲は[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
+IPv6では途中のルーターがパケットを分割せず、大きすぎるパケットは黙って捨てられます。捨てたことを知らせるICMPv6の「Packet Too Big」が届かないと、送信元は同じ大きさで送り続け、通信が止まります。これがMTUブラックホールです。MTUとMSSの基本はIPv6のMTU・MSS確認チェックリスト、トンネル内の不調はWireGuardの経路上のMTU探索を確認するチェックリスト、ICMPv6の許可範囲はIPv6のICMPv6フィルタを変える前の確認チェックリストで整理しています。
 
 ## 確認項目
 

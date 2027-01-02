@@ -74,7 +74,7 @@ Il NISA e un sistema che rende esenti da imposte i guadagni degli investimenti. 
 - I guadagni del conto NISA sono esenti, ma per il metodo di ricezione dei dividendi e la gestione dei documenti rivolgiti all'istituto finanziario
 - Conserva i rapporti annuali sulle operazioni e i documenti del conto
 - Separa il conto aziendale da quello per gli investimenti, per non confonderli con le spese dell'attivite ([preparazione del conto aziendale](/sns-affiliate-loop/it/2026/12/12/freelance-business-bank-account/))
-- Raccogli insieme ai documenti della dichiarazione anche i materiali annuali degli investimenti ([preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/))
+- Raccogli insieme ai documenti della dichiarazione anche i materiali annuali degli investimenti (preparazione della dichiarazione dei redditi)
 
 ## 9. Confrontare con iDeCo e la mutua assistenza per le piccole imprese
 

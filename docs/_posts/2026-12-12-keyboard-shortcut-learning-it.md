@@ -52,7 +52,7 @@ Se cambi i tasti a tuo gusto fin dall'inizio, non capirai più le operazioni sta
 
 Anche sullo stesso sistema operativo un'applicazione può assegnare i tasti in modo proprio. Anche la pagina ufficiale di Apple dice che ogni applicazione ha le sue scorciatoie e che quelle valide in una possono non funzionare in un'altra. Collegando a Mac una tastiera per Windows, Alt corrisponde a Option e Ctrl o il tasto Windows corrispondono a Command (Apple). Con le tastiere giapponesi la stampa dei tasti e la posizione dei simboli differiscono dal layout inglese: ricorda i nomi mostrati nei menu invece dei caratteri, e non avrai dubbi.
 
-Se vuoi memorizzare le scorciatoie di un'applicazione specifica come il montaggio video, consulta i [punti di controllo per le scorciatoie del montaggio video](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/).
+Se vuoi memorizzare le scorciatoie di un'applicazione specifica come il montaggio video, consulta i punti di controllo per le scorciatoie del montaggio video.
 
 ## Situazioni in cui è meglio non usarle
 

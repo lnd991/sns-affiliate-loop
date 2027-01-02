@@ -36,7 +36,7 @@ permalink: /zh-cn/2026/12/12/learning-ai-flashcard-reverse-checklist/
 - 从原因询问结果的卡片（反向后变成询问“为什么”的不同卡片）
 - 答案为一句以上的说明型卡片
 
-正面短、反面长的卡片反向后，会变成“逐字逐句回忆长答案”的问题。先与[定义卡片确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)比较，判断反向方向是否真正必要。
+正面短、反面长的卡片反向后，会变成“逐字逐句回忆长答案”的问题。先与定义卡片确认事项比较，判断反向方向是否真正必要。
 
 ## 决定是否双向进行
 
@@ -70,7 +70,7 @@ permalink: /zh-cn/2026/12/12/learning-ai-flashcard-reverse-checklist/
 
 制作完成后，分别确认“只看正面能否回答”“只看反面能否回答”。只在反向方向反复出错的卡片，是正反面不对称的信号。添加提示、改为单向，或删除卡片本身。
 
-不要轻信让AI制作的答案，这种态度也体现在[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)中。定期复查的时机请在[复习计划确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)中确定，避免反向卡片过多被放置不管。
+不要轻信让AI制作的答案，这种态度也体现在[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)中。定期复查的时机请在复习计划确认事项中确定，避免反向卡片过多被放置不管。
 
 ## 总结
 

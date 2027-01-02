@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-稼働計画は「やる気」ではなく、使える時間の見積もりから始めます。単価を決める前に[単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)で請求できる時間を出しておくと、ここで決める上限とも食い違いません。見積もりを出したあとの連絡は[見積書フォローの導入前チェックリスト](/sns-affiliate-loop/2026/12/12/estimate-followup-checklist/)、新しい取引先との条件の確認は[取引先の初回対応の導入前確認](/sns-affiliate-loop/2026/12/12/client-onboarding-checklist/)も参考にしてください。
+稼働計画は「やる気」ではなく、使える時間の見積もりから始めます。単価を決める前に単価計算の導入前確認で請求できる時間を出しておくと、ここで決める上限とも食い違いません。見積もりを出したあとの連絡は見積書フォローの導入前チェックリスト、新しい取引先との条件の確認は取引先の初回対応の導入前確認も参考にしてください。
 
 まず1週間のうち、実際に作業できる時間を書き出します。睡眠・食事・家事・通院・移動・事務連絡を除いた時間から、案件ごとに必要な確認待ちや修正の時間を引きます。これを案件の平均所要時間で割れば、同時に抱えられる件数の目安になります。
 
@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 受け終わった案件は、見積もりの時間と実際の時間を比べ、差が大きかった理由を一言残します。忙しい月が続いたら休みを先に取り直し、断る基準を上げるか、単価を見直すかを決めます。
 
-関連する記事として、[フリーランスの価格交渉の前確認](/sns-affiliate-loop/2026/12/12/freelance-price-negotiation-checklist/)、[フリーランスの年間振り返りの前確認](/sns-affiliate-loop/2026/12/12/freelance-annual-review-checklist/)、[フリーランスの所得控除の整理の前確認](/sns-affiliate-loop/2026/12/12/freelance-tax-deduction-checklist/)、[フリーランスの入金リマインダー文面の前確認](/sns-affiliate-loop/2026/12/12/freelance-invoice-reminder-template-checklist/)、[フリーランスの仕様変更・追加依頼の契約確認](/sns-affiliate-loop/2026/12/12/freelance-scope-change-checklist/)も合わせて確認できます。
+関連する記事として、フリーランスの価格交渉の前確認、フリーランスの年間振り返りの前確認、[フリーランスの所得控除の整理の前確認](/sns-affiliate-loop/2026/12/12/freelance-tax-deduction-checklist/)、フリーランスの入金リマインダー文面の前確認、[フリーランスの仕様変更・追加依頼の契約確認](/sns-affiliate-loop/2026/12/12/freelance-scope-change-checklist/)も合わせて確認できます。
 
 ## まとめ
 
@@ -48,5 +48,4 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

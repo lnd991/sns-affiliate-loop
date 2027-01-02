@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-フラッシュカードに添える図は、AIに文章で頼めば数秒で出てきます。ただし、出来上がった画像は、それらしく見えるのに部品の数や向きが違うことがよくあります。そのまま覚えると、間違った形を記憶してしまいます。作り始める前に、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像を使う場面と出典の記録を押さえ、[フラッシュカードの図解を作る前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-diagram-checklist/)で図に残す情報を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、後から作り直す枚数が減ります。
+フラッシュカードに添える図は、AIに文章で頼めば数秒で出てきます。ただし、出来上がった画像は、それらしく見えるのに部品の数や向きが違うことがよくあります。そのまま覚えると、間違った形を記憶してしまいます。作り始める前に、画像付きフラッシュカードを作る前の確認項目で画像を使う場面と出典の記録を押さえ、フラッシュカードの図解を作る前の確認で図に残す情報を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、後から作り直す枚数が減ります。
 
 ## 作る前と作った後の確認項目
 

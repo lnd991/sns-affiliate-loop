@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-reading-comprehension-checklist/
 ---
 
-在阅读过程中请求AI帮助，可以立刻得到不懂句子的改写或摘要。但这种用法容易只停留在“读了的感觉”上。阅读目的和精读方法请参考[开始阅读学习前的确认事项](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)，摘要的写法请参考[撰写摘要的学习引入前确认](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)，与AI打交道请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。这里总结了让AI阅读原文时想要确认的6点。
+在阅读过程中请求AI帮助，可以立刻得到不懂句子的改写或摘要。但这种用法容易只停留在“读了的感觉”上。阅读目的和精读方法请参考开始阅读学习前的确认事项，摘要的写法请参考撰写摘要的学习引入前确认，与AI打交道请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。这里总结了让AI阅读原文时想要确认的6点。
 
 AI会从传递的范围内生成流畅的说明。如果事先决定传递方式和确认方式，日后“哪些部分应该自己阅读”就会清晰。
 

@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-review-checklist/
 ---
 
-随着闪卡数量增加，不再一张张重读，而是对AI说“复查这叠卡片”有时更快。不过，如果直接反映出的修改方案，可能会导致问题偏离原意，或将错误答案整理成措辞优美的文字保留下来。复习方法请参考[开始闪卡复习计划前的确认检查表](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、难点卡片的处理请参考[处理闪卡难点（苦手卡片）前的确认](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、与AI的相处方式请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。新建场景的步骤汇总在[使用AI制作闪卡时的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)中。
+随着闪卡数量增加，不再一张张重读，而是对AI说“复查这叠卡片”有时更快。不过，如果直接反映出的修改方案，可能会导致问题偏离原意，或将错误答案整理成措辞优美的文字保留下来。复习方法请参考开始闪卡复习计划前的确认检查表、难点卡片的处理请参考处理闪卡难点（苦手卡片）前的确认、与AI的相处方式请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。新建场景的步骤汇总在[使用AI制作闪卡时的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)中。
 
 复查时，将交给AI的部分和自己确认的部分分开交给AI会更容易处理。决定好下列项目后再传递，事后就能追溯“修改了哪里”。
 

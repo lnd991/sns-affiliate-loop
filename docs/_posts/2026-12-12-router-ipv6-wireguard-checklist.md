@@ -34,7 +34,7 @@ WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の�
 
 鍵を変えたときは、古い公開鍵を相手側の設定からも削除します。使わなくなった接続の設定は残さず、秘密鍵は共有のメモやチャットに貼らず、管理アプリなど限られた場所に保管します。
 
-関連する記事として、[IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-ipv4-dns-checklist/)、[WireGuardの事前共有鍵（PSK）を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-preshared-key-checklist/)、[TailscaleをIPv6環境で使い始める前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-tailscale-checklist/)も合わせて確認できます。
+関連する記事として、[IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-ipv4-dns-checklist/)、WireGuardの事前共有鍵（PSK）を設定する前の確認事項、[TailscaleをIPv6環境で使い始める前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-tailscale-checklist/)も合わせて確認できます。
 
 ## まとめ
 
@@ -42,7 +42,3 @@ WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の�
 - エンドポイントは `[IPv6アドレス]:ポート` の形で書き、待ち受ける側はUDPの許可だけに絞る
 - 変更前の設定を残し、速度は同じ条件で前後を測り、アドレスが変わったときの見直し手順も決めておく
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

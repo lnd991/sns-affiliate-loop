@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIに「この教材からカードを作って」と頼むと、短時間でデッキの形になります。ただし、分野が広すぎたり、同じ内容のカードが混ざったりすると、復習の効率が落ちます。デッキの分け方は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)、1枚ずつの作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と合わせて確認しておくと、後から直す枚数が減ります。
+AIに「この教材からカードを作って」と頼むと、短時間でデッキの形になります。ただし、分野が広すぎたり、同じ内容のカードが混ざったりすると、復習の効率が落ちます。デッキの分け方はフラッシュカードのデッキ整理を始める前の確認項目、1枚ずつの作り方はフラッシュカードを作り始める前の確認項目、AIとの付き合い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と合わせて確認しておくと、後から直す枚数が減ります。
 
 ## デッキを作る前の確認項目
 

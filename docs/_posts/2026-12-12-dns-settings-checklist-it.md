@@ -33,7 +33,7 @@ Annotare i valori insieme a uno screenshot. Se restano impostazioni manuali, VPN
 
 ## Chi ha la precedenza tra router e sistema operativo
 
-Il DNS impostato manualmente sul dispositivo di solito ha la precedenza su quello distribuito dal router. Le impostazioni del router influenzano tutti i dispositivi, e VPN o DoH (DNS over HTTPS) del browser possono sovrascrivere ulteriormente. Cambiare un punto alla volta e annotare. Per il lato router, vedere anche la [checklist da verificare prima di cambiare le impostazioni DNS del router](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/).
+Il DNS impostato manualmente sul dispositivo di solito ha la precedenza su quello distribuito dal router. Le impostazioni del router influenzano tutti i dispositivi, e VPN o DoH (DNS over HTTPS) del browser possono sovrascrivere ulteriormente. Cambiare un punto alla volta e annotare. Per il lato router, vedere anche la checklist da verificare prima di cambiare le impostazioni DNS del router.
 
 ## Confrontare con nslookup
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-AIに表形式のフラッシュカードを作らせると、行と列がそろった表がすぐに出てきます。ただし、列が多すぎたり、1マスに説明を詰め込んだりすると、どこを見るカードなのか分からなくなります。まず[表形式で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-table-checklist/)で行と列の基本を、[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の絞り方を、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、後から直す手間が減ります。
+AIに表形式のフラッシュカードを作らせると、行と列がそろった表がすぐに出てきます。ただし、列が多すぎたり、1マスに説明を詰め込んだりすると、どこを見るカードなのか分からなくなります。まず表形式で覚えるフラッシュカードの導入前確認で行と列の基本を、比較で覚えるフラッシュカードの導入前確認で比べる軸の絞り方を、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、後から直す手間が減ります。
 
 ## 作る前の確認項目
 

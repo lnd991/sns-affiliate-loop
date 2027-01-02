@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=lo
 affiliate_advertiser: "Amazon"
 ---
 
-AIは、用語の頭文字を拾ったり、短い物語や語呂にまとめたりする作業をすぐにこなします。ただし、出来上がった語呂をそのまま暗記すると、元の内容とずれていたり、覚えにくい音の並びだったり、意味が通らないまま残ったりします。作り始める前に、[記憶術を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で語呂の作り方の基本を押さえ、[記憶の宮殿の確認項目](/sns-affiliate-loop/2026/12/12/learning-mind-palace-checklist/)や[AI学習アシスタントの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と組み合わせておくと、後から直す手間が減ります。
+AIは、用語の頭文字を拾ったり、短い物語や語呂にまとめたりする作業をすぐにこなします。ただし、出来上がった語呂をそのまま暗記すると、元の内容とずれていたり、覚えにくい音の並びだったり、意味が通らないまま残ったりします。作り始める前に、記憶術を始める前の確認チェックリストで語呂の作り方の基本を押さえ、記憶の宮殿の確認項目や[AI学習アシスタントの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と組み合わせておくと、後から直す手間が減ります。
 
 ## 作る前と作った後の確認項目
 

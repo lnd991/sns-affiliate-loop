@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIにフラッシュカードを作らせると、問いと答えの一覧が会話の文章やMarkdownの表として返ってきます。そのままアプリに貼り付けると、見出しや説明文まで1枚のカードになったり、答えの途中で列がずれたりします。[フラッシュカードのインポートを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-import-checklist/)で一般的な注意点を、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で取り込みと書き出しの手段を押さえておくと、決めることが絞れます。
+AIにフラッシュカードを作らせると、問いと答えの一覧が会話の文章やMarkdownの表として返ってきます。そのままアプリに貼り付けると、見出しや説明文まで1枚のカードになったり、答えの途中で列がずれたりします。フラッシュカードのインポートを始める前の確認項目で一般的な注意点を、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で取り込みと書き出しの手段を押さえておくと、決めることが絞れます。
 
 ## 書き出し形式を決める
 

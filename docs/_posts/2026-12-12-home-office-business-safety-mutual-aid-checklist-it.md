@@ -70,7 +70,7 @@ Esistono fallimenti non coperti, come le fughe notturne: per la valutazione real
 
 - Conservare gli estratti dei versamenti, il contratto e le comunicazioni dell'indennite
 - Registrare i contributi come spese necessarie in contabilite ([contabilite della dichiarazione blu](/sns-affiliate-loop/it/2026/12/12/blue-return-bookkeeping-checklist/))
-- Gestirli insieme ai documenti della dichiarazione dei redditi ([preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/))
+- Gestirli insieme ai documenti della dichiarazione dei redditi (preparazione della dichiarazione dei redditi)
 - Se si ottiene un prestito, registrare separatamente piano di rimborso e interessi
 
 ## 8. Conoscere la differenza con la mutua per le piccole imprese

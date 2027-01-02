@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSM（Source-Specific Multicast）は、マルチキャストグループGだけでなく、送信元Sとの組（S,G）をチャネルとして受信する方式です。IPv6ではMLDv2が送信元リストを運びますが、実際に詰まるのは「アドレスがSSM用になっているか」「SとGの対応が意図どおりか」の確認です。SSMの基本用語は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、MLD全般は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
+SSM（Source-Specific Multicast）は、マルチキャストグループGだけでなく、送信元Sとの組（S,G）をチャネルとして受信する方式です。IPv6ではMLDv2が送信元リストを運びますが、実際に詰まるのは「アドレスがSSM用になっているか」「SとGの対応が意図どおりか」の確認です。SSMの基本用語は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、MLD全般はIPv6のMLDを確認するチェックリスト、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## SSMのアドレス範囲と構造
 

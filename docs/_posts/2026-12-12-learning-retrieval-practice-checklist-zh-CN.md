@@ -15,7 +15,7 @@ permalink: /zh-cn/2026/12/12/learning-retrieval-practice-checklist/
 
 仅仅重读所学内容容易产生“理解了”的错觉，但实际想要回忆时却想不起来。像测验一样自我提问并提取答案的复习方法，被公认为容易留在记忆中的方法。不过，如果不确定题目的制作方式和查看答案的时机就开始，容易出现立即查看答案，或用同样的方式反复答错题目的情况。开始前决定好以下事项，日后就能通过对比记录进行调整。
 
-整理用于出题的教材请参考[测验式复习开始前的确认事项](/sns-affiliate-loop/2026/12/12/learning-quiz-method-checklist/)，复习间隔请参考[开始间隔重复复习前的确认检查表](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)，将问题制作成卡片的方法请参考[开始制作闪卡前的确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)。
+整理用于出题的教材请参考测验式复习开始前的确认事项，复习间隔请参考开始间隔重复复习前的确认检查表，将问题制作成卡片的方法请参考开始制作闪卡前的确认事项。
 
 ## 引入前的确认事项
 

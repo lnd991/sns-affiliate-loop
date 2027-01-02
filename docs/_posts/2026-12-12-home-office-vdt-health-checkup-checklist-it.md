@@ -72,7 +72,7 @@ Se i sintomi persistono, riduci le ore di lavoro e consulta una struttura sanita
 
 - Considera 1 ciclo entro 1 ora, con una pausa di 10-15 minuti
 - Inserisci 1 o 2 brevi pause anche tra un ciclo e l'altro
-- Tieni lo schermo ad almeno 40 cm dagli occhi e allinea il bordo superiore all'altezza degli occhi ([Controllo della distanza dallo schermo](/sns-affiliate-loop/2026/12/12/screen-distance-checklist/))
+- Tieni lo schermo ad almeno 40 cm dagli occhi e allinea il bordo superiore all'altezza degli occhi (Controllo della distanza dallo schermo)
 - Siediti in fondo alla sedia con tutta la pianta dei piedi a terra ([Controllo della postura di lavoro](/sns-affiliate-loop/it/2026/12/09/iteration-106-home-office-posture/))
 - Punta a un'illuminazione sulla scrivania di almeno 300 lux e previeni i riflessi
 - Non restare a lungo nella stessa posizione: alzati ogni tanto ([Ambiente di scrivania per il lavoro da casa](/sns-affiliate-loop/it/2026/12/09/iteration-067-home-desk-checklist/))

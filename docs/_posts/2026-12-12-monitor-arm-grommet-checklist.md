@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-モニターアームの固定方法には、天板の端を挟むクランプ式と、天板に穴を開けて通すグロメット式があります。グロメット式は、机の端から離れた位置に取り付けられ、クランプの口が届かない厚い天板でも使えることがあります。一方で、穴の寸法が合わないと取り付けられず、穴を開けてからでは元に戻せません。アーム本体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、クランプ側の補強は[クランプ補強プレートの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-plate-checklist/)、据え置き式との比較は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
+モニターアームの固定方法には、天板の端を挟むクランプ式と、天板に穴を開けて通すグロメット式があります。グロメット式は、机の端から離れた位置に取り付けられ、クランプの口が届かない厚い天板でも使えることがあります。一方で、穴の寸法が合わないと取り付けられず、穴を開けてからでは元に戻せません。アーム本体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、クランプ側の補強は[クランプ補強プレートの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-plate-checklist/)、据え置き式との比較はモニタースタンドの導入前確認も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -40,7 +40,3 @@ affiliate_advertiser: "Amazon"
 - クランプ式は穴を開けずに付け外しでき、グロメット式は中央固定と厚い天板に向くが、穴を開ける判断が必要
 - 設置後は根元の傾き、自重での落下、ケーブルの引っ張り、穴の周囲の損傷を点検する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

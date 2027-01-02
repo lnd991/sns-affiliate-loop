@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSM（Source-Specific Multicast）で映像が再生できないとき、グループへの参加自体はできているのに「指定した送信元」だけが実際の送信元とずれていることがあります。ここでは送信元指定の読み方と、送信元アドレスが変わった場合の確認に絞って整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、チャンネル状態の残り方は[MLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
+SSM（Source-Specific Multicast）で映像が再生できないとき、グループへの参加自体はできているのに「指定した送信元」だけが実際の送信元とずれていることがあります。ここでは送信元指定の読み方と、送信元アドレスが変わった場合の確認に絞って整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、チャンネル状態の残り方は[MLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## 確認項目
 

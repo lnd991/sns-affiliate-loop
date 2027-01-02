@@ -44,7 +44,7 @@ affiliate_advertiser: "Amazon"
 - 외장 저장장치
 - 가족이 쓰는 기기
 - 바로 보고 싶은 것은 곁에 두기
-- 자세한 내용은 [AI로 업무 파일을 정리하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-file-organization-checklist/)
+- 자세한 내용은 AI로 업무 파일을 정리하는 체크리스트
 
 ## 4. 파일명 규칙 정하기
 
@@ -108,7 +108,7 @@ affiliate_advertiser: "Amazon"
 - 시리얼 번호는 가리기
 - "냉장고, 5년째, 보증 기한 임박"처럼 일반화하기
 - 학습에 사용되지 않는 설정인지 확인
-- 자세한 내용은 [재택근무에서 AI 채팅을 안전하게 사용하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 자세한 내용은 재택근무에서 AI 채팅을 안전하게 사용하는 체크리스트
 
 ## 11. 1년에 1회 재검토
 
@@ -117,7 +117,7 @@ affiliate_advertiser: "Amazon"
 - 보증 기한
 - 파일 중복
 - 리콜 안내
-- 집 전체의 기록은 [AI로 집의 유지보수 기록을 관리하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-home-maintenance-record-checklist/)도 참고하기
+- 집 전체의 기록은 AI로 집의 유지보수 기록을 관리하는 체크리스트도 참고하기
 
 ## 정리
 

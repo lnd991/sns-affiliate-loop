@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-間違えた問題をそのままカードにすると、「正解はこれ」と覚えるだけで、次も同じところでつまずきます。AIに誤答ログからカードを作ってもらうときは、何を間違えたかだけでなく、なぜ間違えたかを一緒に渡すのが出発点です。記録の形は[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を参考にしてください。
+間違えた問題をそのままカードにすると、「正解はこれ」と覚えるだけで、次も同じところでつまずきます。AIに誤答ログからカードを作ってもらうときは、何を間違えたかだけでなく、なぜ間違えたかを一緒に渡すのが出発点です。記録の形は学習のエラーログを始める前の確認項目、復習の回し方はフラッシュカードの復習スケジュールを始める前の確認チェックリスト、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を参考にしてください。
 
 ## 確認項目
 

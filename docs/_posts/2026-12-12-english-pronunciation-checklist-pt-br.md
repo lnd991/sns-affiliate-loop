@@ -53,7 +53,7 @@ Se o funcionamento do microfone for incerto, confirme a entrada e o volume do mi
 
 O registro deve conter a data, o som praticado, se conseguiu ou não, e o próximo ponto a corrigir. Rever após 1 semana: se você tropeçar repetidamente no mesmo som, mude para um material curto que lide apenas com esse som; pelo contrário, se estiver estável, aumente o comprimento da frase ou mude para outro som. Após 1 mês, compare com a primeira gravação e confirme separadamente o que mudou e o que não mudou.
 
-Como artigo relacionado, consulte também [Verificação antes de usar a leitura em voz alta em inglês](/sns-affiliate-loop/2026/12/12/learning-read-aloud-checklist/).
+Como artigo relacionado, consulte também Verificação antes de usar a leitura em voz alta em inglês.
 
 ## Resumo
 

@@ -6,12 +6,10 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-1008.svg
 translation_key: freelance-tax-deduction-checklist
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
-フリーランスは年末調整がないため、所得控除も自分で集めて確定申告に反映します。控除は種類が多く、あとから思い出しても証明書が見つからないことがあるので、申告書を書き始める前に一覧を作っておきます。確定申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、税額の見込みは[フリーランスの税額シミュレーション前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-tax-simulation-checklist/)、経費の根拠になる領収書は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)も参考にしてください。
+フリーランスは年末調整がないため、所得控除も自分で集めて確定申告に反映します。控除は種類が多く、あとから思い出しても証明書が見つからないことがあるので、申告書を書き始める前に一覧を作っておきます。確定申告全体の段取りはフリーランスの確定申告の準備の導入前確認、税額の見込みはフリーランスの税額シミュレーション前チェックリスト、経費の根拠になる領収書はフリーランスの領収書管理の導入前確認も参考にしてください。
 
 ## 導入前の確認項目
 

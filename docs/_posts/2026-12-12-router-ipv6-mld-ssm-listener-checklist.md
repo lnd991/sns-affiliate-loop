@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSMの映像が再生できないとき、端末が送っているMLDv2のリスナー報告（Listener Report）の中身まで見ると原因が分かることがあります。参加は出ているのに届かないなら、レコード種別と送信元リストの読み違いが疑わしいところです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、フィルタのまとまり方は[MLDv2のフィルタモードと送信元リストの変化](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-filter-checklist/)、EXCLUDEの扱いは[EXCLUDEモードが無視される理由](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)で扱っています。
+SSMの映像が再生できないとき、端末が送っているMLDv2のリスナー報告（Listener Report）の中身まで見ると原因が分かることがあります。参加は出ているのに届かないなら、レコード種別と送信元リストの読み違いが疑わしいところです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、フィルタのまとまり方はMLDv2のフィルタモードと送信元リストの変化、EXCLUDEの扱いは[EXCLUDEモードが無視される理由](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)で扱っています。
 
 ## リスナー報告とは
 

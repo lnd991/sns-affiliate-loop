@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSM（送信元指定マルチキャスト）で映像が止まる、あるいは再生は続くのにルーターの（S,G）が消えるとき、原因はデータ経路ではなくMLDv2クエリへの応答にあることがあります。クエリは「誰が受けているか」を聞くだけで、SSMかどうかを直接伝えるものではありません。ここでは、クエリの種類とQRVの読み方、送信元固有クエリへの応答の決まり、確認と戻し方を整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの各フィールドは[IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
+SSM（送信元指定マルチキャスト）で映像が止まる、あるいは再生は続くのにルーターの（S,G）が消えるとき、原因はデータ経路ではなくMLDv2クエリへの応答にあることがあります。クエリは「誰が受けているか」を聞くだけで、SSMかどうかを直接伝えるものではありません。ここでは、クエリの種類とQRVの読み方、送信元固有クエリへの応答の決まり、確認と戻し方を整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの各フィールドは[IPv6のMLDv2クエリ（Listener Query）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、用語はIPv6のMLDを確認するチェックリスト、転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## クエリとは
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232%20%E3%83%AB%E3%83%BC%E3%83%9
 affiliate_advertiser: "Amazon"
 ---
 
-USB-C→RS-232アダプターを買ったら、ルーターや測定器につなぐ前に、パソコンだけで動くかを確かめるのがループバックテストです。配線や機器を疑う前に、アダプター・ドライバ・ターミナル設定のどこに問題があるかを切り分けられます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、DTE/DCEの見分けは[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)、シリアル接続の基礎は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
+USB-C→RS-232アダプターを買ったら、ルーターや測定器につなぐ前に、パソコンだけで動くかを確かめるのがループバックテストです。配線や機器を疑う前に、アダプター・ドライバ・ターミナル設定のどこに問題があるかを切り分けられます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、DTE/DCEの見分けはUSB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認、シリアル接続の基礎はUSB-Cシリアル変換アダプターの導入前確認も参考にしてください。
 
 ## ループバックテストとは
 

@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/
 ---
 
-让AI制作闪卡时，卡片会在短时间内增加几十张。与此同时，反复复习仍会出错的卡片或内容已过时的卡片也容易混入。停用操作本身只需点几下，但如果不记录理由，几周后自己也会不记得“为什么停用了”。停用的基本请参考[使用AI筛选应暂停的闪卡时的确认](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-checklist/)、难点卡片的处理请参考[闪卡难点（难点卡片）处理前的确认](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、复习方法请参考[开始闪卡复习计划前的确认检查表](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)。
+让AI制作闪卡时，卡片会在短时间内增加几十张。与此同时，反复复习仍会出错的卡片或内容已过时的卡片也容易混入。停用操作本身只需点几下，但如果不记录理由，几周后自己也会不记得“为什么停用了”。停用的基本请参考[使用AI筛选应暂停的闪卡时的确认](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-checklist/)、难点卡片的处理请参考闪卡难点（难点卡片）处理前的确认、复习方法请参考开始闪卡复习计划前的确认检查表。
 
 ## 停用是什么
 

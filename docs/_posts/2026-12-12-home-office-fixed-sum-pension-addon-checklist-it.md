@@ -74,7 +74,7 @@ Anche un'aggiunta di qualche decina di migliaia di yen fa una differenza tanto m
 ## 8. Registrazioni e dichiarazione dei redditi
 
 - Conservare il certificato di detrazione del contributo aggiuntivo
-- Verificare che sia riflesso nei documenti della dichiarazione dei redditi come oggetto di detrazione dei contributi sociali ([preparazione della dichiarazione dei redditi](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/))
+- Verificare che sia riflesso nei documenti della dichiarazione dei redditi come oggetto di detrazione dei contributi sociali (preparazione della dichiarazione dei redditi)
 - Annotare in un promemoria i mesi versati e la previsione della pensione aggiuntiva
 - Se cambia la situazione, come esenzioni o adesione all'iDeCo, rivedere la possibilite di uso congiunto
 

@@ -28,7 +28,7 @@ affiliate_advertiser: "Amazon"
 - 저장하는 목적
 - 보존 기간
 - 삭제 요청에 어떻게 대응할지
-- 자세한 내용은 [고객 데이터 취급](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/)
+- 자세한 내용은 고객 데이터 취급
 
 ([개인정보보호위원회](https://www.ppc.go.jp/personalinfo/))
 
@@ -75,7 +75,7 @@ affiliate_advertiser: "Amazon"
 - 팀으로 공유할지
 - 누가 접근할 수 있는지
 - 공유해서는 안 되는 정보
-- AI에 넘기기 전에 확인한다([AI 채팅을 안전하게 사용하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/))
+- AI에 넘기기 전에 확인한다(AI 채팅을 안전하게 사용하는 체크리스트)
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 

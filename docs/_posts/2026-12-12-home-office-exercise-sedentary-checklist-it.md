@@ -71,7 +71,7 @@ Si ritiene che stare seduti a lungo sia associato a rischi per la salute e si co
 - Se non ti senti bene riposa e regola la settimana dopo
 - Se dolore o mancanza d'aria proseguono, consultare un medico senza giudicare da soli
 
-Come articoli correlati puoi consultare anche [«Lista di controllo per pisolini nel lavoro da casa»](/sns-affiliate-loop/2026/12/13/home-office-power-nap-checklist/), [«Lista di controllo autogestita per prevenire il mal di schiena nel lavoro da casa»](/sns-affiliate-loop/it/2026/12/12/home-office-lower-back-care-checklist/) e [«Lista di controllo per le mani fredde nel lavoro da casa»](/sns-affiliate-loop/2026/12/13/home-office-cold-hands-checklist/).
+Come articoli correlati puoi consultare anche «Lista di controllo per pisolini nel lavoro da casa», [«Lista di controllo autogestita per prevenire il mal di schiena nel lavoro da casa»](/sns-affiliate-loop/it/2026/12/12/home-office-lower-back-care-checklist/) e «Lista di controllo per le mani fredde nel lavoro da casa».
 
 ## Riepilogo
 

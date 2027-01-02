@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIは、用語と説明の一覧を渡すと、選択肢つきのカードをすぐに作ってくれます。ただし、出来上がった問いをそのまま覚えると、正解が二つあったり、明らかに変な選択肢だけで消去できたり、正解の根拠が元の資料とずれていたりします。前に[選択式フラッシュカードを作り始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-multiple-choice-checklist/)で選択肢の基本を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)でAIへの指示の整え方を押さえておくと、ここで確認する点が絞れます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
+AIは、用語と説明の一覧を渡すと、選択肢つきのカードをすぐに作ってくれます。ただし、出来上がった問いをそのまま覚えると、正解が二つあったり、明らかに変な選択肢だけで消去できたり、正解の根拠が元の資料とずれていたりします。前に選択式フラッシュカードを作り始める前の確認事項で選択肢の基本を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)でAIへの指示の整え方を押さえておくと、ここで確認する点が絞れます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
 
 ## 作る前の確認項目
 

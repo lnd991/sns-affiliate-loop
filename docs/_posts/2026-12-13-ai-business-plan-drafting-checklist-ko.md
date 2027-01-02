@@ -27,7 +27,7 @@ affiliate_advertiser: "Amazon"
 - 고객명·연락처·계좌·마이넘버는 넣지 않는다
 - 구체적인 거래처는 "A사" 등으로 바꾼다
 - 학습에 사용되지 않는 설정인지 확인한다
-- 자세한 내용은 [AI 채팅을 안전하게 사용하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 자세한 내용은 AI 채팅을 안전하게 사용하는 체크리스트
 
 ## 3. 제공하는 가치를 정리한다
 
@@ -98,8 +98,8 @@ affiliate_advertiser: "Amazon"
 - 그림이나 표를 사용한다
 - 오탈자·문자 깨짐
 - 숫자와 자료의 일치
-- 설명 자료는 [AI로 프레젠테이션 자료를 만드는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-presentation-slides-checklist/)
-- 보조금을 조사할 경우는 [AI로 보조금·지원금 후보를 조사하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-subsidy-research-checklist/)
+- 설명 자료는 AI로 프레젠테이션 자료를 만드는 체크리스트
+- 보조금을 조사할 경우는 AI로 보조금·지원금 후보를 조사하는 체크리스트
 
 ## 정리
 

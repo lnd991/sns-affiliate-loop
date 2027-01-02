@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-設定作業、請求書の作成、動画の書き出しなど、覚えたい手順は身近にあります。AIに手順書を渡せば、順番を問うカードをすぐに作ってくれますが、出来上がりをそのまま覚えると、実際の作業で使えない暗記になります。前に[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)でステップの分け方を、[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)で順序の手がかりを押さえておくと、AIへの指示が具体的になります。AIの答えを確かめる順番は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
+設定作業、請求書の作成、動画の書き出しなど、覚えたい手順は身近にあります。AIに手順書を渡せば、順番を問うカードをすぐに作ってくれますが、出来上がりをそのまま覚えると、実際の作業で使えない暗記になります。前に手順・プロセスを覚えるフラッシュカードを作る前の確認事項でステップの分け方を、順序を覚えるフラッシュカードを作る前の確認事項で順序の手がかりを押さえておくと、AIへの指示が具体的になります。AIの答えを確かめる順番は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 
 ## 作る前に決めておくこと
 

@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-画面の下に台の分のすき間ができて、キーボードを置く場所が広がるのが、モニターアームの利点です。ただし、画面の重さと取り付け先の天板が合わないと、下がってきたり倒れたりするため、買う前の確認が欠かせません。画面の明るさは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、机の上の配置は[デスクシェルフの導入前確認](/sns-affiliate-loop/2026/12/11/desk-shelf-checklist/)も参考にしてください。
+画面の下に台の分のすき間ができて、キーボードを置く場所が広がるのが、モニターアームの利点です。ただし、画面の重さと取り付け先の天板が合わないと、下がってきたり倒れたりするため、買う前の確認が欠かせません。画面の明るさはモニターライトバーの導入前確認、机の上の配置はデスクシェルフの導入前確認も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -40,7 +40,3 @@ affiliate_advertiser: "楽天市場"
 
 あわせて読みたい: [モニターアームの耐荷重の確認 — 上限だけでなく下限と取り付け条件も読む](/sns-affiliate-loop/2026/12/15/monitor-arm-load-limit/)、[モニターアームを引っ越しで運ぶ前に — 取り外し・梱包・再設置の確認手順](/sns-affiliate-loop/2026/12/15/monitor-arm-moving/)
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

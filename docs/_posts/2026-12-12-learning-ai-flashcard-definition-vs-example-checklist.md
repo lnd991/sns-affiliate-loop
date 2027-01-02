@@ -13,7 +13,7 @@ affiliate_advertiser: "Amazon"
 
 AIに「用語のカードを作って」と頼むと、表に用語、裏に定義と例がまとめて入ったカードが返ってくることがあります。情報は多いのに、めくったときに何を答えればよいか分からず、覚えた気だけが残ります。定義と例は役割が違うので、作らせる前に分ける約束を決めておくと、後から直す手間が減ります。
 
-始める前に、[定義を覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)で定義の書き方を押さえ、[例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-example-checklist/)と[非例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-non-example-checklist/)で例の使い方を見ておくと、どこで分けるべきかが分かります。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、AIの答えをそのまま覚えない前提も大切です。
+始める前に、定義を覚えるフラッシュカードの導入前確認で定義の書き方を押さえ、例を使うフラッシュカードの導入前確認と非例を使うフラッシュカードの導入前確認で例の使い方を見ておくと、どこで分けるべきかが分かります。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、AIの答えをそのまま覚えない前提も大切です。
 
 ## 確認項目
 

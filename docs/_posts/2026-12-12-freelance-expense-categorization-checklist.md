@@ -6,12 +6,10 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-846.svg
 translation_key: freelance-expense-categorization-checklist
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
-確定申告の準備で経費の整理を始めると、同じ買い物をどの科目に入れるかで手が止まりがちです。科目分けは一度決めて終わりではなく、翌年も同じ判断を繰り返せるように、決めた理由を残しておくことが大切です。領収書の保管方法は[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、申告全体の段取りは[フリーランスの確定申告の準備の導入前確認](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。売上と経費から税金の見当をつける方法は、フリーランスの税金シミュレーションの記事で扱っています。
+確定申告の準備で経費の整理を始めると、同じ買い物をどの科目に入れるかで手が止まりがちです。科目分けは一度決めて終わりではなく、翌年も同じ判断を繰り返せるように、決めた理由を残しておくことが大切です。領収書の保管方法はフリーランスの領収書管理の導入前確認、申告全体の段取りはフリーランスの確定申告の準備の導入前確認も参考にしてください。売上と経費から税金の見当をつける方法は、フリーランスの税金シミュレーションの記事で扱っています。
 
 ## 導入前の確認項目
 
@@ -46,5 +44,4 @@ affiliate_advertiser: "DMMブックス"
 
 ## 参考資料
 
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

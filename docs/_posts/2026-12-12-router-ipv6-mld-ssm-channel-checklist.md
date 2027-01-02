@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSM（Source-Specific Multicast）では、送信元SとグループGの組（S,G）を「チャンネル」として受信します。参加と離脱が思ったように反映されないときは、どの層に状態が残っているかを見分けるのが近道です。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、アドレスと(S,G)の対応は[MLDv2のSSMとマルチキャストアドレスの対応](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-mapping-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むとつながります。
+SSM（Source-Specific Multicast）では、送信元SとグループGの組（S,G）を「チャンネル」として受信します。参加と離脱が思ったように反映されないときは、どの層に状態が残っているかを見分けるのが近道です。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、アドレスと(S,G)の対応は[MLDv2のSSMとマルチキャストアドレスの対応](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-mapping-checklist/)、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## チャンネル（S,G）とは
 

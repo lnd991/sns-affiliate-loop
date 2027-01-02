@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIに「AとBの違いをカードにして」と頼むと、それらしい比較がすぐに出てきます。ただし、観点が混ざっていたり、違いだけが長く並んでいたり、元の資料にない違いが足されていたりすると、間違った形で覚えてしまいます。まず[比較で覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-comparison-checklist/)で比べる軸の基本を、[表形式のフラッシュカードの確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-table-checklist/)で行と列のそろえ方を、[AI学習アシスタントを使う前の確認](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、出てきたカードをそのまま覚えずに済みます。
+AIに「AとBの違いをカードにして」と頼むと、それらしい比較がすぐに出てきます。ただし、観点が混ざっていたり、違いだけが長く並んでいたり、元の資料にない違いが足されていたりすると、間違った形で覚えてしまいます。まず比較で覚えるフラッシュカードの導入前確認で比べる軸の基本を、表形式のフラッシュカードの確認で行と列のそろえ方を、[AI学習アシスタントを使う前の確認](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIの答えを確かめる順番を押さえておくと、出てきたカードをそのまま覚えずに済みます。
 
 ## 作る前の確認項目
 

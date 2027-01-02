@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIは、用語の並びを渡すと、短い物語に仕立ててくれます。ただし、出来上がった話をそのまま覚えると、元の内容にはない設定が混ざったり、覚えたい要素が話の中に埋もれたりします。前に[物語で覚えるフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-story-checklist/)で話の骨組みを決め、[記憶術（ニーモニック）の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-mnemonic-checklist/)で覚える単位を短くしておくと、AIへの指示が具体的になります。AI学習アシスタント全体の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
+AIは、用語の並びを渡すと、短い物語に仕立ててくれます。ただし、出来上がった話をそのまま覚えると、元の内容にはない設定が混ざったり、覚えたい要素が話の中に埋もれたりします。前に物語で覚えるフラッシュカードを作る前の確認項目で話の骨組みを決め、記憶術（ニーモニック）の確認チェックリストで覚える単位を短くしておくと、AIへの指示が具体的になります。AI学習アシスタント全体の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 
 ## 作る前に決めておくこと
 

@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-suspend-checklist/
 ---
 
-继续使用闪卡时，会出现无论复习多少次都记不住的卡片，或内容已过时的卡片。把学习记录交给AI，要求“选出应该停用的卡片”，会返回一份看似合理的名单，但AI并不知道为什么某张卡片会出错。最后的判断必须由自己做出。停用的基本操作请参考[闪卡暂停前的确认](/sns-affiliate-loop/2026/12/12/learning-flashcard-suspend-checklist/)、难点卡片的处理请参考[闪卡难点（难点卡片）处理前的确认](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、与AI的角色分工请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。
+继续使用闪卡时，会出现无论复习多少次都记不住的卡片，或内容已过时的卡片。把学习记录交给AI，要求“选出应该停用的卡片”，会返回一份看似合理的名单，但AI并不知道为什么某张卡片会出错。最后的判断必须由自己做出。停用的基本操作请参考闪卡暂停前的确认、难点卡片的处理请参考闪卡难点（难点卡片）处理前的确认、与AI的角色分工请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。
 
 AI擅长按“错误次数”“复习间隔”“最近正确率”列出候选卡片。但“问题模糊”“与类似卡片混淆”“只是缺乏前提知识”等原因的甄别，由人工确认更可靠。在决定停止标准后再传给AI。
 

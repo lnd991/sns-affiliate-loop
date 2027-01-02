@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-モニターアームを使うと画面の下が空き、そのすき間にモニター台を置けば、キーボードや小物の置き場所を増やせます。ただし、台の下にアームの根元を入れる構成は、台とアームが当たったり、クランプが締められなくなったりしやすい場所です。買う前に、手持ちのアーム・モニター・机を測り、仕様と突き合わせておきます。アーム自体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、クランプ下の傷防止は[クランプパッドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-pad-checklist/)、台の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。
+モニターアームを使うと画面の下が空き、そのすき間にモニター台を置けば、キーボードや小物の置き場所を増やせます。ただし、台の下にアームの根元を入れる構成は、台とアームが当たったり、クランプが締められなくなったりしやすい場所です。買う前に、手持ちのアーム・モニター・机を測り、仕様と突き合わせておきます。アーム自体の選び方は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、クランプ下の傷防止は[クランプパッドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-pad-checklist/)、台の基本はモニタースタンドの導入前確認も参考にしてください。
 
 ## 先に測るもの
 
@@ -64,4 +64,3 @@ affiliate_advertiser: "Amazon"
 ## 参考資料
 
 - VESA「Mounting Standard」: [ページ](https://vesa.org/mounting-standard/) (確認日: 2026-12-13)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-13)

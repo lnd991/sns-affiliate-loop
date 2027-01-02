@@ -50,8 +50,8 @@ affiliate_advertiser: "楽天市場"
 - 日持ちする缶詰・乾物を多めに、生ものは少なめに買う。
 - 開封後の期限を書く。
 - 「切る・温める・盛る」で5分以内を目標にし、前日に野菜を切っておく。
-- [キッチンタイマー](/sns-affiliate-loop/2026/12/12/kitchen-timer-checklist/)で準備と食事の時間を区切ると、だらだら食べを防げる。
-- 換気は[換気と室温の整え方](/sns-affiliate-loop/2026/12/12/home-office-ventilation-temperature-checklist/)を参考にする。
+- キッチンタイマーで準備と食事の時間を区切ると、だらだら食べを防げる。
+- 換気は換気と室温の整え方を参考にする。
 
 ## まとめ
 
@@ -64,5 +64,4 @@ affiliate_advertiser: "楽天市場"
 ## 参考資料
 
 - 農林水産省「食事バランスガイド」: [ページ](https://www.maff.go.jp/j/balance_guide/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)
 - 環境省「熱中症予防情報サイト」: [ページ](https://www.wbgt.env.go.jp/) (確認日: 2026-12-12)

@@ -48,7 +48,7 @@ Appena arriva, confronta numero e tipo di pezzi con l'elenco del manuale e verif
 - Pulizia del canale portacavi
 - Limite di carico del tappetino per sedia
 
-Articoli simili: [Supporto per monitor che ospita due diffusori sotto il piano: controlli prima dell'acquisto](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-speaker-pair-checklist/), [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-trio-checklist/), [Controlli prima dell'acquisto di un supporto per tre monitor](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-trio-checklist/)
+Articoli simili: Supporto per monitor che ospita due diffusori sotto il piano: controlli prima dell'acquisto, Controlli prima dell'acquisto di un supporto per tre monitor, Controlli prima dell'acquisto di un supporto per tre monitor
 
 ## Fonti
 

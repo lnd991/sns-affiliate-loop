@@ -11,7 +11,7 @@ affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2
 affiliate_advertiser: "DMMブックス"
 ---
 
-AIは教材を渡すだけで、表に問い、裏に答えを並べた基本カードを短時間で作ります。ただ、そのまま覚えると、1枚に複数の問いが入ったり、答えが長すぎたり、資料にない説明が混ざったりします。作り始める前に[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で1枚1問の原則を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で元資料の絞り方を押さえておくと、後から直す枚数が減ります。AIの答えを疑う姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
+AIは教材を渡すだけで、表に問い、裏に答えを並べた基本カードを短時間で作ります。ただ、そのまま覚えると、1枚に複数の問いが入ったり、答えが長すぎたり、資料にない説明が混ざったりします。作り始める前にフラッシュカードを作り始める前の確認項目で1枚1問の原則を、[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)で元資料の絞り方を押さえておくと、後から直す枚数が減ります。AIの答えを疑う姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 
 ## 確認項目
 

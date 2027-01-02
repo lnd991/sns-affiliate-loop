@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-ルーターのコンソール操作、PLCの保守、測定器のログ取りなど、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは、信号線（TX・RX）とGNDが合っていれば動くように見えますが、シールドとグランドの扱い方で通信の安定性が変わります。ケーブル型の基礎は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁型との比較は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)、GNDピンの位置は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。
+ルーターのコンソール操作、PLCの保守、測定器のログ取りなど、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは、信号線（TX・RX）とGNDが合っていれば動くように見えますが、シールドとグランドの扱い方で通信の安定性が変わります。ケーブル型の基礎は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁型との比較はUSB-C→RS-232絶縁型アダプターの導入前確認、GNDピンの位置はUSB-C→RS-232アダプターのピン配置の読み方の導入前確認も参考にしてください。
 
 ## シールドとは
 

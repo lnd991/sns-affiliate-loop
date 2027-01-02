@@ -36,7 +36,7 @@ Per il registro delle risposte non basta leggere email e chat: scrivi per ogni p
 
 Dopo aver inviato il follow-up, verifica aprendo la mail se stai rispondendo nello stesso thread e se il preventivo allegato è l'ultima versione. Quando arriva la risposta, leggine il contenuto e, se cambiano importo o termini, decidi se preparare una revisione. Se la scadenza è passata senza risposta, non ignorarla: comunica all'interlocutore se intendi riemettere o chiudere temporaneamente la pratica. Conserva nella copia la versione approvata e la data e confrontala con gli importi di contratto o ordine: così è più difficile avere discrepanze nella fatturazione successiva.
 
-Tra gli articoli correlati puoi consultare anche [Checklist per creare un preventivo](/sns-affiliate-loop/2026/12/13/freelance-estimate-sheet-checklist/), [Checklist prima di presentare la dichiarazione di apertura dell'attività](/sns-affiliate-loop/it/2026/12/12/opening-notification-checklist/).
+Tra gli articoli correlati puoi consultare anche Checklist per creare un preventivo, [Checklist prima di presentare la dichiarazione di apertura dell'attività](/sns-affiliate-loop/it/2026/12/12/opening-notification-checklist/).
 
 ## Riepilogo
 

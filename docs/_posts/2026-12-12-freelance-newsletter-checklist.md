@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-ニュースレターは、見込み客や既存の顧客と定期的に接点を持つための手段です。配信は一度始めるとやめにくく、登録してくれた人のアドレスも預かることになるため、始める前に「何のために、誰に、どのくらいの間隔で送るか」を決めておきます。文面の基本は[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)、読者の知り方は[フリーランスの顧客アンケート導入前チェック](/sns-affiliate-loop/2026/12/12/freelance-client-questionnaire-checklist/)、発信の入り口は[ポートフォリオ準備の導入前チェック](/sns-affiliate-loop/2026/12/12/portfolio-preparation-checklist/)も参考にしてください。
+ニュースレターは、見込み客や既存の顧客と定期的に接点を持つための手段です。配信は一度始めるとやめにくく、登録してくれた人のアドレスも預かることになるため、始める前に「何のために、誰に、どのくらいの間隔で送るか」を決めておきます。文面の基本は[ビジネスメールのテンプレート導入前チェック](/sns-affiliate-loop/2026/12/12/business-email-template-checklist/)、読者の知り方はフリーランスの顧客アンケート導入前チェック、発信の入り口はポートフォリオ準備の導入前チェックも参考にしてください。
 
 ## 導入前の確認項目
 
@@ -40,5 +40,4 @@ affiliate_advertiser: "楽天市場"
 
 ## 参考資料
 
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

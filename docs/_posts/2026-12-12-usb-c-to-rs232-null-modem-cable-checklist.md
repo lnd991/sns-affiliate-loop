@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232のヌルモデムケーブルは、同じ「クロス」でもTXとRXだけを入れ替えるもの、制御線まで交差・折り返すもの、両端がオスかメスかなどが製品ごとに異なります。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ヌルモデムのアダプター型は[USB-C→RS-232ヌルモデムアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-adapter-checklist/)、DTE/DCEの見分けは[USB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-dte-dce-checklist/)も参考にしてください。
+ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232のヌルモデムケーブルは、同じ「クロス」でもTXとRXだけを入れ替えるもの、制御線まで交差・折り返すもの、両端がオスかメスかなどが製品ごとに異なります。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ヌルモデムのアダプター型はUSB-C→RS-232ヌルモデムアダプターの導入前確認、DTE/DCEの見分けはUSB-C→RS-232アダプターでDTE/DCEを見分ける導入前確認も参考にしてください。
 
 ## ケーブル型とアダプター型の違い
 

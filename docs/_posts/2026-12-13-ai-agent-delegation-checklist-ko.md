@@ -42,7 +42,7 @@ AI 에이전트는 조사하기, 초안 작성하기, 파일 조작하기 등 �
 - 고객 정보를 넣지 않기
 - 학습에 사용되지 않는 설정
 - 보존 기간
-- 자세한 내용은 [AI 채팅을 안전하게 사용하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)와 [데이터 익명화](/sns-affiliate-loop/2026/12/13/ai-data-anonymization-checklist/)
+- 자세한 내용은 AI 채팅을 안전하게 사용하는 체크리스트와 데이터 익명화
 
 ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/))
 
@@ -88,7 +88,7 @@ AI 에이전트는 조사하기, 초안 작성하기, 파일 조작하기 등 �
 - 사용해도 되는 도구
 - 기록 방법
 - 사고 시 연락
-- 상세는 [재택근무에서 AI 이용 규칙을 정하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-workplace-rules-checklist/)
+- 상세는 재택근무에서 AI 이용 규칙을 정하는 체크리스트
 - 이용자는 자신의 계정에서 일어난 조작에 책임을 진다([OpenAI Terms of Use](https://openai.com/policies/terms-of-use/))
 
 ## 정리

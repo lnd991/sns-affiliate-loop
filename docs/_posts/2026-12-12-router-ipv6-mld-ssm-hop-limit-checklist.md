@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-マルチキャストの映像が急に止まる、ルーターの参加一覧に端末が出ない、といった症状は、MLDv2メッセージのホップリミットが1以外になっていることが原因のことがあります。MLD全体は[IPv6のMLD確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMの受信は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター側の転送は[IPv6マルチキャストルーティング](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、ホップリミットの基本は[IPv6のホップリミット確認](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-limit-checklist/)で扱っています。
+マルチキャストの映像が急に止まる、ルーターの参加一覧に端末が出ない、といった症状は、MLDv2メッセージのホップリミットが1以外になっていることが原因のことがあります。MLD全体はIPv6のMLD確認チェックリスト、SSMの受信は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター側の転送はIPv6マルチキャストルーティング、ホップリミットの基本はIPv6のホップリミット確認で扱っています。
 
 ## ホップリミットとは
 

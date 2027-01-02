@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-mock-exam-checklist/
 ---
 
-模拟考试只有在接近实战的条件下完成才算练习。AI能在短时间内准备题目，但不传递范围就会混入常识知识，不确定形式则记述题和选择题会混杂。答题过程中如果能看到答案，就变成了重读而非测试。根据[考试准备整体进度方式](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)确定的范围和时间预估，配合[自我测试的方法](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)，可以更容易保持练习质量。
+模拟考试只有在接近实战的条件下完成才算练习。AI能在短时间内准备题目，但不传递范围就会混入常识知识，不确定形式则记述题和选择题会混杂。答题过程中如果能看到答案，就变成了重读而非测试。根据考试准备整体进度方式确定的范围和时间预估，配合自我测试的方法，可以更容易保持练习质量。
 
 ## 确认事项
 
@@ -44,13 +44,13 @@ permalink: /zh-cn/2026/12/12/learning-ai-mock-exam-checklist/
 
 ## 分析错误
 
-不要只看分数，将错误答案分为“不知道知识”“看错了题”“计算错误”“时间耗尽”。错误原因分类可参考[让AI分析错误原因前的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-error-analysis-checklist/)的步骤。如果同一单元反复出错，增加题目不如先重读解说。
+不要只看分数，将错误答案分为“不知道知识”“看错了题”“计算错误”“时间耗尽”。错误原因分类可参考让AI分析错误原因前的确认事项的步骤。如果同一单元反复出错，增加题目不如先重读解说。
 
 ## 复查
 
 最后，将题目中的数字、条件、否定表达与教材逐一对照。AI制作的题目可能出现正确答案有多个、解说与教材不符的情况，解题前先过一遍会更安心。记录使用过的题目和答错的题目，反映到下一次模拟考试的范围和难度中。
 
-顺便一看，[使用AI制作思维导图时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-mind-map-checklist/)、[使用AI制作记述式·论述式答案时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-essay-checklist/)、[使用AI进行演示练习时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-presentation-practice-checklist/)、[使用AI制作多种形式混合卡组时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-mixed-checklist/)、[让AI预测考试出题时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-exam-prediction-checklist/)、[让AI解释概念时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-concept-explanation-checklist/)、[将AI作为语言对话伙伴时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-language-exchange-checklist/)、[学习笔记制作索引的检查表](/sns-affiliate-loop/2026/12/13/learning-note-index-checklist/)、[资格考试真题练习的检查表](/sns-affiliate-loop/2026/12/13/certification-past-exam-checklist/)也可以一并确认。
+顺便一看，使用AI制作思维导图时的确认检查表、使用AI制作记述式·论述式答案时的确认检查表、使用AI进行演示练习时的确认检查表、使用AI制作多种形式混合卡组时的确认检查表、让AI预测考试出题时的确认检查表、让AI解释概念时的确认检查表、将AI作为语言对话伙伴时的确认检查表、学习笔记制作索引的检查表、资格考试真题练习的检查表也可以一并确认。
 
 ## 总结
 

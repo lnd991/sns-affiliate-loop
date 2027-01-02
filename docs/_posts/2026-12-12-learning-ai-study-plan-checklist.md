@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C4ER76+5VEK+5YRHE"
 affiliate_advertiser: "DMM 生成AI CAMP"
 ---
 
-AIは数秒でそれらしい学習計画を出してくれますが、渡す情報が少ないと「どこでも通用するが自分には合わない」表になりがちです。計画の質は、依頼する前に決めた条件でほぼ決まります。まずは[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で計画の基本を押さえ、[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)で復習の入れ方を確認し、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)とあわせて、AIとの付き合い方を決めておくと安心です。
+AIは数秒でそれらしい学習計画を出してくれますが、渡す情報が少ないと「どこでも通用するが自分には合わない」表になりがちです。計画の質は、依頼する前に決めた条件でほぼ決まります。まずは学習スケジュールを組む前の確認事項で計画の基本を押さえ、間隔を空けた復習を始める前の確認チェックリストで復習の入れ方を確認し、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)とあわせて、AIとの付き合い方を決めておくと安心です。
 
 ## 依頼前の確認項目
 

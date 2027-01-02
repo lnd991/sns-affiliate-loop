@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-同じ(S,G)を受ける端末が2台あるのに片方のレポートしか見えないとき、レポート抑制を疑います。ただしMLDv2とSSMでは扱いがMLDv1と違います。基本は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、抑制の概要は[IPv6のMLDレポート抑制を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-report-suppression-checklist/)を参照してください。
+同じ(S,G)を受ける端末が2台あるのに片方のレポートしか見えないとき、レポート抑制を疑います。ただしMLDv2とSSMでは扱いがMLDv1と違います。基本はIPv6のMLDを確認するチェックリスト、抑制の概要はIPv6のMLDレポート抑制を確認するチェックリストを参照してください。
 
 ## レポート抑制とは
 

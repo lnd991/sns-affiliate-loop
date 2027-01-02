@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-何度復習しても間違えるカードは「リーチ」と呼ばれ、復習の時間を吸い取り、学習全体のテンポを重くします。AIは問いの書き直しや分割の下書きを速く作れますが、意味を取り違えたまま整った文章を返すこともあります。AIに渡す前に、リーチの扱い方は[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、復習の回し方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を押さえておくと、自分で直す範囲と任せる範囲が分かれます。
+何度復習しても間違えるカードは「リーチ」と呼ばれ、復習の時間を吸い取り、学習全体のテンポを重くします。AIは問いの書き直しや分割の下書きを速く作れますが、意味を取り違えたまま整った文章を返すこともあります。AIに渡す前に、リーチの扱い方はフラッシュカードのリーチ（苦手カード）を扱う前の確認、復習の回し方はフラッシュカードの復習スケジュールを始める前の確認チェックリスト、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)を押さえておくと、自分で直す範囲と任せる範囲が分かれます。
 
 ## 直す前の確認項目
 

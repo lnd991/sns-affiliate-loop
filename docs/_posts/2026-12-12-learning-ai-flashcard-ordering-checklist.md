@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIは、手順書や年表を渡すと、順番を問うフラッシュカードをすぐに作ってくれます。ただし、出来上がった問いをそのまま使うと、答えが二つ以上あったり、番号だけの暗記になったり、似た順序が混ざったりします。前に[順序を覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)で順序カードの基本を、[手順・プロセスを覚えるフラッシュカードを作る前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)で手順の分け方を押さえておくと、AIへの指示が具体的になります。AIの答えを確かめる順番は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
+AIは、手順書や年表を渡すと、順番を問うフラッシュカードをすぐに作ってくれます。ただし、出来上がった問いをそのまま使うと、答えが二つ以上あったり、番号だけの暗記になったり、似た順序が混ざったりします。前に順序を覚えるフラッシュカードを作る前の確認事項で順序カードの基本を、手順・プロセスを覚えるフラッシュカードを作る前の確認事項で手順の分け方を押さえておくと、AIへの指示が具体的になります。AIの答えを確かめる順番は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 
 ## 作る前に決めておくこと
 

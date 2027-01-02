@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-IPv6のマルチキャストでは、ルーター（クエリア）が「誰がどのグループを受けているか」を問い合わせ、端末がレポートで応答します。この問い合わせがMLDv2のListener Query（ICMPv6タイプ130）で、全体に聞く一般クエリと、グループや送信元を絞った特定クエリがあります。ここでは、クエリの種類、送信元指定、Sフラグ、確認方法、元に戻す手順を整理します。基本の用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、問い合わせ役は[IPv6のMLDクエリアを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-querier-checklist/)、応答時間は[IPv6のMLD最大応答時間を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-max-response-checklist/)、再送回数は[IPv6のMLDロバストネス変数を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)、バージョン判定は[IPv6のMLDバージョンを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-version-checklist/)も参考にしてください。
+IPv6のマルチキャストでは、ルーター（クエリア）が「誰がどのグループを受けているか」を問い合わせ、端末がレポートで応答します。この問い合わせがMLDv2のListener Query（ICMPv6タイプ130）で、全体に聞く一般クエリと、グループや送信元を絞った特定クエリがあります。ここでは、クエリの種類、送信元指定、Sフラグ、確認方法、元に戻す手順を整理します。基本の用語はIPv6のMLDを確認するチェックリスト、問い合わせ役はIPv6のMLDクエリアを確認するチェックリスト、応答時間はIPv6のMLD最大応答時間を確認するチェックリスト、再送回数はIPv6のMLDロバストネス変数を確認するチェックリスト、バージョン判定は[IPv6のMLDバージョンを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-version-checklist/)も参考にしてください。
 
 ## 確認項目
 

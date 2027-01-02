@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-プリンターやNAS、スマート家電が見つからないとき、IPv6を有効にした直後なら、mDNS（マルチキャストDNS）の通信が止まっている可能性があります。mDNSは同じネットワーク内で機器の名前を解決する仕組みで、インターネット接続そのものとは別です。IPv6のマルチキャスト設定は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、ルーター側の入口は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、全体の切り分けは[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)も参考にしてください。
+プリンターやNAS、スマート家電が見つからないとき、IPv6を有効にした直後なら、mDNS（マルチキャストDNS）の通信が止まっている可能性があります。mDNSは同じネットワーク内で機器の名前を解決する仕組みで、インターネット接続そのものとは別です。IPv6のマルチキャスト設定はIPv6のMLDを確認するチェックリスト、ルーター側の入口は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、全体の切り分けは自宅ネットワークの不調時の切り分け前チェックリストも参考にしてください。
 
 ## mDNSとは
 
@@ -59,7 +59,7 @@ Windowsでは、ネットワークの種類が「プライベート」になっ�
 6. IPv4では見つかりIPv6だけ失敗するなら、1台だけIPv6を一時的に無効にして比べる。元の設定は必ず記録する。
 7. NASはmDNSを使わない共有方法（IPアドレス直指定やSMB）もあるため、名前で見えないだけで機器が壊れているとは限らない。
 
-プリンター側の接続手順は[プリンターをWi-Fiにつなぐチェックリスト](/sns-affiliate-loop/2026/12/13/printer-wifi-setup-checklist/)、機種の選び方は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考になります。
+プリンター側の接続手順はプリンターをWi-Fiにつなぐチェックリスト、機種の選び方は在宅ワーク用プリンターの選び方の導入前確認も参考になります。
 
 ## 戻し方
 

@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-presentation-practice-checklist/
 ---
 
-AI是可以轻松请求担任演示听众或提问者的对象。但如果只说“请修改我的演示”，得到的会是适用于任何场合的感想，自己的课题会留存下来。先在[演示准备检查表](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)中确定目的和听众，在[使用AI制作演示资料时的确认检查表](/sns-affiliate-loop/2026/12/13/ai-presentation-slides-checklist/)中整理好资料，练习时就能看出应重点关注的地方。如果担心说话速度或难以发音的词语，[英语发音练习的引入前确认](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)中的录音后再听的思路也可以作为参考。
+AI是可以轻松请求担任演示听众或提问者的对象。但如果只说“请修改我的演示”，得到的会是适用于任何场合的感想，自己的课题会留存下来。先在演示准备检查表中确定目的和听众，在使用AI制作演示资料时的确认检查表中整理好资料，练习时就能看出应重点关注的地方。如果担心说话速度或难以发音的词语，英语发音练习的引入前确认中的录音后再听的思路也可以作为参考。
 
 这里将练习完整进行一次的过程中，该如何请求AI以及如何处理返回的指摘，分为六个项目。
 

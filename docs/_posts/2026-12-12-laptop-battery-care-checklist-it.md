@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=laptop%20battery%20care&tag=loopbg
 affiliate_advertiser: "Amazon"
 ---
 
-Il notebook si usa spesso collegato all'alimentazione, e lo stato della batteria tende a passare in secondo piano. Le batterie agli ioni di litio si degradano più facilmente con il calore e con stati di carica estremamente alti o bassi prolungati: prima di rivedere il modo di trattarle, controlla abitudini di ricarica, luogo e impostazioni di alimentazione. Per le basi della ricarica vedi [abitudini di ricarica dello smartphone: controlli prima dell'acquisto](/sns-affiliate-loop/2026/12/12/smartphone-battery-charging-checklist/), per la dissipazione del calore la [ventola per supporto da notebook: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/laptop-stand-fan-checklist/), e per il caricatore il [caricatore USB-C: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/11/usb-charger-checklist/).
+Il notebook si usa spesso collegato all'alimentazione, e lo stato della batteria tende a passare in secondo piano. Le batterie agli ioni di litio si degradano più facilmente con il calore e con stati di carica estremamente alti o bassi prolungati: prima di rivedere il modo di trattarle, controlla abitudini di ricarica, luogo e impostazioni di alimentazione. Per le basi della ricarica vedi abitudini di ricarica dello smartphone: controlli prima dell'acquisto, per la dissipazione del calore la [ventola per supporto da notebook: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/12/laptop-stand-fan-checklist/), e per il caricatore il [caricatore USB-C: controlli prima dell'acquisto](/sns-affiliate-loop/it/2026/12/11/usb-charger-checklist/).
 
 ## Punti da verificare prima dell'acquisto
 

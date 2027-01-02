@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-モニターアーム2台なら、画面を横に並べたり片方を縦向きにしたりと配置が自由になります。ただし1台分の感覚で選ぶと、2台の重さで下がる、可動域がぶつかる、天板がたわむといった問題が起きます。1台の選び方は[アーム1台の確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、固定方法は[グロメット固定の確認](/sns-affiliate-loop/2026/12/12/monitor-arm-grommet-checklist/)、画面は[外部モニターの選び方](/sns-affiliate-loop/2026/12/12/external-monitor-selection-checklist/)も参考にしてください。
+モニターアーム2台なら、画面を横に並べたり片方を縦向きにしたりと配置が自由になります。ただし1台分の感覚で選ぶと、2台の重さで下がる、可動域がぶつかる、天板がたわむといった問題が起きます。1台の選び方は[アーム1台の確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、固定方法は[グロメット固定の確認](/sns-affiliate-loop/2026/12/12/monitor-arm-grommet-checklist/)、画面は外部モニターの選び方も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -40,7 +40,3 @@ affiliate_advertiser: "Amazon"
 - 天板は荷重が2か所に集まるため、厚み・材質・補強を慎重に
 - 設置後は自重落下、干渉、天板のたわみを点検する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

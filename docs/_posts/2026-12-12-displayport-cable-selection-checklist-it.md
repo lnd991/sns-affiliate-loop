@@ -38,7 +38,7 @@ Prima di comprare, confronta le specifiche di PC e monitor con il cavo che hai g
 
 Alla consegna, imposta il selettore di ingresso del monitor su DisplayPort e, dopo aver verificato l'alimentazione di entrambi, inserisci il cavo. Quando appare l'immagine, apri nelle impostazioni del sistema operativo la voce risoluzione e frequenza di aggiornamento e controlla se i valori desiderati sono selezionabili. Se non lo sono, isola il problema cambiando cavo o porta. Per i connettori con fermo a scatto, premi il fermo prima di estrarre e verifica anche che il cavo non faccia sfarfallare l'immagine muovendolo.
 
-Tra gli articoli correlati puoi consultare anche i [controlli prima di scegliere un cavo da USB-C a DisplayPort](/sns-affiliate-loop/2026/12/12/usb-c-to-displayport-cable-checklist/) e i [controlli prima di scegliere un cavo da USB-C a Mini DisplayPort](/sns-affiliate-loop/2026/12/12/usb-c-to-mini-dp-cable-checklist/).
+Tra gli articoli correlati puoi consultare anche i controlli prima di scegliere un cavo da USB-C a DisplayPort e i controlli prima di scegliere un cavo da USB-C a Mini DisplayPort.
 
 ## Riepilogo
 

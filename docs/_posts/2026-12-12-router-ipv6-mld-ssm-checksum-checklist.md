@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-マルチキャストの映像が数分で止まる、ルーターのグループ一覧に端末が出ない、といった症状は、MLDv2メッセージのチェックサム不正が原因のことがあります。MLDv2の基本は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDの確認項目](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、snoopingは[MLD snooping](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-snooping-checklist/)も参照してください。
+マルチキャストの映像が数分で止まる、ルーターのグループ一覧に端末が出ない、といった症状は、MLDv2メッセージのチェックサム不正が原因のことがあります。MLDv2の基本は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、MLDの確認項目、snoopingはMLD snoopingも参照してください。
 
 ## チェックサムが対象にする範囲
 

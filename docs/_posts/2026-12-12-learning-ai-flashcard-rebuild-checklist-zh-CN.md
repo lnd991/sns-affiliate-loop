@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-rebuild-checklist/
 ---
 
-让AI整理闪卡时，可以在短时间内重写问题和答案。不过，重新制作也是“增加新卡片”的工作。如果删除了原始卡片，积累的复习记录可能会一起丢失。制作时的基础请参考[使用AI制作闪卡时的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、向AI提出请求的方法请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、难背卡片的处理请参考[处理闪卡难点（苦手卡片）前的确认](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)。
+让AI整理闪卡时，可以在短时间内重写问题和答案。不过，重新制作也是“增加新卡片”的工作。如果删除了原始卡片，积累的复习记录可能会一起丢失。制作时的基础请参考[使用AI制作闪卡时的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、向AI提出请求的方法请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、难背卡片的处理请参考处理闪卡难点（苦手卡片）前的确认。
 
 ## 事先决定重新制作的标准
 
@@ -65,7 +65,7 @@ permalink: /zh-cn/2026/12/12/learning-ai-flashcard-rebuild-checklist/
 
 复查每月进行一次，打开统计和苦手卡片列表。即使数字看起来变好了，如果重新制作导致记录中断变成新卡片处理，也不一定代表能力有所提升。
 
-顺便一看，[使用AI制作间隔重复闪卡时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-spaced-checklist/)、[为使用AI制作的闪卡保留“暂停”理由的确认表](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/)也可以一并确认。
+顺便一看，使用AI制作间隔重复闪卡时的确认检查表、为使用AI制作的闪卡保留“暂停”理由的确认表也可以一并确认。
 
 ## 总结
 

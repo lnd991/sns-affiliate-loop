@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIは、用語とその説明をすぐにカードの形にしてくれます。ただし、出来上がった定義をそのまま覚えると、条件を詰め込みすぎた長い説明や、似た用語と少しずれた定義が混ざりやすくなります。作り始める前に、[定義を問うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-definition-checklist/)で定義の基本を押さえ、[非例を使うフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-non-example-checklist/)で境界の書き方を見ておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提も大切です。
+AIは、用語とその説明をすぐにカードの形にしてくれます。ただし、出来上がった定義をそのまま覚えると、条件を詰め込みすぎた長い説明や、似た用語と少しずれた定義が混ざりやすくなります。作り始める前に、定義を問うフラッシュカードの導入前確認で定義の基本を押さえ、非例を使うフラッシュカードの導入前確認で境界の書き方を見ておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提も大切です。
 
 ## 作る前の確認項目
 

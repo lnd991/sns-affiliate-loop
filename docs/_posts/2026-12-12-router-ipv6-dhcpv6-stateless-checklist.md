@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-IPv6でアドレスは自動設定のまま、DNSや検索ドメインだけを配りたいときに候補になるのがステートレスDHCPv6です。アドレスはSLAAC、その他の設定はDHCPv6という分担になりますが、RAのM/Oフラグとサーバー側の設定がかみ合わないと、端末によって受け取ったり受け取らなかったりします。DHCPv6全体の項目は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、RAでDNSを配る方法は[IPv6のRAでDNSを配る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-dns-checklist/)、アドレスの自動設定は[SLAACを有効にする前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-slaac-checklist/)もあわせて確認してください。
+IPv6でアドレスは自動設定のまま、DNSや検索ドメインだけを配りたいときに候補になるのがステートレスDHCPv6です。アドレスはSLAAC、その他の設定はDHCPv6という分担になりますが、RAのM/Oフラグとサーバー側の設定がかみ合わないと、端末によって受け取ったり受け取らなかったりします。DHCPv6全体の項目はルーターのDHCPv6を設定する前の確認チェックリスト、RAでDNSを配る方法はIPv6のRAでDNSを配る前の確認チェックリスト、アドレスの自動設定はSLAACを有効にする前に確認するチェックリストもあわせて確認してください。
 
 ## ステートレスとステートフルの違い
 

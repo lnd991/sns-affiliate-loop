@@ -6,9 +6,7 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-459.svg
 translation_key: freelance-national-health-insurance
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9B%BD%E6%B0%91%E5%81%A5%E5%BA%B7%E4%BF%9D%E9%99%BA%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 会社を辞めてフリーランスになると、健康保険は勤務先の健康保険から国民健康保険に切り替わります。国民健康保険は、他の医療保険に加入していない住民を対象とした制度で、加入・脱退や保険料はお住まいの市町村（特別区を含む）の窓口が担っています（国民健康保険組合を除く）。手続きには期限があるため、退職日が決まったら先に役所の案内を確認しておくと安心です。

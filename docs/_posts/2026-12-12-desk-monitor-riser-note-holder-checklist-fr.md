@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=desk%20monit&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Placer un porte-mémos sous le support de moniteur permet de placer verticalement les mémos téléphoniques et les tâches à faire à proximité de l'écran, rendant le bureau bien rangé. Cependant, sous le support, il fait sombre et la chaleur s'accumule facilement, donc les mémos peuvent être difficiles à lire ou le porte-mémos peut heurter et pencher. Avant l'achat, mesurez les dimensions du mémo, du moniteur et du bureau, et confrontez-les avec l'indication du produit. [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/) et [Vérification avant l'introduction d'un support de notes adhésives](/sns-affiliate-loop/fr/2026/12/12/desk-sticky-note-holder-checklist/) sont également des références.
+Placer un porte-mémos sous le support de moniteur permet de placer verticalement les mémos téléphoniques et les tâches à faire à proximité de l'écran, rendant le bureau bien rangé. Cependant, sous le support, il fait sombre et la chaleur s'accumule facilement, donc les mémos peuvent être difficiles à lire ou le porte-mémos peut heurter et pencher. Avant l'achat, mesurez les dimensions du mémo, du moniteur et du bureau, et confrontez-les avec l'indication du produit. Vérification avant l'introduction d'un support de moniteur et [Vérification avant l'introduction d'un support de notes adhésives](/sns-affiliate-loop/fr/2026/12/12/desk-sticky-note-holder-checklist/) sont également des références.
 
 ## Éléments à vérifier avant l'introduction
 

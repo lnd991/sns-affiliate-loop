@@ -6,9 +6,7 @@ category: learn
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-861.svg
 translation_key: keyboard-shortcut-learning
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6318660%2Fk202aassp00925%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 ショートカットキーは、一覧を丸暗記しようとすると続きません。毎日の作業で何度も繰り返す操作から、1つずつ覚えるのが現実的です。ここでは、在宅ワークのデスク作業を例に、選び方、練習の順番、早見表の作り方、OSやアプリによる違いの確認までをまとめます。
@@ -32,7 +30,7 @@ WindowsのAlt+Tabは開いているウィンドウの切り替えで、MacのCom
 
 一度に5つを試すと、どれを覚えたか分からなくなります。1週間に1つと決めて、その操作だけを意識して使います。短い作業を10回ほど繰り返すと、指が動きを覚えやすくなります。
 
-失敗しても、元に戻すキー（Ctrl+Z / Command-Z）があればやり直せます。練習中はこの2つをセットで覚えておくと安心です。学びを続けるコツは[学習の振り返りで続ける方法](/sns-affiliate-loop/2026/12/12/learning-mindset-checklist/)も参考になります。
+失敗しても、元に戻すキー（Ctrl+Z / Command-Z）があればやり直せます。練習中はこの2つをセットで覚えておくと安心です。学びを続けるコツは学習の振り返りで続ける方法も参考になります。
 
 ## 小さな早見表を作る
 
@@ -50,7 +48,7 @@ WindowsのAlt+Tabは開いているウィンドウの切り替えで、MacのCom
 
 同じOSでも、アプリがキーを独自に割り当てていることがあります。Appleの公式ページにも、アプリごとにショートカットがあり、あるアプリで効くものが別のアプリでは効かないと書かれています。Windows用のキーボードをMacにつなぐと、AltはOption、CtrlまたはWindowsキーはCommandに対応します（Apple）。日本語キーボードではキーの刻印や記号の位置が英語配列と違うため、文字ではなくメニューに表示されるキー名で覚えると迷いません。
 
-動画編集など、特定のアプリのショートカットをまとめて覚えたい場合は[動画編集のショートカットの確認項目](/sns-affiliate-loop/2026/12/12/video-editing-shortcut-checklist/)が参考になります。
+動画編集など、特定のアプリのショートカットをまとめて覚えたい場合は動画編集のショートカットの確認項目が参考になります。
 
 ## 使わない方がいい場面
 

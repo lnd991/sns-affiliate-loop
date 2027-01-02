@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-note-summarizing-checklist/
 ---
 
-笔记摘要是AI最擅长快速完成的任务之一。不过，读完出来的摘要就觉得“明白了”，是最大的陷阱。摘要不是短暂抄写的工作，而是选择要点并用自己的话重新组织的学习。[撰写摘要的学习引入前确认](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)中处理的“划分范围并用自己的话书写”步骤，即使交给AI也是必需的。AI学习助手的用法请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)，笔记的整理方式请参考[学习笔记格式统一前的确认](/sns-affiliate-loop/2026/12/12/learning-note-format-checklist/)。
+笔记摘要是AI最擅长快速完成的任务之一。不过，读完出来的摘要就觉得“明白了”，是最大的陷阱。摘要不是短暂抄写的工作，而是选择要点并用自己的话重新组织的学习。撰写摘要的学习引入前确认中处理的“划分范围并用自己的话书写”步骤，即使交给AI也是必需的。AI学习助手的用法请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)，笔记的整理方式请参考学习笔记格式统一前的确认。
 
 AI会用流畅的文字，看似合理地补全缺失部分。在交给AI之前，决定要传递什么、以什么粒度输出、如何验证。
 

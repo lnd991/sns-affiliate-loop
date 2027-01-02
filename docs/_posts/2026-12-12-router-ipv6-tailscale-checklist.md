@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-Tailscaleは、複数の端末をひとつの仮想的なネットワークにつなぐVPNで、土台にWireGuardを使っています。IPv6が有効な回線では各端末にグローバルアドレスが付くため、接続先の指定やファイアウォールの許可の考え方がIPv4と少し変わります。WireGuard自体の確認は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の絞り方は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、IPv6側の基本設定は[ルーターのIPv6設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)で整理しています。
+Tailscaleは、複数の端末をひとつの仮想的なネットワークにつなぐVPNで、土台にWireGuardを使っています。IPv6が有効な回線では各端末にグローバルアドレスが付くため、接続先の指定やファイアウォールの許可の考え方がIPv4と少し変わります。WireGuard自体の確認は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の絞り方は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、IPv6側の基本設定はルーターのIPv6設定を変える前の確認で整理しています。
 
 つなぐ相手と範囲を先に決め、あとから端末を足す前提で余裕を持たせておくと、設定をやり直さずに済みます。画面の名称や項目はアプリのバージョンやOSによって変わるため、手元の表示を説明書と照らし合わせて読み替えてください。
 
@@ -42,7 +42,3 @@ MagicDNSを使っている場合は、名前で引けるかと、引けないと
 - サブネットルーターは経路の承認と転送設定を確認し、MagicDNSは名前とアドレスを分けて切り分ける
 - 変更前の設定と戻し方を残し、速度は同じ条件で前後を測って比較する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

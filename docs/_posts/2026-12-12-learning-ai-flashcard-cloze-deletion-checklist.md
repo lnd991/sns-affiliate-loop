@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-AIは、渡した文の一部を隠して穴埋めカードにする作業をすぐにこなします。ただ、空欄の作り方を間違えると、文脈から答えが推測できすぎたり、逆に手がかりが足りず答えられなかったりします。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で基本を押さえ、[AIでフラッシュカードを生成する前の確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)や[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)とあわせて読むと、AIに任せる範囲と自分で確認する範囲が分かれます。
+AIは、渡した文の一部を隠して穴埋めカードにする作業をすぐにこなします。ただ、空欄の作り方を間違えると、文脈から答えが推測できすぎたり、逆に手がかりが足りず答えられなかったりします。作り始める前に、穴埋めカードを作り始める前の確認項目で基本を押さえ、[AIでフラッシュカードを生成する前の確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)や[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)とあわせて読むと、AIに任せる範囲と自分で確認する範囲が分かれます。
 
 ## 穴埋めの使いどころを決める
 

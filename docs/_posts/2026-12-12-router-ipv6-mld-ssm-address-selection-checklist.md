@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-MLDv2のレポート（ICMPv6タイプ143）には、「送信元アドレス」と呼ばれる値が2か所に現れます。IPv6ヘッダの送信元アドレスは受信端末自身のアドレスで、マルチキャストアドレスレコードの中のSource AddressはSSMで受信したい配信元（S）です。前者がリンクローカルでないとルーターはレポートごと破棄するため、SSMの参加が届かず再生できない、という状態になります。基本用語は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMのレコードの読み方は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター間の転送は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて読むと区別しやすくなります。
+MLDv2のレポート（ICMPv6タイプ143）には、「送信元アドレス」と呼ばれる値が2か所に現れます。IPv6ヘッダの送信元アドレスは受信端末自身のアドレスで、マルチキャストアドレスレコードの中のSource AddressはSSMで受信したい配信元（S）です。前者がリンクローカルでないとルーターはレポートごと破棄するため、SSMの参加が届かず再生できない、という状態になります。基本用語はIPv6のMLDを確認するチェックリスト、SSMのレコードの読み方は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むと区別しやすくなります。
 
 ## 2種類の送信元アドレス
 

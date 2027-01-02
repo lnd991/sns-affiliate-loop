@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIは短時間で何十枚ものカードを作れますが、そのぶん表記のゆれや、もっともらしいだけの間違いが混ざります。入力式は答えを自分で打ち込むため、表記の違いがそのまま不正解になります。入力式の基本は[入力式フラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-typing-checklist/)、綴りの出題は[スペルを覚えるフラッシュカードの導入前確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-spelling-checklist/)、AIの答えの確かめ方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
+AIは短時間で何十枚ものカードを作れますが、そのぶん表記のゆれや、もっともらしいだけの間違いが混ざります。入力式は答えを自分で打ち込むため、表記の違いがそのまま不正解になります。入力式の基本は入力式フラッシュカードの導入前確認、綴りの出題はスペルを覚えるフラッシュカードの導入前確認、AIの答えの確かめ方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
 
 生成されたカードは、そのまま覚えず、次の項目を一枚ずつ通してから使います。
 

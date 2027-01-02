@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-ルーターのコンソール操作や測定器のログ取りなど、RS-232機器を机の上で使うとき、DB9コネクタの両脇にあるネジでアダプターを固定します。ネジは規格や長さが合わないとかみ合わない、緩む、相手側を傷めるといったトラブルにつながります。ここでは購入前と取り付け前の確認順をまとめます。ケーブル全体の選び方は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、筐体と設置は[USB-C→RS-232アダプターの筐体と設置の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-case-checklist/)、信号の向きは[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。
+ルーターのコンソール操作や測定器のログ取りなど、RS-232機器を机の上で使うとき、DB9コネクタの両脇にあるネジでアダプターを固定します。ネジは規格や長さが合わないとかみ合わない、緩む、相手側を傷めるといったトラブルにつながります。ここでは購入前と取り付け前の確認順をまとめます。ケーブル全体の選び方は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、筐体と設置はUSB-C→RS-232アダプターの筐体と設置の導入前確認、信号の向きはUSB-C→RS-232アダプターのピン配置の読み方の導入前確認も参考にしてください。
 
 ## 4-40 UNCとは
 
@@ -69,7 +69,7 @@ D-subには、ピンとソケットの性別とは別に、ネジの性別があ
 3. ドライバを入れ、アダプターがCOMポートとして認識されるか確認する。
 4. ネジを締めてから、速度・データ長・パリティ・フロー制御を機器側と合わせる。
 
-関連する記事として、[USB-C→RS-232アダプターのポート構成の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-port-checklist/)、[USB-C→RS-232アダプターのシールドとグランドの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-shield-checklist/)、[USB-C→RS-232ジェンダーチェンジャーの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-gender-changer-checklist/)も合わせて確認できます。
+関連する記事として、USB-C→RS-232アダプターのポート構成の導入前確認、[USB-C→RS-232アダプターのシールドとグランドの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-shield-checklist/)、USB-C→RS-232ジェンダーチェンジャーの導入前確認も合わせて確認できます。
 
 ## まとめ
 

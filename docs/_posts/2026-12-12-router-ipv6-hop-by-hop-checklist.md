@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-在宅のLANでも、IPv6の拡張ヘッダーをファイアウォールで「まとめて遮断」することがあります。その先頭に来るのがHop-by-Hopオプションです。普段のWeb閲覧にはほとんど現れませんが、マルチキャストなど一部の仕組みが依存しています。設定を変える前に、経路の考え方は[IPv6のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-limit-checklist/)、ICMPv6の扱いは[IPv6のICMPフィルタリング確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)、ヘッダー内の別フィールドは[IPv6のフローラベル確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-flow-label-checklist/)も参考にしてください。
+在宅のLANでも、IPv6の拡張ヘッダーをファイアウォールで「まとめて遮断」することがあります。その先頭に来るのがHop-by-Hopオプションです。普段のWeb閲覧にはほとんど現れませんが、マルチキャストなど一部の仕組みが依存しています。設定を変える前に、経路の考え方はIPv6のホップリミット確認チェックリスト、ICMPv6の扱いはIPv6のICMPフィルタリング確認チェックリスト、ヘッダー内の別フィールドはIPv6のフローラベル確認チェックリストも参考にしてください。
 
 ## 確認項目
 
@@ -30,7 +30,7 @@ IPv6は基本ヘッダーの後に拡張ヘッダーを並べられます。Hop-
 
 ### Router Alert（RA）が必須になる場面
 
-Router Alertは、型番号5・長さ2のHop-by-Hopオプションで、途中のルーターに「中身をよく見てください」と伝えます。1つのHop-by-Hopヘッダーに1つだけ置けます（RFC 2711）。代表的な利用者がMLD（マルチキャスト受信の管理）です。MLDv2のメッセージはHop Limit 1とHop-by-HopヘッダーのRouter Alertを付けて送られ、受け取った側はRouter Alertが無いメッセージを破棄します（RFC 3810）。つまりHop-by-Hopを遮断すると、MLDが通らなくなります。MLD自体の確認は[IPv6のMLD確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)にまとめています。
+Router Alertは、型番号5・長さ2のHop-by-Hopオプションで、途中のルーターに「中身をよく見てください」と伝えます。1つのHop-by-Hopヘッダーに1つだけ置けます（RFC 2711）。代表的な利用者がMLD（マルチキャスト受信の管理）です。MLDv2のメッセージはHop Limit 1とHop-by-HopヘッダーのRouter Alertを付けて送られ、受け取った側はRouter Alertが無いメッセージを破棄します（RFC 3810）。つまりHop-by-Hopを遮断すると、MLDが通らなくなります。MLD自体の確認はIPv6のMLD確認チェックリストにまとめています。
 
 なお、ルーター広告（Router Advertisement）はHop Limit 255を使う別の仕組みで、Hop-by-Hopヘッダーとは関係ありません（RFC 4861）。「RA」という略語がどちらを指すかは文脈で確かめてください。
 

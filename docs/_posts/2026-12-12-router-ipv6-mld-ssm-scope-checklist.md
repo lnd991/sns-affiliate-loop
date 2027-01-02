@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSMで映像が別セグメントに届かない、あるいは逆に想定より広い範囲に流れているとき、原因がグループアドレスの「スコープ」にあることがあります。スコープはアドレスの1桁に過ぎませんが、ルーターはその境界を越えて転送しません。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、転送経路は[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、MLD全体は[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)と合わせて読むとつながります。
+SSMで映像が別セグメントに届かない、あるいは逆に想定より広い範囲に流れているとき、原因がグループアドレスの「スコープ」にあることがあります。スコープはアドレスの1桁に過ぎませんが、ルーターはその境界を越えて転送しません。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、転送経路はIPv6マルチキャストルーティングの確認、MLD全体はIPv6のMLDを確認するチェックリストと合わせて読むとつながります。
 
 ## スコープとは
 

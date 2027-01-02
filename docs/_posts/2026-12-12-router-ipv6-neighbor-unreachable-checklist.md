@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-IPv6で「Neighbor Unreachable」と表示されるとき、多くは宛先のMACアドレスを解決できていないか、解決の応答が途中で捨てられています。キャッシュの見方は[IPv6のNDPキャッシュを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ndp-cache-checklist/)、マルチキャストは[IPv6のMLDを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、家庭内の切り分け全体は[自宅ネットワークの不調時の切り分け前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)で整理しています。
+IPv6で「Neighbor Unreachable」と表示されるとき、多くは宛先のMACアドレスを解決できていないか、解決の応答が途中で捨てられています。キャッシュの見方はIPv6のNDPキャッシュを確認するチェックリスト、マルチキャストはIPv6のMLDを確認するチェックリスト、家庭内の切り分け全体は自宅ネットワークの不調時の切り分け前チェックリストで整理しています。
 
 ## 「Neighbor Unreachable」が意味すること
 

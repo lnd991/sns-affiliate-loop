@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIに教材を渡してデッキを作らせると、短時間で何十枚ものカードがそろいます。ただし、そのまま人に配ると、自分や第三者の情報が混ざっていたり、引用元が消えていたり、相手のアプリで読めない形式だったりします。共有の基本は[フラッシュカードを共有する前に確認したい6項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-sharing-checklist/)で、デッキの分け方は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)で押さえられます。AIの出力を確かめる姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。ここでは、AIで作ったデッキを渡す場面に絞って確認します。
+AIに教材を渡してデッキを作らせると、短時間で何十枚ものカードがそろいます。ただし、そのまま人に配ると、自分や第三者の情報が混ざっていたり、引用元が消えていたり、相手のアプリで読めない形式だったりします。共有の基本は[フラッシュカードを共有する前に確認したい6項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-sharing-checklist/)で、デッキの分け方はフラッシュカードのデッキ整理を始める前の確認項目で押さえられます。AIの出力を確かめる姿勢は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。ここでは、AIで作ったデッキを渡す場面に絞って確認します。
 
 ## 確認項目
 

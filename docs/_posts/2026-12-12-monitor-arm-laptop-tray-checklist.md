@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%E3%8
 affiliate_advertiser: "Amazon"
 ---
 
-ノートPCをモニターアームの高さに合わせたいとき、モニター用のアームにノートPCトレーを取り付ける方法があります。ただしアームはもともとモニターの重さを想定した製品が多く、トレーとノートPCを足した重さや、画面より手前に重心が来ることを見落とすと、たわみや落下につながります。画面の高さの考え方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、アーム自体の選び方は[モニターアームの記事](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)を参考にしてください。ノートPCの熱が気になる場合は[ノートPCの発熱と手入れ](/sns-affiliate-loop/2026/12/12/laptop-overheating-maintenance/)も合わせて読むと、放熱の確認が具体的になります。
+ノートPCをモニターアームの高さに合わせたいとき、モニター用のアームにノートPCトレーを取り付ける方法があります。ただしアームはもともとモニターの重さを想定した製品が多く、トレーとノートPCを足した重さや、画面より手前に重心が来ることを見落とすと、たわみや落下につながります。画面の高さの考え方はノートPCスタンドの導入前確認、アーム自体の選び方は[モニターアームの記事](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)を参考にしてください。ノートPCの熱が気になる場合は[ノートPCの発熱と手入れ](/sns-affiliate-loop/2026/12/12/laptop-overheating-maintenance/)も合わせて読むと、放熱の確認が具体的になります。
 
 ## 導入前の確認項目
 
@@ -38,7 +38,3 @@ affiliate_advertiser: "Amazon"
 
 あわせて読みたい: [モニターアームが傾く・グラつくとき — 荷重・調整・固定部の順に確かめる](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、[夏の室温とPCの熱対策 — 冷房・通気・負荷を順に整える手順](/sns-affiliate-loop/2026/12/15/iteration-159-desk-summer-heat/)
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

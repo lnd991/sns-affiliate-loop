@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Placer une plante d'intérieur dans l'interstice sous le support de moniteur permet de garder le bureau bien rangé tout en relevant la hauteur de l'écran. Cependant, sous le support se trouve également un endroit proche du moniteur et des câbles pour l'eau d'arrosage. Vérifiez non seulement si l'apparence convient, mais aussi si le pot rentre et si le débordement d'eau est sans danger.
 
-Pour la base du réglage de la hauteur, consultez [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), pour l'emplacement du côté plante [Vérification avant l'introduction d'un porte-plante de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-plant-stand-checklist/), et pour l'antidérapant placé sous le pot [Vérification avant l'introduction d'un tapis antidérapant de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-anti-slip-pad-checklist/).
+Pour la base du réglage de la hauteur, consultez Vérification avant l'introduction d'un support de moniteur, pour l'emplacement du côté plante [Vérification avant l'introduction d'un porte-plante de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-plant-stand-checklist/), et pour l'antidérapant placé sous le pot [Vérification avant l'introduction d'un tapis antidérapant de bureau](/sns-affiliate-loop/fr/2026/12/12/desk-anti-slip-pad-checklist/).
 
 ## Éléments à vérifier avant l'introduction
 

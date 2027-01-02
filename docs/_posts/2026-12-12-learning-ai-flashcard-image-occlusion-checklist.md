@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-画像隠し（image occlusion）カードは、図や写真の一部を隠し、隠れた部分の名称や位置を答えるカードです。AIを使えば、元になる図の作成や、ラベルの下書き、隠す候補の洗い出しまで速くなります。ただし、AIが出した画像や文字は、それらしく見えるのに数や向きが違うことがあります。そのまま覚えると、間違った形を覚えてしまいます。作り始める前に、[画像穴埋めカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-occlusion-checklist/)で隠し方の基本を押さえ、[フラッシュカードの図解を作る前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-diagram-checklist/)で図に残す情報を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、作り直す枚数が減ります。
+画像隠し（image occlusion）カードは、図や写真の一部を隠し、隠れた部分の名称や位置を答えるカードです。AIを使えば、元になる図の作成や、ラベルの下書き、隠す候補の洗い出しまで速くなります。ただし、AIが出した画像や文字は、それらしく見えるのに数や向きが違うことがあります。そのまま覚えると、間違った形を覚えてしまいます。作り始める前に、画像穴埋めカードを作る前の確認項目で隠し方の基本を押さえ、フラッシュカードの図解を作る前の確認で図に残す情報を決め、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力を検証する習慣を付けておくと、作り直す枚数が減ります。
 
 ## 作る前と作った後の確認項目
 

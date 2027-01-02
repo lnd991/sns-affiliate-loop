@@ -42,7 +42,3 @@ affiliate_advertiser: "Amazon"
 - インターネット側のIPv6とZeroTier内のIPv6を分けて確認し、アドレスの重複を作らない
 - UDP 9993の許可を必要な端末に絞り、速度は直接通信と中継を分けて測り、戻す順番を用意する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-ルーターのコンソール操作、測定器のログ取り、PLCの制御など、RS-232の機器は在宅の作業環境でもまだ使われます。USB-CからRS-232へ変換するケーブルは、内部の配線、コネクタの形、変換チップが製品ごとに異なるため、つなぐ機器が決まった時点で仕様を突き合わせます。アダプター型は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ルーター側は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
+ルーターのコンソール操作、測定器のログ取り、PLCの制御など、RS-232の機器は在宅の作業環境でもまだ使われます。USB-CからRS-232へ変換するケーブルは、内部の配線、コネクタの形、変換チップが製品ごとに異なるため、つなぐ機器が決まった時点で仕様を突き合わせます。アダプター型はUSB-C→RS-232変換アダプターの導入前確認、シリアル接続全般はUSB-Cシリアル変換アダプターの導入前確認、ルーター側はルーターの管理画面で初期設定を確認するチェックリストも参考にしてください。
 
 ## 導入前の確認項目
 
@@ -42,7 +42,7 @@ affiliate_advertiser: "Amazon"
 
 機器をつながずにケーブルだけをパソコンへ差し、COMポートとして認識されるかを確認します。次にTXとRXを短絡し、送った文字がそのまま戻るかでケーブル単体を切り分けます。機器につなぐときは電源を切って配線し、ボーレート、データビット、パリティ、ストップビット、フロー制御を機器側と同じ値にします。文字化けはボーレートとパリティ、送信だけできないときはTXとRXの入れ替えやGNDの共通化を見直します。
 
-関連する記事として、[USB-C→RS-232 Yケーブル（分岐）の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-y-cable-checklist/)、[USB-C→RS-232（RJ45）コンソールケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-rj45-checklist/)、[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-cable-checklist/)、[USB-C→RS-232プロッター接続の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-plotter-checklist/)、[USB-C→RS-232アダプターのケーブル長の選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-length-checklist/)、[USB-C→RS-232アダプターとケーブルの使い分けの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-vs-cable-checklist/)、[USB-C→RS-232スキャナー接続の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-scanner-checklist/)、[USB-C→RS-232のケーブルテスター・ブレークアウトボードの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-tester-checklist/)も合わせて確認できます。
+関連する記事として、USB-C→RS-232 Yケーブル（分岐）の選び方の導入前確認、USB-C→RS-232（RJ45）コンソールケーブルの選び方の導入前確認、[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-cable-checklist/)、USB-C→RS-232プロッター接続の選び方の導入前確認、USB-C→RS-232アダプターのケーブル長の選び方の導入前確認、USB-C→RS-232アダプターとケーブルの使い分けの導入前確認、USB-C→RS-232スキャナー接続の導入前確認、USB-C→RS-232のケーブルテスター・ブレークアウトボードの導入前確認も合わせて確認できます。
 
 ## まとめ
 

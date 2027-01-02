@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIは、渡した一文の一部を隠して穴埋めカードにする作業をすぐにこなします。ただし、出来上がった空所をそのまま覚えると、文脈を消しすぎて答えられないカードや、複数の語が入る曖昧なカードが混ざりやすくなります。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空所の基本を押さえ、[穴あき（fill-in-the-blank）フラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-fill-in-blank-checklist/)と見比べておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
+AIは、渡した一文の一部を隠して穴埋めカードにする作業をすぐにこなします。ただし、出来上がった空所をそのまま覚えると、文脈を消しすぎて答えられないカードや、複数の語が入る曖昧なカードが混ざりやすくなります。作り始める前に、穴埋めカードを作り始める前の確認項目で空所の基本を押さえ、穴あき（fill-in-the-blank）フラッシュカードを作る前の確認項目と見比べておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
 
 ## 作る前の確認項目
 

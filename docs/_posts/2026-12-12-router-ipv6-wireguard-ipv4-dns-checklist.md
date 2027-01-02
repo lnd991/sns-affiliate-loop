@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-IPv6が使える回線では、端末は名前解決の結果やDNSサーバーの選択でIPv6を優先しがちです。そこへWireGuardで接続し、トンネル内のIPv4 DNSを使おうとすると、設定したはずのDNSではなく、ルーターのお知らせ（RA）で配られたIPv6のDNSに問い合わせが流れることがあります。DNS全般の切り替え手順は[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、ルーター側の値の見直しは[ルーターのDNS設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-settings-checklist/)にまとめています。ここではIPv6とIPv4が混在する環境に絞って、作業前後で見る項目を整理します。
+IPv6が使える回線では、端末は名前解決の結果やDNSサーバーの選択でIPv6を優先しがちです。そこへWireGuardで接続し、トンネル内のIPv4 DNSを使おうとすると、設定したはずのDNSではなく、ルーターのお知らせ（RA）で配られたIPv6のDNSに問い合わせが流れることがあります。DNS全般の切り替え手順はWireGuard接続時のDNS設定を変える前の確認、ルーター側の値の見直しはルーターのDNS設定を変える前の確認チェックリストにまとめています。ここではIPv6とIPv4が混在する環境に絞って、作業前後で見る項目を整理します。
 
 ## 導入前の確認項目
 
@@ -47,7 +47,3 @@ DNSの指定は、WireGuardの設定ファイルのDNS欄に書く方法と、OS
 - 接続後は、リゾルバ一覧、`nslookup` の応答元、AとAAAA、内部名、漏えいテストを順に見る
 - IPv6のDNSが残る場合は、優先順位か漏えいを疑い、切り戻しでは元の値に戻してからキャッシュを消す
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

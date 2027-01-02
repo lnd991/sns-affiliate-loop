@@ -11,7 +11,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
 ---
 
-動画編集を始めるとき、最初に迷うのがどのソフトを選ぶかです。機能の多さで比べる前に、自分が何を作り、どの環境で動かし、どこへ渡すのかを決めておくと、選択肢はかなり絞られます。使うPCの要件は[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)、学び始め方は[動画編集スクールの申込前確認](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、作った動画を外へ出す流れは[動画制作の発注手順](/sns-affiliate-loop/2026/12/11/video-production-ordering-checklist/)も参考にしてください。
+動画編集を始めるとき、最初に迷うのがどのソフトを選ぶかです。機能の多さで比べる前に、自分が何を作り、どの環境で動かし、どこへ渡すのかを決めておくと、選択肢はかなり絞られます。使うPCの要件は[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)、学び始め方は[動画編集スクールの申込前確認](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、作った動画を外へ出す流れは動画制作の発注手順も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -40,7 +40,3 @@ affiliate_advertiser: "クリエイターズジャパン"
 - 動作の重さは、同じ素材でプレビューと書き出しを試して比べる
 - 無料と有料の差は「できないこと」で確認し、料金は更新日と解約方法まで見ておく
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-sentence-checklist/
 ---
 
-例文卡是单词与意义的一一对记忆方式，而是记忆单词在文中如何使用的方法。AI可以短时间内大量生成例文，很方便，但容易混入不自然的措辞或单词无法从文脉中推导的句子。制作前在[例文制作前确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-sentence-checklist/)掌握空缺和译的基本知识，在[使用例题制作前确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-example-checklist/)掌握例与定义的对应，就能明白应该在哪里疑问AI的输出。不直接背诵AI答案的态度，也请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。
+例文卡是单词与意义的一一对记忆方式，而是记忆单词在文中如何使用的方法。AI可以短时间内大量生成例文，很方便，但容易混入不自然的措辞或单词无法从文脉中推导的句子。制作前在例文制作前确认事项掌握空缺和译的基本知识，在使用例题制作前确认事项掌握例与定义的对应，就能明白应该在哪里疑问AI的输出。不直接背诵AI答案的态度，也请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。
 
 ## 制作前要决定的事
 

@@ -6,9 +6,7 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-461.svg
 translation_key: freelance-resident-tax-payment
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 個人住民税は、前年の所得をもとに、1月1日時点で住んでいる市区町村が課税・徴収する税金です。所得税とは別に納める必要があるため、副業やフリーランスでは「いつ、どこから、何が届くのか」を把握しておくことが納め忘れ防止につながります。

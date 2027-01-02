@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8D%98%E8%AA%9E%E3%82%AB%E3%83%
 affiliate_advertiser: "Amazon"
 ---
 
-AIは、渡した短文の一部を隠して空欄補充カードにする作業をすぐにこなします。ただし、出来上がった空欄をそのまま覚えると、文脈を消しすぎて答えられないカードや、複数の語が入る曖昧なカードが混ざりやすくなります。作り始める前に、[穴埋めカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-cloze-checklist/)で空欄の基本を押さえ、[AIで穴埋め（cloze）カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-cloze-deletion-checklist/)と見比べておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
+AIは、渡した短文の一部を隠して空欄補充カードにする作業をすぐにこなします。ただし、出来上がった空欄をそのまま覚えると、文脈を消しすぎて答えられないカードや、複数の語が入る曖昧なカードが混ざりやすくなります。作り始める前に、穴埋めカードを作り始める前の確認項目で空欄の基本を押さえ、[AIで穴埋め（cloze）カードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-cloze-deletion-checklist/)と見比べておくと、AIに任せる範囲と自分で直す範囲が分かれます。[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)のように、答えを鵜呑みにしない前提で使うことも大切です。
 
 ## 作る前の確認項目
 

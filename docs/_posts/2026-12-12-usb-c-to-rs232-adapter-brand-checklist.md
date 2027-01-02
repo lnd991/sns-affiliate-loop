@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%
 affiliate_advertiser: "Amazon"
 ---
 
-USB-C→RS-232アダプターは外観が同じでも、中のUSBシリアル変換チップが違うと、必要なドライバ、対応OS、通信の安定性が変わります。商品ページの「FTDI搭載」といった文言ではなく、ハードウェアIDで見分けるのが基本です。アダプターの選び方は[USB-C→RS-232アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ドライバの入れ方は[USB-C→RS-232アダプターのドライバ導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-driver-install-checklist/)、LEDは[USB-C→RS-232アダプターのLED表示の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-led-checklist/)も参考にしてください。
+USB-C→RS-232アダプターは外観が同じでも、中のUSBシリアル変換チップが違うと、必要なドライバ、対応OS、通信の安定性が変わります。商品ページの「FTDI搭載」といった文言ではなく、ハードウェアIDで見分けるのが基本です。アダプターの選び方はUSB-C→RS-232アダプターの導入前確認、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ドライバの入れ方は[USB-C→RS-232アダプターのドライバ導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-driver-install-checklist/)、LEDはUSB-C→RS-232アダプターのLED表示の導入前確認も参考にしてください。
 
 ## ハードウェアIDで見分ける
 
@@ -43,7 +43,7 @@ USB-C→RS-232アダプターは外観が同じでも、中のUSBシリアル変
 - WindowsではCOM10以上で `\\.\COM10` の表記が必要な古いソフトがあります。
 - macOSではシステム拡張の許可と、Apple Siliconへの対応を確認します。
 - 充電専用ケーブルや給電の弱いハブを避け、まず直差しで試します。
-- チップが合っても、ピン配置、ボーレート、パリティ、フロー制御が相手と合わなければ通信できません。絶縁が必要な現場は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)も参考にしてください。
+- チップが合っても、ピン配置、ボーレート、パリティ、フロー制御が相手と合わなければ通信できません。絶縁が必要な現場はUSB-C→RS-232絶縁型アダプターの導入前確認も参考にしてください。
 
 ## 偽チップと料金
 

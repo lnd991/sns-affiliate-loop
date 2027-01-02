@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B0BFDJXBFC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-Fixer un bras de micro au support de moniteur permet de rapprocher le micro de votre bouche sans endommager le plateau. Cependant, le bras est une « barre à levier » avec un micro à l'extrémité, et la force appliquée au serre-joint et au plateau est différente de simplement poser des objets dessus. Le support se réfère à [Vérification avant l'introduction d'un support de moniteur](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/), le choix du bras de micro à [Vérification avant le choix d'un bras de micro](/sns-affiliate-loop/2026/12/12/microphone-arm-selection-checklist/), et le type posé à [Vérification avant l'introduction d'un pied de micro](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/).
+Fixer un bras de micro au support de moniteur permet de rapprocher le micro de votre bouche sans endommager le plateau. Cependant, le bras est une « barre à levier » avec un micro à l'extrémité, et la force appliquée au serre-joint et au plateau est différente de simplement poser des objets dessus. Le support se réfère à Vérification avant l'introduction d'un support de moniteur, le choix du bras de micro à Vérification avant le choix d'un bras de micro, et le type posé à Vérification avant l'introduction d'un pied de micro.
 
 Avant l'achat, notez les spécifications du support et du bras, et les mesures réelles du micro, et confrontez les 6 éléments suivants.
 

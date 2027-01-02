@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-process-checklist/
 ---
 
-设定工作、发票制作、动画导出等，想要记忆的步骤近在身边。把手册交给AI，就能立刻制作出询问顺序的卡片，但如果直接记忆制作出来的结果，就会变成实际工作中无法使用的死记硬背。事先在[步骤·流程闪卡制作前确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-process-sequence-checklist/)掌握步骤的拆分方法，在[顺序闪卡制作前确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-ordering-checklist/)掌握顺序线索，对AI的指令就会变得具体。核对AI答案的顺序，也请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。
+设定工作、发票制作、动画导出等，想要记忆的步骤近在身边。把手册交给AI，就能立刻制作出询问顺序的卡片，但如果直接记忆制作出来的结果，就会变成实际工作中无法使用的死记硬背。事先在步骤·流程闪卡制作前确认事项掌握步骤的拆分方法，在顺序闪卡制作前确认事项掌握顺序线索，对AI的指令就会变得具体。核对AI答案的顺序，也请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。
 
 ## 制作前要决定的事
 

@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-自宅のルーターにVPNサーバーを置き、外出先から家のネットワークに入れるようにする場合、IPv6では接続先の指定やファイアウォールの許可がIPv4とは違う形になります。OpenVPNは証明書と鍵で相手を認証するため、設定を始める前に用途、鍵の保管、接続先、許可範囲、速度の測り方、戻し方を決めておくと作業が安定します。IPv6の基本項目は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、トンネル全般の考え方は[IPv6トンネル設定の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-tunnel-checklist/)、入口の制御は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。
+自宅のルーターにVPNサーバーを置き、外出先から家のネットワークに入れるようにする場合、IPv6では接続先の指定やファイアウォールの許可がIPv4とは違う形になります。OpenVPNは証明書と鍵で相手を認証するため、設定を始める前に用途、鍵の保管、接続先、許可範囲、速度の測り方、戻し方を決めておくと作業が安定します。IPv6の基本項目はルーターのIPv6設定を変える前の確認チェックリスト、トンネル全般の考え方はIPv6トンネル設定の確認チェックリスト、入口の制御は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。
 
 ## 導入前の確認項目
 
@@ -44,7 +44,3 @@ affiliate_advertiser: "Amazon"
 - エンドポイントはAAAAのDDNS、ポート、プロトコルまで具体的に決め、ファイアウォールは対象を絞って許可し、ICMPv6を丸ごと止めない
 - 速度は導入前後で測って記録し、設定のバックアップと戻す順番を用意してから変更する
 
-## 参考資料
-
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-12)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-12)

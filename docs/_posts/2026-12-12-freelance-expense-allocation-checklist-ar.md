@@ -58,7 +58,7 @@ permalink: /ar/2026/12/12/freelance-expense-allocation-checklist/
 - خلط النفقات الموزعة مع النفقات المحسوبة ككل.
 -ceipt 남아名義・宛先が私用のままになっている.
 
-المقالات ذات الصلة: [قائمة التحقق قبل بدء مشروع المستقل](/sns-affiliate-loop/2026/12/12/freelance-project-kickoff-checklist/)، [قائمة التحقق قبل شراء المساهمة الإضافية في المعاش التقاعدي للمستقل](/sns-affiliate-loop/2026/12/12/home-office-fixed-sum-pension-addon-checklist/)، [قائمة التحقق قبل الانضمام إلى تأمين الإصابات المهنية للمستقل](/sns-affiliate-loop/2026/12/12/home-office-workers-comp-freelance-checklist/)も参照できます。
+المقالات ذات الصلة: قائمة التحقق قبل بدء مشروع المستقل، قائمة التحقق قبل شراء المساهمة الإضافية في المعاش التقاعدي للمستقل، [قائمة التحقق قبل الانضمام إلى تأمين الإصابات المهنية للمستقل](/sns-affiliate-loop/2026/12/12/home-office-workers-comp-freelance-checklist/)も参照できます。
 
 ## الخلاصة
 

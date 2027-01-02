@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-DHCPv6サーバーの設定は、プール、RAのフラグ、リース時間、予約、DNS配布が別画面に分かれ、一つ変えたつもりが別の設定と食い違うことがあります。DHCPv6全体の役割は[ルーターのDHCPv6を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-checklist/)、固定割り当ては[DHCPの固定割り当て（予約）を設定する前の確認](/sns-affiliate-loop/2026/12/12/router-dhcp-reservation-checklist/)、RAでのDNS配布は[IPv6のRAでDNSを配る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-ra-dns-checklist/)で整理しています。
+DHCPv6サーバーの設定は、プール、RAのフラグ、リース時間、予約、DNS配布が別画面に分かれ、一つ変えたつもりが別の設定と食い違うことがあります。DHCPv6全体の役割はルーターのDHCPv6を設定する前の確認チェックリスト、固定割り当てはDHCPの固定割り当て（予約）を設定する前の確認、RAでのDNS配布はIPv6のRAでDNSを配る前の確認チェックリストで整理しています。
 
 ## 導入前の確認項目
 

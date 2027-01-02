@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSMで映像を再生しているのにパケットが届かないとき、端末が送っているMLDv2レポートがEXCLUDEモードになっていることがあります。EXCLUDEはASM向けの「除外」の意味を持ち、SSM範囲ではルーターに無視されます。ここでは、[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[(S,G)チャンネルの管理](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)と合わせて、EXCLUDEに絞って整理します。
+SSMで映像を再生しているのにパケットが届かないとき、端末が送っているMLDv2レポートがEXCLUDEモードになっていることがあります。EXCLUDEはASM向けの「除外」の意味を持ち、SSM範囲ではルーターに無視されます。ここでは、[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[(S,G)チャンネルの管理](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、IPv6マルチキャストルーティングの確認と合わせて、EXCLUDEに絞って整理します。
 
 ## EXCLUDEモードとは
 

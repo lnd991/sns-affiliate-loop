@@ -32,7 +32,7 @@ Ankiでは Bury Card / Note で、カードまたはノートの全カードが�
 - 答えに納得できないので、教材で確認してから覚えたい
 - 体調や時間の都合で、今は判断したくない
 
-一方、何度も落とすカードは保留で逃げず、問いを直す、分割する、停止するを検討します。保留は問題を1日延ばすだけです。苦手カードは[リーチ（苦手カード）の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)、停止は[一時停止を見極めるときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-checklist/)も参考にしてください。
+一方、何度も落とすカードは保留で逃げず、問いを直す、分割する、停止するを検討します。保留は問題を1日延ばすだけです。苦手カードはリーチ（苦手カード）の確認、停止は[一時停止を見極めるときの確認](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-checklist/)も参考にしてください。
 
 ## AIに判断させない理由
 
@@ -54,7 +54,7 @@ AIには候補の分類や、保留した理由の要約を頼み、押す前に
 
 保留は軽い分、放置すると隠れたままのカードが増えます。戻す日と見直す日を決めておけば、大量のカードも自分のペースで扱えます。
 
-関連する記事として、[AIで作ったフラッシュカードを同期するときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-sync-checklist/)、[AIで作ったフラッシュカードを「停止」する理由を残すチェックリスト](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-suspend-reason-checklist/)も合わせて確認できます。
+関連する記事として、[AIで作ったフラッシュカードを同期するときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-sync-checklist/)、AIで作ったフラッシュカードを「停止」する理由を残すチェックリストも合わせて確認できます。
 
 ## まとめ
 

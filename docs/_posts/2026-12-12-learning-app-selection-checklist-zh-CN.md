@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-app-selection-checklist/
 ---
 
-开始重新学习或备考时，与教材一样令人困惑的就是学习应用程序的选择方法。即使是同一领域，各应用程序能做的事情和收费形式也不同。事先决定目的，选择就会更容易。如果目标资格已确定，请参考[资格学习的进度方式](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)，如果在课程中学习，请参考[居家技术课程学习](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)，关于一周学习时间的安排，请参考[居家办公学习计划](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)。
+开始重新学习或备考时，与教材一样令人困惑的就是学习应用程序的选择方法。即使是同一领域，各应用程序能做的事情和收费形式也不同。事先决定目的，选择就会更容易。如果目标资格已确定，请参考资格学习的进度方式，如果在课程中学习，请参考居家技术课程学习，关于一周学习时间的安排，请参考[居家办公学习计划](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)。
 
 ## 安装前的确认事项
 

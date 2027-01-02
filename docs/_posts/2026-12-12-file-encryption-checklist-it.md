@@ -33,7 +33,7 @@ Per l'archiviazione cloud verifica non solo la crittografia al salvataggio ma an
 
 ### 5. Quando si inviano al cliente
 
-Invia il file cifrato via e-mail o cloud e comunica la password con un altro canale, come telefono, chat o SMS. La regola di base è non mettere file e password nella stessa e-mail. Confronta nome, ragione sociale e indirizzo e-mail del destinatario e imposta una scadenza sul link. Chiedi al destinatario di confermare che l'abbia aperto e di eliminare le copie inutili. La procedura per trattare i dati dei clienti è riassunta nella [procedura di verifica per trattare dati dei clienti e dati personali nel lavoro da casa](/sns-affiliate-loop/2026/12/12/private-customer-data-handling-checklist/).
+Invia il file cifrato via e-mail o cloud e comunica la password con un altro canale, come telefono, chat o SMS. La regola di base è non mettere file e password nella stessa e-mail. Confronta nome, ragione sociale e indirizzo e-mail del destinatario e imposta una scadenza sul link. Chiedi al destinatario di confermare che l'abbia aperto e di eliminare le copie inutili. La procedura per trattare i dati dei clienti è riassunta nella procedura di verifica per trattare dati dei clienti e dati personali nel lavoro da casa.
 
 ### 6. Cosa la crittografia non protegge
 

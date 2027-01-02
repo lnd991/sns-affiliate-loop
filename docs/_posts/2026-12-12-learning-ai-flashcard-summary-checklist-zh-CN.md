@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-summary-checklist/
 ---
 
-让AI处理章节或资料，摘要卡的草稿能在几秒钟完成。不过，即使完成的摘要易读，也可能遗漏重要句子，或自然混入原文没有的说明。卡片会反复查阅，所以在制作前先在[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)掌握与AI打交道的基本，再配合[制作摘要卡前的确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-summary-checklist/)和[摘要写作学习的引入前确认](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)的要点筛选，判断会更容易。
+让AI处理章节或资料，摘要卡的草稿能在几秒钟完成。不过，即使完成的摘要易读，也可能遗漏重要句子，或自然混入原文没有的说明。卡片会反复查阅，所以在制作前先在[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)掌握与AI打交道的基本，再配合[制作摘要卡前的确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-summary-checklist/)和摘要写作学习的引入前确认的要点筛选，判断会更容易。
 
 本文将制作一张摘要卡的过程分为六个确认事项。
 
@@ -64,7 +64,7 @@ AI可能补充句子间的衔接，或用常识填补缺失说明。若误以为
 
 数日后，只看卡片尝试说明内容。无法说明则拆分卡片或回到原文。原始资料版本变更时，不删除旧卡片，而重新制作。
 
-顺便一看，[使用AI从笔记制作卡片时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-summarize-notes-checklist/)、[使用AI制作考试准备卡时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-exam-checklist/)、[使用AI制作记忆术卡时的确认检查表](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-mnemonic-checklist/)也可以一并确认。
+顺便一看，使用AI从笔记制作卡片时的确认检查表、使用AI制作考试准备卡时的确认检查表、使用AI制作记忆术卡时的确认检查表也可以一并确认。
 
 ## 总结
 

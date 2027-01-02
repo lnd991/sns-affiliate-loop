@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSMでチャンネルを切り替えても前の映像が残る、逆に1回の取りこぼしで再生が止まる、といった症状は、MLDv2のロバストネス変数（RV）が関係していることがあります。RVは再送回数の基準であると同時に、状態を保持するタイマーの式に入るため、SSMの（S,G）の寿命に直接影響します。SSMの基本は[MLDv2のSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、送信元固有クエリは[MLDv2クエリとSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、RV単体の詳細は[MLDのロバストネス変数の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-robustness-checklist/)、用語は[IPv6のMLDの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)とあわせて読むとつながります。
+SSMでチャンネルを切り替えても前の映像が残る、逆に1回の取りこぼしで再生が止まる、といった症状は、MLDv2のロバストネス変数（RV）が関係していることがあります。RVは再送回数の基準であると同時に、状態を保持するタイマーの式に入るため、SSMの（S,G）の寿命に直接影響します。SSMの基本は[MLDv2のSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、送信元固有クエリは[MLDv2クエリとSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、RV単体の詳細はMLDのロバストネス変数の確認、用語はIPv6のMLDの確認とあわせて読むとつながります。
 
 ## ロバストネス変数とは
 

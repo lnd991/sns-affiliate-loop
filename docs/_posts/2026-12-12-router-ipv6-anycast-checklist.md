@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-IPv6のアドレスにはユニキャスト、マルチキャスト、エニーキャストの3つの使い方があります。エニーキャストは「同じアドレスを複数の機器に割り当て、経路が近い1台に届ける」仕組みで、自宅では公開DNSやCDNを通じて間接的に関わります。設定を触る前に押さえたい違いと確認方法を整理します。[IPv6マルチキャストルーティングの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-routing-checklist/)、[ルーターのIPv6設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、[自宅ネットワークの不調時の切り分け](/sns-affiliate-loop/2026/12/12/home-network-troubleshooting-checklist/)もあわせてどうぞ。
+IPv6のアドレスにはユニキャスト、マルチキャスト、エニーキャストの3つの使い方があります。エニーキャストは「同じアドレスを複数の機器に割り当て、経路が近い1台に届ける」仕組みで、自宅では公開DNSやCDNを通じて間接的に関わります。設定を触る前に押さえたい違いと確認方法を整理します。IPv6マルチキャストルーティングの確認、ルーターのIPv6設定の確認、自宅ネットワークの不調時の切り分けもあわせてどうぞ。
 
 ## エニーキャストとは
 

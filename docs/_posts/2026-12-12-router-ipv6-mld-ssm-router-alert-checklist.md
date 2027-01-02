@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSM（送信元指定マルチキャスト）の映像が急に止まる、端末は参加しているのにルーターの一覧に出ない、といったとき、ホップリミットや送信元アドレスばかりを見てRouter Alertを見落とすことがあります。MLD全体は[IPv6のMLD確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-checklist/)、SSMの基本は[MLDv2のSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ホップリミットとの関係は[MLDv2のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-hop-limit-checklist/)、拡張ヘッダー全体は[IPv6のHop-by-Hop確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-by-hop-checklist/)で扱っています。
+SSM（送信元指定マルチキャスト）の映像が急に止まる、端末は参加しているのにルーターの一覧に出ない、といったとき、ホップリミットや送信元アドレスばかりを見てRouter Alertを見落とすことがあります。MLD全体はIPv6のMLD確認チェックリスト、SSMの基本は[MLDv2のSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ホップリミットとの関係は[MLDv2のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-hop-limit-checklist/)、拡張ヘッダー全体は[IPv6のHop-by-Hop確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-by-hop-checklist/)で扱っています。
 
 ## Router Alertとは
 

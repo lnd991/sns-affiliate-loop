@@ -11,7 +11,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-AIに下絵を作らせ、一部を隠して名称や位置を答えるカードにすると、図の準備から隠す候補の洗い出しまで短時間で済みます。ただし、隠す位置のずれ、別の場所から答えが分かる状態、元図と向きや数が違う画像が残りやすい作業でもあります。作り始める前に、[画像穴埋めカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-occlusion-checklist/)で基本を、[画像付きフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-image-checklist/)で画像の扱いを、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力の検証を押さえておくと、作り直す枚数が減ります。
+AIに下絵を作らせ、一部を隠して名称や位置を答えるカードにすると、図の準備から隠す候補の洗い出しまで短時間で済みます。ただし、隠す位置のずれ、別の場所から答えが分かる状態、元図と向きや数が違う画像が残りやすい作業でもあります。作り始める前に、画像穴埋めカードを作る前の確認項目で基本を、画像付きフラッシュカードを作る前の確認項目で画像の扱いを、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)で出力の検証を押さえておくと、作り直す枚数が減ります。
 
 ## 確認する6項目
 

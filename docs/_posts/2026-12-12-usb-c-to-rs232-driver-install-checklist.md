@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/dp/B08B5M1KBZ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-ルーターのコンソール、PLCの保守、測定器のログ取りなど、USB-C→RS-232アダプターは挿すだけで使えると思われがちです。しかし実際には、中に入っている変換チップのドライバが入って初めてCOMポートとして認識されます。ここでは、ドライバを入れる前に確認しておきたい順序をまとめます。アダプター自体の選び方は[USB-C→RS-232アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、配線は[USB-C→RS-232アダプターのピン配置の読み方](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)も参考にしてください。
+ルーターのコンソール、PLCの保守、測定器のログ取りなど、USB-C→RS-232アダプターは挿すだけで使えると思われがちです。しかし実際には、中に入っている変換チップのドライバが入って初めてCOMポートとして認識されます。ここでは、ドライバを入れる前に確認しておきたい順序をまとめます。アダプター自体の選び方はUSB-C→RS-232アダプターの導入前確認、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、配線はUSB-C→RS-232アダプターのピン配置の読み方も参考にしてください。
 
 ## まずチップを見分ける
 

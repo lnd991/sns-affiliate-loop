@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-oral-exam-checklist/
 ---
 
-口试考察的不是你是否知道答案，而是在短时间内对所问问题能否理顺地说出答案。让AI出题后，即使一个人也能反复练习，但不传递范围就会从教材全体排出肤浅的问题，不测时就无法掌握实战速度。练习设计请参考[开始口试·面试形式考试准备前的确认事项](/sns-affiliate-loop/2026/12/12/learning-oral-exam-checklist/)，与AI打交道的基本请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)，回忆练习请参考[开始自我测试（回忆并确认的复习）前的确认事项](/sns-affiliate-loop/2026/12/12/learning-self-testing-checklist/)，这样互动就不会止步于一时一事。
+口试考察的不是你是否知道答案，而是在短时间内对所问问题能否理顺地说出答案。让AI出题后，即使一个人也能反复练习，但不传递范围就会从教材全体排出肤浅的问题，不测时就无法掌握实战速度。练习设计请参考开始口试·面试形式考试准备前的确认事项，与AI打交道的基本请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)，回忆练习请参考开始自我测试（回忆并确认的复习）前的确认事项，这样互动就不会止步于一时一事。
 
 ## 确认事项
 
