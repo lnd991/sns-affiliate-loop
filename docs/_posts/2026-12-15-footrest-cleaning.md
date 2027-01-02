@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "フットレストの掃除と手入れ — 素材別の拭き方と滑り・緩みの点検"
+title: "フットレストの掃除、素材で拭き方を間違えると滑る理由"
 description: "フットレストにたまるほこりを落とし、メッシュ・合皮・木・ウレタンなど素材ごとに拭き方を変える手順と、滑り止めやネジの点検、乾かし方を整理します。"
 category: desk
 translation_key: footrest-cleaning
@@ -74,6 +74,12 @@ affiliate_advertiser: "Amazon"
 - メッシュ・合皮・木・金属など素材ごとに拭き方を変え、洗剤は固く絞って使う
 - 拭いたあとは陰干しで完全に乾かし、半乾きで戻さない
 - 滑り止めの汚れ、ゴムの劣化、ネジの緩みを定期的に点検する
+
+## あわせて読みたい
+
+- [リストレスト掃除、濡らしすぎると傷む素材の拭き方](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)
+- [ケーブルボックスの掃除、電源を切らずに始めると危ない理由](/sns-affiliate-loop/2026/12/15/cable-box-cleaning/)
+- [ケーブルトレーのほこりと発熱、掃除で見落とす5つ](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "エアコンの冬の対策 — 暖房の効きを確かめ、乾燥と換気を両立する"
+title: "冬のエアコン、暖房が効かないのは乾燥か換気か"
 description: "冬の在宅ワークでエアコンの暖房を使うとき、室温の測り方、風向き、フィルターと室外機の手入れ、加湿と換気、つけっぱなしの使い分けを順に整理します。"
 category: desk
 translation_key: air-conditioner-winter
@@ -69,6 +69,12 @@ affiliate_advertiser: "楽天市場"
 - 加湿は湿度40〜60%を目安にし、結露が出たら加湿を弱める
 - 冬の換気は部屋を暖めてから、エアコンから離れた窓で短時間を2回
 - 短時間の外出はつけっぱなしも選択肢にし、温度調節はエアコンに任せる
+
+## あわせて読みたい
+
+- [加湿器の冬、湿度40%と60%のあいだで使うには](/sns-affiliate-loop/2026/12/15/humidifier-winter/)
+- [エアコンが効かないのは設定？フィルター？夏の見直し方](/sns-affiliate-loop/2026/12/15/air-conditioner-summer/)
+- [観葉植物の冬枯れ、水やりは午前中が正解？](/sns-affiliate-loop/2026/12/15/plant-winter/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "見積書の控えの残し方 — 版と番号で対応付けて保存する"
+title: "見積書の控え、5年と7年どちらまで残す？版と番号で保存"
 description: "見積書の控えを残すときに、どの版を保存し、番号と版でどう対応付け、紙と電子データをどう分けて保管し、保存期間をどう確認するかを整理します。"
 category: business
 translation_key: estimate-record-copy

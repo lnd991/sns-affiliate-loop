@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "電子書籍を始める前の確認 — 端末・アカウント・料金条件を先に決める"
+title: "電子書籍を始める前、端末と料金で後悔しないために"
 description: "電子書籍を始める前に、読む目的、端末とアプリ、アカウントと支払い、サブスクの条件、メモの残り方を確認する手順を整理します。"
 category: learn
 translation_key: ebook-before-start
@@ -70,6 +70,12 @@ affiliate_advertiser: "いつでも書店"
 - 端末・アプリ・対応形式を購入前に確かめ、表示設定も試す
 - アカウントと支払い方法を1つに決め、購入履歴から再取得できるようにする
 - サブスクは無料期間・自動更新・解約方法を確認して控え、メモと著作権の扱いも先に決める
+
+## あわせて読みたい
+
+- [オーディオブック開始前、目的・端末・料金・音量の4つ](/sns-affiliate-loop/2026/12/15/audiobook-before-start/)
+- [手書きかデジタルか、ノートを始める前に決めること](/sns-affiliate-loop/2026/12/15/note-before-start/)
+- [本を選ぶ前に目的と時間を決める、10分読書の始め方](/sns-affiliate-loop/2026/12/15/reading-before-start/)
 
 ## 参考資料
 

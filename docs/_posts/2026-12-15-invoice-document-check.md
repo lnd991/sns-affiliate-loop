@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書の書類チェック — 記載事項・登録番号・金額を順に確認する"
+title: "請求書の登録番号と金額、送る前と受け取った後"
 description: "受け取った請求書と発行する請求書を、記載事項・登録番号・金額の照合・保存の順に確認する手順を、国税庁の案内をもとに整理します。"
 category: business
 translation_key: invoice-document-check

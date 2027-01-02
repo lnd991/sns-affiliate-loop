@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "エアコンの夏の対策 — 我慢せずに効率よく涼むための確認手順"
+title: "エアコンが効かないのは設定？フィルター？夏の見直し方"
 description: "夏の在宅ワークでエアコンを使うとき、室温の測り方、フィルター掃除、室外機まわり、風向きと風量、つけっぱなしと除湿の使い分けを順に整理します。"
 category: desk
 translation_key: air-conditioner-summer
@@ -69,6 +69,12 @@ affiliate_advertiser: "楽天市場"
 - 冷房時は風向きを上向きか水平にし、扇風機を併用して温度ムラを減らす
 - 短時間の外出はつけっぱなしも選択肢にし、除湿は目的で使い分ける
 - めまい、頭痛、吐き気があれば作業を中断し、涼しい場所で休む
+
+## あわせて読みたい
+
+- [冬のエアコン、暖房が効かないのは乾燥か換気か](/sns-affiliate-loop/2026/12/15/air-conditioner-winter/)
+- [観葉植物の夏、弱る症状3つと置き場所・水やり](/sns-affiliate-loop/2026/12/15/plant-summer/)
+- [窓際デスクの夏、日射を遮る順番を間違えると暑い](/sns-affiliate-loop/2026/12/15/window-desk-summer/)
 
 ## 参考資料
 

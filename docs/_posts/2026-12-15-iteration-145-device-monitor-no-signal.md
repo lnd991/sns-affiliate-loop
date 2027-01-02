@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "モニターに「信号なし」と出るときの切り分け手順"
+title: "モニターに「信号なし」と出たら、PCと画面どちらが悪い？"
 description: "モニターに信号が入らないとき、電源・入力切替・ケーブル・接続ポート・PC側の設定・モニター本体の順に確認し、原因がモニターかPCかを切り分ける手順を整理します。"
 category: device
 translation_key: iteration-145-device-monitor-no-signal
@@ -76,6 +76,12 @@ Windowsキー + Ctrl + Shift + Bでグラフィックドライバーをリセッ
 - 電源ランプ、入力切替、ケーブルの差し直しと交換、別の端子の順に確認する
 - 別のモニターとPCで試して、モニター側かPC側かを切り分ける
 - Windowsの拡張表示とドライバーのリセット、明るさと工場出荷時設定を確認し、直らなければ型番と症状を記録して相談する
+
+## あわせて読みたい
+
+- [モバイルルーターが再接続を繰り返す、回線かWi-Fiか](/sns-affiliate-loop/2026/12/15/mobile-router-reconnects/)
+- [Wi-Fiが何度も切れる、再接続と再起動はどう違う？](/sns-affiliate-loop/2026/12/15/router-reconnects/)
+- [マイクが切れるのはUSBか省電力か、切れ方で切り分ける](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "見積書のデジタル化 — 作る・送る・残すを分けて整える"
+title: "見積書デジタル化、作る・送る・残すの6項目"
 description: "見積書のデジタル化を、作成・送付・受諾版の保存・請求書への引き継ぎに分け、電子帳簿保存法とインボイスの記載事項を踏まえて整理します。"
 category: business
 translation_key: estimate-digitization
@@ -68,6 +68,12 @@ affiliate: false
 - 送付日・宛先・版を記録し、受諾済みの版を「確定」として分ける
 - 請求書を兼ねる場合はインボイスの6項目と写しの保存を確認する
 - 見積番号を請求書へ引き継ぎ、金額の根拠をたどれるようにする
+
+## あわせて読みたい
+
+- [請求書デジタル化は3つに分けると進む、作成・送付・保存](/sns-affiliate-loop/2026/12/15/invoice-digitization/)
+- [電子契約・スキャン・電子取引、3つの保存を混ぜない](/sns-affiliate-loop/2026/12/15/contract-digitization/)
+- [源泉徴収の電子化で変わる年末調整と保存](/sns-affiliate-loop/2026/12/15/withholding-digitization/)
 
 ## 参考資料
 

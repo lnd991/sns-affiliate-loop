@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "AIコーディングの間違いを見つける — 動くコードの誤りを差分とテストで洗い出す"
+title: "動いたコードでも誤りは残る、差分とテストで洗い出す"
 description: "AIコーディングツールが書いたコードは、動いても正しいとは限りません。疑う場所を決め、差分を読み、境界のテストを足し、依存と実行結果を確かめる手順を整理します。"
 category: ai
 translation_key: ai-coding-find-errors
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52200.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 AIコーディングツールが書いたコードは、エラーなく動くことがあります。しかし、動くことと正しいことは別です。条件が揃ったときだけ動く、危ない入力を受け付ける、テストが通るだけで中身を確かめていない、といった誤りは、実行しただけでは目立たないことがあります。GitHubの公式ドキュメントも、Copilotは間違えることのあるツールであり、提案を必ず検証し、実装前にコードを理解すること、機能だけでなくセキュリティや保守性も確認することを勧めています（確認日: 2026-12-15）。ここでは、AIの書いたコードから間違いを見つける順番を整理します。
@@ -70,6 +68,12 @@ AIコーディングツールが書いたコードは、エラーなく動くこ
 - 差分を小さく読み、削除・通信・依存追加に目を向ける
 - 追加された依存は出所とライセンスを確認し、コマンドは実行前に読む
 - 見つけた誤りは再現条件つきで記録し、戻せる状態で直す
+
+## あわせて読みたい
+
+- [テストが失敗しないと信じるな、AIコーディング出力の検証](/sns-affiliate-loop/2026/12/15/ai-coding-verify-output/)
+- [流暢でも誤訳は残る、AI翻訳の間違いを優先順位で拾う](/sns-affiliate-loop/2026/12/15/ai-translation-find-errors/)
+- [回数と機能、AIコーディングの無料枠はどこまで足りる？](/sns-affiliate-loop/2026/12/15/ai-coding-free-tier/)
 
 ## 参考資料
 

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "AIチャットの出力を検証する — 主張・数値・引用・コードを種類別に確かめる"
+title: "同じAIに聞き直しますか？出力は種類に分けて確かめる"
 description: "AIチャットの出力を、事実・数値・引用・コード・最新情報に分け、元データや一次資料と照合する手順を整理します。同じAIに確認させない理由と、使う範囲の決め方もまとめます。"
 category: ai
 translation_key: ai-chat-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52176.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 AIチャットの答えは、間違っていても読みづらさとして現れません。文法が正しく、自信ありげで、表まで整っていることが多いからです。OpenAIはハルシネーションを「もっともらしいが事実ではない文」と説明しています。出力は種類ごとに確かめ方を変えるのが現実的です。仕事の下書きや資料に使う回答を、使う前にどう検証するかを整理します。

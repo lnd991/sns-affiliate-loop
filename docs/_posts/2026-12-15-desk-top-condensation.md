@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "デスク天板の結露・カビ対策 — 水滴のたまる場所を見つけて乾かす手順"
+title: "デスク天板に水滴がたまる場所、カビになる前に乾かすコツ"
 description: "在宅ワークのデスク天板に結露やカビを見つけたときに、水滴がたまる場所の見つけ方、素材別の拭き方、再発を防ぐ配置と湿度の見直しを整理します。"
 category: desk
 translation_key: desk-top-condensation
@@ -79,6 +79,12 @@ affiliate_advertiser: "オフィスコム"
 - カビはエタノールで拭き、塩素系は水で流せる場所でだけ使う。
 - 湿度60%以下、暖房20℃前後、換気は1日1〜2回を目安にする。
 - マットを外す・PCを浮かせる・窓と壁から離す配置で再発を防ぐ。
+
+## あわせて読みたい
+
+- [壁際の湿気がカビになる前に、収納ラックを乾かす](/sns-affiliate-loop/2026/12/15/storage-rack-condensation/)
+- [デスク下の結露とカビ、湿気をためない乾かし方](/sns-affiliate-loop/2026/12/15/under-desk-condensation/)
+- [窓の結露がデスクへ回る前に、水分を断つ配置とは](/sns-affiliate-loop/2026/12/15/window-desk-condensation/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "資格試験の振り返り方 — 成績と手応えを次の学習に変える手順"
+title: "資格試験の振り返り、間違いの分け方で次の勉強が変わる"
 description: "資格試験のあとに、直後の記録、公式の成績と採点講評、間違いの分類、次回に変える1点の順で振り返る手順を整理します。"
 category: learn
 translation_key: exam-review

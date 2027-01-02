@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI要約の使い分け — 把握・判断・共有で任せ方を変える"
+title: "把握・判断・共有で違う、AI要約の任せ方を3つの用途で分ける"
 description: "AIの要約をすべて同じように任せず、目的・誤りの影響・情報の機密度から任せる範囲を決める基準と、人が確認すべき項目を整理します。"
 category: ai
 translation_key: ai-summary-when-to-use
@@ -84,6 +84,12 @@ AIに向くのは、量の多い作業です。要点の抽出、見出しごと
 - 把握や下書きはAIに、数字・固有名詞・否定・条件・結論は人に残す
 - 機密情報や個人情報は、渡す前に設定・契約・社内ルールを確認する
 - 短い文章や最終判断は、AIに任せず自分で読む
+
+## あわせて読みたい
+
+- [BGMはAI生成、効果音と曲づくりは別？任せる範囲の3つの条件](/sns-affiliate-loop/2026/12/15/ai-music-when-to-use/)
+- [AIチャットに聞くほど良い？任せる作業と避ける作業の分け方](/sns-affiliate-loop/2026/12/15/ai-chat-when-to-use/)
+- [AI翻訳の使い分け — 読む・伝える・残すの3つで道具と人を分ける](/sns-affiliate-loop/2026/12/15/ai-translation-when-to-use/)
 
 ## 参考資料
 

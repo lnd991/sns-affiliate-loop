@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI翻訳に渡すデータの整理 — 原文・用語・記号を整える手順"
+title: "AI翻訳の精度を落とさない、原文・用語・記号の整え方"
 description: "AI翻訳に原文を渡す前に、目的を決め、不要な要素を除き、文を短く分け、用語集と差し込み記号を守る整理手順をまとめます。"
 category: ai
 translation_key: ai-translation-data-prep
@@ -73,6 +73,12 @@ AI翻訳は、1文が長く、主語が省略され、指示語が多いほど�
 - 送信前に個人情報を確認し、訳後は原文と並べて確認する
 
 AIに渡す前の一般的なデータ整理は[AIチャットに渡すデータの整理](/sns-affiliate-loop/2026/12/15/ai-chat-data-prep/)、訳文の確認は[AI翻訳文の確認手順](/sns-affiliate-loop/2026/12/15/ai-translation-review-check/)を参照してください。
+
+## あわせて読みたい
+
+- [音声・資料・参加者名、AI議事録に渡すデータを先にそろえる](/sns-affiliate-loop/2026/12/15/ai-minutes-data-prep/)
+- [素材・形式・権利の順に整える、AI画像生成へのデータ準備](/sns-affiliate-loop/2026/12/15/ai-image-data-prep/)
+- [秘密情報は先に外す：AIコーディングへ渡すデータの整理](/sns-affiliate-loop/2026/12/15/ai-coding-data-prep/)
 
 ## 参考資料
 

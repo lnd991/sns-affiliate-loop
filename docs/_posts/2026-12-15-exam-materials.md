@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "資格試験の教材の選び方 — 公式情報から逆算して絞る"
+title: "資格試験の教材、公式情報から逆算すると無駄買いが減る"
 description: "資格試験の教材を選ぶときに、公式の出題範囲と過去問、教材の役割の整理、試し読みと版の確認、認定表示の注意、給付と総額、1冊ずつの買い足しを順に整理します。"
 category: learn
 translation_key: exam-materials
@@ -68,6 +68,12 @@ affiliate_advertiser: "いつでも書店"
 - 教材は役割ごとに1つを目安にし、同じ役割を重ねて買わない
 - 「公式認定」などの表示は公式サイトで裏を取り、講座は給付条件と総額で比べる
 - 買い足しは1冊ずつ、使った結果を見てから決める
+
+## あわせて読みたい
+
+- [英語教材は目的で選ぶ？現在地と続けやすさで絞る](/sns-affiliate-loop/2026/12/15/english-materials/)
+- [動画編集教材、全部買う前に工程で足りない部分を探す](/sns-affiliate-loop/2026/12/15/video-editing-materials/)
+- [オンライン講座の教材、中身か形式か利用条件かで選ぶ](/sns-affiliate-loop/2026/12/15/online-course-materials/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "本棚の配置を見直す — 取りやすさ・重さ・通路の順に整える"
+title: "本棚の配置、重い本は下？取りやすさと通路の整え方"
 description: "本棚の配置を見直すときに、使用頻度による段の分け方、重い本の置き方、デスクとの距離と通路、壁からのすき間、固定までの手順を整理します。"
 category: desk
 translation_key: bookshelf-layout
@@ -71,6 +71,12 @@ affiliate_advertiser: "オフィスコム"
 - よく使う本は手の届く段、重い物は下の段に置く
 - 倒れる方向に人とデスクを置かず、固定は建物とメーカーの指示に従う
 - 壁から少し離し、背面を見る習慣を作る
+
+## あわせて読みたい
+
+- [モニター台、高さと距離が合わないと首がつらい？](/sns-affiliate-loop/2026/12/15/monitor-stand-layout/)
+- [モニターアーム、画面の高さが合わないと首がつらい理由](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)
+- [椅子の座面位置｜高さ・奥行き・傾きを足元から整える](/sns-affiliate-loop/2026/12/15/chair-seat-layout/)
 
 ## 参考資料
 

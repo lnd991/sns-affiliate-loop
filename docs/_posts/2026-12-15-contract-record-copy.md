@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "契約書の控えの残し方 — 原本・写し・電子データを分けて保管する"
+title: "契約書の控え、原本と写しを分けて保管する方法"
 description: "契約書の控えを残すときに、締結版の確認、紙と電子の保存方法、税務上の保存要件、一覧表での管理までを順に整理します。"
 category: business
 translation_key: contract-record-copy
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52153.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A5%91%E7%B4%84%E6%9B%B8&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 契約書は締結して終わりではなく、後から「いつ、誰と、どの条件で合意したか」を確認する場面で使います。控えは、原本と取り違えず、必要なときに同じ内容を取り出せる状態にしておきます。紙と電子データでは残し方が異なるため、順に整理します。
@@ -74,6 +72,12 @@ affiliate_advertiser: "Amazon"
 - 紙は相手別か年度別に整理し、保存期間と廃棄方法を決める
 - 電子は真実性・可視性の要件を確認し、バックアップとサービス終了時の持ち出しに備える
 - 一覧表で更新時期と保存場所を管理し、定期的に見直す
+
+## あわせて読みたい
+
+- [領収書の控え、原本と分けないと困る理由](/sns-affiliate-loop/2026/12/15/receipt-record-copy/)
+- [見積書の控え、5年と7年どちらまで残す？版と番号で保存](/sns-affiliate-loop/2026/12/15/estimate-record-copy/)
+- [請求書の控え、5年？7年？紙とデータの残し方](/sns-affiliate-loop/2026/12/15/invoice-record-copy/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書の期限管理 — 発行日・支払期日・入金確認を一覧にする"
+title: "請求書の支払期日、60日ルールと入金までの流れ"
 description: "請求書の発行期限、支払期日、入金確認、督促、保存までの期限を種類ごとに分け、一覧にして管理する方法を整理します。"
 category: business
 translation_key: invoice-deadline
@@ -69,6 +69,12 @@ affiliate: false
 - 発行・入金確認・督促・保存の日付を同じ行に記録する
 - 期日超過時は入金明細、メール、電話の順で確かめる
 - 請求書などは5年、法定帳簿は7年が目安（自分の申告区分は公式情報で確認）
+
+## あわせて読みたい
+
+- [契約書の期限管理｜更新・通知・支払・保存を一覧に](/sns-affiliate-loop/2026/12/15/contract-deadline/)
+- [見積書の期限切れを防ぐ、有効・回答・支払を一覧で追う](/sns-affiliate-loop/2026/12/15/estimate-deadline/)
+- [領収書、12月31日に慌てない期限の分け方](/sns-affiliate-loop/2026/12/15/receipt-deadline/)
 
 ## 参考資料
 

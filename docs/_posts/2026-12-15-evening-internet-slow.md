@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "夜に回線が遅くなるときの切り分け — 有線とWi-Fiを比べる"
+title: "夜だけ回線が遅い、有線とWi-Fiどちらが遅い？"
 description: "夜に回線が遅くなるときに、有線とWi-Fiを比べる、他の機器の使用状況を見る、ルーターを再起動する、時間帯を記録する順で切り分ける方法を整理します。"
 category: network
 translation_key: evening-internet-slow
@@ -64,6 +64,12 @@ affiliate_advertiser: "Amazon"
 - 日時と接続方法を記録し、直らなければ回線業者に相談する
 
 回線選びの基本は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+
+## あわせて読みたい
+
+- [Wi-Fiが何度も切れる、再接続と再起動はどう違う？](/sns-affiliate-loop/2026/12/15/router-reconnects/)
+- [Wi-Fiが切れるのは1台だけ？全部かで原因が変わる](/sns-affiliate-loop/2026/12/15/iteration-147-device-wifi-drops/)
+- [Wi-Fi障害は3つの層で分ける、無線・ルーター・回線](/sns-affiliate-loop/2026/12/15/wifi-outage-check/)
 
 ## 参考資料
 

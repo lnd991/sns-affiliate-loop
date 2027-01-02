@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "英語学習の記録の残し方 — 5項目を1行で書き、週に一度見直す"
+title: "英語の記録、5項目を1行で書くと続く？"
 description: "英語学習の記録が続かない原因を整理し、残す項目の絞り方、技能ごとの分け方、書式と置き場所の固定、週次の見直しまでを順にまとめます。"
 category: learn
 translation_key: english-record

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "MLDv2のSSMでpingを使って疎通確認するときの注意"
+title: "MLDv2のSSMでpingが返らない理由と注意点"
 description: "MLDv2のSSMでpingを疎通確認に使うと誤判定しやすい理由と、送信元・インターフェース・zone IDの指定、ff3x::/32への送信、応答が返らないときの確認手順、設定を戻すときの注意点を整理します。"
 category: network
 date: 2026-12-12 00:00:00 +0900
@@ -101,6 +101,12 @@ IPv6のSSM範囲は `ff3x::/32`（xはスコープ）です。`ff32::/32` はリ
 - 送信元・インターフェース・zone IDをSと一致させ、`ff3x::/32` のスコープを意識する
 - 応答がないときは、参加、スヌーピング、mroute、RPF、フィルター、戻り経路を分けて確認する
 - 変更前の値を記録し、一時変更は必ず戻してから再確認する
+
+## あわせて読みたい
+
+- [5GHzのSSIDが見えない、端末が対応していないだけかも？](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)
+- [光回線の速度が出ない｜原因の切り分けと対処](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)
+- [有線LAN速度が出ない、ケーブルかポートか設定か](/sns-affiliate-loop/2026/12/15/wired-lan-slow-speed/)
 
 ## 参考資料
 

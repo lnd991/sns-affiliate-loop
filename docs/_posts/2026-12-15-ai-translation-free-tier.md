@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI翻訳の無料枠を把握する — 文字数・機能・データの扱いで比べる"
+title: "無料枠は3つで決まる：AI翻訳の文字数・機能・データの扱い"
 description: "DeepL無料版・Google Cloud Translation・Azure Translatorの公式情報をもとに、無料枠の文字数、使える機能、数え方の違い、自分の用途に足りるかの見積もり方、貼る前のデータ確認を整理します。"
 category: ai
 translation_key: ai-translation-free-tier
@@ -62,6 +62,12 @@ APIにも無料分があります。Google Cloud Translationの料金ページ�
 - 文字数の数え方はサービスごとに違い、訳す言語の数や空白で消費が変わる
 - 自分の資料の文字数と月の回数から見積もり、上限が近ければ分割・併用で対処する
 - 機密文書は無料版に貼る前に、学習利用の設定と規約を確認する
+
+## あわせて読みたい
+
+- [AI画像生成の無料枠を把握する — 機能・回数・条件の3層で読む](/sns-affiliate-loop/2026/12/15/ai-image-free-tier/)
+- [回数と機能、AIコーディングの無料枠はどこまで足りる？](/sns-affiliate-loop/2026/12/15/ai-coding-free-tier/)
+- [AI翻訳の精度を落とさない、原文・用語・記号の整え方](/sns-affiliate-loop/2026/12/15/ai-translation-data-prep/)
 
 ## 参考資料
 

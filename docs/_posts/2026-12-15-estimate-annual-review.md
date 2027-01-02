@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "見積書を年1回見直す — 単価・記載事項・条件・版をまとめて点検"
+title: "年1回、見積書の単価と条件を見直すと何が変わる？"
 description: "見積書の単価と作業範囲、ひな形の記載事項、有効期限や支払条件、版と保存先を年に一度まとめて点検する手順を、国税庁と公正取引委員会の案内をもとに整理します。"
 category: business
 translation_key: estimate-annual-review

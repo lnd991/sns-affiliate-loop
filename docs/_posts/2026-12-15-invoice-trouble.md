@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書のトラブル対応 — 未入金・宛先違い・二重請求を切り分ける手順"
+title: "請求書トラブル、未入金か宛先違いか二重請求か"
 description: "請求書が支払われない、届いていないと言われる、金額が合わないときに、事実の確認から督促、相談先までを順に整理します。"
 category: business
 translation_key: invoice-trouble

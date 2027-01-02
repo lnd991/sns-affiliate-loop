@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "英語学習の振り返り方 — 1行の記録を次の1週間に変える手順"
+title: "英語学習の振り返り、1行記録で次の1週間が変わる"
 description: "英語学習の振り返りを、1行の記録、つまずきの仕分け、次の1週間の一手、月1回の現在地確認の順に整理します。ノートが続かない人向けの軽くする工夫もまとめます。"
 category: learn
 translation_key: english-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52133.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 英語学習の振り返りは、ノートをきれいに埋めることが目的ではありません。やったことを記録し、できなかった理由を見分け、次の1週間に試すことを1つ決めるためにあります。ここでは、短い時間で続けられる振り返りの手順を、記録、仕分け、次の一手、月1回の現在地確認の順に整理します。

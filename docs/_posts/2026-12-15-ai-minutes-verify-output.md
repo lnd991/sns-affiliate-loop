@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI議事録の出力を検証する — 要約・決定事項・数値・話者を原文と照合する"
+title: "決定事項をAI出力のまま共有しない、議事録の照合のしかた"
 description: "AI議事録の要約をそのまま共有せず、文字起こしと録音に戻って決定事項・ToDo・数値・話者・否定を確かめる手順を整理します。"
 category: ai
 translation_key: ai-minutes-verify-output
@@ -82,6 +82,12 @@ AIに「どの発言を根拠にしたか」をタイムスタンプや引用付
 - 決定事項・ToDo・保留、数値、話者、否定を分けて照合する
 - 同じAIに確認させず、録音・資料・計算・参加者を使う
 - 修正は版と確認者を残し、未確認を明記して共有範囲を決める
+
+## あわせて読みたい
+
+- [AI要約の検証は3つの問い：足された・すり替わった・落ちた](/sns-affiliate-loop/2026/12/15/ai-summary-verify-output/)
+- [耳だけで良くていいの？AI音楽生成の出力を確かめる順](/sns-affiliate-loop/2026/12/15/ai-music-verify-output/)
+- [同じAIに聞き直しますか？出力は種類に分けて確かめる](/sns-affiliate-loop/2026/12/15/ai-chat-verify-output/)
 
 ## 参考資料
 

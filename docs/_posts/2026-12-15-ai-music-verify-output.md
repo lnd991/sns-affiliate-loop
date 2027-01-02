@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI音楽生成の出力を検証する — 耳・波形・数値・権利の順に確かめる"
+title: "耳だけで良くていいの？AI音楽生成の出力を確かめる順"
 description: "AI音楽生成の出力を、用途の基準、耳での構成確認、波形とラウドネス、歌詞と指示の照合、権利と来歴の記録の順に検証する手順を整理します。"
 category: ai
 translation_key: ai-music-verify-output

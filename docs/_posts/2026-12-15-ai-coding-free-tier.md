@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "AIコーディングの無料枠を把握する — 何ができて、何が足りないか"
+title: "回数と機能、AIコーディングの無料枠はどこまで足りる？"
 description: "GitHub Copilot・OpenAI Codex・Claude・Gemini Code Assist の公式ページで確認できる無料枠を、機能・回数・データの扱い・有料への判断の順に整理します。"
 category: ai
 translation_key: ai-coding-free-tier
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52195.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 AIコーディングツールの「無料プラン」は、どれも同じ意味ではありません。コード補完は使えるがエージェントは限定、チャットは使えるがモデルは自動選択だけ、といった差があります。ここでは、GitHub Copilot・OpenAI Codex・Claude・Gemini Code Assist の公式ページで確認できる範囲をもとに、無料枠の読み方と、足りなくなったときの対処を整理します。回数や価格は2026年12月時点のもので、変わることがあります。
@@ -66,6 +64,12 @@ Google Cloud の Gemini Code Assist のように、1日あたりのリクエス�
 - 長い会話や大きなファイルは消費が大きいので、短く分けて渡す
 - 無料枠でも、学習利用の設定と入力する情報は自分で確認する
 - 有料に上げるかは、止まる頻度と必要な機能で判断する
+
+## あわせて読みたい
+
+- [AI画像生成の無料枠を把握する — 機能・回数・条件の3層で読む](/sns-affiliate-loop/2026/12/15/ai-image-free-tier/)
+- [無料枠は3つで決まる：AI翻訳の文字数・機能・データの扱い](/sns-affiliate-loop/2026/12/15/ai-translation-free-tier/)
+- [テストが失敗しないと信じるな、AIコーディング出力の検証](/sns-affiliate-loop/2026/12/15/ai-coding-verify-output/)
 
 ## 参考資料
 

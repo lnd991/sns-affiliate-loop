@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI動画生成の出力を検証する — 連続性・音声・尺・来歴の順に確かめる"
+title: "尺や連続性のズレ、AI動画生成の出力はどこから見る？"
 description: "AI動画生成の出力を、用途の基準、フレーム間の連続性、音声と字幕、尺と書き出し、来歴の記録の順に検証する手順を整理します。"
 category: ai
 translation_key: ai-video-verify-output

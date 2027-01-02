@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI翻訳の出力を検証する — 合格基準と誤りの分類から始める評価手順"
+title: "全文読むか、サンプルを抜くか：AI翻訳の出力評価の始め方"
 description: "AI翻訳の訳文をどこまで許すかを先に決め、誤りを分類して数え、サンプルの選び方と記録方法をそろえて、同じ条件で比べられるようにする手順を整理します。"
 category: ai
 translation_key: ai-translation-verify-output
@@ -74,6 +74,12 @@ MQMのガイドラインは、全文評価が最も安全だが、費用の面�
 - サンプルは抜き方を記録し、毎回同じ条件にする
 - 数字と構造は機械的に照合し、人の評価と分けて残す
 - 設定を変えたら同じテストセットで前後を比べる
+
+## あわせて読みたい
+
+- [テストが失敗しないと信じるな、AIコーディング出力の検証](/sns-affiliate-loop/2026/12/15/ai-coding-verify-output/)
+- [耳だけで良くていいの？AI音楽生成の出力を確かめる順](/sns-affiliate-loop/2026/12/15/ai-music-verify-output/)
+- [尺や連続性のズレ、AI動画生成の出力はどこから見る？](/sns-affiliate-loop/2026/12/15/ai-video-verify-output/)
 
 ## 参考資料
 

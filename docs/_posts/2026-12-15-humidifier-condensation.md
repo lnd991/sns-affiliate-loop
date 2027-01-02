@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "加湿器の結露・カビ対策 — 湿度を上げすぎず、水滴を残さない使い方"
+title: "加湿器で結露・カビ、湿度60%を超えたら危ない？"
 description: "加湿器まわりに結露が出たときに、置き場所と吹出口の向き、湿度の目標、見つけた水滴の拭き方と消毒、タンクの手入れと換気の順に整理します。"
 category: desk
 translation_key: humidifier-condensation
@@ -72,6 +72,12 @@ affiliate_advertiser: "Amazon"
 - 水滴は見つけたら拭き、24〜48時間以内に乾かす
 - カビはエタノールで拭き、使った布は袋ごと捨てる
 - タンクの水の入れ替えと清掃を習慣にし、換気を止めない
+
+## あわせて読みたい
+
+- [デスク天板に水滴がたまる場所、カビになる前に乾かすコツ](/sns-affiliate-loop/2026/12/15/desk-top-condensation/)
+- [加湿器の冬、湿度40%と60%のあいだで使うには](/sns-affiliate-loop/2026/12/15/humidifier-winter/)
+- [窓の結露がデスクへ回る前に、水分を断つ配置とは](/sns-affiliate-loop/2026/12/15/window-desk-condensation/)
 
 ## 参考資料
 

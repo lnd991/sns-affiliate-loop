@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "見積書の期限管理 — 有効期限・回答期限・支払期日を一覧で追う"
+title: "見積書の期限切れを防ぐ、有効・回答・支払を一覧で追う"
 description: "見積書にまつわる有効期限、回答を待つ期限、発注期限、納品・検査の期日、支払期日を、見積台帳でまとめて管理する手順を整理します。"
 category: business
 translation_key: estimate-deadline
@@ -85,6 +85,12 @@ affiliate: false
 - 納期と支払期日から逆算し、余白を入れて予定にする
 - 期限の7日前・前日・3日前に、行動が決まる合図を入れる
 - 切れた見積書は出し直し、支払期日は具体的な日付で書類間を揃える
+
+## あわせて読みたい
+
+- [請求書の支払期日、60日ルールと入金までの流れ](/sns-affiliate-loop/2026/12/15/invoice-deadline/)
+- [契約書の期限管理｜更新・通知・支払・保存を一覧に](/sns-affiliate-loop/2026/12/15/contract-deadline/)
+- [領収書、12月31日に慌てない期限の分け方](/sns-affiliate-loop/2026/12/15/receipt-deadline/)
 
 ## 参考資料
 

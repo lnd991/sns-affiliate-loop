@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ヘッドセットの接続が切れるときの切り分け"
+title: "ヘッドセットが切れる原因、接続方式2つで切り分ける"
 description: "ヘッドセットの接続が切れるときに、切れ方の記録、接続方式ごとの確認、Bluetoothの省電力と干渉、会議アプリ側の設定の順で原因を絞る手順を整理します。"
 category: device
 translation_key: headset-connection-drops

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ノートPCが充電されないとき — 電源・ケーブル・温度・設定の順に切り分ける"
+title: "ノートPCが充電されない、ケーブルか温度か設定か切り分ける"
 description: "ノートPCが充電されない、残量が増えないときに、電源とアダプター、ケーブルと端子、温度、OSの設定と電池の状態を順に確認する手順を整理します。"
 category: device
 translation_key: iteration-148-device-laptop-not-charging

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Wi-Fiが時々切れるときの切り分け — 影響範囲から原因を絞る手順"
+title: "Wi-Fiが切れるのは1台だけ？全部かで原因が変わる"
 description: "Wi-Fiが時々切れるときに、1台だけか全部か、電波か回線か、ルーターか端末かを順に切り分ける確認手順を整理します。"
 category: device
 translation_key: iteration-147-device-wifi-drops
@@ -10,6 +10,8 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
+
+結論から言うと、Wi-Fiが時々切れるときに、1台だけか全部か、電波か回線か、ルーターか端末かを順に切り分ける確認手順を整理します。
 
 Wi-Fiが時々切れる、会議中だけ途切れる、特定の部屋で遅い。原因はひとつとは限らないため、買い替える前に「どの範囲で起きているか」を狭めます。
 
@@ -95,6 +97,12 @@ Wi-Fiが時々切れる、会議中だけ途切れる、特定の部屋で遅い
 - 無線だけか、有線でも切れるかで電波と回線を分ける
 - ファームウェア・設置場所・省電力設定を順に確認する
 - 設定を変えた日時と項目を残し、一つずつ戻して比べる
+
+## あわせて読みたい
+
+- [マウス接続が3回切れたら、方式ごとに原因を絞る](/sns-affiliate-loop/2026/12/15/mouse-connection-drops/)
+- [夜だけ回線が遅い、有線とWi-Fiどちらが遅い？](/sns-affiliate-loop/2026/12/15/evening-internet-slow/)
+- [Wi-Fiが何度も切れる、再接続と再起動はどう違う？](/sns-affiliate-loop/2026/12/15/router-reconnects/)
 
 ## 参考資料
 

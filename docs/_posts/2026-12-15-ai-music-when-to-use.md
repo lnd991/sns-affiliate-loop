@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI音楽生成の使い分け — BGM・効果音・曲づくりで任せる範囲を決める"
+title: "BGMはAI生成、効果音と曲づくりは別？任せる範囲の3つの条件"
 description: "動画のBGM、配信のジングル、歌入りの曲づくりなど、音が欲しい場面ごとにAI音楽生成とフリー音源・手作業を使い分ける基準と、作る前に決めておく条件を整理します。"
 category: ai
 translation_key: ai-music-when-to-use

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "英語学習を続けるコツ — 短い時間を習慣にして、記録で調整する"
+title: "英語学習は10分で続く？短い時間を習慣にする記録の付け方"
 description: "英語学習を続けるために、1回の量を小さくする、固定の時間枠を作る、4技能を回す、記録と見直し、途切れたときの戻し方を順に整理します。"
 category: learn
 translation_key: english-keep-going
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52108.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8D%98%E8%AA%9E%E5%B8%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 英語学習が続かないのは、意志が弱いからとは限りません。1回の量が大きすぎる、何をやるかを毎回決めている、できたことを記録していない、といった仕組みの側に原因があることが多いです。ここでは、短い時間を習慣にして、記録で調整しながら続けるためのコツを整理します。
@@ -66,6 +64,12 @@ affiliate_advertiser: "楽天市場"
 - 4技能を1日1つずつ回し、全部を毎日やろうとしない
 - 1行の記録で小さな変化を残し、数か月ごとに現在地を確認する
 - 途切れたらゼロに戻さず、5分から再開する
+
+## あわせて読みたい
+
+- [動画編集は30分1テーマ、続かない3つを小さく回す](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)
+- [読書が続かない、10分に減らすと続く理由](/sns-affiliate-loop/2026/12/15/reading-keep-going/)
+- [オンライン英会話が続かない4つ、予約と復習を小さく回す](/sns-affiliate-loop/2026/12/15/online-english-keep-going/)
 
 ## 参考資料
 

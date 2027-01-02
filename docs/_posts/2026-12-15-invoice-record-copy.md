@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書の控えの残し方 — 紙とデータの保存、入金照合までの整理"
+title: "請求書の控え、5年？7年？紙とデータの残し方"
 description: "発行した請求書の控えを何に残し、どう名前を付けて、いつまで保存するか。保存期間の目安、電子データの扱い、入金との照合までを順に整理します。"
 category: business
 translation_key: invoice-record-copy
@@ -77,6 +77,12 @@ affiliate: false
 - 保存期間は区分で異なる（帳簿7年、請求書など5年が目安）
 - 請求書番号を軸に命名し、入金の照合で控えを閉じる
 - 2か所に保存し、失ったときは記録から再構成する
+
+## あわせて読みたい
+
+- [契約書の控え、原本と写しを分けて保管する方法](/sns-affiliate-loop/2026/12/15/contract-record-copy/)
+- [見積書の控え、5年と7年どちらまで残す？版と番号で保存](/sns-affiliate-loop/2026/12/15/estimate-record-copy/)
+- [領収書の控え、原本と分けないと困る理由](/sns-affiliate-loop/2026/12/15/receipt-record-copy/)
 
 ## 参考資料
 

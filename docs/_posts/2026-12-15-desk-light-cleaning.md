@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "デスクライトの掃除と手入れ — 電源・熱・カバーを安全に整える手順"
+title: "デスクライトの掃除、熱いまま拭くと壊れる？安全な手順"
 description: "デスクライトのホコリや指紋を落とすときに、電源と熱の確認、カバーの拭き方、コードやクランプの点検までを順に整理します。"
 category: desk
 translation_key: desk-light-cleaning
@@ -69,6 +69,12 @@ affiliate_advertiser: "Amazon"
 - コードやクランプの異常は掃除のついでに確認し、あれば使用を止める
 
 取扱説明書には、器具ごとの手入れ方法と禁止事項が書かれています。ここで紹介した手順は一般的な考え方なので、まずは手元の説明書を優先してください。机まわりはホームデスクのチェックリストで、照明以外の周辺機器は[エルゴノミクスアクセサリーの記事](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)で確認できます。
+
+## あわせて読みたい
+
+- [モニター台の掃除、天板と配線を傷めない順番](/sns-affiliate-loop/2026/12/15/monitor-stand-cleaning/)
+- [ケーブルトレーのほこりと発熱、掃除で見落とす5つ](/sns-affiliate-loop/2026/12/15/cable-tray-cleaning/)
+- [リストレスト掃除、濡らしすぎると傷む素材の拭き方](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)
 
 ## 参考資料
 

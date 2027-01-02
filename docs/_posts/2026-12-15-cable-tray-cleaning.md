@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ケーブルトレーの掃除と手入れ — ほこりと発熱をチェックする手順"
+title: "ケーブルトレーのほこりと発熱、掃除で見落とす5つ"
 description: "机の下のケーブルトレーにたまるほこりを安全に掃除するために、電源を切る、ケーブルを外す、ほこりを取る、拭いて乾かす、点検して戻す順に整理します。"
 category: desk
 translation_key: cable-tray-cleaning

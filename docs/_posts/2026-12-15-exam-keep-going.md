@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "資格試験の勉強を続けるコツ — 忙しい週でも細く長く続ける仕組み"
+title: "資格勉強が続かない週、15分に区切ると止まらずに済む"
 description: "資格試験の勉強を続けるために、続かない原因の整理、15分＋1問の区切り、週の固定枠と復習の間隔、公式の範囲と過去問、3行の記録、費用の制度確認までを順にまとめます。"
 category: learn
 translation_key: exam-keep-going
@@ -79,6 +79,12 @@ affiliate_advertiser: "Amazon"
 - 1回は15分＋1問。終わりに次の開始位置を残す
 - 週の固定枠と、翌日・3日後・1週間後の解き直しを予定に入れる
 - 公式の範囲と過去問を軸にし、記録3行で週1回見直す
+
+## あわせて読みたい
+
+- [動画講座は10分見たら止める？続ける視聴の組み立て](/sns-affiliate-loop/2026/12/15/video-course-keep-going/)
+- [電子書籍が続かないのは端末か表示か、読む位置を整える](/sns-affiliate-loop/2026/12/15/ebook-keep-going/)
+- [読書が続かない、10分に減らすと続く理由](/sns-affiliate-loop/2026/12/15/reading-keep-going/)
 
 ## 参考資料
 

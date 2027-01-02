@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "AI議事録に渡すデータの整理 — 音声・資料・参加者情報をそろえる手順"
+title: "音声・資料・参加者名、AI議事録に渡すデータを先にそろえる"
 description: "AI議事録の精度は入力データで決まります。会議の目的、音声と文字起こし、配布資料と参加者名、伏せる情報、議題ごとの区切りを渡す前に整理する手順をまとめます。"
 category: ai
 translation_key: ai-minutes-data-prep
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52188.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FIC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 会議の音声や資料をそのままAI議事録に渡すと、要点がぼやけたり、話していない内容が補われたりします。AI議事録の出来は、要約の指示よりも入力データで大きく変わります。ここでは、会議の前後にそろえておきたいデータと、渡す前に見直す順番を整理します。

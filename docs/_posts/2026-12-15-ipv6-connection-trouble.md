@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "IPv6でつながらないとき — 回線・ルーター・端末を切り分ける"
+title: "IPv6でつながらない、回線かルーターか端末か"
 description: "IPv6でつながらない・遅いと感じるときに、IPv4との差、端末にIPv6アドレスがあるか、ルーターのIPv6設定、回線側への相談の順で切り分ける手順を整理します。"
 category: network
 translation_key: ipv6-connection-trouble
@@ -66,6 +66,12 @@ IPv6を無効に戻して安定するかも試せますが、戻す前に設定�
 - 契約回線がIPv6に対応しているか事業者に確認する
 
 アドレスの競合は[IPアドレスの競合](/sns-affiliate-loop/2026/12/15/ip-address-conflict/)、有線側の確認は[LANケーブルのリンク状態](/sns-affiliate-loop/2026/12/15/lan-cable-link-light/)、再接続の繰り返しは[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
+
+## あわせて読みたい
+
+- [ルーターの障害かどうかを確かめる — 回線・ルーター・端末を順に切り分ける](/sns-affiliate-loop/2026/12/15/router-outage-check/)
+- [Wi-Fi障害は3つの層で分ける、無線・ルーター・回線](/sns-affiliate-loop/2026/12/15/wifi-outage-check/)
+- [5GHzのSSIDが見えない、端末が対応していないだけかも？](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)
 
 ## 参考資料
 

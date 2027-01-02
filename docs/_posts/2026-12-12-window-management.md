@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "画面1枚でも散らからないウィンドウ配置 ― 用途別の型と切り替え方"
+title: "画面1枚でも散らからないウィンドウ配置の型"
 description: "画面が1枚しかないときは、アプリごとに場所を覚えるより、用途ごとの配置の型を決めて繰り返す方が速くなります。スナップ、仮想デスクトップ、FancyZones、キーボード操作を組み合わせ、小さい画面でも広く使う方法をまとめます。"
 category: desk
 date: 2026-12-12 00:00:00 +0900
@@ -66,6 +66,12 @@ Windowsなら、PowerToysのFancyZonesで独自のゾーンを作れます。エ
 - Windowsはスナップと仮想デスクトップ、macOSはタイルとスペース。
 - FancyZonesで型を固定し、キーボードで切り替える。
 - 1デスクトップに1役割。増えたら減らす。
+
+## あわせて読みたい
+
+- [椅子のキャスターが固い・回らない｜原因の切り分け](/sns-affiliate-loop/2026/12/15/iteration-157-desk-caster-stuck/)
+- [在宅副業のマーケティング｜集客につながる価値の伝え方](/sns-affiliate-loop/2026/12/09/iteration-128-home-office-marketing/)
+- [チェアマットの配置｜椅子の可動範囲から端の位置を決める](/sns-affiliate-loop/2026/12/15/chair-mat-layout/)
 
 ## 参考資料
 

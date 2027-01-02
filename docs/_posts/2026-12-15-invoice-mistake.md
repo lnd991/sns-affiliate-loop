@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書の間違いに気づいたとき — 修正版の出し方と保存の手順"
+title: "請求書を間違えたら？修正版の出し方と保存の順番"
 description: "送った請求書の金額や宛名、税率の誤りに気づいたときに、二重請求を防ぎながら修正版を交付し、元の請求書と一緒に保存するまでの手順を、国税庁のQ&Aをもとに整理します。"
 category: business
 translation_key: invoice-mistake

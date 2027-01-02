@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書を税理士に相談する前の整理 — 資料・数字・質問のまとめ方"
+title: "税理士へ請求書を出す前にそろえる資料、質問は先に書く"
 description: "請求書のことで税理士や税務相談窓口に行く前に、相談の目的、そろえたい書類、集計する数字、聞くことを整理しておく手順をまとめます。"
 category: business
 translation_key: invoice-before-tax-advisor
@@ -66,6 +66,12 @@ affiliate: false
 - 目的を1文にし、優先順位を決めてから資料をそろえる
 - 請求額・入金済み・未入金を分け、差額の理由をメモする
 - 質問は5つ程度に絞り、前提も添え、回答は条件とセットで残す
+
+## あわせて読みたい
+
+- [領収書の保存は5年？7年？税理士相談前に分けておく期限](/sns-affiliate-loop/2026/12/15/receipt-before-tax-advisor/)
+- [請求書の支払期日、60日ルールと入金までの流れ](/sns-affiliate-loop/2026/12/15/invoice-deadline/)
+- [契約書は年1回見直す｜期限と条件をまとめて点検](/sns-affiliate-loop/2026/12/15/contract-annual-review/)
 
 ## 参考資料
 

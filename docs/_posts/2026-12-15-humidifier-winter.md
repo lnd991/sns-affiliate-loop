@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "加湿器の冬の対策 — 乾燥と結露のあいだで湿度を整える手順"
+title: "加湿器の冬、湿度40%と60%のあいだで使うには"
 description: "冬のデスクで加湿器を使うときに、湿度を測る、加湿しすぎない、窓から離す、水とフィルターを手入れする、換気と暖房を組み合わせる順に整理します。"
 category: desk
 translation_key: humidifier-winter

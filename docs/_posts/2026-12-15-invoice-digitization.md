@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書のデジタル化 — 作成・送付・保存を分けて整える"
+title: "請求書デジタル化は3つに分けると進む、作成・送付・保存"
 description: "請求書のデジタル化を、作成・送付・受領・保存の場面に分け、電子帳簿保存法とインボイスの記載事項を踏まえて整理します。"
 category: business
 translation_key: invoice-digitization

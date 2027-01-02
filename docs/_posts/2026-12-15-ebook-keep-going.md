@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "電子書籍を続けるコツ — 読む位置と表示設定を整える"
+title: "電子書籍が続かないのは端末か表示か、読む位置を整える"
 description: "電子書籍が続かないときに見直す、読む端末の絞り方、文字サイズやテーマの調整、同期の確認、読んだ場所の残し方を整理します。"
 category: learn
 translation_key: ebook-keep-going
@@ -70,6 +70,12 @@ affiliate_advertiser: "いつでも書店"
 - 試し読みと「読みかけ上限」で積読を止める
 
 続けるコツは気合いを足すことではなく、読むまでの距離を短くすることです。設定を10分見直すだけでも、開くハードルは下がります。
+
+## あわせて読みたい
+
+- [読書が続かない、10分に減らすと続く理由](/sns-affiliate-loop/2026/12/15/reading-keep-going/)
+- [動画編集は30分1テーマ、続かない3つを小さく回す](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)
+- [資格勉強が続かない週、15分に区切ると止まらずに済む](/sns-affiliate-loop/2026/12/15/exam-keep-going/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI翻訳の間違いを見つける — 反転・抜け・数字を優先して原文と照合する"
+title: "流暢でも誤訳は残る、AI翻訳の間違いを優先順位で拾う"
 description: "AI翻訳の誤りを、意味の反転・抜け・足し・用語のずれ・表記の乱れに分け、原文と照合して見つける順番と、見つけた後の記録のしかたを整理します。"
 category: ai
 translation_key: ai-translation-find-errors

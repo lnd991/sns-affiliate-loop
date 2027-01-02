@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "AI画像生成に渡すデータの整理 — 素材・形式・権利・記録の順にそろえる"
+title: "素材・形式・権利の順に整える、AI画像生成へのデータ準備"
 description: "AI画像生成に参照画像や素材を渡す前に、用途と出力形式の決定、素材の役割分け、ファイル形式・サイズの統一、権利と個人情報の確認、生成記録の残し方を整理します。"
 category: ai
 translation_key: ai-image-data-prep
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52187.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 AI画像生成は、プロンプトだけを渡すものではありません。既存の写真の編集や、人物・商品の参照画像の組み合わせなど、手元の素材を入力にする場面が増えています。素材の名前や形式がばらばらだと、どの画像が何の役割か分からず、作り直しが増えます。渡す前にデータを「用途と出力・素材の役割・形式とサイズ・権利と記録」の四つに分けて整理する手順をまとめます。
@@ -64,6 +62,12 @@ AIに渡す前に、形式、画素数、縦横比、ファイルサイズを確
 - 参照画像は役割ごとに分け、最新の1〜2枚に絞る
 - 形式・画素・サイズの制限を確認し、元ファイルは保全する
 - 人物・権利・個人情報の確認と、生成の記録をセットで残す
+
+## あわせて読みたい
+
+- [AI翻訳の精度を落とさない、原文・用語・記号の整え方](/sns-affiliate-loop/2026/12/15/ai-translation-data-prep/)
+- [音声・資料・参加者名、AI議事録に渡すデータを先にそろえる](/sns-affiliate-loop/2026/12/15/ai-minutes-data-prep/)
+- [秘密情報は先に外す：AIコーディングへ渡すデータの整理](/sns-affiliate-loop/2026/12/15/ai-coding-data-prep/)
 
 ## 参考資料
 

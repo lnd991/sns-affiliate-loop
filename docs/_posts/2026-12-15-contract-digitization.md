@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "契約書のデジタル化 — 電子契約・スキャン保存・電子取引の保存を分けて整理"
+title: "電子契約・スキャン・電子取引、3つの保存を混ぜない"
 description: "契約書の電子化で混同しやすい、電子契約・紙のスキャン保存・電子取引データの保存を分け、受け取り後の確認、ファイル整理、バックアップと一覧表の作り方を整理します。"
 category: business
 translation_key: contract-digitization
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52162.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A5%91%E7%B4%84%E6%9B%B8&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 契約書のデジタル化は、電子契約、紙の契約書のスキャン、届いたデータの保存という別々の作業が混ざっています。必要な確認が異なるため、在宅ワークや副業で契約書を扱う人向けに、受け取った後の整理までを順に整理します。
@@ -80,6 +78,12 @@ affiliate_advertiser: "Amazon"
 - 電子契約では、電子署名の記録と受け取るファイル形式を確認する
 - 紙の原本はすぐに捨てず、スキャン後の検索と向きを確認する
 - 命名規則と一覧表を用意し、クラウドと手元の両方にバックアップする
+
+## あわせて読みたい
+
+- [請求書デジタル化は3つに分けると進む、作成・送付・保存](/sns-affiliate-loop/2026/12/15/invoice-digitization/)
+- [見積書デジタル化、作る・送る・残すの6項目](/sns-affiliate-loop/2026/12/15/estimate-digitization/)
+- [契約書の控え、原本と写しを分けて保管する方法](/sns-affiliate-loop/2026/12/15/contract-record-copy/)
 
 ## 参考資料
 

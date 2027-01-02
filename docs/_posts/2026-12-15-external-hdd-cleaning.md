@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "外付けHDDの清掃で壊さないコツ — 乾拭きから始める手入れの順番"
+title: "外付けHDDの清掃、濡れた布で拭く前に知りたい順番"
 description: "外付けHDDを拭く前に電源を切り、端子を外す。ほこりは柔らかい布の乾拭き、汚れがひどいときは薄めた中性洗剤をよく絞って使い、アルコールやシンナー系は避ける。置き場所と異音時の備えも整理します。"
 category: device
 translation_key: external-hdd-cleaning

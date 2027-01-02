@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AIチャットの使い分け — 何を聞き、何を聞かないか"
+title: "AIチャットに聞くほど良い？任せる作業と避ける作業の分け方"
 description: "AIチャットを在宅ワークや副業で使うときに、文章の下書き、事実の確認、計算、判断、個人情報の相談をどの相手に振り分けるかを、間違えたときの影響と確認のしやすさから整理します。"
 category: ai
 translation_key: ai-chat-when-to-use

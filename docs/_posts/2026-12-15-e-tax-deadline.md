@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "e-Taxの期限管理 — 申告・納付・予定納税の期限を一覧にする"
+title: "e-Tax期限、申告と納付はいつ？予定納税は年2回"
 description: "e-Taxで申告・納付するときに見落としやすい期限を、確定申告、予定納税、振替納税の引落し、e-Taxの受付時間に分けて整理し、一年分を一覧で管理する手順をまとめます。"
 category: business
 translation_key: e-tax-deadline
@@ -72,6 +72,12 @@ e-Taxはメンテナンス時間を除いて24時間使えますが、手続に�
 - 予定納税は夏と秋の2回。通知と納期限をカレンダーに入れる
 - 振替納税は引落し日と口座残高まで確認する
 - e-Taxは期限日を避けて余裕をもって送信し、結果を保存する
+
+## あわせて読みたい
+
+- [領収書、12月31日に慌てない期限の分け方](/sns-affiliate-loop/2026/12/15/receipt-deadline/)
+- [契約書の期限管理｜更新・通知・支払・保存を一覧に](/sns-affiliate-loop/2026/12/15/contract-deadline/)
+- [請求書の支払期日、60日ルールと入金までの流れ](/sns-affiliate-loop/2026/12/15/invoice-deadline/)
 
 ## 参考資料
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "本棚を長持ちさせる手入れ — ほこり・湿気・重さ・ゆるみを順に点検する"
+title: "本棚を長持ちさせるほこり・湿気・重さの手入れ"
 description: "本棚を長持ちさせるために、材質の確認、乾拭き、湿気と直射日光の避け方、本の重さとネジの点検、季節ごとの見直しを順に整理します。"
 category: desk
 translation_key: bookshelf-long-life
@@ -69,6 +69,12 @@ affiliate_advertiser: "オフィスコム"
 - 湿気と直射日光を避け、壁から少し離して置く
 - 重い本は下の段に置き、ネジは本を降ろしてから増し締めする
 - 梅雨・冬・模様替えのときに、棚板・背板・金具を見直す
+
+## あわせて読みたい
+
+- [キーボードトレーがぐらつく前に、固定と可動部を見る順番](/sns-affiliate-loop/2026/12/15/keyboard-tray-long-life/)
+- [収納ラックを長持ちさせる、拭く・締める・支える順番](/sns-affiliate-loop/2026/12/15/storage-rack-long-life/)
+- [モニターアームを長持ちさせる｜荷重・固定・関節の点検](/sns-affiliate-loop/2026/12/15/monitor-arm-long-life/)
 
 ## 参考資料
 

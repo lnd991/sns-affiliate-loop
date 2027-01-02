@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "デスク天板を長持ちさせる — 水分・荷重・摩擦・熱を減らす手入れ"
+title: "デスク天板を長持ちさせる、水・熱・摩擦の減らし方"
 description: "デスク天板を長持ちさせるため、傷みの原因を水分・荷重・摩擦・熱と日光・薬剤に分け、日々の使い方と月1回の点検項目を整理します。"
 category: desk
 translation_key: desk-top-long-life
@@ -77,6 +77,12 @@ affiliate_advertiser: "オフィスコム"
 - 拭いたあとは乾かし、換気で湿気を逃がす
 - 滑り止めを付け、移動は持ち上げる
 - 月1回、めくれ・緩み・水滴を点検する
+
+## あわせて読みたい
+
+- [チェアマットを長持ちさせる｜選び方・敷き方・手入れ](/sns-affiliate-loop/2026/12/15/chair-mat-long-life/)
+- [モニターアームを長持ちさせる｜荷重・固定・関節の点検](/sns-affiliate-loop/2026/12/15/monitor-arm-long-life/)
+- [収納ラックを長持ちさせる、拭く・締める・支える順番](/sns-affiliate-loop/2026/12/15/storage-rack-long-life/)
 
 ## 参考資料
 

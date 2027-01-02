@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "オーディオブックを始める前の確認 — 目的・端末・料金・音量を先に決める"
+title: "オーディオブック開始前、目的・端末・料金・音量の4つ"
 description: "オーディオブックを始めるときに、聴く目的と時間、端末とアプリの対応、料金と解約条件、イヤホンと音量、内容の残し方を確認する順番を整理します。"
 category: learn
 translation_key: audiobook-before-start
@@ -70,6 +70,12 @@ affiliate_advertiser: "Amazon"
 - メモの残し方と共有しない範囲を決める
 
 準備に時間はかかりません。登録の前に10分だけ確認しておくと、聴き始めてから迷わずに済みます。
+
+## あわせて読みたい
+
+- [手書きかデジタルか、ノートを始める前に決めること](/sns-affiliate-loop/2026/12/15/note-before-start/)
+- [電子書籍を始める前、端末と料金で後悔しないために](/sns-affiliate-loop/2026/12/15/ebook-before-start/)
+- [本を選ぶ前に目的と時間を決める、10分読書の始め方](/sns-affiliate-loop/2026/12/15/reading-before-start/)
 
 ## 参考資料
 

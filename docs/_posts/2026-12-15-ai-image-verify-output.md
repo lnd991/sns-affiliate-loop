@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI画像生成の出力を検証する — 用途・文字・形・指示・来歴の順に確かめる"
+title: "文字と数のつじつま違い、AI画像の出力から見直す"
 description: "AI画像生成の出力を、用途の基準、文字と数字、数や形のつじつま、指示との照合、端の細部、来歴の記録の順に検証する手順を整理します。"
 category: ai
 translation_key: ai-image-verify-output

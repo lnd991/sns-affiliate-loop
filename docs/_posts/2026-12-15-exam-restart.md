@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "資格試験の挫折からの再開 — 勉強が止まったあと、小さく始め直す手順"
+title: "資格試験の勉強が止まったら、10分から始め直す"
 description: "資格試験の勉強が止まったときに、挫折の理由を分け、公式情報で条件を更新し、10分の再開から固定枠と記録まで戻す手順を整理します。"
 category: learn
 translation_key: exam-restart
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52124.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
+
+結論から言うと、資格試験の勉強が止まったときに、挫折の理由を分け、公式情報で条件を更新し、10分の再開から固定枠と記録まで戻す手順を整理します。
 
 資格試験の勉強は、仕事や体調、思ったより伸びない点数が重なると、気づいたときに止まっています。止まったあとに「最初からやり直そう」とすると、同じ範囲でまた詰まりがちです。この記事では、挫折のあとで勉強を再開するときに、理由を分ける、公式情報を確かめる、短い一歩から戻る、という順に手順を整理します。
 
@@ -77,6 +77,12 @@ affiliate_advertiser: "楽天市場"
 - 初日は10分で終え、次回の開始位置を残す
 - 週の固定枠と3行の記録で、続ける量を調整する
 - 再受験・講座・給付金は、期限と条件を確認してから使う
+
+## あわせて読みたい
+
+- [オンライン講座で止まったら、10分だけ再開する手順](/sns-affiliate-loop/2026/12/15/online-course-restart/)
+- [読書の挫折から再開、1冊10分で読み直せる？](/sns-affiliate-loop/2026/12/15/reading-restart/)
+- [動画編集挫折から再開、まず1分だけ作って戻れる？](/sns-affiliate-loop/2026/12/15/video-editing-restart/)
 
 ## 参考資料
 

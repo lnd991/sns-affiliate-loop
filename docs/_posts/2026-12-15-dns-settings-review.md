@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "DNSの設定を見直す — 自宅の名前解決を点検する項目と戻し方"
+title: "DNSの設定見直し、戻せるように控えてから点検する"
 description: "DNSの設定を見直すときに、現在値の記録、PC・ルーター・端末のどこで指定されているかの確認、優先して見る項目、変更後のテストと戻し方を整理します。"
 category: network
 translation_key: dns-settings-review
@@ -77,6 +77,12 @@ DNSは、問い合わせを代行するリゾルバーと、ドメインの情�
 - プライマリとセカンダリは別のアドレスにし、上書き元を層ごとに確認する
 - 変更は一つずつ行い、キャッシュ消去と名前・IPの両方での確認をセットにする
 - 問題があれば元の値に戻し、変更日・値・理由を更新する
+
+## あわせて読みたい
+
+- [VPN設定の見直し、接続先・認証・通信範囲を点検](/sns-affiliate-loop/2026/12/15/vpn-settings-review/)
+- [ルーター設定の見直し、残す設定と消す設定を分ける理由](/sns-affiliate-loop/2026/12/15/router-settings-review/)
+- [メッシュWi-Fi、ノード配置でローミングは変わる？](/sns-affiliate-loop/2026/12/15/mesh-device-settings-review/)
 
 ## 参考資料
 

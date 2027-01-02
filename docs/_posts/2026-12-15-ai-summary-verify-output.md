@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "AI要約の出力を検証する手順 — 足された内容・すり替え・落ちた内容を原文と照合する"
+title: "AI要約の検証は3つの問い：足された・すり替わった・落ちた"
 description: "AIの要約をそのまま使わず、主張ごとの原文照合、足された内容やすり替えの確認、落ちた重要事項の確認、自動チェックの限界、合格基準と記録の残し方を整理します。"
 category: ai
 translation_key: ai-summary-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52250.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 AIの要約は流暢で読みやすいため、原文より先に読んでしまいがちです。しかし要約は「短くした文章」ではなく、AIが選んで言い直した主張の集合です。そのまま使うと、原文にない結論や、条件を落とした断定が混ざっていることがあります。検証は「足されていないか」「すり替わっていないか」「落ちていないか」の3つに分けると、確認する場所がはっきりします。ここでは、要約を仕事で使う前の手順を整理します。
@@ -81,6 +79,12 @@ AIは、原文にないつなぎの説明や結論を足すことがあります
 - 1文ずつ原文に戻し、数値・否定・条件・帰属・因果を見る
 - 落ちた重要事項は原文の見出しと表から逆方向に照合する
 - 自動スコアは絞り込みに使い、最終判断は人が行う
+
+## あわせて読みたい
+
+- [決定事項をAI出力のまま共有しない、議事録の照合のしかた](/sns-affiliate-loop/2026/12/15/ai-minutes-verify-output/)
+- [テストが失敗しないと信じるな、AIコーディング出力の検証](/sns-affiliate-loop/2026/12/15/ai-coding-verify-output/)
+- [全文読むか、サンプルを抜くか：AI翻訳の出力評価の始め方](/sns-affiliate-loop/2026/12/15/ai-translation-verify-output/)
 
 ## 参考資料
 

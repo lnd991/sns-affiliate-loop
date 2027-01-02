@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "契約書の間違いに気づいたとき — 修正の依頼と記録の残し方"
+title: "契約書の間違い、100,000円か110,000円か"
 description: "署名や押印のあとで契約書の金額・氏名・日付などの誤りに気づいたときに、原本を書き換えず、相手へ書面で連絡し、訂正印・覚書・変更契約書から修正方法を選び、修正版を保存するまでの手順を整理します。"
 category: business
 translation_key: contract-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52167.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 契約書は、署名や押印のあとで間違いに気づくことがあります。金額の桁、宛名の法人名、契約日、作業範囲の一言など、読み飛ばしやすい箇所ほど後から効いてきます。黙って控えだけを直すと相手の版と食い違い、「どちらが合意した内容か」が分からなくなります。気づいた時点から修正版を保存するまでの順序を整理します。
@@ -72,6 +70,12 @@ affiliate_advertiser: "楽天市場"
 - 契約書の間違いは、まず該当条項と根拠書類を並べて事実を特定する
 - 原本は書き換えず、書面で連絡して、訂正印・覚書・変更契約書から方法を合意する
 - 修正版は旧版と一緒に保存し、判断に迷う場合は法テラスなどの窓口に相談する
+
+## あわせて読みたい
+
+- [請求書を間違えたら？修正版の出し方と保存の順番](/sns-affiliate-loop/2026/12/15/invoice-mistake/)
+- [契約書の控え、原本と写しを分けて保管する方法](/sns-affiliate-loop/2026/12/15/contract-record-copy/)
+- [ブルースクリーンが出たら、まず何を記録する？](/sns-affiliate-loop/2026/12/15/iteration-151-device-bsod-record/)
 
 ## 参考資料
 

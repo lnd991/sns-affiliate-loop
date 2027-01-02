@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "椅子のアームレスト調整の確認 — 高さ・幅・前後で腕の置き場を見直す"
+title: "椅子のアームレストは高さから？幅と前後の合わせ方"
 description: "椅子のアームレストが腕に合わず肩がこるときに、高さ、幅、前後の位置を順に調整して、腕が自然に置けるかを確認する手順を整理します。"
 category: desk
 translation_key: chair-armrest-adjust
@@ -64,6 +64,12 @@ affiliate_advertiser: "オフィスコム"
 - 調整後は数日使って肩や腕の疲れの変化を見る
 
 姿勢全体の見直しは[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、作業環境全体は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+
+## あわせて読みたい
+
+- [フットレストの角度が合わない｜足の置き方と椅子の高さ](/sns-affiliate-loop/2026/12/15/footrest-angle-adjust/)
+- [椅子の座面位置｜高さ・奥行き・傾きを足元から整える](/sns-affiliate-loop/2026/12/15/chair-seat-layout/)
+- [モニターアーム、画面の高さが合わないと首がつらい理由](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)
 
 ## 参考資料
 

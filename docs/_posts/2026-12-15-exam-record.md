@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "資格試験の学習記録の残し方 — 振り返りに使える記録の設計"
+title: "資格試験の学習記録、1回の学習を1行で残す設計"
 description: "資格試験の勉強で、学習時間・正答数・間違いの理由を無理なく記録し、復習や計画に活かすための項目と残し方を整理します。"
 category: learn
 translation_key: exam-record
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52114.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%95%8F%E9%A1%8C%E9%9B%86%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 資格試験の学習記録は、勉強した証拠を残すための日記ではありません。次に何を勉強するかを決めるための材料です。記録が続かないときは、項目が多すぎるか、残した記録を見返していないことが原因になりがちです。ここでは、紙でも表計算でもアプリでも使えるように、残す項目を絞り、間違いの理由と次の行動までつなげる方法を整理します。
@@ -73,6 +71,12 @@ affiliate_advertiser: "楽天市場"
 - 1回の学習は「日付・時間・範囲・結果・理由・次」を1行で残す
 - 間違いは理由を分類し、週1回見返して次の行動を決める
 - 数値は1日単位で判断せず、期間で見る。デジタルならバックアップも確認する
+
+## あわせて読みたい
+
+- [資格試験の振り返り、間違いの分け方で次の勉強が変わる](/sns-affiliate-loop/2026/12/15/exam-review/)
+- [英語学習の振り返り、1行記録で次の1週間が変わる](/sns-affiliate-loop/2026/12/15/english-review/)
+- [英語の記録、5項目を1行で書くと続く？](/sns-affiliate-loop/2026/12/15/english-record/)
 
 ## 参考資料
 

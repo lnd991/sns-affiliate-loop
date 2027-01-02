@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "AIコーディングの出力を検証する — 動く・正しい・安全を分けて確かめる手順"
+title: "テストが失敗しないと信じるな、AIコーディング出力の検証"
 description: "AIが生成したコードを、差分の読み方、隔離した環境での実行、テスト、依存パッケージの確認、戻し方の順に検証する手順を整理します。動いて見えるコードをそのまま公開しないためのチェック項目です。"
 category: ai
 translation_key: ai-coding-verify-output
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52180.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 AIが書いたコードは、多くの場合「動いてしまいます」。構文が通り、画面が表示され、エラーも出ない。しかし、動くこと、依頼した内容になっていること、安全であることは、それぞれ別の確認です。OWASPは、AIの出力を下流の仕組みに渡す前の検証不足を「Improper Output Handling」、もっともらしい誤情報とそれへの過信を「Misinformation」として挙げています。ここでは、在宅ワークや副業で小さなサイトやツールを直す人向けに、生成されたコードを公開前に確かめる順番を整理します。
@@ -69,6 +67,12 @@ AIは、実在しないパッケージ名を、実在するものと同じ調子
 - AIのコードは「動く」「正しい」「安全」を分けて確かめる
 - 実行は隔離した場所で行い、テストは失敗することまで確認する
 - 依存パッケージの存在と出所を公式レジストリで確かめ、戻し方を残す
+
+## あわせて読みたい
+
+- [同じAIに聞き直しますか？出力は種類に分けて確かめる](/sns-affiliate-loop/2026/12/15/ai-chat-verify-output/)
+- [耳だけで良くていいの？AI音楽生成の出力を確かめる順](/sns-affiliate-loop/2026/12/15/ai-music-verify-output/)
+- [尺や連続性のズレ、AI動画生成の出力はどこから見る？](/sns-affiliate-loop/2026/12/15/ai-video-verify-output/)
 
 ## 参考資料
 
