@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "単独世帯は総世帯の35.4%のデータ — 一人で働く世帯が標準になった背景"
 description: "厚生労働省「2025年国民生活基礎調査」をもとに、単独世帯のデータを読み解きます。1,947.7万世帯・35.4%という構成比の推移から、一人で収入を組み立てる時代の前提を確認する。"
@@ -51,7 +52,7 @@ affiliate: false
 - 40年で約2.9倍に増え、一人で収入を組み立てる時代の前提が固まっている
 - 一人の収入の世帯ほど、収入源の複数化と固定費の設計が効く
 
-世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/)、高齢の一人暮らしの構造は [高齢者世帯31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) も参考にしてください。
+世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、高齢の一人暮らしの構造は [高齢者世帯31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) も参考にしてください。
 
 ## 参考資料
 - 厚生労働省「2025年（令和7年）国民生活基礎調査の概況」: [厚生労働省](https://www.mhlw.go.jp/toukei/list/20-21kekka.html)（確認日: 2026-12-17）

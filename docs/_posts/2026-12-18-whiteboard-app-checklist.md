@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ホワイトボードアプリの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "打ち合わせや構成案に使う無料ホワイトボードの選び方を、同時編集・テンプレート・書き出しの判断軸で整理します。会議が速く終わる使い方も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 議題テンプレートを先に置く
 - 2回の会議で書き出しまでの時間を測る
 
-あわせて読みたい: [カレンダー共有](/sns-affiliate-loop/2026/12/18/shared-calendar-checklist/)
+あわせて読みたい: [カレンダー共有](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

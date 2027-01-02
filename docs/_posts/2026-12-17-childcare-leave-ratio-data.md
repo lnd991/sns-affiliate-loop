@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "育児休業取得率と管理職データ — 雇用均等基本調査の読み方"
 description: "厚生労働省「令和7年度雇用均等基本調査」をもとに、育児休業取得率（男性50.9%）と管理職に占める女性の割合、正社員の職種構成の変化を整理します。"
@@ -45,7 +46,7 @@ affiliate_advertiser: "Amazon"
 | 復帰設計 | 復帰後の働き方（場所・時間・職種）の合意 |
 | 収入計画 | 育休中の給付と復帰後の収入の見通し |
 
-非正規層の「時間の都合」のデータは [非正規雇用のデータで見る在宅ワークの需要](/sns-affiliate-loop/2026/12/16/nonregular-employment-wfh-data/) に、介護との両立のデータは [介護と仕事の両立を示すデータ](/sns-affiliate-loop/2026/12/17/nursing-care-work-balance-data/) にまとめています。
+非正規層の「時間の都合」のデータは [非正規雇用のデータで見る在宅ワークの需要](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、介護との両立のデータは [介護と仕事の両立を示すデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/) にまとめています。
 
 ## まとめ
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "年間休日112.4日のデータ — 就労条件総合調査で読む休日の実態"
 description: "厚生労働省「就労条件総合調査」（令和7年）をもとに、年間休日総数の推移を読み解きます。企業平均112.4日が過去最多であることの意味と、休日の設計に使う考え方。"
@@ -44,7 +45,7 @@ affiliate_advertiser: "楽天市場"
 - 112.4日は週2.2日相当で、土日休みに祝日と長期休暇が加わった水準
 - 副業の計画は「休日数」ではなく「実際に休めている日」から逆算する
 
-休日の質に関わる健康データは [自覚症状とこころの状態のデータ](/sns-affiliate-loop/2026/12/17/health-awareness-data/)、働き方の実態は [年間有給休暇の取得率データ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) も参考にしてください。
+休日の質に関わる健康データは [自覚症状とこころの状態のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、働き方の実態は [年間有給休暇の取得率データ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) も参考にしてください。
 
 ## 参考資料
 

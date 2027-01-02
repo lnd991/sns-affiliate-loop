@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "テザリングの運用｜出張先とバックアップ回線の確認6項目"
 description: "スマホのテザリングを実務で使う運用を、容量の目安・同時接続・バッテリー・速度など6項目で整理します。回線のバックアップとしての設計も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後2週間で、テザリングの速度を普段から1回測り、設定方法をメモします。緊急時に5分で開始できる状態が目標です。
 
-[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)、[eSIMの活用](/sns-affiliate-loop/2026/12/18/esim-checklist/)、速度測定の読み方 も参考にしてください。
+[回線の二重化](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)、eSIMの活用、速度測定の読み方 も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "フレッツ光"
 - 容量と速度を普段から測る
 - 緊急時に5分で開始できる準備
 
-あわせて読みたい: [QoS設定の設計](/sns-affiliate-loop/2026/12/18/qos-setting-checklist/)
+あわせて読みたい: QoS設定の設計
 
 ## 参考資料
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "換気不足で眠くなるときの対策 — 空気の入れ替えから整える"
 description: "換気不足で眠くなると感じるときに、窓と換気扇の使い方、空気の流れ、休憩の取り方を順に確認し、締め切った部屋の空気を入れ替える方法を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "楽天市場"
 - デスクの位置と家具の配置で、気流が止まっていないか確認する
 - 改善しない眠気は、休憩と体調の側面からも見直す
 
-部屋全体の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)、姿勢と休憩の関係は[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+部屋全体の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、姿勢と休憩の関係は在宅ワークの姿勢も参考にしてください。
 
 ## 参考資料
 

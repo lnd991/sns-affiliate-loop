@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "タッチパッドが反応しないときの確認 — 有効・無効の設定とドライバーから直す"
 description: "タッチパッドが反応しないときに、Windowsの設定での有効状態、キーボード側の切り替え、マウスの接続状況、感度とドライバーの順で確認します。"
@@ -65,7 +66,7 @@ Microsoftの「Fix touchpad problems in Windows」では、タッチパッドが
 - マウス接続時に無効になる設定がないか比べる
 - 設定で直らないときはドライバーの更新と再インストールを試す
 
-PCの状態確認は[中古PCのWindows 11確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)、維持の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+PCの状態確認は[中古PCのWindows 11確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)、維持の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 参考資料
 

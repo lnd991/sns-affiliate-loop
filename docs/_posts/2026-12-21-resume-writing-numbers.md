@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "職務経歴書の作り方｜数字で書く実績"
 description: "職務経歴書に実績を数字で書く方法。書く順番、NG例とOK例、数字がないときの表し方をまとめます。"

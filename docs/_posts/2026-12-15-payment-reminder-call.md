@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "入金督促の電話をする前に確認すること — 請求書と入金状況から順に見る"
 description: "入金督促の電話の前に、請求書の内容、入金状況、連絡先と担当者、電話で伝える要点を順に確認する手順を整理します。"
@@ -63,7 +64,7 @@ affiliate: false
 
 請求書の発行手順はインボイス発行チェックリスト、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
-あわせて読みたい: [会計ソフトを乗り換える前に確認すること](/sns-affiliate-loop/2026/12/15/accounting-software-migration/)
+あわせて読みたい: 会計ソフトを乗り換える前に確認すること
 
 ## 参考資料
 

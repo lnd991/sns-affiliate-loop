@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スマホの充電が遅いときの確認 — ケーブル・充電器と温度から順に分ける"
 description: "スマートフォンの充電が遅いときに、ケーブルと充電器、接続する電源、端子の状態、本体の温度と使用状況の順で確認し、遅い原因を切り分けます。"
@@ -67,7 +68,7 @@ PCのUSBポートやハブからの充電は、コンセントからの充電と
 - 端子の挿し込みとワイヤレス充電の位置を確認する
 - 本体が熱いときは充電が遅れる場合があるため、温度が戻るまで待つ
 
-周辺機器の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+周辺機器の見直しは在宅ワークの周辺機器選び、PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 参考資料
 

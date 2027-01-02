@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "動画編集を学ぶ順番｜最初の1か月"
 description: "動画編集を独学で始める順番。ソフト選び、カット、テロップ、音、書き出しを1か月で学ぶ計画をまとめます。"

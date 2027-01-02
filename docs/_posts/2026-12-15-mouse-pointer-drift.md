@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "マウスカーソルが勝手に動くとき — センサーと設定から順に確認する"
 description: "マウスカーソルが勝手に動くときに、マウスの置き場所とセンサー、電源と接続、マウス設定、別機器での切り分けの順で確認します。"
@@ -65,9 +66,9 @@ Windowsの「設定」→「Bluetoothとデバイス」→「マウス」でポ�
 - ポインター速度と精度を高める設定をオフにして比べる
 - 別マウスで切り分け、PC側か機器側かを決めてから相談する
 
-周辺機器選びは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+周辺機器選びは在宅ワークの周辺機器選び、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
-あわせて読みたい: [スマホの画面が勝手に暗くなるとき — 自動調整と温度から確認する](/sns-affiliate-loop/2026/12/15/smartphone-auto-brightness-trouble/)
+あわせて読みたい: スマホの画面が勝手に暗くなるとき — 自動調整と温度から確認する
 
 ## 参考資料
 

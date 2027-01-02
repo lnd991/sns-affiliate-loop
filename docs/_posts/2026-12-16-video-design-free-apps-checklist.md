@@ -35,7 +35,7 @@ affiliate_advertiser: "クリエイターズジャパン"
 
 作り始める前に、書き出しサイズと素材の利用条件を公式ページで確認します。チームで使う場合は、素材の共有範囲も決めておくと、後から差し替えが発生しにくくなります。
 
-動画編集ソフト全般の選び方は [動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)、パソコン側の要件は [動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/) も参考にしてください。
+動画編集ソフト全般の選び方は 動画編集ソフトの選び方、パソコン側の要件は [動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/) も参考にしてください。
 
 ## まとめ
 

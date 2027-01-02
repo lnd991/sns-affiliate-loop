@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIの壁打ちの設計｜アイデア出しの確認6項目"
 description: "企画や文章のアイデア出しにAIを使う壁打ちの設計を、目的の指定・出し方の制御・採用の基準など6項目で整理します。均一な答えを避ける方法も解説します。"
@@ -38,7 +39,7 @@ AIの壁打ちは「相手が均一な答えを出す」のが弱点です。目
 
 導入後2週間で、採用した案が自分の最初の案かAIの案かを記録します。AIの案の採用率が高いなら、壁打ちの設計は機能しています。
 
-[マインドマップアプリの選び方](/sns-affiliate-loop/2026/12/18/mindmap-app-checklist/)、[Markdown下書きツールの選び方](/sns-affiliate-loop/2026/12/18/markdown-draft-checklist/)、[翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/translation-app-checklist/) も参考にしてください。
+[マインドマップアプリの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[Markdown下書きツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ AIの壁打ちは「相手が均一な答えを出す」のが弱点です。目
 - 採用の基準を先に決める
 - 2週間で採用の内訳を記録
 
-あわせて読みたい: [学習ログの付け方](/sns-affiliate-loop/2026/12/18/learning-log-checklist/)
+あわせて読みたい: 学習ログの付け方
 
 ## 参考資料
 

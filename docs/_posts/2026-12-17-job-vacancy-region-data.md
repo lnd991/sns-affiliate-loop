@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "有効求人倍率の地域差をデータで読む — 山梨1.76倍・大阪0.96倍の構造"
 description: "厚生労働省「一般職業紹介状況」（令和8年10月分）をもとに、都道府県別の有効求人倍率を読み解きます。就業地別の最高・最低、受任地別の差から、地域で働く位置を確認する方法。"
@@ -46,7 +47,7 @@ affiliate: false
 - 東京都1.71倍・神奈川県0.84倍の差は、通勤圏でも数字が変わることを示す
 - 全国平均ではなく、自分の地域の数字で就職市場を見る。在宅ワークは地域差の影響を受けにくい選択肢
 
-産業別の動きは [産業別の新規求人動向](/sns-affiliate-loop/2026/12/17/industry-vacancy-data/)、転職・副業のタイミング判断は [転職・副業のタイミングデータ](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
+産業別の動きは [産業別の新規求人動向](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、転職・副業のタイミング判断は [転職・副業のタイミングデータ](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
 
 この記事にはアフィリエイト広告が含まれています。
 

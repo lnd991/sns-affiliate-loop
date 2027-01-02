@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Web会議録画の整理の選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "録画したWeb会議の扱いを、保存先・文字起こしとの分離・共有範囲の判断軸で整理します。録って終わりにしない運用も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 議事録と録画を分けて共有範囲を絞る
 - 1か月で視聴回数と容量を確認
 
-あわせて読みたい: [翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/translation-app-checklist/)
+あわせて読みたい: [翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

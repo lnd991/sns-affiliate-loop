@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "単価の上げ方｜実績を見せて値上げ交渉する6項目"
 description: "在宅ワークの単価を上げるときの交渉を、実績の棚卸し・提示のタイミング・根拠の作り方など6項目で整理します。断られたときの次の一手も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 交渉後1か月で、単価の変化と案件量の変化を記録します。案件量が減ったなら次の案件を足す判断を、維持されたなら半年ごとに同じ流れを繰り返します。
 
-[スマホで作るポートフォリオ](/sns-affiliate-loop/2026/12/17/smartphone-portfolio-checklist/)、[転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、[請求書・見積書ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/) も参考にしてください。
+スマホで作るポートフォリオ、[転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、[請求書・見積書ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 更新の前が提示のタイミング
 - 断られても代替案件で判断材料を持つ
 
-あわせて読みたい: [報酬形態の使い分け](/sns-affiliate-loop/2026/12/18/payment-model-checklist/)
+あわせて読みたい: 報酬形態の使い分け
 
 ## 参考資料
 

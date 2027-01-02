@@ -49,7 +49,7 @@ affiliate_advertiser: "Amazon"
 | 시장 가치 | 3년 동안의 기술·실적의 쌓아 올리는 방식 |
 | 이직의 현실 | 이직 임금의 증감 데이터와 합쳐서 판단 |
 
-노동 이동 전체의 데이터는 [입직률과 이직률 데이터로 읽는 노동 이동](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/)에, 이직·부업의 타이밍 판단은 [유효 구인 배율과 GDP 데이터로 보는 이직·부업의 타이밍](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)에 정리되어 있습니다.
+노동 이동 전체의 데이터는 [입직률과 이직률 데이터로 읽는 노동 이동](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)에, 이직·부업의 타이밍 판단은 [유효 구인 배율과 GDP 데이터로 보는 이직·부업의 타이밍](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)에 정리되어 있습니다.
 
 ## 정리
 

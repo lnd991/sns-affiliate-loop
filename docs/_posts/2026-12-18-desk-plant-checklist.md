@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "デスク周りの緑の選び方｜手入れの負担と配置の6項目"
 description: "作業スペースに置く植物の選び方を、光の条件・水やりの頻度・サイズ・アレルギーなど6項目で整理します。目の休憩としての活用も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1か月で、水やりと状態を記録します。手入れが負担なら、頻度の低い種類への置き換えを検討します。
 
-[モニターの色設定](/sns-affiliate-loop/2026/12/18/monitor-color-setting-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+[モニターの色設定](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 

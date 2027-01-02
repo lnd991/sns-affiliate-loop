@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "QoS設定の設計｜会議と家族の通信の優先度を分ける"
 description: "ルーターのQoS（通信の優先度設定）の使い方を、対象機器の指定・帯域の目安・家族時間帯との共存など6項目で整理します。会議が途切れない設計も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後1週間で、会議の途切れ回数を設定前後で比べます。改善しないなら会議PCを有線接続に切り替えるのが次の一手です。
 
-速度測定の読み方、[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+速度測定の読み方、Wi-Fiチャンネルの混雑対策、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "フレッツ光"
 - 会議PCは有線接続が最も確実
 - 1週間で途切れ回数を前後比較
 
-あわせて読みたい: [回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)
+あわせて読みたい: [回線の二重化](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)
 
 ## 参考資料
 

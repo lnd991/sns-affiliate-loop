@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ノートPCの買い替え時期の判断｜動作とバッテリーの確認6項目"
 description: "ノートPCの買い替えを「遅いから」で決めないために、動作・バッテリー・修理費・保守期限など6項目で整理します。買い替えと増設の判断も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 保守期限と修理費を比較する
 - 買い替え条件をメモして先送りしない
 
-あわせて読みたい: [モニターの色設定](/sns-affiliate-loop/2026/12/18/monitor-color-setting-checklist/)
+あわせて読みたい: [モニターの色設定](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
 
 ## 参考資料
 

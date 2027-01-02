@@ -38,7 +38,7 @@ affiliate: false
 
 導入後2週間で、座り始めと2時間後の負担感を比べます。改善しないなら椅子本体の高さやデスクの高さ調整に進みます。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[モニターの色設定](/sns-affiliate-loop/2026/12/18/monitor-color-setting-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[モニターの色設定](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +46,7 @@ affiliate: false
 - 素材は柔らかすぎない弾力を選ぶ
 - 2週間で腰の負担を前後比較
 
-あわせて読みたい: [掃除スケジュール](/sns-affiliate-loop/2026/12/18/desk-cleaning-schedule-checklist/)
+あわせて読みたい: 掃除スケジュール
 
 ## 参考資料
 

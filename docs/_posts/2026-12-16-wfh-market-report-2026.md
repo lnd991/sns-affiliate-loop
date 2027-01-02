@@ -67,33 +67,33 @@ affiliate: false
 
 同じ政府統計から読み取れるテーマを、個別の記事に分けて整理しています。
 
-- [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/) — 国土交通省テレワーク人口実態調査
-- [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) — 労働力調査の人口構造
+- [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) — 国土交通省テレワーク人口実態調査
+- 自営業主の数はどう動いた？ — 労働力調査の人口構造
 - [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) — 民間給与実態統計調査
 - [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) — e-Tax利用状況
 - [年齢別賃金のカーブは55〜59歳でピーク](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) — 賃金構造基本統計調査
-- [入職率と離職率のデータで読む労働移動](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/) — 雇用動向調査
-- [家計の収入と貯蓄・負債](/sns-affiliate-loop/2026/12/17/household-assets-income-survey/) — 全国家計構造調査
+- [入職率と離職率のデータで読む労働移動](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) — 雇用動向調査
+- [家計の収入と貯蓄・負債](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) — 全国家計構造調査
 - [開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/) — 中小企業白書
-- [育児休業取得率と管理職データ](/sns-affiliate-loop/2026/12/17/childcare-leave-ratio-data/) — 雇用均等基本調査
-- [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/) — 国民生活基礎調査
-- [新卒3年以内離職率のデータで読むキャリア設計](/sns-affiliate-loop/2026/12/17/new-graduate-turnover-data/) — 新規学卒就職者の離職状況
+- [育児休業取得率と管理職データ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) — 雇用均等基本調査
+- [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/18/income-distribution-data/) — 国民生活基礎調査
+- 新卒3年以内離職率のデータで読むキャリア設計 — 新規学卒就職者の離職状況
 - [有給休暇取得率66.9%のデータ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/) — 就労条件総合調査
-- [食料の物価データで読む生活コスト](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/) — 消費者物価指数
-- [介護と仕事の両立を示すデータ](/sns-affiliate-loop/2026/12/17/nursing-care-work-balance-data/) — 国民生活基礎調査（介護）
-- [完全失業率の10年をデータで読む](/sns-affiliate-loop/2026/12/17/unemployment-long-term-data/) ? 雇用環境の基礎
-- [年間休日112.4日のデータ](/sns-affiliate-loop/2026/12/17/annual-holidays-data/) ? 働く人の休日
-- [男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/17/gender-wage-gap-data/) ? 性別賃金の推移
+- 食料の物価データで読む生活コスト — 消費者物価指数
+- [介護と仕事の両立を示すデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/) — 国民生活基礎調査（介護）
+- [完全失業率の10年をデータで読む](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) ? 雇用環境の基礎
+- [年間休日112.4日のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/) ? 働く人の休日
+- [男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/) ? 性別賃金の推移
 - [高齢者世帯は総世帯の31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) ? 親世代の家計
-- [自覚症状のある人255.7人のデータ](/sns-affiliate-loop/2026/12/17/health-awareness-data/) ? 健康とこころの状態
-- [貯蓄あり82.1%・借入あり23.5%のデータ](/sns-affiliate-loop/2026/12/17/savings-debt-household-data/) ? 家計の持ち味
-- [有効求人倍率の地域差データ](/sns-affiliate-loop/2026/12/17/job-vacancy-region-data/) ? 山梨1.76倍・大阪0.96倍
-- [産業別の新規求人動向](/sns-affiliate-loop/2026/12/17/industry-vacancy-data/) ? 情報通信+5.5%
-- [通信+3.2%・携帯電話機+17.2%のデータ](/sns-affiliate-loop/2026/12/17/cpi-digital-cost-data/) ? デジタルコスト
-- [企業規模別賃金のデータ](/sns-affiliate-loop/2026/12/17/firm-size-wage-data/) ? 大企業385.1千円・小企業305.6千円
+- [自覚症状のある人255.7人のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/) ? 健康とこころの状態
+- [貯蓄あり82.1%・借入あり23.5%のデータ](/sns-affiliate-loop/2026/12/18/income-distribution-data/) ? 家計の持ち味
+- 有効求人倍率の地域差データ ? 山梨1.76倍・大阪0.96倍
+- [産業別の新規求人動向](/sns-affiliate-loop/2026/12/18/income-distribution-data/) ? 情報通信+5.5%
+- [通信+3.2%・携帯電話機+17.2%のデータ](/sns-affiliate-loop/2026/12/18/income-distribution-data/) ? デジタルコスト
+- [企業規模別賃金のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) ? 大企業385.1千円・小企業305.6千円
 - [相対的貧困率15.0%のデータ](/sns-affiliate-loop/2026/12/17/poverty-rate-data/) ? 所得の下側の構造
 - スマホ中心のインターネット利用データ ? 通信は個人持ちに
-- [単独世帯は総世帯の35.4%のデータ](/sns-affiliate-loop/2026/12/17/single-household-data/) ? 一人で働く世帯
+- [単独世帯は総世帯の35.4%のデータ](/sns-affiliate-loop/2026/12/18/mother-household-income-data/) ? 一人で働く世帯
 
 ## あわせて読みたい
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スマホの画面が勝手に暗くなるとき — 自動調整と温度から確認する"
 description: "スマホの画面が勝手に暗くなるときに、自動で明るさを調整する設定、センサー付近をふさぐもの、熱とバッテリーの状態、特定のアプリでのみ起きるかの順で確認します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "Amazon"
 - 熱いときや充電中だけ暗くなる場合は、冷ましてから比べる
 - 特定のアプリだけならアプリ側、全体なら本体側から直す
 
-PCの画面の明るさの確認は[モニターの画面が暗いまま戻らないときの確認](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)、周辺機器全体の整理は[在宅ワークの周辺機器](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+PCの画面の明るさの確認は[モニターの画面が暗いまま戻らないときの確認](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)、周辺機器全体の整理は在宅ワークの周辺機器も参考にしてください。
 
 ## 参考資料
 

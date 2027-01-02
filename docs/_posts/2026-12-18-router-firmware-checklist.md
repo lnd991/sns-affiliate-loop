@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ルーターのファームウェア更新｜セキュリティと確認6項目"
 description: "ルーターのファームウェア更新の運用を、確認方法・自動更新・更新前の記録など6項目で整理します。古いルーターの判断も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後は、年2回（1月・7月）の更新をカレンダーに固定します。更新が提供されていない古い機種は買い替えの判断材料にします。
 
-[ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/)、[ゲストネットワークの分離](/sns-affiliate-loop/2026/12/18/guest-network-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
+ルーターの置き場所、ゲストネットワークの分離、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "フレッツ光"
 - 更新前は設定を記録する
 - 更新のない機種は買い替え対象
 
-あわせて読みたい: [IoT機器の分離](/sns-affiliate-loop/2026/12/18/iot-device-security-checklist/)
+あわせて読みたい: IoT機器の分離
 
 ## 参考資料
 

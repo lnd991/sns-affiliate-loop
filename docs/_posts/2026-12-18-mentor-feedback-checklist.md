@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "フィードバックの受け方｜添削とレビューを成長に変える6項目"
 description: "学習や仕事のフィードバックの受け方を、依頼の方法・受け止め方・改善の実装・再提出など6項目で整理します。成長の速い人の特徴も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1か月で、指摘の対応率を確認します。実装できた指摘の割合が5割を超えると、同じ指摘は減り始めます。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[スキルの棚卸しと不足の確認](/sns-affiliate-loop/2026/12/18/skill-gap-checklist/)、[スマホで作るポートフォリオ](/sns-affiliate-loop/2026/12/17/smartphone-portfolio-checklist/) も参考にしてください。
+スマホで学び直しの設計、スキルの棚卸しと不足の確認、スマホで作るポートフォリオ も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 次回で変える箇所を1つに絞る
 - 1か月で対応率を確認
 
-あわせて読みたい: [デスク周りの緑](/sns-affiliate-loop/2026/12/18/desk-plant-checklist/)
+あわせて読みたい: デスク周りの緑
 
 ## 参考資料
 

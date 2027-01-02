@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "プリンターの色ずれ・かすれの確認 — インク残量と印刷設定から順に直す"
 description: "プリンターの色ずれやかすれが気になるときに、テスト印刷で症状を分け、インクやトナーの残量、用紙と印刷設定、メーカーのクリーニング手順の順で確認します。"
@@ -65,7 +66,7 @@ affiliate_advertiser: "インク革命.com"
 - 用紙の種類・サイズと印刷品質、カラー設定を合わせる
 - クリーニングやアライメントはメーカー手順に従い、結果を比べる
 
-PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、周辺機器の選び方は在宅ワークの周辺機器選びも参考にしてください。
 
 ## 参考資料
 

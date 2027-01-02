@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "趣味・娯楽の物価のデータ — 教養娯楽と宿泊料の上昇を読む"
 description: "総務省「消費者物価指数」（2026年10月分）をもとに、趣味や娯楽、旅行に関わる品目の上昇率を整理します。在宅ワークの休息コストを考える視点も解説します。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | 機材の購入 | 用品の高騰時は中古やレンタルの検討 |
 | 継続の設計 | 学習と娯楽を月ごとに分けて記録 |
 
-[食料の物価の内訳](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/)、[有給休暇の取得率データ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/)、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
+食料の物価の内訳、[有給休暇の取得率データ](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/)、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -49,7 +50,7 @@ affiliate_advertiser: "楽天市場"
 - 用品は+6.1%、品目次第で桁が違う
 - 休息も予算とタイミングの設計対象にする
 
-あわせて読みたい: [住まいの維持費](/sns-affiliate-loop/2026/12/18/home-maintenance-price-data/)
+あわせて読みたい: [住まいの維持費](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

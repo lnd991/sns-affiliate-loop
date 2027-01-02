@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IoT機器のネットワーク分離｜カメラとスピーカーの確認6項目"
 description: "スマートスピーカー・カメラ・家電などIoT機器のネットワークの分離を、対応状況・音声アシスタントの設定・ファームウェアなど6項目で整理します。"
@@ -38,7 +39,7 @@ IoT機器は便利な反面、ネットワークの中で最も更新が遅い�
 
 導入後1か月で、IoT機器の一覧（機種・用途・更新状況）を作り、更新の終わった機器はネットワークから外すか買い替えます。
 
-[ゲストネットワークの分離](/sns-affiliate-loop/2026/12/18/guest-network-checklist/)、[ルーターのファームウェア更新](/sns-affiliate-loop/2026/12/18/router-firmware-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
+ゲストネットワークの分離、[ルーターのファームウェア更新](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ IoT機器は便利な反面、ネットワークの中で最も更新が遅い�
 - カメラとマイクの設定を確認
 - 更新の終わった機器は外す
 
-あわせて読みたい: [テザリングの運用](/sns-affiliate-loop/2026/12/18/hotspot-tethering-checklist/)
+あわせて読みたい: テザリングの運用
 
 ## 参考資料
 

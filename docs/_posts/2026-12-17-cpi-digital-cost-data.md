@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "通信+3.2%・携帯電話機+17.2%のデータ — CPIで読むデジタルコスト"
 description: "総務省「消費者物価指数」（令和8年10月分）をもとに、通信・教養娯楽まわりの価格動向を読み解きます。携帯電話機+17.2%、宿泊料+6.7%、教育関連は下落という構造から、デジタル支出の設計を考える。"
@@ -42,7 +43,7 @@ affiliate: false
 - 携帯電話機+17.2%は端末買い替えの計画に影響する規模の上昇
 - 教育（授業料等）-5.4%は下落しており、学び直しを検討しやすい局面
 
-食料まわりの同じ月のデータは [食料の物価データ](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/)、家計の支出実態は [家計の消費支出データ](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) も参考にしてください。
+食料まわりの同じ月のデータは 食料の物価データ、家計の支出実態は [家計の消費支出データ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 この記事にはアフィリエイト広告が含まれています。
 

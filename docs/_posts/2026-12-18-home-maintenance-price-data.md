@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "住まいの維持費のデータ — 修繕と外壁塗装の上昇率を読む"
 description: "総務省「消費者物価指数」（2026年10月分）をもとに、住居設備修繕や外壁塗装など「住まいの維持」に関わる品目の上昇率を整理します。在宅時間が長いほど計画が重要になる理由も解説します。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | 積み立て | 維持費を月額で積み立てる計算 |
 | 記録 | 修繕履歴と支払いを記録に残す |
 
-[日用品の物価のデータ](/sns-affiliate-loop/2026/12/18/daily-goods-price-data/)、[住宅取得の確認事項](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[家計の消費支出のデータ](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) も参考にしてください。
+[日用品の物価のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[住宅取得の確認事項](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[家計の消費支出のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 ## まとめ
 

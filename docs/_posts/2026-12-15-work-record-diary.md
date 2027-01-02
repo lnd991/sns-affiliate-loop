@@ -62,7 +62,7 @@ published: false
 - 合意や変更はメールなど記録に残せる形で保存する
 - 週に一度見直し、抜けや持ち越し作業を補う
 
-関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[在宅ワークの経費整理を確認](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
+関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅ワークの経費整理を確認も参考にしてください。
 
 ## 参考資料
 

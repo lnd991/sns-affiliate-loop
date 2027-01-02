@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "紙の領収書の保管方法を確認する — 日付順の整理と保存期間の確認"
 description: "紙の領収書の保管方法について、受領時の確認、日付順の整理、帳簿との照合、公式情報での保存期間と保管場所の確認を整理します。"
@@ -52,9 +53,9 @@ affiliate: false
 - 月末に帳簿と照合し、食い違いをその場で直す
 - 保存期間は申告区分ごとに公式情報で確認し、提出できる場所に置く
 
-経費の記録方法は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅費用の整理は[在宅ワークの経費の整理](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
+経費の記録方法は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅費用の整理は在宅ワークの経費の整理も参考にしてください。
 
-あわせて読みたい: [領収書を税理士に相談する前に整理しておきたいこと](/sns-affiliate-loop/2026/12/15/receipt-before-tax-advisor/)、[領収書の年次見直し — 一年分を集め、帳簿と照合し、残すものを決める](/sns-affiliate-loop/2026/12/15/receipt-annual-review/)
+あわせて読みたい: [領収書を税理士に相談する前に整理しておきたいこと](/sns-affiliate-loop/2026/12/15/receipt-before-tax-advisor/)、領収書の年次見直し — 一年分を集め、帳簿と照合し、残すものを決める
 
 ## 参考資料
 

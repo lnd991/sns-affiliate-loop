@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "総合職と一般職の逆転のデータ — 女性の総合職41.0%が初めて上回る"
 description: "厚生労働省「雇用均等基本調査」（令和7年度）をもとに、女性の職種別構成（総合職41.0%が一般職40.1%を初めて上回る）と管理職比率（部長9.2%）を整理します。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | キャリアの設計 | コース変更の可否と時期を確認 |
 | スキルの棚卸し | 総合職型の業務経験の記録 |
 
-[育児休業と管理職のデータ](/sns-affiliate-loop/2026/12/17/childcare-leave-ratio-data/)、[男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/17/gender-wage-gap-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
+[育児休業と管理職のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
 
 ## まとめ
 

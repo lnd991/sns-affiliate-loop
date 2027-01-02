@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "eSIMの活用の選び方｜切替と2台持ちの確認6項目"
 description: "eSIMの活用方法を、切替の手間・二台持ち・海外利用・データ専用の使い方など6項目で整理します。回線の二重化への組み込みも解説します。"
@@ -38,7 +39,7 @@ eSIMは「物理SIMを差し替えずに回線を切り替える」仕組みで�
 
 導入後2週間で、サブ回線での速度測定と切替操作を1回試します。緊急時にスムーズに切り替えられるかが確認できれば準備完了です。
 
-[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)、[テザリングの運用](/sns-affiliate-loop/2026/12/18/hotspot-tethering-checklist/)、スマホ中心のインターネット利用データ も参考にしてください。
+[回線の二重化](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)、テザリングの運用、スマホ中心のインターネット利用データ も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ eSIMは「物理SIMを差し替えずに回線を切り替える」仕組みで�
 - データ専用を予備回線にする
 - 2週間で切替操作を1回試す
 
-あわせて読みたい: [ファームウェア更新](/sns-affiliate-loop/2026/12/18/router-firmware-checklist/)
+あわせて読みたい: [ファームウェア更新](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)
 
 ## 参考資料
 

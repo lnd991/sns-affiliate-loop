@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "新卒3年以内離職率のデータで読むキャリア設計"
 description: "厚生労働省「新規学卒就職者の離職状況」（令和5年3月卒業者）をもとに、大卒31.2%・高卒36.9%という3年以内離職率を、事業所規模別・産業別に整理します。"
@@ -47,7 +48,7 @@ affiliate_advertiser: "楽天市場"
 | 市場価値 | 3年でのスキル・実績の積み上げ方 |
 | 転職の現実 | 転職賃金の増減データと併せて判断する |
 
-労働移動全体のデータは [入職率と離職率のデータで読む労働移動](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/) に、転職・副業のタイミング判断は [有効求人倍率とGDPのデータで見る転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) にまとめています。
+労働移動全体のデータは [入職率と離職率のデータで読む労働移動](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、転職・副業のタイミング判断は [有効求人倍率とGDPのデータで見る転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) にまとめています。
 
 ## まとめ
 

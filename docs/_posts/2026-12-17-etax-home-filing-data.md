@@ -49,7 +49,7 @@ affiliate: false
 | 記録 | 経費の記録・請求書の保存状況 |
 | 時期 | 年末の記録整理から2〜3月の申告までのスケジュール |
 
-年間の税務スケジュールは [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) に、自営・副業の人口構造のデータは [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) にまとめています。
+年間の税務スケジュールは [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) に、自営・副業の人口構造のデータは 自営業主の数はどう動いた？ にまとめています。
 
 ## まとめ
 

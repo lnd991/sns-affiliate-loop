@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "食料の物価データで読む生活コスト — 消費者物価指数の内訳"
 description: "総務省「消費者物価指数」（令和8年10月分）をもとに、総合+2.3%の内訳と食料・通信・宿泊の動きを整理します。在宅ワークの生活コスト管理の確認項目付き。"
@@ -47,7 +48,7 @@ affiliate_advertiser: "楽天市場"
 | 継続観察 | 月次の推移を3か月程度のトレンドで見る |
 | 契約の見直し | 通信・保険など定額部分の見直し時期を設定 |
 
-賃金と物価の関係の月次データは [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/) に、消費支出のデータは [家計調査の家計データで見る支出の変化](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) にまとめています。
+賃金と物価の関係の月次データは [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、消費支出のデータは [家計調査の家計データで見る支出の変化](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
 
 ## まとめ
 

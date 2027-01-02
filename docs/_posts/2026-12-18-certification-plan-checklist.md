@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "資格取得の計画｜試験日から学習量を逆算する6項目"
 description: "資格取得の計画の立て方を、試験日の設定・学習量の逆算・過去問の使い方・受験料の予算など6項目で整理します。挫折しない計画の作り方も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、試験日を申込む（予約する）ことが最大の行動です。以後は週の学習量を記録して計画との差を管理します。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
+スマホで学び直しの設計、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 教材は1本に絞る
 - 申込むことが最大の行動
 
-あわせて読みたい: [動画講座の受け方](/sns-affiliate-loop/2026/12/18/video-course-checklist/)
+あわせて読みたい: 動画講座の受け方
 
 ## 参考資料
 

@@ -39,7 +39,7 @@ published: false
 
 導入後は、断るときの定型文（「他案件と重なるため今回は見送ります」等）を用意します。断る基準を先に決めると、案件の質が上がります。
 
-[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/17/crowdsourcing-first-step-checklist/)、[スマホで作るポートフォリオ](/sns-affiliate-loop/2026/12/17/smartphone-portfolio-checklist/)、[単価の上げ方](/sns-affiliate-loop/2026/12/18/rate-raise-checklist/) も参考にしてください。
+[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、スマホで作るポートフォリオ、単価の上げ方 も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +47,7 @@ published: false
 - 修正の範囲は依頼前に定義する
 - 断る定型文を用意しておく
 
-あわせて読みたい: [単価の上げ方](/sns-affiliate-loop/2026/12/18/rate-raise-checklist/)
+あわせて読みたい: 単価の上げ方
 
 ## 参考資料
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "フォント管理ツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "資料や動画に使うフォントの管理ツールの選び方を、ライセンス確認・プレビュー・切り替えの判断軸で整理します。使ってよい書体の見分け方も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 商用・改変・埋め込みの3項目で確認
 - 確認を作業の前に置く
 
-あわせて読みたい: [配色ツールの選び方](/sns-affiliate-loop/2026/12/18/color-palette-checklist/)
+あわせて読みたい: [配色ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

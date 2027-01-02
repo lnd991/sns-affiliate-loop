@@ -45,7 +45,7 @@ affiliate: false
 | 副業・学習との配分 | 休日を収入・学習・回復のどれに配分するか |
 | 労災・保険 | 休暇中の副業や在宅業務の保険の扱い |
 
-働き方の普及データは [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/) に、労働移動のデータは [入職率と離職率のデータで読む労働移動](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/) にまとめています。
+働き方の普及データは [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、労働移動のデータは [入職率と離職率のデータで読む労働移動](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
 
 ## まとめ
 

@@ -53,7 +53,7 @@ affiliate_advertiser: "Amazon"
 | 환경 | 회선·책상·의자 등 자택 측의 정비 상태 |
 | 자영형의 여지 | 업무 위탁이나 자영형 업무로 재택 완결 가능한 범위 |
 
-텔레워크 전체의 기반이 되는 통신·인터넷 이용의 숫자는 [인터넷 이용 통계로 보는 재택근무의 토대](/sns-affiliate-loop/2026/12/16/internet-usage-telework-foundation/)에, 시장 전체의 움직임은 [재택근무 시장 보고서 2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/)에 정리합니다.
+텔레워크 전체의 기반이 되는 통신·인터넷 이용의 숫자는 [인터넷 이용 통계로 보는 재택근무의 토대](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)에, 시장 전체의 움직임은 [재택근무 시장 보고서 2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/)에 정리합니다.
 
 ## 정리
 

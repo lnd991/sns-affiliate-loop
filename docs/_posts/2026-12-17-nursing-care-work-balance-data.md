@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "介護と仕事の両立を示すデータ — 国民生活基礎調査の介護"
 description: "厚生労働省「2025年国民生活基礎調査」の介護の状況をもとに、主な介護者の属性（女性66.9%・配偶者22.5%）と介護が必要になった原因、同居の割合を整理します。"
@@ -47,7 +48,7 @@ affiliate_advertiser: "Amazon"
 | 分担 | 家族内での分担と外部サービスの併用 |
 | 費用 | 介護サービスの自己負担と家計への影響 |
 
-テレワークの普及データは [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/) に、育児との両立のデータは [育児休業取得率と管理職データ](/sns-affiliate-loop/2026/12/17/childcare-leave-ratio-data/) にまとめています。
+テレワークの普及データは [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、育児との両立のデータは [育児休業取得率と管理職データ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
 
 ## まとめ
 

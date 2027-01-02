@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "クライアント打ち合わせの設計｜オンライン商談を速く終える"
 description: "在宅ワークの打ち合わせを、議題・事前資料・決定事項の記録など6項目で設計する方法を整理します。30分で終える構成と録画の扱いも解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後3回の打ち合わせで、実施時間と決定事項の数を記録します。決定事項がゼロの会議はチャットに置き換える判断材料になります。
 
-[チャットツールの選び方](/sns-affiliate-loop/2026/12/18/chat-tool-checklist/)、[定型文テンプレート管理の選び方](/sns-affiliate-loop/2026/12/18/template-manager-checklist/)、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
+[チャットツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[定型文テンプレート管理の選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 決定事項はその場でチャットに書く
 - 3回で実施時間を振り返る
 
-あわせて読みたい: [チャット受注対応](/sns-affiliate-loop/2026/12/18/chat-reception-checklist/)
+あわせて読みたい: チャット受注対応
 
 ## 参考資料
 

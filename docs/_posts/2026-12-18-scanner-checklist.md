@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スキャナーの選び方｜両面とOCR連携の確認6項目"
 description: "紙の書類をデータ化するスキャナーの選び方を、両面送り（ADF）・OCR連携・対応サイズ・保存先など6項目で整理します。読み取り後の運用も解説します。"
@@ -47,7 +48,7 @@ affiliate_advertiser: "Amazon"
 - 読み取り後のファイル名規則を固定
 - 2週間で検索性を確認
 
-あわせて読みたい: [マルチモニター設計](/sns-affiliate-loop/2026/12/18/multi-monitor-setup-checklist/)
+あわせて読みたい: [マルチモニター設計](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
 
 ## 参考資料
 

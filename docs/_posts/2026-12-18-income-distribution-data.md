@@ -1,4 +1,9 @@
 ---
+redirect_from:
+  - /2026/12/17/savings-debt-household-data/
+  - /2026/12/17/cpi-digital-cost-data/
+  - /2026/12/17/industry-vacancy-data/
+  - /2026/12/17/household-income-survey-2026/
 layout: post
 title: "所得の分布｜200万円未満13.5%と中央値451万円"
 description: "厚生労働省「国民生活基礎調査」（2025年調査）をもとに、所得額階級別の世帯分布（200万円未満13.5%など）と平均575.2万円・中央値451万円の関係を整理します。"
@@ -39,7 +44,7 @@ affiliate: false
 | 支出の整合 | 所得階級に応じた支出のバランス |
 | 複数の収入源 | 所得の複数化を設計に含める |
 
-[世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/)、[貯蓄と借入のデータ](/sns-affiliate-loop/2026/12/17/savings-debt-household-data/)、[相対的貧困率15.0%のデータ](/sns-affiliate-loop/2026/12/17/poverty-rate-data/) も参考にしてください。
+[世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、[貯蓄と借入のデータ](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、[相対的貧困率15.0%のデータ](/sns-affiliate-loop/2026/12/17/poverty-rate-data/) も参考にしてください。
 
 ## まとめ
 
@@ -48,6 +53,35 @@ affiliate: false
 - 61.5%の世帯は平均以下
 
 あわせて読みたい: [児童のいる世帯](/sns-affiliate-loop/2026/12/18/household-with-children-income-data/)
+
+
+## 統合した関連記事の要点
+
+関連する記事の要点をここにまとめました。
+
+### 貯蓄あり82.1%・借入あり23.5%のデータ — 国民生活基礎調査で読む家計の持ち味
+
+- 貯蓄のデータ
+- 借入のデータ
+- 副業計画に使う確認事項
+
+### 通信+3.2%・携帯電話機+17.2%のデータ — CPIで読むデジタルコスト
+
+- 全体と品目の動き
+- 在宅ワークの支出設計に使う
+
+### 産業別の新規求人動向 — 情報通信業+5.5%が突出するデータ
+
+- 全体の数字
+- 産業別の動き（新規求人・前年同月比・原数値）
+- 業種選びに使う確認事項
+
+### 世帯所得の平均と中央値 — 国民生活基礎調査の読み方
+
+- 全体の数字
+- 世帯区分別の所得
+- 世帯主の年齢階級別
+- 確認項目
 
 ## 参考資料
 

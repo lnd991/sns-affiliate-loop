@@ -47,7 +47,7 @@ affiliate: false
 | 時間の単価 | 在宅副業の単価を時給換算した水準 |
 | 格差の縮小 | 同じ職種なら男女差が縮む傾向も確認 |
 
-月次の賃金と物価の動きは [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/) に、年間給与の分布は [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
+月次の賃金と物価の動きは [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、年間給与の分布は [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
 
 ## まとめ
 

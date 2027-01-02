@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "チャット受注対応のルール｜返信の速さと境界の設計"
 description: "受注案件のチャット対応を、返信ルール・通知の分離・対応時間の明示など6項目で整理します。深夜の連絡と休息の設計も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、夜間の返信件数と日中の返信所要時間を比べます。夜間ゼロにしても案件が続くなら、境界は成立しています。
 
-[チャットツールの選び方](/sns-affiliate-loop/2026/12/18/chat-tool-checklist/)、[スマホで仕事の連絡を守る設計](/sns-affiliate-loop/2026/12/17/smartphone-work-communication-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
+[チャットツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、スマホで仕事の連絡を守る設計、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 通知は案件ごとに分離
 - 夜間ゼロを2週間試す
 
-あわせて読みたい: [複数案件の管理](/sns-affiliate-loop/2026/12/18/multi-project-checklist/)
+あわせて読みたい: [複数案件の管理](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)
 
 ## 参考資料
 

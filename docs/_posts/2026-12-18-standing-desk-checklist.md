@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "昇降デスクの選び方｜耐荷重と昇降範囲の確認6項目"
 description: "立ち作業と座り作業を切り替える昇降デスクの選び方を、耐荷重・昇降範囲・メモリー・安定性など6項目で整理します。導入後の使い方も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、立位と座位の切り替え回数を記録します。1日2〜3回から始めて、慣れたら時間帯で分けます。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - プリセット登録で切替の手間を減らす
 - 2週間で切替回数を記録
 
-あわせて読みたい: [買い替えの判断](/sns-affiliate-loop/2026/12/18/laptop-replacement-checklist/)
+あわせて読みたい: 買い替えの判断
 
 ## 参考資料
 

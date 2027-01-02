@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "家計の収入と貯蓄・負債 — 全国家計構造調査の読み方"
 description: "総務省「令和6年全国家計構造調査」（2026年8月公表）をもとに、勤労世帯の年間収入の内訳、五分位の差、金融資産と負債の残高を整理します。収入と資産を分けて考える確認項目付き。"
@@ -55,7 +56,7 @@ affiliate_advertiser: "Amazon"
 | 資産の全体像 | 金融資産と負債のバランス（純資産） |
 | 使途 | 収入増が投資（環境整備・学習）に回る余地 |
 
-収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、月々の消費支出のデータは [家計調査の家計データで見る支出の変化](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) にまとめています。
+収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、月々の消費支出のデータは [家計調査の家計データで見る支出の変化](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
 
 ## まとめ
 

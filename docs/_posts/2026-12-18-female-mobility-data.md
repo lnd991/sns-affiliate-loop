@@ -39,7 +39,7 @@ affiliate: false
 | 転職のタイミング | 入職率の高い時期を狙う計画 |
 | 両立の設計 | 育児・介護と転職のタイミング |
 
-[育児休業と管理職のデータ](/sns-affiliate-loop/2026/12/17/childcare-leave-ratio-data/)、[介護と仕事のデータ](/sns-affiliate-loop/2026/12/17/nursing-care-work-balance-data/)、[単独世帯35.4%のデータ](/sns-affiliate-loop/2026/12/17/single-household-data/) も参考にしてください。
+[育児休業と管理職のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[介護と仕事のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[単独世帯35.4%のデータ](/sns-affiliate-loop/2026/12/18/mother-household-income-data/) も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +47,7 @@ affiliate: false
 - 入職超過は女性+1.0ポイント
 - 入職率の高さは受け皿の多さを示す
 
-あわせて読みたい: [総合職の逆転](/sns-affiliate-loop/2026/12/18/career-track-reversal-data/)
+あわせて読みたい: [総合職の逆転](/sns-affiliate-loop/2026/12/18/household-with-children-income-data/)
 
 ## 参考資料
 

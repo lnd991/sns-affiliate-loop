@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "マウスが途切れる・カーソルが飛ぶとき — 接続と設定から順に確認する"
 description: "マウスが途切れる、カーソルが飛ぶときに、接続と電池、マウスの設定、干渉や距離、別のPCでの確認の順で切り分ける手順を整理します。"
@@ -63,9 +64,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - レシーバーの位置と電波の干渉を変えてみる
 - 別のPCや別のマウスで比べ、直らなければメーカーに問い合わせる
 
-周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+周辺機器の選び方は在宅ワークの周辺機器選び、PC自体の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
-あわせて読みたい: [マウスカーソルが勝手に動くとき — センサーと設定から順に確認する](/sns-affiliate-loop/2026/12/15/mouse-pointer-drift/)、[スピーカーのノイズ・ハム音が気になるとき — ケーブルと電源から順に確認する](/sns-affiliate-loop/2026/12/15/speaker-hum-noise/)、[キーボード入力が繰り返されるとき — リピート設定とキーの詰まりから確認する](/sns-affiliate-loop/2026/12/15/keyboard-key-repeat/), [マウスのスクロールが飛ぶとき — 設定と接続、ホイール周りから順に確認する](/sns-affiliate-loop/2026/12/15/mouse-scroll-jump/)、[マウスのクリックが二重になるとき — 設定と別マウスで順に確認する](/sns-affiliate-loop/2026/12/15/mouse-double-click/)、[PCの時計がずれたとき — 自動設定とタイムゾーンから順に確認する](/sns-affiliate-loop/2026/12/15/pc-time-drift/)
+あわせて読みたい: マウスカーソルが勝手に動くとき — センサーと設定から順に確認する、スピーカーのノイズ・ハム音が気になるとき — ケーブルと電源から順に確認する、[キーボード入力が繰り返されるとき — リピート設定とキーの詰まりから確認する](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/), マウスのスクロールが飛ぶとき — 設定と接続、ホイール周りから順に確認する、マウスのクリックが二重になるとき — 設定と別マウスで順に確認する、[PCの時計がずれたとき — 自動設定とタイムゾーンから順に確認する](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)
 
 ## 参考資料
 

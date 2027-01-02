@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /2026/12/18/career-track-reversal-data/
 layout: post
 title: "児童のいる世帯の所得857.3万円｜平均との差を数字で読む"
 description: "厚生労働省「国民生活基礎調査」（2025年調査）をもとに、児童のいる世帯の平均所得（857.3万円・+4.5%）を世帯類型別に整理します。子育て期の家計設計の視点も解説します。"
@@ -39,7 +41,7 @@ affiliate: false
 | 在宅の併用 | 子育て期の在宅ワークの相性 |
 | 手当の確認 | 児童手当等の適用漏れの有無 |
 
-[単独世帯35.4%のデータ](/sns-affiliate-loop/2026/12/17/single-household-data/)、[世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/)、[母親世帯の所得データ](/sns-affiliate-loop/2026/12/18/mother-household-income-data/) も参考にしてください。
+[単独世帯35.4%のデータ](/sns-affiliate-loop/2026/12/18/mother-household-income-data/)、[世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、[母親世帯の所得データ](/sns-affiliate-loop/2026/12/18/mother-household-income-data/) も参考にしてください。
 
 ## まとめ
 
@@ -48,6 +50,17 @@ affiliate: false
 - 収入の複数化と教育費の設計が鍵
 
 あわせて読みたい: [所得の種類](/sns-affiliate-loop/2026/12/18/income-source-data/)
+
+
+## 統合した関連記事の要点
+
+関連する記事の要点をここにまとめました。
+
+### 総合職と一般職の逆転のデータ — 女性の総合職41.0%が初めて上回る
+
+- 調査の前提
+- 数字で見る
+- 在宅ワーク側から確認する項目
 
 ## 参考資料
 

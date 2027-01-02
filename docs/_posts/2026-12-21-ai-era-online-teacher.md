@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AI時代のオンライン講師｜教える仕事はどう変わるか"
 description: "AIが解説をしてくれる時代に、オンライン講師の価値はどこにあるのか。講座設計、伴走、評価の観点からまとめます。"

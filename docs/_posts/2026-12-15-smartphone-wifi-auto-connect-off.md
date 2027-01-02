@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スマホのWi-Fi自動接続を切るときの確認 — 保存済みネットワークと設定から見る"
 description: "スマホのWi-Fi自動接続を切るときに、保存済みネットワークを確認すること、自動接続をオフにするか削除するか、自宅Wi-Fiの扱い、切った後の接続確認を順に整理します。"
@@ -63,7 +64,7 @@ iPhoneでは、ネットワークの詳細画面で「自動接続」をオフ�
 - 自宅Wi-Fiは必要に応じて自動接続のままにし、外出先の分だけ見直す
 - 変更後は自宅接続とモバイルデータ通信の様子を確認する
 
-夜間に遅くなるときは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、外出先での注意は[公共Wi-Fiを使うときの確認](/sns-affiliate-loop/2026/12/15/public-wifi-caution-check/)も参考にしてください。
+夜間に遅くなるときは[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)、外出先での注意は公共Wi-Fiを使うときの確認も参考にしてください。
 
 あわせて読みたい: [スマホのWi-Fi設定を見直す — 保存ネットワーク・自動接続・プライベートアドレス](/sns-affiliate-loop/2026/12/15/smartphone-wifi-settings-review/)
 

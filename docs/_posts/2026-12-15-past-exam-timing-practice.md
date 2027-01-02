@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "過去問を時間配分つきで解くときの確認"
 description: "過去問を時間配分つきで解くときに、制限時間の設定、各問題の目安時間、見直し時間の確保、終わった後の採点と振り返りの順で確認する方法を整理します。"
@@ -65,7 +66,7 @@ affiliate_advertiser: "楽天市場"
 - 最後に5〜10分の見直し時間を確保し、付け間違いを確認する
 - 終わったら配分の癖を振り返り、間違いはノートに回す
 
-再挑戦の計画は[資格試験の再挑戦の確認](/sns-affiliate-loop/2026/12/15/learn-certificate-retake-plan/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+再挑戦の計画は資格試験の再挑戦の確認、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

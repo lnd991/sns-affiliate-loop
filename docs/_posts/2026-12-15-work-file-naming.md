@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "業務ファイルの名前の付け方と保存場所の確認 — 後で探せる名前にそろえる"
 description: "業務ファイルの名前の付け方と保存場所を、案件名、日付、内容、版の順でそろえ、後で探せる形に確認する手順を整理します。"
@@ -61,7 +62,7 @@ affiliate_advertiser: "楽天市場"
 - 書類の種類と版を名前に含め、確定版と作業版を分ける
 - 取引書類は案件フォルダにまとめ、保存要件は公式情報で確認する
 
-紙の整理は[領収書の保管方法](/sns-affiliate-loop/2026/12/15/receipt-paper-storage/)、経費記録は[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、メール整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)も参考にしてください。
+紙の整理は領収書の保管方法、経費記録は[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、メール整理はメールフォルダの整理も参考にしてください。
 
 ## 参考資料
 

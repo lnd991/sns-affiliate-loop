@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "机の掃除スケジュール｜週次と月次で分ける設計"
 description: "作業スペースの掃除を週次と月次で分ける設計を、範囲・道具・時間の目安など6項目で整理します。在宅ワークの衛生と集中の関係も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 道具は手の届く場所に置く
 - 1か月で週次の継続を確認
 
-あわせて読みたい: [壁面ボードの活用](/sns-affiliate-loop/2026/12/18/wall-board-checklist/)
+あわせて読みたい: 壁面ボードの活用
 
 ## 参考資料
 

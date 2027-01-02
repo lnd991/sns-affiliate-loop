@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "PCの起動が遅いとき — スタートアップアプリからクリーンブートまで順に確認する"
 description: "PCの起動が遅いときに、スタートアップアプリの数、不要な常駐の停止、クリーンブートでの切り分け、Windows Updateと空き容量の順で負担の少ない確認を整理します。"
@@ -65,7 +66,7 @@ Windows Updateの直後は、裏で適用や最適化が続くことがあるた
 - 効果がなければクリーンブートで原因を半分ずつ絞る
 - 更新の適用中と空き容量も合わせて確認する
 
-日常の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、再起動まわりの不具合は[PCがスリープから復帰しないとき](/sns-affiliate-loop/2026/12/15/pc-sleep-wake-fail/)も参考にしてください。
+日常の手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、再起動まわりの不具合はPCがスリープから復帰しないときも参考にしてください。
 
 ## 参考資料
 

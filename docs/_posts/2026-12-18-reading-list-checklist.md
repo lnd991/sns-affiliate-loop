@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "読書リストの運用｜積読を消化する設計の6項目"
 description: "読書リストの運用を、追加の基準・消化の順番・要約の残し方など6項目で整理します。積読を減らし、読んだ内容を仕事に使う方法も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1か月で、追加と消化の件数を比べます。追加が多いなら「1冊消化したら1冊追加」のルールに切り替えます。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[無料ノートアプリの選び方](/sns-affiliate-loop/2026/12/18/note-app-checklist/)、[Markdown下書きツールの選び方](/sns-affiliate-loop/2026/12/18/markdown-draft-checklist/) も参考にしてください。
+スマホで学び直しの設計、[無料ノートアプリの選び方](/sns-affiliate-loop/2026/12/18/note-app-checklist/)、[Markdown下書きツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 3行要約を必ず残す
 - 1か月で追加と消化を比べる
 
-あわせて読みたい: [スピーキング練習](/sns-affiliate-loop/2026/12/18/english-speaking-practice-checklist/)
+あわせて読みたい: スピーキング練習
 
 ## 参考資料
 

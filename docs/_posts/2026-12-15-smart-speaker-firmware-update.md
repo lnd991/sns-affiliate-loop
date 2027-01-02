@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スマートスピーカーのファームウェア更新前に確認すること — 版の確かめ方と更新中の注意"
 description: "スマートスピーカーのファームウェア更新前に、自動更新の仕組み、現在のバージョンの確認方法、電源と回線、更新中の注意、更新後の動作確認を、Google HomeとHomePodの公式案内から整理します。"
@@ -63,7 +64,7 @@ HomePodを手動更新する場合、Appleは、iPhone、iPad、Macを最新のi
 
 ## 更新後に確認すること
 
-更新後は、アプリで版を確認し、音声応答、音楽の再生、音量、家電操作を一つずつ試します。音の違和感は[スピーカーのノイズを減らす](/sns-affiliate-loop/2026/12/15/speaker-noise-reduction/)、手入れは[スマートスピーカーの清掃](/sns-affiliate-loop/2026/12/15/smart-speaker-cleaning/)、Wi-Fiか迷うときは[Wi-Fiのセキュリティ確認](/sns-affiliate-loop/2026/12/15/wifi-security-check/)が参考になります。改善しないときは型番と症状を添えて公式サポートに相談します。
+更新後は、アプリで版を確認し、音声応答、音楽の再生、音量、家電操作を一つずつ試します。音の違和感は[スピーカーのノイズを減らす](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)、手入れは[スマートスピーカーの清掃](/sns-affiliate-loop/2026/12/15/smart-speaker-cleaning/)、Wi-Fiか迷うときは[Wi-Fiのセキュリティ確認](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)が参考になります。改善しないときは型番と症状を添えて公式サポートに相談します。
 
 ## まとめ
 

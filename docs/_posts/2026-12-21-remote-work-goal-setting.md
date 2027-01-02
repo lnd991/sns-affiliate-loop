@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの目標設定｜3か月・1年の計画"
 description: "漠然と頑張らないための目標設定。3か月と1年の目標を数字で決め、毎月見直す方法をまとめます。

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "確認する力の鍛え方｜AI時代の検証スキル"
 description: "AIの出力を疑い、確かめる力を鍛える練習法。数字・出典・論理の3つの見方をまとめます。"

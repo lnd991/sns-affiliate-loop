@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ドッキングステーションの選び方｜導入前の確認6項目"
 description: "ノートPCを一差しで済ませるドッキングステーションの選び方を、出力・給電・ポート数・対応機種などの確認事項で整理します。ハブとの違いも解説します。"
@@ -39,7 +40,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、全機材を繋いだまま睡眠からの復帰（スリープ復帰）が安定するかを確認します。外れる機材は個別に繋ぎ直す運用に分けます。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、速度測定の読み方 も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、速度測定の読み方 も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +48,7 @@ affiliate_advertiser: "Amazon"
 - 給電力はPC要件を満たす
 - 1週間でスリープ復帰の安定性を確認
 
-あわせて読みたい: [モニターアーム](/sns-affiliate-loop/2026/12/18/monitor-arm-checklist/)
+あわせて読みたい: モニターアーム
 
 ## 参考資料
 

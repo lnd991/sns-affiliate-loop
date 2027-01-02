@@ -47,7 +47,7 @@ published: false
 - 督促のタイミングを先に決める
 - 1か月で口頭管理をゼロに
 
-あわせて読みたい: [定型文の管理](/sns-affiliate-loop/2026/12/18/template-manager-checklist/)
+あわせて読みたい: [定型文の管理](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

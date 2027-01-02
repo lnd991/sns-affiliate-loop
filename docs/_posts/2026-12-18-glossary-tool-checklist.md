@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "用語集ツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "専門用語の揺れを防ぐ用語集ツールの選び方を、登録の速さ・検索・共有の判断軸で整理します。チームで言葉を揃える運用も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 略称と正式名を持たせて揺れを防ぐ
 - 1か月ごとに集を細くする
 
-あわせて読みたい: [Markdown下書き](/sns-affiliate-loop/2026/12/18/markdown-draft-checklist/)
+あわせて読みたい: [Markdown下書き](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

@@ -40,7 +40,7 @@ USB-Cは形が同じでも中身が違います。充電・データ・映像の
 
 導入後1週間で、用途ごと（充電・データ・映像）にケーブルをラベルで分けます。混在を止めるだけで「繋がらない」が減ります。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
 
 ## まとめ
 

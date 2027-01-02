@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "チャットツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "在宅ワークの連絡に使うチャットツールの選び方を、通知設計・履歴検索・ファイル保持の判断軸で整理します。連絡が埋もれない運用も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、検索で戻れた件数と戻れなかった件数を比べます。戻れない事例は「要点だけはテキストで残す」運用に寄せます。
 
-[スマホで仕事の連絡を守る設計](/sns-affiliate-loop/2026/12/17/smartphone-work-communication-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/) も参考にしてください。
+スマホで仕事の連絡を守る設計、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 重要な要点はテキストで残す
 - 2週間で検索できたか確認する
 
-あわせて読みたい: [会議録画の整理](/sns-affiliate-loop/2026/12/18/meeting-archive-checklist/)
+あわせて読みたい: [会議録画の整理](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

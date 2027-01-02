@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "日用品の物価のデータ — CPIで読む「毎月買うもの」の上昇"
 description: "総務省「消費者物価指数」（2026年10月分）をもとに、トイレットペーパーなど毎月買う日用品の上昇率を整理します。大枠の物価と身近な出費の差を読み解きます。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | 代替の検討 | 同じ用途で安い代替品の有無 |
 | 家計記録 | 頻出品目の出費を記録アプリで可視化 |
 
-[食料の物価の内訳](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/)、[デジタルコストの物価](/sns-affiliate-loop/2026/12/17/cpi-digital-cost-data/)、[経費・家計の記録アプリの選び方](/sns-affiliate-loop/2026/12/17/expense-record-app-checklist/) も参考にしてください。
+食料の物価の内訳、[デジタルコストの物価](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、[経費・家計の記録アプリの選び方](/sns-affiliate-loop/2026/12/17/expense-record-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -49,7 +50,7 @@ affiliate_advertiser: "楽天市場"
 - 頻度の高い品目ほど体感に直結する
 - 品目別の数字で買い物の判断をする
 
-あわせて読みたい: [趣味・娯楽の物価](/sns-affiliate-loop/2026/12/18/hobby-price-data/)
+あわせて読みたい: [趣味・娯楽の物価](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

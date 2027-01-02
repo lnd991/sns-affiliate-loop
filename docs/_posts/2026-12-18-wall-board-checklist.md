@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "壁面ボードの活用｜付箋と進捗の設計6項目"
 description: "作業スペースの壁面を活用するボードの設計を、載せるもの・配置・更新のルールなど6項目で整理します。タスク管理アプリとの役割分担も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 更新は週1回の固定日で
 - 2週間で更新の継続を確認
 
-あわせて読みたい: [ヘッドセットスタンド](/sns-affiliate-loop/2026/12/18/headset-stand-checklist/)
+あわせて読みたい: ヘッドセットスタンド
 
 ## 参考資料
 

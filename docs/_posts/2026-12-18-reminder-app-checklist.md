@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "リマインダーアプリの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "仕事の締め切りを見逃さないリマインダーの選び方を、繰り返し・前倒し通知・通知の分離の判断軸で整理します。通知に埋もれない設計も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 繰り返しと前倒し通知の設定を確認
 - 2週間で実行率を見て減らす判断をする
 
-あわせて読みたい: [名刺管理の選び方](/sns-affiliate-loop/2026/12/18/business-card-app-checklist/)
+あわせて読みたい: [名刺管理の選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

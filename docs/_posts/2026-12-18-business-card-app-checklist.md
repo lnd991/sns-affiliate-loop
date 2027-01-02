@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "名刺管理アプリの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "名刺のデジタル化に使う管理アプリの選び方を、読み取り精度・CSV持ち出し・検索の判断軸で整理します。読み取ったあとの運用も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、読み取った相手へのフォロー件数を数えます。ゼロなら「打ち合わせ当日に1行メモを追加する」運用を足します。
 
-[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/)、[経費・家計の記録アプリの選び方](/sns-affiliate-loop/2026/12/17/expense-record-app-checklist/)、[スマホで仕事の連絡を守る設計](/sns-affiliate-loop/2026/12/17/smartphone-work-communication-checklist/) も参考にしてください。
+[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/)、[経費・家計の記録アプリの選び方](/sns-affiliate-loop/2026/12/17/expense-record-app-checklist/)、スマホで仕事の連絡を守る設計 も参考にしてください。
 
 ## まとめ
 

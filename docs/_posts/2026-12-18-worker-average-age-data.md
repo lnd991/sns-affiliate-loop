@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "労働者の平均年齢のデータ — 賃金構造調査で読む職場の年齢"
 description: "厚生労働省「賃金構造基本統計調査」（令和7年）をもとに、労働者の平均年齢（男女計44.4歳）を男女・企業規模別に整理します。キャリア設計への示唆も解説します。"
@@ -42,7 +43,7 @@ affiliate_advertiser: "楽天市場"
 | 学び直しの計画 | 40代以降の学び直しを先に設計 |
 | 副業の余地 | 年齢帯ごとの副業の相性を確認 |
 
-[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[勤続年数と賃金のデータ](/sns-affiliate-loop/2026/12/18/tenure-wage-data/)、[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/) も参考にしてください。
+[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[勤続年数と賃金のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、スマホで学び直しの設計 も参考にしてください。
 
 ## まとめ
 
@@ -50,7 +51,7 @@ affiliate_advertiser: "楽天市場"
 - 小企業ほど高く46.0歳、若手確保が課題
 - 平均ではなく自分の10年後を設計する
 
-あわせて読みたい: [女性の賃金カーブ](/sns-affiliate-loop/2026/12/18/female-wage-curve-data/)
+あわせて読みたい: [女性の賃金カーブ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

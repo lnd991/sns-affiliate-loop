@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "モニターアームの選び方｜耐荷重とデスクの確認6項目"
 description: "モニターアームの選び方を、耐荷重・VESA規格・デスクの厚み・配線など6項目で整理します。在宅ワークの姿勢とスペースの改善も解説します。"
@@ -39,7 +40,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、目線の高さ（画面上端が目線とほぼ同じ）を確認し、毎日の姿勢の負担を比べます。配線が引っ張られる場合はガイドを追加します。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
 
 ## まとめ
 

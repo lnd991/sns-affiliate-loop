@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スキャナが読み取らないとき — 電源・接続・アプリの順に確認する"
 description: "スキャナが読み取らないときに、電源と接続、Windowsへのスキャナの追加、読み取りアプリの選択、原稿とふたの状態の順で切り分ける手順を整理します。"
@@ -67,9 +68,9 @@ Windowsの「Windows Fax and Scan」やメーカー製アプリで読み取り�
 - アプリ内のスキャナ選択と解像度設定を確認する
 - 原稿の置き方とADF、ガラスの汚れを見直し、直らなければメーカーに問い合わせる
 
-PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、周辺機器の選び方は在宅ワークの周辺機器選びも参考にしてください。
 
-あわせて読みたい: [スキャンが暗くて読み取れないときの確認 — 設定と原稿の置き方から直す](/sns-affiliate-loop/2026/12/15/scanner-contrast-dark/), [プリンターの印刷が遅いとき — キュー・接続・設定の順に確認する](/sns-affiliate-loop/2026/12/15/printer-printing-slow/)、[モニターの画面が暗いまま戻らないとき — 明るさ設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/monitor-too-dark/)
+あわせて読みたい: スキャンが暗くて読み取れないときの確認 — 設定と原稿の置き方から直す, プリンターの印刷が遅いとき — キュー・接続・設定の順に確認する、[モニターの画面が暗いまま戻らないとき — 明るさ設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
 
 ## 参考資料
 

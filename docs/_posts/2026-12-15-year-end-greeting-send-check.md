@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "年末の挨拶メールを送る前の確認 — 宛先・日程・署名の順に見る"
 description: "年末の挨拶メールを送る前に、宛先と件名、本文の挨拶、休業期間の日付、署名と送信前の表示の順に確認する手順を整理します。"
@@ -61,9 +62,9 @@ affiliate_advertiser: "楽天市場"
 - 休業期間は開始日と再開日を書き、自動応答とそろえる
 - 署名の連絡先と本文の日付を、送信前に見比べる
 
-署名の作り方は[メール署名の設定](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、打ち合わせ後の文面の分け方は[フォロー連絡を送る前の確認](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)も参考にしてください。
+署名の作り方は[メール署名の設定](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、打ち合わせ後の文面の分け方はフォロー連絡を送る前の確認も参考にしてください。
 
-あわせて読みたい: [打ち合わせのキャンセル連絡を送る前の確認 — 日時・相手・代替案から順に見る](/sns-affiliate-loop/2026/12/15/meeting-cancellation-notice/)、[メールでCCに入れる相手を決めるとき — 役割から順に確認する](/sns-affiliate-loop/2026/12/15/email-cc-decision-check/)
+あわせて読みたい: 打ち合わせのキャンセル連絡を送る前の確認 — 日時・相手・代替案から順に見る、メールでCCに入れる相手を決めるとき — 役割から順に確認する
 
 ## 参考資料
 

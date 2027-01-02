@@ -51,7 +51,7 @@ affiliate: false
 - 高齢者世帯の過半（53.2%）が単独世帯、女性の割合が62.4%
 - 収入は年金61.3%が中心で、平均所得は336.1万円と非高齢世帯（700.7万円）の半分弱
 
-高齢期の就業側のデータは [雇用動向調査のデータ](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/)、世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/) も参考にしてください。
+高齢期の就業側のデータは [雇用動向調査のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/18/income-distribution-data/) も参考にしてください。
 
 ## あわせて読みたい
 

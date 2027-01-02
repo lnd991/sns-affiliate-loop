@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "世帯所得の平均と中央値 — 国民生活基礎調査の読み方"
 description: "厚生労働省「2025年国民生活基礎調査」をもとに、1世帯当たり平均所得575.2万円の内訳、中央値451万円との差、年齢階級別の所得を整理します。"
@@ -56,7 +57,7 @@ affiliate_advertiser: "楽天市場"
 | 収支の照合 | 所得と消費支出の差を家計調査データと合わせて見る |
 | 継続観察 | 単年の増減より数年分の傾向を確認する |
 
-年間給与の分布は [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、支出側のデータは [家計調査の家計データで見る支出の変化](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) にまとめています。
+年間給与の分布は [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、支出側のデータは [家計調査の家計データで見る支出の変化](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
 
 ## まとめ
 

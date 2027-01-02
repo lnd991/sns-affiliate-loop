@@ -39,7 +39,7 @@ affiliate: false
 | 環境の整備 | 自宅側の回線・机・椅子の整備 |
 | 家族の分担 | 在宅時間と家事の分担の設計 |
 
-[テレワーク実施率のデータ](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/)、[テレワークの地域差のデータ](/sns-affiliate-loop/2026/12/18/telework-region-gap-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
+[テレワーク実施率のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[テレワークの地域差のデータ](/sns-affiliate-loop/2026/12/18/telework-region-gap-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
 
 ## まとめ
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "英語スピーキングの練習設計｜週の練習を組み立てる6項目"
 description: "英語スピーキングの練習の設計を、発話の機会・音読とシャドーイング・フィードバックの受け方など6項目で整理します。在宅で続ける仕組みも解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、週の発話練習の回数を記録します。3回以上が続けば、1か月ごとに録音を聞き比べて伸びを確認します。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/translation-app-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+スマホで学び直しの設計、[翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 録音を聞き直す習慣を付ける
 - 使う場面を固定して練習する
 
-あわせて読みたい: [学習費の予算設計](/sns-affiliate-loop/2026/12/18/learning-budget-checklist/)
+あわせて読みたい: 学習費の予算設計
 
 ## 参考資料
 

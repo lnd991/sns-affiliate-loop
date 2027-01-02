@@ -58,7 +58,7 @@ affiliate: false
 | 範囲 | 含まれる作業と修正の回数 | 修正が無制限に見える |
 | 版 | 改定日と番号 | 旧版を最新と誤解する |
 
-単価そのものの前提はフリーランスの単価計算の導入前確認、見積書側の確認項目は[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、請求書側は[請求書の書類チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)で整理しています。
+単価そのものの前提はフリーランスの単価計算の導入前確認、見積書側の確認項目は見積書の書類チェック、請求書側は[請求書の書類チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)で整理しています。
 
 ## まとめ
 

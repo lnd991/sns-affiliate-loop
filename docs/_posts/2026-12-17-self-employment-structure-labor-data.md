@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "自営業主の数はどう動いた？— 労働力調査で読む個人の働き方"
 description: "総務省「労働力調査」（2026年10月分）をもとに、自営業主・家族従業者の減少と雇用者数の増加を対比して読み解きます。個人の働き方の人口構造を確認するチェックリスト付き。"
@@ -51,7 +52,7 @@ affiliate_advertiser: "楽天市場"
 | 手続 | 開業届・青色申告承認申請などの要否 |
 | 申告 | 確定申告のタイミングと控除の適用 |
 
-開業や税務の準備手順は [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) に、開業と撤退の市場データは [開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/) に、雇用形態ごとの需要の読み方は [非正規雇用のデータで見る在宅ワークの需要](/sns-affiliate-loop/2026/12/16/nonregular-employment-wfh-data/) にまとめています。
+開業や税務の準備手順は [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) に、開業と撤退の市場データは [開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/) に、雇用形態ごとの需要の読み方は [非正規雇用のデータで見る在宅ワークの需要](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) にまとめています。
 
 ## まとめ
 

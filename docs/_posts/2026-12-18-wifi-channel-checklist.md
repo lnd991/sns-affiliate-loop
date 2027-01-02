@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Wi-Fiチャンネルの混雑対策｜2.4GHzと5GHzの使い分け"
 description: "マンションで起きやすいチャンネル混雑の対策を、帯域の使い分け・チャンネル幅・干渉の確認など6項目で整理します。近隣との干渉を読む方法も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後1週間で、時間帯別の速度を記録し、5GHz優先の設定に切り替えます。改善しないならチャンネル幅を20MHzに固定して安定させます。
 
-速度測定の読み方、[ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/)、[ルーターのファームウェア更新](/sns-affiliate-loop/2026/12/18/router-firmware-checklist/) も参考にしてください。
+速度測定の読み方、ルーターの置き場所、[ルーターのファームウェア更新](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "フレッツ光"
 - 混雑チャンネルをアプリで確認
 - 時間帯別の速度記録で判断
 
-あわせて読みたい: [ゲストネットワーク](/sns-affiliate-loop/2026/12/18/guest-network-checklist/)
+あわせて読みたい: ゲストネットワーク
 
 ## 参考資料
 

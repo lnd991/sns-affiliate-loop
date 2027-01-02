@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "業務委託契約書の読み方｜署名前に確認する6項目"
 description: "在宅ワークの業務委託契約書を、報酬・納期・著作権・競業避止・検収・中途解約の6項目で確認する方法を整理します。署名前の修正依頼のタイミングも解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後は、最初の1件で「契約書の確認メモ」を作り、6項目の自社の判断を記録します。2件目以降は同じ形式で比較でき、確認時間が半分になります。
 
-[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/17/crowdsourcing-first-step-checklist/)、[請求書・見積書ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[スマホで作るポートフォリオ](/sns-affiliate-loop/2026/12/17/smartphone-portfolio-checklist/) も参考にしてください。
+[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、[請求書・見積書ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、スマホで作るポートフォリオ も参考にしてください。
 
 ## まとめ
 

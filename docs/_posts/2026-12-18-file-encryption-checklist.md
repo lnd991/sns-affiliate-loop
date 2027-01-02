@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ファイル暗号化の選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "仕事のファイルを安全に送るためのパスワード付き圧縮と暗号化の選び方を、強度・受け渡し・復元の判断軸で整理します。パスワードの伝え方も解説します。"
@@ -39,7 +40,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、受け取り側が開けられたかを毎回確認します。開けられなかった事例は方式を変える判断材料にし、パスワードの伝え方を手順として固定します。
 
-[大容量ファイルの受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/)、[スマホで仕事の連絡を守る設計](/sns-affiliate-loop/2026/12/17/smartphone-work-communication-checklist/) も参考にしてください。
+[大容量ファイルの受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/)、スマホで仕事の連絡を守る設計 も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +48,7 @@ affiliate_advertiser: "Amazon"
 - パスワードはURLと別経路で伝える
 - 1週間で受け取り可否を確認して方式を固定
 
-あわせて読みたい: [スクショの整理](/sns-affiliate-loop/2026/12/18/screenshot-organizer-checklist/)
+あわせて読みたい: [スクショの整理](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

@@ -69,7 +69,7 @@ affiliate_advertiser: "楽天市場"
 - 通電中は束ねず、ACアダプターの根元を曲げない
 - ホコリと湿気を取り、熱・変色・においがあれば交換する
 
-電源タップ側の点検は[電源タップを長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)、机まわりの配線は[在宅ワークのケーブル整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)、買い替えの判断は[電源タップの買い替え時期](/sns-affiliate-loop/2026/12/15/power-strip-replacement-timing/)も参考にしてください。
+電源タップ側の点検は[電源タップを長持ちさせる使い方](/sns-affiliate-loop/2026/12/15/power-strip-long-life/)、机まわりの配線は在宅ワークのケーブル整理、買い替えの判断は電源タップの買い替え時期も参考にしてください。
 
 ## あわせて読みたい
 

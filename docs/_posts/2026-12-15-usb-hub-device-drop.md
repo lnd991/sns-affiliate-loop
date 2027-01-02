@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "USBハブ経由で機器が切れるときの確認 — ハブを外して直接つなぐ切り分け"
 description: "USBハブ経由でキーボードやストレージなどの機器が切れるときに、ハブを外して直接つなぐ確認、ポートとケーブル、給電、デバイスマネージャーの順で切り分けます。"
@@ -63,7 +64,7 @@ ACアダプター付きのハブでは、アダプターが正しく接続され
 - ハブの給電と接続機器の組み合わせを確認する
 - デバイスマネージャーのエラーを確認し、再現条件をメモする
 
-周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)も参考にしてください。
+周辺機器の選び方は在宅ワークの周辺機器選び、PC側の確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 参考資料
 

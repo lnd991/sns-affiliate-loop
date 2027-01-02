@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "男女間賃金格差76.6のデータ — 賃金構造基本統計調査で読む賃金の差"
 description: "厚生労働省「令和7年賃金構造基本統計調査」をもとに、性別賃金と男女間賃金格差の推移を読み解きます。女性の賃金上昇率が男性を上回っても、格差は縮まない構造の確認。"
@@ -56,7 +57,7 @@ affiliate_advertiser: "楽天市場"
 - 格差は76.6で過去最大の水準。縮む速度は年1ポイント未満で緩やか
 - 女性の賃金上昇率が男性を上回っても、出発点の差で比率は縮まりにくい
 
-賃金の年齢別カーブは [年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、実質賃金の判断は [賃金と物価のデータ](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/) も参考にしてください。
+賃金の年齢別カーブは [年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、実質賃金の判断は [賃金と物価のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 ## 参考資料
 

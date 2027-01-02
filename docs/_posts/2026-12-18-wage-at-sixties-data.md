@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "60代の賃金のデータ — 60〜64歳329.3千円の意味"
 description: "厚生労働省「賃金構造基本統計調査」（令和7年）をもとに、60〜64歳の賃金（男女計329.3千円・男358.5千円・女270.8千円）を整理します。再雇用と副業の設計も解説します。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | 副業の併用 | 60代の在宅副業の相性の確認 |
 | 支出の再設計 | 賃金減少に合わせた固定費の見直し |
 
-[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[勤続年数のデータ](/sns-affiliate-loop/2026/12/18/tenure-wage-data/)、[高齢者世帯31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) も参考にしてください。
+[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[勤続年数のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[高齢者世帯31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) も参考にしてください。
 
 ## まとめ
 

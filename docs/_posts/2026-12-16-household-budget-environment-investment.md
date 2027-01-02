@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "勤労世帯の家計データで見る支出の変化 — 環境投資を「投資」として考える"
 description: "総務省「家計調査」の勤労世帯データをもとに、収入と支出の動きを整理します。消費支出の減少が続く中で、作業環境への支出をどう優先順位づけるかを考えます。"
@@ -37,7 +38,7 @@ affiliate_advertiser: "楽天市場"
 | 4. 使い分け | 消費（消耗品・雑費）は減らし、投資（長期使用の机・椅子・PC）に集中する |
 | 5. 再確認 | 数ヶ月ごとに不調の列挙に戻り、改善されたかを確認する |
 
-環境投資の対象の選び方は [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/)、具体的な製品の確認手順は [モニターアームの選び方](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/) や 外付けSSDの導入前確認 を参照してください。
+環境投資の対象の選び方は [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、具体的な製品の確認手順は [モニターアームの選び方](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/) や 外付けSSDの導入前確認 を参照してください。
 
 ## まとめ
 
@@ -45,7 +46,7 @@ affiliate_advertiser: "楽天市場"
 - 支出を抑える局面では、不調の列挙と影響の見積もりを先にして、長く使う道具に支出を集中する
 - 環境への支出は「投資」として効果を数ヶ月後に確認する
 
-収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) を、食料など費目別の物価データは [食料の物価データで読む生活コスト](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/) を参考にしてください。
+収入側の年間データは [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) を、食料など費目別の物価データは 食料の物価データで読む生活コスト を参考にしてください。
 
 ## 参考資料
 

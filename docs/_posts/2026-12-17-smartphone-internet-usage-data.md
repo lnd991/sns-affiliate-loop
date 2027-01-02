@@ -47,7 +47,7 @@ published: false
 - 通信の土台は世帯・企業ともに整い、差は品質側に移っている
 - スマホで仕事を始めるのは統計的に裏付けられた環境で、次に確認するのは品質とセキュリティ
 
-世帯・企業の利用全体は [通信利用の土台データ](/sns-affiliate-loop/2026/12/16/internet-usage-telework-foundation/)、通信費の物価は [デジタルコストの物価データ](/sns-affiliate-loop/2026/12/17/cpi-digital-cost-data/) も参考にしてください。
+世帯・企業の利用全体は [通信利用の土台データ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、通信費の物価は [デジタルコストの物価データ](/sns-affiliate-loop/2026/12/18/income-distribution-data/) も参考にしてください。
 
 ## 参考資料
 - 総務省「通信利用動向調査」: [総務省](https://www.soumu.go.jp/johotsusintokei/statistics/statistics05.html)（確認日: 2026-12-17）

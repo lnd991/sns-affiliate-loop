@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "モニターの色の設定｜明るさと色温度の確認6項目"
 description: "資料や動画の色を正しく見るためのモニター設定を、明るさ・色温度・夜間モード・キャリブレーションなど6項目で整理します。目の疲れとの関係も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、作業用と夜間用の2つの設定を切り替える運用にします。作成中は夜間モードをオフにする規則を固定します。
 
-[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
+[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 作成中は夜間モードをオフに固定
 - 1週間で2設定の切替を習慣に
 
-あわせて読みたい: [ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/)
+あわせて読みたい: ルーターの置き場所
 
 ## 参考資料
 

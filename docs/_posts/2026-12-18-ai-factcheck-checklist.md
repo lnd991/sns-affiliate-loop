@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIの答えを信じる前に｜数値と日付を照合する6項目"
 description: "AIの出力を仕事で使う前の事実確認を、数値・日付・固有名詞・出典の照合など6項目で整理します。もっともらしい誤りを見つける手順も解説します。"
@@ -38,7 +39,7 @@ AIの出力には「もっともらしい誤り」が混ざります。数値・
 
 導入後2週間で、確認にかかった時間と発見した誤りの数を記録します。誤りが少ないテーマほど照合を軽くする判断ができます。
 
-[翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/translation-app-checklist/)、[Markdown下書きツールの選び方](/sns-affiliate-loop/2026/12/18/markdown-draft-checklist/)、[スキルの棚卸しと不足の確認](/sns-affiliate-loop/2026/12/18/skill-gap-checklist/) も参考にしてください。
+[翻訳アプリの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[Markdown下書きツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、スキルの棚卸しと不足の確認 も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ AIの出力には「もっともらしい誤り」が混ざります。数値・
 - AIの出典表示は鵜呑みにしない
 - 2週間で確認時間と誤り数を記録
 
-あわせて読みたい: [AIの壁打ち](/sns-affiliate-loop/2026/12/18/ai-idea-brainstorm-checklist/)
+あわせて読みたい: AIの壁打ち
 
 ## 参考資料
 

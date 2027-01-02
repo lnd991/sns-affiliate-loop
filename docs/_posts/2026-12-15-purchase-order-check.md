@@ -55,7 +55,7 @@ published: false
 - 納期・納品場所・検収期限を具体的な日付と場所で書く
 - 金額・支払期日・支払方法を事前の取り決めとそろえる
 
-受ける側の見積書は[見積書の発行前チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、請求書は[請求書の発行前チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、押印の扱いは[契約書と押印の確認](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)も参考にしてください。
+受ける側の見積書は見積書の発行前チェック、請求書は[請求書の発行前チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、押印の扱いは契約書と押印の確認も参考にしてください。
 
 ## 参考資料
 

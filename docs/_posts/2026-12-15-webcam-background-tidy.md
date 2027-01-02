@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Web会議で背景が映り込むときの整理 — 画角と背景効果を使う"
 description: "Web会議で背景が映り込むときに、カメラの画角、背景の整理、照明の向き、背景ぼかしや仮想背景の順で整える方法を整理します。"
@@ -63,9 +64,9 @@ Web会議を始めると、身の回りの物が思ったより大きく映り�
 - 光を背にせず、顔の正面側に置いて明暗の差を小さくする
 - 最後に背景ぼかしや仮想背景を使い、プレビューで自然さを確認する
 
-音声側の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、部屋の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+音声側の確認はWeb会議の音声チェック、部屋の環境づくりは[在宅ワークの環境づくり](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
-あわせて読みたい: [Web会議の背景ぼかしの使い方 — 効果の選び方と顔周りの見え方を確認する](/sns-affiliate-loop/2026/12/15/webcam-background-blur/)
+あわせて読みたい: Web会議の背景ぼかしの使い方 — 効果の選び方と顔周りの見え方を確認する
 
 ## 参考資料
 

@@ -39,7 +39,7 @@ affiliate: false
 | 仕事との両立 | 介護休業・時短制度の確認 |
 | 家計の設計 | 介護費用の積み立てと記録 |
 
-[介護と仕事のデータ](/sns-affiliate-loop/2026/12/17/nursing-care-work-balance-data/)、[単独世帯35.4%のデータ](/sns-affiliate-loop/2026/12/17/single-household-data/)、[高齢者世帯31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) も参考にしてください。
+[介護と仕事のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[単独世帯35.4%のデータ](/sns-affiliate-loop/2026/12/18/mother-household-income-data/)、[高齢者世帯31.9%のデータ](/sns-affiliate-loop/2026/12/17/elderly-household-data/) も参考にしてください。
 
 ## まとめ
 

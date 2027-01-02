@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "PCファンの異音が気になるとき — 負荷と吸排気から順に確認する"
 description: "PCファンの異音が気になるときに、CPUの負荷、吸気と排気の通り道、置き場所と再起動、異音が続く場合の点検の順で確認する手順を整理します。"
@@ -63,9 +64,9 @@ PCを壁際や棚の中に押し込むと、排気の熱がこもります。周
 - 置き場所に空間をあけ、更新後は再起動して様子を見る
 - 負荷が低いのに異音が続く場合は使用を控え、メーカーに点検を相談する
 
-PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
+PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
-あわせて読みたい: [デスクトップPCを夏に使うときの熱対策 — 置き場所・吸排気・ファン・負荷を順に確認する](/sns-affiliate-loop/2026/12/15/desktop-pc-summer-heat/)
+あわせて読みたい: [デスクトップPCを夏に使うときの熱対策 — 置き場所・吸排気・ファン・負荷を順に確認する](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)
 
 ## 参考資料
 

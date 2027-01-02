@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "画像圧縮ツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "資料やサイトに載せる画像の容量を減らす圧縮ツールの選び方を、画質・形式・一括処理の判断軸で整理します。送る前に容量を減らす運用も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 一括処理とリサイズを確認
 - 元画像は上書きせず残す
 
-あわせて読みたい: [フォント管理の選び方](/sns-affiliate-loop/2026/12/18/font-management-checklist/)
+あわせて読みたい: [フォント管理の選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

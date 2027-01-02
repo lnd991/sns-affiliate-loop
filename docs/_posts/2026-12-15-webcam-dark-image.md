@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Webカメラの映像が暗いときの確認 — 照明と逆光の位置から直す"
 description: "Webカメラの映像が暗いときに、照明と逆光の位置、カメラアプリでの見え方、レンズの汚れとカバー、明るさ設定とドライバーの順で確認します。"
@@ -65,7 +66,7 @@ Webカメラで自分の顔だけ暗く写るときは、カメラの性能よ�
 - カバーやシャッターの開閉、レンズの汚れを確認する
 - アプリのカメラ選択と許可、ドライバーを確認してから切り分ける
 
-会議の映り方の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、聞き取り環境は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
+会議の映り方の確認はWeb会議の音声チェック、聞き取り環境は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 参考資料
 

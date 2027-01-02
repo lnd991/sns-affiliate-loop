@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "黒字で休廃業する企業のデータ — 半数を下回った2025年"
 description: "中小企業庁「2026年版中小企業白書」をもとに、休廃業・解散7,949件（2025年）と「黒字のまま休廃業」が半数を下回った動きを整理します。後継者問題の視点も解説します。"
@@ -49,7 +50,7 @@ affiliate_advertiser: "楽天市場"
 - 黒字のまま休廃業が半数を下回る
 - 経営者の高齢化と承継問題が背景
 
-あわせて読みたい: [60代の賃金](/sns-affiliate-loop/2026/12/18/wage-at-sixties-data/)
+あわせて読みたい: [60代の賃金](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

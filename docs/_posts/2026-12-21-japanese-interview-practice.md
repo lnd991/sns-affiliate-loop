@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "外国人材の日本語面接練習｜想定質問10個"
 description: "外国人が日本語面接でよく聞かれる質問と答え方の練習方法をまとめます。STARで短く、数字を1つ入れるコツも解説。"

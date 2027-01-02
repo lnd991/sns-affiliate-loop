@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIに任せるリサーチ・自分でやるリサーチ"
 description: "AIで調査を効率化する方法。任せる範囲、自分で確認する範囲、出典の扱いをまとめます。"

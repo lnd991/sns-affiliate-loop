@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "貯蓄あり82.1%・借入あり23.5%のデータ — 国民生活基礎調査で読む家計の持ち味"
 description: "厚生労働省「2025年国民生活基礎調査」をもとに、貯蓄と借入の構造を読み解きます。平均貯蓄1414.8万円、平均借入362.5万円、子どものいる世帯は借入54.3%という数値から。"
@@ -47,7 +48,7 @@ affiliate: false
 - 子どものいる世帯は借入54.3%・平均1,226.2万円と、借入が標準の局面にある
 - 平均は分布の偏りで見え方が変わる。階級と世帯類型で自分の位置を確認する
 
-世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/)、資産全体の構造は [家計の資産と年収のデータ](/sns-affiliate-loop/2026/12/17/household-assets-income-survey/) も参考にしてください。
+世帯所得の現在地は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、資産全体の構造は [家計の資産と年収のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 この記事にはアフィリエイト広告が含まれています。
 

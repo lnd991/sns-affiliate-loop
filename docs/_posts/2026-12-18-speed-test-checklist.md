@@ -39,7 +39,7 @@ published: false
 
 導入後1週間で、時間帯×場所×有線の8パターンを測定して記録します。有線でも遅ければ回線側、無線だけならWi-Fi側の対策に進みます。
 
-[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、[ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/)、[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/) も参考にしてください。
+Wi-Fiチャンネルの混雑対策、ルーターの置き場所、[回線の二重化](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/) も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +47,7 @@ published: false
 - 有線との差でWi-Fi側を切り分ける
 - 記録を残して契約見直しの材料に
 
-あわせて読みたい: [eSIMの活用](/sns-affiliate-loop/2026/12/18/esim-checklist/)
+あわせて読みたい: eSIMの活用
 
 ## 参考資料
 

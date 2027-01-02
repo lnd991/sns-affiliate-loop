@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スキャンが暗くて読み取れないときの確認 — 設定と原稿の置き方から直す"
 description: "スキャンした画像が暗くて文字が読み取れないときに、プレビューでの確認、カラー・白黒の設定、明るさの調整、原稿の置き方とガラスの汚れの順で確認します。"
@@ -65,7 +66,7 @@ Microsoftの「Install and use a scanner in Windows」では、Windowsへのス�
 - 明るさ・コントラストを少しずつ調整し、文字が読める範囲を探す
 - 置き方、蓋、ガラスの汚れを確認し、メーカー手順の範囲で清掃する
 
-PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の見直しは[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+PCまわりの確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、周辺機器の見直しは在宅ワークの周辺機器選びも参考にしてください。
 
 ## 参考資料
 

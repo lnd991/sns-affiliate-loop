@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Markdown下書きツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "ブログや資料の下書きに使うMarkdownツールの選び方を、見た目・同期・書き出しの判断軸で整理します。書き始めやすさを支える運用も解説します。"

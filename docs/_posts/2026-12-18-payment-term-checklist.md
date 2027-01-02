@@ -47,7 +47,7 @@ published: false
 - 入金予定表を1枚にまとめる
 - 督促の定型文を先に用意
 
-あわせて読みたい: [打ち合わせの設計](/sns-affiliate-loop/2026/12/18/online-meeting-client-checklist/)
+あわせて読みたい: 打ち合わせの設計
 
 ## 参考資料
 

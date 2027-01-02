@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ルーターの再起動が頻発するときの確認 — 電源と設置環境から見る"
 description: "ルーターの再起動が頻発するときに、電源アダプタとコンセント、設置場所の熱、ファームウェアの状態、回線側の順で確認する方法を整理します。"
@@ -63,9 +64,9 @@ affiliate_advertiser: "Amazon"
 - ファームウェアの更新有無をメーカーの公開情報で確認する
 - 回線側のランプ状態も記録し、直らなければメーカーや回線業者に相談する
 
-回線自体の見直しは[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+回線自体の見直しは[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、家全体の環境は在宅ワークのホームオフィスネットワークも参考にしてください。
 
-あわせて読みたい: [ルーターのランプの意味を確認する — 電源・回線・Wi-Fi・LANの順に見る](/sns-affiliate-loop/2026/12/15/router-led-meanings/)
+あわせて読みたい: [ルーターのランプの意味を確認する — 電源・回線・Wi-Fi・LANの順に見る](/sns-affiliate-loop/2026/12/15/router-outage-check/)
 
 ## 参考資料
 

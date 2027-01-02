@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIツールでポートフォリオを作る｜在宅ワークの実績づくり"
 description: "実績がない人でもAIを使って見本作品を作る方法。何を作るか、どこまでAIに任せ、何を自分でやるかを解説します。"

@@ -54,7 +54,7 @@ affiliate: false
 - 換金の最低額と手数料を先に確認する
 - 1か月ごとに時給換算を記録し、機会損失の観点で続けるかを判断する
 
-あわせて読みたい: [クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/17/crowdsourcing-first-step-checklist/)
+あわせて読みたい: [クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)
 
 ## 参考資料
 

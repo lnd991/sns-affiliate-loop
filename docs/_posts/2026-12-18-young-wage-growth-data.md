@@ -39,7 +39,7 @@ affiliate: false
 | 転職のタイミング | 伸び率が高い時期の移動は利益になる |
 | 副業の開始 | 20代から副業を始める相性の確認 |
 
-[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[副業を始める市場の判断](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
+[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、スマホで学び直しの設計、[副業を始める市場の判断](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
 
 ## まとめ
 

@@ -49,7 +49,7 @@ affiliate_advertiser: "Catchy"
 - 읽어 들인 뒤의 파일명 규칙을 고정한다
 - 2주 동안 검색성을 확인한다
 
-함께 읽으면 좋은 글: [멀티 모니터 구성](/sns-affiliate-loop/2026/12/18/multi-monitor-setup-checklist/)
+함께 읽으면 좋은 글: [멀티 모니터 구성](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
 
 ## 출처
 

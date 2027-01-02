@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの夏対策｜暑さと集中力を保つ"
 description: "在宅ワークの夏の暑さ対策。エアコンの使い方、水分、服装、集中力の保ち方をまとめます。"

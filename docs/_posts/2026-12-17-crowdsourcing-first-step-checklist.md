@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "クラウドソーシングの初めの一歩 — スマホでも始められる案件の順番"
 description: "クラウドソーシングをスマホで始めるときの、案件の選び方と順番を整理します。アンケート・データ入力から始めて、文字系へ移る流れと税務の注意。"
@@ -55,7 +56,7 @@ affiliate_advertiser: "Amazon"
 - 時給換算の実測と発注者の対応を記録して、移る判断を明確にする
 - 納期・修正・支払いの条件は、応募前に必ず確認する
 
-あわせて読みたい: [スマホで始められる副業の種類と選び方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/)、[スマホで作るポートフォリオ](/sns-affiliate-loop/2026/12/17/smartphone-portfolio-checklist/)
+あわせて読みたい: [スマホで始められる副業の種類と選び方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/)、スマホで作るポートフォリオ
 
 ## 参考資料
 

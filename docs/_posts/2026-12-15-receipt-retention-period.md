@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "領収書の保管期間と整理の確認 — 種類ごとに分けて残す"
 description: "領収書や請求書などを種類ごとに整理し、国税庁の案内する保管期間の区分を確認しながら、探しやすい保管方法を整理します。"
@@ -65,7 +66,7 @@ affiliate: false
 
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、確定申告の準備チェックも参考にしてください。
 
-あわせて読みたい: [紙の名刺の保管と管理を確認する — 受け取り直後と定期整理の順で見る](/sns-affiliate-loop/2026/12/15/paper-business-card-management/)
+あわせて読みたい: 紙の名刺の保管と管理を確認する — 受け取り直後と定期整理の順で見る
 
 ## 参考資料
 

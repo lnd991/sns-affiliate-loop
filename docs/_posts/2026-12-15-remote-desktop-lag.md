@@ -61,7 +61,7 @@ affiliate_advertiser: "Amazon"
 - 表示設定を下げて、遅延の変化を比べる
 - 日時と条件を記録して、問い合わせに使える形にする
 
-回線そのものの見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、自宅ネットワークは[在宅ワークのネットワーク環境](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+回線そのものの見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、自宅ネットワークは在宅ワークのネットワーク環境も参考にしてください。
 
 ## あわせて読みたい
 

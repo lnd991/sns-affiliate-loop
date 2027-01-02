@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "勤続年数のデータ — 男14.2年・女10.4年が示す働き方の差"
 description: "厚生労働省「賃金構造基本統計調査」（令和7年）をもとに、勤続年数の男女差（14.2年対10.4年）と企業規模別の差を整理します。転職が賃金に与える影響の読み方も解説します。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | スキルの記録 | 勤続年数と同じ重みでスキルを記録する |
 | 副業の併用 | 勤続を続けながら副業で補う形の検討 |
 
-[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[中企業の賃金のデータ](/sns-affiliate-loop/2026/12/18/mid-size-firm-wage-data/)、[労働移動の入職と離職](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/) も参考にしてください。
+[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[中企業の賃金のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[労働移動の入職と離職](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 ## まとめ
 

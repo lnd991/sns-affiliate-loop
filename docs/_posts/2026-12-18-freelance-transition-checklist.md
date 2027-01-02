@@ -39,7 +39,7 @@ published: false
 
 導入後1か月で、手続きのチェックリストを消化し、最初の1件の受注を確定させます。資金の目安を守れているかも月次で確認します。
 
-[開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/)、[確定申告・e-Taxの読み方](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/)、[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/17/crowdsourcing-first-step-checklist/) も参考にしてください。
+[開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/)、[確定申告・e-Taxの読み方](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/)、[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/) も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +47,7 @@ published: false
 - 保険・年金の切替を最優先で手続き
 - 3〜6か月分の資金目安を守る
 
-あわせて読みたい: [副業の申告](/sns-affiliate-loop/2026/12/18/side-job-notice-checklist/)
+あわせて読みたい: [副業の申告](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
 
 ## 参考資料
 

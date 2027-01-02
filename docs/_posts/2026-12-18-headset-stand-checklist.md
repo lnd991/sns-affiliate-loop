@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ヘッドセットスタンドの選び方｜寿命と机の空間の6項目"
 description: "ヘッドセットの置き場所（スタンド）の選び方を、形の整合・配線・寿命への影響など6項目で整理します。通話のたびの取り回しも改善します。"
@@ -39,7 +40,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、会議前後の取り出し・しまいが習慣になるかを確認します。ケーブルの引っかかりが減れば効果ありです。
 
-[在宅音声オペレーターの始め方](/sns-affiliate-loop/2026/12/17/voice-operator-work-checklist/)、[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+[在宅音声オペレーターの始め方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-tax-checklist/)、[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +48,7 @@ affiliate_advertiser: "Amazon"
 - 充電スタンド一体型も選択肢
 - 1週間で取り回しの改善を確認
 
-あわせて読みたい: [AI出力の事実確認](/sns-affiliate-loop/2026/12/18/ai-factcheck-checklist/)
+あわせて読みたい: [AI出力の事実確認](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 参考資料
 

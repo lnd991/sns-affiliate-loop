@@ -49,7 +49,7 @@ affiliate_advertiser: "Amazon"
 | 분담 | 가족 내 분담과 외부 서비스의 병용 |
 | 비용 | 간병 서비스 본인 부담과 가계에의 영향 |
 
-텔레워크의 보급 데이터는 [텔레워크 실시율 데이터로 보는 정착 추이](/sns-affiliate-loop/ko/2026/12/17/telework-population-rate-2026/)에, 육아와의 양립의 데이터는 [육아 휴업 취득률과 관리직 데이터](/sns-affiliate-loop/2026/12/17/childcare-leave-ratio-data/)에 정리되어 있습니다.
+텔레워크의 보급 데이터는 [텔레워크 실시율 데이터로 보는 정착 추이](/sns-affiliate-loop/ko/2026/12/17/telework-population-rate-2026/)에, 육아와의 양립의 데이터는 [육아 휴업 취득률과 관리직 데이터](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)에 정리되어 있습니다.
 
 ## 정리
 

@@ -53,7 +53,7 @@ affiliate_advertiser: "Amazon"
 | 수속 | 개업신고·청색신고 승인 신청 등의 필요 여부 |
 | 신고 | 확정신고의 타이밍과 공제 적용 |
 
-창업이나 세무 준비 순서는 [프리랜서의 연간 세무 일정](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)에, 창업과 철수의 시장 데이터는 [창업률과 폐업률 데이터](/sns-affiliate-loop/ko/2026/12/17/startup-closure-rate-data/)에, 고용 형태별 수요의 읽는 법은 [비정규 고용 데이터로 보는 재택근무 수요](/sns-affiliate-loop/2026/12/16/nonregular-employment-wfh-data/)에 정리되어 있습니다.
+창업이나 세무 준비 순서는 [프리랜서의 연간 세무 일정](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)에, 창업과 철수의 시장 데이터는 [창업률과 폐업률 데이터](/sns-affiliate-loop/ko/2026/12/17/startup-closure-rate-data/)에, 고용 형태별 수요의 읽는 법은 [비정규 고용 데이터로 보는 재택근무 수요](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)에 정리되어 있습니다.
 
 ## 정리
 

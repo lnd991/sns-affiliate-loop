@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "見積書の作り方｜項目と単価の決め方"
 description: "見積書に書く項目、単価の決め方、有効期限、備考の書き方をまとめます。フリーランスの実務向け。"

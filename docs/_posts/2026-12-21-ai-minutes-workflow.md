@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "AIで議事録を作る｜安全に使う手順"
 description: "AIで議事録を作る手順。録音の同意、文字起こし、要約、人が確認する項目、機密情報の扱いをまとめます。"

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "学習への投資予算の設計｜年間の学習費を計画する6項目"
 description: "学習への投資（教材・講座・機材）の予算設計を、年間の上限・優先度・効果の確認など6項目で整理します。衝動買いを減らす判断も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後3か月で、使った講座・教材の活用度を確認します。活用ゼロの買い物は翌年の予算配分から外します。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[経費・家計の記録アプリの選び方](/sns-affiliate-loop/2026/12/17/expense-record-app-checklist/)、[スキルの棚卸しと不足の確認](/sns-affiliate-loop/2026/12/18/skill-gap-checklist/) も参考にしてください。
+スマホで学び直しの設計、[経費・家計の記録アプリの選び方](/sns-affiliate-loop/2026/12/17/expense-record-app-checklist/)、スキルの棚卸しと不足の確認 も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 優先度はスキルの棚卸しに沿う
 - 3か月ごとに活用度を確認
 
-あわせて読みたい: [フィードバックの受け方](/sns-affiliate-loop/2026/12/18/mentor-feedback-checklist/)
+あわせて読みたい: フィードバックの受け方
 
 ## 参考資料
 

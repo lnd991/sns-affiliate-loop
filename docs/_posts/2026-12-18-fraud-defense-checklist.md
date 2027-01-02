@@ -39,7 +39,7 @@ published: false
 
 導入後1か月で、依頼前の6項目確認をチェックリスト化して全案件に適用します。不審な案件は1件も先に進めないルールにします。
 
-[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/)、[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/17/crowdsourcing-first-step-checklist/)、[チャットツールの選び方](/sns-affiliate-loop/2026/12/18/chat-tool-checklist/) も参考にしてください。
+[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/)、[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、[チャットツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/) も参考にしてください。
 
 ## まとめ
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "RSSリーダーの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "情報収集を仕組みにするRSSリーダーの選び方を、登録の管理・既読の捌き方・オフラインの判断軸で整理します。読む量を守る運用も解説します。"
@@ -38,7 +39,7 @@ RSSは「届く情報を選べる」のが強みです。登録しすぎると�
 
 導入後2週間で、登録数と実際に読んだ割合を比べます。3割を切る購読源は一時停止して、読む量を守ります。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
+スマホで学び直しの設計、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[集中アプリの選び方](/sns-affiliate-loop/2026/12/16/focus-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ RSSは「届く情報を選べる」のが強みです。登録しすぎると�
 - 購読源は一時停止で量を調整する
 - 2週間で読んだ割合を確認
 
-あわせて読みたい: [画像圧縮の選び方](/sns-affiliate-loop/2026/12/18/image-compress-checklist/)
+あわせて読みたい: [画像圧縮の選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

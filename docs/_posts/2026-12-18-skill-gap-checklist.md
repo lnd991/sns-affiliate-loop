@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スキルの棚卸しと不足の確認｜学ぶ方向を決める6項目"
 description: "自分のスキルの棚卸しと、仕事に必要なスキルとの差（ギャップ）の確認方法を、現状の書き出し・要件の照合・学習の優先度など6項目で整理します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、棚卸し表を1枚作ります。優先度1位の差に対して学習計画を立て、半年ごとに表を更新します。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[スマホで作るポートフォリオ](/sns-affiliate-loop/2026/12/17/smartphone-portfolio-checklist/)、[スマホで始める副業の種類](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/) も参考にしてください。
+スマホで学び直しの設計、スマホで作るポートフォリオ、[スマホで始める副業の種類](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 頻度×価値で優先度を決める
 - 半年ごとに棚卸しを更新
 
-あわせて読みたい: [資格取得の計画](/sns-affiliate-loop/2026/12/18/certification-plan-checklist/)
+あわせて読みたい: 資格取得の計画
 
 ## 参考資料
 

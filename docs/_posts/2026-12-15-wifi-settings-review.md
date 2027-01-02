@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Wi-Fiの設定を見直す順番 — 暗号化・SSID・帯域を一つずつ確認する"
 description: "Wi-Fiの設定を見直すときに、変更前の記録、暗号化とパスワード、SSID、帯域とチャンネル、変更後の確認と戻し方を順に整理します。"

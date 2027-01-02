@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "見積もりの作り方｜提示前に確認する6項目"
 description: "在宅ワークの見積もりの作り方を、作業範囲・工数の目安・変更時の扱い・有効期限など6項目で整理します。値引き交渉への対応も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2件で、見積もりと実工数の差を記録します。差が大きい項目は次回の積算に反映し、見積もりの精度を上げます。
 
-[請求書・見積書ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/17/crowdsourcing-first-step-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/) も参考にしてください。
+[請求書・見積書ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)、[クラウドソーシングの初めの一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/) も参考にしてください。
 
 ## まとめ
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "1日のスイッチ設計｜始業と終業を切り替える"
 description: "在宅ワークの始業・終業の切り替え方。朝のルーティン、終業の儀式、場所と時間の工夫をまとめます。"

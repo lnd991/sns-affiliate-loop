@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "インターネット利用統計で見る在宅ワークの土台 — 通信利用動向調査の読み方"
 description: "総務省「通信利用動向調査」をもとに、在宅ワークを支えるインターネット環境の普及状況を整理します。世帯・個人・企業の利用率と利用場所の変化から、在宅ワークの前提条件を読み解きます。"
@@ -49,7 +50,7 @@ affiliate_advertiser: "GMOとくとくBB"
 | 通信の安定性 | ビデオ会議中の切断・遅延が頻繁にないか |
 | セキュリティ | ルーターのファームウェア更新やパスワード設定を見直したか |
 
-回線の見直し手順は [自宅回線の見直しチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、Wi-Fiの設定は [Wi-Fiセキュリティの基本](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/) も参考にしてください。
+回線の見直し手順は [自宅回線の見直しチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、Wi-Fiの設定は [Wi-Fiセキュリティの基本](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/) も参考にしてください。
 
 ## まとめ
 
@@ -57,7 +58,7 @@ affiliate_advertiser: "GMOとくとくBB"
 - 利用場所は職場より外出先が多く、通信が「個人持ちの環境」になる流れが続いている
 - 仕事用には速度・有線接続・機器の分離など、品質面の確認が別途必要
 
-テレワークの普及度合いそのものの数字は [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/) で確認できます。
+テレワークの普及度合いそのものの数字は [テレワーク実施率のデータで見る定着ぶり](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) で確認できます。
 
 ## 参考資料
 

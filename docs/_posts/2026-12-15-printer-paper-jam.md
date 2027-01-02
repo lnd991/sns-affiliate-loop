@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "プリンターの紙詰まりと再発防止 — 電源を切ってから取る順に確認する"
 description: "プリンターの紙詰まりが起きたときに、電源を切って紙を取り除く手順と、用紙のそろえ方やトレイの入れ方など再発を防ぐ確認事項を整理します。"
@@ -62,7 +63,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 用紙をそろえ、枚数とガイドの位置を直してから1枚テストする
 - 繰り返し詰まる場合は無理に分解せず、メーカーに点検を相談する
 
-PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、周辺機器の選び方は在宅ワークの周辺機器選びも参考にしてください。
 
 ## 参考資料
 

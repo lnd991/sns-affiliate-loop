@@ -43,7 +43,7 @@ published: false
 | 教育費の確認 | 減免・給付の適用漏れの有無 |
 | 家計の反映 | 下落分を他の出費に回す記録 |
 
-[食料の物価の内訳](/sns-affiliate-loop/2026/12/17/food-price-cpi-breakdown/)、[日用品の物価のデータ](/sns-affiliate-loop/2026/12/18/daily-goods-price-data/)、[家計の消費支出のデータ](/sns-affiliate-loop/2026/12/16/household-budget-environment-investment/) も参考にしてください。
+食料の物価の内訳、[日用品の物価のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[家計の消費支出のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 ## まとめ
 
@@ -51,7 +51,7 @@ published: false
 - 品種差（コシヒカリを除く-9.8%）に注目
 - 下落分を家計の見直しに使う
 
-あわせて読みたい: [平均年齢44.4歳](/sns-affiliate-loop/2026/12/18/worker-average-age-data/)
+あわせて読みたい: [平均年齢44.4歳](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

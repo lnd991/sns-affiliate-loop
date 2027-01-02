@@ -39,7 +39,7 @@ affiliate: false
 | 複数の窓口 | 1社に依存しない案件の持ち方 |
 | 記録 | 自分の入職・離職のタイミングを記録 |
 
-[労働移動の入職と離職](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/)、[副業を始める市場の判断](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、[女性の労働移動のデータ](/sns-affiliate-loop/2026/12/18/female-mobility-data/) も参考にしてください。
+[労働移動の入職と離職](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[副業を始める市場の判断](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、[女性の労働移動のデータ](/sns-affiliate-loop/2026/12/18/female-mobility-data/) も参考にしてください。
 
 ## まとめ
 

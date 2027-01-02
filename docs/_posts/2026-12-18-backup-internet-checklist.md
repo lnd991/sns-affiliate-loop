@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "回線の二重化の設計｜メインが落ちたときの確認6項目"
 description: "メイン回線が止まったときの仕事を守る回線の二重化を、予備回線の種類・自動切替・費用など6項目で整理します。在宅ワークの継続設計も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後1か月で、切替練習を1回行い、予備回線で会議1回を完結させます。手順書を家の見える場所に貼っておきます。
 
-[テザリングの運用](/sns-affiliate-loop/2026/12/18/hotspot-tethering-checklist/)、[eSIMの活用](/sns-affiliate-loop/2026/12/18/esim-checklist/)、速度測定の読み方 も参考にしてください。
+テザリングの運用、eSIMの活用、速度測定の読み方 も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "フレッツ光"
 - 5分で切替できる手順書を作る
 - 1か月に1回は切替練習をする
 
-あわせて読みたい: [ドッキングステーション](/sns-affiliate-loop/2026/12/18/docking-station-checklist/)
+あわせて読みたい: ドッキングステーション
 
 ## 参考資料
 

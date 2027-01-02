@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの休憩の取り方｜集中を保つ5分の使い方"
 description: "集中を保つ休憩の取り方。ポモドーロ、目・肩・腰のケア、昼休みの過ごし方をまとめます。"

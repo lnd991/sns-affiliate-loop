@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "カレンダー共有の選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "家族やチームと予定を共有するカレンダーの選び方を、公開範囲・入力の手間・通知の判断軸で整理します。共有が続く運用の作り方も解説します。"
@@ -39,7 +40,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1か月で、共有カレンダーと個人カレンダーの入力件数を比べます。分散しているなら「共有には仕事の予定だけ」など範囲を絞って続けます。
 
-[日程調整・予約アプリの選び方](/sns-affiliate-loop/2026/12/17/calendar-booking-app-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[スマホで仕事の連絡を守る設計](/sns-affiliate-loop/2026/12/17/smartphone-work-communication-checklist/) も参考にしてください。
+[日程調整・予約アプリの選び方](/sns-affiliate-loop/2026/12/17/calendar-booking-app-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、スマホで仕事の連絡を守る設計 も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +48,7 @@ affiliate_advertiser: "Amazon"
 - 公開範囲は空き時間だけに絞る選択肢を持つ
 - 1か月で入力の分散を確認する
 
-あわせて読みたい: [リマインダー選び](/sns-affiliate-loop/2026/12/18/reminder-app-checklist/)
+あわせて読みたい: [リマインダー選び](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

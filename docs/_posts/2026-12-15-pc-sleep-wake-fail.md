@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "PCがスリープから復帰しないときの確認 — 電源状態と外付け機器から順に見る"
 description: "PCがスリープから復帰しないときに、電源と画面の状態、復帰方法の違い、外付け機器、電源設定とドライバーの順で安全に確認する手順を整理します。"
@@ -65,7 +66,7 @@ Windows Updateで推奨ドライバーを確認し、ディスプレイやチッ
 - 外付け機器を外して復帰するか比べ、1つずつ戻す
 - 再現する条件を記録し、powercfgとドライバーを確認してから相談する
 
-PCの維持確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、PCの状態確認は[中古PCのWindows 11確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
+PCの維持確認は[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、PCの状態確認は[中古PCのWindows 11確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
 ## 参考資料
 

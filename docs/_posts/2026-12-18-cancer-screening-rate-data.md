@@ -39,7 +39,7 @@ affiliate: false
 | 生活習慣の記録 | 運動・睡眠の記録をアプリで可視化 |
 | 家族の健診 | 同居家族の健診予定も合わせて管理 |
 
-[健康の実態のデータ](/sns-affiliate-loop/2026/12/17/health-awareness-data/)、[介護と仕事のデータ](/sns-affiliate-loop/2026/12/17/nursing-care-work-balance-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
+[健康の実態のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[介護と仕事のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
 
 ## まとめ
 

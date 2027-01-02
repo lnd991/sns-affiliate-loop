@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "学習ログの付け方｜記録の設計で継続を見える化"
 description: "学習の記録（ログ）の付け方を、記録する項目・記録の頻度・振り返りの間隔など6項目で整理します。続けられる記録の軽さも解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、記録が1分以内に収まっているかを確認します。収まっていれば月次の振り返りで量と質を見直します。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/)、[無料ノートアプリの選び方](/sns-affiliate-loop/2026/12/18/note-app-checklist/) も参考にしてください。
+スマホで学び直しの設計、[タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/)、[無料ノートアプリの選び方](/sns-affiliate-loop/2026/12/18/note-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 1分以内で終わる軽さが継続の条件
 - 2週間で記録の手間を確認
 
-あわせて読みたい: [スキルの棚卸し](/sns-affiliate-loop/2026/12/18/skill-gap-checklist/)
+あわせて読みたい: スキルの棚卸し
 
 ## 参考資料
 

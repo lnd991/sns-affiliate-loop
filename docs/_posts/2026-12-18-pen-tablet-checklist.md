@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ペンタブレットの選び方｜サイズと筆圧の確認6項目"
 description: "イラストや資料の手書きに使うペンタブレットの選び方を、サイズ・筆圧レベル・対応ソフト・ショートカットなど6項目で整理します。学習コストの目安も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、毎日15分の練習が続くかを確認します。マウス併用で最初は迷わず、2週間で使い分けが固まります。
 
-[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/) も参考にしてください。
+[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 筆圧と対応ソフトを確認
 - 2週間の練習で使い分けを固める
 
-あわせて読みたい: [スキャナーの選び方](/sns-affiliate-loop/2026/12/18/scanner-checklist/)
+あわせて読みたい: スキャナーの選び方
 
 ## 参考資料
 

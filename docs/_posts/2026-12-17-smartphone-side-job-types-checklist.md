@@ -46,7 +46,7 @@ affiliate: false
 
 使い始めて1か月ほどで、時給換算が見合っているかを確認します。1件あたりの報酬と、それに要した時間を記録しておくと、続ける種類とやめる種類の判断がつきます。単価が低すぎる種類に時間を残すより、伸びしろのある種類（音声・文字・制作）に少しずつ移すのが長期の流れです。
 
-在宅ワークの収入を安定させる考え方は、[転職・副業のタイミングデータ](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、環境づくりの基本は [デスクの高さと座り方の安全化](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/) も参考にしてください。
+在宅ワークの収入を安定させる考え方は、[転職・副業のタイミングデータ](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、環境づくりの基本は デスクの高さと座り方の安全化 も参考にしてください。
 
 ## まとめ
 
@@ -54,7 +54,7 @@ affiliate: false
 - 単価の現実（月数百円〜数千円の種類もある）を先に知っておくと判断がぶれない
 - 1か月ごとに時給換算を確認し、伸びしろのある種類へ移す
 
-あわせて読みたい: [在宅音声オペレーターの始め方](/sns-affiliate-loop/2026/12/17/voice-operator-work-checklist/)
+あわせて読みたい: [在宅音声オペレーターの始め方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-tax-checklist/)
 
 ## 参考資料
 

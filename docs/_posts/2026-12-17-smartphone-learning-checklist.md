@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スマホで学び直しの設計 — 隙間時間をスキルに変える方法"
 description: "スマホで学び直しを進めるときの設計を整理します。講座アプリと音声学習の使い分け、隙間時間の設計、1か月ごとの確認運用。"
@@ -47,7 +48,7 @@ affiliate_advertiser: "Amazon"
 
 始めて1か月で、学習時間の記録が週に何時間になっているかを確認します。目標に届いていないなら、形の使い分け（音声を増やすなど）で修正します。3か月ごとに、学んだ内容が仕事に使えているかを振り返り、使えていない内容は学び方を変えます。
 
-教育関連の価格動向（学び直しのタイミング）は [デジタルコストの物価データ](/sns-affiliate-loop/2026/12/17/cpi-digital-cost-data/)、時間の記録は [タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
+教育関連の価格動向（学び直しのタイミング）は [デジタルコストの物価データ](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、時間の記録は [タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) も参考にしてください。
 
 ## まとめ
 

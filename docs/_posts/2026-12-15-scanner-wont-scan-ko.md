@@ -71,7 +71,7 @@ Windows의 "Windows Fax and Scan"이나 제조사 앱으로 읽기를 시험합�
 
 PC 주변 손질은 [재택근무 PC의 유지보수](/sns-affiliate-loop/ko/2026/12/09/iteration-079-home-office-pc-maintenance/), 주변 기기 고르기는 [재택근무의 주변 기기 고르기](/sns-affiliate-loop/ko/2026/12/09/iteration-105-home-office-peripherals/) 글도 참고하세요.
 
-함께 읽을 거리: [프린터의 인쇄가 느릴 때 — 큐·연결·설정의 순서로 확인하기](/sns-affiliate-loop/2026/12/15/printer-printing-slow/), [모니터의 화면이 어두운 채 돌아오지 않을 때 — 밝기 설정과 연결부터 순서대로 확인하기](/sns-affiliate-loop/ko/2026/12/15/monitor-too-dark/)
+함께 읽을 거리: 프린터의 인쇄가 느릴 때 — 큐·연결·설정의 순서로 확인하기, [모니터의 화면이 어두운 채 돌아오지 않을 때 — 밝기 설정과 연결부터 순서대로 확인하기](/sns-affiliate-loop/ko/2026/12/15/monitor-too-dark/)
 
 ## 출처
 

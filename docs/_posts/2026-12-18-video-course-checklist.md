@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "動画講座の受け方｜視聴と演習の比率を設計する6項目"
 description: "オンラインの動画講座を成果につなげる受け方を、視聴と演習の比率・倍速・ノートの取り方など6項目で整理します。買って終わりを防ぐ運用も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、視聴時間に対する演習時間の比率を記録します。視聴が9割なら演習を増やす設計に変えます。
 
-[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[無料ノートアプリの選び方](/sns-affiliate-loop/2026/12/18/note-app-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+スマホで学び直しの設計、[無料ノートアプリの選び方](/sns-affiliate-loop/2026/12/18/note-app-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 講座ごとに成果物を作る
 - 2週間で比率を記録して調整
 
-あわせて読みたい: [読書リストの運用](/sns-affiliate-loop/2026/12/18/reading-list-checklist/)
+あわせて読みたい: 読書リストの運用
 
 ## 参考資料
 

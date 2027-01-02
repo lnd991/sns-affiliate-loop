@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "カラーパレットツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "資料やサイトの配色を固めるカラーパレットツールの選び方を、抽出・保存・コントラスト確認の判断軸で整理します。色数を絞る運用も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - コントラスト確認まで済ませる
 - パレットに名前を付けて共有する
 
-あわせて読みたい: [用語集ツールの選び方](/sns-affiliate-loop/2026/12/18/glossary-tool-checklist/)
+あわせて読みたい: [用語集ツールの選び方](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

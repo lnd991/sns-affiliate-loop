@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "マルチモニターの配置と配線｜買う前に決める6項目"
 description: "デュアルモニター以上の環境を、配置（左右・縦置き）・解像度の整合・配線・ウィンドウ運用など6項目で整理します。作業効率を下げない設計も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、アプリごとの置き場所（主画面=執筆、従画面=資料）を固定します。迷子になるウィンドウがあれば配置を再設計します。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、画面録画ツールの選び方 も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、画面録画ツールの選び方 も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 解像度とスケーリングを揃える
 - 1週間でアプリの置き場所を固定
 
-あわせて読みたい: [昇降デスクの選び方](/sns-affiliate-loop/2026/12/18/standing-desk-checklist/)
+あわせて読みたい: 昇降デスクの選び方
 
 ## 参考資料
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "完全失業率の10年をデータで読む — 労働力調査の推移と読み取り方"
 description: "総務省「労働力調査」をもとに、完全失業率の10年間の推移を整理します。コロナ禍の一時上昇と戻り、低水準が続く雇用環境を、副業・転職の判断にどう使うか。"
@@ -53,7 +54,7 @@ affiliate_advertiser: "楽天市場"
 - コロナ禍の上昇（2.9%）も一時的で、市場の余裕は戻っている
 - 求職者だけが分母になる点に注意し、複数の雇用指標で確認する
 
-副業を始める市場の判断は、[転職・副業のタイミングデータ](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、入職と離職の流れは [雇用動向調査のデータ](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/) も参考にしてください。
+副業を始める市場の判断は、[転職・副業のタイミングデータ](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)、入職と離職の流れは [雇用動向調査のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 ## 参考資料
 

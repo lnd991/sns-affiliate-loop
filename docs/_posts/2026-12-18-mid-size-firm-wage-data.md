@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "中企業の賃金のデータ — 大326.2の間に読むもの"
 description: "厚生労働省「賃金構造基本統計調査」（令和7年）をもとに、大企業・中企業・小企業の賃金（385.1・326.2・305.6千円）を整理します。「大きいか小さいか」の二分法で見ない理由も解説します。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | 待遇の全体 | 賃金以外の手当と休日を含めて比較 |
 | 副業の補完 | 規模差を副業で補う判断の目安 |
 
-[企業規模別賃金のデータ](/sns-affiliate-loop/2026/12/17/firm-size-wage-data/)、[平均給与487万円のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
+[企業規模別賃金のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[平均給与487万円のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
 
 ## まとめ
 
@@ -49,7 +50,7 @@ affiliate_advertiser: "楽天市場"
 - 対前年は大+5.7%・中+1.0%で規模差が拡大方向
 - 「大きいか小さいか」の二分法は誤読のもと
 
-あわせて読みたい: [勤続年数のデータ](/sns-affiliate-loop/2026/12/18/tenure-wage-data/)
+あわせて読みたい: [勤続年数のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

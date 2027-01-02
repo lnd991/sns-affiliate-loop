@@ -39,7 +39,7 @@ affiliate: false
 | 通勤時間の再設計 | ハイブリッド勤務の通勤頻度の確認 |
 | 回線と環境 | 地方の回線環境と作業スペースの整備 |
 
-[テレワーク実施率のデータ](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/)、[テレワークの男女差のデータ](/sns-affiliate-loop/2026/12/18/telework-gender-gap-data/)、[通信利用の土台のデータ](/sns-affiliate-loop/2026/12/16/internet-usage-telework-foundation/) も参考にしてください。
+[テレワーク実施率のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[テレワークの男女差のデータ](/sns-affiliate-loop/2026/12/18/telework-gender-gap-data/)、[通信利用の土台のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +47,7 @@ affiliate: false
 - 中京圏は地方と同水準の22.8%
 - 地方で在宅完結する職種の選択が鍵
 
-あわせて読みたい: [年齢別の変化](/sns-affiliate-loop/2026/12/18/telework-age-shift-data/)
+あわせて読みたい: [年齢別の変化](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

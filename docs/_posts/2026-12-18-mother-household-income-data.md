@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /2026/12/17/single-household-data/
 layout: post
 title: "母子世帯の所得345.3万円｜児童のいる世帯の4割"
 description: "厚生労働省「国民生活基礎調査」（2025年調査）をもとに、母子世帯の平均所得（345.3万円）を児童のいる世帯（857.3万円）と比べます。制度と収入源の複数化の視点も解説します。"
@@ -39,7 +41,7 @@ affiliate: false
 | 記録の自動化 | 支出の記録をアプリで軽くする |
 | 将来の収入源 | 資格・学び直しの投資の計画 |
 
-[児童のいる世帯の所得データ](/sns-affiliate-loop/2026/12/18/household-with-children-income-data/)、[スマホで始める副業の種類](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/)、[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/) も参考にしてください。
+[児童のいる世帯の所得データ](/sns-affiliate-loop/2026/12/18/household-with-children-income-data/)、[スマホで始める副業の種類](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/)、スマホで学び直しの設計 も参考にしてください。
 
 ## まとめ
 
@@ -48,6 +50,17 @@ affiliate: false
 - 稼働所得80.3%で収入源の複数化が重要
 
 あわせて読みたい: [介護と単独世帯](/sns-affiliate-loop/2026/12/18/care-single-household-data/)
+
+
+## 統合した関連記事の要点
+
+関連する記事の要点をここにまとめました。
+
+### 単独世帯は総世帯の35.4%のデータ — 一人で働く世帯が標準になった背景
+
+- 単独世帯のデータ
+- 40年の推移
+- 一人で収入を組み立てる人の確認事項
 
 ## 参考資料
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "紙の名刺の保管と管理を確認する — 受け取り直後と定期整理の順で見る"
 description: "紙の名刺について、受け取り直後の記録、分類とファイリング、個人情報としての扱い、定期的な見直しの手順を整理します。"
@@ -59,7 +60,7 @@ affiliate_advertiser: "Amazon"
 - 名刺は個人情報を含むため、保管と廃棄の扱いに注意する
 - イベント後や定期的に見直し、不要分を確実に処分する
 
-経費として記録する書類の整理は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅費用の考え方は[在宅ワークの経費の整理](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)も参考にしてください。
+経費として記録する書類の整理は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、在宅費用の考え方は在宅ワークの経費の整理も参考にしてください。
 
 ## 参考資料
 

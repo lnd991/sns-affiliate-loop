@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "マインドマップアプリの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "構成案と整理に使うマインドマップの選び方を、枝の増やしやすさ・書き出し・共有の判断軸で整理します。考える道具として使うコツも解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、マップから文章を書き始めるまでの時間を測ります。整える手間が大きいなら自動配置中心の使い方に変えます。
 
-[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、スマホで学び直しの設計、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 書き出しで文書へ橋渡しする
 - 1週間で書き始めまでの時間を測る
 
-あわせて読みたい: [RSSリーダー選び](/sns-affiliate-loop/2026/12/18/rss-reader-checklist/)
+あわせて読みたい: [RSSリーダー選び](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

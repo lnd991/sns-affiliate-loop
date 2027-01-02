@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 | 장부와의 대응 | 분개와 파일명을 연결할 수 있는가 |
 | 백업 | 다른 장소에도 하나 저장하고 있는가 |
 
-보관 기간은 서류의 종류와 신고 구분에 따라 달라지므로, [영수증 보관 기간](/sns-affiliate-loop/2026/12/15/receipt-retention-period/) 글에서 확인하고 빨리 지우지 않도록 합니다. 경비로 할 수 있는 범위는 [재택근무의 경비](/sns-affiliate-loop/ko/2026/12/09/iteration-070-home-office-expenses/) 글이 참고가 됩니다.
+보관 기간은 서류의 종류와 신고 구분에 따라 달라지므로, 영수증 보관 기간 글에서 확인하고 빨리 지우지 않도록 합니다. 경비로 할 수 있는 범위는 [재택근무의 경비](/sns-affiliate-loop/ko/2026/12/09/iteration-070-home-office-expenses/) 글이 참고가 됩니다.
 
 ## 정리
 

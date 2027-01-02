@@ -39,7 +39,7 @@ affiliate: false
 | 次の一手 | 離職後の候補を先に用意する |
 | 学び直しの併用 | 在職中の学び直しの計画 |
 
-[新卒3年以内離職のデータ](/sns-affiliate-loop/2026/12/17/new-graduate-turnover-data/)、[スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)、[転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
+新卒3年以内離職のデータ、スマホで学び直しの設計、[転職・副業のタイミング](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
 
 ## まとめ
 
@@ -47,7 +47,7 @@ affiliate: false
 - 上位5産業は学歴を問わず共通
 - 離職率は流動の速さとしても読める
 
-あわせて読みたい: [黒字の休廃業](/sns-affiliate-loop/2026/12/18/closure-with-profit-data/)
+あわせて読みたい: [黒字の休廃業](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

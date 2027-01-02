@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スクリーンショット整理ツールの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "増え続けるスクリーンショットの整理を、保存先・名前付け・検索・削除の判断軸で整理します。資料として残す枚数を決める運用も解説します。"
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 名前付けとOCR検索で探す手間を減らす
 - 1か月ごとに残す基準を見直す
 
-あわせて読みたい: [ホワイトボード](/sns-affiliate-loop/2026/12/18/whiteboard-app-checklist/)
+あわせて読みたい: [ホワイトボード](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

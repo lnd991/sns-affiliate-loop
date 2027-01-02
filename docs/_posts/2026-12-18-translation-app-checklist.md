@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "翻訳アプリの選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "仕事で使う翻訳アプリの選び方を、文書とチャットの使い分け・専門用語・機密扱いの判断軸で整理します。確認を速くする方法も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、機械訳をそのまま出した件数をゼロにできているかを確認します。確認の型（数値・固有名詞・否定形）を決めて速くします。
 
-[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)、[スマホで仕事の連絡を守る設計](/sns-affiliate-loop/2026/12/17/smartphone-work-communication-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
+[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)、スマホで仕事の連絡を守る設計、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 専門用語は登録して揺れを防ぐ
 - 2週間で「そのまま出し」をゼロに
 
-あわせて読みたい: [マインドマップ](/sns-affiliate-loop/2026/12/18/mindmap-app-checklist/)
+あわせて読みたい: [マインドマップ](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

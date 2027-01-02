@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "女性の賃金カーブのデータ — 55〜59歳305.7千円でピーク"
 description: "厚生労働省「賃金構造基本統計調査」（令和7年）をもとに、女性の年齢階級別賃金を整理します。男性と違うカーブの形と、職種・勤続年数との関係を読み解きます。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | 勤続の効果 | 勤続年数が賃金に反映される環境か |
 | 副業の補完 | 本業の伸びが緩い年代の補完手段 |
 
-[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/17/gender-wage-gap-data/)、[副業を始める市場の判断](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
+[年齢別賃金カーブのデータ](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)、[男女間賃金格差76.6のデータ](/sns-affiliate-loop/2026/12/18/per-person-income-data/)、[副業を始める市場の判断](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/) も参考にしてください。
 
 ## まとめ
 
@@ -49,7 +50,7 @@ affiliate_advertiser: "楽天市場"
 - 40代と50代が同水準で、伸び続ける形
 - 対前年+4.0%と男性より伸びが大きい
 
-あわせて読みたい: [中企業の賃金](/sns-affiliate-loop/2026/12/18/mid-size-firm-wage-data/)
+あわせて読みたい: [中企業の賃金](/sns-affiliate-loop/2026/12/18/per-person-income-data/)
 
 ## 参考資料
 

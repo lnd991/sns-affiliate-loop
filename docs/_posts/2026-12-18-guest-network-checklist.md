@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ゲストネットワークの設計｜来客とIoTを分離する6項目"
 description: "自宅Wi-Fiを来客やIoT機器から守るゲストネットワークの設計を、分離機能・SSID運用・機器の棚卸しなど6項目で整理します。家族と仕事の分離も解説します。"
@@ -38,7 +39,7 @@ Wi-Fiのパスワードを渡すと、その機器は仕事のネットワーク
 
 導入後1か月で、接続機器の一覧を棚卸しして、仕事機材・家族機材・IoT・ゲストの4区分に整理します。不明な機器は接続を止めます。
 
-[ゲストネットワークの分離](/sns-affiliate-loop/2026/12/18/guest-network-checklist/)、[IoT機器のネットワーク分離](/sns-affiliate-loop/2026/12/18/iot-device-security-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
+ゲストネットワークの分離、IoT機器のネットワーク分離、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
 
 ## まとめ
 

@@ -44,7 +44,7 @@ affiliate: false
 - 認識と編集を分離して手間を減らす
 - 1本目で時間を測り2本目以降を半分に
 
-あわせて読みたい: [ファイルの暗号化](/sns-affiliate-loop/2026/12/18/file-encryption-checklist/)
+あわせて読みたい: [ファイルの暗号化](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

@@ -47,7 +47,7 @@ affiliate: false
 - ひとり親世帯（大人が一人）は44.7%と、世帯構造で負担が集中する
 - 収入源の複数化と学び直しは、所得の下側への備えとして設計の一部に置く
 
-世帯所得の分布は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/17/household-income-survey-2026/)、貯蓄と借入の構造は [貯蓄あり82.1%・借入あり23.5%のデータ](/sns-affiliate-loop/2026/12/17/savings-debt-household-data/) も参考にしてください。
+世帯所得の分布は [世帯所得の平均と中央値](/sns-affiliate-loop/2026/12/18/income-distribution-data/)、貯蓄と借入の構造は [貯蓄あり82.1%・借入あり23.5%のデータ](/sns-affiliate-loop/2026/12/18/income-distribution-data/) も参考にしてください。
 
 この記事にはアフィリエイト広告が含まれています。
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "定型文テンプレート管理の選び方｜判断軸で選ぶ（サービスの紹介なし）"
 description: "メールや申請の定型文を管理するツールの選び方を、呼び出しの速さ・変数・共有の判断軸で整理します。書き直しを減らす運用も解説します。"
@@ -38,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、定型文の使用回数と探していた時間を記録します。探す時間がゼロに近づけば設定は適切です。
 
-[定型作業の自動化ツールの選び方](/sns-affiliate-loop/2026/12/17/work-automation-tools-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[スマホで仕事の連絡を守る設計](/sns-affiliate-loop/2026/12/17/smartphone-work-communication-checklist/) も参考にしてください。
+[定型作業の自動化ツールの選び方](/sns-affiliate-loop/2026/12/17/work-automation-tools-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、スマホで仕事の連絡を守る設計 も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - 変数で書き直しをゼロに近づける
 - 2週間で探す時間を測る
 
-あわせて読みたい: [バックアップ設計](/sns-affiliate-loop/2026/12/18/backup-scheduler-checklist/)
+あわせて読みたい: [バックアップ設計](/sns-affiliate-loop/2026/12/18/invoice-tool-checklist/)
 
 ## 参考資料
 

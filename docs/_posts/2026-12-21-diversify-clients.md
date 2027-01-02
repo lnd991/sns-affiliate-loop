@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "1社依存をやめる｜取引先を増やす現実的な順番"
 description: "1社だけに頼らず取引先を増やす方法。依存のサイン、増やす順番、2社目を作る行動をまとめます。"

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "USB機器が認識しないとき — ポートとケーブルから順に切り分ける"
 description: "USB機器が認識しないときに、別のポートとハブを外す確認、ケーブルの交換、デバイスマネージャーでの状態確認、別のPCでの切り分けの順で手順を整理します。"
@@ -63,9 +64,9 @@ USBハブを使っている場合はハブを外し、PC本体のポートに直
 - デバイスマネージャーで警告マークやエラーコードを確認する
 - 別のPCでも認識しない場合は機器側の故障を考え、メーカーに問い合わせる
 
-PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
+PCまわりの手入れは[在宅ワークPCのメンテナンス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、中古PCの見方は[中古PCとWindows 11](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
-あわせて読みたい: [USBハブ経由で機器が切れるときの確認 — ハブを外して直接つなぐ切り分け](/sns-affiliate-loop/2026/12/15/usb-hub-device-drop/)、[スマホの充電が遅いときの確認 — ケーブル・充電器と温度から順に分ける](/sns-affiliate-loop/2026/12/15/smartphone-charging-slow/)
+あわせて読みたい: USBハブ経由で機器が切れるときの確認 — ハブを外して直接つなぐ切り分け、スマホの充電が遅いときの確認 — ケーブル・充電器と温度から順に分ける
 
 ## 参考資料
 

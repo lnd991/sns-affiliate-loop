@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "テレワークの年齢別変化のデータ — 男50代+1.6pt・女40代+2.5pt"
 description: "国土交通省「テレワーク人口実態調査」（令和7年度）をもとに、前年度からのテレワーカー率の変化（男性50代+1.6ポイント・女性40代+2.5ポイント）を整理します。"
@@ -41,7 +42,7 @@ affiliate_advertiser: "楽天市場"
 | 継続の設計 | 在宅日数と成果の関係を自分の記録で確認 |
 | 副業の併用 | 在宅日の余剰時間の使い方 |
 
-[テレワーク実施率のデータ](/sns-affiliate-loop/2026/12/17/telework-population-rate-2026/)、[テレワークの男女差のデータ](/sns-affiliate-loop/2026/12/18/telework-gender-gap-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
+[テレワーク実施率のデータ](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)、[テレワークの男女差のデータ](/sns-affiliate-loop/2026/12/18/telework-gender-gap-data/)、[在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) も参考にしてください。
 
 ## まとめ
 

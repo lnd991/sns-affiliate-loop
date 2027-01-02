@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "外出先のフリーWi-Fiを使う前の確認 — 公式SSIDとHTTPSを確認する"
 description: "外出先のフリーWi-Fiを使う前に、公式SSIDの確認、不審な接続画面への注意、HTTPS通信の確認、重要な入力を避けること、使い終わりの切断までを整理します。"
@@ -63,7 +64,7 @@ SSIDの一覧で似た名前が並んでいるときは、店頭の案内、ス�
 - HTTPSとドメイン名を確認し、重要な入力はフリーWi-Fiでしない
 - 使い終わったら切断し、ネットワークを削除する
 
-自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)、外出先からの接続は[VPNにつながらないとき](/sns-affiliate-loop/2026/12/15/vpn-connection-fails/)、在宅環境全体は[在宅ワークのネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、外出先からの接続は[VPNにつながらないとき](/sns-affiliate-loop/2026/12/15/router-outage-check/)、在宅環境全体は在宅ワークのネットワークも参考にしてください。
 
 ## 参考資料
 

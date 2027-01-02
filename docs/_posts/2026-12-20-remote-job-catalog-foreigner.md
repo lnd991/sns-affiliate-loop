@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /2026/12/21/ai-era-remote-jobs-survive/
 layout: post
 title: "在宅職種カタログ｜月5〜10万円を狙う12職種"
 description: "翻訳・ライティング・デザイン・エンジニアなど、外国人が在宅で始めやすい12職種を、必要なスキル・始めやすさ・月5万円の目安とともに一覧化します。"
@@ -65,13 +67,24 @@ affiliate: false
 
 - [エンジニア](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
 - デザイン
-- [ライティング](/sns-affiliate-loop/2026/12/20/remote-writer-foreigner/)
+- [ライティング](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
 
 ## まとめ
 
 - 未経験でも始めやすい職種は多い
 - まず「今あるスキル」で1職種に絞る
 - 月5万円は、単価と件数の組み合わせで現実的に狙える
+
+
+## 統合した関連記事の要点
+
+関連する記事の要点をここにまとめました。
+
+### AI時代に消えない在宅職種10｜これから伸びる仕事
+
+- 消えない・伸びる在宅職種10
+- 共通して必要なスキル
+- 最初の1つを選ぶ基準
 
 ## あわせて読みたい
 

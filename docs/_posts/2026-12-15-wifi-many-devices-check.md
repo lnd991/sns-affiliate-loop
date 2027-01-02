@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Wi-Fiの接続機器が増えてきたとき — 一覧と利用状況から順に確認する"
 description: "Wi-Fiの接続機器が増えてきたときに、ルーターの接続機器一覧、使っていない機器、帯域と設置場所、ファームウェアの状態を順に確認する手順を整理します。"
@@ -63,7 +64,7 @@ affiliate_advertiser: "Amazon"
 - 帯域の使い方と設置場所を見直し、別の機器でも試して切り分ける
 - ファームウェアの更新とセキュリティ設定を確認し、改善しなければメーカーに相談する
 
-夜間に遅くなる場合は[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/wifi-slow-at-night/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)も参考にしてください。
+夜間に遅くなる場合は[夜にWi-Fiが遅いときの確認](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)、帯域が見えない場合は[5GHzが見えないときの確認](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)も参考にしてください。
 
 ## 参考資料
 

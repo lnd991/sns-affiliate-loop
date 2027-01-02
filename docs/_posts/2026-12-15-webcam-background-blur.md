@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Web会議の背景ぼかしの使い方 — 効果の選び方と顔周りの見え方を確認する"
 description: "Webカメラの背景ぼかしを使うときに、会議アプリの効果設定、カメラの画質、照明、顔周りの輪郭の見え方、負荷の順で確認すべき点を整理します。"
@@ -61,7 +62,7 @@ Microsoft Teamsでは、会議の参加前または会議中に背景とフィ�
 - 頭を少し動かして顔周りの境目が崩れないか試す
 - 崩れが直らないときは効果に頼らず画角で対応する
 
-音声側の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、姿勢と環境は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+音声側の確認はWeb会議の音声チェック、姿勢と環境は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 参考資料
 

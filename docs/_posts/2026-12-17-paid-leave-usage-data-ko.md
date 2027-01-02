@@ -49,7 +49,7 @@ affiliate_advertiser: "Amazon"
 | 부업·학습과의 배분 | 휴일을 수입·학습·회복의 어느 쪽에 배분할지 |
 | 산업재해·보험 | 휴가 중의 부업이나 재택 업무의 보험 취급 |
 
-일하는 방식의 보급 데이터는 [텔레워크 실시율 데이터로 보는 정착 추이](/sns-affiliate-loop/ko/2026/12/17/telework-population-rate-2026/)에, 노동 이동의 데이터는 [입직률과 이직률 데이터로 읽는 노동 이동](/sns-affiliate-loop/2026/12/17/job-entry-exit-rate-data/)에 정리되어 있습니다.
+일하는 방식의 보급 데이터는 [텔레워크 실시율 데이터로 보는 정착 추이](/sns-affiliate-loop/ko/2026/12/17/telework-population-rate-2026/)에, 노동 이동의 데이터는 [입직률과 이직률 데이터로 읽는 노동 이동](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)에 정리되어 있습니다.
 
 ## 정리
 

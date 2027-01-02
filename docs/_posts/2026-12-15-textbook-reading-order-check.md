@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "教科書を読む順番を決めるときの確認"
 description: "教科書を読む順番を決めるときに、目次と学習目標、前提知識の確認、読む範囲の決定、読み終えた後の確認問題の順で進める方法を整理します。"
@@ -65,7 +66,7 @@ affiliate_advertiser: "いつでも書店"
 - 範囲を決めて例題を手を動かしながら読み、要点を1行で残す
 - 章末の確認問題を解き、解けない問題はノートに回す
 
-学習計画の立て方は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+学習計画の立て方は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 参考資料
 

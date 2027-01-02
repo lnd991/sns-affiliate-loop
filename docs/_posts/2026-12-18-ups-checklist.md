@@ -40,7 +40,7 @@ UPSは「停電時に保存して安全に切る」時間を買う道具です�
 
 導入後1か月で、テスト放電（説明書の手順）を1回行い、想定時間どおり動くかを確認します。電池は3〜5年での交換が目安です。
 
-[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)、[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/)、[確定申告・e-Taxの読み方](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) も参考にしてください。
+[回線の二重化](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)、[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/)、[確定申告・e-Taxの読み方](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) も参考にしてください。
 
 ## まとめ
 
@@ -48,7 +48,7 @@ UPSは「停電時に保存して安全に切る」時間を買う道具です�
 - 保存と終了に足る想定時間を確認
 - 1か月でテスト放電をする
 
-あわせて読みたい: [ペンタブレット](/sns-affiliate-loop/2026/12/18/pen-tablet-checklist/)
+あわせて読みたい: ペンタブレット
 
 ## 参考資料
 

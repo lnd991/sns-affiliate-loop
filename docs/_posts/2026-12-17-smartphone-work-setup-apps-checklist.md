@@ -54,7 +54,7 @@ affiliate: false
 - PCへの出口と同期の方向を先に決める
 - 2週間ごとに完結性を確認し、1か月ごとに分散を見直す
 
-あわせて読みたい: [スマホで学び直しの設計](/sns-affiliate-loop/2026/12/17/smartphone-learning-checklist/)
+あわせて読みたい: スマホで学び直しの設計
 
 ## 参考資料
 
