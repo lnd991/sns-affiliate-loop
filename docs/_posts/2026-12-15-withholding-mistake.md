@@ -6,9 +6,7 @@ category: business
 translation_key: withholding-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52168.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 源泉徴収は書類が多く、誤りに気づきにくい税目です。まず「どの立場の、どの書類か」を決めると、直す先が絞れます。
@@ -65,7 +63,7 @@ affiliate_advertiser: "DMMブックス"
 - 年末調整は過不足額の精算と、異動後のやり直しができる
 - 確定申告は、納めすぎなら更正の請求、納め足りないなら修正申告
 
-関連記事：[フリーランス・副業の源泉徴収](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)、[源泉徴収のデジタル化](/sns-affiliate-loop/2026/12/15/withholding-digitization/)、[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参照。
+関連記事：[フリーランス・副業の源泉徴収](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)、[源泉徴収のデジタル化](/sns-affiliate-loop/2026/12/15/withholding-digitization/)、確定申告の準備チェックリストも参照。
 
 あわせて読みたい: [契約書の間違いに気づいたとき — 修正の依頼と記録の残し方](/sns-affiliate-loop/2026/12/15/contract-mistake/)、[源泉徴収の期限管理 — 翌月10日と納期の特例を分けて覚える](/sns-affiliate-loop/2026/12/15/withholding-deadline/)
 

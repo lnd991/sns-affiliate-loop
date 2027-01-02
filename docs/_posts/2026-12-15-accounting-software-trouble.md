@@ -6,9 +6,7 @@ category: business
 translation_key: accounting-software-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52243.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 会計ソフトのトラブルは、締めの時期や確定申告の直前に見つかると、焦って操作を重ねてしまいがちです。まず大切なのは、直そうとする前に「何が起きたか」を記録し、データを守ることです。ここでは、症状の切り分けから公式情報の確認、サポートや専門家への相談までの順序を整理します。
@@ -60,7 +58,7 @@ affiliate_advertiser: "DMMブックス"
 | 試したこと | 再読み込み、別ブラウザ、時間帯変更の結果 |
 | 影響 | 期限の迫る申告に支障があるか |
 
-口座番号やマイナンバーなどの個人情報は、そのまま貼らず、必要なら伏せて伝えます。期限が迫っている場合は、まず公式の手続き案内を確認し、必要に応じて税務署や税理士に相談します。日付の管理は[会計ソフトの期限管理](/sns-affiliate-loop/2026/12/15/accounting-software-deadline/)、全体の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)とあわせて見直してください。
+口座番号やマイナンバーなどの個人情報は、そのまま貼らず、必要なら伏せて伝えます。期限が迫っている場合は、まず公式の手続き案内を確認し、必要に応じて税務署や税理士に相談します。日付の管理は[会計ソフトの期限管理](/sns-affiliate-loop/2026/12/15/accounting-software-deadline/)、全体の準備は確定申告の準備チェックリストとあわせて見直してください。
 
 ## まとめ
 

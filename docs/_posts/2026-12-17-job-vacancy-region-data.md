@@ -6,9 +6,7 @@ category: market
 translation_key: job-vacancy-region-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2141.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 副業や転職を考えるとき、全国平均だけ見すと自分の住む地域の実感とずれることがあります。ここでは、厚生労働省「一般職業紹介状況」（令和8年10月分）をもとに、地域別の有効求人倍率を読み解きます。

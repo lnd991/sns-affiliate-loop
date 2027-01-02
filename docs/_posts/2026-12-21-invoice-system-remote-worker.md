@@ -6,9 +6,7 @@ category: business
 translation_key: invoice-system-remote-worker
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60805.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 インボイス制度は2023年10月に始まった仕組みです。在宅ワーカーにも関わるので、登録の前に整理しておきましょう。詳細は [国税庁](https://www.nta.go.jp/) で確認してください。

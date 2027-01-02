@@ -6,9 +6,7 @@ category: business
 translation_key: kokumin-kenko-hoken-basics
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60809.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 会社を辞めると健康保険の切り替えが必要です。忘れると無保険期間ができてしまうので、早めの手続きが大事です。一般的な情報で、詳細はお住まいの自治体に確認してください。

@@ -41,7 +41,7 @@ affiliate_advertiser: "オフィスコム"
 
 ## 使う頻度で段を分ける
 
-戻すときは、本の内容ではなく「週に何回開くか」で分けます。毎日使う資料は、立ったまま無理なく手が届く段へ。月に一度の本は上か下の段、ほとんど開かない本は箱に入れて別の場所へ移します。OSHAのワークステーションの案内でも、よく使う機器は手の届く範囲に置き、作業面の下に物をため込まないことが示されています。デスクの下に本を積むのは、この考え方から外れます。棚そのものを選び直すなら[本棚の導入前確認](/sns-affiliate-loop/2026/12/11/bookshelf-checklist/)も参考にしてください。
+戻すときは、本の内容ではなく「週に何回開くか」で分けます。毎日使う資料は、立ったまま無理なく手が届く段へ。月に一度の本は上か下の段、ほとんど開かない本は箱に入れて別の場所へ移します。OSHAのワークステーションの案内でも、よく使う機器は手の届く範囲に置き、作業面の下に物をため込まないことが示されています。デスクの下に本を積むのは、この考え方から外れます。棚そのものを選び直すなら本棚の導入前確認も参考にしてください。
 
 ## 重い物は下の段へ、倒れる方向を空ける
 
@@ -76,4 +76,3 @@ affiliate_advertiser: "オフィスコム"
 
 - NITE「注意喚起動画（再現実験映像等）・ポスター 03その他（家具による事故の防止 3-32 家具）」: [ページ](https://www.nite.go.jp/jiko/chuikanki/poster/sonota/index.html) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool: Desks」: [ページ](https://www.osha.gov/etools/computer-workstations/components/desks) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

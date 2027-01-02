@@ -6,9 +6,7 @@ category: business
 translation_key: year-end-business-review
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56028.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 年末は、一年の収入と経費をそろえ、不足している書類や契約の確認事項を見つける機会です。確定申告の準備だけでなく、来年の請求や記帳を楽にする整え方も合わせて行うと、新年の業務が進めやすくなります。ここでは、棚卸しの順序を整理します。
@@ -61,7 +59,7 @@ affiliate_advertiser: "DMMブックス"
 - 契約やサービスの更新・解約時期を来年の予定に入れる
 - 今年の不足を来年の様式や分類に反映し、詳細は公式情報で確認する
 
-関連する記事として、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
+関連する記事として、確定申告の準備チェック、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
 ## 参考資料
 

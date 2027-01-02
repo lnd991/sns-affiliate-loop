@@ -6,9 +6,7 @@ category: business
 translation_key: side-job-filing-required-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56027.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 会社員が副業で収入を得た場合、確定申告が必要かどうかは、収入の種類や金額、給与の受け取り方などで判断が変わります。いきなり結論を出す前に、一年分の収入と経費をそろえ、公式の案内で自分のケースに当てはまるかを確認する手順が大切です。ここでは、判断のための調べ方を整理します。
@@ -65,7 +63,7 @@ affiliate_advertiser: "DMMブックス"
 - 経費は領収書と対応付け、私用との共通分はメモする
 - 要否の判断は公式情報で確認し、迷う場合は相談窓口や専門家に確認する
 
-関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、確定申告の準備チェックも参考にしてください。
 
 ## 参考資料
 

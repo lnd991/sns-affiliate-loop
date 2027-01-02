@@ -65,7 +65,7 @@ affiliate_advertiser: "Amazon"
 - 内容品は分かる形で書き、該当する取扱い区分も確認する
 - 貼る前に通しで読み直し、見やすい位置に貼って控えを残す
 
-発送前後の書類の見直しは[請求書・納品書などの書類確認](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、納品書の控えの扱いは[納品書の確認と保管](/sns-affiliate-loop/2026/12/15/delivery-note-check/)、開業後の発送まわりの管理は[在宅ワークの請求・発送まわりの整理](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
+発送前後の書類の見直しは[請求書・納品書などの書類確認](/sns-affiliate-loop/2026/12/15/invoice-document-check/)、納品書の控えの扱いは納品書の確認と保管、開業後の発送まわりの管理は[在宅ワークの請求・発送まわりの整理](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
 ## 参考資料
 

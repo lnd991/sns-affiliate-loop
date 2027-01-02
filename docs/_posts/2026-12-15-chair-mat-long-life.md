@@ -85,4 +85,3 @@ affiliate_advertiser: "Amazon"
 - Floortex「Use & Care Guides」: [ページ](https://www.floortex.com/use-care-guide-uk-links) (確認日: 2026-12-15)
 - Floortex「Floor Protection Mats – Selection, Use & Care」: [PDF](https://www.floortex.com/_files/ugd/4f62cb_9feea8d2793d45ea905939302ff5a06f.pdf) (確認日: 2026-12-15)
 - Floortex「Chair Mat User Guide」: [PDF](https://www.floortex.com/_files/ugd/4f62cb_5833972e12c643d98cda32527eb05d9e.pdf) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

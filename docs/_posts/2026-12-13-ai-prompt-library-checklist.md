@@ -67,14 +67,14 @@ affiliate_advertiser: "楽天市場"
 - チーム
 - 顧客と共有するか
 - 権限を確認する
-- 社内ルールは[在宅ワークでAI利用ルールを決めるチェックリスト](/sns-affiliate-loop/2026/12/13/ai-workplace-rules-checklist/)
+- 社内ルールは在宅ワークでAI利用ルールを決めるチェックリスト
 
 ## 8. 個人情報を入れない
 
 - 顧客名・連絡先・契約情報は例から除く
 - ダミーのデータを使う
 - 学習に使われない設定か確認する
-- 詳しくは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 詳しくはAIチャットを安全に使うチェックリスト
 
 ## 9. 定期的に見直す
 
@@ -90,7 +90,7 @@ affiliate_advertiser: "楽天市場"
 - 誰が更新するか
 - 使い方の説明
 - 困ったときの相談先
-- 業務マニュアルは[AIで業務マニュアルを作るチェックリスト](/sns-affiliate-loop/2026/12/13/ai-work-manual-checklist/)、自動化への組み込みは[AIで定型作業を自動化するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-work-automation-checklist/)も参考にする
+- 業務マニュアルはAIで業務マニュアルを作るチェックリスト、自動化への組み込みはAIで定型作業を自動化するチェックリストも参考にする
 
 関連する記事として、[AIへのプロンプトを書く前に確認する6つのこと](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)も合わせて確認できます。
 

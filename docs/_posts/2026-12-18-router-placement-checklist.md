@@ -38,7 +38,7 @@ Wi-Fiが遅い原因は回線の前に「電波の届き方」にあることが
 
 導入後1週間で、各部屋の速度を測って置き場所の前後を比べます。改善しない部屋はメッシュWi-Fiや中継機の検討に進みます。
 
-[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/)、[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、[ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/) も参考にしてください。
+速度測定の読み方、[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、[ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/) も参考にしてください。
 
 ## まとめ
 

@@ -6,9 +6,7 @@ category: business
 translation_key: payment-reminder-call
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53021.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 入金期限を過ぎても入金が確認できないとき、すぐに電話をかけたくなりますが、準備なしだと「もう払ったはずだ」という食い違いのまま話が進みやすくなります。電話の前に、請求書・入金状況・連絡先・伝える要点の順で確認すると、事実に基づいた短い電話にできます。
@@ -63,7 +61,7 @@ affiliate_advertiser: "DMMブックス"
 - 金額・請求日・請求番号・振込口座の4点を事実として伝える
 - 通話後に約束内容と次回確認日を記録し、メールでも共有する
 
-請求書の発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
+請求書の発行手順はインボイス発行チェックリスト、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
 あわせて読みたい: [会計ソフトを乗り換える前に確認すること](/sns-affiliate-loop/2026/12/15/accounting-software-migration/)
 

@@ -63,7 +63,7 @@ affiliate_advertiser: "Amazon"
 - 処理条件と除外条件を明示し、再現できる形にしておく
 - 行数と合計を元データで検算してから正式な表にする
 
-経費まわりの整理は[AI経費・記帳チェックリスト](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)、作業の自動化まわりは[AIコーディングアシスタント・チェックリスト](/sns-affiliate-loop/2026/12/13/ai-coding-assistant-checklist/)も参考にしてください。
+経費まわりの整理は[AI経費・記帳チェックリスト](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)、作業の自動化まわりはAIコーディングアシスタント・チェックリストも参考にしてください。
 
 あわせて読みたい: [AI文字起こしの原稿を直すときの確認](/sns-affiliate-loop/2026/12/15/ai-transcript-proofread-check/)
 

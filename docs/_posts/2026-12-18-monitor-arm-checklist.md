@@ -47,7 +47,7 @@ affiliate_advertiser: "Amazon"
 - クランプ式はデスクの厚みを測る
 - 1週間で目線の高さを固定する
 
-あわせて読みたい: [USB-Cケーブル](/sns-affiliate-loop/2026/12/18/usb-c-cable-checklist/)
+あわせて読みたい: USB-Cケーブル
 
 ## 参考資料
 

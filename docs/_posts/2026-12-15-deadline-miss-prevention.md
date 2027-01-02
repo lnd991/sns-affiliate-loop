@@ -54,7 +54,7 @@ affiliate_advertiser: "Amazon"
 - 締切の前日に確認時間を置き、提出物を先に完成形にする
 - 定期的に一覧を見直し、進んでいないものには次の一手を書く
 
-メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)、請求まわりの日程は[請求書の発行チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
+メールの整理は[メールフォルダの整理](/sns-affiliate-loop/2026/12/15/email-folder-organization/)、請求まわりの日程は請求書の発行チェックも参考にしてください。
 
 ## 参考資料
 

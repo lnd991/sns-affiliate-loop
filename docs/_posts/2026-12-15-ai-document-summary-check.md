@@ -57,7 +57,7 @@ AIの要約は、長い会議メモや報告書を短くまとめるのに便利
 - 原文にない部分は削るか、補足として分けて示す
 - 機密情報や個人情報を貼る前に、利用するサービスの取り扱いを確認する
 
-要約の前に書く順序は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、短くした後の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+要約の前に書く順序はAI記事のチェックリスト、短くした後の見直しはAIライティングの推敲チェックも参考にしてください。
 
 あわせて読みたい: [AIで語学学習を補助してもらうときの確認 — 添削と発音](/sns-affiliate-loop/2026/12/15/ai-language-learning-support/)、[AIに表データの整理を頼むときの確認 — 元データと検算](/sns-affiliate-loop/2026/12/15/ai-data-cleaning-check/)、[AIとの会話を共有する前の確認 — 公開範囲と内容](/sns-affiliate-loop/2026/12/15/ai-chat-sharing-check/)
 

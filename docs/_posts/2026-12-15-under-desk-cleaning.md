@@ -57,7 +57,7 @@ affiliate_advertiser: "Amazon"
 
 ## 床とキャスターは素材に合わせて手入れする
 
-最後に床と椅子の足元です。フローリングは乾拭きを基本にし、汚れが残るときは床材の表示に沿って拭きます。カーペットやラグは掃除機を使い、ラグの下も定期的にどけます。キャスターに巻き付いた髪や糸は、引き抜かず、はさみで切ると車輪を傷めにくくなります。湿度は、OSHAが目安とする相対湿度30〜60%を意識します。加湿しすぎると結露し、カビの原因になります。物の整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、点検項目は[デスク環境チェックリスト](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)にまとまっています。
+最後に床と椅子の足元です。フローリングは乾拭きを基本にし、汚れが残るときは床材の表示に沿って拭きます。カーペットやラグは掃除機を使い、ラグの下も定期的にどけます。キャスターに巻き付いた髪や糸は、引き抜かず、はさみで切ると車輪を傷めにくくなります。湿度は、OSHAが目安とする相対湿度30〜60%を意識します。加湿しすぎると結露し、カビの原因になります。物の整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、点検項目はデスク環境チェックリストにまとまっています。
 
 ## 終わったあとの確認
 
@@ -76,6 +76,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)
 - NITE「01家電製品 ポスター」: [ページ](https://www.nite.go.jp/jiko/chuikanki/poster/kaden/index.html) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool: Workstation Environment」: [ページ](https://www.osha.gov/etools/computer-workstations/workstation-environment) (確認日: 2026-12-15)

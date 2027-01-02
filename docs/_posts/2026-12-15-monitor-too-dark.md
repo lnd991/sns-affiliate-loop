@@ -65,7 +65,7 @@ affiliate_advertiser: "楽天市場"
 - モニター本体のメニューとプリセット、入力切替を確認する
 - ケーブルと電源を見直し、直らなければ別機器で切り分ける
 
-モニター選びの基本は[モニターの導入前チェック](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、真っ暗で映らない場合は[モニターが認識されないとき](/sns-affiliate-loop/2026/12/15/monitor-not-detected/)も参考にしてください。
+モニター選びの基本はモニターの導入前チェック、真っ暗で映らない場合は[モニターが認識されないとき](/sns-affiliate-loop/2026/12/15/monitor-not-detected/)も参考にしてください。
 
 あわせて読みたい: [画面の解像度が勝手に変わるとき — 設定と接続から順に確認する](/sns-affiliate-loop/2026/12/15/display-resolution-changed/)、[モニター内蔵スピーカーから音が出ないとき — 出力先と接続から確認する](/sns-affiliate-loop/2026/12/15/monitor-speaker-no-sound/)
 

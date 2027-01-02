@@ -67,7 +67,7 @@ affiliate_advertiser: "LiberNovo"
 - 足元のスペース
 - キャスターと床
 - ラグやカーペット
-- 詳しくは[AIでデスクの配線と電源を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-desk-cable-power-organization-checklist/)
+- 詳しくはAIでデスクの配線と電源を整理するチェックリスト
 
 ## 7. 試し方を決める
 
@@ -104,7 +104,7 @@ affiliate_advertiser: "LiberNovo"
 - 体重などの数値は必要ならぼかす
 - 「デスクワーク、標準的な体格」のように一般化する
 - 学習に使われない設定か確認する
-- 詳しくは[在宅ワークでAIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 詳しくは在宅ワークでAIチャットを安全に使うチェックリスト
 
 ## 11. 買った後で見直す
 
@@ -116,7 +116,7 @@ affiliate_advertiser: "LiberNovo"
 - 痛みが続くなら医師に相談する
 - 公式: [厚生労働省 テレワークの適切な導入及び実施の推進のためのガイドライン](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html)
 
-関連する記事として、[AIで在宅ワーク用の照明を選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-lighting-selection-checklist/)、[AIで在宅ワーク用の昇降デスクを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-standing-desk-selection-checklist/)、[AIで在宅ワーク用のプリンターを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-printer-selection-checklist/)、[AIで在宅ワーク用のUSB-Cドックを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-usb-c-dock-checklist/)、[AIで在宅ワーク用のノートPCスタンドを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-laptop-stand-selection-checklist/)、[AIで在宅ワーク用のオンライン会議ツールを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-online-meeting-tool-selection-checklist/)も合わせて確認できます。
+関連する記事として、AIで在宅ワーク用の照明を選ぶチェックリスト、AIで在宅ワーク用の昇降デスクを選ぶチェックリスト、AIで在宅ワーク用のプリンターを選ぶチェックリスト、AIで在宅ワーク用のUSB-Cドックを選ぶチェックリスト、AIで在宅ワーク用のノートPCスタンドを選ぶチェックリスト、AIで在宅ワーク用のオンライン会議ツールを選ぶチェックリストも合わせて確認できます。
 
 ## まとめ
 

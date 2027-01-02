@@ -6,9 +6,7 @@ category: desk
 translation_key: remote-work-back-pain
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60826.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6315673%2Fk296ankbp06850%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅ワークで腰が痛くなるのは珍しくありません。多くは「姿勢」と「動かなさ」が原因です。この記事は一般的な情報で、痛みの診断はしていません。

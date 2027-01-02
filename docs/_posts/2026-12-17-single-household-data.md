@@ -6,9 +6,7 @@ category: market
 translation_key: single-household-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2153.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 スマホで副業を始める人の多くは、一人の収入を自分で組み立てる立場にあります。その前提は、世帯構造の統計に表れています。ここでは、厚生労働省「2025年国民生活基礎調査」をもとに、単独世帯（一人暮らしの世帯）のデータを読み解きます。

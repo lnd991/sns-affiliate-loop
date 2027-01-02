@@ -6,9 +6,7 @@ category: ai
 translation_key: ai-replaces-office-work-list
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60784.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 AIは事務仕事の定型部分をどんどん引き受けます。ただし「全部なくなる」わけではありません。この記事では、置き換わる作業と残る仕事を分けて整理します。

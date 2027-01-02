@@ -77,5 +77,4 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)
 - VESA「Mounting Standard」: [ページ](https://vesa.org/mounting-standard/) (確認日: 2026-12-15)

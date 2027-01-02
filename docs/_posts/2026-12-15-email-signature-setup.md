@@ -59,7 +59,7 @@ affiliate_advertiser: "楽天市場"
 - 画像は小さくし、文字だけでも連絡が取れる構成にする
 - 送信前に表示と改行をテストし、二重署名がないか確認する
 
-請求書の連絡先まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)、発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)も参考にしてください。
+請求書の連絡先まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)、発行手順はインボイス発行チェックリストも参考にしてください。
 
 あわせて読みたい: [休暇中の自動応答メールの準備と確認 — 期間と連絡先を見直してから有効にする](/sns-affiliate-loop/2026/12/15/email-autoresponder-setup/)
 

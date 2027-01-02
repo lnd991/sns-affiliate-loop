@@ -6,9 +6,7 @@ category: market
 translation_key: income-source-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60043.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 所得は「働いて得る」と「年金で受け取る」の比率が世帯類型で大きく変わります。厚生労働省「国民生活基礎調査」（2025年調査）で所得の種類別の構成比を確認します。

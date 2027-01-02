@@ -77,7 +77,7 @@ Appleは、HomePodは屋内の硬い表面に置き、ラジエーターやエ�
 - アルコールや洗剤の可否はメーカーで違うため、型番の説明書を優先する
 - メッシュに液体を入れず、完全に乾かしてから電源に戻す
 
-手元の機器をまとめて手入れするなら、[ヘッドセットの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/headset-cleaning/)も参考にしてください。音に違和感があるときは[スピーカーのノイズを減らす](/sns-affiliate-loop/2026/12/15/speaker-noise-reduction/)、買い替えを検討するときは[Bluetoothスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-speaker-selection-checklist/)にまとめています。
+手元の機器をまとめて手入れするなら、[ヘッドセットの清掃で壊さないコツ](/sns-affiliate-loop/2026/12/15/headset-cleaning/)も参考にしてください。音に違和感があるときは[スピーカーのノイズを減らす](/sns-affiliate-loop/2026/12/15/speaker-noise-reduction/)、買い替えを検討するときはBluetoothスピーカーの選び方の導入前確認にまとめています。
 
 あわせて読みたい: [スマートスピーカーのファームウェア更新前に確認すること — 版の確かめ方と更新中の注意](/sns-affiliate-loop/2026/12/15/smart-speaker-firmware-update/)、[マイクの清掃で壊さないコツ — 素子に触れず、外せる部品だけ洗う](/sns-affiliate-loop/2026/12/15/microphone-cleaning/)
 

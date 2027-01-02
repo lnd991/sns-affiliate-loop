@@ -6,9 +6,7 @@ category: business
 translation_key: business-bank-account-separation
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52025.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 個人の口座で事業の入金と私用の支払いが混ざると、後から経費と生活費を分ける作業が増えます。事業用口座を分けると、入金の確認も経費の整理も進めやすくなります。ここでは、口座を分ける前に確認しておきたい用途の決め方と、切り替えの手順を整理します。
@@ -61,9 +59,9 @@ affiliate_advertiser: "DMMブックス"
 - 入出金は日付・相手先・金額・内容を一覧に残す
 - 口座間で移した金額は理由をメモし、経費判断は公式情報で確認する
 
-関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、確定申告の準備チェックも参考にしてください。
 
-あわせて読みたい: [振込依頼をする前の確認 — 宛先・口座・金額を元書類と照合する](/sns-affiliate-loop/2026/12/15/bank-transfer-check/)、[打ち合わせ後のフォロー連絡を送る前の確認 — 決まったことと宿題を分ける](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)
+あわせて読みたい: 振込依頼をする前の確認 — 宛先・口座・金額を元書類と照合する、[打ち合わせ後のフォロー連絡を送る前の確認 — 決まったことと宿題を分ける](/sns-affiliate-loop/2026/12/15/meeting-followup-send-check/)
 
 ## 参考資料
 

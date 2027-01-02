@@ -6,9 +6,7 @@ category: business
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1235.svg
 translation_key: side-job-expense-record-checklist
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 副業の経費は、副業の収入を得るために直接必要だったものに限られます。私用と同じ財布・口座のままだと、後から説明できません。
@@ -53,7 +51,7 @@ affiliate_advertiser: "DMMブックス"
 - 副業用と生活用の口座を混ぜる。
 - 申告の要否を、自己判断のままにする。
 
-関連する記事として、[開業時の初期費用を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/business-opening-costs-checklist/)、[消費税の課税事業者になるか判断するチェックリスト](/sns-affiliate-loop/2026/12/13/consumption-tax-taxable-status-checklist/)、[仕事用と個人用でブラウザを分ける](/sns-affiliate-loop/2026/12/12/browser-profile-separation/)も合わせて確認できます。
+関連する記事として、[開業時の初期費用を整理するチェックリスト](/sns-affiliate-loop/2026/12/13/business-opening-costs-checklist/)、消費税の課税事業者になるか判断するチェックリスト、[仕事用と個人用でブラウザを分ける](/sns-affiliate-loop/2026/12/12/browser-profile-separation/)も合わせて確認できます。
 
 ## まとめ
 

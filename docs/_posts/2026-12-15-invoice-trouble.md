@@ -6,9 +6,7 @@ category: business
 translation_key: invoice-trouble
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52145.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 請求書まわりのトラブルは、原因がひとつとは限りません。「請求書が届いていない」「支払期日を過ぎても入金がない」「金額が合わないと言われた」といった症状ごとに、確認する場所と連絡の順序が変わります。慌てて作り直したり催促を繰り返したりする前に、症状を分けて事実を記録します。
@@ -50,7 +48,7 @@ affiliate_advertiser: "DMMブックス"
 
 金額や宛名、税率の誤りは、修正版を交付し、元の請求書を無効とした旨を明示します。入金照合が済む前に同じ内容の請求書を追加で送ると二重請求になります。修正版の出し方と保存は[請求書の間違いの記事](/sns-affiliate-loop/2026/12/15/invoice-mistake/)で整理しています。支払済みなら、入金日と明細を示し、返金か次の請求との相殺かを合意します。
 
-登録番号や税率は、国税庁のインボイス制度特設サイトや公表サイトで確認できます。基本的な確認項目は[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)でも扱っています。
+登録番号や税率は、国税庁のインボイス制度特設サイトや公表サイトで確認できます。基本的な確認項目は請求書とインボイス制度でも扱っています。
 
 ## それでも支払われないときの順序
 

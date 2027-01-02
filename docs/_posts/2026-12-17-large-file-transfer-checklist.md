@@ -36,7 +36,7 @@ affiliate_advertiser: "Amazon"
 
 使い始めたら、納品フローの3点を確認します。①ファイルの置き場所（送信か共有フォルダか）、②伝え方（URLとパスワードを別の経路にする）、③期限の管理（期限切れの再送手順）です。仕事で使う送信と、私的な共有のアカウントは分けておくと、退会時の影響範囲がはっきりします。
 
-長期の保管先と組み合わせるなら、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)、撮影データの整理は [OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/) も参考にしてください。
+長期の保管先と組み合わせるなら、無料クラウドストレージの選び方、撮影データの整理は [OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -44,7 +44,7 @@ affiliate_advertiser: "Amazon"
 - パスワードはURLと別の経路で伝えるのが基本の運用
 - 仕事の納品は共有フォルダ方式、単発は送信サービスが使いやすい
 
-あわせて読みたい: [画面録画ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/)
+あわせて読みたい: 画面録画ツールの選び方
 
 ## 参考資料
 

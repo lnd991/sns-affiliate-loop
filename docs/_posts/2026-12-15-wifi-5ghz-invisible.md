@@ -65,7 +65,7 @@ SSID名やパスワードを変更した場合は、つながっている端末�
 - ルーター側で5GHzの無線が有効かを確認する
 - 近くに寄せて一覧を更新し、必要に応じて再起動する
 
-設定全体の見直しは[ルーター設定の見直し](/sns-affiliate-loop/2026/12/15/router-settings-review/)、届きにくさは[メッシュWi-Fiの確認リスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+設定全体の見直しは[ルーター設定の見直し](/sns-affiliate-loop/2026/12/15/router-settings-review/)、届きにくさはメッシュWi-Fiの確認リスト、自宅Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティ](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
 
 ## 参考資料
 

@@ -46,7 +46,7 @@ affiliate_advertiser: "Amazon"
 - 口頭合意と条文のズレを署名前に解消
 - 確認メモの形式を2件目で再利用する
 
-あわせて読みたい: [発注者の見分け方](/sns-affiliate-loop/2026/12/18/client-selection-checklist/)
+あわせて読みたい: 発注者の見分け方
 
 ## 参考資料
 

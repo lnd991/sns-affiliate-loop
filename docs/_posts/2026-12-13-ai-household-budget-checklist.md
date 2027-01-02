@@ -34,7 +34,7 @@ AIは、明細の分類や支出の傾向の整理を手伝えます。ただし
 - 口座番号、カード番号はそのまま入力しない
 - 氏名を「利用者」に置き換える
 - 学習に使われない設定か確認する
-- 詳しくは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)と[データの匿名化](/sns-affiliate-loop/2026/12/13/ai-data-anonymization-checklist/)
+- 詳しくはAIチャットを安全に使うチェックリストとデータの匿名化
 
 （[個人情報保護委員会](https://www.ppc.go.jp/personalinfo/)）
 

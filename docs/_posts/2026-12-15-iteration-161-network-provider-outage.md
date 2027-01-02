@@ -51,7 +51,7 @@ affiliate_advertiser: "GMOとくとくBB"
 - ルーターの電源を抜いて数十秒待ち、再起動する
 - 別の端末や有線接続でも試す
 
-Wi-Fiだけが時々切れる場合は、電波や端末側の設定も疑います。詳しくは[Wi-Fiが時々切れるときの切り分け](/sns-affiliate-loop/2026/12/15/iteration-147-device-wifi-drops/)で整理しています。2.4GHzと5GHzの違いは[Wi-Fiの2.4GHzと5GHzを使い分けるチェックリスト](/sns-affiliate-loop/2026/12/13/wifi-24ghz-5ghz-checklist/)にまとめています。
+Wi-Fiだけが時々切れる場合は、電波や端末側の設定も疑います。詳しくは[Wi-Fiが時々切れるときの切り分け](/sns-affiliate-loop/2026/12/15/iteration-147-device-wifi-drops/)で整理しています。2.4GHzと5GHzの違いはWi-Fiの2.4GHzと5GHzを使い分けるチェックリストにまとめています。
 
 ## 回線事業者とプロバイダは別々に見る
 

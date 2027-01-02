@@ -6,9 +6,7 @@ category: market
 translation_key: cpi-digital-cost-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2143.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅ワークの支出で増えやすいのが、通信費とデジタルサービスの費用です。ここでは、総務省「消費者物価指数」（令和8年10月分）をもとに、デジタルまわりの価格動向を読み解きます。

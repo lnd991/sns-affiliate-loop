@@ -6,9 +6,7 @@ category: network
 translation_key: fiber-line-moving
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52097.svg
-affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate: false
 ---
 
 引っ越しで最初に迷うのが、光回線を「そのまま移転するか」「新しく契約して旧回線を解約するか」です。回線は生活と仕事の両方に直結するため、手続きの順番を間違えると、引っ越し直後にネットが使えない期間が生まれます。ここでは、提供エリアの確認から開通工事、開通後の確認までを順に整理します。

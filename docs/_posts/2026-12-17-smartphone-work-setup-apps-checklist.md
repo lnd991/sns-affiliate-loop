@@ -48,7 +48,7 @@ affiliate_advertiser: "Amazon"
 
 使い始めて2週間で、入力がスマホだけで完結しているかを確認します。PCでないとできない作業が出てきたら、その作業だけを「PCの時間」として集める設計にします。1か月ごとに、4つの役割で分散していないかを見直すのが運用のコツです。
 
-各役割の選び方は、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)、[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/) も参考にしてください。
+各役割の選び方は、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、無料クラウドストレージの選び方、[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/) も参考にしてください。
 
 ## まとめ
 

@@ -6,9 +6,7 @@ category: business
 translation_key: repeat-requests-habits
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60840.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 新しい案件を探すのは大変です。でも、一度頼んだ人に「また頼みたい」と思ってもらえれば、営業の手間は減り、単価も上げやすくなります。継続依頼につながる習慣を3つに絞りました。

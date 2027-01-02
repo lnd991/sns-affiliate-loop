@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、常用する圧縮率を1つ決めます。見た目が変わる手前の一歩手前を固定すると、判断がなくなります。
 
-[大容量ファイルの受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/)、[画面録画ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/)、[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/) も参考にしてください。
+[大容量ファイルの受け渡しの選び方](/sns-affiliate-loop/2026/12/17/large-file-transfer-checklist/)、画面録画ツールの選び方、[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/) も参考にしてください。
 
 ## まとめ
 

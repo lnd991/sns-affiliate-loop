@@ -71,4 +71,3 @@ Web会議を始めると、身の回りの物が思ったより大きく映り�
 
 - Microsoft サポート「Change your background in Microsoft Teams meetings」: [ページ](https://support.microsoft.com/en-us/teams/meetings/change-your-background-in-microsoft-teams-meetings) (確認日: 2026-12-15)
 - Microsoft サポート「Add a background or video filter to your Microsoft Teams for personal use meeting」: [ページ](https://support.microsoft.com/en-us/teams/personal/meetings-calls/add-a-background-or-video-filter-to-your-microsoft-teams-personal-meeting) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

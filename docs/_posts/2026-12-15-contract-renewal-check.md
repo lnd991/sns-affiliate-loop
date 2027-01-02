@@ -61,7 +61,7 @@ affiliate_advertiser: "Amazon"
 - 連絡は指定された方法で送り、送信日と返信を保存する
 - 更新しない場合は早期に、引き継ぎと精算を含めて伝える
 
-関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[在宅ワークの請求実務を確認](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
+関連する記事として、請求書の発行前チェック、[在宅ワークの請求実務を確認](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
 あわせて読みたい: [契約書の押印前に確認すること — 内容・印紙・保管先を順に見る](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、[入金督促の電話をする前に確認すること — 請求書と入金状況から順に見る](/sns-affiliate-loop/2026/12/15/payment-reminder-call/)
 

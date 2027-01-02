@@ -6,9 +6,7 @@ category: business
 translation_key: blue-return-start-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60056.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 青色申告は「帳簿の複雑さ」の印象が強いですが、65万円控除の条件と流れを確認すれば判断できます。始めるタイミングと準備を整理します。

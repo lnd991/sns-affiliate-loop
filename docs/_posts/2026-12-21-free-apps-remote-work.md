@@ -6,9 +6,7 @@ category: apps
 translation_key: free-apps-remote-work
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60800.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6307926%2Fb553amgbt03323%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅ワークにアプリはたくさんありますが、最初に入れるなら6つで十分です。

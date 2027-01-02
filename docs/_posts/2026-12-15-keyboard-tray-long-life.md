@@ -45,7 +45,7 @@ affiliate_advertiser: "Amazon"
 
 ## 載せる物とケーブルを見直す
 
-トレーにはキーボードとマウス、ときどき書類を置きますが、常時置く物は増やさないようにします。重さが増えると、引き出しのレールや角度調整のばねに負担がかかります。ケーブルはトレーが動くときに引っ張られない長さと経路にし、抜け止めを使ってください。マウスパッドやリストレストの厚みが増えると、天板とのすき間が狭くなり、指を挟みやすくなる点にも注意します。トレーの選び方自体をまだ迷っている場合は、[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)で取り付け場所と高さの確認項目を整理しています。
+トレーにはキーボードとマウス、ときどき書類を置きますが、常時置く物は増やさないようにします。重さが増えると、引き出しのレールや角度調整のばねに負担がかかります。ケーブルはトレーが動くときに引っ張られない長さと経路にし、抜け止めを使ってください。マウスパッドやリストレストの厚みが増えると、天板とのすき間が狭くなり、指を挟みやすくなる点にも注意します。トレーの選び方自体をまだ迷っている場合は、キーボードトレイの導入前確認で取り付け場所と高さの確認項目を整理しています。
 
 ## 点検の項目と見直しの目安
 
@@ -57,7 +57,7 @@ affiliate_advertiser: "Amazon"
 | レール・引き出し | 重さ、ガタつき | 載せる物を増やしすぎない |
 | ケーブル | 引っ張り、挟み込み | 動いても遊びが残る長さにする |
 
-調整しても、ガタつきや勝手に落ちる症状が続く場合は、部品の寿命と考えます。説明書やメーカーのサポートに型番を伝えて相談し、保証の扱いを確認してから買い替えます。作業環境全体は[在宅ワークのデスク環境を整えるチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)で点検できます。
+調整しても、ガタつきや勝手に落ちる症状が続く場合は、部品の寿命と考えます。説明書やメーカーのサポートに型番を伝えて相談し、保証の扱いを確認してから買い替えます。作業環境全体は在宅ワークのデスク環境を整えるチェックリストで点検できます。
 
 ## まとめ
 
@@ -70,7 +70,6 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)
 - Humanscale「Keyboard Systems」: [ページ](https://www.humanscale.com/products/keyboard-systems/keyboard-systems) (確認日: 2026-12-15)
 - Kensington「SmartFit Keyboard Drawer」: [ページ](https://www.kensington.com/c/products/ergonomic-desk-accessories/smartfit-keyboard-drawer/?srt=popular) (確認日: 2026-12-15)
 - Kensington「Military Grade Protection」: [ページ](https://www.kensington.com/solutions/mil-std/) (確認日: 2026-12-15)

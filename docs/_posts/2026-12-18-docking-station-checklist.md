@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、全機材を繋いだまま睡眠からの復帰（スリープ復帰）が安定するかを確認します。外れる機材は個別に繋ぎ直す運用に分けます。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/) も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、速度測定の読み方 も参考にしてください。
 
 ## まとめ
 

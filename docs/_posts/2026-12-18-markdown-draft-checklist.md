@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、下書きの保存先を1つにできているかを確認します。書きかけの置き場所を決め、0件を維持します。
 
-[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、無料クラウドストレージの選び方、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 
@@ -46,7 +46,7 @@ affiliate_advertiser: "Amazon"
 - 保存先は1つ、書きかけ0件を維持
 - 2週間で同期の確実さを確認
 
-あわせて読みたい: [解析の見方を固める](/sns-affiliate-loop/2026/12/18/analytics-viewer-checklist/)
+あわせて読みたい: 解析の見方を固める
 
 ## 参考資料
 

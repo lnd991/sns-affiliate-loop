@@ -48,7 +48,7 @@ affiliate_advertiser: "Amazon"
 
 使い始めて1週間で、入力の速度と誤入力の頻度を確認します。サイズが小さすぎると誤入力が増え、結果として遅くなります。充電の持ちも、週単位で記録しておくと買い替えの判断がつきます。
 
-スタンドまわりは [スマホスタンドの動作前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、入力環境の姿勢は [デスクの高さと座り方の安全化](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/) も参考にしてください。
+スタンドまわりは スマホスタンドの動作前確認、入力環境の姿勢は [デスクの高さと座り方の安全化](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/) も参考にしてください。
 
 ## まとめ
 

@@ -6,9 +6,7 @@ category: learn
 translation_key: language-culture-bridge
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60811.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 AIは翻訳が得意です。しかし、<u>文化の含意を伝える、交渉する、信頼を作る仕事は人の領域です</u>。外国人材にとって、言語と文化の橋渡しはAI時代に残る強みです。

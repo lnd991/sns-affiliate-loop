@@ -57,7 +57,7 @@ affiliate_advertiser: "楽天市場"
 - 宛先・日時・金額・添付は送信前に元情報と照合する
 - 機密情報は貼る前にルールを確認し、締めの文は自分で書く
 
-文面の作り方は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、送信前の推敲は[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+文面の作り方はAI記事のチェックリスト、送信前の推敲はAIライティングの推敲チェックも参考にしてください。
 
 あわせて読みたい: [AIで日程調整の下書きを作るときの確認 — 条件と送信前チェック](/sns-affiliate-loop/2026/12/15/ai-schedule-coordination/)
 

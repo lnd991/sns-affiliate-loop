@@ -58,7 +58,7 @@ affiliate_advertiser: "Catchy"
 | 완전 메모리 덤프 | `%SystemRoot%\MEMORY.DMP` |
 | 자동 메모리 덤프 | `%SystemRoot%\MEMORY.DMP` |
 
-덤프는 원인 조사의 재료가 되지만, 용량을 씁니다. 디스크의 빈 공간이 적은 경우는, 먼저 [PC의 빈 용량의 글](/sns-affiliate-loop/2026/12/13/pc-disk-space-cleanup-checklist/) 같은 정리를 끝내 두면 안심입니다.
+덤프는 원인 조사의 재료가 되지만, 용량을 씁니다. 디스크의 빈 공간이 적은 경우는, 먼저 PC의 빈 용량의 글 같은 정리를 끝내 두면 안심입니다.
 
 ## 이벤트 로그로 발생 일시를 확인한다
 

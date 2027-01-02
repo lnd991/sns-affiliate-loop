@@ -6,9 +6,7 @@ category: business
 translation_key: side-job-notice-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60051.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 副業の申告は「黙って始める」か「報告する」かでリスクが変わります。判断の材料は就業規則と雇用契約書で、確認の順序を決めておけば迷いません。

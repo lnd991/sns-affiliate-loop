@@ -52,7 +52,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 | ぐらつく | 設置面を水平に | 耐荷重内でも倒れる |
 | 充電口が熱い | ケーブルを変える | コネクタが曲がる |
 
-買う前に、ケース込みの重量、耐荷重、天板の厚さ、充電口の位置、角度調整の範囲を確認します。選び方の基本は[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)、サブ画面として使うなら[タブレットをサブ画面として使う前の確認](/sns-affiliate-loop/2026/12/12/tablet-second-screen/)も参考にしてください。
+買う前に、ケース込みの重量、耐荷重、天板の厚さ、充電口の位置、角度調整の範囲を確認します。選び方の基本はタブレットスタンドの導入前確認、サブ画面として使うなら[タブレットをサブ画面として使う前の確認](/sns-affiliate-loop/2026/12/12/tablet-second-screen/)も参考にしてください。
 
 ## まとめ
 
@@ -66,4 +66,3 @@ affiliate_advertiser: "Yahoo!ショッピング"
 ## 参考資料
 
 - Apple「iPhoneやiPadが高温または低温になりすぎた場合」: [ページ](https://support.apple.com/ja-jp/118431) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

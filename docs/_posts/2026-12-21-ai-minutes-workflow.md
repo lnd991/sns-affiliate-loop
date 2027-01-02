@@ -6,9 +6,7 @@ category: ai
 translation_key: ai-minutes-workflow
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60781.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 AIは議事録の下書き作りが得意です。ただし「そのまま使う」は危険なので、手順を決めておきます。

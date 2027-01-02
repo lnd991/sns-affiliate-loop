@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、読み取ったPDFを検索してみます。検索できないならファイル名の付け方を「日付_種類」に固定します。
 
-[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/)、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/)、無料クラウドストレージの選び方、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 

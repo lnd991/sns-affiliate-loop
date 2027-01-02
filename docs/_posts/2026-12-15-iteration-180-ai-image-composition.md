@@ -76,7 +76,7 @@ OpenAIのガイドは、モデルの限界として、レイアウトに敏感�
 - 位置の言葉が曖昧でないか（「右寄り」を「画面の右3分の1」にする）
 - 文字やロゴは、生成後の編集で重ねられないか
 
-日常のプロンプトの基本は[AIへのプロンプトを書く前に確認する6つのこと](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)。仕事での画像生成の確認項目は[AI画像生成を仕事で使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-image-generation-work-checklist/)、権利や安全面は[AIで画像を作る前の安全チェックリスト](/sns-affiliate-loop/2026/12/12/ai-image-generation-safety-checklist/)も参考にしてください。
+日常のプロンプトの基本は[AIへのプロンプトを書く前に確認する6つのこと](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)。仕事での画像生成の確認項目はAI画像生成を仕事で使うチェックリスト、権利や安全面はAIで画像を作る前の安全チェックリストも参考にしてください。
 
 ## まとめ
 

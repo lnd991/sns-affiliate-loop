@@ -48,7 +48,7 @@ affiliate_advertiser: "Amazon"
 
 始めて2週間ほどで、1シフトあたりの実働と負荷を確認します。声の出方（喉の疲れ）と、周囲の音が問題になっていないかも記録しておきます。環境の不調は、イヤホンの交換や部屋の配置替えで解決することが多いです。
 
-作業中の姿勢と環境は [デスクの高さと座り方の安全化](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、音声まわりの道具は [イヤホンの動作前確認](/sns-affiliate-loop/2026/12/11/earphone-checklist/) も参考にしてください。
+作業中の姿勢と環境は [デスクの高さと座り方の安全化](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)、音声まわりの道具は イヤホンの動作前確認 も参考にしてください。
 
 ## まとめ
 

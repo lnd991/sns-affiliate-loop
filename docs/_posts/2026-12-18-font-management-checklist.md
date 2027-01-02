@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、使う書体のライセンス確認を「作業の前」に移せているかを確認します。確認の型（商用・改変・埋め込み）を3項目で固定します。
 
-[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/) も参考にしてください。
+[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、無料クラウドストレージの選び方 も参考にしてください。
 
 ## まとめ
 

@@ -6,9 +6,7 @@ category: business
 translation_key: remote-work-money-reality
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60836.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅で稼ぎ始めると、会社員時代とはお金の仕組みが変わります。この記事は一般的な情報で、個別の判断は専門家や公的窓口に確認してください。

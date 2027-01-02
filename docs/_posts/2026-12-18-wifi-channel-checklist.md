@@ -38,7 +38,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後1週間で、時間帯別の速度を記録し、5GHz優先の設定に切り替えます。改善しないならチャンネル幅を20MHzに固定して安定させます。
 
-[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/)、[ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/)、[ルーターのファームウェア更新](/sns-affiliate-loop/2026/12/18/router-firmware-checklist/) も参考にしてください。
+速度測定の読み方、[ルーターの置き場所](/sns-affiliate-loop/2026/12/18/router-placement-checklist/)、[ルーターのファームウェア更新](/sns-affiliate-loop/2026/12/18/router-firmware-checklist/) も参考にしてください。
 
 ## まとめ
 

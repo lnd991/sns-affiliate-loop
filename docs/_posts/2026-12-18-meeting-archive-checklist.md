@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1か月で、録画の視聴回数と容量を確認します。視聴がほぼゼロなら「録画は当事者のみ・議事録は全員」に整理します。
 
-[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)、[画面録画ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/)、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/) も参考にしてください。
+[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)、画面録画ツールの選び方、無料クラウドストレージの選び方 も参考にしてください。
 
 ## まとめ
 

@@ -42,7 +42,7 @@ affiliate_advertiser: "PC WRAP"
 - ダウンロードフォルダ
 - ゴミ箱
 - 外付けへ移す
-- 詳しくは[AIで仕事のファイルを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-file-organization-checklist/)
+- 詳しくはAIで仕事のファイルを整理するチェックリスト
 
 ## 4. 更新を確認する
 
@@ -107,7 +107,7 @@ affiliate_advertiser: "PC WRAP"
 - スクリーンショットをそのまま入れない
 - 「画像編集、古めのノートPC、空き容量が少ない」のように一般化する
 - 学習に使われない設定か確認する
-- 詳しくは[在宅ワークでAIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 詳しくは在宅ワークでAIチャットを安全に使うチェックリスト
 
 ## 11. 1つずつ試して記録する
 

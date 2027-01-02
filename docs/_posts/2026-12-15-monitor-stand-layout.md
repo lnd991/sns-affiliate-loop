@@ -74,7 +74,7 @@ affiliate_advertiser: "Amazon"
 | 横向きで見ることが多い | 向き | 主画面を正面に戻し、窓に対して垂直にする |
 | 台の下がほこりっぽい | 通気と配線 | 通気孔を空け、ケーブルの余長を確保する |
 
-買い替え前の確認は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、アームでの調整は[モニターアームの配置の見直し](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)を参考にしてください。
+買い替え前の確認はモニター台の導入前確認、アームでの調整は[モニターアームの配置の見直し](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)を参考にしてください。
 
 ## まとめ
 
@@ -86,6 +86,5 @@ affiliate_advertiser: "Amazon"
 
 ## 参考資料
 
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool: Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool: Desks」: [ページ](https://www.osha.gov/etools/computer-workstations/components/desks) (確認日: 2026-12-15)

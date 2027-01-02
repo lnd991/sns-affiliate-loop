@@ -59,7 +59,7 @@ affiliate_advertiser: "楽天市場"
 - それでも届かない場所があれば、中継機やメッシュWi-Fiを検討する
 - 設定を変える前に、まず置き場所と周りの物を見直す
 
-複数台でカバーする考え方は[メッシュWi-Fiのチェックリスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、家全体の回線環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
+複数台でカバーする考え方はメッシュWi-Fiのチェックリスト、家全体の回線環境は[在宅ワークのホームオフィスネットワーク](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)も参考にしてください。
 
 ## 参考資料
 

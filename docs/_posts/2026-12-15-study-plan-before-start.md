@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 ---
 
-学習計画は、表を先に作ると「予定だけ埋まって中身が進まない」ことが起きがちです。計画を始める前に、なぜ学ぶのか、今どこにいるのか、何で学ぶのか、どんな条件なら続くのかを確認しておくと、うまくいかない週があっても直す場所が分かります。スケジュールの組み方は[学習スケジュールを組む前の確認事項](/sns-affiliate-loop/2026/12/12/learning-schedule-planning-checklist/)で扱っています。ここでは、その前段として計画の前提を揃える手順をまとめます。
+学習計画は、表を先に作ると「予定だけ埋まって中身が進まない」ことが起きがちです。計画を始める前に、なぜ学ぶのか、今どこにいるのか、何で学ぶのか、どんな条件なら続くのかを確認しておくと、うまくいかない週があっても直す場所が分かります。スケジュールの組み方は学習スケジュールを組む前の確認事項で扱っています。ここでは、その前段として計画の前提を揃える手順をまとめます。
 
 <figure class="article-figure">
 <svg viewBox="0 0 800 150" width="100%" role="img" aria-label="学習計画を始める前に、目的、現在地、教材、続ける条件を順に確認する">
@@ -37,7 +37,7 @@ affiliate_advertiser: "Amazon"
 
 ## 現在地を先に測る
 
-目的だけ決めて教材を開くと、簡単すぎるか難しすぎるかに気づかず、数日で止まることがあります。入門書の目次を読む、過去問を1問解く、サンプル動画を1本作るなど、短い時間で今の実力を測ります。「半分知っている」「用語だけ分かる」「初めて触る」のどれかに当てはめれば十分です。測った結果は、教材のレベルと最初に学ぶ範囲を決める材料になります。目標の立て方は[学習目標を設定する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-goal-setting-checklist/)も参考になります。
+目的だけ決めて教材を開くと、簡単すぎるか難しすぎるかに気づかず、数日で止まることがあります。入門書の目次を読む、過去問を1問解く、サンプル動画を1本作るなど、短い時間で今の実力を測ります。「半分知っている」「用語だけ分かる」「初めて触る」のどれかに当てはめれば十分です。測った結果は、教材のレベルと最初に学ぶ範囲を決める材料になります。目標の立て方は学習目標を設定する前の確認事項も参考になります。
 
 ## 教材は1つに絞る
 
@@ -78,4 +78,3 @@ affiliate_advertiser: "Amazon"
 
 - Google カレンダー ヘルプ「Get started with Google Calendar」: [ページ](https://support.google.com/calendar/answer/2465776) (確認日: 2026-12-15)
 - Microsoft Learn「Training - Courses, Learning Paths, Modules」: [ページ](https://learn.microsoft.com/en-us/training/) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

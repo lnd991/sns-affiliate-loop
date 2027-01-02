@@ -65,7 +65,7 @@ affiliate_advertiser: "Amazon"
 - 必要書類や申請方法は自治体ごとに異なるので公式案内で確認する
 - 保険証の受け取り方と保険料・納付方法を通知で確認する
 
-関連する記事として、[開業届の準備チェック](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/)、[確定申告の準備チェック](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+関連する記事として、[開業届の準備チェック](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/)、確定申告の準備チェックも参考にしてください。
 
 ## 参考資料
 

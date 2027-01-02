@@ -24,7 +24,7 @@ affiliate_advertiser: "Amazon"
 | 電源と設置場所 | 常時稼働させる機器の置き場所、発熱と騒音、電源まわりを確認する |
 | 更新と保守 | ソフトウェアの更新を止めない運用が続けられるか |
 
-保存先を NAS でまかなう場合は [在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/) と [NASの選び方](/sns-affiliate-loop/2026/12/12/nas-selection-checklist/) もあわせて確認してください。サーバーを自宅に置かずに借りる選択肢は [レンタルサーバー契約の確認手順](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/) が参考になります。
+保存先を NAS でまかなう場合は 在宅ワークのPCバックアップと復旧 と NASの選び方 もあわせて確認してください。サーバーを自宅に置かずに借りる選択肢は [レンタルサーバー契約の確認手順](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/) が参考になります。
 
 ## 向かない人
 

@@ -6,9 +6,7 @@ category: learn
 translation_key: daily-switch-design
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60789.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅は仕事と家の境目がありません。始まりと終わりを決める「スイッチ」を作りましょう。

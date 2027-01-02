@@ -70,7 +70,7 @@ affiliate_advertiser: "クリエイターズジャパン"
 
 ## 振り返りを記録して、次回に1つだけ持ち越す
 
-1本の振り返りは、次の3行で十分です。「良かったこと」「直したこと」「次に試すこと」。次に試すことは1つだけに絞ります。続けて記録したいときは[学習ログの記事](/sns-affiliate-loop/2026/12/12/video-editing-learning-log-checklist/)、作品づくりを続けるコツは[動画編集を続けるコツ](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)、教材の選び方は[動画編集の教材の選び方](/sns-affiliate-loop/2026/12/15/video-editing-materials/)も参考にしてください。
+1本の振り返りは、次の3行で十分です。「良かったこと」「直したこと」「次に試すこと」。次に試すことは1つだけに絞ります。続けて記録したいときは学習ログの記事、作品づくりを続けるコツは[動画編集を続けるコツ](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)、教材の選び方は[動画編集の教材の選び方](/sns-affiliate-loop/2026/12/15/video-editing-materials/)も参考にしてください。
 
 ## まとめ
 

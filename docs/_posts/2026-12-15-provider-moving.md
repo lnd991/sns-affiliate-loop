@@ -74,7 +74,7 @@ affiliate_advertiser: "GMOとくとくBB"
 
 同じルーターを新居でも使う場合、NTT東日本は再設定が不要としています。買い替えた場合は自分で接続設定が必要です。設定は画面のコピーかメモを残しておくと助かります。
 
-乗り換えの全体像は[光回線乗り換えと事務手続きのチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/)、費用の確認は[回線乗り換えの違約金・解約金チェックリスト](/sns-affiliate-loop/2026/12/13/internet-contract-penalty-checklist/)、回線選びの基本は[自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も参考にしてください。
+乗り換えの全体像は[光回線乗り換えと事務手続きのチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-082-home-office-line-switch/)、費用の確認は回線乗り換えの違約金・解約金チェックリスト、回線選びの基本は[自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も参考にしてください。
 
 ## まとめ
 

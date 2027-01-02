@@ -6,9 +6,7 @@ category: business
 translation_key: estimate-validity-period
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53026.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 見積書の金額は、材料費や人件費の変動で時間とともに合いません。有効期限を書面に明記しておくと、相手もいつまでに返事をすればよいか分かります。期限の置き場所、前提条件の書き方、期限が近づいたときの連絡の順でそろえます。
@@ -59,9 +57,9 @@ affiliate_advertiser: "DMMブックス"
 - 期限が近づいたら、期限前に短く連絡して記録を残す
 - 期限後の返事は、金額を再確認してから受ける
 
-請求書の発行手順は[インボイス発行チェックリスト](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
+請求書の発行手順はインボイス発行チェックリスト、請求まわりの整え方は[在宅ワークの請求書対応](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
-あわせて読みたい: [発注書を送る前の確認 — 内容・期日・金額を書面でそろえる](/sns-affiliate-loop/2026/12/15/purchase-order-check/)
+あわせて読みたい: 発注書を送る前の確認 — 内容・期日・金額を書面でそろえる
 
 ## 参考資料
 

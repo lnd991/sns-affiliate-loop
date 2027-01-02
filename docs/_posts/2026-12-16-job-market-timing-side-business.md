@@ -52,7 +52,7 @@ affiliate_advertiser: "Amazon"
 | 制度面 | 副業規程・確定申告・社会保険の扱いを事前確認 |
 | 景気への依存度 | 自分の仕事が景気に左右されやすいか（外需系は影響大） |
 
-副業を始める際の実務手順は [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) や [請求書の端数処理](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/) を参考にしてください。市場全体の動きは [在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) にまとめています。
+副業を始める際の実務手順は [フリーランスの年間税務スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/) や 請求書の端数処理 を参考にしてください。市場全体の動きは [在宅ワーク市場レポート2026](/sns-affiliate-loop/2026/12/16/wfh-market-report-2026/) にまとめています。
 
 ## まとめ
 

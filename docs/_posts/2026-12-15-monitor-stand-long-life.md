@@ -37,7 +37,7 @@ affiliate_advertiser: "楽天市場"
 
 ## ぐらつきと脚の接地を直す
 
-モニターを載せた状態で、台の端を軽く押して揺れを確かめます。ぐらつく場合は、まず設置面が平らか、脚の裏の滑り止めが汚れや欠けで効かなくなっていないかを見ます。ネジ留めやクランプ式の製品は、ボルトの緩みと天板の厚みが対応範囲内かを確認し、工具で過度に締め付けません。台の下に物を詰めて高さを合わせるのは説明書が認める場合だけにします。高さの合わない台は、[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)の項目で置き場所から見直します。
+モニターを載せた状態で、台の端を軽く押して揺れを確かめます。ぐらつく場合は、まず設置面が平らか、脚の裏の滑り止めが汚れや欠けで効かなくなっていないかを見ます。ネジ留めやクランプ式の製品は、ボルトの緩みと天板の厚みが対応範囲内かを確認し、工具で過度に締め付けません。台の下に物を詰めて高さを合わせるのは説明書が認める場合だけにします。高さの合わない台は、モニター台の導入前確認の項目で置き場所から見直します。
 
 ## 湿気と結露から守る
 
@@ -77,4 +77,3 @@ affiliate_advertiser: "楽天市場"
 - サンワサプライ「モニター台」: [ページ](https://www.sanwa.co.jp/product/desk_rack/deskrack/deskrack.html) (確認日: 2026-12-15)
 - イケア「家具を長持ちさせる小さな一歩」: [ページ](https://www.ikea.com/jp/ja/ideas/tips-for-more-sustainable-living/small-steps-to-give-your-furniture-a-longer-life-pubb27b8820/) (確認日: 2026-12-15)
 - パナソニック「窓に結露ができる原因は？　結露対策8選をご紹介」: [ページ](https://panasonic.jp/joshitsu/contents/condensation.html) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

@@ -65,7 +65,7 @@ affiliate_advertiser: "Amazon"
 - 夜に重なる同期・更新・ダウンロードを止めて試す
 - 有線と比較し、Wi-Fi側か回線側かを切り分ける
 
-回線そのものの確認は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、電波の届きにくさは[メッシュWi-Fiの確認リスト](/sns-affiliate-loop/2026/12/11/mesh-wifi-checklist/)、途切れる症状は[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
+回線そのものの確認は[自宅インターネット回線の選び方](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、電波の届きにくさはメッシュWi-Fiの確認リスト、途切れる症状は[ルーターが再接続を繰り返すとき](/sns-affiliate-loop/2026/12/15/router-reconnects/)も参考にしてください。
 
 ## 参考資料
 

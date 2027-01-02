@@ -52,7 +52,7 @@ affiliate_advertiser: "楽天市場"
 - 収入の季節性（ボーナス）と、環境の問題点の列挙を先に済ませてから投資を決める
 - 労働時間の増減から、投資の優先順位（時間節約型か負荷軽減型か）を判断する
 
-投資先の選び方の詳細は [モニターアームの選び方](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/) や [充電建て替えの確認](/sns-affiliate-loop/2026/12/12/usb-hub-checklist/) も参考にしてください。
+投資先の選び方の詳細は [モニターアームの選び方](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/) や 充電建て替えの確認 も参考にしてください。
 
 年間の給与水準（民間給与実態統計調査）の読み方は [平均給与487万円のデータで見る収入環境](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/) に、年齢階級別の賃金カーブは [年齢別賃金のカーブは45〜49歳でピーク](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/) にまとめています。
 

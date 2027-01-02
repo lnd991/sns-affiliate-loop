@@ -6,9 +6,7 @@ category: market
 translation_key: savings-debt-household-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2140.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 副業や在宅ワークで収入を積み上げるとき、「貯蓄と借入のどちらが重いか」は家計の出発点です。ここでは、厚生労働省「2025年国民生活基礎調査」（貯蓄票・2025年7月31日現在）をもとに、家計の貯蓄と借入の構造を読み解きます。

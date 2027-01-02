@@ -72,4 +72,3 @@ affiliate_advertiser: "楽天市場"
 
 - サンワサプライ「CR-LAC1407BK モニターアーム（ガススプリング式・支柱タイプ・ブラック）」: [製品ページ](https://www.sanwa.co.jp/product/syohin?code=CR-LAC1407BK) (確認日: 2026-12-15)
 - サンワサプライ「モニタアームの選び方」: [ページ](https://www.sanwa.co.jp/product/desk_rack/monitor_arm/arm_select.html) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

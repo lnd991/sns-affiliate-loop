@@ -63,7 +63,7 @@ HDMIやDisplayPortケーブルを両端とも挿し直します。モニター�
 - ケーブルや端子を変え、別のPCでも表示されるか比べる
 - どのPCでも点かない場合はモニター本体の故障を考え、メーカーに問い合わせる
 
-モニターの確認項目は[モニター導入前のチェックリスト](/sns-affiliate-loop/2026/12/11/monitor-checklist/)、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+モニターの確認項目はモニター導入前のチェックリスト、周辺機器の選び方は[在宅ワークの周辺機器選び](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
 
 あわせて読みたい: [モバイルモニターの電源をどう確保するか](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
 

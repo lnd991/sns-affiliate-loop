@@ -7,9 +7,7 @@ translation_key: foreigner-hybrid-side-job
 permalink: /2026/12/20/hybrid-work-side-job-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60581.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 いきなり会社を辞めて独立する必要はありません。会社員の安定を残しながら在宅で副業する「ハイブリッド」は、外国人にとってリスクが最も低い始め方です。4モデルの全体像は [こちら](/sns-affiliate-loop/2026/12/20/remote-work-4-models-foreigner/) をご覧ください。

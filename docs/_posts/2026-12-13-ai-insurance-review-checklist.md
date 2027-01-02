@@ -48,7 +48,7 @@ affiliate_advertiser: "Amazon"
 - 保障の種類と金額だけにする
 - 保険会社名は伏せる
 - 学習に使われない設定か確認する
-- 詳しくは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 詳しくはAIチャットを安全に使うチェックリスト
 
 ## 5. 保障の重複と不足を見る
 
@@ -101,9 +101,9 @@ affiliate_advertiser: "Amazon"
 - 次に確認する日
 - 証券の保管場所
 - 家族にもわかるように整理する
-- 書類の整理は[AIでファイルを整理するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-file-organization-checklist/)
+- 書類の整理はAIでファイルを整理するチェックリスト
 
-関連する記事として、[AIでコード・Webページを直すチェックリスト](/sns-affiliate-loop/2026/12/13/ai-coding-assistant-checklist/)も合わせて確認できます。
+関連する記事として、AIでコード・Webページを直すチェックリストも合わせて確認できます。
 
 ## まとめ
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 最初の1本で「認識→修正→書き出し」の時間を測ります。修正が長い場合は用語登録とテンプレ化で減らし、2本目以降の目安を半分にします。
 
-[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)、[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、[画面録画ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/) も参考にしてください。
+[会議の文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)、[動画デザインの無料アプリの選び方](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)、画面録画ツールの選び方 も参考にしてください。
 
 ## まとめ
 

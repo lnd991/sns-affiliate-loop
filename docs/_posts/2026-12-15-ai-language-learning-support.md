@@ -63,7 +63,7 @@ AIが出した例文や訳は、辞書や教科書で裏取りします。とく
 - 大事な表現は辞書や教材で確認してからノートに残す
 - 個人情報は伏字にし、発音の判定は教材と比較する
 
-学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、文章の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+学びの始め方は[在宅ワークで学びを始める](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、文章の見直しはAIライティング推敲チェックリストも参考にしてください。
 
 ## 参考資料
 

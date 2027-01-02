@@ -76,7 +76,7 @@ NTT 동일본은 이사 전과 같은 PC나 네트워크 기기를 그대로 쓴
 
 공사 후에는 회선 종단 장치와 라우터를 전원을 끈 상태부터 다시 배선하고, 순서대로 전원을 켭니다. NTT 서일본은 기기의 연결 설정은 고객 본인이 한다고 안내합니다. 먼저 유선으로 속도 테스트와 웹 회의를 확인하고, 그 뒤에 Wi-Fi를 유효화하여 각 단말을 연결합니다. 단말을 새로 샀다면 한 대씩 다시 등록합니다.
 
-이전 집의 회선은 새 집의 개통과 연결 확인이 끝날 때까지 해지하지 않습니다. 연결되지 않는 경우에는 배선, 라우터 재시작, PC 쪽 설정의 순서로 분리합니다. 회선 고르기는 [광회선을 신청하기 전의 확인 사항](/sns-affiliate-loop/ko/2026/12/09/iteration-068-home-internet-line/), 갈아타기는 [광회선 갈아타기의 사무 절차](/sns-affiliate-loop/ko/2026/12/09/iteration-082-home-office-line-switch/), 두는 장소는 [Wi-Fi 라우터 설치 장소 체크](/sns-affiliate-loop/2026/12/12/home-wifi-router-placement-checklist/) 글도 참고하세요.
+이전 집의 회선은 새 집의 개통과 연결 확인이 끝날 때까지 해지하지 않습니다. 연결되지 않는 경우에는 배선, 라우터 재시작, PC 쪽 설정의 순서로 분리합니다. 회선 고르기는 [광회선을 신청하기 전의 확인 사항](/sns-affiliate-loop/ko/2026/12/09/iteration-068-home-internet-line/), 갈아타기는 [광회선 갈아타기의 사무 절차](/sns-affiliate-loop/ko/2026/12/09/iteration-082-home-office-line-switch/), 두는 장소는 Wi-Fi 라우터 설치 장소 체크 글도 참고하세요.
 
 ## 정리
 

@@ -72,7 +72,7 @@ affiliate_advertiser: "楽天市場"
 - 取引条件の明示事項と支払期日の具体性を確認する
 - 修正箇所と版を記録し、最終版の保管場所を決める
 
-押印前の最終確認は[契約書の押印前に確認すること](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、AIで読むときの注意点は[AIで契約書を確認するチェックリスト](/sns-affiliate-loop/2026/12/13/ai-contract-review-work-checklist/)、保管の手順は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)も参考にしてください。
+押印前の最終確認は[契約書の押印前に確認すること](/sns-affiliate-loop/2026/12/15/contract-stamp-check/)、AIで読むときの注意点はAIで契約書を確認するチェックリスト、保管の手順は契約書の保管前確認も参考にしてください。
 
 ## 参考資料
 

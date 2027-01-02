@@ -33,7 +33,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## 耐荷重と対応サイズを先に確認する
 
-説明書や製品ページには、対応するタブレットのサイズや重さの範囲が書かれています。厚いケースを付けると想定より重くなるため、重さとサイズはケース込みで確認します。範囲を超えた状態で長く使うと、角度が保てない、脚が開く、といった変化が出やすく、上限に近い場合は角度を頻繁に変えない方が安全です。スタンドの選び方自体は[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)で整理しています。
+説明書や製品ページには、対応するタブレットのサイズや重さの範囲が書かれています。厚いケースを付けると想定より重くなるため、重さとサイズはケース込みで確認します。範囲を超えた状態で長く使うと、角度が保てない、脚が開く、といった変化が出やすく、上限に近い場合は角度を頻繁に変えない方が安全です。スタンドの選び方自体はタブレットスタンドの導入前確認で整理しています。
 
 ## 角度は両手で支えながら変える
 
@@ -74,4 +74,3 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - Apple「iPhoneやiPadが高温または低温になりすぎた場合」: [ページ](https://support.apple.com/ja-jp/118431) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool」: [ページ](https://www.osha.gov/etools/computer-workstations) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

@@ -41,7 +41,7 @@ affiliate_advertiser: "楽天市場"
 
 次に、紙に何か書くか、キーボードを打つ姿勢で、手元に影が落ちるかを見ます。ライトを利き手と同じ側に置くと、手の影が文字の上に重なることがあります。まずライトを左右に置き換えて、影の濃さと入り方を比べます。影が濃い場合は、ライトを少し高くする、手元から離す、光を拡散させるカバーを使う、といった順に試します。
 
-スタンドの足がキーボードやマウスの置き場所を狭めていないかも確認します。天板が狭い場合は、クランプ式やモニターライトバーへの切り替えが候補になりますが、購入前の確認は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)にまとめています。
+スタンドの足がキーボードやマウスの置き場所を狭めていないかも確認します。天板が狭い場合は、クランプ式やモニターライトバーへの切り替えが候補になりますが、購入前の確認はデスクライトの導入前確認にまとめています。
 
 ## 高さと角度を合わせる
 
@@ -80,4 +80,3 @@ affiliate_advertiser: "楽天市場"
 
 - OSHA「Computer Workstations eTool: Workstation Environment」: [ページ](https://www.osha.gov/etools/computer-workstations/workstation-environment) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool: Monitors」: [ページ](https://www.osha.gov/etools/computer-workstations/components/monitors) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

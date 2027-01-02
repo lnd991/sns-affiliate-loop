@@ -6,9 +6,7 @@ category: business
 translation_key: invoice-digitization
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52159.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 請求書のデジタル化と聞くと、PDFにしてメールで送ることだけを思い浮かべがちです。しかし実際には、作る、送る、受け取る、保存する、入金と突き合わせる作業があり、場面ごとに確認するポイントが違います。在宅ワークや副業では、自分が発行する側にも受け取る側にもなるため、場面を分けて考えると迷いません。
@@ -63,7 +61,7 @@ affiliate_advertiser: "DMMブックス"
 
 ## 入金と突き合わせて閉じる
 
-発行した請求書は、入金を確認して初めて一件が終わります。入金明細と請求書番号を照合し、一覧表に入金日を記入します。金額が合わないときは、振込手数料、源泉徴収、相殺のどれかを分けて確認します。請求書とインボイスの基本は[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)にまとめています。
+発行した請求書は、入金を確認して初めて一件が終わります。入金明細と請求書番号を照合し、一覧表に入金日を記入します。金額が合わないときは、振込手数料、源泉徴収、相殺のどれかを分けて確認します。請求書とインボイスの基本は請求書とインボイス制度にまとめています。
 
 ## まとめ
 

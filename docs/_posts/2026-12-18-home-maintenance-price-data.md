@@ -49,7 +49,7 @@ affiliate_advertiser: "楽天市場"
 - 外壁塗装など高額工事は+7.3%
 - 在宅時間が長いほど計画修理に移しやすい
 
-あわせて読みたい: [下落している品目](/sns-affiliate-loop/2026/12/18/falling-items-price-data/)
+あわせて読みたい: 下落している品目
 
 ## 参考資料
 

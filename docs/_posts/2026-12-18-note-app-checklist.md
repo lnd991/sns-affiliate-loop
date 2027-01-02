@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 使い始めて2週間で「書いたメモを検索で探せるか」を試します。見つからない項目が多ければタグの付け方を直し、3か月ごとに使っていないフォルダを整理します。
 
-[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)、無料クラウドストレージの選び方、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 

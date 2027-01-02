@@ -68,4 +68,3 @@ affiliate_advertiser: "Yahoo!ショッピング"
 ## 参考資料
 
 - IKEA「組み立てのコツ」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

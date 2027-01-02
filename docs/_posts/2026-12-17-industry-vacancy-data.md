@@ -6,9 +6,7 @@ category: market
 translation_key: industry-vacancy-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2142.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 副業や転職の市場判断で「どの業種が動いているか」を知る手がかりが、産業別の新規求人です。ここでは、厚生労働省「一般職業紹介状況」（令和8年10月分）をもとに、産業別の動きを読み解きます。

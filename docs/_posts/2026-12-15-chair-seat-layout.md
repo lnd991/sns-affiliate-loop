@@ -53,7 +53,7 @@ affiliate_advertiser: "オフィスコム"
 
 座面の高さを変えると、机との距離も変わります。机が高すぎると肩が上がり、低すぎると背中が丸くなります。OSHAの資料では、キーボードやモニターの位置を保つために座面を下げられない場合は、足置きで足元を支える方法が示されています。
 
-逆に、机が低くて膝が入らない場合は、椅子を上げて足置きを併用するか、机の下の収納物を減らして脚の空間を確保します。座面を調整したあとは、肘が体の横で90度から120度ほどに曲がる位置にキーボードがあるか、画面をまっすぐ見られるかを続けて確認します。デスク全体の点検は[デスク環境のチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)が参考になります。
+逆に、机が低くて膝が入らない場合は、椅子を上げて足置きを併用するか、机の下の収納物を減らして脚の空間を確保します。座面を調整したあとは、肘が体の横で90度から120度ほどに曲がる位置にキーボードがあるか、画面をまっすぐ見られるかを続けて確認します。デスク全体の点検はデスク環境のチェックリストが参考になります。
 
 ## 症状別の確認表
 
@@ -78,4 +78,3 @@ affiliate_advertiser: "オフィスコム"
 - OSHA「Computer Workstations eTool – Chairs」: [ページ](https://www.osha.gov/etools/computer-workstations/components/chairs) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool – Good Working Positions」: [ページ](https://www.osha.gov/etools/computer-workstations/positions) (確認日: 2026-12-15)
 - サンワダイレクト「チェア豆知識・よくある質問」: [ページ](https://direct.sanwa.co.jp/contents/sp/chair/chair_faq.html) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

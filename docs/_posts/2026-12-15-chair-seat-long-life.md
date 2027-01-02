@@ -67,7 +67,7 @@ IKEAの組み立てガイドは、同社の家具の多くが解体を前提に�
 | 張り地が色あせた | 直射日光 | カーテン、置き場所の変更 |
 | ぐらつく・きしむ | ネジの緩み、金具の劣化 | 説明書の範囲で締め直す、割れはメーカーへ |
 
-へたりが進んでいる場合は、[椅子の座面がへたったときのチェックリスト](/sns-affiliate-loop/2026/12/13/chair-seat-cushion-wear-checklist/)で補修と買い替えの判断を、椅子全体の選び方は[在宅ワークの椅子の記事](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
+へたりが進んでいる場合は、椅子の座面がへたったときのチェックリストで補修と買い替えの判断を、椅子全体の選び方は[在宅ワークの椅子の記事](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## まとめ
 
@@ -81,4 +81,3 @@ IKEAの組み立てガイドは、同社の家具の多くが解体を前提に�
 - OSHA「Computer Workstations eTool – Chairs」: [ページ](https://www.osha.gov/etools/computer-workstations/components/chairs) (確認日: 2026-12-15)
 - OSHA「Computer Workstations eTool – Good Working Positions」: [ページ](https://www.osha.gov/etools/computer-workstations/positions) (確認日: 2026-12-15)
 - IKEA「家具の組み立てガイド集」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

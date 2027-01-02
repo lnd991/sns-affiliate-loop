@@ -30,7 +30,7 @@ affiliate_advertiser: "Amazon"
 
 公式サイトでは、会議にボットを参加させて自動で記録する方法も選べると説明されています。ボット参加型の場合は、録音・文字起こしを始める前に**参加者全員の同意を先に取る**ことが前提です。録音していることが分かる表示や案内を出し、取引先との会議では相手のルールも確認してください。同意が取りにくい会議では、録音ファイルを取り込む方法など、同意の取りやすい方法を選びます。
 
-文字起こしツールの選定基準そのものは [AI文字起こしツールの選び方](/sns-affiliate-loop/2026/12/13/ai-transcription-tool-selection-checklist/) にまとめています。画面共有時の漏れ確認は [画面共有の安全確認](/sns-affiliate-loop/2026/12/12/screen-sharing-safety-checklist/)、記録の残し方は [Web会議のメモと記録](/sns-affiliate-loop/2026/12/11/voice-recorder-meeting-notes-checklist/) も参考にしてください。
+文字起こしツールの選定基準そのものは AI文字起こしツールの選び方 にまとめています。画面共有時の漏れ確認は [画面共有の安全確認](/sns-affiliate-loop/2026/12/12/screen-sharing-safety-checklist/)、記録の残し方は Web会議のメモと記録 も参考にしてください。
 
 ## 向かない人
 

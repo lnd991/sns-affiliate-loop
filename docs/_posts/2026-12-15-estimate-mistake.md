@@ -6,9 +6,7 @@ category: business
 translation_key: estimate-mistake
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52165.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 見積書を送ったあとに、数量の掛け間違いや消費税の行ずれ、宛名の誤りに気づくことがあります。同じ番号のまま黙って作り直すと、相手の手元の版と食い違い、「いくらで合意したのか」が後から問題になります。気づいた時点からの訂正の順序を整理します。
@@ -63,7 +61,7 @@ affiliate_advertiser: "DMMブックス"
 
 訂正版には、元の番号と版番号（Rev.2 など）、発行日、「前版を無効とする」一文、変更点と差額を入れます。番号を変えるなら「No.124として再発行、No.123は無効」と明記します。
 
-請求の根拠になる見積書は、税の表示も点検します。適格請求書等には、作成者の名称と登録番号、取引年月日、税率ごとの対価の額・適用税率・消費税額などが必要です（国税庁 No.6625）。先にそろえておけば、訂正が請求まで持ち越されにくくなります。発注前の点検は[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、改訂版の送り方は[見積書を改訂して再送する前のチェックリスト](/sns-affiliate-loop/2026/12/12/estimate-revision-checklist/)にまとめています。
+請求の根拠になる見積書は、税の表示も点検します。適格請求書等には、作成者の名称と登録番号、取引年月日、税率ごとの対価の額・適用税率・消費税額などが必要です（国税庁 No.6625）。先にそろえておけば、訂正が請求まで持ち越されにくくなります。発注前の点検は[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、改訂版の送り方は見積書を改訂して再送する前のチェックリストにまとめています。
 
 ## 旧版を残して、再発を防ぐ
 

@@ -6,9 +6,7 @@ category: ai
 date: 2026-12-13 00:00:00 +0900
 image: /assets/img/post-1321.svg
 translation_key: ai-side-business-checklist
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 AIは、受注から納品、経理まで副業の作業を短縮できます。一方で、契約・権利・データの扱いを確認しないまま使うと、あとでトラブルになります。用途ごとに確認してください。
@@ -26,14 +24,14 @@ AIは、受注から納品、経理まで副業の作業を短縮できます。
 - 契約でAI利用が制限されていないか
 - AIを使ったことの表示が必要か
 - どこまで人が手を加えたか説明できるようにする
-- 詳しくは[AI成果物の納品確認](/sns-affiliate-loop/2026/12/13/ai-deliverable-disclosure-checklist/)
+- 詳しくはAI成果物の納品確認
 
 ## 3. 契約と権利を確認する
 
 - 生成物の権利帰属
 - 商用利用の可否
 - 素材のライセンス
-- 詳しくは[AIを使った仕事の著作権チェックリスト](/sns-affiliate-loop/2026/12/13/ai-copyright-work-checklist/)
+- 詳しくはAIを使った仕事の著作権チェックリスト
 
 （[OpenAI Terms of Use](https://openai.com/policies/terms-of-use/)）
 
@@ -42,7 +40,7 @@ AIは、受注から納品、経理まで副業の作業を短縮できます。
 - 顧客情報・機密情報を入力しない
 - 学習に使われない設定にする
 - アカウントを仕事用に分ける
-- 詳しくは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 詳しくはAIチャットを安全に使うチェックリスト
 
 （[OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)）
 
@@ -87,7 +85,7 @@ AIは、受注から納品、経理まで副業の作業を短縮できます。
 - 1つのAIツールに依存しない
 - 規約や料金の変更を定期的に確認する
 - 手作業でもできる方法を残しておく
-- セキュリティ事故に備える（[初動対応](/sns-affiliate-loop/2026/12/12/security-incident-first-response-checklist/)）
+- セキュリティ事故に備える（初動対応）
 
 ## まとめ
 

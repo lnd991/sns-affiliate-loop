@@ -6,9 +6,7 @@ category: market
 translation_key: etax-home-filing-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2117.svg
-affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
-affiliate_advertiser: "弥生シリーズ"
+affiliate: false
 ---
 
 在宅ワークで副業や業務委託を始めると、年末から2〜3月に向けて確定申告の準備が実務の中心になります。ここでは、国税庁「令和7年分の所得税等、消費税及び贈与税の確定申告状況等について」（報道発表資料、2026年公表）の数字を使って、申告のやり方がどう変わったかを読み解きます。

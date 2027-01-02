@@ -63,7 +63,7 @@ AIで画像の説明文を作るときは、きれいな文よりも「重要な
 - 画像にない人物名や意図の推測など、根拠のない追加を削る
 - 長さと表現は置く場所に合わせ、事実だけを基本にする
 
-文章の直し方は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)も参考にしてください。
+文章の直し方はAI文章の推敲チェック、出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)も参考にしてください。
 
 ## 参考資料
 

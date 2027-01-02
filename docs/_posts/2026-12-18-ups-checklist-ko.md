@@ -41,7 +41,7 @@ UPS는 「정전 시에 저장하고 안전하게 끄는」 시간을 사는 도
 
 도입 후 1개월에 테스트 방전(설명서의 절차)을 1회 실시하고 예상 시간대로 동작하는지 확인합니다. 배터리는 3~5년에 교체하는 것이 기준입니다.
 
-[회선 이중화](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/), [속도 측정 읽는 법](/sns-affiliate-loop/2026/12/18/speed-test-checklist/), [확정신고·e-Tax 읽는 법](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) 글도 참고할 수 있습니다.
+[회선 이중화](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/), 속도 측정 읽는 법, [확정신고·e-Tax 읽는 법](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) 글도 참고할 수 있습니다.
 
 ## 정리
 

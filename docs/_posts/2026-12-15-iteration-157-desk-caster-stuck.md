@@ -61,7 +61,7 @@ affiliate_advertiser: "オフィスコム"
 
 ## 床を傷めないための確認
 
-キャスターの回りが固いまま無理に動かすと、床に傷が付くことがあります。フローリングではウレタンやゴムのキャスターが傷つきにくいとされていますが、素材が合っていてもゴミを巻き込めば傷の原因になります。[椅子のキャスターと床を傷めないチェックリスト](/sns-affiliate-loop/2026/12/13/chair-caster-floor-protection-checklist/)で、マットや掃除の確認も合わせて行います。作業環境全体を見直すときは、[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)の記事や厚生労働省のテレワークガイドラインも参考にしてください。
+キャスターの回りが固いまま無理に動かすと、床に傷が付くことがあります。フローリングではウレタンやゴムのキャスターが傷つきにくいとされていますが、素材が合っていてもゴミを巻き込めば傷の原因になります。椅子のキャスターと床を傷めないチェックリストで、マットや掃除の確認も合わせて行います。作業環境全体を見直すときは、[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)の記事や厚生労働省のテレワークガイドラインも参考にしてください。
 
 ## まとめ
 
@@ -75,4 +75,3 @@ affiliate_advertiser: "オフィスコム"
 
 - サンワダイレクト「チェア豆知識・よくある質問」: [ページ](https://direct.sanwa.co.jp/contents/sp/chair/chair_faq.html) (確認日: 2026-12-15)
 - サンワダイレクト「キャスターのお手入れ方法」: [ページ](https://direct.sanwa.co.jp/contents/sp/caster/caster_cleanup.html) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

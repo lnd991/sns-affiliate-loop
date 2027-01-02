@@ -7,9 +7,7 @@ translation_key: foreigner-visa-tax-insurance
 permalink: /2026/12/20/visa-tax-insurance-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60773.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅ワークで稼ぎ始めると、ビザ・税金・保険の3つが必ず出てきます。<u>最初に最低ラインだけ押さえておけば、後で慌てません</u>。この記事は一般的な情報で、個別の判断は専門家に確認してください。フリーランスの流れは [こちら](/sns-affiliate-loop/2026/12/20/freelance-start-foreigner/) へ。

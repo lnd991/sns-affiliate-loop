@@ -63,7 +63,7 @@ affiliate_advertiser: "楽天市場"
 - 用語は自分の言葉と具体例で言い換え、書けない言葉は資料に戻る
 - 時間を置いて読み直し、理解の穴を次の学習に戻す
 
-学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の推敲は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+学習計画は[在宅学習の計画の確認](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の推敲はAI文章の推敲チェックも参考にしてください。
 
 ## 参考資料
 

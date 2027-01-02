@@ -59,7 +59,7 @@ affiliate_advertiser: "楽天市場"
 - 優先順位の基準を一つにそろえ、今日の主タスクを決める
 - 朝・夕・週末の見直しを習慣にして、一覧を更新し続ける
 
-経費まわりの用事の洗い出しは[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、申告前の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)も参考にしてください。
+経費まわりの用事の洗い出しは[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、申告前の準備は確定申告の準備チェックリストも参考にしてください。
 
 ## 参考資料
 

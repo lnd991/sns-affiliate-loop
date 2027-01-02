@@ -83,7 +83,7 @@ AI音楽生成は数秒でそれらしい曲が返るぶん、間違いが「不
 - 歌詞・言語・セクションは、保存したプロンプトと照合する
 - 透かしと規約を確認し、作った条件を記録する
 
-あわせて読みたい: [動画編集のBGM選びの確認項目](/sns-affiliate-loop/2026/12/12/video-editing-music-selection-checklist/)、[AI画像生成の出力を検証する](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)、[AIチャットの出力を検証する](/sns-affiliate-loop/2026/12/15/ai-chat-verify-output/)
+あわせて読みたい: 動画編集のBGM選びの確認項目、[AI画像生成の出力を検証する](/sns-affiliate-loop/2026/12/15/ai-image-verify-output/)、[AIチャットの出力を検証する](/sns-affiliate-loop/2026/12/15/ai-chat-verify-output/)
 
 ## 参考資料
 

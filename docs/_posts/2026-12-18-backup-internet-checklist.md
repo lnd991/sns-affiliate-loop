@@ -38,7 +38,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後1か月で、切替練習を1回行い、予備回線で会議1回を完結させます。手順書を家の見える場所に貼っておきます。
 
-[テザリングの運用](/sns-affiliate-loop/2026/12/18/hotspot-tethering-checklist/)、[eSIMの活用](/sns-affiliate-loop/2026/12/18/esim-checklist/)、[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/) も参考にしてください。
+[テザリングの運用](/sns-affiliate-loop/2026/12/18/hotspot-tethering-checklist/)、[eSIMの活用](/sns-affiliate-loop/2026/12/18/esim-checklist/)、速度測定の読み方 も参考にしてください。
 
 ## まとめ
 

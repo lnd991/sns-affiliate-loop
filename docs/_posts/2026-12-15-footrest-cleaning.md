@@ -66,7 +66,7 @@ affiliate_advertiser: "Amazon"
 - 月に1回: 素材に合った拭き掃除をし、乾かしてから戻す
 - 季節の変わり目: ゴムの劣化、ネジの緩み、カバーの傷みを点検する
 
-汚れや使用時間によって頻度は変わります。表面がざらつく、滑る、におうと感じたときは、予定より早めに手入れをしてください。置き場所や高さを見直したいときは[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、買い替えを検討するときは[フットレストの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/footrest-selection-checklist/)も参考にしてください。
+汚れや使用時間によって頻度は変わります。表面がざらつく、滑る、におうと感じたときは、予定より早めに手入れをしてください。置き場所や高さを見直したいときはフットレストの導入前確認、買い替えを検討するときはフットレストの選び方の導入前確認も参考にしてください。
 
 ## まとめ
 
@@ -78,5 +78,4 @@ affiliate_advertiser: "Amazon"
 ## 参考資料
 
 - OSHA「Computer Workstations eTool - Chairs」: [ページ](https://www.osha.gov/etools/computer-workstations/components/chairs) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)
 - サンワサプライ「フットレスト」: [ページ](https://www.sanwa.co.jp/product/chair/option_footrest.html) (確認日: 2026-12-15)

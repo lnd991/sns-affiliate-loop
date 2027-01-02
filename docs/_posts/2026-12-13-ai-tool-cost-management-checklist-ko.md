@@ -82,7 +82,7 @@ AI 도구는 무료로 시험해 봐도 계속 사용하면 요금이 늘어납�
 - 보존 기간
 - 업무로 사용해도 되는가
 - 계약이나 프라이버시 확인
-- 자세한 내용은 [AI를 업무로 계약하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-service-contract-checklist/)와 [AI 채팅을 안전하게 사용하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/), 로컬 AI 사고방식은 [로컬 AI 프라이버시 체크리스트](/sns-affiliate-loop/2026/12/13/ai-local-ai-privacy-checklist/)도 참고한다
+- 자세한 내용은 AI를 업무로 계약하는 체크리스트와 AI 채팅을 안전하게 사용하는 체크리스트, 로컬 AI 사고방식은 로컬 AI 프라이버시 체크리스트도 참고한다
 
 ## 9. 선택 방법을 재검토한다
 
@@ -91,7 +91,7 @@ AI 도구는 무료로 시험해 봐도 계속 사용하면 요금이 늘어납�
 - 사용 편의성
 - 요금
 - 갈아탈 경우의 이전
-- 도구 선택은 [AI로 문서 작성 도구를 고르는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/)도 참고한다
+- 도구 선택은 AI로 문서 작성 도구를 고르는 체크리스트도 참고한다
 
 ## 10. 정기적으로 재검토한다
 

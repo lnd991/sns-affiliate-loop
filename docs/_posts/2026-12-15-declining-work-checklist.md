@@ -61,7 +61,7 @@ affiliate_advertiser: "Amazon"
 - 判断できたら早めに、簡潔に連絡し、メールで記録を残す
 - 引き継ぎ資料と費用の精算方法を相手と確認する
 
-関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
+関連する記事として、請求書の発行前チェック、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
 ## 参考資料
 

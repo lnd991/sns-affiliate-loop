@@ -6,9 +6,7 @@ category: business
 translation_key: kokumin-nenkin-basics
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60810.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 会社を辞めて在宅で働くと、年金は厚生年金から国民年金に切り替わります。この記事は一般的な情報で、個別の判断は窓口や専門家に確認してください。

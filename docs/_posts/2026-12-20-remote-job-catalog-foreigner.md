@@ -7,9 +7,7 @@ translation_key: foreigner-remote-job-catalog
 permalink: /2026/12/20/remote-job-catalog-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60693.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅で稼げる職種は多くありません、というのは誤解です。実際には、日本語をあまり使わない仕事から、言語スキルを武器にできる仕事まで幅があります。まずは12職種を一覧し、自分の強みと照らし合わせましょう。ガイド全体は [こちら](/sns-affiliate-loop/2026/12/20/foreigner-corporate-culture-remote-work/) です。
@@ -66,7 +64,7 @@ affiliate_advertiser: "DMMブックス"
 ## 深掘り記事
 
 - [エンジニア](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
-- [デザイン](/sns-affiliate-loop/2026/12/20/remote-designer-foreigner/)
+- デザイン
 - [ライティング](/sns-affiliate-loop/2026/12/20/remote-writer-foreigner/)
 
 ## まとめ

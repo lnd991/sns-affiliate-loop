@@ -37,7 +37,7 @@ affiliate_advertiser: "Amazon"
 - 고객명·연락처·비밀번호·API 키는 넣지 않는다
 - 데이터의 항목명만 넘긴다
 - 학습에 사용되지 않는 설정인가
-- 자세한 내용은 [AI 채팅을 안전하게 사용하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 자세한 내용은 AI 채팅을 안전하게 사용하는 체크리스트
 
 ## 4. 백업한다
 
@@ -88,7 +88,7 @@ affiliate_advertiser: "Amazon"
 - 청구 정지
 - 접근 권한 삭제
 - 보존 기간과 삭제
-- 계약 확인은 [AI를 업무로 계약하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-service-contract-checklist/), 요금은 [AI로 AI 도구의 요금과 계약을 관리하는 체크리스트](/sns-affiliate-loop/ko/2026/12/13/ai-tool-cost-management-checklist/)도 참고한다
+- 계약 확인은 AI를 업무로 계약하는 체크리스트, 요금은 [AI로 AI 도구의 요금과 계약을 관리하는 체크리스트](/sns-affiliate-loop/ko/2026/12/13/ai-tool-cost-management-checklist/)도 참고한다
 
 ## 10. 기록한다
 

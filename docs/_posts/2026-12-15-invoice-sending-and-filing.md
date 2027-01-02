@@ -6,9 +6,7 @@ category: business
 translation_key: invoice-sending-and-filing
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52027.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 請求書は、作成して終わりではありません。記載内容を確認して送り、控えを保存し、入金と突き合わせるところまで進めて初めて管理ができます。特に、登録事業者としての請求書では記載事項の確認が重要になります。ここでは、送付前から入金確認までの流れを整理します。
@@ -61,7 +59,7 @@ affiliate_advertiser: "DMMブックス"
 - 交付した書類の写しを保存し、請求書番号で入金と対応付ける
 - 登録の有無で記載が変わるため、詳細は国税庁などの公式情報で確認する
 
-関連する記事として、[請求書の発行前チェック](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)、[在宅ワークの請求実務を確認](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
+関連する記事として、請求書の発行前チェック、[在宅ワークの請求実務を確認](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。
 
 ## 参考資料
 

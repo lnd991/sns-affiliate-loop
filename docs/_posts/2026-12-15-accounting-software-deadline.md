@@ -6,9 +6,7 @@ category: business
 translation_key: accounting-software-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52238.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 会計ソフトは、記帳から申告書の作成までを助けてくれますが、画面に表示される期限をそのまま信じると、思わぬ見落としが起きます。期限は年によって日付が動き、土日祝で翌日にずれ、納付は申告とは別の日になることがあるためです。ここでは、ソフトの表示と公式情報を役割分担させて期限を管理する手順を整理します。
@@ -67,7 +65,7 @@ affiliate_advertiser: "DMMブックス"
 4. 通知書、納付書、領収の控えを期限ごとにそろえる
 5. 終わった項目は「申告まで」ではなく「納付まで」で消す
 
-記帳の習慣づけは[フリーランスの記帳ルーティン](/sns-affiliate-loop/2026/12/12/freelance-bookkeeping-routine-checklist/)も参考にしてください。
+記帳の習慣づけはフリーランスの記帳ルーティンも参考にしてください。
 
 ## まとめ
 

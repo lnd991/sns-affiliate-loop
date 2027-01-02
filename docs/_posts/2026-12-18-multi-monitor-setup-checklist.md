@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1週間で、アプリごとの置き場所（主画面=執筆、従画面=資料）を固定します。迷子になるウィンドウがあれば配置を再設計します。
 
-[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、[画面録画ツールの選び方](/sns-affiliate-loop/2026/12/16/screen-recording-free-tools-checklist/) も参考にしてください。
+[スマホ＋外付けキーボードの作業環境](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/)、画面録画ツールの選び方 も参考にしてください。
 
 ## まとめ
 

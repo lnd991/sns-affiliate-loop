@@ -6,9 +6,7 @@ category: business
 translation_key: ai-copyright-contract
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60774.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 AIを使った納品物の権利は、意外に曖昧です。この記事は一般的な情報で、法的助言ではありません。個別の案件は専門家に相談してください。

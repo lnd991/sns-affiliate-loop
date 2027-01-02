@@ -6,9 +6,7 @@ category: business
 translation_key: rate-card-document-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52242.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 単価表は、見積もりや請求のたびに金額の根拠として参照する書類です。作業が増えるたびに行を足していくと、時給と案件単価が同じ表に混ざったり、税込みと税抜きの行が並んだりして、見積書や請求書との食い違いが起きます。人に送る前、そして自分の見積もりに使う前に、単位、税、範囲、版の順で点検しておくと、金額のずれに後から気づく手間が減ります。
@@ -60,7 +58,7 @@ affiliate_advertiser: "DMMブックス"
 | 範囲 | 含まれる作業と修正の回数 | 修正が無制限に見える |
 | 版 | 改定日と番号 | 旧版を最新と誤解する |
 
-単価そのものの前提は[フリーランスの単価計算の導入前確認](/sns-affiliate-loop/2026/12/12/freelance-rate-calculation-checklist/)、見積書側の確認項目は[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、請求書側は[請求書の書類チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)で整理しています。
+単価そのものの前提はフリーランスの単価計算の導入前確認、見積書側の確認項目は[見積書の書類チェック](/sns-affiliate-loop/2026/12/15/estimate-document-check/)、請求書側は[請求書の書類チェック](/sns-affiliate-loop/2026/12/15/invoice-document-check/)で整理しています。
 
 ## まとめ
 

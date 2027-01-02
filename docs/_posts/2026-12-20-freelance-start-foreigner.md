@@ -7,9 +7,7 @@ translation_key: foreigner-freelance-remote-start
 permalink: /2026/12/20/freelance-start-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60549.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 フリーランスは、日本企業の文化に合わせず在宅で稼ぐための最も分かりやすい選択肢です。ただし外国人には、在留資格という日本独自の確認事項があります。この記事では、独立から最初の案件、確定申告までの流れを順番にまとめます。

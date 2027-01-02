@@ -38,7 +38,7 @@ IPv6は「混雑するIPv4を避けられる接続方式」です。夜の速度
 
 導入後2週間で、切替前後の夜間速度を比較します。改善しない場合は原因がIPv4混雑以外にある可能性が高く、Wi-Fi側の対策に進みます。
 
-[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/)、[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、[スマホ中心のインターネット利用データ](/sns-affiliate-loop/2026/12/17/smartphone-internet-usage-data/) も参考にしてください。
+速度測定の読み方、[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、スマホ中心のインターネット利用データ も参考にしてください。
 
 ## まとめ
 

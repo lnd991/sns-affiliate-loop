@@ -38,7 +38,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後1週間で、会議の途切れ回数を設定前後で比べます。改善しないなら会議PCを有線接続に切り替えるのが次の一手です。
 
-[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/)、[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
+速度測定の読み方、[Wi-Fiチャンネルの混雑対策](/sns-affiliate-loop/2026/12/18/wifi-channel-checklist/)、[スマホで仕事を回すアプリの組み合わせ](/sns-affiliate-loop/2026/12/17/smartphone-work-setup-apps-checklist/) も参考にしてください。
 
 ## まとめ
 

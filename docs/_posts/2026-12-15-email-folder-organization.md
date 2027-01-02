@@ -59,7 +59,7 @@ Gmailのラベルは、公式ヘルプ「Create & manage labels in Gmail」で�
 - フォルダよりも検索条件の組み合わせで探す習慣を持つ
 - 残すメールと消すメールの基準を決め、定期的に見直す
 
-申告に使う記録を探す準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、経費の記録方法は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
+申告に使う記録を探す準備は確定申告の準備チェックリスト、経費の記録方法は[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
 ## 参考資料
 

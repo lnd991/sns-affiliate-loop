@@ -6,9 +6,7 @@ category: business
 translation_key: remote-work-food-cost
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60831.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅ワークで食費が増えた・減ったと感じても、合計だけ見ると原因が分かりません。3つに分けると判断しやすくなります。

@@ -6,9 +6,7 @@ category: business
 translation_key: first-month-income-reality
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60798.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 「在宅で稼ぐ」を始めた最初の1か月は、思ったより収入が少ないものです。体験談では、目標月1万円に対して初月は数百円という記録がありました。ここでは初月にありがちな現実と立て直し方をまとめます。

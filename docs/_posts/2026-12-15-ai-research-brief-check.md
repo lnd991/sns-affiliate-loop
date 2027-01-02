@@ -61,7 +61,7 @@ AIに調べものを頼むとき、条件があいまいだと、的外れな回
 - 出力の形（表・箇条書きなど）を指定して照合しやすくする
 - 回答後は数値と引用元を公式ページで照合し、未確認は分ける
 
-出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、記事作成前の確認は[AI記事作成チェック](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)も参考にしてください。
+出典の確認は[AIの出典を確認する習慣](/sns-affiliate-loop/2026/12/15/ai-source-verification-habit/)、記事作成前の確認はAI記事作成チェックも参考にしてください。
 
 ## 参考資料
 

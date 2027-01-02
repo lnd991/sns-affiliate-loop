@@ -18,7 +18,7 @@ affiliate_advertiser: "楽天市場"
 - 顧客名・住所・口座番号・登録番号はそのままAIに渡さない
 - 社名は「A社」、金額はダミーの値に置き換える
 - 学習に使われない設定か確認する
-- 詳しくは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)と[データの匿名化](/sns-affiliate-loop/2026/12/13/ai-data-anonymization-checklist/)
+- 詳しくはAIチャットを安全に使うチェックリストとデータの匿名化
 - 個人情報の扱いは[個人情報保護委員会](https://www.ppc.go.jp/personalinfo/)の情報も確認する
 
 ## 2. AIに任せる範囲を決める
@@ -34,7 +34,7 @@ affiliate_advertiser: "楽天市場"
 - 適格請求書発行事業者の登録番号（インボイス制度）
 - 税率ごとの区分と金額
 - 電子交付・保存の要件（電子帳簿保存法）
-- これらの要件は[請求書の発行](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)と[消費税の端数処理](/sns-affiliate-loop/2026/12/13/invoice-rounding-tax-checklist/)の記事、国税庁などの公式情報で確認する
+- これらの要件は請求書の発行と消費税の端数処理の記事、国税庁などの公式情報で確認する
 
 ## 4. 金額を検算する
 

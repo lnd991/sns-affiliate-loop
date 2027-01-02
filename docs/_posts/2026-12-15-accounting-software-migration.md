@@ -6,9 +6,7 @@ category: business
 translation_key: accounting-software-migration
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52254.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 会計ソフトの乗り換えは、契約の手続きよりも「一年分の数字をそのまま引き継げるか」の確認が本番です。切り替え時期、書き出せるデータ、電子申告の対応、移行後の突き合わせを先に決めておくと、申告の直前に慌てずに済みます。
@@ -71,7 +69,7 @@ e-Tax は、会計ソフトから申告書を作成・送信する使い方が�
 - 1か月の並行運用で試算表を突き合わせる
 - 解約前に最終出力を残し、保存期間を意識して保管する
 
-関連記事: [確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、[領収書のデジタル化](/sns-affiliate-loop/2026/12/15/receipt-digitization/)、[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
+関連記事: 確定申告の準備チェックリスト、[領収書のデジタル化](/sns-affiliate-loop/2026/12/15/receipt-digitization/)、[副業の経費記録チェックリスト](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)も参考にしてください。
 
 ## 参考資料
 

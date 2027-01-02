@@ -63,7 +63,7 @@ AIが出した日付と曜日、祝日、相手の参加可否、会議室やリ
 - 日付・曜日・参加者は自分のカレンダーと情報源で照合する
 - 個人情報や社内情報は入力せず、送信前に公開範囲を再確認する
 
-学習計画と日程の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の見直しは[AIライティング推敲チェックリスト](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+学習計画と日程の組み立ては[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、文章の見直しはAIライティング推敲チェックリストも参考にしてください。
 
 ## 参考資料
 

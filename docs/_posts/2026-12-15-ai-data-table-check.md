@@ -57,7 +57,7 @@ affiliate_advertiser: "楽天市場"
 - 欠けた値の扱いと端数処理を表に注記する
 - 機密データは貼る前にルールを確認し、出典を表に残す
 
-文章の整え方は[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、数字の扱いは[AIで経費を整理するときのチェック](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)も参考にしてください。
+文章の整え方はAIライティングの推敲チェック、数字の扱いは[AIで経費を整理するときのチェック](/sns-affiliate-loop/2026/12/13/ai-expense-bookkeeping-checklist/)も参考にしてください。
 
 あわせて読みたい: [AIでマニュアルを作成するときの確認 — 手順と責任者](/sns-affiliate-loop/2026/12/15/ai-manual-creation-check/), [AIに表からグラフを作らせる前の確認](/sns-affiliate-loop/2026/12/15/ai-chart-creation-check/)、[AIに調べものを頼む前に条件を揃える確認](/sns-affiliate-loop/2026/12/15/ai-research-brief-check/), [AIに作らせた練習問題の答えを確認するときの確認 — 範囲・条件・出典の順に照らす](/sns-affiliate-loop/2026/12/15/ai-practice-question-check/)
 

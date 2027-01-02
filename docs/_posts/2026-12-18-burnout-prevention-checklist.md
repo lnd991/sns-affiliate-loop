@@ -46,7 +46,7 @@ affiliate_advertiser: "Amazon"
 - 完全オフを週1日固定する
 - 1か月で上限遵守率を確認
 
-あわせて読みたい: [受注詐欺の見分け方](/sns-affiliate-loop/2026/12/18/fraud-defense-checklist/)
+あわせて読みたい: 受注詐欺の見分け方
 
 ## 参考資料
 

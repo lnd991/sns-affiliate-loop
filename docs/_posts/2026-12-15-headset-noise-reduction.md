@@ -70,7 +70,7 @@ Windowsでは「設定」→「システム」→「サウンド」で入力デ�
 
 ## 部屋の音と音量を整える
 
-設定を見直しても残るノイズは、部屋側で減らします。エアコンの風向きを変える、冷蔵庫から離れる、ドアを閉める、カーテンやラグを増やす、といった工夫です。詳しくは[在宅勤務の防音・吸音チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-soundproofing-checklist/)で扱っています。作業環境全般は、厚生労働省のテレワークガイドラインのチェックリストも参考になります。
+設定を見直しても残るノイズは、部屋側で減らします。エアコンの風向きを変える、冷蔵庫から離れる、ドアを閉める、カーテンやラグを増やす、といった工夫です。詳しくは在宅勤務の防音・吸音チェックリストで扱っています。作業環境全般は、厚生労働省のテレワークガイドラインのチェックリストも参考になります。
 
 音量も見直します。ノイズを減らす目的のひとつは、音量を上げずに聞き取れることです。WHOは大きな音を長時間聞くことが聴覚の損傷につながるとし、安全な聞き方を呼びかけています。OSHAも8時間で85dBA以上では聴力保護の取り組みが必要としています。耳鳴りや聞こえの変化が続く場合は医療機関に相談してください。
 
@@ -86,4 +86,3 @@ Windowsでは「設定」→「システム」→「サウンド」で入力デ�
 - Microsoft Support「Fix sound or audio problems in Windows」: [ページ](https://support.microsoft.com/en-us/windows/fix-sound-or-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8) (確認日: 2026-12-15)
 - WHO「Making listening safe」: [ページ](https://www.who.int/activities/making-listening-safe) (確認日: 2026-12-15)
 - OSHA「Occupational Noise Exposure」: [ページ](https://www.osha.gov/noise) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)

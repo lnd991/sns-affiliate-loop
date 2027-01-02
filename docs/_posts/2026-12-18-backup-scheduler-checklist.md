@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 導入後2週間で、復元練習を1回行います。戻せない事例があれば保存先の分離を追加し、月1回の練習を予定に入れます。
 
-[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)、[自宅サーバーとJellyfinの選び方](/sns-affiliate-loop/2026/12/16/jellyfin-home-server-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
+無料クラウドストレージの選び方、[自宅サーバーとJellyfinの選び方](/sns-affiliate-loop/2026/12/16/jellyfin-home-server-checklist/)、[パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) も参考にしてください。
 
 ## まとめ
 

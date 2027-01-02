@@ -63,7 +63,7 @@ AIに直させる場合も、「意味を変えずに読みやすくして」と
 - 言い淀みは意味を変えずに整理し、発言者の意図を残す
 - 話者ごとに区切り、誰の発言かが分かる形にする
 
-文章の推敲は[AI文章の推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)、記事作成前の確認は[AI記事作成チェック](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)も参考にしてください。
+文章の推敲はAI文章の推敲チェック、記事作成前の確認はAI記事作成チェックも参考にしてください。
 
 あわせて読みたい: [AIで書いたメール文の口調を直すときの確認 — 相手・事実・約束の順に見る](/sns-affiliate-loop/2026/12/15/ai-email-tone-check/)
 

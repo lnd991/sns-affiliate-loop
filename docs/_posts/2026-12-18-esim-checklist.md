@@ -38,7 +38,7 @@ eSIMは「物理SIMを差し替えずに回線を切り替える」仕組みで�
 
 導入後2週間で、サブ回線での速度測定と切替操作を1回試します。緊急時にスムーズに切り替えられるかが確認できれば準備完了です。
 
-[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)、[テザリングの運用](/sns-affiliate-loop/2026/12/18/hotspot-tethering-checklist/)、[スマホ中心のインターネット利用データ](/sns-affiliate-loop/2026/12/17/smartphone-internet-usage-data/) も参考にしてください。
+[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)、[テザリングの運用](/sns-affiliate-loop/2026/12/18/hotspot-tethering-checklist/)、スマホ中心のインターネット利用データ も参考にしてください。
 
 ## まとめ
 

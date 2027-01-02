@@ -6,9 +6,7 @@ category: ai
 translation_key: ai-research-divide
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60785.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 AIは調査の「広げる」役が得意で、「確かめる」役は苦手です。役割を分けましょう。

@@ -46,7 +46,7 @@ affiliate_advertiser: "Amazon"
 - 含む・含まないを明示する
 - 2件目で見積もり精度を検証する
 
-あわせて読みたい: [支払サイト](/sns-affiliate-loop/2026/12/18/payment-term-checklist/)
+あわせて読みたい: 支払サイト
 
 ## 参考資料
 

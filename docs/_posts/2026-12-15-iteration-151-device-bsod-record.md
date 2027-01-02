@@ -55,7 +55,7 @@ affiliate_advertiser: "楽天市場"
 | 完全メモリダンプ | `%SystemRoot%\MEMORY.DMP` |
 | 自動メモリダンプ | `%SystemRoot%\MEMORY.DMP` |
 
-ダンプは原因調査の材料になりますが、容量を使います。ディスクの空きが少ない場合は、先に [PCの空き容量の記事](/sns-affiliate-loop/2026/12/13/pc-disk-space-cleanup-checklist/) のような整理を済ませておくと安心です。
+ダンプは原因調査の材料になりますが、容量を使います。ディスクの空きが少ない場合は、先に PCの空き容量の記事 のような整理を済ませておくと安心です。
 
 ## イベントログで発生日時を確認する
 

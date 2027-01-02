@@ -6,9 +6,7 @@ category: business
 translation_key: blue-vs-white-tax-return
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60788.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 在宅で初めて申告するとき、最初に迷うのが「青色」か「白色」かです。違いを整理します。詳細は [国税庁](https://www.nta.go.jp/) で確認してください。

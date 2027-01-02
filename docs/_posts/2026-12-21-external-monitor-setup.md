@@ -6,9 +6,7 @@ category: device
 translation_key: external-monitor-setup
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60796.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6307926%2Fb553amgbt03323%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 外付けモニター1台で作業効率は大きく変わります。設定を丁寧にやるだけで目の負担も減ります。

@@ -67,7 +67,7 @@ affiliate_advertiser: "楽天市場"
 - 止まった場所と理由を記録し、週末に計画を調整する
 - 最後に修了条件と進捗表示を公式ページで確かめる
 
-受講前の選び方は[オンライン講座の申込前確認](/sns-affiliate-loop/2026/12/15/learn-course-enrollment-check/)、止まった講座の再開は[オンライン講座を再開する確認](/sns-affiliate-loop/2026/12/15/online-course-restart/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
+受講前の選び方はオンライン講座の申込前確認、止まった講座の再開は[オンライン講座を再開する確認](/sns-affiliate-loop/2026/12/15/online-course-restart/)、学習時間の記録は[学習時間を記録するときの確認](/sns-affiliate-loop/2026/12/15/learn-study-time-recording/)も参考にしてください。
 
 ## 参考資料
 

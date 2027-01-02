@@ -61,7 +61,7 @@ affiliate_advertiser: "Amazon"
 - マイクの音
 - スピーカー
 - 会議で使えるか
-- 詳しくは[AIで在宅ワーク用のWebカメラを選ぶチェックリスト](/sns-affiliate-loop/2026/12/13/ai-home-office-webcam-selection-checklist/)
+- 詳しくはAIで在宅ワーク用のWebカメラを選ぶチェックリスト
 
 ## 6. セキュリティを確認する
 
@@ -90,7 +90,7 @@ affiliate_advertiser: "Amazon"
 - 設定を手伝う範囲
 - プライバシーの境界
 - 家族の持ち物を勝手に見ない
-- 詳しくは[AIで高齢の親のスマホ設定を手伝うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-parent-smartphone-support-checklist/)
+- 詳しくはAIで高齢の親のスマホ設定を手伝うチェックリスト
 
 ## 9. AIに頼むこと
 
@@ -108,7 +108,7 @@ affiliate_advertiser: "Amazon"
 - 契約書の全文を入れない
 - 「在宅ワーク、通話とメール、2台持ち」のように一般化する
 - 学習に使われない設定か確認する
-- 詳しくは[在宅ワークでAIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)
+- 詳しくは在宅ワークでAIチャットを安全に使うチェックリスト
 
 ## 11. 半年ごとに見直す
 
@@ -119,7 +119,7 @@ affiliate_advertiser: "Amazon"
 - アプリの権限
 - 公式の相談窓口: [IPA 情報セキュリティ安心相談窓口](https://www.ipa.go.jp/security/anshin/index.html)
 
-関連する記事として、[ai-desk-mat-selection-checklist](/sns-affiliate-loop/2026/12/13/ai-desk-mat-selection-checklist/)、[ai-work-pc-slowness-troubleshooting-checklist](/sns-affiliate-loop/2026/12/13/ai-work-pc-slowness-troubleshooting-checklist/)も合わせて確認できます。
+関連する記事として、ai-desk-mat-selection-checklist、[ai-work-pc-slowness-troubleshooting-checklist](/sns-affiliate-loop/2026/12/13/ai-work-pc-slowness-troubleshooting-checklist/)も合わせて確認できます。
 
 ## まとめ
 

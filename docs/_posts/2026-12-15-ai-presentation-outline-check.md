@@ -57,7 +57,7 @@ affiliate_advertiser: "楽天市場"
 - 事例や数字は出典を開いて一次情報で確認する
 - 機密情報は貼る前にルールを確認し、配分を章ごとに付ける
 
-見出しの作り方は[AI記事のチェックリスト](/sns-affiliate-loop/2026/12/11/ai-article-writing-checklist/)、整えた後の見直しは[AIライティングの推敲チェック](/sns-affiliate-loop/2026/12/13/ai-writing-revision-checklist/)も参考にしてください。
+見出しの作り方はAI記事のチェックリスト、整えた後の見直しはAIライティングの推敲チェックも参考にしてください。
 
 ## 参考資料
 

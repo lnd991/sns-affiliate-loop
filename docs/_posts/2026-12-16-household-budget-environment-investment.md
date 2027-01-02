@@ -37,7 +37,7 @@ affiliate_advertiser: "楽天市場"
 | 4. 使い分け | 消費（消耗品・雑費）は減らし、投資（長期使用の机・椅子・PC）に集中する |
 | 5. 再確認 | 数ヶ月ごとに不調の列挙に戻り、改善されたかを確認する |
 
-環境投資の対象の選び方は [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/)、具体的な製品の確認手順は [モニターアームの選び方](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/) や [外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/) を参照してください。
+環境投資の対象の選び方は [賃金と物価のデータで見る環境投資のタイミング](/sns-affiliate-loop/2026/12/16/wage-price-environment-investment-timing/)、具体的な製品の確認手順は [モニターアームの選び方](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/) や 外付けSSDの導入前確認 を参照してください。
 
 ## まとめ
 

@@ -6,9 +6,7 @@ category: business
 translation_key: consumption-tax-start-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60064.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 消費税は「売上が1000万円を超えた2年後」に始まります。基準期間の読み方と切替時期を整理します。
@@ -46,7 +44,7 @@ affiliate_advertiser: "Amazon"
 - 基準期間の確認を年1回のタスクに
 - インボイスの影響も一緒に確認
 
-あわせて読みたい: [個人事業主への移行](/sns-affiliate-loop/2026/12/18/freelance-transition-checklist/)
+あわせて読みたい: 個人事業主への移行
 
 ## 参考資料
 

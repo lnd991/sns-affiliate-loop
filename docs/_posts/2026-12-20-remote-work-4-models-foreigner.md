@@ -7,9 +7,7 @@ translation_key: foreigner-remote-work-4-models
 permalink: /2026/12/20/remote-work-4-models-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60741.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 「組織に属さず在宅で稼ぐ」と言っても、働き方には大きく4つのモデルがあります。この記事では、初期コスト・収入の安定・自由度の観点で比較し、自分に合う選び方を整理します。全体の流れは [在宅ワーク完全ガイド](/sns-affiliate-loop/2026/12/20/foreigner-corporate-culture-remote-work/) をご覧ください。

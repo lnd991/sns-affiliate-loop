@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 
 導入後1か月で、撮った枚数と残した枚数を比べます。残す基準（納品に使った枚・手順書に載せた枚）を決めると、削除の判断が速くなります。
 
-[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/)、[無料クラウドストレージの選び方](/sns-affiliate-loop/2026/12/16/free-cloud-storage-checklist/)、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/) も参考にしてください。
+[OCR・文書スキャンアプリの選び方](/sns-affiliate-loop/2026/12/17/ocr-scan-app-checklist/)、無料クラウドストレージの選び方、[タスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/) も参考にしてください。
 
 ## まとめ
 

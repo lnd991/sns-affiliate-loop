@@ -6,9 +6,7 @@ category: business
 translation_key: expense-basics-remote-worker
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60794.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 「事業のために使ったお金」が経費です。<u>なんでも経費にできるわけではない</u>ので、基本を押さえましょう。個別の判断は [国税庁](https://www.nta.go.jp/) や税理士に確認してください。

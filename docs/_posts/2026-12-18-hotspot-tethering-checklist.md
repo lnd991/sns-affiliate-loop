@@ -38,7 +38,7 @@ affiliate_advertiser: "フレッツ光"
 
 導入後2週間で、テザリングの速度を普段から1回測り、設定方法をメモします。緊急時に5分で開始できる状態が目標です。
 
-[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)、[eSIMの活用](/sns-affiliate-loop/2026/12/18/esim-checklist/)、[速度測定の読み方](/sns-affiliate-loop/2026/12/18/speed-test-checklist/) も参考にしてください。
+[回線の二重化](/sns-affiliate-loop/2026/12/18/backup-internet-checklist/)、[eSIMの活用](/sns-affiliate-loop/2026/12/18/esim-checklist/)、速度測定の読み方 も参考にしてください。
 
 ## まとめ
 

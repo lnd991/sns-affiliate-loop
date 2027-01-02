@@ -20,7 +20,7 @@ affiliate_advertiser: "Amazon"
 - 고객명·주소·계좌번호·등록 번호는 그대로 AI에 넘기지 않는다
 - 회사명은 "A사", 금액은 더미 값으로 바꾼다
 - 학습에 사용되지 않는 설정인지 확인한다
-- 자세한 내용은 [AI 채팅을 안전하게 사용하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)와 [데이터 익명화](/sns-affiliate-loop/2026/12/13/ai-data-anonymization-checklist/)
+- 자세한 내용은 AI 채팅을 안전하게 사용하는 체크리스트와 데이터 익명화
 - 개인 정보 취급은 [개인정보보호위원회](https://www.ppc.go.jp/personalinfo/)의 정보도 확인한다
 
 ## 2. AI에 맡길 범위를 정한다
@@ -36,7 +36,7 @@ affiliate_advertiser: "Amazon"
 - 적격청구서 발행사업자의 등록 번호(인보이스 제도)
 - 세율별 구분과 금액
 - 전자 교부·보관 요건(전자장부보존법)
-- 이러한 요건은 [청구서 발행](/sns-affiliate-loop/2026/12/12/invoice-issuance-checklist/)과 [소비세 단수 처리](/sns-affiliate-loop/2026/12/13/invoice-rounding-tax-checklist/) 기사, 국세청 등 공식 정보로 확인한다
+- 이러한 요건은 청구서 발행과 소비세 단수 처리 기사, 국세청 등 공식 정보로 확인한다
 
 ## 4. 금액을 검산한다
 

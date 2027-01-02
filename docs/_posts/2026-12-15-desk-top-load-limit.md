@@ -59,12 +59,11 @@ affiliate_advertiser: "オフィスコム"
 - 集中荷重・動く荷重・偏りを見て、余裕を残す
 - ひび・たわみ・異音があれば使用をやめる
 
-天板の日々の手入れは[デスク天板を長持ちさせる](/sns-affiliate-loop/2026/12/15/desk-top-long-life/)、載せる機器の整理は[デスク天板の耐荷重と上置き家電チェックリスト](/sns-affiliate-loop/2026/12/12/desk-load-capacity-checklist/)も参考にしてください。
+天板の日々の手入れは[デスク天板を長持ちさせる](/sns-affiliate-loop/2026/12/15/desk-top-long-life/)、載せる機器の整理はデスク天板の耐荷重と上置き家電チェックリストも参考にしてください。
 
 あわせて読みたい: [本棚の耐荷重の確認 — 本の重さを段ごとに見積もる手順](/sns-affiliate-loop/2026/12/15/bookshelf-load-limit/)
 
 ## 参考資料
 
 - OSHA "Computer Workstations eTool: Workstation Components - Desks": [ページ](https://www.osha.gov/etools/computer-workstations/components/desks) (確認日: 2026-12-15)
-- 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-15)
 - 一般社団法人 日本オフィス家具協会「地震に備えた安全なオフィスづくり」: [ページ](https://www.joifa.or.jp/useful/earthquake.html) (確認日: 2026-12-15)

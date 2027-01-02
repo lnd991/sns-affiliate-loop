@@ -6,9 +6,7 @@ category: business
 translation_key: tax-payment-method-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53028.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 税金の納付方法には、金融機関での納付のほか、インターネットを利用した納付など複数の手段があります。ただし、使える手段や準備の要否は税目や金額によって異なるため、記憶で決めず公式情報で確認します。本記事は手続の進め方だけを扱い、納期限や金額などの具体的な条件は扱いません。
@@ -61,7 +59,7 @@ e-Taxホームページでは、電子申告や電子納税の入口が案内さ
 - e-Taxを使う場合は、利用者登録とログイン方法を先に確かめる
 - 納付後は、納付情報と控えを記録として残す
 
-申告の準備は[確定申告の準備チェックリスト](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、課税区分の確認は[消費税の課税区分チェックリスト](/sns-affiliate-loop/2026/12/13/consumption-tax-taxable-status-checklist/)も参考にしてください。
+申告の準備は確定申告の準備チェックリスト、課税区分の確認は消費税の課税区分チェックリストも参考にしてください。
 
 ## 参考資料
 

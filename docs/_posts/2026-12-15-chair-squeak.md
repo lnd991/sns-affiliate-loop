@@ -70,4 +70,3 @@ affiliate_advertiser: "オフィスコム"
 ## 参考資料
 
 - IKEA「組み立てのコツ」: [ページ](https://www.ikea.com/jp/ja/customer-service/product-support/assembly-guides/) (確認日: 2026-12-15)
-- 厚生労働省「情報機器作業における労働衛生管理のためのガイドライン」: [PDF](https://www.mhlw.go.jp/content/000679170.pdf) (確認日: 2026-12-15)

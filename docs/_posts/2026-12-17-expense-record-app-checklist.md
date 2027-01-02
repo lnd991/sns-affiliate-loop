@@ -6,9 +6,7 @@ category: apps
 translation_key: expense-record-app-checklist
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2129.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 経費・家計の記録アプリは、在宅ワークの支出を日々残して、申告の時期に集計し直さずに済ませるための道具です。記録そのものは手帳でもできますが、レシートの読み取りと分類をアプリ側に任せられるかどうかで、続けやすさが大きく変わります。ここでは、無料で利用を開始できるサービスを含めて、導入前の確認事項を整理します。
