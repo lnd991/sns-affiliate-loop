@@ -9,6 +9,7 @@ image: /assets/img/post-2103.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 作業手順の共有や会議の記録には、画面録画が役立ちます。無料で使えるツールも多いため、録画の範囲と音声、保存先を先に確認しておくと、録り直しや映り込みの事故を減らせます。ここでは、無料の画面録画・共有ツールを選ぶときの確認項目を整理します。

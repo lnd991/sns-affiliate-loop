@@ -9,6 +9,7 @@ translation_key: ai-student-loan-repayment-plan-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 返還の計画は、残りの額と毎月の返還額を把握するところから始まります。AIは家計とのバランスの整理や質問の下書きに役立ちますが、利率・猶予・返還方法の条件は日本学生支援機構（JASSO）の公式情報で確認してください。

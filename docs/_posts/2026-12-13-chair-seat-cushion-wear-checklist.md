@@ -9,6 +9,7 @@ translation_key: chair-seat-cushion-wear-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%25A7%25E5%25B8%2583%25E5%259B%25A3%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 座面のへたりは、見た目より先に「長時間座ると痛い」「姿勢が崩れる」形で現れます。クッションを足す前に、へたりの範囲と原因を確認します。

@@ -10,6 +10,7 @@ translation_key: ai-neighborhood-association-circular-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 回覧板は、地域の連絡を回すための仕組みですが、長い文章や期限の不明確さで読まれないことがあります。短く、期限をはっきりし、氏名や住所の扱いに気をつけると伝わりやすくなります。

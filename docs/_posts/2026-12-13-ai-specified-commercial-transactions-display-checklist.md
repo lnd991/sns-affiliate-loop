@@ -9,6 +9,7 @@ translation_key: ai-specified-commercial-transactions-display-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A2%B1%E5%8C%85%E8%B3%87%E6%9D%90&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 通信販売などで商品やサービスを売る場合、事業者名や価格、返品の条件などの表示が求められることがあります。AIは項目の抜けを指摘するのに使えますが、最終的な表示は消費者庁の公式情報と専門家で確認してください。

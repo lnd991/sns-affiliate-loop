@@ -9,6 +9,7 @@ image: /assets/img/post-60782.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 AIの成果物は、確認した量だけ品質になります。納品前のチェックリストをまとめます。

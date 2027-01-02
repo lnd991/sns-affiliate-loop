@@ -9,6 +9,7 @@ image: /assets/img/post-60813.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6307926%2Fb553amgbt03323%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 在宅ワークで一番怖いのが「引っ越しでネットが止まる期間」です。2か月前から動けばほぼ避けられます。

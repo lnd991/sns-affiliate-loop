@@ -9,6 +9,7 @@ translation_key: ai-public-statistics-research-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8D%93&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 統計は、記事や提案書の根拠になります。AIは用語の整理や表の説明に役立ちますが、数字そのものは公式の統計サイトで確認してください。

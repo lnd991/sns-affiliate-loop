@@ -9,6 +9,7 @@ image: /assets/img/post-60021.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 解析は「見る頻度」が増えるほど作業時間を奪います。確認する指標を絞り、変化だけを通知する道具で選びます。

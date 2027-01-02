@@ -9,6 +9,7 @@ translation_key: ai-workation-travel-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ワーケーションは、旅先で仕事をするスタイルです。AIは旅程や持ち物、作業計画の整理に使えますが、通信・電源・セキュリティは現地の環境次第です。出発前に確認してください。

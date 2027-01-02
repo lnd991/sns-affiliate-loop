@@ -10,6 +10,7 @@ translation_key: ai-standing-desk-selection-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
+published: false
 ---
 
 昇降デスクは、立つ時間を少しずつ増やしたい人に向いています。AIは候補の整理に使えますが、体格に合う高さは自分で測り、腰や脚に痛みがあるときは医師や専門家に相談してください。

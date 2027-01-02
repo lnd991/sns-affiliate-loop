@@ -10,6 +10,7 @@ image: /assets/img/post-60068.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 USB-Cは形が同じでも中身が違います。充電・データ・映像の3つの役割のどれに対応するかで選び方が変わります。

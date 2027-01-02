@@ -9,6 +9,7 @@ translation_key: ai-video-captioning-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 AIは、動画の音声を文字にして字幕の下書きを作れます。ただし、聞き取りの誤りやタイミングのずれが残ります。公開前の人による確認までを1つの流れとして決めてください。

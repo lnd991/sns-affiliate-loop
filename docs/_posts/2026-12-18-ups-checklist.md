@@ -10,6 +10,7 @@ image: /assets/img/post-60069.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 UPSは「停電時に保存して安全に切る」時間を買う道具です。容量と、繋ぐ機器の消費電力の合計で選びます。

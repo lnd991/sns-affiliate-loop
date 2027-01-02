@@ -9,6 +9,7 @@ translation_key: pc-disk-space-cleanup-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 空き容量が少ないと、OSの更新・アプリの動作・保存が不安定になります。削除の前に、何が容量を使っているかを確認します。

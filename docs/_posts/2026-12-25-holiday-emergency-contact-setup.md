@@ -9,6 +9,7 @@ image: /assets/img/post-60872.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 年末年始の休暇中、クライアントや取引先から連絡が入ったときに「これは緊急か」「自分が対応すべきか」を迷わないよう、事前に緊急連絡先と返信目安を決めておきます。自動応答メールやチャットステータスを設定するのはそのあとで、まずは「緊急の定義」と「誰に連絡すればよいか」を体制として決めることが大切です。厚生労働省のテレワークガイドラインでは、連絡体制と情報管理を事前に整えることを重視しており、休暇中の対応ルールづくりにも活用できます。

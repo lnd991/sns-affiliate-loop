@@ -9,6 +9,7 @@ translation_key: commute-time-learning-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 移動時間は、まとまった勉強には向きませんが、復習や耳からの学習には向いています。何を学ぶかを、移動の種類ごとに決めておきます。

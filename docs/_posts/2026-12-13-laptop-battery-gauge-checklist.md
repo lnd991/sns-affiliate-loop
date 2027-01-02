@@ -9,6 +9,7 @@ translation_key: laptop-battery-gauge-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%20%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 バッテリー残量の表示は、推定値です。使い方や温度で変わるため、1回の数値だけで劣化を判断せず、数日分の傾向を見ます。

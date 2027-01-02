@@ -9,6 +9,7 @@ image: /assets/img/post-60871.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 年末年始の休暇前に、受信トレイやタスク一覧にたまった「未回答メール」と「未完了タスク」を整理しておくと、年始に業務が詰まるのを防げます。そのままにしておくと、休暇明けにどれを先にやるべきか分からず、返信の遅れや締切の失念につながります。ここでは、未回答メールと未完了タスクを3つに仕分ける手順と、年始にスムーズに再開するためのポイントを整理します。厚生労働省のテレワークガイドラインでは、作業の可視化と連絡体制の明確化を推奨しており、整理の根拠として活用できます。

@@ -9,6 +9,7 @@ translation_key: ai-video-script-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 AIは、動画の構成案や話し言葉の下書きを短時間で作れます。ただし、事実の誤り、不自然な言い回し、権利のある素材の指示が混ざることがあります。撮影前に人が確認してください。

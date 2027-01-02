@@ -9,6 +9,7 @@ translation_key: ai-vegetable-garden-plan-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%259C%2592%25E8%258A%25B8%25E7%2594%25A8%25E5%2593%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 家庭菜園は、計画的に始めると失敗が減ります。AIは作物の組み合わせや作業の時期の下書きに使えますが、地域の気候や病害虫の判断は、地元の情報と農林水産省などの公式情報で確認してください。

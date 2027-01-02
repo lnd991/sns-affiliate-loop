@@ -9,6 +9,7 @@ image: /assets/img/post-60053.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 受注トラブルの多くは「依頼前の確認不足」で決まっています。発注者の実態を6項目で確認し、引き受ける前に判断できる形にします。

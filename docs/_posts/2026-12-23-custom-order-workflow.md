@@ -9,6 +9,7 @@ image: /assets/img/post-60863.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 オーダーメイドは単価が高い代わりに、やり取りの曖昧さがトラブルになります。<u>確認・見積もり・制作・納品の順番を固定する</u>だけで、かなり安全になります。

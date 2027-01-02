@@ -9,6 +9,7 @@ translation_key: ipv4-over-ipv6-method-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
 affiliate_advertiser: "GMOとくとくBB"
+published: false
 ---
 
 IPv6でつなぐ方式は1つではありません。方式によって、IPv4のサイトが使えるか、設定が自動か手動か、使える機器が変わります。

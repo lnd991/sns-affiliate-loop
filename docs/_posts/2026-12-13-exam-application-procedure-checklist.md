@@ -9,6 +9,7 @@ translation_key: exam-application-procedure-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%A8%BC%E6%98%8E%E5%86%99%E7%9C%9F%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 申込は試験日より前に締め切られます。人気の試験は定員や会場が早く埋まるため、日程を先に決めて逆算します。

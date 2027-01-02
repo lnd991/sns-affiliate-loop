@@ -9,6 +9,7 @@ translation_key: ai-rental-move-out-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%AE%B5%E3%83%9C%E3%83%BC%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 退去は、連絡の期限、掃除、立ち会い、精算とやることが多いです。AIはやることの一覧や質問の下書きに使えますが、原状回復の範囲や敷金の扱いは、契約書と国土交通省のガイドライン、必要なら専門家で確認してください。

@@ -9,6 +9,7 @@ image: /assets/img/post-60886.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 新年に目標を立てても、「何をすればよいか分からない」と挫折しやすいものです。目標を年・四半期・月・週の順に分解すると、毎週やるべきことが明確になり、在宅ワークでも無理なく進められます。ここでは、目標をタスクに落とし込む手順を整理します。厚生労働省のテレワークガイドラインや総務省のテレワーク関連情報を、業務管理の考え方の根拠として穏やかに結び付けます。

@@ -9,6 +9,7 @@ translation_key: ai-requirements-definition-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CXKZUA+2LHA+6AA069"
 affiliate_advertiser: "EMEAO!"
+published: false
 ---
 
 要件定義は「何を作るか」を決める作業です。あいまいなまま進むと、作ってから「こうじゃない」が増えます。AIは抜けの指摘や言葉の整理に使えますが、決めるのは依頼者と使う人です。

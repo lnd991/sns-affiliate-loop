@@ -9,6 +9,7 @@ translation_key: online-course-playback-speed-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 倍速視聴は時間を短縮できますが、すべての内容に向くわけではありません。手順の説明や計算、初めての概念は、等速の方が理解しやすいことがあります。

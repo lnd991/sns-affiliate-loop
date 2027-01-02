@@ -9,6 +9,7 @@ translation_key: ai-review-response-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 レビューへの返信は、書いた人だけでなく、これから買う人も読んでいます。AIは文面を整えるのに使えますが、事実の確認と、約束できる対応は人が決めてください。

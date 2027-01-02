@@ -9,6 +9,7 @@ translation_key: ai-waste-sorting-schedule-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%88%86%E5%88%A5%E3%82%B4%E3%83%9F%E7%AE%B1%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 ごみの分別は自治体ごとに違います。AIは分別表の整理や質問の下書きに使えますが、最終判断はお住まいの自治体の公式案内で確認してください。

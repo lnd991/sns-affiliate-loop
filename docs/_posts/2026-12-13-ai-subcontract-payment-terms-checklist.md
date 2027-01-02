@@ -9,6 +9,7 @@ translation_key: ai-subcontract-payment-terms-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 フリーランスや小さな会社が大きな発注者と取引するとき、支払いの条件は生活と資金繰りに直結します。契約の内容はAIに整理させられますが、法的な判断は公式情報や専門家に確認してください。

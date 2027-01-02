@@ -9,6 +9,7 @@ translation_key: ai-school-paperwork-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E9%25A1%259E%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 学校の書類は、行事の案内、提出物、集金、アンケートなど種類が多く、期限もばらばらです。AIは文章を短くまとめたり、やることの一覧を作ったりするのに使えますが、子どもの氏名や学校名はAIに入れないでください。

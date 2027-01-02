@@ -9,6 +9,7 @@ translation_key: ai-survey-free-text-analysis-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 自由回答には、選択式では分からない理由や不満が入っています。AIは大量の回答を分類するのに役立ちますが、分類の基準と最終確認は人が行ってください。回答には個人情報が含まれることがあります。

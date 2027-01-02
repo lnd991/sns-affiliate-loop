@@ -9,6 +9,7 @@ translation_key: ai-voice-input-work-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 音声入力は、長い文章の下書きや、手がふさがっているときのメモに便利です。ただし、誤変換や周囲に聞かれるリスクがあります。使う場面と確認の手順を決めてください。

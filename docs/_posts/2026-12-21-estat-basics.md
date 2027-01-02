@@ -9,6 +9,7 @@ image: /assets/img/post-60793.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 「在宅の仕事は増えているのか」を感覚ではなく数字で見るための入口が e-Stat（政府統計の総合窓口）です。

@@ -9,6 +9,7 @@ translation_key: ai-recommendation-letter-request-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 推薦状は、自分では書けない第三者の評価です。AIは依頼文や材料の整理、下書きに使えますが、最終的な内容は推薦者が自分の言葉で確認・署名するものです。

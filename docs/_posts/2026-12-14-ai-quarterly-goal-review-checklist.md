@@ -10,6 +10,7 @@ translation_key: ai-quarterly-goal-review-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 四半期ごとの見直しは、忙しさに流されて目標を忘れないための区切りです。完璧に達成できなくても、続けることと変えることを1つずつ決めれば十分です。

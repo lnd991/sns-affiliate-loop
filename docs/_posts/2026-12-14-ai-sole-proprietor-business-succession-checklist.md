@@ -10,6 +10,7 @@ translation_key: ai-sole-proprietor-business-succession-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
 affiliate_advertiser: "弥生シリーズ"
+published: false
 ---
 
 個人事業の承継は、事業を続けるか、廃業するかで準備が変わります。家族や従業員に引き継ぐ場合も、契約・借金・許認可を一つずつ確認する必要があるため、早めに専門家へ相談してください。

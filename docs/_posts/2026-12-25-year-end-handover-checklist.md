@@ -9,6 +9,7 @@ image: /assets/img/post-60870.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 年末年始の休暇前には、在宅ワークの進捗を誰か（家族やパートナー、チームメイトなど）に引き継ぐ場面があります。引き継ぎを曖昧にしたまま休むと、休暇中に予期せぬ連絡が入ったり、作業が滞ったりするリスクがあります。ここでは、休む側と任せる側のそれぞれで確認すべき項目を整理し、チェックリストとして使える形にまとめます。テレワークの適切な導入及び実施の推進のためのガイドライン（厚生労働省）では、労務管理と情報管理を事前に決めて運用することを重視しており、休暇前の準備にも活用できます。

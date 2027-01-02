@@ -9,6 +9,7 @@ image: /assets/img/post-60079.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIND2+8V4D0Y+1MWA+1TP6LT"
 affiliate_advertiser: "フレッツ光"
+published: false
 ---
 
 「遅い」は原因が複数あります。測定の条件を揃えると、回線・Wi-Fi・機器のどれが原因か切り分けられます。

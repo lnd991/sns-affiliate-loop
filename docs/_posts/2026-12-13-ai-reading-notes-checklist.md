@@ -9,6 +9,7 @@ translation_key: ai-reading-notes-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIは要約や用語の説明を手伝ってくれますが、本に書かれていないことを足したり、引用をうろ覚えで出したりすることがあります。メモは「AIの要約」と「自分の考え」を分けて残すと、あとで役立ちます。

@@ -9,6 +9,7 @@ image: /assets/img/post-60817.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6307926%2Fb553amgbt03323%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 在宅ワークのPCは、用途で選ぶのが基本です。ノートとデスクトップの違いを整理します。

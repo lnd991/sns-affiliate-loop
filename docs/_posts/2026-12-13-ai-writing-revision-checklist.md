@@ -9,6 +9,7 @@ translation_key: ai-writing-revision-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AIは文章の誤りや分かりにくい部分を指摘できます。ただし、全部を書き換えられると自分の言いたいことが消えることがあります。元の文章を残し、提案を一つずつ選んでください。

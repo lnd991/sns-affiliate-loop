@@ -9,6 +9,7 @@ image: /assets/img/post-60875.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 年末年始の休業中、クライアントや取引先に休業の案内を送っておくと、相手の期待をコントロールしやすくなります。連絡がないままだと、相手が返信を待ち続けたり、緊急時の連絡先が分からなかったりする可能性があります。ここでは、休業案内の送る順番と、メール・チャット・SNSそれぞれでの文面例を整理します。既存の「年末の挨拶メール」記事とは別に、休業期間の案内に特化したテンプレートとして活用できます。

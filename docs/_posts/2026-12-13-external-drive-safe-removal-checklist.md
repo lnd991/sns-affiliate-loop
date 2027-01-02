@@ -9,6 +9,7 @@ translation_key: external-drive-safe-removal-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 外付けドライブは、書き込み中に抜くとデータが壊れることがあります。ランプやアイコンだけで判断せず、OSの取り出し操作を使います。

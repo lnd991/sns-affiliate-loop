@@ -9,6 +9,7 @@ translation_key: ai-proposal-review-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 提案書は、読み手が「頼める」と判断するための資料です。AIは抜けの指摘や文章の短縮に使えますが、金額、納期、実績の事実は自分で確認してください。

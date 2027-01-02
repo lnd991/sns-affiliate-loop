@@ -10,6 +10,7 @@ translation_key: ai-product-recall-check-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E9%9B%BB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 リコールは、事故が起きてからだけでなく、知らないうちに発表されていることがあります。型番と製造番号を控えておき、公式の情報を定期的に見ると見つけやすくなります。危険を感じたら使用をやめ、メーカーや販売店の案内に従ってください。

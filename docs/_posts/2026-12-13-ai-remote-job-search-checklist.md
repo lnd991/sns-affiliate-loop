@@ -9,6 +9,7 @@ translation_key: ai-remote-job-search-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%B1%A5%E6%AD%B4%E6%9B%B8&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIは、求人票の要約や自分のスキルの整理に使えます。ただし、仕事を選ぶのは自分です。報酬、契約、勤務時間を確認し、怪しい求人には応募しないようにしてください。

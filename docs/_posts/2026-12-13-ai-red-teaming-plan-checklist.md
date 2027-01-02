@@ -9,6 +9,7 @@ translation_key: ai-red-teaming-plan-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 レッドチーミングは、自分の計画に対して「どこで失敗するか」「反対する人は何と言うか」を先に考える作業です。AIは見落としを指摘する相手に向いていますが、最後は自分で判断してください。

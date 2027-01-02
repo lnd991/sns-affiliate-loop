@@ -10,6 +10,7 @@ image: /assets/img/post-60661.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 デザインは、日本語が完璧でなくても<u>作品で勝負できる</u>在宅職種です。ツールの操作と見本作品さえあれば、外国人でも案件を取れます。職種の一覧は [在宅職種カタログ](/sns-affiliate-loop/2026/12/20/remote-job-catalog-foreigner/) をご覧ください。

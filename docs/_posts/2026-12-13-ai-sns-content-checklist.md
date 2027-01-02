@@ -9,6 +9,7 @@ translation_key: ai-sns-content-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AIは、SNS投稿の案や文章を短時間で作れます。ただし、誤った情報や不適切な表現がそのまま拡散される危険があります。投稿前に人が確認してください。

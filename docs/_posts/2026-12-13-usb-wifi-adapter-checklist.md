@@ -9,6 +9,7 @@ translation_key: usb-wifi-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=USB%20Wi-Fi%E5%AD%90%E6%A9%9F&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 USB Wi-Fi子機は手軽ですが、規格とUSBの速度が合わないと、回線が速くても体感が伸びません。買う前に、PC側の条件を確認します。

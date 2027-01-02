@@ -9,6 +9,7 @@ translation_key: ai-subsidy-research-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIは、自分の課題を言葉にしたり、公募要領の長い文章を要約したりするのに使えます。ただし、対象になるか、いくらもらえるか、いつまでに申請できるかは変わることがあります。必ず公式の公募要領と窓口で確認してください。

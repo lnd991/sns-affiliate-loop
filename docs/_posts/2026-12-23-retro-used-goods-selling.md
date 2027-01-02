@@ -9,6 +9,7 @@ image: /assets/img/post-60868.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 中古品は仕入れと状態の見極めが勝負です。この記事では、在宅で始めるときに押さえたい基本をまとめます。

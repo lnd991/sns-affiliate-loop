@@ -9,6 +9,7 @@ image: /assets/img/post-60818.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 AIは「与えられた問い」に答えるのが得意です。逆に言えば、問いがずれていると、速く間違えます。問題設定力は、AI時代に人に残る中核スキルです。

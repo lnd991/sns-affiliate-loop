@@ -9,6 +9,7 @@ image: /assets/img/post-54026.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 納品書は、取引先に「何を・いくつ・いくらで」納めたかを伝える書類です。数量や金額のずれがあると、請求書の段階で差し戻しや問い合わせが起きやすくなります。送る前に、発注書や見積書の控えと見比べながら順に確認します。

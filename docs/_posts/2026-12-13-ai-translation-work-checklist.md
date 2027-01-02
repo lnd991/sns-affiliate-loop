@@ -9,6 +9,7 @@ translation_key: ai-translation-work-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AI翻訳は、発注の仕方と納品物の確認で品質が変わります。言語的な仕上がりの確認は[AI翻訳を使う前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/ai-translation-review-checklist/)にまとめ、この記事では発注・納品・機密情報の管理に絞ります。

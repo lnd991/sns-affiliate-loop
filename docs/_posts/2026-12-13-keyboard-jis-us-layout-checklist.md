@@ -9,6 +9,7 @@ translation_key: keyboard-jis-us-layout-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01HGGWZMG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードの配列と、OSが認識している配列が違うと、記号や変換キーの入力がずれます。見た目と設定の両方を確認します。

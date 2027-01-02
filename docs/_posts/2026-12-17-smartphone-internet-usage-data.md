@@ -9,6 +9,7 @@ image: /assets/img/post-2152.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 スマホで在宅ワークを始めるとき、通信は「個人持ちの環境」で担保することになります。これは一時的な仮定ではなく、統計で示された構造です。ここでは、総務省「通信利用動向調査」の個人・世帯のデータを読み解きます。

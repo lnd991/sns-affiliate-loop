@@ -9,6 +9,7 @@ image: /assets/img/post-53034.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 受講したい講座を見つけても、申込みの前に内容と条件を確認しておかないと、途中で必要機材が足りない、期間が短いといった問題が出ます。価格の安さだけで決めず、公式ページの条件を順に照合してから申し込む手順をまとめます。

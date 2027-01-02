@@ -9,6 +9,7 @@ image: /assets/img/post-60022.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 予約ツールは「投稿を仕組みにする」ための道具です。各SNSの連携制限と、投稿前の見た目確認ができるかで選びます。

@@ -10,6 +10,7 @@ image: /assets/img/post-60709.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 マーケティングは、日本語力よりも「数字を追う力」と「企画力」が問われる在宅職種です。<u>言葉の壁が比較的低く、外国人にも間口があります</u>。職種の全体像は [在宅職種カタログ](/sns-affiliate-loop/2026/12/20/remote-job-catalog-foreigner/) をご覧ください。

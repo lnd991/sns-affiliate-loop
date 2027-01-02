@@ -9,6 +9,7 @@ translation_key: online-exam-environment-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=WEB%E3%82%AB%E3%83%A1%E3%83%A9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 オンライン試験は、知識より先に「受けられる環境」でつまずくことがあります。受験要項を読み、前日までに機材と部屋を試します。

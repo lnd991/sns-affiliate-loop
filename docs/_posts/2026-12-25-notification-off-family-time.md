@@ -9,6 +9,7 @@ image: /assets/img/post-60881.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 年末年始の三が日を家族と過ごすために、仕事の通知をオフにし、仕事アカウントとプライベートアカウントを切り分ける準備をします。通知が鳴り続けると、ついスマホやPCを見てしまい、家族時間が削られてしまいます。ここでは、緊急連絡だけを残しつつ、仕事とプライベートを切り分ける設定の考え方を整理します。厚生労働省のテレワークガイドラインや労働安全衛生に関する情報では、働き方と休み方のメリハリが推奨されており、通知管理もその一環として活用できます。

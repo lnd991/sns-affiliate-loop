@@ -9,6 +9,7 @@ image: /assets/img/post-60065.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 会社員から個人事業主への移行は「手順の順番」で失敗が決まります。開業届から社会保険までの6項目を整理します。

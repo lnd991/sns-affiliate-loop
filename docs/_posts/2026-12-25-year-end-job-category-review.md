@@ -9,6 +9,7 @@ image: /assets/img/post-60883.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 年末年始は、在宅ワークで現在受けている案件を振り返り、来年の受け方を決める良い機会です。案件を「継続・終了・新規探し」の3つに分類し、それぞれの判断軸を明確にすると、来年の仕事の方向性が見えてきます。ここでは、具体的な収入額や期限などの数値は扱わず、判断の考え方だけを整理します。国税庁の確定申告に関する情報や厚生労働省のテレワークガイドラインを参考に、公式情報で確認すべき点を促す形にしています。

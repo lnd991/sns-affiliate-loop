@@ -9,6 +9,7 @@ translation_key: internet-contract-penalty-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
 affiliate_advertiser: "GMOとくとくBB"
+published: false
 ---
 
 乗り換えの損得は、月額の差だけで決まりません。違約金・工事費の残り・端末代・キャンペーンの返還が重なると、数万円単位で変わります。

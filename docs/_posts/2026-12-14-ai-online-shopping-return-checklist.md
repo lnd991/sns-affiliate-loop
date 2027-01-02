@@ -10,6 +10,7 @@ translation_key: ai-online-shopping-return-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%80%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 返品は、条件と期限を過ぎると受け付けてもらえないことがあります。届いたら早めに確認し、連絡した日と返金の記録を残してください。トラブルになったときは消費生活センターに相談できます。

@@ -10,6 +10,7 @@ image: /assets/img/post-60165.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 直営業は、プラットフォームを介さずに直接クライアントへ提案する方法です。手数料がない代わりに、自分で連絡先を探し、断られる経験に向き合う必要があります。ルートの比較は [こちら](/sns-affiliate-loop/2026/12/20/job-acquisition-routes-foreigner/) をご覧ください。

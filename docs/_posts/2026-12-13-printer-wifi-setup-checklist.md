@@ -9,6 +9,7 @@ translation_key: printer-wifi-setup-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DF7MN3RJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 プリンターのWi-Fiは、一度つながっても、ルーターの変更やパスワード更新で切れることがあります。印刷できないときは、上流から順に確認します。

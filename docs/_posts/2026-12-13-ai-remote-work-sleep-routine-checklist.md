@@ -10,6 +10,7 @@ translation_key: ai-remote-work-sleep-routine-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9E%95&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークは通勤がなくなる分、仕事と休みの境目が曖昧になりがちです。AIは記録の整理に使えますが、睡眠の悩みが続くときは自己判断せず、医師に相談してください。

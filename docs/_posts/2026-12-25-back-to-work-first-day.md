@@ -9,6 +9,7 @@ image: /assets/img/post-60884.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 年末年始の休暇明け初日は、メールがたまっていたり、システムの更新で時間がかかったりして、作業がスムーズに始められないことがあります。初日にやることを「予定確認→重要メールの仕分け→システム更新→通常業務」の順に並べると、混乱を減らせます。ここでは、再開段取りの手順と、詰まりやすいポイントへの備えを整理します。厚生労働省のテレワークガイドラインやIPAの情報セキュリティ10大脅威を参考に、安全に再開するポイントも含めています。

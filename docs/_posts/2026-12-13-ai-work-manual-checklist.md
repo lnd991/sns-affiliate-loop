@@ -9,6 +9,7 @@ translation_key: ai-work-manual-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIは、バラバラのメモを手順書の形に整えるのが得意です。ただし、実際に試していない手順や、古い画面の説明を書いてしまうことがあります。AIは下書きに使い、最後は人が検証してください。

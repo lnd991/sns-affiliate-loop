@@ -9,6 +9,7 @@ image: /assets/img/post-60058.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 「月末締め翌月末払い」の意味を正確に読めないと、入金の見込みが狂います。支払サイトの読み方と入金管理の運用を整理します。

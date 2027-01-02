@@ -10,6 +10,7 @@ image: /assets/img/post-60629.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 紹介は、実績と人柄が認められた人に回ってくる案件です。単価が高く、営業の手間も少ないのが魅力です。ルートの比較は [こちら](/sns-affiliate-loop/2026/12/20/job-acquisition-routes-foreigner/) をご覧ください。

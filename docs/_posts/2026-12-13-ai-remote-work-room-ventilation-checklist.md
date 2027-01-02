@@ -10,6 +10,7 @@ translation_key: ai-remote-work-room-ventilation-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%8A%A0%E6%B9%BF%E5%99%A8%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 室温や空気の状態は、集中力や体調に影響します。AIは記録の整理や家族との分担づくりに使えますが、体調の不調が続くときは環境を調整するだけでなく、医師に相談してください。

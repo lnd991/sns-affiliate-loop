@@ -9,6 +9,7 @@ image: /assets/img/post-60865.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 ハンドメイドは「好きなものを作る」から始められますが、売るとなると話は別です。<u>作る前に「誰が・いつ・いくらで買うか」を1行で決めておく</u>と、作品が売れやすくなります。

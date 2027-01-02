@@ -9,6 +9,7 @@ translation_key: business-document-retention-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 書類の保存期間は、種類によって異なります。一律に捨てると、必要なときに証明できません。まず一覧を作り、保存場所と廃棄の日を決めます。

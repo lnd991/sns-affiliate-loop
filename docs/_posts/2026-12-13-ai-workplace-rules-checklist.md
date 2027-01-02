@@ -9,6 +9,7 @@ translation_key: ai-workplace-rules-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 AIツールを業務で使うと、便利さの一方で「誰が何を入力したか」「出力の責任を誰が負うか」が曖昧になりがちです。小さなチームでも、次の項目を決めておくと判断がぶれません。

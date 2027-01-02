@@ -9,6 +9,7 @@ image: /assets/img/post-60815.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 応募しても取れないときは、原因を1つずつ切り分けます。感覚で変えると、何が悪いか分からないまま時間が消えます。

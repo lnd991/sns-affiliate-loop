@@ -9,6 +9,7 @@ translation_key: screen-flicker-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=HDMI%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ちらつきは、画面の故障とは限りません。ケーブルの接触、設定、照明の周期、ソフトの影響など、原因は複数あります。1つずつ切り分けます。

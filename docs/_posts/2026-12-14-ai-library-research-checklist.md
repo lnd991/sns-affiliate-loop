@@ -10,6 +10,7 @@ translation_key: ai-library-research-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBD+2BCPGY+5ZNW+BXB8X"
 affiliate_advertiser: "いつでも書店"
+published: false
 ---
 
 AIは調べ物の入口になりますが、根拠となる本や資料の確認には図書館が役立ちます。まず調べたいことを1文にし、資料の書誌情報を残してください。

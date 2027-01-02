@@ -9,6 +9,7 @@ image: /assets/img/post-54032.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 見積書を送った後の連絡は、早すぎると催促のように受け取られ、遅すぎると案件の検討から外れてしまいます。送った日と回答を待つ期間を記録しておくと、連絡のタイミングを感情ではなく記録で決められます。文面は短く、確認事項だけを伝える形にします。

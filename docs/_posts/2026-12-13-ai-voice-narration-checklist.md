@@ -9,6 +9,7 @@ translation_key: ai-voice-narration-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 自分の声をAIで使うと、動画のナレーションや読み上げを効率よく作れます。ただし、声は個人を特定する情報になり得ます。他人の声を使わないこと、データの保存と削除を決めることが大切です。

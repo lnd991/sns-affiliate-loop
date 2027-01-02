@@ -9,6 +9,7 @@ image: /assets/img/post-52016.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
+published: false
 ---
 
 デスクがぐらつくと、キーボードの打鍵やマウスの動きがそのまま画面に伝わるように感じます。直す前に、ぐらつきの出ている脚と接点を特定すると、手当の範囲が見えてきます。

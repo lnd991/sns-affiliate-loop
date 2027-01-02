@@ -10,6 +10,7 @@ image: /assets/img/post-60149.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 クラウドソーシングは、実績がなくても最初の案件を取りやすい入口です。この記事では、登録から評価を貯めるまでの流れをまとめます。案件獲得ルートの比較は [こちら](/sns-affiliate-loop/2026/12/20/job-acquisition-routes-foreigner/) をご覧ください。

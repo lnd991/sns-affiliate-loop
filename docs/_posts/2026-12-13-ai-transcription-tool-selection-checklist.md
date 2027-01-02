@@ -10,6 +10,7 @@ translation_key: ai-transcription-tool-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 文字起こしは、あとで読む・探す・共有するために使います。AIの精度は音声や用語で変わるので、自分の素材で試し、機密の音声を入れてよいサービスかを先に確認してください。

@@ -9,6 +9,7 @@ image: /assets/img/post-60029.svg
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 物価の話は上昇が中心ですが、CPIの中には下落している品目も一定数あります。総務省「消費者物価指数」（2026年10月分）で下落品目を確認し、家計の見方を補います。

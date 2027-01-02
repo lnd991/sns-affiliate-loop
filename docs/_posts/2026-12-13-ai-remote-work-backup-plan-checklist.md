@@ -10,6 +10,7 @@ translation_key: ai-remote-work-backup-plan-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 バックアップは、取っただけでは役に立ちません。必要なときに戻せるかを確かめておくことが大切です。AIは何を守るか・手順の整理に使えますが、実際のコピーと復元の確認は自分で行ってください。

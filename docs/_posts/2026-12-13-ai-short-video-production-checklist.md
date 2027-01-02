@@ -10,6 +10,7 @@ translation_key: ai-short-video-production-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
 affiliate_advertiser: "クリエイターズジャパン"
+published: false
 ---
 
 短い動画は、目的を1つに絞ると作りやすくなります。AIは台本や字幕の下書きに便利ですが、公開する前に事実・権利・映っている人の確認を自分で行ってください。

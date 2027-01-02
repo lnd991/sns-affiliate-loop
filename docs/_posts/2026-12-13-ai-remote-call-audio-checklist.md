@@ -9,6 +9,7 @@ translation_key: ai-remote-call-audio-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DRD697NV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 声が聞き取りにくいと、会議の内容が伝わらず時間も失われます。機器と部屋を少し整えるだけで改善することが多いので、まずはテストから始めてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-60023.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 入金漏れは「思い出す運用」で起きます。期日と督促のタイミングを道具に任せて選びます。

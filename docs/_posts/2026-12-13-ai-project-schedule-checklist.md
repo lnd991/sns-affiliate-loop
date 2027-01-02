@@ -9,6 +9,7 @@ translation_key: ai-project-schedule-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 スケジュールは「いつまでに何を終えるか」を決める表です。AIは作業の抜けを指摘したり、順番を整理したりできますが、実際にかかる時間は、やったことがある人に確認してください。

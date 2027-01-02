@@ -9,6 +9,7 @@ image: /assets/img/post-60822.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 AIが文章や資料を作れる時代に、もっとも価値が残るのが「人との関係」です。この記事では、在宅でもできる関係構築の仕事と行動をまとめます。

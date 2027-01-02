@@ -9,6 +9,7 @@ translation_key: ai-service-contract-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%25B0%25E9%2591%2591%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwIjoidGV4dCIsImNvbCI6MX0"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 AIサービスは、個人向けの無料プランから法人向けの契約まで条件が異なります。仕事で使う場合は、機能より先に「データをどう扱うか」「誰が契約するか」を確認してください。

@@ -9,6 +9,7 @@ image: /assets/img/post-54027.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 発注書は、相手に仕事を頼む側の条件を一つにまとめる書類です。内容や期日、金額が口頭の約束と食い違うと、後で「聞いていない」という行き違いが起きます。送る前に、見積書や打ち合わせのメモと照らし合わせて確認します。
