@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "モニターアームの耐荷重の確認 — 上限だけでなく下限と取り付け条件も読む"
+title: "モニターアームの耐荷重｜上限だけでなく下限も読む"
 description: "モニターアームの耐荷重を、仕様の範囲（上限と下限）、付属品込みのモニター重量、VESAと天板厚、天板側の耐荷重、異常のサインの順に確認する手順を整理します。"
 category: desk
 translation_key: monitor-arm-load-limit
@@ -74,6 +74,12 @@ affiliate_advertiser: "Amazon"
 - 範囲に余裕を持たせ、傾きや異音が出たら使用をやめて見直す
 
 取り付けた後の点検項目は[モニターアームを長持ちさせる](/sns-affiliate-loop/2026/12/15/monitor-arm-long-life/)にまとめています。
+
+## あわせて読みたい
+
+- [モニターアームの引っ越し｜取り外し・梱包・再設置](/sns-affiliate-loop/2026/12/15/monitor-arm-moving/)
+- [本棚の耐荷重の確認 — 本の重さを段ごとに見積もる手順](/sns-affiliate-loop/2026/12/15/bookshelf-load-limit/)
+- [モニターアームの配置を見直す — 画面の高さ・距離・干渉を順に確認する](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)
 
 ## 参考資料
 

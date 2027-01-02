@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "最初の1万円をアナログで稼ぐ手順｜週末2日プラン"
+title: "最初の1万円をアナログで稼ぐ｜週末2日プラン"
 description: "土日の2日間で、作る・撮る・出品するまでを終わらせるアナログ副業の最初のプラン。1万円の内訳例と、つまずきやすいポイントをまとめます。"
 category: learn
 translation_key: first-10000-yen-analog
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60864.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "【楽ピク】"
+affiliate: false
 ---
+
+最初の1万円は、週末2日で「決める・作る・出す」まで進めるのが現実的です。内訳例とつまずきポイントを先に見ておきましょう。
 
 アナログ副業は「いつか作品を作りたい」だけで終わりがちです。最初の目標は月10万円ではなく、<u>最初の1万円</u>。この記事では土日の2日で動き出すプランを紹介します。
 
@@ -72,6 +72,12 @@ affiliate_advertiser: "【楽ピク】"
 - 1日目: 決める→作る→撮る
 - 2日目: 出品してSNSに1投稿
 - 最初は1,000円前後の小さな販売から
+
+## あわせて読みたい
+
+- [今週末から始める最初の1万円｜在宅ワーク行動プラン](/sns-affiliate-loop/2026/12/20/first-10000-yen-action-plan-foreigner/)
+- [アナログ副業の種類一覧｜制作系・仕入れ系・サービス系](/sns-affiliate-loop/2026/12/23/analog-side-job-types/)
+- [在宅職種カタログ｜月5〜10万円を狙う12職種](/sns-affiliate-loop/2026/12/20/remote-job-catalog-foreigner/)
 
 ## 参考資料
 

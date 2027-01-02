@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "青色申告の始め方｜承認申請と65万円控除の確認"
+title: "青色申告で65万円控除を受けるには？承認申請の期限と始め方"
 description: "個人事業主の青色申告の始め方を、承認申請のタイミング・帳簿の種類・65万円控除の条件など6項目で整理します。申告時期の流れも解説します。"
 category: business
 translation_key: blue-return-start-checklist

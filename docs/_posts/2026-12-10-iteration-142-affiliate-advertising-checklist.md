@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "アフィリエイト広告を記事に入れる前の表示・内容・提携確認"
+title: "アフィリエイト広告の表示義務｜記事に入れる前の3点"
 description: "副業・在宅ワークの情報発信でアフィリエイト広告を使うとき、広告表示、事実と推奨の分離、提携条件、出典と確認日を整理する。特定商品は推奨しない。"
 category: business
 translation_key: iteration-142-affiliate-advertising-checklist
 date: 2026-12-10 00:00:00 +0900
 image: /assets/img/post-142.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 アフィリエイト広告は、読者が自主的かつ合理的に選べる状態を保つことが重要です。記事に広告があること、事実確認できた範囲、推奨の根拠、未確認の条件を分けておきます。ここでは特定の商品・サービスを推奨せず、公開前の確認順を整理します。この記事自体にも広告が表示される場合は、その広告と記事の判断を分けて読んでください。
@@ -54,6 +52,12 @@ affiliate_advertiser: "Amazon"
 2. 事実、推奨、広告主の訴求、未確認を分け、根拠のない優良・有利表現を避ける。
 3. 広告主・商品・プログラムの承認と、ASP・広告主・個別プログラムの条件を別に確認する。
 4. 一次資料、確認日、再確認、掲載停止条件を残し、変化しやすい内容を定期的に見直す。
+
+## あわせて読みたい
+
+- [副業から独立する判断基準｜辞める前に確認する5項目](/sns-affiliate-loop/2026/12/21/side-job-to-independent/)
+- [請求書を税理士に相談する前の整理 — 資料・数字・質問のまとめ方](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)
+- [消費税を請求するときの表示 — 税率ごとの区分と端数処理の整え方](/sns-affiliate-loop/2026/12/15/iteration-174-business-consumption-tax-billing/)
 
 ## 参考資料
 

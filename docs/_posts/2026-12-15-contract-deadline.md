@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "契約書の期限管理 — 更新・通知・支払・保存の期限を一覧にする"
+title: "契約書の期限管理｜更新・通知・支払・保存を一覧に"
 description: "契約書の更新日、解約の通知期限、支払と納付、書類の保存期間を、一覧表と逆算のリマインダーで管理する手順を整理します。"
 category: business
 translation_key: contract-deadline
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52139.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A5%91%E7%B4%84%E6%9B%B8%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 契約書は、結んだときが管理の始まりです。更新日、解約を伝える期限、支払日、税金の納付日、書類の保存期間は、それぞれ別の数え方をします。日付だけをカレンダーに写すと、「何日前に何をするか」が抜け、期限の前日になって気づくことになります。ここでは、契約書から期限を抜き出し、一覧にして、逆算して予定に入れるまでを整理します。
@@ -79,6 +77,12 @@ affiliate_advertiser: "楽天市場"
 - 期限は種類ごとに分け、更新・通知・支払・納付・保存で行動を変える
 - 一覧表は「期限日」ではなく「行動日」と「根拠」を残す
 - 終わった契約も保存期間まで残し、時効や請求の期限は専門家に確認する
+
+## あわせて読みたい
+
+- [領収書の期限管理 — 取得・記帳・申告・保存の期限を一覧にする](/sns-affiliate-loop/2026/12/15/receipt-deadline/)
+- [請求書の期限管理 — 発行日・支払期日・入金確認を一覧にする](/sns-affiliate-loop/2026/12/15/invoice-deadline/)
+- [e-Taxの期限管理 — 申告・納付・予定納税の期限を一覧にする](/sns-affiliate-loop/2026/12/15/e-tax-deadline/)
 
 ## 参考資料
 

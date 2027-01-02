@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅の副業のコンテンツマーケティング — 情報発信の組み立て"
+title: "在宅副業のコンテンツマーケティング｜情報発信の組み立て"
 description: "在宅の副業で情報発信を続けるための、テーマの決め方と発信の手順を整理します。無理のない更新計画の立て方を紹介します。"
 category: desk
 translation_key: iteration-132-home-office-content-marketing
@@ -49,6 +49,12 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - ブログ・SNS・メールマガジンで情報発信を行う
 - 在宅環境と時間管理と統合する
 - 情報発信で、自宅で始める副業を広げる
+
+## あわせて読みたい
+
+- [在宅副業のマーケティング｜集客につながる価値の伝え方](/sns-affiliate-loop/2026/12/09/iteration-128-home-office-marketing/)
+- [インボイス制度と経費｜副業で押さえる税務の要点](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/)
+- [動画講座を続けるコツ — 見るだけで終わらせない視聴の組み立て](/sns-affiliate-loop/2026/12/15/video-course-keep-going/)
 
 ## 参考資料
 

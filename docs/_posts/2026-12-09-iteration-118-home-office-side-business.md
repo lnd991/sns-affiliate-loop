@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅で副業を始める — 開業準備と最初の一歩"
+title: "在宅で副業を始めるには？開業準備と最初の一歩"
 description: "在宅で副業を始めるときの、目的の整理、届出、仕事の選び方と進め方を整理します。本業との時間配分の決め方もあわせて紹介します。"
 category: business
 translation_key: iteration-118-home-office-side-business
@@ -44,6 +44,12 @@ affiliate_advertiser: "クラウディア"
 - 時間管理と経費管理（[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参照）を徹底する
 - 小さな実績から始め、段階的に規模を拡大する
 - 副業と本業のバランスを保ちながら持続させる
+
+## あわせて読みたい
+
+- [在宅でエンジニア副業を始める｜学習の順番と最初の案件](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
+- [会社員を続けながら在宅副業を始める｜外国人のハイブリッド働き方](/sns-affiliate-loop/2026/12/20/hybrid-work-side-job-foreigner/)
+- [外国人フリーランスが在宅で始める手順｜開業・案件獲得・確定申告まで](/sns-affiliate-loop/2026/12/20/freelance-start-foreigner/)
 
 ## 参考資料
 

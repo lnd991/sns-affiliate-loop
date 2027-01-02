@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業の経費を分けて記録するチェックリスト"
+title: "副業の経費記録｜分けて残すと申告が楽になる"
 description: "会社員の副業で、どこまで経費にできるかを判断するために、業務との関連、私用との区分、領収書、按分、帳簿、申告の要否を整理します。"
 category: business
 date: 2026-12-13 00:00:00 +0900
@@ -56,6 +56,12 @@ affiliate: false
 ## まとめ
 
 副業用の支払い方法を分け、領収書に用途を書き、按分の根拠を残します。申告の要否と住民税の扱いは、条件を確認して判断します。
+
+## あわせて読みたい
+
+- [開業届のあとにやる手続きを期限順に｜青色申告・年金・保険](/sns-affiliate-loop/2026/12/15/iteration-173-business-post-opening-procedures/)
+- [契約書の控えの残し方 — 原本・写し・電子データを分けて保管する](/sns-affiliate-loop/2026/12/15/contract-record-copy/)
+- [請求書の書類チェック — 記載事項・登録番号・金額を順に確認する](/sns-affiliate-loop/2026/12/15/invoice-document-check/)
 
 ## 参考資料
 

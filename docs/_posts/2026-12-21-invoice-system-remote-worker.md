@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "インボイス制度と在宅ワーカー｜登録する前に知る"
+title: "インボイスに登録すべき？在宅ワーカーが損得で判断する材料"
 description: "インボイス制度で免税事業者が気をつけることを整理。登録するメリット・デメリット、取引先の求め、判断の目安をまとめます。"
 category: business
 translation_key: invoice-system-remote-worker

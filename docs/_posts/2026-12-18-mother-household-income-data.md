@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "母子世帯の所得のデータ — 345.3万円は児童のいる世帯の4割"
+title: "母子世帯の所得345.3万円｜児童のいる世帯の4割"
 description: "厚生労働省「国民生活基礎調査」（2025年調査）をもとに、母子世帯の平均所得（345.3万円）を児童のいる世帯（857.3万円）と比べます。制度と収入源の複数化の視点も解説します。"
 category: market
 translation_key: mother-household-income-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60044.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 ひとり親世帯の所得は、同じ子育て期でも構造的に異なります。厚生労働省「国民生活基礎調査」（2025年調査）で、母子世帯の所得の位置を確認します。

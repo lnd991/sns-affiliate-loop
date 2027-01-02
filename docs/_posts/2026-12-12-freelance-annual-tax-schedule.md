@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "フリーランス・副業の年間税務スケジュール"
+title: "フリーランスの税務は1年で何が起きる？月順スケジュール"
 description: "確定申告・予定納税・住民税・消費税/インボイス・源泉徴収を1年の月順に整理。各時期に準備するものと、記録の残し方をチェックリストでまとめます。"
 category: business
 date: 2026-12-12 00:00:00 +0900
@@ -60,6 +60,12 @@ affiliate: false
 - 源泉徴収・支払調書は毎月と1月に照合する
 
 申告方法の実際（e-Tax・自宅申告の広がり）は [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) に、開業と撤退の市場データは [開業率と廃業率のデータ](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/) にまとめています。
+
+## あわせて読みたい
+
+- [源泉徴収10.21%は戻る？報酬・請求書・確定申告の精算](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
+- [フリーランスの稼働計画｜受けすぎを防ぐ上限の決め方](/sns-affiliate-loop/2026/12/12/freelance-capacity-planning-checklist/)
+- [フリーランスの国民年金｜第1号の手続きと免除・前納](/sns-affiliate-loop/2026/12/12/freelance-national-pension-checklist/)
 
 ## 参考資料
 

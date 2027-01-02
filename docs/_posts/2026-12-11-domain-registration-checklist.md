@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業HPのドメイン取得 — 登録と更新の確認手順"
+title: "副業HPのドメイン取得｜登録と更新で損しない手順"
 description: "副業や個人事業でHPを持つときに必要なドメインの取得・登録情報・更新管理の確認手順を整理します。"
 category: business
 translation_key: domain-registration-checklist
@@ -39,6 +39,12 @@ JPドメイン名の登録は、指定事業者を通じて行う仕組みにな
 - ドメイン名は屋号に近く、伝えやすく混同されにくい候補から選ぶ
 - 登録時は登録者情報の公開範囲、連絡先メール、支払方法、登録期間を確認する
 - 更新期限を控えて管理し、登録情報の変更時は速やかに手続きする
+
+## あわせて読みたい
+
+- [副業HPのレンタルサーバー｜契約前に比べるポイント](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)
+- [源泉徴収10.21%は戻る？報酬・請求書・確定申告の精算](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
+- [副業で確定申告が必要なのはいくらから？収入と区分で判定する](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/)
 
 ## 参考資料
 

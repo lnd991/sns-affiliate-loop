@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "今週末から始める最初の1万円｜外国人の在宅ワーク行動プラン"
+title: "今週末から始める最初の1万円｜在宅ワーク行動プラン"
 description: "土日の2日間でプロフィール作成から最初の応募5件まで進める、外国人向けの具体的な行動プラン。1万円の内訳例と1か月の目標も紹介します。"
 category: learn
 translation_key: foreigner-first-10000-yen-plan
@@ -92,7 +92,12 @@ affiliate: false
 - 土日で「登録→見本→応募5件」まで進める
 - <u>記録して、次の週に改善する</u>
 
+## あわせて読みたい
+
+- [最初の1万円をアナログで稼ぐ｜週末2日プラン](/sns-affiliate-loop/2026/12/23/first-10000-yen-analog/)
+- [外国人の在宅ワーク｜ビザ・税金・保険の最低ライン](/sns-affiliate-loop/2026/12/20/visa-tax-insurance-foreigner/)
+- [在宅でエンジニア副業を始める｜学習の順番と最初の案件](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
+
 ## 参考資料
 
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-20）
 - デジタル庁: [デジタル庁](https://www.digital.go.jp/)（確認日: 2026-12-20）

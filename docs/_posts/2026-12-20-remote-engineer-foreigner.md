@@ -1,15 +1,13 @@
 ---
 layout: post
-title: "外国人が在宅でエンジニア副業を始める｜学習の順番と最初の案件"
+title: "在宅でエンジニア副業を始める｜学習の順番と最初の案件"
 description: "外国人が在宅でエンジニアとして案件を取るための学習順序、ポートフォリオ3点、案件獲得ルート、単価の上げ方をまとめます。"
 category: learn
 translation_key: foreigner-remote-engineer
 permalink: /2026/12/20/remote-engineer-foreigner/
 date: 2026-12-20 00:00:00 +0900
 image: /assets/img/post-60677.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 エンジニアは、日本語が完璧でなくても実力で評価されやすく、在宅案件が多い職種です。この記事では、外国人が最短で最初の案件に届くための学習順序と行動をまとめます。職種の一覧は [在宅職種カタログ](/sns-affiliate-loop/2026/12/20/remote-job-catalog-foreigner/) をご覧ください。
@@ -76,7 +74,12 @@ GitHub の README を丁寧に書くと、面接や提案で信頼が上がり�
 - 小さな案件から始めて単価を上げる
 - 契約範囲と在留資格の確認を忘れない
 
+## あわせて読みたい
+
+- [在宅で副業を始めるには？開業準備と最初の一歩](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)
+- [会社員を続けながら在宅副業を始める｜外国人のハイブリッド働き方](/sns-affiliate-loop/2026/12/20/hybrid-work-side-job-foreigner/)
+- [今週末から始める最初の1万円｜在宅ワーク行動プラン](/sns-affiliate-loop/2026/12/20/first-10000-yen-action-plan-foreigner/)
+
 ## 参考資料
 
 - デジタル庁: [デジタル庁](https://www.digital.go.jp/)（確認日: 2026-12-20）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-20）

@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "スマホ副業の税務入門 — 20万円ルールと記録の始め方"
+title: "スマホ副業の税金｜20万円ルールと記録の始め方"
 description: "スマホで副業を始めるときの税務の基本を整理します。副業20万円ルール、経費の記録、e-Taxでの申告（スマホ対応）と、最初に決めておくこと。"
 category: business
 translation_key: smartphone-side-job-tax-checklist
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2151.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
+
+結論から言うと、副業所得が20万円を超えるかどうかが申告要否の境目になります。金額が小さいうちから記録を分けておくのが近道です。
 
 スマホで副業を始めるとき、忘れやすいのが税務の準備です。金額が小さくても、記録の付け方を最初に決めておくと、後の手間が大きく変わります。ここでは、副業の税務の基本と、スマホでできる記録・申告の始め方を整理します。
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "確定申告データで読む自宅申告の広がり — e-Tax利用状況の読み方"
+title: "e-Tax利用率はどこまで伸びた？自宅申告の広がりを数字で読む"
 description: "国税庁「令和7年分の所得税等、消費税及び贈与税の確定申告状況等」をもとに、e-Tax利用率・自宅からの申告・スマホ申告の数字を整理します。確定申告シーズン前の準備確認付き。"
 category: market
 translation_key: etax-home-filing-data

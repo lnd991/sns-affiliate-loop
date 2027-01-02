@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "青色申告と白色申告の違い｜在宅ワーカーはどちらを選ぶ？"
+title: "青色申告と白色申告、結局どっちが得？控除額で比べる選び方"
 description: "青色申告と白色申告の違いを、特別控除・赤字の繰越・手間に整理。在宅ワーク初心者がどちらを選ぶべきか、必要な手続きもまとめます。"
 category: business
 translation_key: blue-vs-white-tax-return
@@ -69,6 +69,12 @@ affiliate: false
 - 白色は手軽、青色は控除と赤字繰越が強い
 - 控除の金額は要件で変わる
 - 続ける前提なら青色から始めるのがおすすめ
+
+## あわせて読みたい
+
+- [在宅ワーカーの住民税｜会社員と何が違う？](/sns-affiliate-loop/2026/12/21/resident-tax-remote-worker/)
+- [在宅ワーカーの税金カレンダー｜1年の流れ](/sns-affiliate-loop/2026/12/21/remote-worker-tax-calendar/)
+- [在宅ワークの「お金の現実」｜国民年金・国保・確定申告の基本](/sns-affiliate-loop/2026/12/21/remote-work-money-reality/)
 
 ## 参考資料
 

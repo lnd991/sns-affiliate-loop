@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "光回線の速度が出ないときに確認すること"
+title: "光回線の速度が出ない｜原因の切り分けと対処"
 description: "光回線の「最大1Gbps」は規格上の値で、実測は大きく下回ることもあります。測定条件をそろえ、時間帯・宅内の上限・契約の順に切り分ける確認手順を整理します。"
 category: network
 translation_key: fiber-line-slow-speed
@@ -74,6 +74,12 @@ Wi-Fi経由の結果だけで回線を疑うと、原因を取り違えます。
 - 夜だけ遅いなら混雑を疑い、朝と夜で比べる
 - Wi-Fiではなく有線で測り、機器やケーブルが100Mbps上限になっていないか見る
 - それでも遅ければ、プラン・設定・ファームウェアを確認し、条件を記録して相談する
+
+## あわせて読みたい
+
+- [有線LANの速度が出ないときに確認すること](/sns-affiliate-loop/2026/12/15/wired-lan-slow-speed/)
+- [光回線の申し込みで損しない4点｜総額・工事・実速度](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)
+- [5GHzのSSIDが見えないとき — 端末とルーターの両方を確認する](/sns-affiliate-loop/2026/12/15/wifi-5ghz-invisible/)
 
 ## 参考資料
 

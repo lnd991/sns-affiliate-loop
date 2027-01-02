@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "有給休暇取得率66.9%のデータ — 就労条件総合調査の読み方"
+title: "有給休暇取得率66.9%｜就労条件総合調査の読み方"
 description: "厚生労働省「令和7年就労条件総合調査」をもとに、年次有給休暇の付与・取得日数・取得率と年間休日総数の推移を整理します。働き方の設計と時間の確保の確認項目付き。"
 category: market
 translation_key: paid-leave-usage-data
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2125.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 在宅ワークと休みの設計は直結します。「休みが取れないから在宅にしたい」のか「在宅で時間を自分で管理したい」のか、どちらの課題でも、全国の休暇データが基準になります。ここでは、厚生労働省「令和7年就労条件総合調査」（2026年12月9日公表）の数字を使って、休日と有給の現在地を確認します。
@@ -54,6 +52,12 @@ affiliate_advertiser: "楽天市場"
 - 有給の取得率は66.9%（取得日数12.1日）で過去最多、付与18.1日の7割を使えている
 - 年間休日総数は企業平均112.4日と過去最多で、休みの土台は増える方向
 - 休みの設計は「分散利用＋在宅との組み合わせ」で実用性を上げられる
+
+## あわせて読みたい
+
+- [高齢者世帯は総世帯の31.9%｜親世代の家計を数字で読む](/sns-affiliate-loop/2026/12/17/elderly-household-data/)
+- [平均給与487万円｜在宅ワークの収入環境を数字で読む](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)
+- [相対的貧困率15.0%のデータ — 国民生活基礎調査で読む所得の下側](/sns-affiliate-loop/2026/12/17/poverty-rate-data/)
 
 ## 参考資料
 

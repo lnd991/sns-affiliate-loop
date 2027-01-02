@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "請求書を年1回見直す — ひな形・登録番号・保存・支払条件の点検"
+title: "請求書は年1回見直す｜ひな形・登録番号・保存・支払条件"
 description: "請求書のひな形、登録番号、紙と電子データの保存、締め日や支払日を年に一度まとめて点検する手順を、国税庁の案内をもとに整理します。"
 category: business
 translation_key: invoice-annual-review
@@ -65,6 +65,12 @@ affiliate: false
 - 締め日・支払日・送付先と入金を突き合わせ、未入金を早めに拾う
 
 関連する記事として、請求書とインボイス制度、[年末の事業棚卸し](/sns-affiliate-loop/2026/12/15/year-end-business-review/)、[税理士に相談する前の請求書整理](/sns-affiliate-loop/2026/12/15/invoice-before-tax-advisor/)も参考にしてください。
+
+## あわせて読みたい
+
+- [源泉徴収を年1回見直す — 引かれる側・支払う側の年間点検](/sns-affiliate-loop/2026/12/15/withholding-annual-review/)
+- [契約書は年1回見直す｜期限と条件をまとめて点検](/sns-affiliate-loop/2026/12/15/contract-annual-review/)
+- [見積書を年1回見直す — 単価・記載事項・条件・版をまとめて点検](/sns-affiliate-loop/2026/12/15/estimate-annual-review/)
 
 ## 参考資料
 

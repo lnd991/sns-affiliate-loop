@@ -6,10 +6,10 @@ category: business
 translation_key: burnout-prevention-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60062.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
+
+在宅ワークは通勤がない分、働きすぎに気づくのが遅れます。稼働上限を先に数字で決めておくのが予防になります。
 
 在宅ワークは「止める装置」がなくなります。稼働上限を自分で設計して、続けられるペースを作ります。
 

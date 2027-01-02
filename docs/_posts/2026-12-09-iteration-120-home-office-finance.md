@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業の収支管理と資金計画 — 数字で見る事業の土台"
+title: "副業の収支管理｜数字で見る事業の土台と資金計画"
 description: "副業の収入と支出を把握し、資金計画を立てるときの記録項目と考え方を整理します。月ごとの収支を見直す手順を紹介します。"
 category: business
 translation_key: iteration-120-home-office-finance
@@ -44,7 +44,12 @@ affiliate_advertiser: "とくとくBB光 mini"
 - 税務・法務・財務の専門家と連携して、適切な処理を行う
 - 資金計画に基づき、持続可能な副業経営を実現する
 
+## あわせて読みたい
+
+- [副業のHP制作｜集客ページと発信拠点の作り方](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)
+- [副業の請求書と入金管理｜未回収を防ぐ支払いサイクル](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)
+- [スマホ副業の税金｜20万円ルールと記録の始め方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-tax-checklist/)
+
 ## 参考資料
 
-- 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)
 - e-Gov法令検索「消費税法」: [ページ](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (確認日: 2026-12-10)

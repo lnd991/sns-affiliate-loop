@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "無料パスワード管理アプリの選び方 — 在宅ワークのアカウント整理を安全に始める"
+title: "無料パスワード管理アプリ｜アカウント整理を安全に始める"
 description: "在宅ワークで増えるログイン情報を、無料で使えるパスワード管理アプリに整理するための確認事項をまとめます。端末数・同期・復旧手段・2段階認証の確認ポイント。"
 category: apps
 translation_key: password-manager-free-checklist
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2128.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E7%AE%A1%E7%90%86&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 パスワード管理アプリは、在宅ワークで増えるクライアント向けアカウントや契約サービスのログイン情報を、1か所に整理するための道具です。使うかどうかの判断は「どの端末からでも同じ情報を安全に取り出せるか」で決まります。ここでは、無料で利用を開始できるサービスを中心に、導入前に確認したい項目を整理します。

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業・フリーランスの住民税 — 普通徴収と特別徴収、納付書が届いた後の確認"
+title: "副業・フリーランスの住民税｜普通徴収と特別徴収の違い"
 description: "個人住民税の普通徴収と特別徴収の違い、確定申告との関係、納付書が届く仕組み、口座振替と窓口確認、納め忘れを防ぐチェック手順を整理します。"
 category: business
 date: 2026-12-12 00:00:00 +0900
@@ -55,6 +55,12 @@ affiliate: false
 - 納付書が届いたら期別の期限を記録し、口座振替の残高を確認する
 - 引っ越し・退職の年は未納分を確認する
 - 不明点は市区町村の住民税担当課へ問い合わせる
+
+## あわせて読みたい
+
+- [源泉徴収10.21%は戻る？報酬・請求書・確定申告の精算](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
+- [フリーランスの稼働計画｜受けすぎを防ぐ上限の決め方](/sns-affiliate-loop/2026/12/12/freelance-capacity-planning-checklist/)
+- [フリーランスの国民年金｜第1号の手続きと免除・前納](/sns-affiliate-loop/2026/12/12/freelance-national-pension-checklist/)
 
 ## 参考資料
 

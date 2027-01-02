@@ -6,9 +6,7 @@ category: learn
 translation_key: analog-side-job-types
 date: 2026-12-23 00:00:00 +0900
 image: /assets/img/post-60860.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "【楽ピク】"
+affiliate: false
 ---
 
 「PC仕事は向いていない気がする」——そんな人が最初に知りたいのは、手を動かす副業にどんな種類があるか、だと思います。アナログ系は大きく3系統に分けて考えると選びやすくなります。
@@ -75,8 +73,13 @@ affiliate_advertiser: "【楽ピク】"
 - 続けられるか・初期費用・継続性で選ぶ
 - 最初は1つだけ作って小さく売ってみる
 
+## あわせて読みたい
+
+- [最初の1万円をアナログで稼ぐ｜週末2日プラン](/sns-affiliate-loop/2026/12/23/first-10000-yen-analog/)
+- [スマホで始められる副業｜種類と選び方の入口](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/)
+- [副業の情報収集は順序で決まる｜市場調査と情報の見極め](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)
+
 ## 参考資料
 
 - 中小企業庁: [中小企業庁](https://www.chusho.meti.go.jp/)（確認日: 2026-12-23）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-23）
 - 警察庁（古物営業の制度）: [警察庁](https://www.npa.go.jp/)（確認日: 2026-12-23）

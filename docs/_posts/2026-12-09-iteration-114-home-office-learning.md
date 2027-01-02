@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅ワークと副業の学習習慣 — 学びを続ける時間の作り方"
+title: "在宅ワークと副業の学習習慣｜学びを続ける時間の作り方"
 description: "在宅ワークと副業を続けながら学習を習慣にするための、時間の確保と続け方の工夫を整理します。"
 category: learn
 translation_key: iteration-114-home-office-learning
@@ -47,7 +47,12 @@ affiliate_advertiser: "CJ School"
 - 振り返りと記録で学習の継続を支える仕組みを構築する
 - 学習と休息・仕事のバランスを保ち、持続可能な習慣にする
 
+## あわせて読みたい
+
+- [英語学習を続けるコツ — 短い時間を習慣にして、記録で調整する](/sns-affiliate-loop/2026/12/15/english-keep-going/)
+- [動画編集を続けるコツ — 小さな習慣で学習を途切れさせない](/sns-affiliate-loop/2026/12/15/video-editing-keep-going/)
+- [副業のHP制作｜集客ページと発信拠点の作り方](/sns-affiliate-loop/2026/12/09/iteration-141-home-office-hp/)
+
 ## 参考資料
 
 - 厚生労働省「テレワークの適切な導入及び実施の推進のためのガイドライン」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html) (確認日: 2026-12-10)
-- 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

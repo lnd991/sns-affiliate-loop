@@ -151,6 +151,17 @@
     <p class="note-link">AIと人間の境界を考える考察は、<a href="https://note.com/lndstickam/n/nf7bddae20ea1?utm_source=loopblog&utm_medium=referral&utm_campaign=note-boundary" target="_blank" rel="noopener noreferrer">note</a>でも書いています。</p>
     {% endif %}
 
+    {% if page.pillar_links %}
+    <section class="pillar-links" aria-label="まず読む記事">
+      <h2>まず読む記事</h2>
+      <ul>
+      {% for pl in page.pillar_links %}
+        <li><a href="{{ pl.url | relative_url }}">{{ pl.title }}</a></li>
+      {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
     <ul class="post-list fade-in" id="category-posts" tabindex="-1">
       {% for post in cat_posts %}
       {% include post-card.html post=post ui=ui %}

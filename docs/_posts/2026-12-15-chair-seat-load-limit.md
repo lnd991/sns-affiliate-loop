@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "椅子の座面の耐荷重の確認 — 表示の読み方と体重・動作を照らし合わせる"
+title: "椅子の座面の耐荷重｜表示の読み方と動作の照らし合わせ"
 description: "椅子の座面の耐荷重を、型番からの調べ方、表示が指す意味、体重以外にかかる荷重、中古品や傷みがあるときの判断の順に確認する手順を整理します。"
 category: desk
 translation_key: chair-seat-load-limit

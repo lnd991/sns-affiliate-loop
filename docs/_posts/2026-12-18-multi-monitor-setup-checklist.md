@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "マルチモニターの設計｜配置と配線の確認6項目"
+title: "マルチモニターの配置と配線｜買う前に決める6項目"
 description: "デュアルモニター以上の環境を、配置（左右・縦置き）・解像度の整合・配線・ウィンドウ運用など6項目で整理します。作業効率を下げない設計も解説します。"
 category: device
 translation_key: multi-monitor-setup-checklist

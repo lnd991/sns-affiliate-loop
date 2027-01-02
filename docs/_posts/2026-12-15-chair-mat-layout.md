@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "チェアマットの配置を見直す — 椅子の可動範囲から端の位置を決める"
+title: "チェアマットの配置｜椅子の可動範囲から端の位置を決める"
 description: "チェアマットの端が足に当たる、椅子が滑る、マットがずれるときに、椅子の可動範囲の測定から向き、端の位置、床とキャスターの相性、干渉の確認まで順に整理します。"
 category: desk
 translation_key: chair-mat-layout
@@ -62,6 +62,12 @@ OSHA の資料では、キャスターは床の種類に合ったものを選ぶ
 - マット表面とキャスターの相性で、滑りすぎ・重すぎを分けて考える
 
 写真に残すと、椅子を替えた後に比べられます。キャスターを替える場合は[椅子のキャスター交換前チェック](/sns-affiliate-loop/2026/12/12/chair-caster-wheels-checklist/)も参考にしてください。韓国語・トルコ語版のチェアマット記事（[ko](/sns-affiliate-loop/ko/2026/12/11/chair-mat-checklist/)、[tr](/sns-affiliate-loop/tr/2026/12/11/chair-mat-checklist/)）も同じ内容を扱っています。
+
+## あわせて読みたい
+
+- [椅子の座面位置｜高さ・奥行き・傾きを足元から整える](/sns-affiliate-loop/2026/12/15/chair-seat-layout/)
+- [モニター台の配置を見直す — 高さ・距離・安定性を順に確かめる](/sns-affiliate-loop/2026/12/15/monitor-stand-layout/)
+- [本棚の配置を見直す — 取りやすさ・重さ・通路の順に整える](/sns-affiliate-loop/2026/12/15/bookshelf-layout/)
 
 ## 参考資料
 

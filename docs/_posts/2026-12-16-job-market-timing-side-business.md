@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "有効求人倍率とGDPのデータで見る転職・副業のタイミング"
+title: "有効求人倍率とGDP｜転職・副業のタイミングを数字で読む"
 description: "有効求人倍率、GDP、景気動向指数の政府統計をもとに、転職や副業を検討するタイミングの考え方を整理します。労働市場の堅調さと景気の足踏みを分けて読みます。"
 category: market
 translation_key: job-market-timing-side-business
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2113.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 転職や副業のタイミングは「労働市場の求人」と「景気の方向」の2つを分けて読むと判断しやすくなります。ここでは、厚生労働省「一般職業紹介状況」と内閣府のGDP・景気動向指数（いずれも2026年10〜11月公表分）をもとに整理します。
@@ -63,6 +61,12 @@ affiliate_advertiser: "Amazon"
 自営業主と雇用者の人口構造のデータは [自営業主の数はどう動いた？](/sns-affiliate-loop/2026/12/17/self-employment-structure-labor-data/) に、申告期の実務データは [確定申告データで読む自宅申告の広がり](/sns-affiliate-loop/2026/12/17/etax-home-filing-data/) に、若手の定着データは [新卒3年以内離職率のデータで読むキャリア設計](/sns-affiliate-loop/2026/12/17/new-graduate-turnover-data/) にまとめています。
 
 [スマホで始められる副業の種類と選び方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/) に、入口として始めやすい種類を整理しています。
+
+## あわせて読みたい
+
+- [平均給与487万円｜在宅ワークの収入環境を数字で読む](/sns-affiliate-loop/2026/12/17/average-salary-data-minkan-survey/)
+- [時給換算で見る副業の選び方｜データ入力は合わないのか](/sns-affiliate-loop/2026/12/21/hourly-rate-side-job-choice/)
+- [開業率と廃業率のデータ — 中小企業白書で読む参入と撤退](/sns-affiliate-loop/2026/12/17/startup-closure-rate-data/)
 
 ## 参考資料
 

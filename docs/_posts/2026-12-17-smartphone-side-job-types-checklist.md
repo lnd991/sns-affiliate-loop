@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "スマホで始められる副業の種類と選び方 — 在宅ワークの入口を整理する"
+title: "スマホで始められる副業｜種類と選び方の入口"
 description: "スマホで始められる副業の種類を、音声オペレーター・文字起こし・アンケート・SNS運用補助など方向別に整理します。単価の現実と、種類を選ぶときの確認事項。"
 category: business
 translation_key: smartphone-side-job-types-checklist
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2146.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 スマホでも始められる在宅ワークは増えていますが、種類ごとに報酬の構造と必要な作業が違います。ここでは、スマホを入口にできる仕事を方向別に整理し、選ぶときの確認事項をまとめます。まず伝えておきたいのは、スマホで始められる仕事は「小さく始められる」反面、「単価も小さい」ことが多いという点です。月数百円から始まる種類もあり、ここを正確に見ておくと、後悔が少なくなります。

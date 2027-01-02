@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "モニターアームが傾く・グラつくとき — 荷重・調整・固定部の順に確かめる"
+title: "モニターアームが傾く・グラつく｜荷重と固定部の見直し"
 description: "モニターアームが傾く、少しずつ下がる、触れるとグラつくときに、耐荷重の範囲、リフトとチルトの調整、クランプ・VESAプレートの固定、ケーブルの引っ張りを順に確認する手順を整理します。"
 category: desk
 translation_key: iteration-156-desk-monitor-arm-loose
@@ -66,6 +66,12 @@ affiliate_advertiser: "楽天市場"
 - リフトは保持できない方向に合わせて少しずつ調整し、チルトのネジは外さない
 - クランプの対応厚みとVESAプレートのネジを確認する
 - ケーブルの張りを緩め、画面の高さ・角度・距離を合わせる
+
+## あわせて読みたい
+
+- [モニターアームを長持ちさせる｜荷重・固定・関節の点検](/sns-affiliate-loop/2026/12/15/monitor-arm-long-life/)
+- [モニター台の配置を見直す — 高さ・距離・安定性を順に確かめる](/sns-affiliate-loop/2026/12/15/monitor-stand-layout/)
+- [モニターアームの配置を見直す — 画面の高さ・距離・干渉を順に確認する](/sns-affiliate-loop/2026/12/15/monitor-arm-layout/)
 
 ## 参考資料
 

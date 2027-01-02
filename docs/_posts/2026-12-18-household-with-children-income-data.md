@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "児童のいる世帯の所得のデータ — 857.3万円は平均を270万円上回る"
+title: "児童のいる世帯の所得857.3万円｜平均との差を数字で読む"
 description: "厚生労働省「国民生活基礎調査」（2025年調査）をもとに、児童のいる世帯の平均所得（857.3万円・+4.5%）を世帯類型別に整理します。子育て期の家計設計の視点も解説します。"
 category: market
 translation_key: household-with-children-income-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60042.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 世帯の所得は「子どもがいるか」で大きく変わります。厚生労働省「国民生活基礎調査」（2025年調査）で、児童のいる世帯の所得を他の世帯類型と比べます。

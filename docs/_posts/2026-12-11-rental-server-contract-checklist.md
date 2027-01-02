@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業HPのレンタルサーバー — 契約前に確認する手順"
+title: "副業HPのレンタルサーバー｜契約前に比べるポイント"
 description: "副業ホームページ用にレンタルサーバーを契約するときに、用途・契約期間・更新条件・ドメイン連携・サポート範囲を確認する手順を整理します。"
 category: business
 translation_key: rental-server-contract-checklist
@@ -38,7 +38,12 @@ affiliate_advertiser: "シンレンタルサーバー"
 - 料金の表示は実際の支払総額と食い違いがないか確認する
 - 公開後は表示、独自ドメインでのアクセス、メールやフォームの動作を確認し、更新期限を記録する
 
+## あわせて読みたい
+
+- [副業HPのドメイン取得｜登録と更新で損しない手順](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)
+- [自宅サーバーでJellyfinを始める前に確認すること — 無料メディアサーバーの選び方](/sns-affiliate-loop/2026/12/16/jellyfin-home-server-checklist/)
+- [副業から独立する判断基準｜辞める前に確認する5項目](/sns-affiliate-loop/2026/12/21/side-job-to-independent/)
+
 ## 参考資料
 
 - JPRS（日本レジストリサービス）: [ページ](https://jprs.jp/) (確認日: 2026-12-11)
-- 消費者庁「景品表示法等」: [ページ](https://www.caa.go.jp/policies/policy/representation/fair_labeling/) (確認日: 2026-12-11)

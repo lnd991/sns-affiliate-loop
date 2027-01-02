@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "フットレストの角度が合わないときの確認 — 足の置き方・椅子の高さ・滑りの順に見る"
+title: "フットレストの角度が合わない｜足の置き方と椅子の高さ"
 description: "フットレストの角度が合わないときに、足裏の置き方と膝の感じ方、椅子の高さとデスクとの関係、表面の滑りと位置のずれの順に確認する手順を整理します。"
 category: desk
 translation_key: footrest-angle-adjust
@@ -68,6 +68,12 @@ affiliate_advertiser: "Amazon"
 - 本体が滑る場合は床との滑り止めと置く位置を見直す
 
 あわせて、[椅子の座面配置の確認](/sns-affiliate-loop/2026/12/15/chair-seat-layout/)、[在宅ワークの姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+
+## あわせて読みたい
+
+- [椅子のアームレスト調整の確認 — 高さ・幅・前後で腕の置き場を見直す](/sns-affiliate-loop/2026/12/15/chair-armrest-adjust/)
+- [椅子の軋み音が気になるときの確認 — 締め付けと脚まわりから見る](/sns-affiliate-loop/2026/12/15/chair-squeak/)
+- [フットレストの掃除と手入れ — 素材別の拭き方と滑り・緩みの点検](/sns-affiliate-loop/2026/12/15/footrest-cleaning/)
 
 ## 参考資料
 

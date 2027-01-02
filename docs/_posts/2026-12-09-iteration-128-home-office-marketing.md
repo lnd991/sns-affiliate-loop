@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅の副業のマーケティング — 集客につながる価値の伝え方"
+title: "在宅副業のマーケティング｜集客につながる価値の伝え方"
 description: "在宅の副業で集客を進めるための、価値の伝え方と発信の組み立て方を整理します。誰に何を伝えるかを先に決める順序を紹介します。"
 category: desk
 translation_key: iteration-128-home-office-marketing
@@ -37,6 +37,11 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 在宅環境と時間管理と統合する
 - 信頼関係とマーケティングを両立させる
 
+## あわせて読みたい
+
+- [在宅副業のコンテンツマーケティング｜情報発信の組み立て](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)
+- [インボイス制度と経費｜副業で押さえる税務の要点](/sns-affiliate-loop/2026/12/09/iteration-133-home-office-invoice/)
+- [副業の請求書と入金管理｜未回収を防ぐ支払いサイクル](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)
+
 ## 参考資料
 
-- 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

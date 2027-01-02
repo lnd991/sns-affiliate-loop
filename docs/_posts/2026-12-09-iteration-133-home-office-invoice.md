@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業のインボイス制度と経費 — 税務上の確認事項"
+title: "インボイス制度と経費｜副業で押さえる税務の要点"
 description: "副業のインボイス制度と経費処理について、確認しておきたい実務上のポイントを整理します。"
 category: desk
 translation_key: iteration-133-home-office-invoice
@@ -44,7 +44,12 @@ affiliate: false
 - 資金計画と経費を統合する
 - 税務専門家と連携し、対応を確認する
 
+## あわせて読みたい
+
+- [副業HPのドメイン取得｜登録と更新で損しない手順](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)
+- [副業の請求書と入金管理｜未回収を防ぐ支払いサイクル](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)
+- [源泉徴収10.21%は戻る？報酬・請求書・確定申告の精算](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
+
 ## 参考資料
 
 - e-Gov法令検索「消費税法」: [ページ](https://elaws.e-gov.go.jp/document?lawid=363AC0000000108) (確認日: 2026-12-10)
-- 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

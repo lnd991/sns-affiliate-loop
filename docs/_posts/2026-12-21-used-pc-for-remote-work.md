@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "中古PCで在宅ワーク｜選び方と失敗パターン"
+title: "中古PCで在宅ワークは失敗する？選び方とよくある失敗パターン"
 description: "中古PCを在宅ワーク用に買うときの確認項目。OSのサポート、バッテリー、保証、スペック、失敗しやすいパターンをまとめます。"
 category: device
 translation_key: used-pc-for-remote-work
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60855.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "【楽ピク】"
+affiliate: false
 ---
+
+中古PCで失敗する典型は、Windows 11の要件（RAM 4GB・TPM 2.0）を満たさず、サポート期限切れのまま仕事に使うことです。
 
 中古PCは安く高性能ですが、確認を怠ると後悔します。特にOSのサポート期限は最初に見てください。
 
@@ -72,7 +72,12 @@ affiliate_advertiser: "【楽ピク】"
 - メモリ・SSD・バッテリー・保証の4点
 - <u>保証がある店舗の中古が安心</u>
 
+## あわせて読みたい
+
+- [外国人の在宅ワーク｜ビザ・税金・保険の最低ライン](/sns-affiliate-loop/2026/12/20/visa-tax-insurance-foreigner/)
+- [無料アプリで在宅ワークを効率化｜最初に入れる6つ](/sns-affiliate-loop/2026/12/21/free-apps-remote-work/)
+- [無料のタスク管理アプリの選び方 — 在宅ワークで続く条件を確認する](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)
+
 ## 参考資料
 
 - デジタル庁: [デジタル庁](https://www.digital.go.jp/)（確認日: 2026-12-21）
-- 消費者庁: [消費者庁](https://www.caa.go.jp/)（確認日: 2026-12-21）

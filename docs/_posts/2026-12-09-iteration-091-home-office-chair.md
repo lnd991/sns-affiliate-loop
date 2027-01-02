@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅ワークのデスクチェアとエルゴノミクス — 座り心地と身体への配慮"
+title: "デスクチェアの座り心地は姿勢で決まる｜エルゴノミクスの基本"
 description: "在宅ワークのデスクチェアについて、座面・背もたれ・アームレストの調整点と選び方を整理します。"
 category: device
 translation_key: iteration-091-home-office-chair

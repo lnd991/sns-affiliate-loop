@@ -9,6 +9,8 @@ image: /assets/img/post-60843.svg
 affiliate: false
 ---
 
+「20万円以下なら申告不要」は、所得の合計で見るルールです。住民税は別扱いなので、ここを取り違えると損をします。
+
 「副業は20万円以下なら申告しなくてよい」と聞いたことがある人も多いでしょう。ただし、正確な意味を押さえないと勘違いしやすいです。
 
 <svg viewBox="0 0 760 242" width="100%" role="img" aria-label="20万円ルールで注意する点（重要度・目安）">
@@ -59,7 +61,12 @@ affiliate: false
 - <u>住民税は別の話</u>
 - 経費を引いた金額と、複数の合算に注意
 
+## あわせて読みたい
+
+- [スマホ副業の税金｜20万円ルールと記録の始め方](/sns-affiliate-loop/2026/12/17/smartphone-side-job-tax-checklist/)
+- [消費税はいつから？1000万円ルールの開始判断](/sns-affiliate-loop/2026/12/18/consumption-tax-start-checklist/)
+- [フリーランスの税務は1年で何が起きる？月順スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)
+
 ## 参考資料
 
 - 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-21）
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-21）

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "時給換算で見る副業の選び方｜データ入力は本当に合わないのか"
+title: "時給換算で見る副業の選び方｜データ入力は合わないのか"
 description: "報酬から時給を計算し、副業を選び直す基準を解説。データ入力の現実、見落としがちな作業時間、自分の最低ラインの決め方をまとめます。"
 category: business
 translation_key: hourly-rate-side-job-choice
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60803.svg
-affiliate: true
-affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6319209%2Fb799aryav03125%2F&af_id=chi-kun-990&ch=api"
-affiliate_advertiser: "DMMブックス"
+affiliate: false
 ---
 
 「1件500円」と聞くと高く感じますが、時給にすると別の顔が見えます。副業を選ぶときは、時給換算で比べるのが一番確実です。
@@ -70,7 +68,12 @@ affiliate_advertiser: "DMMブックス"
 - データ入力は隙間時間や実績づくり向き
 - <u>最低ライン・伸びしろ・つながりで選び直す</u>
 
+## あわせて読みたい
+
+- [有効求人倍率とGDP｜転職・副業のタイミングを数字で読む](/sns-affiliate-loop/2026/12/16/job-market-timing-side-business/)
+- [スマホで始められる副業｜種類と選び方の入口](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/)
+- [副業の収支管理｜数字で見る事業の土台と資金計画](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)
+
 ## 参考資料
 
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-21）
 - 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-21）

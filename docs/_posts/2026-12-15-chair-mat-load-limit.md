@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "チェアマットの耐荷重の確認 — 表示の数字を椅子と体重に照らし合わせる"
+title: "チェアマットの耐荷重｜表示の数字と体重の照らし合わせ"
 description: "チェアマットの耐荷重を、型番からの調べ方、試験値の読み方、椅子・体重・荷物の合計、床とキャスターの条件、傷みのサインの順に確認する手順を整理します。"
 category: desk
 translation_key: chair-mat-load-limit
@@ -77,6 +77,12 @@ FloortexのAFS-TEX向け手入れガイドは、家具や重い物でマット�
 - ひび・欠け・へこみが出たら、補修で延命せず見直す
 
 チェアマット全体の選び方と手入れは[チェアマットを長持ちさせる](/sns-affiliate-loop/2026/12/15/chair-mat-long-life/)も参考にしてください。
+
+## あわせて読みたい
+
+- [椅子の座面の耐荷重｜表示の読み方と動作の照らし合わせ](/sns-affiliate-loop/2026/12/15/chair-seat-load-limit/)
+- [本棚の耐荷重の確認 — 本の重さを段ごとに見積もる手順](/sns-affiliate-loop/2026/12/15/bookshelf-load-limit/)
+- [チェアマットの配置｜椅子の可動範囲から端の位置を決める](/sns-affiliate-loop/2026/12/15/chair-mat-layout/)
 
 ## 参考資料
 

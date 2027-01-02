@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "中古PCを業務に使う前に — Windows 11の要件とサポート期限を確認する"
+title: "中古PCは仕事に使える？Windows 11要件（RAM 4GB・TPM 2.0）とサポート期限"
 description: "中古PCを仕事で使う前に、Windows 10のサポート終了とWindows 11の最小要件を確認する手順を整理します。"
 category: device
 translation_key: iteration-066-used-pc-windows11
@@ -60,6 +60,12 @@ Windows 11が動いても、動画編集や大量のタブ操作では余裕が�
 - Windows 11にはCPU・TPM・セキュアブートなどの要件がある
 - 中古PCは型番・OS・保証・返品条件をセットで確認する
 - 最小要件は「動く下限」。用途に合う余裕を別に考える
+
+## あわせて読みたい
+
+- [ノートPCを夏に使うときの熱対策 — 置き場所・通気・室温・充電の順に整える](/sns-affiliate-loop/2026/12/15/laptop-summer-heat/)
+- [副業HPのレンタルサーバー｜契約前に比べるポイント](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)
+- [デザイン・動画編集の無料アプリの選び方 — テンプレートとAI機能を確認する](/sns-affiliate-loop/2026/12/16/video-design-free-apps-checklist/)
 
 ## 参考資料
 

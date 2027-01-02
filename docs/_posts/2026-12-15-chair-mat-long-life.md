@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "チェアマットを長持ちさせる — 選び方・敷き方・手入れの順序"
+title: "チェアマットを長持ちさせる｜選び方・敷き方・手入れ"
 description: "チェアマットを長持ちさせるために、床の種類に合う素材と裏面の選び方、キャスターや荷重の扱い、掃除と乾燥、巻きぐせの直し方を一次資料に沿って整理します。"
 category: desk
 translation_key: chair-mat-long-life

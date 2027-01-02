@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "椅子のキャスターが固い・回らないときの切り分け"
+title: "椅子のキャスターが固い・回らない｜原因の切り分け"
 description: "椅子のキャスターが滑らない・回らない・固いときに、床材との相性、髪の毛やほこりの巻き込み、ストッパー、軸の差し込みと破損の順で原因を切り分ける手順を整理します。"
 category: desk
 translation_key: iteration-157-desk-caster-stuck
@@ -70,6 +70,12 @@ affiliate_advertiser: "オフィスコム"
 - 動かないときはストッパーのロックを確認する
 - ぐらつく・抜けるときは軸の寸法とリング、メーカーの案内を確認する
 - 買い替え前には実測し、床の保護と掃除も合わせて見直す
+
+## あわせて読みたい
+
+- [IPアドレスが取得できないときの切り分け手順](/sns-affiliate-loop/2026/12/15/iteration-162-network-ip-not-assigned/)
+- [モニターに「信号なし」と出るときの切り分け手順](/sns-affiliate-loop/2026/12/15/iteration-145-device-monitor-no-signal/)
+- [マイクの接続が切れるときの切り分け](/sns-affiliate-loop/2026/12/15/microphone-connection-drops/)
 
 ## 参考資料
 

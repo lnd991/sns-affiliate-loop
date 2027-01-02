@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "自宅Wi-Fiのセキュリティを設定する — 5つの対策ポイント"
+title: "自宅Wi-Fiのセキュリティ対策5つ｜初期設定のままは危険"
 description: "自宅Wi-Fiでも通信内容が傍受されうるため、暗号化と管理の対策を確認する。総務省が公表する自宅Wi-Fi利用者向けガイドラインの対策を整理します。"
 category: network
 translation_key: iteration-073-home-wifi-security

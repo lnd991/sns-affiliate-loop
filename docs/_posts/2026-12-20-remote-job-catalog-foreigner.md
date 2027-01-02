@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "外国人でも始めやすい在宅職種カタログ｜月5〜10万円を狙う12職種"
+title: "在宅職種カタログ｜月5〜10万円を狙う12職種"
 description: "翻訳・ライティング・デザイン・エンジニアなど、外国人が在宅で始めやすい12職種を、必要なスキル・始めやすさ・月5万円の目安とともに一覧化します。"
 category: learn
 translation_key: foreigner-remote-job-catalog
@@ -73,7 +73,12 @@ affiliate: false
 - まず「今あるスキル」で1職種に絞る
 - 月5万円は、単価と件数の組み合わせで現実的に狙える
 
+## あわせて読みたい
+
+- [今週末から始める最初の1万円｜在宅ワーク行動プラン](/sns-affiliate-loop/2026/12/20/first-10000-yen-action-plan-foreigner/)
+- [在宅でエンジニア副業を始める｜学習の順番と最初の案件](/sns-affiliate-loop/2026/12/20/remote-engineer-foreigner/)
+- [最初の1万円をアナログで稼ぐ｜週末2日プラン](/sns-affiliate-loop/2026/12/23/first-10000-yen-analog/)
+
 ## 参考資料
 
-- 厚生労働省: [厚生労働省](https://www.mhlw.go.jp/)（確認日: 2026-12-20）
 - デジタル庁: [デジタル庁](https://www.digital.go.jp/)（確認日: 2026-12-20）

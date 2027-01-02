@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "開業届を提出した後の手続き — 青色申告・年金・保険の期限順チェックリスト"
+title: "開業届のあとにやる手続きを期限順に｜青色申告・年金・保険"
 description: "開業届を出した後に待つ、青色申告承認申請書、国民年金・国民健康保険の切り替え、地方税の申告、事業用口座と帳簿の準備を、期限の早い順に整理します。"
 category: business
 translation_key: iteration-173-business-post-opening-procedures

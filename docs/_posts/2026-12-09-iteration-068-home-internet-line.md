@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "自宅の光回線を申し込む前に確認する4点 — 提供エリア・総額・工事・実速度"
+title: "光回線の申し込みで損しない4点｜総額・工事・実速度"
 description: "在宅ワーク用の光回線を選ぶ前に、提供エリア、プロバイダ込みの費用、開通工事、速度表示の前提を確認する手順をまとめます。"
 category: network
 translation_key: iteration-068-home-internet-line
@@ -52,6 +52,12 @@ NTT東日本の申込ページでは、利用する住所で提供可能かを�
 - 回線の月額だけでなく、プロバイダ料と初期費用を足す
 - 開通工事の日程から逆算する
 - 「最大速度」は実測値ではないと理解しておく
+
+## あわせて読みたい
+
+- [光回線の速度が出ない｜原因の切り分けと対処](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)
+- [有線LANの設定を見直す — リンク速度・IP取得・省電力を順に確認する](/sns-affiliate-loop/2026/12/15/wired-lan-settings-review/)
+- [副業HPのレンタルサーバー｜契約前に比べるポイント](/sns-affiliate-loop/2026/12/11/rental-server-contract-checklist/)
 
 ## 参考資料
 

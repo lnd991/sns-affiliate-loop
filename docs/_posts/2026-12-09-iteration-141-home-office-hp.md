@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業のHP制作と集客ページ — 発信拠点の作り方"
+title: "副業のHP制作｜集客ページと発信拠点の作り方"
 description: "在宅の副業でHPを持つときの、目的の整理とページ構成、公開後の見直しを整理します。"
 category: business
 translation_key: iteration-141-home-office-hp
@@ -47,6 +47,11 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 更新とセキュリティを徹底し、信頼を守る
 - 分析と改善で、HPを成長の拠点にする
 
+## あわせて読みたい
+
+- [在宅ワークと副業の学習習慣｜学びを続ける時間の作り方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)
+- [副業の収支管理｜数字で見る事業の土台と資金計画](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)
+- [副業HPのドメイン取得｜登録と更新で損しない手順](/sns-affiliate-loop/2026/12/11/domain-registration-checklist/)
+
 ## 参考資料
 
-- 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

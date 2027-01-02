@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "光回線のセキュリティ確認 — ONU・接続情報・契約を順に点検する"
+title: "光回線のセキュリティ｜ONUと接続情報を順に点検"
 description: "光回線のセキュリティは、線そのものよりONU以降の宅内機器・接続情報・契約の管理で差がつきます。確認する順番と見落としやすい点をまとめます。"
 category: network
 translation_key: fiber-line-security-check
@@ -68,6 +68,12 @@ ONUは光ファイバーを受ける事業者のレンタル機器で、その�
 - 接続IDとマイページのパスワードを管理し、初期値のままにしない
 - リモートサポートと不要なオプションを把握し、利用時は同意を確認する
 - 引っ越し・解約時は機器返却とアカウントの整理まで行う
+
+## あわせて読みたい
+
+- [ONUの障害かどうかを確かめる — 電源・ランプ・ケーブルを順に点検する](/sns-affiliate-loop/2026/12/15/onu-outage-check/)
+- [VPNの設定を見直す — 接続先・認証・通信範囲・名前解決を順に点検する](/sns-affiliate-loop/2026/12/15/vpn-settings-review/)
+- [光回線がつながらない｜ONUランプで障害を切り分ける](/sns-affiliate-loop/2026/12/15/fiber-line-outage-check/)
 
 ## 参考資料
 

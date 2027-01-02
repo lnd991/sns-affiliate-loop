@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "1人当たりの所得のデータ — 259.4万円と年齢階級の差"
+title: "1人当たり所得259.4万円｜年齢階級の差を数字で読む"
 description: "厚生労働省「国民生活基礎調査」（2025年調査）をもとに、1人当たり平均所得（259.4万円）と年齢階級別の差（60〜69歳334.0万円対70歳以上204.1万円）を整理します。"
 category: market
 translation_key: per-person-income-data
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60050.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 世帯所得は人数で割ると実感に近い数字になります。厚生労働省「国民生活基礎調査」（2025年調査）で、1人当たりの所得と年齢階級別の差を確認します。

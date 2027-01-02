@@ -69,6 +69,12 @@ affiliate: false
 - 迷ったら税務署か税理士に相談する
 - <u>普段の記帳が最大の対策</u>
 
+## あわせて読みたい
+
+- [在宅ワークの「お金の現実」｜国民年金・国保・確定申告の基本](/sns-affiliate-loop/2026/12/21/remote-work-money-reality/)
+- [副業で確定申告が必要なのはいくらから？収入と区分で判定する](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/)
+- [源泉徴収10.21%は戻る？報酬・請求書・確定申告の精算](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
+
 ## 参考資料
 
 - 国税庁: [国税庁](https://www.nta.go.jp/)（確認日: 2026-12-21）

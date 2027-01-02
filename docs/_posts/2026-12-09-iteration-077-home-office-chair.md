@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "在宅ワークの椅子 — デスク環境の安全策"
+title: "在宅ワークの椅子で腰を守る安全策｜座りっぱなし対策の基本"
 description: "在宅ワークで長時間座る場合は、椅子の選び方と設定が健康に影響します。厚生労働省の情報機器作業ガイドラインに基づき、椅子をどう選び、どう設定するかを整理します。"
 category: desk
 translation_key: iteration-077-home-office-chair
@@ -52,6 +52,12 @@ affiliate_advertiser: "オフィスコム"
 - 在宅ワークの椅子は、座面高さ・背もたれ・シートで長時間作業に耐えるか確認する
 - デスク高さに合わせて調整し、足裏全体が床に接する姿勢を保つ
 - 長時間の座位では休憩と姿勢変更を組み合わせる
+
+## あわせて読みたい
+
+- [無料パスワード管理アプリ｜アカウント整理を安全に始める](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/)
+- [無料のタスク管理アプリの選び方 — 在宅ワークで続く条件を確認する](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)
+- [スマホで始められる副業｜種類と選び方の入口](/sns-affiliate-loop/2026/12/17/smartphone-side-job-types-checklist/)
 
 ## 参考資料
 

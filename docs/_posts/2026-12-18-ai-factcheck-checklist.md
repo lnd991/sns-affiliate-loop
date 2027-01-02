@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI出力の事実確認｜数値と日付を照合する6項目"
+title: "AIの答えを信じる前に｜数値と日付を照合する6項目"
 description: "AIの出力を仕事で使う前の事実確認を、数値・日付・固有名詞・出典の照合など6項目で整理します。もっともらしい誤りを見つける手順も解説します。"
 category: ai
 translation_key: ai-factcheck-checklist

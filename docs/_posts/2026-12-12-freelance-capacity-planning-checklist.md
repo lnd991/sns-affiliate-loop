@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "フリーランスの稼働計画の前確認"
+title: "フリーランスの稼働計画｜受けすぎを防ぐ上限の決め方"
 description: "請けられる量の目安を出し、案件の重ね方・締切の余白・休みの確保・記録・見直しまでを決めておくための確認項目をまとめます。"
 category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-907.svg
 translation_key: freelance-capacity-planning-checklist
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 稼働計画は「やる気」ではなく、使える時間の見積もりから始めます。単価を決める前に単価計算の導入前確認で請求できる時間を出しておくと、ここで決める上限とも食い違いません。見積もりを出したあとの連絡は見積書フォローの導入前チェックリスト、新しい取引先との条件の確認は取引先の初回対応の導入前確認も参考にしてください。
@@ -45,6 +43,12 @@ affiliate_advertiser: "Amazon"
 - 使える作業時間を実測し、案件の平均所要時間から請けられる量の上限を出す
 - 納期の山場をずらし、確認・修正・入金の余白と休みを先に確保する
 - 案件ごとに記録し、月末や四半期ごとに基準を見直す
+
+## あわせて読みたい
+
+- [フリーランスの税務は1年で何が起きる？月順スケジュール](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)
+- [副業・フリーランスの住民税｜普通徴収と特別徴収の違い](/sns-affiliate-loop/2026/12/12/freelance-resident-tax-payment/)
+- [源泉徴収10.21%は戻る？報酬・請求書・確定申告の精算](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
 
 ## 参考資料
 

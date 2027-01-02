@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "副業の情報収集と市場調査 — 調べる順序と情報の見極め"
+title: "副業の情報収集は順序で決まる｜市場調査と情報の見極め"
 description: "副業の計画に使う情報収集と市場調査について、調べる順序と情報の見極め方を整理します。"
 category: learn
 translation_key: iteration-119-home-office-research
@@ -44,7 +44,12 @@ affiliate_advertiser: "CJ School"
 - 継続的な調査と学習で、市場変化に対応する
 - 在宅環境（[エルゴノミクスアクセサリー](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参照）と時間管理（[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)、[在宅で副業を始める](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)も参照）を組み合わせて実行する
 
+## あわせて読みたい
+
+- [在宅ワークと副業の学習習慣｜学びを続ける時間の作り方](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)
+- [在宅副業のコンテンツマーケティング｜情報発信の組み立て](/sns-affiliate-loop/2026/12/09/iteration-132-home-office-content-marketing/)
+- [副業で確定申告が必要なのはいくらから？収入と区分で判定する](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/)
+
 ## 参考資料
 
 - 政府統計の総合窓口（e-Stat）: [ページ](https://www.e-stat.go.jp/) (確認日: 2026-12-10)
-- 厚生労働省「副業・兼業」: [ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192188.html) (確認日: 2026-12-10)

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "アンケート・モニター系アプリの実態 — スマホで始まる副業の正しい位置づけ"
+title: "アンケート・モニター系アプリの実態｜副業の正しい位置づけ"
 description: "アンケートやモニター系アプリの報酬水準（月数百円〜数千円が現実）と、換金の手順、続け方の位置づけを整理します。期待値を正しく持つための確認事項。"
 category: business
 translation_key: survey-monitoring-app-checklist
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2149.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 アンケートやモニター系のアプリは、スマホで在宅ワークを始める最初の入口としてよく選ばれます。登録は簡単な反面、報酬の水準にははっきりした現実があります。ここでは、期待値と運用を整理します。

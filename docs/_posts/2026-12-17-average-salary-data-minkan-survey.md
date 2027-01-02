@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "平均給与487万円のデータで見る在宅ワークの収入環境 — 民間給与実態統計調査の読み方"
+title: "平均給与487万円｜在宅ワークの収入環境を数字で読む"
 description: "国税庁「民間給与実態統計調査」（令和7年分）をもとに、平均給与・性別差・雇用形態差・企業規模別の差を整理します。在宅ワークと収入を考えるときの確認項目付き。"
 category: market
 translation_key: average-salary-data-minkan-survey
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2116.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%A8%E5%AE%85%E3%83%AF%E3%83%BC%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 在宅ワークと収入を考えるとき、最初の基準になるのが「日本の給与の平均水準」です。ここでは、国税庁「民間給与実態統計調査」（令和7年分、2026年9月29日公表）の数字を使って、給与の全体像と差の構造を読み解きます。
@@ -59,6 +57,12 @@ affiliate_advertiser: "楽天市場"
 - 平均給与は487万円（+1.9%）で、人数同水準のまま総額が増える底上げ構造
 - 正社員539万円と正社員以外210万円の差は大きく、在宅ワークと相性のよい層ほど収入の上乗せ設計が重要
 - 規模・業種で分布が大きく動くため、平均値ではなく自分の層の水準で判断する
+
+## あわせて読みたい
+
+- [有給休暇取得率66.9%｜就労条件総合調査の読み方](/sns-affiliate-loop/2026/12/17/paid-leave-usage-data/)
+- [年齢別賃金のカーブは55〜59歳でピーク — 賃金構造基本統計調査の読み方](/sns-affiliate-loop/2026/12/17/age-wage-curve-data/)
+- [テレワークの地域差のデータ — 首都圏41.4%は地方の2.5倍](/sns-affiliate-loop/2026/12/18/telework-region-gap-data/)
 
 ## 参考資料
 
