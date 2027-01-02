@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-モニター台の下にモニター自身のスタンドを置けると、画面を上げながら台座を隠せます。ただし、スタンドの台座は見た目より幅と奥行きがあり、台の脚と干渉したり、天板がたわんだりします。買う前に、スタンドと机の実測値を台の内寸に突き合わせておくと、設置後のやり直しを減らせます。画面を載せる台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームで固定する方法は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、VESA穴が合わないときの変換は[モニターアームのVESAアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-adapter-checklist/)も参考にしてください。
+モニター台の下にモニター自身のスタンドを置けると、画面を上げながら台座を隠せます。ただし、スタンドの台座は見た目より幅と奥行きがあり、台の脚と干渉したり、天板がたわんだりします。買う前に、スタンドと机の実測値を台の内寸に突き合わせておくと、設置後のやり直しを減らせます。画面を載せる台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームで固定する方法は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、VESA穴が合わないときの変換は[モニターアームのVESAアダプターの導入前確認](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)も参考にしてください。
 
 ## 導入前の確認項目
 

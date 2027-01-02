@@ -12,7 +12,7 @@ affiliate_advertiser: "Karigoバーチャルオフィス"
 published: false
 ---
 
-在宅ワークで仕事をしていると、自宅住所を仕事先へ案内することにためらいが生じる場合があります。バーチャルオフィスは住所表記や郵便物の受け取りに使われますが、申し込む前に利用できる範囲を確認しておくことが大切です。会議室の利用は[レンタルオフィスと貸会議室の利用前確認](/sns-affiliate-loop/2026/12/11/rental-office-meeting-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
+在宅ワークで仕事をしていると、自宅住所を仕事先へ案内することにためらいが生じる場合があります。バーチャルオフィスは住所表記や郵便物の受け取りに使われますが、申し込む前に利用できる範囲を確認しておくことが大切です。会議室の利用は[レンタルオフィスと貸会議室の利用前確認](/sns-affiliate-loop/2026/12/11/rental-office-meeting-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 利用前の確認項目
 

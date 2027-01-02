@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-PCの音声をスピーカーで聞く場合、PCスピーカーの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。音声の確認手順は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、ヘッドセットの扱いは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
+PCの音声をスピーカーで聞く場合、PCスピーカーの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。音声の確認手順はWeb会議の音声チェック、ヘッドセットの扱いは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -27,8 +27,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 在宅環境とコンテンツマーケティングの統合
 
-- **在宅環境と情報発信**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）とコンテンツマーケティングを統合し、情報発信を支援します。
-- **時間管理と情報発信**: 時間管理（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参照）と情報発信を統合し、持続可能な発信活動を実現します。
+- **在宅環境と情報発信**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）とコンテンツマーケティングを統合し、情報発信を支援します。
+- **時間管理と情報発信**: 時間管理（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参照）と情報発信を統合し、持続可能な発信活動を実現します。
 
 ## テーマと更新の組み立て
 

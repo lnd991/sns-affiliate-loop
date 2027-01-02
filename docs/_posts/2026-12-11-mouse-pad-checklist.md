@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-マウスの動きが安定しないと、細かい操作で狙いがずれます。マウスパッドは、表面の素材と裏面の滑り止めが机に合っているかで使い心地が変わります。机の上の配置は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)も参考にしてください。
+マウスの動きが安定しないと、細かい操作で狙いがずれます。マウスパッドは、表面の素材と裏面の滑り止めが机に合っているかで使い心地が変わります。机の上の配置は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

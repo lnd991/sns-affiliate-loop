@@ -12,7 +12,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 published: false
 ---
 
-読書用ライトの導入を検討する場合、選ぶ前に取り付け場所と明るさの調整を確認しておくことが大切です。本を置く位置に合わせて、[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。デスク全体の照明の考え方は[在宅ワークのデスク照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)も参考にしてください。
+読書用ライトの導入を検討する場合、選ぶ前に取り付け場所と明るさの調整を確認しておくことが大切です。本を置く位置に合わせて、[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。デスク全体の照明の考え方は[在宅ワークのデスク照明](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Bind na invoering documenten in en controleer openen en sluiten en of het in de opslagplaats past. Als het niet past, herzie het bereik van de in te binden documenten. Als openen moeilijk is, controleer opnieuw de bindwijze.
 
-Als gerelateerd artikel kunt u ook [kalenderinstelling voor delen van planning in gezin en team](/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/) controleren.
+Als gerelateerd artikel kunt u ook kalenderinstelling voor delen van planning in gezin en team controleren.
 
 ## Samenvatting
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ノートPCの画面を横に広げて作業する場合、モバイルディスプレイの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。ノートPCの置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、画面まわりの配置は[在宅ワークのモニターアームとデスク周りエルゴノミクス](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。
+ノートPCの画面を横に広げて作業する場合、モバイルディスプレイの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。ノートPCの置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、画面まわりの配置は[在宅ワークのモニターアームとデスク周りエルゴノミクス](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

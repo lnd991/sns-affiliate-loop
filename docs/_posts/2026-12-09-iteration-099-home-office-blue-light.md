@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの眼の疲れ — ブルーライトカットと画面の見方"
 description: "在宅ワークで画面を見続ける時間が長くなるときに、ブルーライトカットメガネの選び方と眼を休める習慣を整理します。"
@@ -36,7 +37,7 @@ affiliate_advertiser: "PC WRAP"
 - デスクライトの光が画面に直接映り込まない角度にする
 - 部屋を暗くしすぎず、画面との明暗差を小さくする
 
-照明の考え方は[デスク照明の記事](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、姿勢と画面の高さは[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+照明の考え方は[デスク照明の記事](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、姿勢と画面の高さはデスク高さと姿勢も参考にしてください。
 
 ## 注意したい点
 

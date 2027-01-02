@@ -32,7 +32,7 @@ Před zavedením ověřte následující položky.
 
 Po zavedení svazejte dokumenty a ověřte otevírání a zavírání a to, zda se vejde na místo uložení. Pokud se nevejde, přehodnoťte rozsah svazovaných dokumentů. Pokud je otevírání obtížné, znovu ověřte způsob svazování.
 
-Jako související článek lze společně ověřit i [nastavení kalendáře pro sdílení plánů v rodině a týmu](/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/).
+Jako související článek lze společně ověřit i nastavení kalendáře pro sdílení plánů v rodině a týmu.
 
 ## Shrnutí
 

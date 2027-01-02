@@ -38,7 +38,7 @@ Po dokončení psaní sledujte jednotlivé dny itineráře shora a ověřte, zda
 - Před podáním přečíst vysvětlení pohybu a výdajů jednotlivých dnů a položek bez účtenky
 - Odeslat po ověření formátu místa podání a pořadí schvalování
 
-Doporučujeme přečíst: [Znovunabídka, když se nabídka neshoduje — nejprve sjednotit podmínky před slevou](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+Doporučujeme přečíst: Znovunabídka, když se nabídka neshoduje — nejprve sjednotit podmínky před slevou
 
 Tento článek obsahuje affiliate reklamu.
 

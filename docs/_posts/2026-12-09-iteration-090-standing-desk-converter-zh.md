@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 在容易打滑的地面上，确保器具不会移动
 - 感到头晕或疼痛时，立即坐下休息
 
-站立办公的效果因人而异。根据身体状况，多坐一段时间也没有问题。此外，请参考[桌面高度与姿势](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-106-home-office-posture/)和[拉伸](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)。
+站立办公的效果因人而异。根据身体状况，多坐一段时间也没有问题。此外，请参考[桌面高度与姿势](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-106-home-office-posture/)和拉伸。
 
 ## 引入前的检查
 
@@ -54,7 +54,7 @@ affiliate_advertiser: "Amazon"
 - 即使站立时，也要调整到手肘约呈 90 度的高度
 - 确认布线和脚边的安全，并根据身体状况使用
 
-相关文章: [远程办公设备的选定与维护 — 长期使用的思路](/sns-affiliate-loop/2026/12/09/iteration-138-home-office-device-maintenance/), [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/), [远程办公设备的选定与维护 — 长期使用的思路](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-138-home-office-device-maintenance/), [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)
+相关文章: [远程办公设备的选定与维护 — 长期使用的思路](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/), 办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯, [远程办公设备的选定与维护 — 长期使用的思路](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-138-home-office-device-maintenance/), [办公桌工作间隙的伸展运动 — 放松肩部、颈部和腰部的习惯](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-102-home-office-stretch/)
 
 ## 参考资料
 

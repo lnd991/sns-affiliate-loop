@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのヘッドセット選び — オンライン会議の音声を整える"
 description: "在宅ワークのオンライン会議で聞き取りやすい音声にするための、ヘッドセットの選び方と設定の確認点を整理します。"
@@ -37,7 +38,7 @@ affiliate_advertiser: "e☆イヤホン"
 
 ## 会議前のテスト
 
-会議の直前に、録音機能やテスト通話で声を確認します。聞き取りにくい場合は、マイクとの距離、入力音量、ノイズ抑制の設定を順に見直します。周辺機器の整理は[周辺機器の記事](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、会議の進め方は[オンラインミーティングの記事](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/)も参考にしてください。
+会議の直前に、録音機能やテスト通話で声を確認します。聞き取りにくい場合は、マイクとの距離、入力音量、ノイズ抑制の設定を順に見直します。周辺機器の整理は周辺機器の記事、会議の進め方は[オンラインミーティングの記事](/sns-affiliate-loop/2026/12/09/iteration-128-home-office-marketing/)も参考にしてください。
 
 ## まとめ
 

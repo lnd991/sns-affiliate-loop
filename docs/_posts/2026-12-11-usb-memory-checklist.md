@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-データの受け渡しや保存にUSBメモリを使う場合、接続する端子の種類と保存するデータの範囲を確認しておくことが大切です。保存先の確認は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、バックアップの手順は[PCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)も参考にしてください。
+データの受け渡しや保存にUSBメモリを使う場合、接続する端子の種類と保存するデータの範囲を確認しておくことが大切です。保存先の確認は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、バックアップの手順は[PCバックアップと復旧](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)も参考にしてください。
 
 ## 導入前の確認項目
 

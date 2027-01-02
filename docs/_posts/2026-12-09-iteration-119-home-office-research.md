@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /2026/12/09/iteration-121-home-office-knowledge/
 layout: post
 title: "副業の情報収集は順序で決まる｜市場調査と情報の見極め"
 description: "副業の計画に使う情報収集と市場調査について、調べる順序と情報の見極め方を整理します。"
@@ -33,8 +35,8 @@ affiliate_advertiser: "CJ School"
 
 ## 在宅環境と調査の関係
 
-- **調査のための環境**: 集中環境（[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参照）を整え、調査・学習に集中できる環境を確保します。
-- **時間管理**: 調査・学習の時間を計画的に確保し、本業・副業との両立を図ります（[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)も参照）。
+- **調査のための環境**: 集中環境（[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）を整え、調査・学習に集中できる環境を確保します。
+- **時間管理**: 調査・学習の時間を計画的に確保し、本業・副業との両立を図ります（[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）。
 
 ## まとめ
 
@@ -42,7 +44,18 @@ affiliate_advertiser: "CJ School"
 - 調査目的を設定し、情報源を特定してデータを整理する
 - 調査結果を学習テーマに反映し、実践とフィードバックで計画を更新する
 - 継続的な調査と学習で、市場変化に対応する
-- 在宅環境（[エルゴノミクスアクセサリー](/sns-affiliate-loop/2026/12/09/iteration-112-home-office-ergonomics-accessories/)、[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参照）と時間管理（[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)、[在宅で副業を始める](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)も参照）を組み合わせて実行する
+- 在宅環境（エルゴノミクスアクセサリー、[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）と時間管理（[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、[在宅で副業を始める](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)も参照）を組み合わせて実行する
+
+
+## 統合した関連記事の要点
+
+関連する記事の要点をここにまとめました。
+
+### 在宅ワークの情報管理と知識管理 — 調べたことを資産にする
+
+- 情報管理の基本
+- 知識管理の方法
+- 在宅環境と知識管理
 
 ## あわせて読みたい
 

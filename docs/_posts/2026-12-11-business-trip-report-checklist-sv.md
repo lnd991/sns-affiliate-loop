@@ -38,7 +38,7 @@ Följ efter avslutat skrivande resplanens respektive dag uppifrån och verifiera
 - Före inlämning läsa om rörelse- och utgiftsförklaring per dag och poster utan kvitto
 - Skicka efter kontroll av inlämningsställets format och godkännandeordning
 
-Rekommenderas att läsa: [Återbud när offerten inte stämmer — jämna förutsättningar före rabatt](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+Rekommenderas att läsa: Återbud när offerten inte stämmer — jämna förutsättningar före rabatt
 
 Denna artikel innehåller affiliate-annonser.
 

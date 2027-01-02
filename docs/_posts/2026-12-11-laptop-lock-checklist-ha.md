@@ -15,7 +15,7 @@ affiliate_advertiser: "Amazon"
 
 Wannan labarin ya ƙunshi tallace-tallacen haɗin gwiwa (hanyoyin samfura).
 
-PC、PC。、。[](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)PC。
+PC、PC。、。[](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)PC。
 
 ## 
 

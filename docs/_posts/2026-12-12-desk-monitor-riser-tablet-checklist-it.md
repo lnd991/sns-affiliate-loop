@@ -52,7 +52,7 @@ Per il prezzo confronta non solo il valore esposto ma il totale comprensivo di s
 
 Alla consegna controlla che piano e piedini non siano deformati o scheggiati. Prima di appoggiare il monitor verifica su una scrivania piana che il supporto non oscilli e che gli antiscivolo aderiscano bene. Inserisci il tablet e, passando la mano, controlla che il cavo non sia piegato in modo estremo e che non ostruisca le prese d'aria. Se durante l'uso lo senti troppo caldo, interrompi la ricarica o togli la custodia e cambia collocazione. Non appoggiare oggetti oltre la portata dichiarata e conserva manuale e garanzia.
 
-Articoli correlati che puoi consultare: [Controlli prima di usare un tablet come secondo schermo](/sns-affiliate-loop/2026/12/12/tablet-second-screen/).
+Articoli correlati che puoi consultare: Controlli prima di usare un tablet come secondo schermo.
 
 ## Riepilogo
 

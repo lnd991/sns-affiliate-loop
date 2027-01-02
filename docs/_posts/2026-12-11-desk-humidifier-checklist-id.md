@@ -38,7 +38,7 @@ Setelah memakainya, periksa apakah ada titik air di sekitar tempat menaruhnya. J
 - Setelah memakai, periksa apakah ada titik air di sekitar tempat menaruhnya
 - Jika frekuensi perawatan tidak cocok dengan pekerjaan, tinjau kembali tempat menaruh dan cara pemakaiannya
 
-Bacaan terkait: [Ide tempat menyimpan dokumen di atas meja — menentukan tempat memasukkan, urutan mengeluarkan, dan syarat menyimpan](/sns-affiliate-loop/2026/12/15/desk-paperwork-tray/)
+Bacaan terkait: Ide tempat menyimpan dokumen di atas meja — menentukan tempat memasukkan, urutan mengeluarkan, dan syarat menyimpan
 
 ## Referensi
 

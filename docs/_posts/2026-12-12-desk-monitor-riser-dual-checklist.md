@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-モニター2台を1台の台にまとめると、机の上が広く使え、画面の高さもそろえやすくなります。ただし1台分の感覚で選ぶと、2台の重さで天板がたわむ、幅が足りず画面がはみ出す、下に置いたキーボードが出し入れしにくいといったことが起きます。画面を載せる台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームで固定する場合は[モニターアーム2台運用の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-double-checklist/)も参考にしてください。
+モニター2台を1台の台にまとめると、机の上が広く使え、画面の高さもそろえやすくなります。ただし1台分の感覚で選ぶと、2台の重さで天板がたわむ、幅が足りず画面がはみ出す、下に置いたキーボードが出し入れしにくいといったことが起きます。画面を載せる台の基本は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、アームで固定する場合は[モニターアーム2台運用の導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)も参考にしてください。
 
 ## 導入前の確認項目
 

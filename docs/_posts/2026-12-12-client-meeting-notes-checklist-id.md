@@ -42,7 +42,7 @@ Jika datang balasan koreksi dari pihak lain, jangan menghapus teks aslinya; tamb
 - Sebelum membagikan, baca ulang ketegasan keputusan, penanggung jawab dan tenggat tugas, serta tanggal tindak lanjut berikutnya
 - Koreksi atau perubahan tenggat ditambahkan dengan tanggal dan versi tanpa menghapus catatan asli
 
-Bacaan terkait: [yang perlu dipastikan pada rapat pertama](/sns-affiliate-loop/2026/12/15/iteration-171-business-first-meeting/)
+Bacaan terkait: yang perlu dipastikan pada rapat pertama
 
 ## Referensi
 

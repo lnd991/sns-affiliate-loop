@@ -27,7 +27,7 @@ published: false
 | バックアップ | クラウド上のファイルと、端末側のバックアップの役割分担が決まっているか |
 | 契約終了時の扱い | 契約を終了したときに、データの持ち出しや削除の手順が分かるか |
 
-端末側のバックアップについては[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、データ全体の管理は[在宅ワークのデータ管理](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)も参考にしてください。
+端末側のバックアップについては[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、データ全体の管理は[在宅ワークのデータ管理](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 運用中の確認
 

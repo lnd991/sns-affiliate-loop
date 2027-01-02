@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-撮影や録画のために、スマホ用三脚の導入を検討する場合があります。選ぶ前に、置き方と高さの調整を確認しておくことが大切です。机上の置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、撮影環境は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
+撮影や録画のために、スマホ用三脚の導入を検討する場合があります。選ぶ前に、置き方と高さの調整を確認しておくことが大切です。机上の置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、撮影環境は在宅ワークのウェブカメラも参考にしてください。
 
 ## 導入前の確認項目
 

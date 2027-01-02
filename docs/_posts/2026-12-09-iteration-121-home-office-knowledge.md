@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの情報管理と知識管理 — 調べたことを資産にする"
 description: "副業で扱う情報と知識を、後から使える形で残すための整理方法をまとめます。記録を検索しやすくする分類の考え方を紹介します。"
@@ -27,7 +28,7 @@ affiliate_advertiser: "CJ School"
 
 ## 在宅環境と知識管理
 
-- **集中環境**: 知識管理は集中環境での作業（[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参照）と組み合わせて行うと、深い処理が可能です。
+- **集中環境**: 知識管理は集中環境での作業（[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）と組み合わせて行うと、深い処理が可能です。
 - **時間管理**: 知識管理のための時間を確保し、本業・副業との両立を図ります（[副業の収支管理と資金計画](/sns-affiliate-loop/2026/12/09/iteration-120-home-office-finance/)も参照）。
 
 ## まとめ

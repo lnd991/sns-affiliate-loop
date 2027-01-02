@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-Web会議や通話で使う場合、PCマイクの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。音声の試し方は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、あわせて使う機器は[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)も参考にしてください。
+Web会議や通話で使う場合、PCマイクの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。音声の試し方はWeb会議の音声チェック、あわせて使う機器は[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

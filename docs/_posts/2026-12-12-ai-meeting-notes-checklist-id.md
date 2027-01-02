@@ -86,7 +86,7 @@ Bagian yang diperbaiki ditambahkan tanpa menghapus kalimat asli, dengan tanggal 
 - Cocokkan nama orang dan angka dengan sumber asli, dan hapus informasi pribadi serta kredensial sebelum berbagi
 - Jadikan peninjauan sebelum berbagi sebagai item, dan simpan koreksi dengan tanggal dan versi
 
-Bacaan terkait: [Prosedur pemeriksaan terjemahan AI — menyelaraskan istilah, angka, dan akhiran kalimat dengan teks asli](/sns-affiliate-loop/2026/12/15/ai-translation-review-check/), [Pemeriksaan saat membuat teks alternatif gambar dengan AI](/sns-affiliate-loop/2026/12/15/ai-image-alt-text-check/)
+Bacaan terkait: [Prosedur pemeriksaan terjemahan AI — menyelaraskan istilah, angka, dan akhiran kalimat dengan teks asli](/sns-affiliate-loop/2026/12/15/ai-translation-when-to-use/), Pemeriksaan saat membuat teks alternatif gambar dengan AI
 
 Artikel terkait: [Daftar periksa keamanan sebelum membuat gambar dengan AI](/sns-affiliate-loop/id/2026/12/12/ai-image-generation-safety-checklist/), [Daftar periksa sebelum memakai terjemahan AI](/sns-affiliate-loop/id/2026/12/12/ai-translation-review-checklist/), [Enam hal yang perlu diperiksa sebelum menulis prompt untuk AI](/sns-affiliate-loop/id/2026/12/12/ai-prompt-basics-checklist/)
 

@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 - 도입 후에는 화면이 보이는 상태와 충전 케이블의 배선을 확인한다
 - 각도가 맞지 않는 경우에는 두는 방식을 다시 살펴본다
 
-글자 입력이 많은 업무에서는 [스마트폰+외장 키보드의 작업 환경](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/)도 함께 확인하세요.
+글자 입력이 많은 업무에서는 [스마트폰+외장 키보드의 작업 환경](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)도 함께 확인하세요.
 
 ## 출처
 

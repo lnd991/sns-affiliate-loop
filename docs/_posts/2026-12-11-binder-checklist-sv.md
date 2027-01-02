@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Bind efter införandet in dokument och kontrollera öppning och stängning och om den ryms på förvaringsplatsen. Om den inte ryms, ompröva omfånget av inbindningsdokumenten. Om öppning är svår, kontrollera om igen inbindningsmetoden.
 
-Som relaterad artikel kan även [kalenderinställning för delning av schema i familj och team](/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/) kontrolleras.
+Som relaterad artikel kan även kalenderinställning för delning av schema i familj och team kontrolleras.
 
 ## Sammanfattning
 

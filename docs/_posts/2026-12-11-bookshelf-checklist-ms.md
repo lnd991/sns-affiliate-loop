@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, letakkan buku dan semak sama ada muat ke tempat simpanan dan mudah dikeluarkan. Jika tidak muat, semak semula skop buku diletakkan. Jika tempat simpanan tidak sesuai, laraskan tempat meletakkan.
 
-Turut disarankan dibaca: [Semakan sebelum mencegah terbalik dan jatuh rak buku — semakan mengikut susunan tempat letak, cara susun dan pengukuhan](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+Turut disarankan dibaca: [Semakan sebelum mencegah terbalik dan jatuh rak buku — semakan mengikut susunan tempat letak, cara susun dan pengukuhan](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)
 
 ## Ringkasan
 

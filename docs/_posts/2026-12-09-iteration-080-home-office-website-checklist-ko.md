@@ -48,7 +48,7 @@ affiliate_advertiser: "Amazon"
 - 사업자 정보와 판매 조건의 정확성, 표시 요건을 확인한다
 - 개인정보의 취득과 프라이버시 정책, 유지 보수, 권리 표시·사용 권한을 확인한다
 
-함께 읽을 거리: [계약 갱신 전에 확인할 것 — 조건과 연락 방법의 체크](/sns-affiliate-loop/ko/2026/12/15/contract-renewal-check/), [입금 확인의 안내 문구를 준비할 때 확인할 것](/sns-affiliate-loop/2026/12/15/payment-confirmation-email/)
+함께 읽을 거리: [계약 갱신 전에 확인할 것 — 조건과 연락 방법의 체크](/sns-affiliate-loop/ko/2026/12/15/contract-renewal-check/), 입금 확인의 안내 문구를 준비할 때 확인할 것
 
 ## 출처
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "動画編集スクールを申し込む前に確認する5項目 — 表示・返品・解約・追加費用"
 description: "動画編集スクールの申込み前に、法律で求められる表示、返品・解約条件、教材とサポートの範囲、追加費用、実績表示の見方を確認します。"
@@ -42,7 +43,7 @@ affiliate: false
 - 入会金や試験料など追加費用が書かれている
 - 成果表現の根拠を確認できる
 
-関連して、[副業の情報収集と市場調査](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)や[在宅ワークの情報管理と知識管理](/sns-affiliate-loop/2026/12/09/iteration-121-home-office-knowledge/)も参考にしてください。
+関連して、[副業の情報収集と市場調査](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)や[在宅ワークの情報管理と知識管理](/sns-affiliate-loop/2026/12/09/iteration-119-home-office-research/)も参考にしてください。
 
 ## まとめ
 

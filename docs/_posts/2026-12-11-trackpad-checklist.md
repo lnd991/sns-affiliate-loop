@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-マウスより指の移動で操作したいとき、トラックパッドが候補になります。指を滑らせる面積と、置く高さが手に合っているかで疲れ方が変わります。マウスの選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、机の配置は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
+マウスより指の移動で操作したいとき、トラックパッドが候補になります。指を滑らせる面積と、置く高さが手に合っているかで疲れ方が変わります。マウスの選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、机の配置は[キーボードトレイの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-tray-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

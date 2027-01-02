@@ -32,7 +32,7 @@ Před zavenením ověřte následující položky.
 
 Po sestavení ověřte, zda se dno nezvedá, a zda se při vložení dokumentů boční stěny příliš nenafukují. Když se dno zvedá, znovu zatlačte přehyby. Když se nafukuje, snižte vložené množství nebo přidejte krabice a rozdělte.
 
-Doporučujeme přečíst: [Kontrola pojmenování pracovních souborů a místa uložení — sjednotit na názvy, které lze později najít](/sns-affiliate-loop/2026/12/15/work-file-naming/)
+Doporučujeme přečíst: Kontrola pojmenování pracovních souborů a místa uložení — sjednotit na názvy, které lze později najít
 
 ## Shrnutí
 

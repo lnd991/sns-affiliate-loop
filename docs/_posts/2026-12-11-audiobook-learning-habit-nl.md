@@ -13,7 +13,7 @@ lang: nl
 permalink: /nl/2026/12/11/audiobook-learning-habit/
 ---
 
-Luisterboeken zijn een manier om de inhoud van een boek te beluisteren tijdens reizen of tussen werk door. Om niet te eindigen bij alleen luisteren is het goed om vooraf de luistertijd en de notitiewijze te bepalen — dan is de inhoud makkelijker in het werk te benutten. Voor leesgewoonten van papier en e-boeken raadpleeg [ideeën om te blijven leren met e-boeken](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), en voor het leerplan [leerplan voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-140-home-office-learning-plan/).
+Luisterboeken zijn een manier om de inhoud van een boek te beluisteren tijdens reizen of tussen werk door. Om niet te eindigen bij alleen luisteren is het goed om vooraf de luistertijd en de notitiewijze te bepalen — dan is de inhoud makkelijker in het werk te benutten. Voor leesgewoonten van papier en e-boeken raadpleeg [ideeën om te blijven leren met e-boeken](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/), en voor het leerplan [leerplan voor thuiswerk](/sns-affiliate-loop/nl/2026/12/09/iteration-140-home-office-learning-plan/).
 
 ## Controlepunten vóór het luisteren
 

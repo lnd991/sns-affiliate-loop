@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのフィッシング対策 — 身をつけるための最低限の対策"
 description: "在宅で仕事をする場合、メールやWebサイトを装ったフィッシング詐欺の手口に対応する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す対策を整理します。"
@@ -42,7 +43,7 @@ image: /assets/img/post-076.svg
 | サポート詐欺 | サポート窓口を装った連絡 | 連絡手段が公式のものか、画面に表示された番号をそのまま信じない |
 | ワンクリック詐欺 | 利用料金などを装った請求 | 請求内容と契約状況が一致するか、公式のマイページで確認する |
 
-関連して、[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)や[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+関連して、[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)や[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)も参考にしてください。
 
 ## まとめ
 

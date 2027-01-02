@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ノートPCを置く場所を決める場合、ノートPC用ロックの導入を検討することがあります。選ぶ前に、接続口の位置とケーブルの長さを確認しておくことが大切です。[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)や[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
+ノートPCを置く場所を決める場合、ノートPC用ロックの導入を検討することがあります。選ぶ前に、接続口の位置とケーブルの長さを確認しておくことが大切です。[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)や[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

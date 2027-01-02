@@ -38,7 +38,7 @@ Setelah memasang, periksa tampilan layar dan pengaturan kabel pengisian. Jika su
 - Setelah memasang, periksa tampilan layar dan pengaturan kabel pengisian
 - Jika sudut tidak sesuai, tinjau kembali cara meletakkannya
 
-Untuk pekerjaan yang banyak mengetik, lihat juga [lingkungan kerja ponsel dengan keyboard eksternal](/sns-affiliate-loop/2026/12/17/smartphone-keyboard-accessory-checklist/).
+Untuk pekerjaan yang banyak mengetik, lihat juga [lingkungan kerja ponsel dengan keyboard eksternal](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/).
 
 ## Referensi
 

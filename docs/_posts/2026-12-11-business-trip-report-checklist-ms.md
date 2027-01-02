@@ -38,7 +38,7 @@ Selepas selesai menulis, jejak setiap hari jadual perjalanan dari atas dan pasti
 - Sebelum penghantaran baca semula penjelasan pergerakan dan perbelanjaan setiap hari dan item tanpa resit
 - Hantar selepasti semak format tempat penghantaran dan susunan kelulusan
 
-Turut disarankan dibaca: [Cadangan semula apabila anggaran tidak sepadan — laraskan syarat sebelum diskaun](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+Turut disarankan dibaca: Cadangan semula apabila anggaran tidak sepadan — laraskan syarat sebelum diskaun
 
 Artikel ini mengandungi iklan afiliat.
 

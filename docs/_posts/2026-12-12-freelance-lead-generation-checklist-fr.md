@@ -36,7 +36,7 @@ Pour l'enregistrement des réponses, ne vous contentez pas de la boîte de réce
 
 Après le lancement, envoyez une fois vous-même depuis le formulaire de contact pour vérifier s'il arrive et s'il ne va pas dans les spams. Pour les demandes reçues, envoyez la première réponse décidée à l'avance et enregistrez le jour de la réponse. Si certaines demandes ont une réponse lente, notez la raison, et vous verrez quelle partie de la fréquence ou du texte doit être corrigée. Une fois par mois, revoyez l'enregistrement, confirmez le biais du nombre de demandes par diffusion, le contenu qui prend du temps pour répondre et la fréquence qui n'a pas pu être poursuivie, et décidez de la quantité pour le mois suivant.
 
-あわせて読みたい: [Vérification avant de séparer le compte bancaire professionnel — organiser pour ne pas mélanger les entrées et sorties avec l'usage personnel](/sns-affiliate-loop/2026/12/15/business-bank-account-separation/)
+あわせて読みたい: Vérification avant de séparer le compte bancaire professionnel — organiser pour ne pas mélanger les entrées et sorties avec l'usage personnel
 
 ## Résumé
 

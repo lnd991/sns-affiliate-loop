@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの時間管理 — 1日の組み立てと集中の確保"
 description: "在宅ワークで時間の区切りを作るために、優先順位の決め方、1日のルーチン、集中を妨げる要因の減らし方を整理します。"
@@ -36,13 +37,13 @@ affiliate_advertiser: "PC WRAP"
 - イヤホンやヘッドセットで、周囲の音を抑える
 - 割り込みが入ったら、いったんメモに残して区切りで対応する
 
-デスクの整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、休憩の取り方は[ストレッチの記事](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)も参考にしてください。
+デスクの整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、休憩の取り方はストレッチの記事も参考にしてください。
 
 ## 記録して見直す
 
 1週間、作業内容と時間を簡単に記録します。予定と実績の差、割り込みの回数、集中できた時間帯が見えると、次の週の組み方を調整できます。記録を付け続けること自体が目的にならないよう、負担が大きければ項目を減らします。
 
-関連する記事として、[在宅ワークの作業習慣 — 始め方と終わり方のルーチン](/sns-affiliate-loop/2026/12/09/iteration-104-home-office-productivity/)、[在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/)も合わせて確認できます。
+関連する記事として、[在宅ワークの作業習慣 — 始め方と終わり方のルーチン](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、[在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も合わせて確認できます。
 
 ## まとめ
 

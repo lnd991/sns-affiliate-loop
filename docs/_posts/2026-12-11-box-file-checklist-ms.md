@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pemasangan, semak sama ada bahagian bawah terapung dan sama ada sisi terlalu mengembang apabila dokumen dimasukkan. Jika bahagian bawah terapung, tekan semula lipatan. Jika mengembang, kurangkan jumlah masukan atau tambah kotak dan pisahkan.
 
-Turut disarankan dibaca: [Semakan penamaan fail kerja dan tempat simpanan — menyelaraskan kepada nama yang boleh dicari kemudian](/sns-affiliate-loop/2026/12/15/work-file-naming/)
+Turut disarankan dibaca: Semakan penamaan fail kerja dan tempat simpanan — menyelaraskan kepada nama yang boleh dicari kemudian
 
 ## Ringkasan
 

@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Controleer na assemblage of de bodem niet omhoog komt en of de zijkanten niet te veel uitpuilen bij het inleggen van documenten. Als de bodem omhoog komt, duw de vouwen opnieuw in. Als het uitpuilt, verminder de hoeveelheid of voeg dozen toe en verdeel.
 
-Aanbevolen om te lezen: [Controle van naamgeving van werkbestanden en opslagplaats — verenigen naar namen die later vindbaar zijn](/sns-affiliate-loop/2026/12/15/work-file-naming/)
+Aanbevolen om te lezen: Controle van naamgeving van werkbestanden en opslagplaats — verenigen naar namen die later vindbaar zijn
 
 ## Samenvatting
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "formrun"
 published: false
 ---
 
-副業のホームページや仕事の案内ページでは、連絡手段として問い合わせフォームが使われます。フォームを設置する前に、集める項目と個人情報の扱い、送信後の返信対応を決めておくことが大切です。ホームページ開設前の確認は[副業でHPを開設する前に確認すること](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
+副業のホームページや仕事の案内ページでは、連絡手段として問い合わせフォームが使われます。フォームを設置する前に、集める項目と個人情報の扱い、送信後の返信対応を決めておくことが大切です。ホームページ開設前の確認は副業でHPを開設する前に確認すること、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 設置前の確認項目
 
@@ -37,7 +37,7 @@ published: false
 - 集める項目は返信に必要な範囲に収め、送信された情報の保管範囲を決める
 - 返信までの目安が業務に合わない場合は、対応の流れを調整する
 
-あわせて読みたい: [メール署名の準備と確認 — 記載項目と表示を送信前に見る](/sns-affiliate-loop/2026/12/15/email-signature-setup/)、[税金の納付手段の確認 — 納付方法ごとの準備を公式情報で見る](/sns-affiliate-loop/2026/12/15/tax-payment-method-check/)
+あわせて読みたい: [メール署名の準備と確認 — 記載項目と表示を送信前に見る](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)、税金の納付手段の確認 — 納付方法ごとの準備を公式情報で見る
 
 ## 参考資料
 

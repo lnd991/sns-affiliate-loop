@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの情報セキュリティ対策 — 身につける最低限の対策"
 description: "在宅で仕事をする場合、家庭内の端末や通信を業務に使うため、情報セキュリティ対策を確認する必要があります。総務省の国民のためのサイバーセキュリティサイトが示す最低限の対策を整理します。"
@@ -47,7 +48,7 @@ affiliate_advertiser: "楽天市場"
 
 セキュリティ対策ソフトの有無もあわせて確認し、導入していない場合は導入を検討します。点検は一度で終わりにせず、機器やソフトウェアを変更したタイミングで再確認する習慣にします。
 
-関連して、[在宅ワークのフィッシング対策](/sns-affiliate-loop/2026/12/09/iteration-076-home-office-fraud/)や[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+関連して、在宅ワークのフィッシング対策や[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)も参考にしてください。
 
 ## まとめ
 

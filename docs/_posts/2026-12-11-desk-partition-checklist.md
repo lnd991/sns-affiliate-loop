@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-デスクまわりを区切る場合、デスク用パーテーションの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。作業環境の区切り方は[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
+デスクまわりを区切る場合、デスク用パーテーションの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。作業環境の区切り方は[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

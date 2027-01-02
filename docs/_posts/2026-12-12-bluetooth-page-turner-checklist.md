@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-電子書籍をタブレットで読むとき、画面を毎回タップせず手元のボタンでページを送れると、姿勢を変えずに読み続けられます。ただ、ページターナーは「Bluetoothでつながる」だけでは、使いたいアプリで動くとは限りません。接続の考え方は[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)、読む習慣は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、長文の読み方は[読解の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)も参考にしてください。
+電子書籍をタブレットで読むとき、画面を毎回タップせず手元のボタンでページを送れると、姿勢を変えずに読み続けられます。ただ、ページターナーは「Bluetoothでつながる」だけでは、使いたいアプリで動くとは限りません。接続の考え方は[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)、読む習慣はフラッシュカードアプリの選び方、長文の読み方は[読解の学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-reading-comprehension-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのウェブカメラとビデオ通話環境 — 画質と音質で好印象を"
 description: "在宅ワークのビデオ通話で見え方と聞こえ方を整える、ウェブカメラと照明・音声の確認点を整理します。"
@@ -32,7 +33,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - **リングライトの活用**: ウェブカメラ周りにリングライトを取り付けると、均一な光量で顔全体を照らせます。明るさ調整機能があると、時間帯に合わせた調整が可能です。
 - **背景の明るさ**: 顔よりも背景を暗めにすると、顔が浮き立ち相手に伝わりやすくなります。間接照明やカーテンで調整します。
 
-関連して、[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)や[在宅ワークのデバイス選定と手入れ](/sns-affiliate-loop/2026/12/09/iteration-138-home-office-device-maintenance/)も参考にしてください。
+関連して、[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)や[在宅ワークのデバイス選定と手入れ](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## まとめ
 

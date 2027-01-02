@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-Web会議の音声が部屋に響く場合、吸音パネルの導入を検討することがあります。選ぶ前に、取り付ける場所と大きさを確認しておくことが大切です。音声全体の確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、作業環境の区切りは[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)も参考にしてください。
+Web会議の音声が部屋に響く場合、吸音パネルの導入を検討することがあります。選ぶ前に、取り付ける場所と大きさを確認しておくことが大切です。音声全体の確認はWeb会議の音声チェック、作業環境の区切りは[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 導入前の確認項目
 

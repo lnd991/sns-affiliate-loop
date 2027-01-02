@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/business-opening-notification-checklist/
 ---
 
-När man börjar arbeta som enskild näringsidkare behövs förberedelse av anmälan i samband med företagsstart. Före inlämning är förfarandet enklare om man kontrollerar de uppgifter som ska anges, inlämningsstället och kopieförvaringen. För start av side business hemifrån se [side business starta hemifrån](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), och för ordning kring fakturering [kostnadsavdrag och faktureringsprocesser för frilansare](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/).
+När man börjar arbeta som enskild näringsidkare behövs förberedelse av anmälan i samband med företagsstart. Före inlämning är förfarandet enklare om man kontrollerar de uppgifter som ska anges, inlämningsstället och kopieförvaringen. För start av side business hemifrån se [side business starta hemifrån](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), och för ordning kring fakturering [kostnadsavdrag och faktureringsprocesser för frilansare](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/).
 
 ## Kontrollpunkter före inlämning
 

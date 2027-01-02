@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのネットワークセキュリティ — VPNと自宅回線の守り方"
 description: "自宅のネットワークを守るための、ルーター設定・VPN・端末管理の確認点を整理します。"

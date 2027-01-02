@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: メール誤送信を防ぐ送信前・送信後チェック
 description: 在宅ワーク・副業のメールで、宛先、Cc・Bcc、添付、本文、共有リンク、送信時期の確認と、誤送信時の初動を整理します。

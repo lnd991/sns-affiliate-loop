@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-在宅ワークのデスク周りでは、卓上加湿器の導入を検討する場合があります。置く前に、置き場所と給水方法、手入れの頻度を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。
+在宅ワークのデスク周りでは、卓上加湿器の導入を検討する場合があります。置く前に、置き場所と給水方法、手入れの頻度を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 導入前の確認項目
 
@@ -37,7 +37,7 @@ published: false
 - 置き場所の周りに水滴が付かないか、導入後に確認する
 - 手入れの頻度が業務に合わない場合は、置き場所や使い方を見直す
 
-あわせて読みたい: [デスク上の書類置き場の工夫 — 入れる場所・出す順序・残す条件を決める](/sns-affiliate-loop/2026/12/15/desk-paperwork-tray/)
+あわせて読みたい: デスク上の書類置き場の工夫 — 入れる場所・出す順序・残す条件を決める
 
 ## 参考資料
 

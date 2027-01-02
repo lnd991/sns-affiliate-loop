@@ -85,7 +85,7 @@ AIチャットに文字起こしを貼る場合も同じです。顧客情報や
 - 人名・数字を原文と照合し、共有前に個人情報と認証情報を消す
 - 共有前の見直しを項目化し、訂正は日付と版を付けて残す
 
-あわせて読みたい: [AI翻訳文の確認手順 — 用語・数字・語尾を原文と並べて直す](/sns-affiliate-loop/2026/12/15/ai-translation-review-check/), [AIで画像の説明文を作るときの確認](/sns-affiliate-loop/2026/12/15/ai-image-alt-text-check/)
+あわせて読みたい: [AI翻訳文の確認手順 — 用語・数字・語尾を原文と並べて直す](/sns-affiliate-loop/2026/12/15/ai-translation-when-to-use/), AIで画像の説明文を作るときの確認
 
 ## 参考資料
 

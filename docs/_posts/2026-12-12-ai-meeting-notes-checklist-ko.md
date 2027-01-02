@@ -87,7 +87,7 @@ AI 채팅에 문자 기록을 붙여 넣는 경우도 같습니다. 고객 정�
 - 인명·숫자는 원문과 대조하고, 공유 전에 개인정보와 인증 정보를 지운다
 - 공유 전 점검을 항목으로 만들고, 정정은 날짜와 판을 붙여 남긴다
 
-함께 읽을 거리: [AI 번역문의 확인 절차 — 용어·숫자·어미를 원문과 나란히 고치기](/sns-affiliate-loop/ko/2026/12/15/ai-translation-review-check/), [AI로 이미지 설명문을 만들 때의 확인](/sns-affiliate-loop/2026/12/15/ai-image-alt-text-check/)
+함께 읽을 거리: [AI 번역문의 확인 절차 — 용어·숫자·어미를 원문과 나란히 고치기](/sns-affiliate-loop/ko/2026/12/15/ai-translation-review-check/), AI로 이미지 설명문을 만들 때의 확인
 
 ## 출처
 

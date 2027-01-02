@@ -13,7 +13,7 @@ lang: sv
 permalink: /sv/2026/12/11/audiobook-learning-habit/
 ---
 
-Ljudböcker är ett sätt att lyssna på bokens innehåll under resor eller mellan arbeten. För att inte sluta vid bara lyssnande är det bra att bestämma lyssningstid och anteckningsmetod i förväg — innehållet blir då lättare att använda i arbetet. För läsvanor av papper och e-böcker se [idéer för att fortsätta lära med e-böcker](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/), och för läroplanen [läroplan för hemarbete](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/).
+Ljudböcker är ett sätt att lyssna på bokens innehåll under resor eller mellan arbeten. För att inte sluta vid bara lyssnande är det bra att bestämma lyssningstid och anteckningsmetod i förväg — innehållet blir då lättare att använda i arbetet. För läsvanor av papper och e-böcker se [idéer för att fortsätta lära med e-böcker](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/), och för läroplanen [läroplan för hemarbete](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/).
 
 ## Kontrollpunkter före lyssnandet
 

@@ -37,7 +37,7 @@ published: false
 - 導入後は本を置いて、置き場所に入るかと、取り出しやすいか確認する
 - 入らない場合は、置く本の範囲を見直す
 
-あわせて読みたい: [本棚の転倒・落下を防ぐ前の確認 — 置き場所・積み方・固定の順に見る](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+あわせて読みたい: [本棚の転倒・落下を防ぐ前の確認 — 置き場所・積み方・固定の順に見る](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)
 
 ## 参考資料
 

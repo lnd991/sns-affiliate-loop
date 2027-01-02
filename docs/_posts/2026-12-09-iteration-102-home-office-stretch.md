@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "デスク作業の合間のストレッチ — 肩・首・腰をほぐす習慣"
 description: "在宅ワークで同じ姿勢が続くときに、デスクのそばでできるストレッチと軽い運動、続けるための工夫を整理します。"
@@ -40,7 +41,7 @@ affiliate_advertiser: "PC WRAP"
 - めまいやふらつきを感じたら、座って休む
 - 症状が続く場合は、自己判断せず医療機関に相談する
 
-長時間の座位そのものを見直す場合は、[スタンディングデスクコンバーター](/sns-affiliate-loop/2026/12/09/iteration-090-standing-desk-converter/)や[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)も参考にしてください。
+長時間の座位そのものを見直す場合は、スタンディングデスクコンバーターやデスク高さと姿勢も参考にしてください。
 
 ## まとめ
 

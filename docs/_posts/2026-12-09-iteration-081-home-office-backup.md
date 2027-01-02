@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのPCバックアップと復旧 — データを守り、急なトラブルに備える"
 description: "在宅ワークで使用するPCのデータを守るため、バックアップとシステム復旧の手順を整理します。Microsoftのバックアップ機能と復旧ツールに基づき、初期設定からトラブル時の対応までを解説します。"
@@ -34,7 +35,7 @@ affiliate: false
 3. **ファイル履歴からの復旧**
    - 「設定」→「更新とセキュリティ」→「バックアップ」→「ファイル履歴」から、「個人のファイルを復元」をクリックし、保存先から必要なファイルを選択して復元します。
 
-関連して、[在宅ワークのPCのアップデートと保守](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)や[デスクの引き出し整理](/sns-affiliate-loop/2026/12/09/iteration-103-home-office-drawer-organization/)も参考にしてください。
+関連して、[在宅ワークのPCのアップデートと保守](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)や[デスクの引き出し整理](/sns-affiliate-loop/2026/12/15/external-ssd-before-disposal/)も参考にしてください。
 
 ## まとめ
 

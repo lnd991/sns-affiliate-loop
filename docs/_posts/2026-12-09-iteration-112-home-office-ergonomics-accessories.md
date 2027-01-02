@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "エルゴノミクスアクセサリー — 何から揃えるかを決める"
 description: "在宅ワークの作業環境を整えるときに、キーボード・マウス・モニターアーム・チェア周りの道具をどの順に検討するかを整理します。"
@@ -28,7 +29,7 @@ affiliate_advertiser: "PC WRAP"
 - **マウス**: 手のサイズと握り方に合うかを確認します。トラックボールは、腕を動かす範囲を減らしたい場合の選択肢です。
 - **リストレスト**: 手首を支える程度に使い、強く押しつけないようにします。
 
-選び方の詳細は[マウスとキーボードの記事](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、[リストレストの記事](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)で扱っています。
+選び方の詳細は[マウスとキーボードの記事](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、リストレストの記事で扱っています。
 
 ## モニターとデスク周り
 

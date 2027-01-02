@@ -38,7 +38,7 @@ Vor der Einreichung gleichen Sie die Zahlen der zusammengestellten Unterlagen un
 - Die zusammengestellten Unterlagen je Monat mit den Zahlen von Kontobuch oder Hauptbuch abgleichen
 - Vor der Einreichung Leerstellen und die Anzahl der Anlagen prüfen, und die Abschrift in derselben Anordnungsreihenfolge aufbewahren
 
-Zusammen lesenswert: [Prüfung, ob bei Nebengeschäft eine Steuererklärung erforderlich ist – Vorgehen zur Untersuchung aus Einkünften und Kategorien](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/), [Prüfung des Wechselverfahrens zur gesetzlichen Krankenversicherung – Vorbereitung von Anmeldestelle und Unterlagen](/sns-affiliate-loop/2026/12/15/health-insurance-switching/), [Inventur des Geschäfts am Jahresende und Vorbereitung des nächsten Jahres – Unterlagen, Verträge und Aufzeichnungen überdenken](/sns-affiliate-loop/2026/12/15/year-end-business-review/), [Prüfung der Vorbereitung der Beratung bei der Rentenversicherung – Schalter und Mitgebrachtes zuerst untersuchen](/sns-affiliate-loop/2026/12/15/pension-consultation-prep/)
+Zusammen lesenswert: [Prüfung, ob bei Nebengeschäft eine Steuererklärung erforderlich ist – Vorgehen zur Untersuchung aus Einkünften und Kategorien](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/), [Prüfung des Wechselverfahrens zur gesetzlichen Krankenversicherung – Vorbereitung von Anmeldestelle und Unterlagen](/sns-affiliate-loop/2026/12/15/health-insurance-switching/), Inventur des Geschäfts am Jahresende und Vorbereitung des nächsten Jahres – Unterlagen, Verträge und Aufzeichnungen überdenken, Prüfung der Vorbereitung der Beratung bei der Rentenversicherung – Schalter und Mitgebrachtes zuerst untersuchen
 
 ## Quellen
 

@@ -38,7 +38,7 @@ affiliate_advertiser: "Amazon"
 - 购买后，请放入平板电脑，确认能否顺利开合、能否取出
 - 如果放不进去，请重新确认适配尺寸
 
-相关文章: 屏幕保护膜导入前确认 — 适配设备与粘贴方法的确认, 引入笔记本电脑冷却台前确认 — 确认排气口与摆放位置, [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/), [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)
+相关文章: 屏幕保护膜导入前确认 — 适配设备与粘贴方法的确认, 引入笔记本电脑冷却台前确认 — 确认排气口与摆放位置, [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/), [居家办公电脑的备份与恢复 — 保护数据，应对突发故障](/sns-affiliate-loop/zh-cn/2026/12/09/iteration-081-home-office-backup/)
 
 ## 参考资料
 

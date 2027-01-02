@@ -12,7 +12,7 @@ affiliate_advertiser: "DMMブックス"
 published: false
 ---
 
-記帳が長続きしない原因は、やる気よりも「決めていないこと」にある場合が多くあります。領収書をどこに置くか、いつ何をするか、科目で迷ったら何を見るか。これらを先に決めておくと、毎回立ち止まる時間が減ります。証憑の扱いは[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、科目の判断は[フリーランスの経費の科目分けの前確認](/sns-affiliate-loop/2026/12/12/freelance-expense-categorization-checklist/)、データの保存は[電子帳簿保存法の電子保存チェックリスト](/sns-affiliate-loop/2026/12/12/electronic-bookkeeping-storage-checklist/)も参考にしてください。
+記帳が長続きしない原因は、やる気よりも「決めていないこと」にある場合が多くあります。領収書をどこに置くか、いつ何をするか、科目で迷ったら何を見るか。これらを先に決めておくと、毎回立ち止まる時間が減ります。証憑の扱いは[フリーランスの領収書管理の導入前確認](/sns-affiliate-loop/2026/12/12/receipt-management-checklist/)、科目の判断は[フリーランスの経費の科目分けの前確認](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)、データの保存は[電子帳簿保存法の電子保存チェックリスト](/sns-affiliate-loop/2026/12/12/electronic-bookkeeping-storage-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

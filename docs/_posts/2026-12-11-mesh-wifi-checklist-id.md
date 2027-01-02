@@ -38,7 +38,7 @@ Setelah dipasang, periksa tempat meletakkan dan perangkat yang tersambung. Jika 
 - Setelah memasang, periksa tempat meletakkan dan perangkat yang tersambung
 - Jika ada perangkat yang tidak tersambung, sesuaikan tempat meletakkan dan jumlah unit
 
-Bacaan terkait: [Solusi saat muncul area yang tidak terjangkau Wi-Fi — periksa berurutan mulai dari tempat pemasangan](/sns-affiliate-loop/2026/12/15/wifi-dead-zone/)
+Bacaan terkait: [Solusi saat muncul area yang tidak terjangkau Wi-Fi — periksa berurutan mulai dari tempat pemasangan](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)
 
 ## Referensi
 

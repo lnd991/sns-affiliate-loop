@@ -12,7 +12,7 @@ affiliate_advertiser: "UGREEN NAS"
 published: false
 ---
 
-自宅NASは、バックアップデータを同一ネットワーク上に置く保存先として検討されます。導入前に保存するデータの範囲と、別の保存先との役割分担を決めておくと、復旧の手段を確保しやすくなります。バックアップの基本は[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、クラウド側の保存は[在宅ワークのファイル共有](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)も参考にしてください。
+自宅NASは、バックアップデータを同一ネットワーク上に置く保存先として検討されます。導入前に保存するデータの範囲と、別の保存先との役割分担を決めておくと、復旧の手段を確保しやすくなります。バックアップの基本は[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)、クラウド側の保存は[在宅ワークのファイル共有](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-機器を有線で接続する場合、LANケーブルの長さと配線の通り道が使い勝手に影響します。選ぶ前に、接続する機器と置き場所の距離を確認しておくことが大切です。回線まわりの確認は[在宅ワークの回線選定とWi-Fi](/sns-affiliate-loop/2026/12/09/iteration-139-home-office-network/)、他のケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)も参考にしてください。
+機器を有線で接続する場合、LANケーブルの長さと配線の通り道が使い勝手に影響します。選ぶ前に、接続する機器と置き場所の距離を確認しておくことが大切です。回線まわりの確認は在宅ワークの回線選定とWi-Fi、他のケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

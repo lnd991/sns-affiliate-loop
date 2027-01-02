@@ -32,7 +32,7 @@ Pertama, ukur tebal permukaan meja dengan penggaris, dan periksa apakah di bawah
 
 Setelah dipasang, pertama jepit permukaan meja dalam kondisi klem dikencangkan penuh, lalu pastikan tidak bergoyang saat ditekan ringan dengan tangan. Selanjutnya, gerakkan sambungan perlahan ke atas-bawah dan kiri-kanan, lalu periksa apakah tidak ada kondisi seperti terlalu kaku hingga meja bergerak, atau terlalu longgar hingga kepala menurun. Nyalakan lampu dan periksa apakah tidak ada bayangan yang jatuh di posisi membaca huruf dan meletakkan materi, serta apakah silau tidak masuk ke mata. Karena pengencangan dapat melonggar setelah pemakaian lama, kencangkan kembali klem setiap beberapa hari, dan periksa juga apakah tidak ada goresan atau bekas tekanan pada bagian yang dijepit.
 
-Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memasang lampu meja magnet](/sns-affiliate-loop/id/2026/12/12/desk-lamp-magnetic-checklist/) dan [Pemeriksaan keamanan lampu meja: meninjau berurutan dari kabel, panas, lampu, dan usia pemasangan](/sns-affiliate-loop/2026/12/15/desk-light-safety-check/).
+Sebagai artikel terkait, Anda juga dapat memeriksa [Pemeriksaan sebelum memasang lampu meja magnet](/sns-affiliate-loop/id/2026/12/12/desk-lamp-magnetic-checklist/) dan [Pemeriksaan keamanan lampu meja: meninjau berurutan dari kabel, panas, lampu, dan usia pemasangan](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/).
 
 ## Ringkasan
 

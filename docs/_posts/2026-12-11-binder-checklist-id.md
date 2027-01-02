@@ -32,7 +32,7 @@ Sebelum membeli, periksa hal-hal berikut.
 
 Setelah binder dipakai, jilid dokumen lalu pastikan binder bisa dibuka dan ditutup serta muat di tempat penyimpanan. Jika tidak muat, tinjau kembali cakupan dokumen yang dijilid. Jika sulit dibuka dan ditutup, periksa kembali cara menjilidnya.
 
-Sebagai artikel terkait, Anda juga dapat melihat [pengaturan kalender untuk berbagi jadwal dengan keluarga atau tim](/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/).
+Sebagai artikel terkait, Anda juga dapat melihat pengaturan kalender untuk berbagi jadwal dengan keluarga atau tim.
 
 ## Ringkasan
 

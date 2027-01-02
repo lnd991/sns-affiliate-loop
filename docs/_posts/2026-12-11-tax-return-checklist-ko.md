@@ -39,7 +39,7 @@ affiliate_advertiser: "Amazon"
 - 모은 서류는 통장이나 장부의 숫자와 월별로 맞대조한다
 - 제출 전에는 빈칸과 첨부 매수를 확인하고 사본은 같은 정렬 순서로 보관한다
 
-함께 읽을 거리: [부업에서 확정신고가 필요한지 확인 — 수입과 구분에서 조사하는 절차](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/), [국민건강보험 전환 수속의 확인 — 신고처와 서류 준비](/sns-affiliate-loop/2026/12/15/health-insurance-switching/), [연말에 사업의 재고조사와 내년 준비 — 서류·계약·기록을 다시 보기](/sns-affiliate-loop/2026/12/15/year-end-business-review/), [연금사무소 상담 준비의 확인 — 창구와 지참물을 먼저 알아보기](/sns-affiliate-loop/2026/12/15/pension-consultation-prep/)
+함께 읽을 거리: [부업에서 확정신고가 필요한지 확인 — 수입과 구분에서 조사하는 절차](/sns-affiliate-loop/2026/12/15/side-job-filing-required-check/), [국민건강보험 전환 수속의 확인 — 신고처와 서류 준비](/sns-affiliate-loop/2026/12/15/health-insurance-switching/), 연말에 사업의 재고조사와 내년 준비 — 서류·계약·기록을 다시 보기, 연금사무소 상담 준비의 확인 — 창구와 지참물을 먼저 알아보기
 
 ## 출처
 

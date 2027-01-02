@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "周辺機器の整理とUSBハブの選び方 — デスクの配線を減らす"
 description: "在宅ワークで増える周辺機器とケーブルを整理し、USBハブを選ぶときに確認したい項目を整理します。"
@@ -37,7 +38,7 @@ affiliate_advertiser: "PC WRAP"
 - 電源ケーブルとデータケーブルをできるだけ離す
 - 余ったケーブルは、ゆるめに束ねて固定する
 
-配線の詳細は[ケーブル整理の記事](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)、電源まわりの確認は[電源とコンセントの記事](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)も参考にしてください。
+配線の詳細はケーブル整理の記事、電源まわりの確認は電源とコンセントの記事も参考にしてください。
 
 ## まとめ
 

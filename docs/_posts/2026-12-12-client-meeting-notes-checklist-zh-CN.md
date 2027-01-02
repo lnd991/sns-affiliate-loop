@@ -42,7 +42,7 @@ permalink: /zh-cn/2026/12/12/client-meeting-notes-checklist/
 - 共享前重读:决定事项的断定语气、待办的负责人与期限、下次联络日期
 - 更正和期限变更不删原记录,带日期和版本号追加
 
-延伸阅读:[首次会议要确认的事](/sns-affiliate-loop/2026/12/15/iteration-171-business-first-meeting/)
+延伸阅读:首次会议要确认的事
 
 ## 参考资料
 

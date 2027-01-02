@@ -34,7 +34,7 @@ Après l'installation, serrez d'abord la pince à fond et pincez le plateau, vé
 
 ## Articles associés
 
-Vous pouvez également consulter [Vérification avant l'introduction d'une lampe de bureau à aimant](/sns-affiliate-loop/fr/2026/12/12/desk-lamp-magnetic-checklist/) et [Vérification de sécurité de la lampe de bureau — Vérifier dans l'ordre le cordon, la chaleur, la lampe, l'ancienneté de l'installation](/sns-affiliate-loop/2026/12/15/desk-light-safety-check/).
+Vous pouvez également consulter [Vérification avant l'introduction d'une lampe de bureau à aimant](/sns-affiliate-loop/fr/2026/12/12/desk-lamp-magnetic-checklist/) et [Vérification de sécurité de la lampe de bureau — Vérifier dans l'ordre le cordon, la chaleur, la lampe, l'ancienneté de l'installation](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/).
 
 ## Résumé
 

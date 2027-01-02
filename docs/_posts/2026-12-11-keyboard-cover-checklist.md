@@ -12,7 +12,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 published: false
 ---
 
-キーボードを使わないときに覆う場合、キーボードカバーの導入を検討することがあります。選ぶ前に、大きさと取り付け方を確認しておくことが大切です。入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
+キーボードを使わないときに覆う場合、キーボードカバーの導入を検討することがあります。選ぶ前に、大きさと取り付け方を確認しておくことが大切です。入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

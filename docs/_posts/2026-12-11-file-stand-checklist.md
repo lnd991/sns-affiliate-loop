@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-デスクで書類を立てて整理する場合、ファイルスタンドの導入を検討することがあります。選ぶ前に、置く書類の大きさと置き場所の確認をしておくことが大切です。デスク周りの整理は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、立てて読む機器は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。
+デスクで書類を立てて整理する場合、ファイルスタンドの導入を検討することがあります。選ぶ前に、置く書類の大きさと置き場所の確認をしておくことが大切です。デスク周りの整理は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、立てて読む機器は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

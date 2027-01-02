@@ -38,7 +38,7 @@ Setelah membeli, letakkan buku-buku, lalu pastikan rak muat di tempat penempatan
 - Setelah membeli, letakkan buku dan pastikan rak muat di tempat penempatan serta buku mudah diambil
 - Jika tidak muat, tinjau kembali cakupan buku yang diletakkan
 
-Artikel terkait: [Pemeriksaan sebelum mencegah rak buku terjatuh atau roboh — urutan memeriksa tempat penempatan, cara menumpuk, dan pemasangan](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+Artikel terkait: [Pemeriksaan sebelum mencegah rak buku terjatuh atau roboh — urutan memeriksa tempat penempatan, cara menumpuk, dan pemasangan](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)
 
 ## Referensi
 

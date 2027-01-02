@@ -38,7 +38,7 @@ Baca ulang nama perusahaan tujuan dan sapaannya, lalu periksa apakah tanggal dan
 - Sebelum mengirim, periksa lagi pengisian tujuan dan tenggat, pencocokan jumlah dan harga satuan, serta perhitungan total
 - Surat penawaran yang lewat tenggat tidak dipakai ulang; tentukan apakah akan diterbitkan kembali
 
-Bacaan terkait: [cara menyampaikan masa berlaku surat penawaran harga — menyiapkan tenggat dan syarat secara tertulis](/sns-affiliate-loop/2026/12/15/estimate-validity-period/), pemeriksaan komunikasi setelah mengirim surat penawaran harga — menentukan masa menunggu jawaban dan kontak berikutnya
+Bacaan terkait: cara menyampaikan masa berlaku surat penawaran harga — menyiapkan tenggat dan syarat secara tertulis, pemeriksaan komunikasi setelah mengirim surat penawaran harga — menentukan masa menunggu jawaban dan kontak berikutnya
 
 ## Referensi
 

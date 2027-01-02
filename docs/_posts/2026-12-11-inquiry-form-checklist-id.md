@@ -38,7 +38,7 @@ Setelah mulai beroperasi, periksa apakah kolom yang dikumpulkan tidak melampaui 
 - Batasi kolom yang dikumpulkan pada cakupan yang diperlukan untuk membalas, dan tetapkan cakupan penyimpanan informasi yang dikirim
 - Jika perkiraan waktu balasan tidak sesuai dengan pekerjaan, sesuaikan alur penanganannya
 
-Bacaan terkait: [Persiapan dan pemeriksaan tanda tangan email — memeriksa item dan tampilan sebelum mengirim](/sns-affiliate-loop/2026/12/15/email-signature-setup/), [Pemeriksaan cara pembayaran pajak — memeriksa persiapan tiap metode pembayaran dari informasi resmi](/sns-affiliate-loop/2026/12/15/tax-payment-method-check/)
+Bacaan terkait: [Persiapan dan pemeriksaan tanda tangan email — memeriksa item dan tampilan sebelum mengirim](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/), Pemeriksaan cara pembayaran pajak — memeriksa persiapan tiap metode pembayaran dari informasi resmi
 
 ## Referensi
 

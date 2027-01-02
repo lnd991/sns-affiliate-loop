@@ -36,7 +36,7 @@ O registro da resposta não deve ser apenas ler o e-mail ou o chat; escreva a da
 
 Após enviar o acompanhamento, abra o mesmo tópico e confira se está respondendo na mesma thread e se o orçamento anexado é a versão mais recente. Quando a resposta chegar, leia o conteúdo e decida se cria uma versão revisada se houver mudanças no valor ou no prazo. Se não houver resposta após o prazo, não deixe em silêncio; comunique ao cliente se reemitirá ou encerrará o caso. Por fim, guarde a versão aprovada e a data na cópia e confronte com o valor no contrato ou pedido de compra, para evitar divergências na fatura posterior.
 
-Como artigos relacionados, consulte também Como fazer um orçamento e [Checklist antes de enviar a notificação de abertura de negócio](/sns-affiliate-loop/2026/12/12/opening-notification-checklist/).
+Como artigos relacionados, consulte também Como fazer um orçamento e Checklist antes de enviar a notificação de abertura de negócio.
 
 ## Resumo
 

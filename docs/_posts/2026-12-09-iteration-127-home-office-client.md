@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのクライアント対応 — 信頼を保つ連絡と記録"
 description: "在宅ワークのクライアント対応で、信頼を保つための連絡・確認・記録の進め方を整理します。"
@@ -27,8 +28,8 @@ affiliate_advertiser: "BSP Design まるなげHP"
 
 ## 顧客対応の在宅環境との統合
 
-- **在宅環境と対応**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）とクライアント対応を統合し、信頼関係を構築します。
-- **時間管理と対応**: 時間管理（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参照）と顧客対応を統合し、バランスを取ります。
+- **在宅環境と対応**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）とクライアント対応を統合し、信頼関係を構築します。
+- **時間管理と対応**: 時間管理（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参照）と顧客対応を統合し、バランスを取ります。
 
 ## 連絡の記録表
 

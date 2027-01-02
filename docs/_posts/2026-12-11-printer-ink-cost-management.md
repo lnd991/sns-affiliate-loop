@@ -37,9 +37,9 @@ published: false
 
 ## コストの記録
 
-インク代を見える化するには、購入した月と金額を記録します。印刷枚数とあわせて残しておくと、月あたりの印刷コストの目安がつかめます。周辺機器全体の整理は[周辺機器の整理とUSBハブの選び方](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)も参考にしてください。
+インク代を見える化するには、購入した月と金額を記録します。印刷枚数とあわせて残しておくと、月あたりの印刷コストの目安がつかめます。周辺機器全体の整理は周辺機器の整理とUSBハブの選び方も参考にしてください。
 
-関連する記事として、[在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/)、[在宅ワークの作業習慣 — 始め方と終わり方のルーチン](/sns-affiliate-loop/2026/12/09/iteration-104-home-office-productivity/)も合わせて確認できます。
+関連する記事として、[在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、[在宅ワークの作業習慣 — 始め方と終わり方のルーチン](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も合わせて確認できます。
 
 ## まとめ
 

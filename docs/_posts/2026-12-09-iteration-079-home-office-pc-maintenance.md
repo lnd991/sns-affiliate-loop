@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのPCのアップデートと保守 — OS・ソフトウェアの定期更新"
 description: "在宅で業務用PCを使う場合は、OSやソフトウェアの更新を定期的に確認する必要があります。Microsoftのサポート状況と更新方針に基づき、更新の手順を整理します。"
@@ -34,9 +35,9 @@ MicrosoftはWindows 10のサポートを2025年10月14日に終了し、通常�
 3. 問題が起きた場合に備えて、修復ドライブなど復旧手段を用意しておく
 4. サポート終了が近いOSを使っている場合は、移行先の要件を先に確認する
 
-関連して、[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)や[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。
+関連して、[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)や[動画編集に使うPCの要件確認](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
-関連する記事として、[在宅ワークのノートPCとデスクトップPC — 用途別の選び方](/sns-affiliate-loop/2026/12/09/iteration-078-home-office-pc-choice/)、[在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理](/sns-affiliate-loop/2026/12/09/iteration-100-home-office-pc-maintenance/)も合わせて確認できます。
+関連する記事として、[在宅ワークのノートPCとデスクトップPC — 用途別の選び方](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、[在宅ワークのPCメンテナンス — ほこり・熱・空き容量の管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も合わせて確認できます。
 
 ## まとめ
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ヘッドセットを机に置きっぱなしにすると、ケーブルが絡まりがちです。スタンドがあると掛けたままにでき、置き場所も決まります。ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、ケーブルの整理は[ケーブルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)も参考にしてください。
+ヘッドセットを机に置きっぱなしにすると、ケーブルが絡まりがちです。スタンドがあると掛けたままにでき、置き場所も決まります。ヘッドセットの選び方は[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、ケーブルの整理は[ケーブルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "bookrun"
 published: false
 ---
 
-在宅ワークでは、顧客や関係者との会議の日程調整に時間がかかる場合があります。候補日時の出し方と確認手順を決めておくと、やり取りの回数を減らすことができます。1日の組み立ては[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)も参考にしてください。
+在宅ワークでは、顧客や関係者との会議の日程調整に時間がかかる場合があります。候補日時の出し方と確認手順を決めておくと、やり取りの回数を減らすことができます。1日の組み立ては[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、顧客対応の記録は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## 候補を出す前の確認項目
 

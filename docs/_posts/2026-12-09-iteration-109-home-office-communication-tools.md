@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのコミュニケーションツール — 目的別の選び方"
 description: "在宅ワークで使うビデオ会議・チャット・プロジェクト管理ツールを、目的とチームの規模に合わせて選ぶ際の確認点を整理します。"
@@ -45,9 +46,9 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 機密情報を扱う場合は、保存場所とアクセス権限を確認します。
 - ツールを増やしすぎると、確認する場所が増えて負担になります。
 
-会議の進め方は[オンラインミーティングの記事](/sns-affiliate-loop/2026/12/09/iteration-107-home-office-communication/)、音声環境は[ヘッドセットの記事](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。
+会議の進め方は[オンラインミーティングの記事](/sns-affiliate-loop/2026/12/09/iteration-128-home-office-marketing/)、音声環境は[ヘッドセットの記事](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
-関連する記事として、[在宅ワークのリモートツール活用 — 目的別の選び方と定着](/sns-affiliate-loop/2026/12/09/iteration-129-home-office-tool/)、[在宅ワークの集中用BGM・ホワイトノイズの選び方](/sns-affiliate-loop/2026/12/12/focus-bgm-white-noise/)も合わせて確認できます。
+関連する記事として、[在宅ワークのリモートツール活用 — 目的別の選び方と定着](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、[在宅ワークの集中用BGM・ホワイトノイズの選び方](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も合わせて確認できます。
 
 ## まとめ
 

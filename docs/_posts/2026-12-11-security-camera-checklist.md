@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-防犯カメラの導入を検討する場合、選ぶ前に置き場所と接続方法を確認しておくことが大切です。室内のウェブカメラまわりは[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、仕事で使うカメラは[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。
+防犯カメラの導入を検討する場合、選ぶ前に置き場所と接続方法を確認しておくことが大切です。室内のウェブカメラまわりは[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、仕事で使うカメラは在宅ワークのウェブカメラも参考にしてください。
 
 ## 導入前の確認項目
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 published: false
 ---
 
-長く文字を入力するなら、キーの並びが指になじむかで疲れ方が変わります。キーボードは、配列とキーの間隔を先に決めておくと選びやすくなります。ワイヤレスの選び方は[ワイヤレスキーボードの導入前確認](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/)、手首の支えは[デスクマットとリストレスト](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)も参考にしてください。
+長く文字を入力するなら、キーの並びが指になじむかで疲れ方が変わります。キーボードは、配列とキーの間隔を先に決めておくと選びやすくなります。ワイヤレスの選び方は[ワイヤレスキーボードの導入前確認](/sns-affiliate-loop/2026/12/11/wireless-keyboard-checklist/)、手首の支えはデスクマットとリストレストも参考にしてください。
 
 ## 導入前の確認項目
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 published: false
 ---
 
-オーディオブックは、移動時間や作業の合間に本の内容を聴く方法です。聴くだけで終わらせないために、聴く時間とメモの取り方を決めておくと、内容を仕事に活かしやすくなります。紙や電子書籍の読書習慣は[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/)、学習計画は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+オーディオブックは、移動時間や作業の合間に本の内容を聴く方法です。聴くだけで終わらせないために、聴く時間とメモの取り方を決めておくと、内容を仕事に活かしやすくなります。紙や電子書籍の読書習慣は[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、学習計画は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 聴く前の確認項目
 

@@ -38,7 +38,7 @@ Volg na afronding van het schrijven elke dag van het reisplan van bovenaf en ver
 - Vóór inzending de uitleg van beweging en uitgaven per dag en items zonder bon herlezen
 - Versturen na controle van formaat inzendplaats en goedkeuringsvolgorde
 
-Aanbevolen om te lezen: [Voorstel opnieuw wanneer het bod niet overeenkomt — eerst voorwaarden gelijktrekken vóór korting](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+Aanbevolen om te lezen: Voorstel opnieuw wanneer het bod niet overeenkomt — eerst voorwaarden gelijktrekken vóór korting
 
 Dit artikel bevat affiliate-advertenties.
 

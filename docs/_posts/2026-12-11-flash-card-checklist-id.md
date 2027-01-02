@@ -38,7 +38,7 @@ Setelah membeli, pastikan kartu dapat dipakai sesuai cakupan yang dihafal dan mu
 - Setelah membeli, pastikan dapat dipakai sesuai cakupan yang dihafal dan muat di tempat penyimpanan
 - Jika sulit dipakai, tinjau ulang cara pakai dan cara penyimpanan
 
-Bacaan terkait: [Pemeriksaan perlengkapan dan alur di hari ujian sertifikasi — menyiapkan semuanya sehari sebelumnya sesuai panduan ujian](/sns-affiliate-loop/2026/12/15/learn-qualification-exam-day/)
+Bacaan terkait: Pemeriksaan perlengkapan dan alur di hari ujian sertifikasi — menyiapkan semuanya sehari sebelumnya sesuai panduan ujian
 
 Artikel terkait: [Pemeriksaan sebelum memulai latihan pelafalan bahasa Inggris](/sns-affiliate-loop/id/2026/12/12/english-pronunciation-checklist/)
 

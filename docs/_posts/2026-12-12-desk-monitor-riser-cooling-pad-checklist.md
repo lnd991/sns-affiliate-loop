@@ -54,7 +54,7 @@ published: false
 - アダプターやケーブルが熱を持ち、根元で折れていないか
 - 画面の高さが目の高さに合っているか
 
-関連する記事として、[ノートPCを下に置くモニター台の導入前チェック](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-laptop-checklist/)、[モニター台の通気性を確認する導入前チェック](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-ventilation-checklist/)も合わせて確認できます。
+関連する記事として、ノートPCを下に置くモニター台の導入前チェック、モニター台の通気性を確認する導入前チェックも合わせて確認できます。
 
 ## まとめ
 

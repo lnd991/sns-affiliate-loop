@@ -81,7 +81,7 @@ Pour la recherche en japonais, faites attention aux variations d'écriture du no
 - Pour les e-mails importants, déplacez-les seulement et laissez-les comme non lus
 - Créez des conditions étroites d'abord, et testez pendant 1 semaine
 
-あわせて読みたい: [Astuces de recherche et de tri des e-mails — utiliser les étiquettes et les conditions de recherche de manière distincte](/sns-affiliate-loop/2026/12/15/email-folder-organization/)
+あわせて読みたい: Astuces de recherche et de tri des e-mails — utiliser les étiquettes et les conditions de recherche de manière distincte
 
 ## Références
 

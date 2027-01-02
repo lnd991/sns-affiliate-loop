@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-通話の前に身だしなみを確認する場合、卓上ミラーの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。カメラまわりの確認は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。
+通話の前に身だしなみを確認する場合、卓上ミラーの導入を検討することがあります。選ぶ前に、置き場所と大きさを確認しておくことが大切です。カメラまわりの確認は在宅ワークのウェブカメラ、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

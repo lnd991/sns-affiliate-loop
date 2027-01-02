@@ -37,7 +37,7 @@ published: false
 - 手首が浮いたまま長時間入力していないか
 - ケーブルが足元で絡まっていないか
 
-リストレストの使い方は[リストレストの記事](/sns-affiliate-loop/2026/12/09/iteration-093-home-office-wrist-rest/)、モニターの位置は[モニターアームの記事](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。
+リストレストの使い方はリストレストの記事、モニターの位置は[モニターアームの記事](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 点検の頻度
 

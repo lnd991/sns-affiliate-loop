@@ -12,7 +12,7 @@ affiliate_advertiser: "KANBEI SIGN"
 published: false
 ---
 
-在宅ワークで顧客と業務を進めると、契約書の送付や取り交わしの手間が生じます。電子契約を利用する場合も、締結前に相手方との合意内容、本人確認の方法、締結後の保管方法を確認しておくことが大切です。顧客対応の進め方は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-127-home-office-client/)、請求まわりの整理は[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/09/iteration-115-home-office-freelance-business/)も参考にしてください。
+在宅ワークで顧客と業務を進めると、契約書の送付や取り交わしの手間が生じます。電子契約を利用する場合も、締結前に相手方との合意内容、本人確認の方法、締結後の保管方法を確認しておくことが大切です。顧客対応の進め方は[在宅ワークのクライアント対応](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、請求まわりの整理は[フリーランスの経費計上と請求手続き](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)も参考にしてください。
 
 ## 利用前の確認項目
 

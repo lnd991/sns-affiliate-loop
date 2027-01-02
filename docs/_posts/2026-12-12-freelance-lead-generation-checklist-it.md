@@ -42,7 +42,7 @@ Dopo la pubblicazione inviamo una volta noi stessi il modulo di contatto, per co
 - Calcolare la frequenza a ritroso dal tempo disponibile e, nella prima risposta, comunicare con un testo breve i tempi di risposta
 - Registrare i contatti una riga alla volta e una volta al mese rivedere gli squilibri nei numeri e i ritardi nelle risposte
 
-Da leggere anche: [verifiche prima di separare il conto bancario commerciale: come non mescolare entrate e uscite con quelle personali](/sns-affiliate-loop/2026/12/15/business-bank-account-separation/)
+Da leggere anche: verifiche prima di separare il conto bancario commerciale: come non mescolare entrate e uscite con quelle personali
 
 ## Fonti
 

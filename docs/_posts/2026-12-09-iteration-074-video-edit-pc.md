@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "動画編集に使うPCの要件確認 — 公式システム要件から判断する"
 description: "動画編集に使うPCは、編集ソフトの公式システム要件とOSのサポート状況を確認してから選ぶ必要があります。要件を確認する手順を整理します。"
@@ -36,7 +37,7 @@ affiliate_advertiser: "PC WRAP"
 3. 作業内容に合わせて、最小要件からの増強が必要かどうかを見積もる
 4. 中古PCの場合は、互換性に加えて保証と返品の条件を購入前に確認する
 
-関連して、[在宅ワークのPCのアップデートと保守](/sns-affiliate-loop/2026/12/09/iteration-079-home-office-pc-maintenance/)や[中古PCを業務に使う前に](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
+関連して、[在宅ワークのPCのアップデートと保守](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)や[中古PCを業務に使う前に](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
 ## まとめ
 

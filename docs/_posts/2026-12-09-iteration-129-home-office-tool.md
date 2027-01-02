@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークのリモートツール活用 — 目的別の選び方と定着"
 description: "在宅ワークのリモートツールを、目的別に選び定着させるための確認点を整理します。連絡・会議・共有の役割分けを紹介します。"
@@ -21,14 +22,14 @@ affiliate_advertiser: "CJ School"
 
 ## リモートワーク向けツールの活用方法
 
-- **コラボレーション**: チームとのコラボレーションに適したツールを活用します（[在宅ワークのコミュニケーションツール](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/)も参照）。
+- **コラボレーション**: チームとのコラボレーションに適したツールを活用します（[在宅ワークのコミュニケーションツール](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）。
 - **ファイル共有**: ファイル共有とドキュメント管理を統合し、情報の流れをスムーズにします。
-- **プロジェクト管理**: プロジェクト管理ツールを活用し、タスクと進捗を可視化します（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参照）。
+- **プロジェクト管理**: プロジェクト管理ツールを活用し、タスクと進捗を可視化します（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参照）。
 
 ## 在宅環境とツールの統合
 
-- **在宅環境とツール**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参照）とツールの活用を統合し、生産性を高めます。
-- **時間管理とツール**: 時間管理（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参照）とツールの活用を統合し、生産性を高めます。
+- **在宅環境とツール**: 在宅環境（[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）とツールの活用を統合し、生産性を高めます。
+- **時間管理とツール**: 時間管理（[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参照）とツールの活用を統合し、生産性を高めます。
 
 ## まとめ
 

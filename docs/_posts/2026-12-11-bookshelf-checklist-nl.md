@@ -32,7 +32,7 @@ Vóór invoering controleert u de volgende punten.
 
 Plaats na invoering de boeken en controleer of ze in de opslagplaats passen en of ze gemakkelijk uitneembaar zijn. Als ze niet passen, herzie het bereik van te plaatsen boeken. Als de opslagplaats niet past, stel de neerzetplaats bij.
 
-Aanbevolen om te lezen: [Controle vóór het voorkomen van kantelen en vallen van de boekenkast — bekijken in volgorde van plaats, stapeling en vastzetten](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+Aanbevolen om te lezen: [Controle vóór het voorkomen van kantelen en vallen van de boekenkast — bekijken in volgorde van plaats, stapeling en vastzetten](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)
 
 ## Samenvatting
 

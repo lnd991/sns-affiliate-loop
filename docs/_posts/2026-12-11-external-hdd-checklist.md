@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-写真や文書などのデータを保存する場合、外付けHDDの導入を検討することがあります。選ぶ前に、保存するデータの範囲と接続方法を確認しておくことが大切です。外付けストレージの比較は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、パソコン内のデータの扱いは[在宅ワークのPCバックアップ](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)も参考にしてください。
+写真や文書などのデータを保存する場合、外付けHDDの導入を検討することがあります。選ぶ前に、保存するデータの範囲と接続方法を確認しておくことが大切です。外付けストレージの比較は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、パソコン内のデータの扱いは[在宅ワークのPCバックアップ](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)も参考にしてください。
 
 ## 導入前の確認項目
 

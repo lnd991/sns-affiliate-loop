@@ -13,7 +13,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%9A%E3%83%BC%E3%82%
 affiliate_advertiser: "Amazon"
 ---
 
-전자책 리더로 전자책을 읽을 때, 화면을 매번 터치하지 않고 손끝의 버튼으로 페이지를 넘기면, 자세를 바꾸지 않고 읽을 수 있습니다. 하지만, 페이지 터너는「블루투스로 연결된다」는 것만으로, 원하는 앱에서 작동하는 것은 아닙니다. 연결 방식은 [블루투스 어댑터 선택 방법 도입 전 확인](/sns-affiliate-loop/ko/2026/12/12/bluetooth-adapter-selection-checklist/), 읽는 습관은 [플래시카드 앱 선택 방법](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/), 장문의 읽기는 독해 학습을 시작하기 전의 확인 사항도 참고하세요.
+전자책 리더로 전자책을 읽을 때, 화면을 매번 터치하지 않고 손끝의 버튼으로 페이지를 넘기면, 자세를 바꾸지 않고 읽을 수 있습니다. 하지만, 페이지 터너는「블루투스로 연결된다」는 것만으로, 원하는 앱에서 작동하는 것은 아닙니다. 연결 방식은 [블루투스 어댑터 선택 방법 도입 전 확인](/sns-affiliate-loop/ko/2026/12/12/bluetooth-adapter-selection-checklist/), 읽는 습관은 플래시카드 앱 선택 방법, 장문의 읽기는 독해 학습을 시작하기 전의 확인 사항도 참고하세요.
 
 ## 도입 전 확인 항목
 

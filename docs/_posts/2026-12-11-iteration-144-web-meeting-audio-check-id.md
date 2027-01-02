@@ -66,7 +66,7 @@ Tepat sebelum rapat, periksa hanya tiga hal berikut. Apakah mikrofon masih mute,
 - Suara sendiri diperiksa dengan rekaman uji, lalu perbaiki dulu posisi mikrofon dan sambungannya
 - Untuk gejala terputus, lihat perubahannya dengan menghentikan video atau memakai koneksi kabel untuk menilai kemungkinan di sisi koneksi
 
-Artikel terkait: [Langkah menelusuri penyumbatan dan hasil pudar tinta printer](/sns-affiliate-loop/2026/12/15/iteration-150-device-printer-ink-clog/), [Langkah pemeriksaan ketika webcam tidak terdeteksi — menelusuri koneksi, izin, aplikasi, dan driver secara berurutan](/sns-affiliate-loop/2026/12/15/iteration-146-device-webcam-not-detected/), [Langkah menelusuri ketika monitor menampilkan «tidak ada sinyal»](/sns-affiliate-loop/2026/12/15/iteration-145-device-monitor-no-signal/)
+Artikel terkait: [Langkah menelusuri penyumbatan dan hasil pudar tinta printer](/sns-affiliate-loop/2026/12/15/iteration-150-device-printer-ink-clog/), Langkah pemeriksaan ketika webcam tidak terdeteksi — menelusuri koneksi, izin, aplikasi, dan driver secara berurutan, [Langkah menelusuri ketika monitor menampilkan «tidak ada sinyal»](/sns-affiliate-loop/2026/12/15/iteration-145-device-monitor-no-signal/)
 
 ## Referensi
 

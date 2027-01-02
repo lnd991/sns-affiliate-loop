@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Ställ efter införandet böckerna och kontrollera om de ryms på förvaringsplatsen och är lätta att ta ut. Om de inte ryms, ompröva omfånget av böcker att ställa. Om förvaringsplatsen inte passar, justera ställplatsen.
 
-Rekommenderas att läsa: [Kontroll före förebyggande av att bokhyllan välter och faller — granskning i ordning ställplats, stapling och fastsättning](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+Rekommenderas att läsa: [Kontroll före förebyggande av att bokhyllan välter och faller — granskning i ordning ställplats, stapling och fastsättning](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)
 
 ## Sammanfattning
 

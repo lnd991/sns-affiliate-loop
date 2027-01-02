@@ -32,7 +32,7 @@ Före införande kontrollera följande punkter.
 
 Kontrollera efter montering om botten lyfts och om sidorna inte sväller för mycket när dokument läggs in. Om botten lyfts, tryck in vikningarna igen. Om den sväller, minska mängden eller lägg till lådor och dela upp.
 
-Rekommenderas att läsa: [Kontroll av namngivning av arbetsfiler och förvaringsplats — enas till namn som kan hittas senare](/sns-affiliate-loop/2026/12/15/work-file-naming/)
+Rekommenderas att läsa: Kontroll av namngivning av arbetsfiler och förvaringsplats — enas till namn som kan hittas senare
 
 ## Sammanfattning
 

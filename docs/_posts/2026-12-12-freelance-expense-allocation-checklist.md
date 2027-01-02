@@ -57,7 +57,7 @@ published: false
 - 家事按分した経費と、全額経費にした経費が混在する。
 - 領収書の名義・宛先が私用のままになっている。
 
-関連する記事として、[フリーランスの案件開始前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-project-kickoff-checklist/)、[フリーランスの付加年金（付加保険料）チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-fixed-sum-pension-addon-checklist/)、[フリーランスの労災保険特別加入チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-workers-comp-freelance-checklist/)も合わせて確認できます。
+関連する記事として、[フリーランスの案件開始前チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-project-kickoff-checklist/)、[フリーランスの付加年金（付加保険料）チェックリスト](/sns-affiliate-loop/2026/12/12/home-office-fixed-sum-pension-addon-checklist/)、[フリーランスの労災保険特別加入チェックリスト](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)も合わせて確認できます。
 
 ## まとめ
 

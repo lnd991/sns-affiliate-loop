@@ -32,7 +32,7 @@ Sebelum pelaksanaan, semak item berikut.
 
 Selepas pelaksanaan, ikatkan dokumen dan semak buka-tutup dan sama ada muat ke tempat simpanan. Jika tidak muat, semak semula skop dokumen terikat. Jika buka-tutup sukar, semak semula kaedah mengikat.
 
-Sebagai artikel berkaitan, boleh juga semak bersama [tetapan kalendar untuk perkongsian jadual dalam keluarga dan pasukan](/sns-affiliate-loop/2026/12/12/shared-calendar-checklist/).
+Sebagai artikel berkaitan, boleh juga semak bersama tetapan kalendar untuk perkongsian jadual dalam keluarga dan pasukan.
 
 ## Ringkasan
 

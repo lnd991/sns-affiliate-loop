@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "オンラインミーティングの進め方 — 準備・発話・フォローアップ"
 description: "在宅ワークのオンライン会議を円滑にするために、事前準備、話し方、会議後のフォローで意識する点を整理します。"
@@ -34,7 +35,7 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - **共有する**: 参加者に資料を送り、必要なら共有ドライブに置きます。
 - **次回の日程を決める**: 必要に応じてその場で日程を決め、カレンダーに入れます。
 
-会議の音声環境は[ヘッドセットの記事](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)、使うツールの選び方は[コミュニケーションツールの記事](/sns-affiliate-loop/2026/12/09/iteration-109-home-office-communication-tools/)も参考にしてください。
+会議の音声環境は[ヘッドセットの記事](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、使うツールの選び方は[コミュニケーションツールの記事](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## まとめ
 

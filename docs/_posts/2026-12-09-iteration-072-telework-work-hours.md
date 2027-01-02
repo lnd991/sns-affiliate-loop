@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "テレワークで労働時間が伸びる理由と、把握のしかた"
 description: "テレワークでは現認が難しいため労働時間の把握と管理が必要になる。厚生労働省のテレワークガイドラインに基づき、長時間労働を防ぐための確認事項を整理します。"
@@ -36,7 +37,7 @@ image: /assets/img/post-072.svg
 3. 休日労働や深夜労働、所定外労働が続く場合の注意喚起の方法を定める
 4. 勤務間インターバルや時間外労働の上限など、長時間労働を防ぐ仕組みをあわせて整える
 
-関連して、[在宅ワークの経費](/sns-affiliate-loop/2026/12/09/iteration-070-home-office-expenses/)や[副業でHPを開設する前に確認すること](/sns-affiliate-loop/2026/12/09/iteration-080-home-office-website-checklist/)も参考にしてください。
+関連して、在宅ワークの経費や副業でHPを開設する前に確認することも参考にしてください。
 
 ## まとめ
 

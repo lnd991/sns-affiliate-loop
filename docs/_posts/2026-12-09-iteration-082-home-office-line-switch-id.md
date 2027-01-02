@@ -68,7 +68,7 @@ Sebagai artikel terkait, Anda juga dapat memeriksa daftar periksa denda dan biay
 - Jangan lupa memindahkan pengaturan jaringan dan menyimpan dokumen
 - Gunakan daftar periksa pemeriksaan isi kontrak untuk mencegah masalah
 
-Artikel terkait: [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/2026/12/12/fiber-optic-installation-checklist/), [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/id/2026/12/12/fiber-optic-installation-checklist/)
+Artikel terkait: [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/2026/12/15/fiber-line-moving/), [Daftar periksa pemasangan dan aktivasi jalur fiber optik](/sns-affiliate-loop/id/2026/12/12/fiber-optic-installation-checklist/)
 
 ## Referensi
 

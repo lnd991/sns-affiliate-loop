@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-PC本体が机の奥にあると、USB機器を差し込むたびに手を伸ばすことになります。USB延長ケーブルは、端子の形と長さが合っているかで使い勝手が変わります。差し込む機器の選び方は[USBハブの選び方](/sns-affiliate-loop/2026/12/09/iteration-105-home-office-peripherals/)、データの保存先は[USBメモリの導入前確認](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/)も参考にしてください。
+PC本体が机の奥にあると、USB機器を差し込むたびに手を伸ばすことになります。USB延長ケーブルは、端子の形と長さが合っているかで使い勝手が変わります。差し込む機器の選び方はUSBハブの選び方、データの保存先は[USBメモリの導入前確認](/sns-affiliate-loop/2026/12/11/usb-memory-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "デスクの引き出し整理 — 使用頻度で決める収納のルール"
 description: "在宅ワークのデスク引き出しを、使用頻度と作業の流れに合わせて整理する手順と、維持するためのルールを整理します。"
@@ -44,7 +45,7 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 3か月に一度、中身を見直して不要なものを処分する
 - 新しいものを買う前に、しまう場所を決める
 
-デスク全体の整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、書類の扱いは[書類管理の記事](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)も参考にしてください。
+デスク全体の整理は[デスク整理の記事](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、書類の扱いは[書類管理の記事](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
 
 ## まとめ
 

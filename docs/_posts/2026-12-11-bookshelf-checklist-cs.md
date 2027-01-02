@@ -32,7 +32,7 @@ Před zavedením ověřte následující položky.
 
 Po zavedení položte knihy a ověřte, zda se vejdou na místo uložení a zda se snadno vybírají. Pokud se nevejdou, přehodnoťte rozsah umísťovaných knih. Pokud místo uložení nesedí, upravte místo položení.
 
-Doporučujeme přečíst: [Kontrola před zabránění převrhnutí a pádu knihovny — prohlížení v pořadí místo uložení, skládání a upevnění](/sns-affiliate-loop/2026/12/15/bookshelf-tip-prevention/)
+Doporučujeme přečíst: [Kontrola před zabránění převrhnutí a pádu knihovny — prohlížení v pořadí místo uložení, skládání a upevnění](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)
 
 ## Shrnutí
 

@@ -38,7 +38,7 @@ Setelah selesai menulis, telusuri tiap hari dalam itinerari dari atas sambil mem
 - Sebelum mengirim, baca ulang apakah perjalanan dan pengeluaran tiap hari cocok serta penjelasan untuk biaya tanpa kuitansi
 - Pastikan format tujuan pengiriman dan urutan persetujuan sebelum mengirim
 
-Bacaan terkait: [Penawaran ulang saat estimasi tidak cocok — merapikan syarat sebelum memberi diskon](/sns-affiliate-loop/2026/12/15/iteration-169-business-quote-mismatch/)
+Bacaan terkait: Penawaran ulang saat estimasi tidak cocok — merapikan syarat sebelum memberi diskon
 
 Artikel terkait: [Pemeriksaan sebelum mengelompokkan biaya ke akun buku besar bagi pekerja lepas](/sns-affiliate-loop/id/2026/12/12/freelance-expense-categorization-checklist/), [Pemeriksaan awal sebelum merapikan deduksi penghasilan bagi freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-tax-deduction-checklist/), [Daftar periksa sebelum simulasi pajak freelancer](/sns-affiliate-loop/id/2026/12/12/freelance-tax-simulation-checklist/)
 

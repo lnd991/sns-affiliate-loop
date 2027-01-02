@@ -41,7 +41,7 @@ La crittografia è un meccanismo che rende più difficile leggere un dispositivo
 
 ### 7. Prima di smaltire o vendere
 
-Esegui il backup dei dati necessari, esci dagli account e poi inizializza e smaltisci seguendo la procedura ufficiale del produttore o del sistema operativo. Anche se cifrato, non venderlo così com'è: esegui anche la procedura di cancellazione dei dati. Per il flusso dettagliato consulta lo [smaltimento sicuro delle informazioni e la revoca delle condivisioni nel lavoro da casa](/sns-affiliate-loop/2026/12/12/secure-disposal-for-remote-work/).
+Esegui il backup dei dati necessari, esci dagli account e poi inizializza e smaltisci seguendo la procedura ufficiale del produttore o del sistema operativo. Anche se cifrato, non venderlo così com'è: esegui anche la procedura di cancellazione dei dati. Per il flusso dettagliato consulta lo [smaltimento sicuro delle informazioni e la revoca delle condivisioni nel lavoro da casa](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/).
 
 ## Riepilogo
 

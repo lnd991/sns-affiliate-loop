@@ -38,7 +38,7 @@ Setelah dirakit, periksa apakah bagian bawah tidak melayang dan apakah sisi samp
 - Setelah membeli, periksa apakah bagian bawah tidak melayang dan sisi samping tidak terlalu menggembung
 - Jika menggembung, kurangi jumlah dokumen atau tambah kotak dan pisahkan
 
-Artikel terkait: [Cara memberi nama dan memeriksa lokasi penyimpanan berkas kerja — menyamakan nama agar mudah dicari nanti](/sns-affiliate-loop/2026/12/15/work-file-naming/)
+Artikel terkait: Cara memberi nama dan memeriksa lokasi penyimpanan berkas kerja — menyamakan nama agar mudah dicari nanti
 
 Artikel terkait: [Pemeriksaan sebelum membeli file pipa — buka-tutup pipa dan tempat penyimpanan](/sns-affiliate-loop/id/2026/12/11/pipe-file-checklist/)
 
