@@ -7,8 +7,8 @@ translation_key: monitor-arm-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52060.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%AC%E3%82%B9%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%2032%E3%82%A4%E3%83%B3%E3%83%81%E5%AF%BE%E5%BF%9C%20VESA100&tag=loopbg-22"
+affiliate_advertiser: "Amazon（モニターアーム・ガススプリング・VESA100）"
 ---
 
 モニターアームを選ぶとき、つい「何kgまで耐えられるか」だけを見てしまいがちです。けれど製品ページの数字は上限だけではなく、下限や天板の厚みまで含めて一組の条件になっています。取り付けてから気づくのを避けるために、表示をどこまで読めばよいかを順に整理します。
@@ -74,6 +74,14 @@ affiliate_advertiser: "Amazon"
 - 範囲に余裕を持たせ、傾きや異音が出たら使用をやめて見直す
 
 取り付けた後の点検項目は[モニターアームを長持ちさせる](/sns-affiliate-loop/2026/12/15/monitor-arm-long-life/)にまとめています。
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。モニターアームは耐荷重の上限だけでなく下限も合わないと、モニターが浮き上がったり沈んだりします。対応インチとVESA規格で絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%AC%E3%82%B9%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%2032%E3%82%A4%E3%83%B3%E3%83%81%E5%AF%BE%E5%BF%9C%20VESA100&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">条件で絞ったモニターアームを見る →</a>
 
 ## あわせて読みたい
 

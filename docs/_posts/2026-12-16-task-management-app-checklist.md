@@ -6,9 +6,7 @@ category: apps
 translation_key: task-management-app-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2102.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
 
 タスク管理アプリは、機能が多いアプリよりも「毎日開くかどうか」で決まります。無料で始められるサービスも多いため、まずは続く条件を確認してから選びましょう。ここでは、無料のタスク管理アプリを選ぶときの確認項目を整理します。

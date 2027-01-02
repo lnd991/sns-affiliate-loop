@@ -7,8 +7,8 @@ translation_key: projector-replacement-timing
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52206.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E3%83%95%E3%83%ABHD%20LED%E5%85%89%E6%BA%90%20%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon（プロジェクター・フルHD・LED光源）"
 ---
 
 プロジェクターは、ある日突然使えなくなるというより、映りが薄くなる、ファンの音が大きくなる、警告表示が増える、といった小さな変化が重なって寿命に近づく機器です。最初の不調で新機種を探す前に、清掃や設定で戻る不具合かを見極める順番を整理します。
@@ -92,6 +92,14 @@ affiliate_advertiser: "Amazon"
 - 光源の種類（ランプ/LED・レーザー）で、見るポイントと交換の選択肢が違う
 - 修理見積り、後継機種、処分方法を同時に比べてから決める
 - 異臭・過熱・落下のおそれがあるときは、買い替えの検討より先に使用を中止しメーカーへ相談する
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。光源の寿命が近づいた機種を買い替えるなら、ランプ交換の手間と費用がかからないLED光源で、解像度はフルHD以上に絞ると失敗しにくくなります。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E3%83%95%E3%83%ABHD%20LED%E5%85%89%E6%BA%90%20%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">LED光源・フルHDで絞って見る →</a>
 
 ## あわせて読みたい
 

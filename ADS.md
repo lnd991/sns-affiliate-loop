@@ -4891,3 +4891,50 @@ https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6313929%2Fk665ag
 - 追加内訳: キーボード系10本（yahoo.jp/rgv2rw）、デスク収納・ケーブル整理系10本（yahoo.jp/RWtvHG）、プリンター系10本（yahoo.jp/PXTYqV）。
 - 差し替え元: Amazon・楽天市場などテーマ適合する汎用リンク。既存3リンクの再利用のため新規URL登録はなし。
 - check-posts: 20,194 posts All checks passed。
+
+## 2027-01-02 対象50本アフィリエイト具体化（ループ）
+
+- 物販・申込意図の高い日本語50本を点検し、40本に具体導線（A8既存提携17本・Amazon具体検索20本・楽天具体検索3本）を設置、3本はずれリンクを除去して広告なし化、7本は該当提携なし／記事の「サービスの紹介なし」明記／主題不一致のため広告なし維持。削除・外国語記事変更・新規提携申込なし。
+- ID・タグは変更なし（Amazon tag=loopbg-22、楽天 hgc ID、A8 a8mat は既存提携のもの）。CTAは失敗回避＋具体条件で本文末に1導線（レイアウト上部ストリップと同一リンク）、PR表記と開示文を明記。
+- 設置リンク一覧（slug: affiliate_link）:
+  - `used-pc-for-remote-work`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH
+  - `fiber-line-moving`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1
+  - `iteration-173-business-post-opening-procedures`: https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU
+  - `blue-return-start-checklist`: https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU
+  - `laptop-replacement-timing`: https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88PC%2016GB%E3%83%A1%E3%83%A2%E3%83%AA%20SSD512GB%20Windows11&tag=loopbg-22
+  - `projector-replacement-timing`: https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E3%83%95%E3%83%ABHD%20LED%E5%85%89%E6%BA%90%20%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&tag=loopbg-22
+  - `iteration-066-used-pc-windows11`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH
+  - `blue-vs-white-tax-return`: https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU
+  - `chair-cushion-checklist`: https://www.amazon.co.jp/s?k=%E6%A4%85%E5%AD%90%E3%82%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%20%E4%BD%8E%E5%8F%8D%E7%99%BA%20%E5%BA%A7%E9%9D%A2%20%E6%BB%91%E3%82%8A%E6%AD%A2%E3%82%81&tag=loopbg-22
+  - `expense-record-app-checklist`: https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU
+  - `iteration-077-home-office-chair`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH
+  - `iteration-068-home-internet-line`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1
+  - `ocr-scan-app-checklist`: https://www.amazon.co.jp/s?k=%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC%20A4%20%E4%B8%A1%E9%9D%A2%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%20ADF%20OCR&tag=loopbg-22
+  - `large-file-transfer-checklist`: https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5
+  - `calendar-booking-app-checklist`: https://px.a8.net/svt/ejp?a8mat=4BIO5B+C506SY+4NMG+BXB8X
+  - `meeting-transcription-apps-checklist`: https://px.a8.net/svt/ejp?a8mat=4BIO5B+BB8IK2+5J4W+5ZEMP
+  - `focus-apps-checklist`: https://www.amazon.co.jp/s?k=%E3%83%9D%E3%83%A2%E3%83%89%E3%83%BC%E3%83%AD%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%20%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86%20%E9%9B%86%E4%B8%AD&tag=loopbg-22
+  - `jellyfin-home-server-checklist`: https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE
+  - `router-replacement`: https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%20Wi-Fi6%20%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5&tag=loopbg-22
+  - `usb-c-to-rs232-adapter-brand-checklist`: https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20FTDI%E3%83%81%E3%83%83%E3%83%97&tag=loopbg-22
+  - `mobile-monitor-power`: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2015.6%E3%82%A4%E3%83%B3%E3%83%81%20USB-C%E7%B5%A6%E9%9B%BB%20%E3%83%95%E3%83%ABHD&tag=loopbg-22
+  - `router-moving`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1
+  - `chair-armrest-adjust`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH
+  - `wifi-5ghz-invisible`: https://www.amazon.co.jp/s?k=Wi-Fi%E5%AD%90%E6%A9%9F%20USB%205GHz%E5%AF%BE%E5%BF%9C%20Wi-Fi6&tag=loopbg-22
+  - `iteration-160-desk-static-electricity`: https://www.amazon.co.jp/s?k=%E9%9D%99%E9%9B%BB%E6%B0%97%E9%99%A4%E5%8E%BB%E3%83%9E%E3%83%83%E3%83%88%20%E3%83%87%E3%82%B9%E3%82%AF%20%E9%99%A4%E9%9B%BB&tag=loopbg-22
+  - `iteration-158-desk-window-sunlight`: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E9%81%AE%E5%85%89%E3%83%95%E3%83%BC%E3%83%89%20%E6%98%A0%E3%82%8A%E8%BE%BC%E3%81%BF%E5%AF%BE%E7%AD%96&tag=loopbg-22
+  - `iteration-152-device-keyboard-wet`: https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E9%9D%99%E9%9F%B3%20%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%AC%E3%82%B9%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E9%85%8D%E5%88%97&tag=loopbg-22
+  - `bookshelf-load-limit`: https://www.amazon.co.jp/s?k=%E6%9C%AC%E6%A3%9A%20%E9%A0%91%E4%B8%88%20%E8%80%90%E8%8D%B7%E9%87%8D%20%E5%A4%A7%E5%AE%B9%E9%87%8F%20%E3%82%B9%E3%83%81%E3%83%BC%E3%83%AB&tag=loopbg-22
+  - `wired-lan-slow-speed`: https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20Cat6A%2010Gbps%E5%AF%BE%E5%BF%9C&tag=loopbg-22
+  - `iteration-156-desk-monitor-arm-loose`: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%AC%E3%82%B9%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%2032%E3%82%A4%E3%83%B3%E3%83%81%E5%AF%BE%E5%BF%9C%20VESA100%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+  - `chair-seat-load-limit`: https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%81%E3%82%A7%E3%82%A2%20%E8%80%90%E8%8D%B7%E9%87%8D120kg%20%E3%83%A9%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88&tag=loopbg-22
+  - `chair-mat-load-limit`: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%81%E3%82%A7%E3%82%A2%E3%83%9E%E3%83%83%E3%83%88%20%E3%83%95%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E7%94%A8%20%E5%8E%9A%E6%89%8B%20%E6%BB%91%E3%82%8A%E6%AD%A2%E3%82%81%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+  - `chair-seat-layout`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH
+  - `footrest-angle-adjust`: https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%83%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88%20%E8%A7%92%E5%BA%A6%E8%AA%BF%E6%95%B4%20%E9%AB%98%E3%81%95%E8%AA%BF%E6%95%B4%20%E3%83%87%E3%82%B9%E3%82%AF&tag=loopbg-22
+  - `monitor-arm-load-limit`: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%A0%20%E3%82%AC%E3%82%B9%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%2032%E3%82%A4%E3%83%B3%E3%83%81%E5%AF%BE%E5%BF%9C%20VESA100&tag=loopbg-22
+  - `chair-mat-long-life`: https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%A7%E3%82%A2%E3%83%9E%E3%83%83%E3%83%88%20%E3%83%9D%E3%83%AA%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%8D%E3%83%BC%E3%83%88%20%E3%83%95%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E7%94%A8&tag=loopbg-22
+  - `plant-summer`: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%92%E8%8A%B8%E7%94%A8%E9%81%AE%E5%85%89%E3%83%8D%E3%83%83%E3%83%88%20%E5%A4%8F%20%E6%97%A5%E3%82%88%E3%81%91%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+  - `cable-tray-cleaning`: https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%88%E3%83%AC%E3%83%BC%20%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E5%BC%8F%20%E9%85%8D%E7%B7%9A%E6%95%B4%E7%90%86&tag=loopbg-22
+  - `chair-squeak`: https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH
+  - `wrist-rest-cleaning`: https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88%20%E4%BD%8E%E5%8F%8D%E7%99%BA%20%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E7%94%A8&tag=loopbg-22
+- ずれ除去3本: video-design-free-apps-checklist（クリエイターズジャパン）、task-management-app-checklist（Amazon「手帳」）、fiber-line-security-check（GMO申込）。

@@ -7,8 +7,8 @@ translation_key: plant-summer
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52063.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E8%A6%B3%E8%91%89%E6%A4%8D%E7%89%A9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%92%E8%8A%B8%E7%94%A8%E9%81%AE%E5%85%89%E3%83%8D%E3%83%83%E3%83%88%20%E5%A4%8F%20%E6%97%A5%E3%82%88%E3%81%91%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場（園芸用遮光ネット）"
 ---
 
 夏の観葉植物は、暑さそのものよりも「鉢の中の温度上昇」「水切れ」「蒸れ」で弱ることがあります。冷房や窓際の日差しは、同じ部屋にある植物にも影響します。ここでは、症状を分けたうえで、置き場所、水やり、鉢まわりと室温、弱った株の回復、の順に確認します。デスクに植物を置くときの基本は[在宅ワークのデスクに観葉植物を置く](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)にまとめています。
@@ -100,6 +100,14 @@ affiliate_advertiser: "楽天市場"
 - 弱った株は日陰と水を優先し、施肥・植えかえ・強剪定は控える
 
 あわせて読みたい: [観葉植物の冬の対策 — 寒さ・水やり・乾燥を順に整える](/sns-affiliate-loop/2026/12/15/plant-winter/)、[エアコンの夏の対策 — 我慢せずに効率よく涼むための確認手順](/sns-affiliate-loop/2026/12/15/air-conditioner-summer/)
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。夏の直射日光は観葉植物の葉焼けの原因になります。置き場所を変えられない場合は、遮光ネットで光を弱めるのが失敗回避です。
+
+<a href="https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%92%E8%8A%B8%E7%94%A8%E9%81%AE%E5%85%89%E3%83%8D%E3%83%83%E3%83%88%20%E5%A4%8F%20%E6%97%A5%E3%82%88%E3%81%91%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">園芸用遮光ネットを見る →</a>
 
 ## 参考資料
 

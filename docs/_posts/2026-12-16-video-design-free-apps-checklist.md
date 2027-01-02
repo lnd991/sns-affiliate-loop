@@ -6,9 +6,7 @@ category: apps
 translation_key: video-design-free-apps-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2106.svg
-affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EQH8S2+4LJQ+5ZMCH"
-affiliate_advertiser: "クリエイターズジャパン"
+affiliate: false
 ---
 
 資料のデザインや簡単な動画は、テンプレートや自動字幕のある無料アプリでも作れます。まずは作りたいものに合うタイプを選ぶことが大切です。ここでは、無料で使えるデザイン・動画編集アプリを選ぶときの確認項目を整理します。

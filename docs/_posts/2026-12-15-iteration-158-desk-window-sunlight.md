@@ -7,8 +7,8 @@ translation_key: iteration-158-desk-window-sunlight
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51014.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E9%81%AE%E5%85%89%E3%83%95%E3%83%BC%E3%83%89%20%E6%98%A0%E3%82%8A%E8%BE%BC%E3%81%BF%E5%AF%BE%E7%AD%96&tag=loopbg-22"
+affiliate_advertiser: "Amazon（モニター遮光フード）"
 ---
 
 窓際のデスクは明るく見えますが、日差しは「画面の見にくさ」と「機器の熱」という2つの形で作業に影響します。窓との距離や遮光、機器の置き方を少し変えるだけで軽くできます。メーカーの公開情報をもとに、確認する順番を整理します。
@@ -94,6 +94,14 @@ iPhoneやiPadについても、充電は0〜35℃の環境で行い、直射日�
 - Macノートブックは10〜35℃、バッテリーは35℃を超える環境を避けるのが目安
 - 直射を避け、排気口をふさがず、熱が下がってから充電する
 - 遮光と配置を変えても続く場合は、機器の異常も疑いサポートに相談する
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。窓際デスクの映り込みは、画面の明るさを上げるほど目が疲れます。モニターサイズに合う遮光フードで光を遮るのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E9%81%AE%E5%85%89%E3%83%95%E3%83%BC%E3%83%89%20%E6%98%A0%E3%82%8A%E8%BE%BC%E3%81%BF%E5%AF%BE%E7%AD%96&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">サイズに合う遮光フードを見る →</a>
 
 ## あわせて読みたい
 

@@ -7,8 +7,8 @@ translation_key: cable-tray-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52048.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/RWtvHG"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%88%E3%83%AC%E3%83%BC%20%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E5%BC%8F%20%E9%85%8D%E7%B7%9A%E6%95%B4%E7%90%86&tag=loopbg-22"
+affiliate_advertiser: "Amazon（ケーブルトレー・デスク下・クランプ式）"
 ---
 
 机の下のケーブルトレーは、配線を見えにくくして足元をすっきりさせる道具です。ただし、ふたや溝にはほこりがたまりやすく、電源タップやプラグをその中に置いていると、ほこりと湿気が重なったときに思わぬ事故につながることがあります。NITE（製品評価技術基盤機構）は、トラッキング現象を再現映像で示しています。プラグ周辺の綿ぼこりや湿気で刃の間に電流が流れ、火花放電を繰り返して炭化・導電化し、出火する現象です。掃除は見た目を整えるだけでなく、電気の安全を確認する機会でもあります。
@@ -74,6 +74,14 @@ NITEは配線器具のチェックポイントとして、ほこりを取り除�
 - プラグの変形・変色・焦げ、異常発熱、異臭があれば使用を中止する
 
 あわせて読みたい: [ケーブルボックスの掃除と手入れ — ほこりをためない拭き方と電源まわりの点検](/sns-affiliate-loop/2026/12/15/cable-box-cleaning/)
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。ケーブルトレーは容量が足りないと配線がはみ出し、ほこりと発熱の原因になります。デスク下にクランプ固定できる容量のあるものに絞るのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%88%E3%83%AC%E3%83%BC%20%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E5%BC%8F%20%E9%85%8D%E7%B7%9A%E6%95%B4%E7%90%86&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">クランプ式ケーブルトレーを見る →</a>
 
 ## 参考資料
 

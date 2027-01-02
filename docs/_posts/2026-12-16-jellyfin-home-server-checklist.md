@@ -7,8 +7,8 @@ translation_key: jellyfin-home-server-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2101.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=NAS&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE"
+affiliate_advertiser: "UGREEN NAS（自宅サーバー用NAS）"
 ---
 
 映画や音楽、写真を自宅サーバーにまとめておくと、家の中の端末から同じライブラリを再生できます。Jellyfin は無料・オープンソース（GNU GPL ライセンス）のメディアサーバーで、公式サイトではサーバーと公式クライアントを無料でダウンロードできると案内されています。ここでは、導入前に確認する項目を整理します。
@@ -47,6 +47,14 @@ affiliate_advertiser: "Amazon"
 あわせて読みたい: [無料のタスク管理アプリの選び方](/sns-affiliate-loop/2026/12/16/task-management-app-checklist/)
 
 サーバーやサービスのログイン情報は [無料パスワード管理アプリの選び方](/sns-affiliate-loop/2026/12/17/password-manager-free-checklist/) で整理できます。
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。Jellyfinを常時動かすなら、PCのつけっぱなしよりNASのほうが電気代と騒音で有利な場合があります。容量と拡張性を確認してから選ぶのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5B+BE7OKY+5ZH8+5YRHE" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">UGREEN NASを確認する →</a>
 
 ## 参考資料
 

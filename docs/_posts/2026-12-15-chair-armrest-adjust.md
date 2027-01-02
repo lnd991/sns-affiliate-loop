@@ -8,7 +8,7 @@ date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53014.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_advertiser: "オフィスコム（アームレスト調整付き椅子）"
 ---
 
 アームレストは腕を置く場所ですが、高すぎれば肩がすくみ、低すぎれば役に立ちません。椅子の座面の高さやデスクの高さとの関係で調整し、実際に座って腕を置いたときに力が抜けるかで判断します。数値で合わせるより、座った感覚で確かめる方が実用的です。
@@ -64,6 +64,14 @@ affiliate_advertiser: "オフィスコム"
 - 調整後は数日使って肩や腕の疲れの変化を見る
 
 姿勢全体の見直しは在宅ワークの姿勢、作業環境全体は[在宅ワークの作業環境](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。アームレストの高さが合わないと肩が上がり、首や肩の疲れにつながります。高さ・幅・前後を調整できる椅子に絞って選ぶのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">調整できる椅子を見る →</a>
 
 ## あわせて読みたい
 

@@ -39,7 +39,7 @@ date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-077.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_advertiser: "オフィスコム（ランバーサポート・アームレスト調整付き椅子）"
 ---
 
 在宅で仕事をする場合、長時間の座位が続くと腰痛や姿勢の乱れのリスクがあります。オフィスと違い設備管理者が用意しないため、利用者自身で椅子を選び、設定する必要があります。ここでは厚生労働省の情報機器作業における労働衛生のためのガイドラインに基づき、椅子の確認と設定を整理します。
@@ -293,6 +293,14 @@ affiliate_advertiser: "オフィスコム"
 - デジタルデトックスの基本
 - 画面との健康的な付き合い方
 - オフライン活動の充実
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。座面の高さと腰の支えが合わない椅子は、長時間座るほど腰に来ます。ランバーサポートとアームレスト調整のある椅子に絞って選ぶのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">条件に合う椅子を見る →</a>
 
 ## あわせて読みたい
 

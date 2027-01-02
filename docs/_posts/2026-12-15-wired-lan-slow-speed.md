@@ -6,7 +6,9 @@ category: network
 translation_key: wired-lan-slow-speed
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52088.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20Cat6A%2010Gbps%E5%AF%BE%E5%BF%9C&tag=loopbg-22"
+affiliate_advertiser: "Amazon（LANケーブル・Cat6A）"
 ---
 
 有線LANは無線より安定しやすい一方で、「ケーブルを挿しているのに遅い」と感じることはあります。インターネット全体が遅いのか、PCとルーターの間だけが遅いのかを分けずに機器を替えると、原因を見失います。まずは測り方をそろえ、リンク速度、ケーブル、PC側の設定、回線側の上限の順に確認します。
@@ -83,6 +85,14 @@ PC側に問題がなければ、ルーターや回線側を確認します。ル
 - ケーブルはカテゴリー5e以上、機器はすべて1000BASE-T対応かを確認する
 - PC側の設定は一度に一つ変え、元の値と結果を記録する
 - 回線はベストエフォート。条件をそろえて測り、日時と数値を残して相談する
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。有線LANの速度が出ない原因がケーブルのカテゴリ不足なら、設定を触っても直りません。Cat6A対応ケーブルに替えるのが安い失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20Cat6A%2010Gbps%E5%AF%BE%E5%BF%9C&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">Cat6A対応ケーブルを見る →</a>
 
 ## あわせて読みたい
 

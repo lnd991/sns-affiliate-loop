@@ -17,7 +17,7 @@ date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-066.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
-affiliate_advertiser: "PC WRAP"
+affiliate_advertiser: "PC WRAP（中古PC・Windows 11要件対応）"
 ---
 
 中古PCは同じ型番でも、OSの状態やサポート状況で使える期間が変わります。価格だけで決める前に、OSの期限とWindows 11の要件を確認します。
@@ -130,6 +130,14 @@ Windows 11が動いても、動画編集や大量のタブ操作では余裕が�
 - 最小要件と用途の関係
 - 中古PCで動画編集に使う場合
 - 購入前の確認リスト
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。RAM 4GB・TPM 2.0などWindows 11の要件を満たさない中古PCは、サポート期限切れのまま業務に使うことになります。要件を満たす個体に絞って探すのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">Windows 11対応の中古PCを見る →</a>
 
 ## あわせて読みたい
 

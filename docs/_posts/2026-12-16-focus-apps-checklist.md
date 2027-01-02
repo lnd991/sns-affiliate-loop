@@ -7,8 +7,8 @@ translation_key: focus-apps-checklist
 date: 2026-12-16 00:00:00 +0900
 image: /assets/img/post-2107.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9D%E3%83%A2%E3%83%89%E3%83%BC%E3%83%AD%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%20%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86%20%E9%9B%86%E4%B8%AD&tag=loopbg-22"
+affiliate_advertiser: "Amazon（ポモドーロタイマー）"
 ---
 
 集中時間を守るには、意志力よりも「気が散るものを先に止める」仕組みが有効です。集中タイマーやブロック機能のあるアプリも多いため、無料で使える範囲と有料プランの違いを確認してから選びましょう。ここでは、集中力を保つアプリを選ぶときの確認項目を整理します。
@@ -45,6 +45,14 @@ Freedom については誤解のないよう明記します。**Freedom はす�
 あわせて読みたい: [会議メモ・文字起こしアプリの選び方](/sns-affiliate-loop/2026/12/16/meeting-transcription-apps-checklist/)
 
 時間の使い方まで確認したいときは [タイムトラッカーの選び方](/sns-affiliate-loop/2026/12/17/time-tracker-app-checklist/) が参考になります。
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。スマホのタイマーは通知で集中が切れやすくなります。画面を見ずに残り時間が分かる物理タイマーに絞ると、アプリのブロックと組み合わせて続けやすくなります。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%9D%E3%83%A2%E3%83%89%E3%83%BC%E3%83%AD%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%20%E6%99%82%E9%96%93%E7%AE%A1%E7%90%86%20%E9%9B%86%E4%B8%AD&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">ポモドーロタイマーを見る →</a>
 
 ## 参考資料
 

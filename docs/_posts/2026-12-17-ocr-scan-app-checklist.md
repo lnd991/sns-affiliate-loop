@@ -6,7 +6,9 @@ category: apps
 translation_key: ocr-scan-app-checklist
 date: 2026-12-17 00:00:00 +0900
 image: /assets/img/post-2131.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC%20A4%20%E4%B8%A1%E9%9D%A2%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%20ADF%20OCR&tag=loopbg-22"
+affiliate_advertiser: "Amazon（ドキュメントスキャナー・A4両面・ADF）"
 ---
 **結論：OCR・文書スキャンアプリは、撮影の速さより「あとで検索して見つけられるか」で選びます。** 検索できるPDFにできることと、ファイル名の付け方が、紙を減らせるかどうかを決めます。
 
@@ -74,6 +76,14 @@ OCR結果が検索に使えるかどうかは、アプリによって差があ�
 検索が弱い場合は、ファイル名に内容を含める運用で補えます。日付・相手先・金額をファイル名に入れておくと、検索機能に頼らずに探せます。
 
 最後に、スキャンした書類の原本をどうするかは、書類ごとに決めておくことが大事です。迷うものは紙も残し、慣れてから捨てる範囲を広げる進め方が安全です。
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。紙の書類が多いと、スマホ撮影では影や傾きでOCRの精度が落ちます。A4両面を自動で送れるADF付きスキャナーに絞ると、データ化の失敗が減ります。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BC%20A4%20%E4%B8%A1%E9%9D%A2%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%20ADF%20OCR&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">A4両面・ADF付きで絞って見る →</a>
 
 ## あわせて読みたい
 

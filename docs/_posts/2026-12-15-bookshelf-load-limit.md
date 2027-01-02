@@ -7,8 +7,8 @@ translation_key: bookshelf-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52221.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%AC%E6%A3%9A%20%E9%A0%91%E4%B8%88%20%E8%80%90%E8%8D%B7%E9%87%8D%20%E5%A4%A7%E5%AE%B9%E9%87%8F%20%E3%82%B9%E3%83%81%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon（本棚・耐荷重・大容量）"
 ---
 
 結論から言うと、本棚に本を載せる前に、説明書や製品情報から耐荷重の表示を探し、総量と棚板1枚あたりの数字を分けて読み、段ごとの重さの見積もり、偏り、たわみやゆるみのサインを順に確認する手順を整理します。
@@ -77,6 +77,14 @@ affiliate_advertiser: "オフィスコム"
 - 本は段ごとに重さを量り、機器や書類も合計する
 - 左右・前後の偏りを避け、重い物は下の段に置く
 - たわみ・異音・ゆるみが出たら、減らすか移す。固定は耐荷重の代わりにはならない
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。本棚は段ごとの耐荷重を超えると棚板がたわみ、最悪倒れます。耐荷重表示のある頑丈な本棚に絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E6%9C%AC%E6%A3%9A%20%E9%A0%91%E4%B8%88%20%E8%80%90%E8%8D%B7%E9%87%8D%20%E5%A4%A7%E5%AE%B9%E9%87%8F%20%E3%82%B9%E3%83%81%E3%83%BC%E3%83%AB&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">耐荷重表示のある本棚を見る →</a>
 
 ## あわせて読みたい
 

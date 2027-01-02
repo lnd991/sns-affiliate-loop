@@ -7,8 +7,8 @@ translation_key: chair-seat-load-limit
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52058.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%81%E3%82%A7%E3%82%A2%20%E8%80%90%E8%8D%B7%E9%87%8D120kg%20%E3%83%A9%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon（オフィスチェア・耐荷重120kg）"
 ---
 
 椅子は、一日の多くの時間を体重ごと預ける道具です。座面がへたる、きしむ、脚がぐらつくといった変化は、耐荷重と使い方のバランスが崩れているサインかもしれません。耐荷重は「壊れるまで耐えられる重さ」ではなく、メーカーが示す使用上の上限の目安です。ここでは、自分の椅子の表示を探し、体重や座り方と照らし合わせる手順を整理します。
@@ -83,6 +83,14 @@ affiliate_advertiser: "オフィスコム"
 - 傷みや異音があれば使用をやめ、メーカーに相談する
 
 あわせて読みたい: [チェアマットの耐荷重の確認 — 表示の数字を椅子と体重に照らし合わせる](/sns-affiliate-loop/2026/12/15/chair-mat-load-limit/)
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。椅子の座面は耐荷重表示を超えると、昇降シリンダーの故障や破損につながります。耐荷重に余裕のある椅子に絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%81%E3%82%A7%E3%82%A2%20%E8%80%90%E8%8D%B7%E9%87%8D120kg%20%E3%83%A9%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">耐荷重に余裕のある椅子を見る →</a>
 
 ## 参考資料
 

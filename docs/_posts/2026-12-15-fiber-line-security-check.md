@@ -20,9 +20,7 @@ category: network
 translation_key: fiber-line-security-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52095.svg
-affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FG2VSI+50+6MC8W1"
-affiliate_advertiser: "GMOとくとくBB"
+affiliate: false
 ---
 
 「光回線のセキュリティ」というと線そのものを心配しがちですが、日常で点検できるのはONU（光回線終端装置）から先の宅内機器、接続情報、契約まわりです。光回線は1本のファイバーを複数の家庭で共有するPON（受動光網）方式が主流で、ITU-T G.984シリーズはその一つであるGPONの仕様を定めています。共有された線であるほど、自宅側の入口とアカウントを自分で管理する必要があります。ここでは、上から順に確認する項目を整理します。

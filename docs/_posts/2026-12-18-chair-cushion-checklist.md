@@ -6,7 +6,9 @@ category: desk
 translation_key: chair-cushion-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60095.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A4%85%E5%AD%90%E3%82%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%20%E4%BD%8E%E5%8F%8D%E7%99%BA%20%E5%BA%A7%E9%9D%A2%20%E6%BB%91%E3%82%8A%E6%AD%A2%E3%82%81&tag=loopbg-22"
+affiliate_advertiser: "Amazon（椅子クッション・低反発・滑り止め）"
 ---
 
 結論から言うと、長時間の座り仕事に使う椅子クッションの選び方を、高さの調整・素材・通気性・洗濯など6項目で整理します。
@@ -47,6 +49,14 @@ affiliate: false
 - 2週間で腰の負担を前後比較
 
 あわせて読みたい: 掃除スケジュール
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。クッションは厚みで座面が高くなりすぎると、足裏が浮いて逆に疲れます。低反発で滑り止め付き、座面の大きさに合うものに絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E6%A4%85%E5%AD%90%E3%82%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%20%E4%BD%8E%E5%8F%8D%E7%99%BA%20%E5%BA%A7%E9%9D%A2%20%E6%BB%91%E3%82%8A%E6%AD%A2%E3%82%81&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">座面に合うクッションを見る →</a>
 
 ## 参考資料
 

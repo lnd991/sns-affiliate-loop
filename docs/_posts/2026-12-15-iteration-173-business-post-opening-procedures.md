@@ -6,7 +6,9 @@ category: business
 translation_key: iteration-173-business-post-opening-procedures
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51029.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（青色申告・無料体験）"
 ---
 
 開業届を提出しても、それで手続きが終わるわけではありません。個人事業主として事業を始めたことを示す届出のあとに、期限のある手続きが続きます。とくに青色申告の承認申請と、年金・健康保険の切り替えは期限が短く、過ぎてしまうと後から修正が面倒になります。ここでは、開業日と退職日を起点に、期限の早いものから順に確認できるように整理します。
@@ -68,6 +70,14 @@ affiliate: false
 - 青色申告承認申請書は開業日から2か月以内が目安、年金は退職日の翌日から14日以内
 - 健康保険・地方税・インボイスは必要な場合だけ。期限は自治体の案内で確認する
 - 事業用口座と帳簿は開業日から分けて整える
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。開業後の青色申告は承認申請に期限があり、65万円控除は申請と帳簿の準備がそろって初めて使えます。期限前に帳簿の付け方を確認しておくと慌てません。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験で帳簿を確認する →</a>
 
 ## あわせて読みたい
 

@@ -7,8 +7,8 @@ translation_key: router-replacement
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52099.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%20Wi-Fi6%20%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5&tag=loopbg-22"
+affiliate_advertiser: "Amazon（Wi-Fiルーター・Wi-Fi 6・メッシュ）"
 ---
 
 ルーターが遅い、つながらない、と感じたとき、最初に思いつくのが買い替えです。ただし原因が回線や端末、置き場所にあることも多いため、先に切り分けをしておくと、買った後の「直らなかった」を減らせます。交換が必要だと決まったら、設定の控えと手順を用意しておきます。
@@ -69,6 +69,14 @@ affiliate_advertiser: "Amazon"
 - 新機器が安定するまで旧機器を残し、交換後は端末ごとに確認する
 
 あわせて読みたい: [モバイルルーターの機器を買い替える前に — 契約・バッテリー・設定の引き継ぎを確認する](/sns-affiliate-loop/2026/12/15/router-outage-check/)
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。買い替えるなら、古い規格のままでは回線速度を活かせません。Wi-Fi 6対応で、部屋数が多い場合はメッシュ対応に絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%20Wi-Fi6%20%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">Wi-Fi 6・メッシュ対応で絞って見る →</a>
 
 ## 参考資料
 

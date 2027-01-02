@@ -7,8 +7,8 @@ translation_key: wrist-rest-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52050.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88%20%E4%BD%8E%E5%8F%8D%E7%99%BA%20%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E7%94%A8&tag=loopbg-22"
+affiliate_advertiser: "Amazon（リストレスト・低反発・キーボード用）"
 ---
 
 リストレストは手首に直接触れる道具なので、汗や皮脂、ほこりが少しずつたまります。表面がべたつくと作業しにくくなるだけでなく、素材によっては拭き方を誤ると傷みが早まります。ここでは、素材を見分けてから拭き、しっかり乾かすまでの手順を整理します。
@@ -69,6 +69,14 @@ affiliate_advertiser: "Amazon"
 - 陰干しで完全に乾かし、ひび・べたつき・においが残るなら交換する
 
 あわせて読みたい: [フットレストの掃除と手入れ — 素材別の拭き方と滑り・緩みの点検](/sns-affiliate-loop/2026/12/15/footrest-cleaning/)
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。リストレストは高さがキーボードと合わないと手首の角度が逆に悪くなります。低反発でキーボード用の高さに合うものに絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88%20%E4%BD%8E%E5%8F%8D%E7%99%BA%20%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E7%94%A8&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">高さに合うリストレストを見る →</a>
 
 ## 参考資料
 

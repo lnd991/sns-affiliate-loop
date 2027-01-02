@@ -8,7 +8,9 @@ category: business
 translation_key: blue-return-start-checklist
 date: 2026-12-18 00:00:00 +0900
 image: /assets/img/post-60056.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（青色申告・65万円控除の準備）"
 ---
 
 青色申告は「帳簿の複雑さ」の印象が強いですが、65万円控除の条件と流れを確認すれば判断できます。始めるタイミングと準備を整理します。
@@ -59,6 +61,14 @@ affiliate: false
 - 日々の記録
 - 毎月の締め
 - 年末の作業
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。65万円控除には承認申請の期限と、複式簿記での記録が必要です。申請前に無料体験で記録の流れを確認しておくと、期限直前に慌てずに済みます。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験を確認する →</a>
 
 ## 参考資料
 

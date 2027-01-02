@@ -6,7 +6,9 @@ category: business
 translation_key: blue-vs-white-tax-return
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60788.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（青色申告・無料体験）"
 ---
 
 在宅で初めて申告するとき、最初に迷うのが「青色」か「白色」かです。違いを整理します。詳細は [国税庁](https://www.nta.go.jp/) で確認してください。
@@ -69,6 +71,14 @@ affiliate: false
 - 白色は手軽、青色は控除と赤字繰越が強い
 - 控除の金額は要件で変わる
 - 続ける前提なら青色から始めるのがおすすめ
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。青色の65万円控除と白色の手軽さ、どちらが得かは帳簿を続けられるかで決まります。承認申請の期限前に、無料体験で記録の手間を確かめてから選ぶのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験で手間を確認する →</a>
 
 ## あわせて読みたい
 

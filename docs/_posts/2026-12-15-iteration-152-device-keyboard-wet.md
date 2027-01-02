@@ -7,8 +7,8 @@ translation_key: iteration-152-device-keyboard-wet
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51008.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E9%9D%99%E9%9F%B3%20%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%AC%E3%82%B9%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E9%85%8D%E5%88%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon（ワイヤレスキーボード・静音・日本語配列）"
 ---
 
 デスクで飲み物をこぼしてキーボードにかかると、まず布で拭きたくなります。しかし最初にすべきは、拭くことより電気を止めることです。Appleは、液体を検知した場合は直ちにシステム終了し、すべての電源から切断するよう案内しています。ここでは、こぼした直後から再び使うまでの手順を整理します。
@@ -74,6 +74,14 @@ Appleは、Macやアクセサリの液体による損傷は1年限定保証やAp
 - 乾くまで充電や周辺機器の接続をせず、ポートに異物を差し込まない
 - 熱源・エアダスター・米は使わず、1日以上かけて自然乾燥させる
 - 乾いた後も反応や異臭を確認し、異変があればメーカーに相談する
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。水をこぼしたキーボードが復旧しない場合は買い替えになります。配列（日本語配列）と接続方式、静音性を確認して選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E9%9D%99%E9%9F%B3%20%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%AC%E3%82%B9%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E9%85%8D%E5%88%97&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">条件で絞ったキーボードを見る →</a>
 
 ## あわせて読みたい
 

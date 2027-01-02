@@ -16,8 +16,8 @@ date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-50167-usb-c-to-rs232-adapter-brand-checklist.svg
 translation_key: usb-c-to-rs232-adapter-brand-checklist
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=RS232C%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20FTDI%E3%83%81%E3%83%83%E3%83%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon（USB-C→RS-232・FTDIチップ）"
 ---
 **結論：USB-C→RS-232アダプターは外観ではなく、ハードウェアIDでチップメーカーを見分けて選びます。** チップが違えばドライバと対応OSが変わるため、商品ページの文言だけで買うと動かないことがあります。
 
@@ -133,6 +133,14 @@ USB-C→RS-232アダプターは外観が同じでも、中のUSBシリアル変
 - GNDとの接続
 - グランドループ
 - 絶縁型との違い
+
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270102 -->
+この記事にはアフィリエイト広告を含みます。RS-232アダプターはチップメーカーでドライバの安定性が変わります。FTDIチップ搭載と明記されたUSB-C接続のものに絞るのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=USB-C%20RS232%20%E5%A4%89%E6%8F%9B%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20FTDI%E3%83%81%E3%83%83%E3%83%97&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">FTDIチップ搭載で絞って見る →</a>
 
 ## あわせて読みたい
 
