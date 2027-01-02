@@ -7,9 +7,11 @@ translation_key: bookshelf-layout
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52212.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%9C%AC%E6%A3%9A%20%E9%A0%91%E4%B8%88%20%E8%80%90%E8%8D%B7%E9%87%8D%20%E3%82%B9%E3%83%AA%E3%83%A0%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場（本棚 頑丈 耐荷重 スリム）"
 ---
+
+**結論：**配置を見直しても通路が狭いなら、本棚の奥行き自体が合っていません。
 
 本棚は、本をしまうためだけの家具ではありません。在宅ワークの部屋では、資料を出し入れする作業台であり、デスクの背後に立つ壁でもあります。なんとなく詰め込んだままにすると、必要な本が届かない高さにあったり、重い段が上に寄って倒れやすくなったりします。買い足す前に、いまある本棚の中身と置き場所を、取りやすさ、重さ、通路の順に見直します。
 
@@ -71,6 +73,13 @@ affiliate_advertiser: "オフィスコム"
 - よく使う本は手の届く段、重い物は下の段に置く
 - 倒れる方向に人とデスクを置かず、固定は建物とメーカーの指示に従う
 - 壁から少し離し、背面を見る習慣を作る
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。配置を見直しても通路が狭いなら、本棚の奥行き自体が合っていません。耐荷重表示があり、奥行きの浅いスリムタイプに絞りましょう。
+
+<a href="https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%9C%AC%E6%A3%9A%20%E9%A0%91%E4%B8%88%20%E8%80%90%E8%8D%B7%E9%87%8D%20%E3%82%B9%E3%83%AA%E3%83%A0%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">スリム・耐荷重表示で絞って見る →</a>
 
 ## あわせて読みたい
 

@@ -6,8 +6,12 @@ category: business
 translation_key: side-job-filing-required-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56027.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（副業の確定申告）"
 ---
+
+**結論：**副業の申告要否は収入の区分と金額で決まります。
 
 会社員が副業で収入を得た場合、確定申告が必要かどうかは、収入の種類や金額、給与の受け取り方などで判断が変わります。いきなり結論を出す前に、一年分の収入と経費をそろえ、公式の案内で自分のケースに当てはまるかを確認する手順が大切です。ここでは、判断のための調べ方を整理します。
 
@@ -64,6 +68,13 @@ affiliate: false
 - 要否の判断は公式情報で確認し、迷う場合は相談窓口や専門家に確認する
 
 関連する記事として、[副業の経費記録チェック](/sns-affiliate-loop/2026/12/13/side-job-expense-record-checklist/)、確定申告の準備チェックも参考にしてください。
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。副業の申告要否は収入の区分と金額で決まります。必要になったときに記録が残っていないのが一番の失敗です。日々の記録から申告までつながる形を確認しておきましょう。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験を確認する →</a>
 
 ## あわせて読みたい
 

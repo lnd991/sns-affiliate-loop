@@ -7,9 +7,11 @@ translation_key: mobile-battery-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52013.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%2010000mAh%20USB-C%20%E6%80%A5%E9%80%9F%E5%85%85%E9%9B%BB&tag=loopbg-22"
+affiliate_advertiser: "Amazon（モバイルバッテリー 10000mAh USB-C 急速充電）"
 ---
+
+**結論：**モバイルバッテリーは劣化すると膨張のリスクがあります。
 
 結論から言うと、モバイルバッテリーを長く安全に使うために、熱を避ける置き方、見守れる時間の充電、長期保管の50%ルール、衝撃を避ける持ち運び、膨張や異臭などの異常のサインを順に整理します。
 
@@ -69,6 +71,13 @@ Appleは、リチウムイオンバッテリーの化学的な経年劣化には
 - 膨らみ・異臭・変形があれば使わない。買い替え時期は[モバイルバッテリーの買い替え時期の見極め](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)を参考に
 
 あわせて読みたい: タブレットスタンドを長持ちさせる使い方 — 荷重・角度・接地面・配線・置き場所の順に見直す、[電源コードを長持ちさせる使い方 — 折れ・熱・ホコリから守る日常の扱い](/sns-affiliate-loop/2026/12/15/power-cord-long-life/)
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。モバイルバッテリーは劣化すると膨張のリスクがあります。買い替えるならUSB-C急速充電対応で容量の目安が合うものに絞りましょう。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%2010000mAh%20USB-C%20%E6%80%A5%E9%80%9F%E5%85%85%E9%9B%BB&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">USB-C急速充電対応を見る →</a>
 
 ## 参考資料
 

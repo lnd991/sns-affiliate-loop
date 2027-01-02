@@ -7,9 +7,11 @@ translation_key: router-reconnects
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52101.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%20Wi-Fi6%20%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5&tag=loopbg-22"
+affiliate_advertiser: "Amazon（Wi-Fiルーター Wi-Fi6 メッシュ）"
 ---
+
+**結論：**再接続が頻発する原因がルーターの処理能力不足なら、設定では直りません。
 
 Wi-Fiが数分おきに切れてはつながり直すと、Web会議やオンライン作業が途中で止まります。ルーターのランプが消えて点き直すなら「再起動」、ランプが点いたまま端末だけが切れるなら「再接続」で、疑う場所が違います。負担の少ない順に切り分ける手順を整理します。
 
@@ -71,6 +73,13 @@ WindowsのノートPCなどでは、省電力のためにWi-Fiアダプターが
 自宅Wi-Fi全体の設定は[自宅Wi-Fiのセキュリティ設定](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)も参考にしてください。
 
 あわせて読みたい: [夜だけWi-Fiが遅く感じるとき — 同じ条件で確認する順序](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。再接続が頻発する原因がルーターの処理能力不足なら、設定では直りません。Wi-Fi 6対応に絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%20Wi-Fi6%20%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">Wi-Fi 6対応で絞って見る →</a>
 
 ## 参考資料
 

@@ -7,9 +7,11 @@ translation_key: iteration-148-device-laptop-not-charging
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51004.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=AC%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8%2065W%20GaN%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E4%BB%98%E3%81%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon（USB-C充電器 65W GaN ケーブル付き）"
 ---
+
+**結論：**充電されない原因が充電器の出力不足なら、ワット数の確認が先です。
 
 「電源に接続しています、充電していません」と表示される、ランプが点かない、残量が増えない。ノートPCの充電トラブルは、バッテリーの寿命とは限りません。電源とアダプター、ケーブルと端子、温度、OSの設定に分けて確認すると、買い替える前に原因を絞れます。作業中のデータは先に保存します。
 
@@ -77,6 +79,13 @@ Windowsでは、`powercfg /batteryreport` でバッテリーの使用状況の�
 - 膨らみ、異臭、異常な発熱があれば、使用をやめてサポートに相談する
 
 あわせて読みたい: [モニターの電源が入らないとき — 電源ケーブルと入力切替から確認する](/sns-affiliate-loop/2026/12/15/mobile-monitor-power/)
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。充電されない原因が充電器の出力不足なら、ワット数の確認が先です。65W以上でGaN採用のUSB-C充電器に絞るのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=USB-C%E5%85%85%E9%9B%BB%E5%99%A8%2065W%20GaN%20%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E4%BB%98%E3%81%8D&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">65W以上のUSB-C充電器を見る →</a>
 
 ## 参考資料
 

@@ -7,9 +7,11 @@ translation_key: remote-desktop-lag
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-53020.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20Cat6A%2010Gbps%E5%AF%BE%E5%BF%9C&tag=loopbg-22"
+affiliate_advertiser: "Amazon（LANケーブル Cat6A 10Gbps対応）"
 ---
+
+**結論：**リモートデスクトップの遅延は、Wi-Fi区間が原因のことが多いです。
 
 リモートデスクトップが遅いとき、原因は自宅回線だけとは限りません。接続先のPCが重い作業中だったり、画面の表示負荷が高かったり、時間帯によって混み合ったりします。遅延が出る条件を記録しながら、回線・相手先・表示・時間帯の順に切り分けます。
 
@@ -62,6 +64,13 @@ affiliate_advertiser: "Amazon"
 - 日時と条件を記録して、問い合わせに使える形にする
 
 回線そのものの見直しは[在宅ワークのためのインターネット回線](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、自宅ネットワークは在宅ワークのネットワーク環境も参考にしてください。
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。リモートデスクトップの遅延は、Wi-Fi区間が原因のことが多いです。有線化するならCat6A対応ケーブルに替えるのが安い失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=LAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%20Cat6A%2010Gbps%E5%AF%BE%E5%BF%9C&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">Cat6A対応ケーブルを見る →</a>
 
 ## あわせて読みたい
 

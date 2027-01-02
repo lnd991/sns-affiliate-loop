@@ -7,9 +7,11 @@ translation_key: keyboard-tray-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52220.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC%20%E5%BE%8C%E4%BB%98%E3%81%91%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E5%BC%8F%20%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89&tag=loopbg-22"
+affiliate_advertiser: "Amazon（キーボードトレー 後付け クランプ式 スライド）"
 ---
+
+**結論：**キーボードトレーは固定が甘いと打鍵で揺れます。
 
 キーボードトレーは、腕の重みを受け止めながら、何度も手前に引き出され、上下に動く部品です。調子が悪くなるときは、たいてい「固定が緩む」「可動部が重くなる」「汚れで滑らなくなる」のどれかに当てはまります。買い替える前に、この順で点検すると、調整で直せるものか、寿命と考えるべきものかを見分けやすくなります。
 
@@ -67,6 +69,13 @@ affiliate_advertiser: "Amazon"
 - 調整しても直らないガタつきや落下は、メーカーに相談してから買い替える
 
 あわせて読みたい: [本棚を長持ちさせる手入れ — ほこり・湿気・重さ・ゆるみを順に点検する](/sns-affiliate-loop/2026/12/15/bookshelf-long-life/)
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。キーボードトレーは固定が甘いと打鍵で揺れます。クランプ固定できてスライドする後付けトレーに絞るのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%83%88%E3%83%AC%E3%83%BC%20%E5%BE%8C%E4%BB%98%E3%81%91%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E5%BC%8F%20%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">クランプ式トレーを見る →</a>
 
 ## 参考資料
 

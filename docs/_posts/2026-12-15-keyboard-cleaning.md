@@ -7,9 +7,11 @@ translation_key: keyboard-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52037.svg
 affiliate: true
-affiliate_link: "https://yahoo.jp/rgv2rw"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E9%9D%99%E9%9F%B3%20%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%AC%E3%82%B9%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E9%85%8D%E5%88%97&tag=loopbg-22"
+affiliate_advertiser: "Amazon（ワイヤレスキーボード 静音 テンキーレス 日本語配列）"
 ---
+
+**結論：**キーボードは配列と接続方式が合わないと買い直しになります。
 
 キーボードは、ほこりやパンくず、手あかがたまりやすい場所です。一方で、掃除のしかたを誤ると、キーの破損や液体の浸入など、汚れより大きなトラブルにつながることがあります。ここでは、AppleとLogitechの案内をもとに、壊さないための順番と注意点を整理します。
 
@@ -71,6 +73,13 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - キーキャップは説明書に手順がある場合だけ外す
 
 手元まわりをまとめて掃除する場合は、[リストレストの清掃](/sns-affiliate-loop/2026/12/15/wrist-rest-cleaning/)もあわせて参考にしてください。
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。キーボードは配列と接続方式が合わないと買い直しになります。日本語配列・静音・テンキーレスで絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%20%E9%9D%99%E9%9F%B3%20%E3%83%86%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%AC%E3%82%B9%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E9%85%8D%E5%88%97&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">条件で絞ったキーボードを見る →</a>
 
 ## あわせて読みたい
 

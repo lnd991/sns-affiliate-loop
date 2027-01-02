@@ -7,9 +7,11 @@ translation_key: iteration-134-home-office-invoicing
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-134.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
-affiliate_advertiser: "BSP Design まるなげHP"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（請求・入金管理）"
 ---
+
+**結論：**請求書と入金管理がバラバラだと、未入金に気づくのが遅れます。
 
 副業で取引が増えると、請求書の発行と入金確認の対応付けが後回しになりがちです。期日を過ぎてから気づく未入金は、資金繰りだけでなく取引先との関係にも影響します。ここでは、請求書ごとに入金を追跡する方法と、未入金時の連絡の流れを整理します。
 
@@ -62,6 +64,13 @@ affiliate_advertiser: "BSP Design まるなげHP"
 - 支払い期日と入金を管理し、未回収を防ぐ
 - 支払いスケジュールと資金計画を統合する
 - 未回収の監視と早期対応で回収サイクルを安定させる
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。請求書と入金管理がバラバラだと、未入金に気づくのが遅れます。発行から入金確認までつながる形を無料体験で確認するのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験を確認する →</a>
 
 ## あわせて読みたい
 

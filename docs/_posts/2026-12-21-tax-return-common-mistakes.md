@@ -6,8 +6,12 @@ category: business
 translation_key: tax-return-common-mistakes
 date: 2026-12-21 00:00:00 +0900
 image: /assets/img/post-60851.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（確定申告の準備）"
 ---
+
+**結論：**確定申告の失敗は、期限直前に記録の漏れが見つかることです。
 
 確定申告は1年に1回なので、毎回初心者に戻りがちです。よくある失敗を先に知っておくと安全です。
 
@@ -68,6 +72,13 @@ affiliate: false
 - 期限・経費・控除・保存の4つを確認する
 - 迷ったら税務署か税理士に相談する
 - <u>普段の記帳が最大の対策</u>
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。確定申告の失敗は、期限直前に記録の漏れが見つかることです。日々の記録から申告書までつながる形を、期限前に無料体験で確認しておきましょう。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験を確認する →</a>
 
 ## あわせて読みたい
 

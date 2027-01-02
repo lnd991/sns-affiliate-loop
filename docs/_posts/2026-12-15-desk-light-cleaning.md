@@ -7,9 +7,11 @@ translation_key: desk-light-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52047.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%20LED%20%E8%AA%BF%E5%85%89%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E5%BC%8F&tag=loopbg-22"
+affiliate_advertiser: "Amazon（デスクライト LED 調光 クランプ式）"
 ---
+
+**結論：**デスクライトは明るさ調整ができないと、画面との明暗差で目が疲れます。
 
 デスクライトは、毎日そばで使う道具です。点けっぱなしにしているとカバーの上にホコリがたまり、手で触れたアームには指紋が残ります。ホコリは光をにごらせ、光源まわりの熱を受け止めたままにもなります。照明器具は電気を使うものなので、何気なく拭くだけでも注意が必要です。ここでは、安全を確認してから部位ごとに掃除と点検を進める手順を整理します。
 
@@ -69,6 +71,13 @@ affiliate_advertiser: "Amazon"
 - コードやクランプの異常は掃除のついでに確認し、あれば使用を止める
 
 取扱説明書には、器具ごとの手入れ方法と禁止事項が書かれています。ここで紹介した手順は一般的な考え方なので、まずは手元の説明書を優先してください。机まわりはホームデスクのチェックリストで、照明以外の周辺機器はエルゴノミクスアクセサリーの記事で確認できます。
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。デスクライトは明るさ調整ができないと、画面との明暗差で目が疲れます。調光できてクランプ固定できるLEDライトに絞るのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%20LED%20%E8%AA%BF%E5%85%89%20%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E5%BC%8F&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">調光できるデスクライトを見る →</a>
 
 ## あわせて読みたい
 

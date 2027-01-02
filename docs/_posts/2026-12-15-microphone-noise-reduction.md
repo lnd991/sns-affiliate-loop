@@ -7,9 +7,11 @@ translation_key: microphone-noise-reduction
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-56000.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%A4%E3%82%AF%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%B3%E3%83%87%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%9E%E3%82%A4%E3%82%AF%20USB%20%E5%8D%98%E4%B8%80%E6%8C%87%E5%90%91%E6%80%A7%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E4%BB%98%E3%81%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon（コンデンサーマイク USB 単一指向性 スタンド付き）"
 ---
+
+**結論：**マイクのノイズは指向性で大きく変わります。
 
 結論から言うと、マイクに乗るノイズを、部屋の音・電気的なノイズ・入力レベルの3つに分け、録音テストから順に減らす手順を整理します。
 
@@ -80,6 +82,13 @@ Windowsは「設定」→「システム」→「サウンド」→「入力」�
 - ノイズは「部屋の音・電気・入力レベルと設定」の3層に分ける
 - テスト録音で条件を記録し、位置と向き、入力レベル、ケーブルとUSB、許可と抑制機能の順に確認する
 - どのPCでも同じ症状なら、試した内容を添えてメーカーに相談する
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。マイクのノイズは指向性で大きく変わります。声だけを拾う単一指向性のUSBマイクに絞ると、環境音の入りが減ります。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%B3%E3%83%87%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%9E%E3%82%A4%E3%82%AF%20USB%20%E5%8D%98%E4%B8%80%E6%8C%87%E5%90%91%E6%80%A7%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E4%BB%98%E3%81%8D&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">単一指向性マイクを見る →</a>
 
 ## あわせて読みたい
 

@@ -12,8 +12,12 @@ category: business
 date: 2026-12-12 00:00:00 +0900
 image: /assets/img/post-462.svg
 translation_key: freelance-withholding-tax
-affiliate: false
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（源泉徴収・確定申告）"
 ---
+
+**結論：**源泉徴収された報酬は、確定申告で精算しないと戻りません。
 
 報酬から10.21%が差し引かれて入金されるのは、税金の前払いです。確定申告で精算すれば、払いすぎた分は戻ります。
 
@@ -114,6 +118,13 @@ affiliate: false
 
 - 準備で確認する項目
 - 提出前の確認
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。源泉徴収された報酬は、確定申告で精算しないと戻りません。報酬と源泉徴収額を月ごとに記録できる形を先に用意するのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験を確認する →</a>
 
 ## あわせて読みたい
 

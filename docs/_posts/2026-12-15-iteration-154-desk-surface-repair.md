@@ -7,9 +7,11 @@ translation_key: iteration-154-desk-surface-repair
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51010.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E5%85%B7%E8%A3%9C%E4%BF%AE%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%BC%20%E6%9C%A8%E9%83%A8%20%E5%82%B7%E8%A3%9C%E4%BF%AE&tag=loopbg-22"
+affiliate_advertiser: "Amazon（家具補修マーカー 木部 傷補修）"
 ---
+
+**結論：**天板の傷は、素材を見分けてから補修しないと色ムラが目立ちます。
 
 在宅ワークのデスクは、毎日使うぶん傷が増えます。天板の傷は、見た目だけでなく、ささくれが手に引っかかる、はがれが広がるといった実害につながることもあります。一方で、すべてを完璧に元どおりにしようとすると、かえって表面を傷めることがあります。ここでは、傷の種類を見分け、自分でできる範囲とメーカーに相談したほうがよい範囲を分ける手順を整理します。
 
@@ -80,6 +82,13 @@ affiliate_advertiser: "オフィスコム"
 - 浅い木部の傷は薄く重ねて調整し、化粧板は研磨しすぎない
 - はげ・欠けは悪化を止め、保証書と型番を揃えて相談する
 - ぐらつきや広がるはがれは、使用を控えてメーカーへ
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。天板の傷は、素材を見分けてから補修しないと色ムラが目立ちます。木部用の補修マーカーなど、素材に合う補修材に絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E5%AE%B6%E5%85%B7%E8%A3%9C%E4%BF%AE%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%BC%20%E6%9C%A8%E9%83%A8%20%E5%82%B7%E8%A3%9C%E4%BF%AE&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">木部用補修材を見る →</a>
 
 ## あわせて読みたい
 

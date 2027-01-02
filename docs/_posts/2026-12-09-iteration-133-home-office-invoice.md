@@ -6,8 +6,12 @@ category: desk
 translation_key: iteration-133-home-office-invoice
 date: 2026-12-09 00:00:00 +0900
 image: /assets/img/post-133.svg
-affiliate: false
+affiliate: true
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU"
+affiliate_advertiser: "弥生シリーズ（インボイス・経費）"
 ---
+
+**結論：**インボイス対応は登録番号の記載と保存の両方が必要です。
 
 在宅ワーク・副業における在宅作業では、インボイス制度と経費の取り扱いが重要です。税務上の確認事項を提案します。
 
@@ -43,6 +47,13 @@ affiliate: false
 - 経費を正確に記録し、税務上の処理を行う
 - 資金計画と経費を統合する
 - 税務専門家と連携し、対応を確認する
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。インボイス対応は登録番号の記載と保存の両方が必要です。請求書の形式と経費記録をまとめて整えられるか、無料体験で確認するのが失敗回避です。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIO5A+A1E4Z6+35XE+609HU" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">弥生の無料体験を確認する →</a>
 
 ## あわせて読みたい
 

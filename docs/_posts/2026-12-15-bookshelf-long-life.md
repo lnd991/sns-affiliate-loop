@@ -7,9 +7,11 @@ translation_key: bookshelf-long-life
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52218.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%AC%E6%A3%9A%20%E9%A0%91%E4%B8%88%20%E8%80%90%E8%8D%B7%E9%87%8D%20%E5%A4%A7%E5%AE%B9%E9%87%8F%20%E3%82%B9%E3%83%81%E3%83%BC%E3%83%AB&tag=loopbg-22"
+affiliate_advertiser: "Amazon（本棚 頑丈 耐荷重 大容量 スチール）"
 ---
+
+**結論：**本棚は段ごとの耐荷重を超えると棚板がたわみます。
 
 本棚は、一度置いたら何年もそのまま使う家具です。ほこりを拭くだけでなく、湿気・重さ・ゆるみをときどき見ると、買い替えずに長く使えます。木の棚板、金属のフレーム、ガラス戸など、材質によって弱いところは違います。日々の手入れと季節ごとの点検を、順番に整理します。
 
@@ -69,6 +71,13 @@ affiliate_advertiser: "オフィスコム"
 - 湿気と直射日光を避け、壁から少し離して置く
 - 重い本は下の段に置き、ネジは本を降ろしてから増し締めする
 - 梅雨・冬・模様替えのときに、棚板・背板・金具を見直す
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。本棚は段ごとの耐荷重を超えると棚板がたわみます。耐荷重表示のある頑丈な本棚に絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E6%9C%AC%E6%A3%9A%20%E9%A0%91%E4%B8%88%20%E8%80%90%E8%8D%B7%E9%87%8D%20%E5%A4%A7%E5%AE%B9%E9%87%8F%20%E3%82%B9%E3%83%81%E3%83%BC%E3%83%AB&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">耐荷重表示のある本棚を見る →</a>
 
 ## あわせて読みたい
 

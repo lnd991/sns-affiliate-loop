@@ -7,9 +7,11 @@ translation_key: projector-cleaning
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52208.svg
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E3%83%95%E3%83%ABHD%20LED%E5%85%89%E6%BA%90%20%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon（プロジェクター フルHD LED光源 ホームシアター）"
 ---
+
+**結論：**清掃しても明るさが戻らない場合は光源の寿命です。
 
 プロジェクターは、レンズや吸気口にほこりが付くと、映像がぼやけたり、本体に熱がこもりやすくなったりします。一方で、レンズはデリケートで、拭き方を誤ると傷が付きます。メーカーの案内でも、使うものと避けるものが機種ごとに示されています。思い込みで掃除する前に、説明書の手順を確認しておきましょう。置き場所や接続の確認はプロジェクターの導入前確認にまとめています。
 
@@ -64,6 +66,13 @@ affiliate_advertiser: "楽天市場"
 - 電源を切り、電源コードを抜いて、本体が冷えてから作業する
 - レンズは乾いた柔らかい布で軽く拭き、アルコール類・研磨剤・化学ぞうきんは使わない
 - フィルターは掃除機・ブラシ・手動エアブロアーで手入れし、水洗いとエアスプレー式ダスターは避ける
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。清掃しても明るさが戻らない場合は光源の寿命です。買い替えるならランプ交換不要のLED光源・フルHD以上に絞りましょう。
+
+<a href="https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC%20%E3%83%95%E3%83%ABHD%20LED%E5%85%89%E6%BA%90%20%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">LED光源・フルHDで絞って見る →</a>
 
 ## あわせて読みたい
 

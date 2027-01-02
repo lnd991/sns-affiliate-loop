@@ -7,9 +7,11 @@ translation_key: iteration-157-desk-caster-stuck
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51013.svg
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
-affiliate_advertiser: "オフィスコム"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%A4%85%E5%AD%90%E3%82%AD%E3%83%A3%E3%82%B9%E3%82%BF%E3%83%BC%20%E4%BA%A4%E6%8F%9B%E7%94%A8%20%E3%82%A6%E3%83%AC%E3%82%BF%E3%83%B3%20%E9%9D%99%E9%9F%B3&tag=loopbg-22"
+affiliate_advertiser: "Amazon（椅子キャスター 交換用 ウレタン 静音）"
 ---
+
+**結論：**キャスターが固い原因が車輪の摩耗なら、掃除では直りません。
 
 椅子のキャスターは小さな部品ですが、回りが悪くなると、座ったまま少し動くたびに力がいるようになります。無理に引くと床を傷めたり、車輪が削れたりすることもあります。新しい椅子やキャスターを買う前に、原因を「床との相性」「ゴミの巻き込み」「ストッパー」「軸の差し込み・破損」の4つに分けて順番に確認すると、直せる箇所が見えてきます。
 
@@ -70,6 +72,13 @@ affiliate_advertiser: "オフィスコム"
 - 動かないときはストッパーのロックを確認する
 - ぐらつく・抜けるときは軸の寸法とリング、メーカーの案内を確認する
 - 買い替え前には実測し、床の保護と掃除も合わせて見直す
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。キャスターが固い原因が車輪の摩耗なら、掃除では直りません。軸の太さと床材に合うウレタン製の交換用キャスターに絞るのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=%E6%A4%85%E5%AD%90%E3%82%AD%E3%83%A3%E3%82%B9%E3%82%BF%E3%83%BC%20%E4%BA%A4%E6%8F%9B%E7%94%A8%20%E3%82%A6%E3%83%AC%E3%82%BF%E3%83%B3%20%E9%9D%99%E9%9F%B3&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">交換用キャスターを見る →</a>
 
 ## あわせて読みたい
 

@@ -14,9 +14,11 @@ translation_key: router-outage-check
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52076.svg
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%20Wi-Fi6%20%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5&tag=loopbg-22"
+affiliate_advertiser: "Amazon（Wi-Fiルーター Wi-Fi6 メッシュ）"
 ---
+
+**結論：**障害の原因がルーターの寿命なら、再起動では直りません。
 **結論：つながらないときは、ルーターを疑う前に「回線側か端末側か」を切り分けます。** 事業者障害なら再起動しても変わらず、ルーター原因なら障害情報を待っても復旧しません。
 
 インターネットが突然つながらなくなると、真っ先にルーターを疑いたくなります。しかし回線事業者の障害なら、ルーターを再起動しても交換しても変わりません。逆にルーターが原因なら、障害情報を待っても復旧しません。まず「回線側か、端末側か」を分けて確認します。
@@ -128,6 +130,13 @@ NTT東日本は、通信サービスの故障・障害・災害に関するお�
 - 回線側のランプで切り分ける
 - Wi-FiとLANのランプを見る
 - 症状と疑う場所
+
+## 条件に合うものを探す（PR）
+
+<!-- affiliate-cta-20270103 -->
+この記事にはアフィリエイト広告を含みます。障害の原因がルーターの寿命なら、再起動では直りません。Wi-Fi 6対応で、部屋数が多い場合はメッシュ対応に絞って選ぶのが失敗回避です。
+
+<a href="https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%20Wi-Fi6%20%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5&tag=loopbg-22" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="article-cta-body">Wi-Fi 6・メッシュ対応で絞って見る →</a>
 
 ## あわせて読みたい
 
