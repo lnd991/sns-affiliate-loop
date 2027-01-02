@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "USB-C→IEEE 488（IEC 625/GPIB）変換アダプターの選び方の導入前確認"
 description: "USB-CからGPIB（IEEE 488/IEC 625）の測定器を制御するアダプターを買う前に、用途、変換方式、OSとドライバー、機器アドレス、測定器との相性、料金を説明書と突き合わせる手順を整理します。"

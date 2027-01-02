@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-在宅ワークでWeb会議が途切れる、ファイルの送受信に時間がかかると感じたとき、まず速度を測りたくなります。ただし、目的を決めずに測ると、数字だけが出て何を直せばよいか分かりません。測定は、回線全体なのか、Wi-Fiなのか、特定の時間帯なのかを切り分けるための材料として使います。切り分けの考え方は[回線が遅いときの切り分け手順](/sns-affiliate-loop/2026/12/12/home-network-slow-troubleshooting/)、Wi-Fi側が疑わしいときは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)、機器の買い替えを検討する段階になったら[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
+在宅ワークでWeb会議が途切れる、ファイルの送受信に時間がかかると感じたとき、まず速度を測りたくなります。ただし、目的を決めずに測ると、数字だけが出て何を直せばよいか分かりません。測定は、回線全体なのか、Wi-Fiなのか、特定の時間帯なのかを切り分けるための材料として使います。切り分けの考え方は[回線が遅いときの切り分け手順](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)、Wi-Fi側が疑わしいときは[Wi-Fiの電波干渉の確認](/sns-affiliate-loop/2026/12/12/wifi-interference-check-checklist/)、機器の買い替えを検討する段階になったら[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

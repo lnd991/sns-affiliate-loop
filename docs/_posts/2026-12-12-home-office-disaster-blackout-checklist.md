@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-停電や災害のとき、在宅ワークで大切なのは作業を止めないことではなく、安全と連絡を優先することです。起きたときの動きに絞って整理します。電源まわりは[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、[UPSの導入前確認](/sns-affiliate-loop/2026/12/11/ups-checklist/)も参照してください。
+停電や災害のとき、在宅ワークで大切なのは作業を止めないことではなく、安全と連絡を優先することです。起きたときの動きに絞って整理します。電源まわりは在宅ワークの電源とコンセント、[UPSの導入前確認](/sns-affiliate-loop/2026/12/11/ups-checklist/)も参照してください。
 
 ## 1. 作業を続けるか、止めるか
 
@@ -37,7 +37,7 @@ published: false
 
 - 作業中はクラウド保存とローカルの控えを併用し、停電前に「保存済み」「同期済み」を確認する。
 - 外付けHDDやNASは停電中に使わず、通電してから接続する。
-- 基本は[PCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)。共有は[クラウドストレージ](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)、家庭内は[NASバックアップ](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)。
+- 基本は[PCバックアップと復旧](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)。共有は[クラウドストレージ](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)、家庭内は[NASバックアップ](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)。
 - パスワードと二段階認証はスマホでも入れるようにする。
 
 ## 5. 家族と職場の連絡

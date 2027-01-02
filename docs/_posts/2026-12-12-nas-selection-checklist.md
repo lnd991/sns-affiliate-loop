@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-在宅ワークのデータが増えると、1台のPCに置きっぱなしにするのは不安になります。NAS（ネットワーク接続ストレージ）は、家中の複数端末から同じ保存先を使えるため、バックアップや共有の受け皿になります。まず何を保存し、誰がどこから使うかを書き出してから候補を絞ります。バックアップ先の考え方は[自宅NASの導入前確認](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)、機器のつながりは[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)、ドライブ単体は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)も参考にしてください。
+在宅ワークのデータが増えると、1台のPCに置きっぱなしにするのは不安になります。NAS（ネットワーク接続ストレージ）は、家中の複数端末から同じ保存先を使えるため、バックアップや共有の受け皿になります。まず何を保存し、誰がどこから使うかを書き出してから候補を絞ります。バックアップ先の考え方は[自宅NASの導入前確認](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)、機器のつながりは自宅ネットワーク構成図を作る前の確認、ドライブ単体は[PCバックアップ用ドライブの導入前確認](/sns-affiliate-loop/2026/12/12/pc-backup-drive-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

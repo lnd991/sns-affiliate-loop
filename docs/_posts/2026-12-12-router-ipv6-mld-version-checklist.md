@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6のMLDバージョン（MLDv1・MLDv2）を確認するチェックリスト"
 description: "IPv6のマルチキャスト管理に使うMLDv1とMLDv2の違い、混在環境での互換動作とフォールバック、クエリアと端末の組み合わせ、バージョンの確認方法、元に戻す手順を整理します。"

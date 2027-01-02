@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "スマホのテザリングで仕事をするときの確認項目"
 description: "スマホのテザリングを仕事で使う前に、料金プランとデータ容量の上限、接続方法の選び方、電池と発熱、パスワード管理、速度が遅いときの切り分けを確認する手順をまとめました。"
@@ -11,7 +12,7 @@ affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BITNH+2LH2R6+5XO8+5ZEMQ"
 affiliate_advertiser: "即モバ"
 ---
 
-テザリングは、スマートフォンを親機にしてパソコンなどをインターネットにつなぐ機能です。外出先や回線が止まったときの予備として便利ですが、仕事で使うなら料金・容量・接続方法・電池・セキュリティを先に確認します。自宅回線の整え方は[自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/09/iteration-073-home-wifi-security/)も参考にしてください。
+テザリングは、スマートフォンを親機にしてパソコンなどをインターネットにつなぐ機能です。外出先や回線が止まったときの予備として便利ですが、仕事で使うなら料金・容量・接続方法・電池・セキュリティを先に確認します。自宅回線の整え方は[自宅の光回線を申し込む前に確認する4点](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)、Wi-Fiの安全設定は[自宅Wi-Fiのセキュリティを設定する](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)も参考にしてください。
 
 ## 1. 料金プランとテザリングの条件
 

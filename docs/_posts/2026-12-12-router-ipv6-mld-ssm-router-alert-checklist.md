@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSMでRouter Alertを確認するチェックリスト"
 description: "MLDv2のSSMクエリとレポートに付くRouter Alertの意味、ホップリミット1との関係、ファイアウォールやスイッチで落とされたときの症状、Wiresharkでの確認と設定を戻す手順をまとめます。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSM（送信元指定マルチキャスト）の映像が急に止まる、端末は参加しているのにルーターの一覧に出ない、といったとき、ホップリミットや送信元アドレスばかりを見てRouter Alertを見落とすことがあります。MLD全体はIPv6のMLD確認チェックリスト、SSMの基本は[MLDv2のSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、ホップリミットとの関係は[MLDv2のホップリミット確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-hop-limit-checklist/)、拡張ヘッダー全体は[IPv6のHop-by-Hop確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-hop-by-hop-checklist/)で扱っています。
+SSM（送信元指定マルチキャスト）の映像が急に止まる、端末は参加しているのにルーターの一覧に出ない、といったとき、ホップリミットや送信元アドレスばかりを見てRouter Alertを見落とすことがあります。MLD全体はIPv6のMLD確認チェックリスト、SSMの基本はMLDv2のSSM確認チェックリスト、ホップリミットとの関係はMLDv2のホップリミット確認チェックリスト、拡張ヘッダー全体はIPv6のHop-by-Hop確認チェックリストで扱っています。
 
 ## Router Alertとは
 

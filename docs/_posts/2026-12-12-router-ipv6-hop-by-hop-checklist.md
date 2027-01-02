@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6のホップバイホップオプションを確認するチェックリスト"
 description: "IPv6のHop-by-Hopオプションの役割、Router Alertが必須になる場面、ジャンボペイロード、遮断したときに起きること、確認と戻し方を整理します。"

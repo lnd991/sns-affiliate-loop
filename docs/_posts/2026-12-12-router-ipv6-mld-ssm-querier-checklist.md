@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-SSMの映像が急に止まる、または（S,G）が消えるときは、クエリアが1台に定まっているかを疑います。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDv2クエリとSSMの確認](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)です。
+SSMの映像が急に止まる、または（S,G）が消えるときは、クエリアが1台に定まっているかを疑います。関連はMLDv2のSSM、MLDv2クエリとSSMの確認です。
 
 ## クエリアとは
 

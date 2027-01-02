@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSMで（S,G）状態がどう作られ消えるかを確認するチェックリスト"
 description: "SSMの（S,G）状態がホスト・スイッチ・ルーター・PIMのどこに作られ、レポートで作られクエリと応答で保持され、どのタイマーで消えるのかを整理します。確認コマンドと戻し方もまとめます。"
@@ -11,7 +12,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSM（Source-Specific Multicast）で映像が急に止まる、または視聴をやめたのにルーターの転送がしばらく続く、といった症状は「（S,G）の状態がどの層で作られ、いつ消えるか」を知ると切り分けやすくなります。基本用語は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、送信元の指定は[MLDv2のSSM送信元指定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
+SSM（Source-Specific Multicast）で映像が急に止まる、または視聴をやめたのにルーターの転送がしばらく続く、といった症状は「（S,G）の状態がどの層で作られ、いつ消えるか」を知ると切り分けやすくなります。基本用語はMLDv2のSSMを確認するチェックリスト、送信元の指定はMLDv2のSSM送信元指定を確認するチェックリスト、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## 「状態」とは何か
 

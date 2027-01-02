@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-口頭試問や面接形式の試験は、知識の量だけでなく、質問を聞いてから答えるまでの組み立て方で結果が変わります。対策の前に準備する範囲を決めておくと、練習で見直す点が絞れます。話の構成は[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)、説明の練習は[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)、オンラインなら[オンライン面接の環境準備](/sns-affiliate-loop/2026/12/12/online-interview-preparation/)も参考にしてください。
+口頭試問や面接形式の試験は、知識の量だけでなく、質問を聞いてから答えるまでの組み立て方で結果が変わります。対策の前に準備する範囲を決めておくと、練習で見直す点が絞れます。話の構成は[プレゼン準備の導入前確認](/sns-affiliate-loop/2026/12/12/presentation-preparation-checklist/)、説明の練習は[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)、オンラインならオンライン面接の環境準備も参考にしてください。
 
 対策の中心は、暗記した答えを言い切ることではなく、質問に自分の理解を順序立てて示すことです。次の項目を先に決めると、弱点を記録しやすくなります。
 

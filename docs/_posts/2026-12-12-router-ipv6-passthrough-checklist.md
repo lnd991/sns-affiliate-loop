@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-IPv6パススルーは、ルーターがIPv6を自分で終端せず、ONUや上位の機器から届いたIPv6の通信をLAN側の端末へそのまま通す設定です。有効にするとPCやスマートフォンがプロバイダのグローバルIPv6アドレスを直接受け取ることがあり、ルーター側のファイアウォールが効かない場合もあります。目的と戻し方を先に決めてから変更します。IPv6設定の全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、ファイアウォールは[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、自宅全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)で整理しています。
+IPv6パススルーは、ルーターがIPv6を自分で終端せず、ONUや上位の機器から届いたIPv6の通信をLAN側の端末へそのまま通す設定です。有効にするとPCやスマートフォンがプロバイダのグローバルIPv6アドレスを直接受け取ることがあり、ルーター側のファイアウォールが効かない場合もあります。目的と戻し方を先に決めてから変更します。IPv6設定の全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、ファイアウォールはルーターのIPv6ファイアウォール設定を変える前の確認、自宅全体の安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)で整理しています。
 
 ## 導入前の確認項目
 
@@ -48,7 +48,7 @@ IPv6パススルーは、ルーターがIPv6を自分で終端せず、ONUや上
 
 つながらないときは、ルーターの再起動、ファームウェア、プロバイダの推奨設定の順に確認します。一度に一つずつ変えると、原因を切り分けやすくなります。
 
-関連する記事として、[6to4を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-6to4-checklist/)、[Teredoを使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-teredo-checklist/)、[IPv6のエニーキャストを自宅で使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-anycast-checklist/)も合わせて確認できます。
+関連する記事として、[6to4を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-6to4-checklist/)、[Teredoを使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-teredo-checklist/)、[IPv6のエニーキャストを自宅で使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/09/iteration-068-home-internet-line/)も合わせて確認できます。
 
 ## まとめ
 

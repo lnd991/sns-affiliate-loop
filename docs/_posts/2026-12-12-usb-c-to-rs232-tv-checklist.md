@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-USB-C→RS-232アダプターでテレビを制御する前に、型番と端子名を確認して説明書の制御の章を開きます。端子の見分けは[モニターの接続端子の確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブルとの違いは[USB-C→RS-232ケーブルの確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ネットワーク制御と比べたいときは[ルーター管理画面の確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
+USB-C→RS-232アダプターでテレビを制御する前に、型番と端子名を確認して説明書の制御の章を開きます。端子の見分けは[モニターの接続端子の確認](/sns-affiliate-loop/2026/12/12/monitor-port-selection-checklist/)、ケーブルとの違いは[USB-C→RS-232ケーブルの確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、ネットワーク制御と比べたいときは[ルーター管理画面の確認](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 
 ### テレビ側の端子を確定する
 

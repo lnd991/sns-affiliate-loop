@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-古いプロッターは、図面やイラストの出力に今も使われます。USB-Cの端子しかないノートパソコンからRS-232でつなぐには、プロッター側の通信設定と、変換アダプター・ケーブルの仕様を突き合わせます。一項目でも違うと文字化けや途中停止が起きるため、購入前に説明書を確認します。ケーブルの基本は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、アダプター単体は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、プリンター全体の選び方は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
+古いプロッターは、図面やイラストの出力に今も使われます。USB-Cの端子しかないノートパソコンからRS-232でつなぐには、プロッター側の通信設定と、変換アダプター・ケーブルの仕様を突き合わせます。一項目でも違うと文字化けや途中停止が起きるため、購入前に説明書を確認します。ケーブルの基本は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、アダプター単体は[USB-Cシリアル変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、プリンター全体の選び方は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

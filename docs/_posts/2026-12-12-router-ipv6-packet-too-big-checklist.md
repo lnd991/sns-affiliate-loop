@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-IPv6では途中のルーターがパケットを分割しません。通せない大きさのパケットを受け取ったルーターは、ICMPv6の「Packet Too Big」（type 2）で送信元に知らせます。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ICMPv6とMTUの関係は[IPv6のMTUとICMPv6の関係確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-icmp-checklist/)、フィルタ全体の見直しは[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
+IPv6では途中のルーターがパケットを分割しません。通せない大きさのパケットを受け取ったルーターは、ICMPv6の「Packet Too Big」（type 2）で送信元に知らせます。MTUとMSSの基本は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ICMPv6とMTUの関係はIPv6のMTUとICMPv6の関係確認チェックリスト、フィルタ全体の見直しは[IPv6のICMPv6フィルタを変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-icmp-filter-checklist/)で整理しています。
 
 ## メッセージの意味
 

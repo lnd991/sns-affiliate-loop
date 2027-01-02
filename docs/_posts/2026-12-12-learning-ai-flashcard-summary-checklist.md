@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-AIに章や資料を渡すと、要約カードの下書きは数秒でできます。ただし、出来上がった要約は読みやすくても、大事な一文が抜けていたり、原文に無い説明が自然に混ざっていたりします。カードは後で何度も見返す前提なので、作る前に[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIとの付き合い方の基本を押さえ、[まとめカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-summary-checklist/)と[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)の要点の絞り方と合わせて使うと、判断しやすくなります。
+AIに章や資料を渡すと、要約カードの下書きは数秒でできます。ただし、出来上がった要約は読みやすくても、大事な一文が抜けていたり、原文に無い説明が自然に混ざっていたりします。カードは後で何度も見返す前提なので、作る前にAI学習アシスタントを学習に使う前に確認しておくことでAIとの付き合い方の基本を押さえ、まとめカードを作る前の確認項目と[要約を書く学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-summary-writing-checklist/)の要点の絞り方と合わせて使うと、判断しやすくなります。
 
 この記事では、要約カードを1枚作るまでを、六つの確認項目に分けます。
 

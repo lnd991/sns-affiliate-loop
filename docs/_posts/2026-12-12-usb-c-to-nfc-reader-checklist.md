@@ -14,7 +14,7 @@ published: false
 
 NFCは13.56MHzの非接触通信で、カードやタグを数cm以内にかざして読み書きします。対応規格はISO/IEC 14443 Type A/B、ISO/IEC 15693、ISO/IEC 18092、JIS X 6319-4（FeliCa）など複数あり、機器によって範囲が異なります。USB-C接続のNFCリーダーを買う前に、対応規格、読み書きの可否、OSとドライバー、用途、セキュリティ、料金の6点を確認しておくと、届いてからの行き違いを避けられます。
 
-使うカードとサービスを書き出します。マイナンバーカードの電子証明書を扱うなら、公的個人認証サービス（JPKI）に対応したリーダーが必要です。一般的なICカードリーダーの選び方は[USB-C→ICカードリーダーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-smart-card-reader-checklist/)、SDカードの読み取りは[USB-Cカードリーダーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-card-reader-checklist/)と用途が違います。暗証番号の管理は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)も参考にしてください。
+使うカードとサービスを書き出します。マイナンバーカードの電子証明書を扱うなら、公的個人認証サービス（JPKI）に対応したリーダーが必要です。一般的なICカードリーダーの選び方は[USB-C→ICカードリーダーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-smart-card-reader-checklist/)、SDカードの読み取りは[USB-Cカードリーダーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-card-reader-checklist/)と用途が違います。暗証番号の管理はパスワード管理アプリの導入前確認も参考にしてください。
 
 ## 導入前の確認項目
 

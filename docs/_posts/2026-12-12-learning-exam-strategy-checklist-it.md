@@ -44,7 +44,7 @@ Avvicinandosi all'esame, non si toccano nuovi materiali e si aumenta il tempo pe
 - Per gli esami passati, registrare separatamente non il punteggio ma domande fuori tempo, incerte e sbagliate con sicurezza
 - Nel periodo immediatamente precedente non ampliare il programma, ma passare a rifare gli errori e regolare il ritmo di vita
 
-Da leggere anche: [i controlli prima di iniziare un corso online](/sns-affiliate-loop/2026/12/15/online-course-before-start/)
+Da leggere anche: i controlli prima di iniziare un corso online
 
 ## Fonti
 

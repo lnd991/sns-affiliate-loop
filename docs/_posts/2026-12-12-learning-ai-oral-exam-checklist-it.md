@@ -53,7 +53,7 @@ Riascoltando la registrazione accanto ai commenti, si sceglie una domanda in cui
 - Conservare la risposta come registrazione o trascrizione, e chiedere commenti con criteri specificati
 - Restringere a una domanda da correggere partendo dai commenti, rispondere di nuovo e confrontare con la volta prima
 
-Da leggere anche: [i controlli per risolvere gli esami passati con la distribuzione del tempo](/sns-affiliate-loop/2026/12/15/past-exam-timing-practice/)
+Da leggere anche: i controlli per risolvere gli esami passati con la distribuzione del tempo
 
 ## Fonti
 

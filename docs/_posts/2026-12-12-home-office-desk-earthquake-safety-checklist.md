@@ -37,7 +37,7 @@ published: false
 - モニターアームやモニターの固定状態を確認する
 - プリンター、スピーカーなどの重い機器は低い位置に置く
 - ノートPCやタブレットは、落下を防ぐ位置に置く
-- 配線は束ね、足元で絡まないようにする（[在宅ワークの配線整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)）
+- 配線は束ね、足元で絡まないようにする（在宅ワークの配線整理）
 - 電源タップは、耐荷重と接続機器の合計を確認する（[電源タップの容量確認](/sns-affiliate-loop/2026/12/12/desk-power-strip-capacity-checklist/)）
 
 ## 4. 手元に備える

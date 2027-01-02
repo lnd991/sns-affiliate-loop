@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-IPv6トンネルは、IPv6を直接提供していない回線でも、IPv4回線の上にIPv6の通信を通す仕組みです。現在は国内の多くの回線でIPoEによるIPv6が使えるため、まずネイティブIPv6の有無を確認し、トンネルは必要な場合だけ検討します。IPv6設定全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、遮断設定は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)も参考にしてください。
+IPv6トンネルは、IPv6を直接提供していない回線でも、IPv4回線の上にIPv6の通信を通す仕組みです。現在は国内の多くの回線でIPoEによるIPv6が使えるため、まずネイティブIPv6の有無を確認し、トンネルは必要な場合だけ検討します。IPv6設定全体は[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、安全設定は[自宅ネットワークの安全設定を導入前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、遮断設定はルーターのIPv6ファイアウォール設定を変える前の確認も参考にしてください。
 
 代表的な方式は三つです。6to4はIPv4アドレスをIPv6アドレス（2002::/16）に埋め込み、中継（リレー）を経由します。TeredoはIPv6をUDPで包み、NATの内側からでも通信できる方式で、Windowsにも機能があります。トンネルブローカーは事業者のサーバーとの間に固定トンネル（6in4など）を張り、IPv6アドレス範囲を受け取ります。
 

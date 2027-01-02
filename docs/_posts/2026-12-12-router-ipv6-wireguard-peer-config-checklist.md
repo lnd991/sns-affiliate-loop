@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-WireGuardのピア設定は数行で書けますが、公開鍵を取り違えたり、AllowedIPsを広げすぎたりすると、つながらないだけでなく、意図しない通信までトンネルに入ることがあります。まず設定全体の考え方を[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で、端末が増える場合は[複数ピアを管理する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-multiple-peers-checklist/)で、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)で押さえてください。
+WireGuardのピア設定は数行で書けますが、公開鍵を取り違えたり、AllowedIPsを広げすぎたりすると、つながらないだけでなく、意図しない通信までトンネルに入ることがあります。まず設定全体の考え方をWireGuardをIPv6で使う前の確認事項で、端末が増える場合は[複数ピアを管理する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-multiple-peers-checklist/)で、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)で押さえてください。
 
 編集は一度にひとつのピアにします。変更前の設定ファイルを別名で保存し、どのピアに何を足したかをメモしておくと、切り分けと復旧が楽になります。秘密鍵は配らず、相手には公開鍵だけを渡します。
 

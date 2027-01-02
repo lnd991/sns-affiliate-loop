@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-1台の端末をつなぐだけなら設定は短く済みますが、ノートPC、スマホ、事務所のルーターと相手が増えると、どのピアに何を書いたか分からなくなりがちです。基本は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)、拠点をまたぐ場合は[拠点間接続を組む前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-site-to-site-checklist/)で整理しています。
+1台の端末をつなぐだけなら設定は短く済みますが、ノートPC、スマホ、事務所のルーターと相手が増えると、どのピアに何を書いたか分からなくなりがちです。基本はWireGuardをIPv6で使う前の確認事項、経路の範囲は[AllowedIPsを決める前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-allowedips-checklist/)、拠点をまたぐ場合は[拠点間接続を組む前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-site-to-site-checklist/)で整理しています。
 
 複数ピア管理で最初に決めるのは、鍵の持ち方です。WireGuardはピアごとに公開鍵で相手を識別するため、1つの秘密鍵を複数の端末にコピーすると、1台を紛失したときに全部を作り直すことになります。端末ごとに鍵ペアを作り、公開鍵・端末名・役割・トンネル内アドレスの対応表を残します。不要になったピアは、ハブ側の設定からその公開鍵の項目を消すだけで切り離せます。
 
@@ -39,7 +39,7 @@ published: false
 
 戻すときは、変更前の設定ファイルと`wg showconf`の出力を保管しておきます。`wg-quick down`で経路ごと止められるので、切り分け中は元のファイルに戻して再適用するのが確実です。遠隔から設定する場合は、戻せなくならないよう、作業者と連絡手段、復旧の入口を先に決めておきます。
 
-関連する記事として、[WireGuardクライアントを設定する前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-client-checklist/)、[WireGuardで自宅LAN全体にアクセスする前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-lan-access-checklist/)、[WireGuardのピア設定を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-peer-config-checklist/)も合わせて確認できます。
+関連する記事として、[WireGuardクライアントを設定する前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-client-checklist/)、WireGuardで自宅LAN全体にアクセスする前の確認、[WireGuardのピア設定を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-peer-config-checklist/)も合わせて確認できます。
 
 ## まとめ
 

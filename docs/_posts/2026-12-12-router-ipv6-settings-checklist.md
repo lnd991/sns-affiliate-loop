@@ -48,7 +48,7 @@ IPv6は「対応している」だけで自動的に快適になるわけでは�
 
 つながらないときは、ルーターの再起動、ファームウェア、プロバイダの推奨設定の順に確認します。一度に複数の項目を変えず、一つずつ試すと原因を切り分けやすくなります。
 
-関連する記事として、[DHCPv6サーバー設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-dhcpv6-server-checklist/)、[IPv6ファイアウォールのゾーン設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-zone-checklist/)、[ルーターのログを外部に残す（syslog）前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-syslog-server-checklist/)も合わせて確認できます。
+関連する記事として、DHCPv6サーバー設定を変える前の確認チェックリスト、[IPv6ファイアウォールのゾーン設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-zone-checklist/)、[ルーターのログを外部に残す（syslog）前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-syslog-server-checklist/)も合わせて確認できます。
 
 ## まとめ
 

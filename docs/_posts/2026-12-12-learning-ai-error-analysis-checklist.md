@@ -12,7 +12,7 @@ affiliate_advertiser: "DMMブックス"
 published: false
 ---
 
-AIは間違いの原因を、もっともらしく整理してくれます。ただし渡す情報が足りないと「ケアレスミス」のような当たり障りのない答えに寄りがちです。分析を頼む前に、[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)で記録の形を整え、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)の「丸投げにしない」姿勢を思い出してください。思い込みが原因のこともあるので、[フラッシュカード学習のよくある誤解を整理する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-misconception-checklist/)のように、自分の理解も疑っておきます。
+AIは間違いの原因を、もっともらしく整理してくれます。ただし渡す情報が足りないと「ケアレスミス」のような当たり障りのない答えに寄りがちです。分析を頼む前に、[学習のエラーログを始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-error-log-checklist/)で記録の形を整え、AI学習アシスタントを学習に使う前に確認しておくことの「丸投げにしない」姿勢を思い出してください。思い込みが原因のこともあるので、[フラッシュカード学習のよくある誤解を整理する前の確認事項](/sns-affiliate-loop/2026/12/12/learning-flashcard-misconception-checklist/)のように、自分の理解も疑っておきます。
 
 ## 確認項目
 

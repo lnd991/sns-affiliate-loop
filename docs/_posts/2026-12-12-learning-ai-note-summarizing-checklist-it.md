@@ -59,7 +59,7 @@ Salvando solo il riassunto, anche se ci si accorge di un errore non si può torn
 - Confrontare numeri · nomi propri · negazioni · condizioni e verificare le omissioni per titolo
 - Chiudere l'IA e rispiegare con parole proprie, conservando insieme appunti originali e riassunto
 
-Da leggere anche: [Verifiche quando si prepara lo skill sheet - aggiungere basi all'esperienza senza esagerare nella riformulazione](/sns-affiliate-loop/2026/12/15/learn-skill-sheet/), [Verifiche quando si tiene un quaderno degli errori](/sns-affiliate-loop/2026/12/15/learn-mistake-note-method/) e [Verifiche quando si fa output scritto di ciò che si è imparato](/sns-affiliate-loop/2026/12/15/learn-output-writing-method/).
+Da leggere anche: Verifiche quando si prepara lo skill sheet - aggiungere basi all'esperienza senza esagerare nella riformulazione, Verifiche quando si tiene un quaderno degli errori e Verifiche quando si fa output scritto di ciò che si è imparato.
 
 ## Fonti
 

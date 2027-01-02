@@ -12,7 +12,7 @@ affiliate_advertiser: "クリエイターズジャパン"
 published: false
 ---
 
-作品づくりは、素材を集めて編集ソフトを開く前に、何を作るかを決めておくと迷いが減ります。学習の順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、素材の集め方は[動画編集の練習素材の選び方](/sns-affiliate-loop/2026/12/12/video-editing-practice-material-checklist/)、仕上げの設定は[動画編集の書き出し設定](/sns-affiliate-loop/2026/12/12/video-editing-export-settings-checklist/)を参考にしてください。
+作品づくりは、素材を集めて編集ソフトを開く前に、何を作るかを決めておくと迷いが減ります。学習の順番は[動画編集の学習計画の確認](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、素材の集め方は[動画編集の練習素材の選び方](/sns-affiliate-loop/2026/12/12/video-editing-practice-material-checklist/)、仕上げの設定は動画編集の書き出し設定を参考にしてください。
 
 最初に決めるのは目的です。「練習として1本完成させる」「ポートフォリオに載せる」「依頼者に見せる」では、かける時間と仕上がりの基準が変わります。目的が決まったら、尺と題材を書き出します。3分の旅行動画と30秒の商品紹介では、必要な素材も覚える操作も違います。最初は短い題材から始め、完成までの流れを一通り経験するほうが、途中で止まりにくくなります。
 

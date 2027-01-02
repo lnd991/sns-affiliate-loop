@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSMとMTUを確認するチェックリスト"
 description: "MLDv2のレポートがMTUを超えたときの分割の決まり、送信元数の実質的な上限、最大応答コードとの役割の違い、MTUが小さい環境での注意点、確認手順と戻し方を整理します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSMで一部の送信元だけ受信される、ルーターの（S,G）が欠ける、といった症状は、MLDv2のメッセージがリンクのMTUに収まらないことが原因のことがあります。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[MLDv2クエリとSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、IPv6のMTU・MSSです。
+SSMで一部の送信元だけ受信される、ルーターの（S,G）が欠ける、といった症状は、MLDv2のメッセージがリンクのMTUに収まらないことが原因のことがあります。関連はMLDv2のSSM、MLDv2クエリとSSM、IPv6のMTU・MSSです。
 
 ## MTUとは（MLDに効く範囲）
 
@@ -59,7 +60,7 @@ MTUが1280まで小さいと1レコードの送信元は約75件まで減り、�
 
 MTUやMLDの設定を変えていたら、控えた値に一つずつ戻し、保存して機器を再起動します。再接続後にIPv6アドレスの取得、`ping -6 ff02::1%<インターフェース>`、参加グループ、映像の再生を再確認し、再度キャプチャして欠落がないかを見ます。
 
-関連する記事として、MLDv2のクエリア選出とSSMを確認するチェックリスト、MLDv2の最大応答コードとSSM応答を確認するチェックリスト、[MLDv2のリスナー報告をSSMで確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-listener-checklist/)、[MLDv2のSSMでインターフェース番号（zone ID）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-interface-index-checklist/)、[MLDv1とMLDv2が共存するときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-version-checklist/)、MLDv2でASMとSSMが混在するときの確認チェックリストも合わせて確認できます。
+関連する記事として、MLDv2のクエリア選出とSSMを確認するチェックリスト、MLDv2の最大応答コードとSSM応答を確認するチェックリスト、MLDv2のリスナー報告をSSMで確認するチェックリスト、MLDv2のSSMでインターフェース番号（zone ID）を確認するチェックリスト、MLDv1とMLDv2が共存するときのSSM確認チェックリスト、MLDv2でASMとSSMが混在するときの確認チェックリストも合わせて確認できます。
 
 ## まとめ
 

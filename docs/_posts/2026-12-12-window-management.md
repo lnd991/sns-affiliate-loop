@@ -43,7 +43,7 @@ Windowsなら、PowerToysのFancyZonesで独自のゾーンを作れます。エ
 
 ## キーボードだけで切り替える
 
-切り替えをキーボードで済ませると、配置は崩れません。WindowsはAlt＋Tabでウィンドウ、Windowsキー＋Tabでタスクビュー、Windowsキー＋数字でタスクバーのアプリを開けます。macOSはCommand＋Tabでアプリを切り替えます（Microsoft、Apple）。よく使うアプリは同じ位置に置き、番号で覚えます。覚え方は[ショートカットキーの覚え方](/sns-affiliate-loop/2026/12/12/keyboard-shortcut-learning/)を参考に。
+切り替えをキーボードで済ませると、配置は崩れません。WindowsはAlt＋Tabでウィンドウ、Windowsキー＋Tabでタスクビュー、Windowsキー＋数字でタスクバーのアプリを開けます。macOSはCommand＋Tabでアプリを切り替えます（Microsoft、Apple）。よく使うアプリは同じ位置に置き、番号で覚えます。覚え方はショートカットキーの覚え方を参考に。
 
 ## 画面が小さいときの工夫
 

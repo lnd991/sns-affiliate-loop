@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-回線を2本にすると、IPv4は比較的単純に負荷分散や予備系として扱えますが、IPv6はアドレスの塊（プレフィックス）が回線ごとに配られるため、少し事情が異なります。設定を触る前に、[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)を読み、用語と今の構成を揃えておきます。
+回線を2本にすると、IPv4は比較的単純に負荷分散や予備系として扱えますが、IPv6はアドレスの塊（プレフィックス）が回線ごとに配られるため、少し事情が異なります。設定を触る前に、[ルーターのIPv6設定を変える前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-settings-checklist/)、[IPv6のプレフィックス委任（PD）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-prefix-delegation-checklist/)、自宅ネットワーク構成図を作る前の確認を読み、用語と今の構成を揃えておきます。
 
 IPv6のマルチWANでは、それぞれの回線から別々のプレフィックスが届くことがあります。端末はその両方からアドレスを受け取れるため、「上りはA回線、下りはB回線」のような食い違いが起きると、状態を保つファイアウォールやVPNが通信を落とす原因になります。ルーターがどちらのプレフィックスをどのLANに広告し、どの送信元アドレスで外に出るのかを、設定前に一枚の図にしておくと判断しやすくなります。
 
@@ -48,7 +48,7 @@ IPv6のマルチWANでは、それぞれの回線から別々のプレフィッ�
 
 一度に複数を変えず、片方ずつ試すと切り分けやすくなります。
 
-関連する記事として、[複数回線のIPv6負荷分散を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-load-balancing-checklist/)、[IPv6のマルチキャストDNS（mDNS）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-multicast-dns-checklist/)、[IPv6のNPTv6を導入する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-nptv6-checklist/)も合わせて確認できます。
+関連する記事として、[複数回線のIPv6負荷分散を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-load-balancing-checklist/)、IPv6のマルチキャストDNS（mDNS）を設定する前の確認チェックリスト、[IPv6のNPTv6を導入する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-nptv6-checklist/)も合わせて確認できます。
 
 ## まとめ
 

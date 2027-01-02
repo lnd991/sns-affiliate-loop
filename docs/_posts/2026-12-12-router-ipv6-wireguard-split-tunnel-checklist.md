@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-外出先から自宅のNASやプリンターにはつなぎたいが、インターネットは普段の回線のまま使いたい、というときは、必要な行き先だけを通すスプリットトンネルが向いています。WireGuardでは、この振り分けをAllowedIPsで決めます。IPv6の入口は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、自宅側のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、名前解決は[ルーターのIPv6 DNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)で整理しています。
+外出先から自宅のNASやプリンターにはつなぎたいが、インターネットは普段の回線のまま使いたい、というときは、必要な行き先だけを通すスプリットトンネルが向いています。WireGuardでは、この振り分けをAllowedIPsで決めます。IPv6の入口はWireGuardをIPv6で使う前の確認事項、自宅側のアドレス設計は[自宅ネットワークのIPアドレスを設計する前の確認](/sns-affiliate-loop/2026/12/12/home-network-ip-planning-checklist/)、名前解決は[ルーターのIPv6 DNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-dns-checklist/)で整理しています。
 
 AllowedIPsは「どの行き先をトンネルに送るか」の一覧であり、同時に「その相手と通信してよいか」の条件でもあります。自宅LANだけを通すなら `192.168.1.0/24` のように実際の範囲を書き、インターネットも通すなら `0.0.0.0/0` と `::/0` を加えます。IPv6だけ通し、IPv4は直接使う、という分け方もできます。複数の相手で範囲が重なる場合は、より具体的な（プレフィックス長が大きい）範囲が優先されます。
 

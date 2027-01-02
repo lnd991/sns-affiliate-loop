@@ -12,7 +12,7 @@ affiliate_advertiser: "DMMブックス"
 published: false
 ---
 
-確定申告は、申告書を書き始めてから書類を探すと、抜けや二重の計上が起きやすくなります。作業に入る前に一年分の書類をそろえ、申告の方法と期限を決めておけば、当日は数字を確認するだけで済みます。書類の集め方は[確定申告の準備の確認](/sns-affiliate-loop/2026/12/11/tax-return-checklist/)、経費のまとめ方は[経費精算書の導入前確認](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)、開業まわりの手続きは[開業届の提出手順](/sns-affiliate-loop/2026/12/11/business-opening-notification-checklist/)も参考にしてください。期限の直前は窓口も通信も混み合うため、書類がそろった時点で一度通しで確認し、余裕をもって提出日を決めておきます。
+確定申告は、申告書を書き始めてから書類を探すと、抜けや二重の計上が起きやすくなります。作業に入る前に一年分の書類をそろえ、申告の方法と期限を決めておけば、当日は数字を確認するだけで済みます。書類の集め方は[確定申告の準備の確認](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)、経費のまとめ方は[経費精算書の導入前確認](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)、開業まわりの手続きは[開業届の提出手順](/sns-affiliate-loop/2026/12/09/iteration-118-home-office-side-business/)も参考にしてください。期限の直前は窓口も通信も混み合うため、書類がそろった時点で一度通しで確認し、余裕をもって提出日を決めておきます。
 
 ## 導入前の確認項目
 

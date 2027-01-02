@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-USB-C→RS-232アダプターのLEDは、ルーターのコンソールや測定器のログ取りの切り分けに役立ちますが、「通信できている」証明にはなりません。ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-loopback-checklist/)も参考にしてください。
+USB-C→RS-232アダプターのLEDは、ルーターのコンソールや測定器のログ取りの切り分けに役立ちますが、「通信できている」証明にはなりません。ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)も参考にしてください。
 
 ## LEDの種類
 

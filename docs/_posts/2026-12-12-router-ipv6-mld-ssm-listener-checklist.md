@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のリスナー報告をSSMで確認するチェックリスト"
 description: "MLDv2のListener Report（タイプ143）の構造とレコード種別の読み方、SSMでのINCLUDE/EXCLUDEの意味、複数送信元がどうまとめられるかを整理し、Wireshark・端末・ルーターでの確認手順と戻し方をまとめます。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSMの映像が再生できないとき、端末が送っているMLDv2のリスナー報告（Listener Report）の中身まで見ると原因が分かることがあります。参加は出ているのに届かないなら、レコード種別と送信元リストの読み違いが疑わしいところです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、フィルタのまとまり方はMLDv2のフィルタモードと送信元リストの変化、EXCLUDEの扱いは[EXCLUDEモードが無視される理由](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)で扱っています。
+SSMの映像が再生できないとき、端末が送っているMLDv2のリスナー報告（Listener Report）の中身まで見ると原因が分かることがあります。参加は出ているのに届かないなら、レコード種別と送信元リストの読み違いが疑わしいところです。SSMの基本はMLDv2のSSMを確認するチェックリスト、フィルタのまとまり方はMLDv2のフィルタモードと送信元リストの変化、EXCLUDEの扱いはEXCLUDEモードが無視される理由で扱っています。
 
 ## リスナー報告とは
 
@@ -61,7 +62,7 @@ Number of Sources（N）は1レコードに入る送信元の数です。同じ�
 
 変更は一度に一つだけ戻し、日時と設定値をメモします。まず同じグループを使うタブやバックグラウンドプロセスをすべて終了し、報告がINCLUDE(S)に戻ったことを確認します。次にMLDのバージョン、SSM範囲、PIMのモードを記録した値に戻して保存し、必要なら機器を再起動して端末を再接続します。IPv6アドレスの取得、参加グループ、映像の再生を再確認し、報告を再取得してレコード種別と送信元が意図どおりかまで見ておくと再発を防げます。
 
-関連する記事として、[MLDv2のSSMでRouter Alertを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-router-alert-checklist/)、[MLDv2のレポート抑制がSSMでどう働くかを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-suppress-checklist/)、[MLDv2メッセージのチェックサムを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checksum-checklist/)も合わせて確認できます。
+関連する記事として、MLDv2のSSMでRouter Alertを確認するチェックリスト、MLDv2のレポート抑制がSSMでどう働くかを確認するチェックリスト、MLDv2メッセージのチェックサムを確認するチェックリストも合わせて確認できます。
 
 ## まとめ
 

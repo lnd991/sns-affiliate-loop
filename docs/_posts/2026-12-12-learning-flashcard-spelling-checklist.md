@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-スペルを覚えるフラッシュカードは、意味や音を見て綴りを自分で思い出す練習になるように作ります。答えを選択肢から選ぶだけにすると、正しい綴りを書く力がつきにくいため、何を問われているのかを先に決めておきます。カードの基本の作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、保存先は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、音と綴りの結びつけは[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)を参考にしてください。
+スペルを覚えるフラッシュカードは、意味や音を見て綴りを自分で思い出す練習になるように作ります。答えを選択肢から選ぶだけにすると、正しい綴りを書く力がつきにくいため、何を問われているのかを先に決めておきます。カードの基本の作り方は[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)、保存先はフラッシュカードアプリの選び方、音と綴りの結びつけは[英語発音練習の始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-pronunciation-checklist/)を参考にしてください。
 
 ## 導入前の確認項目
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "モニターアームのVESAアダプターの導入前確認"
 description: "モニターアームのプレートと画面背面のネジ穴が合わないときに使うVESAアダプター。穴の間隔、画面の重さ、干渉、取り付け向き、ネジの長さ、料金を買う前に突き合わせる手順をまとめます。"
@@ -11,7 +12,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-モニターアームのプレートと、画面背面のネジ穴の間隔が合わないとき、間に一枚挟むのがVESAアダプターです。アダプターは穴の間隔を変換するだけに見えますが、プレートの厚みや形によって、画面を回す向き、ケーブルの逃げ方、ネジの入り方にも影響します。まずは[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)でアーム本体の耐荷重と固定方法を決め、ノートPCを載せるなら[ノートPCトレイの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-laptop-tray-checklist/)、天板を傷から守るなら[クランプパッドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-clamp-pad-checklist/)も合わせて読んでおくと、買う物の順番が整理しやすくなります。
+モニターアームのプレートと、画面背面のネジ穴の間隔が合わないとき、間に一枚挟むのがVESAアダプターです。アダプターは穴の間隔を変換するだけに見えますが、プレートの厚みや形によって、画面を回す向き、ケーブルの逃げ方、ネジの入り方にも影響します。まずは[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)でアーム本体の耐荷重と固定方法を決め、ノートPCを載せるなら[ノートPCトレイの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、天板を傷から守るならクランプパッドの導入前確認も合わせて読んでおくと、買う物の順番が整理しやすくなります。
 
 ## 導入前の確認項目
 

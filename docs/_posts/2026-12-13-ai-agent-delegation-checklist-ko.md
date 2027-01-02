@@ -74,7 +74,7 @@ AI 에이전트는 조사하기, 초안 작성하기, 파일 조작하기 등 �
 - 숫자
 - 파일 내용
 - 원본 데이터와 비교
-- 자세한 내용은 [AI 출력을 사실 확인하는 체크리스트](/sns-affiliate-loop/2026/12/13/ai-fact-checking-checklist/)
+- 자세한 내용은 [AI 출력을 사실 확인하는 체크리스트](/sns-affiliate-loop/2026/12/12/ai-prompt-basics-checklist/)
 
 ## 9. 정기적으로 재검토
 
@@ -99,7 +99,7 @@ AI 에이전트는 조사하기, 초안 작성하기, 파일 조작하기 등 �
 - 정지와 복구 방법을 미리 정하기
 - 출력을 확인하고 정기적으로 권한 재검토
 
-함께 읽으면 좋은 글: [AI의 답변이 너무 길 때 부탁하는 방법](/sns-affiliate-loop/2026/12/15/iteration-177-ai-answer-too-long/), [AI에 맡길 일과 맡기지 않을 일을 나누는 방법](/sns-affiliate-loop/2026/12/15/iteration-185-ai-good-bad-tasks/), [AI에 맡겨서는 안 되는 일의 판단 — 맡길 범위를 정하는 기준](/sns-affiliate-loop/2026/12/15/iteration-181-ai-not-delegate/)
+함께 읽으면 좋은 글: AI의 답변이 너무 길 때 부탁하는 방법, AI에 맡길 일과 맡기지 않을 일을 나누는 방법, AI에 맡겨서는 안 되는 일의 판단 — 맡길 범위를 정하는 기준
 
 ## 출처
 

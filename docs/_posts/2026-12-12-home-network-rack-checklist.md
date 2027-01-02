@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-在宅ワークでルーター、ハブ、NASなどが増えると、機器が床や棚に散らばり、ケーブルも絡みやすくなります。ラックにまとめる前に収納する機器と置き場所を決めておかないと、奥行き不足や熱のこもり、コンセント不足が起きます。まず[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)でつながりを書き出し、[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)と[ネットワークスイッチ（ハブ）の選び方](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)で増設の予定を確認しておくと、サイズと電源を見積もりやすくなります。
+在宅ワークでルーター、ハブ、NASなどが増えると、機器が床や棚に散らばり、ケーブルも絡みやすくなります。ラックにまとめる前に収納する機器と置き場所を決めておかないと、奥行き不足や熱のこもり、コンセント不足が起きます。まず自宅ネットワーク構成図を作る前の確認でつながりを書き出し、[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)と[ネットワークスイッチ（ハブ）の選び方](/sns-affiliate-loop/2026/12/12/network-switch-selection-checklist/)で増設の予定を確認しておくと、サイズと電源を見積もりやすくなります。
 
 ## 導入前の確認項目
 

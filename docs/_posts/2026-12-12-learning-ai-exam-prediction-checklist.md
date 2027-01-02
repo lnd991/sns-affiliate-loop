@@ -12,7 +12,7 @@ affiliate_advertiser: "DMMブックス"
 published: false
 ---
 
-AIは過去問の傾向を短時間で整理できますが、実際の試験問題を知っているわけではありません。出てきた予想は「当てるため」ではなく「自分の弱点を見つけるための仮説」として使うのが安全です。試験対策全体の進め方は[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)、自分の得意・苦手の整理は[スキルを自己評価するときの確認](/sns-affiliate-loop/2026/12/12/learning-skill-assessment-checklist/)、AI学習ツール全般の使い分けは[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
+AIは過去問の傾向を短時間で整理できますが、実際の試験問題を知っているわけではありません。出てきた予想は「当てるため」ではなく「自分の弱点を見つけるための仮説」として使うのが安全です。試験対策全体の進め方は[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)、自分の得意・苦手の整理は[スキルを自己評価するときの確認](/sns-affiliate-loop/2026/12/12/learning-skill-assessment-checklist/)、AI学習ツール全般の使い分けはAI学習アシスタントを学習に使う前に確認しておくことも参考にしてください。
 
 ## 確認項目
 

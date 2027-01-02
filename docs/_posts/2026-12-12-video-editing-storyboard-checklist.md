@@ -12,7 +12,7 @@ affiliate_advertiser: "クリエイターズジャパン"
 published: false
 ---
 
-動画編集はタイムラインに素材を並べてから迷いやすい作業です。撮影や編集を始める前に絵コンテを一枚作っておくと、どのカットが何のためにあるのかを後からでもたどれます。動画編集を学び始めるなら[動画編集スクールの申込前チェック](/sns-affiliate-loop/2026/12/09/iteration-069-video-school-checklist/)、学習の進め方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。紙に描く場合は[スケッチブックの導入前確認](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/)で紙の厚みを選んでおくと書きやすいです。
+動画編集はタイムラインに素材を並べてから迷いやすい作業です。撮影や編集を始める前に絵コンテを一枚作っておくと、どのカットが何のためにあるのかを後からでもたどれます。動画編集を学び始めるなら動画編集スクールの申込前チェック、学習の進め方は[在宅ワークの学習計画](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。紙に描く場合は[スケッチブックの導入前確認](/sns-affiliate-loop/2026/12/12/sketchbook-checklist/)で紙の厚みを選んでおくと書きやすいです。
 
 ## 導入前の確認項目
 

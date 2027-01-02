@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-マイクアームは声を安定させ、デスクも広く使える道具です。ただし、マイクと付属品の重さ、天板の厚み、動かしたい範囲が合わないと、アームが下がったり、クランプが固定できなかったりします。マイク本体は[マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、画面側の条件は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、カメラの固定は[ウェブカメラのマウント・スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)も参考にしてください。
+マイクアームは声を安定させ、デスクも広く使える道具です。ただし、マイクと付属品の重さ、天板の厚み、動かしたい範囲が合わないと、アームが下がったり、クランプが固定できなかったりします。マイク本体は[マイクの導入前確認](/sns-affiliate-loop/2026/12/12/microphone-selection-checklist/)、画面側の条件は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、カメラの固定は[ウェブカメラのマウント・スタンドの導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

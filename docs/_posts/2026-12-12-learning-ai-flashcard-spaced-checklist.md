@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-AIは、教材を渡すだけでフラッシュカードを大量に作り、復習の間隔まで提案してくれます。ただし、提案された間隔はあなたの正答率を見たものではなく、一般的な目安にすぎません。間隔反復の基本は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)に、復習スケジュールの組み方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)にまとめています。AI学習アシスタントとの付き合い方の基本は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)も参考にしてください。
+AIは、教材を渡すだけでフラッシュカードを大量に作り、復習の間隔まで提案してくれます。ただし、提案された間隔はあなたの正答率を見たものではなく、一般的な目安にすぎません。間隔反復の基本は[間隔を空けた復習を始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)に、復習スケジュールの組み方は[フラッシュカードの復習スケジュールを始める前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)にまとめています。AI学習アシスタントとの付き合い方の基本はAI学習アシスタントを学習に使う前に確認しておくことも参考にしてください。
 
 ここでは、AIに作らせたカードを間隔反復に回す場面に絞って、始める前に決めておきたい6点を確認します。
 

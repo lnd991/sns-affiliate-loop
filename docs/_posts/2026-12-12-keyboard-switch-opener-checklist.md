@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-キースイッチを開けて潤滑やフィルム、スプリング交換をするなら、上ケースと下ケースを分ける道具が要ります。指や細いドライバーでこじると爪が欠けたり、ケースに傷が入ったりするため、スイッチオープナーを使うのが基本です。作業全体の段取りは[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)で、フィルムを挟む場合は[スイッチフィルムの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-film-checklist/)、スプリングを替える場合は[スイッチスプリング交換前の確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-springs-checklist/)もあわせて読むと、必要な道具が整理できます。
+キースイッチを開けて潤滑やフィルム、スプリング交換をするなら、上ケースと下ケースを分ける道具が要ります。指や細いドライバーでこじると爪が欠けたり、ケースに傷が入ったりするため、スイッチオープナーを使うのが基本です。作業全体の段取りは[キーボード潤滑キットの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-lubricant-kit-checklist/)で、フィルムを挟む場合は[スイッチフィルムの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-film-checklist/)、スプリングを替える場合はスイッチスプリング交換前の確認もあわせて読むと、必要な道具が整理できます。
 
 ここでは、スイッチオープナーを買う前に書き出しておきたい確認項目を整理します。
 

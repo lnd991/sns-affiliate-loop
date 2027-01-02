@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-フラッシュカードを続けていると、今は復習したくないカードや、内容が古くなったカードが出てきます。そのたびに削除してしまうと、後で必要になったときに作り直すことになります。一時停止（suspended）は、カードを消さずに復習の出題から外しておく機能です。アプリの設定項目に含まれることが多く、使い方を決めておかないと、止めたまま忘れてしまうカードも増えます。アプリごとの機能差は[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)、カードが増えたときの整理は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)、復習の間隔は[復習スケジュールを始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。
+フラッシュカードを続けていると、今は復習したくないカードや、内容が古くなったカードが出てきます。そのたびに削除してしまうと、後で必要になったときに作り直すことになります。一時停止（suspended）は、カードを消さずに復習の出題から外しておく機能です。アプリの設定項目に含まれることが多く、使い方を決めておかないと、止めたまま忘れてしまうカードも増えます。アプリごとの機能差はフラッシュカードアプリの選び方、カードが増えたときの整理は[フラッシュカードのデッキ整理を始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-deck-organization-checklist/)、復習の間隔は[復習スケジュールを始める前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-review-schedule-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

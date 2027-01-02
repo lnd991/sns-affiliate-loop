@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSMでインターフェース番号（zone ID）を確認するチェックリスト"
 description: "MLDv2のSSMで使うインターフェース番号（zone ID）について、Windowsの%番号とLinuxの%名前、番号が変わる理由、指定を間違えたときの症状、OSごとの確認方法と戻し方を整理します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSMの参加やpingの確認で `fe80::1%12` や `fe80::1%eth0` の `%` 以降を指定したとき、「この番号は何を指すのか」「なぜ別の端末では違うのか」で迷うことがあります。MLDv2の基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、pingでの注意は[MLDv2のSSMでpingを使って疎通確認するときの注意](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-ssm-ping-checklist/)、リンクローカルの基本は[IPv6のリンクローカルアドレスを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-link-local-checklist/)と合わせて読むとつながります。
+SSMの参加やpingの確認で `fe80::1%12` や `fe80::1%eth0` の `%` 以降を指定したとき、「この番号は何を指すのか」「なぜ別の端末では違うのか」で迷うことがあります。MLDv2の基本はMLDv2のSSMを確認するチェックリスト、pingでの注意は[MLDv2のSSMでpingを使って疎通確認するときの注意](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-ssm-ping-checklist/)、リンクローカルの基本はIPv6のリンクローカルアドレスを確認するチェックリストと合わせて読むとつながります。
 
 ## OS別の指定と確認
 
@@ -24,7 +25,7 @@ SSMの参加やpingの確認で `fe80::1%12` や `fe80::1%eth0` の `%` 以降�
 
 `fe80::` で始まるリンクローカルアドレスは、同じアドレスが複数のインターフェースに存在し得ます。そのため「どのインターフェースのfe80::1か」を補うのがzone ID（スコープID）です。RFC 4007は、リンクローカルアドレスのようにスコープを持つアドレスにはゾーンが必要だと定めています。ソケットでは `sin6_scope_id` がこれに当たり、実装ではインターフェース番号や名前が入ります。
 
-zone IDはマルチキャストアドレスのスコープ値（`ff32::` の「2」など）とは別物です。値の意味は[MLDv2のSSMでマルチキャストアドレスのスコープを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-scope-checklist/)で整理しています。
+zone IDはマルチキャストアドレスのスコープ値（`ff32::` の「2」など）とは別物です。値の意味はMLDv2のSSMでマルチキャストアドレスのスコープを確認するチェックリストで整理しています。
 
 ## Windowsの%番号
 

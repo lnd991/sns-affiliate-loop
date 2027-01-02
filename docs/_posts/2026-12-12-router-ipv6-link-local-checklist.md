@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6のリンクローカルアドレスを確認するチェックリスト"
 description: "fe80::/10のリンクローカルアドレスの意味、ゾーンIDが必要な理由、RAとNDPでの役割、変わりやすいタイミング、pingでの確認手順と注意点を整理します。"

@@ -47,14 +47,14 @@ IPAは、重要データのバックアップを「321ルール」（3つのコ�
 - 共有リンクは、閲覧範囲、権限、有効期限、パスワードの有無、取り消し方法を確認する。
 - 社外に渡す場合は、機密保持契約と承認の有無を確認する。
 
-共有リンクの範囲は[クラウドストレージでファイルを共有する前の確認](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)、作業端末の対策は[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-116-home-office-network-security/)も参考にしてください。
+共有リンクの範囲は[クラウドストレージでファイルを共有する前の確認](/sns-affiliate-loop/2026/12/11/cloud-storage-sharing-checklist/)、作業端末の対策は[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)も参考にしてください。
 
 ## 5. 廃棄・返却
 
 - 業務が終わったら、PC、クラウド、バックアップ、メール、紙、外部媒体のコピーを洗い出し、規程に従って削除・返却する。
 - 「削除した」つもりでも、ゴミ箱、ダウンロード履歴、共有リンク、テストデータに残っていることがある。
 
-データや端末の扱いのルールは[在宅ワークのセキュリティポリシーとコンプライアンス](/sns-affiliate-loop/2026/12/09/iteration-135-home-office-security-policy/)、紙の処分は[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
+データや端末の扱いのルールは[在宅ワークのセキュリティポリシーとコンプライアンス](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、紙の処分は[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。
 
 ## 6. 事故が起きたとき
 

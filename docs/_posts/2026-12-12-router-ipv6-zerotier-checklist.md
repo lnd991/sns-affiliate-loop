@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "ZeroTierをIPv6で使う前の確認（用途・ネットワークID・IPv6の扱い・ファイアウォール・速度・戻し方）"
 description: "ZeroTierをIPv6環境で使う前に、用途、ネットワークIDと権限、IPv6の扱い、ファイアウォールの許可、速度の目安、戻し方を確認する手順を整理します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E
 affiliate_advertiser: "Amazon"
 ---
 
-在宅勤務で自宅の機器や別拠点のネットワークにつなぐとき、ZeroTierは仮想的なLANを作る選択肢のひとつです。IPv6では、インターネット側の経路と、ZeroTier内で端末に割り当てるアドレスの両方を見る必要があります。VPNの入口をどう扱うかは[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。WireGuardとの違いは[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、OpenVPNの証明書管理は[OpenVPN over IPv6の前確認](/sns-affiliate-loop/2026/12/12/router-ipv6-openvpn-checklist/)も参考にしてください。
+在宅勤務で自宅の機器や別拠点のネットワークにつなぐとき、ZeroTierは仮想的なLANを作る選択肢のひとつです。IPv6では、インターネット側の経路と、ZeroTier内で端末に割り当てるアドレスの両方を見る必要があります。VPNの入口をどう扱うかはルーターのIPv6ファイアウォール設定を変える前の確認で整理しています。WireGuardとの違いはWireGuardをIPv6で使う前の確認事項、OpenVPNの証明書管理はOpenVPN over IPv6の前確認も参考にしてください。
 
 ## 導入前の確認項目
 

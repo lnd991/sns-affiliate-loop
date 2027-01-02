@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ハンディスキャナー、固定式の読み取り機、ラベルプリンター内蔵のスキャナなど、現場向けの機器はRS-232（シリアル）で通信するものが少なくありません。USB-C端子しかないノートPCにつなぐときは、アダプターを挟むだけで動くとは限らず、スキャナー側の通信設定とPC側の受け口を先に確認する必要があります。USB-CからRS-232への変換そのものの考え方は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、読み取った書類の電子化は[書類スキャナーアプリの導入前確認](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)、出力先の印刷は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
+ハンディスキャナー、固定式の読み取り機、ラベルプリンター内蔵のスキャナなど、現場向けの機器はRS-232（シリアル）で通信するものが少なくありません。USB-C端子しかないノートPCにつなぐときは、アダプターを挟むだけで動くとは限らず、スキャナー側の通信設定とPC側の受け口を先に確認する必要があります。USB-CからRS-232への変換そのものの考え方は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、読み取った書類の電子化は[書類スキャナーアプリの導入前確認](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)、出力先の印刷は[在宅ワーク用プリンターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/printer-selection-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

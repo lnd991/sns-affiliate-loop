@@ -12,7 +12,7 @@ affiliate_advertiser: "DMMブックス"
 published: false
 ---
 
-AIは概念の説明を、長所も短所も同じ形で返してくれます。読みやすく筋の通った説明でも、細部が違っていたり、用語を別の言い方に置き換えただけだったりします。説明を受ける前に、[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)でAIとの付き合い方の基本を押さえ、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)と[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)の「説明し直す」手順を組み合わせると、読むだけで終わりにくくなります。
+AIは概念の説明を、長所も短所も同じ形で返してくれます。読みやすく筋の通った説明でも、細部が違っていたり、用語を別の言い方に置き換えただけだったりします。説明を受ける前に、AI学習アシスタントを学習に使う前に確認しておくことでAIとの付き合い方の基本を押さえ、[精緻化リハーサル（自分の言葉で説明する復習）を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-elaboration-checklist/)と[フェインマン式学習を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-feynman-technique-checklist/)の「説明し直す」手順を組み合わせると、読むだけで終わりにくくなります。
 
 この記事では、ひとつの概念をAIに説明してもらってから、理解できたかを自分で確かめるまでを、六つの確認項目に分けます。
 

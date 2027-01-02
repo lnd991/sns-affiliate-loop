@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6のMLDと重複アドレス検出（DAD）を確認するチェックリスト"
 description: "IPv6の重複アドレス検出（DAD）の仕組みを整理し、要請ノードマルチキャストとMLDスヌーピングの関係、DADが失敗・誤判定するときの見分け方、端末とルーターでの確認方法、設定を戻す手順をまとめます。"

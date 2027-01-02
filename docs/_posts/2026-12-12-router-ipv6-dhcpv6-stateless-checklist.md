@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "DHCPv6ステートレスを設定する前の確認チェックリスト"
 description: "ステートレスDHCPv6とステートフルの違い、RAのM/Oフラグとの役割分担、DNSだけ配る場面の判断、設定後の確認と戻し方を整理します。"

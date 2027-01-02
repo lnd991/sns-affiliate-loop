@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "TailscaleをIPv6環境で使い始める前の確認事項"
 description: "TailscaleをIPv6回線で使う前に、用途、認証と端末の管理、サブネットルーター、MagicDNS、ファイアウォールの許可、戻し方を順に確認します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-Tailscaleは、複数の端末をひとつの仮想的なネットワークにつなぐVPNで、土台にWireGuardを使っています。IPv6が有効な回線では各端末にグローバルアドレスが付くため、接続先の指定やファイアウォールの許可の考え方がIPv4と少し変わります。WireGuard自体の確認は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、入口の絞り方は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、IPv6側の基本設定はルーターのIPv6設定を変える前の確認で整理しています。
+Tailscaleは、複数の端末をひとつの仮想的なネットワークにつなぐVPNで、土台にWireGuardを使っています。IPv6が有効な回線では各端末にグローバルアドレスが付くため、接続先の指定やファイアウォールの許可の考え方がIPv4と少し変わります。WireGuard自体の確認はWireGuardをIPv6で使う前の確認事項、入口の絞り方はルーターのIPv6ファイアウォール設定を変える前の確認、IPv6側の基本設定はルーターのIPv6設定を変える前の確認で整理しています。
 
 つなぐ相手と範囲を先に決め、あとから端末を足す前提で余裕を持たせておくと、設定をやり直さずに済みます。画面の名称や項目はアプリのバージョンやOSによって変わるため、手元の表示を説明書と照らし合わせて読み替えてください。
 

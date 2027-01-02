@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: Web会議の録画・録音・文字起こしの保管と削除
 description: 会議の録画・録音・文字起こしを安全に残す場合、同意と通知、保管先、閲覧者、保存期間、削除、誤共有時の対応を確認します。

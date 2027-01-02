@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-学び直しや資格の勉強を始めるとき、教材と並んで迷うのが学習アプリの選び方です。同じ分野でも、できることと料金の形はアプリごとに違います。先に目的を決めておくと選びやすくなります。目指す資格が決まっているなら[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、講座で学ぶなら[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)、1週間の学習時間の置き方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。
+学び直しや資格の勉強を始めるとき、教材と並んで迷うのが学習アプリの選び方です。同じ分野でも、できることと料金の形はアプリごとに違います。先に目的を決めておくと選びやすくなります。目指す資格が決まっているなら[資格学習の進め方](/sns-affiliate-loop/2026/12/11/qualification-learning-habit/)、講座で学ぶなら[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)、1週間の学習時間の置き方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)も参考にしてください。
 
 ## 導入前の確認項目
 

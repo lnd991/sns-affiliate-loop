@@ -27,7 +27,7 @@ published: false
 - 契約後も増額・減額できる
 - 経費にできる分、税負担を抑えながら資金を確保できる
 - 解約を考えている場合は、後述の解約手当金の条件も見て決める
-- 掛金は事業用口座から引き落とし、家計と分けて管理する（[事業用口座の準備](/sns-affiliate-loop/2026/12/12/freelance-business-bank-account/)）
+- 掛金は事業用口座から引き落とし、家計と分けて管理する（[事業用口座の準備](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)）
 
 ## 3. 借入れの条件を確認する
 
@@ -68,7 +68,7 @@ published: false
 ## 7. 税務と記録を整理する
 
 - 掛金の支払明細、契約書、解約手当金の通知を保管する
-- 掛金は必要経費として帳簿に記録する（[青色申告の記帳](/sns-affiliate-loop/2026/12/12/blue-return-bookkeeping-checklist/)）
+- 掛金は必要経費として帳簿に記録する（[青色申告の記帳](/sns-affiliate-loop/2026/12/18/blue-return-start-checklist/)）
 - 確定申告の書類と一緒に管理する（[確定申告の準備](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)）
 - 借入れをした場合は、返済計画と利息を別に記録する
 

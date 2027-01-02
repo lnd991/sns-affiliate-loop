@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは小さな筐体に変換基板とコネクタを収めた製品が多く、見た目が同じでも筐体の素材、ネジ、ケーブルの保持、絶縁の扱いが違います。通信の設定は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁の考え方は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)、給電は[USB-C→RS-232アダプターの電源確認チェックリスト](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-power-checklist/)と合わせて確認してください。
+ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは小さな筐体に変換基板とコネクタを収めた製品が多く、見た目が同じでも筐体の素材、ネジ、ケーブルの保持、絶縁の扱いが違います。通信の設定は[USB-C→RS-232ケーブルの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、絶縁の考え方は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)、給電は[USB-C→RS-232アダプターの電源確認チェックリスト](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-power-checklist/)と合わせて確認してください。
 
 ## 導入前の確認項目
 
@@ -63,7 +63,7 @@ USB-シリアルはOS上ではCOMポートなどの通信リソースとして�
 3. ネジ止めしてから、速度・データ長・パリティ・フロー制御を機器側と合わせる。
 4. 文字化けは速度とパリティ、無応答はピン配置とGND、途中で切れるときはケーブルの抜けと発熱を順に見る。
 
-関連する記事として、[USB-C→RS-232アダプターのネジ止めの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-screw-checklist/)も合わせて確認できます。
+関連する記事として、[USB-C→RS-232アダプターのネジ止めの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)も合わせて確認できます。
 
 ## まとめ
 

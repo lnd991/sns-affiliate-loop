@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-ウェブカメラは、置き場所によって映り方が大きく変わります。机に直置きすると顔が下から映り、モニターに挟むと画面を見る目線に近づきますが、取付方法とサイズが合わないと、重みでずり落ちたり、モニターの上端を傷つけたりします。買う前に、自分のモニターや机の寸法、カメラの形と重さを書き出し、商品の案内と突き合わせておきます。カメラ本体の選び方は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、アーム側の条件は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、映り方と照明は[Web会議の照明の整え方の導入前確認](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/)も参考にしてください。
+ウェブカメラは、置き場所によって映り方が大きく変わります。机に直置きすると顔が下から映り、モニターに挟むと画面を見る目線に近づきますが、取付方法とサイズが合わないと、重みでずり落ちたり、モニターの上端を傷つけたりします。買う前に、自分のモニターや机の寸法、カメラの形と重さを書き出し、商品の案内と突き合わせておきます。カメラ本体の選び方は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、アーム側の条件は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、映り方と照明は[Web会議の照明の整え方の導入前確認](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

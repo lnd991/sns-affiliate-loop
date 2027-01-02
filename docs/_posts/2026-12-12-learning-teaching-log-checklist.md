@@ -47,7 +47,7 @@ published: false
 - 答えられなかった項目は調べる問いに書き換え、一つずつ調べて結果を同じ行に足す
 - 週に一度読み返し、同じ質問が繰り返されるなら説明の順番と例を見直して続ける
 
-あわせて読みたい: [学習の記録を残す方法 — 記入する項目と週次の見返し方](/sns-affiliate-loop/2026/12/15/iteration-168-learn-record-app/)、[人に説明する練習で理解を深める](/sns-affiliate-loop/2026/12/15/iteration-167-learn-explain-practice/)
+あわせて読みたい: 学習の記録を残す方法 — 記入する項目と週次の見返し方、[人に説明する練習で理解を深める](/sns-affiliate-loop/2026/12/15/iteration-167-learn-explain-practice/)
 
 ## 参考資料
 

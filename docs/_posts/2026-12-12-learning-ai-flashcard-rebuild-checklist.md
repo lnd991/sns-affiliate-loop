@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-AIにフラッシュカードの整理を頼むと、問いと答えを短時間で書き直せます。ただし、作り直しは「新しいカードを増やす」作業でもあります。元のカードを消してしまうと、積み上げた復習の記録まで一緒に失われかねません。作るときの基本は[AIでフラッシュカードを作るときの確認項目](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、AIへの頼み方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、何度も落とすカードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)も参考にしてください。
+AIにフラッシュカードの整理を頼むと、問いと答えを短時間で書き直せます。ただし、作り直しは「新しいカードを増やす」作業でもあります。元のカードを消してしまうと、積み上げた復習の記録まで一緒に失われかねません。作るときの基本はAIでフラッシュカードを作るときの確認項目、AIへの頼み方はAI学習アシスタントを学習に使う前に確認しておくこと、何度も落とすカードの扱いは[フラッシュカードのリーチ（苦手カード）を扱う前の確認](/sns-affiliate-loop/2026/12/12/learning-flashcard-leech-checklist/)も参考にしてください。
 
 ## 作り直す基準を先に決める
 

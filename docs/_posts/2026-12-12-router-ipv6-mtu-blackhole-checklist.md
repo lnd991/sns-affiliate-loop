@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6でMTUブラックホールを疑うときの確認"
 description: "小さい通信は通るのに大きい通信だけ止まるIPv6のMTUブラックホールについて、症状の見分け方、PMTUDとICMPv6が遮断される場合、pingで境目を測る方法、MSSクランプとの違い、ファイアウォールの許可、元に戻す手順を整理します。"

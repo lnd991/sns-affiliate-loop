@@ -48,7 +48,7 @@ Se il formato del registro sembra troppo pesante, si riducono le colonne. Nei pe
 - Trasformare ciò a cui non si è saputo rispondere in domande di ricerca, approfondirle una alla volta e aggiungere il risultato sulla stessa riga
 - Rileggere una volta a settimana e, se la stessa domanda si ripete, rivedere ordine della spiegazione ed esempi
 
-Da leggere anche: [Come conservare un registro di apprendimento — voci da compilare e come rileggerlo ogni settimana](/sns-affiliate-loop/2026/12/15/iteration-168-learn-record-app/), [Esercitarsi a spiegare agli altri per approfondire la comprensione](/sns-affiliate-loop/2026/12/15/iteration-167-learn-explain-practice/)
+Da leggere anche: Come conservare un registro di apprendimento — voci da compilare e come rileggerlo ogni settimana, [Esercitarsi a spiegare agli altri per approfondire la comprensione](/sns-affiliate-loop/2026/12/15/iteration-167-learn-explain-practice/)
 
 ## Fonti
 

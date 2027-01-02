@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "DHCPv6サーバー設定を変える前の確認チェックリスト"
 description: "DHCPv6サーバーの設定を変える前に、配布プールとRAのプレフィックスの関係、M/Oフラグとの整合、リース時間、DUID単位の予約、DNS配布の重複、戻し手順を順に確認します。"

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "フリーランスの労災保険特別加入チェックリスト"
 description: "フリーランスが労災保険に特別加入するときに確認したい、対象になる人・ならない人、加入団体、手続き、給付基礎日額、保険料、加入後の研修や書類管理を整理します。"
@@ -70,7 +71,7 @@ affiliate_advertiser: "Amazon"
 - 長時間労働や無理な受注が続かないよう、契約条件を確認する
 - 危険な作業は、事前にリスクを確認し、必要なら断る
 - 一人作業が続く場合は、作業場所・連絡手段・緊急時の連絡先を決めておく
-- 健康保険との違いを理解する（[国民健康保険の確認](/sns-affiliate-loop/2026/12/12/freelance-national-health-insurance/)）
+- 健康保険との違いを理解する（[国民健康保険の確認](/sns-affiliate-loop/2026/12/12/freelance-national-pension-checklist/)）
 - 制度の内容や対象者は改正されるため、最新の公式情報を確認する
 
 ## まとめ

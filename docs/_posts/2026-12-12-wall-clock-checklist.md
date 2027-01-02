@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-壁掛け時計は、作業をしながら顔を上げるだけで時刻が分かるので、机の上を広く使いたい人に向いています。ただし、取り付ける高さや向きを決めておかないと、光が反射して読みにくくなることがあります。手元で時刻を見る道具は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、1日の時間の組み立ては[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参考にしてください。
+壁掛け時計は、作業をしながら顔を上げるだけで時刻が分かるので、机の上を広く使いたい人に向いています。ただし、取り付ける高さや向きを決めておかないと、光が反射して読みにくくなることがあります。手元で時刻を見る道具は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、1日の時間の組み立ては[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

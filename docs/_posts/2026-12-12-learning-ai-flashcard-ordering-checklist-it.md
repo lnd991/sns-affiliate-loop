@@ -52,7 +52,7 @@ La revisione si fa in due modi: coprendo le schede e scrivendo l'intera procedur
 - Confrontare una frase alla volta con il materiale originale e non mescolare il contenuto non verificato con ciò che va memorizzato
 - Mescolare le coppie che si invertono facilmente per verificarne la distinzione, e rivedere scrivendo su foglio bianco o riordinando
 
-Da leggere anche: [Verifiche quando si decide l'ordine di lettura di un libro di testo](/sns-affiliate-loop/2026/12/15/textbook-reading-order-check/).
+Da leggere anche: Verifiche quando si decide l'ordine di lettura di un libro di testo.
 
 ## Fonti
 

@@ -72,7 +72,7 @@ NISAは、投資で得た運用益が非課税になる制度です。通常、�
 
 - NISA口座の運用益は非課税だが、配当の受取方法や書類の扱いは金融機関に確認する
 - 年間の取引報告書、口座の書類を保管する
-- 事業の経費と混ざらないよう、事業用口座と投資用の口座を分ける（[事業用口座の準備](/sns-affiliate-loop/2026/12/12/freelance-business-bank-account/)）
+- 事業の経費と混ざらないよう、事業用口座と投資用の口座を分ける（[事業用口座の準備](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)）
 - 確定申告の書類と一緒に、投資の年間資料もまとめる（[確定申告の準備](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)）
 
 ## 9. iDeCo・小規模企業共済と比べる

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "WireGuardで自宅LAN全体にアクセスする前の確認"
 description: "WireGuard経由で自宅LANの全機器に届くようにする前に、LANのプレフィックス、サーバー側のAllowedIPs、IP転送、ファイアウォール、経路、戻し方を順に確認する手順を整理します。"

@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-SSMで映像を止めたのに（S,G）が残る、といった症状は、MLDv2クエリの最大応答コード（MRC）と端末の待ち時間の関係で説明できることがあります。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリの読み方は[MLDv2クエリを受けたときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、タイマーは[MLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-timer-checklist/)と合わせて読むとつながります。
+SSMで映像を止めたのに（S,G）が残る、といった症状は、MLDv2クエリの最大応答コード（MRC）と端末の待ち時間の関係で説明できることがあります。SSMの基本はMLDv2のSSMを確認するチェックリスト、クエリの読み方はMLDv2クエリを受けたときのSSM確認チェックリスト、タイマーはMLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリストと合わせて読むとつながります。
 
 ## 最大応答コードとは
 

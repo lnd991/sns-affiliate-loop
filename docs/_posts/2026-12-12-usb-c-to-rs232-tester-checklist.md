@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-ルーターのコンソール、測定器のログ取り、PLCの保守など、RS-232機器の配線を切り分けるときに役立つのが、ケーブルテスターとLED付きブレークアウトボードです。どちらもRS-232側の道具で、USB-C側の認識やドライバまでは見られません。ピン配置は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-loopback-checklist/)、ボードの選び方は[USB-C→RS-232ブレークアウトボードの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-breakout-checklist/)も参考にしてください。
+ルーターのコンソール、測定器のログ取り、PLCの保守など、RS-232機器の配線を切り分けるときに役立つのが、ケーブルテスターとLED付きブレークアウトボードです。どちらもRS-232側の道具で、USB-C側の認識やドライバまでは見られません。ピン配置は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、ループバックは[USB-C→RS-232アダプターのループバックテスト確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、ボードの選び方は[USB-C→RS-232ブレークアウトボードの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-breakout-checklist/)も参考にしてください。
 
 ## 何を確認できるか
 

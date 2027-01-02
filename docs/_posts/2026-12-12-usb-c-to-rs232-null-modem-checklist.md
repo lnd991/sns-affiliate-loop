@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232のヌルモデムケーブルは、同じDB9でもTXとRXの入れ替え方、ハンドシェイク線、変換チップが製品ごとに異なります。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、コンソール接続は[USB-Cシリアルケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-cable-checklist/)、ルーター側は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
+ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232のヌルモデムケーブルは、同じDB9でもTXとRXの入れ替え方、ハンドシェイク線、変換チップが製品ごとに異なります。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、コンソール接続は[USB-Cシリアルケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-cable-checklist/)、ルーター側は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 
 ## 確認項目
 

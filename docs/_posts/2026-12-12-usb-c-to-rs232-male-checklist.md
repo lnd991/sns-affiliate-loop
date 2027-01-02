@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーターのコンソール操作、測定器のログ取り、UPSの状態監視、PLCの保守など、RS-232の機器は在宅の作業でも使います。DB9側がオス（ピン）のケーブルは、機器側のメス（穴）端子に差し込む形です。同じDB9でも配線、変換チップ、対応OSは製品ごとに異なるため、つなぐ機器が決まった時点で仕様を突き合わせます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)、ルーター側の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
+ルーターのコンソール操作、測定器のログ取り、UPSの状態監視、PLCの保守など、RS-232の機器は在宅の作業でも使います。DB9側がオス（ピン）のケーブルは、機器側のメス（穴）端子に差し込む形です。同じDB9でも配線、変換チップ、対応OSは製品ごとに異なるため、つなぐ機器が決まった時点で仕様を突き合わせます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)、ルーター側の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

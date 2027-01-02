@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でもまだ使われます。USB-CからRS-232へ変換する製品には、コネクタ一体の「アダプター型」と、ケーブルの途中に変換部がある「ケーブル型」があり、どちらも同じように見えて中身の構成が違います。ケーブル型の詳細は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ピン配置の読み方は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
+ルーターのコンソール操作、測定器のログ取り、PLCの保守など、RS-232の機器は在宅の作業でもまだ使われます。USB-CからRS-232へ変換する製品には、コネクタ一体の「アダプター型」と、ケーブルの途中に変換部がある「ケーブル型」があり、どちらも同じように見えて中身の構成が違います。ケーブル型の詳細は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、ピン配置の読み方は[USB-C→RS-232アダプターのピン配置の読み方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-pinout-checklist/)、シリアル接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
 
 ## アダプター型とケーブル型の比較
 

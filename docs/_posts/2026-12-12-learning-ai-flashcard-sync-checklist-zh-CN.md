@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-sync-checklist/
 ---
 
-让AI制作闪卡时，会出现措辞略有不同的相同问题多张，或重新制作后旧卡片残留的情况。在这种状态下从多个设备使用，不仅重复会增加，片方修改的答案或删除的卡片也可能在每次同步时恢复。先在开始闪卡同步前的确认检查表掌握基本，再在[闪卡应用的选择方法](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)掌握同步和导出手段，就能缩小此处需要决定的事项。
+让AI制作闪卡时，会出现措辞略有不同的相同问题多张，或重新制作后旧卡片残留的情况。在这种状态下从多个设备使用，不仅重复会增加，片方修改的答案或删除的卡片也可能在每次同步时恢复。先在开始闪卡同步前的确认检查表掌握基本，再在闪卡应用的选择方法掌握同步和导出手段，就能缩小此处需要决定的事项。
 
 ## 将同步方式统一为一种
 
@@ -54,7 +54,7 @@ permalink: /zh-cn/2026/12/12/learning-ai-flashcard-sync-checklist/
 
 最后，用测试牌组修改一张，确认是否同步到其他设备；断开网络复习后，连接时记录是否增加。保留修改内容和理由的一句话，就不会重复同样的冲突。
 
-顺便一看，[使用AI制作的闪卡暂停时的确认](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-bury-checklist/)、[使用AI制作的闪卡导入应用时的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-import-checklist/)、[共享使用AI制作的闪卡牌组前的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-deck-sharing-checklist/)、为使用AI制作的闪卡停用保留理由的检查表、[使用朗读功能校对文档](/sns-affiliate-loop/2026/12/12/voice-proofreading/)也可以一并确认。
+顺便一看，使用AI制作的闪卡暂停时的确认、使用AI制作的闪卡导入应用时的确认事项、共享使用AI制作的闪卡牌组前的确认事项、为使用AI制作的闪卡停用保留理由的检查表、使用朗读功能校对文档也可以一并确认。
 
 ## 总结
 

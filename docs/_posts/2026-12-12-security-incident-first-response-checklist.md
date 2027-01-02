@@ -56,7 +56,7 @@ published: false
 - 持ち出し機器の暗号化と、持ち出しルールの徹底
 - 紛失時に連絡する窓口一覧を、紙でも1枚用意しておく
 
-関連して、[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)、[セキュリティキーの導入前確認](/sns-affiliate-loop/2026/12/11/security-key-checklist/)、[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)も参考にしてください。
+関連して、[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/15/fiber-line-security-check/)、[セキュリティキーの導入前確認](/sns-affiliate-loop/2026/12/11/security-key-checklist/)、[在宅ワークのPCバックアップと復旧](/sns-affiliate-loop/2026/12/15/external-hdd-before-disposal/)も参考にしてください。
 
 ## 参考資料
 

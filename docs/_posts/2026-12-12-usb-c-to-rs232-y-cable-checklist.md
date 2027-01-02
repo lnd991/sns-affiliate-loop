@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-RS-232の機器は、ルーターのコンソール、測定器のログ、PLCの保守など在宅の作業でも使います。USB-CからRS-232へ変換するYケーブルは1つの端子を2つに分けますが、中身は「1つの変換チップの信号を2つのコネクタへ並列に出すもの」と「2つの独立したシリアルポートを持つもの」に分かれます。まず何を同時に使うかを決めます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)、変換アダプターは[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
+RS-232の機器は、ルーターのコンソール、測定器のログ、PLCの保守など在宅の作業でも使います。USB-CからRS-232へ変換するYケーブルは1つの端子を2つに分けますが、中身は「1つの変換チップの信号を2つのコネクタへ並列に出すもの」と「2つの独立したシリアルポートを持つもの」に分かれます。まず何を同時に使うかを決めます。ケーブル全般は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、クロス配線は[USB-C→RS-232ヌルモデムケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-null-modem-checklist/)、変換アダプターは[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

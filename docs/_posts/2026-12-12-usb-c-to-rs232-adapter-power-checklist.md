@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーターのコンソール、測定器のログ取り、古い工作機械の制御など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは挿すだけで動くように見えますが、電源の取り方と容量を確認しておかないと、通信が切れたり、ポートが落ちたりします。接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、絶縁の考え方は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)も参考にしてください。
+ルーターのコンソール、測定器のログ取り、古い工作機械の制御など、RS-232の機器は在宅の作業でも使います。USB-C→RS-232アダプターは挿すだけで動くように見えますが、電源の取り方と容量を確認しておかないと、通信が切れたり、ポートが落ちたりします。接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、絶縁の考え方は[USB-C→RS-232絶縁型アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-isolation-checklist/)も参考にしてください。
 
 ## バスパワーとは
 

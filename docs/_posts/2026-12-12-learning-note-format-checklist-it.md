@@ -52,7 +52,7 @@ Quando si cambia il formato, si annota la differenza con le pagine vecchie e, do
 - Per colori e diagrammi si decide prima il significato, si resta su 3 colori e si aggiunge una frase esplicativa; meglio correggere riducendo che aumentando
 - Si scrivono data, tema e prossima indagine nella stessa posizione, e si verifica il giorno dopo se si trova in 10 secondi
 
-Da leggere anche: [Come prendere appunti di studio: più che copiare, lasciare una forma riutilizzabile in seguito](/sns-affiliate-loop/2026/12/15/learn-study-note-method/)
+Da leggere anche: Come prendere appunti di studio: più che copiare, lasciare una forma riutilizzabile in seguito
 
 ## Fonti
 

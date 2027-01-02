@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-眼鏡のネジ、キーボードのケース、ノートPCの内部など、小さなネジを回す場面は在宅ワークでも意外と多くあります。ただし、手持ちのドライバーで無理に回すとネジ頭を舐めてしまい、かえって外せなくなります。作業前に、機器のネジ頭と自分の道具が合っているかを確認しておくことが大切です。PC周りの手入れは[ノートPCのクリーンアップ前確認](/sns-affiliate-loop/2026/12/12/pc-cleanup-checklist/)、キーボード内部を触るなら[キーボードスイッチオープナーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-opener-checklist/)、デスク上の配置を整えるなら[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)もあわせて参考にしてください。
+眼鏡のネジ、キーボードのケース、ノートPCの内部など、小さなネジを回す場面は在宅ワークでも意外と多くあります。ただし、手持ちのドライバーで無理に回すとネジ頭を舐めてしまい、かえって外せなくなります。作業前に、機器のネジ頭と自分の道具が合っているかを確認しておくことが大切です。PC周りの手入れは[ノートPCのクリーンアップ前確認](/sns-affiliate-loop/2026/12/12/pc-cleanup-checklist/)、キーボード内部を触るなら[キーボードスイッチオープナーの導入前確認](/sns-affiliate-loop/2026/12/12/keyboard-switch-opener-checklist/)、デスク上の配置を整えるなら[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)もあわせて参考にしてください。
 
 ## 導入前の確認項目
 

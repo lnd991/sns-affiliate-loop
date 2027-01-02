@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-在宅ワーク中に来客があると、自宅のWi-Fiをそのまま教えてよいか迷います。仕事用のPCやネットワーク機器が同じ回線につながっているため、相手に何を見せてよいかを先に決めておくと、あとから慌てずに済みます。ルーター側の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、機器の選び直しは[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、パスワードの管理は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)も参考にしてください。
+在宅ワーク中に来客があると、自宅のWi-Fiをそのまま教えてよいか迷います。仕事用のPCやネットワーク機器が同じ回線につながっているため、相手に何を見せてよいかを先に決めておくと、あとから慌てずに済みます。ルーター側の安全設定は[自宅ネットワークの安全設定の導入前確認](/sns-affiliate-loop/2026/12/12/home-network-security-checklist/)、機器の選び直しは[ルーターの買い替え前チェックリスト](/sns-affiliate-loop/2026/12/12/router-selection-checklist/)、パスワードの管理はパスワード管理アプリの導入前確認も参考にしてください。
 
 ゲスト用Wi-Fiは、SSIDを分けるだけの機種もあれば、端末同士の通信を遮断する機種もあります。設定画面の項目名も機種ごとに違うため、以下は実際の表示に読み替えて確認してください。
 

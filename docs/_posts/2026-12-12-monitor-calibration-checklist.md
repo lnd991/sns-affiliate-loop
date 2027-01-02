@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-画面の色や明るさを調整するとき、先に決めておきたいのは「何のために合わせるか」です。文字を読む事務作業と、画像や動画を扱う作業では、必要な精度が違います。合わせる前に、モニターの設定とOSの設定のどちらが効いているかを切り分けておくと、調整のやり直しが減ります。画面の明るさの考え方は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、設置位置は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、手元の照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)も参考にしてください。
+画面の色や明るさを調整するとき、先に決めておきたいのは「何のために合わせるか」です。文字を読む事務作業と、画像や動画を扱う作業では、必要な精度が違います。合わせる前に、モニターの設定とOSの設定のどちらが効いているかを切り分けておくと、調整のやり直しが減ります。画面の明るさの考え方は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、設置位置は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、手元の照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

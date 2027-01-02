@@ -40,7 +40,7 @@ published: false
 - 掛金は全額が「小規模企業共済等掛金控除」として所得から控除できる
 - 1年以内の前納掛金も同様に控除できる
 - 掛金は事業上の損金・必要経費には算入できない（[家事按分のチェックリスト](/sns-affiliate-loop/2026/12/12/freelance-expense-allocation-checklist/)）
-- 控除の記録は、確定申告の準備と一緒に保管する（[確定申告の準備](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、[青色申告の記帳](/sns-affiliate-loop/2026/12/12/blue-return-bookkeeping-checklist/)）
+- 控除の記録は、確定申告の準備と一緒に保管する（[確定申告の準備](/sns-affiliate-loop/2026/12/12/tax-filing-preparation-checklist/)、[青色申告の記帳](/sns-affiliate-loop/2026/12/18/blue-return-start-checklist/)）
 
 ## 5. 共済金の受け取り方を知る
 
@@ -54,7 +54,7 @@ published: false
 - 掛金の範囲内で事業資金を借りられる
 - 一般貸付けのほか、緊急経営安定、傷病災害時、創業転業時など種類がある
 - 金利、返済期間、即日貸付けの可否を確認する
-- 借りた場合は、掛金と返済を混同しないよう家計と事業の帳簿を分ける（[事業用口座の準備](/sns-affiliate-loop/2026/12/12/freelance-business-bank-account/)）
+- 借りた場合は、掛金と返済を混同しないよう家計と事業の帳簿を分ける（[事業用口座の準備](/sns-affiliate-loop/2026/12/12/freelance-annual-tax-schedule/)）
 
 ## 7. 記録と書類を整理する
 

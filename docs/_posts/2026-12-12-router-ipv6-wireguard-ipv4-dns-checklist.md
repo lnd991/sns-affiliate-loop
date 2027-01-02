@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認"
 description: "IPv6が優先される端末で、WireGuardのトンネル内にあるIPv4のDNSを使うときに、優先順位・DNSの指定場所・漏えい・名前解決・戻し方を順に確かめる手順を整理します。"

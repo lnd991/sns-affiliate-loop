@@ -11,7 +11,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSM（Source-Specific Multicast）の動作確認で `ping` を使うと、「応答がある＝届いている」「応答がない＝壊れている」と早合点しやすくなります。しかしpingは受信アプリの (S,G) 参加を作らず、マルチキャスト宛てのICMPv6にはエラーも返りにくいため、疎通確認としては補助的な位置づけです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、転送経路はIPv6マルチキャストルーティングの確認、MLDの基礎はIPv6のMLDを確認するチェックリストと合わせて読むとつながります。
+SSM（Source-Specific Multicast）の動作確認で `ping` を使うと、「応答がある＝届いている」「応答がない＝壊れている」と早合点しやすくなります。しかしpingは受信アプリの (S,G) 参加を作らず、マルチキャスト宛てのICMPv6にはエラーも返りにくいため、疎通確認としては補助的な位置づけです。SSMの基本はMLDv2のSSMを確認するチェックリスト、転送経路はIPv6マルチキャストルーティングの確認、MLDの基礎はIPv6のMLDを確認するチェックリストと合わせて読むとつながります。
 
 ## pingはSSMの受信確認ではない
 

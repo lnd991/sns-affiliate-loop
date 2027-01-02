@@ -68,7 +68,7 @@ published: false
 - 冷蔵庫を詰め込みすぎず、冷気が回るようにする
 - 作り置きには日付を書き、古いものから食べる
 - におい・見た目・味に異変があれば捨てる
-- 昼休みの時間管理は[在宅ワークの昼休み](/sns-affiliate-loop/2026/12/12/home-office-lunch-break-checklist/)を、間食の選び方は[在宅ワークの食事と間食](/sns-affiliate-loop/2026/12/12/home-office-meals-snacks-checklist/)も参考にしてください
+- 昼休みの時間管理は[在宅ワークの昼休み](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)を、間食の選び方は[在宅ワークの食事と間食](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください
 
 ## 8. 冬のノロウイルスにも注意する
 

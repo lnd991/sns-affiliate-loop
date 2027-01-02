@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "WireGuardをIPv6で使う前の確認事項"
 description: "WireGuardをIPv6回線で使う前に、用途、鍵の管理、エンドポイントの書き方、ファイアウォールの許可、速度の目安の取り方、元に戻す手順を順に確認します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の端末から自宅の機器やネットワークにつなぐ用途などに使われます。IPv6では各機器にグローバルアドレスが付くため、接続先の指定や許可の考え方がIPv4と少し変わります。IPv6側の入口をどう扱うかは[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しているので、あわせて読むと判断しやすくなります。また、後述する秘密鍵の保管方法は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)の考え方が参考になります。
+WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の端末から自宅の機器やネットワークにつなぐ用途などに使われます。IPv6では各機器にグローバルアドレスが付くため、接続先の指定や許可の考え方がIPv4と少し変わります。IPv6側の入口をどう扱うかはルーターのIPv6ファイアウォール設定を変える前の確認で整理しているので、あわせて読むと判断しやすくなります。また、後述する秘密鍵の保管方法はパスワード管理アプリの導入前確認の考え方が参考になります。
 
 ## 導入前の確認項目
 
@@ -34,7 +35,7 @@ WireGuardは、少ない設定項目で動くVPNの仕組みで、外出先の�
 
 鍵を変えたときは、古い公開鍵を相手側の設定からも削除します。使わなくなった接続の設定は残さず、秘密鍵は共有のメモやチャットに貼らず、管理アプリなど限られた場所に保管します。
 
-関連する記事として、[IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-ipv4-dns-checklist/)、WireGuardの事前共有鍵（PSK）を設定する前の確認事項、[TailscaleをIPv6環境で使い始める前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-tailscale-checklist/)も合わせて確認できます。
+関連する記事として、IPv6優先の環境でWireGuard経由のIPv4 DNSを使う前の確認、WireGuardの事前共有鍵（PSK）を設定する前の確認事項、TailscaleをIPv6環境で使い始める前の確認事項も合わせて確認できます。
 
 ## まとめ
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "クリエイターズジャパン"
 published: false
 ---
 
-動画編集はマウスだけでも進められますが、同じ操作を繰り返すなら、ショートカットで作業時間が変わります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、使うソフトは[動画編集ソフトの選び方](/sns-affiliate-loop/2026/12/12/video-editing-software-selection-checklist/)、動作の重さが気になる場合は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-074-video-edit-pc/)も参考にしてください。
+動画編集はマウスだけでも進められますが、同じ操作を繰り返すなら、ショートカットで作業時間が変わります。学び始めの計画は[動画編集の学習計画](/sns-affiliate-loop/2026/12/12/video-editing-learning-plan-checklist/)、使うソフトは動画編集ソフトの選び方、動作の重さが気になる場合は[動画編集用のPC](/sns-affiliate-loop/2026/12/09/iteration-066-used-pc-windows11/)も参考にしてください。
 
 覚える順番は「失敗しても戻れる操作」からです。保存と取り消しを先に覚えれば、カットや削除を試しても戻せます。次に再生・停止・移動、カット、選択、コピーと貼り付け、ズームの順で足すと迷いにくくなります。よく使う操作は、作業を10分ほど記録して数えると分かります。
 

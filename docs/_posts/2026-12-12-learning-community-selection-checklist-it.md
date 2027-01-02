@@ -53,7 +53,7 @@ Subito dopo aver partecipato, si verificano i punti seguenti.
 
 Le prime 1-2 settimane si osservano: si riflette se hanno risposto alle domande e se il tono delle interazioni fa per noi. Se si sente che non fa, si contatta la sede di gestione prima della scadenza e si completa la procedura.
 
-Tra gli articoli correlati si può consultare anche [come trovare e partecipare a comunità per non isolarsi nel lavoro da casa](/sns-affiliate-loop/2026/12/12/remote-work-community-checklist/).
+Tra gli articoli correlati si può consultare anche come trovare e partecipare a comunità per non isolarsi nel lavoro da casa.
 
 ## Riepilogo
 

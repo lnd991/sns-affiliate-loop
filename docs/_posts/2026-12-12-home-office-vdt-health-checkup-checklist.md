@@ -72,7 +72,7 @@ published: false
 - 1時間以内を1サイクルとし、10〜15分の作業休止を入れる
 - サイクルの間にも1、2回の小休止を入れる
 - 画面は眼から40cm以上離し、画面上端を眼の高さに合わせる（[画面距離のチェック](/sns-affiliate-loop/2026/12/12/screen-distance-checklist/)）
-- 椅子に深く座り、足裏全体を床につける（[作業姿勢のチェック](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)）
+- 椅子に深く座り、足裏全体を床につける（作業姿勢のチェック）
 - 机上の照度は300ルクス以上を目安にし、グレアを防ぐ
 - 長時間同じ姿勢にならず、ときどき立ち上がる（[在宅ワークのデスク環境](/sns-affiliate-loop/2026/12/09/iteration-067-home-desk-checklist/)）
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-WireGuardは公開鍵と秘密鍵で通信を暗号化するVPNです。事前共有鍵（PSK）は任意で足せる32バイトの鍵で、なくても通信できますが、入れておくと鍵のやり取りにもう一段の保護を重ねられます。基本の設定は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で整理しています。PSKの保管は[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)の考え方が参考になります。
+WireGuardは公開鍵と秘密鍵で通信を暗号化するVPNです。事前共有鍵（PSK）は任意で足せる32バイトの鍵で、なくても通信できますが、入れておくと鍵のやり取りにもう一段の保護を重ねられます。基本の設定はWireGuardをIPv6で使う前の確認事項で整理しています。PSKの保管はパスワード管理アプリの導入前確認の考え方が参考になります。
 
 PSKは補助的な保護で、両端の値が揃って初めて機能します。
 

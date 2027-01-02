@@ -38,7 +38,7 @@ Iniziato l'uso, prima si scrive una settimana e si verifica se, rileggendola, vi
 - Si rilegge la registrazione per verificare se viene in mente «cosa fare dopo», e si riducono le voci se sono troppe
 - Per le sessioni andate male si restringe a una causa e si decide una sola azione da cambiare, continuando
 
-Da leggere anche: [Come continuare il quaderno di riflessione sullo studio: scrivere breve, lasciare il prossimo passo](/sns-affiliate-loop/2026/12/15/learn-review-notes-method/)
+Da leggere anche: [Come continuare il quaderno di riflessione sullo studio: scrivere breve, lasciare il prossimo passo](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)
 
 ## Fonti
 

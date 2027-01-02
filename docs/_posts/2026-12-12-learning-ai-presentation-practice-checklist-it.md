@@ -73,7 +73,7 @@ Quando i miglioramenti si fermano, non si aumentano i commenti ma si pratica su 
 - Correggere il parlato senza cambiare il significato, e ripristinare ciò che risulta innaturale dopo il confronto
 - Ripetere con il testo corretto e collegare i problemi rimasti alla pratica successiva
 
-Da leggere anche: [come prepararsi quando si fanno domande al lavoro — organizzare ciò che si chiede](/sns-affiliate-loop/2026/12/15/learn-question-asking-method/)
+Da leggere anche: come prepararsi quando si fanno domande al lavoro — organizzare ciò che si chiede
 
 ## Fonti
 

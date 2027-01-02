@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーターのコンソール接続、PLCの保守、測定器のログ取りなど、USB-C→RS-232アダプターを使う場面は在宅の作業環境でもあります。ポート構成は「挿せば使える」と思われがちですが、複数の機器を同時につなぐと、COM番号の食い違いやハブの電力不足でつまずくことがあります。アダプター本体の選び方は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、ドライバの入れ方は[USB-C→RS-232アダプターのドライバ導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-driver-install-checklist/)も参考にしてください。
+ルーターのコンソール接続、PLCの保守、測定器のログ取りなど、USB-C→RS-232アダプターを使う場面は在宅の作業環境でもあります。ポート構成は「挿せば使える」と思われがちですが、複数の機器を同時につなぐと、COM番号の食い違いやハブの電力不足でつまずくことがあります。アダプター本体の選び方は[USB-C→RS-232変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-checklist/)、ケーブル型は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、ドライバの入れ方は[USB-C→RS-232アダプターのドライバ導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)も参考にしてください。
 
 ## ポート構成で確認する6項目
 

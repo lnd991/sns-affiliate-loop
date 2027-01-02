@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-AIは短時間で大量の一問一答や選択問題を作れますが、試験の範囲外の内容や、もっともらしいだけの誤った正解を混ぜることもあります。作らせて終わりにせず、カードを1枚ずつ確かめる前提で使うのが安全です。問いの形は[問いの形を工夫するフラッシュカードを作る前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-question-checklist/)、AI学習ツール全般の使い方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、試験対策全体の組み立ては[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)も参考にしてください。
+AIは短時間で大量の一問一答や選択問題を作れますが、試験の範囲外の内容や、もっともらしいだけの誤った正解を混ぜることもあります。作らせて終わりにせず、カードを1枚ずつ確かめる前提で使うのが安全です。問いの形は問いの形を工夫するフラッシュカードを作る前の確認項目、AI学習ツール全般の使い方はAI学習アシスタントを学習に使う前に確認しておくこと、試験対策全体の組み立ては[試験対策を始める前の確認事項](/sns-affiliate-loop/2026/12/12/learning-exam-strategy-checklist/)も参考にしてください。
 
 ## 確認項目
 

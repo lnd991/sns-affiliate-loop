@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーターのコンソール、測定器のログ取り、PLCの保守など、USB-CのノートPCからRS-232機器へつなぐ場面は在宅作業でもあります。アダプターは短いものが多く、機器まで届かないからとケーブルを継ぎ足すと、動くように見えて通信が途切れることがあります。RS-232側の基本は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、給電は[USB-C→RS-232アダプターの電源確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-power-checklist/)も参考にしてください。
+ルーターのコンソール、測定器のログ取り、PLCの保守など、USB-CのノートPCからRS-232機器へつなぐ場面は在宅作業でもあります。アダプターは短いものが多く、機器まで届かないからとケーブルを継ぎ足すと、動くように見えて通信が途切れることがあります。RS-232側の基本は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、接続全般は[USB-Cシリアル変換アダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-adapter-checklist/)、給電は[USB-C→RS-232アダプターの電源確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-power-checklist/)も参考にしてください。
 
 ## 長さと信号品質
 

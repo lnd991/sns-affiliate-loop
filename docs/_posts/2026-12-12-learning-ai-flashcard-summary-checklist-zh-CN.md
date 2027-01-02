@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-summary-checklist/
 ---
 
-让AI处理章节或资料，摘要卡的草稿能在几秒钟完成。不过，即使完成的摘要易读，也可能遗漏重要句子，或自然混入原文没有的说明。卡片会反复查阅，所以在制作前先在[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)掌握与AI打交道的基本，再配合[制作摘要卡前的确认事项](/sns-affiliate-loop/2026/12/12/learning-flashcard-summary-checklist/)和摘要写作学习的引入前确认的要点筛选，判断会更容易。
+让AI处理章节或资料，摘要卡的草稿能在几秒钟完成。不过，即使完成的摘要易读，也可能遗漏重要句子，或自然混入原文没有的说明。卡片会反复查阅，所以在制作前先在使用AI学习助手前要确认的事项掌握与AI打交道的基本，再配合制作摘要卡前的确认事项和摘要写作学习的引入前确认的要点筛选，判断会更容易。
 
 本文将制作一张摘要卡的过程分为六个确认事项。
 

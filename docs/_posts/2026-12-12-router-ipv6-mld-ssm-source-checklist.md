@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSM送信元指定を確認するチェックリスト"
 description: "MLDv2レポートの送信元リストの意味とINCLUDE/EXCLUDEの読み方、送信元アドレスが変わったときに参加が一致しなくなる原因、Sフラグとの関係、Wiresharkや端末・ルーターでの確認手順、設定を戻すときの注意点を整理します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSM（Source-Specific Multicast）で映像が再生できないとき、グループへの参加自体はできているのに「指定した送信元」だけが実際の送信元とずれていることがあります。ここでは送信元指定の読み方と、送信元アドレスが変わった場合の確認に絞って整理します。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、チャンネル状態の残り方は[MLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-channel-checklist/)、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
+SSM（Source-Specific Multicast）で映像が再生できないとき、グループへの参加自体はできているのに「指定した送信元」だけが実際の送信元とずれていることがあります。ここでは送信元指定の読み方と、送信元アドレスが変わった場合の確認に絞って整理します。SSMの基本はMLDv2のSSMを確認するチェックリスト、チャンネル状態の残り方はMLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## 確認項目
 
@@ -64,7 +65,7 @@ Sフラグ（Suppress Router-Side Processing）はクエリ単位の1ビット�
 
 保存後は機器を再起動し、IPv6アドレスの取得、参加グループ、映像の再生を再確認します。レポートを再度キャプチャし、送信元リストが意図したSだけになっているかまで見ておくと、同じ症状の再発を防げます。
 
-関連する記事として、[MLDv2のSSMとMTUを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-mtu-checklist/)、[MLDv2の送信元固有クエリとSSMの応答条件を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-specific-checklist/)、[MLDv2のリスナー報告をSSMで確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-listener-checklist/)、[MLDv2レポートの送信元アドレス選択を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-address-selection-checklist/)も合わせて確認できます。
+関連する記事として、MLDv2のSSMとMTUを確認するチェックリスト、MLDv2の送信元固有クエリとSSMの応答条件を確認するチェックリスト、MLDv2のリスナー報告をSSMで確認するチェックリスト、MLDv2レポートの送信元アドレス選択を確認するチェックリストも合わせて確認できます。
 
 ## まとめ
 

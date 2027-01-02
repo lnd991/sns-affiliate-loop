@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-カードが増えると、どのデッキに何が入っているか分からなくなったり、同じ内容が重複したりします。整理の前に、[フラッシュカードアプリの選び方](/sns-affiliate-loop/2026/12/12/learning-flashcard-app-checklist/)で書き出しと同期の手段を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で「1枚に1問」の原則を確かめておくと、分けるかどうかの判断がぶれません。復習の順番は[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)と合わせて決めます。
+カードが増えると、どのデッキに何が入っているか分からなくなったり、同じ内容が重複したりします。整理の前に、フラッシュカードアプリの選び方で書き出しと同期の手段を、[フラッシュカードを作り始める前の確認項目](/sns-affiliate-loop/2026/12/12/learning-flashcard-creation-checklist/)で「1枚に1問」の原則を確かめておくと、分けるかどうかの判断がぶれません。復習の順番は[間隔を空けた復習の確認チェックリスト](/sns-affiliate-loop/2026/12/12/learning-spaced-repetition-checklist/)と合わせて決めます。
 
 ## 導入前の確認項目
 

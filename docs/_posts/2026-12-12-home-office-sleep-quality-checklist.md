@@ -30,8 +30,8 @@ published: false
 - 終業時刻を決め、PCを閉じたら仕事の通知を切る
 - 寝室にスマホやPCを持ち込まない、または充電器を寝室の外に置く
 - 就寝前にスマホ・PCの画面を見続けない（就寝前の光は寝つきを妨げるおそれがある）（[睡眠ガイド2023](https://www.mhlw.go.jp/content/001305530.pdf)）
-- 夜は画面の明るさと色温度を下げる（[在宅ワークのブルーライト対策](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/)、[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)も参照）
-- 寝る前のSNS・動画・メール確認をやめ、代わりに読書や軽いストレッチにする（[デジタルデトックス](/sns-affiliate-loop/2026/12/09/iteration-137-home-office-digital-detox/)）
+- 夜は画面の明るさと色温度を下げる（[在宅ワークのブルーライト対策](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、[在宅ワークの照明](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参照）
+- 寝る前のSNS・動画・メール確認をやめ、代わりに読書や軽いストレッチにする（[デジタルデトックス](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)）
 
 ## 4. カフェインと飲酒
 
@@ -67,7 +67,7 @@ published: false
 
 - 終業時刻を決め、PCをシャットダウンする
 - 仕事の部屋と寝る部屋を分ける。難しければ机の上を片付け、寝る位置から画面が見えないようにする
-- 長時間の座位が続いた日は、就寝前に軽く体を動かす（[在宅ワークのストレッチ](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)）
+- 長時間の座位が続いた日は、就寝前に軽く体を動かす（在宅ワークのストレッチ）
 
 ## 9. 改善しないときの相談先
 
@@ -75,7 +75,7 @@ published: false
 
 - かかりつけ医、睡眠外来
 - 勤務先の産業医、健康相談窓口
-- メンタルヘルスの相談窓口（[在宅ワークのストレス管理](/sns-affiliate-loop/2026/12/09/iteration-124-home-office-stress/)、[ワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)も参照）
+- メンタルヘルスの相談窓口（[在宅ワークのストレス管理](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)、[ワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参照）
 
 危険を感じる強い症状や、生活に支障が出るほどの不眠がある場合は、医療機関を受診してください。
 

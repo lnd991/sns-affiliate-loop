@@ -22,7 +22,7 @@ published: false
 - 書類と画面を交互に見るときは、書類を眼が疲れない位置に置き、両者の明るさを近づけます。
 - タブレットやスマートフォンで長時間作業するなら、外付けキーボードなども使います。
 
-画面を上げたいときは[モニターアーム](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)、椅子は[デスク高さと姿勢](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)を参考に。
+画面を上げたいときは[モニターアーム](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、椅子はデスク高さと姿勢を参考に。
 
 ## 2. 休憩の取り方
 
@@ -39,7 +39,7 @@ published: false
 - 太陽光が差し込む時間帯は、窓にブラインドを使います。
 - 画面と手元の明るさを近づけ、映り込みがあれば照明の向きか画面の角度を変えます。
 
-詳しくは[デスク照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、色味は[ブルーライトと眼のケア](/sns-affiliate-loop/2026/12/09/iteration-099-home-office-blue-light/)へ。
+詳しくは[デスク照明](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)、色味は[ブルーライトと眼のケア](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)へ。
 
 ## 4. ドライアイ対策
 

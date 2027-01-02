@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-process-checklist/
 ---
 
-设定工作、发票制作、动画导出等，想要记忆的步骤近在身边。把手册交给AI，就能立刻制作出询问顺序的卡片，但如果直接记忆制作出来的结果，就会变成实际工作中无法使用的死记硬背。事先在步骤·流程闪卡制作前确认事项掌握步骤的拆分方法，在顺序闪卡制作前确认事项掌握顺序线索，对AI的指令就会变得具体。核对AI答案的顺序，也请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)。
+设定工作、发票制作、动画导出等，想要记忆的步骤近在身边。把手册交给AI，就能立刻制作出询问顺序的卡片，但如果直接记忆制作出来的结果，就会变成实际工作中无法使用的死记硬背。事先在步骤·流程闪卡制作前确认事项掌握步骤的拆分方法，在顺序闪卡制作前确认事项掌握顺序线索，对AI的指令就会变得具体。核对AI答案的顺序，也请参考使用AI学习助手前要确认的事项。
 
 ## 制作前要决定的事
 
@@ -44,7 +44,7 @@ permalink: /zh-cn/2026/12/12/learning-ai-flashcard-process-checklist/
 
 复查分为两种：把卡片翻过来在白纸上写出整个步骤，以及重新排列卡片。重排时，故意交换两张卡片，试着能否察觉错误，就能确认对顺序的理解。记下遗漏的步骤或卡住的地方，反映到下一张卡片的制作中。数天后不看任何东西尝试再现，只修改说不出来的部分，这样制作后就不会遗忘了。
 
-顺便一看，[使用AI创建顺序闪卡时的检查事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-ordering-checklist/)、[使用AI创建手写风格闪卡时的检查事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-handwriting-checklist/)、[使用AI创建表格形式闪卡时的检查事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-table-checklist/)也可以一并确认。
+顺便一看，使用AI创建顺序闪卡时的检查事项、使用AI创建手写风格闪卡时的检查事项、使用AI创建表格形式闪卡时的检查事项也可以一并确认。
 
 ## 总结
 

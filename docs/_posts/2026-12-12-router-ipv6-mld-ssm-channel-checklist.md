@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSMチャンネル（S,G）の管理を確認するチェックリスト"
 description: "SSMのチャンネル（S,G）がどの単位で作られ、INCLUDE/EXCLUDEの切り替えでどう変わるかを整理し、アプリを止めてもチャンネルが残る症状の原因と、Wireshark・端末・スイッチ・ルーターでの確認手順、戻し方をまとめます。"
@@ -11,7 +12,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSM（Source-Specific Multicast）では、送信元SとグループGの組（S,G）を「チャンネル」として受信します。参加と離脱が思ったように反映されないときは、どの層に状態が残っているかを見分けるのが近道です。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、アドレスと(S,G)の対応は[MLDv2のSSMとマルチキャストアドレスの対応](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-mapping-checklist/)、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
+SSM（Source-Specific Multicast）では、送信元SとグループGの組（S,G）を「チャンネル」として受信します。参加と離脱が思ったように反映されないときは、どの層に状態が残っているかを見分けるのが近道です。SSMの基本はMLDv2のSSMを確認するチェックリスト、アドレスと(S,G)の対応はMLDv2のSSMとマルチキャストアドレスの対応、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## チャンネル（S,G）とは
 

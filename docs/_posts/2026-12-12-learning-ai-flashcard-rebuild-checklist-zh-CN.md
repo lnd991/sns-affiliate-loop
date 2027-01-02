@@ -13,7 +13,7 @@ lang: zh-CN
 permalink: /zh-cn/2026/12/12/learning-ai-flashcard-rebuild-checklist/
 ---
 
-让AI整理闪卡时，可以在短时间内重写问题和答案。不过，重新制作也是“增加新卡片”的工作。如果删除了原始卡片，积累的复习记录可能会一起丢失。制作时的基础请参考[使用AI制作闪卡时的确认事项](/sns-affiliate-loop/2026/12/12/learning-ai-flashcard-generation-checklist/)、向AI提出请求的方法请参考[使用AI学习助手前要确认的事项](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)、难背卡片的处理请参考处理闪卡难点（苦手卡片）前的确认。
+让AI整理闪卡时，可以在短时间内重写问题和答案。不过，重新制作也是“增加新卡片”的工作。如果删除了原始卡片，积累的复习记录可能会一起丢失。制作时的基础请参考使用AI制作闪卡时的确认事项、向AI提出请求的方法请参考使用AI学习助手前要确认的事项、难背卡片的处理请参考处理闪卡难点（苦手卡片）前的确认。
 
 ## 事先决定重新制作的标准
 

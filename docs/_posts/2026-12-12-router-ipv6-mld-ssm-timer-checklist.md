@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSMでMALIとLLQIのタイマーを確認するチェックリスト"
 description: "MLDv2のSSMで状態の寿命を決めるMALIとLLQIの意味、既定値、QRVとの関係、タイマーが更新される条件、期限切れで何が消えるか、確認方法と戻し方を整理します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSMでチャンネルを切り替えたのに前の映像が残る、視聴をやめたのに（S,G）がなかなか消えない、といった症状は、MLDv2の2種類のタイマーのどちらが効いているかで見方が変わります。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、状態が作られ消える流れは[MLDv2のSSMで（S,G）状態を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-state-checklist/)、ロバストネス変数の詳細は[MLDv2のロバストネス変数とSSMの状態保持を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-robustness-checklist/)とあわせて読むとつながります。
+SSMでチャンネルを切り替えたのに前の映像が残る、視聴をやめたのに（S,G）がなかなか消えない、といった症状は、MLDv2の2種類のタイマーのどちらが効いているかで見方が変わります。SSMの基本はMLDv2のSSMを確認するチェックリスト、状態が作られ消える流れはMLDv2のSSMで（S,G）状態を確認するチェックリスト、ロバストネス変数の詳細はMLDv2のロバストネス変数とSSMの状態保持を確認するチェックリストとあわせて読むとつながります。
 
 ## MALIとLLQIとは
 

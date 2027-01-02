@@ -12,7 +12,7 @@ affiliate_advertiser: "キャンブリー"
 published: false
 ---
 
-AIを語学の会話相手にすると、相手の都合を気にせず何度でも話せます。ただし指示が曖昧なままだと「なんとなく通じた」会話で終わり、何が身についたのか分かりません。英語の音に慣れる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、聞いて繰り返す練習は[聞いて繰り返す学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-listen-and-repeat-checklist/)、学習全体の進め方は[AI学習アシスタントを学習に使う前に確認しておくこと](/sns-affiliate-loop/2026/12/12/learning-ai-study-assistant-checklist/)と組み合わせると、会話を記録と復習につなげやすくなります。
+AIを語学の会話相手にすると、相手の都合を気にせず何度でも話せます。ただし指示が曖昧なままだと「なんとなく通じた」会話で終わり、何が身についたのか分かりません。英語の音に慣れる練習は[英語シャドーイングの始め方の導入前確認](/sns-affiliate-loop/2026/12/12/english-shadowing-checklist/)、聞いて繰り返す練習は[聞いて繰り返す学習の導入前確認](/sns-affiliate-loop/2026/12/12/learning-listen-and-repeat-checklist/)、学習全体の進め方はAI学習アシスタントを学習に使う前に確認しておくことと組み合わせると、会話を記録と復習につなげやすくなります。
 
 会話を始める前に、次の6点を決めておくと、毎回同じ手順で練習でき、変化も比べやすくなります。
 

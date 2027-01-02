@@ -49,7 +49,7 @@ published: false
 
 動かないときは、ピンの番号と名称の取り違え、グラウンドの接続、入力と出力の設定、電圧レベルを順に疑います。熱を持ったり電源の電圧が下がったりするときは、すぐに外して回路への電流を確認します。箱、レシート、保証の案内は保管しておきます。
 
-関連する記事として、[USB-C→IEEE 488（IEC 625/GPIB）変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-iec-625-adapter-checklist/)も合わせて確認できます。
+関連する記事として、[USB-C→IEEE 488（IEC 625/GPIB）変換アダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)も合わせて確認できます。
 
 ## まとめ
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-作業や休憩の区切りを決めるとき、時間を計る道具を一つ置いておくと切り替えがしやすくなります。キッチンタイマーは、計れる時間の長さと、鳴るときの音の大きさを先に確かめておくと、使う場所を選びません。時刻を常に見る道具は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、区切りの組み立て方は[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)も参考にしてください。
+作業や休憩の区切りを決めるとき、時間を計る道具を一つ置いておくと切り替えがしやすくなります。キッチンタイマーは、計れる時間の長さと、鳴るときの音の大きさを先に確かめておくと、使う場所を選びません。時刻を常に見る道具は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、区切りの組み立て方は[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)も参考にしてください。
 
 ## 導入前の確認項目
 

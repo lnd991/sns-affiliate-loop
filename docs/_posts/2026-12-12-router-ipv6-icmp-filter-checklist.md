@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ICMPv6はIPv4のICMPに相当しますが、単なる疎通確認のためだけのものではありません。IPv6ではアドレス解決の近隣探索（ND）、経路の大きさを調整するPMTUD、ルーターの発見、マルチキャストへの参加などがICMPv6のメッセージで行われます。フィルタを変える前に、IPv6ファイアウォールの既定方針は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、大きい通信の不調は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ルーター広告の役割は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)で整理しています。
+ICMPv6はIPv4のICMPに相当しますが、単なる疎通確認のためだけのものではありません。IPv6ではアドレス解決の近隣探索（ND）、経路の大きさを調整するPMTUD、ルーターの発見、マルチキャストへの参加などがICMPv6のメッセージで行われます。フィルタを変える前に、IPv6ファイアウォールの既定方針はルーターのIPv6ファイアウォール設定を変える前の確認、大きい通信の不調は[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、ルーター広告の役割は[ルーターのIPv6ルーター広告（RA）を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-radvd-checklist/)で整理しています。
 
 遮断しすぎると起きることを先に知っておきます。近隣探索（type 133〜136）を止めると、同じリンク内の相手のアドレスを解決できず、ルーターにも届きません。Packet Too Big（type 2）を止めると、大きい通信だけが止まり、Webページの一部が読めない、暗号化の接続で固まるといった症状になります。Destination Unreachable（type 1）や Time Exceeded（type 3）を止めると、失敗の理由が送信元に伝わらず、再送が続きます。マルチキャスト参加（type 130〜132、143）を止めると、近隣探索や動画配信などに影響します。
 

@@ -12,7 +12,7 @@ affiliate_advertiser: "MillenVPN専用サーバー"
 published: false
 ---
 
-自宅の外から端末を内部ネットワークにつなぐために、WireGuardサーバーを立てることがあります。設定前に「どこに置くか」「鍵をどう守るか」「失敗したらどう戻すか」を決めておくと迷いません。土台となる考え方は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、接続先の書き方は[WireGuardのEndpoint指定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-endpoint-checklist/)、入口を開ける判断は[ポート開放（ポートフォワーディング）を設定する前の確認](/sns-affiliate-loop/2026/12/12/port-forwarding-basics-checklist/)にまとめています。
+自宅の外から端末を内部ネットワークにつなぐために、WireGuardサーバーを立てることがあります。設定前に「どこに置くか」「鍵をどう守るか」「失敗したらどう戻すか」を決めておくと迷いません。土台となる考え方はWireGuardをIPv6で使う前の確認事項、接続先の書き方は[WireGuardのEndpoint指定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-endpoint-checklist/)、入口を開ける判断は[ポート開放（ポートフォワーディング）を設定する前の確認](/sns-affiliate-loop/2026/12/12/port-forwarding-basics-checklist/)にまとめています。
 
 ## 導入前の確認項目
 

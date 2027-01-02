@@ -53,11 +53,11 @@ published: false
 - 電話やオンライン会議の一部を、立って行う
 - 立ち上がったついでに、窓を開ける、水分を取る
 - 立ったままできる作業を1つ決めておく
-- 姿勢が崩れてきたら、椅子の高さと画面の位置を見直す（[作業姿勢のチェック](/sns-affiliate-loop/2026/12/09/iteration-106-home-office-posture/)）
+- 姿勢が崩れてきたら、椅子の高さと画面の位置を見直す（作業姿勢のチェック）
 
 ## 6. ストレッチと組み合わせる
 
-- 長時間の同じ姿勢で硬くなった首・肩・腰をほぐす（[在宅ワークのストレッチ](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)、[首・肩のケア](/sns-affiliate-loop/2026/12/12/home-office-neck-shoulder-care-checklist/)）
+- 長時間の同じ姿勢で硬くなった首・肩・腰をほぐす（在宅ワークのストレッチ、[首・肩のケア](/sns-affiliate-loop/2026/12/12/home-office-neck-shoulder-care-checklist/)）
 - 運動の前後に、5分程度の軽いストレッチを入れる
 - 反動をつけず、ゆっくり伸ばす
 - しびれや強い痛みがある場合は、運動をやめて相談する

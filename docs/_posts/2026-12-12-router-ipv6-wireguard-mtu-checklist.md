@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-WireGuardはUDPのVPNで、パケットを暗号化して包むため、トンネル内で使える大きさが小さくなります。包んだ後のパケットが経路上のMTUを超えると、ハンドシェイクや小さいpingは通るのに、Webページの読み込みやファイル転送だけが途中で止まることがあります。また、[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、[WireGuardのスプリットトンネルを設定する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)も参考にしてください。
+WireGuardはUDPのVPNで、パケットを暗号化して包むため、トンネル内で使える大きさが小さくなります。包んだ後のパケットが経路上のMTUを超えると、ハンドシェイクや小さいpingは通るのに、Webページの読み込みやファイル転送だけが途中で止まることがあります。また、WireGuardをIPv6で使う前の確認事項、[IPv6のMTU・MSS確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mtu-checklist/)、[WireGuardのスプリットトンネルを設定する前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-split-tunnel-checklist/)も参考にしてください。
 
 オーバーヘッドは、外側のIPヘッダー、UDPの8バイト、WireGuardの32バイトなどの合計です。外側がIPv6なら40＋8＋32で80、IPv4なら20＋8＋32で60バイトが目安です。外側が1500なら、トンネル内はIPv6で1420、IPv4で1440前後です。wg-quickなどの既定値1420は外側1500前提で、PPPoE（1492）やモバイル回線のように外側のMTUが小さい環境では大きすぎることがあります。外側のMTUからオーバーヘッドを引いた値で上限を決めます。
 

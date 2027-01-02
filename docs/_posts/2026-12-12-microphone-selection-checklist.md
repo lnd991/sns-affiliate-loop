@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-Web会議や録音、配信など、自宅で声を扱う機会が増えると、PC内蔵のマイクでは足りないと感じることがあります。ただし、用途と置き場所を決めずに選ぶと、端子が合わない、デスクに置けない、周りの音を拾いすぎる、といった困りごとが起きます。マイク本体の基本は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、固定方法は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)、届いた後の音声確認は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)も参考にしてください。
+Web会議や録音、配信など、自宅で声を扱う機会が増えると、PC内蔵のマイクでは足りないと感じることがあります。ただし、用途と置き場所を決めずに選ぶと、端子が合わない、デスクに置けない、周りの音を拾いすぎる、といった困りごとが起きます。マイク本体の基本は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、固定方法は[マイクスタンドの導入前確認](/sns-affiliate-loop/2026/12/12/mic-stand-checklist/)、届いた後の音声確認はWeb会議の音声チェックも参考にしてください。
 
 ## 導入前の確認項目
 

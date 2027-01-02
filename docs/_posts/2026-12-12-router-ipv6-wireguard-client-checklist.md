@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-外出先や自宅の端末からWireGuardへつなぐとき、クライアント側の設定は数行で済みます。一行の誤りが「つながらない」「名前が引けない」に直結するため、全体像は[WireGuardの基本確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、外出先からの構成は[自宅へつなぐ構成の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)、入口の許可は[IPv6ファイアウォール設定の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で押さえておきます。
+外出先や自宅の端末からWireGuardへつなぐとき、クライアント側の設定は数行で済みます。一行の誤りが「つながらない」「名前が引けない」に直結するため、全体像はWireGuardの基本確認、外出先からの構成は[自宅へつなぐ構成の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)、入口の許可はIPv6ファイアウォール設定の確認で押さえておきます。
 
 ## 導入前の確認項目
 

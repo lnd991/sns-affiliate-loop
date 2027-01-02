@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-WireGuardでつないだつもりでも、実際には相手と通信できていないことがあります。この記事では、ハンドシェイクと転送量の表示を手がかりに、つながっているかどうかを判断し、つながらない場合に確認する順番を整理します。接続の基本設定は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、つながった後の名前解決は[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、入口の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)で整理しています。
+WireGuardでつないだつもりでも、実際には相手と通信できていないことがあります。この記事では、ハンドシェイクと転送量の表示を手がかりに、つながっているかどうかを判断し、つながらない場合に確認する順番を整理します。接続の基本設定はWireGuardをIPv6で使う前の確認事項、つながった後の名前解決は[WireGuard接続時のDNS設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-dns-checklist/)、入口の許可はルーターのIPv6ファイアウォール設定を変える前の確認で整理しています。
 
 ## 導入前の確認項目
 

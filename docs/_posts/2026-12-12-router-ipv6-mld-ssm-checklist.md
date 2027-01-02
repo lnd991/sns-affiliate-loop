@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2のSSM（送信元指定マルチキャスト）を確認するチェックリスト"
 description: "SSMの仕組みとINCLUDE/EXCLUDEモード、送信元指定クエリとSフラグの読み方を整理し、Wiresharkや端末・ルーターでの確認手順、設定を戻すときの注意点をまとめます。"
@@ -11,7 +12,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 ---
 
-SSM（Source-Specific Multicast、送信元指定マルチキャスト）は、「このグループ」だけでなく「この送信元からのこのグループ」を指定して受信する方式です。IPv4のIGMPv3と同じく、IPv6ではMLDv2が送信元の指定を運びます。ホームネットワークでは映像配信や社内配信で使われることが多く、設定を誤ると再生できないのにpingは通る、という分かりにくい状態になります。基本の用語はIPv6のMLDを確認するチェックリスト、クエリの詳細は[IPv6のMLDv2クエリを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-listener-query-checklist/)、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
+SSM（Source-Specific Multicast、送信元指定マルチキャスト）は、「このグループ」だけでなく「この送信元からのこのグループ」を指定して受信する方式です。IPv4のIGMPv3と同じく、IPv6ではMLDv2が送信元の指定を運びます。ホームネットワークでは映像配信や社内配信で使われることが多く、設定を誤ると再生できないのにpingは通る、という分かりにくい状態になります。基本の用語はIPv6のMLDを確認するチェックリスト、クエリの詳細はIPv6のMLDv2クエリを確認するチェックリスト、ルーター間の転送はIPv6マルチキャストルーティングの確認と合わせて読むとつながります。
 
 ## SSMとは
 

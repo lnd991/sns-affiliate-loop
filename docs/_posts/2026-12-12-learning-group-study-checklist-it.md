@@ -46,7 +46,7 @@ Alla fine del primo incontro si riflette per 5 minuti: ci si è avvicinati allo 
 - Lo scopo si formula in modo verificabile, i ruoli ruotano, le registrazioni si limitano a decisioni, compiti e responsabili
 - I primi incontri sono rodaggio: se non va si cambia modalità, e quando si esce si passano le consegne
 
-Da leggere anche: [Punti da verificare prima di iniziare un piano di studio: allineare scopo, punto di partenza, materiali e tempo](/sns-affiliate-loop/2026/12/15/study-plan-before-start/)
+Da leggere anche: Punti da verificare prima di iniziare un piano di studio: allineare scopo, punto di partenza, materiali e tempo
 
 ## Fonti
 

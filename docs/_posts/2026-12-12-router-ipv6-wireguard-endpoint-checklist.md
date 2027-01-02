@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-WireGuardの接続先を決めるのが Endpoint です。IPv6ではアドレスにコロンが含まれるため、ポートを付けるときは `[2001:db8::1]:51820` のように角かっこで囲みます。基本の確認項目は[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)、待ち受ける側の許可は[ルーターのIPv6ファイアウォール設定を変える前の確認](/sns-affiliate-loop/2026/12/12/router-ipv6-firewall-checklist/)、接続関係は[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)にまとめています。
+WireGuardの接続先を決めるのが Endpoint です。IPv6ではアドレスにコロンが含まれるため、ポートを付けるときは `[2001:db8::1]:51820` のように角かっこで囲みます。基本の確認項目はWireGuardをIPv6で使う前の確認事項、待ち受ける側の許可はルーターのIPv6ファイアウォール設定を変える前の確認、接続関係は自宅ネットワーク構成図を作る前の確認にまとめています。
 
 ## 導入前の確認項目
 

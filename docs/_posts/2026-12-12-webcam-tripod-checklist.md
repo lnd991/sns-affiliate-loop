@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-ウェブカメラを画面の高さに合わせたいとき、三脚やスタンドは手軽な選択肢です。ただし接続部が合わない、重さに耐えられない、ケーブルが届かないといった理由で、届いてから使えないことがあります。カメラ本体の選び方は[ウェブカメラの選び方](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、机への取り付けは[ウェブカメラのマウント導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)、画面を動かす前提なら[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)も参考にしてください。
+ウェブカメラを画面の高さに合わせたいとき、三脚やスタンドは手軽な選択肢です。ただし接続部が合わない、重さに耐えられない、ケーブルが届かないといった理由で、届いてから使えないことがあります。カメラ本体の選び方は[ウェブカメラの選び方](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、机への取り付けは[ウェブカメラのマウント導入前確認](/sns-affiliate-loop/2026/12/12/webcam-mount-checklist/)、画面を動かす前提なら[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)も参考にしてください。
 
 ## 導入前の確認項目
 

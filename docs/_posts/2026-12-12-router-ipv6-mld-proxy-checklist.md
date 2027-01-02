@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6のMLDプロキシを確認するチェックリスト"
 description: "IPv6のマルチキャスト参加を上流へ取り次ぐMLDプロキシについて、上流と下流で変わる役割、ホスト側・ルーター側の設定項目、IGMPプロキシとの違い、動作確認と戻し方を整理します。"

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "在宅ワークの昼休みの取り方｜昼食・眠気・家族との区切り・午後の立て直し"
 description: "在宅ワークの昼休みを「時間を決める」「仕事を切る」「食後の眠気に対処する」「家族と区切る」「午後を立て直す」の5つに分け、デスクを離れる具体的な手順とチェックリストをまとめました。"
@@ -27,7 +28,7 @@ affiliate_advertiser: "楽天市場"
 4. 休憩中は仕事の通知を見ない。緊急連絡の手段だけ決めておく。
 5. 戻ったら午後の最初の1手をメモしてから再開する。
 
-切り替えの設計は[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)の考え方と合わせると組み立てやすくなります。
+切り替えの設計は[在宅ワークの時間管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)の考え方と合わせると組み立てやすくなります。
 
 ## 3. 食後の眠気に対処する
 
@@ -46,7 +47,7 @@ affiliate_advertiser: "楽天市場"
 - 家事や子どもの対応を昼休みに詰め込まず、別の時間枠に移す。
 - 家族の昼食とずれる場合は、自分の休憩時間を先に宣言する。
 
-仕事と休息の切り分けは[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)にも整理されています。
+仕事と休息の切り分けは[在宅ワークのワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)にも整理されています。
 
 ## 5. 午後の集中を立て直す5分ルーティン
 
@@ -56,7 +57,7 @@ affiliate_advertiser: "楽天市場"
 4. 午後にやることを3つに絞る。
 5. タイマーを25分にして1つだけ始める。
 
-集中が戻らないときは[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-117-home-office-focus/)の切り分けが参考になります。姿勢を変えるなら[デスク作業の合間のストレッチ](/sns-affiliate-loop/2026/12/09/iteration-102-home-office-stretch/)も試してください。
+集中が戻らないときは[在宅ワークの集中力](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)の切り分けが参考になります。姿勢を変えるならデスク作業の合間のストレッチも試してください。
 
 ## 夏の散歩は暑さ指数を確認する
 

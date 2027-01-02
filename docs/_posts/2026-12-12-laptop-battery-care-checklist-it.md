@@ -48,7 +48,7 @@ Dopo aver cambiato le impostazioni, osserva per giorni o settimane come scende l
 - Non lasciarla a lungo piena o a zero, e non caricarla in luoghi che trattengono calore
 - In caso di gonfiore o calore anomalo smetti di usarla, verifica garanzia e costi di riparazione e consulta il produttore
 
-Da leggere insieme: [quando la batteria si gonfia — cosa fare in sicurezza smettendo l'uso e consultando il produttore](/sns-affiliate-loop/2026/12/15/laptop-battery-swelling/).
+Da leggere insieme: quando la batteria si gonfia — cosa fare in sicurezza smettendo l'uso e consultando il produttore.
 
 ## Fonti
 

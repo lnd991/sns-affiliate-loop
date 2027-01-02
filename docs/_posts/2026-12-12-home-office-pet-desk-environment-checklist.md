@@ -23,7 +23,7 @@ published: false
 
 ## 2. 配線とコード
 
-- 電源タップやケーブルを、床に垂らしたままにしない（[在宅ワークの配線整理](/sns-affiliate-loop/2026/12/09/iteration-085-home-office-cable-management/)）
+- 電源タップやケーブルを、床に垂らしたままにしない（在宅ワークの配線整理）
 - かじる習慣がある場合は、コードカバーや配線ダクトで保護する（[配線カバーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-cover-checklist/)）
 - 充電器や延長コードは、ペットが届かない棚やデスク裏に固定する
 - 使用していないケーブルはまとめて収納し、床に出しておかない
@@ -44,16 +44,16 @@ published: false
 
 ## 5. 植物
 
-- 観葉植物は、ペットが届く高さに置かない（[在宅ワークの観葉植物](/sns-affiliate-loop/2026/12/09/iteration-101-home-office-plants/)）
+- 観葉植物は、ペットが届く高さに置かない（[在宅ワークの観葉植物](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)）
 - 落ちた葉や土をこまめに片づける
 - 新しい植物を迎える前に、ペットがいる家庭での注意点を確認する
 
 ## 6. 作業の区切りと時間管理
 
-- ペットの世話の時間を、仕事の予定に先に入れておく（[在宅ワークの予定管理](/sns-affiliate-loop/2026/12/09/iteration-108-home-office-scheduling/)）
+- ペットの世話の時間を、仕事の予定に先に入れておく（[在宅ワークの予定管理](/sns-affiliate-loop/2026/12/21/used-pc-for-remote-work/)）
 - 散歩や遊びの時間を決め、その前後に集中作業を置く
 - 通知や会議中は、ペットが鳴いても落ち着ける場所を用意する
-- 仕事と世話の境目が消えないよう、終業時刻を決める（[ワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-113-home-office-work-life-balance/)）
+- 仕事と世話の境目が消えないよう、終業時刻を決める（[ワークライフバランス](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)）
 
 ## 7. 掃除とメンテナンス
 

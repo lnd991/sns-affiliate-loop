@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-SSMの映像が再生できないのに参加は出ている、というときは、フィルタモードと送信元リストをセットで確認します。関連は[MLDv2のSSM](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、[送信元指定](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)、[EXCLUDEの扱い](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-exclude-checklist/)です。
+SSMの映像が再生できないのに参加は出ている、というときは、フィルタモードと送信元リストをセットで確認します。関連はMLDv2のSSM、送信元指定、EXCLUDEの扱いです。
 
 ## フィルタモードとは
 

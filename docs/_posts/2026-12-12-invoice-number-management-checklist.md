@@ -39,7 +39,7 @@ published: false
 - 番号は再利用せず、訂正のときの扱いも決めておく
 - 月末に欠番と重複を確認し、入金日を記録してバックアップする
 
-あわせて読みたい: [請求書の送り方と控えの管理 — 送付前確認と保存の手順](/sns-affiliate-loop/2026/12/15/invoice-sending-and-filing/)
+あわせて読みたい: [請求書の送り方と控えの管理 — 送付前確認と保存の手順](/sns-affiliate-loop/2026/12/12/freelance-withholding-tax/)
 
 ## 参考資料
 

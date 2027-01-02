@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "MLDv2の送信元固有クエリとSSMの応答条件を確認するチェックリスト"
 description: "送信元固有クエリ（Multicast Address and Source Specific Query）が送られる場面、一般クエリとの違い、SSMのホストがINCLUDE/EXCLUDEで応答する条件、Wiresharkと端末・ルーターでの確認手順、設定を戻すときの注意点を整理します。"
@@ -11,7 +12,7 @@ affiliate_link: "https://www.amazon.co.jp/s?k=Wi-Fi%20%E3%83%AB%E3%83%BC%E3%82%B
 affiliate_advertiser: "Amazon"
 ---
 
-SSM（送信元指定マルチキャスト）で映像が止まる、または再生は続くのにルーターの（S,G）が消えるとき、送信元固有クエリへの応答が関係していることがあります。このクエリは「その送信元をまだ受けたい端末がいるか」を確認するためにクエリアが送るもので、応答が出ない原因はクエリの送信元とホストの受信元の不一致などです。SSMの基本は[MLDv2のSSMを確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-checklist/)、クエリ全体の読み方は[MLDv2クエリを受けたときのSSM確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-query-checklist/)、送信元リストの意味は[MLDv2のSSM送信元指定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-mld-ssm-source-checklist/)と合わせて読むとつながります。
+SSM（送信元指定マルチキャスト）で映像が止まる、または再生は続くのにルーターの（S,G）が消えるとき、送信元固有クエリへの応答が関係していることがあります。このクエリは「その送信元をまだ受けたい端末がいるか」を確認するためにクエリアが送るもので、応答が出ない原因はクエリの送信元とホストの受信元の不一致などです。SSMの基本はMLDv2のSSMを確認するチェックリスト、クエリ全体の読み方はMLDv2クエリを受けたときのSSM確認チェックリスト、送信元リストの意味はMLDv2のSSM送信元指定を確認するチェックリストと合わせて読むとつながります。
 
 ## 送信元固有クエリとは
 

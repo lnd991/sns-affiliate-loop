@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーターやスイッチ、NAS、デスク周りの機器が増えると、LANケーブルは似た見た目で束ねられ、どれがどことつながっているのか分からなくなります。ラベルは貼って終わりではなく、後から読み解ける形で残すことが大切です。作業の前に、[自宅ネットワーク構成図を作る前の確認](/sns-affiliate-loop/2026/12/12/home-network-diagram-checklist/)と[自宅ネットワーク機器の棚卸し前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-device-inventory-checklist/)、[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)を読んでおくと、機器の名前と配線の全体像を同じ言葉で揃えられます。
+ルーターやスイッチ、NAS、デスク周りの機器が増えると、LANケーブルは似た見た目で束ねられ、どれがどことつながっているのか分からなくなります。ラベルは貼って終わりではなく、後から読み解ける形で残すことが大切です。作業の前に、自宅ネットワーク構成図を作る前の確認と[自宅ネットワーク機器の棚卸し前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-device-inventory-checklist/)、[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)を読んでおくと、機器の名前と配線の全体像を同じ言葉で揃えられます。
 
 ラベルを貼りながら考え始めると、名前の付け方が途中で変わったり、片方の端だけ貼って反対側を忘れたりします。まず次の中身を紙か表計算に書き出し、決めてからケーブルを触るようにします。
 

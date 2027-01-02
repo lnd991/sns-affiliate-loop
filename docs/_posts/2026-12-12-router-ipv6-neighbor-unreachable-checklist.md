@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "IPv6の「Neighbor Unreachable」を調べるときのチェックリスト"
 description: "IPv6で「Neighbor Unreachable（到達不能）」が出たときに、NDPの仕組みとキャッシュ、MACアドレス解決、スヌーピングや端末分離との関係を順に確認する手順をまとめます。切り分けコマンドと設定の戻し方も掲載します。"

@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-WireGuardは、通信がないときにはパケットを送らないのが基本です。そのため、間にNATや状態を持つファイアウォールがあると、しばらく使わないうちに変換の記録が消え、外からつなぎ直せなくなることがあります。これを補うのが`PersistentKeepalive`です。まずは[WireGuardをIPv6で使う前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-checklist/)で設定全体を、[IPv6でNAT66を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-nat66-checklist/)でNATの考え方を、[WireGuardで外出先から自宅につなぐ前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)で外出先からつなぐ構成の前提を押さえてください。
+WireGuardは、通信がないときにはパケットを送らないのが基本です。そのため、間にNATや状態を持つファイアウォールがあると、しばらく使わないうちに変換の記録が消え、外からつなぎ直せなくなることがあります。これを補うのが`PersistentKeepalive`です。まずはWireGuardをIPv6で使う前の確認事項で設定全体を、[IPv6でNAT66を使う前に確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-ipv6-nat66-checklist/)でNATの考え方を、[WireGuardで外出先から自宅につなぐ前の確認事項](/sns-affiliate-loop/2026/12/12/router-ipv6-wireguard-roadwarrior-checklist/)で外出先からつなぐ構成の前提を押さえてください。
 
 `PersistentKeepalive`は、指定した秒数の間、認証済みのパケットを送っていなければ、相手に小さなパケットを送り続ける設定です。相手が生きているかを監視する仕組みではなく、NATの対応表やファイアウォールの状態を期限切れにしにくくするためのもの、と理解しておきます。IPv6では各機器にグローバルアドレスが付き、NATを挟まない構成も多いため、必ずしも必要ではありません。必要になりやすいのは、片方がNATの内側にいて外側から接続を始めたい場合や、モバイル回線で接続先のアドレスが変わる場合です。
 

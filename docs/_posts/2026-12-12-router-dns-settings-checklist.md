@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-Webサイトの名前から接続先の住所を引くDNSは、ルーターの設定でまとめて切り替えられます。便利な反面、値を変えると家中の端末に影響するため、目的と戻し方を決めてから作業します。管理画面の基本的な見直しは[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、変更後の速度の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)を参考にしてください。管理画面のパスワードを保管するなら[パスワード管理アプリの導入前確認](/sns-affiliate-loop/2026/12/12/password-manager-checklist/)もあわせて読むと安心です。
+Webサイトの名前から接続先の住所を引くDNSは、ルーターの設定でまとめて切り替えられます。便利な反面、値を変えると家中の端末に影響するため、目的と戻し方を決めてから作業します。管理画面の基本的な見直しは[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)、変更後の速度の測り方は[自宅ネットワークの速度測定の導入前チェックリスト](/sns-affiliate-loop/2026/12/12/home-network-speed-test-checklist/)を参考にしてください。管理画面のパスワードを保管するならパスワード管理アプリの導入前確認もあわせて読むと安心です。
 
 ## 導入前の確認項目
 
@@ -48,7 +48,7 @@ DNSは、www.example.comのような名前をIPアドレスに変換する仕組
 
 切り分けのときは、一度に一つの項目だけを変えます。特定の端末だけおかしいなら端末側の設定、すべてでおかしいならルーター側を疑います。
 
-関連する記事として、[ルーターのDNSフィルタリングを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-blocking-checklist/)、[ルーターの帯域モニターを導入する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-bandwidth-monitor-checklist/)、[DNS over HTTPS（DoH）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-over-https-checklist/)、[ルーターの時刻設定（NTP）を見直す前のチェックリスト](/sns-affiliate-loop/2026/12/12/router-ntp-settings-checklist/)、[サイトが開かない・遅いときにDNS設定を確認する手順](/sns-affiliate-loop/2026/12/12/dns-settings-checklist/)も合わせて確認できます。
+関連する記事として、[ルーターのDNSフィルタリングを設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-blocking-checklist/)、[ルーターの帯域モニターを導入する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-bandwidth-monitor-checklist/)、[DNS over HTTPS（DoH）を設定する前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/router-dns-over-https-checklist/)、[ルーターの時刻設定（NTP）を見直す前のチェックリスト](/sns-affiliate-loop/2026/12/12/router-ntp-settings-checklist/)、[サイトが開かない・遅いときにDNS設定を確認する手順](/sns-affiliate-loop/2026/12/15/fiber-line-slow-speed/)も合わせて確認できます。
 
 ## まとめ
 

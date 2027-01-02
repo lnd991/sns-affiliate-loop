@@ -12,7 +12,7 @@ affiliate_advertiser: "楽天市場"
 published: false
 ---
 
-モニタースタンドは、画面を台の上に載せて高さを上げるための道具です。机に置くだけのタイプは取り付けが簡単な一方、画面が重いとぐらついたり、天板が狭いとはみ出したりします。買う前に、画面と机の実測値を突き合わせておくと、設置後のやり直しを減らせます。机の上の高さ調整は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、アームでの固定は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-arm-checklist/)、画面まわりの明るさは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)も参考にしてください。
+モニタースタンドは、画面を台の上に載せて高さを上げるための道具です。机に置くだけのタイプは取り付けが簡単な一方、画面が重いとぐらついたり、天板が狭いとはみ出したりします。買う前に、画面と机の実測値を突き合わせておくと、設置後のやり直しを減らせます。机の上の高さ調整は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、アームでの固定は[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/15/iteration-156-desk-monitor-arm-loose/)、画面まわりの明るさは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 

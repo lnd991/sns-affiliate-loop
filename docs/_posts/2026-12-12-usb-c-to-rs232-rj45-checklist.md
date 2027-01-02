@@ -12,7 +12,7 @@ affiliate_advertiser: "Amazon"
 published: false
 ---
 
-ルーター、スイッチ、ファイアウォール、UPS、PLCの初期設定には、RJ45のコンソール端子へUSB-Cからつなぐシリアルケーブルを使うことがあります。見た目はLANケーブルに似ていますが、流れるのはRS-232の信号で、RJ45のピン割り当てはメーカーごとに揃っていません。ケーブル単体の確認は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-cable-checklist/)、シリアル接続全般は[USB-Cシリアルケーブル（コンソールケーブル）の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-cable-checklist/)、接続後の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
+ルーター、スイッチ、ファイアウォール、UPS、PLCの初期設定には、RJ45のコンソール端子へUSB-Cからつなぐシリアルケーブルを使うことがあります。見た目はLANケーブルに似ていますが、流れるのはRS-232の信号で、RJ45のピン割り当てはメーカーごとに揃っていません。ケーブル単体の確認は[USB-C→RS-232ケーブルの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-rs232-adapter-brand-checklist/)、シリアル接続全般は[USB-Cシリアルケーブル（コンソールケーブル）の導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-to-serial-cable-checklist/)、接続後の設定は[ルーターの管理画面で初期設定を確認するチェックリスト](/sns-affiliate-loop/2026/12/12/router-admin-settings-checklist/)も参考にしてください。
 
 ## 導入前の確認項目
 
