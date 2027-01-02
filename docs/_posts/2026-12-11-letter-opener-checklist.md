@@ -9,6 +9,7 @@ translation_key: letter-opener-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CY22P5PH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 郵便物を開封する作業を見直す場合、レターオープナーの導入を検討することがあります。選ぶ前に、開ける郵便物と置き場所を確認しておくことが大切です。関連する確認は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)や[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。

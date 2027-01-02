@@ -9,6 +9,7 @@ image: /assets/img/post-341.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CB8LZWN9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 資料を立てて見せたいとき、イーゼルがあると手で持たずに済みます。載せる物の大きさと、設置する場所の広さが合っているかが選び方の分かれ目になります。立てて読む方法は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)、表示の工夫は[名札立ての導入前確認](/sns-affiliate-loop/2026/12/11/name-card-stand-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-218.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01LYNYK5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 数字の入力作業が多い場合、テンキーの導入を検討することがあります。選ぶ前に、キーの配置と接続方法を確認しておくことが大切です。金額の確認は[電卓の導入前確認](/sns-affiliate-loop/2026/12/11/calculator-checklist/)、入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)も参考にしてください。

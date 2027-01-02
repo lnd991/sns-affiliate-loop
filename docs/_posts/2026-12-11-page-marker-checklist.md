@@ -9,6 +9,7 @@ image: /assets/img/post-417.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F8MZMBV1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ページマーカーは、本や資料の目当てのページに薄く挟んで目印にする道具です。使い始める前に、どのページに挟むのかと、使わないときにどう保管するのかを決めておくと、迷いにくくなります。同じように紙を目印にする道具は[ブックマークの導入前確認](/sns-affiliate-loop/2026/12/11/bookmark-checklist/)と[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)でも確認できます。

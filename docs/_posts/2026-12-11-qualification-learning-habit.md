@@ -9,6 +9,7 @@ image: /assets/img/post-182.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6306485%2Fs350asnph01629%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 資格取得を目指す場合、どの資格を対象にするかと、学習を続ける時間の置き方を先に決めることが大切です。申し込む前に、学習対象と料金条件、解約の手順を確認しておきます。技術系の講座は[在宅の技術講座学習](/sns-affiliate-loop/2026/12/11/technical-course-learning-habit/)、学習計画の組み立ては[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)も参考にしてください。

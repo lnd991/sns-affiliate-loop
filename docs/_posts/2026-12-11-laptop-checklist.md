@@ -9,6 +9,7 @@ translation_key: laptop-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9FF2K6C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCを選ぶときは、何に使うのかと、どこへ持ち運ぶのかを先に書き出しておくと、必要な条件が絞りやすくなります。使う用途によって画面の大きさや端子の種類が変わり、持ち運ぶ頻度によって重さと充電方法の優先度も変わります。机上の配置は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、長時間使用時の置き方は[冷却台の導入前確認](/sns-affiliate-loop/2026/12/11/laptop-cooling-pad-checklist/)も参考にしてください。

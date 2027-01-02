@@ -9,6 +9,7 @@ translation_key: desk-calendar-board-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25AB%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 予定や締め切りを目に入る場所に置いておくと、手帳を開く手間が減り、忘れ物も防ぎやすくなります。カレンダーボードは月の予定を書き込んで消せる道具ですが、大きさや取り付け方が合わないと、机の上をふさいだり、書きにくかったりします。小物の整理は[デスク整理トレーの導入前確認](/sns-affiliate-loop/2026/12/12/desk-organizer-checklist/)、予定の記録は[ノートアプリの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/note-app-selection-checklist/)、作業面の保護は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)も参考にしてください。

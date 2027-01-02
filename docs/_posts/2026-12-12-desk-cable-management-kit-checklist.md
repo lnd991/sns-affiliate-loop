@@ -9,6 +9,7 @@ translation_key: desk-cable-management-kit-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E7%AE%A1%E7%90%86&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 机の配線がごちゃついてくると、結束バンドやクリップがいくつか入った配線管理キットを買いたくなります。ただし、キットの中身は商品によって差が大きく、自分の配線に合わない道具が多く入っていることもあります。買う前に、まとめたいケーブルの種類と本数、固定する場所を書き出しておくと、必要なものが絞り込めます。机下の収納は[デスク配線ボックスの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-box-checklist/)、ケーブルの固定は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、壁や天板への貼り付けは[ケーブルクリップの導入前確認](/sns-affiliate-loop/2026/12/11/cable-clip-checklist/)も参考にしてください。

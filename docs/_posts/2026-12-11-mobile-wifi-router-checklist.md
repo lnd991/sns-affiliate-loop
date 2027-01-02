@@ -9,6 +9,7 @@ image: /assets/img/post-247.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DXVNKZ8T/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 外出先や移動中にインターネット接続が必要な場合、モバイルWi-Fiルーターの導入を検討することがあります。選ぶ前に、契約の内容と使う場所を確認しておくことが大切です。持ち運ぶ機器の充電は[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)、画面を備えた機器の確認は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)も参考にしてください。

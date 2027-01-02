@@ -9,6 +9,7 @@ image: /assets/img/post-199.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B077XF3XJK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 PCの音声をスピーカーで聞く場合、PCスピーカーの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。音声の確認手順は[Web会議の音声チェック](/sns-affiliate-loop/2026/12/11/iteration-144-web-meeting-audio-check/)、ヘッドセットの扱いは[在宅ワークのヘッドセット選び](/sns-affiliate-loop/2026/12/09/iteration-098-home-office-headset/)も参考にしてください。

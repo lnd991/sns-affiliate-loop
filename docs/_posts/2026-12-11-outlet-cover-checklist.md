@@ -9,6 +9,7 @@ translation_key: outlet-cover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DX7451H9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 子どもやペットがいる環境では、使っていない差し込み口をふさぎたくなります。コンセントカバーは、覆う口の形と開閉のしやすさが合っているかを先に確かめると選びやすくなります。電源まわりの整理は[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)、配線の整理は[配線カバーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-cover-checklist/)も参考にしてください。

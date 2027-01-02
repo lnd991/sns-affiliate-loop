@@ -9,6 +9,7 @@ image: /assets/img/post-360.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CBFB9CLL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスク上の物が増えてくると、棚を足して縦に収めたくなります。デスク棚は、置く物の重さと設置方法が合っているかで、机の使い勝手が変わります。机上の収納は[ペンポットの導入前確認](/sns-affiliate-loop/2026/12/11/pen-pot-checklist/)、画面の高さは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)も参考にしてください。

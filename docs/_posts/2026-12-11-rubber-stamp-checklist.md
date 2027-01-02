@@ -9,6 +9,7 @@ translation_key: rubber-stamp-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G4RKRXK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類に同じ印を繰り返し押すとき、ゴム印があると手間が減ります。台の持ち方とインクの補充がしやすいかで、押しやすさが変わります。印を押す土台は[押印マットの導入前確認](/sns-affiliate-loop/2026/12/11/seal-mat-checklist/)、インクの扱いは[印泥の導入前確認](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-376.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00XHNJB8O/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類をファイルに綴じるために、穴を開ける場面があります。パンチは、穴の位置と開ける枚数が書類に合っているかで、きれいに開くかどうかが変わります。綴じる道具は[リングファイルの導入前確認](/sns-affiliate-loop/2026/12/11/ring-file-checklist/)、穴あきの書類をまとめる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

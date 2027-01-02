@@ -9,6 +9,7 @@ image: /assets/img/post-231.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H8J1S23D/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクまわりで小型空気清浄機の導入を検討する場合、選ぶ前に置き場所と手入れの方法を確認しておくことが大切です。関連する確認として、[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)と[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。

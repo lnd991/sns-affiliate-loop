@@ -9,6 +9,7 @@ image: /assets/img/post-318.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00342R9QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 円を描くとき、コンパスの導入を検討することがあります。選ぶ前に、描きたい円の大きさと、どこで使うかを確認しておくことが大切です。関連する確認は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)や[シャープペンシルの導入前確認](/sns-affiliate-loop/2026/12/11/mechanical-pencil-checklist/)も参考にしてください。

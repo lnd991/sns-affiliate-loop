@@ -9,6 +9,7 @@ image: /assets/img/post-307.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R93TNQF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を束ねてまとめる場合、ダブルクリップの導入を検討することがあります。選ぶ前に、まとめる書類の範囲と置き場所を確認しておくことが大切です。クリップの収納は[クリップケースの導入前確認](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)、書類をとめる方法は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)も参考にしてください。

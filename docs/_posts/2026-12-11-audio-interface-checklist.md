@@ -9,6 +9,7 @@ image: /assets/img/post-430.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08Q1NJSBQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 オーディオインターフェースを買う前に、まず何をつなぐのかを書き出します。マイクや楽器は入力端子へ、スピーカーやヘッドホンは出力端子へつなぐ想定で、端子の数と形が足りるかを確認しておくと選びやすくなります。入力の基本は[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)、耳元での確認は[イヤホンの導入前確認](/sns-affiliate-loop/2026/12/11/earphone-checklist/)も参考にしてください。

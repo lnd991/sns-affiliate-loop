@@ -9,6 +9,7 @@ image: /assets/img/post-387.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BFPTQQG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクヒーターは、選ぶ前に置き場所と電源の取り方を決めておくと、届いてからの設置で迷いません。足元のスペースとコンセントの位置を測り、温度の切り替えとタイマーの使い方も案内で確認しておきます。足の置き方を整えるなら[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、足元の暖を取る方法を比べるなら[足温器の導入前確認](/sns-affiliate-loop/2026/12/11/foot-warmer-checklist/)も参考にしてください。

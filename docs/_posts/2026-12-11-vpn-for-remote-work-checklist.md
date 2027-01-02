@@ -9,6 +9,7 @@ image: /assets/img/post-149.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AI29WY+3JTE+HV7V6"
 affiliate_advertiser: "MillenVPN"
+published: false
 ---
 
 在宅ワークで自宅以外の場所から仕事をする場合や、公衆Wi-Fiを利用する場合は、通信経路の確認が重要になります。VPNは、端末と接続先の間に暗号化された通信路を作る仕組みであり、利用する場合の確認手順をあらかじめ決めておくと、現場で慌てずに済みます。ここでは、接続前に確認する項目と、トラブル時の切り分けを整理します。

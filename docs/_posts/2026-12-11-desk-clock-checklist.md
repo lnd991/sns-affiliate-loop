@@ -9,6 +9,7 @@ image: /assets/img/post-209.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01718VCIW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスク上で時刻を確認する場合、卓上時計の導入を検討することがあります。選ぶ前に、置き場所と表示の見え方を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、メモの置き場所は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。

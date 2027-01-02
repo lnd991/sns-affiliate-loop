@@ -9,6 +9,7 @@ translation_key: loose-leaf-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DPWGQBTN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートを差し替えながら使うと、順番の入れ替えや書き直しがしやすくなります。ルーズリーフは穴の間隔がとじ具と合っているかで、めくり心地が変わります。ノート全体の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、書き込み用のペンは[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。

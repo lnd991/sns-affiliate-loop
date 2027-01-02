@@ -9,6 +9,7 @@ translation_key: thank-you-letter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%8A%E7%A4%BC%E7%8A%B6&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 お礼状は、何をしてもらったのかを具体的に思い出し、その出来事への感謝を遅れずに伝えるための書面です。書き始める前に、感謝の対象となる出来事、宛名の書き方、出す時期を書き出しておくと、文面と送付の準備がかみ合います。挨拶文の組み立ては[挨拶状の導入前確認](/sns-affiliate-loop/2026/12/11/greeting-letter-checklist/)、同封する書類の扱いは[送付状の導入前確認](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/)も参考にしてください。

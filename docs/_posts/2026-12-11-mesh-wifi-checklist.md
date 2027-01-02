@@ -9,6 +9,7 @@ image: /assets/img/post-251.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08Z3BR6KX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 自宅や職場で通信環境を見直す場合、メッシュWi-Fiの導入を検討することがあります。選ぶ前に、置き場所と接続する機器を確認しておくことが大切です。周辺機器のつなぎ方は[スイッチングハブの導入前確認](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)、外出先での通信手段は[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)も参考にしてください。

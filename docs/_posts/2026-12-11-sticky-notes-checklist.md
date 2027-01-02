@@ -9,6 +9,7 @@ image: /assets/img/post-285.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%BB%98%E7%AE%8B&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 付箋を導入する場合、選ぶ前に貼る場所と大きさを確認しておくことが大切です。貼る場所や大きさに合わせて、必要な枚数や保管の仕方もあわせて考えておくと、導入後に使いやすくなります。あわせて[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)や[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。

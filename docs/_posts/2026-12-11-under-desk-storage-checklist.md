@@ -9,6 +9,7 @@ translation_key: under-desk-storage-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B9%E3%82%AF%E4%B8%8B%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスク下は、椅子の座面や膝の動きと、引き出しの開閉が重なりやすい場所です。収納を置く前に、脚の内側にどれだけ空きがあるかと、引き出しを引いたときに手前へどれだけ出るかを測っておくと、置き場所で迷いません。引き出しの中の整理は[引き出し収納の導入前確認](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)、配線のまとめ方は[ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)も参考にしてください。

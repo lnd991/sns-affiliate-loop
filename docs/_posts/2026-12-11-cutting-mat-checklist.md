@@ -9,6 +9,7 @@ image: /assets/img/post-369.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0029M4814/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 紙を切るとき、机に傷が付かないように下敷きがあると安心です。カッティングマットは、目盛りの位置と自分の作業の大きさが合っているかで使いやすさが変わります。切る道具は[カッターナイフの導入前確認](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/)、線を引く道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-275.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を留めて扱う場合、クリップボードの導入を検討することがあります。選ぶ前に、留める書類の範囲と大きさを確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

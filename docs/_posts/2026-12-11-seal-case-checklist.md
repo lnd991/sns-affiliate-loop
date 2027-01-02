@@ -9,6 +9,7 @@ translation_key: seal-case-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DD7D9VQ3/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 印を保管する場合、印鑑ケースの導入を検討することがあります。選ぶ前に、保管する印の範囲と置き場所を確認しておくことが大切です。書類をまとめる方法は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-424.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BHPB9XKX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 壁沿いにケーブルを這わせると、足元がすっきりして掃除もしやすくなります。配線カバーは、通すケーブルの本数と貼る面の素材が合っているかで、浮きにくさが変わります。ケーブルを束ねる方法は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)、机下の整理は[ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)も参考にしてください。

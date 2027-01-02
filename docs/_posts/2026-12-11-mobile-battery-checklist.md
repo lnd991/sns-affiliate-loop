@@ -9,6 +9,7 @@ image: /assets/img/post-191.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HK11N44R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 外出先でスマートフォンやタブレットを使う場合、モバイルバッテリーの導入を検討することがあります。選ぶ前に、容量の見方と充電に使う端子、持ち運びのしやすさを確認しておくことが大切です。接続環境の確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、置き方の見直しは[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)も参考にしてください。

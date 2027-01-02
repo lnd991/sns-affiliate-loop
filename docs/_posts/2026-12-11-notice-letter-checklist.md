@@ -9,6 +9,7 @@ translation_key: notice-letter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FBRJLM6L/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 集まりや手続きの案内を送るとき、日時と返信先が分かりやすいかで、受け取る人の動きが変わります。案内状は、書く内容の順番を決めておくと抜けが少なくなります。お礼の文は[お礼状の導入前確認](/sns-affiliate-loop/2026/12/11/thank-you-letter-checklist/)、送付の文は[送付状の導入前確認](/sns-affiliate-loop/2026/12/11/cover-letter-checklist/)も参考にしてください。

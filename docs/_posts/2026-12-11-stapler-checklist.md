@@ -9,6 +9,7 @@ image: /assets/img/post-288.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%81%E3%82%AD%E3%82%B9&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類をまとめてとめる場合、ホッチキスの導入を検討することがあります。選ぶ前に、とめる書類の範囲と置き場所を確認しておくことが大切です。書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)、書類を整える方法は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-325.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BZTXF2FH/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 机の上で筆記用具を立てて使うなら、ペンポットの導入が候補になります。買う前に、入れる筆記用具の範囲と、置き場所を確かめておきましょう。同じ筆記用具の収納でも、まとめて持ち運ぶなら[ペンケースの導入前確認](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)、浅く立てるだけなら[ペン立ての導入前確認](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)と、用途が違います。

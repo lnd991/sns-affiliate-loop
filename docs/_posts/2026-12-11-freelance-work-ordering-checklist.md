@@ -9,6 +9,7 @@ image: /assets/img/post-150.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AQZRZM+2PEO+1HLNLF"
 affiliate_advertiser: "ココナラ"
+published: false
 ---
 
 Webサイト制作、デザイン、ライティング、動画制作などを外注するときは、発注前に要件と条件を整理しておくと、認識のずれを防ぐことができます。ここでは、発注時に確認する項目と、依頼文に書いておくことを整理します。

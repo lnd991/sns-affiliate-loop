@@ -9,6 +9,7 @@ image: /assets/img/post-259.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FH9FSTP2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 撮影や配信の準備でリングライトの導入を検討することがあります。選ぶ前に、置き場所と明るさの調整方法を確認しておくことが大切です。カメラの準備は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、固定方法は[スマホ用三脚の導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-tripod-checklist/)も参考にしてください。

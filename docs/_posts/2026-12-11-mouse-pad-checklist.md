@@ -9,6 +9,7 @@ translation_key: mouse-pad-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000JCEP64/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 マウスの動きが安定しないと、細かい操作で狙いがずれます。マウスパッドは、表面の素材と裏面の滑り止めが机に合っているかで使い心地が変わります。机の上の配置は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)、入力機器の選び方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)も参考にしてください。

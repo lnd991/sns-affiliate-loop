@@ -9,6 +9,7 @@ image: /assets/img/post-241.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DZHB3897/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 SDカードの中の写真やデータを機器に取り込む場合、SDカードリーダーの導入を検討することがあります。選ぶ前に、読み込むカードの種類と接続方法を確認しておくことが大切です。保存先の準備は[外付けSSDの導入前確認](/sns-affiliate-loop/2026/12/11/external-ssd-checklist/)、接続する機器の確認は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)も参考にしてください。

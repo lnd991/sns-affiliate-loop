@@ -9,6 +9,7 @@ image: /assets/img/post-269.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 室温と湿度を確認する場合、温湿度計の導入を検討することがあります。選ぶ前に、置き場所と表示の見方を確認しておくことが大切です。湿度まわりの家電は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)、空気まわりの家電は[小型空気清浄機の導入前確認](/sns-affiliate-loop/2026/12/11/air-purifier-checklist/)も参考にしてください。

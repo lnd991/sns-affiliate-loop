@@ -9,6 +9,7 @@ image: /assets/img/post-312.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G43197L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 紙の端を留めたり、物を仮に貼ったりする場合、セロハンテープの導入を検討することがあります。選ぶ前に、テープの幅と、貼る面の範囲を確認しておくことが大切です。切る道具は[テープカッターの導入前確認](/sns-affiliate-loop/2026/12/11/tape-dispenser-checklist/)、貼る方法は[両面テープの導入前確認](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-224.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0034IMCWO/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 学習や仕事で言葉を調べる場合、電子辞書の導入を検討することがあります。選ぶ前に、調べる言葉の範囲と置き場所を確認しておくことが大切です。学習の進め方は[在宅ワークと副業の学習習慣](/sns-affiliate-loop/2026/12/09/iteration-114-home-office-learning/)、置く環境の整え方は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。

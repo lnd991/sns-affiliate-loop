@@ -9,6 +9,7 @@ image: /assets/img/post-249.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HP8CQWGV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 Web会議や音楽の再生で音を聞く場合、ヘッドホンの導入を検討することがあります。選ぶ前に、装着方法と対応する機器を確認しておくことが大切です。置き場所の確認は[ヘッドホンスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-stand-checklist/)、音の出し方は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)も参考にしてください。

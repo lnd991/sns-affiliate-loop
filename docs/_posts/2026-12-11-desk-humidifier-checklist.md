@@ -9,6 +9,7 @@ image: /assets/img/post-181.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DCFXF1H1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 在宅ワークのデスク周りでは、卓上加湿器の導入を検討する場合があります。置く前に、置き場所と給水方法、手入れの頻度を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。

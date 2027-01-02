@@ -9,6 +9,7 @@ image: /assets/img/post-125.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+EX10FM+5YWE+5ZEMP"
 affiliate_advertiser: "BSP Design まるなげHP"
+published: false
 ---
 
 在宅ワーク・副業における在宅作業は、品質管理が重要です。作業の成果を守るための品質管理方法を提案します。

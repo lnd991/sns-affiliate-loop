@@ -9,6 +9,7 @@ translation_key: laptop-bag-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BLNHG168/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 持ち運ぶノートPCに合わせてバッグを選ぶときは、まず本体が収まる大きさと、肩掛け・手提げのどちらで運ぶのかを先に決めておきます。大きさの確認は[ノートPCの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-checklist/)で、持ち運び先での置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)と合わせて読むと、必要な条件を絞りやすくなります。

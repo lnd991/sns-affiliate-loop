@@ -9,6 +9,7 @@ image: /assets/img/post-399.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B087RLFP3C/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ガジェットポーチを選ぶときは、見た目より先に、入れる小物と仕切りが合うかを確かめます。イヤホンや充電ケーブル、変換アダプターなど、持ち歩く物の数と形が決まっていると、仕切りの数とポケットの配置を絞りやすくなります。ケーブルを束ねるなら[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)、充電用の予備を持ち歩くなら[モバイルバッテリーの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-battery-checklist/)も参考にしてください。

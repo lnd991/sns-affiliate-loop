@@ -9,6 +9,7 @@ translation_key: magnetic-clip-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D8Y3B8QY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 マグネットクリップは、書類や小物をはさみ、金属の面に貼って使います。選ぶ前に、留める物の厚みと、貼る面が金属かどうかを確かめておくと選びやすくなります。磁石だけで留める方法は[マグネットの導入前確認](/sns-affiliate-loop/2026/12/11/magnet-checklist/)、はさむだけの方法は[ダブルクリップの導入前確認](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: content-license-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+C2MGDU+5WZI+5YJRM"
 affiliate_advertiser: "イメージマート"
+published: false
 ---
 
 画像や文章は、検索結果や配布ページから簡単に手に入ります。ただし「見られる」「ダウンロードできる」ことと「自分の資料やサイトに使える」ことは別です。使う前に配布元の規約とライセンスを開き、用途・加工・クレジットの条件を確認しておくと、公開後の差し替えやお詫びを減らせます。素材を動画やサムネイルに使う場合は[動画サムネイルを作る前の確認チェックリスト](/sns-affiliate-loop/2026/12/12/video-editing-thumbnail-checklist/)、取引先から素材を受け取る仕事では[フリーランスの契約前チェックリスト](/sns-affiliate-loop/2026/12/12/client-contract-checklist/)も参考にしてください。

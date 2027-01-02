@@ -9,6 +9,7 @@ translation_key: mouse-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B088P8QYWN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 毎日使うマウスは、手の大きさに合っているかで疲れ方が変わります。選ぶときは、クリック音と接続方法も合わせて確認しておくと、買った後の使い勝手が想像しやすくなります。入力機器全体の考え方は[在宅ワークのマウスとキーボード](/sns-affiliate-loop/2026/12/09/iteration-088-home-office-input-devices/)、滑りを整える方法は[マウスパッドの導入前確認](/sns-affiliate-loop/2026/12/11/mouse-pad-checklist/)も参考にしてください。

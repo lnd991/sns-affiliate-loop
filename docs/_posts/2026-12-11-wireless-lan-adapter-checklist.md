@@ -9,6 +9,7 @@ translation_key: wireless-lan-adapter-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E7%84%A1%E7%B7%9ALAN%E5%AD%90%E6%A9%9F&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクトップPCや古いノートPCを無線につなぎたいとき、無線LAN子機があると配線を増やさずに接続できます。子機は、対応規格と差し込む場所が機器に合っているかで使えるかどうかが変わります。ルーター側の設定は[モバイルWi-Fiルーターの導入前確認](/sns-affiliate-loop/2026/12/11/mobile-wifi-router-checklist/)、配線の整理は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)も参考にしてください。

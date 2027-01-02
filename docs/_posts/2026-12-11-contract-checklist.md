@@ -9,6 +9,7 @@ image: /assets/img/post-406.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01DM147AC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 契約書は、結んだ内容を後から確かめるための書類なので、しまう前に「何に署名したか」と「どう残すか」を確認しておきます。署名欄と日付を見直し、相手に渡した分とは別に自分の控えが手元にあるかを確かめます。保管する箱や場所を決める前に、[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)と[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)で、書類の立て方と収め方を参考にしてください。

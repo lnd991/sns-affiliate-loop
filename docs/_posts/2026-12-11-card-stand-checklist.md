@@ -9,6 +9,7 @@ image: /assets/img/post-306.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CG2TKZ6B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 カードを立てて表示するときに、カードスタンドの導入を検討することがあります。選ぶ前に、立てるカードの範囲と置き場所を確認しておくことが大切です。関連する確認は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)や[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。

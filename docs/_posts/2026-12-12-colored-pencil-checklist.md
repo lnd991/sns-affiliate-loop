@@ -9,6 +9,7 @@ image: /assets/img/post-444.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E8%89%B2%E9%89%9B%E7%AD%86&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートの書き分けや図の彩色に色鉛筆を使うと、色で意味を分けておけるので、あとから見返すときに内容が追いやすくなります。色数が多すぎても選ぶのに迷うため、まずは使う色を決めてから揃えます。芯を整える道具は[鉛筆削りの導入前確認](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)、書き直しの道具は[消しゴムの導入前確認](/sns-affiliate-loop/2026/12/11/eraser-checklist/)も参考にしてください。

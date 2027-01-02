@@ -9,6 +9,7 @@ translation_key: wood-glue-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E6%9C%A8%E5%B7%A5%E7%94%A8%E3%83%9C%E3%83%B3%E3%83%89&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 木の板や角材を接ぎ合わせる場面では、何を貼るのかと、どこにどう塗るのかを先に決めておくと作業がぶれません。塗る範囲や押さえ方の確認は[グルースティックの導入前確認](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)、貼り合わせる位置を仮止めする方法は[両面テープの導入前確認](/sns-affiliate-loop/2026/12/11/double-sided-tape-checklist/)も参考にしてください。ボンドは塗ってから固定するまでの段取りで仕上がりが変わるため、乾かす時間と道具の手入れも含めて見ておきます。

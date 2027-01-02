@@ -9,6 +9,7 @@ image: /assets/img/post-420.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H5HWVP58/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 オンライン会議や動画視聴で音を聞くとき、イヤホンは耳に合うかどうかで長時間の使い心地が変わります。装着のしやすさと端子の形を先に確かめると選びやすくなります。頭に掛けるタイプは[ヘッドホンの導入前確認](/sns-affiliate-loop/2026/12/11/headphone-checklist/)、音を机から出す方法は[PCスピーカーの導入前確認](/sns-affiliate-loop/2026/12/11/pc-speaker-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-220.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HC5WFC43/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクで日付を確認する場合、卓上カレンダーの導入を検討することがあります。選ぶ前に、置き場所と表示の大きさを確認しておくことが大切です。時刻を確認する機器は[卓上時計の導入前確認](/sns-affiliate-loop/2026/12/11/desk-clock-checklist/)、デスク周りの整理は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。

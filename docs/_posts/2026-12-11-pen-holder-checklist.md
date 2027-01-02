@@ -9,6 +9,7 @@ image: /assets/img/post-226.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07VVB7DSK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 筆記用具をデスク上でまとめる場合、ペン立ての導入を検討することがあります。選ぶ前に、置く物の範囲と置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、書類の収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。

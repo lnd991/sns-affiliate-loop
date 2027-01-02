@@ -9,6 +9,7 @@ image: /assets/img/post-250.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/rgv2rw"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 ログイン時に別の確認方法を加える場合、セキュリティキーの導入を検討することがあります。選ぶ前に、対応するサービスと接続する方法を確認しておくことが大切です。機器の保護は[ノートPC用ロックの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-lock-checklist/)、画面の確認は[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)も参考にしてください。

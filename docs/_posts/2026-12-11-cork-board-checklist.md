@@ -9,6 +9,7 @@ image: /assets/img/post-339.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002JSY7VY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 メモや予定表を壁に貼り出しておくと、目に入る回数が増えます。コルクボードは、留める物の重さと画鋲の種類が合っているかで使い心地が変わります。押しピンの選び方は[押しピンの導入前確認](/sns-affiliate-loop/2026/12/11/push-pin-checklist/)、貼るメモの工夫は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。

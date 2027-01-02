@@ -9,6 +9,7 @@ translation_key: ai-meeting-notes-checklist
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6320787%2Fb493aimp02933%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 AIに会議の録音や文字起こしを渡すと、メモの下書きを短時間で作れます。一方で、同意を得ずに録音したり、文字起こしの誤りをそのまま共有したりすると、後で訂正の手間や情報漏えいの原因になります。AIは下書きを作る係と決めて、次の6点を人側で確認します。

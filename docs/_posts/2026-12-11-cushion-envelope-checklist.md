@@ -9,6 +9,7 @@ image: /assets/img/post-367.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07G4C48DF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 割れ物や厚みのある物を送るときは、中身を包んで守れる封筒かどうかを先に確かめると安心です。クッション封筒は、入れる物の大きさと緩衝材の厚み、封の仕方が合っているかで使い勝手が変わります。封筒全般は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。

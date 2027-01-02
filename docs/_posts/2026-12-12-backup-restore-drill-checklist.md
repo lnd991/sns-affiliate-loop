@@ -9,6 +9,7 @@ affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
 image: /assets/img/post-452.svg
+published: false
 ---
 
 バックアップの設定があることと、必要なデータへ戻れることは別です。復旧訓練では、現在のデータを壊さず、別の場所へ戻して、ファイルを開き、内容と権限を確認します。

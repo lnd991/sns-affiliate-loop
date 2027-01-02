@@ -9,6 +9,7 @@ translation_key: rubber-band-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000THQ9R2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類や小物をまとめるために、輪ゴムの導入を検討することがあります。選ぶ前に、まとめる物の範囲と置き場所を確認しておくことが大切です。関連する確認は[クリップケースの導入前確認](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)や[ペンケースの導入前確認](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)も参考にしてください。

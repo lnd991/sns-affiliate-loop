@@ -9,6 +9,7 @@ translation_key: kraft-paper-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09DYVRF4Z/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 贈り物や書類を包むとき、クラフト紙があると手軽に包めます。包む物の大きさと紙の厚さが合っているかを先に決めると、しわになりにくくなります。包むための封筒は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、包んだ後の保管は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)も参考にしてください。

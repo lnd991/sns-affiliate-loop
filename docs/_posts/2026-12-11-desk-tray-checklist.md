@@ -9,6 +9,7 @@ image: /assets/img/post-237.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07DP94B25/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 小物をデスク上にまとめる場合、デスク用トレーの導入を検討することがあります。選ぶ前に、置く物の範囲と置き場所を確認しておくことが大切です。デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、筆記用具の収納は[ペン立ての導入前確認](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)も参考にしてください。

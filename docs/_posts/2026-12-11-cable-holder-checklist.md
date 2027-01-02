@@ -9,6 +9,7 @@ image: /assets/img/post-242.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CM9F4WCJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ケーブルがデスク上で散らかる場合、ケーブルホルダーの導入を検討することがあります。選ぶ前に、固定するケーブルの範囲と場所を確認しておくことが大切です。充電まわりの配置は[充電ステーションの導入前確認](/sns-affiliate-loop/2026/12/11/charging-station-checklist/)、ケーブルの選び方は[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)も参考にしてください。

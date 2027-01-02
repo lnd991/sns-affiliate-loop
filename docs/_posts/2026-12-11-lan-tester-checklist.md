@@ -9,6 +9,7 @@ image: /assets/img/post-257.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZT2LRBT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 LANケーブルのつながりを確認する場合、LANテスターの導入を検討することがあります。選ぶ前に、確認するケーブルの範囲と接続する方法を確認しておくことが大切です。ケーブルの準備は[LANケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/lan-cable-checklist/)、接続まわりの整理は[スイッチングハブの導入前確認](/sns-affiliate-loop/2026/12/11/switching-hub-checklist/)も参考にしてください。

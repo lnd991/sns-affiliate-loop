@@ -9,6 +9,7 @@ image: /assets/img/post-210.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00HRS1UJS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 椅子の移動に合わせて床面を整える場合、チェアマットの導入を検討することがあります。選ぶ前に、大きさと床の素材を確認しておくことが大切です。足の置き方は[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、椅子の選び方は[在宅ワークの椅子](/sns-affiliate-loop/2026/12/09/iteration-077-home-office-chair/)も参考にしてください。

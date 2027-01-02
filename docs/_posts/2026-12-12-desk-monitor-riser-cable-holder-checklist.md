@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-cable-holder-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%2596%25E3%2583%25AB%25E5%258F%258E%25E7%25B4%258D%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 モニター台の下にケーブルホルダーを置くと、電源ケーブルや映像ケーブル、余った配線をまとめて机の上を広く使えます。ただし「入った」だけでは足りません。ホルダーには複数のケーブルが載り、ACアダプターは熱を持ち、モニターの重さは台にかかります。買う前に、手持ちのケーブルとモニター、机の寸法を測り、商品表示と突き合わせておくと、届いてからのやり直しを減らせます。画面を支える台の選び方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、トレー型との違いは[モニター用ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-cable-tray-checklist/)、クリップで留める場合は[ケーブルクリップを下に置けるモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-cable-clip-checklist/)も参考にしてください。

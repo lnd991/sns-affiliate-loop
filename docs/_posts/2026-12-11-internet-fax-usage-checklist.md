@@ -9,6 +9,7 @@ image: /assets/img/post-156.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 書類の送受信にFAXを使う場合、在宅ワークではインターネットFAXを利用する方法があります。使い始める前に、番号の取得方法や受信データの扱いを確認しておくと、運用が安定します。請求書などの書類管理は[副業の請求書と支払い管理](/sns-affiliate-loop/2026/12/09/iteration-134-home-office-invoicing/)も参考にしてください。

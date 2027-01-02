@@ -9,6 +9,7 @@ image: /assets/img/post-170.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+CDXOVM+7QW+2BF1KI"
 affiliate_advertiser: "インターリンク専用VPN"
+published: false
 ---
 
 自宅の機器へ遠隔でつなぐ場合、固定IPや専用VPNの利用が検討されます。申し込む前に、接続先の機器と回線の組み合わせ、認証情報の管理方法を確認しておくことが大切です。一般的なVPNの確認は[在宅ワークのVPN利用時の確認手順](/sns-affiliate-loop/2026/12/11/vpn-for-remote-work-checklist/)、自宅NASの導入は[自宅NASの導入前確認](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: stamp-pad-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001D27LLU/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 印を押すときに、スタンプ台の導入を検討することがあります。選ぶ前に、使う印の範囲と置き場所を確認しておくことが大切です。関連する確認は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)や[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

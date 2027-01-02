@@ -9,6 +9,7 @@ image: /assets/img/post-147.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 仕事の年賀状は、年末の忙しい時期にまとめて準備することになります。印刷を外注する場合、データの間違いや納期の見落としがそのまま届け先への印象に影響します。ここでは、外注する前に宛名・文面・枚数・納期を確認する手順を整理します。

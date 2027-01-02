@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-curved-dual-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GHT7N1HT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 湾曲モニター2台を1台の台に載せると、机の上がすっきりし、2画面の高さもそろえやすくなります。ただし湾曲モニターは中央が手前に張り出し、1台でも置き方に迷う形状です。それが2台並ぶと、端どうしの干渉、重心の偏り、天板のたわみが重なって起きます。湾曲1台の注意点は[湾曲モニター用のモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-curved-checklist/)、2台を載せる基本は[2台モニター用の台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-dual-checklist/)、高さの考え方は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)も参考にしてください。

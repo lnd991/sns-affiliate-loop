@@ -9,6 +9,7 @@ image: /assets/img/post-208.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CC9JRS4B/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 撮影や録画のために、スマホ用三脚の導入を検討する場合があります。選ぶ前に、置き方と高さの調整を確認しておくことが大切です。机上の置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)、撮影環境は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)も参考にしてください。

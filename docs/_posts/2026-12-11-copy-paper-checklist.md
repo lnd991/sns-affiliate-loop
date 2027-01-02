@@ -9,6 +9,7 @@ image: /assets/img/post-372.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DPWG3W2P/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 印刷やメモに使う紙は、用途が決まっていると選びやすくなります。コピー用紙は、使う場面と紙の厚さが合っているかで、裏写りや詰まりのしやすさが変わります。印刷する機器の確認は[プリンターの導入前確認](/sns-affiliate-loop/2026/12/11/printer-checklist/)、書く紙の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。

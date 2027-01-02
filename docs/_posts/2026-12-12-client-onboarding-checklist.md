@@ -9,6 +9,7 @@ translation_key: client-onboarding-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%B9%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 新しい取引先との最初のやり取りは、あとからの行き違いを減らす大切な場面です。名刺を交換して終わりではなく、誰が何を決めるのか、請求はどこに出すのかを最初にそろえておくと、仕事が進んでから確認し直す回数が減ります。契約の保管は[契約書の保管前確認](/sns-affiliate-loop/2026/12/11/contract-checklist/)、請求の準備は[請求書の実践の確認](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)も参考にしてください。

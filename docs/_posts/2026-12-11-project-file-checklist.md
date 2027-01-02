@@ -9,6 +9,7 @@ translation_key: project-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DK1JH7NL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 案件ごとに書類が増えると、どこに何があるか分からなくなりがちです。プロジェクトファイルは、仕切りの数と持ち歩き方が合っているかで整理しやすさが決まります。書類をまとめて運ぶ方法は[ケースファイルの導入前確認](/sns-affiliate-loop/2026/12/11/case-file-checklist/)、分けて保管する方法は[クリアブックの導入前確認](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)も参考にしてください。

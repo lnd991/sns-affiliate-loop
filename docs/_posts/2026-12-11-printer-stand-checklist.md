@@ -9,6 +9,7 @@ image: /assets/img/post-267.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 プリンターを置く場所を確保する場合、プリンタースタンドの導入を検討することがあります。選ぶ前に、置くプリンターの大きさと置き場所を確認しておくことが大切です。不要な書類の扱いは[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)、書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。

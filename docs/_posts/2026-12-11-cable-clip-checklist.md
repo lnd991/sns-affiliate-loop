@@ -9,6 +9,7 @@ image: /assets/img/post-357.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G1HNTS8D/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 机の端でケーブルが落ちてしまうとき、ケーブルクリップで留めると取り回しがしやすくなります。貼る面の素材と、通すケーブルの太さが合っているかを先に確かめると失敗しにくくなります。ケーブルをまとめる方法は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)、机下の配線は[ケーブルトレーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tray-checklist/)も参考にしてください。

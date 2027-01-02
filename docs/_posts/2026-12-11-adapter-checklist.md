@@ -9,6 +9,7 @@ image: /assets/img/post-278.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CZDLWMFF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 パソコンや周辺機器を接続する場合、変換アダプタの導入を検討することがあります。選ぶ前に、つなぐ端子の種類と対応する機器を確認しておくことが大切です。接続まわりの確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)、映像接続は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。

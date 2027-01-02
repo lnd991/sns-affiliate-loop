@@ -9,6 +9,7 @@ image: /assets/img/post-272.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HPKQXVMF/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類や物を画面に写す場合、ドキュメントカメラの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。接続する機器の選び方は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、書類を読み取る準備は[スキャナーの導入前確認](/sns-affiliate-loop/2026/12/11/scanner-checklist/)も参考にしてください。

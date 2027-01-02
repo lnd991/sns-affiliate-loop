@@ -9,6 +9,7 @@ image: /assets/img/post-197.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08N4TY6RV/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 作業データの保存先を用意する場合、外付けSSDの導入を検討することがあります。選ぶ前に、接続する端子と保存するデータの範囲を確認しておくことが大切です。バックアップの手順は[PCバックアップと復旧](/sns-affiliate-loop/2026/12/09/iteration-081-home-office-backup/)、ネットワーク保存先は[自宅NASの導入前確認](/sns-affiliate-loop/2026/12/11/home-nas-backup-checklist/)も参考にしてください。

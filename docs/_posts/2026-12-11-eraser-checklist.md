@@ -9,6 +9,7 @@ image: /assets/img/post-297.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000IGS4YK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 字や線を直すとき、消しゴムの導入を検討することがあります。選ぶ前に、直す内容の範囲と置き場所を確認しておくことが大切です。関連する確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)や[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)も参考にしてください。

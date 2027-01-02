@@ -9,6 +9,7 @@ image: /assets/img/post-255.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07Z9B85GN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 絵を描く作業や文字入力の作業でタブレットを使う場合、まず対応する機器と接続方法を確認しておくことが大切です。使う機器に合わせて選ぶ前に、[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)と[スタイラスペンの導入前確認](/sns-affiliate-loop/2026/12/11/stylus-pen-checklist/)も合わせて確認してください。

@@ -9,6 +9,7 @@ image: /assets/img/post-437.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00OSY4O4M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 地図やグラフのように、直線では描けない曲線を手で描く場面があります。曲線定規は、当てる位置を決めてから線を引くことで、つなぎ目がなめらかになります。直線を引く道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)、角度を確かめる道具は[三角定規の導入前確認](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/)も参考にしてください。

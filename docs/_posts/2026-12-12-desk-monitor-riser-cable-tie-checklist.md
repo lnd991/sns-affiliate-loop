@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-cable-tie-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B5%2590%25E6%259D%259F%25E3%2583%2590%25E3%2583%25B3%25E3%2583%2589%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 モニター台の下にケーブルを通すと、電源線や映像ケーブルを机の上から隠せます。結束バンドは安価でしっかり留まりますが、一度締めると切るまで緩められず、締めすぎるとケーブルを傷めることがあります。台の下という狭い場所では、結束バンドの寸法と台の開口部、束ねる本数を先に確かめておくと、届いてからのやり直しを減らせます。台の選び方は[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、画面を支えるタイプは[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、結束バンド単体は[結束バンドの導入前確認](/sns-affiliate-loop/2026/12/12/cable-ties-checklist/)、配線の整理は[配線管理キットの導入前確認](/sns-affiliate-loop/2026/12/12/desk-cable-management-kit-checklist/)も参考にしてください。

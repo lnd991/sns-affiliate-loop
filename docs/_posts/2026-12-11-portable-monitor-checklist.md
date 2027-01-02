@@ -9,6 +9,7 @@ image: /assets/img/post-201.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D1K8H4F5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCの画面を横に広げて作業する場合、モバイルディスプレイの導入を検討することがあります。選ぶ前に、接続方法と置き場所を確認しておくことが大切です。ノートPCの置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、画面まわりの配置は[在宅ワークのモニターアームとデスク周りエルゴノミクス](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。

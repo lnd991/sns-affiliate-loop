@@ -9,6 +9,7 @@ image: /assets/img/post-334.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B004QL3Y5M/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を厚みのある束のまま保管するなら、フラットファイルのとじ具と表紙の硬さを先に見ておくと選びやすくなります。平らなとじ具は書類を重ねたまま挟む形なので、綴じる書類の厚みと範囲を決めてから合うものを探します。関連する確認は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)と[クリアブックの導入前確認](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)にもまとめています。

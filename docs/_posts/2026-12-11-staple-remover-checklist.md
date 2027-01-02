@@ -9,6 +9,7 @@ translation_key: staple-remover-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%86%E3%83%BC%E3%83%97%E3%83%AB%E3%83%AA%E3%83%A0%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ステープルリムーバーは、外す針の太さや本数によって必要な先端の形と持ち方が変わるため、先に外したい針を書き出しておくと選びやすくなります。書類に残った針を数え、針が深く刺さっているか、曲がっているかを見てから、持ち手を無理なく握れるかを確かめます。針を外したあとの扱いは[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)、綴じ直す方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

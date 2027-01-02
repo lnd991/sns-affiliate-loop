@@ -9,6 +9,7 @@ image: /assets/img/post-300.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H13VQPKC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 引き出しの中で小物を分ける場合、引き出し収納の導入を検討することがあります。選ぶ前に、入れる小物の範囲と置き場所を確認しておくことが大切です。小物を置く方法は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)、筆記用具の収納は[ペンケースの導入前確認](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)も参考にしてください。

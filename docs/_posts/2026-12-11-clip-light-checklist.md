@@ -9,6 +9,7 @@ image: /assets/img/post-361.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09KGWTZ3J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 本や手元だけを照らしたいとき、クリップライトは置き場所を取らずに使えます。挟む場所の厚みと、照らす範囲が合っているかを先に確かめると使いやすくなります。デスク全体の照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、画面まわりの照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)も参考にしてください。

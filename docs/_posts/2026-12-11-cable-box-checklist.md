@@ -9,6 +9,7 @@ image: /assets/img/post-287.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CPSHQM2Y/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクまわりのケーブルをまとめる場合、ケーブルボックスの導入を検討することがあります。選ぶ前に、入れるケーブルの範囲と置き場所を確認しておくことが大切です。ケーブルを固定する方法は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、電源の取り方は[電源タップの導入前確認](/sns-affiliate-loop/2026/12/11/power-tap-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: monitor-cleaner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09JNCG3L6/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニターの画面を拭く場合、モニタークリーナーの導入を検討することがあります。選ぶ前に、拭く画面の範囲と置き場所を確認しておくことが大切です。身近な汚れの掃除は[ハンディクリーナーの導入前確認](/sns-affiliate-loop/2026/12/11/handheld-cleaner-checklist/)、画面を守る方法は[画面保護フィルムの導入前確認](/sns-affiliate-loop/2026/12/11/screen-film-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-273.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 書類を印刷する場合、プリンターの導入を検討することがあります。選ぶ前に、置き場所と接続方法を確認しておくことが大切です。置き場所の準備は[プリンタースタンドの導入前確認](/sns-affiliate-loop/2026/12/11/printer-stand-checklist/)、紙まわりの作業は[ラミネーターの導入前確認](/sns-affiliate-loop/2026/12/11/laminator-checklist/)も参考にしてください。

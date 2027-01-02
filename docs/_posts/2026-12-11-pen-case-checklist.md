@@ -9,6 +9,7 @@ image: /assets/img/post-281.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DRG5HNXP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 筆記用具をまとめて置く場合、ペンケースの導入を検討することがあります。選ぶ前に、入れる筆記用具の範囲と置き場所を確認しておくことが大切です。立てて収納する方法は[ペン立ての導入前確認](/sns-affiliate-loop/2026/12/11/pen-holder-checklist/)、小物の置き場は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)も参考にしてください。

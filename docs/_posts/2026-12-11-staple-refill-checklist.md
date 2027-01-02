@@ -9,6 +9,7 @@ translation_key: staple-refill-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000IGY4DA/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ホッチキス針は、本体に合うサイズ記号と針の脚の長さがそろっていないと、うまく入らないことがあります。補充の前に、空になった針の箱や本体の表示でサイズを確かめ、余った針をどこに保管するかまで決めておくと、次に補充するときに迷いません。本体側の確認は[ホッチキスの導入前確認](/sns-affiliate-loop/2026/12/11/stapler-checklist/)、外した針の扱いは[ステープルリムーバーの導入前確認](/sns-affiliate-loop/2026/12/11/staple-remover-checklist/)も参考にしてください。

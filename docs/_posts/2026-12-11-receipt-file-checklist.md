@@ -9,6 +9,7 @@ translation_key: receipt-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001ISY7H0/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 領収書は、受け取ったままにしておくと、いつの分か分からなくなります。ファイルにまとめる前に、どの領収書を残すのか、どう分けるのかを決めておくと、あとから探しやすくなります。請求書の扱いは[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、ファイルボックスの選び方は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)も参考にしてください。

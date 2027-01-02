@@ -9,6 +9,7 @@ translation_key: letter-case-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B005F77KUQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 郵便物や封筒をまとめて置く場合、レターケースの導入を検討することがあります。選ぶ前に、入れる郵便物の範囲と置き場所を確認しておくことが大切です。書類を立てる収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)、小物の置き場は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)も参考にしてください。

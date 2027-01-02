@@ -9,6 +9,7 @@ image: /assets/img/post-229.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%AB%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 通話を終えたあとにカメラを覆う場合、ウェブカメラカバーの導入を検討することがあります。選ぶ前に、取り付け方と開閉の方法を確認しておくことが大切です。カメラまわりの確認は[在宅ワークのウェブカメラ](/sns-affiliate-loop/2026/12/09/iteration-092-home-office-webcam/)、情報の扱いは[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)も参考にしてください。

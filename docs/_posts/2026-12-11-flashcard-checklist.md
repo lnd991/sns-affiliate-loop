@@ -9,6 +9,7 @@ image: /assets/img/post-331.svg
 affiliate: true
 affiliate_link: "https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F6258457%2Fk239aoubs00826%2F&af_id=chi-kun-990&ch=api"
 affiliate_advertiser: "DMMブックス"
+published: false
 ---
 
 覚えたい内容を小さなカードに分けておくと、持ち運んで見返しやすくなります。単語カードは、1枚に書く量ととじ方が決まっているかで使いやすさが変わります。ノートにまとめる方法は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、印を付けて振り返る方法は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)も参考にしてください。

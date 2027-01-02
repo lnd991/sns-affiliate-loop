@@ -9,6 +9,7 @@ image: /assets/img/post-202.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CL6H35DY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 機器とディスプレイを接続する場合、HDMIケーブルの端子の種類と長さが使い勝手に影響します。選ぶ前に、接続する機器と置き場所の距離を確認しておくことが大切です。他のケーブルは[USB-Cケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-cable-checklist/)、接続環境の確認は[USB-Cハブの導入前確認](/sns-affiliate-loop/2026/12/11/usb-c-hub-checklist/)も参考にしてください。

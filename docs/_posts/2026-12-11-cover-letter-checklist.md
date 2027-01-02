@@ -9,6 +9,7 @@ image: /assets/img/post-412.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FPFCC1QR/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を送るとき、送付状があると何を送ったかが一目で分かります。宛先と同封物が合っているかを先に確かめると、送った後の行き違いを減らせます。書類を包む方法は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)、送る前の書類の整理は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)も参考にしてください。

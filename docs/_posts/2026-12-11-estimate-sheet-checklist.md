@@ -9,6 +9,7 @@ image: /assets/img/post-403.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B001D7XV82/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 見積書は、品目ごとの内訳と金額、宛先、そして有効期限を一枚で伝える書類です。書く項目を先に決めておくと、内訳の抜けや期限の書き忘れを減らせます。有効期限は、発行日から数えた日数で書くのか、期限の日付そのもので書くのかを決めておきます。金額の表し方は[請求書とインボイス制度](/sns-affiliate-loop/2026/12/09/iteration-071-invoice-practice/)、届いた書類の整理は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)も参考にしてください。

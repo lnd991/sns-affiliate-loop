@@ -9,6 +9,7 @@ translation_key: ai-translation-review-checklist
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
 affiliate_advertiser: "Value AI Writer"
+published: false
 ---
 
 AI翻訳は資料やメールの下書きを短時間で作れる一方、意味の抜けや用語の揺れ、不自然な言い回しが残ります。取引先に送る文書や公開する文章では、使う前の確認順を決めておくと見落としが減ります。ツール選びは[AI文章作成ツールの選び方](/sns-affiliate-loop/2026/12/13/ai-writing-tool-selection-checklist/)、機密情報の扱いは[AIチャットを安全に使うチェックリスト](/sns-affiliate-loop/2026/12/13/ai-chat-work-safety-checklist/)も参考にしてください。

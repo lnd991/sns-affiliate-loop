@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-laptop-combo-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニター台の下にキーボードをしまい、上に外付けモニターを載せると、デスクの上に画面が2つある状態を作れます。ノートPCを閉じて使うのか、開いたままサブ画面にするのかで必要な空間と配線が変わるため、買う前に寸法と置き方を決めておくのが大切です。画面を台の上に載せる基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、ノートPC側の置き方は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、画面の位置決めは[モニターの高さ調整の導入前確認](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)も参考にしてください。

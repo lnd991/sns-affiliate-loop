@@ -9,6 +9,7 @@ image: /assets/img/post-434.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/4474012119/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 出張から戻ったら、旅程表と手元の経費を並べて、行った場所・日付・使った金額を説明できる状態にしておきます。報告書は、移動の記録と支出の記録が同じ順で追えると、読み手が確認しやすくなります。旅費の集計は[経費精算書の導入前確認](/sns-affiliate-loop/2026/12/11/expense-sheet-checklist/)、領収書の整理は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)も参考にしてください。

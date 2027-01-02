@@ -9,6 +9,7 @@ translation_key: magnetic-board-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G1Z6H4X5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 マグネットボードは、留めたい物を先に決めておくと、必要な面の広さと取り付け方が絞りやすくなります。壁に付けるかデスクの脇に立てるかを決める前に、ボードを支えられる場所か、留める物の重さに見合う使い方かを確かめておきましょう。近い用途の整理は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)と[マグネットの導入前確認](/sns-affiliate-loop/2026/12/11/magnet-checklist/)にまとめています。

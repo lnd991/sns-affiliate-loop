@@ -9,6 +9,7 @@ image: /assets/img/post-320.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を立てて机の横に収める場合、ファイルボックスの導入を検討することがあります。選ぶ前に、立てる書類の範囲と、ボックスの深さを確認しておくことが大切です。書類を分ける方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、書類を立てて読む方法は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。

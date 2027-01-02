@@ -9,6 +9,7 @@ image: /assets/img/post-343.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07KP7LV7R/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 吊り下げファイルは、書類をタブで仕切って引き出しに吊るす収納です。買う前に、タブがどこに付くかと、手持ちの引き出しにレールが合うかを確かめておくと、あとで入れ替えずに済みます。書類を立てて置く方法は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)、引き出しの中を分ける方法は[引き出し収納の導入前確認](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)も参考にしてください。

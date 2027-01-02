@@ -9,6 +9,7 @@ translation_key: safety-pin-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G33KYXG9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類や小物を留めるために、安全ピンの導入を検討することがあります。選ぶ前に、留める物の範囲と置き場所を確認しておくことが大切です。関連する確認は[押しピンの導入前確認](/sns-affiliate-loop/2026/12/11/push-pin-checklist/)や[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)も参考にしてください。

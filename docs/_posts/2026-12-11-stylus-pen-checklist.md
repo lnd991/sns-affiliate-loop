@@ -9,6 +9,7 @@ image: /assets/img/post-232.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%9A%E3%83%B3&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 タブレットでメモや作業を行う場合、スタイラスペンの導入を検討することがあります。選ぶ前に、対応する機器の案内と充電の取り方を確認しておくことが大切です。タブレットの準備は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)、置き場所の配置は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。

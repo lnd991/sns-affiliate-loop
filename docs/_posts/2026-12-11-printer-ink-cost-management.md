@@ -9,6 +9,7 @@ image: /assets/img/post-148.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 在宅ワークで資料を印刷する機会は少なくありませんが、インクは消耗品であり、買い忘れると作業が止まります。ここでは、印刷量を把握し、インクを選ぶときの確認項目と、コストを見える化する手順を整理します。

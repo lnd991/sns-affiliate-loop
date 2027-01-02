@@ -9,6 +9,7 @@ image: /assets/img/post-303.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/RWtvHG"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 本の読む場所を分かるようにする場合、ブックマークの導入を検討することがあります。選ぶ前に、挟む本の範囲と置き場所を確認しておくことが大切です。書く場所の準備は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、本を立てて読む方法は[ブックスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/book-stand-checklist/)も参考にしてください。

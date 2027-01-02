@@ -9,6 +9,7 @@ translation_key: pocket-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B078K5MT38/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ポケットファイルは、1つのポケットに1枚ずつ書類を入れておくことで、必要な1枚をすぐに取り出せるようにする道具です。買う前に、分けたい書類の数に対してポケット数が足りるか、書類がどの向きで出てくるかを確かめておくと、使い始めてから迷いません。書類をまとめてとじる方法は[クリアブックの導入前確認](/sns-affiliate-loop/2026/12/11/clear-book-checklist/)、1枚ずつ分けて持ち歩く方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)も参考にしてください。

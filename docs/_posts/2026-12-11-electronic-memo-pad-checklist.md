@@ -9,6 +9,7 @@ image: /assets/img/post-239.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09N11MBML/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 電子メモパッドの導入を検討する場合、選ぶ前に書く場所と消し方を確認しておくことが大切です。デスク上で書く方法は[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)、大画面での作業は[タブレットの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-checklist/)も参考にしてください。置き場所や大きさも合わせて確認しておくと選びやすくなります。

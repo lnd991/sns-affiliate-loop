@@ -9,6 +9,7 @@ image: /assets/img/post-221.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08FMB82NX/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 複数の機器をまとめて充電する場合、充電ステーションの導入を検討することがあります。選ぶ前に、充電する機器と置き場所を確認しておくことが大切です。ケーブル充電は[USB-C充電器の導入前確認](/sns-affiliate-loop/2026/12/11/usb-charger-checklist/)、置くだけ充電は[置くだけ充電の導入前確認](/sns-affiliate-loop/2026/12/11/wireless-charger-checklist/)も参考にしてください。

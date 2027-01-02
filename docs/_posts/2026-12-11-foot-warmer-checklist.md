@@ -9,6 +9,7 @@ image: /assets/img/post-203.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HHMQWMW1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 冷える季節にデスクで作業する場合、足温器の導入を検討することがあります。選ぶ前に、置き場所と電源の取り方を確認しておくことが大切です。足の置き方は[フットレストの導入前確認](/sns-affiliate-loop/2026/12/11/footrest-checklist/)、デスク周りの機器は[卓上加湿器の導入前確認](/sns-affiliate-loop/2026/12/11/desk-humidifier-checklist/)も参考にしてください。

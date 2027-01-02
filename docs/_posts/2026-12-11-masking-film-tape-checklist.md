@@ -9,6 +9,7 @@ translation_key: masking-film-tape-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F7XHCLX9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 養生テープは、塗装や梱包の仮止めなど、あとではがす前提で使うことが多く、貼る面の素材と、貼っておく期間を先に見ておくと安心です。下地がはがれやすい面や、長く貼ったままになる場所では、はがす向きや重ね方も変えておきます。同じ粘着テープでも[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)や[ガムテープの導入前確認](/sns-affiliate-loop/2026/12/11/cloth-tape-checklist/)で扱う項目は異なるため、用途に合わせて比べてください。

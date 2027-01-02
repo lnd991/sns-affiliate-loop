@@ -9,6 +9,7 @@ image: /assets/img/post-294.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00N7IWD8E/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類やノートに印を付けるとき、蛍光ペンの導入を検討することがあります。選ぶ前に、印を付ける範囲と置き場所を確認しておくことが大切です。関連する確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)や[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。

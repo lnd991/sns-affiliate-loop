@@ -9,6 +9,7 @@ image: /assets/img/post-439.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01N8VCVGL/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 製図ペンは一本の線を引き分ける道具なので、細線から太線までどの太さが必要かを先に書き出しておきます。インクを補充して長く使うものも多いため、種類と補充の手順を確かめておくと、途中で線がかすれても慌てません。線をまっすぐ引く土台は[製図の基本は定規](/sns-affiliate-loop/2026/12/11/ruler-checklist/)で、平行線を引くときは[平行線は三角定規](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/)もあわせて読むと、太さの選び方が決めやすくなります。

@@ -9,6 +9,7 @@ image: /assets/img/post-200.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D25ZJRMN/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 不要になった書類を自宅で扱う場合、シュレッダーの導入を検討することがあります。選ぶ前に、裁断する書類の範囲と置き場所を確認しておくことが大切です。情報の扱いは[在宅ワークの情報セキュリティ対策](/sns-affiliate-loop/2026/12/09/iteration-075-home-office-security/)、デスク上の配置は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)も参考にしてください。

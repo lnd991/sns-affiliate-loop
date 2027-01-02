@@ -9,6 +9,7 @@ image: /assets/img/post-067.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+FHV6LU+53JI+BXQOH"
 affiliate_advertiser: "オフィスコム"
+published: false
 ---
 
 会社のオフィスと違い、自宅のデスク環境は自分で決められます。反面、誰も点検してくれません。厚生労働省の「情報機器作業における労働衛生管理のためのガイドライン」は、パソコン作業の環境と作業方法を整える考え方を示しています。椅子や机を買い替える前に、今ある環境を6項目で確認します。

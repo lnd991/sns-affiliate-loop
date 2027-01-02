@@ -9,6 +9,7 @@ translation_key: desk-lamp-bulb-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=LED%E9%9B%BB%E7%90%83&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクライトの電球を交換するとき、最初に確かめるのは口金の形と、いま使っている照明が調光に対応しているかです。形が合っていても、調光付きのライトに非対応の電球を入れると、ちらつきや暗すぎる点灯の原因になります。ライト本体の選び方は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、モニター下の明かりは[モニター台下ライトの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-riser-light-checklist/)、Web会議での見え方は[Web会議の照明の整え方の導入前確認](/sns-affiliate-loop/2026/12/12/web-meeting-lighting-checklist/)も参考にしてください。

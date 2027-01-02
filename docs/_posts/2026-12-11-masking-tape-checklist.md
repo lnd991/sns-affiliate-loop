@@ -9,6 +9,7 @@ image: /assets/img/post-290.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00VRMHGNY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 メモや書類を仮に留める場合、マスキングテープの導入を検討することがあります。選ぶ前に、貼る場所と大きさを確認しておくことが大切です。関連する確認は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)や[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。

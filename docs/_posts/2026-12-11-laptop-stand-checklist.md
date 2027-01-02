@@ -9,6 +9,7 @@ image: /assets/img/post-183.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DWK4XHQ4/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCをデスクで使う場合、置き方によって画面の位置が変わります。スタンドを導入する前に、置き方の種類と高さ、放熱の確保を確認しておくことが大切です。照明の配置は[在宅ワークの照明](/sns-affiliate-loop/2026/12/09/iteration-089-home-office-lighting/)、作業環境全体の組み立ては[在宅ワークの作業環境の総合設計](/sns-affiliate-loop/2026/12/09/iteration-122-home-office-environment/)も参考にしてください。

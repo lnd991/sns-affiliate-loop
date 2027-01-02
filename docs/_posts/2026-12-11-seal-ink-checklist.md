@@ -9,6 +9,7 @@ translation_key: seal-ink-checklist
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 印を押す機会が多いと、朱肉が薄くなってきます。印泥は、補充のしやすさと蓋の閉まり方で長く使えるかが変わります。印を押す土台は[押印マットの導入前確認](/sns-affiliate-loop/2026/12/11/seal-mat-checklist/)、印の保管は[印鑑ケースの導入前確認](/sns-affiliate-loop/2026/12/11/seal-case-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-295.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0060S2V8K/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートや書類に書く場合、ボールペンの導入を検討することがあります。選ぶ前に、書く内容の範囲と置き場所を確認しておくことが大切です。書く場所の準備は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、筆記用具の収納は[ペンケースの導入前確認](/sns-affiliate-loop/2026/12/11/pen-case-checklist/)も参考にしてください。

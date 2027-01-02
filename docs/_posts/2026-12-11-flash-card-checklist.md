@@ -9,6 +9,7 @@ image: /assets/img/post-274.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 学習に暗記カードの導入を検討する場合、選ぶ前に覚える範囲と保管方法を確認しておくことが大切です。覚える範囲に合わせて、大きさや持ち運び方もあわせて確認してください。調べ方としては[電子辞書の導入前確認](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)や[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。

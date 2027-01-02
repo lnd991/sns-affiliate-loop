@@ -9,6 +9,7 @@ translation_key: mouse-bungee-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0C81FSVCC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 マウスのケーブルが卓上で引っかかると、動かすたびに抵抗を感じます。マウスバンジーは、ケーブルをクリップで浮かせて固定し、マウスの近くに置くことで、ケーブルがマウスの動きについていくようにする道具です。買う前に、固定するケーブルの太さと、バンジーを置く位置を先に測っておくと選びやすくなります。ケーブルの束ね方は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)、マウスを動かす面は[マウスパッドの導入前確認](/sns-affiliate-loop/2026/12/11/mouse-pad-checklist/)も参考にしてください。

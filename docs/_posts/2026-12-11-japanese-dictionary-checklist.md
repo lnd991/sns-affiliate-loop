@@ -9,6 +9,7 @@ translation_key: japanese-dictionary-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/4095017120/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 読めない漢字や意味のあいまいな言葉に出会ったとき、国語辞典は紙面を指でたどりながら調べられます。調べたい言葉を先に書き出し、五十音順と漢字の部首のどちらから引くかを決めておくと、選ぶときに迷いません。手元で似た用途をまかなうなら[電子辞書の導入前確認](/sns-affiliate-loop/2026/12/11/electronic-dictionary-checklist/)、語を探す手がかりを付けるなら[インデックスの導入前確認](/sns-affiliate-loop/2026/12/11/index-tab-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ image: /assets/img/post-381.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H2RNM5TJ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 紙に小さな穴を開けたり、折り目を付けたりするとき、目打ちが使えます。先端の細さと持ち方のバランスが合っているかで、狙った位置に当てやすさが変わります。穴を開ける道具は[パンチの導入前確認](/sns-affiliate-loop/2026/12/11/hole-punch-checklist/)、切る道具は[カッターナイフの導入前確認](/sns-affiliate-loop/2026/12/11/utility-knife-checklist/)も参考にしてください。

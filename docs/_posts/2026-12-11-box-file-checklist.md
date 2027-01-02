@@ -9,6 +9,7 @@ image: /assets/img/post-344.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002L4B0P2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を箱にまとめて棚に収めると、平置きよりも場所を取りません。ボックスファイルは、組み立てたときの寸法が置き場所に合うかで使いやすさが変わります。立てて収める方法は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)、書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

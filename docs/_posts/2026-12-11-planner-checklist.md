@@ -9,6 +9,7 @@ translation_key: planner-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/4295024589/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 予定を管理する場合、スケジュール帳の導入を検討することがあります。選ぶ前に、書く予定と大きさを確認しておくことが大切です。日付の確認方法は[卓上カレンダーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-calendar-checklist/)、記入する紙の確認は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。

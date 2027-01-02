@@ -9,6 +9,7 @@ translation_key: name-card-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D7WJ1WHP/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 名札立ては名札を差し込んで立てる形なので、先に差し込む名札の厚みと大きさを測っておくと選びやすくなります。差し込み口の幅に余裕があるか、座った位置から読める角度かを案内と照らし合わせて確認します。名刺をしまう側の確認は[名刺フォルダーの導入前確認](/sns-affiliate-loop/2026/12/11/business-card-folder-checklist/)、カードを立てる台は[カードスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/card-stand-checklist/)にまとめています。

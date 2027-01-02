@@ -9,6 +9,7 @@ translation_key: letter-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B072NYYXM2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 レターファイルは硬い表紙で書類を挟み、背に厚みが出る形なので、入れる書類を決めてから仕切りの数と表紙の硬さを合わせると選びやすくなります。書類をどこまで分けるか、背の幅に収まる厚みかを見ておくと、後から差し替える手間が減ります。近い用途の収納は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)と[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)にもまとめています。

@@ -9,6 +9,7 @@ image: /assets/img/post-389.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 万年筆のインクを選ぶときは、まず使うインクの範囲と、ボトルからどう補充するかを確認しておくと安心です。ペン先を洗う手順や保管のしかたも、あわせて決めておきます。替え芯の考え方は[ボールペン替え芯の導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-refill-checklist/)、インクの補充のしかたは[印泥の導入前確認](/sns-affiliate-loop/2026/12/11/seal-ink-checklist/)も参考にしてください。

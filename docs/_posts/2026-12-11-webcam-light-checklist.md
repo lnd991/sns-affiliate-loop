@@ -9,6 +9,7 @@ translation_key: webcam-light-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A9%E3%82%A4%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ウェブカメラライトを選ぶ前に、照らしたい範囲がどこまでかと、カメラやモニターにどう取り付けるかを書き出しておくと、確認が進みます。顔の位置は座り方で変わるため、決め打ちにせず、実際に座った状態で試せるかを見ておきます。取り付けまわりの確認は[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)、画面まわりの照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)も参考にしてください。

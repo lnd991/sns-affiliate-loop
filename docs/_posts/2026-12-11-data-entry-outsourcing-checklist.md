@@ -9,6 +9,7 @@ image: /assets/img/post-175.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+DDNP6A+2LHA+1HL85U"
 affiliate_advertiser: "EMEAO!"
+published: false
 ---
 
 資料の入力作業が増えると、外部へ依頼することを検討する場合があります。発注する前に、対象業務の範囲と入力形式、確認方法を決めておくことが大切です。外注全般の進め方は[仕事を外注するときの確認手順](/sns-affiliate-loop/2026/12/11/freelance-work-ordering-checklist/)、データの整理は[在宅ワークのデータ管理](/sns-affiliate-loop/2026/12/09/iteration-126-home-office-data/)も参考にしてください。

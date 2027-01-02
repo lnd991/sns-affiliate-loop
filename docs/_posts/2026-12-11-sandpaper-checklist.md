@@ -9,6 +9,7 @@ translation_key: sandpaper-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DZVG6C8G/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 紙や木材の角を整えるときは、削る物の範囲と、どの番手から始めるかを先に決めておくと迷いません。番手は粗いものから細かいものへ進める順番で選び、途中でごみを落としながら当てると作業が続けやすくなります。下に敷く物は[カッティングマットの導入前確認](/sns-affiliate-loop/2026/12/11/cutting-mat-checklist/)、線を引いて範囲を決めるときは[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。

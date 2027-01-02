@@ -9,6 +9,7 @@ image: /assets/img/post-292.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FB8D1P6F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 紙を貼り合わせる場合、グルースティックの導入を検討することがあります。選ぶ前に、貼る物の範囲と置き場所を確認しておくことが大切です。貼って印を付ける方法は[マスキングテープの導入前確認](/sns-affiliate-loop/2026/12/11/masking-tape-checklist/)、貼り付けるメモの方法は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。

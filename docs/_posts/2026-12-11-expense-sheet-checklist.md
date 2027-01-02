@@ -9,6 +9,7 @@ image: /assets/img/post-433.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0012MCKL2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 立て替えた費用を精算するとき、金額の根拠がそろっているかで差し戻しの回数が変わります。経費精算書は、領収書の貼り方と合計の確認を先に決めておくと書きやすくなります。領収書の保管は[領収書ファイルの導入前確認](/sns-affiliate-loop/2026/12/11/receipt-file-checklist/)、出張の記録は[出張報告書の導入前確認](/sns-affiliate-loop/2026/12/11/business-trip-report-checklist/)も参考にしてください。

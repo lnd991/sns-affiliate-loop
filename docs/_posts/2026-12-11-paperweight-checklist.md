@@ -9,6 +9,7 @@ translation_key: paperweight-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00IENWGIY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類が動かないように押さえる場合、文鎮の導入を検討することがあります。選ぶ前に、押さえる書類の範囲と置き場所を確認しておくことが大切です。書類を綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)、書類を整える方法は[裁断機の導入前確認](/sns-affiliate-loop/2026/12/11/paper-cutter-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: tape-dispenser-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%86%E3%83%BC%E3%83%97%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 テープを日常的に使う場合、テープカッターの導入を検討することがあります。選ぶ前に、使うテープの範囲と置き場所を確認しておくことが大切です。書類をまとめる道具は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)、メモを貼る道具は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)も参考にしてください。

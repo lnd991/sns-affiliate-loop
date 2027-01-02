@@ -9,6 +9,7 @@ image: /assets/img/post-315.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07RNJJMST/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスク裏のケーブルを束ねる場合、ケーブルタイの導入を検討することがあります。選ぶ前に、まとめるケーブルの範囲と長さの選び方を確認しておくことが大切です。ケーブルを固定する方法は[ケーブルホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/cable-holder-checklist/)、ケーブルの収納は[ケーブルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)も参考にしてください。

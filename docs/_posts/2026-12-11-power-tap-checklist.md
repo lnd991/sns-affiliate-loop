@@ -9,6 +9,7 @@ image: /assets/img/post-243.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07V1XJ56J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクまわりで電源タップを使う場合、まず差す機器と置き場所を確認してから選ぶことが大切です。差す機器の種類や台数、置く場所の余裕を整理しておくと、選びやすくなります。配線全体の考え方は[在宅ワークの電源とコンセント](/sns-affiliate-loop/2026/12/09/iteration-083-home-office-power/)、別の電源まわりは[ポータブル電源の導入前確認](/sns-affiliate-loop/2026/12/11/portable-power-checklist/)も参考にしてください。

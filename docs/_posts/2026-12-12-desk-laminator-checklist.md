@@ -9,6 +9,7 @@ translation_key: desk-laminator-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B09MVVFTNQ/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類やカードをフィルムで包むと、水や汚れから守りやすくなり、手順書や社内向けの案内を繰り返し使う場面でも便利です。ただし、ラミネーターは対応サイズやフィルムの厚みが合わないと、用紙が詰まったり、仕上がりに気泡や反りが出たりします。買う前に、ラミネートしたい物の大きさと枚数を書き出しておくと、選び間違いを減らせます。

@@ -9,6 +9,7 @@ image: /assets/img/post-180.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 チラシなどの印刷物を発注する場合、ネット印刷を利用することがあります。注文する前に、原稿データの準備と仕上がりの確認方法を決めておくことが大切です。年賀状の印刷は[仕事向け年賀状印刷の確認手順](/sns-affiliate-loop/2026/12/11/business-new-year-card-printing/)、名刺の発注は[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: vga-cable-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=VGA%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 古いモニターやプロジェクターをつなぐとき、VGA端子が必要になることがあります。端子がねじで固定できるかどうかは、線が抜けたり映らなくなったりを防ぐのに役立ちます。別の端子のケーブルは[DisplayPortケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/displayport-cable-checklist/)、HDMIは[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)も参考にしてください。

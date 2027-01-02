@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-keyboard-checklist
 affiliate: true
 affiliate_link: "https://yahoo.jp/rgv2rw"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 キーボードを下に置けるモニター台は、画面を高くしつつ作業面を広く使える一方、キーボードが入らなかったり、タイピングのたびに台が揺れたりする失敗もあります。買う前に、手持ちのキーボードとモニター、机の寸法を測り、商品の表示と突き合わせておくと、届いてからのやり直しを減らせます。画面の高さ調整の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)、端子や給電も考えるなら[ドック付きモニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-dock-checklist/)、ワイドモニターを載せるなら[ワイドモニター用モニター台の導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-wide-checklist/)も参考にしてください。

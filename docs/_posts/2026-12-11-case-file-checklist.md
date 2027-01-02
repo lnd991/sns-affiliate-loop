@@ -9,6 +9,7 @@ image: /assets/img/post-337.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000OLFUNW/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を持ち歩くとき、中身がばらけないように閉じられるものを選びたい場面があります。ケースファイルは、留め具の種類と中仕切りの有無が合っているかで使い勝手が決まります。薄い書類をまとめる方法は[クリアホルダーの導入前確認](/sns-affiliate-loop/2026/12/11/clear-holder-checklist/)、たくさん保管する方法は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。

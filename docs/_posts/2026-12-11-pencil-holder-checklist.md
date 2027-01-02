@@ -9,6 +9,7 @@ image: /assets/img/post-418.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CP356YJ1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 鉛筆ホルダーは、短くなった鉛筆を差し込んで、長さを補いながら使う道具です。使う前に、差し込む鉛筆の太さや長さが合うか、握ったときに手になじむかを確かめておくと、使っている途中でのぐらつきを減らせます。鉛筆そのものの選び方は[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、芯を保護する道具は[鉛筆キャップの導入前確認](/sns-affiliate-loop/2026/12/11/pencil-cap-checklist/)も参考にしてください。

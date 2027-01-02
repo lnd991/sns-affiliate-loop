@@ -9,6 +9,7 @@ image: /assets/img/post-438.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0035F8QZ8/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 図形テンプレートは、丸や三角、四角などの穴に筆記具を通し、縁に沿って輪郭をなぞる道具です。描きたい図形を先に書き出し、使うペンの軸が穴を通るか、穴が大きすぎて線がぶれないかを紙の上で試しておくと選びやすくなります。直線や角度を測る道具は[三角定規の導入前確認](/sns-affiliate-loop/2026/12/11/triangle-ruler-checklist/)と[分度器の導入前確認](/sns-affiliate-loop/2026/12/11/protractor-checklist/)も参考にしてください。

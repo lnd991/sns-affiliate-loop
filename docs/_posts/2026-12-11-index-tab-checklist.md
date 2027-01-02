@@ -9,6 +9,7 @@ translation_key: index-tab-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B094XS5ZV2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類やノートの端に目印を付けて、探す時間を短くしたいときは、インデックスの導入が候補になります。買う前に、どのページや書類に見出しを付けるのかと、タブを貼る位置を書き出しておくと選びやすくなります。書類をまとめる前の確認は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、綴じた書類の整理は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。貼ってからはがす手間を減らすため、位置は一度紙に描いて確かめておきましょう。

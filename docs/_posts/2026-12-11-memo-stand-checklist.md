@@ -9,6 +9,7 @@ translation_key: memo-stand-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0G6ZNY6S9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 メモスタンドの導入を検討するときは、選ぶ前に、立てるメモの範囲と置き場所を確認しておきます。関連する確認は[付箋の導入前確認](/sns-affiliate-loop/2026/12/11/sticky-notes-checklist/)や[デスク用ホワイトボードの導入前確認](/sns-affiliate-loop/2026/12/11/desk-whiteboard-checklist/)も参考にしてください。

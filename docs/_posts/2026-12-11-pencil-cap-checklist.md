@@ -9,6 +9,7 @@ image: /assets/img/post-390.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00777RSMM/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 削った鉛筆を筆箱に入れるとき、芯が折れたり汚れたりすることがあります。鉛筆キャップは、鉛筆の太さと合っているかで留まり具合が変わります。鉛筆の選び方は[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、削る道具は[鉛筆削りの導入前確認](/sns-affiliate-loop/2026/12/11/pencil-sharpener-checklist/)も参考にしてください。

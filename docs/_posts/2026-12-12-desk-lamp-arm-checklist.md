@@ -9,6 +9,7 @@ translation_key: desk-lamp-arm-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 デスクランプのアームは、台座を置くタイプと違って机の端をクランプで挟んで固定するため、天板の厚みや奥行きを先に測っておく必要があります。設置する位置が決まったら、アームを動かしたときに手元、画面、書類のどこまで届くかを確かめます。手元全体の照明は[デスクライトの導入前確認](/sns-affiliate-loop/2026/12/11/desk-light-checklist/)、画面まわりの照明は[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、棚に取り付ける照明は[棚下ライトの導入前確認](/sns-affiliate-loop/2026/12/12/desk-shelf-light-checklist/)も参考にしてください。

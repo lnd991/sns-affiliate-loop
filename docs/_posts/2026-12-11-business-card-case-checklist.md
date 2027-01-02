@@ -9,6 +9,7 @@ image: /assets/img/post-252.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0CLNT23XG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 名刺ケースを選ぶ前に、入れる名刺と保管場所を確認しておくことが大切です。名刺の発注については[仕事向け名刺の発注手順](/sns-affiliate-loop/2026/12/11/business-card-ordering-checklist/)、書類の保管については[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。

@@ -9,6 +9,7 @@ translation_key: liquid-glue-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GYB96D9J/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 液体ののりは、刷毛で塗る範囲と量を先に決めておくと、はみ出しや乾きむらを減らせます。貼る物の材質と大きさを確かめ、塗る面を広げすぎずに少しずつ付けていきます。刷毛付きの容器を使うときは[グルースティックの導入前確認](/sns-affiliate-loop/2026/12/11/glue-stick-checklist/)、木の板を接ぐ場面は[木工用ボンドの導入前確認](/sns-affiliate-loop/2026/12/11/wood-glue-checklist/)も合わせて読むと、塗り方の違いが分かりやすいです。

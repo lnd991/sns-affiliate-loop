@@ -9,6 +9,7 @@ image: /assets/img/post-329.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BJ8WT3GD/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 配布された資料をそのまま持ち歩きたいとき、クリアホルダーがあると書類がばらけにくくなります。複数枚をまとめるため、厚みと留め具の有無が使い勝手を左右します。1枚ずつ分ける方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、書類をかさばらず持ち歩く方法は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)も参考にしてください。

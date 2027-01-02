@@ -9,6 +9,7 @@ image: /assets/img/post-384.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B002OB3OT2/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書き間違えた字を消すとき、修正テープは乾かさずに直せるのが特徴です。テープの幅と直す範囲が合っているかで、はみ出しにくさが変わります。インクで直す方法は[修正液の導入前確認](/sns-affiliate-loop/2026/12/11/correction-fluid-checklist/)、書く道具は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。

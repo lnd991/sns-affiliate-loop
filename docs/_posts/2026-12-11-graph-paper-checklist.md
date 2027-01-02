@@ -9,6 +9,7 @@ image: /assets/img/post-373.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B000IGOOHG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 方眼紙は、目盛りの間隔がそのまま図や表の寸法の基準になるため、何をどのくらいの精度で書くかを先に決めておくと、あとから書き直す手間が減ります。まずは目の間隔を測り、書く内容が1マスに収まるか、何マス使うかを下書きで確かめてから選ぶと安心です。方眼の使い分けは[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、寸法の読み取りは[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)も参考にしてください。

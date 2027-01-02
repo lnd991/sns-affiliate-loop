@@ -9,6 +9,7 @@ image: /assets/img/post-333.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08P6ZRKGK/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 クリアブックは、複数のポケットを1冊にとじたまま書類を分けておけるので、持ち歩く書類が多いときに使いやすい道具です。買う前に、入れる書類の範囲とポケットの数が合っているかを確かめておくと、後から入れ替えずに済みます。書類を1枚ずつ分ける方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)、書類を立てて収める方法は[ファイルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/file-box-checklist/)も参考にしてください。

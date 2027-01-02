@@ -9,6 +9,7 @@ image: /assets/img/post-110.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIGBC+DXB04Y+4U56+5ZMCH"
 affiliate_advertiser: "PC WRAP"
+published: false
 ---
 
 作業環境は、一度整えれば終わりではありません。椅子の座り心地が変わったり、モニターを増やしたり、季節で服装が変わったりすると、合っていた設定が合わなくなります。ここでは、定期的に点検するときの確認項目を整理します。

@@ -9,6 +9,7 @@ translation_key: desk-monitor-riser-adjustable-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%258B%25E3%2582%25BF%25E3%2583%25BC%25E5%258F%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 高さ調整できるモニター台は、画面の位置を自分の姿勢に合わせやすい一方、調整の範囲や耐荷重が合わないと、買ってから使いにくくなります。まずは自分の目線の高さと机の寸法を測り、画面の高さ調整の考え方は[モニター高さ調整の確認ポイント](/sns-affiliate-loop/2026/12/12/monitor-height-adjustment-checklist/)を、台の選び方の基本は[モニタースタンドの導入前確認](/sns-affiliate-loop/2026/12/12/monitor-stand-checklist/)を参考にしてください。引き出し付きの台と迷う場合は[モニター台付き引き出しの導入前確認](/sns-affiliate-loop/2026/12/12/desk-monitor-riser-drawer-checklist/)も合わせて読むと、用途の違いを整理できます。

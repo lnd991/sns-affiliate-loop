@@ -9,6 +9,7 @@ image: /assets/img/post-260.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0HJ8GYTKT/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 画面に出力する機器を増やす場合、HDMI分配器の導入を検討することがあります。選ぶ前に、接続する機器と出力先の数を先に確認しておくことが大切です。ケーブルの用意は[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)、機器の切り替え方法は[KVMスイッチの導入前確認](/sns-affiliate-loop/2026/12/11/kvm-switch-checklist/)も参考にしてください。

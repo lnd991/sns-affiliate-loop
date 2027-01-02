@@ -9,6 +9,7 @@ image: /assets/img/post-422.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0D6FWG36N/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 段ボール箱を閉じたり、床に敷くケーブルを仮に留めたりするときに使うガムテープは、貼る面の種類と、手で切るか道具で切るかを先に決めておくと、貼り直しが減ります。布を基材にしたテープは手で裂ける反面、切り口が斜めになりやすいので、切る向きと長さの目安を決めてから使います。荷物をまとめる前に[クラフト紙の導入前確認](/sns-affiliate-loop/2026/12/11/kraft-paper-checklist/)、送るときの入れ物は[封筒の導入前確認](/sns-affiliate-loop/2026/12/11/envelope-checklist/)も参考にしてください。

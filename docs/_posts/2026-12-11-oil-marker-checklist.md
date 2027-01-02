@@ -9,6 +9,7 @@ image: /assets/img/post-314.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B06ZZX41Q1/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類や道具に印を付けるために、油性マーカーの導入を検討することがあります。選ぶ前に、印を付ける物の範囲と置き場所を確認しておくことが大切です。関連する確認は[蛍光ペンの導入前確認](/sns-affiliate-loop/2026/12/11/highlighter-checklist/)や[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。

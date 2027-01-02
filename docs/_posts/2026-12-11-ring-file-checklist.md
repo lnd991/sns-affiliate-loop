@@ -9,6 +9,7 @@ image: /assets/img/post-347.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0095RZLKS/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を開いたまま参照することが多いなら、リングで綴じる形式が向いています。リングファイルは、リング径と穴あけの位置が書類に合っているかでめくりやすさが決まります。穴あけの前に書類を保管する方法は[ドキュメントファイルの導入前確認](/sns-affiliate-loop/2026/12/11/document-file-checklist/)、綴じる方法は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)も参考にしてください。

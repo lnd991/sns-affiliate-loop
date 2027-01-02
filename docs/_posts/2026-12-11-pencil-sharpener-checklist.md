@@ -9,6 +9,7 @@ image: /assets/img/post-317.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B08R8BMS77/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 鉛筆を削る機会が多いなら、選ぶ前に削る鉛筆と置き場所を確認しておくと、作業が進めやすくなります。鉛筆の芯や軸の扱いは[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、書き間違いを消す道具は[消しゴムの導入前確認](/sns-affiliate-loop/2026/12/11/eraser-checklist/)も参考にしてください。削りくずの落ちやすい場所かどうかも、あわせて見ておきます。

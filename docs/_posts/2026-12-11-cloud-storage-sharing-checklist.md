@@ -9,6 +9,7 @@ image: /assets/img/post-154.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B43BAQ+CO4+1TK1F5"
 affiliate_advertiser: "XServerドライブ"
+published: false
 ---
 
 在宅ワークでファイルを共有するときは、クラウドストレージの共有範囲や権限の設定を確認しておくと、不要な共有や誤った公開を防ぐことができます。ここでは、利用前に確認する項目と、運用中の確認手順を整理します。

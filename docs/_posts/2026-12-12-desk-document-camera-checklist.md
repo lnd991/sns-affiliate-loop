@@ -9,6 +9,7 @@ translation_key: desk-document-camera-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%259B%25B8%25E7%2594%25BB%25E3%2582%25AB%25E3%2583%25A1%25E3%2583%25A9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 書類や手書きのメモ、教科書のページを机の上で撮影する書画カメラは、スマートフォンで代用することもできますが、同じ位置から撮影を繰り返すなら専用の機器が向いています。ただ、画質の数字だけで選ぶと、大きい書類が入りきらない、細かい文字がつぶれる、置き場所がないといった問題が後から出ます。買う前に、撮影するものの大きさ、保存や配信の形式、置く場所を書き出しておきましょう。映像の確認項目は[ウェブカメラの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/webcam-selection-checklist/)、読み取ったデータの保存と文字認識は[書類スキャナーアプリの導入前確認](/sns-affiliate-loop/2026/12/12/document-scanner-app-checklist/)、紙の書類を電子化する流れは[スキャナーの導入前確認](/sns-affiliate-loop/2026/12/11/scanner-checklist/)も参考にしてください。

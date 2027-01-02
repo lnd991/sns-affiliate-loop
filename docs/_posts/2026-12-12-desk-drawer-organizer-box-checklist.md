@@ -9,6 +9,7 @@ translation_key: desk-drawer-organizer-box-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BC%2595%25E3%2581%258D%25E5%2587%25BA%25E3%2581%2597%25E6%2595%25B4%25E7%2590%2586%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 引き出しの中は、ペン、クリップ、付箋、ケーブル、はさみなどが混ざりやすく、目当ての物を探すたびに手が止まります。整理ボックスは、引き出しを区画に分けて物の定位置を作る道具です。ただし、外寸が合わないと手前でつかえたり、フタや仕切りが当たって閉まらなかったりします。買う前に、引き出しの内寸と入れたい物を測っておくと、届いてから「入らない」という行き違いを減らせます。

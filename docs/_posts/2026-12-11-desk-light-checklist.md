@@ -9,6 +9,7 @@ image: /assets/img/post-353.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BQ71L6R9/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスクライトは、作業する手元と資料をどこまで照らすかで、置き場所と選び方が変わります。まずは照らしたい範囲を机の上で確かめ、ライト本体を置く位置に十分な余白があるかを見ておきます。同じデスク照明でも、画面まわりは[モニターライトバーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-light-bar-checklist/)、手元の読書は[ブックライトの導入前確認](/sns-affiliate-loop/2026/12/11/book-light-checklist/)と用途が分かれます。

@@ -9,6 +9,7 @@ image: /assets/img/post-263.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 パソコンの操作にトラックボールの導入を検討する場合、選ぶ前に置き場所と接続方法を確認しておくことが大切です。関連して[ワイヤレスポインターの導入前確認](/sns-affiliate-loop/2026/12/11/wireless-pointer-checklist/)と[PCマイクの導入前確認](/sns-affiliate-loop/2026/12/11/pc-microphone-checklist/)も参考にしてください。デスク上のスペースと接続環境に合わせて、確認項目を順に確かめます。

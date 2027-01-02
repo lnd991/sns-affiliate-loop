@@ -9,6 +9,7 @@ image: /assets/img/post-270.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0BKFZY163/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類を綴じて保管する場合、バインダーの導入を検討することがあります。選ぶ前に、綴じる書類の範囲と大きさを確認しておくことが大切です。書類の保管は[書類ケースの導入前確認](/sns-affiliate-loop/2026/12/11/document-case-checklist/)、書類を立てる収納は[ファイルスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/file-stand-checklist/)も参考にしてください。

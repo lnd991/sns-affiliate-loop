@@ -9,6 +9,7 @@ image: /assets/img/post-352.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FT3NG4TC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 デスク下のケーブルをまとめるなら、トレーをどこにどう取り付けるかを先に決めておくと選びやすくなります。天板の裏に固定する方法と、通すケーブルの太さや本数を確認してから、大きさを比べます。机まわりの収納は[ケーブルボックスの導入前確認](/sns-affiliate-loop/2026/12/11/cable-box-checklist/)、ケーブルを束ねる方法は[ケーブルタイの導入前確認](/sns-affiliate-loop/2026/12/11/cable-tie-checklist/)も参考にしてください。

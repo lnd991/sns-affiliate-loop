@@ -9,6 +9,7 @@ image: /assets/img/post-359.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GCHXD9BC/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 キーボードの隙間や通気口にたまったほこりは、拭くだけでは取りにくいことがあります。エアダスターは、吹く場所とノズルの向きを決めてから使うと、周囲に散らばりにくくなります。キーボードの扱いは[キーボードカバーの導入前確認](/sns-affiliate-loop/2026/12/11/keyboard-cover-checklist/)、デスク周りの掃除は[モニタークリーナーの導入前確認](/sns-affiliate-loop/2026/12/11/monitor-cleaner-checklist/)も参考にしてください。

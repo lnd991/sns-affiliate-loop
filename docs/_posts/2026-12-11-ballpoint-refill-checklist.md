@@ -9,6 +9,7 @@ image: /assets/img/post-388.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B007E66IZY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書き続けてインクが薄くなったとき、本体を変えずに芯だけ替える方法があります。替え芯は、本体の型と芯の長さが合っているかで、きちんと収まるかが変わります。本体の選び方は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)、インクの補充は[万年筆インクの導入前確認](/sns-affiliate-loop/2026/12/11/fountain-pen-ink-checklist/)も参考にしてください。

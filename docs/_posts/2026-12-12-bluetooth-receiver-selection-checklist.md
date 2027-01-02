@@ -9,6 +9,7 @@ translation_key: bluetooth-receiver-selection-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=Bluetooth%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 有線のスピーカーやアンプ、ヘッドホンを Bluetooth でつなぎたいときに使うのが Bluetooth レシーバーです。届いてから「音は出るがマイクが使えない」「動画と音がずれる」といった食い違いが起きるのは、たいてい購入前の確認不足によるものです。PC 側に Bluetooth がない場合の追加は[Bluetoothアダプターの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-adapter-selection-checklist/)、音を出す機器側の選び方は[Bluetoothスピーカーの選び方の導入前確認](/sns-affiliate-loop/2026/12/12/bluetooth-speaker-selection-checklist/)、有線の音声端子まわりは[USB-Cオーディオアダプターの導入前確認](/sns-affiliate-loop/2026/12/12/usb-c-audio-adapter-checklist/)も参考にしてください。

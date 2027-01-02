@@ -9,6 +9,7 @@ image: /assets/img/post-264.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0FPMQ6YLY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 画面保護フィルムを導入する場合、選ぶ前にまず対応する機器と貼り方を確認しておくことが大切です。併せて大きさや取り外し方、保管場所も確認しておくと、導入後の手順を把握しやすくなります。周辺機器との置き関係は[タブレットケースの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-case-checklist/)や[ウェブカメラカバーの導入前確認](/sns-affiliate-loop/2026/12/11/webcam-cover-checklist/)も参考にしてください。

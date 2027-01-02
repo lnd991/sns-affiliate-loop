@@ -9,6 +9,7 @@ translation_key: pipe-file-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01IVGAJQY/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 パイプ式ファイルは、書類を差し込んだあとにパイプを閉じてまとめる仕組みなので、開け閉めのしやすさと置き場所を先に確かめておくと選びやすくなります。パイプが途中で止まらず最後まで閉じるか、書類の穴が金具の位置にそろうかは、買う前に見ておきたい点です。関連する確認は[バインダーの導入前確認](/sns-affiliate-loop/2026/12/11/binder-checklist/)と[フラットファイルの導入前確認](/sns-affiliate-loop/2026/12/11/flat-file-checklist/)にもまとめています。

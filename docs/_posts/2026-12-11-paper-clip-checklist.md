@@ -9,6 +9,7 @@ image: /assets/img/post-311.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0GW88MLT5/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 薄めの書類の束をまとめる場合、ゼムクリップの導入を検討することがあります。選ぶ前に、形状の種類と、付ける書類の枚数を確認しておくことが大切です。大きめのクリップは[ダブルクリップの導入前確認](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/)、クリップの収納は[クリップケースの導入前確認](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)も参考にしてください。

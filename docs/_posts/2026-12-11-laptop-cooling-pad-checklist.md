@@ -9,6 +9,7 @@ image: /assets/img/post-195.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0F3HXGF16/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートPCを長時間使う場合、冷却台の導入を検討することがあります。選ぶ前に、ノートPCの排気口の位置と置き場所を確認しておくことが大切です。高さや置き方の確認は[ノートPCスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/laptop-stand-checklist/)、置き場所の土台は[デスクマットの導入前確認](/sns-affiliate-loop/2026/12/11/desk-mat-checklist/)も参考にしてください。

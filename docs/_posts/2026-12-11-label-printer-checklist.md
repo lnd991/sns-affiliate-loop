@@ -9,6 +9,7 @@ image: /assets/img/post-216.svg
 affiliate: true
 affiliate_link: "https://yahoo.jp/PXTYqV"
 affiliate_advertiser: "Yahoo!ショッピング"
+published: false
 ---
 
 ラベルを作って整理する場合、ラベルライターの導入を検討することがあります。選ぶ前に、印字する物とテープの種類を確認しておくことが大切です。デスク周りの整理は[在宅ワークのデスク整理](/sns-affiliate-loop/2026/12/09/iteration-087-home-office-desk-organization/)、紙類の整理は[シュレッダーの導入前確認](/sns-affiliate-loop/2026/12/11/shredder-checklist/)も参考にしてください。

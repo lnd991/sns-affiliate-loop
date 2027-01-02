@@ -9,6 +9,7 @@ image: /assets/img/post-316.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B082DSMZ9S/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 細かい字や図を書く場合、シャープペンシルの導入を検討することがあります。選ぶ前に、対応する芯の太さと、ノックの繰り出し量を確認しておくことが大切です。普通の鉛筆は[鉛筆の導入前確認](/sns-affiliate-loop/2026/12/11/pencil-checklist/)、書く場所の準備は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)も参考にしてください。

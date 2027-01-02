@@ -9,6 +9,7 @@ image: /assets/img/post-217.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 閲覧や入力をタブレットで行う場合、導入を検討することがあります。選ぶ前に、大きさと接続方法を確認しておくことが大切です。置き方は[タブレットスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/tablet-stand-checklist/)、小さな機器の置き方は[スマホスタンドの導入前確認](/sns-affiliate-loop/2026/12/11/smartphone-stand-checklist/)も参考にしてください。

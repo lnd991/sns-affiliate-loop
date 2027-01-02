@@ -9,6 +9,7 @@ image: /assets/img/post-378.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00GD86OOE/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 分度器は、測りたい角の頂点に中心を合わせ、0度の目盛りがどちらの辺に重なるかで読み方が変わります。まずは測る角度の範囲を決め、半円か全円か、内側と外側のどちらの目盛りを使うかを図に書き込んでおくと迷いません。直線を引く道具は[定規の導入前確認](/sns-affiliate-loop/2026/12/11/ruler-checklist/)、下図を描く用紙は[方眼紙の導入前確認](/sns-affiliate-loop/2026/12/11/graph-paper-checklist/)も参考にしてください。

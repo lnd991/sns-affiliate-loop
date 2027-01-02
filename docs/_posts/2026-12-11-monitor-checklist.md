@@ -9,6 +9,7 @@ translation_key: monitor-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0DNDXMLR7/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニターを選ぶときは、見た目の大きさだけで決めず、置く場所と接続する機器に合うかを先に確かめます。画面の大きさと端子の種類は、作業のしやすさとケーブルの取り回しに直結します。高さを上げたいときは[モニター台の導入前確認](/sns-affiliate-loop/2026/12/11/monitor-riser-checklist/)、位置を動かしたいときは[モニターアームの導入前確認](/sns-affiliate-loop/2026/12/09/iteration-086-home-office-monitor-arm/)も参考にしてください。

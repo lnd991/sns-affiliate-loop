@@ -9,6 +9,7 @@ image: /assets/img/post-324.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B00BBNPAYG/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 取引先から受け取った名刺は、後で探せるように整理しておきたいものです。名刺フォルダーを選ぶときは、名刺が入るサイズか、段数が足りるかに加えて、足す順番を決めておくと迷いにくくなります。名刺をすぐ取り出す方法は[名刺ケースの導入前確認](/sns-affiliate-loop/2026/12/11/business-card-case-checklist/)、書類ごと保管する方法は[クリアファイルの導入前確認](/sns-affiliate-loop/2026/12/11/clear-file-checklist/)も参考にしてください。

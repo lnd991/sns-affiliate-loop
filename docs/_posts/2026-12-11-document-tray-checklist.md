@@ -9,6 +9,7 @@ image: /assets/img/post-338.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B07RY2ZY4V/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類トレーは段ごとに書類を分けて置けるため、置く書類の種類と量を先に書き出しておくと段数を決めやすくなります。1段に何を置くかを決めてから、深さと滑り止めの有無を照らし合わせて選びます。収納場所の候補は[引き出し収納の導入前確認](/sns-affiliate-loop/2026/12/11/drawer-organizer-checklist/)、デスク上に置く場合は[デスク用トレーの導入前確認](/sns-affiliate-loop/2026/12/11/desk-tray-checklist/)も合わせて確認してください。

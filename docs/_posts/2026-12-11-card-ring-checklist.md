@@ -9,6 +9,7 @@ image: /assets/img/post-328.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0H9K1H22F/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 カードを束ねて持ち歩くときは、カードリングに通してまとめる方法が候補になります。買う前に、まとめたいカードの穴の大きさと、リングの直径が合うかを確かめておきましょう。クリップや小物を収めるなら[クリップケースの導入前確認](/sns-affiliate-loop/2026/12/11/clip-case-checklist/)、紙の束をはさむなら[ダブルクリップの導入前確認](/sns-affiliate-loop/2026/12/11/binder-clip-checklist/)と、まとめ方が違います。

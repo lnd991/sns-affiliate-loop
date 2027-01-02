@@ -9,6 +9,7 @@ translation_key: desk-hole-punch-checklist
 affiliate: true
 affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F2%25E7%25A9%25B4%25E3%2583%2591%25E3%2583%25B3%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+published: false
 ---
 
 請求書や契約書をファイルに閉じるとき、紙の端に穴を開けるのが2穴パンチです。文房具店でも通販でも手に入りますが、穴の間隔が手持ちのファイルと合わない、厚い束が抜けない、ガイドがなくて毎回ずれる、といった行き違いが起きやすい道具でもあります。購入前に、とじたいファイルと開けたい紙を机に出して確認しておくと、選び間違いを減らせます。

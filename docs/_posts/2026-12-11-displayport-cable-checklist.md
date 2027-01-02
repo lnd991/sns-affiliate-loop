@@ -9,6 +9,7 @@ image: /assets/img/post-428.svg
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B01J8S6X2I/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 モニターとPCをつなぐとき、端子の形が合っているかで映るかどうかが決まります。DisplayPortケーブルは、端子の形とケーブルの長さが設置場所に合っているかを先に確かめておくと安心です。別の端子のケーブルは[HDMIケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/hdmi-cable-checklist/)、古いモニターは[VGAケーブルの導入前確認](/sns-affiliate-loop/2026/12/11/vga-cable-checklist/)も参考にしてください。

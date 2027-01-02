@@ -9,6 +9,7 @@ image: /assets/img/post-152.svg
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+AUKDMA+1SVU+674EP"
 affiliate_advertiser: "レアジョブ英会話"
+published: false
 ---
 
 在宅ワークの合間にオンライン英会話を続けるときは、受講の時間帯と準備の手順を決めておくと、仕事の流れを崩さずに学習を続けやすくなります。ここでは、受講前・受講中・受講後に確認する項目を整理します。学習時間の組み立て方は[在宅ワークの学習プラン](/sns-affiliate-loop/2026/12/09/iteration-140-home-office-learning-plan/)、読書とメモの習慣は[電子書籍で学びを続ける工夫](/sns-affiliate-loop/2026/12/11/ebook-learning-habit/)も参考にしてください。

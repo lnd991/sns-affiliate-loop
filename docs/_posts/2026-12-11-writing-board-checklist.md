@@ -9,6 +9,7 @@ translation_key: writing-board-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/s?k=%E4%B8%8B%E6%95%B7%E3%81%8D&tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 ノートを開いたまま書くとき、下に硬い面があると筆圧が伝わりやすくなります。下敷きは、書く紙の大きさと硬さが合っているかで書き心地が変わります。紙の選び方は[ノートの導入前確認](/sns-affiliate-loop/2026/12/11/notebook-checklist/)、書く道具は[ボールペンの導入前確認](/sns-affiliate-loop/2026/12/11/ballpoint-pen-checklist/)も参考にしてください。

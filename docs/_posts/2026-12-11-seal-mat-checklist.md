@@ -9,6 +9,7 @@ translation_key: seal-mat-checklist
 affiliate: true
 affiliate_link: "https://www.amazon.co.jp/dp/B0012RAGBI/?tag=loopbg-22"
 affiliate_advertiser: "Amazon"
+published: false
 ---
 
 書類に印を押すとき、机が硬いと印影がかすれやすくなります。押印マットは、押す書類の大きさとマットの厚みが合っているかで押しやすさが変わります。印の押し方は[スタンプ台の導入前確認](/sns-affiliate-loop/2026/12/11/stamp-pad-checklist/)、印の保管は[印鑑ケースの導入前確認](/sns-affiliate-loop/2026/12/11/seal-case-checklist/)も参考にしてください。
