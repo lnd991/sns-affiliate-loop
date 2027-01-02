@@ -11,10 +11,9 @@ category: ai
 translation_key: ai-image-when-to-use
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52182.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
+**結論：雰囲気を伝える挿絵はAI画像生成、正確さが要る図解・機器の外観・画面説明は図解ツール・写真・画面写真が向きます。** 画像が伝えるべき情報の種類で道具を選ぶと、公開後の手戻りが減ります。
 
 AI画像生成は、ブログのアイキャッチや資料の挿絵を短時間で用意できる便利な道具です。ただし、どんな画像でもAIに任せてよいわけではありません。手順を説明する図や、機器の外観、画面の操作説明は、少しの誤りでも読者を迷わせます。ここでは、在宅ワークや副業で画像を用意するときに、AI画像生成・図解・写真・画面写真のどれを選ぶかを、画像が伝えるべき情報の種類から整理します。
 
@@ -111,6 +110,11 @@ AI画像生成は、ブログのアイキャッチや資料の挿絵を短時間
 - 2. 仕事と私用を分けるか決める
 - 3. OS と更新期間を確認する
 - 4. 容量とバッテリーを見る
+
+## あわせて読みたい
+
+- [AI画像生成の無料枠を把握する — 機能・回数・条件の3層で読む](/sns-affiliate-loop/2026/12/15/ai-image-free-tier/)
+- [AI画像生成で構図を指定するコツ — 主役・配置・比率を言葉にする](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)
 
 ## 参考資料
 

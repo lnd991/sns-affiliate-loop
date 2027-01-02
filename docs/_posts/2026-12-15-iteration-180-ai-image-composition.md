@@ -9,10 +9,9 @@ category: ai
 translation_key: iteration-180-ai-image-composition
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-51036.svg
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%2F&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
+**結論：構図は「主役・配置・比率・視点」に分けて言葉にすると安定します。** 直すときは一度に1つだけ変え、残したい要素も明記するのが、生成し直しの回数を減らす近道です。
 
 AI画像生成で「思った場所に主役がない」「背景に埋もれる」と感じたとき、原因はモデルの限界だけとは限りません。公式ドキュメントが共通して勧めるのは、構図を雰囲気の言葉ではなく、主役・配置・比率・視点といった具体的情報に分けて書くことです。仕事や資料づくりで画像を使う人向けに、指定する順序を整理します。
 
@@ -104,6 +103,11 @@ OpenAIのガイドは、モデルの限界として、レイアウトに敏感�
 - 利用するサービスごとに規約を確認する
 - 権利元・商標・人物などの表示を確認する
 - 症状・状況から確認する
+
+## あわせて読みたい
+
+- [AI画像生成の使い分け — 挿絵・図解・写真・画面写真の選び方](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)
+- [AI画像生成の無料枠を把握する — 機能・回数・条件の3層で読む](/sns-affiliate-loop/2026/12/15/ai-image-free-tier/)
 
 ## 参考資料
 

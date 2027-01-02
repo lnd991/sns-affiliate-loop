@@ -10,10 +10,9 @@ category: ai
 translation_key: ai-translation-when-to-use
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52184.svg
-affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIO5B+B1PKVM+1JUK+1HL85U"
-affiliate_advertiser: "Value AI Writer"
+affiliate: false
 ---
+**結論：AI翻訳は「読む」用途ではそのまま使ってよく、「伝える」文は下訳として人が仕上げ、「残す」契約・申請・公開文は人に渡すのが安全です。** 分かれ目は訳文の自然さではなく、間違えたときに誰が困るかです。
 
 AI翻訳は「とりあえず訳す」道具としては便利ですが、用途によって求められる正確さは大きく違います。海外の記事を読むだけなら、多少の不自然さは問題になりません。一方、顧客に送るメール、契約書、公開する案内文では、ひとつの取り違えがそのまま事故になります。ここでは、訳す目的を「読む・伝える・残す」の3つに分け、AIに任せる範囲と人が確認する範囲を整理します。
 
@@ -104,6 +103,11 @@ AI翻訳は「とりあえず訳す」道具としては便利ですが、用途
 - 原文と訳文を1文ずつ並べる
 - 用語と表記の統一表を作る
 - 数字・固有名詞・症状から直す
+
+## あわせて読みたい
+
+- [AI画像生成の使い分け — 挿絵・図解・写真・画面写真の選び方](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)
+- [AI画像生成の無料枠を把握する — 機能・回数・条件の3層で読む](/sns-affiliate-loop/2026/12/15/ai-image-free-tier/)
 
 ## 参考資料
 

@@ -11,10 +11,9 @@ category: ai
 translation_key: ai-image-free-tier
 date: 2026-12-15 00:00:00 +0900
 image: /assets/img/post-52192.svg
-affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC&tag=loopbg-22"
-affiliate_advertiser: "Amazon"
+affiliate: false
 ---
+**結論：無料枠は「使える機能・回数の上限・適用条件」の3層で読みます。** 「無料」と書かれていても、モデル・回数・商用利用の条件は別々に決まっているため、公式ページで3点を確認してから作業量を決めるのが先です。
 
 AI画像生成の「無料で使える」は、何枚でも自由に作れるという意味ではありません。無料プランでも画像の生成や編集は使えますが、使えるモデルや回数には上限があり、条件もアカウントや地域によって変わります。ここでは、公式ページで確認できる範囲をもとに、無料枠を読み解くときの確認項目と、上限に当たる前にできる工夫を整理します。
 
@@ -110,6 +109,11 @@ GoogleのGeminiでは、無料プランにも「画像の生成と編集」が�
 - 問題文の条件を読み解く
 - 答えと解説を出典で照らす
 - 間違えた問題を次に残す
+
+## あわせて読みたい
+
+- [AI画像生成の使い分け — 挿絵・図解・写真・画面写真の選び方](/sns-affiliate-loop/2026/12/15/ai-image-when-to-use/)
+- [AI画像生成で構図を指定するコツ — 主役・配置・比率を言葉にする](/sns-affiliate-loop/2026/12/15/iteration-180-ai-image-composition/)
 
 ## 参考資料
 
